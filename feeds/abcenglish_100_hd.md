@@ -1,4 +1,14 @@
-### Coles scores landmark outback win against competition regulator
+### Adelaide United sacks men's head coach
+
+*2026-12-22 10:02*
+
+Adelaide United is looking for a new head coach for its men's team after confirming Airton Andrioli's contract had been terminated.
+
+標籤：A-League Men、Soccer
+
+
+---
+### Coles wins over ACCC on plans for Australia's biggest outback city
 
 *2026-12-22 09:04｜Jarrod Lucas*
 
@@ -68,11 +78,11 @@ Four teenagers have been given community corrections orders for their roles in t
 
 
 ---
-### Driver has brush with bushfire, cool change arrives in SA
+### Storms blow across SA as Riverland fires remains uncontrolled
 
 *2026-12-22 05:04*
 
-Firefighters are still battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
+A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.
 
 標籤：Bushfires、Extreme Weather Events、Heatwaves、Emergency Services
 
@@ -235,13 +245,3 @@ At no point in my life have I been what society would consider thin. And in summ
 More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.
 
 標籤：Weather
-
-
----
-### Man charged over alleged axe attack faces court
-
-*2026-12-22 01:25｜Nikki Sorbello*
-
-Matthew John Harkins appears in court charged with two counts of attempted murder.
-
-標籤：Courts、Domestic Violence

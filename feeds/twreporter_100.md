@@ -2,7 +2,7 @@
 
 *2026-12-21 16:00*
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261215164507-59919ca821d772cccdc0af3c32e63340-mobile.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>在台北大巨蛋裡的每一個人，不管你是吶喊的球迷、應援席上奮力讓音樂不中斷的號手、後台的數據分析，乃至於球場上的選手與教練，都是棒球比賽中不可或缺的一部分。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215164507-59919ca821d772cccdc0af3c32e63340-mobile.jpg&q=45"></div><p align="center"><em>在台北大巨蛋裡的每一個人，不管你是吶喊的球迷、應援席上奮力讓音樂不中斷的號手、後台的數據分析，乃至於球場上的選手與教練，都是棒球比賽中不可或缺的一部分。（攝影／陳曉威）</em></p>
 
 一個百年的魔咒如何破除？或許用另一個更頑強堅定的魔咒。這是美國職棒大聯盟芝加哥小熊隊資歷最深的球迷多蘿西．法雷爾（Dorothy Farrell）女士曾施展的破解術。
 
@@ -62,7 +62,7 @@
 
 台灣12強「冠軍之路」，可說是靠著全壘打打下。借助運科儀器設備的檢測，在2026 WBC開打前，《報導者》以科學數據與多媒體呈現，揭開全壘打「揮擊配方」的祕密。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png&q=1"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png&q=75"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
 
 被球迷封為「心靈捕手」的林家正，球場上示範在MLB掀起浪潮的單膝跪地姿勢，引起不少人好奇。我們採訪林家正、蔣少宏與吉力吉撈・鞏冠（Giljegiljaw Kungkuan），解析從雙腳蹲到跪姿的現代捕手蹲捕革命。
 
@@ -3308,7 +3308,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 在習慣快速影像以及攝影通常仰賴著科技工具的時代裡，花數個月等待一張影像的形成、以容易取得又帶著一點調皮酒氣的回收材料作為攝影工具，這種反其道而行的「慢速」不僅是藝術家對抗快速影像的優雅姿態，更讓攝影重新回歸到物質與時間的本質，影像成為了與自然共處後的結晶。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111111632-f9c9e08ad118ade76f3191278c8efc21-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品展出現場，以料理方式處理的實驗底片影像，搭配布料、湯勺與圍裙等廚房元素共同呈現。（攝影／鄭宇辰）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111632-f9c9e08ad118ade76f3191278c8efc21-mobile.jpg&q=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品展出現場，以料理方式處理的實驗底片影像，搭配布料、湯勺與圍裙等廚房元素共同呈現。（攝影／鄭宇辰）</em></p>
 
 「歡迎來到底片攝影與烹飪藝術交會的體驗！」創作者這樣寫道。
 
@@ -3318,7 +3318,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 西班牙藝術家Carlos del Rio為這次攝影節做了一本菜單，詳細介紹這些影像是如何被「料理」，這份西班牙風味的品嚐菜單（Tasting menu）完整包含了前菜麵包、冷湯、醃漬泡菜、串燒主餐與烤蔬菜、主廚特調辣醬以及甜點，最後還幽默地加上了一行攝影節的調酒搭配建議，備註：「為您隨時補充水分」。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111111849-61dc9148ac102cc7c8a206dc6a10cd59-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，透過料理與發酵等方式處理底片，使原本的森林景觀產生斑駁的色彩與紋理。（攝影／鄭宇辰）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111849-61dc9148ac102cc7c8a206dc6a10cd59-mobile.jpg&q=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，透過料理與發酵等方式處理底片，使原本的森林景觀產生斑駁的色彩與紋理。（攝影／鄭宇辰）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111114743-a3b7c23a279054a6309a8d99da75431b-mobile.JPG&q=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，經過料理與化學反應處理的底片，呈現出鮮豔的色彩、流動紋理與斑駁痕跡。（攝影／劉千鈺）</em></p>
 

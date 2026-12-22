@@ -1,3 +1,19 @@
+### Sixth man jailed for sexual abuse of Joanne Young
+
+*2026-12-22 10:47*
+
+Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.
+
+
+---
+### Rape charity 'inundated' with calls after Joanne Young case
+
+*2026-12-22 10:49*
+
+Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
+
+
+---
 ### US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
 *2026-12-22 06:54*
@@ -14,17 +30,9 @@ The boy will be sentenced next year after being found guilty of Lilly Jones' mur
 
 
 ---
-### Rape charity 'inundated' with calls after Joanne Young case
-
-*2026-12-22 09:42*
-
-The CEO of Rape Crisis warns such abuse is "significantly more common than we previously thought".
-
-
----
 ### HMRC denies 'covering up' hack stealing 8.5 million people's data
 
-*2026-12-22 09:12*
+*2026-12-22 10:12*
 
 Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
 
@@ -38,7 +46,7 @@ As the government considers benefit reforms, we meet young people trying to over
 
 
 ---
-### Routine baby checks carried out by less qualified staff in parts of England, analysis finds
+### Key baby checks carried out by less qualified staff in parts of England, analysis finds
 
 *2026-12-22 00:08*
 
@@ -54,6 +62,14 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 
 
 ---
+### Thousands watch winter solstice Stonehenge sunrise
+
+*2026-12-22 09:39*
+
+The first sunrise after the shortest day of the year was met with cheering crowds and druid ceremonies.
+
+
+---
 ### Iranians tell of escalating torture and executions
 
 *2026-12-22 06:00*
@@ -62,27 +78,19 @@ Rights groups say Iran has intensified its use of torture against detainees sinc
 
 
 ---
-### Mahmood's immigration rules threaten future of science in UK, academics warn
+### Hundreds of thousands lose power in US as winter storm threatens Christmas travel
 
-*2026-12-22 08:59*
+*2026-12-22 10:46*
 
-More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
+Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.
 
 
 ---
 ### UK government borrows less than expected in November
 
-*2026-12-22 08:59*
+*2026-12-22 10:32*
 
 Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
-
-
----
-### Hundreds of thousands lose power in US as winter storm threatens Christmas travel
-
-*2026-12-22 03:36*
-
-More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
 
 
 ---
@@ -91,6 +99,14 @@ More rain, snow, and powerful winds are on the horizon for the US this week as m
 *2026-12-22 07:28*
 
 BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
+
+
+---
+### The UFC fighter who also works as a paramedic
+
+*2026-12-22 08:13*
+
+UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
 
 
 ---
@@ -118,11 +134,11 @@ Zaporizhzhia is closer to the front line than any other major Ukrainian city, an
 
 
 ---
-### The Papers: 'He has broken me' and 'Silence isn't an option'
+### 'They could end up being your boss': The risks and rewards of workplace romances
 
-*2026-12-22 06:10*
+*2026-12-22 00:01*
 
-The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.
+Many relationships start at work, despite there being a host of emotional and professional risks.
 
 
 ---
@@ -134,19 +150,19 @@ New cyber-attack preparedness guidelines in Canada have sparked a conversation o
 
 
 ---
-### 'They could end up being your boss': The risks and rewards of workplace romances
-
-*2026-12-22 00:01*
-
-Many relationships start at work, despite there being a host of emotional and professional risks.
-
-
----
 ### Rain and wind forecast ahead of mild Christmas Day
 
 *2026-12-22 00:56*
 
 The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.
+
+
+---
+### How a London insult sparked a Christmas tradition
+
+*2026-12-22 07:14*
+
+From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.
 
 
 ---
@@ -158,19 +174,11 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 
 
 ---
-### Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals
+### 'I used to dread Christmas' - an athlete's experience of festive challenges
 
-*2026-12-21 10:11*
+*2026-12-22 06:31*
 
-There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
-
-
----
-### 'How can I be happy?' Finding hope amid grief at Christmas
-
-*2026-12-22 06:03*
-
-For families experiencing grief, Christmas can be a poignant reminder of those they have lost.
+Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.
 
 
 ---
@@ -179,6 +187,14 @@ For families experiencing grief, Christmas can be a poignant reminder of those t
 *2026-12-21 22:13*
 
 The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
+
+
+---
+### Mahmood's immigration rules threaten future of science in UK, academics warn
+
+*2026-12-22 08:59*
+
+More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
 
 
 ---
@@ -195,14 +211,6 @@ Military action, which some believe may happen soon, could lead to a costly occu
 *2026-12-22 09:11*
 
 Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
-
-
----
-### Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
-
-*2026-12-21 22:44*
-
-Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
 
 
 ---
@@ -238,6 +246,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Man Utd target Watkins has 'no interest' in Premier League return
+
+*2026-12-22 10:12*
+
+Former Aston Villa striker Ollie Watkins says he has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.
+
+
+---
 ### One rushed and one overturned - Aston Villa's red-card chaos
 
 *2026-12-22 00:06*
@@ -254,6 +270,14 @@ With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, B
 
 
 ---
+### Fraser-McGurk hits fastest Big Bash century off 32 balls
+
+*2026-12-22 10:09*
+
+Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.
+
+
+---
 ### Self, 17, wins thriller but Aspinall out of Worlds
 
 *2026-12-21 23:15*
@@ -267,27 +291,3 @@ Archie Self got the better of Joe Hunt as the 17-year-old marched on to round th
 *2026-12-22 07:31*
 
 Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.
-
-
----
-### Lyon overlooked again as Australia call up Murphy
-
-*2026-12-22 09:29*
-
-Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.
-
-
----
-### 'I used to dread Christmas' - an athlete's experience of festive challenges
-
-*2026-12-22 06:31*
-
-Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.
-
-
----
-### Rooney to star in new BBC football quiz show
-
-*2026-12-22 08:00*
-
-Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?

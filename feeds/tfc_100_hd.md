@@ -164,7 +164,7 @@ AI假總統、無人機警報、新聞馬拉松 直擊空襲下的烏克蘭韌�
 ---
 ### 移工政策傳言動態
 
-*2026-12-18 06:38｜更新：2026-12-22 04:04｜spring*
+*2026-12-18 06:38｜更新：2026-12-22 10:23｜spring*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F157640_2.png&q=75"></div>
 
@@ -287,6 +287,10 @@ AI假總統、無人機警報、新聞馬拉松 直擊空襲下的烏克蘭韌�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F04%2F4104_1.jpg&q=75"></div>
 
 網路流傳片面資訊，誤導雇主需照護懷孕移工
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4466-1.jpg&q=75"></div>
+
+移工、雇主北車陳抗範圍不同，網傳「警察放行移工進站抗議」並非事實
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4460-1.jpg&q=75"></div>
 

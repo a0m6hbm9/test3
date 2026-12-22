@@ -1,3 +1,21 @@
+### Flu bout leaves unvaccinated three-year-old critical
+
+*2026-12-22 18:39*
+
+added by RTHK
+
+Flu bout leaves unvaccinated three-year-old critical
+
+2026-12-22 HKT 18:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882481_1_20261222174205.jpg&q=75"></div>
+
+The Centre for Health Protection says the girl is in a critical condition at Prince of Wales Hospital. File photo: RTHK
+
+The Centre for Health Protection has reported a critical case involving severe paediatric influenza in an unvaccinated three-year-old girl with an underlying condition. The child developed a fever on Saturday and tested positive for influenza A the next day. She was taken to a private clinic and, later that same day, transferred to the accident and emergency department of Prince of Wales Hospital after suffering a seizure. She is now being treated in the paediatric intensive care unit and remains in a critical condition. Her clinical diagnosis was influenza A infection complicated by acute necrotising encephalopathy. A preliminary investigation found that the girl had not travelled during the incubation period, the centre said. A household contact of hers recently developed upper respiratory symptoms that did not require hospitalisation and has since recovered. Centre controller Edwin Tsui urged high-risk groups to get vaccinated immediately. He said an analysis showed that more than 90 percent of patients with severe influenza infection had personal risk factors, including not receiving the seasonal influenza vaccination (SIV) or having underlying illnesses. "Of the 12 cases of severe paediatric influenza infection recorded since October, none had received the 2026-27 SIV," Tsui said. "Receiving the SIV is the most effective way to prevent severe cases of seasonal influenza and its complications. "The SIV also reduces the risk of hospitalisation and death. "The CHP's analysis of data from the previous year also revealed that the rate of severe complications or death among unvaccinated children following influenza infection was approximately five times higher than that among vaccinated children." Tsui said the school vaccination outreach programme began in September. He urged parents whose children missed their school’s outreach day to take them to a private clinic participating in the vaccination subsidy scheme as soon as possible. He also advised parents to monitor their children closely and take them to an accident and emergency department immediately if their condition worsens with symptoms such as shortness of breath, wheezing, blue lips, chest pain, confusion, a persistent fever or convulsions. Other effective measures to reduce the spread of the disease include maintaining household hygiene, frequently cleaning and disinfecting frequently touched surfaces, practising good hand hygiene and ensuring proper indoor air circulation.
+
+
+---
 ### ASML warns new US curbs may make chip situation worse
 
 *2026-12-22 17:20*
@@ -8,7 +26,7 @@ ASML warns new US curbs may make chip situation worse
 
 2026-12-22 HKT 17:20
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882472_1_20261222164522.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882472_1_20261222164522.jpg&q=75"></div>
 
 ASML says it is concerned the act may affect companies and industries across the United States, Europe and other economies. File photo: Reuters
 
@@ -26,7 +44,7 @@ Looming US tech curbs weigh on HK, regional markets
 
 2026-12-22 HKT 17:12
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882467_1_20261222160137.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882467_1_20261222160137.jpg&q=75"></div>
 
 The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
 
@@ -46,7 +64,7 @@ New snub for Anwar as deputy PM move fails to pay of
 
 2026-12-22 HKT 15:51
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882454_1_20261222135650.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882454_1_20261222135650.jpg&q=75"></div>
 
 Anwar Ibrahim leaves the National Palace in Kuala Lumpur after the swearing-in. Photo: Reuters
 
@@ -66,7 +84,7 @@ Chinese express deliveries pass 200b a year in a first
 
 2026-12-22 HKT 15:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882452_1_20261222132708.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882452_1_20261222132708.jpg&q=75"></div>
 
 The expansion of delivery services reflects the dawn of a growth driver for the economy. File photo: Reuters
 
@@ -84,7 +102,7 @@ China vows countermoves if US chip curbs take effect
 
 2026-12-22 HKT 15:45
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882460_1_20261222144824.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882460_1_20261222144824.jpg&q=75"></div>
 
 The Commerce Ministry says the US bill places domestic law above international rules and undermines the sovereignty of other countries. File photo: Xinhua
 
@@ -102,7 +120,7 @@ added by RTHK
 
 2026-12-22 HKT 15:37
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882446_1_20261222125906.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882446_1_20261222125906.jpg&q=75"></div>
 
 Ada Chung says the fines will depend on the scale of the data breach, the number of people affected, how much data was leaked and its nature. Photo: RTHK
 
@@ -120,7 +138,7 @@ Party calls for all-out effort in quake-hit Gansu
 
 2026-12-22 HKT 15:32
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882463_1_20261222150450.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882463_1_20261222150450.jpg&q=75"></div>
 
 Xi Jinping chaired the Politburo meeting on quake relief for Gansu. File photo: Xinhua
 
@@ -138,7 +156,7 @@ Winter solstice warms up business at wet market
 
 2026-12-22 HKT 15:01
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882449_1_20261222130819.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
 
 Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
 
@@ -158,7 +176,7 @@ Moonshot AI chips in with home run as US curbs deepen
 
 2026-12-22 HKT 12:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882441_1_20261222122633.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
 
 Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
 
@@ -176,7 +194,7 @@ Chill 'brings hot-pot boon in solstice feasts'
 
 2026-12-22 HKT 12:17
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882437_1_20261222110130.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
 
 Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
 
@@ -196,7 +214,7 @@ Major transport push to meet Christmas festive rush
 
 2026-12-22 HKT 11:26
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
 
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
@@ -216,7 +234,7 @@ Woman dies, four injured in Lantau traffic accident
 
 2026-12-22 HKT 11:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
 
 A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
 
@@ -236,7 +254,7 @@ HK stocks open down as US chip controls bite region
 
 2026-12-22 HKT 10:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882432_1_20261222103710.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882432_1_20261222103710.jpg&q=75"></div>
 
 The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
 
@@ -256,7 +274,7 @@ Neymar renews Santos contract through 2027
 
 2026-12-22 HKT 10:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882427_1_20261222095536.jpg&q=75"></div>
 
 Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
 
@@ -294,11 +312,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -318,7 +336,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -340,7 +358,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -362,7 +380,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -382,7 +400,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -402,7 +420,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -422,7 +440,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -442,7 +460,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -464,7 +482,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -484,7 +502,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -504,7 +522,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -524,7 +542,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -544,7 +562,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -1951,25 +1969,5 @@ Hang Seng Index rises as mainland markets end flat
 The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
 
 Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares after an overnight tech surge on Wall Street, as a fading policy boost kept investors cautious. In Hong Kong, the benchmark Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 but was down one percent for the week. The tech index inched down one point to 3,552 while the China enterprises index was 42 points, or 0.56 percent, up at 7,514. Up north, the Shanghai Composite Index ended up three points, or 0.1 percent, at 3,619 on turnover of 620.42 billion yuan. The Shenzhen Component Index slipped 90 points, or 0.8 percent, to 10,722 on turnover of 726.21 billion yuan while the ChiNext Index fell 28 points, or 1.2 percent, to 2,338 on turnover of 332.87 billion yuan. The mixed finishes came after US stocks rallied sharply overnight, with technology stocks extending gains for a second straight session, largely on the back of semiconductor stocks, and investors snapped up stocks that were pummelled during a two-month selloff. The mainland's tech-focused Star 50 Index rose up to two percent before paring most of its gains to end 0.3 percent higher. Memory chip giant CXMT climbed 2.1 percent. Earlier reports of potential US-China cooperation in the chip sector, alongside Micron's announcement of a strategic partnership with Apple, helped improve sentiment, said Wu Dilin, a research strategist at Pepperstone. Several other AI-related developments also gave the rebound a fundamental basis, she said. The lift in chip sentiment globally is limited in China. "We remain neutral on Chinese equities at the index level for 2027 and continue to prefer A-shares over offshore," Morgan Stanley analysts said. The December Politburo meeting and the Central Economic Work Conference had reinforced capital-market stabilisation as an explicit policy priority, reaffirming their view that the A-share cycle trough was largely behind, they said. However, the initial sentiment boost has largely faded, and measured fiscal support is unlikely to drive a broad-based earnings recovery, the analysts said. In Tokyo, the Nikkei ended 716 points, or 1.2 percent, up at 60,482, with chip-equipment maker Advantest climbing almost five percent higher. In Seoul, the Kospi ended three points, or 0.06 percent, lower at 5,150 for the day but up 1.7 percent for the week, with chipmaker Samsung Electronics slipping 0.5 percent while peer SK Hynix inched up 0.08 percent. The benchmark is up 1.7 percent for the week. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### IShowSpeed surpasses 64m subscribers in HK
-
-*2026-12-18 16:52*
-
-added by RTHK
-
-IShowSpeed surpasses 64m subscribers in HK
-
-2026-12-18 HKT 16:52
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75"></div>
-
-IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
-
-American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren Watkins Jr, the 21-year-old online personality was in the city as part of his second Asian tour. He began streaming around noon, exploring Hong Kong from a ride on the Aqua Luna to a visit to fortune tellers on Temple Street. "To be honest, next time I'm going to learn Cantonese ... I'm going to learn more languages when I come come back. I promise you all," he said. At around 3.15pm, he reached 64 million subscribers and celebrated with fans by doing a backflip. In the afternoon, he visited the old Yau Ma Tei police station with his brother before taking a helicopter tour around Hong Kong Island. "I love my Hong Kong fans...the support you all give me is unmatchable," he said. Throughout the livestream, IShowSpeed was greeted by local stars, including Cantopop group Grasshopper, singer Gareth.T and actor Tony Hung.
 
 Edited by Tony Sabine

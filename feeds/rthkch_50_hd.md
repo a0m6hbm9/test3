@@ -1,3 +1,71 @@
+### 有人力資源顧問機構料明年平均加薪幅度2.3%
+
+*2026-12-22 18:44*
+
+added by RTHK
+
+有人力資源顧問機構料明年平均加薪幅度2.3%
+
+2026-12-22 HKT 18:44
+
+有人力資源顧問機構表示，本港僱主對未來3個月的招聘意向維持正面，但部分行業招聘信心按季有所回落。 機構又預期，明年本港僱員平均加薪幅度為2.6%，與今年相若。
+
+
+---
+### 有旅客對中環友邦嘉年華開放少量機動遊戲感失望
+
+*2026-12-22 18:05*
+
+added by RTHK
+
+有旅客對中環友邦嘉年華開放少量機動遊戲感失望
+
+2026-12-22 HKT 18:05
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882483_1_20261222181542.jpg&q=75"></div>
+
+有市民說，本來期望入場玩較為刺激的機動遊戲，認為相關安排減低嘉年華的吸引力。（任浩鋒攝）
+
+位於中環海濱的友邦嘉年華，機電工程署表示，已向4部機動遊戲機發出使用及操作許可證，主辦單位表示，其餘機動遊戲正進行測試，待準備就緒，會盡快公布最新消息。 嘉年華下午5時向公眾開放。有購票入場的澳門旅客認為，開放使用的機動遊戲數量少，感到失望，但因為只來港旅遊兩天，因此都帶同小朋友入場。 亦有市民說，本來期望入場玩較為刺激的機動遊戲，認為相關安排減低嘉年華的吸引力，但知道安排時已經出門。 編輯：任順熙
+
+
+---
+### 港交所推出先進製造指數　已授權基金管理公司發行相關ETF
+
+*2026-12-22 17:55*
+
+added by RTHK
+
+港交所推出先進製造指數 已授權基金管理公司發行相關ETF
+
+2026-12-22 HKT 17:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882480_1_20261222174136.jpg&q=75"></div>
+
+港交所稱先進製造指數豐富港交所指數產品，有助發行商開發更多投資產品。（港台圖片）
+
+港交所宣布，推出香港交易所先進製造指數，追蹤在香港上市、與先進製造領域相關的內地企業表現。港交所亦宣布與富國基金管理公司簽訂授權協議，在內地開發及推出追蹤先進製造指數的交易所買賣基金（ETF），將適時公布產品詳情。 香港交易所先進製造指數追蹤40家市值最大、在香港上市並符合港股通資格的H股先進製造領域相關公司的表現，有關公司須同時在內地A股上市。指數涵蓋半導體、通訊設備及汽車與零部件等行業，反映科技與製造業日益融合的發展趨勢。 交易所首席資訊總監梁松光表示，指數進一步豐富港交所指數產品，為投資者提供追蹤相關內地企業在香港上市表現的基準，同時有助發行商開發更多新投資產品。 編輯：羅煒皓
+
+
+---
+### 私家車舊山頂道停車場失控撞圍牆墮下至羅便臣道　警方籲提供資料
+
+*2026-12-22 17:55*
+
+added by RTHK
+
+私家車舊山頂道停車場失控撞圍牆墮下至羅便臣道 警方籲提供資料
+
+2026-12-22 HKT 17:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882482_1_20261222180709.jpg&q=75"></div>
+
+消防員到場將火撲熄，男子其後被消防員救出，他身體多處受傷，現場被證實死亡。（廖漢榮攝）
+
+半山發生致命交通意外，一名62歲外籍男子死亡。 警方表示，早上7時許，這名外籍男子於舊山頂道5號一個停車場駕駛私家車時，據報失控撞向圍牆，其後墮下羅便臣道地面，並與一輛沿羅便臣道西行的小巴相撞。 私家車其後起火，消防員到場將火撲熄，男子其後被消防員救出，他身體多處受傷，現場被證實死亡。另外，小巴司機沒有受傷，毋須送院。 港島總區交通部特別調查隊正跟進調查案件，呼籲目擊者提供資料。 編輯：任順熙
+
+
+---
 ### 東涌道致命車禍一死五傷　傷者包括6歲男童
 
 *2026-12-22 17:28*
@@ -7,6 +75,10 @@ added by RTHK
 東涌道致命車禍一死五傷 傷者包括6歲男童
 
 2026-12-22 HKT 17:28
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882478_1_20261222175537.jpg&q=75"></div>
+
+輕型貨車翻側，損毁嚴重，雜物碎片散落一地。（網上圖片）
 
 大嶼山東涌道早上發生致命車禍，一死五傷，傷者包括一名6歲男童。 事發在今早約8時，現場是東涌道近伯公拗，一輛私家車正上山、往東涌方向行駛，另一輛正下山、往梅窩方向的輕型貨車突然失控，與私家車迎頭相撞。現場所見，私家車車頭撞向山邊；輕型貨車翻側，損毁嚴重，雜物碎片散落一地。 輕型貨車上一名59歲女乘客送往大嶼山醫院後，傷重不治。76歲輕型貨車司機頭部受傷流血，同車另外一男一女乘客亦受傷。49歲女私家車司機及車上6歲男童分別頭部受傷流血。傷者分別送往大嶼山醫院、瑪嘉烈醫院及屯門醫院。 編輯：任順熙
 
@@ -22,7 +94,7 @@ added by RTHK
 
 2026-12-22 HKT 17:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882477_1_20261222171519.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882477_1_20261222171519.jpg&q=75"></div>
 
 普京在獨聯體國家領導人非正式會晤中說，進一步發展與獨聯體其他國家合作是俄外交的優先方向。（路透社）
 
@@ -38,7 +110,7 @@ added by RTHK
 
 2026-12-22 HKT 17:10
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882476_1_20261222171048.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882476_1_20261222171048.jpg&q=75"></div>
 
 在岸人民幣收報約6.7078元兌1美元，較上日收市價升23點子。（港台圖片）
 
@@ -56,7 +128,7 @@ added by RTHK
 
 2026-12-22 HKT 16:57
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882475_1_20261222170603.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882475_1_20261222170603.jpg&q=75"></div>
 
 吳傑莊（右二）表示，他與團隊深人研究法例，希望為公眾探尋一條可索償的途徑。（伍思平攝）
 
@@ -74,7 +146,7 @@ added by RTHK
 
 2026-12-22 HKT 16:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882473_1_20261222165346.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882473_1_20261222165346.jpg&q=75"></div>
 
 衞生防護中心表示，個案涉及一名帶有自身疾病的3歲女童。（港台圖片）
 
@@ -92,7 +164,7 @@ added by RTHK
 
 2026-12-22 HKT 16:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882470_1_20261222162204.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882470_1_20261222162204.jpg&q=75"></div>
 
 科技指數收市急挫近3%，多隻晶片及AI相關股份大跌。（港台圖片）
 
@@ -124,7 +196,7 @@ added by RTHK
 
 2026-12-22 HKT 16:32
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882466_1_20261222154905.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882466_1_20261222154905.jpg&q=75"></div>
 
 中銀保險發起「香港黃金及貴重物品共保池」，與本港主流中資及本地保險機構簽署框架協議。 （公司圖片）
 
@@ -142,7 +214,7 @@ added by RTHK
 
 2026-12-22 HKT 16:13
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882469_1_20261222165816.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882469_1_20261222165816.jpg&q=75"></div>
 
 展覽廳將重新布置，因應國家和香港的最新發展呈現更豐富的內容，包括展出更多具標誌性的展品。（港台圖片）
 
@@ -160,15 +232,15 @@ added by RTHK
 
 2026-12-22 HKT 16:04
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882468_1_20261222164925.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882468_1_20261222164925.jpg&q=75"></div>
 
 主辦單位表示，場內各項籌備工作仍進展良好，目前正進行最後階段的測試，會在開幕前公布可投入服務的機動遊戲設施。（任浩鋒攝）
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882468_3_20261222165255.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882468_3_20261222165255.jpg&q=75"></div>
 
 至少10部機動遊戲暫未開放使用，相關機動遊戲張貼「正作最後準備及檢查」的告示。（任浩鋒攝）
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882468_2_20261222165255.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882468_2_20261222165255.jpg&q=75"></div>
 
 有數部機動遊戲投入服務，多人輪候遊玩。（梁禎祥攝）
 
@@ -198,7 +270,7 @@ added by RTHK
 
 2026-12-22 HKT 15:26
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882464_1_20261222150815.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882464_1_20261222150815.jpg&q=75"></div>
 
 創業板指數收報2284點，跌80點，跌幅3.4%，深證成份指數亦跌近2%。（港台圖片）
 
@@ -216,7 +288,7 @@ added by RTHK
 
 2026-12-22 HKT 14:57
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882462_1_20261222153331.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882462_1_20261222153331.jpg&q=75"></div>
 
 十四屆全國人大常委會第二十六次會議將於本月28日至31日在北京舉行。（港台圖片）
 
@@ -252,7 +324,7 @@ added by RTHK
 
 2026-12-22 HKT 14:46
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882459_2_20261222153435.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882459_2_20261222153435.jpg&q=75"></div>
 
 環保署指出，隨着政府近年積極推行各項回收措施，廚餘佔整體處置量的比重持續下降。（環保署）
 
@@ -789,67 +861,3 @@ added by RTHK
 安理會推薦聯合國副秘書長波拉德為聯合國代理秘書長。（路透社）
 
 聯合國安理會向聯大推薦主管管理戰略、政策和合規事務的聯合國副秘書長波拉德為聯合國代理秘書長，任期由明年1月1日至2月28日。 中國常駐聯合國代表傅聰在決議通過後表示，波拉德工作能力強，有很長時間聯合國工作經驗，中國支持她擔任代理秘書長，全力支持她的工作。 現年66歲的波拉德來自圭亞那，1989年加入聯合國系統。下一任聯合國秘書長遴選去年11月啟動，截至目前，安理會已舉行11輪意向性投票，仍然沒有候選人達到安理會推薦門檻。波拉德擔任聯合國代理秘書長期間，安理會將繼續推進秘書長遴選工作。 編輯︰張萬燕
-
-
----
-### 台股初段跌逾1%
-
-*2026-12-22 09:04*
-
-added by RTHK
-
-2026-12-22 HKT 09:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882418_1_20261222090302.jpg&q=75"></div>
-
-加權指數較早時報39043點，跌477點，跌幅1.21%。（港台圖片）
-
-台股初段向下，加權指數較早時報39043點，跌477點，跌幅1.21%。 編輯：李意琴
-
-
----
-### 李家超祝願市民冬至快樂　放慢腳步珍惜與親友相聚時光
-
-*2026-12-22 09:01*
-
-added by RTHK
-
-李家超祝願市民冬至快樂 放慢腳步珍惜與親友相聚時光
-
-2026-12-22 HKT 09:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882417_1_20261222092815.jpg&q=75"></div>
-
-李家超表示，今早吃了一頓熱騰騰的餃子，份外感受到濃濃的節日氣氛。（李家超社交網站圖片）
-
-今天是冬至，行政長官李家超祝願大家冬至快樂。 李家超在社交專頁說，俗語「冬大過年」，這幾天自己剛在北京工作，今早吃了一頓熱騰騰的餃子，份外感受到濃濃的節日氣氛。不在香港的日子總會想起無論走得多遠，最喜歡始終是一家人圍坐一桌、吃飯聊天的溫暖畫面。 他說冬至提醒2026年快將圓滿完結，祝願大家能在今天放慢腳步，珍惜與親友相聚的時光，帶着好心情迎接新一年。 編輯：黃佩珊
-
-
----
-### 旭輝控股：滙豐對公司提出清盤呈請　明年3月首次聆訊
-
-*2026-12-22 08:41*
-
-added by RTHK
-
-旭輝控股：滙豐對公司提出清盤呈請 明年3月首次聆訊
-
-2026-12-22 HKT 08:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882412_1_20261222083657.jpg&q=75"></div>
-
-旭輝控股表示，得悉滙豐銀行已向香港高等法院提出針對公司的清盤呈請，明年3月17日進行首次聆訊。（法新社資料圖片）
-
-旭輝控股表示，從媒體報道及查閱法院紀錄得悉，滙豐銀行已向香港高等法院提出針對公司的清盤呈請，明年3月17日進行首次聆訊。 公司表示，仍未獲送達有關呈請，亦未以其他方式收到呈請的副本。 公告提到，旭輝控股正進行重組程序，認為即使獲送達有關呈請，亦不會對業務營運造成任何重大影響。 編輯：方嘉莉
-
-
----
-### 半山有私家車翻側起火　司機被困不治
-
-*2026-12-22 08:39*
-
-added by RTHK
-
-2026-12-22 HKT 08:39
-
-港島半山發生交通意外，一架私家車翻側後起火，司機現場證實死亡。 現場是羅便臣道與舊山頂道交界，事發早上約7時46分，警方表示，據報有一架私家車翻側起火，司機被困。警方及救援人員趕赴現場，火警救熄後，證實司機死亡。 現場部分路段需暫時封閉。 編輯：黃佩珊

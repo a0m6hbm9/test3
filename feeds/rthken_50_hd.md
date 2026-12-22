@@ -1,3 +1,21 @@
+### Flu bout leaves unvaccinated three-year-old critical
+
+*2026-12-22 18:39*
+
+added by RTHK
+
+Flu bout leaves unvaccinated three-year-old critical
+
+2026-12-22 HKT 18:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882481_1_20261222174205.jpg&q=75"></div>
+
+The Centre for Health Protection says the girl is in a critical condition at Prince of Wales Hospital. File photo: RTHK
+
+The Centre for Health Protection has reported a critical case involving severe paediatric influenza in an unvaccinated three-year-old girl with an underlying condition. The child developed a fever on Saturday and tested positive for influenza A the next day. She was taken to a private clinic and, later that same day, transferred to the accident and emergency department of Prince of Wales Hospital after suffering a seizure. She is now being treated in the paediatric intensive care unit and remains in a critical condition. Her clinical diagnosis was influenza A infection complicated by acute necrotising encephalopathy. A preliminary investigation found that the girl had not travelled during the incubation period, the centre said. A household contact of hers recently developed upper respiratory symptoms that did not require hospitalisation and has since recovered. Centre controller Edwin Tsui urged high-risk groups to get vaccinated immediately. He said an analysis showed that more than 90 percent of patients with severe influenza infection had personal risk factors, including not receiving the seasonal influenza vaccination (SIV) or having underlying illnesses. "Of the 12 cases of severe paediatric influenza infection recorded since October, none had received the 2026-27 SIV," Tsui said. "Receiving the SIV is the most effective way to prevent severe cases of seasonal influenza and its complications. "The SIV also reduces the risk of hospitalisation and death. "The CHP's analysis of data from the previous year also revealed that the rate of severe complications or death among unvaccinated children following influenza infection was approximately five times higher than that among vaccinated children." Tsui said the school vaccination outreach programme began in September. He urged parents whose children missed their school’s outreach day to take them to a private clinic participating in the vaccination subsidy scheme as soon as possible. He also advised parents to monitor their children closely and take them to an accident and emergency department immediately if their condition worsens with symptoms such as shortness of breath, wheezing, blue lips, chest pain, confusion, a persistent fever or convulsions. Other effective measures to reduce the spread of the disease include maintaining household hygiene, frequently cleaning and disinfecting frequently touched surfaces, practising good hand hygiene and ensuring proper indoor air circulation.
+
+
+---
 ### ASML warns new US curbs may make chip situation worse
 
 *2026-12-22 17:20*
@@ -8,7 +26,7 @@ ASML warns new US curbs may make chip situation worse
 
 2026-12-22 HKT 17:20
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882472_1_20261222164522.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882472_1_20261222164522.jpg&q=75"></div>
 
 ASML says it is concerned the act may affect companies and industries across the United States, Europe and other economies. File photo: Reuters
 
@@ -26,7 +44,7 @@ Looming US tech curbs weigh on HK, regional markets
 
 2026-12-22 HKT 17:12
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882467_1_20261222160137.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882467_1_20261222160137.jpg&q=75"></div>
 
 The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
 
@@ -46,7 +64,7 @@ New snub for Anwar as deputy PM move fails to pay of
 
 2026-12-22 HKT 15:51
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882454_1_20261222135650.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882454_1_20261222135650.jpg&q=75"></div>
 
 Anwar Ibrahim leaves the National Palace in Kuala Lumpur after the swearing-in. Photo: Reuters
 
@@ -66,7 +84,7 @@ Chinese express deliveries pass 200b a year in a first
 
 2026-12-22 HKT 15:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882452_1_20261222132708.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882452_1_20261222132708.jpg&q=75"></div>
 
 The expansion of delivery services reflects the dawn of a growth driver for the economy. File photo: Reuters
 
@@ -84,7 +102,7 @@ China vows countermoves if US chip curbs take effect
 
 2026-12-22 HKT 15:45
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882460_1_20261222144824.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882460_1_20261222144824.jpg&q=75"></div>
 
 The Commerce Ministry says the US bill places domestic law above international rules and undermines the sovereignty of other countries. File photo: Xinhua
 
@@ -102,7 +120,7 @@ added by RTHK
 
 2026-12-22 HKT 15:37
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882446_1_20261222125906.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882446_1_20261222125906.jpg&q=75"></div>
 
 Ada Chung says the fines will depend on the scale of the data breach, the number of people affected, how much data was leaked and its nature. Photo: RTHK
 
@@ -120,7 +138,7 @@ Party calls for all-out effort in quake-hit Gansu
 
 2026-12-22 HKT 15:32
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882463_1_20261222150450.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882463_1_20261222150450.jpg&q=75"></div>
 
 Xi Jinping chaired the Politburo meeting on quake relief for Gansu. File photo: Xinhua
 
@@ -138,7 +156,7 @@ Winter solstice warms up business at wet market
 
 2026-12-22 HKT 15:01
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882449_1_20261222130819.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
 
 Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
 
@@ -158,7 +176,7 @@ Moonshot AI chips in with home run as US curbs deepen
 
 2026-12-22 HKT 12:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882441_1_20261222122633.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
 
 Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
 
@@ -176,7 +194,7 @@ Chill 'brings hot-pot boon in solstice feasts'
 
 2026-12-22 HKT 12:17
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882437_1_20261222110130.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
 
 Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
 
@@ -196,7 +214,7 @@ Major transport push to meet Christmas festive rush
 
 2026-12-22 HKT 11:26
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
 
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
@@ -216,7 +234,7 @@ Woman dies, four injured in Lantau traffic accident
 
 2026-12-22 HKT 11:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
 
 A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
 
@@ -236,7 +254,7 @@ HK stocks open down as US chip controls bite region
 
 2026-12-22 HKT 10:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882432_1_20261222103710.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882432_1_20261222103710.jpg&q=75"></div>
 
 The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
 
@@ -256,7 +274,7 @@ Neymar renews Santos contract through 2027
 
 2026-12-22 HKT 10:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882427_1_20261222095536.jpg&q=75"></div>
 
 Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
 
@@ -294,11 +312,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -318,7 +336,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -340,7 +358,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -362,7 +380,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -382,7 +400,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -402,7 +420,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -422,7 +440,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -442,7 +460,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -464,7 +482,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -484,7 +502,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -504,7 +522,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -524,7 +542,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -544,7 +562,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -963,25 +981,5 @@ Baby dies of cold in Gaza, fourth since November
 Many people in Gaza struggle to stay warm at night as their makeshift homes are buffeted by strong winds. File photo: Reuters
 
 A baby died of hypothermia in Gaza on Sunday, the health ministry said, the fourth such death since last month, during the territory's fourth winter since the start of the war. The 38-day-old baby girl "was taken to Al-Rantisi Hospital in Gaza City" in the territory's north "suffering from hypothermia", health ministry spokesman Zaher al-Wahidi told AFP. She died on Sunday "as a result of the intense cold", he added, "bringing to four the number of infants who have died of the cold since the start of winter". On Saturday, Wahidi said a 33-day-old baby died of the cold a day earlier, "after having spent six days in intensive care" at Nasser Hospital in Khan Yunis in the south of the Hamas-controlled territory. The first infant death recorded this winter was a nine-month-old killed in mid-November of hypothermia after days of harsh weather and flooding in Gaza that displaced thousands of Palestinians living in tents. On December 10, an 11-day-old died of hypothermia, among five people who died from weather-related causes in the territory that day, medics and the health ministry said. While temperatures often reach 20C in the daytime, they drop below 10C at night. Coupled with heavy rains and strong winds, much of Gaza's largely displaced population has been left vulnerable in their makeshift homes and tents. Last winter, at least 11 infants died of hypothermia in the territory devastated by war. According to UNICEF, some 1.7 million of the territory's displaced people, out of its 2.1 million population, live in tents, makeshift shelters or damaged buildings. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### WHO chief visits Ebola-stricken area in DR Congo
-
-*2026-12-21 07:35*
-
-added by RTHK
-
-WHO chief visits Ebola-stricken area in DR Congo
-
-2026-12-21 HKT 07:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882270_1_20261221073553.jpg&q=75"></div>
-
-Congolese officials say the Ebola virus has claimed the lives of 6,800 people in the country. File photo: Reuters
-
-The head of the World Health Organization on Sunday toured a Democratic Republic of the Congo district stricken by the Ebola virus but also hit by attacks by armed groups. Tedros Adhanom Ghebreyesus went to Mabalako in North Kivu province, a hotspot of the virus that has killed 6,800 people from 13,566 recorded cases, according to DR Congo authorities. The town was one of several districts in North Kivu and neighbouring Ituri province attacked by Allied Democratic Forces militants in November, who killed at least 110 people. "Health facilities were looted and burned, and health workers were forced to flee," Tedros said. "Women have been left without maternity care and children without routine health services." The WHO said more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting. "We have come to show our solidarity after the tragic attack that you suffered in November," Tedros told people from the town gathered in a stadium. While they knew what to do to end the Ebola epidemic, the insecurity in the region had to end so that they could get that done, he added. Noting that Ebola cases had doubled since the attacks, he repeated his call for a truce, adding: "The best medicine is peace." For the moment, the virus continued to spread, he added, noting that there had been 138 attacks on healthcare centres. Police this week fired warning shots to disperse protesters in the nearby city of Beni angry at the government response to the Ebola outbreak. Trials on two vaccines started in DR Congo two weeks ago and Tedros said on X that he had also visited one testing centre in Ituri and a camp for the displaced in the province. The WHO says it has recorded 119 attacks on health centres or medical workers combating Ebola since the outbreak was reported in May. Tedros said ahead of his visit that in the four DR Congo provinces where there is no violence, doctors have halted the spread of Ebola. "In the four provinces where violence continues, transmission continues," he added. On Sunday, he pointed out that six out of 10 people who died of Ebola did so outside treatment centres. (AFP)
 
 Edited by Cecil Wong

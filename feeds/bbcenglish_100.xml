@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T09:42:03+00:00</updated>
+  <updated>2026-12-22T10:49:12+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjqllvyeql4yo</id>
+    <title>Sixth man jailed for sexual abuse of Joanne Young</title>
+    <updated>2026-12-22T10:47:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"/>
+    <summary>Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.</summary>
+    <published>2026-12-22T10:47:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
+    <title>Rape charity 'inundated' with calls after Joanne Young case</title>
+    <updated>2026-12-22T10:49:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"/>
+    <summary>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".</summary>
+    <published>2026-12-22T10:49:12+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
     <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
@@ -31,24 +51,14 @@
     <published>2026-12-22T06:15:16+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
-    <title>Rape charity 'inundated' with calls after Joanne Young case</title>
-    <updated>2026-12-22T09:42:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The CEO of Rape Crisis warns such abuse is "significantly more common than we previously thought".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"/>
-    <summary>The CEO of Rape Crisis warns such abuse is "significantly more common than we previously thought".</summary>
-    <published>2026-12-22T09:42:03+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
     <title>HMRC denies 'covering up' hack stealing 8.5 million people's data</title>
-    <updated>2026-12-22T09:12:49+00:00</updated>
+    <updated>2026-12-22T10:12:07+00:00</updated>
     <content type="html"><![CDATA[<p>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"/>
     <summary>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.</summary>
-    <published>2026-12-22T09:12:49+00:00</published>
+    <published>2026-12-22T10:12:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
@@ -62,7 +72,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
-    <title>Routine baby checks carried out by less qualified staff in parts of England, analysis finds</title>
+    <title>Key baby checks carried out by less qualified staff in parts of England, analysis finds</title>
     <updated>2026-12-22T00:08:36+00:00</updated>
     <content type="html"><![CDATA[<p>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
 </p>]]></content>
@@ -81,6 +91,16 @@
     <published>2026-12-22T01:03:42+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do</id>
+    <title>Thousands watch winter solstice Stonehenge sunrise</title>
+    <updated>2026-12-22T09:39:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The first sunrise after the shortest day of the year was met with cheering crowds and druid ceremonies.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do"/>
+    <summary>The first sunrise after the shortest day of the year was met with cheering crowds and druid ceremonies.</summary>
+    <published>2026-12-22T09:39:18+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
     <title>Iranians tell of escalating torture and executions</title>
     <updated>2026-12-22T06:00:17+00:00</updated>
@@ -91,34 +111,24 @@
     <published>2026-12-22T06:00:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5y44dn09g93o</id>
-    <title>Mahmood's immigration rules threaten future of science in UK, academics warn</title>
-    <updated>2026-12-22T08:59:04+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
+    <id>https://www.bbc.co.uk/news/articles/cq6228l377mdo</id>
+    <title>Hundreds of thousands lose power in US as winter storm threatens Christmas travel</title>
+    <updated>2026-12-22T10:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o"/>
-    <summary>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.</summary>
-    <published>2026-12-22T08:59:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq6228l377mdo"/>
+    <summary>Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.</summary>
+    <published>2026-12-22T10:46:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg558lj0m70o</id>
     <title>UK government borrows less than expected in November</title>
-    <updated>2026-12-22T08:59:14+00:00</updated>
+    <updated>2026-12-22T10:32:49+00:00</updated>
     <content type="html"><![CDATA[<p>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckg558lj0m70o"/>
     <summary>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.</summary>
-    <published>2026-12-22T08:59:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq6228l377mdo</id>
-    <title>Hundreds of thousands lose power in US as winter storm threatens Christmas travel</title>
-    <updated>2026-12-22T03:36:05+00:00</updated>
-    <content type="html"><![CDATA[<p>More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq6228l377mdo"/>
-    <summary>More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.</summary>
-    <published>2026-12-22T03:36:05+00:00</published>
+    <published>2026-12-22T10:32:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
@@ -129,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c8n500k4694wo"/>
     <summary>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.</summary>
     <published>2026-12-22T07:28:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno</id>
+    <title>The UFC fighter who also works as a paramedic</title>
+    <updated>2026-12-22T08:13:35+00:00</updated>
+    <content type="html"><![CDATA[<p>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno"/>
+    <summary>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.</summary>
+    <published>2026-12-22T08:13:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqm22nj0zl2no</id>
@@ -161,14 +181,14 @@
     <published>2026-12-21T18:35:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw077e72y5mxo</id>
-    <title>The Papers: 'He has broken me' and 'Silence isn't an option'</title>
-    <updated>2026-12-22T06:10:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.
+    <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
+    <title>'They could end up being your boss': The risks and rewards of workplace romances</title>
+    <updated>2026-12-22T00:01:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Many relationships start at work, despite there being a host of emotional and professional risks.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw077e72y5mxo"/>
-    <summary>The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.</summary>
-    <published>2026-12-22T06:10:14+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
+    <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
+    <published>2026-12-22T00:01:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3eejk80n51o</id>
@@ -181,16 +201,6 @@
     <published>2026-12-21T23:02:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
-    <title>'They could end up being your boss': The risks and rewards of workplace romances</title>
-    <updated>2026-12-22T00:01:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Many relationships start at work, despite there being a host of emotional and professional risks.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
-    <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
-    <published>2026-12-22T00:01:13+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro</id>
     <title>Rain and wind forecast ahead of mild Christmas Day</title>
     <updated>2026-12-22T00:56:38+00:00</updated>
@@ -199,6 +209,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro"/>
     <summary>The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.</summary>
     <published>2026-12-22T00:56:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmzx9907n96vo</id>
+    <title>How a London insult sparked a Christmas tradition</title>
+    <updated>2026-12-22T07:14:47+00:00</updated>
+    <content type="html"><![CDATA[<p>From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmzx9907n96vo"/>
+    <summary>From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.</summary>
+    <published>2026-12-22T07:14:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -211,24 +231,14 @@
     <published>2026-12-19T15:32:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c804wxv7nl65o</id>
-    <title>Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals</title>
-    <updated>2026-12-21T10:11:38+00:00</updated>
-    <content type="html"><![CDATA[<p>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
+    <id>https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o</id>
+    <title>'I used to dread Christmas' - an athlete's experience of festive challenges</title>
+    <updated>2026-12-22T06:31:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c804wxv7nl65o"/>
-    <summary>There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.</summary>
-    <published>2026-12-21T10:11:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmj44x02kz9xo</id>
-    <title>'How can I be happy?' Finding hope amid grief at Christmas</title>
-    <updated>2026-12-22T06:03:07+00:00</updated>
-    <content type="html"><![CDATA[<p>For families experiencing grief, Christmas can be a poignant reminder of those they have lost.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmj44x02kz9xo"/>
-    <summary>For families experiencing grief, Christmas can be a poignant reminder of those they have lost.</summary>
-    <published>2026-12-22T06:03:07+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o"/>
+    <summary>Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.</summary>
+    <published>2026-12-22T06:31:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
@@ -239,6 +249,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cqg77970yn5lo"/>
     <summary>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.</summary>
     <published>2026-12-21T22:13:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5y44dn09g93o</id>
+    <title>Mahmood's immigration rules threaten future of science in UK, academics warn</title>
+    <updated>2026-12-22T08:59:04+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o"/>
+    <summary>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.</summary>
+    <published>2026-12-22T08:59:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckddd7d41nljo</id>
@@ -259,16 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo"/>
     <summary>Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.</summary>
     <published>2026-12-22T09:11:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo</id>
-    <title>Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace</title>
-    <updated>2026-12-21T22:44:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"/>
-    <summary>Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.</summary>
-    <published>2026-12-21T22:44:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6y88941pj2vo</id>
@@ -311,6 +321,16 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o</id>
+    <title>Man Utd target Watkins has 'no interest' in Premier League return</title>
+    <updated>2026-12-22T10:12:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Aston Villa striker Ollie Watkins says he has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o"/>
+    <summary>Former Aston Villa striker Ollie Watkins says he has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.</summary>
+    <published>2026-12-22T10:12:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo</id>
     <title>One rushed and one overturned - Aston Villa's red-card chaos</title>
     <updated>2026-12-22T00:06:14+00:00</updated>
@@ -331,6 +351,16 @@
     <published>2026-12-22T07:53:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo</id>
+    <title>Fraser-McGurk hits fastest Big Bash century off 32 balls</title>
+    <updated>2026-12-22T10:09:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo"/>
+    <summary>Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.</summary>
+    <published>2026-12-22T10:09:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
     <title>Self, 17, wins thriller but Aspinall out of Worlds</title>
     <updated>2026-12-21T23:15:30+00:00</updated>
@@ -349,35 +379,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o"/>
     <summary>Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.</summary>
     <published>2026-12-22T07:31:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo</id>
-    <title>Lyon overlooked again as Australia call up Murphy</title>
-    <updated>2026-12-22T09:29:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo"/>
-    <summary>Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.</summary>
-    <published>2026-12-22T09:29:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o</id>
-    <title>'I used to dread Christmas' - an athlete's experience of festive challenges</title>
-    <updated>2026-12-22T06:31:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o"/>
-    <summary>Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.</summary>
-    <published>2026-12-22T06:31:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko</id>
-    <title>Rooney to star in new BBC football quiz show</title>
-    <updated>2026-12-22T08:00:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko"/>
-    <summary>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?</summary>
-    <published>2026-12-22T08:00:07+00:00</published>
   </entry>
 </feed>

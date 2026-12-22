@@ -1,3 +1,93 @@
+### 美通过立法收紧晶片出口管制　中国扬言反制
+
+*2026-12-22 09:35｜更新：2026-12-22 10:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582848.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社北京22日电） 美国国会参、众两院通过立法、收紧对人工智慧（AI）关键晶片的出口管制后，中国22日指控美方破坏国际规则，并扬言将采取「反制措施」。
+
+美方的新管制措施不仅可能危及全球两大经济体之间脆弱的贸易休战，也引发华府盟友的忧虑。不过，美国总统川普也有可能动用否决权。
+
+这项新立法起因于AI晶片巨头辉达（Nvidia）执行长黄仁勋婚外情，以及所衍生的管制晶片仍流入中国等漏洞。
+
+在众议院院会上，议员们强调透过这套整合多项法案的包裹立法，对维持华府在科技竞赛中的领先地位至关重要。
+
+众议院外交委员会主席马斯特（Brian Mast）说：「我个人认为，这10年乃至整个世纪的主轴，都将是美中对决的态势。这就是眼前利害关系的所在。」
+
+中国商务部发言人今天表示，新法案「泛化国家安全概念，严重破坏国际经贸秩序」。
+
+这套包裹法案接下来将送交一向力挺辉达与黄仁勋的川普手中，由他决定签署生效或予以否决。
+
+川普去年重新发动贸易战，导致美中双方互徵高额关税，但2026年整年他与中国国家主席习近平会晤4次，得以维系双方贸易休兵，这项休兵将于明年1月10日到期。
+
+中国商务部批评美方措施「性质恶劣」，且「无视国际规则」。
+
+中国商务部指出，美方此举除泛化国家安全、严重破坏国际经贸秩序，法案本身更是违背市场规律，严重冲击全球产供链稳定，美方滥施单边霸权，严重阻碍科技普惠发展与良性竞争，「如美方一意孤行，中方必将坚决采取措施予以反制，坚定维护国家主权、安全、发展利益，维护全球产供链安全韧性，保护中国企业正当权益」。
+
+美国参众两院这次先后通过的包裹法案，其中含《晶片安全法》（CHIP Security Act），将建立一套机制来核实拟出口晶片的位置，同时要求获授权的晶片出口商通报任何可疑的非法转运行为。
+
+第二项法案《人工智慧监督法案》（AI Overwatch Act），将赋予国会对美国商务部晶片出口决策更大的监督权力；第三项硬体技术管制多边协调法案（MATCH Act）则试图对美国盟友施加类似出口限制，特别针对输往中国的货品。若盟友不愿配合，未来本身也可能在进口美国晶片时面临困难。
+
+民主党籍参议院领袖舒默（Chuck Schumer）说：「黄仁勋与辉达为中饱私囊而出卖我们国家安全的日子即将结束。今天这只是个开始。等民主党在1月取得多数席次后，我们将采取更进一步的行动来加强出口管制。」
+
+然而欧盟，尤其荷兰，对美国国会通过的这项立法表达强烈反对。
+
+众院21日通过表决后不久，欧盟执委会主席范德赖恩（Ursula von der Leyen）便批评，指此举「将导入域外管辖的出口管制措施，对象甚至涵盖美国最亲密的伙伴」。
+
+她说：「在法案正式生效前，欧盟与美国仍有时间寻求共识。我们呼吁美国伙伴把握这个机会。」
+
+荷兰总理杰腾（Rob Jetten）21日深夜在X发表声明，直指《MATCH法》「毫无必要」，并警告此举可能「扰乱全球价值链，导致不必要的价格上涨」，进而对消费者与产业界造成财务损害。
+
+荷兰半导体设备巨头艾司摩尔（ASML）是全球晶片生产的关键要角，势必将受到这项立法的重大冲击。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 消息人士：在伊拉克遇害伊朗人是革命卫队成员
+
+*2026-12-22 09:35｜更新：2026-12-22 10:06｜SWI swissinfo.ch*
+
+消息人士：在伊拉克遇害伊朗人是革命卫队成员
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582862.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社巴格达22日电） 3名伊拉克消息人士今天告诉法新社，昨天在伊拉克遭无人机空袭身亡的3名伊朗公民，均为伊朗革命卫队（Revolutionary Guards）成员。
+
+一名与亲伊朗团体「真主党旅」（Kataeb Hezbollah）关系密切的消息人士表示，这3名伊朗人「抵达伊拉克当天就殉难」，并说其中两人隶属革命卫队旗下的一个情报单位。
+
+这起空袭除了造成3名伊朗人死亡，也导致真主党旅一名伊拉克籍指挥官丧生。
+
+另有一名伊拉克安全消息人士及一名政界消息人士也向法新社表示，这些伊朗人是伊朗革命卫队成员。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 港媒：苹果日报创办人黎智英因病住院　情况不明
+
+*2026-12-22 09:20｜更新：2026-12-22 09:35｜SWI swissinfo.ch*
+
+港媒：苹果日报创办人黎智英因病住院 情况不明
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582632.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社香港22日电） 香港媒体今天报导，今年稍早，因触犯港区国安法遭判处20年徒刑的香港民主派媒体大亨黎智英（Jimmy Lai）已住院，目前病况不明。
+
+明报引述2名不具名消息人士的话报导，已停刊的苹果日报创办人，现年79岁的黎智英目前住院，但未透露他的病况或所在医院。
+
+黎智英依据中国于2020年在香港实施的「国家安全法」，被裁定串谋勾结外国势力，以及发布煽动刊物罪名成立，于2月遭判处20年徒刑。
+
+据报，黎智英正在港岛玛丽医院（Queen Mary Hospital）接受治疗。法新社记者在这家医院入口附近看见警车及便衣员警。 黎智英遭判的刑期，是港区国安法实施以来最重的刑罚，引发国际谴责。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 美进口无烟煤100%关税2027年初生效　台湾等国上限15%
 
 *2026-12-22 08:50｜更新：2026-12-22 09:05｜SWI swissinfo.ch*
@@ -344,7 +434,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 00:50｜更新：2026-12-22 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581331.jpg%3Fver%3D4abde78a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581331.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨22日电） 澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。
 
@@ -376,7 +466,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 秘书长人选出炉 波拉德有望暂时带领联合国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581208.jpg%3Fver%3D71a63a2e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581208.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社联合国总部21日电） 在联合国秘书长即将卸任之际，联合国安全理事会今天票选出盖亚那籍联合国高阶官员波拉德（Catherine Pollard）出任代理秘书长。
 
@@ -394,7 +484,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 22:20｜更新：2026-12-21 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581194.jpg%3Fver%3Dccfe9d9a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581194.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷21日电） 以色列新任总理艾森科特即将造访美国并首度以总理之姿会见美国总统川普（Donald Trump）。他今天就此预告，伊朗将是主要议题。
 
@@ -412,7 +502,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:20｜更新：2026-12-21 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579075.jpg%3Fver%3Dffb2b9a8&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579075.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦21日电） 英国一名男子邀请在网路上找到的陌生人，性侵失去意识的妻子，将面临长期徒刑。检察官今天表示，这名男子表面是「完美」的顾家好男人，私底下却过着不堪的双面生活。
 
@@ -446,7 +536,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:05｜更新：2026-12-21 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579089.jpg%3Fver%3D2be4d04b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579089.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雷克雅维克21日电） 冰岛媒体报导，当局出动直升机、无人机及热成像摄影机搜捕2头北极熊后，下令将它们射杀。这2头北极熊可能是一对母子。
 
@@ -660,13 +750,13 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 房租和医保费不断上涨，瑞士低收入家庭的经济压力日益加大。不少家庭不得不削减食品开支、减少子女的课外活动，甚至放弃就医。单亲家庭的处境尤为艰难，瑞士城市地区有四分之一的单亲家庭领取社会救助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F3851bad7851544104c4f93053469b366b9e02155-92550078.jpg%3Fver%3D02ec0cdd&q=75"></div><p align="center"><em>2026年，瑞士低收入家庭的经济负担有所加重</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3851bad7851544104c4f93053469b366b9e02155-92550078.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士低收入家庭的经济负担有所加重</em></p>
 
 2026年，瑞士低收入家庭的经济负担进一步加重。 Keystone-SDA
 
 据慈善组织明爱(Caritas)称，物价上涨给家庭带来越来越大的经济压力，单亲家庭尤其如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fa-happy-family.jpg%3Fver%3D306b7f63&q=75"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/a-happy-family.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
 
 此内容发布于 2026年08月08日 瑞士常常让人联想到财富、自然风光和井然有序的社会生活，而瑞士电影也大多善于维护这种形象。然而，在影片《幸福家庭》中，导演扬-埃里克·马克颠覆了这一刻板印象，将瑞士的贫穷人群的真实生活展现得淋漓尽致。
 
@@ -674,7 +764,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 根据瑞士联邦政府的家庭预算调查，房租和能源费用平均占低收入家庭税前总收入的34%以上。明爱组织还指出，住房短缺问题依然存在，医疗保险费也在不断上涨。该机构预计，2027年这一状况也难有改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F11%2F148dcd1e9a143cf7630b6bf216bf772b33f65453-90502359.jpg%3Fver%3Daad18d59&q=75"></div><p align="center"><em>贫困：瑞士尚未实现其既定目标。</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/11/148dcd1e9a143cf7630b6bf216bf772b33f65453-90502359.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>贫困：瑞士尚未实现其既定目标。</em></p>
 
 此内容发布于 2025年12月02日 瑞士仍未达到其减贫目标。根据瑞士首个全国贫困监测调查，2023年有8.1%的人口生活在最低生计线以下。
 
@@ -702,7 +792,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 多年来，拉美富裕客户的资金不断流向 美国 ，如今这一趋势正在发生变化。隆奥银行指出，地缘政治的不确定性促使资金回流 瑞士 。凭借稳定的政治制度、可靠的法律环境和长远的经营理念，瑞士银行正重获拉美客户青睐。#瑞士银行 #财富管理 #全球金融
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F239633a0f3bd3ae8f5dc1fca8a57274ccbdcb899-92548352.jpg%3Fver%3D3834e4e8&q=75"></div><p align="center"><em>“瑞士银行正在拉丁美洲市场重振旗鼓”</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/239633a0f3bd3ae8f5dc1fca8a57274ccbdcb899-92548352.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“瑞士银行正在拉丁美洲市场重振旗鼓”</em></p>
 
 “瑞士银行正在拉丁美洲市场重新夺回失地。” Keystone-SDA
 
@@ -718,7 +808,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 目前，南欧市场的增长势头更为强劲，隆奥银行在该地区的业务增速已超过欧洲国内生产总值(GDP)的增速。意大利、西班牙和希腊是其重点市场。坎普特别指出：“意大利很可能是目前我们在该地区增长最快的市场。”该行不仅受益于新财富的不断涌现，也得益于老客户日益加深的信任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F03%2F649900774_highres.jpg%3Fver%3Db17f79b9&q=75"></div><p align="center"><em>苏黎世的魅力不止一面。</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/03/649900774_highres.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏黎世的魅力不止一面。</em></p>
 
 此内容发布于 2025年03月31日 特朗普政府的新政不仅给周边邻国及贸易对手带来了压力，更让美国民众人心惶惶。美国富豪开始寻求美元以外的投资方式。瑞士作为持久而稳定的金融中心，成为富人分散投资的首选国家。
 

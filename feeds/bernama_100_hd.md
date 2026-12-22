@@ -1,3 +1,39 @@
+### 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+
+*2026-12-22 17:51｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）民主行动党秘书长陆兆福指出，该党将继续支持及信任拿督斯里安华出任首相，并支持昌明政府继续执政，直至第15届国会任期届满。
+
+他在文告中说，这是基于昌明政府目前仍获得至少126名国会议员的支持而作出的决定。
+
+他说，行动党也支持政府加快落实体制改革的努力，包括打击贪腐，以及推行能够提高人民收入与福祉的经济政策。
+
+“鉴于昌明政府仍获得至少126名国会议员支持，行动党认为，安华领导的政府应继续执政，直至第15届国会任期结束。
+
+“在剩余约12个月的任期内，行动党支持昌明政府加快落实体制改革、打击贪腐，以及推行能够提高人民收入与福祉的经济政策。”
+
+针对国阵兼巫统主席拿督斯里阿末扎希撤回对昌明政府支持的声明，陆兆福指出，阿末扎希再次归咎行动党，为撤回支持的决定寻找理由。
+
+“正如我所预料，巫统主席再次老调重弹，在为撤回对昌明政府的支持寻找理由时，把责任归咎于行动党，延续他们‘一切都是行动党的错’的口号。
+
+“令人费解的是，就在一周前，巫统最高理事会决定继续留在昌明政府，当时行动党留在政府内并未引起任何异议，如今却出现不同说法，前后才相隔一周！”
+
+陆兆福提到，尽管面对各种指责及政治博弈，行动党领袖仍将专注于其使命与职责，致力于建设一个先进及进步的马来西亚。
+
+巫统最高理事会昨日召开特别会议，一致决定拒绝接受任何内阁职位委任，包括副首相职，并维持撤回对安华领导的团结政府支持的立场。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一、news malaysia
+
+
+---
 ### 部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 *2026-12-22 15:57｜BERNAMA*
@@ -24,57 +60,55 @@
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
 標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈、news malaysia
 
 
 ---
-### 连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+### 佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
 
-*2026-12-22 16:22｜BERNAMA*
+*2026-12-22 17:59｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a?w=1200&ssl=1&quality=75"></div>
 
-（吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
+（吉隆坡22日马新社讯）新任财长丹斯里佐汉马末上议员说，他将确保经济增长惠及人民，创造更多就业机会。
 
-据了解，嫌犯今日凌晨在吉隆坡国际机场（KLIA）被捕，随后被带往位于增江的吉隆坡中央扣留所，等待延扣程序。
+他也说，他将确保人民获得更高的收入和更有保障的生活水平，同时继续以透明及负责任的方式，管理国家财政。
 
-这名男子身穿橙色扣留服，手持拐杖，于中午约12时05分抵达AMLA办公室。
+他今日在国会上议院宣誓为上议员后，在一篇文告这么说。
 
-据悉，警方今日将针对这项逮捕行动发表文告。
+首相拿督斯里安华昨午宣布内阁小改组，雪兰莪州务大臣拿督斯里阿米鲁丁受委为首相署部长，财政部原任秘书长佐汉则受委为财政部长。
 
-媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
+两人今早在国家元首苏丹依布拉欣陛下面前，宣誓就职。
 
-12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
+佐汉说，首相委任他出任财长，体现首相对公务员能力的信任，以及对公务员能够承担国家领导重任的信心。
 
-警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+他也承诺，将继续推动首相安华所倡导的改革议程，并以昌明经济框架为指引，带领国家迈向2027年。
 
-此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
+“我祈求并恳请全体马来西亚人民予以支持，让我能够履行这项重任。”
 
-较后，反洗黑钱罪案调查组主任拿督法兹利指出，该名金店创办人已遭延扣6天，以协助调查连锁金店的洗黑钱案件。
+现年54岁的佐汉于2023年2月受委为财政部秘书长，他毕业于剑桥大学，拥有一等荣誉学位，同时具备英格兰及威尔士特许会计师公会（ICAEW）的特许会计师资格。
 
-他今日发文告说，目前调查工作还在进行，警方将根据所掌握的事实、证据及调查结果，并依据现行法律规定，采取进一步行动。
+他也曾担任财政部国家预算主任，以及马来西亚人才机构总执行长。
 
-“民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
+標籤：佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入、news malaysia
 
 
 ---
@@ -104,55 +138,97 @@ RelatedNews Recommended
 
 昨天早上，扎希以国阵主席身份宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接、news malaysia
 
 
 ---
-### 安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
+### 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-*2026-12-22 09:05｜BERNAMA*
+*2026-12-22 18:18｜BERNAMA*
 
-安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
+法米促媒体理事会防范AI滥用 · TikTok
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9f5dd087350a9219e6fc8c47a83aba3c6b28fc6eabaf7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6?w=1200&ssl=1&quality=75"></div>
 
-（布城21日马新社讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣陛下御准副首相拿督斯里阿末扎希辞职，并谕令团结政府的现有正副部长留任，包括国阵的正副部长。
+（吉隆坡22日马新社讯）马来西亚媒体理事会（MMM）受促更积极地与社交媒体公司展开讨论，并向媒体从业员获取反馈以鉴定措施，保护他们免受新闻业中人工智能（AI）相关风险及滥用行为的影响。
 
-他今日在布城召开的特别记者会宣布内阁职务小调整，元首御准由原任国防部长卡立诺丁，取代阿末扎希出任副首相。
+通讯部长拿督斯里法米说，此举至关重要，以确保媒体从业员了解AI技术发展带来的挑战，并在善用这科技之际不会面对安全风险及滥用的问题。
 
-他也宣布，元首御准他兼任内政部长职，至于原任赛夫丁则获御准调任乡村及区域发展部长；财政部秘书长佐汉马末则将接替其财长职位。
+他指出，个人数据安全是目前主要令人担忧的问题之一，因为最新的AI模型能分析视频录像，即使没有录音也能揭露敏感信息，例如手机密码和个人谈话。
 
-此外，雪州苏丹沙拉夫丁殿下则御准州务大臣阿米鲁丁，受委联邦的首相署部长。
+他说：“据我们了解，目前已有更先进的前沿模型，相关公司持什么态度？这些模型会带来什么影响，尤其是对媒体？
 
-安华说，他是在国阵主席阿末扎希宣布撤回对团结政府的支持后，作出上述委任。
+“有鉴于此，我已促请马来西亚媒体理事会继续与社交媒体公司展开讨论，同时征询媒体的看法和反馈，了解他们所面对的挑战，或对如何善用AI提出建议。”
 
-“陛下也御准现有的正副部长，包括来自国阵，都留任团结政府的行政。”
+他今天出席题为“媒体还在呼吸吗？影响力、信任与未来”雪州媒体鸡尾酒论坛后，对记者这么说。
 
-安华说，新任副首相和内阁部长的宣誓就职仪式，预料会在明天于国家王宫进行。
+另外，法米说，随着AI技术应用不断进步，尤其是日益具备自动把录音内容转换为文字的功能，这也引发对新闻工作未来的思考，包括日后一些编采工作是否仍然适宜及有必要。
 
-他也向阿末扎希致谢，感谢他在过去4年来，肩任乡村及区域发展部长的尽心服务，以及所作出的各种贡献。
+有鉴于此，他说，媒体业必须探讨AI技术使用与滥用之间的界限，再鉴定应对AI发展的最佳方式。
+
+另一方面，法米指出，TikTok将把主流媒体从业员与社交媒体网红创造收入机会不平等的问题，提呈该平台最高管理层重新检讨。
+
+他提到，来自主流媒体机构的记者不获准通过TikTok直播创造收入，有别于网红可在进行直播时收取礼物及打赏。
+
+他认为，这种情况有欠公平，因为双方报道同一场活动，而记者受过训练、具备经验，并拥有新闻职业道德。
+
+他也说，他希望与TikTok进行深入讨论能为媒体从业员带来正面进展，尤其是在确保主流媒体与网红在该平台享有更公平的机会方面。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇、news malaysia
+
+
+---
+### 218名议员中获126人支持 · 安华：行政事务照常运作
+
+*2026-12-22 17:46｜BERNAMA*
+
+218名议员中获126人支持 · 安华：行政
+
+218名议员中获126人支持 · 安华：行政事务照常运作
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283?w=1200&ssl=1&quality=75"></div>
+
+（布城22日马新社讯）首相拿督斯里安华说，尽管当前政治局势出现变化，但政府的行政事务仍照常进行。
+
+他说，包括首相署、政府首席秘书在内的所有相关单位，将确保政府的运作在年终假期期间顺利进行。
+
+“所有事务照常进行，我已要求所有人继续如常履行职责。”
+
+不过，安华指出，官员必须随时待命，以确保在这段期间，任何紧急的政府事务都能适时获得处理。
+
+较早前，安华今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播说，他已与各政党领袖讨论昌明政府的行政地位及未来方向。
+
+他说，参与讨论者包括来自希望联盟、砂拉越政党联盟、沙巴人民联盟（GRS）、民兴党、统民党（MUDA），还有无党籍和土著团结党的国会议员。
+
+他还说，在218名国会议员中，他已掌握126人的支持。
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
-標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】、news malaysia
+標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
 
 
 ---
@@ -178,17 +254,17 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
 標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
 
@@ -216,13 +292,51 @@ RelatedNews Recommended
 
 此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动、news malaysia
+
+
+---
+### 连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+
+*2026-12-22 17:59｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
+
+据了解，嫌犯今日凌晨在吉隆坡国际机场（KLIA）被捕，随后被带往位于增江的吉隆坡中央扣留所，等待延扣程序。
+
+这名男子身穿橙色扣留服，手持拐杖，于中午约12时05分抵达AMLA办公室。
+
+据悉，警方今日将针对这项逮捕行动发表文告。
+
+媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
+
+12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
+
+警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+
+此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
+
+较后，反洗黑钱罪案调查组主任拿督法兹利指出，该名金店创办人已遭延扣6天，以协助调查连锁金店的洗黑钱案件。
+
+他今日发文告说，目前调查工作还在进行，警方将根据所掌握的事实、证据及调查结果，并依据现行法律规定，采取进一步行动。
+
+“民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
 
 
 ---
@@ -252,131 +366,57 @@ RelatedNews Recommended
 
 2022年彭亨州选举中，国阵与国盟各赢得17席，希盟获8席。国阵随后与希盟组成州团结政府，由旺罗斯迪续任州务大臣。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：彭公正党表明续留州政府 · 行动党议员照常履职应变、news malaysia
 
 
 ---
-### 佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+### 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-*2026-12-22 14:00｜BERNAMA*
+*2026-12-22 18:15｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a?w=1200&ssl=1&quality=75"></div>
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-（吉隆坡22日马新社讯）新任财长丹斯里佐汉马末上议员说，他将确保经济增长惠及人民，创造更多就业机会。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64?w=1200&ssl=1&quality=75"></div>
 
-他也说，他将确保人民获得更高的收入和更有保障的生活水平，同时继续以透明及负责任的方式，管理国家财政。
+（吉隆坡22日马新社讯）通讯部长拿督斯里法米指出，随着内阁阵容有变动，首相拿督斯里安华已指示所有现任部长继续履行各自职务。
 
-他今日在国会上议院宣誓为上议员后，在一篇文告这么说。
+他说，这是首相今午在布城举行的公正党领导层会议上所传达的讯息之一。
 
-首相拿督斯里安华昨午宣布内阁小改组，雪兰莪州务大臣拿督斯里阿米鲁丁受委为首相署部长，财政部原任秘书长佐汉则受委为财政部长。
+“首相也已指示现任部长继续履行职责，包括接任乡村及区域发展部的拿督斯里赛夫丁纳苏申。
 
-两人今早在国家元首苏丹依布拉欣陛下面前，宣誓就职。
+“（接掌内政部的）首相本人，也已开始指示处理内政部的数项事务，包括涉及罪案的课题。”
 
-佐汉说，首相委任他出任财长，体现首相对公务员能力的信任，以及对公务员能够承担国家领导重任的信心。
+他今日出席以“媒体还在呼吸吗？影响力、信任与未来”雪州媒体鸡尾酒论坛后，在记者会上这么说。
 
-他也承诺，将继续推动首相安华所倡导的改革议程，并以昌明经济框架为指引，带领国家迈向2027年。
+法米提到，会议也讨论首相在218名国会议员中，获得126人支持。
 
-“我祈求并恳请全体马来西亚人民予以支持，让我能够履行这项重任。”
+针对有人指内阁改组旨在分裂巫统，法米质疑，既然有关人事变动已获得国家元首苏丹依布拉欣御准，巫统究竟想要传达什么讯息？
 
-现年54岁的佐汉于2023年2月受委为财政部秘书长，他毕业于剑桥大学，拥有一等荣誉学位，同时具备英格兰及威尔士特许会计师公会（ICAEW）的特许会计师资格。
+他说，这也包括委任拿督斯里卡立诺丁，取代拿督斯里阿末扎希出任副首相。
 
-他也曾担任财政部国家预算主任，以及马来西亚人才机构总执行长。
+“这项安排已获陛下御准，巫统究竟想传达什么讯息？阿末扎希又想传达什么？”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-標籤：佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入、news malaysia
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
----
-### 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium?w=1200&ssl=1&quality=75"></div>
 
-*2026-12-22 12:20｜BERNAMA*
+218名议员中获126人支持 · 安华：行政事务照常运作
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/968dfc416b8005f639b5e6a877c53d656b29fa8b28b08?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南22日马新社讯）涉嫌利用空军资产走私毒品的犯罪集团主嫌大卫乌丁的延扣期限已延长6天，从明日起生效。
-
-推事辛西娅诺海占今日在莎阿南推事庭批准警方申请，延长这名47岁男子的扣留期助查。
-
-莎阿南警区总部毒品罪案调查组主任诺再迪助理警监援引刑事程序法典第117条文，提出延扣申请。
-
-大卫乌丁将被延扣至下周一，以协助警方援引1952年危险毒品法令第39B及15（1）（a）条文展开调查。
-
-嫌犯今早身穿白色T恤及黑色长裤，双手戴上手铐，在一队警员严密看守下接受延扣程序。
-
-嫌犯相信活跃于沙巴毒品走私活动，他逃往国外后在北加里曼丹打拉根落网，并于12月17日由警方从印尼带返我国。同一推事庭当日批准延扣他6天。
-
-目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
-
-此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭充公。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：空军基地运毒案：主嫌大卫乌丁再延扣6天助查、news malaysia
-
-
----
-### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
-
-*2026-12-21 20:38｜BERNAMA*
-
-逾213亿令吉多缴税款已退还 · 允商家
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
-
-财政部副部长刘镇东指出，该法案旨在解决针对境外电商平台供应商执法的限制，尤其是在获取交易资料、没有在马来西亚注册的实体或代表，以及跨境执法方面所面临的挑战。
-
-他也强调，开具电子发票的责任由平台供应商承担，而非商家，不过，商家仍要为交易资料是否准确、记账和申报收入负责。
-
-“此举可确保符合豁免资格的商家，尤其是中小微型企业，不会面对责任重叠或额外的合规负担，也能提高数码经济交易的透明度。”
-
-他今日在国会上议院会议，就该法案总结辩论时指出，年销售额或年收入低于300万令吉的商家，仍可享有电子发票豁免，但须符合条件规定。
-
-刘镇东说，政府也推出电子发票特别自愿申报计划（PKPS），发放至2027年12月31日，以允许平台供应商和商家更新交易资料，以及纠正电子发票开具方面的错误，而无需受到处罚。
-
-对于中小微企业对营运成本增加和合规负担的担忧，刘镇东说，政府愿意重新检讨向非居民服务供应商支付数码广告费用所涉及的预扣税政策，包括预扣税的征收范围、税率，以及更简化的合规机制。
-
-他说，为减轻中小微企业的合规负担，政府允许每笔交易不超过500令吉的小额预扣税，每6个月的预扣税集中一次缴。
-
-刘镇东说，截至2026年11月30日，政府已退还总额213亿4000万令吉的多缴税款，涉及371万宗纳税人退税个案。
-
-其中，69亿2000万令吉退还予350万名个人纳税人，另有140亿令吉退还予21万776家企业纳税人，包括中小微企业。
-
-截至今年9月30日，政府也针对延迟退税的情况，支付1亿900万令吉的赔偿金，涉及超过27万宗纳税人个案。
-
-他说，内陆税收局目前也正扩大低风险个案的自动化快速处理机制，无需经过冗长的人工文件审核程序，以加快将多缴税款退还至纳税人账户。
-
-刘镇东说，政府也致力于确保定期向退税基金注入充足拨款，并优先处理中小微企业的退税申请。
-
-此外，他说，政府也理解中小微企业对缴付CP204预估税款可能影响企业现金流的担忧，因此，从2024课税年起，企业获准在计税基期内的第6、第9及第11个月，按当前财务能力和表现修订年度预估税额。
-
-谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
-
-他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
+標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
 
 
 ---
@@ -408,83 +448,45 @@ RelatedNews Recommended
 
 巫统最高理事会也于昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满、news malaysia
 
 
 ---
-### 旺罗斯迪辞去MPUPK特别顾问职
+### 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
 
-*2026-12-22 13:07｜BERNAMA*
+*2026-12-22 12:20｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/968dfc416b8005f639b5e6a877c53d656b29fa8b28b08?w=1200&ssl=1&quality=75"></div>
 
-（北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
+（莎阿南22日马新社讯）涉嫌利用空军资产走私毒品的犯罪集团主嫌大卫乌丁的延扣期限已延长6天，从明日起生效。
 
-他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
+推事辛西娅诺海占今日在莎阿南推事庭批准警方申请，延长这名47岁男子的扣留期助查。
 
-“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
+莎阿南警区总部毒品罪案调查组主任诺再迪助理警监援引刑事程序法典第117条文，提出延扣申请。
 
-他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
+大卫乌丁将被延扣至下周一，以协助警方援引1952年危险毒品法令第39B及15（1）（a）条文展开调查。
 
-旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
+嫌犯今早身穿白色T恤及黑色长裤，双手戴上手铐，在一队警员严密看守下接受延扣程序。
 
-巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
+嫌犯相信活跃于沙巴毒品走私活动，他逃往国外后在北加里曼丹打拉根落网，并于12月17日由警方从印尼带返我国。同一推事庭当日批准延扣他6天。
 
-RelatedNews Recommended
+目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭充公。
 
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
-
-標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
-
-
----
-### 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
-
-*2026-12-22 11:03｜BERNAMA*
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡22日马新社讯）首相拿督斯里安华与夫人拿督斯里旺阿兹莎医生今日向全国华社献上冬至祝福。
-
-安华在面子书发文说，他希望这个蕴含浓厚家庭价值的节日，继续成为人们团聚、增进情谊，以及与挚爱共度美好时光的契机。
-
-“愿制作和享用汤圆的传统，能继续弘扬我国多元社会的团结精神与和谐氛围。冬至快乐！”
-
-冬至是华人传统节日，标志着冬季的开始，这天是全年白昼最短、黑夜最长的一天。
-
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
-
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
-
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
-
-標籤：安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐、news malaysia
+標籤：空军基地运毒案：主嫌大卫乌丁再延扣6天助查、news malaysia
 
 
 ---
@@ -514,11 +516,11 @@ RelatedNews Recommended
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -560,11 +562,11 @@ RelatedNews Recommended
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -614,13 +616,49 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
+
+
+---
+### 旺罗斯迪辞去MPUPK特别顾问职
+
+*2026-12-22 18:00｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=1200&ssl=1&quality=75"></div>
+
+（北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
+
+他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
+
+“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
+
+他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
+
+旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
+
+巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
+
+RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
+
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
+
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
+
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
@@ -628,13 +666,13 @@ RelatedNews Recommended
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d2499d54f1257731e0c8b375c89c906d6b29211532b24?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -674,13 +712,63 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
+
+
+---
+### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+
+*2026-12-21 20:38｜BERNAMA*
+
+逾213亿令吉多缴税款已退还 · 允商家
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
+
+财政部副部长刘镇东指出，该法案旨在解决针对境外电商平台供应商执法的限制，尤其是在获取交易资料、没有在马来西亚注册的实体或代表，以及跨境执法方面所面临的挑战。
+
+他也强调，开具电子发票的责任由平台供应商承担，而非商家，不过，商家仍要为交易资料是否准确、记账和申报收入负责。
+
+“此举可确保符合豁免资格的商家，尤其是中小微型企业，不会面对责任重叠或额外的合规负担，也能提高数码经济交易的透明度。”
+
+他今日在国会上议院会议，就该法案总结辩论时指出，年销售额或年收入低于300万令吉的商家，仍可享有电子发票豁免，但须符合条件规定。
+
+刘镇东说，政府也推出电子发票特别自愿申报计划（PKPS），发放至2027年12月31日，以允许平台供应商和商家更新交易资料，以及纠正电子发票开具方面的错误，而无需受到处罚。
+
+对于中小微企业对营运成本增加和合规负担的担忧，刘镇东说，政府愿意重新检讨向非居民服务供应商支付数码广告费用所涉及的预扣税政策，包括预扣税的征收范围、税率，以及更简化的合规机制。
+
+他说，为减轻中小微企业的合规负担，政府允许每笔交易不超过500令吉的小额预扣税，每6个月的预扣税集中一次缴。
+
+刘镇东说，截至2026年11月30日，政府已退还总额213亿4000万令吉的多缴税款，涉及371万宗纳税人退税个案。
+
+其中，69亿2000万令吉退还予350万名个人纳税人，另有140亿令吉退还予21万776家企业纳税人，包括中小微企业。
+
+截至今年9月30日，政府也针对延迟退税的情况，支付1亿900万令吉的赔偿金，涉及超过27万宗纳税人个案。
+
+他说，内陆税收局目前也正扩大低风险个案的自动化快速处理机制，无需经过冗长的人工文件审核程序，以加快将多缴税款退还至纳税人账户。
+
+刘镇东说，政府也致力于确保定期向退税基金注入充足拨款，并优先处理中小微企业的退税申请。
+
+此外，他说，政府也理解中小微企业对缴付CP204预估税款可能影响企业现金流的担忧，因此，从2024课税年起，企业获准在计税基期内的第6、第9及第11个月，按当前财务能力和表现修订年度预估税额。
+
+谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
+
+他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
 ---
@@ -690,7 +778,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -724,11 +812,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
@@ -738,7 +826,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -782,11 +870,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
@@ -798,7 +886,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=1200&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -822,11 +910,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
@@ -838,7 +926,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -858,11 +946,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
@@ -874,7 +962,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -908,11 +996,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
@@ -924,7 +1012,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=1200&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -946,53 +1034,13 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
-
-
----
-### KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
-
-*2026-12-15 17:29｜BERNAMA*
-
-KTMB明年放眼110趟专列包车·跨境路线
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
-
-（吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
-
-KTMB总执行长拿督阿兹兰沙指出，这项目标涵盖42趟MySawasdee跨境特别列车、26趟国内特别列车及42趟特别包车。
-
-他今日在2026年KTM包车展示活动的记者会上说，素叻他尼路线将从现有的新山至泰国合艾路线延伸，预料最快下个月或农历新年前投入运作，需视天气情况而定。
-
-他指出，特别包车服务不仅开放予旅行社，个人或家庭也可预订，每节车厢的最低乘客人数为4至12人。
-
-“这个列车也提供不同的旅程体验，并备有各种设施，包括卧铺、会议室、用餐区，以及室内足球空间、卡拉OK及电子游戏等娱乐设施。”
-
-阿兹兰沙说，这次的活动是首度举办，旨在感谢自2022年服务推出以来给予支持的客户，同时向社会大众介绍列车设施。
-
-KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载送超过8万5000名乘客，包括带来超过250万令吉收入的116趟特别包车、124趟跨境特别列车及100趟国内特别列车。
-
-迈入2027年，KTMB计划扩大国内游览特别列车网络，并重现怀旧的列车服务特色，以此打造铁路旅游产品。
-
-此外，阿兹兰沙提到，KTMB也通过资讯科技、分销及餐饮业务，加强非票务收入来源。
-
-“我们放眼非票务收入占KTMB集团总收入的至少20%。”
-
-谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
 
 ---
@@ -1002,7 +1050,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1016,17 +1064,17 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -1038,7 +1086,7 @@ RelatedNews Recommended
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=1200&ssl=1&quality=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1048,17 +1096,17 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1068,7 +1116,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1090,11 +1138,11 @@ RelatedNews Recommended
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1104,7 +1152,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1136,11 +1184,11 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
@@ -1150,7 +1198,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1168,11 +1216,11 @@ RelatedNews Recommended
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1182,7 +1230,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1210,11 +1258,11 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1272,11 +1320,11 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1300,11 +1348,11 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1326,17 +1374,17 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
@@ -1378,11 +1426,11 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：表彰年度成就、news malaysia
 
@@ -1402,11 +1450,11 @@ AWING 深耕越南十年后战略焕新，推出
 
 AWING 的生态体系由四大商业解决方案构成：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
@@ -1440,11 +1488,11 @@ sarah.nicklin@henleyglobal.com
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
@@ -1646,11 +1694,11 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
@@ -1684,11 +1732,11 @@ YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://w
 
 SOURCE: YYForce Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1740,10 +1788,10 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia

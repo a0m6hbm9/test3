@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T09:21:00+00:00</updated>
+  <updated>2026-12-22T09:55:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>
+    <title>Magdeburg: Fan protests, AfD cuts and a Bundesliga dream</title>
+    <updated>2026-12-22T09:55:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts which threaten the club's fan project and local social work.
+</p>]]></content>
+    <link href="https://www.dw.com/en/magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts which threaten the club's fan project and local social work.</summary>
+    <category term="Sports"/>
+    <published>2026-12-22T09:55:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf</id>
     <title>Rare, massive mosaic unearthed at Alexander the Great's school</title>
@@ -22,23 +33,23 @@
     <published>2026-12-22T09:21:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/berliners-celebrate-christmas-in-many-languages/a-80271164?maca=en-rss-en-all-1573-rdf</id>
-    <title>Berliners celebrate Christmas in many languages</title>
+    <id>https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf</id>
+    <title>Many times, many ways: How Berlin says 'Merry Christmas'</title>
     <updated>2026-12-22T09:17:00+00:00</updated>
     <content type="html"><![CDATA[<p>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
 </p>]]></content>
-    <link href="https://www.dw.com/en/berliners-celebrate-christmas-in-many-languages/a-80271164?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf"/>
     <summary>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.</summary>
     <category term="Germany"/>
     <published>2026-12-22T09:17:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf</id>
-    <title>AI advances heighten cybersecurity risks for digital banking</title>
+    <id>https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf</id>
+    <title>How AI is raising cybersecurity risks for digital banking</title>
     <updated>2026-12-22T09:04:00+00:00</updated>
     <content type="html"><![CDATA[<p>Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.
 </p>]]></content>
-    <link href="https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf"/>
     <summary>Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.</summary>
     <category term="Business"/>
     <published>2026-12-22T09:04:00+00:00</published>
@@ -218,17 +229,6 @@
     <summary>Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.</summary>
     <category term="News"/>
     <published>2026-12-21T12:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf</id>
-    <title>AfD's Alice Weidel maintains questionable China contacts — report</title>
-    <updated>2026-12-21T11:27:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a man believed to have ties to Chinese intelligence. Weidel has denied that the correspondence is problematic.
-</p>]]></content>
-    <link href="https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a man believed to have ties to Chinese intelligence. Weidel has denied that the correspondence is problematic.</summary>
-    <category term="News"/>
-    <published>2026-12-21T11:27:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf</id>

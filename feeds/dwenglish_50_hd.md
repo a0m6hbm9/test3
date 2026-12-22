@@ -1,3 +1,13 @@
+### Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
+
+*2026-12-22 09:55*
+
+Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts which threaten the club's fan project and local social work.
+
+標籤：Sports
+
+
+---
 ### Rare, massive mosaic unearthed at Alexander the Great's school
 
 *2026-12-22 09:21*
@@ -8,7 +18,7 @@ Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncove
 
 
 ---
-### Berliners celebrate Christmas in many languages
+### Many times, many ways: How Berlin says 'Merry Christmas'
 
 *2026-12-22 09:17*
 
@@ -18,7 +28,7 @@ Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen la
 
 
 ---
-### AI advances heighten cybersecurity risks for digital banking
+### How AI is raising cybersecurity risks for digital banking
 
 *2026-12-22 09:04*
 
@@ -183,16 +193,6 @@ Acting President Aleksandar Cupic said he had asked for international assistance
 *2026-12-21 12:19*
 
 Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.
-
-標籤：News
-
-
----
-### AfD's Alice Weidel maintains questionable China contacts — report
-
-*2026-12-21 11:27*
-
-Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a man believed to have ties to Chinese intelligence. Weidel has denied that the correspondence is problematic.
 
 標籤：News
 

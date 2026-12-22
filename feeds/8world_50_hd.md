@@ -18,10 +18,6 @@
 
 Johor Bahru-Singapore Rapid Transit System
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：新柔地铁系统、RTS
 
 
@@ -54,8 +50,6 @@ Johor Bahru-Singapore Rapid Transit System
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -74,7 +68,7 @@ Johor Bahru-Singapore Rapid Transit System
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_172011.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>安保人员。（图：雅加达环球报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_172011.png%3Fitok%3DUoIX2V5S&q=75"></div><p align="center"><em>安保人员。（图：雅加达环球报）</em></p>
 
 印度尼西亚警方将在全国部署将近14万5900名安保人员，并设立2592个执勤站，以加强重要公共场所的安保工作，确保圣诞节和元旦庆祝活动顺利进行。
 
@@ -87,8 +81,6 @@ Johor Bahru-Singapore Rapid Transit System
 苏尤迪呼吁旅游业者密切留意景点的游客人数，防止过度拥挤。
 
 当局也将在巴士总站、海港、火车站及机场，加强安保措施，并将根据现场情况采取交通管制措施、调整道路安排，以避免交通拥堵。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
 
 標籤：安保人员、圣诞节、元旦、庆祝活动
 
@@ -108,7 +100,7 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/20/ai.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F20%2Fai.jpg%3Fitok%3DLG2KYG2O&q=75"></div>
 
 Anthropic强势上市，考验华尔街对AI热潮的信心。（图：路透社）
 
@@ -121,8 +113,6 @@ Anthropic强势上市，考验华尔街对AI热潮的信心。（图：路透社
 此外，Anthropic也完成了一项为期14天的等待期机制测试，在允许最新人工智能模型参与开发更强大的系统之前，设置14天的等待期，让人类有更多时间评估安全风险。
 
 英国《金融时报》引述Anthropic内部评估报道，人工智能系统最快可能在明年夏季就在无需人类干预的情况下，自行开发和改进自身的能力方面取得实质性进展。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
 
 標籤：Anthropic、安全措施、人工智能、人工智能聊天机器人
 
@@ -142,7 +132,7 @@ Anthropic强势上市，考验华尔街对AI热潮的信心。（图：路透社
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/30/istock-498463270.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F30%2Fistock-498463270.jpg%3Fitok%3DruhCg1UN&q=75"></div>
 
 洋溢节庆气氛的乌节路，人头攒动。（档案照：iStock）
 
@@ -152,11 +142,9 @@ Anthropic强势上市，考验华尔街对AI热潮的信心。（图：路透社
 
 从星期四傍晚5点开始，公众也可通过 Crowd@OrchardRoad网站 ，实时查看人潮和区域关闭情况。 此外，警方也吁请公众，若发现任何可疑人物或行为，可拨打内部安全局热线1800-2626-473，或拨打热线999报警。 公众也能向70999发送短信、在警方网站 www.police.gov.sg/i-witness 或在SGSecure应用通报相关信息。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/30/whatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌节路平安夜举行街头派对 19条巴士路线将暂时改道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fwhatsapp_image_2026-10-30_at_1.36.01_pm_3.jpeg%3Fitok%3DzAqOiXtP&q=75"></div><p align="center"><em>乌节路平安夜举行街头派对 19条巴士路线将暂时改道</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/09/18/bus.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜和元旦前夕 地铁及56条巴士路线延长服务时间</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F09%2F18%2Fbus.jpg%3Fitok%3D3kVJY8op&q=75"></div><p align="center"><em>平安夜和元旦前夕 地铁及56条巴士路线延长服务时间</em></p>
 
 標籤：乌节路、乌节路圣诞、Orchard Road、christmas eve、人潮
 
@@ -176,7 +164,7 @@ Anthropic强势上市，考验华尔街对AI热潮的信心。（图：路透社
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/johan.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fjohan.jpg%3Fitok%3DnVZWvDF-&q=75"></div>
 
 佐汉将接替安华担任财政部长。（图：柔佛机构）
 
@@ -199,14 +187,6 @@ Anthropic强势上市，考验华尔街对AI热潮的信心。（图：路透社
 佐汉今天（22日）宣誓就职后表示，将继续推动政府改革议程，确保经济增长成果能够惠及人民，包括创造更多就业机会、提高收入及改善人民生活保障。
 
 他也强调，将以透明和负责任的方式管理国家财政，并感谢国家元首苏丹依布拉欣苏丹依斯干达同意这项任命，以及安华对他的信任。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div><p align="center"><em>马国内阁改组 原任国防部长出任副首相 安华接掌内政部</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁拒任副首相 评论员：巫统坚持党意仍须顾及王室</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_umno.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国阵退出团结政府 消息人士：巫统将全面备战大选</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
 
 標籤：malaysia. 马国、新任、财政部长、安华、马国国阵退出团结政府
 
@@ -256,10 +236,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 陆交局指出，这些措施将增强两条地铁线的营运韧性，确保我国地铁网络不断扩展的同时，继续为乘客提供可靠的地铁服务。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：东海岸综合车厂、East Coast Integrated Depot、SBS Transit、SMRT、汤申-东海岸线 Thomson-East Coast Line、地铁滨海市区线、新捷运
 
 
@@ -278,11 +254,11 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_4.43.27_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_4.43.27_pm.jpeg%3Fitok%3DN-y3psni&q=75"></div>
 
 摊主邓兰燕特地提早两个半小时开档，从早上8点左右开始卖汤圆。（图：许凯菱）
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/8dbf3083-1446-445f-affa-b528009465cb/image.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F8dbf3083-1446-445f-affa-b528009465cb%2Fimage.jpg%3Ft%3D1797930173%26size%3DMedium&q=75"></div>
 
 今天是冬至。不少人一早就出门购买汤圆。 有甜品店迎来排队人潮，但也有业者向记者许凯菱反映，今年冬至的生意下跌至少两成。
 
@@ -298,7 +274,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 邓兰燕说：“我看今年好像很安静，没有什么人潮，你看现在也没有什么人潮。前几年平时这个时候就有人排队了。今年是比较静了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_4.43.43_pm_1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_4.43.43_pm_1.jpeg%3Fitok%3DHd2Srg4G&q=75"></div>
 
 连锁甜品店豆先生位于兀兰长堤坊的分店出现排队人龙。（图：许凯菱）
 
@@ -309,10 +285,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 许添顺说：“像普通分店可能会增加两到三个同事去帮忙，甚至我们总公司的同事也下来帮忙管理排队队伍，让大家排队比较顺利一点，然后当然我们有特别的一些司机在准备补货这些。”
 
 他预计，今年冬至期间的整体汤圆销量将比平时增加两到三成。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：汤圆、冬至、winter solstice
 
@@ -332,13 +304,9 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/05/2025-09-05_18h33_21.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>猪肉。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F05%2F2025-09-05_18h33_21.png%3Fitok%3DcGikBUSo&q=75"></div><p align="center"><em>猪肉。（图：法新社）</em></p>
 
 中国黑龙江省近期被揭发有屠宰场涉嫌宰杀并出售病猪。新加坡食品局说，尽管当地有两家企业获准向我国出口加工猪肉制品，但今年至今这两家企业均未向我国出口相关产品。 黑龙江省哈尔滨市早前有屠宰场被揭发宰杀和销售濒死病猪，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。 新加坡食品局在回复《8视界新闻网》询问时指出，已联系中国有关当局了解情况。 当局也强调，黑龙江省并未获准向我国出口冷藏或冷冻猪肉。 “当地虽然有两家企业获食品局批准，可向我国出口加工猪肉制品，但我国今年至今并未从这两家企业进口相关产品。” 食品局同时补充，这两家企业必须从获食品局批准的屠宰场采购猪肉。 食品局表示，当局采取以科学为依据、符合国际标准的风险管理方式，确保食品安全。 “在我国，包括猪肉及猪肉制品在内、须接受较严格监管的食品，必须从获认可的来源进口。这主要是因为这类产品可能携带动物疾病及食源性疾病的病原体，影响公众和动物健康，以及国际贸易。” 食品局也说，进口食品在运抵我国时，须接受例行检查和检测。不符合我国食品安全要求的产品，将不获准在本地销售。 食品局已联系中国有关当局，以确认获食品局认可的企业是否受到事件波及，并将继续关注事态发展。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：猪肉、进口猪肉、黑龙江、冷冻猪肉、中国猪肉
 
@@ -358,7 +326,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/us.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fus.jpg%3Fitok%3Do-2WNxjo&q=75"></div>
 
 美国将禁止向在中国开展业务的企业出口性能最强的人工智能晶片。（图：路透社）
 
@@ -394,8 +362,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 这可能影响中芯国际、长鑫存储和长江存储等中国半导体制造商。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
 標籤：H200晶片、美国、新法案、chip、China
 
 
@@ -414,7 +380,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/14/screenshot_2026-11-14_170236.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本富士山。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2Fscreenshot_2026-11-14_170236.png%3Fitok%3DzbnFe9It&q=75"></div><p align="center"><em>日本富士山。（图：法新社）</em></p>
 
 日本山梨县政府计划对非登山季期间在富士山遇险、需要直升机救援的登山者征收救援费用，直升机每飞行五分钟的救援费略高于1万日元，或约81新元。
 
@@ -425,8 +391,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 山梨县政府官员表示，由于一些登山者在每年7月到9月初的官方登山季以外的时间，在装备不足的情况下冒险登山，当地有关部门因此采取措施，遏制危险登山行为。
 
 山梨县知事长崎幸太郎（Kotaro Nagasaki）在今年9月宣布救援收费计划。当局表示，如果登山者通过新设立的登记系统提前提交登山计划，包括携带的装备详情，将可获得救援费用减免。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
 
 標籤：富士山、直升机、登山者、Mount Fuji
 
@@ -446,11 +410,9 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_4.03.06_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_4.03.06_pm.jpeg%3Fitok%3D2r-O-BF0&q=75"></div>
 
 一辆重型拖车清晨在义顺2道发生事故，导致整辆罗厘卡在路中央，挡住了一整条马路，一名26岁男司机因涉嫌在没有合格驾驶执照的情况下驾驶，以及驾驶没有投保的车辆而被捕。 网民向《8视界新闻网》发送的视频显示，这辆载满建材的拖格罗厘卡在义顺2道的马路上。 由于拖车车身较长，车头和车身几乎呈折叠状，横卡在马路中央，至少四条车道被堵住，导致早晨交通高峰时段的车流受阻。 即时通讯软件Telegram的交通资讯频道早上8点20分左右发布讯息，指由于发生交通意外，途经义顺环路（Yishun Ring Road）的807和811号巴士服务受到延误。 警方答复《8视界新闻网》询问时证实，当局今天清晨5点10分接获通报，指这辆拖车在义顺2道朝伦多道方向行驶时，疑似自行打滑发生事故。 “一名26岁男司机印涉嫌在没有合格驾驶执照的情况下驾驶，以及驾驶没有投保的车辆而被捕。” 警方也说，这起事故没有造成人员受伤，警方调查仍在进行中。 《8视界新闻网》记者早上8点半左右经过受影响路段时，拖车已被移走，交通恢复正常。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
 
 標籤：交通事故、义顺
 
@@ -494,10 +456,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F06%2Fistock-1886894287.jpg%3Fitok%3D0R52xkva&q=75"></div><p align="center"><em>2027年起本地叉车操作员 须参加升级版叉车操作员复训课程</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：叉车、叉车操作员、forklift、人力部、Ministry of Manpower、复训
 
 
@@ -534,9 +492,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 根据瑞士洛桑国际管理发展学院（IMD）的排名，我国今年的科技基础设施排名全球第二，去年则在世界数码竞争力排名中位居全球第三。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_17.14.07.jpeg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_17.14.07.jpeg%3Fitok%3DYL2cFWQC&q=75"></div>
 
 標籤：2026年新加坡公共部门成效检讨报告、SPOR
 
@@ -556,7 +512,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/27/me_childcare.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F27%2Fme_childcare.png%3Fitok%3DHhmE1PH9&q=75"></div>
 
 我国明年将调高学前教育津贴的收入顶限，超过6万户家庭将从中受惠。在这同时时，公立医院病患等候入住病房的时间也有所缩短。
 
@@ -586,10 +542,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 虽然65岁及以上独居年长者的人数，从2021年的6万4500人增加至2025年的8万8400人，但独居年长者占整体年长人口的比例仍相对稳定。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：2026年新加坡公共部门成效检讨报告、SPOR
 
 
@@ -608,7 +560,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/18/ndr2026_housing_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2Fndr2026_housing_1.jpg%3Fitok%3DWcVeKi1Y&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 我国去年有九成首次购屋家庭能够利用公积金缴款偿还建屋局住房贷款，而无需或只需支付少量现金。新预购组屋的等候时间中位数则为3.9年，与冠病疫情前的水平相近。
 
@@ -628,9 +580,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 不过，整体回收率则从2021年的55%，下降至2025年的52%。按照目前的垃圾处置速度，实马高垃圾埋置场预计将在2035年达到容量上限。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_17.14.04.jpeg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_17.14.04.jpeg%3Fitok%3D5zVVtzB3&q=75"></div>
 
 標籤：2026年新加坡公共部门成效检讨报告、SPOR
 
@@ -650,7 +600,7 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/05/pump_and_dump_scam.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fpump_and_dump_scam.jpg%3Fitok%3D5Flhg1YS&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 我国在盖洛普2025年全球安全报告（Global Safety Report）中获评为全球最安全的国家，公众对内政团队的信任，以及对新加坡武装部队的信心，仍维持在高水平。本地2025年的诈骗案件也比前年减少近三成。
 
@@ -663,10 +613,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 我国同时也是全球贪污程度最低的五个国家之一。公众对我国打击贪污工作的信心持续维持在90%以上。
 
 社会凝聚力方面，过去五年来，每十名新加坡人当中，就有九人强烈认同自己的新加坡人身份。去年通过慈善捐款平台Giving.sg筹得的善款达1亿零490万元。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：2026年新加坡公共部门绩效检讨报告、SPOR
 
@@ -687,10 +633,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 ---
 
 建屋发展局推出位于裕廊东1道的一幅执行共管公寓地段供发展商竞标，预计可建造735个住宅单位。建屋局今天（22日）发表文告说，这幅地段是今年下半年政府售地计划下，九幅正选名单地段之一。地段占地1万4931平方米，地契为99年，最高总楼面面积为7万4655平方米，建筑高度上限介于110米至123米。投标将于明年4月6日中午12点截止。建屋局指出，地段的最终面积须视土地测量结果而定，实际建造的住宅单位数量也可能因发展商提出的方案而有所不同。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：裕廊东、执行公关公寓、建屋发展局
 
@@ -721,10 +663,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 他说，陛下逾令等待正式提呈辞职信，因为其中部分人已向陛下表达愿意继续留在政府内服务。
 
 有鉴于此，安华表示，在有关课题进一步明朗化之前，他将暂缓作出任何决定，尤其是涉及内阁领导阵容的安排。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：马来西亚、Malaysia、安华、马国国阵退出团结政府
 
@@ -794,10 +732,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：马来西亚、巫统、马国国阵退出团结政府、评论
 
 
@@ -834,10 +768,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 消息人士指出，党内对这名资深领袖仍有一定信任，相信他会审时度势，以党的整体利益为重，作出对巫统最有利的决定。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、巫统、UMNO
 
 
@@ -857,10 +787,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 ---
 
 马来西亚团结政府多名新内阁成员早上（22日）宣誓就职，受委副首相的巫统副主席卡立诺丁没有出席仪式。宣誓仪式定早上10点在国家王宫举行。卡立诺丁的一名助理接受马国《每日新闻》询问时证实，由于巫统和国民阵线决定拒绝同希望联盟进行任何形式的合作，因此卡立诺丁不会出席宣誓仪式。国民阵线昨天（21日）宣布撤回对首相安华的支持，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：马国国阵退出团结政府、卡立诺丁、Khaled Nordin、Malaysia、马来西亚
 
@@ -906,10 +832,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 系统也设有团体申报功能，方便旅客为随行儿童及受抚养人提交资料。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：马来西亚、Malaysia、入境、MyNIISe、新版
 
 
@@ -939,10 +861,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 这是峇株巴辖附近海域今年9月22日也曾发生4.4级地震，是柔佛州今年录得的最强地震。当时，柔佛、马六甲、森美兰、雪兰莪、布城和吉隆坡都有震感。
 
 同一个海域上个月17日也曾发生3.2级地震。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：马来西亚、Malaysia、峇株巴辖、地震、earthquake、Batu Pahat
 
@@ -976,15 +894,11 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 卡立诺丁拒任副首相 评论员：巫统坚持党意仍须顾及王室
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div>
 
 国阵退出团结政府 消息人士：巫统将全面备战大选
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_umno.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3Dl2VZ3CPX&q=75"></div>
 
 標籤：马来西亚、Malaysia
 
@@ -1009,10 +923,6 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
 
 泰国一名少年被拍到多次舔舐7-11便利店内饮料机的喷嘴，引发网民对公共卫生的担忧。便利店营运商已要求涉事分店立即清洁和消毒设备，并表示不排除采取法律行动。 泰国媒体Thaiger报道，这段约10秒的视频据称最初发布在TikTok，随后由Facebook专页YalaToDay分享视频截图。 画面显示，一名少年走到店内的刨冰及饮料机前，拿起饮料机喷嘴，多次用嘴唇和舌头接触喷嘴，同时对着镜头嬉笑。另 一人似乎也曾上前试图阻止他。 由于饮料机喷嘴供不同顾客使用，视频曝光后引来网民纷纷批评。不少人担心少年的行为可能污染设备，危及其他顾客的健康与安全。 泰国7-Eleven便利店营运商CP All于20日在相关帖文下留言，就事件及由此引起的公众不安致歉。公司强调，食品和饮料的卫生、清洁及安全始终是首要考量。 公司表示，已着手调查事件，并要求涉事分店立即对设备进行消毒，同时加强各分店的卫生监管。公司也强调，不会对可能损害消费者信心的行为置之不理，目前正搜集相关资料，以评估是否采取法律行动。 目前，涉事者的身份及视频拍摄地点尚未获得官方确认，事发日期也仍不清楚。 CP All过去也曾针对旗下便利店发生的争议事件采取法律行动。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：CP ALL、7-11、刨冰、lick、舔
 
@@ -1056,15 +966,11 @@ BN Withdraws Support For Unity Government
 
 卡立诺丁拒任副首相 评论员：巫统坚持党意仍须顾及王室
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div>
 
 国阵退出团结政府 消息人士：巫统将全面备战大选
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_umno.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3Dl2VZ3CPX&q=75"></div>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
@@ -1112,16 +1018,6 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/johan.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【新闻人物】从财政部秘书长升任马国财长 佐汉有何来头？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/966321001_2206472066924420_4764094045062113245_n.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华称获126名国会议员支持 暂缓调整内阁人事</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁拒任副首相 评论员：巫统坚持党意仍须顾及王室</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_umno.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国阵退出团结政府 消息人士：巫统将全面备战大选</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
 
@@ -1149,10 +1045,6 @@ BN Withdraws Support For Unity Government
 科威特军方在X社交平台发文说，防空部队正在应对威胁。
 
 伊朗革命卫队则发声明说，这次袭击是为回应美国侵犯伊朗领空，以及美军试图攻击伊朗南部贾斯克（Jask）地区多个地点。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：伊朗、Iran、Kuwait、科威特
 
@@ -1188,10 +1080,6 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 近年来，美国多个州已分别就儿童安全问题，起诉Roblox。公司目前在美国面临超过200起诉讼。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：Roblox、美国联邦贸易委员会、美国、United States
 
 
@@ -1217,10 +1105,6 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 法国交通转型研究所发展与合作经理查达说：“近来一大亮点是车商纷纷开始推出，更多全新的小型电动车款填补了过去市场上的空缺也满足了家庭消费者的需求。”
 
 充电设施扩建也推动电动车销量增长。法国截至今年10月，已有20万个电动车充电点，同比增加13%，数量在欧洲仅次于荷兰和德国。有分析认为政府提供的购车优惠，是刺激电动车买气的重要因素，但这股热潮未来在没有补助的情况下能否持续仍是未知数。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：法国、France、电动车、electric car
 
@@ -1251,10 +1135,6 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 受害女子乔安妮说：“我呼吁政府立即采取行动完善有关性同意的法律确保其他女性不再遭受这样的伤害。”
 
 另外四名男子因性侵受害者的罪名成立，被判坐牢9年到14年不等。还有第五名男子星期二接受判刑。这起案件同法国的另一起案件相似。两名受害女子曾在这个月见面，警告其他女性也可能面临类似风险。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：英国、United Kingdom、sex crime
 
@@ -1302,10 +1182,6 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 他给民众最重要的建议是：“做好准备，不要恐慌。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：加拿大、现金、网络安全、网络攻击、银行、Canada
 
 
@@ -1334,10 +1210,6 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 也门胡塞武装组织9月夺取也门红海沿岸的战略要地，并向重要国际航运通道曼德海峡推进后，沙特和胡塞之间的战事就不断升级。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：美国、United States、Saudi Arabia、ballistic missile、导弹
 
 
@@ -1361,10 +1233,6 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 联合国安全理事会通过决议，建议任命代理秘书长暂时领导联合国两个月。有关任命有待联合国大会表决。获安理会推荐的代理秘书长人选是目前主管联合国的管理战略、政策和合规事务的副秘书长波拉德（Ctherine Pollard）。此举是确保联合国不会在现任秘书长古特雷斯月底卸任后，陷入群龙无首的局面。目前没有迹象显示，联合国大会会否决这项任命。波拉德的任期将从明年1月1日持续到2月28日。，新任秘书长的遴选工作陷入僵局，目前没有任何候选人能够获得安理会五个常任理事国的一致支持。
 
 United Nations Security Council
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：联合国安全理事会、United Nations Security Council
 
@@ -1402,10 +1270,6 @@ United Nations Security Council
 
 目前不清楚邮政署的网袭事件是否同微软安全漏洞有关。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：美国、United States、cyberattack、US Postal Service
 
 
@@ -1429,10 +1293,6 @@ United Nations Security Council
 2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）
 
 美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%的关税。新关税定明年1月11日美国东岸时间凌晨12点01分生效。不过，日本、韩国、台湾、瑞士、列支敦士登和欧洲联盟成员国的无烟煤，所面对的总关税税率将以15%为上限，英国的税率则为10%。《路透社》报道，白宫发布的总统公告指出，无烟煤是炼钢的重要原料。美国虽然拥有丰富的优质无烟煤资源，但外国无烟煤的价格偏低，过去几年进口量显著增加。报道指出，由于美国进口的无烟煤不多，新措施短期内的影响可能有限。美国去年的无烟煤进口量为21万5000公吨，虽然比前年增加近一倍，但只有2023年的大约一半。美国仍是无烟煤净出口国，国内需求主要由本土煤矿供应。不过，美国去年的无烟煤产量下跌约9.5%，到450万公吨。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：进口、imports、无烟煤、anthracite coal
 
@@ -1461,10 +1321,6 @@ United Nations Security Council
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1509,10 +1365,6 @@ United Nations Security Council
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
@@ -1562,10 +1414,6 @@ United Nations Security Council
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -1589,10 +1437,6 @@ United Nations Security Council
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -1628,10 +1472,6 @@ United Nations Security Council
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：香港、Hong Kong、股票交易
 
 
@@ -1658,10 +1498,6 @@ United Nations Security Council
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：气温、香港天文台、寒冷天气
 
 
@@ -1687,10 +1523,6 @@ United Nations Security Council
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：出口管制、中国企业、中国外交部、US Senate
 
@@ -1719,10 +1551,6 @@ United Nations Security Council
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1790,10 +1618,6 @@ United Nations Security Council
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
 
@@ -1821,10 +1645,6 @@ United Nations Security Council
 湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：积雪、交通管制、强降雪、heavy snow
 
@@ -1904,10 +1724,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
-
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
@@ -1929,10 +1745,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
@@ -1961,9 +1773,5 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797930030-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anwar</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797920112-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>msiacabinet</em></p>
 
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府

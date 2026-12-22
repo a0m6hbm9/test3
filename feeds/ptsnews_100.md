@@ -4,7 +4,7 @@
 
 日本某高中教職員木村元紀因與2名女子合謀虐殺55隻倉鼠，還將過程拍攝影片販售牟利，日本地方法院昨（21）日依違反《動物福利法》，判處木村1年6個月監禁。日本專門處理動物虐待案件律師指出，這是日本動物虐待案件中罕見判處監禁案例，可做為未來相關案件的審判及調查先例。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305652/conversions/4p0gvpHlnAbOdvXE1BYc0swLw9nQ8f6yOLvNWXUU-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本一名男子將虐殺倉鼠過程拍攝影片牟利，21日遭判處1年6個月監禁。圖非當事倉鼠。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305652%2Fconversions%2F4p0gvpHlnAbOdvXE1BYc0swLw9nQ8f6yOLvNWXUU-cover_lg.webp&q=75"></div><p align="center"><em>日本一名男子將虐殺倉鼠過程拍攝影片牟利，21日遭判處1年6個月監禁。圖非當事倉鼠。（圖／資料照）</em></p>
 
 日本一名高中教職員木村元紀，於今（2026）年2月和3月間分別與2名女子合謀，在岩手縣瀧澤市的飯店中，以踩踏方式虐殺55隻倉鼠，甚至還拍攝下施虐過程影片販售牟利，日本盛岡地方法院21日依 違反《動物福利法》 ，判處木村1年6個月監禁與29萬日圓罰金。
 
@@ -24,7 +24,7 @@
 
 美國眾議院21日以331票贊成、0票反對的表決結果，通過新一輪晶片出口管制法案，除要求企業建立晶片追蹤機制，也要求荷蘭、日本等盟國加強限制對中國出口半導體製造設備，並賦予國會監督先進晶片出口的權力。除了中國對此表達堅決反對外，歐盟等盟友也喊話希望與美方在法案生效前進行協商。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305651/conversions/ElTAyd45r4iVe0GWOtmxKPz0HkXMPDoxpGH7t3YM-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國眾議院21日通過新一輪晶片出口管制法案，禁止向美國對手出口先進人工智慧晶片。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305651%2Fconversions%2FElTAyd45r4iVe0GWOtmxKPz0HkXMPDoxpGH7t3YM-cover_lg.webp&q=75"></div><p align="center"><em>美國眾議院21日通過新一輪晶片出口管制法案，禁止向美國對手出口先進人工智慧晶片。（圖／資料照）</em></p>
 
 美國眾議院21日通過《2026 年出口管制現代化法案》，內容包含要求企業建立晶片追蹤機制，以防止晶片走私，同時 要求美國盟友對中國採取更嚴格的出口管制 。法案已獲美國參眾兩院通過，後續將送交總統川普簽署生效。
 
@@ -44,7 +44,7 @@
 
 一名參與攀登中央尖山隊伍的約65歲趙姓男子，20日在木杆鞍部附近疑因淋雨失溫，無法自行前往山屋避難。中市消防局雖於隔日凌晨派員前往救援，但趙男仍於救難人員抵達前罹難，遺體今（22）日以直升機吊掛下山。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>消防署出動直升機搬運罹難者（圖／消防署特搜隊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305647%2Fconversions%2F82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-cover_lg.webp&q=75"></div><p align="center"><em>消防署出動直升機搬運罹難者（圖／消防署特搜隊）</em></p>
 
 一支原定於17日至21日攀登中央尖山的14人登山隊伍，隊上一名年約65歲的趙姓男子，20日回程時於南湖溪木屋與木杆鞍部之間失溫，有躁動、胡言亂語情形，且無法自行前往山屋避難，隊伍因此向外求援。
 
@@ -52,7 +52,7 @@
 
 救難隊員抵達後確認趙男已經罹難，在將遺體安置後，消防署特搜隊22日上午出動直升機，將趙男遺體吊掛至東勢河濱公園，後續交由員警及家屬處理。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305648/conversions/01MAEAAJN2HAB51AET36GPZ189-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>罹難者遺體已載運下山（圖／台中市消防局）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305648%2Fconversions%2F01MAEAAJN2HAB51AET36GPZ189-webp.webp&q=75"></div><p align="center"><em>罹難者遺體已載運下山（圖／台中市消防局）</em></p>
 
 根據太管處了解，趙男參與的登山隊伍應為自組團，申請入園時以約4團分開申請，但實際上為14人一起行進的隊伍。失事當天由於全隊腳程不一拉長隊伍，加上當時天候狀況不佳、該路段訊號也不好，導致並非所有成員都能互相掌握情況。20日下午5時該團即有人通報隊員失聯，但報案人在晚間抵達山屋，並未在趙男身邊。
 
@@ -82,9 +82,9 @@
 ---
 ### 美國擬加強晶片出口管制 台廠將面臨客戶審查更嚴等挑戰
 
-*2026-12-22 14:26｜更新：2026-12-22 14:28｜郭俊麟*
+*2026-12-22 14:26｜更新：2026-12-22 18:06｜郭俊麟*
 
-美國出口管制的矛頭雖然指向中國，但身為全球AI供應鏈關鍵一環的台灣，又會受到什麼影響？專家分析，台廠未來可能面臨客戶審查更嚴格、出貨時間變長、合規成本增加等挑戰。不過業界認為，短期供應鏈雖然面臨調整，但AI產業長期發展趨勢不變。
+美國參眾兩院，通過晶片出口管制法案，尚待總統川普簽署。儘管目標鎖定中國，但台灣是全球先進製程，及AI伺服器的重要製造基地，恐難置身事外。專家分析，新措施有望拉大台灣與中國的先進製程技術差距，但AI伺服器供應鏈，也可能面臨客戶審查趨嚴、出貨時間拉長、合規成本增加等挑戰。經濟部強調，台廠主要提供高階AI晶片代工服務，不直接參與銷售，經濟部將持續關注，協助業者因應。
 
 美國參議院通過3項出口管制法案，被外界視為「最嚴格的晶片管制」，全力防堵先進晶片流向中國。
 
@@ -92,15 +92,21 @@
 
 對於美國加強防堵晶片流向中國，中國外交部發言人郭嘉昆回應，將採取堅決措施，保護中國企業正當權益。
 
-外界猜測，中國接下來可能以稀土管制當作反制美國晶片禁令的籌碼。
+中國強勢回應，將保護國內企業正當權益。外界猜測，中國接下來可能管制稀土反制美方。
 
-專家分析，面對美中管制措施，台灣因是全球晶片和伺服器的重要製造基地，未來可能面臨客戶審查更嚴格、出貨時間變長、產品設計可能得加上加密技術，以及全球產能重新配置等考驗。
+專家分析，台灣從先進製程、成熟製程到AI伺服器，都是全球重要生產基地，恐難置身事外。未來可能面臨客戶審查更嚴格、出貨時間變長、產品設計可能得加上加密技術，以及全球產能重新配置等考驗。
+
+經濟部回應，台廠主要提供晶片代工服務，不直接參與銷售，將與客戶共同遵守出口管制規範，持續關注美方執行細節，協助業者因應。
 
 知識力科技公司執行長曲建仲指出，「合規的成本一定會增加，因為你要讓這些晶片確保它的終端用途，代表供應商要去調查，這一定會增加成本。對產業來說就是增加一些額外成本，那可能同時會減少一些需求量。」
 
-專家指出，美中科技管制措施短期內難免對台廠造成衝擊，但全球AI應用需求依舊強勁，預估對台灣供應鏈的整體影響相對有限。
+中經院科技政策評估研究中心副主任戴志言認為，「原來的中國公司，會不會因為這些審查程式的複雜以及不可控制性，所以它開始轉向扶植中國自己的晶片，然後讓中國的晶片有機會趕上來，即使中國明（2027）年、後年開始，能夠做5奈米、7奈米，相對於台積電我們已經開始往1奈米以下這些技術推進的時候，它實質上還是落後在台灣的技術之下。」
 
-美中科技角力升溫，AI產業前景備受關注。週二台股盤中跌破3萬9000點，下挫超過500點，韓股一度跌逾2%，日股也一度下跌超過300點。
+專家分析，新法生效前，不排除中國廠商提前拉貨，但後續訂單需求是否下滑，仍待觀察。不過，在法案生效前，台灣11月外銷訂單達1309.8億美元，年增79.4%。反觀，週二亞股走弱，台股收在3萬8667點，重挫853點，韓股下跌2.21%，日經225指數也下跌425點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305651%2FElTAyd45r4iVe0GWOtmxKPz0HkXMPDoxpGH7t3YM.jpg&q=75"></div><p align="center"><em>美晶片出口管制法案對象擴及盟國 歐盟籲於生效前展開協商 ｜ 公視新聞 PNN</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -110,7 +116,7 @@
 
 一名長榮航勤女性員工指控，長期遭到同部門男同事以性影像威脅、辱罵，公司今（2026）年8月雖決議成立性騷擾，卻未告知懲處結果，被害人最後被迫離職並罹患重度憂鬱症，今（22）日長榮航空企業工會偕同當事人出面痛批資方失責；勞動局則表示，若認定懲戒不適當將命限期改善，屆期未改可依《性別平等工作法》開罰2萬至100萬元。長榮航勤則回應，全案調查後，已依規定向主管機關通報，後續申訴人以電子郵件詢問具體懲處內容，也已回覆，未來將持續強化職場性騷擾防治。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305635/conversions/JMu7s6LjKnugydNN26fhw2lYRBLDiakG1av538PQ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305635%2Fconversions%2FJMu7s6LjKnugydNN26fhw2lYRBLDiakG1av538PQ-cover_lg.webp&q=75"></div>
 
 戴著帽子和口罩，長榮航勤一名女性員工指控，遭到同部門男同事長期以性影像威脅、辱罵，不滿公司今年8月決議「成立持續性職場性騷擾」，卻沒有告知任何懲處內容。加害人照常上班、持續騷擾，被害人最後被迫離職、身心重創。
 
@@ -428,23 +434,23 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 
 運動部今（22）日宣布，2027年「揮汗有禮」方案，將從明（2027）年1月18日開跑，全年共分為4季、每季12週，只要是年滿16歲國民，每週完成一項指定運動任務並上傳紀錄，經審核通過即可領取50元運動幣，可至超商、超市等合作通路折抵指定健康商品，每季分別提供200萬份獎勵。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305626/conversions/6m4mkg9ZAL9SsbeC0PqLwq63uWNw8HNNOPqmM342-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305626%2Fconversions%2F6m4mkg9ZAL9SsbeC0PqLwq63uWNw8HNNOPqmM342-cover_lg.webp&q=75"></div>
 
 運動部今日公布2027年「 揮汗有禮 」全新四季運動任務方案，活動將於明年1月18日起開跑，並分為4季、每季12週，合計共48週活動，凡是年滿16歲且在台灣設籍國民，以及符合永久居留資格的外籍人士皆可參加，完成指定任務者即可至超商等通路兌換健康好禮。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305603/conversions/01MAE0F4W19HQFR95ZQX1C2QP6-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／運動部）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305603%2Fconversions%2F01MAE0F4W19HQFR95ZQX1C2QP6-webp.webp&q=75"></div><p align="center"><em>（圖／運動部）</em></p>
 
 根據運動部規劃，本次任務對象分為一般民眾與65歲以上民眾，兩者區別在於達成任務門檻，只要在活動當週，完成單次運動30分鐘以上、累積單日步數、單次跑步或騎乘自行車距離等4項任務的其中一項，即可上傳運動紀錄，經審核通過後就能領取獎勵。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305604/conversions/01MAE0F50N1KGYR2JK9P2W40YA-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305604%2Fconversions%2F01MAE0F50N1KGYR2JK9P2W40YA-webp.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305605/conversions/01MAE0F558927Q58KVJ2X43T5H-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305605%2Fconversions%2F01MAE0F558927Q58KVJ2X43T5H-webp.webp&q=75"></div>
 
 此次運動部將提供50元運動幣作為每週完成任務之獎勵，每季總獎勵份數為200萬份，民眾領取後可到全台合作超商、量販店等通路折抵指定健康商品。而在本次合作通路中，萊爾富宣布提供加碼10元；7-11、全家及全聯等通路則加碼5元。
 
 除此之外，運動部也推出「數位榮譽證書」，並依每週上傳運動數據次數分為一般組與專業組單季累計通過審查週數達5週者可獲得銅級證書、7週為銀級、9週以上為金級。獲得證書的民眾，可憑證書進一步換取「做運動」、「看比賽」與「添裝備」等分級優惠。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305606/conversions/01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305606%2Fconversions%2F01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp&q=75"></div>
 
 
 ---

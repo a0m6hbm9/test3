@@ -1,3 +1,31 @@
+### 南砂六桂堂选出新届理事会 创会会长方文祥续掌会务
+
+*2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-REBAO-TVS-01.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋22日讯） 南砂六桂堂宗亲会日前在石角德莎威拉博爱关怀中心召开会员大会，创会会长方文祥太平局绅获会员一致推选为新届理事会会长，拿督龚财兴则出任署理会长。
+
+方文祥致词时表示，该会早前向社团注册局申请注册，现已获得批准，理事会也从原本的7人扩大至15人，并在会员大会上选出新届理事。
+
+他说，自担任创会会长以来，一直致力于团结南砂六桂宗亲，加强彼此联系，并传承六桂堂的历史文化，推动宗亲组织持续发展。
+
+他期望新届理事能够秉持六桂宗亲团结互助的精神，凝聚力量，携手推动会务，为南砂六桂堂开创更美好的未来。
+
+方文祥指出，该会成立的主要宗旨，是联系南砂各地，包括古晋、三马拉汉、西连及斯里阿曼的六桂宗亲，扩大宗亲组织阵容，促进联谊与交流。
+
+他也介绍，六桂文化源远流长，六桂是洪、江、翁、方、龚、汪六姓的总称，各姓氏均有其祖系源流，在中国历史上留下重要印记。
+
+他分享，根据六桂堂的历史传承，五代十国时期，翁乾度公（898年至951年）曾任闽国补阙郎中，与林氏结为夫妇，育有六子。
+
+后来，闽国灭亡，翁乾度为避战乱，携家眷归隐莆田，并让六名儿子依次改姓洪、江、翁、方、龚及汪。
+
+他指出，到了北宋初年，翁乾度六子先后在三次科举考试中考取进士，创下「三科六进士」的佳绩，六兄弟同朝为官、声名显赫，因而有「六桂联辉」之美誉。
+
+方文祥强调，此次会员大会除了处理会务，也肩负组织交接与传承的重要意义，希望会员秉持团结、包容及互相尊重的精神，共同选出有责任感及热忱的理事团队。
+
+
+---
 ### 实旦宾逾8万防洪工程  助缓解闪电水患
 
 *2026-12-22 09:30｜更新：2026-12-22 09:36｜Bong Yi Sien*
@@ -89,26 +117,6 @@
 叶耀星也感谢砂政府通过乡区转型计划持续提供支持，以及古晋南市市政局负责落实有关工程。
 
 <div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-4.32.47-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>叶耀星（右三）见证市长黄鸿圣移交工程委任状给负责古晋甘榜实旦宾峇鲁伊班民众会堂的承包商。</em></p>
-
-
----
-### 巫统领袖缺席昨晚记者会 党内分歧引发外界揣测
-
-*2026-12-22 09:00｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Datuk-Dr-Lee-.jpg?w=800&ssl=1&quality=75"></div>
-
-（古晋22日讯）随着首相安华宣布新内阁阵容，并委任国防部长拿督斯里莫哈末卡立诺丁为副首相，巫统内部出现不同反应，党内局势再度引发关注。沙巴大学社会科学与人文系副教授拿督李国宗博士认为，部分巫统领袖对相关课题保持沉默，加上多名重量级领袖缺席昨晚的记者会，反映巫统内部可能出现进一步分化的趋势。
-
-李国宗指出，巫统多名重量级领袖并未出席昨晚的记者会。根据媒体同行透露，部分领袖虽然出席会议，却没有参与记者会，也有人在会议期间始终没有发表意见。
-
-他认为，这次内阁人事安排，可能让部分巫统领袖陷入两难。
-
-如今，安华委任莫哈末卡立为副首相，同时保留其他部长及副部长的职位。截至目前，只有两名副部长宣布辞职，其余成员则尚未公开表态。
-
-李国宗的分析指出，巫统于1946年5月11日在柔佛新山大王宫成立，而此次事件可能进一步考验党内团结。
-
-另一方面，鉴于事件涉及国家元首的谕令，他提醒，砂拉越政治人物在回应相关课题时应谨慎措辞，避免发表可能引起争议的言论。
 
 
 ---
@@ -266,6 +274,26 @@ Tambahnya, perubahan busana maskot pada setiap musim perayaan memerlukan kreativ
 
 
 ---
+### 巫统领袖缺席昨晚记者会 党内分歧引发外界揣测
+
+*2026-12-22 09:00｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Datuk-Dr-Lee-.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋22日讯）随着首相安华宣布新内阁阵容，并委任国防部长拿督斯里莫哈末卡立诺丁为副首相，巫统内部出现不同反应，党内局势再度引发关注。沙巴大学社会科学与人文系副教授拿督李国宗博士认为，部分巫统领袖对相关课题保持沉默，加上多名重量级领袖缺席昨晚的记者会，反映巫统内部可能出现进一步分化的趋势。
+
+李国宗指出，巫统多名重量级领袖并未出席昨晚的记者会。根据媒体同行透露，部分领袖虽然出席会议，却没有参与记者会，也有人在会议期间始终没有发表意见。
+
+他认为，这次内阁人事安排，可能让部分巫统领袖陷入两难。
+
+如今，安华委任莫哈末卡立为副首相，同时保留其他部长及副部长的职位。截至目前，只有两名副部长宣布辞职，其余成员则尚未公开表态。
+
+李国宗的分析指出，巫统于1946年5月11日在柔佛新山大王宫成立，而此次事件可能进一步考验党内团结。
+
+另一方面，鉴于事件涉及国家元首的谕令，他提醒，砂拉越政治人物在回应相关课题时应谨慎措辞，避免发表可能引起争议的言论。
+
+
+---
 ### 安华重申希盟国阵共识 团结政府须完成5年任期
 
 *2026-12-22 08:54｜Siaw Yan*
@@ -359,6 +387,34 @@ Tambahnya, perubahan busana maskot pada setiap musim perayaan memerlukan kreativ
 他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
 
 他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
+
+
+---
+### Sebulan menyamar pelanggan sebelum rompak kedai emas RM14.1 juta
+
+*2026-12-21 10:59｜更新：2026-12-21 11:01｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/rompak-emas.jpg-e1797850622190.jpeg?w=800&ssl=1&quality=75"></div>
+
+SEREMBAN, 21 Dis: Licik menyamar sebagai pelanggan selama sebulan bagi mengintip pergerakan di sebuah kedai emas di Jalan Yamtuan di sini sebelum melarikan barangan bernilai RM14.1 juta, namun taktik kumpulan penjenayah itu akhirnya tumpas selepas sembilan ahli sindiket termasuk seorang wanita diberkas polis.
+
+Pengarah Jabatan Siasatan Jenayah (JSJ) Bukit Aman, Datuk M. Kumar berkata, kesemua suspek warga tempatan berusia antara 32 hingga 43 tahun termasuk ketua sindiket tersebut ditahan menerusi beberapa siri operasi di sekitar Negeri Sembilan dan Selangor.
+
+“Kejayaan tersebut hasil penubuhan pasukan petugas khas oleh JSJ Kontinjen Negeri Sembilan bersama JSJ Bukit Aman yang menjalankan risikan dan siasatan lanjut.
+
+“Pasukan khas itu ditubuhkan susulan laporan polis berhubung kejadian rompakan kedai emas di Seremban pada 30 November lalu yang mengakibatkan kerugian dianggarkan RM14.1 juta,” katanya pada sidang media hari ini.
+
+Kumar berkata, suspek wanita berkenaan merupakan isteri kepada salah seorang suspek lelaki yang ditahan dan polis percaya kumpulan sindiket itu mempunyai kepakaran dalam melakukan jenayah samun terancang.
+
+“Sindiket berkenaan dipercayai melakukan intipan terhadap premis terbabit kira-kira sebulan sebelum kejadian dengan menyamar sebagai pelanggan untuk meninjau keadaan kedai.
+
+“Hasil tangkapan itu, polis turut merampas barang kemas dipercayai hasil rompakan seberat kira-kira 12.9 kilogram dengan nilai semasa dianggarkan RM5.9 juta,” katanya.
+
+Jelas beliau, barangan kemas tersebut ditemukan disorok di beberapa lokasi berasingan termasuk di dalam rumah, parkir kereta serta dipercayai ditanam di dalam tanah.
+
+“Selain barang kemas, polis turut merampas telefon bimbit, empat kenderaan termasuk sebuah kereta Honda Civic yang dipercayai digunakan ketika kejadian serta sepucuk pistol tiruan.
+
+“Siasatan mendapati kenderaan yang digunakan ketika rompakan memakai nombor pendaftaran palsu dan bukan milik suspek,” katanya. -TVS
 
 
 ---

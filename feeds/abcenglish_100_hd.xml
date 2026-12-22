@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T09:04:09+00:00</updated>
+  <updated>2026-12-22T10:02:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,20 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054</id>
+    <title>Adelaide United sacks men's head coach</title>
+    <updated>2026-12-22T10:02:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Adelaide United is looking for a new head coach for its men's team after confirming Airton Andrioli's contract had been terminated.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054"/>
+    <summary>Adelaide United is looking for a new head coach for its men's team after confirming Airton Andrioli's contract had been terminated.</summary>
+    <category term="A-League Men"/>
+    <category term="Soccer"/>
+    <published>2026-12-22T10:02:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160</id>
-    <title>Coles scores landmark outback win against competition regulator</title>
+    <title>Coles wins over ACCC on plans for Australia's biggest outback city</title>
     <updated>2026-12-22T09:04:09+00:00</updated>
     <author>
       <name>Jarrod Lucas</name>
@@ -108,12 +120,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038</id>
-    <title>Driver has brush with bushfire, cool change arrives in SA</title>
+    <title>Storms blow across SA as Riverland fires remains uncontrolled</title>
     <updated>2026-12-22T05:04:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Firefighters are still battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
+    <content type="html"><![CDATA[<p>A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038"/>
-    <summary>Firefighters are still battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.</summary>
+    <summary>A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.</summary>
     <category term="Bushfires"/>
     <category term="Extreme Weather Events"/>
     <category term="Heatwaves"/>
@@ -366,20 +378,5 @@
     <summary>More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.</summary>
     <category term="Weather"/>
     <published>2026-12-22T01:31:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/man-charged-over-alleged-axe-attack-appears-in-court/107526798</id>
-    <title>Man charged over alleged axe attack faces court</title>
-    <updated>2026-12-22T01:25:51+00:00</updated>
-    <author>
-      <name>Nikki Sorbello</name>
-    </author>
-    <content type="html"><![CDATA[<p>Matthew John Harkins appears in court charged with two counts of attempted murder.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/man-charged-over-alleged-axe-attack-appears-in-court/107526798"/>
-    <summary>Matthew John Harkins appears in court charged with two counts of attempted murder.</summary>
-    <category term="Courts"/>
-    <category term="Domestic Violence"/>
-    <published>2026-12-22T01:25:51+00:00</published>
   </entry>
 </feed>

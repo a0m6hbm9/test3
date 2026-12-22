@@ -2,7 +2,7 @@
 
 *2026-12-21 16:00*
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261215164507-59919ca821d772cccdc0af3c32e63340-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在台北大巨蛋裡的每一個人，不管你是吶喊的球迷、應援席上奮力讓音樂不中斷的號手、後台的數據分析，乃至於球場上的選手與教練，都是棒球比賽中不可或缺的一部分。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215164507-59919ca821d772cccdc0af3c32e63340-mobile.jpg&q=75"></div><p align="center"><em>在台北大巨蛋裡的每一個人，不管你是吶喊的球迷、應援席上奮力讓音樂不中斷的號手、後台的數據分析，乃至於球場上的選手與教練，都是棒球比賽中不可或缺的一部分。（攝影／陳曉威）</em></p>
 
 一個百年的魔咒如何破除？或許用另一個更頑強堅定的魔咒。這是美國職棒大聯盟芝加哥小熊隊資歷最深的球迷多蘿西．法雷爾（Dorothy Farrell）女士曾施展的破解術。
 
@@ -18,7 +18,7 @@
 
 不能讓豐滿的理想敗倒在現實的骨感之下，廣島巿民球迷還替捉襟見肘的球隊「找財源」，發起「樽募金」（酒桶募款）活動，入場看比賽的球迷順道捐款；這一募，就持續了近20年，直到1968年東洋工業（現馬自達汽車）入主成為最大贊助商為止。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216085315-275d40ebdb27abd99abb3a87336bfce1-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印刷廠裡，師傅細心的為《報導者事件簿006：Hero! Hito! 台灣人棒球夢》印樣調校顏色後，耐心地等著《報導者》攝影記者檢視；書籍製作的環環相扣，就如同棒球場裡的每個人共同完成這場精彩球賽。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216085315-275d40ebdb27abd99abb3a87336bfce1-mobile.jpg&q=75"></div><p align="center"><em>印刷廠裡，師傅細心的為《報導者事件簿006：Hero! Hito! 台灣人棒球夢》印樣調校顏色後，耐心地等著《報導者》攝影記者檢視；書籍製作的環環相扣，就如同棒球場裡的每個人共同完成這場精彩球賽。（攝影／陳曉威）</em></p>
 
 比起球團、甚至球員，有時候球迷更在乎棒球。背後的牽絆可能是一個家族傳承、一個城巿榮辱，在台灣，還是一個國族身分與自信的追尋。
 
@@ -40,29 +40,29 @@
 
 《報導者事件簿006》出版的心意，想呈現的是台灣棒球場上的球迷眾生相，他們、或許也包括你我，是台灣棒球文化和歷史共同的書寫者。這些屬於台灣的典範與佳話，也值得與法雷爾和廣島鯉魚並列，他們都是棒球最忠誠的守護者，直到「能讓未來閃閃發光的那天到來為止」。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261221105239-73ee6f38c97bb7a4423913724180b9b9-desktop.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261221105239-73ee6f38c97bb7a4423913724180b9b9-desktop.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261019192820-f479c8dd28ddc4cf47834a5c84e6b6dc-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>理工男逆擊的棒球夢：用進階數據掀起台灣野球革命新浪潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261019192820-f479c8dd28ddc4cf47834a5c84e6b6dc-w400.jpg&q=75"></div><p align="center"><em>理工男逆擊的棒球夢：用進階數據掀起台灣野球革命新浪潮</em></p>
 
 「有一次我們被某一支職業球隊找去開數據會議，當我們兩個踏進球團會議室時，坐在台下的是一、二軍所有的教練團成員，全部都要聽我們兩個講解進階數據。那一刻突然有點想哭，我們這種非科班也能成為『棒球人』。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261013195827-58780f56f4aaf5df4eb7f8b8519c70ef-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>那些癡心絕對的中職球迷：虎迷的藍眼淚，與龍迷的紅色夢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261013195827-58780f56f4aaf5df4eb7f8b8519c70ef-w400.jpg&q=75"></div><p align="center"><em>那些癡心絕對的中職球迷：虎迷的藍眼淚，與龍迷的紅色夢</em></p>
 
 球隊解散26年、台灣政黨輪替了三輪、LINE和Facebook取代了ICQ，還有球迷癡心絕對，含淚接納「叛將」球員，忍痛擁抱「負心」老闆，20年來，稍息不解散，虎迷和龍迷堅貞不移的姿態，是中華職棒最淒美、也最苦澀的愛情神話。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>從Team Taiwan「聽台灣」：以世界音樂資料庫鑑定台灣棒球音樂DNA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png&q=75"></div><p align="center"><em>從Team Taiwan「聽台灣」：以世界音樂資料庫鑑定台灣棒球音樂DNA</em></p>
 
 「來到棒球場上，我們總是希望自己支持的球隊和別人不同，逐漸發展出各隊特色，接著又希望自己的國家隊和別人不同，所以我們會引用台灣的既有元素，或者從零開始建立台灣的模樣。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台式應援文化如何煉成？從激情棒球迷的汽笛、喊聲，到專業音樂人的Team Taiwan</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg&q=75"></div><p align="center"><em>台式應援文化如何煉成？從激情棒球迷的汽笛、喊聲，到專業音樂人的Team Taiwan</em></p>
 
 在〈台灣尚勇〉成為全民金曲的當下，我們採訪多位塑造球場聲響的關鍵人物，討論寶島如何在美日韓影響下，從「便當便當」吼唱出Team Taiwan的台式棒球應援之路⋯⋯
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260304091450-60b3139579e8cc90af1b557d32d56d42-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>大數據揭開全壘打的祕密</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260304091450-60b3139579e8cc90af1b557d32d56d42-w400.png&q=75"></div><p align="center"><em>大數據揭開全壘打的祕密</em></p>
 
 台灣12強「冠軍之路」，可說是靠著全壘打打下。借助運科儀器設備的檢測，在2026 WBC開打前，《報導者》以科學數據與多媒體呈現，揭開全壘打「揮擊配方」的祕密。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png&q=75"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
 
 被球迷封為「心靈捕手」的林家正，球場上示範在MLB掀起浪潮的單膝跪地姿勢，引起不少人好奇。我們採訪林家正、蔣少宏與吉力吉撈・鞏冠（Giljegiljaw Kungkuan），解析從雙腳蹲到跪姿的現代捕手蹲捕革命。
 
@@ -420,7 +420,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220194114-8e75f38bd5eeae28a45ecd91395d1441-mobile.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會的遊行主布條。（攝影／楊子磊）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20220910202806-5e761671dfce0ce63b85e0e0bc50c16e-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>懷孕後，她的老闆怎麼做──哪些改變才能扭轉雇主與移工弱弱相殘？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220910202806-5e761671dfce0ce63b85e0e0bc50c16e-w400.jpg&q=75"></div><p align="center"><em>懷孕後，她的老闆怎麼做──哪些改變才能扭轉雇主與移工弱弱相殘？</em></p>
 
 面對各國搶工潮，落實懷孕移工的權利，已不只是基於人道關懷，更是盤點台灣勞動力、促進產業與長照政策革新升級的一次機會。一位雇主嘆，如果政府有生產照顧中心，好的移工就不用回去了。
 
@@ -2982,7 +2982,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 在SoundOn、Spotify、Apple Podcast、Google Podcast、KKBOX各大平台上訂閱我們，可以更早接收到節目更新喔！
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>常見問題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75"></div><p align="center"><em>常見問題</em></p>
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 
@@ -4306,7 +4306,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>常見問題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75"></div><p align="center"><em>常見問題</em></p>
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 

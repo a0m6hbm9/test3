@@ -1,3 +1,65 @@
+### 韩国国会向宪院提交最高院长弹劾案举证计划
+
+*2026-12-22 19:37｜全寅庆*
+
+韩联社首尔12月22日电 韩国国会弹劾检控团22日就大法院（最高法院）院长曹喜大弹劾案向宪法裁判所（宪法法院）提交举证计划书及证据清单，表明将申请把多名大法院法官们列为证人。
+
+宪法法院16日要求控辩双方提交相关材料，时限截至22日。据了解，国会弹劾检控团将多名现任大法院法官列为证人申请对象。检控团认为，为查清案件事实，需对曾在“12·3”紧急戒严实施当时出席大法院干部会议的法官，或参与前国务总理韩悳洙涉内乱案抗诉审理的法官进行询问。
+
+曹喜大代理律师团也于当天提交举证计划书 ，主张不应将大法院法官及大法院审判研究员列为证人。律师团指出，就大法院会议、审判及其准备过程进行询问，本身就直接违反《宪法》第101条第1款等有关司法权独立、审判独立和法官身份保障的规定，宪院不应采纳相关证人申请。
+
+宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+
+
+---
+### 韩国5000名大学生明将集会反对弹劾最高院长
+
+*2026-12-22 19:29｜李政芸*
+
+韩联社首尔12月22日电 韩国多所高校学生会将于23日在首尔新村联合举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。警方将对新村和汝矣岛部分路段实施交通管制。
+
+据主办方22日介绍，集会将于当天下午5时在新村步行街举行。晚8时起，参加者将从新村出发，经西江大桥游行至汝矣岛国会议事堂站，预计晚9时30分结束。目前预计有来自全国23所高校的约5000名学生参加。
+
+首尔警察厅表示，23日下午2时至晚9时，将禁止车辆通行延世路新村十字路口至延世大学三岔路口路段。游行期间，参加者将占用两个车道，警方将引导车辆从同向内侧车道通行。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218580001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月22日，在庆熙大学门前，庆熙大学、首尔市立大学、韩国外国语大学的学生举行集会谴责弹劾大法院院长。 韩联社
+
+lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+
+韩美就战权移交年份达成共识 明年初正式公布
+
+韩国5000名大学生明将集会反对弹劾最高院长
+
+
+---
+### 韩总统府：韩美元首会谈推动双边关系获进展
+
+*2026-12-22 18:46｜全寅庆*
+
+韩联社首尔12月22日电 韩国总统府青瓦台22日表示，美国总统特朗普在日前举行的韩美领导人会谈上提及从韩半岛撤离驻韩美军可能性只不过是一个“小插曲”，从大局来看，此次会谈推动双边关系取得新进展。
+
+国家安保室室长魏圣洛当天在青瓦台与媒体记者座谈，并评价韩美元首会谈成果。他说，韩美关系其间有过波折，但此次元首会谈成为了推动双边关系迈向新台阶的转折点。然而，美方就对韩贸易逆差问题表示关切值得韩方思考，政府将认真对待相关问题。确保韩美之间的其他悬而未决的问题不受美对韩逆差问题影响，是重中之重。
+
+青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
+
+就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+
+
+---
 ### 王毅致电祝贺任雄淳就任韩国外长
 
 *2026-12-22 17:04｜李政芸*
@@ -14,9 +76,9 @@
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
+韩美就战权移交年份达成共识 明年初正式公布
 
 
 ---
@@ -46,7 +108,7 @@ lizhengyun@yna.co.kr
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -68,7 +130,7 @@ lizhengyun@yna.co.kr
 
 另针对国会弹劾方所提六项弹劾理由之一的“长期未行使法官提名权及拒绝再次提名”，律师团表示，已向总统府和大法院法院行政处申请调取相关文件。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -92,7 +154,7 @@ lizhengyun@yna.co.kr
 
 资料图片：水原地方法院平泽分院 韩联社（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -110,9 +172,9 @@ lizhengyun@yna.co.kr
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
+韩美就战权移交年份达成共识 明年初正式公布
 
 韩青年年均收入近16万元 约为中老年人群体七成
 
@@ -138,7 +200,7 @@ lizhengyun@yna.co.kr
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -148,9 +210,9 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
+韩美就战权移交年份达成共识 明年初正式公布
 
 
 ---
@@ -160,9 +222,9 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
+韩美就战权移交年份达成共识 明年初正式公布
 
 
 ---
@@ -172,9 +234,9 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
+韩美就战权移交年份达成共识 明年初正式公布
 
 15：30外汇汇率:1美元=1339.3韩元
 
@@ -200,7 +262,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -222,7 +284,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -242,7 +304,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008390001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -262,7 +324,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -278,9 +340,9 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
+韩美就战权移交年份达成共识 明年初正式公布
 
 韩国高粱酒进口额创26年新高 价格走高成主因
 
@@ -306,7 +368,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -336,7 +398,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日下午，延世大学学生会召开学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -364,65 +426,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</em></p>
-
-
----
-### 股市开盘:KOSPI▼28.71
-
-*2026-12-22 09:02｜中文新闻组*
-
-KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
-
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
-
-
----
-### 股市开盘:KOSDAQ▲0.37
-
-*2026-12-22 09:01｜中文新闻组*
-
-KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
-
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
-
-
----
-### 2026年12月22日韩国主要报纸头条新闻
-
-*2026-12-22 08:57｜尹洪京*
-
-《朝鲜日报》美参议院一致通过三项芯片管制法案收紧对华出口《中央日报》李在明支持率创新低 执政阵营仍不改施政基调《东亚日报》社交媒体算法推荐乱象：违法有害广告侵扰未成年人《韩民族日报...
-
-《朝鲜日报》美参议院一致通过三项芯片管制法案收紧对华出口
-
-《中央日报》李在明支持率创新低 执政阵营仍不改施政基调
-
-《东亚日报》社交媒体算法推荐乱象：违法有害广告侵扰未成年人
-
-《韩民族日报》AI产业隐形剥削：弱势劳动者付出血汗代价
-
-《京乡新闻》专家：应以长远视角管控韩美关系应对特朗普“账单外交”
-
-《每日经济》韩国宏观经济增长成果未能充分惠及民生
-
-2026年12月21日韩国主要报纸头条新闻
-
-2026年12月18日韩国主要报纸头条新闻
-
-2026年12月17日韩国主要报纸头条新闻
-
-2026年12月16日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222006000038_P1.jpg?w=1200&ssl=1&quality=75"></div>
-
-韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
-
-2026年12月22日韩国主要报纸头条新闻
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -462,7 +466,7 @@ lizhengyun@yna.co.kr
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -470,7 +474,7 @@ lizhengyun@yna.co.kr
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
 
@@ -492,7 +496,7 @@ lizhengyun@yna.co.kr
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -518,7 +522,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -528,7 +532,7 @@ lizhengyun@yna.co.kr
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
 
@@ -552,7 +556,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
@@ -780,7 +784,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月18日电 韩国总统府青瓦台18日表示，韩美元首暂无计划借双边会谈之机一起打高尔夫球。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
 
 当地时间9月22日，在纽约一家酒店，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -862,29 +866,11 @@ zhanglili456@yna.co.kr
 
 
 ---
-### 韩国防部召见日驻韩武官 抗议日再度主张独岛主权
+### 股市开盘:KOSPI▼28.71
 
-*2026-12-18 19:56｜张黎莉*
+*2026-12-22 09:02｜中文新闻组*
 
-韩联社首尔12月18日电 韩国国防部18日召见日本驻韩国防武官，就日本政府在新修订的“安保三文件”中再次主张独岛主权提出强烈抗议。
-
-国防部国际政策官代办柳润相（音）当天在国防部大楼召见驻韩防卫驻在官（航空自卫队自卫官）永吉健志，就日本在《国家安全保障战略》中将韩国固有领土独岛称为“两国之间的争端地区”一事表示抗议。国防部阐明，独岛在历史、地理和国际法上均为韩国固有领土，国防部今后也将坚决应对任何有损独岛主权的企图。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816990050400_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
-
-在日本政府当天官宣通过新版“安保三文件”后，国防部随即向媒体发布立场文件称，将坚决应对日本对独岛不当主张主权，国防部捍卫包括独岛在内的国家领土的决心坚定不移，今后也绝不会改变。
-
-日本政府当天召开内阁会议，表决通过“安保三文件”，即《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》，这是日本自2022年12月以来时隔四年修订三文件。新版《国家安全保障战略》沿用了上一版的表述，声称“对于日本固有领土竹岛（日本对独岛的称呼）的主权问题，将基于日方一贯立场坚决应对，并根据依照国际法和平解决争端的方针，持续付出外交努力”。
-
-另外，新版文件还正式表明将讨论引进核动力潜艇，并决定将至2031年财年，把国防预算扩至国内生产总值（GDP）的3%，大力扩军备武。国防部就此表示，日本的防卫安全政策应坚持和平宪法精神，朝着有利于地区和平与稳定的方向推进。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816970050400_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
-
-zhanglili456@yna.co.kr
+KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
 
@@ -894,23 +880,11 @@ zhanglili456@yna.co.kr
 
 
 ---
-### 李在明结束秘鲁访问行程 将再赴美会晤特朗普
+### 股市开盘:KOSDAQ▲0.37
 
-*2026-12-18 15:07｜朴慧润*
+*2026-12-22 09:01｜中文新闻组*
 
-韩联社利马12月17日电 韩国总统李在明17日结束为期两天的对秘鲁正式访问行程后再次飞赴美国，将同美国总统特朗普举行会谈。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121810080001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-当地时间12月17日，在秘鲁卡亚俄第二空军基地，李在明（右）和夫人金惠景在搭乘总统专机空军一号赴美之前，向前来送行的人士致意。 韩联社
-
-李在明于13日抵达美国佛罗里达州迈阿密，出席二十国集团（G20）领导人峰会。他前一天飞抵秘鲁，同秘鲁总统藤森庆子举行会谈。两国领导人商定，今后在军工、造船、关键矿产、贸易等方面深化合作。会后，两国领导人还共同视察了秘鲁海军造船厂。
-
-李在明当天启程赴美，将于18日下午4时（韩国时间19日上午6时）起在佛罗里达州海湖庄园同特朗普举行会谈。这将是李在明自就任以来第四次与特朗普举行双边会谈。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在2026年APEC第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
+KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
 
@@ -1102,6 +1076,42 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 
 ---
+### 2026年12月22日韩国主要报纸头条新闻
+
+*2026-12-22 08:57｜尹洪京*
+
+《朝鲜日报》美参议院一致通过三项芯片管制法案收紧对华出口《中央日报》李在明支持率创新低 执政阵营仍不改施政基调《东亚日报》社交媒体算法推荐乱象：违法有害广告侵扰未成年人《韩民族日报...
+
+《朝鲜日报》美参议院一致通过三项芯片管制法案收紧对华出口
+
+《中央日报》李在明支持率创新低 执政阵营仍不改施政基调
+
+《东亚日报》社交媒体算法推荐乱象：违法有害广告侵扰未成年人
+
+《韩民族日报》AI产业隐形剥削：弱势劳动者付出血汗代价
+
+《京乡新闻》专家：应以长远视角管控韩美关系应对特朗普“账单外交”
+
+《每日经济》韩国宏观经济增长成果未能充分惠及民生
+
+2026年12月21日韩国主要报纸头条新闻
+
+2026年12月18日韩国主要报纸头条新闻
+
+2026年12月17日韩国主要报纸头条新闻
+
+2026年12月16日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+
+2026年12月22日韩国主要报纸头条新闻
+
+
+---
 ### 2026年12月22日韩国历史上的今天
 
 *2026-12-22｜尹洪京*
@@ -1149,28 +1159,6 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 2017年 韩国忠清北道堤川市一栋8层建筑发生火灾，造成29人遇难，26人受伤。
 
 2019年 韩国棋手李世乭退役赛1胜2负不敌人工智能韩豆，结束了他24年零5个月的职业生涯。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
-
-
----
-### 韩国襄阳至上海定期航线首航仪式举行
-
-*2026-12-21 21:07｜李政芸*
-
-韩联社襄阳12月21日电 韩国江原特别自治道21日在襄阳国际机场举行襄阳至上海定期航线首航仪式。这是该机场时隔约3年零7个月恢复运营国际定期航班。
-
-该航线由（前身为江原航空）执飞，每周一、周五各一班。为庆祝新航线开通，江原道还推出机票优惠活动，以提高航线开通初期的客座率。
-
-江原道计划以此次通航为契机，积极吸引上海及华东地区的团体游客和自由行游客，并依托雪岳山、东海岸等特色旅游资源，开发更多冬季及四季过夜游产品，带动机场运营和当地经济复苏。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F30%2FPYH2025093004640006200_P4.jpg&q=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
-
-lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
 
