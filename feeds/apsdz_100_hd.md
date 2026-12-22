@@ -244,11 +244,23 @@
 
 
 ---
+### 首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
+
+*2026-12-22*
+
+首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
+
+2026年十二月22日 周二 13:24
+
+阿尔及尔——首届阿卜杜勒卡迪尔埃米尔（Émir Abdelkader）国际研讨会于周二在阿尔及尔正式开幕。该研讨会旨在搭建一个交流科学、法律和思想观点及经验的平台，多名政府成员出席了开幕活动。
+
+
+---
 ### 阿尔及利亚-阿曼苏丹国议会友好小组正式成立
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de358009a57349b1a853b342eafe9266.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde358009a57349b1a853b342eafe9266.webp&q=75"></div>
 
 阿尔及利亚-阿曼苏丹国议会友好小组正式成立
 
@@ -262,7 +274,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b58378f61694be9a7b5d0c016f5d5c77.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb58378f61694be9a7b5d0c016f5d5c77.webp&q=75"></div>
 
 共和国总统在部长会议上作出的各项决定，体现了国家持续推进改革与发展进程的努力
 
@@ -304,7 +316,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ab465ca5ff28dfe1817ffd504822f802.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fab465ca5ff28dfe1817ffd504822f802.webp&q=75"></div>
 
 2026年十二月20日 周日 17:22
 
@@ -312,17 +324,15 @@
 
 
 ---
-### 阿尔及利亚AL24 News电视台记者苏海拉·阿基拉尔逝世：总统府新闻传播总局致以诚挚哀悼
+### 呼吁阿尔及利亚企业在非洲推广其产品和项目
 
-*2026-12-20*
+*2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d13509fd15d6274d6f735597df4354d0.webp?w=1200&ssl=1&quality=75"></div>
+呼吁阿尔及利亚企业在非洲推广其产品和项目
 
-阿尔及利亚AL24 News电视台记者苏海拉·阿基拉尔逝世：总统府新闻传播总局致以诚挚哀悼
+2026年十二月22日 周二 12:49
 
-2026年十二月20日 周日 13:58
-
-阿尔及尔—— 总统府新闻传播总局对AL24 News电视台记者苏海拉·阿基拉尔（Souhila Akilal）逝世表示哀悼。她以专业精神和对新闻事业的敬业奉献而闻名。
+阿尔及尔——阿尔及利亚企业被呼吁积极参与下一届非洲内部贸易博览会（IATF 2027）。该博览会计划于2027年12月5日至11日在尼日利亚拉各斯举行，旨在推广本国产品和项目，发展商业贸易往来，并把握整个非洲大陆范围内的合作伙伴关系机遇。该活动的负责人于周日在阿尔及尔强调了这一点。
 
 
 ---
@@ -330,7 +340,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/47e86bbd4f5a25b6c32be766598bf911.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F47e86bbd4f5a25b6c32be766598bf911.webp&q=75"></div>
 
 阿尔及利亚促进投资的方面经验向坦桑尼亚代表团进行介绍
 
@@ -344,7 +354,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/4fbc397357804771568eca5007a719a0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4fbc397357804771568eca5007a719a0.webp&q=75"></div>
 
 第22届阿尔及利亚《古兰经》诵读与吟诵奖国际预选赛正式启动
 
@@ -366,39 +376,11 @@
 
 
 ---
-### 贝尼塔穆市历史古迹“阿齐扎宫”启动修复工程
-
-*2026-12-21*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/67757c3028fbab13e320dfd1b2e3bfc6.webp?w=1200&ssl=1&quality=75"></div>
-
-贝尼塔穆市历史古迹“阿齐扎宫”启动修复工程
-
-2026年十二月21日 周一 18:56
-
-卜利达——据该机构周一透露，在保护文化遗产和保存历史与考古古迹的框架内，卜利达省文化与艺术局已获批一项位于贝尼塔穆市的历史宫殿“阿齐扎宫（Ksar Aziza）”的修复工程。
-
-
----
-### 专家欢迎共和国总统关于控制通胀和强化价格调控机制的指示
-
-*2026-12-21*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/416d67269eaf0550058cc9bb0115403b.webp?w=1200&ssl=1&quality=75"></div>
-
-专家欢迎共和国总统关于控制通胀和强化价格调控机制的指示
-
-2026年十二月21日 周一 18:43
-
-阿尔及尔——经济学家强调，该国在控制通胀方面取得的成效体现了国家采取的购买力保护措施的有效性，并欢迎共和国总统阿卜杜勒马吉德·特本周日在部长会议上就此发出的指示，以及他对财政领域现有工作的赞赏——这些工作使阿尔及利亚得以控制并降低通胀率。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -422,7 +404,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -446,7 +428,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -470,7 +452,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -494,7 +476,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -514,7 +496,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

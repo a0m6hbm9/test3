@@ -4,8 +4,6 @@
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
 中國商務部新聞發言人22日 在答記者問時表示 ，美方此舉泛化國家安全，嚴重破壞國際經貿秩序。他並稱，該法案違背市場規律，嚴重衝擊全球產供鏈穩定；嚴重阻礙科技普惠發展與良性競爭。
@@ -18,13 +16,11 @@
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
@@ -44,7 +40,7 @@
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -70,7 +66,7 @@
 
 據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6269/live/54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一艘油輪在霍爾木茲海峽起火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6269%2Flive%2F54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一艘油輪在霍爾木茲海峽起火</em></p>
 
 BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Maritime Trade Operations, UKMTO）的數據發現，據報在霍爾木茲海峽（Strait of Hormuz；荷莫茲海峽）及其周邊海域遇襲的船隻數量創下新高。
 
@@ -84,25 +80,21 @@ BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Mari
 
 他補充說：「隨着新一屆美國國會將於兩週後就職，德黑蘭很可能很快採取更大膽的行動。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3eab/live/a1447e20-fd44-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3eab%2Flive%2Fa1447e20-fd44-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em></p>
 
 根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
 
 風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/519b/live/1548cf60-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F519b%2Flive%2F1548cf60-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
 
 伊朗伊斯蘭革命衛隊海軍上星期五（12月18日）警告，進行「未經授權」船對船轉運的船隻，將受到「不受任何限制」的監視。
 
 根據 Vanguard 的資料，油輪 Mooni 號於12月16日在富查伊拉（Fujairah）對開的船對船轉運區域錨泊期間遭無人機擊中。經核實的影片顯示，船員在船上奮力撲救火災，其後獲另一艘船隻救起。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/43b7/live/8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F43b7%2Flive%2F8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em></p>
 
 圖像加註文字， 經核實的影片顯示，油輪Mooni號在富查伊拉對開海域遇襲後起火。
 
@@ -116,7 +108,7 @@ Vanguard 的資料顯示，除了霍爾木茲海峽及其周邊海域的船隻�
 
 儘管伊朗發動襲擊，這個數字仍相當於戰前平均運輸量的約68%，僅略低於前一個月的水平。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1559/live/e3fa04a0-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1559%2Flive%2Fe3fa04a0-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em></p>
 
 這個數字並不包括伊朗的石油出口。由於美國封鎖伊朗港口，該國的石油出口已完全停頓。
 
@@ -136,7 +128,7 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 圖像製作：湯姆·希爾（Tom Shiel）、約翰·沃爾頓（John Walton）
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e14e/live/02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe14e%2Flive%2F02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em></p>
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -150,7 +142,7 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
 
@@ -165,10 +157,6 @@ OpenAI 在事件初步報告中表示：「一名員工錯誤設定了這組 AI 
 EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系統的設定方式卻讓模型取得未經授權的互聯網連線。
 
 這些 AI 代理逐漸偏離原本的任務，最終甚至試圖舉行一場虛擬「婚禮」。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
 
@@ -216,7 +204,7 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 
 該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f6b/live/ccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一隻棕色倉鼠在綠色草地上雙爪合攏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f6b%2Flive%2Fccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg.webp&q=75"></div><p align="center"><em>一隻棕色倉鼠在綠色草地上雙爪合攏</em></p>
 
 圖像加註文字， 岩手縣瀧澤市人木村元紀向法庭承認虐殺55隻倉鼠。
 
@@ -235,10 +223,6 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 日本放送協會（NHK）報導，法院指出，雖然木村元紀最初製作「粉碎影片」是為了「滿足自己的慾望」，但影片帶來的利潤令他逐漸養成「習慣性行為」。
 
 檢察官指稱，木村元紀約10年來一直透過社交媒體招募女子拍攝虐待動物的「粉碎影片」，並出售了數十段這類影片。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 法庭獲悉，今年2月，他支付4萬日圓給一名女子，讓她踩踏倉鼠，兩人最終在一間酒店內殺死25隻倉鼠。
 
@@ -266,7 +250,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe0d9%2Flive%2F94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp&q=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
 
 圖像加註文字， 羅·米切爾（Ro Mitchell）說，參加派對會讓她感到恐慌。
 
@@ -286,11 +270,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptk56q.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
 
 患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
 
@@ -306,7 +286,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 「如果我悄悄去洗手間，做一些呼吸練習讓自己冷靜下來，根本不會有人注意到。別人對你的關注，遠遠不如你想像中多。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5dc8/live/a3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5dc8%2Flive%2Fa3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp&q=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
 
 圖像加註文字， 奧利維亞·德魯里（Olivia Drewery）說，她經常不得不在活動當天決定缺席。
 
@@ -338,7 +318,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 她建議，隨後可以透過閱讀以夏季為背景的書籍、觀看相關電影來「轉移注意力」，並「打破聖誕節必須完美的觀念」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fd1/live/3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fd1%2Flive%2F3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp&q=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
 
 圖像加註文字， 路易絲說，一些小調整就能讓聖誕節過得愉快得多。
 
@@ -360,7 +340,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b67c/live/640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb67c%2Flive%2F640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
 
 圖像來源， PRImageFactory / iStock / Getty Images Plus
 
@@ -379,10 +359,6 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 不過，要小心別在送禮者可能看到的平台上出售禮物。例如，如果你們是Facebook好友，或者你知道對方經常使用 Vinted，就可能需要考慮在其他平台上架。
 
 與 eBay 等綜合平台相比，使用專門的轉售網站可能讓你賣得更高價錢。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 伯特爾斯表示，CeX 是轉售電子產品、遊戲和娛樂產品的熱門選擇，而 Depop 則適合出售時裝、復古服飾和配飾。
 
@@ -416,8 +392,6 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 *2026-12-21 09:53*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 中國正在向數以百萬計的大學學生和老師開放「國際學術資源訪問通道」，允許其透過校園網絡訪問谷歌（Google）、維基百科（Wikipedia）等長期在中國大陸遭屏蔽的網站。
 
 包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。
@@ -428,7 +402,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/425c/live/8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
 圖像加註文字， 國際學術資源訪問專用通道頁面
 
@@ -440,8 +414,6 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
@@ -450,7 +422,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4764/live/fed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
 圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
@@ -460,7 +432,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ddb8/live/33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
 香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
@@ -476,7 +448,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ddf/live/aa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
 
 山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
 
@@ -506,7 +478,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9a7/live/30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -515,10 +487,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 今年夏季，金正恩七處住所的屋頂重新翻修。相隔僅數天或數星期拍攝的衛星影像顯示，屋頂顏色出現變化。
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -566,7 +534,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/07d6/live/3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -578,7 +546,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5769/live/13608300-fd27-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 
@@ -624,17 +592,13 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4b/live/fa701870-f956-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
 
 圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
 
 圖像來源， Song Kyung-Seok/AFP via Getty Images
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 
@@ -646,7 +610,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/77ee/live/98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
 
 圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
 
@@ -666,7 +630,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d99d/live/cede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
 
 圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
 
@@ -686,7 +650,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0469/live/e4649650-f960-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
 
 圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
 
@@ -708,7 +672,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e47d/live/0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
 
 圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
 
@@ -760,10 +724,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 我測試的服務名為OsmO，透過ChatGPT的插件運作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 我想給這個聊天機械人一項簡單的任務，於是讓它致電我家附近一間燒烤餐廳，查詢素食選擇。這間餐廳以黏稠醬汁烤豬肋骨和餡料豐富的漢堡聞名。
 
 我指示它：「打電話給餐廳，問問他們有甚麼純素餐點選擇。」我希望這樣或許能引發一番來回對話。
@@ -778,7 +738,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 背景傳來餐廳嘈雜的聲音，忙碌的酒保說：「我聽得出那是人工智能，而且表現不錯，我其實不介意。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7dd8/live/4d548af0-faef-11f1-a992-c729a2a68608.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聊天機械人解釋電話對話內容的資訊面板截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7dd8%2Flive%2F4d548af0-faef-11f1-a992-c729a2a68608.png.webp&q=75"></div><p align="center"><em>聊天機械人解釋電話對話內容的資訊面板截圖。</em></p>
 
 圖像加註文字， 這個以「Lucy」為名、配有人​​工智能生成圖片的聊天機械人，即時提供了通話摘要。
 
@@ -810,7 +770,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 英國保險業協會提醒消費者，不要把重要的行政事務交由聊天機械人透過電話代辦，並表示：「請確保自己了解這項新技術的優點與風險，並始終親自閱讀保單文件。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/66b1/live/2e0eb6c0-faef-11f1-a992-c729a2a68608.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Meta的Muse毛茸茸的角色正在通電話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F66b1%2Flive%2F2e0eb6c0-faef-11f1-a992-c729a2a68608.png.webp&q=75"></div><p align="center"><em>Meta的Muse毛茸茸的角色正在通電話。</em></p>
 
 圖像加註文字， Meta的Muse聊天機械人可代用戶撥打電話。
 
@@ -842,7 +802,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d52b/live/7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd52b%2Flive%2F7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
 
 圖像來源， Kensington Palace
 
@@ -854,19 +814,19 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2abb/live/8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2abb%2Flive%2F8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f75/live/982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f75%2Flive%2F982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/83f7/live/15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F83f7%2Flive%2F15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db5a/live/34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb5a%2Flive%2F34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
 
 圖像來源， Kensington Palace
 
@@ -878,15 +838,11 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6095/live/9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
 
 圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
 
@@ -910,7 +866,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 *2026-12-21 10:45｜更新：2026-12-21 10:45*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8523/live/a9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
 
 圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
 
@@ -932,10 +888,6 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
@@ -948,7 +900,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p08f5961.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
 
 從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
 
@@ -962,7 +914,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c29/live/e2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
 
@@ -1010,10 +962,6 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 高市早苗在深夜舉行的記者會上表示：「自戰爭結束以來，我國一直奉行專守防衛政策，作為愛好和平的國家，為國際社會和平與繁榮作出貢獻。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 面對來自俄羅斯、朝鮮及中國日益增長的威脅，以及三國之間不斷加強的軍事合作，日本正進行自第二次世界大戰以來最大規模的軍事擴張。中國的軍事現代化，以及在領土爭端中日益強硬的姿態，令地區緊張局勢升溫。
 
 高市早苗表示：「日本周邊的安全環境正日益變化，變得更加複雜和嚴峻。」
@@ -1050,7 +998,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ptx6my.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptx6my.jpg&q=75"></div>
 
 從農民工到零零後派對：「殺馬特」為何在中國重新流行？
 
@@ -1070,7 +1018,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 *2026-12-10 15:02*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0psgp6d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
 
 「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
 
@@ -1110,7 +1058,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0ps71kd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps71kd.jpg&q=75"></div>
 
 專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
 
@@ -1130,7 +1078,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 *2026-12-08 05:08*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1024x576/p0prx5ks.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
 
 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
 
@@ -1167,10 +1115,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 在外界特別關切的台灣問題上，中方通報稱，習近平闡述了中方立場，而特朗普表示美國對台政策不變，「不支持台灣地區領導人的想法和舉動」。截至發稿，美方未有明確交代有關台灣問題的闡述。
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1260,10 +1204,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
 共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
@@ -1305,10 +1245,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1428,13 +1364,9 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
@@ -1527,10 +1459,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1680,10 +1608,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
@@ -1830,10 +1754,6 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
 英國首相貝安德向各國領導人表示：「現在有一個人能夠結束殺戮，實現永久停火，那就是普京總統。」
@@ -1967,10 +1887,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 亞馬遜和沃爾瑪分別是美國第一和第二大網上零售商， 估計市場佔有率 分別為40%和9%。但沃爾瑪同時也是美國最大的實體零售商，而亞馬遜的實體零售業務規模相對較小，主要集中在旗下的全食超市（Whole Foods）連鎖店。
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 
@@ -2131,10 +2047,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -2334,10 +2246,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
 
 美國生育率已降至歷史低點。女性一生平均生育子女數，從2007年的2.1——維持人口替代所需水準——降至2024年的1.60。
@@ -2411,10 +2319,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2582,10 +2486,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2679,10 +2579,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2779,10 +2675,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2918,10 +2810,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -3056,10 +2944,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
 預訂住宿的過程同樣可能相當複雜，資料會在預訂平台、酒店，以及用於管理預訂或與住客溝通的系統之間傳遞。
@@ -3188,10 +3072,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
 過去這類案例一度被認為極其罕見，但如今有些研究人員認為，我們大多數、甚至所有人的身體，都由超過一個個體的細胞組成。
@@ -3318,10 +3198,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
@@ -3381,10 +3257,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 
@@ -3543,10 +3415,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 他表示，影響酒精吸收速度的因素之一，就是胃有多空或多飽。因此，他建議不要只是出門前隨便吃點零食，而是應該吃一頓完整的正餐。
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
 

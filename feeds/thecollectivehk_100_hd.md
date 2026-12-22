@@ -42,13 +42,13 @@ Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪�
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
 
 
 ---
@@ -92,7 +92,7 @@ Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 6</em></p>
 
 
 ---
@@ -132,7 +132,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
 
 
 ---
@@ -212,7 +212,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
 
 
 ---
@@ -240,7 +240,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -282,7 +282,7 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 16</em></p>
 
@@ -300,7 +300,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -368,7 +368,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -412,4 +412,4 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619

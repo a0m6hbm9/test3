@@ -1,3 +1,31 @@
+### SK海力士拟在美搭建AI内存测试平台
+
+*2026-12-22 21:13｜全寅庆*
+
+韩联社首尔12月22日电 据韩国半导体行业22日消息，SK海力士将在美国硅谷建立用于测试人工智能（AI）内存的数据中心。
+
+据介绍，SK海力士正为在美国加州圣何塞南部建立上述数据中心开展准备工作。该设施暂名为“SK AI测试平台”。SK海力士今年4月在当地投入4950万美元购置总楼面面积约为1万平方米的建筑物，数据中心将入驻此地。
+
+据悉，数据中心容量将达1至5兆瓦（MW），SK海力士计划使用英伟达、AMD等多家合作公司的AI芯片平台进行测试。测试目的在于，提高SK海力士存储芯片在实际AI数据中心的环境下与AI芯片搭配使用时的性能。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808710006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
+
+三星电子和SK海力士全球HBM市场份额差距大幅缩小
+
+SK海力士参加OCP峰会 展示下一代AI内存技术
+
+SK海力士在美举行HBM先进封装厂动工仪式
+
+详讯：SK海力士二季度营业利润创历史新高
+
+SK海力士二季度营业利润同比增557.2%再创新高
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
+
+韩美就战权移交年份达成共识 明年初正式公布
+
+
+---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
 
 *2026-12-22 19:37｜全寅庆*
@@ -10,11 +38,11 @@
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -28,13 +56,13 @@
 
 首尔警察厅表示，23日下午2时至晚9时，将禁止车辆通行延世路新村十字路口至延世大学三岔路口路段。游行期间，参加者将占用两个车道，警方将引导车辆从同向内侧车道通行。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218580001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122218580001300_P4.jpg&q=75"></div>
 
 12月22日，在庆熙大学门前，庆熙大学、首尔市立大学、韩国外国语大学的学生举行集会谴责弹劾大法院院长。 韩联社
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
 
 韩美就战权移交年份达成共识 明年初正式公布
 
@@ -54,9 +82,9 @@ lizhengyun@yna.co.kr
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -70,13 +98,13 @@ lizhengyun@yna.co.kr
 
 据国际在线报道，王毅于18日向任雄淳致贺电。王毅在贺电中表示，中韩是友好近邻和战略合作伙伴。过去一年多来，中国国家主席习近平同韩国总统李在明多次会晤，为两国关系发展指明了重要战略方向。愿同任雄淳建立良好工作关系，落实好两国元首共识，以明年中韩建交35周年为契机，推动中韩战略合作伙伴关系进一步深化发展。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/20/PYH2026082000910088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F20%2FPYH2026082000910088100_P4.jpg&q=75"></div>
 
 资料图片：中共中央政治局委员、外交部长王毅 韩联社/联合采访团
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
 
 韩美就战权移交年份达成共识 明年初正式公布
 
@@ -104,11 +132,11 @@ lizhengyun@yna.co.kr
 
 据朝中社22日报道，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行。朝鲜国务委员会委员长金正恩在会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222002400881_01_i_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -118,7 +146,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月22日电 韩国大法院（最高法院）院长曹喜大方面22日向负责审理弹劾案的宪法裁判所（宪法法院）提交弹劾案举证计划，主张不应将大法院法官及大法院审判研究员列为证人。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222002300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222002300881_01_i_P4.jpg&q=75"></div>
 
 资料图片：大法院院长曹喜大 韩联社/联合采访团
 
@@ -130,7 +158,7 @@ lizhengyun@yna.co.kr
 
 另针对国会弹劾方所提六项弹劾理由之一的“长期未行使法官提名权及拒绝再次提名”，律师团表示，已向总统府和大法院法院行政处申请调取相关文件。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -150,11 +178,11 @@ lizhengyun@yna.co.kr
 
 被告人的律师在庭上表示，被告人承认罪行，并深刻反省。考虑到他在被羁押期间接受过手术，希望法院能酌情从轻处罚。被告人在最后陈述环节承认自己犯下的错误，并表示很后悔。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/17/09/PCM20261217000109061_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F17%2F09%2FPCM20261217000109061_P4.jpg&q=75"></div>
 
 资料图片：水原地方法院平泽分院 韩联社（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -168,11 +196,11 @@ lizhengyun@yna.co.kr
 
 贷款方面，青年群体贷款余额中位数同比减少2%，为3591万韩元。中老年人群体贷款余额中位数同比增加2.7%，为6472万韩元，为青年群体的两倍。此外，老年群体贷款余额中位数与一年前持平，为3500万韩元。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612750001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612750001300_P4.jpg&q=75"></div>
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
 
 韩美就战权移交年份达成共识 明年初正式公布
 
@@ -190,7 +218,7 @@ lizhengyun@yna.co.kr
 
 名义GNI为48.5万亿韩元，为韩国（2717.1万亿韩元）的五十六分之一水平。朝鲜人均GNI同比增长9%，为187.3万韩元，与韩国（5257万韩元）相差27.1倍。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714240004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121714240004200_P4.jpg&q=75"></div>
 
 资料图片：12月16日，朝鲜平安北道宣川郡的轻工业工厂和综合服务中心竣工。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -200,7 +228,7 @@ lizhengyun@yna.co.kr
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -210,7 +238,7 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
 
 韩美就战权移交年份达成共识 明年初正式公布
 
@@ -222,7 +250,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
 
 韩美就战权移交年份达成共识 明年初正式公布
 
@@ -234,7 +262,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
 
 韩美就战权移交年份达成共识 明年初正式公布
 
@@ -248,7 +276,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公布具体时间。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700040001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700040001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -258,11 +286,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 对于外界有关战权移交后将采取“平行式指挥结构”以及韩美联军司令部可能解散的猜测，该官员予以否认。他说，有关联军司令部解散或平行式指挥结构已成定局的说法完全不属实。双方从未以采取平行式指挥结构为前提，讨论过解散司令部的问题。他同时表示，从近期战争史和未来战争形态来看，现在正是需要推动联合指挥结构适应新威胁、实现演进或变革的时期，但这一切的基础和起点都应是联军司令部体制。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700030001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -280,11 +308,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122214600001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -302,9 +330,9 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 对于如果美国不遵守15%的关税税率承诺，韩国是否可能撤回或重新审议对美投资的问题，金正官回答说，根据去年发布的“联合情况说明”（韩美领导人2025年会谈成果文件），双方已经约定按照相关内容推进，因此我认为承诺会得到履行，不愿作其他设想。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008390001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -320,11 +348,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。之后，各大高校学生会纷纷召开学生大会，就谴责曹喜大遭弹劾的决议案进行讨论。继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会当天连夜通过决议，谴责国会通过曹喜大弹劾案。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -338,9 +366,9 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 进口量减少而进口额增加，主要是由于进口单价上涨。高粱酒平均进口单价由去年同期的每公斤2.69美元升至今年的2.99美元，涨幅达11.5%。这一价格为2000年以来最高水平，是10年前（每公斤1.08美元）的2.8倍。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F06%2F26%2FPYH2025062616260001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
 
 韩美就战权移交年份达成共识 明年初正式公布
 
@@ -354,7 +382,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩联社首尔12月22日电 据朝中社22日发布的公报，在前一天闭幕的劳动党第九届中央委员会第三次全会上，朝鲜对党政军核心领导班子实施人事任免，劳动党中央委员会书记朱昌日被提名为最高人民会议常任委员会委员长。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/22/04/PCM20261222000004990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F04%2FPCM20261222000004990_P4.jpg&q=75"></div>
 
 资料图片：朱昌日（左）和郑京择 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -364,11 +392,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2024/01/01/16/PCM20240101000016990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2024%2F01%2F01%2F16%2FPCM20240101000016990_P4.jpg&q=75"></div>
 
 资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -378,13 +406,13 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩联社首尔12月22日电 韩国大法院（最高法院）院长曹喜大弹劾案引发的争议持续发酵，继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会连夜通过决议，谴责曹喜大弹劾案。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/22/05/PCM20261222000005990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F05%2FPCM20261222000005990_P4.jpg&q=75"></div>
 
 资料图片：各大高校举行学生大会，就“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
 延世大学学生会当天凌晨0时40分许宣布召开学生大会，就“关于谴责国会弹劾最高院院长的决议案”进行投票。2780名学生参加投票，其中2714人（97.6%）投赞成票，由此决议案获得通过。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222000300881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222000300881_06_i_P4.jpg&q=75"></div>
 
 12月22日下午，中央大学举行学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
@@ -394,39 +422,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时未走寻常的审判程序；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222000300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222000300881_02_i_P4.jpg&q=75"></div>
 
 12月22日下午，延世大学学生会召开学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
-
-
----
-### 朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
-
-*2026-12-22 09:19｜刘羽安*
-
-韩联社首尔12月22日电 朝鲜国务委员会委员长金正恩在劳动党九届三中全会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图，明确表达谋求拥核国家地位获得认可的意图。
-
-据朝中社22日报道，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”，阐述上述立场。金正恩表示，将自卫国防力量提升至世界最强水平，是朝鲜党和政府始终不变的首要重大任务。当前的地缘政治因素进一步凸显了加强核态势的战略意义及其必要性，并为包括核武在内的军事力量建设注入了加速度。
-
-金正恩称，朝鲜的军事力量又实现了一年的发展，接近了我们的最终目标值，这次通过党的决议，进一步采取了加强国家核态势的关键措施。他强调，朝鲜党和政府将坚持并切实贯彻落实无条件而向上向善的核武力强化路线。
-
-金正恩表示，对于敌对势力企图动摇朝鲜宪法和战略地位、单方面改变现状的行径，我们绝不容忍，将予以彻底遏制。他声称，朝鲜的武装力量结构已发生变化，新组建的部队已装备新型武器系统，并进入应对最新威胁的战备状态。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201320004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-朝中社12月22日报道称，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-对于经济工作，金正恩表示，要根据现阶段战略，保持稳定巩固化、循序渐进的高质量发展趋势，并要求明年在更加广泛的领域大力开展建设攻坚战。
-
-本次会议还进行了人事调整。劳动党中央委员会书记朱昌日被任命为最高人民会议常任委员会委员长，该职务被视为朝鲜国家机构权力序列中的第二号职位。此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。
-
-全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222012900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -446,11 +446,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 韩执政党最高委员崔民熙被中止党员权利两年
 
@@ -466,7 +462,7 @@ lizhengyun@yna.co.kr
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -474,13 +470,9 @@ lizhengyun@yna.co.kr
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -496,7 +488,7 @@ lizhengyun@yna.co.kr
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -505,12 +497,6 @@ lizhengyun@yna.co.kr
 韩多所高校学生会拟开会讨论最高院长遭弹劾事态
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
 
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
@@ -522,7 +508,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -532,13 +518,9 @@ lizhengyun@yna.co.kr
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -556,15 +538,9 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
 
 
 ---
@@ -582,15 +558,9 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 此外，李在明还需要寻找扭转支持率下滑趋势的办法。有观点担忧，若支持率持续下滑，李在明政府执政第三年的施政动力恐受到影响。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001300881_02_i_P4.jpg&q=75"></div>
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
 
 
 ---
@@ -602,7 +572,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡当天在国会与媒体记者座谈时作如上表述。他说，党方面正了解学生们发表的声明内容，总结他们反映的问题及原因。弹劾大法院长立足于大韩民国宪法秩序与三权分立。若民主党有考虑不周的地方，希望民众尽管指出来，我们会倾听有关意见和建议。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001000881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001000881_02_i_P4.jpg&q=75"></div>
 
 12月20日，在国会，金民锡与媒体记者座谈。 韩联社
 
@@ -612,11 +582,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -630,17 +596,13 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 16日，李在明前往秘鲁进行正式访问，并与秘鲁总统藤森庆子举行会谈，商讨军工、造船合作方案。17日，李在明应美国总统特朗普的邀请再次访问迈阿密，在海湖庄园与其举行会谈，双方就安全、造船合作等多项议题深入交换意见。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002430001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002430001300_P4.jpg&q=75"></div>
 
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -652,7 +614,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 此前，由于国会未能在两人的人事听证期限15日前通过人事听证报告，李在明16日再次要求国会于18日前提交人事听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告，若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F19%2F01%2FPCM20261219000001990_P4.jpg&q=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -662,11 +624,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -676,7 +634,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fap%2F2026%2F12%2F19%2FPAP20261219062101009_P4.jpg&q=75"></div>
 
 当地时间12月18日，在美国佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）和美国总统特朗普举行会谈。 韩联社
 
@@ -696,13 +654,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902200001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
 
 
 ---
@@ -712,7 +664,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社华盛顿、棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈，双方就重要安全问题之一的战时作战指挥权（战权）及驻韩美军问题交换意见。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/etc/af/2026/12/19/PAF20261219077001009_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fetc%2Faf%2F2026%2F12%2F19%2FPAF20261219077001009_P4.jpg&q=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -722,7 +674,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902220001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902220001300_P4.jpg&q=75"></div>
 
 被问及“如何才能更加巩固韩美同盟关系”时，特朗普表示，长期以来，韩方免费享受美方提供的军事援助，却给美方带来巨大的贸易逆差。虽然美韩维持良好关系，但美方始终是输的一方。美国对韩贸易逆差达到900亿美元，甚至军队也由美方来照看。他说，“我们必须解决该问题，否则美方不能（与韩方）做交易。我们不傻，所以不能与造成贸易逆差且军队也要由我们来照顾的国家做生意。”
 
@@ -730,7 +682,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 驻韩美军兵力规模为2.85万人，特朗普在进行发言时多次说错，将兵力规模夸大为“4.5万人”。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902190001300_P4.jpg&q=75"></div>
 
 双方还谈及韩朝对话和朝美对话问题。特朗普表示，我与朝鲜相处得非常好，我想我和朝鲜领导人金正恩明年会安排会面。
 
@@ -742,11 +694,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -760,7 +708,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121901320001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121901320001300_P4.jpg&q=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -770,11 +718,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩美元首将实现近一年半四度会晤 或主谈安全
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -802,11 +746,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
@@ -818,7 +758,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月18日电 韩国总统李在明18日结束对秘鲁的正式访问后，再次飞抵美国佛罗里达州迈阿密，并将同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817290001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817290001300_P4.jpg&q=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，李在明（左）飞抵后走出“空军一号”总统专机。 韩联社
 
@@ -828,17 +768,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 预计，此次两国领导人有望就韩方建造核动力潜艇、获得铀浓缩及乏燃料后处理权限等问题，以及韩方收回战时作战指挥权问题等交换意见。韩国对美投资、参与阿拉斯加液化天然气（LNG）项目等也可能成为会谈议题。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817190001300_P4.jpg&q=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，康京和（左一）和任雄淳（左二）为李在明接机。 韩联社
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
 
 
 ---
@@ -854,15 +788,37 @@ zhanglili456@yna.co.kr
 
 外交部随即以发言人名义发表评论就此表示强烈抗议，并敦促日方立即撤回相关不当主张。外交部重申，无论从历史、地理还是国际法角度来看，独岛属于韩国固有领土，这一点毋庸置疑。日本政府提出的不当主张不会给韩国对独岛的主权造成任何影响，外交部将坚决应对针对独岛的任何挑衅。外交部当天召见日本驻韩大使馆总括公使中条一夫表示抗议。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816820001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"></div>
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
+---
+### 朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+*2026-12-22 09:19｜刘羽安*
+
+韩联社首尔12月22日电 朝鲜国务委员会委员长金正恩在劳动党九届三中全会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图，明确表达谋求拥核国家地位获得认可的意图。
+
+据朝中社22日报道，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”，阐述上述立场。金正恩表示，将自卫国防力量提升至世界最强水平，是朝鲜党和政府始终不变的首要重大任务。当前的地缘政治因素进一步凸显了加强核态势的战略意义及其必要性，并为包括核武在内的军事力量建设注入了加速度。
+
+金正恩称，朝鲜的军事力量又实现了一年的发展，接近了我们的最终目标值，这次通过党的决议，进一步采取了加强国家核态势的关键措施。他强调，朝鲜党和政府将坚持并切实贯彻落实无条件而向上向善的核武力强化路线。
+
+金正恩表示，对于敌对势力企图动摇朝鲜宪法和战略地位、单方面改变现状的行径，我们绝不容忍，将予以彻底遏制。他声称，朝鲜的武装力量结构已发生变化，新组建的部队已装备新型武器系统，并进入应对最新威胁的战备状态。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201320004200_P4.jpg&q=75"></div>
+
+朝中社12月22日报道称，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+对于经济工作，金正恩表示，要根据现阶段战略，保持稳定巩固化、循序渐进的高质量发展趋势，并要求明年在更加广泛的领域大力开展建设攻坚战。
+
+本次会议还进行了人事调整。劳动党中央委员会书记朱昌日被任命为最高人民会议常任委员会委员长，该职务被视为朝鲜国家机构权力序列中的第二号职位。此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。
+
+全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -872,11 +828,7 @@ zhanglili456@yna.co.kr
 
 KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -886,11 +838,7 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -900,11 +848,7 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -914,11 +858,7 @@ KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
 KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -928,11 +868,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 15：30外汇汇率:1美元=1332.4韩元
 
@@ -948,13 +884,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
 
 ---
@@ -964,11 +894,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -978,11 +904,7 @@ KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
 KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -999,12 +921,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 
@@ -1024,12 +940,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
-
 
 ---
 ### 股市收盘：KOSPI▼3.18
@@ -1038,12 +948,6 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲3.46
@@ -1051,28 +955,6 @@ KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 *2026-12-18 15:32｜中文新闻组*
 
 KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
-
-
----
-### 15：30外汇汇率：1美元=1338.1韩元
-
-*2026-12-18 15:30｜中文新闻组*
-
-韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
-
-15：30外汇汇率：1美元=1338.1韩元
 
 
 ---
@@ -1102,11 +984,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 2026年12月16日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 2026年12月22日韩国主要报纸头条新闻
 
@@ -1160,8 +1038,4 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 2019年 韩国棋手李世乭退役赛1胜2负不敌人工智能韩豆，结束了他24年零5个月的职业生涯。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220130088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明与中小企业家座谈</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122219230088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求新任行安部长官辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216480088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>熬红豆粥迎冬至</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>

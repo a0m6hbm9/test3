@@ -1,14 +1,14 @@
 ### Sixth man jailed for sexual abuse of Joanne Young
 
-*2026-12-22 11:20*
+*2026-12-22 11:43*
 
 Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
 
 
 ---
-### Cases like Joanne Young 'more common than previously thought', rape charity says
+### Burnham says men and boys need to call out abuse after Joanne Young case
 
-*2026-12-22 11:15*
+*2026-12-22 12:18*
 
 Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
 
@@ -30,19 +30,11 @@ Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose
 
 
 ---
-### US Congress passes AI chip export restrictions in wake of Nvidia scandal
+### PM says smartphones for young children like giving them cigarettes
 
-*2026-12-22 06:54*
+*2026-12-22 11:33*
 
-China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
-
-
----
-### Inside the benefits hotspot where young people are fighting to escape joblessness
-
-*2026-12-22 06:00*
-
-As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
 
 
 ---
@@ -54,6 +46,22 @@ There was drumming and chanting at Stonehenge after the UK had its shortest day 
 
 
 ---
+### Inside the benefits hotspot where young people are fighting to escape joblessness
+
+*2026-12-22 06:00*
+
+As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+
+
+---
+### US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
+
+*2026-12-22 11:56*
+
+The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
+
+
+---
 ### Seven of the biggest scientific discoveries this year - and an exclusive reveal
 
 *2026-12-22 01:03*
@@ -62,11 +70,11 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 
 
 ---
-### Key baby checks carried out by less qualified staff in parts of England, analysis finds
+### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
 
-*2026-12-22 00:08*
+*2026-12-22 12:11*
 
-Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
 
 
 ---
@@ -78,19 +86,11 @@ Rights groups say Iran has intensified its use of torture against detainees sinc
 
 
 ---
-### Hundreds of thousands lose power in US as winter storm threatens Christmas travel
+### US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
-*2026-12-22 10:46*
+*2026-12-22 11:42*
 
-Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.
-
-
----
-### UK government borrows less than expected in November
-
-*2026-12-22 10:32*
-
-Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
+China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
 
 
 ---
@@ -182,11 +182,19 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 
 
 ---
-### SpaceX successfully catches booster after Starship rocket launch
+### Key baby checks carried out by less qualified staff in parts of England, analysis finds
 
-*2026-12-21 22:13*
+*2026-12-22 00:08*
 
-The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
+Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+
+
+---
+### UK government borrows less than expected in November
+
+*2026-12-22 10:32*
+
+Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
 
 
 ---
@@ -206,22 +214,6 @@ Military action, which some believe may happen soon, could lead to a costly occu
 
 
 ---
-### Singapore jails man who punched passenger for reclining seat on flight
-
-*2026-12-22 09:11*
-
-Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
-
-
----
-### US passes bill to ban prediction market bets on death and war
-
-*2026-12-22 02:55*
-
-Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
-
-
----
 ### Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids
 
 *2026-12-22 03:30*
@@ -230,11 +222,11 @@ With the gift from CEO Elon Musk and his rocket company, some $13 billion has no
 
 
 ---
-### India bans foreigners from joining anti-government protests
+### Singapore jails man who punched passenger for reclining seat on flight
 
-*2026-12-22 07:46*
+*2026-12-22 09:11*
 
-The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
+Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
 
 
 ---
@@ -250,7 +242,7 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 *2026-12-22 10:12*
 
-Former Aston Villa striker Ollie Watkins says he has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.
+Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.
 
 
 ---
@@ -266,7 +258,7 @@ With Jamie Smith set to return to training, England's options for the second Tes
 
 *2026-12-22 10:09*
 
-Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.
+Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.
 
 
 ---

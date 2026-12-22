@@ -1,3 +1,31 @@
+### Breaking: Leave now bushfire warning for Launceston suburb
+
+*2026-12-22 12:31*
+
+An evacuation warning for people to leave immediately has been issued to people in a suburban area Launceston due to a bushfire threat.
+
+
+---
+### Greenwich not giving up after tribunal quashes Latham vilification decision
+
+*2026-12-22 12:24｜Rudi Maxwell*
+
+The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.
+
+標籤：Courts、LGBTQIA+、State and Territory Parliament、Discrimination、Sexuality
+
+
+---
+### Renegades's Fraser-McGurk hits 32-ball century to break BBL record
+
+*2026-12-22 12:22*
+
+The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.
+
+標籤：Cricket、Twenty20
+
+
+---
 ### Adelaide United sacks men's head coach
 
 *2026-12-22 10:02*
@@ -8,7 +36,7 @@ Adelaide United is looking for a new head coach for its men's team after confirm
 
 
 ---
-### Coles wins over ACCC on plans for Australia's biggest outback city
+### Coles has win over ACCC on plans for Australia's biggest outback city
 
 *2026-12-22 09:04｜Jarrod Lucas*
 
@@ -215,33 +243,3 @@ People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate 
 The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.
 
 標籤：People With Disability、Federal Government、Scams and Fraud、NT CLP、Corporate Crimes、Public Sector
-
-
----
-### Australians urged to buy only what they need after wave of cyber attacks
-
-*2026-12-22 02:42｜Holly Tregenza and Courtney Gould*
-
-The warning comes as intelligence agencies blame criminals, not foreign states, for the recent wave of cyber attacks.
-
-標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### This is what recovering from an eating disorder in summer looks like
-
-*2026-12-22 02:06｜Skye Cusack*
-
-At no point in my life have I been what society would consider thin. And in summer, I couldn't think of anything worse than wearing shorts or bathers.
-
-標籤：Body Image、Eating Disorders
-
-
----
-### Queensland's stormy skies expected to clear for Christmas
-
-*2026-12-22 01:31*
-
-More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.
-
-標籤：Weather

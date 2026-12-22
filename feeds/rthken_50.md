@@ -52,7 +52,7 @@ Chinese mainland stocks fell on Tuesday after the US House advanced legislation 
 
 
 ---
-### New snub for Anwar as deputy PM move fails to pay of
+### New snub for Anwar as deputy PM move fails to pay off
 
 *2026-12-22 15:51*
 
@@ -60,7 +60,7 @@ Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-
 
 added by RTHK
 
-New snub for Anwar as deputy PM move fails to pay of
+New snub for Anwar as deputy PM move fails to pay off
 
 2026-12-22 HKT 15:51
 
@@ -284,17 +284,17 @@ Edited by Nazvi Careem
 
 
 ---
-### Driver killed, minibus 'almost crushed' in Mid-levels
+### Driver killed, minibus 'almost crushed' in Mid-Levels
 
 *2026-12-22 09:22*
 
 added by RTHK
 
-Driver killed, minibus 'almost crushed' in Mid-levels
+Driver killed, minibus 'almost crushed' in Mid-Levels
 
 2026-12-22 HKT 09:22
 
-A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver. The minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle “falling out of the sky” at the intersection with Old Peak Road Dashcam footage from the minibus showed the private vehicle landed on the road, upside-down, around one second before the larger vehicle bumped into it despite braking hard. “If I had been about half a second faster, that car would have landed right on my seat,” the driver said. "All of a sudden there was a loud bang, and the car was already overturned before it hit the ground. "When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker.” The driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail. The driver, a 62-year-old man, was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire. Part of the road was temporarily closed to traffic after the accident. _____________________________
+A vehicle reportedly crashed through the wall of a Mid-Levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver. The minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle "falling out of the sky" at the intersection with Old Peak Road. Dashcam footage from the minibus showed the private vehicle landed on the road, upside-down, around one second before the larger vehicle bumped into it despite braking hard. "If I had been about half a second faster, that car would have landed right on my seat," the driver said. "All of a sudden there was a loud bang, and the car was already overturned before it hit the ground. "When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker." The driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail. The driver, a 62-year-old man, was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire. Part of the road was temporarily closed to traffic after the accident. _____________________________
 
 Last updated: 2026-12-22 HKT 12:23
 

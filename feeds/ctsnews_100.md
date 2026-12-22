@@ -16,39 +16,13 @@
 
 彰化縣工務處技正劉盛華說：「民眾所陳述之房屋裂縫或漏水情形，尚不影響結構安全，難以判斷是否屬施工造成。」初步還無法認定，裂痕是因施工造成，但受害住戶，已經向調解委員會，申請調解程序，後續交由第三方公正單位，判定責任歸屬。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113708.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612193113708.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114755.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114755.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114745.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114745.jpg&q=1"></div>
 
 標籤：彰化、民宅、龜裂、道路工程、埔鹽鄉
-
-
----
-### 沈伯洋幕僚指直播走向戶外　網敲碗線上「露營」 - 政治
-
-*2026-12-22 19:05｜華視新聞網*
-
-沈伯洋幕僚指直播走向戶外 網敲碗線上「露營」
-
-民進黨立委沈伯洋選後持續直播與支持者互動，今(22)日晚間即將進行第三場直播，幕僚預告將走戶外風，支持者紛紛猜測，船長是不是要帶著小水滴一起線上露營。今天正好是冬至，沈伯洋搶先在社群平台分享自製湯圓的影片，只不過湯圓煮好，搭配的是東泉辣椒醬，創意吃法讓人意想不到。
-
-立委(民)沈伯洋說：「想要來給大家看看怎麼自己做湯圓。」親手搓出一顆顆大小不一的白色湯圓，22日冬至這天，民進黨立委沈伯洋在社群平台釋出影片，要教大朋友小朋友一起搓湯圓。
-
-立委(民)沈伯洋說：「要買糯米粉，不要買熟糯米粉，這個是我們剛剛弄的有大有小的湯圓，不知道為什麼看起來有點像鵪鶉蛋。」從揉麵團搓湯圓到下鍋煮熟，每個步驟都親自示範，不過接下來這一步，恐怕讓不少人意想不到。
-
-立委(民)沈伯洋說：「來加萬用的調味料，從今年的冬至開始，總之這就是我們做的湯圓加東泉。」煮好的湯圓裹上滿滿的東泉辣椒醬，沈伯洋吃得津津有味，只是平常吃的不是甜湯圓就是鹹湯圓，這回竟然端出東泉口味，創意吃法與眾不同也讓不少人瞳孔地震。
-
-YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是不是，對，我超愛露營。」不只社群常分享日常，看看先前選舉時沈伯洋就曾說自己喜歡露營，展現爆棚人氣22日第三次直播端出什麼新花樣。
-
-政治工作者周軒說：「今(22)日晚上的這個直播，就不會在我們的這個辦公室攝影棚這邊啦，就是走出戶外，大概就是會走一個比較outdoor風。」小水滴紛紛猜測船長是不是要帶著大家線上露營，過去也因為擁有一台特斯拉，參加試乘新款特斯拉還體驗了車上的露營設備。
-
-政治工作者周軒說：「整體來說就是一個讓大家感覺到台灣有很多很美的地方，很多人可能假日的時候，就是也會比如說開著他自己的這個露營車啊，或是這個特斯拉啊出去外面享受一下大自然的時光。」透露直播場景將從室內搬到戶外，這回直播會用什麼方式呈現，支持者已經迫不及待。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/91/6d/b6/39/916db63998b6d749b00adcc0e89ae7f9.webp"></div>
-
-標籤：民進黨、台北市、露營、直播、沈伯洋
 
 
 ---
@@ -72,11 +46,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 還有日本租車業者提醒，如果租車公司，車輛維護或安裝不當，可以向日本國土交通省，以及地方運輸支局提出檢舉，也別忘了租車前仔細檢查，開心出門平安回家。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/48/80/62/55/48806255f708740aebd0f84860ef01b9.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F48%2F80%2F62%2F55%2F48806255f708740aebd0f84860ef01b9.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611243104847.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104847.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114745.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114745.jpg&q=1"></div>
 
 標籤：日本、意外、輪胎、租車、自駕
 
@@ -104,7 +78,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114744.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114742.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114742.jpg&q=75"></div>
 
 標籤：草莓、高雄、消保官、客訴、食安
 
@@ -130,7 +104,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/ea/45/a9/df/ea45a9df4f6c5b2b3b574a6e25813ad6.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/64/a8/91/9c/64a8919c36a83dd75b5389194be40dbd.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2Fa8%2F91%2F9c%2F64a8919c36a83dd75b5389194be40dbd.webp&q=1"></div>
 
 標籤：台中、中國、棄保、潛逃、網紅
 
@@ -152,11 +126,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 台中消防局第六救災救護大隊黎明分隊分隊長張丁元說：「人員在狹窄空間，而且沒有什麼防護下，會有一個心理上的障礙，需要人員膽識也非常的要大。」經過約1小時的努力，消防人員才將司機救出，交由救護人員接手送醫，高空救援技術困難，消防人員還要克服自身對高空的恐懼，完成艱鉅的救援任務。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114742.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114742.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114729.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114730.jpg&q=75"></div>
 
 標籤：司機、受困、中風、消防、塔吊
 
@@ -182,11 +156,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 保三總隊呼籲，來路不明的仿冒衣物，可能有殘留過量甲醛，或者塑化劑以及重金屬疑慮，長期穿戴容易引發過敏，購買前還是尋求正當管道，切勿貪小便宜，以免買到假貨得不償失。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114729.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114730.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114726.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114726.jpg&q=1"></div>
 
 標籤：台灣、走私、中國、仿冒品、換季
 
@@ -222,15 +196,15 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114745.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114745.jpg&q=1"></div>
 
 客控900元買到草「霉」 賣家：下雨影響願退100元
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114743.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114743.jpg&q=1"></div>
 
 塔吊司機疑中風受困13樓 消防高空爬梯搶命
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114742.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114742.jpg&q=75"></div>
 
 換季潮走私中仿冒品 精品也殃侵權市值破千萬
 
@@ -280,11 +254,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 兩名員警，值勤時遭殺害殉職，凶手卻能逃死，台南高分檢對此提出上訴堅持得判死，如今台南高分院，堅稱秉持專業反擊外界言論，卻再度引發議論。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114596.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114596.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Feb%2F89%2F36%2F22%2Feb8936225f36cfedf15d5806ece62058.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114566.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114566.jpg&q=1"></div>
 
 標籤：台南、死刑、法官、無期徒刑、殺警案
 
@@ -322,7 +296,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 稱「投共不是投降」 翁曉玲嗆：現在是什麼時代了
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F99%2F45%2F55%2F609945553552749f3bc55b48dd433ac1.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F99%2F45%2F55%2F609945553552749f3bc55b48dd433ac1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台南殺警案凶手林信吾一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。國民黨立委翁曉玲近日發文痛批總統賴清德，不過有網友留言提到翁曉玲主張「投共刑期降低」，翁曉玲則回應「投共不是投降！現在是什麼時代了」。
 
@@ -360,11 +334,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 小內閣出爐！ 陳素月：已滿編.僅剩4職缺能任命
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114529.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114349.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114349.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/81/c8/16/ed/81c816ed91449b648a6a53aca7e7d2c5.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2Fc8%2F16%2Fed%2F81c816ed91449b648a6a53aca7e7d2c5.webp&q=75"></div>
 
 標籤：投降、殺警案、投共、翁曉玲
 
@@ -376,7 +350,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 今(21)日受大陸冷氣團影響，各地感受寒冷，本島今晨最低溫在南投名間測到9.3度低溫。中央氣象署表示，明(22)日起冷氣團逐漸減弱，清晨天氣仍偏冷，到了白天起氣溫回升。不過週五(25日)有另一大陸冷氣團南下，強度可能更強，預估達強烈大陸冷氣團等級，北部、東半部低溫可能降至10至12度，其他地區約13、14度。
 
@@ -386,7 +360,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 而週四(24日)北方高壓又有逐漸南下趨勢，25日台灣又轉為東北季風環境，26日至27日將受大陸冷氣團影響，再度降溫，而且冷空氣強度可能比這波更強，北部、東半部低溫可能降至10至12度，白天高溫約14至15度；其他地區低溫約13至14度，高溫仍有18至19度。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
@@ -402,7 +376,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 時代的眼淚！全台最後一間「儂特利」宣布熄燈 網嘆：童年回憶沒了
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/37/f2/71/d3/37f271d37e6e34abe0f95c97518bf36e.webp"></div><p align="center"><em>(圖/翻攝自 儂特利 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F37%2Ff2%2F71%2Fd3%2F37f271d37e6e34abe0f95c97518bf36e.webp&q=75"></div><p align="center"><em>(圖/翻攝自 儂特利 臉書)</em></p>
 
 連鎖速食品牌「儂特利」（LONTALAE）全台僅存最後一間門市「仁愛店」在21日宣布，因租約到期，將於12月30日結束營業。儂特利於1986年在台北士林開設第一家門市，全盛時期在全台曾擁有20多間分店，如今最後一間分店也將關門，讓不少在地人感慨與不捨。
 
@@ -410,11 +384,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 儂特利於1972年在日本創立，1986年進軍台灣，在台北士林開設第一家門市，以鮮蝦漢堡、玉米布丁酥與薯球等品項獲得不少顧客喜愛。儂特利全盛時期在全台曾擁有20多間分店，後因速食競爭激烈以及經營易手，到了2019年時，全台僅剩仁愛店一間門市，如今也確定將在12月30日熄燈。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107773.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107773.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114461.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114461.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114457.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114457.jpg&q=75"></div>
 
 標籤：優惠、結束營業、速食、儂特利
 
@@ -426,7 +400,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 連假恐有「寒流」來襲 全台急凍「低溫探9度」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=1"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
 
 今(22)日白天氣溫回升，中央氣象署表示，今日起到週四(24日)各地氣溫回暖，但到了週五(25日)行憲紀念日有強烈大陸冷氣團南下，先濕冷後乾冷，有機會達到寒流等級。週六(26日)、週日(27日)兩天全台明顯感受寒冷，中部以北及宜花地區低溫可能降到9度，南部及台東13度。週六3千公尺以上山區有零星降雪。
 
@@ -440,11 +414,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 氣象署提醒，週六、週日中部以北及宜花高溫僅14至18度，南部及台東19至21度，澎湖18至20度，金門15至17度，馬祖10至12度；低溫部分，中部以北及宜花9至12度，南部及台東13至15度，澎湖16至17度，金門11至12度，馬祖9度。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5f/a5/ab/d7/5fa5abd73401c5c82c64873da69c3523.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5f%2Fa5%2Fab%2Fd7%2F5fa5abd73401c5c82c64873da69c3523.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
 
@@ -452,65 +426,153 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 
 ---
-### 彰議長選舉　藍面臨分裂　傳同綠營合　許原龍：先管自己 - 政治
+### 林國漳公布首波小內閣　韓瑩接宜蘭首任女副縣長 - 政治
 
-*2026-12-22 19:30｜華視新聞網*
+*2026-12-22 19:50｜華視新聞網*
 
-彰議長選舉 藍面臨分裂 傳同綠營合 許原龍：先管自己
+林國漳公布首波小內閣 韓瑩接宜蘭首任女副縣長
 
-彰化議長謝典霖因案遭羈押禁見，聲請「戒護就職」被法院駁回，裁定不得再抗告，25日議長改選，傳出謝家為了延續家族政治能量，轉向推派和家族友好的新科縣議員顧勝敏，以及資深議員陳玉姬來角逐正副議長，而現任副議長許原龍早就表態選議長，但原本的搭檔黃正盛卻落選打亂布局，外界傳出他可能會與民進黨合作，對此許原龍回應「先管好自己就好」，面對藍營分裂，國民黨團預計24日再開會決定人選。
+九合一大選後，各縣市人事布局備受關注，宜蘭縣準縣長林國漳公布首波小內閣名單，找來參選宜蘭市長失利的韓瑩，擔任副縣長！韓瑩過去在媒體圈及政界資歷豐富，成為宜蘭縣政史上最年輕，也是首位的女性副縣長。另外在桃園，外傳連任成功的市長張善政，屬意即將卸任台東縣長的饒慶鈴當第三副市長，饒慶鈴表示，目前還在掙扎中；準新北市長李四川，則有意延攬雲林縣長張麗善，成為副市長。
 
-彰化縣議長謝典霖，捲入貪污被羈押禁見，日前聲請「戒護就職」遭法院駁回，律師再提抗告法院再駁回，並裁定不得再抗告，25日議長就要改選。
+主持人說：「宜蘭隊，紅不讓。」選前造勢大會車掃拜票，民進黨宜蘭縣長當選人林國漳，頻和同黨參選宜蘭市長的韓瑩同框，結果韓瑩沒能當選，但現在林國漳公布第一波小內閣名單，韓瑩確定成為宜蘭縣政史上，最年輕也是首位女性副縣長。
 
-即便謝典霖在獄中，無法參與就職典禮，謝家也不打算放棄議長大位，傳出要推謝家友好的，新科縣議員顧勝敏，以及資深議員陳玉姬，來角逐正副議長，試圖阻斷現任副議長許原龍挑戰議長之路。
+時任民進黨發言人韓瑩(2024)說：「我過去呢在公視擔任過政治組的記者，還有晚間新聞的主播。」韓瑩過去政媒界資歷豐富，從新聞記者主播，後轉戰政壇成為民進黨發言人，現在即將成為宜蘭縣的副縣長，盼能為家鄉服務。
 
-現任副議長許原龍，本來計畫搭檔縣議員黃正盛，來選正副議長，但黃正盛意外落選打亂布局，外界評估，如果要對抗謝家選上議長，許原龍恐怕得跟民進黨合作。
+而同樣值得關注的，還有副市長將增加至三名的桃園市，台東縣長饒慶鈴VS.桃園市長張善政(11/23)說：「(願望)當然是善政市長高票連任，我沒有禮物送給饒縣長，反而饒縣長在她生日，送給我一個最好的禮物，非常感謝她(是是是)。」
 
-彰化縣副議長許原龍說：「我就是先拚自己的議長，比較重要，(副議長)誰要選我也不知道。」是否爭取與綠營合作，許原龍低調沒證實。不過今年彰化縣議會席次，總共55席過半門檻28席，國民黨26席、民進黨16席，藍綠兩黨都無法「單獨過半」，勢必得尋求其他黨派支持。
+桃園市長張善政，遞上蛋糕為台東縣長饒慶鈴慶生，投票前夕饒慶鈴選在生日當天，特地北上和張善政掃街，外界推測張善政有意延攬具客家背景的饒慶鈴，成為桃園市副市長。
 
-彰化縣長當選人陳素月說：「各縣市的議會，或者目前都有這種藍綠合作的現象，如果有空間的話，我們是不排除這樣子的方向。」
+桃園市長張善政說：「尚未成功，還在努力，所以現在不便多說，如果能夠成功，再跟大家詳細報告。」對此饒慶鈴透過文字回應，感謝張市長厚愛，對台東還有割捨不掉的情感以及使命感，目前還在掙扎中。
 
-彰化縣議員(國)曹嘉豪說：「只有許原龍副議長，有表態說要參選議長，副議長人選，目前還沒有正式的人表態，預計12月24日早上10點，會再做一次進行討論。」面對藍營在議長選舉，可能分裂，黨部選前開會要喬出適合的人選。
+不過同樣被認為，有可能是副市長人選的，還有苗栗縣副縣長賴香伶，過去曾代表民眾黨參選桃園市長，同樣可能跨縣市擔任副縣長的大咖人選，還有雲林縣長張麗善。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113548.jpg"></div>
+記者VS.雲林縣長張麗善(12/21)說：「(一身喜氣是有好事宣布嗎)沒有啦。」張麗善任期剩不到3天，現在外傳她將北漂到新北，成為李四川的副市長。雲林縣長張麗善(12/21)說：「一切呢等到明朗化的時候，再跟大家做報告。」大選過後地方人事布局，逐漸浮上檯面。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110308.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110294.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2Fa8%2F9c%2F06%2Fdaa89c062bde6bb5b9142e5243733fa0.webp&q=1"></div>
 
-標籤：彰化、議長、改選、謝典霖、許原龍
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104803.jpg&q=1"></div>
+
+標籤：宜蘭、小內閣、林國漳
 
 
 ---
-### 劉芩妤嗆打壓沒落幕　黨定調3票挺藍正副議長 - 政治
+### 游錫堃新書發表會！　與王金平.韓國瑜.陳水扁同框 - 政治
 
-*2026-12-22 19:30｜華視新聞網*
+*2026-12-22 19:50｜華視新聞網*
 
-劉芩妤嗆打壓沒落幕 黨定調3票挺藍正副議長
+游錫堃新書發表會！ 與王金平.韓國瑜.陳水扁同框
 
-民眾黨新科議員劉芩妤日前表示，選前被地方國民黨的主委打壓這個事情沒有結束，不過針對今日黨中央決定，台中市民眾黨三席議會，團進團出力挺國民黨正副議長候選人。先前台中市議員江和樹爆料，稱綠營開條件不只給副議長，對此民進黨台中市議員周永鴻批評，民眾黨捨棄了副議長跟追求台中更好的機會，寧願去為人作嫁。
+前立法院長游錫堃今(22)日舉辦新書發表會，現場大咖雲集，除了另一位立法院前院長王金平，以及現任院長韓國瑜出席外，前總統陳水扁也到場支持。而回顧33年前，當時是台北縣選區立法委員的韓國瑜，曾經因為預算審查，跟同樣擔任立委的陳水扁爆發肢體衝突，如今兩人世紀同框，在鏡頭前握手、相視而笑，韓國瑜更大讚，陳水扁是戰神級的立委。
 
-台中市議員當選人(眾)劉芩妤說：「選前被地方國民黨的主委打壓，這個事情沒有結束。」上節目大吐苦水民眾黨台中市新科議員劉芩妤，不滿選戰期間說好藍白合，民眾黨候選人卻頻頻被打壓。
+鏡頭前相視而笑，在立法院前院長游錫堃的新書發表會上，前總統陳水扁和現任院長韓國瑜，這世紀同框格外有戲，因為33年前、兩人在同個屋簷下，可沒有這般客氣。
 
-台中市議員當選人(眾)劉芩妤說：「有非常多白營支持者對於這次的議長選舉，他們也會有他們的想法跟意見，他們覺得說你選前被欺負，選後議長還要投國民黨嗎。」
+時任立委(民)陳水扁VS.時任立委(國)韓國瑜(1993)說：「(好，我們現在開始開會啦)。」在國防委員會、審查「退輔會」預算，因為不滿陳水扁的發言，韓國瑜衝上前、翻桌又揮拳，當時甚至鬧到、公開道歉收場。
 
-回顧選戰期間，國民黨立委葉元之原先安排陪同民眾黨劉芩妤掃街，卻被台中市黨部臨時喊卡兩人只好改為線上直播，選前留下的歧見一度成了藍白協商正副議長的一大阻礙。
+時任立委(國)韓國瑜(1993)說：「曾經對第二屆立法院，有過高度期望的老百姓們，致上最深的歉意。」如今一笑泯恩仇，而除了韓國瑜、陳水扁之外，一同出席活動的、還有前立法院長王金平...
 
-來看新一屆台中市議會席次分布，65席議員當中，民進黨拿下29席、國民黨28席、無黨籍5席、民眾黨3席，分別是江和樹、連小華以及劉芩妤，同時間無黨籍議員吳佩芸22日跟著一起北上民眾黨，根據江和樹轉述，會跟民眾黨團進團出投票。
+立法院長韓國瑜說：「掌握立法院17年的掌舵者，我們王金平王院長，以及游院長寫下的傳奇，還有看到曾經立法委員，叫「戰神級」的立委陳水扁，陳前總統，那時候「有夠衝」，我今天算晚輩，真的是壓力很大。」
 
-另外北屯區無黨籍議員段體佩表態挺藍，藍營若未跑票，加上白營及無黨共有33票，領先民進黨29席，藍營佔優勢也傳出民進黨也向民眾黨遞出橄欖枝。
+難怪韓國瑜、為了主持議事前腳剛走，陳水扁接著上台致詞，沒放過這個機會、立刻補上一槍。前總統陳水扁說：「剛剛『阿扁錯啦』的韓院長走了，我就比較好講話。」
 
-台中市議員(眾)江和樹說：「有一席副議長的一個部分嘛，當然可以再談，但這當中我們就沒有想到談的這件事情，因為我們既然沒有想要跟人家談，就不要再去問說還有什麼更好的方式。」
+話鋒一轉、陳水扁又加碼一段政壇秘辛...，前總統陳水扁說：「蔡英文當時是陸委會主委，人說夜奔官邸，她問說，總統現在選完了，內閣會改組嘛，現在(行政)院長要給誰當，我說妳不用問嘛，當然是游錫堃院長繼續做，她說那如果是這樣，她要離開啦。」一場新書發表會，前後任立法院長齊聚笑談往事，也掀起、滿滿話題。
 
-民進黨台中市議會黨團總召周永鴻說：「捨棄了副議長跟那個追求台中更好的機會，寧願去為人作嫁，正副議長也都國民黨的，這個是令人想不透的地方，失望但卻不意外。」儘管民眾黨手握關鍵席次，但最終如何投票與誰合作，也將牽動新一屆台中市議會的政治版圖。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114592.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
+標籤：陳水扁、王金平、韓國瑜、游錫堃、同框
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114765.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114766.jpg"></div>
+---
+### 憂成下個馬杜洛！　格陵蘭總理曾防遭美軍逮捕 - 國際
 
-標籤：國民黨、打壓、議長、民眾黨、劉芩妤
+*2026-12-22 19:50｜華視新聞網*
+
+憂成下個馬杜洛！ 格陵蘭總理曾防遭美軍逮捕
+
+美國今年初出兵委內瑞拉，逮捕時任總統馬杜洛，沒想到這場軍事行動，也讓遠在北極的格陵蘭政府繃緊神經！格陵蘭總理尼爾森21日在丹麥媒體刊出的專訪中透露，由於當時美國總統川普，不排除動用武力接管格陵蘭，他甚至研擬了應變方案，提防遭到美軍逮捕。
+
+美軍2026年年初逮捕，委內瑞拉時任總統馬杜洛，震撼國際社會，沒想到這場軍事行動，也一度讓格陵蘭政府開始擔心，類似情節會發生在自己身上。
+
+格陵蘭總理尼爾森(2026.12.09)說：「如果回顧一年前，當這場姑且稱之為衝突的事件，演變到最激烈的時候，我們確實感受到了，也親眼見證了這一切。」
+
+陵蘭總理尼爾森，21日接受丹麥公共廣播公司專訪，回顧年初的外交危機，坦言當時最壞的打算，就包括自己可能遭到美軍逮捕，為了確保政府能夠持續運作，政府高層當時甚至，研擬了各種應變方案，還曾提醒民眾做好準備，可能連續5天都沒有電力供應。
+
+格陵蘭外交部長艾格德(2026.05.18)說：「我們的立場沒有改變，我們有自己的底線，美方的立場從一開始也沒有改變。」當時的緊張情勢同樣讓，格陵蘭外交部長，艾格德記憶猶新。
+
+他還在專訪中回憶，閣員們有天晚上原本相約聚餐，希望在危機中互相打氣，沒想到首府努克突然停電，一度以為最擔心的事情就要發生。美國總統川普(2026.12.04)說：「美國已經確保了，美洲大陸北部邊疆的安全，也就是格陵蘭，你們都知道吧還記得嗎，大家都說我永遠不可能拿下格陵蘭，它的面積大約是德州的3倍。」
+
+美國丹麥和格陵蘭，今年9月簽署安全協議，允許美國在格陵蘭增設軍事基地，這緊繃的局勢也才終於逐漸緩和，只是即使這份安全協議，並未涉及主權問題，川普近期還是持續宣稱，美國已經永久取得格陵蘭。
+
+格陵蘭總理尼爾森(2026.12.09)說：「當然以我們政府的資源來說，我們必須花費相當多心力來應對這類事情，但我完全能理解格陵蘭人民，因為一年多前他們投票選擇我們，是希望我們讓社會變得更好更強大。」儘管關係回暖，但尼爾森強調，格陵蘭真正追求的，仍然是有朝一日成為獨立國家，而不是成為美國的一部分。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114777.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114779.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114774.jpg&q=75"></div>
+
+標籤：美國、總理、美軍、格陵蘭、軍事行動
+
+
+---
+### 防先進AI晶片流中國　美國會通過最嚴出口管制法 - 國際
+
+*2026-12-22 19:50｜華視新聞網*
+
+防先進AI晶片流中國 美國會通過最嚴出口管制法
+
+美國國會通過最新「晶片出口管制法」，全案將送交總統川普簽署。這項新法，不只嚴禁向中國等對手國出口最先進AI晶片，值得注意的是，條文還約束晶片產能順序和總量供應，不得排擠到美國客戶的訂單，代表連台積電的產能怎麼用都要管。而法案通過後，中國商務部今天對此回應，譴責美方「長臂管轄」，表示將反制。
+
+台積電董事長魏哲家(12.04)說：「(繼去年投資1650億美元後)今天我在這裡宣布，台積電再另外投資(美國)1千億美元。」4日和美國總統川普在亞利桑那州風光舉行，第5期工程的動土典禮。
+
+台積電董事長魏哲家，還宣布對美投資再加碼1千億美元，對美國政府展現最大誠意，只是沒想到，台積電如今可能面臨美國國會的緊箍咒。共和黨眾議員惠曾佳說：「表決結果是，贊成331票，反對0票。」
+
+繼20日美國參議院無異議通過後，眾議院21日以331票對零票，再「全數」通過最新的「晶片出口管制法」，新法一旦生效，代表美國將以法律約束，輝達等業者能賣多少AI晶片給中國，甚至可能影響到，台積電等晶圓代工廠的產能供應順序和總量。
+
+這項「晶片出口管制法」，最值得注意的，就是第1758 A條底下的B項、C項、以及D項，其中B項，業者須證明供應中國市場，不會延誤美國客戶現有訂單，代表如果當台積電等代工廠，先進製程產能吃緊，輝達等業者即使拿到中國訂單，也得先確保不會排擠美國客戶的產能。
+
+另外，C項要求，用在美國客戶生產同等，或更先進製程晶片的「全球晶圓代工產能」，「不會被轉移」用在生產於中國客戶的產品，D項則針對核准出口到中國和澳門的總量，不得超過同款晶片供給美國市場總量的「50%」。
+
+由於全球超過「九成」高階晶片代工，全都來自於台灣，別說輝達等業者供應受影響，新法既限制供應順序也限制供應總量，也就代表可能衝擊代工的台積電等大廠的獲利。
+
+共和黨金融服務委員會眾議員Zach Nunn說：「我們不能讓中國在人工智慧競賽中超越美國。」美國智庫分析，新法的確能產生寒蟬效應，有助遏止晶片走私和非法轉運，但要「徹底杜絕」晶片走私仍然難上加難，甚至有學者認為，這反而激勵中國在技術上加速追趕美國，新法成效還要打個問號。
+
+標籤：美國、國會、台積電、晶片、川普
+
+
+---
+### 末日地堡？阿特曼改建莊園　「甜茶」籲為AI設護欄 - 國際
+
+*2026-12-22 19:45｜華視新聞網*
+
+末日地堡？阿特曼改建莊園 「甜茶」籲為AI設護欄
+
+世界局勢動盪，除了戰爭，近幾年隨著AI發展迅速引發的科技末日論，也吵得沸沸揚揚，還有不少關於科技巨頭，早就蓋好堅固的碉堡以備不時之需的傳聞。美國加州郵報今(22)日聲稱，獨家拍到OpenAI執行長阿特曼改建加州莊園的照片，報導中說莊園的能源系統甚至能為資料中心供電。社會持續討論AI末日論，好萊塢男星「甜茶」提摩西夏勒梅，也在節目上重話呼籲科技巨頭們，做好技術安全護欄。
+
+好萊塢當紅小生，「甜茶」提摩西夏勒梅，登上知名喜劇節目週六夜現場，結尾時還留下一個，發人深省的呼籲。好萊塢男星提摩西夏勒梅說：「那些真正有話語權的人，請實施一些(AI)護欄措施，如果專家真的這麼建議的話，因為我們都(消音)不想死，請採取一些措施。」
+
+關於AI發展太快，導致生存風險的「末日論」，話題熱度居高不下，在各界展開激烈口水戰攻防，普羅大眾擔心人類滅亡同時，關於科技巨頭大老們，已經蓋好避難所，以備不時之需的消息也傳得滿天飛。
+
+美國加州郵報22日就獨家拍到，OpenAI執行長阿特曼花快一億台幣，買下一座加州納帕谷的豪華莊園，還增設替代能源供應系統，及防空洞的畫面。
+
+加州郵報記者John Koehn說：「我和Atlas生存避難所公司CEO，哈柏一起檢視我們拍到，阿特曼複合式建築群的照片，他的第一個反應是『老天爺』，『這太陽能板系統供電量好驚人』，然後他認出一扇防爆門說，這應該就是避難所，他(哈柏)看這些照片時說，阿特曼建築群的能源系統，不只能為社區甚至能為一座資料中心供電。」
+
+阿特曼在2016年，接受紐約客訪問時也承認，有蓋好一些「避難設施」，還準備了黃金槍械防毒面具，以及抗生素和水等緊急物資。紐約郵報記者說：「根據三位舊金山創投人士，和一位科技公司創辦人的訪問，他們都證實阿特曼和其他人，都在為大眾越來越擔憂，AI造成大規模失業，重創社會的網路攻擊，以及民粹主義暴力崛起做準備。」
+
+在這之前Meta創辦人祖克柏，也被爆料過在夏威夷考艾島上，砸下快100億台幣，打造面積相當36座大安森林公園，含地下避難所和隧道的私人莊園，裡面有獨立供水和供電系統，最多可容納100人，目前莊園飼養高級肉牛，還規劃用來種植原生植物，和瀕危物種的農業用地。
+
+Meta創辦人祖克柏(2025.05.08)說：「我確實有個地下通道，(真的嗎)對，大家都說我蓋了一座地下碉堡，但這其實更像一座地下倉庫啦，(秀出來)，隧道也沒很大，有次我在IG放了個Reel，自嘲搞笑說(太太)普利希拉抓到，我在地下室那邊和朋友打遊戲。」
+
+美國《商業內幕》引述，避難所建造商說法表示，遇到像中東戰爭爆發時，公司業績就會飆升，然而富豪們蓋碉堡，引發的貧富不均和環境爭議，恐怕會先對人類社會，帶來更大衝擊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114774.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114775.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114773.jpg"></div>
+
+標籤：美國、科技、莊園、末日、打開世界之門
 
 
 ---
@@ -520,11 +582,11 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 台灣限定吉伊卡哇壽桃來了！ 12/25開賣、整理券發放時段出爐
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9a/8d/1d/61/9a8d1d61b2f2c6b9b5f59b0ed3065229.webp"></div><p align="center"><em>圖片翻攝自 0% Taipei 臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9a%2F8d%2F1d%2F61%2F9a8d1d61b2f2c6b9b5f59b0ed3065229.webp&q=75"></div><p align="center"><em>圖片翻攝自 0% Taipei 臉書</em></p>
 
 吉伊卡哇台灣限定新品來了！主辦單位今（22）日公布，「CHIIKAWA SHOP in TAIPEI」店舖限定商品壽桃玩偶吊飾將於 12 月 25 日上架，同時也公布入場方式及整理券發放時間。 圖片翻攝自 0% Taipei 臉書
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/e4/ca/3d/ad/e4ca3dade766f5c9c1fc764ae6410acd.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe4%2Fca%2F3d%2Fad%2Fe4ca3dade766f5c9c1fc764ae6410acd.webp&q=1"></div>
 
 主辦單位表示，「CHIIKAWA SHOP in TAIPEI」店舖限定商品來啦！吉伊卡哇、小八貓與兔兔化身圓滾滾的可愛壽桃，帶著滿滿的福氣與祝福，一起迎接新的一年。
 
@@ -536,9 +598,9 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 主辦單位表示，1/4(一)起開放自由入場，若人潮較多，將視情況採排隊或當日整理券分流入場，必要時可能提前停止排隊，請留意限時動態及現場公告。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/95/c1/05/6f/95c1056fa4c855882c7057b4e6968b16.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F95%2Fc1%2F05%2F6f%2F95c1056fa4c855882c7057b4e6968b16.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610223092615.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610223092615.jpg&q=1"></div>
 
 標籤：吉伊卡哇、整理券
 
@@ -548,7 +610,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 *2026-12-22 11:23｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/3d/82/39/a5/3d8239a5d8f8fae0015fac95742efadb.webp"></div><p align="center"><em>新北市好孕專車116年擴大與7大車隊及平台合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3d%2F82%2F39%2Fa5%2F3d8239a5d8f8fae0015fac95742efadb.webp&q=1"></div><p align="center"><em>新北市好孕專車116年擴大與7大車隊及平台合作</em></p>
 
 新北市全國首創的「好孕專車」自116年起將有暖心升級服務，整合LINE GO、Yoxi等7大合作車隊與叫車平台，並將線上申請、審核通知及叫車連結全面納入「我的新北市APP—好孕專車專區」，以數位科技串聯多元運輸資源，為孕產婦打造更即時、便利且友善的交通支持環境。
 
@@ -556,7 +618,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 從116年1月1日起，新北好孕專車從原有3家車隊包含台灣大車隊、大都會及龍星車隊(後與台灣大車隊合併)，增加LINE GO、平安、Yoxi、大豐、聖惠，共有7家車隊及叫車平台可選擇。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/3c/09/0b/2a/3c090b2ab17ff0518d89758f99c636d0.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3c%2F09%2F0b%2F2a%2F3c090b2ab17ff0518d89758f99c636d0.webp&q=75"></div>
 
 社會局長李美珍表示，此次擴大與車隊及平台合作，將從116年1月1日起開始施行，好孕專車在合作陣容與數位服務上都有升級。在合作擴大方面， 從原有3家車隊包含台灣大車隊、大都會車隊、龍星車隊(後併入台灣大車隊)增加LINE GO、平安大車隊、Yoxi、大豐車隊、聖惠車隊，合計共有7家車隊及叫車平台可供選擇。另外也與Uber積極洽談合作中，預計於116年上半年加入服務，以提供孕產婦更多元的乘車選擇。同時在智慧便民與多元叫車上，將申請及叫車功能整合至「我的新北市APP」，在好孕專車專區裡就可以送出申請，市府將透過簡訊及EMAIL通知審核完成，之後還可直接從我的新北市APP上跳轉至叫車平台，讓申請、審核、支付與叫車更加方便快速。
 
@@ -564,9 +626,41 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/2b/86/76/1c/2b86761c122157cb534ff5bbab5ac75b.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107321.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107321.jpg&q=1"></div>
 
 標籤：好孕專車
+
+
+---
+### 耶誕節寒流報到！　北.東部2千公尺高山有望追雪 - 生活
+
+*2026-12-22 19:35｜華視新聞網*
+
+耶誕節寒流報到！ 北.東部2千公尺高山有望追雪
+
+耶誕節將至，寒流也有可能報到，未來這波比前一波更強，全台不少高山降雪機率也上升。根據氣象署預測，北部、東北部兩千公尺以上高山，例如太平山，還有其他地區三千公尺以上高山都有降雪機會。也提醒，民眾若計畫上山追雪，除了衣物保暖，雪鏈選擇也很重要，其中「網狀」雪鏈，就適合積雪不深的路面，若路面有結冰，就得裝「V型」雪鏈。
+
+樹梢像被灑上白糖般布滿霧淞，宜蘭縣太平山國家森林遊樂區，今年二月山區氣溫一度只有-1度，出現雪白美景，有人醒容彷彿置身童話場景，但今年暖冬很多人想追雪，也想問還能再看到此情此景嗎。
+
+氣象署預報員陳姵安說：「週五開始又會有強烈大陸冷氣團，開始南下影響台灣，預計影響到28號的清晨，氣溫都是屬於比較偏低一點的狀態。」
+
+氣象署表示本週五耶誕節，將再有一波較強冷空氣南下，強度不排除達到寒流等級，這波連2000公尺以上高山，都有降雪機會。民眾說：「因為滿難得的啊，想說台灣很少下雪嘛，對啊，如果可以的話，就帶小朋友去看看。」
+
+天氣寒冷但民眾超級熱血，但到底哪裡有機會賞雪，氣象署預測北部東北部，2000公尺以上高山有機會降雪，包含太平山以及武陵農場，其餘地區三千公尺以上高山，包含北大武山關山，以及向陽山，民眾追雪除了要注意保暖，交通安全也不能大意。
+
+記者吳任瑜說：「民眾上山追雪衣物保暖很重要，不過開車上山怎麼裝雪鏈其實也是大學問，老闆我想請問一下，就是這個裝雪鏈啊，它是不是有型號不同的差別，可以幫我們稍微說一下它的差異跟怎麼裝嗎。」
+
+五金行老闆黃柏翰說：「裝雪鏈的話必須要注意說，我輪胎對應的大小要針對不同的雪鏈，太大或太小都不行，那還有如果是積雪比較深的，適合用V型雪鏈，標準的雪鏈，那如果積雪沒有那麼深的，我們會用這種輪式雪鏈。」
+
+市面上雪鏈分成「V型」及「網狀」雪鏈，「V型」雪鏈有破冰齒，適合厚重結冰路面，而「網狀」雪鏈輕巧好裝，適合積雪不深路面，專家表示一般雪鏈會裝在「傳動輪」，不過為了安全起見建議「四輪都裝」。
+
+如果沒有上山追雪，氣象署也提醒氣溫將溜滑梯，光25日和26日，北部低溫可能只有10度，中南部高低溫預估將超過10度，保暖準備跟過節一樣，需超前部署。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F22%2Fa6%2F15%2F4f22a6152aa7d946308dc2f38161fad3.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114134.jpg&q=75"></div>
+
+標籤：下雪、寒流、高山、聖誕節、追雪
 
 
 ---
@@ -594,7 +688,7 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -670,7 +764,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114336.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114777.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -782,37 +876,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 選後爆AI不雅照恐嚇！　基隆多名議員.里長當選人受害 - 社會
-
-*2026-12-22 18:05｜華視新聞網*
-
-選後爆AI不雅照恐嚇！ 基隆多名議員.里長當選人受害
-
-選後基隆傳出AI合成不雅照恐嚇勒索事件，多名議員及里長當選人，陸續收到不明人士傳送的威脅訊息，對方疑似利用AI深偽技術，將當事人照片合成不雅影像，甚至揚言公開散布，同時要求被害人拿錢交換，初估至少4到5人受害，而類似手法先前也曾在宜蘭出現，警方初步研判，疑似有不法集團鎖定具知名度人士，利用合成影像進行恐嚇勒索。
-
-基隆市議員當選人黃紀仁說：「我們的市長，童子瑋。」帶領著支持者們，大聲喊出口號，他是基隆市議員當選人黃紀仁，本屆首次參選就順利當選，但沒想到剛選上不久就收到威脅訊息。
-
-基隆市議員當選人黃紀仁說：「對方也聲稱他的手上有隨身碟，照片等，相關的重要證據，那希望可以大事化小，用金錢的部分來交換這些東西，否則他要公布於大眾。」
-
-基隆市選後傳出新型態恐嚇事件，多名議員及里長當選人，陸續收到威脅訊息，疑似有人利用AI合成技術移花接木，將選舉公報上的照片，製作成不雅照，更揚言如果當事者不處理的話，會將照片及影片發到網路上，向對方威脅要錢。
-
-基隆市新富里里長莊紫濠說：「他傳給我的時候我嚇一跳，我說欸，但是我仔細看，我就覺得說這個是合成的啦，怎麼會有我的照片在床上這樣子，結果我就我就馬上拿給我太太看，我太太還在笑，他說這個太假了。」
-
-目前初估至少有四到五人受害，而先前在宜蘭也傳出類似情況，雖然這些威脅訊息中強調不是詐騙，但被害人沒有上當，已經到警局報案。基隆市警察局第四分局偵查隊隊長陳葉峰說：「相關影像具有明顯AI深偽（Deepfake）換臉合成特徵，發現原始影像早於2023年即出現在新聞報導，初步研判疑為不法集團利用AI技術偽造不雅影像，鎖定具知名度人士進行恐嚇勒索。」
-
-基隆市議員(民)施偉政說：「你收到這個東西，千萬不要緊張，請你先打165專線，或者是請你可以跟警方聯絡。」AI技術日益成熟，詐騙手法也層出不窮，警方獲報後已展開調查，要揪出背後的詐騙集團。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
-
-標籤：基隆、恐嚇、勒索、AI、深偽
 
 
 ---
@@ -884,8 +950,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/55/e1/cc/c1/55e1ccc17a54374693b66aa4f67af4ea.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F55%2Fe1%2Fcc%2Fc1%2F55e1ccc17a54374693b66aa4f67af4ea.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114622.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114622.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -96,7 +96,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 德國駐華商會前主席伍德克在《焦點》雜誌發表客座評論指出，儘管房地產危機、巨額債務以及日益嚴峻的人口老齡化問題，確實給中國經濟帶來了重重挑戰。但如果因此而認為中國已進入不可逆轉的衰退進程，那將是戰略性的誤判：
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75102015_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75102015_605.jpg&q=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
 
 焦點周刊：不應誤判中國經濟 圖片來源： Jiang Qiming/VCG/IMAGO
 
@@ -154,13 +154,37 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 
 ---
+### 丈夫下藥迷暈妻子並邀請陌生男子性侵，英國菲利普‧揚獲終身監禁，至少24年後才能申請假釋
+
+*2026-12-22 12:21｜德正*
+
+兩年前法國男子對妻子下藥後招來外人性侵的案子，無獨有偶，英國剛剛對一個相似案件做出裁決。這回受害者名叫喬安妮‧揚，如同兩年前的法國受害者，喬安妮‧揚也選擇以真實面貌和真名面對記者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80272273_605.jpg&q=75"></div><p align="center"><em>一名女子在對媒體講話</em></p>
+
+喬安妮‧揚面對媒體公開被性侵的經歷 圖片來源： Ben Mitchell/PA Images/picture alliance
+
+（德國之聲中文網）12月21日，一起震驚英國的性暴力案件判刑結果出爐，50歲的男子菲利普‧揚（Philip Young）因對自己的妻子下藥、邀請陌生男子前來性侵她，而遭判終身監禁，至少需服刑24年才能申請假釋。法院外，倖存者喬安妮‧揚（Joanne Young）選擇以真面目和真名公開站在鏡頭前，向公眾再次強調，性行為必須以「合意」為前提。
+
+喬安妮‧揚說，「參與施暴的男性說他們以為我已同意，因為我當時的丈夫是這麼說的。但任何人都不應該光憑著丈夫的言語和行為，就合理認定這個女性同意發生性關係。男性想要跟女性發生性關係，需要問她的意願。」 4名參與的男子已被判刑，刑期9年至14年不等。
+
+喬安妮‧揚告知，在被侵害的那些年裡曾懷孕並且流產，那些男人故意不用保險套，「甚至我前夫傳的簡訊還顯示我因強暴而懷孕讓他很興奮」。
+
+喬安妮‧揚指出，當時的丈夫菲利普‧揚曾把她被侵害的影像分享到網路群組和論壇。「很多人看過，還分享出去，但沒有人檢舉。在我看來，這些論壇的網友也是共犯。」 她呼籲，看到這類影像，就應該向警方通報，「沉默不該是選項」。
+
+這個案子讓人聯想到 法國的類似案件 。2024年，法國男子多米尼克‧佩利科特（Dominique Pelicot）被判刑20年，原因是他在將近10年的時間裡，反復用藥迷暈妻子吉賽爾‧佩利科特（Gisèle Pelicot），並找陌生男子到家中性侵她。吉賽爾‧佩利科特後來成為全球女性運動的重要人物，積極發聲、並鼓勵其他受害女性站出來。「羞恥應該轉向加害者」，她說。
+
+今年12月3日，法國和英國的這兩名受害女性在英國廣播公司「新聞之夜」節目（BBC Newsnight）的安排下，在巴黎首度見面。當時，喬安妮‧揚對吉賽爾‧佩利科特說：「如果沒有類似遭遇的人走在我的前面，我不知道我有沒有辦法做到。」
+
+
+---
 ### 「過去幾周極其艱難」：黃仁勳年終信承認失望，誓言重獲員工信任
 
 *2026-12-22 11:08｜德正*
 
 英偉達CEO黃仁勳在年終信函裡向員工表達歉意，承諾將努力成為一名更好的領導者。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196075_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳特寫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196075_605.jpg&q=75"></div><p align="center"><em>黃仁勳特寫</em></p>
 
 黃仁勳：努力成為一名更好的領導者 圖片來源： Ryoichiro Kida/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -580,7 +604,7 @@ Pei-Te Lien 也提到了陳果仁案。「亞裔對正義的需求依然迫切�
 
 Pei-Te Lien 分析稱，令人印象深刻的是，主導該運動的組織（美國華人聯合會，United Chinese Americans）刻意呼籲團結，並避免在抗議標語中使用任何具有種族挑釁意味的言辭。社區領袖們努力避免重蹈2016年抗議運動的覆轍——當時，紐約市警察局（NYPD）的新晉警員梁彼得（Peter Liang）在黑暗的樓梯間意外致死黑人居民阿凱‧格利（Akai Gurley）並因此被定罪判刑，那場抗議曾引發亞裔與黑人社區之間的衝突。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/18113100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F18113100_605.jpg&q=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
 
 黑人居民阿凱‧格利致死案曾引發亞裔和非裔社群之間的衝突 圖片來源： picture-alliance/AP Photo/C. Ruttle
 
@@ -986,7 +1010,7 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 九合一選舉結束兩天後，國民黨副主席張榮恭便率團赴北京。有評論指出，北京為這場選舉設了類似「選對會」的工作小組；選後中台辦報上去的是「選得不錯」，王滬寧一通盤檢視便判定不滿意。九合一隻是2028的預演。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65300138_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65300138_605.jpg&q=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
 
 有評論指出，中國為台灣這次九合一選舉投入大量資源介入對台輿論，力道堪稱歷年之最。資料圖片 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -1010,7 +1034,7 @@ DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖�
 
 文章說，12月14日領袖合照前，美國總統川普单獨邀高市參觀他的辦公室，還向美方官員介紹「這位就是了不起、受到大家尊敬的日本首相」；高市是唯一獲此禮遇者，「實際上也是做給習近平看的」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229722_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
 
 針對邁阿密G20峰會，《新頭殼》刊出林保華的評論，認為表現最出色的是日本首相高市早苗。圖為高市早苗在G20會場主動與習近平握手，雙方短暫交談 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 
@@ -1034,7 +1058,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》評論稱，剛剛結束的G20峰會，未能就當今世界的各類緊要問題找到任何解決方案，而中美兩大國應為此承擔主要責任。《商報》評論，一些中國企業被迫以「白菜價」戰略在海外市場尋求生路，只會加劇了各國同中國的貿易摩擦。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80238149_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80238149_605.jpg&q=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
 
 德語媒體：川普错失良機 圖片來源： Kay Nietfeld/dpa/picture alliance
 
@@ -1046,7 +1070,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 現在，歐盟內部主張採取貿易保護主義措施的呼聲也越來越高。歐洲越來越擔心遭到中國現代化工業實力的碾壓。布魯塞爾希望今後能夠動用關稅和配額等手段，應對單方面依賴的問題。此外，歐盟委員會還希望能夠迅速採取行動，應對外國低價傾銷和補貼所帶來的市場扭曲。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77752911_605.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77752911_605.png&q=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
 
 新蘇黎世報：一旦使用貿易工具，就會引發一場曠日持久、代價高昂的貿易衝突。 圖片來源： DW
 
@@ -1130,7 +1154,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《商報》評論認為，在內需疲軟以及中美衝突不斷加劇的大背景下，歐洲市場對北京而言比以往任何時候都更有吸引力，這也使歐洲在與中國的博弈中變得更為主動。《萊茵郵報》稱，歐印自由貿易協定的簽署是讓歐洲經濟擺脫中美夾擊的聖誕厚禮。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229011_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月14日，中美領導人在邁阿密G20峰會上進行交談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229011_605.jpg&q=75"></div><p align="center"><em>12月14日，中美領導人在邁阿密G20峰會上進行交談。</em></p>
 
 德語媒體：習近平與川普称兄道弟 中美猜忌卻在日益加深 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -1142,7 +1166,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 然而，習近平不得不傾聽歐洲人發出的聲音，也恰恰說明了歐洲人當下所處的時機非常有利。因為表面上看起來，川普同習近平關係非常密切，但這種兄弟情誼其實很難掩飾中美兩國漸行漸遠的事實。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80226938_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>G20峰會的全家福合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80226938_605.jpg&q=75"></div><p align="center"><em>G20峰會的全家福合影。</em></p>
 
 G20峰會的全家福：德國總理梅爾茨站在第三排。 圖片來源： Jonathan Ernst/REUTERS
 
@@ -1158,7 +1182,7 @@ G20峰會的全家福：德國總理梅爾茨站在第三排。 圖片來源： 
 
 「這份協定帶來了兩大好處。首先，自由貿易總是會令雙方受益，並給雙方帶來繁榮。歐盟終於向世界人口第一大國打開了門戶：印度早已不再是發展中國家，而已經成了中國陰影之下的世界第六大經濟體。 德國 化工和機械製造行業獲得了一個巨大的銷售及加工市場。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80236166_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>歐盟領導人同印度總理莫迪在一起。（資料圖）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236166_605.jpg&q=75"></div><p align="center"><em>歐盟領導人同印度總理莫迪在一起。（資料圖）</em></p>
 
 萊茵郵報：歐盟印度自由貿易協定 - 送給歐洲經濟的聖誕大禮 圖片來源： Manish Swarup/AP Photo/dpa/picture alliance
 
@@ -1182,7 +1206,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《南德意志報》評論指出，G20峰會上，中國黨和國家領導人習近平就中歐貿易失衡問題所做出的善意表述，也折射出了中國對歐洲市場的依賴。《法蘭克福匯報》評論指出，對人工智慧的發展和管控來說，邁阿密峰會無疑是一場災難。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80214898_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月13日，歐中領導人在G20峰會前夕舉行會晤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80214898_605.jpg&q=75"></div><p align="center"><em>12月13日，歐中領導人在G20峰會前夕舉行會晤。</em></p>
 
 德語媒體：中國真是幫助歐洲走出困境的夥伴？ 圖片來源： Xie Huanchi/Xinhua/picture alliance
 
@@ -1190,7 +1214,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 因為平衡和平衡之間也是有區別的。習近平是要實現所謂『動態平衡』，即不是通過限制出口，而是通過擴大貿易來實現平衡。其背後的如意算盤是：中國人今後會購買更多的歐洲產品，而並非北京限制對歐出口。果然如此， 貿易失衡 的問題當然能得到解決。但問題卻在於，沒有任何跡象顯示，中國人會突然萌生出對歐洲產品的消費熱情。 今年第三季度，歐洲對華貿易逆差再創新高，達到了1140億歐元。過去的兩年半時間裡，歐中貿易逆差增加了近四分之三：中國對歐出口增加了三分之一，而歐洲對華出口則下降了12%以上。這一狀況同一個困擾中國政府已經多年的問題密切相關，而在邁阿密，習近平又再度向歐洲人承諾會去解決這一問題： 中國國內消費 的極度疲軟。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68722189_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年2月，第一艘「比亞迪」號抵達德國布萊梅港。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68722189_605.jpg&q=75"></div><p align="center"><em>2024年2月，第一艘「比亞迪」號抵達德國布萊梅港。</em></p>
 
 源源不斷運抵歐洲的中國電動車。 圖片來源： Lars Penning/dpa/picture alliance
 
@@ -1226,7 +1250,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》評論稱，邁阿密舉行的G20峰會上，歐洲人再度感受到了自身影響力的侷限。無論俄烏戰爭，還是歐中貿易，歐洲代表都未能取得進展。《法蘭克福匯報》評論稱，德國選擇黨政治人物前助理充當中國間諜而被判刑，絕非偶然事件，而是德國選擇黨迷戀威權政治的必然結果。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80226991_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>G20峰會的全家福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80226991_605.jpg&q=75"></div><p align="center"><em>G20峰會的全家福</em></p>
 
 德語媒體：G20峰會 歐洲人只能充當配角 圖片來源： Mandel Ngan/AFP
 
@@ -1242,7 +1266,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「對於川普来說，烏克蘭問題根本不值得在G20峰會上進行單獨討論。馬克宏曾發出邀請烏克蘭總統澤倫斯基以嘉賓身份出席峰會的呼籲，但川普却對此不予理會。川普显然更熱衷於經濟增長和放鬆監管的話題。與此同時，他還安排俄羅斯總統普丁在周一發表影片講話。這一切也令歐洲代表陷入了兩難境地：是該保持沉默？還是應當大聲抗議？他們最終決定不進行抵制，而是在 普丁講話 時留在了會議現場。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80226123_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月14日，德國總理梅爾茨和土耳其總統艾爾多安在G20峰會上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80226123_605.jpg&q=75"></div><p align="center"><em>12月14日，德國總理梅爾茨和土耳其總統艾爾多安在G20峰會上。</em></p>
 
 德國總理梅爾茨在G20峰會上。 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -1634,7 +1658,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 自2025年11月以來，中日關係持續冰冷。儘管習近平與高市早秒近日在G20峰會上有所接觸，但新簽署的日台貿易協議令緊張局勢再度升溫。分析人士指出，北京雖態度強硬、來勢洶洶，卻受制於自身經濟困境，反制空間有限。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229722_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高市早苗與習近平握手，川普和伯納姆在側</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75"></div><p align="center"><em>高市早苗與習近平握手，川普和伯納姆在側</em></p>
 
 高市早苗在G20會場主動與習近平握手，雙方短暫交談 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 
@@ -2420,7 +2444,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80198003_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
 
 2022年11月27日「白紙運動」期間，當時在美國加州讀書的中國紀錄片工作者周子傑，在校門口拍下了海外華人的抗議。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -2442,7 +2466,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80198324_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
 
 2025年，周子傑遭紀錄片同行舉報曾拍攝「白紙」等敏感政治議題。大約一年的時間，他的行蹤處於國保監控，國保叫他一起吃飯，也不能不去。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -2520,7 +2544,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「出來以後我有很強烈的使命感，我不能夠讓這個苦白受了。」華裔澳洲記者成蕾近日出版回憶錄，詳述她從官媒主播淪為階下囚，在中國被關押1154天的經歷。她接受DW專訪，細談她對女性、身體與自由的獄中覺察。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80186134_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80186134_605.jpg&q=75"></div><p align="center"><em>成蕾2026年11月底在台北宣傳新書時接受DW專訪。</em></p>
 
 成蕾在中國從事新聞工作將近20年，她以央視英語財經節目主播的身份聞名，2020年遭到中國國安抓捕，失去自由1154天。 圖片來源： DW
 
@@ -2552,7 +2576,7 @@ DW：人怎麼介紹自己是很有意思的觀察。你在國安看守所沒有
 
 當你能夠一點、一點用你找到的這個自我來充實生活的時候，你就找到了與痛苦並存，並帶有悲憫的一種平靜。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80195986_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195986_605.jpg&q=75"></div><p align="center"><em>1984年成蕾父親即將前往澳洲做訪問學者，成蕾與父親、奶奶合照。</em></p>
 
 成蕾出生中國，10歲跟家人移居澳洲，千禧年後又回到中國進入新聞業。她認為自己在語言及文化方面，有著「雙重人格」。 圖片來源： Cheng Lei
 
@@ -2568,7 +2592,7 @@ DW：可不可以解釋一下「指居」的時候，你的作息是什麼？
 
 還有一個我記得眉毛長得很好看的警衛，她說：「我看過你節目。」我說：「那現在你可以看我直播，上廁所睡覺了」（笑）。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/61312332_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61312332_605.jpg&q=75"></div><p align="center"><em>2022年3月31日，澳洲駐華大使館人員走過北京市第二中級人民法院，澳籍華裔記者成蕾的案件將於當日在此閉門審理。</em></p>
 
 成蕾被捕前不久，中澳關係因為澳方呼籲調查新冠疫情起源，正處於歷史谷底。輿論廣泛將成蕾事件視為中國「人質外交」的典型案例，中國則否認這項說法。 圖片來源： Noel Celis/AFP/Getty Images
 
@@ -2618,7 +2642,7 @@ DW：他們一個班是4個小時，24小時在輪值？
 
 成蕾： 對。他們一天要看我需要6組人，還有攝像頭。所以國安的錢真的很多，我們也是在創造就業（笑）。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80195999_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>成蕾與女兒合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80195999_605.jpg&q=75"></div><p align="center"><em>成蕾與女兒合照。</em></p>
 
 「我一定要讓他們看到媽媽沒有垮，媽媽沒有瘋。」成蕾在獄中最牽掛的是她的孩子們。 圖片來源： Cheng Lei
 
@@ -2640,7 +2664,7 @@ DW：你長期在中國做新聞，CGTN事實上是中國的官媒，你提到�
 
 我所感受到的，更多的是因為貿易戰導致財經領域被政治化。以前我覺得中國企業、外國企業、中國業績、外國業績，經濟數據基本上是客觀的，因為你經濟增長了10%，你說他經濟增長不好嗎？或者是反的也是一樣的。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/67073836_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67073836_605.jpg&q=75"></div><p align="center"><em>這張由澳洲外交貿易部提供的照片攝於2023年10月11日，成蕾（右）與澳洲外交部長黃英賢（Penny Wong）在墨爾本機場合影。成蕾在中國遭關押三年後返回澳洲。</em></p>
 
 在失去自由1154天後，成蕾2023年10月獲釋並遭驅逐出境。她回到澳洲，繼續從事新聞工作。 圖片來源： Sarah Hodges/DFAT/AP/picture alliance
 
@@ -2682,7 +2706,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 德國漢堡中央火車站剛迎來啟用120周年，卻遭遇一場意想不到的鴿糞危機。數十年來堆積的鴿糞竟讓車站天花板面臨坍塌風險。如何在兼顧動物保護的同時有效控制鴿群數量，也是德國許多城市面臨的難題。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196580_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196580_605.jpg&q=75"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
 
 漢堡火車站一處夾層天花板因大量鴿子糞便而面臨坍塌風險 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -2696,75 +2720,13 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 德鐵表示，此次修繕是改善車站清潔及旅客使用環境的措施之一，未來將加強清潔，並採取符合動物保護原則的驅鳥措施，盡可能避免類似情況再次發生。相關工程預計於2027年春季完工。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196594_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196594_605.jpg&q=75"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
 
 漢堡火車站曾採取架設防鳥網、鋼絲及防鳥刺等措施，但未能有效阻止鴿子筑巢 圖片來源： Christian Charisius/dpa/picture alliance
 
 如何有效控制城市鴿子數量，也是德國許多城市長期面對的難題。據《明鏡》周刊報導，德國已有逾80座城市採用所謂的「奧格斯堡模式」，設置專人管理的鴿舍，並以人工製作的假蛋替換鴿蛋，讓鴿子繼續孵蛋，卻不會孵出幼鳥，借此逐步減少鴿群數量。這種做法在德國已推行近30年，並獲多個聯邦州推薦。
 
 根據德國《動物保護法》及相關司法判例，撲殺鴿子須經主管機關個案批准，且只有在其他替代措施經證實無效的情況下才可實施。德國動物保護聯盟則認為，系統性撲殺鴿子的做法原則上違法。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-
----
-### 德國選擇黨西格蒙德：首位極右翼州長如何營銷自己的網路形象，有哪些政治主張
-
-*2026-12-09 11:58｜Ben Knight*
-
-從銷售到薩克森-安哈爾特州州長——烏爾裡希‧西格蒙德現已成為「德國選擇黨」（AfD）中首位掌握實權的政治人物。他是如何精心包裝自己的公眾形象？又將如何著手改變該州的發展方向？
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80160932_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏爾裡希‧西格蒙德（Ulrich Siegmund）</em></p>
-
-當選州長的烏爾裡希‧西格蒙德（Ulrich Siegmund）計畫推行涵蓋移民、公共廣播、教育、文化及安全等方面的選擇黨右翼綱領 圖片來源： Revierfoto/dpa/picture alliance
-
-（德國之聲中文網）看看他在 社群網站 上發布的數不清的短影片，就不難理解為什麼烏爾裡希‧西格蒙德（Ulrich Siegmund）能成為德國戰後最成功的極右翼政治人物之一，並成為 「德國選擇黨」中首位真正進入政府體系之人 。
-
-他現年36歲，運動型身材、衣著從來無可挑剔，總是表現得極其友善且自信，在闡述政治主張方面早已駕輕就熟。在家鄉薩克森-安哈爾特州參加數周競選活動之後，當其在9月選舉前接受公共廣播機構中德廣播公司（MDR）採訪時，已能遊刃有餘地表達自己的政見。
-
-他表示，想要找回「我們都懷念的那個德國」。「那時的德國，聖誕集市不需要被改造成堡壘」，他說，「那時我們感到安全，最重要的是，一切都在向好的方向發展。我想找回那段時光。」 說這話的他留著標誌性利落的短髮，蓄著兩天的胡茬，臉上掛著燦爛的笑容。
-
-近年來，德國發生過多起針對聖誕集市的襲擊事件；2024年，在薩克森-安哈爾特州首府馬格德堡，一名精神異常的來自沙烏地阿拉伯的男子就曾駕車對當地聖誕市場發動襲擊。
-
-那次採訪中，無論是與記者就犯罪統計數據爭論，還是質疑經濟研究機構對其預算方案的負面評估，西格蒙德始終保持著從容鎮定，沒有被難倒。他看起來就像一位精心打扮的推銷員——這並不奇怪，因為他本是一名受過專業訓練的銷售員，還曾參與創辦過一家專門銷售「室內香氛」的公司。
-
-西格蒙德所傳達的理念十分簡單，且在各類社群網站短影片中被反復傳播，這顯然產生了很大影響。他的競選集會彷彿一場明星見面會——他通過邀請選民騎乘「西姆松」（Simson）輕便摩托車——一個深受喜愛的東德時代品牌——喚起了人們對東德時期的懷舊之情；活動結束後，選民們紛紛排隊與他自拍合影。
-
-西格蒙德最終在薩克森-安哈爾特州的選舉中以壓倒性優勢獲勝，得票率高達43.8%，領先第二名、現任執政聯盟中的主要政黨、中右翼的基督教民主聯盟（CDU）超過20個百分點。
-
-西格蒙德來自坦格明德（Tangermünde）。這是薩克森-安哈特州東部一個約1萬人的小鎮。 2025年，他對「政治家（Politico）」網站 表示：「唐格明德是美好、完美的世界依然存在的地方。這就是我想要保護的東西，我想把它帶回世界各地。」
-
-二十歲出頭時，西格蒙德看上去將走上一條從商之路。他接受過批發商培訓，在一家眼科診所擔任了三年客戶經理，並在創辦自己的公司之前獲得了「商業心理學和管理」學士學位。求學期間，他曾自費前往中國參加管理培訓。今年9月，他在接受鳳凰衛視記者的採訪時表示，他對中國文化和經濟發展印象深刻；"若當選州長，願在相互尊重平等前提下，推進對華經貿合作"。他還批評德國現政府對華政策，稱不應向外輸出自身政治理念。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80177168_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>薩安州州長西格蒙德和他任命的內政部長</em></p>
-
-西格蒙德領導的州政府內閣已於12月8日宣誓就職 圖片來源： Hendrik Schmidt/dpa/picture alliance
-
-西格蒙德23歲時，多家全國性報紙報導了他的一個奇特的商業想法：在柏林的火車站裡噴灑不同的香味，以應對破壞公物和其他反社會行為。其靈感來自於紐約的類似計畫，當時，紐約將香草的氣味灌入地鐵站。 西格蒙德對柏林的建議是用薰衣草的香氣。
-
-這個建議最後無果而終。不過，西格蒙德當時已開啟了政治生涯。他在青少年時期加入了基民盟，隨後在2014年，即 德國選擇黨 成立不久後，轉而加入該黨。
-
-短短兩年內，他就當選薩克森-安哈爾特州議會議員。到了2022年，憑借在新冠疫情期間通過社群網站在疫苗批評人士中積累的人氣，他成為該黨議會黨團的共同領導人之一。此外，他還繼續擔任坦格明德市的議員。他說，這使他能夠始終與最基層的政治保持密切聯繫。
-
-在接受採訪時，西格蒙德喜歡把將自己塑造成一位務實主義者，聲稱自己願意「傾聽任何有好點子的人」的意見。與此同時，他又會抱怨阻礙其他政黨的政客與德國選擇黨合作的「防火牆」的存在，然而，他這種看似熱衷於民主妥協的態度，卻與他在競選期間反復強調的「絕不參與聯合執政」的立場相互矛盾。
-
-德國選擇黨在薩克森-安哈爾特州的政綱包括：削減所有可再生能源補貼，廢除基本的庇護權，終止州政府與公共廣播機構之間的合同，以及擴充警力。他還主張設立某種「驅逐特別工作組」，以加快將人員從德國驅逐出境的進程。
-
-「在我們執政下，那些被要求離境的人員將被拘留，等待被驅逐出境，」他在5月份接受德國之聲（DW）記者馬修‧摩爾（Matthew Moore）採訪時表示，「我們必須回歸到嚴格遵守自身法律的軌道上來，這就是我們提出這一舉措的目標。」
-
-德國國內情報機構——聯邦憲法保衛局（Verfassungsschutz）——在2023年將德國選擇黨薩克森-安哈爾特州分部定性為「已證實的右翼極端主義」組織。這一評級較此前的「涉嫌右翼極端主義」有所升級，意味著該黨因被認為具有反憲法意圖而受到情報部門的監視。西格蒙德對此不以為然，並將聯邦憲法保衛局斥為由基民盟操控的「政治性」機構。
-
-對於自己曾參加2023年那場臭名昭著的極右翼組織「波茨坦會議」一事，他也總是輕描淡寫地帶過。在那次會議上，奧地利極右翼極端分子馬丁‧塞爾納（Martin Sellner）提出了針對外國人的大規模「再移民」（r​​emigration）計畫，其對像甚至包括那些所謂「未被同化」的德國公民。當時，「再移民」一詞被視為極其令人震驚的言論，但如今，西格蒙德和其他許多德國選擇黨政客一樣，已開始頻繁使用這一術語。
-
-此外，還有人擔心，在西格蒙德的領導下，薩克森-安哈爾特州可能會削減那些開展大屠殺（Holocaust）教育的組織的經費。西格蒙德在接受德國之聲採訪時表示：「當然，這段歷史必須得到相應的講述，以便我們從中吸取教訓。但我們也希望能夠以一種積極的方式重新審視我們的歷史，畢竟歷史遠不止這一段時期。」
-
-西格蒙德還捲入了其他醜聞。今年早些時候，德國選擇黨內部爆發了一場「任人唯親」的醜聞。多家德國媒體的調查發現，該黨的一些政客利用職權，為親友在黨內安排了公職。
-
-據德國公共廣播機構北德廣播公司（NDR）和西德廣播公司（WDR）報導，西格蒙德的父親安德烈亞斯（Andreas）在一名德國選擇黨聯邦議院議員的辦公室裡獲得了一份工作，月薪為7725歐元。西格蒙德在社交平台X上發文，抨擊這些指控是「針對薩克森-安哈爾特州德國選擇黨的一場大規模抹黑運動」，並辯稱此類人事任命並不違法。 4月份，在薩克森-安哈爾特州議會表決中，德國選擇黨是唯一投票反對一項旨在終止此類做法的改革的政黨。如今，隨著該黨議會黨團規模大幅擴張，西格蒙德在自己所在的州議會內，恐怕不太可能再面臨這類令他不舒服的改革了。
 
 ---
 

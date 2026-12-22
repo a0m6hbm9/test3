@@ -18,11 +18,11 @@ Iran's top security official vowed revenge on those responsible for strikes in I
 
 
 ---
-### Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
+### Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
 
 *2026-12-22 09:55*
 
-Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts which threaten the club's fan project and local social work.
+Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.
 
 標籤：Sports
 

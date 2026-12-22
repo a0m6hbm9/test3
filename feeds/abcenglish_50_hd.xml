@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T10:02:02+00:00</updated>
+  <updated>2026-12-22T12:31:40+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,46 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172</id>
+    <title>Breaking: Leave now bushfire warning for Launceston suburb</title>
+    <updated>2026-12-22T12:31:40+00:00</updated>
+    <content type="html"><![CDATA[<p>An evacuation warning for people to leave immediately has been issued to people in a suburban area Launceston due to a bushfire threat.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172"/>
+    <summary>An evacuation warning for people to leave immediately has been issued to people in a suburban area Launceston due to a bushfire threat.</summary>
+    <published>2026-12-22T12:31:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000</id>
+    <title>Greenwich not giving up after tribunal quashes Latham vilification decision</title>
+    <updated>2026-12-22T12:24:55+00:00</updated>
+    <author>
+      <name>Rudi Maxwell</name>
+    </author>
+    <content type="html"><![CDATA[<p>The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000"/>
+    <summary>The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.</summary>
+    <category term="Courts"/>
+    <category term="LGBTQIA+"/>
+    <category term="State and Territory Parliament"/>
+    <category term="Discrimination"/>
+    <category term="Sexuality"/>
+    <published>2026-12-22T12:24:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158</id>
+    <title>Renegades's Fraser-McGurk hits 32-ball century to break BBL record</title>
+    <updated>2026-12-22T12:22:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158"/>
+    <summary>The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.</summary>
+    <category term="Cricket"/>
+    <category term="Twenty20"/>
+    <published>2026-12-22T12:22:51+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054</id>
     <title>Adelaide United sacks men's head coach</title>
@@ -24,7 +64,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160</id>
-    <title>Coles wins over ACCC on plans for Australia's biggest outback city</title>
+    <title>Coles has win over ACCC on plans for Australia's biggest outback city</title>
     <updated>2026-12-22T09:04:09+00:00</updated>
     <author>
       <name>Jarrod Lucas</name>
@@ -336,47 +376,5 @@
     <category term="Corporate Crimes"/>
     <category term="Public Sector"/>
     <published>2026-12-22T02:57:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032</id>
-    <title>Australians urged to buy only what they need after wave of cyber attacks</title>
-    <updated>2026-12-22T02:42:25+00:00</updated>
-    <author>
-      <name>Holly Tregenza and Courtney Gould</name>
-    </author>
-    <content type="html"><![CDATA[<p>The warning comes as intelligence agencies blame criminals, not foreign states, for the recent wave of cyber attacks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032"/>
-    <summary>The warning comes as intelligence agencies blame criminals, not foreign states, for the recent wave of cyber attacks.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-22T02:42:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/perspective-on-embracing-my-body-this-summer/107343006</id>
-    <title>This is what recovering from an eating disorder in summer looks like</title>
-    <updated>2026-12-22T02:06:13+00:00</updated>
-    <author>
-      <name>Skye Cusack</name>
-    </author>
-    <content type="html"><![CDATA[<p>At no point in my life have I been what society would consider thin. And in summer, I couldn't think of anything worse than wearing shorts or bathers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/perspective-on-embracing-my-body-this-summer/107343006"/>
-    <summary>At no point in my life have I been what society would consider thin. And in summer, I couldn't think of anything worse than wearing shorts or bathers.</summary>
-    <category term="Body Image"/>
-    <category term="Eating Disorders"/>
-    <published>2026-12-22T02:06:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094</id>
-    <title>Queensland's stormy skies expected to clear for Christmas</title>
-    <updated>2026-12-22T01:31:06+00:00</updated>
-    <content type="html"><![CDATA[<p>More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094"/>
-    <summary>More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.</summary>
-    <category term="Weather"/>
-    <published>2026-12-22T01:31:06+00:00</published>
   </entry>
 </feed>

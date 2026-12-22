@@ -1,3 +1,59 @@
+### https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x
+
+*2026-12-22 12:29｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x
+
+
+---
+### https://www.facebook.com/share/r/1JxD9ytU9i/
+
+*2026-12-22 12:19｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1JxD9ytU9i/
+
+
+---
+### Face ID
+
+*2026-12-22 11:54｜Cofacts 真的假的（社群查核資料）*
+
+Face ID
+
+解除連結 >
+
+ά Apple
+
+取消同步
+
+G Google
+
+開始同步
+
+連動中的應用程式
+
+透過LINE登入或允許存取而與LINE
+
+帳號連結的服務。
+
+
+---
+### 你line要設，不然接下來可能不能用line來
+
+*2026-12-22 11:54｜Cofacts 真的假的（社群查核資料）*
+
+你line要設，不然接下來可能不能用line來
+
+
+---
+### https://www.facebook.com/share/r/1CZugpqTTz/
+
+*2026-12-22 11:37｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1CZugpqTTz/
+
+
+---
 ### https://www.facebook.com/share/v/1A25kwTRdp/
 
 *2026-12-22 11:14｜Cofacts 真的假的（社群查核資料）*
@@ -779,43 +835,3 @@ LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消�
 *2026-12-22 01:47｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1GuW1L4nUt/
-
-
----
-### https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa
-
-*2026-12-22 01:24｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa
-
-
----
-### http://www.youtube.com/watch?v=EE3qLa26nyM
-
-*2026-12-22 00:50｜Cofacts 真的假的（社群查核資料）*
-
-http://www.youtube.com/watch?v=EE3qLa26nyM
-
-
----
-### https://www.facebook.com/share/v/1AL3q4TouB/
-
-*2026-12-22 00:23｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1AL3q4TouB/
-
-
----
-### https://www.facebook.com/share/r/1ENrYf4XgY/
-
-*2026-12-22 00:16｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1ENrYf4XgY/
-
-
----
-### 游朱義在網路上說女生穿鋼圈內衣會得乳癌 男生用金屬皮帶會攝護線癌症 還說帶手錶會心臟病 說金屬都會影響血液循環 說帶五年就會死 這個有科學根據嗎？http://…
-
-*2026-12-21 23:35｜Cofacts 真的假的（社群查核資料）*
-
-游朱義在網路上說女生穿鋼圈內衣會得乳癌 男生用金屬皮帶會攝護線癌症 還說帶手錶會心臟病 說金屬都會影響血液循環 說帶五年就會死 這個有科學根據嗎？http://xhslink.com/o/6i7UwvjjJKi

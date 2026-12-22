@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T11:14:54.850000+00:00</updated>
+  <updated>2026-12-22T12:29:21.273000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,87 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2g3ra245wsiyi</id>
+    <title>https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x</title>
+    <updated>2026-12-22T12:29:21.273000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2g3ra245wsiyi"/>
+    <summary>https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x</summary>
+    <published>2026-12-22T12:29:21.273000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/3nad3vq3e1ff9</id>
+    <title>https://www.facebook.com/share/r/1JxD9ytU9i/</title>
+    <updated>2026-12-22T12:19:56.004000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1JxD9ytU9i/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3nad3vq3e1ff9"/>
+    <summary>https://www.facebook.com/share/r/1JxD9ytU9i/</summary>
+    <published>2026-12-22T12:19:56.004000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/tjmanaIBEY7yIwhpLfbr</id>
+    <title>Face ID</title>
+    <updated>2026-12-22T11:54:16.929000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>Face ID
+</p>
+<p>解除連結 >
+</p>
+<p>ά Apple
+</p>
+<p>取消同步
+</p>
+<p>G Google
+</p>
+<p>開始同步
+</p>
+<p>連動中的應用程式
+</p>
+<p>透過LINE登入或允許存取而與LINE
+</p>
+<p>帳號連結的服務。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/tjmanaIBEY7yIwhpLfbr"/>
+    <summary>Face ID</summary>
+    <published>2026-12-22T11:54:16.929000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/19cvx97z48a8w</id>
+    <title>你line要設，不然接下來可能不能用line來</title>
+    <updated>2026-12-22T11:54:16.179000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>你line要設，不然接下來可能不能用line來
+</p>]]></content>
+    <link href="https://cofacts.tw/article/19cvx97z48a8w"/>
+    <summary>你line要設，不然接下來可能不能用line來</summary>
+    <published>2026-12-22T11:54:16.179000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/1sean88zlc7yg</id>
+    <title>https://www.facebook.com/share/r/1CZugpqTTz/</title>
+    <updated>2026-12-22T11:37:42.984000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1CZugpqTTz/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1sean88zlc7yg"/>
+    <summary>https://www.facebook.com/share/r/1CZugpqTTz/</summary>
+    <published>2026-12-22T11:37:42.984000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/h59wpf0x324y</id>
     <title>https://www.facebook.com/share/v/1A25kwTRdp/</title>
@@ -2464,153 +2545,5 @@
     <link href="https://cofacts.tw/article/2jnsl6IBEY7yIwhpBut4"/>
     <summary>厭</summary>
     <published>2026-12-21T09:25:57.492000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/324f009rvzqrq</id>
-    <title>保護您的 Apple ID 帳號安全，防止帳號被鎖定。</title>
-    <updated>2026-12-21T08:30:53.829000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>保護您的 Apple ID 帳號安全，防止帳號被鎖定。
-</p>
-<p>Apple 偵測到您的帳戶有不正常的購買行為且登入裝置異常，有一筆訂單目前處於等待付款狀態。紀錄顯示您在 2026/12/21 提交了 30 張 Apple Store 禮品卡（每張 3000 元），總計金額 NT$ 90,000，但因付款失敗導致交易未成功。
-</p>
-<p>若此交易非您授權，您的 ID 帳號密碼可能已經外洩，請在 2026/12/21 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
-</p>
-<p>如果您本人確實購買，請不要手動嘗試付款，系統會自動從綁定的「信用卡 / 簽帳金融卡」扣款並寄出。
-</p>
-<p>支援中心客服 Line：https://line.me/ti/p/~@040wxhax
-</p>
-<p>支援中心 Line ID：@040wxhax
-</p>]]></content>
-    <link href="https://cofacts.tw/article/324f009rvzqrq"/>
-    <summary>保護您的 Apple ID 帳號安全，防止帳號被鎖定。</summary>
-    <published>2026-12-21T08:30:53.829000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1t2m8rfesheux</id>
-    <title>只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY</title>
-    <updated>2026-12-21T07:58:23.457000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1t2m8rfesheux"/>
-    <summary>只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY</summary>
-    <published>2026-12-21T07:58:23.457000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/CTmNl6IBEY7yIwhpW-uw</id>
-    <title>13:08</title>
-    <updated>2026-12-21T07:42:33.384000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>shinlii 16小時
-</p>
-<p>| SEVENTEEN SOS (Prod. Marshme... >
-</p>
-<p>=X
-</p>
-<p>【國泰世華被駭客入侵!】
-</p>
-<p>早上收到相關簡訊
-</p>
-<p>沒有很認真去看,晚上看新聞才發現
-</p>
-<p>國泰世華被駭客入侵了
-</p>
-<p>如果今天有收到
-</p>
-<p>趕快打開自己的APP看看帳戶的金額!
-</p>
-<p>\回覆「駭客」我把相關新聞給你/
-</p>
-<p>今天上午 9:36
-</p>
-<p>【國泰世華智能助理】身份驗證
-</p>
-<p>動態密碼
-</p>
-<p>可
-</p>
-<p>查詢銀行相關業務,請於2分
-</p>
-<p>鐘內完成身份驗證程序。請勿
-</p>
-<p>提供他人以防詐騙。
-</p>
-<p>趕快去看看 06
-</p>
-<p>☑
-</p>]]></content>
-    <link href="https://cofacts.tw/article/CTmNl6IBEY7yIwhpW-uw"/>
-    <summary>13:08</summary>
-    <published>2026-12-21T07:42:33.384000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1x20cebq8p04x</id>
-    <title>這是客服的LINE</title>
-    <updated>2026-12-21T07:21:41.126000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>這是客服的LINE:
-</p>
-<p>👉https://line.jcho.cc/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1x20cebq8p04x"/>
-    <summary>這是客服的LINE:</summary>
-    <published>2026-12-21T07:21:41.126000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3us66g8tfb20d</id>
-    <title>【Apple 高風險商品防護組】禮品卡大額採購二次防護通知</title>
-    <updated>2026-12-21T07:18:36.417000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>【Apple 高風險商品防護組】禮品卡大額採購二次防護通知
-</p>
-<p>親愛的使用者：
-</p>
-<p>由於 Apple Gift Card 這類商品一旦出貨之後就難以進行追蹤與追回，因此 Apple 特別設立了高風險商品防護組，專門針對大額的禮品卡訂單執行最嚴格的二次防護檢查，這是為了避免使用者的數位資產在無意之間遭到外流。
-</p>
-<p>今日，高風險商品防護組的檢查作業發現，從您的 Apple ID 送出了一筆數量相當龐大的禮品卡訂單。因為這筆訂單的各項指標都和您長期的帳號使用習慣產生極大的落差，所以已經被暫停，現在必須由您本人親自進行查驗！
-</p>
-<p>訂單明細
-</p>
-<p>商品：Apple Gift Card NT$3,000，共 35 張
-</p>
-<p>總計：NT$105,000
-</p>
-<p>目前狀態：等待付款，扣款尚未成功
-</p>
-<p>觸發二次防護檢查的兩項關鍵指標
-</p>
-<p>▪ 該筆訂單的禮品卡採購數量已經遠遠超出一般使用者的正常水準
-</p>
-<p>▪ 用來送出這筆訂單的登入裝置從來不曾出現在您的帳號紀錄之中
-</p>
-<p>確認截止時間：2026/12/21 23:59
-</p>
-<p>倘若未能在時限之內完成查驗，為了防止資產有外流的風險，系統將會啟動帳號的暫時保護機制！
-</p>
-<p>請立即進行處理
-</p>
-<p>如果這的確是您本人所下的訂單，請千萬不要手動重複付款，系統會透過您已經綁定的支付卡片自動執行扣款，並且依序安排出貨。
-</p>
-<p>如果這筆訂單並非由您本人所發出，請立刻聯絡 Apple 支援中心，並且馬上重新設定您的帳號密碼！
-</p>
-<p>Apple 支援官方客服 LINE
-</p>
-<p>ID：@439nloyh
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3us66g8tfb20d"/>
-    <summary>【Apple 高風險商品防護組】禮品卡大額採購二次防護通知</summary>
-    <published>2026-12-21T07:18:36.417000+00:00</published>
   </entry>
 </feed>

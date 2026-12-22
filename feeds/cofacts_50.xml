@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T11:14:54.850000+00:00</updated>
+  <updated>2026-12-22T12:29:21.273000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,87 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2g3ra245wsiyi</id>
+    <title>https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x</title>
+    <updated>2026-12-22T12:29:21.273000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2g3ra245wsiyi"/>
+    <summary>https://www.youtube.com/shorts/efYqVaKLu6o?si=1WfVRxeAOgMa2R8x</summary>
+    <published>2026-12-22T12:29:21.273000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/3nad3vq3e1ff9</id>
+    <title>https://www.facebook.com/share/r/1JxD9ytU9i/</title>
+    <updated>2026-12-22T12:19:56.004000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1JxD9ytU9i/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3nad3vq3e1ff9"/>
+    <summary>https://www.facebook.com/share/r/1JxD9ytU9i/</summary>
+    <published>2026-12-22T12:19:56.004000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/tjmanaIBEY7yIwhpLfbr</id>
+    <title>Face ID</title>
+    <updated>2026-12-22T11:54:16.929000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>Face ID
+</p>
+<p>解除連結 >
+</p>
+<p>ά Apple
+</p>
+<p>取消同步
+</p>
+<p>G Google
+</p>
+<p>開始同步
+</p>
+<p>連動中的應用程式
+</p>
+<p>透過LINE登入或允許存取而與LINE
+</p>
+<p>帳號連結的服務。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/tjmanaIBEY7yIwhpLfbr"/>
+    <summary>Face ID</summary>
+    <published>2026-12-22T11:54:16.929000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/19cvx97z48a8w</id>
+    <title>你line要設，不然接下來可能不能用line來</title>
+    <updated>2026-12-22T11:54:16.179000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>你line要設，不然接下來可能不能用line來
+</p>]]></content>
+    <link href="https://cofacts.tw/article/19cvx97z48a8w"/>
+    <summary>你line要設，不然接下來可能不能用line來</summary>
+    <published>2026-12-22T11:54:16.179000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/1sean88zlc7yg</id>
+    <title>https://www.facebook.com/share/r/1CZugpqTTz/</title>
+    <updated>2026-12-22T11:37:42.984000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1CZugpqTTz/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1sean88zlc7yg"/>
+    <summary>https://www.facebook.com/share/r/1CZugpqTTz/</summary>
+    <published>2026-12-22T11:37:42.984000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/h59wpf0x324y</id>
     <title>https://www.facebook.com/share/v/1A25kwTRdp/</title>
@@ -1018,70 +1099,5 @@
     <link href="https://cofacts.tw/article/oafejxip5co"/>
     <summary>https://www.facebook.com/share/v/1GuW1L4nUt/</summary>
     <published>2026-12-22T01:47:16.376000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2zidq3st4e1hk</id>
-    <title>https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa</title>
-    <updated>2026-12-22T01:24:30.430000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2zidq3st4e1hk"/>
-    <summary>https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa</summary>
-    <published>2026-12-22T01:24:30.430000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/33zcs9btxlubv</id>
-    <title>http://www.youtube.com/watch?v=EE3qLa26nyM</title>
-    <updated>2026-12-22T00:50:10.378000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>http://www.youtube.com/watch?v=EE3qLa26nyM
-</p>]]></content>
-    <link href="https://cofacts.tw/article/33zcs9btxlubv"/>
-    <summary>http://www.youtube.com/watch?v=EE3qLa26nyM</summary>
-    <published>2026-12-22T00:50:10.378000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/nttzgck7dkmf</id>
-    <title>https://www.facebook.com/share/v/1AL3q4TouB/</title>
-    <updated>2026-12-22T00:23:27.307000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1AL3q4TouB/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/nttzgck7dkmf"/>
-    <summary>https://www.facebook.com/share/v/1AL3q4TouB/</summary>
-    <published>2026-12-22T00:23:27.307000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/bs0ecgq8pp3j</id>
-    <title>https://www.facebook.com/share/r/1ENrYf4XgY/</title>
-    <updated>2026-12-22T00:16:47.065000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1ENrYf4XgY/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/bs0ecgq8pp3j"/>
-    <summary>https://www.facebook.com/share/r/1ENrYf4XgY/</summary>
-    <published>2026-12-22T00:16:47.065000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/ezkw5jgk1wtn</id>
-    <title>游朱義在網路上說女生穿鋼圈內衣會得乳癌 男生用金屬皮帶會攝護線癌症 還說帶手錶會心臟病 說金屬都會影響血液循環 說帶五年就會死 這個有科學根據嗎？http://…</title>
-    <updated>2026-12-21T23:35:05.325000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>游朱義在網路上說女生穿鋼圈內衣會得乳癌 男生用金屬皮帶會攝護線癌症 還說帶手錶會心臟病 說金屬都會影響血液循環 說帶五年就會死 這個有科學根據嗎？http://xhslink.com/o/6i7UwvjjJKi
-</p>]]></content>
-    <link href="https://cofacts.tw/article/ezkw5jgk1wtn"/>
-    <summary>游朱義在網路上說女生穿鋼圈內衣會得乳癌 男生用金屬皮帶會攝護線癌症 還說帶手錶會心臟病 說金屬都會影響血液循環 說帶五年就會死 這個有科學根據嗎？http://xhslink.com/o/6i7UwvjjJKi</summary>
-    <published>2026-12-21T23:35:05.325000+00:00</published>
   </entry>
 </feed>

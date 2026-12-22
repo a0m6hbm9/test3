@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T11:20:18+00:00</updated>
+  <updated>2026-12-22T12:18:40+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,22 +13,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjqllvyeql4yo</id>
     <title>Sixth man jailed for sexual abuse of Joanne Young</title>
-    <updated>2026-12-22T11:20:18+00:00</updated>
+    <updated>2026-12-22T11:43:52+00:00</updated>
     <content type="html"><![CDATA[<p>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"/>
     <summary>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.</summary>
-    <published>2026-12-22T11:20:18+00:00</published>
+    <published>2026-12-22T11:43:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
-    <title>Cases like Joanne Young 'more common than previously thought', rape charity says</title>
-    <updated>2026-12-22T11:15:34+00:00</updated>
+    <title>Burnham says men and boys need to call out abuse after Joanne Young case</title>
+    <updated>2026-12-22T12:18:40+00:00</updated>
     <content type="html"><![CDATA[<p>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"/>
     <summary>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".</summary>
-    <published>2026-12-22T11:15:34+00:00</published>
+    <published>2026-12-22T12:18:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo</id>
@@ -51,24 +51,14 @@
     <published>2026-12-22T10:12:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
-    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
-    <updated>2026-12-22T06:54:51+00:00</updated>
-    <content type="html"><![CDATA[<p>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+    <id>https://www.bbc.co.uk/news/articles/crkgg98k2j7eo</id>
+    <title>PM says smartphones for young children like giving them cigarettes</title>
+    <updated>2026-12-22T11:33:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
-    <summary>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.</summary>
-    <published>2026-12-22T06:54:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
-    <title>Inside the benefits hotspot where young people are fighting to escape joblessness</title>
-    <updated>2026-12-22T06:00:13+00:00</updated>
-    <content type="html"><![CDATA[<p>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
-    <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
-    <published>2026-12-22T06:00:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crkgg98k2j7eo"/>
+    <summary>Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.</summary>
+    <published>2026-12-22T11:33:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwvgglpy4klko</id>
@@ -81,6 +71,26 @@
     <published>2026-12-22T10:03:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
+    <title>Inside the benefits hotspot where young people are fighting to escape joblessness</title>
+    <updated>2026-12-22T06:00:13+00:00</updated>
+    <content type="html"><![CDATA[<p>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
+    <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
+    <published>2026-12-22T06:00:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo</id>
+    <title>US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims</title>
+    <updated>2026-12-22T11:56:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"/>
+    <summary>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</summary>
+    <published>2026-12-22T11:56:42+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
     <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
     <updated>2026-12-22T01:03:42+00:00</updated>
@@ -91,14 +101,14 @@
     <published>2026-12-22T01:03:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
-    <title>Key baby checks carried out by less qualified staff in parts of England, analysis finds</title>
-    <updated>2026-12-22T00:08:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+    <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
+    <title>New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
+    <updated>2026-12-22T12:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
-    <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
-    <published>2026-12-22T00:08:36+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o"/>
+    <summary>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</summary>
+    <published>2026-12-22T12:11:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
@@ -111,24 +121,14 @@
     <published>2026-12-22T06:00:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq6228l377mdo</id>
-    <title>Hundreds of thousands lose power in US as winter storm threatens Christmas travel</title>
-    <updated>2026-12-22T10:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.
+    <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
+    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
+    <updated>2026-12-22T11:42:30+00:00</updated>
+    <content type="html"><![CDATA[<p>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq6228l377mdo"/>
-    <summary>Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.</summary>
-    <published>2026-12-22T10:46:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckg558lj0m70o</id>
-    <title>UK government borrows less than expected in November</title>
-    <updated>2026-12-22T10:32:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckg558lj0m70o"/>
-    <summary>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.</summary>
-    <published>2026-12-22T10:32:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
+    <summary>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.</summary>
+    <published>2026-12-22T11:42:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
@@ -241,14 +241,24 @@
     <published>2026-12-22T06:31:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
-    <title>SpaceX successfully catches booster after Starship rocket launch</title>
-    <updated>2026-12-21T22:13:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
+    <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
+    <title>Key baby checks carried out by less qualified staff in parts of England, analysis finds</title>
+    <updated>2026-12-22T00:08:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqg77970yn5lo"/>
-    <summary>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.</summary>
-    <published>2026-12-21T22:13:31+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
+    <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
+    <published>2026-12-22T00:08:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckg558lj0m70o</id>
+    <title>UK government borrows less than expected in November</title>
+    <updated>2026-12-22T10:32:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckg558lj0m70o"/>
+    <summary>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.</summary>
+    <published>2026-12-22T10:32:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5y44dn09g93o</id>
@@ -271,26 +281,6 @@
     <published>2026-12-22T01:42:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo</id>
-    <title>Singapore jails man who punched passenger for reclining seat on flight</title>
-    <updated>2026-12-22T09:11:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo"/>
-    <summary>Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.</summary>
-    <published>2026-12-22T09:11:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6y88941pj2vo</id>
-    <title>US passes bill to ban prediction market bets on death and war</title>
-    <updated>2026-12-22T02:55:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6y88941pj2vo"/>
-    <summary>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</summary>
-    <published>2026-12-22T02:55:57+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/crlyy43184q7o</id>
     <title>Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids</title>
     <updated>2026-12-22T03:30:59+00:00</updated>
@@ -301,14 +291,14 @@
     <published>2026-12-22T03:30:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm9ddyl099qpo</id>
-    <title>India bans foreigners from joining anti-government protests</title>
-    <updated>2026-12-22T07:46:08+00:00</updated>
-    <content type="html"><![CDATA[<p>The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
+    <id>https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo</id>
+    <title>Singapore jails man who punched passenger for reclining seat on flight</title>
+    <updated>2026-12-22T09:11:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm9ddyl099qpo"/>
-    <summary>The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.</summary>
-    <published>2026-12-22T07:46:08+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo"/>
+    <summary>Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.</summary>
+    <published>2026-12-22T09:11:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -324,10 +314,10 @@
     <id>https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o</id>
     <title>Man Utd target Watkins has 'no interest' in Premier League return</title>
     <updated>2026-12-22T10:12:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Aston Villa striker Ollie Watkins says he has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.
+    <content type="html"><![CDATA[<p>Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o"/>
-    <summary>Former Aston Villa striker Ollie Watkins says he has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.</summary>
+    <summary>Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.</summary>
     <published>2026-12-22T10:12:36+00:00</published>
   </entry>
   <entry>
@@ -344,10 +334,10 @@
     <id>https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo</id>
     <title>Fraser-McGurk hits fastest Big Bash century off 32 balls</title>
     <updated>2026-12-22T10:09:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.
+    <content type="html"><![CDATA[<p>Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo"/>
-    <summary>Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.</summary>
+    <summary>Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.</summary>
     <published>2026-12-22T10:09:54+00:00</published>
   </entry>
   <entry>

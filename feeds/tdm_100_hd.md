@@ -12,21 +12,45 @@
 
 
 ---
+### 【冬大過年】不少居民精心備菜過冬
+
+*2026-12-22 13:31｜澳廣視 TDM（澳門廣播電視）*
+
+今日是冬至，不少居民一早到街市買菜，為家人準備冬至飯。有居民表示，傳統“冬大過年”，會準備好一點的餸菜；有街市檔主稱，生意額較平日稍有增加。
+
+冬至日一早，有不少人來到街市買菜，有部分海鮮攤位看來很忙碌。
+
+居民：“沒有特別計劃買什麼，有什麼適合的，盡量過好節日，不會特別計較，始終都是節日。”
+
+居民：“今年物價較貴。（哪些較貴？）魚、蝦較以往貴。（物價增加，會不會節約一點？）計過數才買。”
+
+有海鮮檔主稱，生意額較平日稍有上升。
+
+海鮮檔主：“我自己覺得好一點，較平時相比，今日客人主要買蝦，以及一些大魚過節日。”
+
+亦有市民選擇出外用餐，不過有酒樓負責人反映，今年冬至適逢連假，不少市民選擇外遊或北上消費，整體訂座情況較去年減少。
+
+酒樓經理周小姐：“去年應該是滿座，同時桌子都大一點，吃的菜也豐富一點，價單會好一點。（今年）有些留位都是小桌，很多都是家庭簡單吃飯，自己單點些小菜，價單就更便宜，最主要是澳門經濟整體環境的氣氛影響。”
+
+她又指，今年食材來貨價，特別是海味的價格上升了不少，但都因應市況，菜單會以較優惠的價格定價。
+
+
+---
 ### 冬至市民買餸應節 酒樓整體訂座平穩
 
 *2026-12-22 12:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38c3d4fc66837df52bc92165339aad40.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38c3d4fc66837df52bc92165339aad40.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aa933ad471f823ec06860142279402c3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa933ad471f823ec06860142279402c3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2dd4314beb78bc99ea797ee9994543fd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2dd4314beb78bc99ea797ee9994543fd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9a3b79f2cbd5f14f14386c5f4411e841.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a3b79f2cbd5f14f14386c5f4411e841.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/59d7fa63294690a8454cc65b805335b4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F59d7fa63294690a8454cc65b805335b4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a3bb03972444fe7992dd397f2ae18220.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa3bb03972444fe7992dd397f2ae18220.jpg&q=75"></div>
 
 (澳門電台消息) 今日 (22日)是冬至，早上在紅街市，不少市民選購食材準備做冬。
 
@@ -52,27 +76,43 @@
 
 
 ---
-### 【冬大過年】不少居民精心備菜過冬
+### 落實重要講話精神 各界團體冀務實支持特區工作
 
-*2026-12-22 13:31｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-22 19:03｜澳廣視 TDM（澳門廣播電視）*
 
-今日是冬至，不少居民一早到街市買菜，為家人準備冬至飯。有居民表示，傳統“冬大過年”，會準備好一點的餸菜；有街市檔主稱，生意額較平日稍有增加。
+國家主席習近平在行政長官岑浩輝述職期間發表重要講話，本澳多個團體認為讓人倍感親切和振奮，強調會團結各界，保持澳門長期繁榮穩定。
 
-冬至日一早，有不少人來到街市買菜，有部分海鮮攤位看來很忙碌。
+國家主席習近平充分肯定行政長官岑浩輝及特區政府一年來的工作，並強調要堅持“愛國者治澳”原則，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效。工會聯合總會副理事長趙蘭瑛表示，會因應特區所需、職工所盼，拓展優化職工服務的內容，重點加強職工職業技能培訓。
 
-居民：“沒有特別計劃買什麼，有什麼適合的，盡量過好節日，不會特別計較，始終都是節日。”
+工會聯合總會副理事長趙蘭瑛：“進一步加強與政府、企業的合作，更精準地協助職工提升競爭力，更加好地適應經濟的結構轉變，助力職工實現更高質量的職業發展。同時以橫琴澳新培訓學校為平台，主動對接深合區的發展需要，與企業合作開展更多優質的培訓項目，讓培訓可以助力居民更好地參與深合區的建設，更好調動居民的積極性、主動性和創新性。”
 
-居民：“今年物價較貴。（哪些較貴？）魚、蝦較以往貴。（物價增加，會不會節約一點？）計過數才買。”
+街坊會聯合總會會長吳小麗表示，會全力支持特區政府做好澳門各項工作，包括深入推進橫琴粵澳深度合作區建設。
 
-有海鮮檔主稱，生意額較平日稍有上升。
+街坊會聯合總會會長吳小麗：“我們也期望未來可以有更多澳門的一些服務直接延伸到去橫琴裡面，例如我們的平安通，能不能夠延伸到橫琴，讓我們在橫琴生活的長者也得到平安通的支援和服務；以及可不可以研究一下在橫琴那邊有沒有院舍可以開展，讓澳門在橫琴生活的長者更加便利。”
 
-海鮮檔主：“我自己覺得好一點，較平時相比，今日客人主要買蝦，以及一些大魚過節日。”
+婦女聯合總會理事長袁小菱表示，將會從全民國家安全教育、深化社區照顧、支持深合區建設等多方面，落實習主席重要講話精神。
 
-亦有市民選擇出外用餐，不過有酒樓負責人反映，今年冬至適逢連假，不少市民選擇外遊或北上消費，整體訂座情況較去年減少。
+婦女聯合總會理事長袁小菱：“第一，發揮婦聯服務深入家庭的優勢，將全民國家安全教育融入家庭教育與好家風建設，並配合《社團法律制度》改革，引導婦女和下一代築牢安全防線。第二，圍繞‘一老一小’與家庭友善等關切，發揮橋樑作用，協助特區深化社區照顧及婦兒服務，為廣大家庭提供更有溫度的民生支援。”
 
-酒樓經理周小姐：“去年應該是滿座，同時桌子都大一點，吃的菜也豐富一點，價單會好一點。（今年）有些留位都是小桌，很多都是家庭簡單吃飯，自己單點些小菜，價單就更便宜，最主要是澳門經濟整體環境的氣氛影響。”
+全國政協常委、中華總商會會長崔世昌稱，工商界十分振奮、備受鼓舞，中總將以實際行動貫徹落實習主席和中央對澳門發展的要求和指示，團結工商界，做好國家戰略的踐行者、經濟多元的推動者、社會和諧的建設者、提升治理效能的參與者。
 
-她又指，今年食材來貨價，特別是海味的價格上升了不少，但都因應市況，菜單會以較優惠的價格定價。
+
+---
+### 特區官員：切實履行職責為澳門提供堅實支撐
+
+*2026-12-22 10:51｜澳廣視 TDM（澳門廣播電視）*
+
+國家主席習近平對行政長官和特區政府的工作給予充分肯定，並指示要更好統籌發展和安全，保持澳門長期繁榮穩定。檢察長唐曉峰表示，習主席的重要指示對今後推進各項檢察工作具有重要指導意義。審計長歐陽瑜表示，嚴格依照特區“三五”規劃部署，為特區高質量發展提供有力支撐。
+
+檢察長唐曉峰表示，國家主席習近平的重要指示深刻闡明澳門特區未來發展方向與要求，為檢察院依法履職、服務大局提供了根本遵循。檢察院將系統推進與內地及大灣區檢察機關的協同聯動，充分發揮檢察院作為中國與葡語國家檢察交流合作“精準聯繫人”的作用，推動區際與國際檢察務實合作走深走實。
+
+審計長歐陽瑜表示，將帶領團隊認真學習並落實習主席給予的重要指示，同時貫徹行政長官“奮發同行 持正革新”的核心施政理念，嚴格依照特區“三五”規劃部署，為特區高質量發展提供有力支撐，為更好融入和服務國家發展大局貢獻審計力量。審計署2027年將推動揭示問題、規範管理和促進改革的相關工作。
+
+廉政專員歐陽湘表示，隨著“廉潔管理計劃納新傳承”正式啟動，標誌著公共部門推行廉潔自律邁入新階段，有助強化各級領導的責任意識與擔當精神，從制度層面一體推進“不敢腐、不能腐、不想腐”。明年將開展新一輪部門運作審查，因應國家安全及社會發展所需，適時檢視及完善公務人員廉潔操守指引。
+
+海關關長何浩瀚表示，澳門海關將堅決遵照中央指示，在行政長官岑浩輝統一領導下，全面準確、堅定不移貫徹“一國兩制”、“澳人治澳”、高度自治方針，全力配合國家“十五五”規劃與澳門“三五”規劃的實施，助力各項重點部署落到實處，以實幹擔當及創新舉措切實履行海關職責，為澳門經濟適度多元發展及長遠可持續發展提供堅實支撐。
+
+警察總局局長梁文昌表示，全體警務人員將深入學習貫徹國家主席習近平系列重要講話精神和重要指示，並轉化為推動警務工作的務實行動，不斷深化區域警務執法協作，持續推進現代民防體系建設，深化警民聯動與科技賦能，有序推進智慧警務建設，強化公共安全治理與民生安全保障。
 
 
 ---
@@ -80,7 +120,7 @@
 
 *2026-12-22 18:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3dc2153b0d277ad8dc8e50552b819f99.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3dc2153b0d277ad8dc8e50552b819f99.jpg&q=75"></div>
 
 (澳門電台消息) 國家主席習近平聽取行政長官岑浩輝的述職報告，對澳門特區做好各項工作作出重要指示和新的要求。
 
@@ -106,21 +146,87 @@
 
 
 ---
-### 特區官員：切實履行職責為澳門提供堅實支撐
+### 美眾議院通過收緊晶片出口管制法案 商務部:損產供鏈穩定
 
-*2026-12-22 10:51｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-22 19:02｜澳廣視 TDM（澳門廣播電視）*
 
-國家主席習近平對行政長官和特區政府的工作給予充分肯定，並指示要更好統籌發展和安全，保持澳門長期繁榮穩定。檢察長唐曉峰表示，習主席的重要指示對今後推進各項檢察工作具有重要指導意義。審計長歐陽瑜表示，嚴格依照特區“三五”規劃部署，為特區高質量發展提供有力支撐。
+繼美國參議院後，眾議院表決通過收緊管制晶片出口法案，嚴防先進技術流入中國等地，法案將交由總統特朗普簽署生效。北京批評美方泛化國家安全，違背市場規律，嚴重衝擊全球產供鏈穩定。
 
-檢察長唐曉峰表示，國家主席習近平的重要指示深刻闡明澳門特區未來發展方向與要求，為檢察院依法履職、服務大局提供了根本遵循。檢察院將系統推進與內地及大灣區檢察機關的協同聯動，充分發揮檢察院作為中國與葡語國家檢察交流合作“精準聯繫人”的作用，推動區際與國際檢察務實合作走深走實。
+在北京，商務部指，美方做法泛化國家安全，強行把美國國內法律凌駕於國際經貿規則之上，嚴重損害他國主權，做法無視國際規則、性質惡劣，又指法案中的管制措施，強行切割產供鏈，直接導致全球產能錯配，衝擊全球產供鏈穩定。商務部指，中方強烈敦促美方，認真傾聽包括美企在內的各方合理訴求，正視全球產供鏈高度依存的現實，遵守國際經貿規則，尊重市場經濟規律，立即停止錯誤做法，與中方相向而行，共同落實好兩國元首重要共識；指如果美方一意孤行，中方必將堅決採取措施，予以反制。
 
-審計長歐陽瑜表示，將帶領團隊認真學習並落實習主席給予的重要指示，同時貫徹行政長官“奮發同行 持正革新”的核心施政理念，嚴格依照特區“三五”規劃部署，為特區高質量發展提供有力支撐，為更好融入和服務國家發展大局貢獻審計力量。審計署2027年將推動揭示問題、規範管理和促進改革的相關工作。
+美國國會眾議院是於當地周一，以331票贊成、0票反對，通過收緊管制晶片出口法案。法案規定出口晶片要安裝定位追蹤功能，以防不當轉運，並要求美國盟友進一步限制向中國出售晶片製造設備，法案將交由總統特朗普簽署生效。白宮就未有回應特朗普，會否簽署。特朗普一直反對此類限制，據報他可能會否決法案。
 
-廉政專員歐陽湘表示，隨著“廉潔管理計劃納新傳承”正式啟動，標誌著公共部門推行廉潔自律邁入新階段，有助強化各級領導的責任意識與擔當精神，從制度層面一體推進“不敢腐、不能腐、不想腐”。明年將開展新一輪部門運作審查，因應國家安全及社會發展所需，適時檢視及完善公務人員廉潔操守指引。
+歐盟對美國計劃收緊晶片出口管制，表示遺憾，認為法案違背歐美作為貿易安全緊密夥伴的原則，強調歐盟目前的出口管制架構有效，讓各成員國可自主決定。
 
-海關關長何浩瀚表示，澳門海關將堅決遵照中央指示，在行政長官岑浩輝統一領導下，全面準確、堅定不移貫徹“一國兩制”、“澳人治澳”、高度自治方針，全力配合國家“十五五”規劃與澳門“三五”規劃的實施，助力各項重點部署落到實處，以實幹擔當及創新舉措切實履行海關職責，為澳門經濟適度多元發展及長遠可持續發展提供堅實支撐。
 
-警察總局局長梁文昌表示，全體警務人員將深入學習貫徹國家主席習近平系列重要講話精神和重要指示，並轉化為推動警務工作的務實行動，不斷深化區域警務執法協作，持續推進現代民防體系建設，深化警民聯動與科技賦能，有序推進智慧警務建設，強化公共安全治理與民生安全保障。
+---
+### 團體辦寵物慈善活動 籌款助動物絕育醫療
+
+*2026-12-22 20:05｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40b08bc3cfbc25efcbfed51e4c336ca7.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4955f394b6241e350f36711975df219a.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce6227bdd693fd8467b1a6b1ac786bb3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cb2a0bcbf65ff3bf856d4294ac2bbce.jpg&q=75"></div>
+
+(澳門電台消息) 有團體舉辦結合寵物經濟、環保創新及動物公益的慈善活動暨電商節嘉年華，並為救助流浪動物籌款，同場亦舉行創業決賽頒獎典禮。
+
+澳門國際科技產業發展協會會長李彩紅表示，今次電商節著重支持寵物經濟，以 AI影片等數碼手段配合電商推廣，有助本地青創品牌以較低成本面向大灣區市場。
+
+源自澳大孵化的環保貓砂品牌創始人譚佩詩稱，團隊以環保物料研發貓砂，並運用新媒體及電商工具讓產品接觸更多大灣區消費者。
+
+人人流浪狗澳門義工團主席陳燕清表示，期望藉活動推廣“領養代替購買”理念，籌得善款將全數用於動物絕育、購置狗糧及康寧中心醫療開支，部分款項亦會用於救助澳大校內流浪貓。 (陳嘉信 梁婉琦)
+
+
+---
+### 廈金大橋廈門段海上主線橋驗收具通車條件
+
+*2026-12-22 19:35｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F230c46cdf6a2640102d63558caa39a5e.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09acbae1b8040fbcb12764fd0337e54b.jpg&q=75"></div>
+
+(澳門電台消息) 廈金大橋廈門段項目海上主橋完成交工驗收，具備通車運營條件。項目通車後，廈門本島至翔安大嶝島通行時間將進一步縮短，通行至翔安國際機場效率亦大幅提升。
+
+央視報道，項目是集跨海橋樑、地下隧道和互通立交於一體的綜合性交通工程，主線長約 17.34公里，其中跨海段約 14.2公里，起點位於廈門思明區，終點接入廈門翔安國際機場，同步建設翔安支線，遠期規劃銜接金門。項目採用分階段建成及通車的方式，建設過程中克服複雜海域施工、高難度高精度吊裝和海洋生態保護等多重挑戰，經勘探和綜合評審後，海上主線橋通過交工驗收。 (潘幸暉 梁婉琦)
+
+
+---
+### 司打口研建地下車場 工程師指須做好防浸
+
+*2026-12-22 19:01｜澳廣視 TDM（澳門廣播電視）*
+
+特區政府正研究在司打口前地建設地下停車場。有市民認為，既可紓緩區內泊車位不足，亦有助帶動周邊營商環境。有工程師認為技術上具可行性，設計與施工須嚴格評估沉降、監測與保護措施，亦不能忽略高水位等惡劣天氣。
+
+特區政府正研究在司打口前地建設地下停車場，有市民認為，既可紓緩區內泊車位不足情況，亦有助盤活周邊營商環境。
+
+市民：“這條街怎樣泊車，只剩下下環街市那幾個車位，對面只有幾個車位，怎麼可以？（量要多少才足夠？）至少100個，這裡真的是‘死位’。”
+
+市民：“需要考慮如果真的有水災或是水浸風險的時候，有些相關的設備或建設需要事前做好，我想這個是大前提第一步。”
+
+有工程師指出，近年政府透過渠網及泵房等措施，已顯著減輕該區水浸問題，但區內樓宇較舊，在設計與施工須嚴格評估沉降、監測與保護措施，不能忽略高水位等惡劣天氣影響。建議在出入口設高約一米的斜路及加裝水閘等防浸設施。
+
+土木及結構工程師學會監事長蕭志泳：“前置式的勘察、檢測，相對這些數據出現了，才能評估地庫的深淺，這是第一，因為這區域來講，除了要考慮環境因素，地底是決定性因素。亦需要我們的風火水電，即俗稱叫風火水電去配合，我們抽水泵要有，萬一入水或少水，亦都要及時排走；消防方面、走火方面或疏散方面亦都要做足。”
+
+他又表示，雖然輕軌西線出口位置未定，但建議現階段先預留結構接駁口，以免日後再開展施工增加成本。
+
+
+---
+### 星艦第16次試飛成功回收助推器
+
+*2026-12-22 19:00｜澳廣視 TDM（澳門廣播電視）*
+
+美國太空探索技術公司SpaceX新一代重型運載火箭“星艦”，進行第十六次試飛，成功回收第一級助推器。飛船進入軌道後部署第三代“星鏈”衛星，預計周二返回地球，並首次嘗試在發射塔回收飛船。
+
+“星艦”當地周一下午在美國得州南部星際基地點火升空，展開第十六次無人試飛任務。升空後不足三分鐘，第一級超重型助推器與第二級飛船成功分離，助推器隨即調轉方向折返發射場，並重新啟動引擎減速，以垂直姿態緩緩下降，由發射塔一對形似“筷子”的巨型機械臂穩穩夾住，成功回收。
+
+另一方面，“星艦”飛船在升空後不足三十分鐘進入軌道，並在飛行期間透過專門設計的釋放裝置部署第三代“星鏈”衛星。按照計劃，飛船將展開約22小時環繞地球多圈的飛行任務，並於周二重返大氣層，嘗試以回收助推器的同樣方式，由發射塔的機械臂回收。
+
+若任務成功，將是全球首次完整回收軌道級運載火箭的兩級箭體，為公司創辦人馬斯克實現火箭完全重複使用及降低太空發射成本的目標，邁出關鍵一步。
 
 
 ---
@@ -128,7 +234,7 @@
 
 *2026-12-22 18:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eef1d3e19ecbd1ad089552d59fb72309.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feef1d3e19ecbd1ad089552d59fb72309.jpg&q=75"></div>
 
 (澳門電台消息) 日本政府表示，鑒於福島第一核電站核殘渣取出工作進度滯後，計劃最遲明年 (2027年) 夏天前後修訂相關核電站的報廢計劃。 按現行計劃，日本政府和東京電力公司定於 2051年完成核電站報廢作業，取出反應堆內的核殘渣被視為最大挑戰。東電 2024年起試取 2號機組反應堆內核殘渣，2次試取的殘渣合共僅約 0.9克，至於 1號和 3號機組反應堆取出工作仍處於準備階段。而日本政府和東電至今仍未確定核殘渣和核電站報廢廠址處置方案。 受 2011年“3·11”東日本大地震和海嘯雙重影響，福島第一核電站 1至 3號機組堆芯熔毀，形成約 880噸具有強放射性的殘渣。 (梁婉琦 潘幸暉)
 
@@ -138,9 +244,9 @@
 
 *2026-12-22 18:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3c5104cff59d8e57a96a42b81952c50a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3c5104cff59d8e57a96a42b81952c50a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7c95e11c1aa0f67c8c9d608a6b1d1db1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7c95e11c1aa0f67c8c9d608a6b1d1db1.jpg&q=75"></div>
 
 (澳門電台消息) 有旅客涉嫌攜帶含依托咪酯電子煙油赴內地，在拱北口岸被截獲。
 
@@ -164,7 +270,7 @@
 
 *2026-12-22 17:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/55832b07056eea2b529ea85bf89560b8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F55832b07056eea2b529ea85bf89560b8.jpg&q=75"></div>
 
 (澳門電台消息) 歐盟在世貿組織爭端解決機制項下，就中國對歐盟乳製品反補貼措施向中方提起磋商請求。在北京，商務部表示，中方已收到歐方磋商請求，指這次反補貼措施是應中國國內產業申請發起，調查機關依照法定程序開展調查，相關裁定基於調查中收集的事實和證據，符合世貿規則。
 
@@ -178,7 +284,7 @@
 
 *2026-12-22 17:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0f804748885dce3b37b532279767033b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0f804748885dce3b37b532279767033b.jpg&q=75"></div>
 
 (澳門電台消息) 今日 (22日) 冬至，治安警公布，截至下午 5時，各口岸錄得 35.8萬人次出入境，當中入境近 20.3萬人次，出境 15.5萬人次。
 
@@ -186,11 +292,23 @@
 
 
 ---
+### 葡萄牙女籃聯賽：馬德拉 98-73 體育聯盟
+
+*2026-12-22 17:00｜澳廣視 TDM（澳門廣播電視）*
+
+葡萄牙女子甲組籃球聯賽，馬德拉主場98比73大勝體育聯盟，取得三連勝，排聯賽榜首位。
+
+常規賽第十三輪，紅衫的馬德拉主場迎戰體育聯盟，早段體育聯盟反客為主，賽成18平後打出一段7比0攻勢，首節領先27比24，在外線起手射入的艾美達今場貢獻13分，是陣中四位得分上雙球員之一。葡萄牙女子甲組籃球聯賽共有十二支球隊角逐，常規賽打雙循環，前八名可進入季後賽爭冠軍，而最後兩名則要降班。主場的馬德拉在第二節打出士氣，頻頻命中三分球，單節贏對手16分，搶回主導權，伊雲奴域今場射入六個三分球，交出22分，帶領馬德拉半場領先56比43。
+
+聯賽過去三個球季都是由賓菲加奪得冠軍，今季馬德拉表現出色，賽前錄得11勝1負，有望挑戰賓菲加霸主地位，換邊後火力不減，將分差擴大至20分以上，加拿大外援韋妮特是獲勝功臣之一，斬獲全場最高31分，最終協助馬德拉主場大勝98比73，取得三連勝，暫時比賓菲加多打一場，排聯賽榜首位，四連敗的體育聯盟位列第六。
+
+
+---
 ### 普京: 加強與獨聯體合作為俄外交優先方向
 
 *2026-12-22 16:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9996a82948ba2848fd209c0f869cfae3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9996a82948ba2848fd209c0f869cfae3.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京在獨聯體國家領導人非正式會晤中稱，今年 (2026年) 俄方與獨聯體其他國家的貿易額逾 1,200億美元，雙方往來結算中使用本國貨幣比例逾 9成，保護經濟免受外部壓力和全球市場影響。他指出，進一步發展與獨聯體其他國家合作是俄外交優先方向，呼籲消除貿易壁壘，簡化海關手續以推動貿易增長。
 
@@ -214,13 +332,13 @@
 
 *2026-12-22 16:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/006ecbd20f2ea0638c0eec9baf35e4b4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F006ecbd20f2ea0638c0eec9baf35e4b4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f15883e25e72c9135d7fdf1a0c74ff0c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff15883e25e72c9135d7fdf1a0c74ff0c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c2715beffc41a8025eda9e73bcf96bd6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc2715beffc41a8025eda9e73bcf96bd6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a60676d2249247aa44c34a9a53f97a91.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa60676d2249247aa44c34a9a53f97a91.jpg&q=75"></div>
 
 (澳門電台消息) 政府研究在司打口前地興建地下停車場。多名受訪市民表示認同，又期待增加泊車位，相信有助聚集人流帶旺周邊商圈。
 
@@ -234,7 +352,7 @@
 
 *2026-12-22 16:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5505cfcecf808e63c6c5400dcbe06402.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5505cfcecf808e63c6c5400dcbe06402.jpg&q=75"></div>
 
 (澳門電台消息) 美國太空探索技術公司 (SpaceX) 重型運載火箭“星艦”在美國時間週一 (21日) 實施第 16次試飛，其中“超重型”助推器首次實現由發射塔機械臂捕獲回收，太空船隨後進入預定軌道，並成功部署 24顆“星鏈”V3衛星。
 
@@ -258,7 +376,7 @@
 
 *2026-12-22 15:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2faef521f6b3333c1ef2d63bbc5c1d4b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2faef521f6b3333c1ef2d63bbc5c1d4b.jpg&q=75"></div>
 
 (澳門電台消息) 在北京，商務部指，美國國會通過晶片出口管制法案是泛化“國家安全”，法案將商業晶片、通用算力和人工智能正常研發等隨意貼上“國家安全”標籤，強行將美國內法凌駕於國際經貿規則之上，嚴重損害他國主權，做法無視國際規則、性質惡劣，又指法案違背市場規律，嚴重衝擊全球產供鏈穩定，相關單邊管制措施強行切割產供鏈，直接導致全球產能錯配。
 
@@ -270,27 +388,27 @@
 
 *2026-12-22 15:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dee3e960b45d3e3b3fa4bce979c457a8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdee3e960b45d3e3b3fa4bce979c457a8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/776a38f91d0884ba3d10c1d6bad32956.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F776a38f91d0884ba3d10c1d6bad32956.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/343372f20d8b1974a3dc0f2312398618.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F343372f20d8b1974a3dc0f2312398618.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f7eae5506430aca67bd7e668ea10bc26.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff7eae5506430aca67bd7e668ea10bc26.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ee88cdbc620babd74bf1f32c3196f3be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fee88cdbc620babd74bf1f32c3196f3be.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f5eb5e9dfccc2f8318e4c867a34c9b11.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5eb5e9dfccc2f8318e4c867a34c9b11.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f570b26528fdbdc813036dccd264774c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff570b26528fdbdc813036dccd264774c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/67085b1baefdb2ee7f7afc9aaf3b4776.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F67085b1baefdb2ee7f7afc9aaf3b4776.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e1ce0d7d55f2365e8a4dd40f76b73632.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe1ce0d7d55f2365e8a4dd40f76b73632.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a16d35aab6ae5a134ada76c0a58979fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa16d35aab6ae5a134ada76c0a58979fb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/50b128abd6922baffd629a370f2affb7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F50b128abd6922baffd629a370f2affb7.jpg&q=75"></div>
 
 (澳門電台消息) 聖誕節將至，本澳各區舉辦相關節慶活動，其中在塔石廣場的聖誕市集，吸引不少一家大小到場感受節日氣氛。
 
@@ -336,7 +454,7 @@
 
 *2026-12-22 14:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/49be79124884588988ecfcbd5943e0d2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F49be79124884588988ecfcbd5943e0d2.jpg&q=75"></div>
 
 (澳門電台消息) 中共中央政治局常務委員會召開會議，研究部署甘肅會寧抗震救災工作。中共中央總書記習近平主持會議並發表重要講話。
 
@@ -352,7 +470,7 @@
 
 *2026-12-22 14:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/16c23fc2e84774d9cf893d4739fac318.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F16c23fc2e84774d9cf893d4739fac318.jpg&q=75"></div>
 
 (澳門電台消息) 黎巴嫩總理薩拉姆表示，貝魯特港口爆炸案的追責不應有例外，政府不會為任何官員提供保護。
 
@@ -368,11 +486,11 @@
 
 *2026-12-22 14:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/98e47dd46ad35139ba305f3d1fa7f3ed.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F98e47dd46ad35139ba305f3d1fa7f3ed.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c733a8fbe1ba27e32e85f960798be190.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc733a8fbe1ba27e32e85f960798be190.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c7ee73f0983b74408e46c382fabedd26.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc7ee73f0983b74408e46c382fabedd26.jpg&q=75"></div>
 
 (澳門電台消息) 英超，十人應戰的阿士東維拉靠愛德華梅開二度，作客 2:0戰勝車路士，連續 12場不敗，賽後 16戰有 25分升上積分榜第七；車路士少 2分跌至第十。
 
@@ -464,43 +582,27 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 13:30｜澳廣視 TDM（澳門廣播電視）*
 
-臨近聖誕新年假期，本澳街頭節日氣氛漸濃，吸引旅客專程來旅遊。有旅客稱通關大致順暢，有商戶期望透過優惠活動吸客。
+臨近聖誕新年假期，本澳街頭節日氣氛漸濃。截至下午5時，本澳各口岸錄得近36萬人次出入境，其中入境旅客有67,000人次。有旅客稱通關大致順暢，有商戶期望透過優惠活動吸客。
 
 聖誕將至，市面瀰漫著節日氣氛，不少地方設有聖誕燈飾，亦有旅客專程來澳感受聖誕氣氛。在關閘口岸，有旅客表示雖然人流較多，但通關過程順暢。
 
 廣州旅客歐陽小姐：“很方便，然後是全自助的，特別方便。（用了多長時間？）感覺沒有多長時間，通關感覺一兩分鐘可以了，就是中間走得有一點長而已。”
 
-珠海旅客彭小姐：“沒想到工作日也這麼多人。（用時多長？）但是也很快，十分鐘左右就可以了。”
+珠海旅客彭小姐：“沒想到工作日也這麼多人，（用時多長？）但是也很快，十分鐘左右就可以了。”
 
 在議事亭前地，色彩繽紛的大型聖誕樹成為旅客不可錯過的打卡點之一，不少商戶都在店舖外加入聖誕元素。
 
-廣州旅客沈小姐：“一些裝飾還有一些購物活動等比較豐富，挺好的，獨有一番風味。因為這裡也是比較西式的建築，但是同時也有一些中國特色，中西交融，可能在其他地方比較難看到。”
+廣州旅客沈小姐：“一些裝飾，還有一些購物活動等，比較豐富，挺好的，獨有一番風味，因為這裡也是比較西式的建築，但是同時也有一些中國特色，中西交融，可能在其他地方比較難看到。”
 
 新加坡旅客唐小姐：“也不錯，好多設計燈飾，好特別，與香港不同，好漂亮，地上也都特別漂亮。（建築呢？）建築很復古。”
 
-有商戶表示，臨近節日近日人流有所增加，期望透過優惠吸客。
+有商戶表示臨近節日，近日人流有所增加，期望透過優惠吸客。
 
-食肆負責人梁小姐：“政府如果像去年一樣有些活動，經過這邊也會吸引多些遊客進來吃東西。”
+食肆負責人梁小姐：“政府如果像去年一樣，有些活動，經過這邊也會吸引多些遊客進來吃東西。”
 
 食肆負責人呂小姐：“我們都有做活動，不過也等老闆他們那邊安排下來。（有計劃中？）對的，買麵也有做優惠。”
 
 她又期望新年期間推出優惠，進一步吸客。
-
-
----
-### 美眾議院通過收緊晶片出口管制法案
-
-*2026-12-22 13:21｜澳廣視 TDM（澳門廣播電視）*
-
-繼美國參議院後，眾議院表決通過收緊管制晶片出口法案，將送給總統特朗普簽署生效。白宮未回應特朗普會否簽署。
-
-眾議院當地周一以331票贊成、0票反對通過法案。
-
-法案規定出口晶片要安裝定位追蹤功能，以防不當轉運，並要求美國盟友進一步限制向中國出售晶片製造設備。
-
-歐盟對此表示遺憾，認為法案違背歐美作為貿易安全緊密夥伴的原則，強調歐盟目前的出口管制架構有效，讓各成員國可自主決定。
-
-中方早前表明會採取堅決措施，維護自身主權。
 
 
 ---
@@ -522,23 +624,23 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 12:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57933f391d4d9762043e8ab2c64cb4fe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57933f391d4d9762043e8ab2c64cb4fe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e7b0aab4bb2841969c7cf93eaf7314f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e7b0aab4bb2841969c7cf93eaf7314f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d0b0fed33b675e3282c8ebbd79f8854.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d0b0fed33b675e3282c8ebbd79f8854.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/266dc31509f511b79eb869a608a24bd1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F266dc31509f511b79eb869a608a24bd1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6de9ab016b9ebffa0d1bd5ba39636d84.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6de9ab016b9ebffa0d1bd5ba39636d84.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3ca726b1e392216c997490710c1cfa2b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ca726b1e392216c997490710c1cfa2b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/744a31e7e2e5789eee0ae0e3e45e8052.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F744a31e7e2e5789eee0ae0e3e45e8052.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/61e2ee131cc73247fe9154352525a05a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F61e2ee131cc73247fe9154352525a05a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/10aac6dc82f1b2f2273167926a8c201a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10aac6dc82f1b2f2273167926a8c201a.jpg&q=75"></div>
 
 (澳門電台消息) 臨近聖誕，本澳市面節日氣氛濃厚，不少旅客趁冬至來澳，感受聖誕氣氛。
 
@@ -572,7 +674,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 11:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6c1ef17b0647e08f64cd32dd45f7ce2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6c1ef17b0647e08f64cd32dd45f7ce2.jpg&q=75"></div>
 
 (澳門電台消息) 美國傳媒引述官員報道，美軍在伊拉克南部城市納西里耶的高速公路，打擊伊朗支持的民兵武裝人員。伊拉克政府稱，當地有民用車輛遇襲，伊朗則表示，事件中 3名伊朗公民死亡。
 
@@ -586,9 +688,9 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 11:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a33e64fb155656328bea95c50e68d8a0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa33e64fb155656328bea95c50e68d8a0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6b4dea68e691e928dd3de2b9ac13591b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6b4dea68e691e928dd3de2b9ac13591b.jpg&q=75"></div>
 
 (澳門電台消息) 朝鮮勞動黨第九屆三中全會閉幕，領袖金正恩發表講話，指出朝鮮的軍事和外交政策沒變，將貫徹落實向上向善的核武力強化路線。
 
@@ -602,7 +704,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 11:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5f6d1193c042d06f5df8dbf9209c9a53.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5f6d1193c042d06f5df8dbf9209c9a53.jpg&q=75"></div>
 
 (澳門電台消息) 伊朗傳媒報道，伊朗革命衛隊當地週二 (22日) 向科威特境內的美軍薩利姆空軍基地“愛國者”導彈防禦系統發動導彈打擊，以回應美方對伊朗領空的侵犯及對伊朗賈斯克地區陣地的“失敗侵略”。
 
@@ -628,7 +730,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 11:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5d6db84cd5ce37b9a5f148ee885befd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5d6db84cd5ce37b9a5f148ee885befd.jpg&q=75"></div>
 
 (澳門電台消息) 今日 (22日) 冬至，治安警公布，截至上午11時，各口岸錄得 15.2萬人次出入境，當中入境 9.7萬人次，出境近 5.5萬人次。
 
@@ -640,11 +742,11 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 10:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c965718cab5b50acd8265b55c4c7f282.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc965718cab5b50acd8265b55c4c7f282.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b04a7a747350f4e78ae073509ae8d4fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb04a7a747350f4e78ae073509ae8d4fb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78068b0bbead45b25dff2d9c1814a7b2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78068b0bbead45b25dff2d9c1814a7b2.jpg&q=75"></div>
 
 (澳門電台消息) 平安通呼援服務中心將於下週一 (28日)起，分階段推展“家居無線平安通”及“家居防火設備”試行計劃，收集用家回饋，持續完善支援機制。
 
@@ -658,7 +760,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 10:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1f08ee6988b97c472553e5865c916e5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1f08ee6988b97c472553e5865c916e5.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯對外情報局局長納雷什金稱，英國和法國正準備邁向對俄戰爭。
 
@@ -674,7 +776,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 09:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38539200e511f89371fdc613a16a79f6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38539200e511f89371fdc613a16a79f6.jpg&q=75"></div>
 
 (澳門電台消息) 澳門海關表示，國家主席習近平日前在北京聽取澳門特區行政長官岑浩輝的述職報告，充分肯定行政長官岑浩輝及特區政府一年來的工作，並強調特區政府要全面準確貫徹“一國兩制”方針，堅定維護國家的主權、安全及發展利益，堅持和完善行政主導，堅持“愛國者治澳”原則。行政長官岑浩輝表示，將帶領特區政府深入貫徹習主席重要講話精神，全面推動澳門“三五”規劃對接國家“十五五”規劃，紮實推進經濟適度多元的發展，加快橫琴合作區第二階段的建設，深入推進公共行政改革，發揮澳門內聯外通的優勢，更好融入和服務國家發展大局。
 
@@ -688,7 +790,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 09:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bc9d55593cc3ca1569740b4f3f2d77b3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbc9d55593cc3ca1569740b4f3f2d77b3.jpg&q=75"></div>
 
 (澳門電台消息) 警察總局表示，國家主席習近平 21日下午在中南海瀛臺，會見赴京述職的行政長官岑浩輝，聽取對澳門當前形勢和特區政府工作情況的匯報，並對行政長官和特區政府的各項工作給予充分肯定。 習近平主席指出，特區政府要堅持 “愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新貢獻。
 
@@ -704,7 +806,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 09:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/966d94c00faf61c60650efc2dfbeff4e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F966d94c00faf61c60650efc2dfbeff4e.jpg&q=75"></div>
 
 (澳門電台消息) 審計長辦公室表示，國家主席習近平12月21日聽取了澳門特區行政長官岑浩輝的述職報告，對行政長官和特區政府的工作予以充分肯定，並指示要更好統籌發展和安全，保持澳門長期繁榮穩定，為中國式現代化全面推進中華民族偉大復興作出新的貢獻。審計長歐陽瑜表示，將帶領團隊認真學習並落實習主席給予的重要指示，同時貫徹行政長官“奮發同行 持正革新”的核心施政理念，嚴格依照特區“三五”規劃部署，為特區高質量發展提供有力支撐，為更好融入和服務國家發展大局貢獻審計力量。
 
@@ -718,7 +820,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 09:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/521996aeacad7d6e479e15150805b3c3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F521996aeacad7d6e479e15150805b3c3.jpg&q=75"></div>
 
 (澳門電台消息) 廉政專員辦公室表示，國家主席習近平日前會見赴京述職的行政長官岑浩輝，表示中央充分肯定岑浩輝和特區政府過去一年的工作，並強調要堅持”愛國者治澳”原則，更好統籌發展與安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，並深入推進橫琴粵澳深度合作區建設。廉政專員歐陽湘認為，習主席的講話是對澳門特區未來發展提出重要要求，充分體現中央的期許與重視。
 
@@ -736,7 +838,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 09:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/938528f7cd25e1803969c73e4c29a89e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F938528f7cd25e1803969c73e4c29a89e.jpg&q=75"></div>
 
 (澳門電台消息) 檢察長辦公室表示，2026年12月21日，行政長官岑浩輝於北京向國家主席習近平述職，匯報澳門特區當前形勢和特區政府工作情況。習主席表示中央對行政長官及特區政府的工作是充分肯定的，並指出特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新貢獻。
 
@@ -754,7 +856,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 08:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cac0abe776548297163d9d0ebb3dc54a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcac0abe776548297163d9d0ebb3dc54a.jpg&q=75"></div>
 
 (澳門電台消息) 聯合國副秘書長波拉德獲推薦出任代理秘書長，將成為首位領導聯合國的女性，任期由明年 (2027年) 1月至 2月底。
 
@@ -768,7 +870,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 07:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a065f02fdb5c402f7830dc6662af1709.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa065f02fdb5c402f7830dc6662af1709.jpg&q=75"></div>
 
 (澳門電台消息) 黃色低溫提示仍然生效。氣象局表示，今日 (22日) 冬至天氣仍然寒冷，呼籲市民適當添衣，注意保暖。
 
@@ -782,7 +884,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 07:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9d3df3841add514924227be483256aa3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9d3df3841add514924227be483256aa3.jpg&q=75"></div>
 
 (澳門電台消息) 格陵蘭自治政府總理尼爾森表示，曾憂慮有意接管格陵蘭的美國，會以綁架委內瑞拉時任總統馬杜羅的方式對付自己，政府一度制定應對預案。
 
@@ -796,7 +898,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 07:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2a726d9bf278486efbb517051eda664.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2a726d9bf278486efbb517051eda664.jpg&q=75"></div>
 
 (澳門電台消息) 國務院副總理何立峰會見訪華的日本關西經濟界代表團。他表示，加強經貿合作符合中日兩國共同利益，但需良好政治基礎，希望日本關西經濟界繼續發揚以民促官、以經促政傳統，推動日方遵守正確立場，為中日經貿合作創造良好條件。
 
@@ -810,11 +912,11 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 06:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/00f42b9e7c4a34cb996456d47bddb02d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00f42b9e7c4a34cb996456d47bddb02d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bff5fd80d16d683406407a71883004c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bff5fd80d16d683406407a71883004c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6b8183c2553476d94f9269998df4b33d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6b8183c2553476d94f9269998df4b33d.jpg&q=75"></div>
 
 (澳門電台消息) 10人涉嫌不法販運在關閘口岸被截，海關檢獲共 354件舊電子產品，市值約 23萬元。
 
@@ -826,7 +928,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-22 00:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac93e6ba9f202be5280c4c7108f138aa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac93e6ba9f202be5280c4c7108f138aa.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，澳門特區成立紀念日的補假 (21日) 全日，本澳各口岸共錄得逾 60.8萬人次出入境，當中 30.5萬人次入境，30.2萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
 
@@ -838,7 +940,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 23:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bd85adf2ab14efff86ddd9eca4d6f70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bd85adf2ab14efff86ddd9eca4d6f70.jpg&q=75"></div>
 
 (澳門電台消息) 馬場東大馬路灣景園第一座有簷篷起火，消防已開喉將火救熄，沒有人受傷及疏散。
 
@@ -904,7 +1006,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 23:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d141da1423d2b49942c262c4837b7d06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd141da1423d2b49942c262c4837b7d06.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局接獲內地通報 1例曾訪澳的登革熱確診病例，近日將在路氹新濠天地附近一帶風險區域採取滅蚊措施，風險區域 100米半徑範圍列為滅蚊工作區域，提醒居民注意有關安排。 (譚偉浩 梁婉琦)
 
@@ -964,7 +1066,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 23:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38a6e69548d6544d1aff3c3651020182.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38a6e69548d6544d1aff3c3651020182.jpg&q=75"></div>
 
 (澳門電台消息) 運輸工務司司長辦公室表示，國家主席習近平在北京會見行政長官岑浩輝時強調，特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，並深入推進橫琴粵澳深度合作區建設，為中國式現代化全面推進中華民族偉大復興作出新的貢獻。
 
@@ -982,7 +1084,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 23:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e993a1b64bcfc1c919f5776ae988f812.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe993a1b64bcfc1c919f5776ae988f812.jpg&q=75"></div>
 
 (澳門電台消息) 社會文化司司長辦公室表示，習近平主席對行政長官和特區政府的工作表示充分肯定，並對澳門特區的發展作出重要指示，令社文範疇全體同事備受鼓舞、倍感振奮。習主席的重要指示內涵豐富、高屋建瓴，具有極強的戰略性、指導性和實踐性，爲做好下一階段的各項工作指明了方向。社文範疇將始終以習主席的指示精神爲行動指南，在行政長官的堅強領導下，堅持“愛國者治澳”原則，以“三五”規劃為引領，更好統籌發展和安全，聚焦提升居民幸福感與獲得感，持續深化各領域改革創新，進一步釋放澳琴融合發展紅利，做實做細各項施政工作，保持澳門長期繁榮穩定。
 
@@ -1000,7 +1102,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 23:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/465e92a6925349915c2be208f8d03303.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F465e92a6925349915c2be208f8d03303.jpg&q=75"></div>
 
 (澳門電台消息) 保安司司長辦公室表示，行政長官岑浩輝今（21）日在北京向國家主席習近平述職。保安司司長陳子勁表示，習主席充分肯定行政長官和特區政府過去一年的工作，並就堅持“愛國者治澳”原則及澳門未來發展作出重要指示、寄予殷切期望，彰顯中央對澳門的高度信任與深切關懷，令保安範疇全體人員深受鼓舞。保安範疇必定把講話精神轉化為履職動力，持續護航“一國兩制”實踐行穩致遠。
 
@@ -1018,7 +1120,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 23:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/21e0c6ba9106fa6ec617dfd244d54f8f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F21e0c6ba9106fa6ec617dfd244d54f8f.jpg&q=75"></div>
 
 (澳門電台消息) 經濟財政司司長辦公室表示，國家主席習近平今（21）日在北京聽取澳門特區行政長官岑浩輝述職報告，充分肯定行政長官和特區政府的工作，並對澳門未來發展作出重要指示。經濟財政司司長吳惠嫻表示，習主席的重要講話充分體現中央對澳門特區的高度重視和殷切期望，經財團隊深受鼓舞，將認真學習、堅決貫徹落實習主席重要指示精神，在行政長官領導下，以更強的責任擔當和務實舉措，推動各項施政工作取得實效。
 
@@ -1038,7 +1140,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 23:00｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/20f80bc7ffa61715d7fd5cf8ef3d69ce.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F20f80bc7ffa61715d7fd5cf8ef3d69ce.jpg&q=75"></div>
 
 (澳門電台消息) 行政法務司司長辦公室表示，國家主席習近平12月21日聽取了澳門特區行政長官岑浩輝對於澳門當前形勢和特區政府工作情況的述職匯報，充分肯定了行政長官和特區政府的工作，並指示要堅持“愛國者治澳”原則，更好統籌發展和安全，深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新的貢獻。
 
@@ -1058,7 +1160,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 22:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd390a278c1d57a1e52313941e0dc5d0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd390a278c1d57a1e52313941e0dc5d0.jpg&q=75"></div>
 
 (澳門電台消息) 終審法院院長辦公室表示，12月21日下午，國家主席習近平在中南海會見了赴京述職的澳門特別行政區行政長官岑浩輝，聽取澳門當前形勢和特區政府工作情況的匯報，並發表重要講話。
 
@@ -1338,7 +1440,7 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 
 *2026-12-21 19:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3f0ea7c0e7a1ba0998751c6e8e9fb32.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3f0ea7c0e7a1ba0998751c6e8e9fb32.jpg&q=75"></div>
 
 (澳門電台消息) 拱北海關表示，澳門回歸祖國 27年來，內地對澳門進出口總值累計 5,295.3億元人民幣，年度貿易規模由 1999年的 60.8億元人民幣增長至2025年的 290億元人民幣，年均增速 6.2%。
 
@@ -1531,107 +1633,3 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 (澳門電台消息) 日本大幅增加未來 5年防衛預算。在北京，外交部稱，日本防衛費已連續 14年增長，日本政府修訂“安保三文件”，進一步將防衛費增幅提至戰後最高水平。日本不斷強化進攻性軍事力量，嚴重背離日方承諾的“專守防衛”原則，嚴重違背日方應遵守的國際義務，嚴重挑戰戰後國際秩序，威脅地區和平穩定。中方注意到此舉已引發日本國內的廣泛擔憂和周邊鄰國的強烈警惕。
 
 發言人郭嘉昆又稱，日本現政權在“強軍擴武”的道路上越走越遠，國際社會更應高度警惕，共同遏制日本“再軍事化”。(梁婉琦 鄭婉英)
-
-
----
-### 韓國防部: 近期韓美磋商未討論駐軍撤減
-
-*2026-12-21 16:09｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff568dc9eec7ca2032af1083a4f1343cf.jpg&q=75"></div>
-
-(澳門電台消息) 韓國國防部表示，在近期韓國與美國防務部門舉行的定期和非定期磋商中，包括上週舉行的韓美防長會談，均沒有討論駐韓美軍縮減或撤軍的問題。
-
-發言人鄭繽娜稱，韓美正就收回戰時作戰指揮權的具體年份緊密溝通，將在韓美安保會議前持續協商，爭取積極成果，而駐韓美軍和韓軍長期以來保持堅固聯合防衛態勢，為朝鮮半島及地區和平與穩定作出貢獻。
-
-美國總統特朗普上週五 (18日) 在美國會見韓國總統李在明時表示，雙方正就駐韓美軍問題討論，期望達成讓美軍繼續駐韓，同時令各方滿意的協議，若未能就貿易和軍費開支達成協議，美國將被迫從韓國撤軍。 (潘幸暉 梁婉琦)
-
-
----
-### 菲總統提名參議員索托出任副總統
-
-*2026-12-21 15:27｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2541337f312c09129ab42b15eb9738c.jpg&q=75"></div>
-
-(澳門電台消息) 菲律賓總統小馬可斯提名參議員索托擔任副總統，接替被彈劾罷免的莎拉，但須經過國會表決通過確認，才能就職。
-
-索托曾是電視節目主持人和演員，1988年當選首都圈奎松市副市長，踏入政壇，隨後當選為參議院議員，並連任 5屆。他於 2022年角逐副總統職位，最終不敵莎拉。 (鄭婉英 梁婉琦)
-
-
----
-### 旅客攜2.85公斤瀕危魚翅赴內地被截
-
-*2026-12-21 15:05｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb41127bb8f68b3b8634d6f541a0b342d.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffd6ba24564c5c429e7b9fb38b57e969e.jpg&q=75"></div>
-
-(澳門電台消息) 有旅客涉嫌攜帶 2.85公斤瀕危魚翅入境內地，經橫琴口岸過關時被截獲。
-
-事發在上月(11月)，橫琴海關關員發現涉事旅客行李物品機檢圖像異常，經查驗查獲一批疑似瀕危魚翅。經拱北海關技術中心鑒定為低鰭真鯊魚鰭，屬瀕危野生動植物種。(陳彩新 李芬艷)
-
-
----
-### 大馬國陣宣布退出團結政府
-
-*2026-12-21 14:48｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72b45bb700b30a516d7a1339f7e2dbeb.jpg&q=75"></div>
-
-(澳門電台消息) 馬來西亞團結政府成員之一的國民陣線宣布，不再支持現任團結政府，所有來自國陣的部長及副部長決定辭職。團結政府暫未回應。
-
-引起今次事件的導火線，是總理安華早前單方面撤換國陣兼巫統市席的副總理阿末扎希。阿末扎希週一 (21日) 發聲明稱，巫統 1名高層領導人日前接到安華的電話，指出向國家元首建議任命對方為新副總理。阿末扎希批評安華的做法極不負責，明顯違反團結政府組建時達成的協議。
-
-新華社報道，團結政府於 2022年 11月組建，由安華領導的希望聯盟與國陣及沙撈越政黨聯盟等共同組成。有分析指出，國陣撤回支持後，團結政府將失去國會下議院 3分 2多數優勢，不過若其他政治力量繼續支持安華，仍能掌握簡單多數優勢。 (歐婉姍 鄭婉英)
-
-
----
-### 再多23校8托所門口禁煙 意見冀擴校外禁煙範圍
-
-*2026-12-21 14:03｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc9aa1590c3984a069628a42342d309c4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42436e21414e279122f9815148facaa6.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5dc7191e89e275d2dbaea1ec65272144.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9738a28446d059a49ee52b282429b4ab.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd1964b108e99c9f56c4624328e474b14.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ddff63903efa31aa6a8b80db1cb0121.jpg&q=75"></div>
-
-(澳門電台消息) 再多 23間學校及 8間托兒所的門口設為禁煙地點，相關機構門口外兩側地面上劃定白色界線和禁止吸煙圖示，違例吸煙罰款 1,500元。
-
-受訪的學生及市民都贊同措施。有納入新一輪禁煙措施的學校學生稱，平時在街上或等過馬路時，經常會聞到二手煙，相信現時在學校門口設禁煙區，可減少上學途中吸入二手煙的情況；市民余先生認為有關措施能明確規範吸煙範圍，但煙霧會隨風飄散，建議可適當擴大校外禁煙範圍，希望政府循序漸進逐步收緊有關規定；市民梁女士表示，家中亦有孫兒在學，在校外設禁煙範圍有助保障學童健康，認為現階段可以讓大眾逐步適應。
-
-現時全澳累計 117間學校及托兒所的門口設為禁煙地點。衛生局稱，將有序推進禁煙措施至全澳其他學校及托兒所門口。(蔡宛凌 黃翠婷)
-
-
----
-### 英超曼聯2:3不敵阿仙奴跌至榜尾
-
-*2026-12-21 13:55｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd73d082426f42ff0af6661aa911c498.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ef26d4b364650ff8e105c468e6d5b41.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F455f10dbff874c7b66fd5a4a6842724b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F134f4039c7229efa84288259e05cad0b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdb7a4fcccc659915fc0e62442f51f3a4.jpg&q=75"></div>
-
-(澳門電台消息) 英超，阿仙奴主場 3:2險勝曼聯，賽後 16戰有 37分繼續位列榜首；曼聯以 11分墊底，面臨降班風險，主帥樸治天奴稱有信心成功護級。
-
-其餘賽事，白禮頓靠高美斯梅開二度，主場 4:0大勝葉士域治，積 30分升上第三；葉士域治賽後解僱主帥加利奧尼爾。新特蘭主場迫和水晶宮 2:2；諾定咸森林主場 2:1戰勝愛華頓。
-
-西甲，皇家馬德里作客 3球淨勝拉科魯尼亞，賽後 18戰積 43分居次席，與榜首巴塞隆拿分差縮窄至 8分。
-
-德甲，費雷堡主場 2:1險勝十人應戰的史特加，2球均由日本球員攻入，後藤啟介補時頭槌絕殺。費雷堡賽後以 30分升上次席。
-
-蘇格蘭桌球公開賽，世界排名第一的吳宜澤以局數 9:3戰勝周躍龍，首度奪得這項賽事冠軍。 (何嘉敏 黃偉昌)

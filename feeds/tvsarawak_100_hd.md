@@ -2,7 +2,7 @@
 
 *2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-REBAO-TVS-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-REBAO-TVS-01.jpg&q=75"></div>
 
 （古晋22日讯） 南砂六桂堂宗亲会日前在石角德莎威拉博爱关怀中心召开会员大会，创会会长方文祥太平局绅获会员一致推选为新届理事会会长，拿督龚财兴则出任署理会长。
 
@@ -30,7 +30,7 @@
 
 *2026-12-22 09:30｜更新：2026-12-22 09:36｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-22-172904.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-22-172904.jpg&q=75"></div>
 
 （古晋22日讯） 耗资8796万令吉的实旦宾徙置区防洪计划首阶段工程，预计将有助于缓解当地长期面对的闪电水患问题，改善居民的生活环境。
 
@@ -52,7 +52,7 @@
 
 （石隆门22日讯）石隆门溪流戏水酿悲剧 大学生遇溺4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T150942.159.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T150942.159.jpg&q=75"></div>
 
 （石隆门22日讯）4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
 
@@ -74,7 +74,7 @@
 
 *2026-12-22 09:18｜更新：2026-12-22 09:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/04/PIXX-20250404-ENVATO-SCAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F04%2FPIXX-20250404-ENVATO-SCAM.jpg&q=75"></div>
 
 （石隆门22日讯） 一名18岁男学生误信通讯应用程式Telegram上的虚假国家信托基金（ASNB）投资广告，结果被骗走4000令吉。
 
@@ -116,71 +116,7 @@
 
 叶耀星也感谢砂政府通过乡区转型计划持续提供支持，以及古晋南市市政局负责落实有关工程。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-4.32.47-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>叶耀星（右三）见证市长黄鸿圣移交工程委任状给负责古晋甘榜实旦宾峇鲁伊班民众会堂的承包商。</em></p>
-
-
----
-### Pendirian GPS berhubung politik Persekutuan diumum tidak lama lagi
-
-*2026-12-21 12:18｜Nur Suhaida Muliyono*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T201557.083.png?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 21 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg dijangka mengeluarkan kenyataan rasmi bagi pihak Gabungan Parti Sarawak (GPS) dalam masa terdekat berhubung perkembangan politik semasa di peringkat Persekutuan.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, kenyataan itu penting bagi memastikan pendirian rasmi GPS disampaikan secara jelas dan menyeluruh, sekali gus mengelakkan sebarang kekeliruan.
-
-Menurutnya, beliau yakin Abang Johari akan memberikan penjelasan berhubung perkembangan politik semasa termasuk keputusan Barisan Nasional (BN) menarik balik sokongan terhadap kerajaan Persekutuan.
-
-“Saya yakin Premier Sarawak akan membuat kenyataan terbuka dalam masa terdekat bagi pihak keseluruhan GPS.
-
-“Lebih baik kita mempunyai satu pendirian rasmi daripada masing-masing mengeluarkan kenyataan berbeza sehingga menimbulkan kekeliruan,” katanya.
-
-Beliau berkata demikian ketika ditemui selepas pelancaran pakaian bertemakan Krismas dan Tahun Baharu pada maskot kucing putih di Kuching, hari ini.
-
-Mengulas kemungkinan perkembangan politik itu membawa kepada Pilihan Raya Umum (PRU) lebih awal, Dr Sim menjelaskan, Sarawak perlu sentiasa bersedia kerana wilayah ini turut terlibat dalam proses pilihan raya mengikut tempoh perundangan.
-
-Katanya, berdasarkan tempoh penggal semasa, PRU berkemungkinan diadakan sekitar tempoh yang sama tahun depan, justeru persediaan perlu dilakukan tanpa mengira sama ada pilihan raya berlangsung lebih awal atau mengikut jadual.
-
-“Sama ada kita suka atau tidak, menjelang tempoh ini tahun depan, kita mungkin berdepan PRU. Jadi, sama ada pilihan raya diadakan lebih awal atau lewat, kita tetap perlu membuat persediaan,” ujarnya.
-
-Dalam perkembangan berkaitan, Dr Sim berpandangan perubahan landskap politik di peringkat Persekutuan tidak semestinya memberi kesan segera terhadap usaha Sarawak mendapatkan autonomi kesihatan.
-
-Jelasnya, proses itu memerlukan masa serta komitmen berterusan kerajaan Persekutuan, sama ada pentadbiran semasa mahupun kerajaan yang bakal dibentuk pada masa hadapan, bagi memastikan pelaksanaannya dapat dipercepatkan.
-
-Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh direalisasikan dalam tempoh singkat menerusi keputusan seorang menteri atau Perdana Menteri sahaja.-TVS
-
-
----
-### Kucing putih dengan hiasan Krismas cerminkan keharmonian masyarakat Sarawak
-
-*2026-12-21 12:21｜Nur Suhaida Muliyono*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T201919.125.png?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 21 Dis: Hiasan bertemakan Krismas dan Tahun Baharu pada maskot kucing putih bukan sekadar memeriahkan sambutan perayaan, malah mencerminkan keharmonian serta sikap saling menghormati dalam kalangan masyarakat berbilang kaum dan agama di Sarawak.
-
-Timbalan Premier Sarawak, Datuk Amar Dr Sim Kui Hian berkata, semangat kebersamaan itu jelas terpancar apabila masyarakat daripada pelbagai latar belakang turut bersama-sama menikmati suasana perayaan tanpa mengira perbezaan agama dan kepercayaan.
-
-Menurutnya, sikap saling menghormati merupakan antara nilai penting yang membentuk identiti masyarakat Sarawak, selain menjadi asas kepada usaha mengekalkan perpaduan dan keharmonian wilayah ini.
-
-Beliau turut berkongsi pengalamannya melihat keluarga beragama Islam mengabadikan gambar bersama hiasan pokok Krismas di kawasan Icom Square, sekali gus menggambarkan keterbukaan masyarakat Sarawak dalam menerima kepelbagaian budaya dan agama.
-
-“Di Sarawak, kita meraikan perayaan bersama-sama. Ia tidak menjadikan seseorang itu kurang berpegang kepada agama atau kepercayaannya, sebaliknya menunjukkan bahawa kita saling menghormati dan berbangga menjadikan Sarawak sebagai rumah kita,” katanya.
-
-Beliau berkata demikian ketika ditemui pemberita selepas pelancaran pakaian bertemakan Krismas dan Tahun Baharu pada maskot kucing putih di Kuching, hari ini.
-
-Dalam pada itu, Datuk Bandar Kuching Selatan, Dato Wee Hong Seng berkata, busana Krismas yang diperagakan maskot kucing putih tahun ini turut mengetengahkan warna rasmi negeri sebagai simbol kecintaan dan kebanggaan terhadap Sarawak.
-
-Katanya, pemasangan bendera di sekitar maskot berkenaan juga bertujuan menyemarakkan semangat patriotisme, selain mengingatkan masyarakat supaya terus menghargai keharmonian yang telah lama menjadi keunikan negeri ini.
-
-Beliau turut mengajak orang ramai memanfaatkan musim perayaan untuk berkongsi kegembiraan serta menunjukkan keprihatinan terhadap golongan yang kurang bernasib baik.
-
-Mengulas kos penyediaan busana berkenaan, Wee berkata, Majlis Bandaraya Kuching Selatan (MBKS) lazimnya memperuntukkan tidak lebih RM1,000 bagi setiap rekaan.
-
-Menurutnya, proses penyediaan busana itu dilakukan secara dalaman bermula daripada penghasilan idea dan rekaan, sebelum kain dibeli serta dijahit mengikut konsep yang ditetapkan.
-
-Tambahnya, perubahan busana maskot pada setiap musim perayaan memerlukan kreativiti bagi memastikan setiap rekaan tampil dengan kelainan, selain mencerminkan kepelbagaian sambutan perayaan dalam kalangan masyarakat Sarawak.-TVS
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-22-at-4.32.47-PM.jpeg&q=75"></div><p align="center"><em>叶耀星（右三）见证市长黄鸿圣移交工程委任状给负责古晋甘榜实旦宾峇鲁伊班民众会堂的承包商。</em></p>
 
 
 ---
@@ -188,7 +124,7 @@ Tambahnya, perubahan busana maskot pada setiap musim perayaan memerlukan kreativ
 
 *2026-12-21 16:00｜更新：2026-12-21 23:08｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/0ec7ec6d-4ad1-4835-8951-0275f603ebed.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F0ec7ec6d-4ad1-4835-8951-0275f603ebed.jpeg&q=75"></div>
 
 KUALA LUMPUR, 21 Dis: UMNO dan Barisan Nasional (BN) menolak sebarang pelantikan Kabinet serta jawatan politik susulan pendirian gabungan itu untuk tidak lagi bersama Kerajaan Persekutuan.
 
@@ -218,7 +154,7 @@ Langkah itu diambil selepas beliau mendakwa wujud cubaan menggantikannya sebagai
 
 *2026-12-21 23:21｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-01.48.39.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-30-at-01.48.39.jpeg&q=75"></div>
 
 KUCHING, 22 Dis: Gabungan Parti Sarawak (GPS) berpandangan bahawa Kerajaan MADANI perlu kekal mentadbir Malaysia sehingga Parlimen dibubarkan bagi memastikan kestabilan politik dan ekonomi dalam mendepani cabaran ekonomi semasa.
 
@@ -238,7 +174,7 @@ Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada
 
 *2026-12-21 14:13｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg&q=75"></div>
 
 IPOH, 21 Dis: Mahkamah Tinggi di sini hari ini membenarkan permohonan ikat jamin difailkan tiga guru lelaki yang berdepan pertuduhan berkaitan kes kebocoran soalan peperiksaan Sijil Pelajaran Malaysia 2026 sementara menunggu perbicaraan.
 
@@ -286,95 +222,19 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 
 
 ---
-### 巫统领袖缺席昨晚记者会 党内分歧引发外界揣测
+### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
 
-*2026-12-22 09:00｜Bong Yi Sien*
+*2026-12-22 03:18｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Datuk-Dr-Lee-.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T103141.990.png&q=75"></div>
 
-（古晋22日讯）随着首相安华宣布新内阁阵容，并委任国防部长拿督斯里莫哈末卡立诺丁为副首相，巫统内部出现不同反应，党内局势再度引发关注。沙巴大学社会科学与人文系副教授拿督李国宗博士认为，部分巫统领袖对相关课题保持沉默，加上多名重量级领袖缺席昨晚的记者会，反映巫统内部可能出现进一步分化的趋势。
+（吉隆坡22日讯）雪兰莪州务大臣拿督斯里阿米鲁丁及财政部秘书长丹斯里佐汉，今早10时在国家王宫面向国家元首苏丹依布拉欣宣誓就任部长。
 
-李国宗指出，巫统多名重量级领袖并未出席昨晚的记者会。根据媒体同行透露，部分领袖虽然出席会议，却没有参与记者会，也有人在会议期间始终没有发表意见。
+阿米鲁丁受委为首相署部长，佐汉则出任财政部长。宣誓仪式也有多名内阁部长出席，包括首相拿督斯里安华。
 
-他认为，这次内阁人事安排，可能让部分巫统领袖陷入两难。
+另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
 
-如今，安华委任莫哈末卡立为副首相，同时保留其他部长及副部长的职位。截至目前，只有两名副部长宣布辞职，其余成员则尚未公开表态。
-
-李国宗的分析指出，巫统于1946年5月11日在柔佛新山大王宫成立，而此次事件可能进一步考验党内团结。
-
-另一方面，鉴于事件涉及国家元首的谕令，他提醒，砂拉越政治人物在回应相关课题时应谨慎措辞，避免发表可能引起争议的言论。
-
-
----
-### 安华重申希盟国阵共识 团结政府须完成5年任期
-
-*2026-12-22 08:54｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-50.jpg?w=1200&ssl=1&quality=75"></div>
-
-（布城22日讯）首相拿督斯里安华强调，希盟与国阵于2022年11月22日达成的政治合作协议，其中一项重要共识，就是支持团结政府完成完整5年执政任期。
-
-他说，双方当初同意，国会不应在本届任期届满前解散，政府也应维持完整5年任期。
-
-安华指出，现阶段仍有更大的空间全面及迅速地推动改革议程。
-
-这包括通过“2035年土著经济转型计划”（PUTERA 35），进一步强化马来社会及土著群体的发展，确保相关成果不会像过去一样被政治精英阶层垄断。
-
-他也表示，政府将继续加强提升伊斯兰地位的议程，同时采取更迅速及坚决的行动，打击贪污、毒品走私及金融犯罪，并加快推动制度改革。
-
-安华在特别新闻发布会上强调，政府当前的首要任务，依然是强化国家经济、提升全民福祉，以及维护人民利益。
-
-另一方面，安华透露，在召开特别新闻发布会之前，他已与多个政党领袖及国会议员商讨昌明政府的执政地位及未来方向。
-
-有关政党包括希望联盟（PH）、砂政党联盟（GPS）、沙巴人民联盟（GRS）、民兴党（Warisan）、睦达党（MUDA），以及独立议员和土团党（BERSATU）议员。
-
-他说，经过相关讨论，团结政府已获得218名国会议员当中126人的支持保证，因此本届国会掌握足够议席，不会提前解散国会。
-
-
----
-### 部分国阵部长向元首表态留任 安华奉谕等候辞呈
-
-*2026-12-22 08:41｜更新：2026-12-22 08:47｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-49.jpg?w=1200&ssl=1&quality=75"></div>
-
-（布城22日讯） 尽管国阵宣布撤回对团结政府的支持，但部分国阵部长及副部长此前已向国家元首表明愿意继续留在政府服务。首相拿督斯里安华表示，在有关人士尚未正式提呈辞职信，以及相关情况尚未明朗之前，他决定暂缓作出内阁人事调整。
-
-安华今日在特别新闻发布会上指出，他今早觐见国家元首苏丹依布拉欣时，已向陛下汇报部分国阵部长及副部长有意辞职的事宜。
-
-不过，他表示，由于其中部分人士此前已向国家元首表达愿意继续留任的意愿，因此陛下希望等待有关人士正式提呈辞职信。
-
-安华说，在进一步厘清有关情况之前，他决定暂缓作出任何决定，尤其是涉及政府领导层阵容的安排。
-
-
----
-### 古晋大白猫换上圣诞新装 展现砂多元共融精神
-
-*2026-12-22 07:25｜更新：2026-12-22 08:17｜Kah Joo*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/928262569_1713943496754542_7734901824729444177_n.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋22日讯） 古晋浮罗岸的大白猫雕像换上圣诞及元旦新装，为砂拉越增添浓厚的节庆气氛，同时展现砂多元文化，以及各族群与不同宗教之间相互尊重、和谐共处的精神。
-
-砂副总理拿督阿玛沈桂贤表示，互相尊重是塑造砂社会特色的重要价值，也是维持社会团结与和谐的基础。
-
-他说，砂各族人民向来共享不同节庆的喜悦，即使是不同宗教背景的家庭，也会参与及欣赏其他族群的节庆装饰，充分体现砂社会的包容与接纳。
-
-他举例，曾看见穆斯林家庭在ICOM广场的圣诞树装饰前合影，反映不同族群之间相互尊重的精神。
-
-沈桂贤指出，除了圣诞节，砂也即将迎来农历新年及开斋节，各族人民都会共同欢庆，延续砂拉越多元共融的文化特色。
-
-另一方面，古晋南市市长拿督黄鸿圣表示，今年大白猫雕像的圣诞服装设计融入砂旗帜的颜色，以表达对砂的热爱与自豪。
-
-他说，雕像周围也悬挂砂旗帜，借此提升民众的爱国精神，并提醒大家珍惜砂拉越长期以来引以为傲的和谐氛围。
-
-针对服装制作费用，黄鸿圣指出，古晋南市市政局通常为每套设计拨款不超过1000令吉。
-
-他透露，大白猫雕像的服装由市政局自行设计，再购买布料交由裁缝制作，其中设计是较具挑战性的部分。
-
-他也澄清，过去更换节庆服装时若出现轻微延误，并不代表市政局不尊重其他节庆，而是制作及调整过程需要时间。
-
-黄鸿圣补充，每逢不同节庆更换大白猫雕像服装，都需要发挥创意，让每套设计各具特色，同时呈现砂丰富多元的节庆文化。
+在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
 
 
 ---
@@ -402,11 +262,103 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 
 
 ---
+### 巫统领袖缺席昨晚记者会 党内分歧引发外界揣测
+
+*2026-12-22 09:00｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDatuk-Dr-Lee-.jpg&q=75"></div>
+
+（古晋22日讯）随着首相安华宣布新内阁阵容，并委任国防部长拿督斯里莫哈末卡立诺丁为副首相，巫统内部出现不同反应，党内局势再度引发关注。沙巴大学社会科学与人文系副教授拿督李国宗博士认为，部分巫统领袖对相关课题保持沉默，加上多名重量级领袖缺席昨晚的记者会，反映巫统内部可能出现进一步分化的趋势。
+
+李国宗指出，巫统多名重量级领袖并未出席昨晚的记者会。根据媒体同行透露，部分领袖虽然出席会议，却没有参与记者会，也有人在会议期间始终没有发表意见。
+
+他认为，这次内阁人事安排，可能让部分巫统领袖陷入两难。
+
+如今，安华委任莫哈末卡立为副首相，同时保留其他部长及副部长的职位。截至目前，只有两名副部长宣布辞职，其余成员则尚未公开表态。
+
+李国宗的分析指出，巫统于1946年5月11日在柔佛新山大王宫成立，而此次事件可能进一步考验党内团结。
+
+另一方面，鉴于事件涉及国家元首的谕令，他提醒，砂拉越政治人物在回应相关课题时应谨慎措辞，避免发表可能引起争议的言论。
+
+
+---
+### 安华重申希盟国阵共识 团结政府须完成5年任期
+
+*2026-12-22 08:54｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-50.jpg&q=75"></div>
+
+（布城22日讯）首相拿督斯里安华强调，希盟与国阵于2022年11月22日达成的政治合作协议，其中一项重要共识，就是支持团结政府完成完整5年执政任期。
+
+他说，双方当初同意，国会不应在本届任期届满前解散，政府也应维持完整5年任期。
+
+安华指出，现阶段仍有更大的空间全面及迅速地推动改革议程。
+
+这包括通过“2035年土著经济转型计划”（PUTERA 35），进一步强化马来社会及土著群体的发展，确保相关成果不会像过去一样被政治精英阶层垄断。
+
+他也表示，政府将继续加强提升伊斯兰地位的议程，同时采取更迅速及坚决的行动，打击贪污、毒品走私及金融犯罪，并加快推动制度改革。
+
+安华在特别新闻发布会上强调，政府当前的首要任务，依然是强化国家经济、提升全民福祉，以及维护人民利益。
+
+另一方面，安华透露，在召开特别新闻发布会之前，他已与多个政党领袖及国会议员商讨昌明政府的执政地位及未来方向。
+
+有关政党包括希望联盟（PH）、砂政党联盟（GPS）、沙巴人民联盟（GRS）、民兴党（Warisan）、睦达党（MUDA），以及独立议员和土团党（BERSATU）议员。
+
+他说，经过相关讨论，团结政府已获得218名国会议员当中126人的支持保证，因此本届国会掌握足够议席，不会提前解散国会。
+
+
+---
+### 部分国阵部长向元首表态留任 安华奉谕等候辞呈
+
+*2026-12-22 08:41｜更新：2026-12-22 08:47｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-49.jpg&q=75"></div>
+
+（布城22日讯） 尽管国阵宣布撤回对团结政府的支持，但部分国阵部长及副部长此前已向国家元首表明愿意继续留在政府服务。首相拿督斯里安华表示，在有关人士尚未正式提呈辞职信，以及相关情况尚未明朗之前，他决定暂缓作出内阁人事调整。
+
+安华今日在特别新闻发布会上指出，他今早觐见国家元首苏丹依布拉欣时，已向陛下汇报部分国阵部长及副部长有意辞职的事宜。
+
+不过，他表示，由于其中部分人士此前已向国家元首表达愿意继续留任的意愿，因此陛下希望等待有关人士正式提呈辞职信。
+
+安华说，在进一步厘清有关情况之前，他决定暂缓作出任何决定，尤其是涉及政府领导层阵容的安排。
+
+
+---
+### 古晋大白猫换上圣诞新装 展现砂多元共融精神
+
+*2026-12-22 07:25｜更新：2026-12-22 08:17｜Kah Joo*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F928262569_1713943496754542_7734901824729444177_n.jpg&q=75"></div>
+
+（古晋22日讯） 古晋浮罗岸的大白猫雕像换上圣诞及元旦新装，为砂拉越增添浓厚的节庆气氛，同时展现砂多元文化，以及各族群与不同宗教之间相互尊重、和谐共处的精神。
+
+砂副总理拿督阿玛沈桂贤表示，互相尊重是塑造砂社会特色的重要价值，也是维持社会团结与和谐的基础。
+
+他说，砂各族人民向来共享不同节庆的喜悦，即使是不同宗教背景的家庭，也会参与及欣赏其他族群的节庆装饰，充分体现砂社会的包容与接纳。
+
+他举例，曾看见穆斯林家庭在ICOM广场的圣诞树装饰前合影，反映不同族群之间相互尊重的精神。
+
+沈桂贤指出，除了圣诞节，砂也即将迎来农历新年及开斋节，各族人民都会共同欢庆，延续砂拉越多元共融的文化特色。
+
+另一方面，古晋南市市长拿督黄鸿圣表示，今年大白猫雕像的圣诞服装设计融入砂旗帜的颜色，以表达对砂的热爱与自豪。
+
+他说，雕像周围也悬挂砂旗帜，借此提升民众的爱国精神，并提醒大家珍惜砂拉越长期以来引以为傲的和谐氛围。
+
+针对服装制作费用，黄鸿圣指出，古晋南市市政局通常为每套设计拨款不超过1000令吉。
+
+他透露，大白猫雕像的服装由市政局自行设计，再购买布料交由裁缝制作，其中设计是较具挑战性的部分。
+
+他也澄清，过去更换节庆服装时若出现轻微延误，并不代表市政局不尊重其他节庆，而是制作及调整过程需要时间。
+
+黄鸿圣补充，每逢不同节庆更换大白猫雕像服装，都需要发挥创意，让每套设计各具特色，同时呈现砂丰富多元的节庆文化。
+
+
+---
 ### 砂盟支持昌明政府续执政至国会解散
 
 *2026-12-22 03:31｜更新：2026-12-22 03:54｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-GPS-ALEXANDERNANTALINGGI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-GPS-ALEXANDERNANTALINGGI.jpg&q=75"></div>
 
 （古晋22日讯） 砂政党联盟（GPS）认为，昌明政府应继续执政，直至国会解散，以维护国家政治与经济稳定。
 
@@ -424,27 +376,11 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 
 
 ---
-### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
-
-*2026-12-22 03:18｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T103141.990.png?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡22日讯）雪兰莪州务大臣拿督斯里阿米鲁丁及财政部秘书长丹斯里佐汉，今早10时在国家王宫面向国家元首苏丹依布拉欣宣誓就任部长。
-
-阿米鲁丁受委为首相署部长，佐汉则出任财政部长。宣誓仪式也有多名内阁部长出席，包括首相拿督斯里安华。
-
-另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
-
-在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
-
-
----
 ### “望仆号”国际书船抵古晋 沈桂贤：助推广阅读与英语文化交流
 
 *2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T143425.279.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T143425.279.png&q=75"></div>
 
 （古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
 
@@ -476,7 +412,7 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 
 *2026-12-21 10:53｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg&q=75"></div>
 
 （古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
 
@@ -510,7 +446,7 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 
 *2026-12-21 10:49｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg&q=75"></div>
 
 （布城21日讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣御准国防部长拿督斯里莫哈末卡立诺丁出任新任副首相，接替今日辞职的拿督斯里阿末扎希。
 

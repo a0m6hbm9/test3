@@ -1,10 +1,62 @@
+### 伊朗控美无人机攻击酿4死　德黑兰附近传科学家命丧汽车爆炸案
+
+*2026-12-22 11:50｜更新：2026-12-22 12:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583730.jpg%3Fver%3Db99cab57&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社德黑兰22日电） 伊朗今天指控美国昨天在伊拉克发动无人机攻击，造成3名伊朗人及一名亲伊朗的指挥官丧生。近日伊朗首都德黑兰附近亦曾发生爆炸案，据称死者包括主导伊朗化武计画的科学家。
+
+据数名消息人士、一名伊拉克官员及一名伊朗外交官透露，昨天发生在伊拉克南部的无人机攻击，造成3名伊朗人及伊拉克势力强大的亲伊朗派系「真主党旅」（Kataeb Hezbollah）一名指挥官死亡。
+
+美国媒体引述美方官员的说法报导，这起攻击由美国执行。美国曾多次攻击真主党旅，击毙该组织多名最高阶指挥官。
+
+20日在伊朗首都德黑兰以西亦曾发生汽车爆炸案，造成2人死亡。
+
+自美国与以色列2月28日对伊朗发动攻击以来，伊朗便与美国处于战争状态。那波攻击引发遍及中东的攻势，交战双方也对进出波斯湾（Persian Gulf）的船运实施封锁。
+
+伊朗外交部发声明表示，伊朗「强烈谴责罪恶的美国人，对（伊拉克南部）巴斯拉（Basra）通往（伊拉克首都）巴格达公路上的一辆汽车发动恐攻…造成3名伊朗公民及一名伊拉克公民殉难」。
+
+伊朗安全首长雷札伊（Mohsen Rezaei）则扬言，将对德黑兰当局的「敌人」展开「痛苦的报复」。他在社群平台X发文写道：「伟大伊朗民族的敌人在战场上惨败，对伊朗人民实施经济封锁能够奏效的希望也已破灭，如今转而仓促采取暗杀手段。」
+
+伊拉克政治分析人士贾夫瑞（Lawk Ghafuri）告诉法新社，伊拉克这起攻击看来「主要锁定伊斯兰革命卫队（IRGC）指挥官」，而非「当时搭乘遇袭车辆的真主党旅指挥官」。
+
+真主党旅曾攻击美国在伊拉克的利益目标，包括在中东战争期间，但自4月以来，未曾宣称对任何美国目标发动攻击。
+
+伊拉克总理柴迪（Ali al-Zaidi）获美国支持，其办公室昨晚表示，他已下令对这起攻击展开「立即调查」，政府并谴责这起攻击侵犯主权并违反国际法。
+
+至于德黑兰附近那起攻击，伊朗当局尚未公布死者身分。美国新闻网站Axios引述的消息人士指出，其中一人是「主导伊朗化学武器计画的…科学家」。
+
+近几个月来，美国与以色列指控伊朗正在研发所谓的「脏弹」，也就是掺有化学或放射性物质的传统爆裂物。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 叶门青年运动：沙乌地空袭营地　酿13死18伤
+
+*2026-12-22 11:20｜更新：2026-12-22 11:36｜SWI swissinfo.ch*
+
+叶门青年运动：沙乌地空袭营地 酿13死18伤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583591.jpg%3Fver%3D50d73032&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社沙那22日电） 叶门叛军「青年运动」（Houthi）今天表示，首都沙那（Sanaa）郊外一处营地遇袭，造成至少13人丧生，并指控沙乌地阿拉伯发动这起攻击。
+
+青年运动卫生部发言人阿拉斯巴希（Anees Alasbahi）说：「沙乌地敌机对阿法德比拉尔（Ahfad Bilal）营地发动空袭…造成13名国民丧生，另有18人受伤，伤者包括妇女和儿童。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 海事机构：天然气运输船在阿联外海遭不明物击中
 
 *2026-12-22 10:35｜更新：2026-12-22 11:05｜SWI swissinfo.ch*
 
 海事机构：天然气运输船在阿联外海遭不明物击中
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92583343.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583343.jpg%3Fver%3D77d778dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社杜拜22日电） 一家航运监测机构今天表示，一艘天然气运输船在荷莫兹海峡（Strait of Hormuz）附近遇袭，船上起火。中东战争延烧10个月之际，这是接连发生的攻击事件之一。
 
@@ -24,7 +76,7 @@
 
 *2026-12-22 09:35｜更新：2026-12-22 10:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582848.jpg?w=800&ssl=1&quality=50"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582848.jpg%3Fver%3D7fc9ecab&q=50"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京22日电） 美国国会参、众两院通过立法、收紧对人工智慧（AI）关键晶片的出口管制后，中国22日指控美方破坏国际规则，并扬言将采取「反制措施」。
 
@@ -72,7 +124,7 @@
 
 消息人士：在伊拉克遇害伊朗人是革命卫队成员
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582862.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582862.jpg%3Fver%3D1c2dc47d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴格达22日电） 3名伊拉克消息人士今天告诉法新社，昨天在伊拉克遭无人机空袭身亡的3名伊朗公民，均为伊朗革命卫队（Revolutionary Guards）成员。
 
@@ -94,7 +146,7 @@
 
 港媒：苹果日报创办人黎智英因病住院 情况不明
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582632.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582632.jpg%3Fver%3Dc6f47d5b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社香港22日电） 香港媒体今天报导，今年稍早，因触犯港区国安法遭判处20年徒刑的香港民主派媒体大亨黎智英（Jimmy Lai）已住院，目前病况不明。
 
@@ -114,7 +166,7 @@
 
 *2026-12-22 08:50｜更新：2026-12-22 09:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582466.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582466.jpg%3Fver%3Dfb163b7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿21日电） 美国总统川普今天宣布，基于国家安全考量，将对进口无烟煤课徵新的100%关税，新关税将于美东时间2027年1月11日凌晨零时1分生效；台湾及日本、韩国等贸易伙伴的合计关税税率上限则为15%。
 
@@ -136,7 +188,7 @@
 
 日益普及的 智能眼镜 引发人们对侵犯隐私等违法活动的担忧。如何在享有科技便利的同时保障公众隐私成为监管难题。苏黎世州政府认为，与其全面禁止，不如针对偷拍等滥用行为加强监管。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/55484cfdd3e0e102eefb786253c8c01537fcdd4f-92560356.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏黎世州政府无意全面禁止智能眼镜的使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F55484cfdd3e0e102eefb786253c8c01537fcdd4f-92560356.jpg%3Fver%3Dc60e806f&q=75"></div><p align="center"><em>苏黎世州政府无意全面禁止智能眼镜的使用</em></p>
 
 苏黎世州政府无意全面禁止智能眼镜的使用 Keystone-SDA
 
@@ -168,7 +220,7 @@
 
 *2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581940.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581940.jpg%3Fver%3Dacf6c6e0&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔22日电） 韩国总统府今天驳斥有报导称美国要求韩国撤换公平交易委员会（Korea Fair Trade Commission，FTC）主席，作为在上周二十国集团（G20）峰会后举行双边会谈的条件。
 
@@ -194,7 +246,7 @@
 
 *2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581982.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581982.jpg%3Fver%3D864accca&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨22日电） 澳洲情报官员今天向政府高层简报后表示，近来袭击澳洲企业与机构的一连串网路攻击，幕后黑手是境外犯罪分子，而非国家级行为者。
 
@@ -230,7 +282,7 @@
 
 *2026-12-22 07:05｜更新：2026-12-22 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581926.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581926.jpg%3Fver%3D51ed6c0e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩21日电） 美国总统川普表示，亿万富豪马斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已于今天拨入为美国儿童设立且已启用的「川普帐户」（Trump Accounts）。
 
@@ -262,7 +314,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581954.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581954.jpg%3Fver%3D0ae01871&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社英国温彻斯特21日电） 英国男子杨恩（Philip Young）趁妻子失去意识时性侵她，并邀请在网路上结识的陌生人性侵妻子，这名50岁男子今天遭判处至少服刑24年。
 
@@ -286,7 +338,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581968.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581968.jpg%3Fver%3D582939c4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哥本哈根21日电） 美国先前扬言要接管北极岛屿格陵兰，格陵兰总理尼尔森（Jens-Frederik Nielsen）今天在丹麦媒体刊出的专访中表示，领导阶层当时曾拟定应变计画，以防他遭到美方逮捕。
 
@@ -318,7 +370,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581996.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581996.jpg%3Fver%3Ddf6fb84a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔22日电） 北韩「中央通信社」（KCNA）今天报导，为期4天的执政劳动党第九届中央委员会第三次扩大会议昨天在平壤落幕，领导人金正恩在会中表示，北韩将强化其核武库。
 
@@ -356,7 +408,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 06:50｜更新：2026-12-22 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581795.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581795.jpg%3Fver%3D1bd6a30c&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社斯德哥尔摩21日电） 据称是伊朗反对派团体「伊朗人民圣战者组织」（MEK）的一名支持者，周末在斯德哥尔摩成为枪击目标，所幸没有受伤。
 
@@ -380,7 +432,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 美指控中共代理人扩大影响力 对拉美及加勒比海9人祭签证限制
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581720.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581720.jpg%3Fver%3Dec1bf1f3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿22日电） 美国今天宣布，对9名在加勒比海及拉丁美洲活动的人士祭出签证限制，指控他们代表中国共产党行事。
 
@@ -400,7 +452,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 05:35｜更新：2026-12-22 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581536.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581536.jpg%3Fver%3D4050ffe6&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社威灵顿22日电） 纽西兰最大城市奥克兰（Auckland）的地方代表提议「大规模天鹅屠杀」，以控制日益增加的天鹅数量，消息曝光后引发众怒，动保政党要求政府调查。
 
@@ -426,7 +478,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 01:50｜更新：2026-12-22 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581392.jpg?w=800&ssl=1&quality=50"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581392.jpg%3Fver%3D204d93e3&q=50"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿21日电） 美国联邦众议院今天一致通过重大法案，目的在加强对AI技术至关重要的半导体晶片出口管制。中国表示，若这项法案正式成为法律，中方将采取「坚决措施」。
 
@@ -1341,23 +1393,3 @@ Arctic Wolf表示，这些工具目前主要用于加快资深骇客的工作流
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 伊朗禁GTA 6　因暴力、裸露等内容
-
-*2026-12-20 11:35｜更新：2026-12-20 12:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92574353.jpg%3Fver%3D145f54b4&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社德黑兰19日电） 伊朗电玩监管机关今天表示，美国热门游戏「侠盗猎车手」（Grand Theft Auto，GTA）系列最新作品GTA 6因含有暴力、裸露等内容，已遭到伊朗司法当局禁止发行和贩售。
-
-伊朗「国家电脑游戏基金会」（National Foundation for Computer Games）监管事务部副主任阿玛迪（Reza Ahmadi）指出，这款游戏「反覆出现激烈逼真暴力、成人笑话和用语、裸露画面、性内容、非传统关系、吸毒饮酒及犯罪活动等题材」。
-
-他表示：「根据其内容的性质及审查结果，（伊朗）犯罪内容认定委员会（Committee for Determining Instances of Criminal Content）已宣告，这款游戏禁止在网路或零售通路发行、播放及贩售。」 不过，这道禁令最后可能证明难以落实，因为伊朗玩家可透过游戏主机连上的网路商店，来买到这款游戏的数位版。
-
-事实上GTA 6在11月上市后，伊朗玩家已加入全球玩家抢购行列；但每套约100美元（约新台币3310元）售价，对伊朗民众而言是笔不小开销，因为伊朗货币已大幅贬值，尤其在中东战争爆发后。
-
-伊朗之前也对GTA系列游戏实施过禁令，同样因为内容问题。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

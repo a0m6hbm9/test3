@@ -1,29 +1,3 @@
-### 【圖輯】聖誕節
-
-*2026-12-22 10:19｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261222mNjghjbvhgvhg.png"></div>
-
-【獨媒報導】本港經歷一股強烈冬季季候風後，氣溫於今日（12月22日）逐漸回升，明日及平安夜亦將較為溫暖。不過周四聖誕節（12月25日）起，本港會再有冷風橫過，當日最低會跌至14度，至12月27日更低見10度，隨後逐步回升。
-
-今年平安夜及除夕，港鐵本地鐵路綫（機場快綫、迪士尼綫及東鐵綫來往羅湖及落馬洲站的車程除外）及七條輕鐵路綫會通宵行駛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095676_119704629c_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095971_2d94ea9c1c_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095681_6bd243422b_b.jpg&q=75"></div>
-
-聖誕前夕，尖沙咀晚上已人頭湧湧，除海港城等傳統聖誕裝置景點外，尖沙咀鐘樓、藝術館、文化中心及太空館外牆，有多媒體光影表演​，亮燈時間為晚上6時至11時。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095831_2c106a401e_b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722234473_edba7b308e_b.jpg&q=75"></div>
-
-至於尖東，今年仍有不少商廈外牆設聖誕燈飾。警務處則續在尖東市政局百週年紀念花園，設主題為「提子 Bling Bling 星際漫遊」聖誕及節日裝置，包括掛上「提子」的聖誕樹等。
-
-
----
 ### 何俊仁8.18流水式集會罪成 再被吊銷律師執業資格12個月
 
 *2026-12-22 04:00｜獨媒報導*
@@ -567,3 +541,93 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 對於eClass的運作，李安迪指系統早期未有雲端技術，學校大多將系統安裝在校內的伺服器，今次受影響的學校便屬於校內自設伺服器，指學校的網絡安全維護一般較數據中心為低，導致風險較高。
 
 李安迪最後表示，學校亦會採用其他教學平台，呼籲校方做好兩手準備，包括遵守私隱公署指引，即減少個人資料、將所有檔案定期備份，及定期更換密碼。他續提到，現時的黑客使用人工智能進行攻擊，較過往的網絡攻擊不同，學校必須作網絡安全風險評估，重申「唔好收集太多個人私隱」。
+
+
+---
+### 藝術治療師辦「成長痛」互動展覽 動身動手動耳連結自己：覺察就是改變的開始
+
+*2026-12-16 04:47｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261216_1235-01.jpg"></div>
+
+（獨媒報導）由學生時代的學業壓力、人際關係，到長大後要成為初級大人，我們總會經歷各種困難，面對那些痛楚，到底可以怎麼辦？藝術治療機構 Not a gallery 近來舉辦以「成長痛」為主題的展覽，透過參與式藝術裝置、工作坊和即興互動劇場等，引領大家從他人身上，慢慢也重新看見自己，並在彼此故事中發現：成長原來有萬千種可能。
+
+動動身讓情緒流動
+
+拿起帶著幽幽藍光的電筒，揭開展覽其中一個房間的布幕，迎面的是一片漆黑，與不同大小的波波，參觀者可以邊走邊推動圓球，並用藍光照向其中的圖案與號碼，再在黑板上找到對應的自救方法。策展人梁靜韻（Gigi）說：「我們要一路走，才可以walk through the blues。」——身體動起來後，情緒才更有機會流動變化。
+
+展覽的不同區域，設計了各種要動手、動耳的元素，「我們希望大家一起去玩。」下一間名為「鬆土，破土」的房間，逢周末更可現場登記挖沙、揼石膏活動，進一步用不同感官體驗把壓力瀉走。
+
+親手破開執念石膏後，可獲得NFC禮物，內有各個大人小朋友的智慧錄音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55710143917_a7339a90a1_b.jpg&q=75"></div><p align="center"><em>2</em></p>
+
+每個人的感受都是真實的
+
+那些壓力，可以是成長期間帶來的信念：「我不能相信別人。」但這房間牆壁上的石膏裝置，就展示了破開限制後、人生中可能出現的另一句：「我可以選擇誰值得信任。」
+
+信任、陪伴，亦是許多大人回望少年時，心中的渴望與痛。Gigi說展覽以成長痛為題，其實是取自一種醫學現象：3至12歲的小朋友有時會出現莫名的肢體疼痛。那種旁人未必理解的痛，恰如心理上的痛——許多旁人看來的小事，都有機會造成各種情緒：「每一個人經歷的感受都是真實的。」Gigi希望展覽可以令大家發現彼此：「原來大家都是在一起suffering，或者原來做了這些事情會令到自己感覺好一點。」
+
+這些年來她收集了不同年齡人士的心聲卡，發現對學生而言重要的學業困擾，往往成年人回望時都不那麼覺得；而學生很多時都想有人陪伴、理解。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711323709_b0a837b9a2_b.jpg&q=75"></div><p align="center"><em>3</em></p>
+
+容許、探索情緒的空間
+
+「世上沒有一按止痛鍵，但覺察就是改變的開始。」展覽的文案如是說。Gigi成長中也面對許多與家人互不理解的痛，幸而當時有寫日記的習慣，每當憤懣時，她更會亂塗亂畫至整頁都是，「我覺得容許自己有那個很憤怒的空間，和很怨念的自己去出現，是幫了我捱得過青春期。」——沒有壓抑至崩潰，也沒有把憤怒藏到自己也不知道而無從入手，長大後的她才能透過各種方法，重新去理解自己的需要、情緒的緣由，一步步解開繩結。
+
+因此她總鼓勵大家寫日記，「如果沒有將覺察練習成一種技能，慢慢我們就會被很多生活的事情一直推著走。」而覺察，其實就是回到內心。她發現自己和許多人一樣總會說「很累」，慢慢這個「累」彷彿變成了一個防護罩，「封鎖了所有東西——我很累所以我感受不到、不想解釋、不想去接觸……」但如果容許自己發掘其他詞彙、去理解當中發生了什麼：是不夠睡？還是太多事情要做？才會知道要怎樣調整。
+
+Gigi很鼓勵參觀者真的身體力行：「去走、去看、來揼碎（石膏）、去聽聲音、去錄音。」經驗了這些，獲得的會體感會更完整。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711539840_f160fb6445_b.jpg&q=75"></div><p align="center"><em>4</em></p>
+
+轉化的關鍵：與人連結
+
+展覽中的各種感官元素，正讓大家可以重新打開感受體，重新連結——她發現轉化痛苦的關鍵，都離不開與人連結，「而那個人可以是你自己。」因此展覽的第一間房「香港人為何不快樂？」心聲卡區域，正是希望讓參觀者藉他人故事，慢慢看見自己。在不同房間經歷各種抒解後，到最後一間房則可接通他人，聆聽別人留下的善意故事語音——有雨天時陌生人的「友誼之遮」、或是在平常的日子裡遇上好買家，然後也可以錄下自己遇過的善意。
+
+旁邊還有一道拍賣牆，放著募集回來的「成長信物」，當中盛載著各種轉捩故事：追星、愛情、想要的人生……此外周末還有即興互動劇場可供預約，參加者可選擇代入髮型師、咖啡師或紋身師，做一回聆聽職人，回應由演員飾演的客人之煩惱。
+
+在壓力彷彿快要爆的時候，想起、聽聽一些善意，空氣會否不再一樣？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711323874_e8fffdbe1e_b.jpg&q=75"></div><p align="center"><em>5</em></p>
+
+一起受苦也浪漫
+
+「這裡其實有很多材料都是取自各位香港人。」Gigi笑著說。「我們就好像收賣佬一樣。」收買著痛苦，也收買著善意，於是她能夠說著說著，不禁微笑：「有時覺得一起在這裡受苦都是一件幾浪漫的事。」浪漫在於，也有各種力量在迴盪。她希望大家在展覽中也能帶走這份能量。
+
+在收集各種故事的過程中，她發現每個人轉化困難的方法都不同，她沒法說做某件事就一定可以，「我可以去做的，就是告訴你：原來其他香港人試過這些方法，如果你願意的話，可以來跟我們一起去找，一起去面對這個成長痛。」
+
+《成長痛》Growing Up Hurts 日期：2026.12.10 - 2027.01.24 時間：12:00 - 19:00 地點：中環砵甸乍街45號 H Code高座9樓 *免費參觀，須預約登記： https://forms.gle/N19BRiKiLRGjZ7SD6 *周末即興互動劇場《一場對話》需另外預約： https://www.art-mate.net/doc/101574?name=%E3%80%90%E6%88%90%E9%95%B7%E7%...
+
+場內有100個自救方法，不必每種都找出來，「如果有一個方法，你覺得很想回去試的，那就去試一下。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711129936_afccbcfefd_b.jpg&q=75"></div><p align="center"><em>6</em></p>
+
+拍賣收益將捐至NGO智樂兒童遊樂協會（Playright），「其實玩是很重要的。」梳理情緒也可以有不同方式，藝術治療中的玩、探索，也是一種方法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711255613_4395a9b6aa_b.jpg&q=75"></div><p align="center"><em>7</em></p>
+
+團隊明白每個人有自己的步伐，在報到處可選擇「可以傾」和「不想傾」手帶，對於不同的展區，參加者也可以按自身情況決定參不參與。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711129916_db619742eb_b.jpg&q=75"></div><p align="center"><em>8</em></p>
+
+Gigi也發現部份學生不想主動講，但很想人主動關心，卻無人來問，她在想如果彼此多講、多問，可能香港人的抑鬱狀態會有不同？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711129911_77a1f5f036_b.jpg&q=75"></div><p align="center"><em>9</em></p>
+
+Gigi發現每個世代經歷的困苦、在苦惱的事都不同，「我們都很希望透過這個展覽，大家可以看到不同世代的香港人。」心聲卡區域亦有空白卡可讓人留聲。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711539885_d756ce1a3f_b.jpg&q=75"></div><p align="center"><em>10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711255663_fdabb40677_b.jpg&q=75"></div><p align="center"><em>11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711323769_d4a5e4d56a_b.jpg&q=75"></div><p align="center"><em>12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55710143797_7347574bd4_b.jpg&q=75"></div><p align="center"><em>13</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711323649_9c88b606e3_b.jpg&q=75"></div><p align="center"><em>14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55710143742_ccbfdfba1c_b.jpg&q=75"></div><p align="center"><em>15</em></p>
+
+撰文：黃妍萍 相片：黃妍萍、受訪者提供

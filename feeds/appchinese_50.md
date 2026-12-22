@@ -366,7 +366,7 @@
 
 *2026-12-16*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/1-129.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
 
 巴通社穆扎法拉巴德12月15日电 巴基斯坦总理Shehbaz Sharif周二宣布，政府将在阿扎德查谟和克什米尔（AJK）为有才华但家境贫困的儿童开办免费寄宿式Daanish Schools。
 
@@ -394,7 +394,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 *2026-12-15*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/thumbs_b_c_123376ab1a662169157a77e02c004d15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_123376ab1a662169157a77e02c004d15.jpg&q=75"></div>
 
 巴通社北京12月11日电 中国外交部周五宣布，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将出席12月13日至16日在美国迈阿密举行的第二十一届二十国集团（G20）峰会。
 
@@ -424,7 +424,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 *2026-12-10*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FFlag_of_the_Peoples_Republic_of_China.svg_.png&q=75"></div>
 
 巴通社北京12月9日电 2026年金砖国家治理与文化交流研讨会于12月8日至9日在中国东南部福建省厦门市举行，与会者齐聚一堂，探讨金砖国家间的合作与发展。
 
@@ -446,7 +446,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 *2026-12-09*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75"></div>
 
 巴基斯坦总统阿西夫·阿里·扎尔达里（Asif Ali Zardari）周三向坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑（Samia Suluhu Hassan）、坦桑尼亚政府及人民致以热烈祝贺，庆祝坦桑尼亚独立日。
 
@@ -472,7 +472,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 *2026-12-08*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二与澳大利亚总理Anthony Albanese通电话。针对俾路支省Reko Diq矿业项目遭受恐怖袭击事件，Shehbaz Sharif重申，巴基斯坦政府坚定致力于保障在巴外国公民及外国投资项目的安全。
 
@@ -498,7 +498,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-07*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP48-181126Islamabad-768x516-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月5日电 巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员周六在第24届多哈论坛期间与埃及外交部长Dr. Badr Abdelatty举行了亲切友好的会晤。
 
@@ -524,7 +524,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-04*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-22.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月3日电 中国国际新闻传播中心媒体研究员穆罕默德·扎米尔·阿萨迪周四表示，加强巴基斯坦、俄罗斯和伊朗之间的经济合作可以促进区域贸易，吸引投资，改善互联互通，为共同经济增长和发展创造新的机遇。
 
@@ -546,7 +546,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-03*
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ambassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75"></div>
 
 巴通社联合国12月3日电 巴基斯坦敦促联合国安理会团结一致，制止胡塞武装对沙特阿拉伯和红海航运的袭击。
 
