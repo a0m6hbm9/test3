@@ -1,3 +1,39 @@
+### Serbia factory blast death toll rises to 20
+
+*2026-12-22 22:42*
+
+added by RTHK
+
+Serbia factory blast death toll rises to 20
+
+2026-12-22 HKT 22:42
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882501_1_20261222224255.jpg&q=75"></div>
+
+Some 100 civil engineers in more than 30 teams are assessing buildings in Baric. File photo: Reuters
+
+The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to at least 20, Serbia's interior minister said on Tuesday. The new toll came amid intense speculation over the cause of the December 12 pre-dawn explosions at the Prva Iskra factory at Baric. The blast has placed Belgrade at the centre of tensions between Moscow and the West after the New York Times reported over the weekend that US intelligence believes Russia's military spy agency was responsible. Russia has dismissed the "insinuations" of its involvement, accusing Western media of an "information attack" on Russia-Serbia relations. Caretaker Interior Minister Ivica Dacic said the official death toll had risen from 16 to 20 following new reports. "One person has since died in hospital, while the Institute of Forensic Medicine has confirmed three others as victims of the explosion," Dacic told private television channel K1. Experts have so far found that nearly 200 homes were completely destroyed and more than 2,200 buildings damaged. Some 100 civil engineers in more than 30 teams are still assessing buildings in Baric. Serbian authorities have yet to announce the cause of the blast. Prosecutors opened an investigation last week after the last fires were extinguished. Serbia has sought international help and EU judicial cooperation agency Eurojust organised a mission that arrived on Monday. The United States and Britain have also offered help. Russia said Monday it wanted to be involved in any international probe amid the arrival of the EU experts and the allegations made by the New York Times. During a surprise visit to Belgrade on Monday, Russia's Economic Development Minister Maxim Reshetnikov dismissed the "insinuations" of Moscow's involvement. "We expect an objective investigation to be conducted to establish all the circumstances of what happened," Reshetnikov told a press conference. (AFP)
+
+
+---
+### Trump and Eisenkot to discuss Iran, Gaza, and Syria
+
+*2026-12-22 22:25*
+
+added by RTHK
+
+Trump and Eisenkot to discuss Iran, Gaza, and Syria
+
+2026-12-22 HKT 22:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882499_1_20261222222547.jpg&q=75"></div>
+
+Gadi Eisenkot, who leads the centre-right Yashar party, says he expects the meeting with Donald Trump to be short and focused. File photo: Reuters
+
+US President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza , Syria and Lebanon when the leaders meet face to face for the first time on Tuesday. Eisenkot, who took office on December 10, is looking to get on solid footing with Trump during the sit-down at the president's Mar-a-Lago residence. The US leader had endorsed former Prime Minister Benjamin Netanyahu in Israel's October election but has said he's on the “same wavelength” with Eisenkot when it comes to their approach to Iran. Eisenkot, who leads the centre-right Yashar party, said he expected Tuesday's meeting to be short and focused. “We will discuss aspects of Israel’s national security, regional relations, and the significance of joint action by the United States and Israel in order to advance our shared interests and strengthen the security of the State of Israel,” Eisenkot said before boarding the plane for Florida. The prime minister has signaled a less hard-line tone than Netanyahu, a longtime ally of Trump who nevertheless at times frustrated the Republican president. Still, Trump plans to use the moment to get a better understanding of Eisenkot's vision – particularly on preventing Iran from obtaining a nuclear weapon – and to gauge the new Israeli government's willingness to accept Trump’s 20-point peace plan for Gaza, according to a White House official familiar with the administration's planning for the meeting. Netanyahu had delayed for months decisions on establishing a new governance mechanism in Gaza. Trump will also look to press Eisenkot on how he'll follow through on campaign promises to stabilize the Israeli-occupied West Bank, which has been on edge due to surging Israeli settler violence targeting Palestinians, said the White House official, who was not authorised to comment publicly and spoke on the condition of anonymity. “I think the optics will be good,” said David Schenker, a senior State Department official during Trump’s first term who is now with the Washington Institute for Near East Policy. “Trump is looking for a strong working relationship with Eisenkot and vice versa.” (AP)
+
+
+---
 ### Sixth man jailed for sex assault in Pelicot-like case
 
 *2026-12-22 20:47*
@@ -1927,43 +1963,3 @@ The Foreign Ministry says the international community will closely monitor Japan
 The Foreign Ministry has reminded Japan of its obligations under the nuclear non-proliferation treaty after Tokyo unveiled a new national security strategy and a surge in defence spending over the next five years. "China has reiterated many times that Japan, as a non-nuclear-weapon state party to the Treaty on the Non-Proliferation of Nuclear Weapons, has an indisputable and inescapable obligation under international law not to receive, manufacture, possess or proliferate nuclear weapons," Foreign Ministry spokesman Guo Jiakun told a regular briefing on Friday. "The international community will closely monitor Japan's subsequent actions." Guo's comments came after Prime Minister Sanae Takaichi's government announced the country's biggest military buildup since the Second World War, in a further retreat from postwar pacifism. Tokyo outlined measures to switch civilian production lines to military use in wartime, stockpile munitions and mass-produce drones. It also earmarked a record US$410 billion in military budget to fund the new initiatives in the next five years. Japan said ensuring national security is a task for the entire nation. (Agencies)
 
 Edited by Edmond Fong
-
-
----
-### HK told to brace for cold weather
-
-*2026-12-18 18:47*
-
-added by RTHK
-
-HK told to brace for cold weather
-
-2026-12-18 HKT 18:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882062_1_20261218184726.jpg&q=75"></div>
-
-The Observatory says the mercury will drop significantly during the day on Saturday and dip further in the next few days. File photo: RTHK
-
-Temperatures on high ground may approach freezing, with the minimum urban reading forecast to fall to around 10 to 11 degrees Celsius on Sunday and Monday as a cold front affects southern China, the Observatory said. It said the cold front will bring stronger northerly winds and rain, with the mercury falling significantly on Saturday from 19 degrees early on to a low of 13 degrees in the urban areas, and a couple of degrees lower in many areas. Temperatures will remain low on Sunday and Monday, the Observatory said, adding that parts of the New Territories will be very cold, and high ground temperatures may approach freezing. The minimum temperatures in the urban areas will be around 10 to 11 degrees. "As it will be windy, wind chill effect will be significant," the Observatory said. It urged members of the public, especially those taking part in outdoor activities, to pay attention to changes in the weather. It also reminded the public to keep warm and look after the elderly and people with chronic illnesses.
-
-Edited by Edmond Fong
-
-
----
-### Intangible cultural heritage bears honour for its reps
-
-*2026-12-18 17:52*
-
-added by RTHK
-
-Intangible cultural heritage bears honour for its reps
-
-2026-12-18 HKT 17:52
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882045_2_20261218153319.jpg&q=75"></div>
-
-The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of the association
-
-The first batch of bearers for items on the Representative List of the Intangible Cultural Heritage of Hong Kong has been named, with 21 individuals and 15 groups recognised across 18 traditions. The items cover a wide range of local performing arts, festivals and traditional craftsmanship. They include Cantonese opera; Hakka Unicorn Dance in Hang Hau in Sai Kung; Quanzhen Temples Taoist Ritual Music; Tai O Dragon Boat Water Parade; Yu Lan Festival of the Hong Kong Chiu Chow Community; Cheung Chau Jiao Festival; the Tai Hang and Pok Fu Lam fire dragon dances; Wong Tai Sin Belief and Customs; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; and the Yu Lan Festival. Traditional crafts and skills recognised include the Arts of the Guqin, the technique of making Hong Kong cheongsam and Kwan Kwa wedding costumes, the Hong Kong-style milk tea making technique, paper crafting, bamboo theatre building, and Guangcai – the Canton Famille Rose Porcelain making technique. The bearers will be awarded certificates, and the list will be uploaded to the Intangible Cultural Heritage Office's website. The mechanism for recognising bearers was announced in the chief executive's 2024 Policy Address as part of the effort promote the safeguarding and passing on of intangible cultural heritage. Candidates were assessed on their mastery of techniques and the role they played in passing on these traditions – requiring at least 20 years of inheritance and practical experience in Hong Kong. They were also required to be patriotic and demonstrate excellence in both moral integrity and the practice of the items on the Representative List. Judith Ng, head of the Intangible Cultural Heritage Office, said officials took reference from the assessment mechanisms of the country and Guangdong. "Applicants for national intangible cultural heritage bearer have to have more than 25 years of inheritance and practical experience, while Guangdong requires 20 years of experience," she said. "Since Hong Kong and Guangdong have similar traditional cultural customs and social development, we referred to Guangdong's requirements that applicants must accumulate more than 20 years of practical experience." To help the public better understand the bearers and their crafts, the office will film a series of promotional videos in the coming months. Ng said she believed the list would help the bearers gain greater recognition and participate in community events to promote their respective fields. As for the remaining six items on the Representative List that currently have no bearers, including the Tin Hau Festival and Nanyin – the southern tunes, she said some saw no applications, while others did not meet the assessment criteria.
-
-Edited by Tony Sabine

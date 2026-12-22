@@ -1,3 +1,33 @@
+### Can West fend off North Korea's cryptocurrency hackers?
+
+*2026-12-22 14:39*
+
+Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.
+
+標籤：World
+
+
+---
+### Iran-US conflict: Will tensions escalate again in 2027?
+
+*2026-12-22 14:39*
+
+Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?
+
+標籤：World
+
+
+---
+### Gaza's Board of Peace ceasefire process stalls amid political deadlock
+
+*2026-12-22 13:58*
+
+Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.
+
+標籤：World
+
+
+---
 ### Germany: Two arrested over plot to attack weapons factory
 
 *2026-12-22 10:55*
@@ -168,16 +198,6 @@ From India and Pakistan to Indonesia, being a miner often means putting your lif
 
 
 ---
-### Why are Iran's top universities slipping in the rankings?
-
-*2026-12-21 13:36*
-
-The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future "on hold," its universities are falling behind.
-
-標籤：World
-
-
----
 ### Germany women's handball is on a run but lack vital league structures
 
 *2026-12-21 13:22*
@@ -185,16 +205,6 @@ The work of Iranian academics and the achievements of their students abroad have
 Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.
 
 標籤：Sports
-
-
----
-### Pope Leo urges action on clerical abuse in Christmas speech
-
-*2026-12-21 13:15*
-
-Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.
-
-標籤：News
 
 
 ---
@@ -483,15 +493,5 @@ Brussels is strengthening the link between preferential trade access and human r
 *2026-12-15 13:59*
 
 Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
-
-標籤：World
-
-
----
-### India-EU trade deal: The real test begins for Indian firms
-
-*2026-12-15 13:22*
-
-Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?
 
 標籤：World

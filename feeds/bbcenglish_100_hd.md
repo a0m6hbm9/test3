@@ -1,6 +1,6 @@
 ### Sixth man jailed for sexual abuse of Joanne Young
 
-*2026-12-22 11:43*
+*2026-12-22 14:15*
 
 Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
 
@@ -30,14 +30,6 @@ Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose
 
 
 ---
-### Watch: Winter solstice sunrise celebrations at Stonehenge
-
-*2026-12-22 10:03*
-
-There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
-
-
----
 ### PM says smartphones for young children like giving them cigarettes
 
 *2026-12-22 11:33*
@@ -54,27 +46,11 @@ Many viewers were angered that the scene was only shown on screens branded as Di
 
 
 ---
-### Inside the benefits hotspot where young people are fighting to escape joblessness
+### Serbia blast death toll rises to 20 as Russia continues to deny involvement
 
-*2026-12-22 06:00*
+*2026-12-22 12:57*
 
-As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
-
-
----
-### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
-
-*2026-12-22 12:11*
-
-Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-
-
----
-### Seven of the biggest scientific discoveries this year - and an exclusive reveal
-
-*2026-12-22 01:03*
-
-From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
 
 
 ---
@@ -86,27 +62,43 @@ Rights groups say Iran has intensified its use of torture against detainees sinc
 
 
 ---
-### US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
+### Major Xbox outage stops some gamers from logging in and playing games
 
-*2026-12-22 11:56*
+*2026-12-22 14:22*
 
-The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
-
-
----
-### 'I even got into his van': How I spotted the signs of a scam before handing over any cash
-
-*2026-12-22 07:28*
-
-BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
+Xbox said it was investigating and "working to get things back to normal as soon as possible".
 
 
 ---
-### The UFC fighter who also works as a paramedic
+### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
 
-*2026-12-22 08:13*
+*2026-12-22 14:07*
 
-UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
+Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+
+
+---
+### Watch: Winter solstice sunrise celebrations at Stonehenge
+
+*2026-12-22 10:03*
+
+There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
+
+
+---
+### Seven of the biggest scientific discoveries this year - and an exclusive reveal
+
+*2026-12-22 01:03*
+
+From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+
+
+---
+### Inside the benefits hotspot where young people are fighting to escape joblessness
+
+*2026-12-22 06:00*
+
+As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
 
 
 ---
@@ -118,6 +110,22 @@ Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tac
 
 
 ---
+### 'I even got into his van': How I spotted the signs of a scam before handing over any cash
+
+*2026-12-22 07:28*
+
+BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
+
+
+---
+### Man City appeal hearing concludes - this is what happens now
+
+*2026-12-22 10:39*
+
+It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
+
+
+---
 ### Why I'm choosing to spend Christmas alone
 
 *2026-12-22 00:50*
@@ -126,27 +134,11 @@ From hosting the whole family to a day by themselves, here's why people are choo
 
 
 ---
-### Ukrainians in 'tormented city' see life upended by Russian strikes
-
-*2026-12-21 18:35*
-
-Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
-
-
----
 ### 'They could end up being your boss': The risks and rewards of workplace romances
 
 *2026-12-22 00:01*
 
 Many relationships start at work, despite there being a host of emotional and professional risks.
-
-
----
-### Why Canada is asking citizens to keep cash on hand
-
-*2026-12-21 23:02*
-
-New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.
 
 
 ---
@@ -182,19 +174,19 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 
 
 ---
-### Jude Bellingham and his nan take vintage car ride as he receives civic honour
+### Jude Bellingham takes his nan to civic honour ceremony
 
-*2026-12-22 13:15*
+*2026-12-22 14:33*
 
 The England star receives the freedom of Dudley at the Black Country Living Museum.
 
 
 ---
-### Serbia blast death toll rises to 20 as Russia continues to deny involvement
+### US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
 
-*2026-12-22 12:57*
+*2026-12-22 11:56*
 
-Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
+The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
 
 
 ---
@@ -206,9 +198,17 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 
 
 ---
+### The UFC fighter who also works as a paramedic
+
+*2026-12-22 08:13*
+
+UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
+
+
+---
 ### Paedophile ex-MP Donaldson is 'skilled manipulator', review finds
 
-*2026-12-22 12:29*
+*2026-12-22 13:59*
 
 The report into his time in the UUP was commissioned after his conviction for child sex offences.
 
@@ -222,11 +222,11 @@ Official data show the government borrowed £8.7bn last month, while economic gr
 
 
 ---
-### US Congress passes AI chip export restrictions in wake of Nvidia scandal
+### China and EU criticise US move to restrict AI chip exports
 
-*2026-12-22 12:47*
+*2026-12-22 14:38*
 
-China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.
 
 
 ---
@@ -242,7 +242,7 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 *2026-12-22 10:12*
 
-Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.
+Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.
 
 
 ---
@@ -254,19 +254,11 @@ With Jamie Smith set to return to training, England's options for the second Tes
 
 
 ---
-### Fraser-McGurk hits fastest Big Bash century off 32 balls
+### Catchin' Sachin - predicting when Root might break run-scoring record
 
-*2026-12-22 10:09*
+*2026-12-22 07:53*
 
-Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.
-
-
----
-### Man City appeal hearing concludes - this is what happens now
-
-*2026-12-22 10:39*
-
-It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
+With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
 
 
 ---
@@ -278,8 +270,8 @@ Thomas Tuchel must find a long-term replacement for England striker Harry Kane. 
 
 
 ---
-### Richarlison agrees to join Trabzonspor from Tottenham
+### Southampton fined £80K over 'inflammatory' behaviour in Boro match
 
-*2026-12-22 13:27*
+*2026-12-22 14:26*
 
-Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.
+Southampton's behaviour in last month's win over Middlesbrough is described as "inflammatory", with Saints fined £80,000 by the FA.

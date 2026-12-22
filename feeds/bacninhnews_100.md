@@ -526,9 +526,9 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkhu-cong-nghiep-yen-son-anh-thai.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：世界银行批准两笔新贷款 助力越南推进可持续发展
 
@@ -564,7 +564,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南MCC公司开工建设二期工厂 扩大对半导体的投资规模
 
@@ -614,7 +614,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）北宁市人民委员会刚刚发布决定，批准修建连接嘉平机场至河内（途经北宁市路段）的道路投资项目，该路段从Km0+00至Km9+00，总投资额超过16.376万亿越盾。该项目预计将于2026年至2029年期间实施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 该项目属于特级交通运输项目的A组，由北宁市二交通和农业项目管理委员会为投资方。
 
@@ -642,7 +642,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
 
@@ -660,7 +660,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 2027年，工贸部设定出口额同比增长15%，达7176亿美元；进口额同比增长12%，达7067亿美元；进出口总额预计达1.42万亿美元，力争实现贸易顺差约109亿美元，继续扩大贸易规模，全面提升增长质量等目标。更深度地参与供应链、提高国内附加值、发展辅助工业以及主动治理风险将成为决定越南外贸下一阶段实现可持续发展的关键因素。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/trai-cay-tieu-thu-thuan-loi.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/gd.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -688,7 +688,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/gd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/tt.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -950,7 +950,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 越捷是国际航空运输协会（IATA）正式成员，拥有IOSA运行安全认证。越南最大私营航空公司被权威机构AirlineRatings评为7星——世界最高航空安全评级，入选AirFinance Journal全球运营和财务健康最佳50家航空公司，并连续获得Skytrax、CAPA、AirlineRatings等权威机构颁发的最佳低成本航空公司奖。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct2.jpg&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -1118,7 +1118,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）起飞15年，越捷（Vietjet）在两周内迎来14架新一代飞机，其中包括空客A330neo——世界上最现代化的宽体飞机之一，在国际航空舞台上留下令人瞩目的印记。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct2.jpg&q=75"></div>
 
 推动文化产业和旅游业发展的数字平台和创新举措
 
@@ -1810,7 +1810,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
 
@@ -1978,7 +1978,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/cac-dai-bieu-trao-chu.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct7.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2102,9 +2102,9 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
 
 標籤：北宁市致力于绿色、可持续发展
 
@@ -2134,7 +2134,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
 
 標籤：北宁发起社会保障性住房项目征地拆迁90昼夜高潮竞赛
 
@@ -2274,7 +2274,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
 
 標籤：发挥侨胞作用、传播国家软实力
 

@@ -1,3 +1,23 @@
+### Sixth man jailed over sexual abuse of British woman Joanne Young
+
+*2026-12-22 14:05*
+
+A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.
+
+標籤：Sexual Offences
+
+
+---
+### More sellers walk away without a profit amid Australia's housing downturn
+
+*2026-12-22 14:01*
+
+Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.
+
+標籤：Property Prices、Real Estate Industry
+
+
+---
 ### Serbia blast death toll climbs to 20, as Russia continues to deny involvement
 
 *2026-12-22 13:32*
@@ -8,7 +28,7 @@ US intelligence believes Russia was involved in the explosions that caused exten
 
 
 ---
-### Breaking: Shelter indoors bushfire warning for Launceston suburb
+### Shelter indoors bushfire warning for Launceston suburb
 
 *2026-12-22 12:31*
 
@@ -118,7 +138,7 @@ Four teenagers have been given community corrections orders for their roles in t
 
 
 ---
-### Storms blow across SA as Riverland fires remains uncontrolled
+### Storms blow across SA as firefighters work on Riverland blazes
 
 *2026-12-22 05:04*
 
@@ -225,23 +245,3 @@ David Shoebridge defends a social media post he wrote this year about Jewish com
 There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.
 
 標籤：Urban Development and Planning、Housing Construction Industry、Construction and Real Estate Industry、Environmental Impacts、Housing Policy
-
-
----
-### Bushfire flares again on Flinders Island, tourists pulled from Three Capes Track
-
-*2026-12-22 03:10*
-
-Bushfire-weary residents of Flinders Island have again been on alert, while at the other end of Tasmania, people have been airlifted off the Three Capes Track because of a different fire threat.
-
-標籤：Bushfires、Heatwaves
-
-
----
-### Authorities fear property losses likely as fires near Ballarat spread
-
-*2026-12-22 03:00｜Anna McGuinness and Jean Bell*
-
-People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.
-
-標籤：Bushfires、Heatwaves、Public Emergencies

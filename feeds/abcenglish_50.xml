@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T13:32:24+00:00</updated>
+  <updated>2026-12-22T14:05:47+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402</id>
+    <title>Sixth man jailed over sexual abuse of British woman Joanne Young</title>
+    <updated>2026-12-22T14:05:47+00:00</updated>
+    <content type="html"><![CDATA[<p>A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402"/>
+    <summary>A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.</summary>
+    <category term="Sexual Offences"/>
+    <published>2026-12-22T14:05:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716</id>
+    <title>More sellers walk away without a profit amid Australia's housing downturn</title>
+    <updated>2026-12-22T14:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716"/>
+    <summary>Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.</summary>
+    <category term="Property Prices"/>
+    <category term="Real Estate Industry"/>
+    <published>2026-12-22T14:01:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198</id>
     <title>Serbia blast death toll climbs to 20, as Russia continues to deny involvement</title>
@@ -24,7 +47,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172</id>
-    <title>Breaking: Shelter indoors bushfire warning for Launceston suburb</title>
+    <title>Shelter indoors bushfire warning for Launceston suburb</title>
     <updated>2026-12-22T12:31:40+00:00</updated>
     <content type="html"><![CDATA[<p>A warning for people to take shelter indoors has been issued to people in a suburban area Launceston due to a bushfire threat.
 </p>]]></content>
@@ -173,7 +196,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038</id>
-    <title>Storms blow across SA as Riverland fires remains uncontrolled</title>
+    <title>Storms blow across SA as firefighters work on Riverland blazes</title>
     <updated>2026-12-22T05:04:43+00:00</updated>
     <content type="html"><![CDATA[<p>A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.
 </p>]]></content>
@@ -342,33 +365,5 @@
     <category term="Environmental Impacts"/>
     <category term="Housing Policy"/>
     <published>2026-12-22T03:12:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124</id>
-    <title>Bushfire flares again on Flinders Island, tourists pulled from Three Capes Track</title>
-    <updated>2026-12-22T03:10:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Bushfire-weary residents of Flinders Island have again been on alert, while at the other end of Tasmania, people have been airlifted off the Three Capes Track because of a different fire threat.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124"/>
-    <summary>Bushfire-weary residents of Flinders Island have again been on alert, while at the other end of Tasmania, people have been airlifted off the Three Capes Track because of a different fire threat.</summary>
-    <category term="Bushfires"/>
-    <category term="Heatwaves"/>
-    <published>2026-12-22T03:10:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310</id>
-    <title>Authorities fear property losses likely as fires near Ballarat spread</title>
-    <updated>2026-12-22T03:00:37+00:00</updated>
-    <author>
-      <name>Anna McGuinness and Jean Bell</name>
-    </author>
-    <content type="html"><![CDATA[<p>People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"/>
-    <summary>People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.</summary>
-    <category term="Bushfires"/>
-    <category term="Heatwaves"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-22T03:00:37+00:00</published>
   </entry>
 </feed>

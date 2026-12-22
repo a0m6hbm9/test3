@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/zhongwen/trad</id>
   <title>BBC News 中文（繁體）</title>
-  <updated>2026-12-22T08:47:17.685000+00:00</updated>
+  <updated>2026-12-22T13:45:23.966000+00:00</updated>
   <author>
     <name>BBC News 中文（繁體）</name>
   </author>
@@ -89,107 +89,6 @@
     <published>2026-12-22T02:27:47.931000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad</id>
-    <title>霍爾木茲海峽船舶襲擊密度再創新高——BBC數據分析</title>
-    <updated>2026-12-22T10:50:01.004633+00:00</updated>
-    <author>
-      <name>托馬斯·科普蘭（Thomas Copeland）</name>
-    </author>
-    <content type="html"><![CDATA[<p>據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6269%2Flive%2F54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>一艘油輪在霍爾木茲海峽起火</em>
-</p>
-<p>BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Maritime Trade Operations, UKMTO）的數據發現，據報在霍爾木茲海峽（Strait of Hormuz；荷莫茲海峽）及其周邊海域遇襲的船隻數量創下新高。
-</p>
-<p>12月14日至20日期間，至少有13艘船隻遇襲，其中大部分是運油輪。自美國和以色列與伊朗的戰爭於2月爆發以來，這是 UKMTO 接獲通報的每週襲擊事件數量最高紀錄。該辦公室隸屬英國皇家海軍（Royal Navy），負責監察涉及船舶安全的事件。
-</p>
-<p>專家表示，伊朗已擴大襲擊的地理範圍，試圖干擾由美國主導、護送油輪船隊通過霍爾木茲海峽的軍事行動。
-</p>
-<p>但數據顯示，儘管伊朗近幾個月發動襲擊，通過這條關鍵海灣航道的船隻數量，以及從該地區運出的原油數量，至今尚未受到顯著影響。
-</p>
-<p>智庫國際危機組織（International Crisis Group）的伊朗問題專家阿里·瓦埃茲（Ali Vaez）表示，這是伊朗試圖打破美國自7月中旬起對其港口實施封鎖的計劃「第一階段」。
-</p>
-<p>他補充說：「隨着新一屆美國國會將於兩週後就職，德黑蘭很可能很快採取更大膽的行動。」
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3eab%2Flive%2Fa1447e20-fd44-11f1-857b-116d6e26972c.png.webp&q=75"/>
-</p>
-<p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em>
-</p>
-<p>根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
-</p>
-<p>風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
-</p>
-<p>這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F519b%2Flive%2F1548cf60-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"/>
-</p>
-<p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em>
-</p>
-<p>伊朗伊斯蘭革命衛隊海軍上星期五（12月18日）警告，進行「未經授權」船對船轉運的船隻，將受到「不受任何限制」的監視。
-</p>
-<p>根據 Vanguard 的資料，油輪 Mooni 號於12月16日在富查伊拉（Fujairah）對開的船對船轉運區域錨泊期間遭無人機擊中。經核實的影片顯示，船員在船上奮力撲救火災，其後獲另一艘船隻救起。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F43b7%2Flive%2F8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"/>
-</p>
-<p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em>
-</p>
-<p>圖像加註文字， 經核實的影片顯示，油輪Mooni號在富查伊拉對開海域遇襲後起火。
-</p>
-<p>Vanguard 的資料顯示，除了霍爾木茲海峽及其周邊海域的船隻遇襲外，本週至少有四艘船隻在海灣最北端的伊拉克對開海域遭投射物擊中受損。
-</p>
-<p>儘管近期襲擊事件頻繁，但美國海軍數據顯示，12月至今，美國平均每天「協助」約33艘船隻通過霍爾木茲海峽，數字與11月大致相同，並較10月略有增加。
-</p>
-<p>倫敦大學學院（University College London）的美伊關係專家克里斯蒂安·埃默里博士（Dr Christian Emery）表示：「伊朗正試圖反覆強調一個訊息：能源市場採取的應對措施，例如船對船轉運和美軍護航，雖然已成功恢復霍爾木茲海峽大部分的原油運輸量，但成本和風險都太高，無法成為可持續的長期解決方案。」
-</p>
-<p>貿易情報公司 Kpler 的數據顯示，最近一個月，經霍爾木茲海峽運輸的石油數量維持在每天約1170萬桶。
-</p>
-<p>儘管伊朗發動襲擊，這個數字仍相當於戰前平均運輸量的約68%，僅略低於前一個月的水平。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1559%2Flive%2Fe3fa04a0-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"/>
-</p>
-<p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em>
-</p>
-<p>這個數字並不包括伊朗的石油出口。由於美國封鎖伊朗港口，該國的石油出口已完全停頓。
-</p>
-<p>埃默里表示，單看原油運輸量可能會「產生誤導」，因為液化天然氣（LNG）、航空燃油和柴油等其他燃料產品的出口量，仍遠低於戰前水平。
-</p>
-<p>分析師表示，全球液化天然氣供應通常約有五分之一來自中東，而卡塔爾等主要生產國的出口量下降，推動天然氣批發價格上漲。
-</p>
-<p>包括沙特阿拉伯和阿聯酋在內的一些國家，已利用陸上輸油管道，將原油輸送至紅海和阿曼灣的港口出口，繞過霍爾木茲海峽。
-</p>
-<p>Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表示：「事實上，12月至今，從中東整體運出的石油數量，較10月和11月略高。伊朗的襲擊實際上並未對該地區的石油出口量造成明顯影響。」
-</p>
-<p>這有助解釋為何油價跌至8月以來的最低水平，布蘭特原油星期一的交易價格約為每桶87美元（583元人民幣；2881元新台幣）。
-</p>
-<p>法拉克沙希表示：「市場越來越有信心，激烈戰事不會再度爆發。我們認為，這種既非戰爭、亦非和平的僵局將持續整個2027年。」
-</p>
-<p>補充報導：貝琪・戴爾（Becky Dale）、艾莉森·本傑明（Alison Benjamin）
-</p>
-<p>圖像製作：湯姆·希爾（Tom Shiel）、約翰·沃爾頓（John Walton）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe14e%2Flive%2F02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp&q=75"/>
-</p>
-<p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em>
-</p>
-<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-</p>]]></content>
-    <link href="https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad"/>
-    <summary>據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。</summary>
-    <category term="石油和天然氣工業"/>
-    <category term="荷莫茲海峽"/>
-    <category term="伊朗"/>
-    <category term="波斯灣"/>
-    <category term="中東"/>
-    <category term="航海事故"/>
-    <category term="海戰"/>
-    <category term="英國"/>
-    <category term="美國"/>
-    <category term="貿易"/>
-    <published>2026-12-22T08:47:17.685000+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad</id>
     <title>AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗</title>
     <updated>2026-12-22T08:56:18.014373+00:00</updated>
@@ -260,64 +159,221 @@
     <published>2026-12-22T04:23:11.002000+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad</id>
-    <title>日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁</title>
-    <updated>2026-12-22T10:50:01.004633+00:00</updated>
+    <id>https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad</id>
+    <title>霍爾木茲海峽船舶襲擊密度再創新高——BBC數據分析</title>
+    <updated>2026-12-22T14:55:24.643475+00:00</updated>
     <author>
-      <name>郭悠（Koh Ewe）</name>
+      <name>托馬斯·科普蘭（Thomas Copeland）</name>
     </author>
-    <content type="html"><![CDATA[<p>該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。
+    <content type="html"><![CDATA[<p>據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f6b%2Flive%2Fccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg.webp&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6269%2Flive%2F54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"/>
 </p>
-<p align="center"><em>一隻棕色倉鼠在綠色草地上雙爪合攏</em>
+<p align="center"><em>一艘油輪在霍爾木茲海峽起火</em>
 </p>
-<p>圖像加註文字， 岩手縣瀧澤市人木村元紀向法庭承認虐殺55隻倉鼠。
+<p>BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Maritime Trade Operations, UKMTO）的數據發現，據報在霍爾木茲海峽（Strait of Hormuz；荷莫茲海峽）及其周邊海域遇襲的船隻數量創下新高。
 </p>
-<p>提示：本報導內容或會引起讀者不安，敬請斟酌閱讀。
+<p>12月14日至20日期間，至少有13艘船隻遇襲，其中大部分是運油輪。自美國和以色列與伊朗的戰爭於2月爆發以來，這是 UKMTO 接獲通報的每週襲擊事件數量最高紀錄。該辦公室隸屬英國皇家海軍（Royal Navy），負責監察涉及船舶安全的事件。
 </p>
-<p>日本一所法院判處一名男子監禁18個月，其罪名是殺死55隻倉鼠。
+<p>專家表示，伊朗已擴大襲擊的地理範圍，試圖干擾由美國主導、護送油輪船隊通過霍爾木茲海峽的軍事行動。
 </p>
-<p>36歲的木村元紀（Motoki Kimura）被裁定於今年較早時曾先後與兩名女子串謀，在岩手縣瀧澤市的酒店內殺死倉鼠，包括讓女子踩踏這些囓齒類動物，並由他拍攝過程。
+<p>但數據顯示，儘管伊朗近幾個月發動襲擊，通過這條關鍵海灣航道的船隻數量，以及從該地區運出的原油數量，至今尚未受到顯著影響。
 </p>
-<p>法庭獲悉，木村元紀多年來一直製作「粉碎影片」（crush videos），這類影片展示小動物遭受殘酷虐待和殺害的血腥畫面。過去五年，他透過出售這些影片賺取約1000萬日圓（6.2萬美元；41.5萬元人民幣；205萬元新台幣）。
+<p>智庫國際危機組織（International Crisis Group）的伊朗問題專家阿里·瓦埃茲（Ali Vaez）表示，這是伊朗試圖打破美國自7月中旬起對其港口實施封鎖的計劃「第一階段」。
 </p>
-<p>盛岡地方裁判所星期一（12月21日）裁決時，形容木村元紀的行為是「漠視動物生命的殘忍犯罪」。
+<p>他補充說：「隨着新一屆美國國會將於兩週後就職，德黑蘭很可能很快採取更大膽的行動。」
 </p>
-<p>木村元紀在岩手縣一所水產高中任職，法院亦判處他罰款29萬日圓。
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7503%2Flive%2F843ed1b0-fe0f-11f1-83aa-1be806eb3ef7.png.webp&q=75"/>
 </p>
-<p>日本放送協會（NHK）報導，法院指出，雖然木村元紀最初製作「粉碎影片」是為了「滿足自己的慾望」，但影片帶來的利潤令他逐漸養成「習慣性行為」。
+<p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em>
 </p>
-<p>檢察官指稱，木村元紀約10年來一直透過社交媒體招募女子拍攝虐待動物的「粉碎影片」，並出售了數十段這類影片。
+<p>根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
 </p>
-<p>法庭獲悉，今年2月，他支付4萬日圓給一名女子，讓她踩踏倉鼠，兩人最終在一間酒店內殺死25隻倉鼠。
+<p>風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
 </p>
-<p>美國等國家制定了專門法律，禁止製作虐待動物的「粉碎影片」，但日本等其他國家則透過涵蓋範圍更廣的反虐待動物法律，打擊這類影片。
+<p>這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
 </p>
-<p>木村元紀被控違反日本《動物愛護法》，並在審訊期間認罪。
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c28%2Flive%2F97c969c0-fe0f-11f1-857b-116d6e26972c.png.webp&q=75"/>
 </p>
-<p>世界各地的動物權益組織近年來記錄了社交媒體上虐待動物內容增加的情況。
+<p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em>
 </p>
-<p>根據社群媒體虐待動物聯盟（Social Media Animal Cruelty Coalition）的數據，2024年，公眾舉報了超過8萬則涉嫌虐待動物的帖文。
+<p>伊朗伊斯蘭革命衛隊海軍上星期五（12月18日）警告，進行「未經授權」船對船轉運的船隻，將受到「不受任何限制」的監視。
 </p>
-<p>BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭受虐待的影片。雖然這些群組有不少最初在中國成立，但如今其成員遍布世界各地，包括英國。
+<p>根據 Vanguard 的資料，油輪 Mooni 號於12月16日在富查伊拉（Fujairah）對開的船對船轉運區域錨泊期間遭無人機擊中。經核實的影片顯示，船員在船上奮力撲救火災，其後獲另一艘船隻救起。
 </p>
-<p>補充報導：小野真由子（Mayuko Ono）
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F43b7%2Flive%2F8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"/>
+</p>
+<p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em>
+</p>
+<p>圖像加註文字， 經核實的影片顯示，油輪Mooni號在富查伊拉對開海域遇襲後起火。
+</p>
+<p>Vanguard 的資料顯示，除了霍爾木茲海峽及其周邊海域的船隻遇襲外，本週至少有四艘船隻在海灣最北端的伊拉克對開海域遭投射物擊中受損。
+</p>
+<p>儘管近期襲擊事件頻繁，但美國海軍數據顯示，12月至今，美國平均每天「協助」約33艘船隻通過霍爾木茲海峽，數字與11月大致相同，並較10月略有增加。
+</p>
+<p>倫敦大學學院（University College London）的美伊關係專家克里斯蒂安·埃默里博士（Dr Christian Emery）表示：「伊朗正試圖反覆強調一個訊息：能源市場採取的應對措施，例如船對船轉運和美軍護航，雖然已成功恢復霍爾木茲海峽大部分的原油運輸量，但成本和風險都太高，無法成為可持續的長期解決方案。」
+</p>
+<p>貿易情報公司 Kpler 的數據顯示，最近一個月，經霍爾木茲海峽運輸的石油數量維持在每天約1170萬桶。
+</p>
+<p>儘管伊朗發動襲擊，這個數字仍相當於戰前平均運輸量的約68%，僅略低於前一個月的水平。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe626%2Flive%2Fa492ba80-fe0f-11f1-b462-6bbda1ac84cb.png.webp&q=75"/>
+</p>
+<p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em>
+</p>
+<p>這個數字並不包括伊朗的石油出口。由於美國封鎖伊朗港口，該國的石油出口已完全停頓。
+</p>
+<p>埃默里表示，單看原油運輸量可能會「產生誤導」，因為液化天然氣（LNG）、航空燃油和柴油等其他燃料產品的出口量，仍遠低於戰前水平。
+</p>
+<p>分析師表示，全球液化天然氣供應通常約有五分之一來自中東，而卡塔爾等主要生產國的出口量下降，推動天然氣批發價格上漲。
+</p>
+<p>包括沙特阿拉伯和阿聯酋在內的一些國家，已利用陸上輸油管道，將原油輸送至紅海和阿曼灣的港口出口，繞過霍爾木茲海峽。
+</p>
+<p>Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表示：「事實上，12月至今，從中東整體運出的石油數量，較10月和11月略高。伊朗的襲擊實際上並未對該地區的石油出口量造成明顯影響。」
+</p>
+<p>這有助解釋為何油價跌至8月以來的最低水平，布蘭特原油星期一的交易價格約為每桶87美元（583元人民幣；2881元新台幣）。
+</p>
+<p>法拉克沙希表示：「市場越來越有信心，激烈戰事不會再度爆發。我們認為，這種既非戰爭、亦非和平的僵局將持續整個2027年。」
+</p>
+<p>補充報導：貝琪・戴爾（Becky Dale）、艾莉森·本傑明（Alison Benjamin）
+</p>
+<p>圖像製作：湯姆·希爾（Tom Shiel）、約翰·沃爾頓（John Walton）
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe14e%2Flive%2F02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp&q=75"/>
+</p>
+<p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em>
 </p>
 <p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 </p>]]></content>
-    <link href="https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad"/>
-    <summary>該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。</summary>
-    <category term="日本"/>
-    <category term="動物福利"/>
-    <category term="亞洲"/>
-    <category term="動物"/>
-    <category term="動物權利"/>
-    <category term="法律"/>
-    <category term="犯罪"/>
-    <category term="社交媒體"/>
-    <category term="網紅"/>
-    <published>2026-12-22T07:36:28.954000+00:00</published>
+    <link href="https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad"/>
+    <summary>據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。</summary>
+    <category term="石油和天然氣工業"/>
+    <category term="荷莫茲海峽"/>
+    <category term="伊朗"/>
+    <category term="波斯灣"/>
+    <category term="中東"/>
+    <category term="航海事故"/>
+    <category term="海戰"/>
+    <category term="英國"/>
+    <category term="美國"/>
+    <category term="貿易"/>
+    <published>2026-12-22T08:47:17.685000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6</id>
+    <title>「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體</title>
+    <updated>2026-12-22T13:45:23.966000+00:00</updated>
+    <content type="html"><![CDATA[<p>「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fvjassets%2Fbranding%2Fv2%2Ffull-width%2Fzhongwen.png%3Fv%3D1&q=75"/>
+</p>
+<p align="center"><em>News 中文</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F960x960%2Fp0pplhf6.png%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>一名女子穿着睡袍躺在床上，一邊吸電子煙，一邊滑手機</em>
+</p>
+<p>「我唯一不吸電子煙的時候，就是電子煙沒電的時候。」查莉（Charley）一邊吸着草莓口味的電子煙，一邊解釋說。「即使那樣，我也可能一邊充電一邊吸。」 四年前，查莉開始吸電子煙，希望藉此「徹底戒掉」她在社交場合偶爾吸的幾根香煙。從那時起，她再也沒有碰過香煙。但如今，取而代之的是色彩鮮艷、味道香甜的電子煙。查莉說，與吸香煙不同，「我不能就這樣把它掐熄，它沒完沒了」。 33歲的查莉來自英格蘭肯特郡梅德斯通（Maidstone, Kent）。自從父親去年因肺癌去世後，她一直嘗試戒掉電子煙。但她說自己已經上癮，要戒掉並不容易。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0ptr0xp.jpg%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>三段影片並排顯示一名女子吸電子煙的畫面。第一段是她在鏡子前梳頭時吸電子煙，第二段是她穿着睡袍看手機時吸電子煙，第三段是她使用手提電腦工作時吸電子煙。</em>
+</p>
+<p>查莉開始發現，跑步時胸口感覺更緊，經常出現令人不適的乾咳，最近還察覺到心臟有輕微的撲動感。除此之外，她身體健康，體能良好，也沒有覺得有必要找醫生檢查，但她開始擔心這些症狀可能與吸電子煙有關。 查莉說：「這些影響確實讓我耿耿於懷。」 一名朋友甚至開玩笑說，她胸口發出的聲音比自己還要糟糕，而這名朋友每天吸20根香煙。 吸電子煙的危害比吸香煙小，但越來越多證據顯示，電子煙並非毫無風險。科學家仍在努力釐清其長期影響的完整程度。 從2027年1月起，英國將禁止向2008年之後出生的人出售任何含煙草的產品，但這不會阻止他們購買電子煙。 大多數電子煙的煙油含有尼古丁（nicotine），以及食用溶劑等化學物質。這些物質承載不同口味，並產生煙霧。 那麼，當我們吸入這些物質時，身體會發生甚麼變化？對於電子煙隨着時間推移對心臟、肺部和大腦造成的影響，我們又了解多少？
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pqsw7h.png%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>查莉（Charley）站在自家花園裏，身穿黑色運動服，望向鏡頭，手持一支電子煙</em>
+</p>
+<p>當你吸一口電子煙時，電子煙會釋放出含有微小化學物質液滴的氣溶膠（aerosol）。
+</p>
+<p>這些化學物質液滴沿着氣管向下移動，進入肺部。
+</p>
+<p>當電子煙氣溶膠經過支氣管（bronchi），也就是每個肺部的大型氣道時，其中的尼古丁會被吸收進入血液。
+</p>
+<p>進入血液後，尼古丁可以在不到10秒內到達大腦。
+</p>
+<p>它會穿過血腦屏障。這是一層能阻擋大多數細菌、病毒和毒素的細胞屏障。尼古丁隨即開始影響大腦的化學活動。
+</p>
+<p>這會引發多巴胺（dopamine）大量釋放。多巴胺是一種化學物質，能帶來愉悅感、提高專注力，更重要的是，令人渴望攝取更多尼古丁。
+</p>
+<p>漸漸，你的大腦會透過產生新的尼古丁受體，適應這些反覆攝入的尼古丁。
+</p>
+<p>隨着受體數量增加，你對尼古丁的渴望也會越來越強烈。
+</p>
+<p>查莉完全明白這是甚麼感覺。 她解釋說：「我注意到，吸電子煙越多，我就越依賴它。」每當有事情令她煩躁，她幾乎會不假思索地伸手拿電子煙。 她嘆了口氣說：「然後我就平靜下來。事情不應該是這樣，但現在我就是依賴它。」 很多人都有同樣的經歷。電子煙原本是幫助吸煙者戒掉香煙的短期工具，如今卻成為英國數百萬人的日常習慣。 在英國，你可以合法購買的尼古丁含量最高的電子煙，其尼古丁含量與一包20根裝香煙大致相同，即每毫升20毫克（20mg/ml）。 但這只是一個粗略估算，因為實際攝入量還取決於吸食的頻率、每口吸入的時間、電子煙裝置的類型，以及煙油中的尼古丁含量。 最新數據顯示，目前英國吸電子煙的人當中，超過100萬人從未有定期吸香煙的習慣，儘管政府已明確呼籲：如果你從未吸煙，就不要吸電子煙。 2024年，吸電子煙的人數超越吸香煙的人數，使用電子煙的人達540萬，吸香煙的人則有490萬。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvltyw.png%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>折線圖顯示英國大不列顛地區16歲及以上成年人吸香煙或電子煙的百分比。吸香煙的比率從2000年的約27%下降至2025年的9%，而吸電子煙的比率則從2014年的約4%上升至2025年的10%。2024年，吸電子煙的比率超越吸香煙的比率。圖表亦註明，2000年代及2010年代推出了反吸煙措施。</em>
+</p>
+<p>那麼，電子煙可能帶來甚麼長期影響？吸電子煙的普及程度或許已超越吸香煙，但由於電子煙只是在過去10至15年間才被廣泛使用，相關研究仍在追趕發展。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv0t.png%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>一個肺部圖標，以及「肺部」字樣</em>
+</p>
+<p>英國國民保健署洛錫安分部（NHS Lothian）的兒科呼吸系統顧問醫生肯尼斯·麥克勞德（Kenneth Macleod）表示，越來越多研究顯示，反覆接觸電子煙可能隨着時間推移損害肺部。 當電子煙煙油中的化學物質接觸肺部內壁時，可能引起刺激和炎症，儘管相關證據尚未得出確切結論。 他說：「肺部充滿了對抗任何有害入侵者的細胞，這種炎症會損害氣道。」 英國皇家兒科及兒童健康學院（Royal College of Paediatrics and Child Health, RCPCH）最近一項研究 ，探討了吸電子煙對19歲以下人士的影響。研究亦發現一致的證據，顯示吸電子煙與年輕使用者出現咳嗽、喘鳴、支氣管炎及哮喘惡化等症狀有關。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv3j.png%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>一個心臟圖標，以及「心臟」字樣</em>
+</p>
+<p>電子煙中的尼古丁會立即令我們的心率加快、血壓上升。不過，最近一項對現有證據的綜述顯示，這種影響似乎比吸香煙造成的影響較小。 這種影響似乎也是暫時性的，但研究的主要綜述作者阿納蘇阿·昆杜（Anasua Kundu）表示，需要更多研究才能了解電子煙對心臟的長期影響。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv4m.png%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>一個嘴巴圖標，以及「口腔」字樣</em>
+</p>
+<p>修復牙科教授理查德·霍利迪（Prof Richard Holliday）解釋說：「口腔是一個脆弱的生態系統。吸電子煙可能改變我們的口腔微生物群。」 與腸道一樣，我們的口腔內也有數百種細菌、真菌及其他微生物，幫助維持口腔健康。 吸電子煙可能破壞這種平衡，一些研究顯示，這可能增加我們患上牙齦疾病的風險。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv7b.png%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>一個大腦圖標，以及「大腦」字樣</em>
+</p>
+<p>我們知道電子煙中的尼古丁會在短期內影響大腦的化學活動，但目前尚不清楚這可能如何長期影響我們的認知功能。 一些證據顯示 ，大腦仍在發育的青少年更容易受到尼古丁影響。他們可能更快上癮、出現情緒變化，也更難集中注意力。
+</p>
+<p>據估計，英國約有37萬名18歲以下人士經常吸電子煙，其中許多人從未吸過香煙。朱麗葉（Juliet）14歲時開始吸電子煙，目的是在當地公園與朋友聚會時「看起來很酷」。 四年過去，她現在幾乎時刻離不開電子煙。每天早上醒來，她最先伸手拿的東西之一就是電子煙。 睡覺期間，她血液中的尼古丁水平會下降，因此朱麗葉說，早上吸的第一口電子煙會帶來一天之中「最強烈的快感」。 如今18歲、正在讀大學的朱麗葉，對自己每天吸電子煙的習慣感到矛盾。她想戒掉，因為她擔心電子煙對自己的影響，尤其是大腦正在發生的變化，但她同時認為，當自己感到非常焦慮時，電子煙有助紓緩情緒。 朱麗葉說：「我的很多朋友都有同樣的感覺。我們稱之為『緊張時吸一口』。」
+</p>
+<p>吸電子煙與心理健康之間的關係十分複雜。 與吸香煙一樣，當我們開始依賴電子煙中的尼古丁，如果停止攝取，出現戒斷症狀（withdrawal symptoms）的風險就會增加。我們可能開始感到坐立不安、煩躁和焦慮。 當我們再吸一口電子煙，就會再次刺激多巴胺釋放，不愉快的感覺也會消失。這可能令我們以為電子煙對自己有幫助，但實際上，引發焦慮的是尼古丁戒斷反應。 美國去年一項涉及超過6.8萬名參與者的大型研究顯示 ，與從未吸過電子煙的人相比，吸電子煙的人出現抑鬱症狀、焦慮、壓力和自殺念頭的可能性高得多。 但目前尚不清楚，這究竟是因為尼古丁導致心理健康問題，還是本身已受到心理健康問題困擾的人更有可能吸電子煙。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4j4j.jpg%3Fv%3D5%26desktop-current&q=75"/>
+</p>
+<p align="center"><em>一支點燃的蠟燭放在玻璃燭台內，擺放在一塊玻璃紀念牌前。紀念牌上有一張黑白照片，照片中一名短髮男子面帶笑容。照片旁寫着：「告別不是永別，告別不是終結。它只意味着，在我們重逢之前，我會一直想念你。」</em>
+</p>
+<p>查莉希望戒掉電子煙，因為她擔心電子煙對身體的影響，尤其是對心臟和肺部的影響。 她說：「我爸爸確診（患上肺癌），是我的轉捩點。」 「雖然他吸的是煙草，但我仍然在把有毒物質吸進身體，而我們仍不確定這會對我造成甚麼長期影響。」 查莉說，她已成功減少吸電子煙的時間，但發現要完全戒掉仍然困難。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4sl2.jpg%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p>現在，她會刻意把電子煙放在家中不同的房間，試圖打破自己下意識伸手拿電子煙的習慣。 她不再把電子煙放在床頭櫃上，因此早上醒來不會第一時間吸電子煙，也不再帶電子煙去健身室。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0pt9xfx.jpg%3Fv%3D5%26mobile-current&q=75"/>
+</p>
+<p align="center"><em>查莉身穿黑色運動服，在健身室鍛鍊</em>
+</p>
+<p>她還降低了電子煙中的尼古丁含量。 查莉說：「透過這些小改變，我確實注意到有所不同，而且我不像以前那麼依賴電子煙了。」 「一小步一小步，帶來大進步。」
+</p>
+<p>本文中的動畫使用了 Sketchfab 平台上一個根據 知識共享署名4.0國際授權條款（Creative Commons Attribution 4.0 International） 提供的模型製作，並由BBC修改。模型為projectkaizen創作的「男性骨骼」（Male Skeleton）。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fstandard%2Fraw%2Fcpsprodpb%2Fd5a8%2Flive%2Fe214ac90-ca31-11f1-9ab2-b325ce61f9d2.jpg%3Fv%3D5%26desktop-current&q=75"/>
+</p>
+<p align="center"><em>一名女子手持電子煙，蒸氣在她部分被遮擋的臉部周圍瀰漫</em>
+</p>
+<p>翻看英國統計 為何從未吸煙的人也開始對電子煙上癮？
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fd8e4%2Flive%2F520e8480-3aff-11f0-ab2d-a33f931f78dd.jpg%3Fv%3D5%26desktop-current&q=75"/>
+</p>
+<p align="center"><em>一堆彩色電子煙</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fe06c%2Flive%2F1b73d580-76cf-11f1-9510-1546718f668b.png%3Fv%3D5%26desktop-current&q=75"/>
+</p>
+<p align="center"><em>台灣新北市警察正在查緝使用依托咪酯的駕駛（新北市警察局提供圖片）</em>
+</p>
+<p>「依托咪酯」毒品危機：為何在東亞青少年間蔓延？
+</p>]]></content>
+    <link href="https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6"/>
+    <summary>「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體</summary>
+    <published>2026-12-22T13:45:23.966000+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad</id>
@@ -490,6 +546,66 @@
     <category term="Shopping"/>
     <category term="金融財經"/>
     <published>2026-12-22T00:25:04.671000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad</id>
+    <title>日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁</title>
+    <updated>2026-12-22T10:50:01.004633+00:00</updated>
+    <author>
+      <name>郭悠（Koh Ewe）</name>
+    </author>
+    <content type="html"><![CDATA[<p>該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f6b%2Flive%2Fccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>一隻棕色倉鼠在綠色草地上雙爪合攏</em>
+</p>
+<p>圖像加註文字， 岩手縣瀧澤市人木村元紀向法庭承認虐殺55隻倉鼠。
+</p>
+<p>提示：本報導內容或會引起讀者不安，敬請斟酌閱讀。
+</p>
+<p>日本一所法院判處一名男子監禁18個月，其罪名是殺死55隻倉鼠。
+</p>
+<p>36歲的木村元紀（Motoki Kimura）被裁定於今年較早時曾先後與兩名女子串謀，在岩手縣瀧澤市的酒店內殺死倉鼠，包括讓女子踩踏這些囓齒類動物，並由他拍攝過程。
+</p>
+<p>法庭獲悉，木村元紀多年來一直製作「粉碎影片」（crush videos），這類影片展示小動物遭受殘酷虐待和殺害的血腥畫面。過去五年，他透過出售這些影片賺取約1000萬日圓（6.2萬美元；41.5萬元人民幣；205萬元新台幣）。
+</p>
+<p>盛岡地方裁判所星期一（12月21日）裁決時，形容木村元紀的行為是「漠視動物生命的殘忍犯罪」。
+</p>
+<p>木村元紀在岩手縣一所水產高中任職，法院亦判處他罰款29萬日圓。
+</p>
+<p>日本放送協會（NHK）報導，法院指出，雖然木村元紀最初製作「粉碎影片」是為了「滿足自己的慾望」，但影片帶來的利潤令他逐漸養成「習慣性行為」。
+</p>
+<p>檢察官指稱，木村元紀約10年來一直透過社交媒體招募女子拍攝虐待動物的「粉碎影片」，並出售了數十段這類影片。
+</p>
+<p>法庭獲悉，今年2月，他支付4萬日圓給一名女子，讓她踩踏倉鼠，兩人最終在一間酒店內殺死25隻倉鼠。
+</p>
+<p>美國等國家制定了專門法律，禁止製作虐待動物的「粉碎影片」，但日本等其他國家則透過涵蓋範圍更廣的反虐待動物法律，打擊這類影片。
+</p>
+<p>木村元紀被控違反日本《動物愛護法》，並在審訊期間認罪。
+</p>
+<p>世界各地的動物權益組織近年來記錄了社交媒體上虐待動物內容增加的情況。
+</p>
+<p>根據社群媒體虐待動物聯盟（Social Media Animal Cruelty Coalition）的數據，2024年，公眾舉報了超過8萬則涉嫌虐待動物的帖文。
+</p>
+<p>BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭受虐待的影片。雖然這些群組有不少最初在中國成立，但如今其成員遍布世界各地，包括英國。
+</p>
+<p>補充報導：小野真由子（Mayuko Ono）
+</p>
+<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+</p>]]></content>
+    <link href="https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad"/>
+    <summary>該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。</summary>
+    <category term="日本"/>
+    <category term="動物福利"/>
+    <category term="亞洲"/>
+    <category term="動物"/>
+    <category term="動物權利"/>
+    <category term="法律"/>
+    <category term="犯罪"/>
+    <category term="社交媒體"/>
+    <category term="網紅"/>
+    <published>2026-12-22T07:36:28.954000+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad</id>
@@ -702,165 +818,6 @@
     <category term="東亞"/>
     <category term="亞洲"/>
     <published>2026-12-21T06:58:57.848000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad</id>
-    <title>在人工智能時代，還能公平地評核學生嗎？</title>
-    <updated>2026-12-22T10:50:01.004633+00:00</updated>
-    <author>
-      <name>曾雁凌（Ellen Tsang）</name>
-    </author>
-    <content type="html"><![CDATA[<p>隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"/>
-</p>
-<p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em>
-</p>
-<p>圖像來源， BBC/Getty Images
-</p>
-<p>「這令人沮喪，因為他們沒有付出應有的努力，卻取得了那些成績。」
-</p>
-<p>與許多人一樣，李奎珉（Lee Gyu Min，音譯）在上個月參加韓國大學修學能力考試（Suneung）前感到焦慮。這場以嚴苛著稱、長達九小時的大學入學考試，被視為韓國人一生中最重要的考試之一。
-</p>
-<p>但今年，考試的公平性引發了額外憂慮，因為在考試前幾星期，有多名學生被發現在其他考試中偷偷攜帶人工智能（AI；人工智慧）眼鏡。
-</p>
-<p>就在考試前幾天，今年稅務會計師資格考試的最高分考生承認作弊，利用微型攝影機拍下試題，再將題目傳送至生成式人工智能工具。
-</p>
-<p>在一個高度重視考試成績的社會，作弊是嚴重的問題。這不僅令涉嫌作弊者承受巨大壓力，也令人質疑應如何定義成功。
-</p>
-<p>因此，當局針對全國性的韓國大學修學能力考試（正式名稱為College Scholastic Ability Test，簡稱CSAT），採取了嚴厲措施，包括在考試當天向全國所有手機發送緊急警報，以查找被偷偷藏起的智能手機。
-</p>
-<p>據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em>
-</p>
-<p>圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
-</p>
-<p>圖像來源， Song Kyung-Seok/AFP via Getty Images
-</p>
-<p>對利用AI輔助作弊的憂慮，遠非韓國獨有。
-</p>
-<p>今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
-</p>
-<p>墨西哥當局亦正展開調查，此前一所知名大學的入學考試中，取得接近滿分成績的考生人數創下紀錄。
-</p>
-<p>評核制度從來都不完美，但生成式AI的出現，意味着「情況正變得更加複雜……更具挑戰性」，香港教育大學助理教授駱嘉惠（Jess Luo）接受BBC訪問時表示。
-</p>
-<p>隨着AI的能力愈來愈強大，學術機構不得不作出調整。有些機構更加努力地杜絕AI的使用，另一些則轉而積極擁抱這項技術。
-</p>
-<p>美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em>
-</p>
-<p>圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
-</p>
-<p>圖像來源， JUNG YEON-JE/AFP via Getty Images
-</p>
-<p>但非實體考試的評核及課程作業尤其具有挑戰性。學者指出，如今幾乎所有學生都在使用生成式人工智能。
-</p>
-<p>許多院校都訂有政策，規定學生可以使用哪些人工智能工具，但德賽表示，實際上無法監管學生如何使用這些工具。
-</p>
-<p>英國高等教育政策研究所（Higher Education Policy Institute）今年發表的一項調查訪問了1,054名英國大學生，其中94%表示曾使用生成式人工智能協助完成計分作業。
-</p>
-<p>在香港，駱教授認為，學生的成績可能受到人工智能使用情況的影響。
-</p>
-<p>她對中國粵港澳大灣區33名大學教師進行的一項研究顯示，部分教師表示，會給聲稱沒有使用人工智能的學生更高分數，因為這反映他們付出了更多努力。另一些教師則表示，會給主動申報使用人工智能的學生更高分數，因為這顯示他們更加誠實。
-</p>
-<p>她強調，評分一直帶有主觀性。但如今，對生成式人工智能的看法可能正「令這種主觀性變得更加突出」。
-</p>
-<p>駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em>
-</p>
-<p>圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
-</p>
-<p>圖像來源， Xavier Laine via Getty Images
-</p>
-<p>英國公開大學（The Open University）進行了一項研究，探討能否透過培訓，讓教師辨別學生未有事先申報使用生成式人工智能的情況。
-</p>
-<p>研究共同作者、前高級講師瓊奎爾·洛（Jonquil Lowe）表示，研究發現，教師接受培訓後，識別人工智能生成作品的可能性「提高至原來的三倍」。
-</p>
-<p>「但與此同時，他們準確判斷學生作品為真實原創的可能性卻下降了70%。換句話說……這些剛提高了警覺性的教師，開始覺得生成式人工智能無處不在。」
-</p>
-<p>洛建議，與其試圖從學生的原創作品中辨別人工智能生成的內容，不如重新設計評核方式。
-</p>
-<p>她表示，這意味着不再獎勵學生「照本宣科地複述知識」，因為生成式人工智能可以輕易完成這類任務，而是轉向評核學生的高階思考能力。
-</p>
-<p>教師可以要求學生將所學知識應用於複雜的現實世界情境，例如透過角色扮演，讓學生就某項食品政策擔任決策者。
-</p>
-<p>她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em>
-</p>
-<p>圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
-</p>
-<p>圖像來源， andresr via Getty Images
-</p>
-<p>這類評核方式或許更能抵禦現有版本人工智能帶來的挑戰。但香港教育大學的駱教授提醒，隨着科技迅速發展，認為單靠某一種評核方式就能防止人工智能介入的想法，「並不太可持續」。
-</p>
-<p>她建議，無論是互動式口試、筆試、匯報還是其他評核方式，各有不同的局限，因此教育工作者應考慮結合多種方式。
-</p>
-<p>「一種方式的弱點，可以由另一種方式的優勢來彌補。」
-</p>
-<p>其中一種方式，或許正是要求學生使用生成式AI。
-</p>
-<p>在英國倫敦國王學院（King's College London）教授公共政策的芭芭拉·皮奧特羅夫斯卡博士（Dr Barbara Piotrowska），要求學生就某個國家的新聞自由撰寫一份政策簡報。
-</p>
-<p>學生須要求生成式AI分別從語言專家、國別專家、記者或受影響少數群體成員的角度，對他們的作品提供意見。
-</p>
-<p>皮奧特羅夫斯卡解釋，這讓學生能夠討論「不同的回饋如何以不同方式改善（他們的）作品」。
-</p>
-<p>在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em>
-</p>
-<p>圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
-</p>
-<p>圖像來源， Maskot via Getty Images
-</p>
-<p>她的目標是讓學生培養僱主所尋求的人工智能技能。
-</p>
-<p>皮奧特羅夫斯卡表示：「要了解人工智能如何改善事物……你需要具備創造力和相當開放的態度，但同時也要以批判性眼光看待這項技術的能力。」
-</p>
-<p>美國阿肯色州立大學的德賽亦將人工智能融入教學和評核之中。但他認為，在某些學科中，不依賴人工智能來學習基礎知識，仍然有「非常重要的地位」。
-</p>
-<p>他問道：「如果我是一名醫生、律師或會計師，向客戶提供了錯誤的建議，而客戶第二天因此蒙受某種損失……誰應該負責？」
-</p>
-<p>「我可以直接告訴客戶……你應該怪責工具，而不是我嗎？顯然，在這些專業領域，提供建議的人必須為自己的建議負責。」
-</p>
-<p>部分課程現在會按照允許使用人工智能的程度，將作業分為不同級別，從完全禁止使用，到有限度使用，再到廣泛使用。
-</p>
-<p>許多院校如今正以各自的方式擁抱生成式人工智能。德賽認為，院校在未來維持評核公平性方面，扮演着重要角色。
-</p>
-<p>他建議：「我認為大學應確保每一名入學的學生，都能使用所有主要的人工智能工具。」
-</p>
-<p>「不應出現市場上有某種人工智能工具，卻只有少數富裕學生能夠使用的情況。」
-</p>
-<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
-</p>]]></content>
-    <link href="https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad"/>
-    <summary>隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。</summary>
-    <category term="教育概況"/>
-    <category term="人工智慧"/>
-    <category term="AI-generated content"/>
-    <category term="Exams"/>
-    <category term="學生生活"/>
-    <category term="Universities"/>
-    <category term="Higher education"/>
-    <category term="學院"/>
-    <category term="Cheating"/>
-    <category term="韓國"/>
-    <published>2026-12-21T04:49:45.584000+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad</id>
@@ -3622,6 +3579,165 @@
     <published>2026-12-20T03:24:45.489000+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad</id>
+    <title>在人工智能時代，還能公平地評核學生嗎？</title>
+    <updated>2026-12-22T10:50:01.004633+00:00</updated>
+    <author>
+      <name>曾雁凌（Ellen Tsang）</name>
+    </author>
+    <content type="html"><![CDATA[<p>隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"/>
+</p>
+<p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em>
+</p>
+<p>圖像來源， BBC/Getty Images
+</p>
+<p>「這令人沮喪，因為他們沒有付出應有的努力，卻取得了那些成績。」
+</p>
+<p>與許多人一樣，李奎珉（Lee Gyu Min，音譯）在上個月參加韓國大學修學能力考試（Suneung）前感到焦慮。這場以嚴苛著稱、長達九小時的大學入學考試，被視為韓國人一生中最重要的考試之一。
+</p>
+<p>但今年，考試的公平性引發了額外憂慮，因為在考試前幾星期，有多名學生被發現在其他考試中偷偷攜帶人工智能（AI；人工智慧）眼鏡。
+</p>
+<p>就在考試前幾天，今年稅務會計師資格考試的最高分考生承認作弊，利用微型攝影機拍下試題，再將題目傳送至生成式人工智能工具。
+</p>
+<p>在一個高度重視考試成績的社會，作弊是嚴重的問題。這不僅令涉嫌作弊者承受巨大壓力，也令人質疑應如何定義成功。
+</p>
+<p>因此，當局針對全國性的韓國大學修學能力考試（正式名稱為College Scholastic Ability Test，簡稱CSAT），採取了嚴厲措施，包括在考試當天向全國所有手機發送緊急警報，以查找被偷偷藏起的智能手機。
+</p>
+<p>據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em>
+</p>
+<p>圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
+</p>
+<p>圖像來源， Song Kyung-Seok/AFP via Getty Images
+</p>
+<p>對利用AI輔助作弊的憂慮，遠非韓國獨有。
+</p>
+<p>今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
+</p>
+<p>墨西哥當局亦正展開調查，此前一所知名大學的入學考試中，取得接近滿分成績的考生人數創下紀錄。
+</p>
+<p>評核制度從來都不完美，但生成式AI的出現，意味着「情況正變得更加複雜……更具挑戰性」，香港教育大學助理教授駱嘉惠（Jess Luo）接受BBC訪問時表示。
+</p>
+<p>隨着AI的能力愈來愈強大，學術機構不得不作出調整。有些機構更加努力地杜絕AI的使用，另一些則轉而積極擁抱這項技術。
+</p>
+<p>美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em>
+</p>
+<p>圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
+</p>
+<p>圖像來源， JUNG YEON-JE/AFP via Getty Images
+</p>
+<p>但非實體考試的評核及課程作業尤其具有挑戰性。學者指出，如今幾乎所有學生都在使用生成式人工智能。
+</p>
+<p>許多院校都訂有政策，規定學生可以使用哪些人工智能工具，但德賽表示，實際上無法監管學生如何使用這些工具。
+</p>
+<p>英國高等教育政策研究所（Higher Education Policy Institute）今年發表的一項調查訪問了1,054名英國大學生，其中94%表示曾使用生成式人工智能協助完成計分作業。
+</p>
+<p>在香港，駱教授認為，學生的成績可能受到人工智能使用情況的影響。
+</p>
+<p>她對中國粵港澳大灣區33名大學教師進行的一項研究顯示，部分教師表示，會給聲稱沒有使用人工智能的學生更高分數，因為這反映他們付出了更多努力。另一些教師則表示，會給主動申報使用人工智能的學生更高分數，因為這顯示他們更加誠實。
+</p>
+<p>她強調，評分一直帶有主觀性。但如今，對生成式人工智能的看法可能正「令這種主觀性變得更加突出」。
+</p>
+<p>駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em>
+</p>
+<p>圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
+</p>
+<p>圖像來源， Xavier Laine via Getty Images
+</p>
+<p>英國公開大學（The Open University）進行了一項研究，探討能否透過培訓，讓教師辨別學生未有事先申報使用生成式人工智能的情況。
+</p>
+<p>研究共同作者、前高級講師瓊奎爾·洛（Jonquil Lowe）表示，研究發現，教師接受培訓後，識別人工智能生成作品的可能性「提高至原來的三倍」。
+</p>
+<p>「但與此同時，他們準確判斷學生作品為真實原創的可能性卻下降了70%。換句話說……這些剛提高了警覺性的教師，開始覺得生成式人工智能無處不在。」
+</p>
+<p>洛建議，與其試圖從學生的原創作品中辨別人工智能生成的內容，不如重新設計評核方式。
+</p>
+<p>她表示，這意味着不再獎勵學生「照本宣科地複述知識」，因為生成式人工智能可以輕易完成這類任務，而是轉向評核學生的高階思考能力。
+</p>
+<p>教師可以要求學生將所學知識應用於複雜的現實世界情境，例如透過角色扮演，讓學生就某項食品政策擔任決策者。
+</p>
+<p>她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em>
+</p>
+<p>圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
+</p>
+<p>圖像來源， andresr via Getty Images
+</p>
+<p>這類評核方式或許更能抵禦現有版本人工智能帶來的挑戰。但香港教育大學的駱教授提醒，隨着科技迅速發展，認為單靠某一種評核方式就能防止人工智能介入的想法，「並不太可持續」。
+</p>
+<p>她建議，無論是互動式口試、筆試、匯報還是其他評核方式，各有不同的局限，因此教育工作者應考慮結合多種方式。
+</p>
+<p>「一種方式的弱點，可以由另一種方式的優勢來彌補。」
+</p>
+<p>其中一種方式，或許正是要求學生使用生成式AI。
+</p>
+<p>在英國倫敦國王學院（King's College London）教授公共政策的芭芭拉·皮奧特羅夫斯卡博士（Dr Barbara Piotrowska），要求學生就某個國家的新聞自由撰寫一份政策簡報。
+</p>
+<p>學生須要求生成式AI分別從語言專家、國別專家、記者或受影響少數群體成員的角度，對他們的作品提供意見。
+</p>
+<p>皮奧特羅夫斯卡解釋，這讓學生能夠討論「不同的回饋如何以不同方式改善（他們的）作品」。
+</p>
+<p>在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"/>
+</p>
+<p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em>
+</p>
+<p>圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
+</p>
+<p>圖像來源， Maskot via Getty Images
+</p>
+<p>她的目標是讓學生培養僱主所尋求的人工智能技能。
+</p>
+<p>皮奧特羅夫斯卡表示：「要了解人工智能如何改善事物……你需要具備創造力和相當開放的態度，但同時也要以批判性眼光看待這項技術的能力。」
+</p>
+<p>美國阿肯色州立大學的德賽亦將人工智能融入教學和評核之中。但他認為，在某些學科中，不依賴人工智能來學習基礎知識，仍然有「非常重要的地位」。
+</p>
+<p>他問道：「如果我是一名醫生、律師或會計師，向客戶提供了錯誤的建議，而客戶第二天因此蒙受某種損失……誰應該負責？」
+</p>
+<p>「我可以直接告訴客戶……你應該怪責工具，而不是我嗎？顯然，在這些專業領域，提供建議的人必須為自己的建議負責。」
+</p>
+<p>部分課程現在會按照允許使用人工智能的程度，將作業分為不同級別，從完全禁止使用，到有限度使用，再到廣泛使用。
+</p>
+<p>許多院校如今正以各自的方式擁抱生成式人工智能。德賽認為，院校在未來維持評核公平性方面，扮演着重要角色。
+</p>
+<p>他建議：「我認為大學應確保每一名入學的學生，都能使用所有主要的人工智能工具。」
+</p>
+<p>「不應出現市場上有某種人工智能工具，卻只有少數富裕學生能夠使用的情況。」
+</p>
+<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+</p>]]></content>
+    <link href="https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad"/>
+    <summary>隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。</summary>
+    <category term="教育概況"/>
+    <category term="人工智慧"/>
+    <category term="AI-generated content"/>
+    <category term="Exams"/>
+    <category term="學生生活"/>
+    <category term="Universities"/>
+    <category term="Higher education"/>
+    <category term="學院"/>
+    <category term="Cheating"/>
+    <category term="韓國"/>
+    <published>2026-12-21T04:49:45.584000+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad</id>
     <title>你身體內住著其他人的細胞，它們如何影響你的健康？</title>
     <updated>2026-12-21T13:25:58.539675+00:00</updated>
@@ -4017,114 +4133,5 @@
     <category term="藥"/>
     <category term="心理健康"/>
     <published>2026-12-15T00:51:55.650000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad</id>
-    <title>解酒：你常吃的食物可能讓你的宿醉更糟糕——喝酒後不妨試試這四種替代選擇</title>
-    <updated>2026-12-21T13:25:58.539675+00:00</updated>
-    <author>
-      <name>愛蜜莉·道荷蒂（Emily Doughty）</name>
-    </author>
-    <content type="html"><![CDATA[<p>國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0eb3%2Flive%2F1663cd10-f4c5-11f1-9328-4b2948afd13d.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>設計圖片：一位亞洲女士在住宅中喝酒，臉部表情顯得情緒低落，茶几上放著數個酒瓶子，其中兩個躺著</em>
-</p>
-<p>圖像加註文字， 一夜宿醉，吃甚麼能解酒；去喝酒前如何先「打底」，同樣重要。
-</p>
-<p>圖像來源， Vivian1623/E+/Getty Images
-</p>
-<p>隨著聖誕派對季節進入高峰期，你可能會發現自己在前一晚喝多了之後，隔天伸手去拿平時用來「解酒」的食物。
-</p>
-<p>但專家表示，無論是你用來墊胃的食物、回家途中吃的東西，還是隔天早上煎來吃的餐點，都可能讓你的噁心和腸胃不適更加嚴重。
-</p>
-<p>安德魯·斯科利教授（Prof Andrew Scholey）是酒精宿醉研究小組（Alcohol Hangover Research Group）成員。這個由全球約20名科學家組成的團隊，研究宿醉的生理機制及其社會層面。
-</p>
-<p>他表示，避免宿醉的唯一方法就是不喝酒，但他也建議透過一些食物替代方案，避免讓原本已經十分難受的症狀進一步惡化。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prb01m.jpg.webp&q=75"/>
-</p>
-<p align="center"><em>音頻加註文字， 你常吃的「解酒餐」也許正讓你越吃越糟糕。（英語影片）</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9645%2Flive%2F28a61890-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75"/>
-</p>
-<p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和巧克力棒。左側圖片顯示建議餐點，右側則顯示幾碗洋芋片和巧克力棒。綠色勾號標示推薦食物：烤雞搭配馬鈴薯及綠葉蔬菜，以及全麥青醬義大利麵。</em>
-</p>
-<p>在諾森比亞大學（Northumbria University）教授人類精神藥理學的斯科利教授說，如果你正準備參加一場狂歡派對，「先墊胃」很重要。
-</p>
-<p>他說：「大量研究顯示，醉酒程度主要取決於你喝了多少酒，但也與酒精從胃部被吸收並進入血液的速度有關。」
-</p>
-<p>他表示，影響酒精吸收速度的因素之一，就是胃有多空或多飽。因此，他建議不要只是出門前隨便吃點零食，而是應該吃一頓完整的正餐。
-</p>
-<p>吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
-</p>
-<p>他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
-</p>
-<p>斯科利表示，外出飲酒前較理想的餐點選擇是全麥意大利麵（意粉）。由於其纖維含量高、消化速度較慢，因此能減緩酒精的吸收。
-</p>
-<p>如果再搭配雞肉、魚類、鷹嘴豆和扁豆等低脂蛋白質來源，則有助啟動飽足機制，讓人感到更飽，也可能減少飲酒量。此外，搭配色彩鮮豔的蔬菜，也有助於發揮抗發炎作用。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9d5%2Flive%2F7abe06b0-f4c3-11f1-a11e-7d1d67700488.png.webp&q=75"/>
-</p>
-<p align="center"><em>資訊圖表。紅色叉號標示應避免的食物：洋芋片和炸豬皮。左側圖片顯示一碗混合堅果和一杯水，右側則顯示幾碗洋芋片和炸豬皮。綠色勾號標示推薦選擇：堅果，以及在每杯酒精飲品之間喝一杯水。</em>
-</p>
-<p>斯科利表示，在研究中，當飲酒量相同時，混合不同種類的酒精飲品通常不會對宿醉嚴重程度造成太大影響。
-</p>
-<p>他指出，人們隔天感覺更糟的原因，往往是換喝酒精濃度更高的飲品後，仍維持相同的飲酒速度。
-</p>
-<p>他表示，老生常談的建議——每喝一杯酒精飲品就喝一杯水——確實值得採納。
-</p>
-<p>「這有點像是在踩剎車，稍微放慢飲酒速度。同時也能降低酒精從腸道進入血液的速度，而這正是導致宿醉的重要因素之一。」
-</p>
-<p>他說：「吃甚麼大概都比甚麼都不吃好，但堅果會比洋芋片（薯片）更理想。」
-</p>
-<p>原因在於洋芋片通常使用高度飽和脂肪烹調，可能刺激胃部；堅果則含有天然油脂，相對溫和。此外，堅果還富含蛋白質和纖維，有助於墊胃，並延長飽足感。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9720%2Flive%2F90767b40-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75"/>
-</p>
-<p align="center"><em>資訊圖表。紅色叉號標示應避免的選擇：漢堡和薯條。左側圖片顯示雞肉串沙拉，右側則顯示漢堡配薯條。綠色勾號標示推薦選擇：烤雞肉串配沙拉。</em>
-</p>
-<p>回家途中感到深夜飢餓時，你可能很容易被外賣吸引。
-</p>
-<p>斯科利表示，到了那個時候，對減輕宿醉可能已經為時過晚。
-</p>
-<p>他說：「酒精一旦進入體內，能夠產生明顯效果的方法其實不多。」
-</p>
-<p>「有些人深夜會吃烤肉捲等食物，這很可能具有促進發炎的作用，也有可能讓宿醉症狀變得更嚴重。」
-</p>
-<p>雖然選擇可能有限，但斯科利表示，外賣店販售的烤雞肉串配沙拉，會是更好的選擇。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F146c%2Flive%2Fa34871b0-f4c3-11f1-8195-9b194497d3ab.png.webp&q=75"/>
-</p>
-<p align="center"><em>資訊圖表。紅色叉號標示應避免的食物和飲品：傳統英式早餐和含糖飲料。左側圖片顯示煙燻鮭魚貝果、一碗鋪滿莓果的燕麥粥，以及一杯水果冰沙；右側則顯示一份傳統英式早餐，包括雞蛋、培根、香腸、焗豆、蘑菇和吐司，旁邊放著一杯含糖冰飲。綠色勾號標示推薦早餐選擇：煙燻鮭魚配全麥貝果、莓果燕麥粥，以及加入水和電解質的水果冰沙。</em>
-</p>
-<p>斯科利表示，目前幾乎沒有證據顯示解宿醉軟糖或藥片有效。相較之下，補充含有電解質的水，則有助於緩解頭痛並補充流失的維生素。
-</p>
-<p>一份傳統英式早餐或油膩外賣看似能讓人恢復精神，但實際上未必如此。
-</p>
-<p>斯科利說：「如果你吃的是 高度加工 、營養價值低的食物，這不但不利於整體健康，也不利於改善宿醉。」
-</p>
-<p>相反地，他建議選擇營養密度較高的餐點，例如全麥貝果配煙燻鮭魚（煙三文魚），或搭配莓果的燕麥粥。他強調，這些食物絕非治療宿醉的方法，但較不容易進一步加劇飲酒後已經引發的發炎反應。
-</p>
-<p>不過，如果這些食物替代方案聽起來過於健康，而你還是寧願吃培根三明治，那麼降低宿醉機率的最佳方法，還是少喝一點。
-</p>
-<p>本文改編自BBC國際部電台節目《食物鏈》（The Food Chain, BBC World Service Radio）， 點擊這裏 收聽英文點播或下載播客。
-</p>
-<p>本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-</p>]]></content>
-    <link href="https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad"/>
-    <summary>國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。</summary>
-    <category term="Hangover"/>
-    <category term="Alcohol"/>
-    <category term="食品"/>
-    <category term="健康衛生"/>
-    <category term="酗酒"/>
-    <category term="醫學研究"/>
-    <category term="公眾假期"/>
-    <category term="春節"/>
-    <category term="英國"/>
-    <category term="飲食與營養"/>
-    <published>2026-12-11T00:12:07.762000+00:00</published>
   </entry>
 </feed>

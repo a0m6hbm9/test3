@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T13:31:04+00:00</updated>
+  <updated>2026-12-22T14:38:28+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjqllvyeql4yo</id>
     <title>Sixth man jailed for sexual abuse of Joanne Young</title>
-    <updated>2026-12-22T11:43:52+00:00</updated>
+    <updated>2026-12-22T14:15:43+00:00</updated>
     <content type="html"><![CDATA[<p>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"/>
     <summary>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.</summary>
-    <published>2026-12-22T11:43:52+00:00</published>
+    <published>2026-12-22T14:15:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
@@ -51,16 +51,6 @@
     <published>2026-12-22T10:12:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwvgglpy4klko</id>
-    <title>Watch: Winter solstice sunrise celebrations at Stonehenge</title>
-    <updated>2026-12-22T10:03:59+00:00</updated>
-    <content type="html"><![CDATA[<p>There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwvgglpy4klko"/>
-    <summary>There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.</summary>
-    <published>2026-12-22T10:03:59+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/crkgg98k2j7eo</id>
     <title>PM says smartphones for young children like giving them cigarettes</title>
     <updated>2026-12-22T11:33:04+00:00</updated>
@@ -81,34 +71,14 @@
     <published>2026-12-22T12:51:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
-    <title>Inside the benefits hotspot where young people are fighting to escape joblessness</title>
-    <updated>2026-12-22T06:00:13+00:00</updated>
-    <content type="html"><![CDATA[<p>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+    <id>https://www.bbc.co.uk/news/articles/cm5yy961lk41o</id>
+    <title>Serbia blast death toll rises to 20 as Russia continues to deny involvement</title>
+    <updated>2026-12-22T12:57:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
-    <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
-    <published>2026-12-22T06:00:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
-    <title>New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
-    <updated>2026-12-22T12:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o"/>
-    <summary>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</summary>
-    <published>2026-12-22T12:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
-    <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
-    <updated>2026-12-22T01:03:42+00:00</updated>
-    <content type="html"><![CDATA[<p>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwlym70y08n7o"/>
-    <summary>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.</summary>
-    <published>2026-12-22T01:03:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o"/>
+    <summary>Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".</summary>
+    <published>2026-12-22T12:57:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
@@ -121,34 +91,54 @@
     <published>2026-12-22T06:00:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo</id>
-    <title>US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims</title>
-    <updated>2026-12-22T11:56:42+00:00</updated>
-    <content type="html"><![CDATA[<p>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
+    <id>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o</id>
+    <title>Major Xbox outage stops some gamers from logging in and playing games</title>
+    <updated>2026-12-22T14:22:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Xbox said it was investigating and "working to get things back to normal as soon as possible".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"/>
-    <summary>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</summary>
-    <published>2026-12-22T11:56:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"/>
+    <summary>Xbox said it was investigating and "working to get things back to normal as soon as possible".</summary>
+    <published>2026-12-22T14:22:21+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
-    <title>'I even got into his van': How I spotted the signs of a scam before handing over any cash</title>
-    <updated>2026-12-22T07:28:17+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
+    <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
+    <title>New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
+    <updated>2026-12-22T14:07:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8n500k4694wo"/>
-    <summary>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.</summary>
-    <published>2026-12-22T07:28:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o"/>
+    <summary>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</summary>
+    <published>2026-12-22T14:07:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno</id>
-    <title>The UFC fighter who also works as a paramedic</title>
-    <updated>2026-12-22T08:13:35+00:00</updated>
-    <content type="html"><![CDATA[<p>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
+    <id>https://www.bbc.co.uk/news/videos/cwvgglpy4klko</id>
+    <title>Watch: Winter solstice sunrise celebrations at Stonehenge</title>
+    <updated>2026-12-22T10:03:59+00:00</updated>
+    <content type="html"><![CDATA[<p>There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno"/>
-    <summary>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.</summary>
-    <published>2026-12-22T08:13:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cwvgglpy4klko"/>
+    <summary>There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.</summary>
+    <published>2026-12-22T10:03:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
+    <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
+    <updated>2026-12-22T01:03:42+00:00</updated>
+    <content type="html"><![CDATA[<p>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwlym70y08n7o"/>
+    <summary>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.</summary>
+    <published>2026-12-22T01:03:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
+    <title>Inside the benefits hotspot where young people are fighting to escape joblessness</title>
+    <updated>2026-12-22T06:00:13+00:00</updated>
+    <content type="html"><![CDATA[<p>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
+    <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
+    <published>2026-12-22T06:00:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqm22nj0zl2no</id>
@@ -161,6 +151,26 @@
     <published>2026-12-22T07:35:32+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
+    <title>'I even got into his van': How I spotted the signs of a scam before handing over any cash</title>
+    <updated>2026-12-22T07:28:17+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c8n500k4694wo"/>
+    <summary>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.</summary>
+    <published>2026-12-22T07:28:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo</id>
+    <title>Man City appeal hearing concludes - this is what happens now</title>
+    <updated>2026-12-22T10:39:11+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo"/>
+    <summary>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?</summary>
+    <published>2026-12-22T10:39:11+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo</id>
     <title>Why I'm choosing to spend Christmas alone</title>
     <updated>2026-12-22T00:50:11+00:00</updated>
@@ -171,16 +181,6 @@
     <published>2026-12-22T00:50:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o</id>
-    <title>Ukrainians in 'tormented city' see life upended by Russian strikes</title>
-    <updated>2026-12-21T18:35:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o"/>
-    <summary>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.</summary>
-    <published>2026-12-21T18:35:49+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
     <title>'They could end up being your boss': The risks and rewards of workplace romances</title>
     <updated>2026-12-22T00:01:13+00:00</updated>
@@ -189,16 +189,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
     <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
     <published>2026-12-22T00:01:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3eejk80n51o</id>
-    <title>Why Canada is asking citizens to keep cash on hand</title>
-    <updated>2026-12-21T23:02:47+00:00</updated>
-    <content type="html"><![CDATA[<p>New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3eejk80n51o"/>
-    <summary>New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.</summary>
-    <published>2026-12-21T23:02:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro</id>
@@ -242,23 +232,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck0jjwgley8do</id>
-    <title>Jude Bellingham and his nan take vintage car ride as he receives civic honour</title>
-    <updated>2026-12-22T13:15:24+00:00</updated>
+    <title>Jude Bellingham takes his nan to civic honour ceremony</title>
+    <updated>2026-12-22T14:33:33+00:00</updated>
     <content type="html"><![CDATA[<p>The England star receives the freedom of Dudley at the Black Country Living Museum.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck0jjwgley8do"/>
     <summary>The England star receives the freedom of Dudley at the Black Country Living Museum.</summary>
-    <published>2026-12-22T13:15:24+00:00</published>
+    <published>2026-12-22T14:33:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5yy961lk41o</id>
-    <title>Serbia blast death toll rises to 20 as Russia continues to deny involvement</title>
-    <updated>2026-12-22T12:57:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
+    <id>https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo</id>
+    <title>US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims</title>
+    <updated>2026-12-22T11:56:42+00:00</updated>
+    <content type="html"><![CDATA[<p>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o"/>
-    <summary>Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".</summary>
-    <published>2026-12-22T12:57:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"/>
+    <summary>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</summary>
+    <published>2026-12-22T11:56:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
@@ -271,14 +261,24 @@
     <published>2026-12-22T00:08:36+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno</id>
+    <title>The UFC fighter who also works as a paramedic</title>
+    <updated>2026-12-22T08:13:35+00:00</updated>
+    <content type="html"><![CDATA[<p>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno"/>
+    <summary>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.</summary>
+    <published>2026-12-22T08:13:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6rmm23eekjxo</id>
     <title>Paedophile ex-MP Donaldson is 'skilled manipulator', review finds</title>
-    <updated>2026-12-22T12:29:39+00:00</updated>
+    <updated>2026-12-22T13:59:04+00:00</updated>
     <content type="html"><![CDATA[<p>The report into his time in the UUP was commissioned after his conviction for child sex offences.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6rmm23eekjxo"/>
     <summary>The report into his time in the UUP was commissioned after his conviction for child sex offences.</summary>
-    <published>2026-12-22T12:29:39+00:00</published>
+    <published>2026-12-22T13:59:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg558lj0m70o</id>
@@ -292,13 +292,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
-    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
-    <updated>2026-12-22T12:47:12+00:00</updated>
-    <content type="html"><![CDATA[<p>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+    <title>China and EU criticise US move to restrict AI chip exports</title>
+    <updated>2026-12-22T14:38:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
-    <summary>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.</summary>
-    <published>2026-12-22T12:47:12+00:00</published>
+    <summary>Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.</summary>
+    <published>2026-12-22T14:38:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -314,10 +314,10 @@
     <id>https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o</id>
     <title>Man Utd target Watkins has 'no interest' in Premier League return</title>
     <updated>2026-12-22T10:12:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.
+    <content type="html"><![CDATA[<p>Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o"/>
-    <summary>Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.</summary>
+    <summary>Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.</summary>
     <published>2026-12-22T10:12:36+00:00</published>
   </entry>
   <entry>
@@ -331,24 +331,14 @@
     <published>2026-12-22T10:52:44+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo</id>
-    <title>Fraser-McGurk hits fastest Big Bash century off 32 balls</title>
-    <updated>2026-12-22T10:09:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
+    <title>Catchin' Sachin - predicting when Root might break run-scoring record</title>
+    <updated>2026-12-22T07:53:04+00:00</updated>
+    <content type="html"><![CDATA[<p>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo"/>
-    <summary>Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.</summary>
-    <published>2026-12-22T10:09:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo</id>
-    <title>Man City appeal hearing concludes - this is what happens now</title>
-    <updated>2026-12-22T10:39:11+00:00</updated>
-    <content type="html"><![CDATA[<p>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo"/>
-    <summary>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?</summary>
-    <published>2026-12-22T10:39:11+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o"/>
+    <summary>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.</summary>
+    <published>2026-12-22T07:53:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o</id>
@@ -361,13 +351,13 @@
     <published>2026-12-22T07:31:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o</id>
-    <title>Richarlison agrees to join Trabzonspor from Tottenham</title>
-    <updated>2026-12-22T13:27:14+00:00</updated>
-    <content type="html"><![CDATA[<p>Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo</id>
+    <title>Southampton fined £80K over 'inflammatory' behaviour in Boro match</title>
+    <updated>2026-12-22T14:26:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Southampton's behaviour in last month's win over Middlesbrough is described as "inflammatory", with Saints fined £80,000 by the FA.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o"/>
-    <summary>Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.</summary>
-    <published>2026-12-22T13:27:14+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo"/>
+    <summary>Southampton's behaviour in last month's win over Middlesbrough is described as "inflammatory", with Saints fined £80,000 by the FA.</summary>
+    <published>2026-12-22T14:26:55+00:00</published>
   </entry>
 </feed>

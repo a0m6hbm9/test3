@@ -1,3 +1,39 @@
+### Serbia factory blast death toll rises to 20
+
+*2026-12-22 22:42*
+
+added by RTHK
+
+Serbia factory blast death toll rises to 20
+
+2026-12-22 HKT 22:42
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882501_1_20261222224255.jpg&q=75"></div>
+
+Some 100 civil engineers in more than 30 teams are assessing buildings in Baric. File photo: Reuters
+
+The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to at least 20, Serbia's interior minister said on Tuesday. The new toll came amid intense speculation over the cause of the December 12 pre-dawn explosions at the Prva Iskra factory at Baric. The blast has placed Belgrade at the centre of tensions between Moscow and the West after the New York Times reported over the weekend that US intelligence believes Russia's military spy agency was responsible. Russia has dismissed the "insinuations" of its involvement, accusing Western media of an "information attack" on Russia-Serbia relations. Caretaker Interior Minister Ivica Dacic said the official death toll had risen from 16 to 20 following new reports. "One person has since died in hospital, while the Institute of Forensic Medicine has confirmed three others as victims of the explosion," Dacic told private television channel K1. Experts have so far found that nearly 200 homes were completely destroyed and more than 2,200 buildings damaged. Some 100 civil engineers in more than 30 teams are still assessing buildings in Baric. Serbian authorities have yet to announce the cause of the blast. Prosecutors opened an investigation last week after the last fires were extinguished. Serbia has sought international help and EU judicial cooperation agency Eurojust organised a mission that arrived on Monday. The United States and Britain have also offered help. Russia said Monday it wanted to be involved in any international probe amid the arrival of the EU experts and the allegations made by the New York Times. During a surprise visit to Belgrade on Monday, Russia's Economic Development Minister Maxim Reshetnikov dismissed the "insinuations" of Moscow's involvement. "We expect an objective investigation to be conducted to establish all the circumstances of what happened," Reshetnikov told a press conference. (AFP)
+
+
+---
+### Trump and Eisenkot to discuss Iran, Gaza, and Syria
+
+*2026-12-22 22:25*
+
+added by RTHK
+
+Trump and Eisenkot to discuss Iran, Gaza, and Syria
+
+2026-12-22 HKT 22:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882499_1_20261222222547.jpg&q=75"></div>
+
+Gadi Eisenkot, who leads the centre-right Yashar party, says he expects the meeting with Donald Trump to be short and focused. File photo: Reuters
+
+US President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza , Syria and Lebanon when the leaders meet face to face for the first time on Tuesday. Eisenkot, who took office on December 10, is looking to get on solid footing with Trump during the sit-down at the president's Mar-a-Lago residence. The US leader had endorsed former Prime Minister Benjamin Netanyahu in Israel's October election but has said he's on the “same wavelength” with Eisenkot when it comes to their approach to Iran. Eisenkot, who leads the centre-right Yashar party, said he expected Tuesday's meeting to be short and focused. “We will discuss aspects of Israel’s national security, regional relations, and the significance of joint action by the United States and Israel in order to advance our shared interests and strengthen the security of the State of Israel,” Eisenkot said before boarding the plane for Florida. The prime minister has signaled a less hard-line tone than Netanyahu, a longtime ally of Trump who nevertheless at times frustrated the Republican president. Still, Trump plans to use the moment to get a better understanding of Eisenkot's vision – particularly on preventing Iran from obtaining a nuclear weapon – and to gauge the new Israeli government's willingness to accept Trump’s 20-point peace plan for Gaza, according to a White House official familiar with the administration's planning for the meeting. Netanyahu had delayed for months decisions on establishing a new governance mechanism in Gaza. Trump will also look to press Eisenkot on how he'll follow through on campaign promises to stabilize the Israeli-occupied West Bank, which has been on edge due to surging Israeli settler violence targeting Palestinians, said the White House official, who was not authorised to comment publicly and spoke on the condition of anonymity. “I think the optics will be good,” said David Schenker, a senior State Department official during Trump’s first term who is now with the Washington Institute for Near East Policy. “Trump is looking for a strong working relationship with Eisenkot and vice versa.” (AP)
+
+
+---
 ### Sixth man jailed for sex assault in Pelicot-like case
 
 *2026-12-22 20:47*
@@ -937,45 +973,3 @@ The Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 in H
 Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. In Hong Kong, the benchmark Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 and moved on up to be 152 points up at one stage in early trading. The tech index was 17 points, or 0.49 percent, higher at 3,570 while the China enterprises index edged 10 points, or 0.14 percent, higher to 7,525. Up north, the Shanghai Composite Index opened down six points, or 0.17 percent, at 3,613. The Shenzhen Component Index opened up 17 points, or 0.16 percent, at 10,740 while the ChiNext Index opened up five points, or 0.24 percent, at 2,343. In Tokyo, the Nikkei opened 573 points, or 0.95 percent, higher at 61,055 and was 637 points up at one stage before lunch. In Seoul, the Kospi opened 62 points, or 1.21 percent, up at 5,212 before losing a bit of ground to be 42 points higher at one stage before noon. The tentative gains come as concerns over the AI boom are also unlikely to go away as the US House of Representatives is set to consider new export-control legislation aimed at cracking down on access to sensitive American technology. Lawmakers are still trying to call US Treasury Secretary Scott Bessent to testify on the Nvidia saga, though it is not clear if that will happen this week. "The [semiconductor] trade has come under the most pressure as the AI playbook faces intense scrutiny," wrote analysts at Citi in a note. "A hawkish Fed has added to the angst. "Interestingly, the combination of forces has resulted in a broadening bias away from tech and comm services but with a defensive leaning." Citi recommends being overweight communications, consumer discretionary and healthcare, while underweight energy, financials, consumer staples, materials and industrials. For bond markets, yields on 10-year US Treasuries held at 4.987 percent, having climbed almost 10 basis points last week as equities rallied. Two-year yields stood at 4.826 percent, after rising six basis points last week as the yield curve steepened and Federal Reserve officials kept up a hawkish drumbeat on inflation. Markets imply an 83 percent chance the Fed will hike rates again when it next meets on January 27, and are fully priced for a further 25 basis points by June. Those odds could change depending on what the Fed's favoured inflation measures show on Wednesday, with analysts expecting the core personal consumption index to rise 0.2 percent in November. That would nudge the annual rate up to 3.4 percent and further away from the Fed's target of two percent. "Inflation still above target with robust activity makes the bar high for the Fed to not hike in January," analysts at TD Securities said. They also said it would take a lot more than a pullback in Wall Street stocks to stop the central bank from acting. "The Fed is hyper-focused on inflation, and tighter financial conditions are necessary to quell price pressures," they added. "A declining stock market is a feature, not a bug." (Agencies)
 
 Edited by Tony Sabine
-
-
----
-### Malaysia's BN coalition to withdraw support for PM
-
-*2026-12-21 10:35*
-
-Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence i...
-
-added by RTHK
-
-Malaysia's BN coalition to withdraw support for PM
-
-2026-12-21 HKT 10:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882289_1_20261221102912.jpg&q=75"></div>
-
-Malaysia's Prime Minister Anwar Ibrahim will have a slim majority in parliament after Barisan Nasional said it would pull out of his unity government. File photo: Reuters
-
-Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Malaysian Prime Minister Anwar Ibrahim, the bloc's chairman said on Monday, a move that could lead to an early election. The withdrawal of the bloc would leave Anwar with only a slim parliamentary majority. Anwar's office did not immediately respond to a request for comment. The coalition, which includes the once-dominant United Malays National Organisation (UMNO), no longer supports Anwar's unity government, its chairman Ahmad Zahid Hamidi said in a statement. The announcement follows days of uncertainty and simmering tensions that followed Anwar's announcement on Thursday that Malaysia had been shaken by attempts to "topple the government", which had now been "put on hold". UMNO on Friday said that it had no plans to withdraw its support for Anwar's ruling alliance and denied holding discussions about staging a takeover or toppling the country's senior leadership. Anwar leads a unity government consisting of several blocs, including his own Pakatan Harapan coalition and the UMNO-led Barisan Nasional. Ahmad Zahid said the decision came after he heard that he would be replaced as deputy premier, as early as Tuesday. Ahmad Zahid said a top leader of UMNO had received a phone call from Anwar about the plan. "This move by the Prime Minister is perceived as an attempt to sow division within the party’s top leadership and undermine internal unity in UMNO," he said in the statement. Tensions have been brewing between the two coalition partners after allies raised concerns about corruption allegations and the rollback of democratic reforms. Malaysia's next general election must be held by February 2028, but Anwar has previously said a snap poll is possible if there are problems in the ruling alliance. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Panthers, Jaguars clinch NFL playoff berths with wins
-
-*2026-12-21 07:52*
-
-added by RTHK
-
-Panthers, Jaguars clinch NFL playoff berths with wins
-
-2026-12-21 HKT 07:52
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882272_1_20261221074523.jpg&q=75"></div>
-
-The Carolina Panthers beat the Cincinnati Bengals 45-20 to claim their second straight NFC South division title. Photo: Reuters
-
-The Carolina Panthers and Jacksonville Jaguars clinched NFL playoff berths with impressive victories on Sunday while the New York Giants boosted their divisional lead with a fightback triumph. Carolina's Bryce Young completed 23-of-31 passes for 340 yards and four touchdowns and Chuba Hubbard ran for 100 yards and two touchdowns to power the Panthers (8-6) over visiting Cincinnati 45-20. Young became the first quarterback in Carolina history with four TD passes in consecutive games. "It's all of us. I rely on my teammates and my coaching staff, the work they put in during the week," Young said. "It's fun to win this. I'm super grateful to be part of the team. So proud of the team, a real team win." The Panthers also needed a loss by Tampa Bay to clinch the NFC South division crown and New Orleans made that happen, the Saints rolling on the road 32-20 aided by five Buccaneers turnovers. Audric Estime ran for 57 yards and two touchdowns, Travis Etienne ran for a touchdown and Spencer Rattler threw for one as the Saints (4-10) snapped a five-game losing streak and the Bucs fell to 5-9. Jacksonville quarterback Trevor Lawrence was sidelined by a concussion but the Jaguars managed a 16-10 victory at Houston to clinch the AFC South division crown. Cam Little kicked three field goals, Bhayshul Tuten scored on a four-yard run and the Jacksonville defenders forced three turnovers to spark the Jaguars (10-4). Conference leaders San Francisco (13-1) and Buffalo (12-2) had already clinched playoff berths. Green Bay's Jordan Love threw for 215 yards and two touchdowns and ran for another score in a 28-7 Packers home victory over Miami, stretching the Dolphins' losing skid to eight games and preventing Chicago from clinching a playoff berth. The Giants (8-5-1) rallied to beat visiting Cleveland 21-13 and stretch their NFC East lead. Cam Skattebo and Tyrone Tracy each ran for touchdowns and JJ McCarthy threw for another to secure the victory while the Browns (8-6) stayed one game behind AFC North leader Cincinnati. Atlanta's Andy Dalton threw three touchdown passes, the last to Zachariah Branch with 25 seconds remaining, and flipped a game-winning two-point conversion to Chris Blair to give the Falcons a 22-21 triumph at Washington. The Falcons snapped a six-game losing streak and dropped the Commanders two games behind the Giants in the NFC East. Tyler Loop's 43-yard field goal with 15 seconds remaining in the fourth quarter lifted Baltimore level with Pittsburgh at 13-13 and a scoreless over-time left the teams deadlocked in a tie. The Steelers (8-5-1) stayed a half-game behind Cincinnati while Baltimore (4-9-1) had a winless streak extended to nine games. Cam Ward threw for 249 yards and two touchdowns to lead Tennessee over visiting Indianapolis 20-14. (AFP)
-
-Edited by Cecil Wong

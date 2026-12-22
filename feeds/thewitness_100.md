@@ -38,7 +38,7 @@
 
 判詞又指，裁定申索構成誹謗、瑣屑無聊或滋擾，因涉及惡意（bad faith），屬嚴重的裁斷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-27-05.png&q=1"></div><p align="center"><em>戶戶送 申請人駱思俊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-27-05.png&q=75"></div><p align="center"><em>戶戶送 申請人駱思俊</em></p>
 
 戶戶送一方援引雙方簽訂的承包商合約（Supplier’s Agreement），指駱屬獨立自僱人士，沒有固定工時，可自行決定是否接單或取消訂單，亦可選擇工作地區、登入應用程式及工作的時間，以及送遞路線。戶戶送一方又指，駱自備電動滑板車及手機工作，毋須穿着戶戶送的制服，亦可委派他人代為工作。
 
