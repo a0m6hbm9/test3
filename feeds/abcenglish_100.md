@@ -48,11 +48,11 @@ Victorians have endured one of the hottest days of the year, coinciding with the
 
 
 ---
-### Search underway for missing light plane west of Brisbane
+### Search for missing light plane west of Brisbane to resume in morning
 
 *2026-12-22 05:57*
 
-The flight departed Boonah airfield just before 9am but never arrived at Warwick airfield as planned.
+A search and rescue operation for a small private plane that failed to reach its destination in the Darling Downs, west of Brisbane, has been stood down for the evening.
 
 標籤：Air Incidents
 

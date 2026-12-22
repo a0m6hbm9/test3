@@ -678,7 +678,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 （北宁报网）在革新事业不断向前推进的时代浪潮中，北宁市各族人民、党部和政府共同谱写了属于新时代的发展篇章。从一个传统农业省份起步，北宁正加快实现跨越式发展，朝着半导体产业“据点”和越南领先的创新中心迈进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F19%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/19/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 京北地区正进一步巩固其作为高科技工业中心的地位。
 
@@ -1456,7 +1456,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
@@ -1482,9 +1482,9 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 展览将开放至2027年4月15日。(完)
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
@@ -2324,7 +2324,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 被联合国教科文组织列入世界遗产名录一年后，东胡民间画的影响力持续渗透到人们的日常生活中。值得注意的是，科技的支持，以及艺人、设计师和年轻一代的创造力，为这种独特的画派开辟了许多新的获取方式。过去，东胡画多以简单的形式悬挂在家中；而如今，其在设计、尺寸和展示形式上都更加丰富多样。。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
 
 装裱好、精心设计成收藏品或木版画的画作也成为具有不同审美价值的展示品。尤其值得一提的是，许多年轻人充分开发东胡画的特色形象和主题，创作出融合传统元素与现代设计风格的应用产品，满足了年轻一代的爱好和需求。
 
@@ -2338,7 +2338,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 公共行政与治理学院讲师严春满博士强调年轻一代在遗产保护中的作用，认为遗产保护需要与遗产价值弘扬有机结合，为遗产得以持续传承、创造并适应生活提供便利条件。美术、设计、传媒、文化和旅游专业的学生可以参与研究、制作产品、制作宣传内容，并在现代媒体平台上讲述关于东胡画的新故事。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
@@ -2492,7 +2492,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
 

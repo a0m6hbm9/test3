@@ -1806,7 +1806,7 @@ added by RTHK
 
 2026-12-18 HKT 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882094_1_20261218225355.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882094_1_20261218225355.jpg?w=1200&ssl=1&quality=75"></div>
 
 A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP
 

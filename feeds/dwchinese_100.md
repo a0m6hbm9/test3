@@ -154,6 +154,34 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 
 ---
+### 「過去幾周極其艱難」：黃仁勳年終信承認失望，誓言重獲員工信任
+
+*2026-12-22 11:08｜德正*
+
+英偉達CEO黃仁勳在年終信函裡向員工表達歉意，承諾將努力成為一名更好的領導者。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196075_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳特寫</em></p>
+
+黃仁勳：努力成為一名更好的領導者 圖片來源： Ryoichiro Kida/The Yomiuri Shimbun/AP Photo/picture alliance
+
+（德國之聲中文網）「過去幾周對你們來說極其艱難，也讓我深刻反省。我讓你們失望了」，黃仁勳在12月21日致 英偉達 全體員工的年終信中這樣寫道。他再次就「個人過失及由此帶來的痛苦」表達了歉意，並希望重新贏得員工的信任。
+
+黃仁勳表示，能夠重返英偉達擔任CEO，「是一份不能視為 理所當然 的榮幸」。他承諾將「努力成為一名更好的領導者」，同時鼓勵員工為公司過去一年取得的成就感到自豪。
+
+此前，黃仁勳因婚外情等風波一度辭去英偉達CEO職務，隨後又獲 復職 。美國國會議員本月還就其私人關係可能涉及的國家安全風險，以及英偉達晶片涉嫌違規 流入中國 等問題對他展開嚴厲質詢。
+
+在年終信中，黃仁勳表示，英偉達將加強對公司技術的保護，並強化董事會監督及合規、安全和情報管理。該公司目前正在招聘首席合規官，並已經在董事會層面新設了合規監督機制。
+
+除了回應 爭議 ， 黃仁勳 也試圖提振員工士氣。他回顧了英偉達33年來的發展歷程，表示公司已從一家白手起家的初創企業，成長為關鍵技術基礎設施提供者。他強調，這份責任要求每個人都遵循最高標準，「尤其是我自己」。 「未來還有更多工作要做，能與大家並肩前行，我深感自豪。」
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖文與影音報導。
+
+
+---
 ### 德國製造遭遇中國挑戰：從汽車、機械到電氣工程產品
 
 *2026-12-21 15:11｜德才*
@@ -233,48 +261,6 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
-
-
----
-### 德國聖誕郵局已收逾42萬封來信，海外信件主要來自台灣、中國和波蘭。越來越多海外兒童借助人工智慧用德語給聖誕老人寫信。除物質願望外，許多兒童還祈求和平以及父母少些爭吵。
-
-*2026-12-21 11:05｜德聞*
-
-聖誕節將至，德國七家聖誕郵局已收到來自全球62個國家的逾42萬封兒童來信，海外信件主要來自台灣、中國和波蘭。今年一個值得注意的新趨勢是，借助人工智慧，越來越多海外兒童也開始用德語給聖誕老人寫信。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63748409_605.jpg&q=75"></div><p align="center"><em>聖誕郵件</em></p>
-
-聖誕郵局收到郵件 圖片來源： Philipp Schulze/dpa/picture alliance
-
-（德國之聲中文網）德國郵政（DHL）表示，截至2026年12月18日，全德七家聖誕郵局已收到來自全球62個國家的42.3萬封兒童來信，其中海外來信主要來自台灣、中國和波蘭。
-
-負責協調下薩克森州「天堂之門」（Himmelsthür）聖誕郵局回信工作的奧斯特瓦爾德（Jens Osterwald）說：「每天都有些信讓人捧腹大笑，也有些讓人忍不住哽咽。」
-
-「你在這裡讀到的是真實的人生。生活不僅是繽紛多彩的，也有悲傷和灰暗的一面。孩子們對聖誕老人非常坦誠，如果祖父母去世，或是家中其他親人生病，他們也會寫在信裡。」
-
-有些來信則令人會心一笑。例如，一名孩子在信中附上佈丁粉送給聖誕老人，還擔心北極是否有牛奶可以用來煮布丁。
-
-今年最受年幼兒童歡迎的聖誕禮物包括人偶玩具、洋娃娃、毛絨玩具、積木和玩具汽車；年齡較大的孩子則更希望收到智慧型手機、游戲機、平板電腦及粉絲周邊產品。
-
-此外，不少孩子也許下了無法用包裝紙包起來的願望，其中最常見的是世界和平、家人少一些爭吵、父母和祖父母身體健康，以及平安夜能夠下雪。
-
-奧斯特瓦爾德表示，與去年相比，孩子們的願望並沒有太大變化，多數孩子仍然想要玩具。「不過，自新冠疫情以來，非物質性的願望或許普遍有所增加。」在疫情之前，孩子們的願望主要以物質需求為主。
-
-另一項值得注意的變化是，在人工智慧的幫助下，越來越多海外兒童用德語撰寫聖誕許願信，甚至連來自紐西蘭的信件也是如此。
-
-不過， 有些問題 是奧斯特瓦爾德一律不會回答的，例如聖誕老人是否已婚，或是究竟養了多少隻馴鹿。他認為，有些秘密必須保留下來，「這也是聖誕時節的魔力所在。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63814192_605.jpg&q=75"></div><p align="center"><em>寫給聖誕老人的信在這裡匯集</em></p>
-
-德國一家專為收集寫給聖誕老人郵件的「聖誕郵局」 圖片來源： Ulrich Hufnagel/dpa/picture alliance
-
-德國歷史最悠久的 聖誕郵局 位於下薩克森州希爾德斯海姆（Hildesheim）附近的「天堂之門」（Himmelsthür）。60年前，德國聖誕郵局的傳統便是在這裡誕生的。
-
-目前德國共有七家聖誕郵局，除了上述郵局之外，還包括下薩克森州另一處的「天堂之門」（Himmelpforten）和「尼古拉斯村」（Nikolausdorf）、布蘭登堡州的「天堂之門」（Himmelpfort）、巴伐利亞州的「天堂之城」（Himmelstadt）、北威州的「天使教堂」（Engelskirchen），以及薩爾州的「聖尼古拉斯」（Sankt Nikolaus）。
-
-根據德國郵政2025年12月30日公佈的統計，去年全德七家聖誕郵局共收到並回復約56.45萬封兒童來信。其中，位於布蘭登堡州的「天堂之門」聖誕郵局就收到來自63個國家的約1.4萬封海外來信，以台灣最多，其次為中國、波蘭和立陶宛。
-
-德國郵政發言人表示，根據往年經驗， 聖誕節 前的最後幾天仍會有大量信件寄達，因此今年的收信總數預計還將進一步增加。
 
 
 ---
@@ -2310,13 +2296,55 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 
 ---
+### 德國聖誕郵局已收逾42萬封來信，海外信件主要來自台灣、中國和波蘭。越來越多海外兒童借助人工智慧用德語給聖誕老人寫信。除物質願望外，許多兒童還祈求和平以及父母少些爭吵。
+
+*2026-12-21 11:05｜德聞*
+
+聖誕節將至，德國七家聖誕郵局已收到來自全球62個國家的逾42萬封兒童來信，海外信件主要來自台灣、中國和波蘭。今年一個值得注意的新趨勢是，借助人工智慧，越來越多海外兒童也開始用德語給聖誕老人寫信。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63748409_605.jpg&q=75"></div><p align="center"><em>聖誕郵件</em></p>
+
+聖誕郵局收到郵件 圖片來源： Philipp Schulze/dpa/picture alliance
+
+（德國之聲中文網）德國郵政（DHL）表示，截至2026年12月18日，全德七家聖誕郵局已收到來自全球62個國家的42.3萬封兒童來信，其中海外來信主要來自台灣、中國和波蘭。
+
+負責協調下薩克森州「天堂之門」（Himmelsthür）聖誕郵局回信工作的奧斯特瓦爾德（Jens Osterwald）說：「每天都有些信讓人捧腹大笑，也有些讓人忍不住哽咽。」
+
+「你在這裡讀到的是真實的人生。生活不僅是繽紛多彩的，也有悲傷和灰暗的一面。孩子們對聖誕老人非常坦誠，如果祖父母去世，或是家中其他親人生病，他們也會寫在信裡。」
+
+有些來信則令人會心一笑。例如，一名孩子在信中附上佈丁粉送給聖誕老人，還擔心北極是否有牛奶可以用來煮布丁。
+
+今年最受年幼兒童歡迎的聖誕禮物包括人偶玩具、洋娃娃、毛絨玩具、積木和玩具汽車；年齡較大的孩子則更希望收到智慧型手機、游戲機、平板電腦及粉絲周邊產品。
+
+此外，不少孩子也許下了無法用包裝紙包起來的願望，其中最常見的是世界和平、家人少一些爭吵、父母和祖父母身體健康，以及平安夜能夠下雪。
+
+奧斯特瓦爾德表示，與去年相比，孩子們的願望並沒有太大變化，多數孩子仍然想要玩具。「不過，自新冠疫情以來，非物質性的願望或許普遍有所增加。」在疫情之前，孩子們的願望主要以物質需求為主。
+
+另一項值得注意的變化是，在人工智慧的幫助下，越來越多海外兒童用德語撰寫聖誕許願信，甚至連來自紐西蘭的信件也是如此。
+
+不過， 有些問題 是奧斯特瓦爾德一律不會回答的，例如聖誕老人是否已婚，或是究竟養了多少隻馴鹿。他認為，有些秘密必須保留下來，「這也是聖誕時節的魔力所在。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63814192_605.jpg&q=75"></div><p align="center"><em>寫給聖誕老人的信在這裡匯集</em></p>
+
+德國一家專為收集寫給聖誕老人郵件的「聖誕郵局」 圖片來源： Ulrich Hufnagel/dpa/picture alliance
+
+德國歷史最悠久的 聖誕郵局 位於下薩克森州希爾德斯海姆（Hildesheim）附近的「天堂之門」（Himmelsthür）。60年前，德國聖誕郵局的傳統便是在這裡誕生的。
+
+目前德國共有七家聖誕郵局，除了上述郵局之外，還包括下薩克森州另一處的「天堂之門」（Himmelpforten）和「尼古拉斯村」（Nikolausdorf）、布蘭登堡州的「天堂之門」（Himmelpfort）、巴伐利亞州的「天堂之城」（Himmelstadt）、北威州的「天使教堂」（Engelskirchen），以及薩爾州的「聖尼古拉斯」（Sankt Nikolaus）。
+
+根據德國郵政2025年12月30日公佈的統計，去年全德七家聖誕郵局共收到並回復約56.45萬封兒童來信。其中，位於布蘭登堡州的「天堂之門」聖誕郵局就收到來自63個國家的約1.4萬封海外來信，以台灣最多，其次為中國、波蘭和立陶宛。
+
+德國郵政發言人表示，根據往年經驗， 聖誕節 前的最後幾天仍會有大量信件寄達，因此今年的收信總數預計還將進一步增加。
+
+
+---
 ### 戲服靈感來自達賴喇嘛，《沙丘3》中國首映禮及點映全部取消
 
 *2026-12-19 13:46｜德聞*
 
 據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -2344,7 +2372,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 網上仍可購買12月31日在全國正式上映之後場次的電影票。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68416113_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
 
 2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
 
@@ -2360,7 +2388,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73999535_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
 
 2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
 
@@ -2796,7 +2824,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣「廢除非核家園」公投28日通過，同意票逾743萬票，跨越法定門檻。公投結果為重返核電增添民意支持，但能源政策如何落實仍待釐清；在AI與半導體用電需求攀升之際，核電重啟也面臨法律修正、核安及核廢料處置等挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80083910_605.jpg&q=75"></div><p align="center"><em>圖為2026年11月28日台北一處投票所。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80083910_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年11月28日台北一處投票所。</em></p>
 
 台灣週六（11月28日）以超過743萬的同意票，通過「廢除非核家園」公民投票案。 圖片來源： Ann Wang/REUTERS
 
@@ -2808,7 +2836,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 依照《公民投票法》，重大政策經公投通過後，總統或權責單位應採取「必要處置」實現公投內容。然而，《環境基本法》第23條及《氣候變遷因應法》第5條皆已明定政府應逐步達成「非核家園」目標，因此如果要廢除「非核家園」這項目標，仍須先修正法律。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F60154357_605.jpeg&q=75"></div><p align="center"><em>圖為位於蘭嶼的放射性核廢料貯存場。（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/60154357_605.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為位於蘭嶼的放射性核廢料貯存場。（資料照）</em></p>
 
 針對核能，台灣行政院強調，會在「核安無虞」、「核廢有解」及「社會共識」3個原則下審慎執行相關作業。 圖片來源： Joyce Lee/DW
 
@@ -2854,7 +2882,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 台灣「九合一」選舉結果大致出爐。國民黨守住台北、新北，但民進黨爆冷奪下台中，並成功跨越「濁水溪」。DW採訪多名專家，分析沈伯洋為何無法擊敗蔣萬安？地方政治版圖變化將如何影響2028總統大選佈局？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80085166_605.jpg&q=75"></div><p align="center"><em>圖為11月28日，沈伯洋發表敗選感言。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80085166_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為11月28日，沈伯洋發表敗選感言。</em></p>
 
 沈伯洋雖然敗選，但他取得45.69％的得票率，幾乎逼近民進黨在台北市長選戰的最高得票率紀錄，僅次於陳水扁1998年的45.91%。 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2872,7 +2900,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 「蘇巧慧本來看起來應該會贏，我覺得可能是在最後的時候，因為民進黨把太多資源跟注意力都放在沈伯洋身上，所以你看到最後選戰的後期幾乎都沒有蘇巧慧的版面。再加上其實新北跟台北都是一樣的選民結構，還是『藍大於綠』，藍營的危機被挑起來之後，蘇巧慧其實就又輸了。」鄭夙芬說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80085460_605.jpg&q=75"></div><p align="center"><em>圖為11月28日，造勢現場支持者得知蔣萬安篤定勝選後，情緒激昂。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80085460_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為11月28日，造勢現場支持者得知蔣萬安篤定勝選後，情緒激昂。</em></p>
 
 有學者指出，蔣萬安雖然得票率相較上屆台北市長選舉有所持長，但選戰過程打得辛苦，對他未來政治發展「不是那麼有利」。 圖片來源： Cheng Yu-chen/AFP
 
@@ -2910,7 +2938,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣周六將舉行地方選舉，選戰進入最後沖刺階段之際，台灣國防部周五通報，偵測到30架次解放軍軍機在台灣周邊活動，其中26架次越過台灣海峽中線及其延伸線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67273805_605.jpg&q=75"></div><p align="center"><em>解放軍軍機</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/67273805_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>解放軍軍機</em></p>
 
 台灣國防部周五通報，偵測到30架次解放軍軍機在台灣周邊活動 （資料圖片） 圖片來源： Hua Junxiao/Xinhua/picture alliance
 
@@ -2926,7 +2954,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 此次地方 選舉 中，台北市長選戰尤其受到關注。長期研究中國訊息戰的民進黨籍立法委員 沈伯洋 ，正挑戰尋求連任的國民黨籍現任市長 蔣萬安 ，雙方競爭激烈。中國政府此前以涉嫌「分裂國家」為由通緝沈伯洋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80073578_605.jpg&q=75"></div><p align="center"><em>台北市長候選人沈伯洋被支持者簇擁</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80073578_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台北市長候選人沈伯洋被支持者簇擁</em></p>
 
 台北市長候選人沈伯洋在周五的集會上 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2936,7 +2964,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣地方選舉將於周六上午8時至下午4時舉行投票，預計當天傍晚陸續公佈結果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80073523_605.jpg&q=75"></div><p align="center"><em>國民黨籍現任台北市長蔣萬安在遊行車上</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80073523_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國民黨籍現任台北市長蔣萬安在遊行車上</em></p>
 
 國民黨籍現任台北市長蔣萬安正爭取連任 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2964,7 +2992,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 一名被中國警方通緝的台灣立法委員，正在競選台北市長。台灣這場地方選舉出人意料的激烈，而台北正是主張與北京加強關係的國民黨的傳統票倉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79647129_605.jpg&q=75"></div><p align="center"><em>沈伯洋和蔣萬安</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79647129_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>沈伯洋和蔣萬安</em></p>
 
 被中國警方通緝的台灣立委vs.蔣家後代 圖片來源： I-Hwa Cheng/Cheng Yu-chen/AFP
 
@@ -2982,7 +3010,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 沈伯洋因涉嫌「分裂國家犯罪活動」正受到中國警方的通緝，並被禁止入境中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954058_605.jpg&q=75"></div><p align="center"><em>「洋流」</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954058_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「洋流」</em></p>
 
 沈伯洋表示，他在選民中的人氣上升——其競選團隊將這股聲勢稱為「洋流」，取自他名字最後一個字的諧音意象——在一定程度上歸功於他樂於回答選民提出的各種問題。 圖片來源： Ann Wang/REUTERS
 
@@ -3020,7 +3048,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 「地方選舉相對較少受到兩岸緊張局勢、地緣政治或國際政治因素的影響。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954086_605.jpg&q=75"></div><p align="center"><em>蔣萬安</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954086_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蔣萬安</em></p>
 
 沈伯洋和蔣萬安在競選中都避免談論中國議題，而是聚焦城市更新、交通、托育和人工智慧等地方事務。 圖片來源： Ann Wang/REUTERS
 
@@ -3048,7 +3076,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣「九合一」地方選舉前，AI政治迷因充斥社群平台。DW蒐集、分析資料並採訪專家，發現這些看似可愛搞笑的AI影片背後，存在「協同造假行為」跡象。究竟AI政治迷因會不會影響選情？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954208_605.jpg&q=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年9月8日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954208_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年9月8日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 Threads平台近期常出現以「紅熊」沈伯洋、「辣妹」蔡英文和「牛來」賴清德等人為主題的AI生成影片。此截圖影片是由「雜質正妹」（@jungshiyang）帳號轉發自「Szu Jo Hu」（@szujohu）。 圖片來源： Threads/jungshiyang
 
@@ -3068,7 +3096,7 @@ AI政治迷因影片影射的對象，除了民進黨政治人物，也包含國
 
 9月初發佈的一支有190萬觀看、4.3萬按讚數、1800多則留言的AI影片，則呈現蔡英文氣勢洶洶闖入辦公室，說要找「民進黨的敗類之首」，最後揪出了賴清德。影片文案寫道：「做不好就換掉，支持小英總統。」底下有網友留言「黨內互打」，但也有留言懷疑，這樣的AI影片可能是為了分化民進黨支持者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954238_605.jpg&q=75"></div><p align="center"><em>圖為「綠藻幫」（@noxparable）在2026年9月7日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954238_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為「綠藻幫」（@noxparable）在2026年9月7日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 此截圖的影片由「綠藻幫」發佈，內容呈現蔡英文要揪出「民進黨敗類」。根據台灣民主實驗室的調查，「綠藻幫」疑似是從境外經營的帳號，它跟一個在香港管理的臉書粉專「good bad」有關聯，兩者曾同時發佈相同的影片。 圖片來源： Threads/noxparable
 
@@ -3092,7 +3120,7 @@ DW進一步蒐集整理Threads平台曾出現「紅熊沈伯洋」形象的AI政
 
 對此，政治傳播學者張賀鈞稱之為「可愛卻有毒性的東西」（kawaii toxicity）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954182_605.jpg&q=75"></div><p align="center"><em>圖為「Pa Yu Ting」（@tingpayu）在2026年9月2日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954182_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為「Pa Yu Ting」（@tingpayu）在2026年9月2日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 隨著台北市長選戰成為話題焦點，Threads平台上的AI政治迷因也緊跟時事。此截圖的影片顯然是影射蔡英文在9月1日陪同沈伯洋登記參選、致贈船舵一事，隔天（9月2日）「Pa Yu Ting」（@tingpayu）便在Threads發佈此AI影片。 圖片來源： Threads/tingpayu
 
@@ -3114,7 +3142,7 @@ DW發現，「雜質正妹」、「Pa Yu Ting」兩個帳號關係密切，至�
 
 「Pa Yu Ting」的Instagram帳號所在地曾經出現在台灣，也曾出現在中國；它和「雜質正妹」的Threads貼文都曾有簡體字，但這些尚不足以確定經營者的身份及所在地。11月13日清晨，這三個帳號突然都在Threads平台消失，原因不明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954195_605.jpg&q=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年7月14日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954195_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年7月14日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 DW發現，「雜質正妹」（@jungshiyang）、「Pa Yu Ting」（@tingpayu）、「Szu Jo Hu」（@szujohu）等三個帳號存在協同造假行為的跡象，多次接力轉發同一支影片。 圖片來源： Threads/jungshiyang
 
@@ -3156,7 +3184,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 林嫵恬來自德國。為了幫助罹患腦性麻痺的女兒安安，她毅然放棄安穩的工作，投身馬術治療，成為推動台灣馬術治療發展的重要推手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743323_605.jpg&q=75"></div><p align="center"><em>圖片上是林嫵恬女士（Uta Rindfleisch）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743323_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖片上是林嫵恬女士（Uta Rindfleisch）</em></p>
 
 自2004年起，林嫵恬（圖）擔任「台灣馬術治療中心」課程主任。該中心如今改名為「希望馬場」，提供馬術治療服務 圖片來源： Alain Chang
 
@@ -3174,7 +3202,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 1997年，位於台北市北投區的振興醫院首次開設馬術治療工作坊，林嫵恬立刻報名參加，認真投入學習，並主動蒐集大量相關資料。從此，她更加積極研讀，並與醫院的物理治療師交流，精進相關的醫療理論與應用方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743297_605.jpg&q=75"></div><p align="center"><em>圖為安安在騎馬</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743297_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為安安在騎馬</em></p>
 
 馬術治療透過馬匹步伐的韻律與肌肉起伏，幫助騎乘者學習正常步行模式，改善坐姿與平衡感。對腦性麻痺患者而言，尤其適合。圖為林嫵恬的女兒安安在騎馬 圖片來源： Alain Chang
 
@@ -3200,7 +3228,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 物理治療師汪子瑄接受DW採訪時指出，台灣目前的馬術治療主要應用於自閉症、注意力不足過動症（ADHD）、腦性麻痺、肢體障礙、發展遲緩及其他感覺統合失調個案。由於每位個案狀況不同，訓練方式與步驟沒有固定模式，需依實際反應靈活調整。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743275_605.jpg&q=75"></div><p align="center"><em>圖片為林嫵恬與台灣隊在2014年法國卡昂的世界馬術運動會上。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743275_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖片為林嫵恬與台灣隊在2014年法國卡昂的世界馬術運動會上。</em></p>
 
 圖片為林嫵恬與台灣隊在2014年法國卡昂的世界馬術運動會上。年僅25歲、患有先天性腦性麻痺與肢體障礙的孫育仁在這次世界馬術運動會的殘障馬術項目取得了第13名的佳績。 圖片來源： Alain Chang
 
@@ -3222,7 +3250,7 @@ HETI曾兩度來台舉辦教練認證考試，林嫵恬是主要推手之一。�
 
 對這些孩子而言，坐在輪椅上時，他們習慣仰望他人；而當他們騎在馬背上，視野變得開闊，甚至能俯瞰四周。那一刻，不只是高度的改變，更像徵著重新「站起來」的力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743354_605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743354_605.jpg?w=800&ssl=1&quality=75"></div>
 
 林嫵恬（圖）的成長背景恰巧成為她進入馬術治療領域的重要助力。自幼在德國，她對馬術早已熟悉。再加上德國是馬術治療最早發展、發展最完整的國家之一，使她能迅速理解並投入相關知識的學習 圖片來源： Alain Chang
 
@@ -3250,7 +3278,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 57歲的德國人Johannes Goeth，23年前將德國桌遊引進台灣，如今德國桌遊在台灣蔚為風潮；不僅擁有大量愛好者，還有不少的桌遊店，以及上百位本土桌遊設計師，他們的作品版權甚至已經銷往許多國家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338634_605.jpg&q=70"></div><p align="center"><em>Johannes Goeth（台灣玩家暱稱他為 YOYO）站在一大堆桌游遊戲之間</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338634_605.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>Johannes Goeth（台灣玩家暱稱他為 YOYO）站在一大堆桌游遊戲之間</em></p>
 
 Johannes Goeth（台灣玩家暱稱他為 YOYO）於 1990 年開始在德國烏茲堡大學學習中文，並於 1998 年選擇定居台灣 圖片來源： Bihui Chiu
 
@@ -3258,7 +3286,7 @@ Johannes Goeth（台灣玩家暱稱他為 YOYO）於 1990 年開始在德國烏�
 
 在台灣，喜愛桌遊的人越來越多，不僅在桌遊店，還普及到學校、社團、各種活動現場，甚至醫療機構、老人院與聯誼社等場所。連電視娛樂節目如《娛樂百分百》也不落人後，早已開始介紹並玩起桌遊，而且一玩就是好幾年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338825_605.jpg&q=75"></div><p align="center"><em>台灣2025年的「新天鵝堡桌游聚會」現場</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338825_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣2025年的「新天鵝堡桌游聚會」現場</em></p>
 
 德國桌游越來越受到台灣民眾的歡迎 圖片來源： Bihui Chiu
 
@@ -3284,7 +3312,7 @@ YOYO向DW透露，該公司出版的《小吃大胃王》是最暢銷的產品�
 
 龔義詔是亞灣文具股份有限公司的設計總編輯，他也是讓德國桌遊在台灣普及的重要關鍵人物。他告訴DW，1997年當他還在讀高中時，就接觸到卡牌遊戲《魔法風雲會》（Magic: The Gathering），立刻被深深吸引，從此一頭栽入桌遊世界。當時，他甚至不知道這種遊戲叫做「桌遊」，因為那個年代「歐式桌遊」在台灣尚未普及。雖然熱愛《魔法風雲會》，但對當年仍是學生的他來說，持續購買補充包和牌卡是一筆不小的花費，讓他覺得有些吃力，也因此萌生自己設計桌遊的念頭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338665_605.jpg&q=75"></div><p align="center"><em>龔義詔在一家桌游店裡，手舉名為「實話實説」的一款桌游。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338665_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>龔義詔在一家桌游店裡，手舉名為「實話實説」的一款桌游。</em></p>
 
 龔義詔是亞灣文具股份有限公司的設計總編輯，也是讓德國桌遊在台灣普及的重要關鍵人物 圖片來源： Bihui Chiu
 
@@ -3300,13 +3328,13 @@ YOYO向DW透露，該公司出版的《小吃大胃王》是最暢銷的產品�
 
 對6歲的李禹銳來說，桌遊的吸引力無可抗拒。李禹銳的媽媽告訴DW，過去他每天早上上幼兒園總是拖拖拉拉，不肯離家。自從知道最早到校的小朋友可以優先挑選桌遊後，他便迫不及待地起床，恨不得立刻衝去幼兒園，只為搶先玩到自己喜愛的遊戲。他最喜歡的便是由新天鵝堡公司出版的《奇雞連連》、《寶石陣》，以及《德國心臟病》，一年多來玩不膩，百試不厭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338874_605.jpg&q=75"></div><p align="center"><em>6歲的李禹銳在家裡舉起名為「起司天堂」的桌游</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338874_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6歲的李禹銳在家裡舉起名為「起司天堂」的桌游</em></p>
 
 對6歲的李禹銳來說，桌遊的吸引力無可抗拒 圖片來源： Bihui Chiu
 
 而對35歲的專利工程師蔡博存而言，桌遊則是一種「有趣的思考訓練」。他從2011年大學時期接觸桌遊，2015年在同事的推薦下認識所謂的「歐策」桌遊（歐式策略桌遊），從此和這種有趣的遊戲結下不解之緣。這類遊戲以策略規劃、效率管理為核心，講求邏輯與思考，不依賴運氣決勝負，特別適合喜歡動腦的玩家。蔡博存強調：「玩這種遊戲的時候，有些平常不太會動用到的腦部區塊，會被激發運轉起來。更棒的是，這類桌遊常常會結合特殊的主題情境，每次都像在體驗一個全新的小世界。」對他來說，桌遊是一種可以直接感受到「人的多層面互動」的遊戲形式，既能啟動思考，也能與人建立連結。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338896_605.jpg&q=75"></div><p align="center"><em>35歲的專利工程師蔡博存在玩一款桌游</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338896_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>35歲的專利工程師蔡博存在玩一款桌游</em></p>
 
 對35歲的專利工程師蔡博存而言，桌遊則是一種「有趣的思考訓練」 圖片來源： Bihui Chiu
 
@@ -3322,7 +3350,7 @@ YOYO表示，目前台灣有上百位年輕設計師活躍於桌遊創作領域�
 
 專利工程師蔡博存指出，電玩與電競屬於「即時遊戲」，比的是操作反應、速度與技巧，刺激度的確較高，但玩家的注意力多半集中在螢幕與設備上，與他人互動有限。而桌遊則完全不同。蔡博存說，「它要求觀察力與專注力不只放在遊戲規則上，更要關注對手的表情、語氣與肢體反應，是一種深層的社交互動。」儘管面對強勢的數位娛樂壓力，他仍然選擇桌遊，因為它提供的是無法被虛擬取代的「真實連結」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338777_605.jpg&q=75"></div><p align="center"><em>幾位低齡桌遊玩家坐在一位成年玩家對面研究桌游説明書</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338777_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>幾位低齡桌遊玩家坐在一位成年玩家對面研究桌游説明書</em></p>
 
 桌游要求觀察力與專注力不只放在遊戲規則上，更要關注對手的表情、語氣與肢體反應，是一種深層的社交互動 圖片來源： Bihui Chiu
 
@@ -3346,7 +3374,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 在台灣饒舌圈新一波「性別論戰」中，歌手楊舒雅發表新歌「參戰」，把討論推升到新高點。透過專訪，DW與楊舒雅聊她的創作初衷。作為女性音樂創作者，她在饒舌圈中遇到哪些侷限，又是怎麼找到自己的「聲音」？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726219_605.jpg&q=75"></div><p align="center"><em>楊舒雅2月18日在台北華山文創園區接受DW專訪。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726219_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>楊舒雅2月18日在台北華山文創園區接受DW專訪。</em></p>
 
 台灣饒舌歌手楊舒雅今年2月發表歌曲〈Rule男Freestyle〉。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3380,7 +3408,7 @@ DW：什麼契機讓你決定要發佈這首新歌？當下有哪些考量？
 
 為什麼音樂場域，音樂人就只能用音樂來說話？怎麼樣？你沒有嘴巴是不是？有嘴巴的人都可以講話！但是我就覺得：「好，既然有這樣子的資格論的聲音出現，那我直接來做一首歌，讓你閉嘴。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726267_605.jpg&q=75"></div><p align="center"><em>楊舒雅今年2月18日在台北華山文創園區接受DW專訪。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726267_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>楊舒雅今年2月18日在台北華山文創園區接受DW專訪。</em></p>
 
 〈Rule男Freestyle〉一曲在幾天內創作出來並發表，它是楊舒雅用來回應這波性別論戰中「資格論」的作品。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3404,7 +3432,7 @@ DW：嘻哈歌詞有些女性辱罵有關的內容，你怎麼看待這件事？
 
 可是我要強調的是，並不是所有有在唱「性」的歌手，都是我們不想聽到的，比如說FRαNKIE阿法，他其實也唱非常多跟性有關的內容，但我會覺得他唱的性就非常迷人，並不是說性不能寫，而是說不要把你的創作建築在侮辱特定的性別上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726195_605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726195_605.jpg?w=800&ssl=1&quality=75"></div>
 
 楊舒雅就讀台灣大學時加入了台大嘻研社，走上創作之路。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3434,7 +3462,7 @@ DW：在嘻哈文化之下，是否有性別對話的可能？
 
 再怎麼溝通得很完美，都會有人覺得你不夠完美、你不夠好，那我們到底要完美到什麼地步，才可以讓你願意接受這些言論？所以我覺得，這些保持尊嚴什麼的，都只是他們不想接受你的說法的理由，真正的問題是：他到底有沒有打從心裡願意聆聽你現在面臨的困境是什麼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726171_605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726171_605.jpg?w=800&ssl=1&quality=75"></div>
 
 台灣饒舌圈這一波性別論戰，也帶來了對立各方對話的可能。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3450,7 +3478,7 @@ DW：因為這次事件有人標註你是「嘻哈女權主義」，你怎麼樣
 
 可是我現在反而覺得，它其實是一個賦權的方式——當我願意承認，對，我就是一個女生，所以我做饒舌、我就是「女饒」時，我是在重新定義「女饒」這個詞。它是我們可以轉化意義、也是嘻哈音樂或許可以破圈的其中一個關鍵詞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726123_605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726123_605.jpg?w=800&ssl=1&quality=75"></div>
 
 楊舒雅對於「女性主義嘻哈」或「女饒」的想法，逐漸有所轉變。 圖片來源： Chia-Chun Yeh/DW
 
@@ -4268,7 +4296,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 中國《民族團結促進法》上路，引發國際社會對中國「跨境鎮壓」風險升高的憂慮。在台灣，流亡港人社群多年來承受被跟蹤、偷拍的威脅，還有多人遭到潑漆，這些案例也被懷疑為「跨境鎮壓」。身受其害的在台港人「赴湯」甚至形容，「全台灣的港人都受到恐怖籠罩」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061173_605.jpg&q=75"></div><p align="center"><em>圖為7月15日，外號「赴湯」的湯偉雄接受DW訪談。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061173_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為7月15日，外號「赴湯」的湯偉雄接受DW訪談。</em></p>
 
 外號「赴湯」的湯偉雄在2021年和太太一同移居台灣。此前他曾遭以暴動罪起訴，後獲判無罪。 圖片來源： Eva Yu-Chun Chou/DW
 
@@ -4284,7 +4312,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 在湯偉雄看來，無論是潑漆或打人，都顯示中國政府或港府欲透過小型犯罪，讓外界以為這只是「私人恩怨」。他認為這些打手「不是真的要找你打架」，反而是要以最低的成本，達成騷擾的目的，「讓你害怕、讓你覺得羞辱」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061225_605.jpg&q=75"></div><p align="center"><em>圖為湯偉雄的泰拳工作室遭潑紅漆現場。（圖片由湯偉雄提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061225_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為湯偉雄的泰拳工作室遭潑紅漆現場。（圖片由湯偉雄提供）</em></p>
 
 外號「赴湯」的湯偉雄，在台北的泰拳工作室曾兩度被潑漆。今年4月，台灣警方通緝了嫌犯，但這些人能否被抓到，赴湯並不抱太高期望。 圖片來源： Tong Wai Hung
 
@@ -4312,7 +4340,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 曾是反送中「勇武派」的蔡智豪稱自己是站在抗爭前線的「衝組」，如今在台灣擔任倡議團體「華人民主書院」的專案經理，迎向另一種「戰場」。面對「跨境鎮壓」風險，他不擔心自己個人安危：「我的PTSD從來不是我所受的傷害，我對自己的物理傷害一點都不害怕，最讓我困擾的是別人（指香港手足）受的傷害……如果我不做（公開發聲批評中國）的話，我怎麼對得住那些犧牲的人？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061303_605.jpg&q=75"></div><p align="center"><em>圖為蔡智豪7月14日接受DW訪談。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061303_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為蔡智豪7月14日接受DW訪談。</em></p>
 
 蔡智豪是「反送中」後第一批移台港人。他形容自己是「開路者」，移居台灣前就已做好心理準備，「有一天我們要親自再面對中共威脅，我們願意去為之而戰，所以我們才會留在台灣」。 圖片來源： Eva Yu-Chun Chou/DW
 
@@ -4350,21 +4378,13 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 ---
 ### 維吾爾記者：報導真相會讓你變成中共的敵人
 
-*2026-07-10 00:42*
+*2026-07-10 00:42｜周昱君*
 
-* 最新影片
+「中國政府抓走我的家人只有一個原因，就是我。」維吾爾記者 Gulchehra Hoja 離開家鄉25年，在海外報導新疆。對她而言，「替無聲者發聲」就是她的責任。7月初她造訪台灣，接受了DW專訪，談她怎麼理解自由和家的意義。
 
-焦點
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77884843_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年7月6日，維吾爾記者 Gulchehra Hoja 在台北接受DW專訪。</em></p>
 
-廣告
-
-2026年7月10日 2026年7月10日 「中國政府抓走我的家人只有一個原因，就是我。」維吾爾記者 Gulchehra Hoja 離開家鄉25年，在海外報導新疆。對她而言，「替無聲者發聲」就是她的責任。7月初她造訪台灣，接受了DW專訪，談她怎麼理解自由和家的意義。
-
-複製連結
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77884843_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 圖為2026年7月6日，維吾爾記者 Gulchehra Hoja 在台北接受DW專訪。</em></p>
-
-維吾爾記者 Gulchehra Hoja 1973年出生於烏魯木齊，2001年前往美國、開始在海外報導人權議題之後，再也沒能返回家鄉。圖片來源： DW
+維吾爾記者 Gulchehra Hoja 1973年出生於烏魯木齊，2001年前往美國、開始在海外報導人權議題之後，再也沒能返回家鄉。 圖片來源： DW
 
 （德國之聲中文網）出身烏魯木齊知識分子家庭的 維吾爾 記者 Gulchehra Hoja，曾是新疆電視台的兒童節目主持人，但一次歐洲之旅，改變了她對 新聞自由 的認知，於是她選擇在2001年前往美國，在自由亞洲電台（RFA）維吾爾語組任職長達24年，直到去年該台關閉。
 
@@ -4380,17 +4400,15 @@ DW：你先前提到自己來自「東突厥斯坦」。能不能說說「新疆
 
 Gulchehra： 「新疆」，中文的意思就是「新的疆域」，對吧？但「東突厥斯坦」是維吾爾人的家園，有數千年的歷史遺產，文化跟中國漢人非常不一樣。我們最後一個國家「東突厥斯坦」1949年被中國佔領，從那時候開始，我們就失去了自由。1955年，中國政府把我們的國家重新命名為 「新疆維吾爾自治區」 ，但所謂的「自治」只是紙上的空話，我們從未擁有「自治」，只有針對維吾爾人和其他族裔的 同化政策 。
 
-_（編按：許多維吾爾人使用「東突厥斯坦」來指涉現今中國的「新疆維吾爾自治區」。中國強烈反對前者，認為該詞彙涉及分離主義與恐怖主義，並將部分相關團體認定為恐怖組織。）_
+（編按：許多維吾爾人使用「東突厥斯坦」來指涉現今中國的「新疆維吾爾自治區」。中國強烈反對前者，認為該詞彙涉及分離主義與恐怖主義，並將部分相關團體認定為恐怖組織。）
 
 DW：你什麼時候開始認為中國，或者「新疆」，並不是你的國家？
 
 Gulchehra： 我爸爸是考古學家，他40多年來投身研究維吾爾這片土地的歷史。每一天，我們在晚餐飯桌上都在討論我們人民的歷史。所以從我非常小的時候，就知道曾有一個自由的國家、自由的政府存在；在中國政府佔領之前，這裡曾經是一片快樂之地，有很多礦物資源，人民非常快樂，文化生活很豐富，自豪於我們的歷史遺產和文化。所以我很早，從青少年時期開始，就完全明白了維吾爾人的處境。
 
-<div align="center"><img src="https://www.dw.com/zh-hant/%E7%B6%AD%E5%90%BE%E7%88%BE%E8%A8%98%E8%80%85gulchehra-hoja%E5%A0%B1%E5%B0%8E%E7%9C%9F%E7%9B%B8%E6%9C%83%E8%AE%93%E4%BD%A0%E8%AE%8A%E6%88%90%E4%B8%AD%E5%85%B1%E7%9A%84%E6%95%B5%E4%BA%BA/a-77884804"></div><p align="center"><em>Image 7: 展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77884959_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為 Gulchehra Hoja 身上帶著的「東突厥斯坦」旗幟。</em></p>
 
-對 Gulchehra Hoja 而言，她認同的國家並非中國或「新疆」，而是「東突厥斯坦」。圖片來源： DW
-
-DW：你現在還有中國護照嗎？
+對 Gulchehra Hoja 而言，她認同的國家並非中國或「新疆」，而是「東突厥斯坦」。 圖片來源： DW
 
 Gulchehra： 沒有。我搬到美國大概10年之後，拿到美國公民身份，就放棄了中國護照。中國護照上甚至沒有我自己的名字，是寫成像「古麗且可拉」這樣的發音，跟我原來的名字差非常多。看得出來，我的名字跟中國人非常不一樣。我們是突厥語族群，說的是我們自己的維吾爾語；其他在維吾爾地區的族群也有自己的語言，包含哈薩克人、吉爾吉斯人，都是突厥語族群，我們擁有相似的文化和宗教，但跟中國人非常不同。
 
@@ -4400,7 +4418,7 @@ Gulchehra： 沒錯。Gulchehra 的意思是「花一般的容顏」，就是快
 
 DW：能不能介紹你的書？書名代表什麼意思？
 
-Gulchehra： 我的書叫做 _A Stone is Most Precious Where It Belongs_（直譯為「石頭在其歸屬之地，最為珍貴」）。這來自維吾爾語的一句俗諺，用來描述被迫、不是自己選擇離開家鄉的人。
+Gulchehra： 我的書叫做 A Stone is Most Precious Where It Belongs （直譯為「石頭在其歸屬之地，最為珍貴」）。這來自維吾爾語的一句俗諺，用來描述被迫、不是自己選擇離開家鄉的人。
 
 我把這本回憶錄獻給我的爸爸。我搬到美國大概兩三個月的時候，收到了一塊石頭。我們有個傳統，是會寄包裹給思念的人；當時我爸媽寄給我一個包裹，我打開來，裡面有很多代表我們文化的小東西，比如乾果，一些讓你想起家的東西，還有這塊石頭。
 
@@ -4410,7 +4428,9 @@ Gulchehra： 我的書叫做 _A Stone is Most Precious Where It Belongs_（直�
 
 離家這麼遠，並不是容易的事，尤其如果你非常愛你的國家，愛你的同胞，愛你的家鄉。這是非常痛苦的事。所以這塊石頭對我來說非常特別，提醒我關於家、關於我擁有的事物。對於我在家鄉擁有的一切，我充滿感謝。我會永遠帶著這塊石頭，它是我家鄉的一部分。
 
-Gulchehra Hoja 的回憶錄書名來自於維吾爾諺語。此外，書的封面還繪有天山雪蓮花，象徵維吾爾女性的勇氣。圖片來源： DW
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77884891_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為 Gulchehra Hoja 的回憶錄，以及爸爸寄給她的石頭。</em></p>
+
+Gulchehra Hoja 的回憶錄書名來自於維吾爾諺語。此外，書的封面還繪有天山雪蓮花，象徵維吾爾女性的勇氣。 圖片來源： DW
 
 DW：你願意分享一些來自你的家鄉、印象最深刻的回憶嗎？
 
@@ -4422,8 +4442,6 @@ DW：你會試著把維吾爾的文化傳統傳遞給你的孩子嗎？
 
 Gulchehra： 當然，這是我們的文化遺產，必須保持下去，我認為這也是我的責任。
 
-DW：你的孩子參與很多文化傳統活動嗎？
-
 Gulchehra： 他們喜歡跳舞，喜歡唱歌，因為從他們很小的時候，我就會在家播音樂，跟他們一起跳舞，所以他們很熟悉。我也想為他們創造這樣的環境，讓他們感受自己的身份認同，真正感覺自己是維吾爾人。雖然他們在美國出生，但我們是驕傲的維吾爾美國人。在家，我只跟他們說維吾爾語，也在努力嘗試維持我們的家庭傳統。
 
 DW：你現在如何從維吾爾地區蒐集並查證資訊？
@@ -4431,8 +4449,6 @@ DW：你現在如何從維吾爾地區蒐集並查證資訊？
 Gulchehra： 跟中國其他地方相比，維吾爾地區完全封閉，人們很難出來，也很難進去。在 「種族滅絕」的情況被揭露 之後，中國政府曾邀請記者造訪當地，但只不過是展示他們想展示的樣子。
 
 不過，因為維吾爾語是我們的母語，我們這些記者非常瞭解當地。自由亞洲電台維吾爾語組的記者來自維吾爾的不同地區，都瞭解那邊的地理位置和人群，也懂政策和情況的變化，所以我們能夠設法打電話給當地警察局、政府機關，還有當地人，去查證很多很難確認的資訊。而且現在民眾非常聰明，用很多不同的社群平台，把珍貴的資訊傳遞給我們。
-
-DW：在海外報導維吾爾地區有多困難？
 
 Gulchehra： 不只在維吾爾地區內接收和傳遞資訊受限，即使在從中國境外工作，中國政府還是想控制所有人，壓制那些反對中國共產黨的人。
 
@@ -4442,11 +4458,11 @@ Gulchehra： 不只在維吾爾地區內接收和傳遞資訊受限，即使在�
 
 所以這是非常個人的故事，跟維吾爾人的處境交織在一起。而我們選擇繼續（報導）下去，因為如果停下來，整個世界就不會知道我們國家到底發生了什麼事。犧牲是很大的，我們辦公室的同事之中，確認總共有56個在家鄉的親友被抓。這對每個人來說都很艱難，但我們知道自己的責任——我們是 無聲者的聲音 。
 
-DW：你曾經感到挫敗到想要放棄嗎？
-
 Gulchehra： 當然有。我覺得勇氣並不是你不會害怕，而是要去瞭解什麼事情更危險，認知到你不能失去自由。所以我們選擇繼續下去，就算自由亞洲電台關閉了，我還是在這裡受訪，跟你說話。我覺得繼續工作是我的責任，我要做無聲者的聲音。
 
-Gulchehra 最後一次與家人合影是在2001年。「我真希望有更多跟他們一起的照片，」她說。圖片來源： DW
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77884915_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為 Gulchehra Hoja 回憶錄中的照片。</em></p>
+
+Gulchehra 最後一次與家人合影是在2001年。「我真希望有更多跟他們一起的照片，」她說。 圖片來源： DW
 
 DW：有沒有什麼時刻是你特別希望你跟家人、跟弟弟在一起的？
 
@@ -4462,15 +4478,15 @@ Gulchehra： 家庭是非常特殊的連結，沒有任何事物能夠拆散你�
 
 我的孩子也有一樣的感受。孩子從來沒機會見到爺爺奶奶，但我們每天都會談起他們。孩子們也會問我童年如何，問到我爸媽最喜歡做什麼，這些都直接把我們連結起來，所以我從來不覺得被拋下，他們一直在我身邊，在我腦海，在我心上。雖然我肉身住在美國，但我的心、我的情感都一直與我的國家、我的同胞、我的父母同在。這是非常艱難的生活，但這就是現實。
 
-DW：你現在會說美國是你的家嗎？
-
 Gulchehra： 是的，美國是我第二個家。我非常感激，能夠有幸在美國說我們的母語，甚至以我們的語言播報新聞到東突厥斯坦給我們的同胞。在這裡，我可以保持身為維吾爾人和穆斯林的身份認同，我的孩子也是。這就是美國應該有的模樣，不是嗎？成為每一個流亡者的家。
 
 DW：你報導過的故事當中，最困難的是什麼？
 
 Gulchehra： 集中營（concentration camp）裡面的待遇。每一次我跟集中營倖存者談話，他們所描述的、那些在緊閉的門後面的情況，很自然，我會直接想到我的家人，他們可能也在承受同樣的對待。這個部分對我的工作來說是更困難的，但我還是做到了。世界應該要知道門後面到底發生什麼事。
 
-2017年12月，Gulchehra Hoja 的爸爸（圖左）在烏魯木齊的醫院接受治療，身旁是 Gulchehra 的媽媽。不久之後，兩人都被警察抓走。圖片來源： provided by Gulchehra Hoja
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77885003_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為 Gulchehra Hoja 的爸媽。兩人都是知識份子，分別有考古學和醫藥專業背景。</em></p>
+
+2017年12月，Gulchehra Hoja 的爸爸（圖左）在烏魯木齊的醫院接受治療，身旁是 Gulchehra 的媽媽。不久之後，兩人都被警察抓走。 圖片來源： provided by Gulchehra Hoja
 
 DW：大約三年前你出版了一本書，從那時到現在，世界是否變得更關心維吾爾人的處境？
 
@@ -4494,193 +4510,25 @@ Gulchehra： 我們沒辦法孤軍奮戰，需要跟其他人合作。少數的�
 
 如今，維吾爾人只不過是努力想活得像人一樣，以維吾爾人的身份活著，他們的身份認同卻完全被中國政府 強制改變成「中華民族」 ，如果你說「我是維吾爾人」，就是犯罪。但維吾爾人只是努力想生存，他們唯一的夢想就是活得像人，作為維吾爾人活著，希望有一天我們會在東突厥斯坦獲得自由。
 
-圖片來源： akg-images/picture alliance
-
-1955年，新疆維吾爾自治區正式成立，被官方定義為「民族區域自治」政策的偉大實踐。在當時的宣傳中，這象徵著新疆各族人民當家作主的新時代。然而，美國羅斯-豪曼理工學院（Rose-Hulman Institute of Technology）的新疆問題專家葛羅斯(Timothy Grose)教授指出，如果回顧歷史，可以看到中國官方同化政策「一定程度的連續性」。不過，這並非一個直線性的過程，它一直要面對各種變數，在隨後幾十年的歷史中逐漸一一浮現。
-
-圖片來源： Imaginechina/Sipa USA/picture alliance
-
-與自治區同年成立的新疆生產建設兵團，是一個集黨、政、軍、企為一體的特殊組織。它以「屯墾戍邊」為使命，深刻地改變了新疆的經濟結構、人口分佈和社會面貌。加拿大西門菲莎大學（Simon Fraser University）的新疆問題專家拜勒（Darren Byler） 教授指出，兵團在歷史上就扮演了國家先鋒的角色。它不僅在鞏固控制方面發揮作用，還與刑罰系統和監獄系統密切相關，在新疆近幾年的大規模拘留系統中扮演了領導角色。
-
-圖片來源： Mark Schiefelbein/AP Photo/picture alliance
-
-1960年代初中蘇關係破裂後，蘇聯在新疆邊境地區進行政治鼓動。1962年，在內外因素的共同作用下，超過六萬名中國公民越境進入蘇聯，史稱「伊塔事件」。這一事件是中華人民共和國建國後在新疆面臨的首次嚴重信任危機，北京對少數民族忠誠度的疑慮也因此加劇。值得注意的是，中國改革開放時期，包括維吾爾文化在內的少數民族文化曾經歷了大約15年到20年的文化復興期。圖為1987年一位年輕的哈薩克牧民騎著馬，背著一台音響，去和朋友們聚會。
-
-圖片來源： Neal Ulevich/AP Photo/picture alliance
-
-從80年代的文化復興與騷亂並行，到90年代暴力事件頻發，新疆的民族矛盾在不斷累積。2009年的烏魯木齊騷亂是衝突的頂點。然而，Darren Byler 教授指出，直到2013年和2014年，維吾爾人實施的暴力事件「才真正符合國際上對恐怖主義的界定」，特別是發生在昆明的襲擊事件。這些事件被中國官方定性為類似於"中國的9‧11"事件，這真正成為了構建高科技監控系統的動力。
-
-圖片來源： Ng Han Guan/AP Photo/picture alliance
-
-2014年「嚴打」後，新疆迅速被高科技監控網路覆蓋。人臉識別、大數據和人工智慧被用於預測和管控社會。學者Darren Byler 教授指出：在高科技監控系統的輔助下，「非本地人、非維吾爾人、非哈薩克人可以自由旅行並感到完全安全」。而中國官方可以通過車牌識別、人臉識別和手機Wi-Fi探測器等方式，追蹤居民的數據、行動和數字歷史。
-
-圖片來源： Kyodo/picture alliance
-
-自2017年起，一個龐大的「再教育」拘留營系統在新疆各地出現。官方稱之為「職業技能教育培訓中心」，旨在「去極端化」。Darren Byler 教授分析，該系統最初借助「診斷工具」，通過掃描手機等方式決定誰應該被送進拘押營。隨後，該系統轉變為「訓練人們應該如何參與勞作」的工具，目的是培養「一個順從的群體」。
-
-圖片來源： Greg Baker/AFP
-
-身份的重塑是系統性的。近年來，新疆教育系統全面轉向普通話教學，同時官方通過「靚麗工程」等活動引導社會審美。中國研究學者 Timothy Grose 教授認為：「這場運動的核心，是通過重塑教育、審美和語言，來切斷維吾爾文化的代際傳承。其最終目的是創造出一代與自身文化和歷史脫節的『新公民』。」 Grose 教授強調，所有這些政策都旨在「掏空」維吾爾身份中伊斯蘭教和突厥語言等「最有意義的元素」。
-
-圖片來源： CCTV/AP Photo/picture alliance
-
-近年來，「大美新疆」成為中國國內旅遊的頂流，被官方視為其治理成功的最終證明。這種旅遊熱潮將一種被允許、被規範，幾乎普遍是歌舞的「維吾爾文化」商品化和奇觀化。Timothy Grose 教授指出，「旅遊業的蓬勃發展有幾個目的」，其中之一是讓遊客「親眼看到」這種文化的蓬勃發展，從而對新疆「侵犯人權的指控產生疑慮」。
-
-為了配合旅遊業發展，許多城市開始拆除街頭部分安裝在表面的監控設備。這究竟是真正「正常化」的開始，還是一種治理策略的轉型？Darren Byler 教授認為，監控系統「主要是對局外人變得不那麼可見了」，但如果你是維吾爾人，這些監控工具對你來說「仍然非常有效」。他補充說，「有很多監控在後台發生」，大多數人不會意識到。
-
-圖片來源： Dake Kang/AP Photo/picture alliance
-
-從「民族自治」的承諾到「全面社會重塑工程」，新疆在70年裡走過了一條曲折且充滿爭議的道路。今天，在旅遊熱的表象之下，一個高度管控的社會新形態已經成型。（資料圖片顯示1996年7月22日倒塌的白楊河大橋，阻斷了通往烏魯木齊的陸路交通）
-
-圖片來源： epa/AFP/picture alliance
-
-為理解這段複雜的歷史，兩位新疆問題專家強調了兩個核心事實。第一，與新疆的深刻關聯： Timothy Grose 教授強調，任何遊客都應該承認並認識到，他們所前往旅遊打卡的新疆，原本是維吾爾人和哈薩克人合法生存的家園。他們與這片土地的「深刻的聯繫和歸屬關係」是遊客需要理解和重視的。
-
-圖片來源： Michael Reynolds/dpa/picture alliance
-
-Darren Byler 教授指出，中國警方用於界定「極端分子」的「75種極端主義行為清單」是「非常非常廣泛的」。其中包含了「齋月期間的禁食、保持清真標準」等基本宗教習俗。他總結道，這說明維吾爾人被針對的原因「並非真正與政治傾向和暴力有關」，而是基於他們的「種族和宗教」身份，這與「世界上任何其他反恐計畫都截然不同」。
-
-12 張圖
-
-1 | 12 12 張圖
-
-_德國之聲致力於為您提供調查中立的新聞報導，以及進行多個角度的評論分析。文中評論及分析僅代表作者或專家個人立場。_
-
-發送反饋
-
-在實施大規模非法關押的「再教育營」遭到國際輿論譴責之後，新疆維吾爾和其他少數族裔人的生活發生了怎樣的變化？一位逃離中國的前新疆警察在德國向記者講述其親歷真相。
-
-人權 2026年4月26日 2026年4月26日
-
-“保护记者委员会”周三表示，2026年全球共有341名记者因从事新闻工作而身陷囹圄，其中超过半数的人所面临的指控与“国家安全”有关。该组织负责人指出，记者们因向公众揭示真相而受到惩罚，这也是对公众知情权的直接侵害。
-
-政治 2026年12月17日 2026年12月17日
-
-美国国会及行政当局中国委员会周四（12月17日）发布了年度报告，这是该委员会成立以来的第25份报告。它尤其对中国言论自由、宗教自由、新疆以及西藏和港澳政策、强迫劳动以及跨国镇压等领域进行了详细叙述。
-
-政治 2026年12月18日 2026年12月18日
-
-《新苏黎世报》评论称，迈阿密举行的G20峰会上，欧洲人再度感受到了自身影响力的局限。无论俄乌战争，还是欧中贸易，欧洲代表都未能取得进展。《法兰克福汇报》评论称，德国选择党政治人物前助理的中国间谍案绝非偶然事件，而是该党迷恋威权的必然结果。
-
-評論
-
-媒体 2026年12月15日 2026年12月15日
-
-顯示更多
-
-90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
-
-人權 2026年12月11日 2026年12月11日
-
-越南再廢除六項罪名的死刑，死罪僅剩四項，但專家認為河內仍無意徹底廢除死刑。
-
-人權 2026年11月28日 2026年11月28日
-
-林榮基的告別式週五在台北舉行，門口的連儂牆上，許多港人寫下給「Uncle Lam」最後的道別。DW與林榮基的幾名舊識好友聊了聊他們記憶裡的林榮基與銅鑼灣書店——有人在他的書店「找回在香港的感覺」，有人崇敬他對閱讀的熱愛以及反抗精神。
-
-人權 2026年7月31日 2026年7月31日
-
-19 小時前 19 小時前 02:21 分鐘
-
-19 小時前 19 小時前 01:58 分鐘
-
-20 小時前 20 小時前 02:06 分鐘
-
-21 小時前 21 小時前 02:17 分鐘
-
-2026年12月21日 2026年12月21日 02:05 分鐘
-
-2026年12月20日 2026年12月20日 02:59 分鐘
-
-2026年12月20日 2026年12月20日 00:57 分鐘
-
-2026年12月20日 2026年12月20日 02:31 分鐘
-
-2026年12月19日 2026年12月19日 01:12 分鐘
-
-2026年12月19日 2026年12月19日 01:06 分鐘
-
-2026年12月18日 2026年12月18日 01:11 分鐘
-
-2026年12月18日 2026年12月18日 01:23 分鐘
-
-2026年12月18日 2026年12月18日 02:19 分鐘
-
-2026年12月18日 2026年12月18日 02:58 分鐘
-
-2026年12月17日 2026年12月17日 01:14 分鐘
-
-2026年12月17日 2026年12月17日 01:58 分鐘
-
-2026年12月16日 2026年12月16日 00:35 分鐘
-
-2026年12月16日 2026年12月16日 00:28 分鐘
-
-2026年12月16日 2026年12月16日 02:24 分鐘
-
-2026年12月16日 2026年12月16日 00:41 分鐘
-
-2026年12月16日 2026年12月16日 01:44 分鐘
-
-2026年12月16日 2026年12月16日 02:02 分鐘
-
-2026年12月16日 2026年12月16日 01:20 分鐘
-
-2026年12月15日 2026年12月15日 00:44 分鐘
-
-第 1 頁/共 5 頁
-
-跳轉至下一欄 DW熱門報導 DW熱門報導
-
-技術 5 小時前 5 小時前
-
-媒體 20 小時前 20 小時前
-
-技術 2026年12月18日 2026年12月18日
-
-第 1 頁/共 1 頁
-
-政治 22 小時前 22 小時前
-
-文化 22 小時前 22 小時前
-
-技術 24 小時前 24 小時前
-
-法律 2026年12月20日 2026年12月20日
-
-社會 2026年12月20日 2026年12月20日
-
-技術 2026年12月20日 2026年12月20日
-
-關注我們 * * *
-
-© 2026 Deutsche Welle 數據保護政策 責任聲明 無障礙内容聲明 隱私數據設定
+德國之聲致力於為您提供調查中立的新聞報導，以及進行多個角度的評論分析。文中評論及分析僅代表作者或專家個人立場。
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-_DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。_
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
 
 
 ---
 ### RSF：全球新聞自由度25年新低 中國依舊倒數
 
-*2026-04-30 04:44*
+*2026-04-30 04:44｜周依恩*
 
-* 最新影片
+無國界記者組織公佈2026年「世界新聞自由指數」，全球新聞自由度降至25年新低；中國連續第二年倒數第三，香港維持第140名，台灣則退步至第28名。
 
-焦點
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989690_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年世界新聞自由指數</em></p>
 
-廣告
-
-2026年5月3日 2026年5月3日 無國界記者組織公佈2026年「世界新聞自由指數」，全球新聞自由度降至25年新低；中國連續第二年倒數第三，香港維持第140名，台灣則退步至第28名。
-
-複製連結
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989690_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: 圖為2026年世界新聞自由指數</em></p>
-
-無國界記者組織指出，2026年，全球首度有超過半數國家被列為「狀況艱難」或「狀況惡劣」。圖片來源： Reporter ohne Grenzen
+無國界記者組織指出，2026年，全球首度有超過半數國家被列為「狀況艱難」或「狀況惡劣」。 圖片來源： Reporter ohne Grenzen
 
 （德國之聲中文網）無國界記者組織（RSF）公佈2026年「世界新聞自由指數」，顯示全球 新聞自由 度降到25年以來最低水準，且首度有超過半數國家被列為「狀況艱難」或「狀況惡劣」。
 
@@ -4700,11 +4548,9 @@ RSF指出，排名倒數第三的中國，近年持續擴大壓制工具，廣�
 
 RSF指出，儘管紐西蘭仍被視為亞太區域的新聞自由典範，但排名已下滑六位至第22名。台灣（第28名）、東帝汶（第30名）和澳洲（第33名）等其他民主國家仍提供相對完善保障，但在確保資訊自由方面亦面臨實際挑戰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989670_900.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: 圖為2026年世界新聞自由指數亞洲地區</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989670_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年世界新聞自由指數亞洲地區</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989670_906.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: 圖為2026年世界新聞自由指數亞洲地區</em></p>
-
-中國為全球關押記者人數最多的國家，近年大幅擴充言論審查工具。圖片來源： Reporter ohne Grenzen
+中國為全球關押記者人數最多的國家，近年大幅擴充言論審查工具。 圖片來源： Reporter ohne Grenzen
 
 RSF指出，新聞工作入罪化的情形在全球正日益普遍。過去一年，超過六成國家、共110個地區在法律指標上退步，顯示各國政府愈來愈傾向透過規避新聞法規或濫用緊急狀態法律，對新聞工作進行刑事化打壓。
 
@@ -4714,135 +4560,23 @@ RSF提及，自美國於2001年9月11日遭到恐怖攻擊，越來越多國家�
 
 此外，美國國際媒體署（USAGM）去年削減資金，使美國之音（VOA）、自由歐洲電台/自由電台（RFE/RL）及 自由亞洲電台 （RFA）等國際廣播機構，在多國 大幅裁員 、被迫關閉、暫停或縮減營運，對全球資訊流通造成衝擊；這些機構在部分地區往往是當地少數可靠資訊來源。
 
-_DW_ _中文有_ _ Instagram _ _！歡迎搜尋_ _dw.chinese_ _，看更多深入淺出的圖文與影音報導。_
+---
 
-發送反饋
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://www.dw.com/zh-hant/rsf%E5%85%A8%E7%90%83%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1%E5%BA%A625%E5%B9%B4%E6%96%B0%E4%BD%8E-%E4%B8%AD%E5%9C%8B%E4%BE%9D%E8%88%8A%E5%80%92%E6%95%B8/a-76990052"></div><p align="center"><em>Image 5: 展會上的阿里巴巴展台</em></p>
-
-“保护记者委员会”周三表示，2026年全球共有341名记者因从事新闻工作而身陷囹圄，其中超过半数的人所面临的指控与“国家安全”有关。该组织负责人指出，记者们因向公众揭示真相而受到惩罚，这也是对公众知情权的直接侵害。
-
-政治 2026年12月17日 2026年12月17日
-
-美国国会及行政当局中国委员会周四（12月17日）发布了年度报告，这是该委员会成立以来的第25份报告。它尤其对中国言论自由、宗教自由、新疆以及西藏和港澳政策、强迫劳动以及跨国镇压等领域进行了详细叙述。
-
-政治 2026年12月18日 2026年12月18日
-
-特朗普夸习近平“伟大”，黎智英仍在六平方米的牢房里。时事评论作家长平认为，人权已经从元首外交中退场，而这正是全球自由倒退的一个缩影。
-
-評論
-
-顯示更多
-
-外國駐華記者表示，他們在報導過程中持續面臨阻撓和不斷增加的壓力。警方及相關部門干預採訪、受訪者因擔憂後果而取消受訪，已成為不少記者日常工作中的挑戰。
-
-新聞自由 2026年7月14日 2026年7月14日
-
-《蘋果日報》創辦人黎智英獲頒2026年DW言論自由獎。談到黎智英，香港記協主席鄭嘉如說她還是會多想一下：「我需要這樣考慮的事實，已經很清楚說明了，香港能自由發表言論跟個人意見的空間，跟以前（相比）大大收縮了。」
-
-新聞自由 2026年4月30日 2026年4月30日
-
-黎智英的媒體「高尚」與「低俗」共存，有人說是「狗仔始祖」和「邪門歪道」，但也有人視他為打破傳統媒體框架的先行者。他的媒體事業分崩離析，但他的作風繼續影響台灣媒體人。DW採訪多位前壹傳媒員工，談談他們眼中的黎智英。
-
-新聞自由 2026年1月16日 2026年1月16日
-
-19 小時前 19 小時前 02:21 分鐘
-
-19 小時前 19 小時前 01:58 分鐘
-
-20 小時前 20 小時前 02:06 分鐘
-
-21 小時前 21 小時前 02:17 分鐘
-
-2026年12月21日 2026年12月21日 02:05 分鐘
-
-2026年12月20日 2026年12月20日 02:59 分鐘
-
-2026年12月20日 2026年12月20日 00:57 分鐘
-
-2026年12月20日 2026年12月20日 02:31 分鐘
-
-2026年12月19日 2026年12月19日 01:12 分鐘
-
-2026年12月19日 2026年12月19日 01:06 分鐘
-
-2026年12月18日 2026年12月18日 01:11 分鐘
-
-2026年12月18日 2026年12月18日 01:23 分鐘
-
-2026年12月18日 2026年12月18日 02:19 分鐘
-
-2026年12月18日 2026年12月18日 02:58 分鐘
-
-2026年12月17日 2026年12月17日 01:14 分鐘
-
-2026年12月17日 2026年12月17日 01:58 分鐘
-
-2026年12月16日 2026年12月16日 00:35 分鐘
-
-2026年12月16日 2026年12月16日 00:28 分鐘
-
-2026年12月16日 2026年12月16日 02:24 分鐘
-
-2026年12月16日 2026年12月16日 00:41 分鐘
-
-2026年12月16日 2026年12月16日 01:44 分鐘
-
-2026年12月16日 2026年12月16日 02:02 分鐘
-
-2026年12月16日 2026年12月16日 01:20 分鐘
-
-2026年12月15日 2026年12月15日 00:44 分鐘
-
-第 1 頁/共 5 頁
-
-跳轉至下一欄 DW熱門報導 DW熱門報導
-
-技術 5 小時前 5 小時前
-
-媒體 20 小時前 20 小時前
-
-技術 2026年12月18日 2026年12月18日
-
-第 1 頁/共 1 頁
-
-政治 22 小時前 22 小時前
-
-文化 22 小時前 22 小時前
-
-技術 24 小時前 24 小時前
-
-法律 2026年12月20日 2026年12月20日
-
-社會 2026年12月20日 2026年12月20日
-
-技術 2026年12月20日 2026年12月20日
-
-關注我們 * * *
-
-© 2026 Deutsche Welle 數據保護政策 責任聲明 無障礙内容聲明 隱私數據設定
+DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
 
 
 ---
 ### 伊朗陷入訊息真空：戰爭加劇新聞管控
 
-*2026-05-02 10:34*
+*2026-05-02 10:34｜Daniel Ameri*
 
-* 最新影片
+戰爭陰雲籠罩下，伊朗的訊息管控持續升級。記者、媒體機構和非政府組織紛紛指出，當局正在進一步收緊報導與網路環境，令本已有限的獨立新聞空間愈發逼仄。
 
-焦點
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73211802_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>正在讀報的伊朗人</em></p>
 
-廣告
-
-Daniel Ameri
-
-2026年5月2日 2026年5月2日 戰爭陰雲籠罩下，伊朗的訊息管控持續升級。記者、媒體機構和非政府組織紛紛指出，當局正在進一步收緊報導與網路環境，令本已有限的獨立新聞空間愈發逼仄。
-
-複製連結
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73211802_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 正在讀報的伊朗人</em></p>
-
-公民、記者以及外界越來越難瞭解伊朗真實發生的一切。圖片來源： AO/Middle East Images/IMAGO
+公民、記者以及外界越來越難瞭解伊朗真實發生的一切。 圖片來源： AO/Middle East Images/IMAGO
 
 （德國之聲中文網）伊朗長期位列全球新聞自由最受壓制國家之列。今年無國界記者（RSF）發布的 世界新聞自由指數 中，伊朗在180個國家中排名第177位，甚至低於塔利班統治下的阿富汗（第175位）。
 
@@ -4878,294 +4612,8 @@ Daniel Ameri
 
 隨著獨立報導舉步維艱、網路管控持續收緊，經過核實的新聞空間不斷壓縮。這給了當局更大的餘地來推行自身的敘事版本，同時也讓公民、記者以及外界愈發難以瞭解伊朗真實發生的一切。
 
-_DW中文有_ Instagram _！歡迎搜尋dw.chinese_ _，看更多深入淺出的圖文與影音報導。_
-
-發送反饋
-
-<div align="center"><img src="https://www.dw.com/zh-hant/%E4%BC%8A%E6%9C%97%E9%99%B7%E5%85%A5%E8%A8%8A%E6%81%AF%E7%9C%9F%E7%A9%BA%E6%88%B0%E7%88%AD%E5%8A%A0%E5%8A%87%E6%96%B0%E8%81%9E%E7%AE%A1%E6%8E%A7/a-77017938"></div><p align="center"><em>Image 2: 展會上的阿里巴巴展台</em></p>
-
-“保护记者委员会”周三表示，2026年全球共有341名记者因从事新闻工作而身陷囹圄，其中超过半数的人所面临的指控与“国家安全”有关。该组织负责人指出，记者们因向公众揭示真相而受到惩罚，这也是对公众知情权的直接侵害。
-
-政治 2026年12月17日 2026年12月17日
-
-特朗普夸习近平“伟大”，黎智英仍在六平方米的牢房里。时事评论作家长平认为，人权已经从元首外交中退场，而这正是全球自由倒退的一个缩影。
-
-評論
-
-政治 2026年12月18日 2026年12月18日
-
-塞尔维亚一座大型炸药工厂发生严重爆炸，造成至少16人死亡、1700多人受伤。美国《纽约时报》周六报道称美情报部门评估认为俄罗斯情报机构涉嫌为上周塞尔维亚炸药工厂爆炸的幕后策划者。塞尔维亚已寻求国际协助调查。
-
-政治 22 小時前 22 小時前
-
-顯示更多
-
-德國之聲的一個攝制組本周在拉姆安拉遭到以色列士兵的催淚彈射擊，所幸沒有受傷。德國之聲台長再度敦促以色列當局保障記者的安全，強調新聞自由是民主體制的基石之一
-
-新聞自由 2025年8月30日 2025年8月30日 05:00 分鐘
-
-19 小時前 19 小時前 02:21 分鐘
-
-19 小時前 19 小時前 01:58 分鐘
-
-20 小時前 20 小時前 02:06 分鐘
-
-21 小時前 21 小時前 02:17 分鐘
-
-2026年12月21日 2026年12月21日 02:05 分鐘
-
-2026年12月20日 2026年12月20日 02:59 分鐘
-
-2026年12月20日 2026年12月20日 00:57 分鐘
-
-2026年12月20日 2026年12月20日 02:31 分鐘
-
-2026年12月19日 2026年12月19日 01:12 分鐘
-
-2026年12月19日 2026年12月19日 01:06 分鐘
-
-2026年12月18日 2026年12月18日 01:11 分鐘
-
-2026年12月18日 2026年12月18日 01:23 分鐘
-
-2026年12月18日 2026年12月18日 02:19 分鐘
-
-2026年12月18日 2026年12月18日 02:58 分鐘
-
-2026年12月17日 2026年12月17日 01:14 分鐘
-
-2026年12月17日 2026年12月17日 01:58 分鐘
-
-2026年12月16日 2026年12月16日 00:35 分鐘
-
-2026年12月16日 2026年12月16日 00:28 分鐘
-
-2026年12月16日 2026年12月16日 02:24 分鐘
-
-2026年12月16日 2026年12月16日 00:41 分鐘
-
-2026年12月16日 2026年12月16日 01:44 分鐘
-
-2026年12月16日 2026年12月16日 02:02 分鐘
-
-2026年12月16日 2026年12月16日 01:20 分鐘
-
-2026年12月15日 2026年12月15日 00:44 分鐘
-
-第 1 頁/共 5 頁
-
-跳轉至下一欄 DW熱門報導 DW熱門報導
-
-技術 5 小時前 5 小時前
-
-媒體 20 小時前 20 小時前
-
-技術 2026年12月18日 2026年12月18日
-
-第 1 頁/共 1 頁
-
-文化 22 小時前 22 小時前
-
-技術 24 小時前 24 小時前
-
-法律 2026年12月20日 2026年12月20日
-
-社會 2026年12月20日 2026年12月20日
-
-技術 2026年12月20日 2026年12月20日
-
-關注我們 * * *
-
-© 2026 Deutsche Welle 數據保護政策 責任聲明 無障礙内容聲明 隱私數據設定
-
-
 ---
-### 黎智英獲DW言論自由獎 香港記者談《蘋果》末日後的新聞業
 
-*2026-04-30 08:02*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-* 最新影片
-
-焦點
-
-廣告
-
-2026年4月30日 2026年4月30日 《蘋果日報》創辦人黎智英獲頒2026年DW言論自由獎。談到黎智英，香港記協主席鄭嘉如說她還是會多想一下：「我需要這樣考慮的事實，已經很清楚說明了，香港能自由發表言論跟個人意見的空間，跟以前（相比）大大收縮了。」前《蘋果》記者李家聰則表示，此獎代表國際社會認同黎智英，但對現在的香港卻是莫大諷刺。
-
-複製連結
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76129758_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 圖為2014年9月，黎智英在香港雨傘運動現場。（資料照）</em></p>
-
-黎智英身為媒體老闆積極參與香港民主運動，最終因而入獄。圖片來源： Alex Ogle/AFP
-
-（德國之聲中文網） 香港 媒體大亨、《蘋果日報》創辦人 黎智英 獲頒2026年「德國之聲言論自由獎」（DW Freedom of Speech Award）。他的兒子黎崇恩（Sebastien Lai）接受DW專訪時表示，中國與香港政府將黎智英單獨監禁5年，想讓他以為自己終將孤獨死去，無人聞問；然而，各方的支持，還有這個獎項，都證明事實並非如此。
-
-「為自由而戰的人、為他人自由而戰的人，從不孤單。」黎崇恩說，這在許多香港媒體自我審查的時代，別具意義。
-
-香港記者協會主席鄭嘉如表示，黎智英獲頒此獎，令香港人直接感受到，世界上仍有很多機構肯定他們曾經的努力，儘管這些努力如今在香港被認定「違反國安」。前記協主席陳朗昇亦為黎智英獲肯定感到高興，卻也憂心北京政府的態度，「在他們眼中，黎智英就是『政治陰謀的大魔頭』，大魔頭現在得到獎項，他們一定會有反應的」。前《蘋果》記者李家聰則坦言，在國安紅線下公開談論黎智英「不可能不怕」。
-
-「我覺得悲哀的就是，現在香港只有一個聲音而已，」李家聰說。
-
-黎智英出身中國，但在香港發跡致富，1995年創辦《蘋果日報》。他以敢言著稱，積極投入香港民主運動，2020年因涉嫌違反香港《國安法》被捕，在獄中度過了1900多個日子。78歲的他，今年2月 遭判處20年刑期 ，判決結果遭國際人權組織 廣泛批評 。
-
-德國之聲台長馬辛（Barbara Massing）表示：「黎智英的堅持提醒我們，新聞自由絕非理所當然，而必須不斷捍衛。」
-
-自2015年以來，德國之聲每年都會向記者與人權倡議者頒發言論自由獎，以喚起人們關注世界各地 新聞自由 及人權處境。
-
-2020年6月，香港實施爭議的《國安法》，黎智英和多位《蘋果日報》高層陸續被捕；接下來的5年多，香港新聞自由空間迅速收窄。 黎智英的媒體帝國 率先崩塌，《立場新聞》、《眾新聞》等獨立媒體紛紛關門；《立場新聞》高層鍾沛權、林紹桐被判「串謀發佈煽動刊物」有罪，成為香港主權移交後記者因從事媒體工作而被判刑的首例。
-
-現在的香港，已經沒有過去百花齊放的媒體環境。依據無國界記者組織（RSF）全球新聞自由指數，2002年的香港位居全球第18名，到了2026年是第140名，跟中國同樣被歸類在「狀況惡劣」的最差級別。
-
-今年2月黎智英遭判刑時，香港記協並未直接評論案件，當時鄭嘉如受訪曾透露「無法自由發表對《蘋果》案件判刑的看法」。如今談到黎智英，她說自己還是會多想一下，考慮發言的時機以及政治敏感度。
-
-「我需要這樣考慮的事實，已經很清楚說明了，香港能自由發表言論跟個人意見的空間，跟以前（相比）大大收縮了。」
-
-曾在《蘋果日報》工作12年的資深媒體人李家聰表示，國際社會認同黎智英對新聞自由的貢獻，但香港政府卻視之為「煽動勾結外國勢力」，這樣的對比，對新聞自由曾經名列前茅的香港是大大的諷刺。
-
-李家聰認為，自由社會本就應該容許各種聲音，「為什麼以前可以，現在不可以……我對一個社會的案件、對一個人有跟政府不同的看法，如果這樣就扣上國安（罪名）的話，你就要問香港政府，這個轉變是什麼？」
-
-黎智英被定罪判刑後，香港特首李家超稱他「罪行滔天，惡貫滿盈」。中國外交部駐港公署致函駐港國際媒體，聲稱黎智英並非因他旗下媒體報導新聞或者表達觀點而被起訴，而是「勾結外國勢力危害國家安全」。
-
-德國之聲公佈黎智英獲獎消息同日，無國界記者組織亦發表其一年一度的 新聞自由指數報告 。隔天（5月1日），港府發新聞公報，譴責「反華組織及外國媒體」為黎智英「洗白」、對香港特區政府「做出汙衊抹黑和攻擊」，並主張黎智英案是經過「公平審訊後才被裁定有罪」，跟新聞自由「完全無關」。
-
-此前在去年8月，無國界記者組織對黎智英的聲援，也曾遭港府以及中國政府關聯媒體指責為「反華」。當時，無國界記者倡議援助部主任伯納德（Antoine Bernard）曾回應：「這與『支持』或『反對』中國無關，而是支持或反對自由、多元和獨立媒體的問題……不論面對任何壓力或威脅、在過去還是未來，無國界記者永遠站在黎智英和所有獨立香港記者這一邊。」
-
-2021年6月24日是許多港人無法忘記的日子——香港《蘋果日報》最後一期出刊，頭版標題寫著大字：港人雨中痛別，我哋（們）撐蘋果。
-
-壹傳媒帝國崩塌之際， 國安紅線 也一步步收緊；即使不是壹傳媒旗下記者的新聞從業人員，亦感受到香港媒體業已然走入寒冬。
-
-陳朗昇說，壹傳媒倒下，確立了媒體此後必須在政治上小心翼翼的處境，在報導和評論時避免把政府批評得太狠，發言時總要自己設下很多但書和前提。他形容這是「戴頭盔」保護自己，「這跟我所瞭解的新聞界做事情的方法，真的很不一樣」。
-
-繼續留在香港的記者，只能在夾縫中找尋出路。現任記協主席鄭嘉如指出，很多記者即使自己的編輯、長官被抓，仍願意在基層努力，「這顯現香港記者逆風前行的態度，需要很大的勇氣跟韌性」。
-
-鄭嘉如是自由記者，主要為國際媒體供稿。面對可能涉及國安的「敏感題材」，她說自己不會刻意迴避：「敏感的題材是有的，但是敏感在什麼方面，或者是有什麼方法可以在處理一個敏感題材的時候，也保持我個人的安全，確保不會出狀況，也是有很多方法可以考慮的。」
-
-李家聰選擇在2022年移居台灣。去年秋天，李家聰參與的「追新聞」與另一位前《蘋果》記者梁嘉麗創辦的「光傳媒」合併，成為新的新聞平台「追光者」，在海外報導香港。
-
-在《蘋果》時期，李家聰曾讓「動新聞」大獲成功，老闆黎智英就是他的伯樂。他說，如果沒有黎智英給予機會，「可能我現在還是一個很渺小的人」。他跟黎智英共事的經驗，對「追光者」的誕生也有重要啟發。
-
-「黎智英最厲害的地方叫Trial and error……我跟他學到最重要的就是，永遠不要說『我想做這個』，你想沒有用啊，你要實踐，要去實驗，才知道你的想法有沒有能夠成功。」
-
-如今在台灣經營香港離散媒體，雖然無法「在場」，但李家聰自認有責任填補香港本地媒體做不到、不敢做的事，尤其是可能涉及國安問題的政治切角。
-
-然而即便在海外，還是免不了自我審查的掙扎，也仍然存在報導的紅線，例如港獨議題。李家聰說，這是為了保護自己和同事，「不想讓我們的平台給扣上任何的東西」。
-
-無論喜不喜歡《蘋果日報》，無庸置疑的是，黎智英寫下了香港媒體歷史重要的一頁。
-
-陳朗昇回想2003年的香港七一遊行，那是他第一次見到黎智英；最初他對黎智英的印象是「有幹勁、狠勁的商人」，但在政治上，他發現黎智英「對 六四 很有見識，對民主的看法也跟大部分香港人一樣」。後來，《蘋果日報》成為民主派媒體的代表，支持民主的港人「都希望從《蘋果日報》得到力量」。
-
-鄭嘉如說，《蘋果》教給她一門課，那就是「不要害怕踩到別人尾巴，如果是觀眾讀者想要看、他們想要知道的事情，就勇敢去報導」。
-
-李家聰評價道：「總的來講，黎智英當然是我人生中一個很重要的人物；對新聞界來講，他有很大的爭議性……你可以說這是爭議：做一個媒體老闆不應該多參與政治。但不應該因為這樣子而判罪。」
-
-至於會不會在新聞這條路繼續走下去？李家聰說：「有多少人可以把你的興趣當做工作，然後你的工作變成你的事業，事業又變成志業……我覺得我比較幸運。一天是新聞人，一生一世都是。」
-
-_DW記者葉家均對此文有貢獻。_
-
-_DW_ _中文有_ _ Instagram _ _！歡迎搜尋_ _dw.chinese_ _，看更多深入淺出的圖文與影音報導。_
-
-發送反饋
-
-<div align="center"><img src="https://www.dw.com/zh-hant/%E9%BB%8E%E6%99%BA%E8%8B%B1%E7%8D%B2dw%E8%A8%80%E8%AB%96%E8%87%AA%E7%94%B1%E7%8D%8E-%E9%A6%99%E6%B8%AF%E8%A8%98%E8%80%85%E8%AB%87%E8%98%8B%E6%9E%9C%E6%9C%AB%E6%97%A5%E5%BE%8C%E7%9A%84%E6%96%B0%E8%81%9E%E6%A5%AD/a-76978129"></div><p align="center"><em>Image 2: 展會上的阿里巴巴展台</em></p>
-
-特朗普夸习近平“伟大”，黎智英仍在六平方米的牢房里。时事评论作家长平认为，人权已经从元首外交中退场，而这正是全球自由倒退的一个缩影。
-
-評論
-
-政治 2026年12月18日 2026年12月18日
-
-“保护记者委员会”周三表示，2026年全球共有341名记者因从事新闻工作而身陷囹圄，其中超过半数的人所面临的指控与“国家安全”有关。该组织负责人指出，记者们因向公众揭示真相而受到惩罚，这也是对公众知情权的直接侵害。
-
-政治 2026年12月17日 2026年12月17日
-
-美国国会及行政当局中国委员会周四（12月17日）发布了年度报告，这是该委员会成立以来的第25份报告。它尤其对中国言论自由、宗教自由、新疆以及西藏和港澳政策、强迫劳动以及跨国镇压等领域进行了详细叙述。
-
-顯示更多
-
-外國駐華記者表示，他們在報導過程中持續面臨阻撓和不斷增加的壓力。警方及相關部門干預採訪、受訪者因擔憂後果而取消受訪，已成為不少記者日常工作中的挑戰。
-
-新聞自由 2026年7月14日 2026年7月14日
-
-無國界記者組織公佈2026年「世界新聞自由指數」，全球新聞自由度降至25年新低；中國連續第二年倒數第三，香港維持第140名，台灣則退步至第28名。
-
-新聞自由 2026年5月3日 2026年5月3日
-
-黎智英的媒體「高尚」與「低俗」共存，有人說是「狗仔始祖」和「邪門歪道」，但也有人視他為打破傳統媒體框架的先行者。他的媒體事業分崩離析，但他的作風繼續影響台灣媒體人。DW採訪多位前壹傳媒員工，談談他們眼中的黎智英。
-
-新聞自由 2026年1月16日 2026年1月16日
-
-19 小時前 19 小時前 02:21 分鐘
-
-19 小時前 19 小時前 01:58 分鐘
-
-20 小時前 20 小時前 02:06 分鐘
-
-21 小時前 21 小時前 02:17 分鐘
-
-2026年12月21日 2026年12月21日 02:05 分鐘
-
-2026年12月20日 2026年12月20日 02:59 分鐘
-
-2026年12月20日 2026年12月20日 00:57 分鐘
-
-2026年12月20日 2026年12月20日 02:31 分鐘
-
-2026年12月19日 2026年12月19日 01:12 分鐘
-
-2026年12月19日 2026年12月19日 01:06 分鐘
-
-2026年12月18日 2026年12月18日 01:11 分鐘
-
-2026年12月18日 2026年12月18日 01:23 分鐘
-
-2026年12月18日 2026年12月18日 02:19 分鐘
-
-2026年12月18日 2026年12月18日 02:58 分鐘
-
-2026年12月17日 2026年12月17日 01:14 分鐘
-
-2026年12月17日 2026年12月17日 01:58 分鐘
-
-2026年12月16日 2026年12月16日 00:35 分鐘
-
-2026年12月16日 2026年12月16日 00:28 分鐘
-
-2026年12月16日 2026年12月16日 02:24 分鐘
-
-2026年12月16日 2026年12月16日 00:41 分鐘
-
-2026年12月16日 2026年12月16日 01:44 分鐘
-
-2026年12月16日 2026年12月16日 02:02 分鐘
-
-2026年12月16日 2026年12月16日 01:20 分鐘
-
-2026年12月15日 2026年12月15日 00:44 分鐘
-
-第 1 頁/共 5 頁
-
-跳轉至下一欄 DW熱門報導 DW熱門報導
-
-技術 5 小時前 5 小時前
-
-媒體 20 小時前 20 小時前
-
-技術 2026年12月18日 2026年12月18日
-
-第 1 頁/共 1 頁
-
-政治 22 小時前 22 小時前
-
-文化 22 小時前 22 小時前
-
-技術 24 小時前 24 小時前
-
-法律 2026年12月20日 2026年12月20日
-
-社會 2026年12月20日 2026年12月20日
-
-技術 2026年12月20日 2026年12月20日
-
-關注我們 * * *
-
-© 2026 Deutsche Welle 數據保護政策 責任聲明 無障礙内容聲明 隱私數據設定
+DW中文有 Instagram ！歡迎搜尋dw.chinese ，看更多深入淺出的圖文與影音報導。

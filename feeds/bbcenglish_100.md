@@ -1,8 +1,8 @@
 ### Sixth man jailed for sexual abuse of Joanne Young
 
-*2026-12-22 10:47*
+*2026-12-22 11:03*
 
-Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.
+Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
 
 
 ---
@@ -46,19 +46,19 @@ As the government considers benefit reforms, we meet young people trying to over
 
 
 ---
-### Key baby checks carried out by less qualified staff in parts of England, analysis finds
-
-*2026-12-22 00:08*
-
-Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-
-
----
 ### Seven of the biggest scientific discoveries this year - and an exclusive reveal
 
 *2026-12-22 01:03*
 
 From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+
+
+---
+### Key baby checks carried out by less qualified staff in parts of England, analysis finds
+
+*2026-12-22 00:08*
+
+Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
 
 
 ---
@@ -254,19 +254,11 @@ Former Aston Villa striker Ollie Watkins says he has "no interest" in a move bac
 
 
 ---
-### One rushed and one overturned - Aston Villa's red-card chaos
+### With Smith set to return, what are England's options?
 
-*2026-12-22 00:06*
+*2026-12-22 10:52*
 
-They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?
-
-
----
-### Catchin' Sachin - predicting when Root might break run-scoring record
-
-*2026-12-22 07:53*
-
-With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
+With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.
 
 
 ---
@@ -278,11 +270,11 @@ Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne
 
 
 ---
-### Self, 17, wins thriller but Aspinall out of Worlds
+### Man City appeal hearing concludes - this is what happens now
 
-*2026-12-21 23:15*
+*2026-12-22 10:39*
 
-Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.
+It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
 
 
 ---
@@ -291,3 +283,11 @@ Archie Self got the better of Joe Hunt as the 17-year-old marched on to round th
 *2026-12-22 07:31*
 
 Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.
+
+
+---
+### One rushed and one overturned - Aston Villa's red-card chaos
+
+*2026-12-22 00:06*
+
+They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?

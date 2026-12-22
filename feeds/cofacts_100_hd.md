@@ -1,3 +1,37 @@
+### https://www.facebook.com/share/v/1AUzzCwfHd/
+
+*2026-12-22 11:03｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1AUzzCwfHd/
+
+
+---
+### https://www.facebook.com/share/1DH2yLPgSZ/?mibextid=wwXIfr
+
+*2026-12-22 10:56｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/1DH2yLPgSZ/?mibextid=wwXIfr
+
+
+---
+### https://www.facebook.com/share/p/1CvRiwXAFP/
+
+*2026-12-22 10:53｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1CvRiwXAFP/
+
+
+---
+### 嘉義市政府警察局強調，「叫你按Windows鍵，再貼上的，都別照做！萬一照做了，馬上拔網路，用手機改密碼。」
+
+*2026-12-22 10:48｜Cofacts 真的假的（社群查核資料）*
+
+嘉義市政府警察局強調，「叫你按Windows鍵，再貼上的，都別照做！萬一照做了，馬上拔網路，用手機改密碼。」
+
+原文網址：https://www.ettoday.net/news/20261222/3293015.htm#ettoday
+
+
+---
 ### https://www.facebook.com/share/r/1GBtLzGYVA/
 
 *2026-12-22 10:45｜Cofacts 真的假的（社群查核資料）*
@@ -2099,79 +2133,3 @@ Apple 的全球資安威脅情報中心會持續地收集來自世界各地的�
 Apple 支援官方客服 LINE
 
 ID：@341rmung
-
-
----
-### https://www.facebook.com/share/v/1EUmedDz8o/?mibextid=wwXIfr
-
-*2026-12-21 06:05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1EUmedDz8o/?mibextid=wwXIfr
-
-
----
-### 不管12度還是8度，對於長輩及心血管不好的人都一樣不可大意，因此列出7點保暖清單，建議上述族群照著做：一、起床慢一點：躺一下、坐一下再下床，不要一醒就衝廁所；二…
-
-*2026-12-21 05:45｜Cofacts 真的假的（社群查核資料）*
-
-不管12度還是8度，對於長輩及心血管不好的人都一樣不可大意，因此列出7點保暖清單，建議上述族群照著做：一、起床慢一點：躺一下、坐一下再下床，不要一醒就衝廁所；二、穿暖三個地方：頭頸戴帽子、圍巾，胸口穿背心、外套，腳部穿襪子；三、洗澡注意：浴室先暖，水不要太燙，洗完馬上擦乾穿衣；四、藥按時吃：高血壓、心臟病、糖尿病藥不要自己停，早晚量血壓；五、清晨不要劇烈運動：等太陽出來、身體暖了再活動；六、吃熱的、喝溫水：熱湯、熱粥暖身，也補水。
-
-
----
-### https://www.facebook.com/share/1FMCRdhh8r/?mibextid=wwXIfr
-
-*2026-12-21 05:41｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/1FMCRdhh8r/?mibextid=wwXIfr
-
-
----
-### 三十年前
-
-*2026-12-21 04:49｜Cofacts 真的假的（社群查核資料）*
-
-三十年前
-
-我們高喊教改
-
-三十年後
-
-☑ 教育民主
-
-√ 多元開放
-
-☑ 學生自主
-
-卻成了這樣的結果...
-
-老師,
-
-我錄影了喔!
-
-不滿就檢舉,
-
-有問題嗎?
-
-你管太多了!
-
-我們會投訴!
-
-教改萬歲!
-
-打破威權·解放教育
-
-當年反對「威權教育』的你們,
-
-如今是否正品嚐
-
-自己種下的苦果?
-
-師生衝突
-
-檢舉申訴
-
-調查報告
-
-教改,工
-
-到底出了什麼?

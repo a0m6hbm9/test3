@@ -1,3 +1,23 @@
+### Germany: Two arrested over plot to attack weapons factory
+
+*2026-12-22 10:55*
+
+Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany.
+
+標籤：News
+
+
+---
+### Iran vows revenge over 'assassinations' in Iraq
+
+*2026-12-22 10:48*
+
+Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.
+
+標籤：News
+
+
+---
 ### Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
 
 *2026-12-22 09:55*
@@ -173,26 +193,6 @@ Germany lost the Euro final to France, but celebrated despite the disappointment
 *2026-12-21 13:15*
 
 Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.
-
-標籤：News
-
-
----
-### EU investigators visit Serbia to review blasts at explosives factory
-
-*2026-12-21 12:45*
-
-Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.
-
-標籤：News
-
-
----
-### Mohamed Mounir, star Egyptian singer, dies at 72
-
-*2026-12-21 12:19*
-
-Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.
 
 標籤：News
 

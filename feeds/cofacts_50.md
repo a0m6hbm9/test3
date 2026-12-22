@@ -1,3 +1,37 @@
+### https://www.facebook.com/share/v/1AUzzCwfHd/
+
+*2026-12-22 11:03｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1AUzzCwfHd/
+
+
+---
+### https://www.facebook.com/share/1DH2yLPgSZ/?mibextid=wwXIfr
+
+*2026-12-22 10:56｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/1DH2yLPgSZ/?mibextid=wwXIfr
+
+
+---
+### https://www.facebook.com/share/p/1CvRiwXAFP/
+
+*2026-12-22 10:53｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1CvRiwXAFP/
+
+
+---
+### 嘉義市政府警察局強調，「叫你按Windows鍵，再貼上的，都別照做！萬一照做了，馬上拔網路，用手機改密碼。」
+
+*2026-12-22 10:48｜Cofacts 真的假的（社群查核資料）*
+
+嘉義市政府警察局強調，「叫你按Windows鍵，再貼上的，都別照做！萬一照做了，馬上拔網路，用手機改密碼。」
+
+原文網址：https://www.ettoday.net/news/20261222/3293015.htm#ettoday
+
+
+---
 ### https://www.facebook.com/share/r/1GBtLzGYVA/
 
 *2026-12-22 10:45｜Cofacts 真的假的（社群查核資料）*
@@ -851,59 +885,3 @@ AjahnSiripanno自出家後，一直在泰國森林裡隱修，雖然沒有了以
 2024年11月，他的父親過世，他出席了父親追思會，但在這之後，他依舊選擇重返寺院修行，並沒有因此還俗或是繼承家族事業。
 
 他正是為了追求內心真正的快樂，才走向出家修行之路，雖然有人為他感到惋惜，可是他因為「捨」，「得」到了他內心的快樂。
-
-
----
-### https://www.facebook.com/share/v/19gT5X88Rn/?mibextid=wwXIfr
-
-*2026-12-21 22:53｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/19gT5X88Rn/?mibextid=wwXIfr
-
-
----
-### Apple 官方在此向您發出通知。
-
-*2026-12-21 21:40｜Cofacts 真的假的（社群查核資料）*
-
-Apple 官方在此向您發出通知。
-
-在日常的帳號活動監測中，我們發現您的 Apple ID 有一筆不尋常的消費紀錄。這筆交易發生於 2026/12/19，內容為 30 張面額 3000 元的 Apple 禮物卡，合計金額 NT$ 90,000。由於目前的扣款未成功，訂單處於暫停狀態。鑑於登錄設備有異且購貨活動異常，為了確保您的帳號不會受到限制，請在 2026/12/19 23:59 前與 Apple 客服部門聯繫處理。
-
-訂單詳情：
-
-品項：Apple Store 禮物卡 3000元 (30張)
-
-合計款項：NT$ 90,000
-
-現狀：待支付
-
-若此操作確實由您本人發起，請無需重複提交，系統將透過連結的「信用卡 / 簽帳金融卡」自動完成扣費與寄送。
-
-但如果您發現這筆交易並非您的操作，這可能意味著您的帳密資料遭竊。請即刻諮詢 Apple 服務窗口以撤銷扣款申請：
-
-客服 Line：https://line.me/ti/p/~@742voaes
-
-服務窗口 Line ID：@742voaes
-
-這則簡訊是否為詐騙？
-
-
----
-### 外勞資遣費可領三十六萬
-
-*2026-12-21 18:40｜Cofacts 真的假的（社群查核資料）*
-
-外勞資遣費可領三十六萬
-
-本勞卻只能領十八彎
-
-真悲哀
-
-
----
-### https://www.facebook.com/share/r/1A4ARMkrDA/
-
-*2026-12-21 17:53｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1A4ARMkrDA/

@@ -1,3 +1,87 @@
+### 住戶控道路工程害民宅龜裂　彰縣府：未影響結構 - 生活
+
+*2026-12-22 19:05｜華視新聞網*
+
+住戶控道路工程害民宅龜裂 彰縣府：未影響結構
+
+彰化埔鹽鄉住戶指控，控訴附近的道路工程開挖後，住子20多年的房子，地板、牆壁出現裂痕，地面隆起，門窗變形，連廁所排水都出問題，懷疑是施工造成地層鬆動。這個工程是彰化縣府發包的聯絡道新闢工程，勘驗後認定沒有影響結構，難以判斷裂痕是施工造成，目前住戶已申請調解，交由第三方公正單位判定責任歸屬。
+
+受害住戶VS.記者說：「這邊裂一條，有點想哭看到這個，(都裂開了)。」樓梯間的牆壁，出現一道長長裂痕，走進屋內一看，每處地板都有龜裂，部分地面凸起，高低不平。
+
+受害住戶VS.記者說：「(不平)，它是已經凹陷了。」除此之外，門縫也疑似因為位移，無法緊密關上，廁所裡的水，也流不下去，造成生活困擾。
+
+受害住戶VS.記者說：「水已經流不下去了，從這裡裂到這邊，你這個地方，有沒有，都崩落了。」住了20幾年的房屋，出現大片龜裂，居民好無奈，她指控罪魁禍首，就是距離住家外大約4公尺的，聯絡道施工工程，半年前開始，家中地板、牆壁出現裂痕。
+
+受害住戶說：「挖了要綁鐵的泥土之後，他們沒有回填，土地一直再掉一直鬆軟一直滑動，不填補起來的話我們家就是一直再動。」這處工程，是彰化縣府發包的，台76線新水交流道，聯絡道新闢工程，還沒完工卻造成民怨，相關單位也到場會勘。
+
+彰化縣工務處技正劉盛華說：「民眾所陳述之房屋裂縫或漏水情形，尚不影響結構安全，難以判斷是否屬施工造成。」初步還無法認定，裂痕是因施工造成，但受害住戶，已經向調解委員會，申請調解程序，後續交由第三方公正單位，判定責任歸屬。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113708.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114755.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114745.jpg"></div>
+
+標籤：彰化、民宅、龜裂、道路工程、埔鹽鄉
+
+
+---
+### 沈伯洋幕僚指直播走向戶外　網敲碗線上「露營」 - 政治
+
+*2026-12-22 19:05｜華視新聞網*
+
+沈伯洋幕僚指直播走向戶外 網敲碗線上「露營」
+
+民進黨立委沈伯洋選後持續直播與支持者互動，今(22)日晚間即將進行第三場直播，幕僚預告將走戶外風，支持者紛紛猜測，船長是不是要帶著小水滴一起線上露營。今天正好是冬至，沈伯洋搶先在社群平台分享自製湯圓的影片，只不過湯圓煮好，搭配的是東泉辣椒醬，創意吃法讓人意想不到。
+
+立委(民)沈伯洋說：「想要來給大家看看怎麼自己做湯圓。」親手搓出一顆顆大小不一的白色湯圓，22日冬至這天，民進黨立委沈伯洋在社群平台釋出影片，要教大朋友小朋友一起搓湯圓。
+
+立委(民)沈伯洋說：「要買糯米粉，不要買熟糯米粉，這個是我們剛剛弄的有大有小的湯圓，不知道為什麼看起來有點像鵪鶉蛋。」從揉麵團搓湯圓到下鍋煮熟，每個步驟都親自示範，不過接下來這一步，恐怕讓不少人意想不到。
+
+立委(民)沈伯洋說：「來加萬用的調味料，從今年的冬至開始，總之這就是我們做的湯圓加東泉。」煮好的湯圓裹上滿滿的東泉辣椒醬，沈伯洋吃得津津有味，只是平常吃的不是甜湯圓就是鹹湯圓，這回竟然端出東泉口味，創意吃法與眾不同也讓不少人瞳孔地震。
+
+YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是不是，對，我超愛露營。」不只社群常分享日常，看看先前選舉時沈伯洋就曾說自己喜歡露營，展現爆棚人氣22日第三次直播端出什麼新花樣。
+
+政治工作者周軒說：「今(22)日晚上的這個直播，就不會在我們的這個辦公室攝影棚這邊啦，就是走出戶外，大概就是會走一個比較outdoor風。」小水滴紛紛猜測船長是不是要帶著大家線上露營，過去也因為擁有一台特斯拉，參加試乘新款特斯拉還體驗了車上的露營設備。
+
+政治工作者周軒說：「整體來說就是一個讓大家感覺到台灣有很多很美的地方，很多人可能假日的時候，就是也會比如說開著他自己的這個露營車啊，或是這個特斯拉啊出去外面享受一下大自然的時光。」透露直播場景將從室內搬到戶外，這回直播會用什麼方式呈現，支持者已經迫不及待。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/91/6d/b6/39/916db63998b6d749b00adcc0e89ae7f9.webp"></div>
+
+標籤：民進黨、台北市、露營、直播、沈伯洋
+
+
+---
+### 日本自駕「輪胎脫落」甩尾！　控租車業者雪胎規格裝錯 - 國際
+
+*2026-12-22 18:55｜華視新聞網*
+
+日本自駕「輪胎脫落」甩尾！ 控租車業者雪胎規格裝錯
+
+很多人到日本旅遊，考量行程跑點跟方便性，都會選擇租車自駕，但有台灣遊客，準備開車到機場時卻遭遇生死一瞬間。民眾表示，事發當下正開車在高速公路上，左前輪突然鬆脫失控，導致整輛車亂甩，事後仔細一看，才發現原本該有五顆的輪胎螺絲，竟然掉到只剩一顆，質疑租車業者違規安裝錯誤規格的雪胎，才導致意外，但幸好車上5個人都沒有受傷。
+
+白色休旅車被器械架起，仔細一看，左前輪嚴重傾斜搖搖欲墜，更令人膽顫心驚的是，事發當時，這輛車正行駛於高速公路。當事人陳先生說：「它(輪胎)本來有五顆(螺絲)，然後那一開就慢慢掉下來，掉到剩下最後一顆。」
+
+有台灣旅客16日到20日，在日本河口湖租車自駕遊，沒想到旅程最後一天，準備開車趕往機場時，卻遭遇驚魂一刻。當事人陳先生說：「車子有震動輕微的震動，我當時還以為是爆胎了，租車公司跟我們說，叫我慢慢的慢慢的開回去，那時候我大概就順著他的意思，就開雙黃燈在路肩慢慢行駛，然後就突然一下車子直接完全失控，就在高速(公路)的時候亂甩。」
+
+更令他們生氣的是，這場驚魂，疑似是人為導致。租車業者VS.當事人陳先生說：「(鎖住輪胎的有點淺)，那為什麼為什麼不換啊，它剛剛落胎了那是落胎了，(我隔壁借的胎)，(它那個胎是不是那車用的)，(我現在不確定喔)，(我真的我不確定)。」
+
+當事人陳先生說：「借的不是Alphard的雪胎，那時候他還說鬆鬆的，還跟我說沒問題叫我們繼續開，然後開到第四天的時候就出事了，心情當然真的會不高興啊。」
+
+究竟在國外租車，該怎麼自保，旅遊專家也提醒，取車時細節也得一一檢查。旅遊YouTuber 劉騏樂說：「除了要360度的錄影，這是基本款以外，最重要的還有包含你啟動之後的故障燈，指示燈.雨刷有的沒的，五油三水，一定要確實的檢查，覺得有問題或有一些疑慮的話，一定要用白紙黑字記錄清楚，千萬不要用口頭的，因為口說無憑。」
+
+還有日本租車業者提醒，如果租車公司，車輛維護或安裝不當，可以向日本國土交通省，以及地方運輸支局提出檢舉，也別忘了租車前仔細檢查，開心出門平安回家。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/48/80/62/55/48806255f708740aebd0f84860ef01b9.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611243104847.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114745.jpg"></div>
+
+標籤：日本、意外、輪胎、租車、自駕
+
+
+---
 ### 客控900元買到草「霉」　賣家：下雨影響願退100元 - 生活
 
 *2026-12-22 18:50｜華視新聞網*
@@ -23,114 +107,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114742.jpg"></div>
 
 標籤：草莓、高雄、消保官、客訴、食安
-
-
----
-### 審判瑕疵！網紅稱不會拋下病母　交保1年潛逃中國 - 社會
-
-*2026-12-22 18:40｜華視新聞網*
-
-審判瑕疵！網紅稱不會拋下病母 交保1年潛逃中國
-
-台中市一名擁有破萬粉絲的網紅「混血89」，去年受託處理債務糾紛，猛踹被害人頭部，導致對方重傷昏迷，被依重傷害未遂罪嫌羈押，事後聲稱家中生病母親需要照顧，被法官裁定8萬元交保，「混血89」一審時被判刑3年6個月。不過，由於一審法官曾參與聲押裁定，卻未依法迴避，導致審判程序出現瑕疵，因此在二審時撤銷判決、發回重審，從交保到重新開庭，前後長達一年，沒想到網紅早已棄保潛逃，還高調在社群平台分享自己在中國廣州的生活。
-
-當事網紅「混血89」說：「我跟你講，大陸物價是真的便宜。」在IG上有1.4萬名粉絲，綽號「混血89」的楊姓網紅，拍攝多支短影音，分享自己在中國廣州的生活，但看似光鮮亮麗的他，其實是一名通緝犯。
-
-當事網紅「混血89」說：「我『黑』是沒錯，但是這邊有比我更『黑』的人。」去年5月他受託處理債務糾紛，在台中太平一間旅館內，猛踹被害人頭部，導致對方重傷昏迷指數一度僅剩3分。
-
-法院考量他過去有多次通緝紀錄裁定羈押，不過網紅聲稱家中病母需要照顧，強調自己不可能拋下母親逃亡，同年11月8日獲8萬元交保，一審法院依重傷害未遂罪判刑3年6個月，網紅不服提起上訴，二審卻因一審法官未依法迴避，撤銷原判決發回重審，沒想到交保滿一年，法院重新開庭網紅卻未到庭，一查才發現人早已出境。
-
-從交保到二審撤銷判決，歷經半年時間，發回重審後，又等了將近半年才開庭，前後長達一年，官司還沒打完，網紅就已經棄保潛逃出境。非當事律師陳頂新說：「本件的情況，由於法官應迴避而沒有迴避，確實導致了審理期間的延長，此部分亦間接促成，被告可能有逃亡風險。」
-
-究竟為何審判程序被拉長，因為依照《法院組織法》規定，同一案件的聲押庭和審判庭，必須由不同法官負責，但本案丁姓法官曾裁定網紅羈押，卻又參與一審判決，導致審判程序出現瑕疵，遭二審發回更審，網紅棄保潛逃還囂張高調，分享境外生活，從審判程序出現瑕疵到被告出境逃匿，司法防逃機制是否周延，再度受到檢視。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ea/45/a9/df/ea45a9df4f6c5b2b3b574a6e25813ad6.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/64/a8/91/9c/64a8919c36a83dd75b5389194be40dbd.webp"></div>
-
-標籤：台中、中國、棄保、潛逃、網紅
-
-
----
-### 塔吊司機疑中風受困13樓　消防高空爬梯搶命 - 社會
-
-*2026-12-22 18:40｜華視新聞網*
-
-塔吊司機疑中風受困13樓 消防高空爬梯搶命
-
-來看驚險的高空救援任務！就在台中西屯區一處建築工地，今(22)日中午，一名年約58歲的塔吊司機，在高空作業時疑似中風，受困在13層樓高的吊臂駕駛艙內，消防人員緊急出動，先搭電梯到9樓平台，再爬梯子上13層樓高的駕駛艙救援，消防員不只得克服高空恐懼，還得在有限空間內執行吊掛。
-
-消防人員全副武裝，出動吊掛裝備和擔架，要將受困在大約13層樓高的半空中，人困在吊臂上的駕駛艙內的塔吊司機，給救出來。消防員也在半空中搖搖晃晃救援，小心翼翼將司機固定在擔架上，確定繩索固定好後才敢緩緩向下垂降，另外2名隊員在9樓高的平台上，輔助操作繩索緊盯救援進度，絲毫不敢大意。
-
-消防救護人員說：「好，停一下，停一下。」救援地點在台中西屯區台灣大道二段這處建築工地，22日中午12點多，塔吊司機在13樓高的駕駛艙內作業，疑似中風出現肢體無力嘴角歪斜，趕緊用無線電連絡其他工人，但因為他們無法自己上去救人，工人趕緊打119報案，消防局獲報緊急出動。
-
-台中消防局第六救災救護大隊黎明分隊分隊長張丁元說：「上至9樓平台，之後只能以上樓梯的方式去接近病患。」消防人員先是搭電梯來到9樓平台，再爬梯子上13樓高的吊臂駕駛艙，但要將司機救出可不容易。
-
-台中消防局第六救災救護大隊黎明分隊分隊長張丁元說：「人員在狹窄空間，而且沒有什麼防護下，會有一個心理上的障礙，需要人員膽識也非常的要大。」經過約1小時的努力，消防人員才將司機救出，交由救護人員接手送醫，高空救援技術困難，消防人員還要克服自身對高空的恐懼，完成艱鉅的救援任務。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114742.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
-
-標籤：司機、受困、中風、消防、塔吊
-
-
----
-### 換季潮走私中仿冒品　精品也殃侵權市值破千萬 - 國際
-
-*2026-12-22 18:40｜華視新聞網*
-
-換季潮走私中仿冒品 精品也殃侵權市值破千萬
-
-警政署保三總隊近期查獲從中國走私到台灣的仿冒品，品項包含衣物及鞋子等，共計超過千件，侵權市值初估突破千萬元。不法業者疑似看準年底換季與聖誕節購物商機，以「雜貨夾帶」的手法，將沒有申報的大批假貨，走私入境，包含精品Chanel和Dior，連日本卡通蠟筆小新也都遭殃。
-
-保三總隊員警說：「愛迪達，我也跟法務確認一下，這應該也是logo很明確。」員警仔細搜查，由貨櫃車運來的大批貨物，衣物和鞋子都被裝在紙箱中，但仔細一看，好像哪裡怪怪的。
-
-保三總隊員警VS.嫌犯說：「反正我們第一步就是確認是仿冒的，你有Valentino的授權書嗎，(沒有Valentino，他們這個...)，沒有，一定都沒有，(他們說，這根本也不是Valentino的貨啊)，(怎麼會有Valentino的授權)，OK，OK。」
-
-保安警察第三總隊，近期查獲超過千件，從中國走私到台灣的假貨，不法業者看準年底換季，與聖誕節購物商機，以「雜貨夾帶」手法，將未申報的仿冒品走私入境，侵權市值初估突破千萬元，包含精品Chanel和Dior，以及運動品牌愛迪達等都遭殃。
-
-精品POLO服飾的經典LOGO仿冒品刺繡模糊不清，登山用品品牌patagonia 則是連名稱都拼錯，不僅如此，知名卡通IP，SNOOPY和蠟筆小新也現身在仿冒品中，圖樣都不如原版細緻，衣服上的「星期三」英文拼音也出錯。
-
-保三總隊安檢保防科科長董行彥說：「案件態樣，以自中國輸入，涉嫌洗產地，及仿冒商標的成衣，佔五成為大宗，成功在源頭攔阻非法商品入境。」
-
-保三總隊呼籲，來路不明的仿冒衣物，可能有殘留過量甲醛，或者塑化劑以及重金屬疑慮，長期穿戴容易引發過敏，購買前還是尋求正當管道，切勿貪小便宜，以免買到假貨得不償失。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114726.jpg"></div>
-
-標籤：台灣、走私、中國、仿冒品、換季
-
-
----
-### 京都老店控台客爽約「損失17萬日圓」　律師揪疑點 - 國際
-
-*2026-12-22 18:20｜華視新聞網*
-
-京都老店控台客爽約「損失17萬日圓」 律師揪疑點
-
-台灣遊客到日本旅遊，又出現訂位爭議嗎？京都百年懷石料理名店控訴，日前有一組6位的台灣客人，預約了一套要價約1萬8000日圓的餐點和藝伎表演，結果當天凌晨突然通知要取消，隨後就不讀不回也不接電話，讓店家無奈地說，因此損失17萬日圓！不過有台灣律師質疑，店家官方的訂位系統，明明要先刷卡才能訂位成功，如果客人真的未出席，直接全額扣款就好，怎麼會有高額損失的問題？
-
-靠著精緻的懷石料理，與傳統表演包廂文化，享有一定知名度的，日本京都百年老店，「京料理濱登久」，爆出預約訂位爭議，對象還是台灣顧客。
-
-日本京都懷石料理餐廳業者說：「原本呢，今天這個包間(包廂)，是中午12點鐘，來自6位台灣客人的預約，每位是18150(日)圓客單價，而且呢，還特意邀請了藝伎，但是今天凌晨三點鐘，給我發來信息(訊息)，要取消今天中午的預約。」
-
-店家秀出對話紀錄控訴，來自台灣的一組客人，當天凌晨才取消訂位，無奈告知對方料理跟表演，都得全額付費，出於信任才沒收訂金，結果被客人不讀不回，導致損失共17萬日圓。
-
-日本京都懷石料理餐廳業者說：「我雖然不認同，以國籍跟姓名，來判斷客人的信譽，但是有的時候呢，還是需要反思一下的。」影片曝光後輿論持續發酵，就有律師揪出幾個疑點，除了提出「擺拍」質疑外，也困惑哪來的17萬損失。
-
-經過實際嘗試訂位，在系統上填完資料後會顯示「預付」金額，最後進到付款頁面刷卡才成功，換句話說若客人真的no show ，店家只要「全額扣款」即可。
-
-旅遊作家943說：「要請藝伎跟舞伎的這些場次的話，常常都是要信用卡綁卡，高額取消費等等，怕說臨時有事取消這樣，他們會損失很多，懷石料理，他們是非常講究出菜的節奏。」旅遊作家補充懷石料理，從訂位機制到用餐禮儀，都有許多不成文規定，牽動台灣旅客形象的，跨國消費爭端如何化解，恐怕只有雙方最清楚。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110710.jpg"></div>
-
-標籤：日本、觀光客、老店、爭議、京都
 
 
 ---
@@ -198,7 +174,7 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 *2026-12-22 12:55｜華視新聞網*
 
-國民黨搶北市議會龍頭 李乾龍陪同陳炳甫拜票
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114554.jpg"></div><p align="center"><em>國民黨搶北市議會龍頭 李乾龍陪同陳炳甫拜票</em></p>
 
 台北市議會正副議長選舉進入倒數，國民黨力拚守住議會龍頭，今(22)日由黨副主席李乾龍陪同陳炳甫、葉林傳，接連拜會無黨籍議員，爭取支持。不過，當初選舉期間藍白攜手合作，如今卻因副議長人選各有堅持，選前藍白合，選後議會龍頭之爭能否再度攜手，成為投票前最大變數。
 
@@ -212,11 +188,11 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 台北市議長候選人(國)陳炳甫說：「我想目前沒有什麼破局不破局啦，我們都還在努力。」國民黨想守住議會龍頭還得跨過一道道協商難關，25日投票前藍白究竟能不能談出共識，仍有待觀察不到最後一刻誰也說不準。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114348.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114561.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114348.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
 
 標籤：國民黨、議會、議長、李乾龍、陳炳甫
 
@@ -380,7 +356,7 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 稱「投共不是投降」 翁曉玲嗆：現在是什麼時代了
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F99%2F45%2F55%2F609945553552749f3bc55b48dd433ac1.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/60/99/45/55/609945553552749f3bc55b48dd433ac1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台南殺警案凶手林信吾一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。國民黨立委翁曉玲近日發文痛批總統賴清德，不過有網友留言提到翁曉玲主張「投共刑期降低」，翁曉玲則回應「投共不是投降！現在是什麼時代了」。
 
@@ -390,7 +366,7 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 對此，翁曉玲也留言回應稱「請你搞清楚法條中『投共』的意思好嗎！投共不是投降！現在是什麼時代了？民進黨政府動不動就給軍人扣『投共帽子』，看誰以後要去當軍人？民進黨最好趕快徵召青鳥、水滴從軍保台，相信大家定會支持提高軍人投共刑期，10年以上更好。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2Faa%2F8b%2F9a%2F89aa8b9aec3a416391fa18fbdc1501ee.webp&q=1"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/aa/8b/9a/89aa8b9aec3a416391fa18fbdc1501ee.webp"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
@@ -420,7 +396,7 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114349.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114349.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/81/c8/16/ed/81c816ed91449b648a6a53aca7e7d2c5.webp"></div>
 
@@ -446,9 +422,9 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
 
 標籤：天氣、冷氣團、降溫、氣象、聖誕節
 
@@ -472,7 +448,7 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114461.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114457.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114457.jpg&q=1"></div>
 
 標籤：優惠、結束營業、速食、儂特利
 
@@ -502,11 +478,93 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
 
 標籤：寒流、天氣、冷氣團、降溫、氣象
+
+
+---
+### 審判瑕疵！網紅稱不會拋下病母　交保1年潛逃中國 - 社會
+
+*2026-12-22 18:40｜華視新聞網*
+
+審判瑕疵！網紅稱不會拋下病母 交保1年潛逃中國
+
+台中市一名擁有破萬粉絲的網紅「混血89」，去年受託處理債務糾紛，猛踹被害人頭部，導致對方重傷昏迷，被依重傷害未遂罪嫌羈押，事後聲稱家中生病母親需要照顧，被法官裁定8萬元交保，「混血89」一審時被判刑3年6個月。不過，由於一審法官曾參與聲押裁定，卻未依法迴避，導致審判程序出現瑕疵，因此在二審時撤銷判決、發回重審，從交保到重新開庭，前後長達一年，沒想到網紅早已棄保潛逃，還高調在社群平台分享自己在中國廣州的生活。
+
+當事網紅「混血89」說：「我跟你講，大陸物價是真的便宜。」在IG上有1.4萬名粉絲，綽號「混血89」的楊姓網紅，拍攝多支短影音，分享自己在中國廣州的生活，但看似光鮮亮麗的他，其實是一名通緝犯。
+
+當事網紅「混血89」說：「我『黑』是沒錯，但是這邊有比我更『黑』的人。」去年5月他受託處理債務糾紛，在台中太平一間旅館內，猛踹被害人頭部，導致對方重傷昏迷指數一度僅剩3分。
+
+法院考量他過去有多次通緝紀錄裁定羈押，不過網紅聲稱家中病母需要照顧，強調自己不可能拋下母親逃亡，同年11月8日獲8萬元交保，一審法院依重傷害未遂罪判刑3年6個月，網紅不服提起上訴，二審卻因一審法官未依法迴避，撤銷原判決發回重審，沒想到交保滿一年，法院重新開庭網紅卻未到庭，一查才發現人早已出境。
+
+從交保到二審撤銷判決，歷經半年時間，發回重審後，又等了將近半年才開庭，前後長達一年，官司還沒打完，網紅就已經棄保潛逃出境。非當事律師陳頂新說：「本件的情況，由於法官應迴避而沒有迴避，確實導致了審理期間的延長，此部分亦間接促成，被告可能有逃亡風險。」
+
+究竟為何審判程序被拉長，因為依照《法院組織法》規定，同一案件的聲押庭和審判庭，必須由不同法官負責，但本案丁姓法官曾裁定網紅羈押，卻又參與一審判決，導致審判程序出現瑕疵，遭二審發回更審，網紅棄保潛逃還囂張高調，分享境外生活，從審判程序出現瑕疵到被告出境逃匿，司法防逃機制是否周延，再度受到檢視。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/45/a9/df/ea45a9df4f6c5b2b3b574a6e25813ad6.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/64/a8/91/9c/64a8919c36a83dd75b5389194be40dbd.webp"></div>
+
+標籤：台中、中國、棄保、潛逃、網紅
+
+
+---
+### 塔吊司機疑中風受困13樓　消防高空爬梯搶命 - 社會
+
+*2026-12-22 18:40｜華視新聞網*
+
+塔吊司機疑中風受困13樓 消防高空爬梯搶命
+
+來看驚險的高空救援任務！就在台中西屯區一處建築工地，今(22)日中午，一名年約58歲的塔吊司機，在高空作業時疑似中風，受困在13層樓高的吊臂駕駛艙內，消防人員緊急出動，先搭電梯到9樓平台，再爬梯子上13層樓高的駕駛艙救援，消防員不只得克服高空恐懼，還得在有限空間內執行吊掛。
+
+消防人員全副武裝，出動吊掛裝備和擔架，要將受困在大約13層樓高的半空中，人困在吊臂上的駕駛艙內的塔吊司機，給救出來。消防員也在半空中搖搖晃晃救援，小心翼翼將司機固定在擔架上，確定繩索固定好後才敢緩緩向下垂降，另外2名隊員在9樓高的平台上，輔助操作繩索緊盯救援進度，絲毫不敢大意。
+
+消防救護人員說：「好，停一下，停一下。」救援地點在台中西屯區台灣大道二段這處建築工地，22日中午12點多，塔吊司機在13樓高的駕駛艙內作業，疑似中風出現肢體無力嘴角歪斜，趕緊用無線電連絡其他工人，但因為他們無法自己上去救人，工人趕緊打119報案，消防局獲報緊急出動。
+
+台中消防局第六救災救護大隊黎明分隊分隊長張丁元說：「上至9樓平台，之後只能以上樓梯的方式去接近病患。」消防人員先是搭電梯來到9樓平台，再爬梯子上13樓高的吊臂駕駛艙，但要將司機救出可不容易。
+
+台中消防局第六救災救護大隊黎明分隊分隊長張丁元說：「人員在狹窄空間，而且沒有什麼防護下，會有一個心理上的障礙，需要人員膽識也非常的要大。」經過約1小時的努力，消防人員才將司機救出，交由救護人員接手送醫，高空救援技術困難，消防人員還要克服自身對高空的恐懼，完成艱鉅的救援任務。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114742.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
+
+標籤：司機、受困、中風、消防、塔吊
+
+
+---
+### 換季潮走私中仿冒品　精品也殃侵權市值破千萬 - 國際
+
+*2026-12-22 18:40｜華視新聞網*
+
+換季潮走私中仿冒品 精品也殃侵權市值破千萬
+
+警政署保三總隊近期查獲從中國走私到台灣的仿冒品，品項包含衣物及鞋子等，共計超過千件，侵權市值初估突破千萬元。不法業者疑似看準年底換季與聖誕節購物商機，以「雜貨夾帶」的手法，將沒有申報的大批假貨，走私入境，包含精品Chanel和Dior，連日本卡通蠟筆小新也都遭殃。
+
+保三總隊員警說：「愛迪達，我也跟法務確認一下，這應該也是logo很明確。」員警仔細搜查，由貨櫃車運來的大批貨物，衣物和鞋子都被裝在紙箱中，但仔細一看，好像哪裡怪怪的。
+
+保三總隊員警VS.嫌犯說：「反正我們第一步就是確認是仿冒的，你有Valentino的授權書嗎，(沒有Valentino，他們這個...)，沒有，一定都沒有，(他們說，這根本也不是Valentino的貨啊)，(怎麼會有Valentino的授權)，OK，OK。」
+
+保安警察第三總隊，近期查獲超過千件，從中國走私到台灣的假貨，不法業者看準年底換季，與聖誕節購物商機，以「雜貨夾帶」手法，將未申報的仿冒品走私入境，侵權市值初估突破千萬元，包含精品Chanel和Dior，以及運動品牌愛迪達等都遭殃。
+
+精品POLO服飾的經典LOGO仿冒品刺繡模糊不清，登山用品品牌patagonia 則是連名稱都拼錯，不僅如此，知名卡通IP，SNOOPY和蠟筆小新也現身在仿冒品中，圖樣都不如原版細緻，衣服上的「星期三」英文拼音也出錯。
+
+保三總隊安檢保防科科長董行彥說：「案件態樣，以自中國輸入，涉嫌洗產地，及仿冒商標的成衣，佔五成為大宗，成功在源頭攔阻非法商品入境。」
+
+保三總隊呼籲，來路不明的仿冒衣物，可能有殘留過量甲醛，或者塑化劑以及重金屬疑慮，長期穿戴容易引發過敏，購買前還是尋求正當管道，切勿貪小便宜，以免買到假貨得不償失。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114726.jpg"></div>
+
+標籤：台灣、走私、中國、仿冒品、換季
 
 
 ---
@@ -626,14 +684,6 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 116年新北市將好孕專車服務升級為更便利的工具，詳細資訊可至新北市政府社會局官網及臉書查看，期待透過暖心的服務，陪伴孕產家庭安心迎接新生命。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EYB6WJF-xMI/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/11LoGRaRQSk/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MQRr-tv4F9U/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/XG3ynVJUFic/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/images/2b/86/76/1c/2b86761c122157cb534ff5bbab5ac75b.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107321.jpg"></div>
@@ -662,11 +712,11 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114427.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114427.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -708,11 +758,11 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102962.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
 MLB封館？ 新勞資協議持續卡關 主席現身說法
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094334.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
 
 隊史首冠聽牌！ 單局灌8分 釀酒人10：1勝光芒
 
@@ -724,31 +774,23 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114336.jpg&q=75"></div>
 
@@ -840,13 +882,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gyqQXvX7dow/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -866,11 +908,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114415.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -960,47 +1002,39 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-中國宣布10項對台措施 柯志恩：盼走得長遠
-
-傳施壓幫中國瑞幸咖啡引進台灣？ 鄭正鈐認「收陳情」：從未要求任何機關違法放行
-
 中共10項涉台措施 鄭麗文指示副主席組成工作小組
 
-卓揆批鄭習會「玩火玩過頭」 藍：處理不了兩岸就抹紅
+今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
+
+張勝德.陳美玲4宜蘭老將未登記參選！ 藍黨部急開會討論
+
+北市松信議員初選白熱化！ 藍雙姝市場碰頭冷冰冰
 
 洪孟楷推鞭刑公投！ 吳思瑤：立委該強化法制非丟給人民
 
+中國宣布10項對台措施 柯志恩：盼走得長遠
+
+卓揆批鄭習會「玩火玩過頭」 藍：處理不了兩岸就抹紅
+
+傳施壓幫中國瑞幸咖啡引進台灣？ 鄭正鈐認「收陳情」：從未要求任何機關違法放行
+
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
+
+中共10項涉台措施 周春米籲農民做好品質行銷全世界
 
 藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
 
 柯文哲遭控收1500萬賄款 北院：自白須有補強證據
 
-張勝德.陳美玲4宜蘭老將未登記參選！ 藍黨部急開會討論
-
-中共10項涉台措施 周春米籲農民做好品質行銷全世界
-
-北市松信議員初選白熱化！ 藍雙姝市場碰頭冷冰冰
-
-今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EYB6WJF-xMI/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/11LoGRaRQSk/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MQRr-tv4F9U/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/XG3ynVJUFic/maxresdefault.jpg?w=800&ssl=1&quality=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -1022,7 +1056,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/55/e1/cc/c1/55e1ccc17a54374693b66aa4f67af4ea.webp"></div>
 

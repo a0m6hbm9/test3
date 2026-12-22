@@ -26,7 +26,7 @@
 
 (本报讯）12月18日下午，捷克政府办公厅主任图恩德·巴尔塔（Tünde Bartha）在捷克政府总部会见了正在捷克访问的由越共中央委员、广宁市委书记、市国会代表团团长管明强率领的广宁市工作代表团。越南驻捷克特命全权大使杨怀南参加了会见。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R0IphoDLgGVJNOaVrAD8BkT/3-1637-11zon.jpg.avif"></div><p align="center"><em>3-1637-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R0IphoDLgGVJNOaVrAD8BkT/3-1637-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>3-1637-11zon.jpg</em></p>
 
 捷克政府办公厅主任图恩德·巴尔塔会见越共中央委员、广宁市委书记、市国会代表团团长管明强一行。
 
@@ -54,7 +54,7 @@
 
 12月19日上午，各支船队迎来最后一个比赛日，争夺本届赛事总冠军。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12/32.jpg.avif"></div><p align="center"><em>32.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12/32.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>32.jpg</em></p>
 
 良好的天气条件为各队施展操船技艺创造了有利条件。选手们灵活调整帆面角度，在赛道上展开战术较量。
 
@@ -542,7 +542,7 @@ Halong Sailing Festival 2026
 
 （本报讯）根据广宁市人民议会刚刚通过的决议，广宁市将在每年两个特殊日子，即11月23日越南文化遗产日和11月24日越南文化日，对部分名胜古迹、文化设施及博物馆实行免门票政策。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif"></div><p align="center"><em>2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg</em></p>
 
 该政策适用于国内外游客，涵盖由地方管理的多个景点，包括下龙湾、拜子龙湾、广宁博物馆以及沙尾边境宣传信息建筑群。其中，安子名胜遗迹区将继续实行免费参观政策，直至2028年底。该决议自2026年12月18日起生效，旨在为游客提供更多接触和体验文化遗产及历史价值的机会，同时传播热爱文化遗产的理念，提高社区保护和传承文化遗产的意识。
 
@@ -782,7 +782,7 @@ Halong Sailing Festival 2026
 
 仪式上，数千人肃立于云雾缭绕的山巅，目光齐齐投向迎风飘扬的金星红旗，齐声高唱国歌。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT_m5sgyR7U-rlr0UJ9azccFbLkUlqJWtnwglOm5CXwFA/img-5110-11zon-1.jpg.avif"></div><p align="center"><em>img-5110-11zon-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBT_m5sgyR7U-rlr0UJ9azccFbLkUlqJWtnwglOm5CXwFA/img-5110-11zon-1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-5110-11zon-1.jpg</em></p>
 
 越南纪录组织代表向活动组委会颁发越南纪录证书，认证本次活动创下“安子山顶铜寺向国旗敬礼，齐唱国歌，参与人数最多”的纪录。
 
@@ -874,7 +874,7 @@ Halong Sailing Festival 2026
 
 在井下采煤工作面，矿工们始终团结一心，主动寻求破解困难的办法，确保生产安全高效。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRTAgsUhwxmNpmtRENMT-GrOw11A8D6ZfWJ97F_zgq7YrWIMjAxWi3xJrVA2_wcYuQXyLjaR2UOVdezhGTq9gsE911oW-C4kTnx8Y9MXN85yaicVJrcfgCPr_XV0EUL6MQ/nguyen-trung-kien-cong-nhan-co-dien-cong-truong-co-gioi-hoa-khai-thac-11zon.jpg.avif"></div><p align="center"><em>nguyen-trung-kien-cong-nhan-co-dien-cong-truong-co-gioi-hoa-khai-thac-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRTAgsUhwxmNpmtRENMT-GrOw11A8D6ZfWJ97F_zgq7YrWIMjAxWi3xJrVA2_wcYuQXyLjaR2UOVdezhGTq9gsE911oW-C4kTnx8Y9MXN85yaicVJrcfgCPr_XV0EUL6MQ/nguyen-trung-kien-cong-nhan-co-dien-cong-truong-co-gioi-hoa-khai-thac-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>nguyen-trung-kien-cong-nhan-co-dien-cong-truong-co-gioi-hoa-khai-thac-11zon.jpg</em></p>
 
 河林煤炭股份公司机械化采煤一工区的机电工人阮忠坚以传承“纪律与同心”的优良传统为荣，坚定地坚守在负300米深处的井下岗位上。
 
@@ -890,7 +890,7 @@ Halong Sailing Festival 2026
 
 每个辛勤劳作的班次结束后，笑容与深厚的工友情谊，为地底深处的矿工们带来欢乐。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk53U55BAk6vmmg_qtCdxIBDLecTiu4mFV4_cgITw3Q_IDw/8j9a7699-11zon.jpg.avif"></div><p align="center"><em>8j9a7699-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXHBoaERc3uuGy2JFVcnk53U55BAk6vmmg_qtCdxIBDLecTiu4mFV4_cgITw3Q_IDw/8j9a7699-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>8j9a7699-11zon.jpg</em></p>
 
 在井下辛勤劳作数小时后，矿工们围坐在一起，享用班中餐。
 
@@ -904,11 +904,11 @@ Halong Sailing Festival 2026
 
 (本报讯）186年前的1840年，越南阮朝时期，安朗山区响起了最初的采煤镐声，标志着越南煤炭开采业的开端。从这一历史起点出发，广宁矿区走过了漫长的发展历程，镌刻着一代代矿工顽强斗争、勤劳奉献和开拓创新的历史印记。这些历史记忆通过各类建筑、实物和革命历史遗迹得以留存，并成为传承矿区工人阶级“纪律与同心”传统、激发自豪感的“红色地标”。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXf1mupyP_MM-ZUhRpZqu2kMntEWBTJD8xetgwGYwj1-jULsAod1fJPvi3VuV54rjJITTdaJ3WYKRwFxdk4QusFpRmpR7LC3LYTZyfVpPryPHkbwgPkW4A5gU2cZMWIAjxHjpSb7rF35iE63gZEKSNZMTK9ol1ZL1NJ94zRlmMzyE/khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg.avif"></div><p align="center"><em>khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXf1mupyP_MM-ZUhRpZqu2kMntEWBTJD8xetgwGYwj1-jULsAod1fJPvi3VuV54rjJITTdaJ3WYKRwFxdk4QusFpRmpR7LC3LYTZyfVpPryPHkbwgPkW4A5gU2cZMWIAjxHjpSb7rF35iE63gZEKSNZMTK9ol1ZL1NJ94zRlmMzyE/khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg</em></p>
 
 供奉明命帝、海安总督尊室弼及煤炭行业祖师的祠庙群，保存着与广宁煤炭开采历史息息相关的珍贵遗迹。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbGuF9Xoj4z-gqSYr6oRhRy7Q9CI378su4QRG7O-yjta/1-11zon.jpg.avif"></div><p align="center"><em>1-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbGuF9Xoj4z-gqSYr6oRhRy7Q9CI378su4QRG7O-yjta/1-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-11zon.jpg</em></p>
 
 煤炭行业的共青团团员、青年在了解明命帝关于开采煤炭的谕旨。这道谕旨是广宁矿区煤炭开采业发展历程的开端。
 
@@ -920,11 +920,11 @@ Halong Sailing Festival 2026
 
 1号Poóc-tích门式起重机是法国设计制造的起重设备之一，于1928年投入使用，最初设计的作业能力为每小时52吨煤炭。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQMWBKJ0my-EoarhF9jIknul3mjrHk-osKSiun9dKtLunc4K3TWo4qDYDmE-zBrA_YG9M0HLHNLINdsf2ey801WInUq4uKv11fKhztvBg4OPx0IPZZthXGwviGBdqMkNn78XxzwBXNnBH0xmUF0pFWSWnIJlkwf5FhGMmy030I12u0PQiN-_LLuEERuzvso7Wg/cau-truc-pooc-tich-so-1-van-duoc-khai-thac-trong-day-chuyen-san-xuat-tieu-thu-than-cua-cong-ty-tuyen-than-cua-ong-11zon.jpg.avif"></div><p align="center"><em>cau-truc-pooc-tich-so-1-van-duoc-khai-thac-trong-day-chuyen-san-xuat-tieu-thu-than-cua-cong-ty-tuyen-than-cua-ong-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQMWBKJ0my-EoarhF9jIknul3mjrHk-osKSiun9dKtLunc4K3TWo4qDYDmE-zBrA_YG9M0HLHNLINdsf2ey801WInUq4uKv11fKhztvBg4OPx0IPZZthXGwviGBdqMkNn78XxzwBXNnBH0xmUF0pFWSWnIJlkwf5FhGMmy030I12u0PQiN-_LLuEERuzvso7Wg/cau-truc-pooc-tich-so-1-van-duoc-khai-thac-trong-day-chuyen-san-xuat-tieu-thu-than-cua-cong-ty-tuyen-than-cua-ong-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>cau-truc-pooc-tich-so-1-van-duoc-khai-thac-trong-day-chuyen-san-xuat-tieu-thu-than-cua-cong-ty-tuyen-than-cua-ong-11zon.jpg</em></p>
 
 如今，1号Poóc-tích门式起重机仍在越南国家煤炭矿产工业集团（TKV）翁门选煤公司的煤炭生产和销售流程中发挥作用。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpj8l-Hv9JH2J6yqKb0uSHAeZ6RkCrgnERfbssBIUiwHY0Zj1oPCi9BEfjJVaLRUzAud8bDlHHErWasf3Lv_TfBVNRnorjsoeLIyNYbl0OBJcblGRuf7_Gt6LA8G1VrADCj7Wa8y4Gu6F3JMjZi94QAQ3TM0yMuwQ7uQT4r2puMSr6ICXOA_yurwOFjavhh4o92v5CBviVYdf1DDUHViore/dia-diem-nga-tu-duong-len-mo-deo-nai-noi-mo-dau-cuoc-bai-cong-cua-3-van-tho-mo-ngay-12111936-duoc-cong-nhan-la-di-tich-lich-su-quoc-gia-nam-1996-11zon.jpg.avif"></div><p align="center"><em>dia-diem-nga-tu-duong-len-mo-deo-nai-noi-mo-dau-cuoc-bai-cong-cua-3-van-tho-mo-ngay-12111936-duoc-cong-nhan-la-di-tich-lich-su-quoc-gia-nam-1996-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpj8l-Hv9JH2J6yqKb0uSHAeZ6RkCrgnERfbssBIUiwHY0Zj1oPCi9BEfjJVaLRUzAud8bDlHHErWasf3Lv_TfBVNRnorjsoeLIyNYbl0OBJcblGRuf7_Gt6LA8G1VrADCj7Wa8y4Gu6F3JMjZi94QAQ3TM0yMuwQ7uQT4r2puMSr6ICXOA_yurwOFjavhh4o92v5CBviVYdf1DDUHViore/dia-diem-nga-tu-duong-len-mo-deo-nai-noi-mo-dau-cuoc-bai-cong-cua-3-van-tho-mo-ngay-12111936-duoc-cong-nhan-la-di-tich-lich-su-quoc-gia-nam-1996-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dia-diem-nga-tu-duong-len-mo-deo-nai-noi-mo-dau-cuoc-bai-cong-cua-3-van-tho-mo-ngay-12111936-duoc-cong-nhan-la-di-tich-lich-su-quoc-gia-nam-1996-11zon.jpg</em></p>
 
 越南国家级历史遗迹——调奈煤矿上山道路十字路口，是1936年11月12日3万多名矿工举行总罢工的发起地，见证了矿区工人阶级团结一心、顽强斗争的精神。
 
@@ -936,7 +936,7 @@ Halong Sailing Festival 2026
 
 1959年胡志明主席与调奈煤矿干部、工人交谈的地方，如今已成为一处“红色地标”，时刻提醒当代矿工牢记主席的嘱托，传承和弘扬“纪律与同心”的优良传统。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbIRmxTZ4rMBMo6iUdi2ecZWenYlPJ7ywOe1Dv0lZEt_njKB1vY-2rduLbQtMsR553EagdehYNteAXMykHf7iLF5xOK7iYVXj9yAhPDdD8gP/2aobor5akpdarkiwincpdea6bglzohd0otblotyc-11zon.jpg.avif"></div><p align="center"><em>2aobor5akpdarkiwincpdea6bglzohd0otblotyc-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbIRmxTZ4rMBMo6iUdi2ecZWenYlPJ7ywOe1Dv0lZEt_njKB1vY-2rduLbQtMsR553EagdehYNteAXMykHf7iLF5xOK7iYVXj9yAhPDdD8gP/2aobor5akpdarkiwincpdea6bglzohd0otblotyc-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2aobor5akpdarkiwincpdea6bglzohd0otblotyc-11zon.jpg</em></p>
 
 一代代矿工在北圻煤矿公司旧办公楼遗址重温“纪律与同心”的优良传统，进一步增强自豪感和传承矿区工人光荣传统的责任意识。
 
@@ -956,17 +956,17 @@ Halong Sailing Festival 2026
 
 1297号界碑区域最大的优势在于密集生长的芒草丛，它们沿着山脊连绵延伸。许多年轻游客纷纷在开阔地带停下脚步，穿梭于银白色的花海之中，捕捉高山地区拥抱阳光与微风的绝佳瞬间。辽阔的视野将每一块岩石、每一条自然小径都化作绝佳的打卡点，大家纷纷在攀登山坡的过程中拍照留念。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4wrCijTtrumwKqGO5AnFV0X-SdYp3qTUb-R4JOIjgXvXphAeT6zg0mwGvXbCzgyd4ZXNZ9zvJFkVGDi-Mhkn0WVkqp0L4cWLrsaZJfkLMWNm-QoH3O2cwAdnBERlTPqLx8ADXXWFmnOWDNzthzI0k6s/bqn_tl_1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.avif"></div><p align="center"><em>bqn_tl_1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4wrCijTtrumwKqGO5AnFV0X-SdYp3qTUb-R4JOIjgXvXphAeT6zg0mwGvXbCzgyd4ZXNZ9zvJFkVGDi-Mhkn0WVkqp0L4cWLrsaZJfkLMWNm-QoH3O2cwAdnBERlTPqLx8ADXXWFmnOWDNzthzI0k6s/bqn_tl_1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>bqn_tl_1-co-lau-bung-no-trang-bac-phu-kin-cac-trien-doi-bien-gioi-quanh-khu-vuc-cot-moc-jpg-20261031.jpg</em></p>
 
 银白色的芒草花盛开，铺满1297号界碑周边的边境山坡。游客们兴致勃勃地在盛开的芒草花丛中合影留念。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4yfhUj-5m_PF96UKA0mzF7yVdpt3GPVa0qWPq8QjVpGrnQg9kjjxmrejwKAkr2I120GdMexgxKDcQswq6Yac0s1FTE-FTXYLLKzC5-67Su-m50zOYZY8tN2GaJGg_xmFNQ/bqn_tl_2-du-khach-thich-thu-chup-anh-ky-niem-giua-nhung-vat-hoa-lau-no-ro-jpg-20261031.jpg.avif"></div><p align="center"><em>bqn_tl_2-du-khach-thich-thu-chup-anh-ky-niem-giua-nhung-vat-hoa-lau-no-ro-jpg-20261031.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4yfhUj-5m_PF96UKA0mzF7yVdpt3GPVa0qWPq8QjVpGrnQg9kjjxmrejwKAkr2I120GdMexgxKDcQswq6Yac0s1FTE-FTXYLLKzC5-67Su-m50zOYZY8tN2GaJGg_xmFNQ/bqn_tl_2-du-khach-thich-thu-chup-anh-ky-niem-giua-nhung-vat-hoa-lau-no-ro-jpg-20261031.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>bqn_tl_2-du-khach-thich-thu-chup-anh-ky-niem-giua-nhung-vat-hoa-lau-no-ro-jpg-20261031.jpg</em></p>
 
 边境连绵起伏的群山景观，伴随着成群结队的游客在山丘上散步观光。许多年轻人沿着漫山芒草中的小径涌入体验。
 
 前往1297号界碑的行程需要游客克服沿着山脊陡峭攀升的数百级水泥台阶。狭窄的通道与巨大的坡度消耗了不少体力，但换来的却是在高于人头的两侧芒草藩篱中穿行的独特体验。越往高处走，风势越强，将连接各个哨所的蜿蜒水泥公路尽收眼底。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4zCAloxgUqgeAv2_OROodGKOPbBqesOf09pjgzvoxP599X6mAKb9s7sUhaIxSTxDV1UUy3BivHnJsWPYViOjwXJqNrO4Og-LcVjtp4o4rRQCAYejicW1ptND5LSTK5EOy0k-mb-35Upl9lkQ3J8JbS3nTM5hljy03YZokaD_GYU1A/bqn_tl_3-khung-canh-trap-trung-cua-nui-non-bien-vien-voi-tung-nhom-khach-tan-bo-ngam-canh-tren-cac-go-doi-jpg-20261031.jpg.avif"></div><p align="center"><em>bqn_tl_3-khung-canh-trap-trung-cua-nui-non-bien-vien-voi-tung-nhom-khach-tan-bo-ngam-canh-tren-cac-go-doi-jpg-20261031.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4zCAloxgUqgeAv2_OROodGKOPbBqesOf09pjgzvoxP599X6mAKb9s7sUhaIxSTxDV1UUy3BivHnJsWPYViOjwXJqNrO4Og-LcVjtp4o4rRQCAYejicW1ptND5LSTK5EOy0k-mb-35Upl9lkQ3J8JbS3nTM5hljy03YZokaD_GYU1A/bqn_tl_3-khung-canh-trap-trung-cua-nui-non-bien-vien-voi-tung-nhom-khach-tan-bo-ngam-canh-tren-cac-go-doi-jpg-20261031.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>bqn_tl_3-khung-canh-trap-trung-cua-nui-non-bien-vien-voi-tung-nhom-khach-tan-bo-ngam-canh-tren-cac-go-doi-jpg-20261031.jpg</em></p>
 
 通往1297号界碑的道路两侧，山坡上高高挺拔着漫山遍野的芒草花。
 
@@ -976,7 +976,7 @@ Halong Sailing Festival 2026
 
 在最高点，花岗岩材质的1297号界碑巍然屹立，划定着国家界线。来到这里的游客不仅是为了观赏风景或纾解徒步攀登后的疲惫，更是为了亲手触摸界碑，在祖国边疆要塞留下具有神圣意义纪念意义的合影。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4z_arRgvqhnpS-mS4zKSgGyuFFf8AFUZU6sksxcq32vV9Uf8zwbhWuAhIeU7FIJhaIZSIHOF82yC3nSNPkbe8IXjvjZjEAwqlYW2Ml_GGdGIGUzV-exAO-i9vmbiy_sz3U/bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg.avif"></div><p align="center"><em>bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4z_arRgvqhnpS-mS4zKSgGyuFFf8AFUZU6sksxcq32vV9Uf8zwbhWuAhIeU7FIJhaIZSIHOF82yC3nSNPkbe8IXjvjZjEAwqlYW2Ml_GGdGIGUzV-exAO-i9vmbiy_sz3U/bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg</em></p>
 
 在山顶1297号边境界碑旁打卡的难忘瞬间。
 
@@ -1050,11 +1050,11 @@ Halong Sailing Festival 2026
 
 （本报讯）位于高青 、紧邻水边的海鲜批发市场从午夜起便热闹起来，渔船陆续靠岸，卸下捕捞的海产品。在这里，虾、鱼通过充氧设备保持鲜活，现场分类后便在码头上迅速完成交易。凌晨4时至5时，所有海产品被装上摩托车和专用货车，以便当天及时运往各地的民生市场。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAva0y17ggckHbQhtbxQ0jiW1D5nr35NP9SEaNVs73FhUA/anh-1-dsc00803-11zon.jpg.avif"></div><p align="center"><em>anh-1-dsc00803-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAva0y17ggckHbQhtbxQ0jiW1D5nr35NP9SEaNVs73FhUA/anh-1-dsc00803-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh-1-dsc00803-11zon.jpg</em></p>
 
 以前，下龙海鲜早市位于下龙一号市场后方，后经规划调整迁至高青坊渔港区域。鱼市的营业时间与城市的日常作息截然相反，每天凌晨1时左右便开始交易，是广宁市最大的海鲜市场。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAsMCcJoQceX7mW3Bg9Sa-Xg1D5nr35NP9SEaNVs73FhUA/anh-2-dsc00890-11zon.jpg.avif"></div><p align="center"><em>anh-2-dsc00890-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAsMCcJoQceX7mW3Bg9Sa-Xg1D5nr35NP9SEaNVs73FhUA/anh-2-dsc00890-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh-2-dsc00890-11zon.jpg</em></p>
 
 凌晨1时至2时，渔船陆续靠泊。这一时段最为繁忙，刚刚捕捞上来的海产品开始被搬运上岸。
 
@@ -1086,7 +1086,7 @@ Halong Sailing Festival 2026
 
 天色渐亮，越来越多的当地居民和赶早市的顾客来到码头，在渔船刚刚卸货后便直接选购新鲜海产品，以源头价格买到心仪的新鲜水产。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAsESNn13z8N2NDsDeEf7Whp3i1lMVzAam65mHt46I6LIw/anh-11-dsc00916-11zon.jpg.avif"></div><p align="center"><em>anh-11-dsc00916-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAsESNn13z8N2NDsDeEf7Whp3i1lMVzAam65mHt46I6LIw/anh-11-dsc00916-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh-11-dsc00916-11zon.jpg</em></p>
 
 凌晨3时至4时是鱼市最繁忙的时段，交易、称重和运输等各项工作全面展开，现场一派繁忙景象。
 
@@ -1146,7 +1146,7 @@ Halong Sailing Festival 2026
 
 座谈中，越共中央委员、广宁市委书记、市国会代表团团长管明强介绍了广宁市2026年经济社会发展取得的突出成果，并重点阐述了广宁今后的发展方向。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXe84OCMziyeLrrgtXGM2ky6wPBKGE3CYTziat22iq7f8/chu-tri.jpg.avif"></div><p align="center"><em>chu-tri.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXe84OCMziyeLrrgtXGM2ky6wPBKGE3CYTziat22iq7f8/chu-tri.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>chu-tri.jpg</em></p>
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强与越南驻法兰克福总领事刘春同交谈。
 
@@ -2374,7 +2374,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 重点推介并联动开发下龙湾4号观光线路，旨在进一步丰富世界遗产游览行程、实现客流科学分流，有效缓解1号和2号传统线路的接待压力。在实地踩线的同时，各旅行社还与当地餐饮、酒店及旅游服务供应商深入对接，携手推出多项富含优惠政策的一站式旅游套餐产品。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--IcXQJprj5v5mU-b_Iqgfc/902.jpg.avif"></div><p align="center"><em>902.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--IcXQJprj5v5mU-b_Iqgfc/902.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>902.jpg</em></p>
 
 旅行社代表考察下龙湾4号观光线路上的天宫溶洞。
 
@@ -2398,7 +2398,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 与此同时，代表团还赴云屯国际机场考察并举行工作座谈，了解相关优惠政策、航空交通连接能力以及吸引俄罗斯游客的相关举措；并实地了解了光亨希尔顿温泉酒店的住宿及康养服务。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_8AR22UCbRsSG52JnZ78NX/vd2.jpg.avif"></div><p align="center"><em>vd2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_8AR22UCbRsSG52JnZ78NX/vd2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vd2.jpg</em></p>
 
 俄罗斯踩线团在云屯国际机场合影留念。
 
@@ -2430,7 +2430,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 乌拉尔旅游协会执行董事克谢尼娅•弗多维娜表示：“广宁博物馆的建筑风格、场馆规模以及直观生动、内容丰富的陈列体系令人印象深刻。广宁素以自然风光旖旎而闻名，尤其是下龙湾，在此次行程中给我们留下了极为深刻的印象。然而更令人着迷的，是能够深入了解当地民众的日常生活与传统文化。而广宁博物馆正是我们深入探寻这片土地文化内涵的最佳起点。”
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Hj7F-Q46YwrEOT0ETZkE3/ftn2.jpg.avif"></div><p align="center"><em>ftn2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Hj7F-Q46YwrEOT0ETZkE3/ftn2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ftn2.jpg</em></p>
 
 游客参观广宁博物馆矿井模拟体验区。
 
@@ -2492,7 +2492,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 2026年的另一大亮点，是安子美憬阁精选遗产度假村荣获《米其林指南》授予的“米其林一星钥”殊荣，成为今年广宁唯一上榜的住宿机构。该奖项旨在表彰全球范围内在住宿体验品质、建筑风格、艺术设计及独特文化内涵方面表现卓越的酒店与度假村。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_vBcENLOeqMxOt53UPJ5Jeh-k53yqADYt3XQZYODGnhg/legacy-20261126.jpg.avif"></div><p align="center"><em>legacy-20261126.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_vBcENLOeqMxOt53UPJ5Jeh-k53yqADYt3XQZYODGnhg/legacy-20261126.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>legacy-20261126.jpg</em></p>
 
 2026年，安子美憬阁精选遗产度假村成为广宁市唯一获颁“米其林一星钥”的住宿机构。
 
@@ -2590,7 +2590,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 位于光亨坊的希尔顿光亨Yoko Onsen温泉度假村，吸引了众多高尔夫球爱好者前来休闲体验。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9gTRuyncJ4Mbz3n0kRYFheRM2eTUyzQnKCTnjueOZgFA/dsc07758-20261122.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9gTRuyncJ4Mbz3n0kRYFheRM2eTUyzQnKCTnjueOZgFA/dsc07758-20261122.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 各类文化探索与民俗体验活动尤其受到国际游客的青睐。
 
@@ -2598,7 +2598,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 在黄桂坊安德乡村开展的体验活动，不仅让游客领略到当地淳朴的文化魅力、风土人情、特色美食与日常生活，更为他们留下了关于广宁风土人情的真切感受与美好回忆。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9mdFHaGFuLG5sX3Mg3DfnRRM2eTUyzQnKCTnjueOZgFA/dsc06832-20261122.jpg.avif"></div><p align="center"><em>dsc06832-20261122.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9mdFHaGFuLG5sX3Mg3DfnRRM2eTUyzQnKCTnjueOZgFA/dsc06832-20261122.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dsc06832-20261122.jpg</em></p>
 
 在芒街国际口岸，大批中国游客正有序办理入境手续，开启探索广宁的精彩旅程。
 
@@ -2646,7 +2646,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 每逢周末，广宁市博物馆内总是人头攒动、热闹非凡，日均接待游客量约达1万人次。在川流不息的人群中，如今游客无需再像过去那样排长队买票，只需打开手机，进入Zalo小程序即可在线购票、支付，随后直接扫码入馆。整个流程快捷顺畅，大大节省了排队时间，在客流高峰期优势尤为明显。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-91SP3RIrb59xlQWPYzPzaI/bt.jpg.avif"></div><p align="center"><em>bt.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-91SP3RIrb59xlQWPYzPzaI/bt.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>bt.jpg</em></p>
 
 游客通过Zalo小程序购买广宁市博物馆门票。
 
@@ -2738,7 +2738,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 今后，这些电影作品将有助于广宁发展文化产业和遗产经济。潘廷清建议，广宁市和煤炭行业应组织编剧、制片人深入当地体验生活，发掘题材，踏勘拍摄场地，为创作优秀作品积累素材。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_UwZWV303j_8JhUMyeG_kaVL/1d0a0291.jpg.avif"></div><p align="center"><em>1d0a0291.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY3cgzWD9yWDg6JSsse7_UwZWV303j_8JhUMyeG_kaVL/1d0a0291.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1d0a0291.jpg</em></p>
 
 越南优秀艺术家妙纯与矿工们交谈。
 

@@ -68,31 +68,29 @@
 
 
 ---
+### 总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+
+*2026-12-22*
+
+总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+
+2026年十二月22日 周二 12:06
+
+阿尔及尔——根据共和国总统阿卜杜勒马吉德·特本先生的重要指示，总理西菲·格里卜（Sifi Ghrieb）先生主持召开了一次跨部门部长级会议，专门讨论抗癌药物的供应保障问题。会议重点审议了通过采取必要的行政和监管措施，立即建立“绿色通道”，以加快相关药品进口的事宜。总理府周二发布的一份公报对此作出了说明。
+
+
+---
 ### 便利进出国家领土的措施延长至2027年底
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbca678d67c9ba8b656dc2fdcac22e5ba.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/bca678d67c9ba8b656dc2fdcac22e5ba.webp?w=800&ssl=1&quality=75"></div>
 
 便利进出国家领土的措施延长至2027年底
 
 2026年十二月21日 周一 19:40
 
 阿尔及尔——外交部周一发布新闻稿宣布，遵照共和国总统阿卜杜勒马吉德·特本先生的最高指示，现行便利措施将延长至2027年12月31日，允许定居海外且持有有效外国护照的海外侨民免签进出国家领土。
-
-
----
-### 卫生界人士与民间社会代表欢迎共和国总统作出为进口抗癌药物开辟绿色通道的决定
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9ac6aab8553620382ef18f4ba0706438.webp&q=75"></div>
-
-卫生界人士与民间社会代表欢迎共和国总统作出为进口抗癌药物开辟绿色通道的决定
-
-2026年十二月21日 周一 15:30
-
-西迪贝勒阿巴斯——据阿尔及利亚新闻社（APS）报道，西迪贝勒阿巴斯省的卫生界人士和民间社会代表周一欢迎共和国总统阿卜杜勒马吉德·特本作出的决定，即开辟一条“绿色通道”，用于进口国内市场上尚无供应的抗癌药物。他们称这一举措有望改善患者的照料条件，并确保他们按时获得所需治疗。
 
 
 ---
@@ -250,6 +248,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de358009a57349b1a853b342eafe9266.webp?w=800&ssl=1&quality=75"></div>
+
 阿尔及利亚-阿曼苏丹国议会友好小组正式成立
 
 2026年十二月22日 周二 10:22
@@ -261,6 +261,8 @@
 ### 共和国总统在部长会议上作出的各项决定，体现了国家持续推进改革与发展进程的努力
 
 *2026-12-22*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b58378f61694be9a7b5d0c016f5d5c77.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统在部长会议上作出的各项决定，体现了国家持续推进改革与发展进程的努力
 
@@ -324,23 +326,11 @@
 
 
 ---
-### 获奖者高度赞赏共和国总统对科研与创作的一贯支持
-
-*2026-12-19*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/3baa49529e8d7084e0db8fa68f5a3559.webp?w=800&ssl=1&quality=75"></div>
-
-获奖者高度赞赏共和国总统对科研与创作的一贯支持
-
-2026年十二月19日 周六 18:52
-
-阿尔及尔——第二届“共和国总统阿拉伯语与文学奖”部分获奖者周六在阿尔及尔高度赞赏共和国总统阿卜杜勒马吉德·特本在阿拉伯语领域对科学研究与创作给予的一贯支持。
-
-
----
 ### 阿尔及利亚促进投资的方面经验向坦桑尼亚代表团进行介绍
 
 *2026-12-22*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/47e86bbd4f5a25b6c32be766598bf911.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及利亚促进投资的方面经验向坦桑尼亚代表团进行介绍
 
@@ -353,6 +343,8 @@
 ### 第22届阿尔及利亚《古兰经》诵读与吟诵奖国际预选赛正式启动
 
 *2026-12-22*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/4fbc397357804771568eca5007a719a0.webp?w=800&ssl=1&quality=75"></div>
 
 第22届阿尔及利亚《古兰经》诵读与吟诵奖国际预选赛正式启动
 
@@ -378,7 +370,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F67757c3028fbab13e320dfd1b2e3bfc6.webp&q=30"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/67757c3028fbab13e320dfd1b2e3bfc6.webp?w=800&ssl=1&quality=40"></div>
 
 贝尼塔穆市历史古迹“阿齐扎宫”启动修复工程
 
@@ -392,7 +384,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F416d67269eaf0550058cc9bb0115403b.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/416d67269eaf0550058cc9bb0115403b.webp?w=800&ssl=1&quality=75"></div>
 
 专家欢迎共和国总统关于控制通胀和强化价格调控机制的指示
 
@@ -406,7 +398,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -430,7 +422,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -454,7 +446,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -478,7 +470,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -502,7 +494,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -522,7 +514,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=800&ssl=1&quality=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

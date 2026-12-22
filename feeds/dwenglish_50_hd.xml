@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T09:55:00+00:00</updated>
+  <updated>2026-12-22T10:55:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany: Two arrested over plot to attack weapons factory</title>
+    <updated>2026-12-22T10:55:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany.</summary>
+    <category term="News"/>
+    <published>2026-12-22T10:55:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iran vows revenge over 'assassinations' in Iraq</title>
+    <updated>2026-12-22T10:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.</summary>
+    <category term="News"/>
+    <published>2026-12-22T10:48:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>
     <title>Magdeburg: Fan protests, AfD cuts and a Bundesliga dream</title>
@@ -207,28 +229,6 @@
     <summary>Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.</summary>
     <category term="News"/>
     <published>2026-12-21T13:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf</id>
-    <title>EU investigators visit Serbia to review blasts at explosives factory</title>
-    <updated>2026-12-21T12:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.</summary>
-    <category term="News"/>
-    <published>2026-12-21T12:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf</id>
-    <title>Mohamed Mounir, star Egyptian singer, dies at 72</title>
-    <updated>2026-12-21T12:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.
-</p>]]></content>
-    <link href="https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.</summary>
-    <category term="News"/>
-    <published>2026-12-21T12:19:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf</id>

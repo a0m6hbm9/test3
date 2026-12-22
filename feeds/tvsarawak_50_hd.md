@@ -120,40 +120,6 @@
 
 
 ---
-### 古晋东嶽观改选理事会 方文祥蝉联主席
-
-*2026-12-21 10:53｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg&q=75"></div>
-
-（古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
-
-方文祥在致词时，特别感谢砂副总理拿督阿玛沈桂贤多年来关心及协助该观提升工程，同时感谢砂其他宗教事务单位给予拨款支持。
-
-他说，过去3年来，在沈桂贤及相关单位协助下，该观先后获得3次拨款，包括一次10万令吉及两次各45万令吉，累计达100万令吉。
-
-他指出，该观提升工程分为3个阶段，首阶段扩建感恩堂，以及第2阶段翻新屋顶，均已顺利完成。第3阶段则包括扩建阳台、兴建多用途礼堂及增设壁画，预计明年农历新年前全面竣工。
-
-他表示，随着第3阶段工程完成，道观设施及活动空间将进一步完善，为未来举办宗教、文化、教育及慈善活动提供更好的条件。
-
-方文祥也感谢社会各界善信长期以来的慷慨捐助，让各项提升工程得以逐步落实。他强调，道观不仅是善信膜拜祈福的场所，也应成为传承中华文化及服务社会的重要平台。
-
-谈及道观历史，他指出，古晋东嶽观主祀东嶽大帝，历史可追溯至上世纪50年代。当年先贤从中国福建莆田带着东嶽大帝画像来到古晋，从此落地生根，至今香火延续超过70年。
-
-他说，经过一代又一代先贤、理事及善信的努力，该观于2002年5月10日正式落成启用，成为融合传统与现代建筑风格的宗教场所。
-
-他强调，该观多年来持续举办传统宗教及文化活动，致力弘扬正信宗教信仰，并推动中华文化、传统习俗及孝道精神的传承。
-
-他认为，面对时代变迁，道观除了延续传统，也应积极吸引年轻一代参与，让老、中、青三代携手推动发展，同时加强慈善及社会公益工作，为社区作出更多贡献。
-
-他指出，一个组织的价值不仅在于建筑及设施是否完善，更重要的是成员能否团结合作、持续付出，为社会带来实际贡献。
-
-方文祥也感谢历届理事会、炉主、头家、妇女组、青年团及神事组成员，以及全体会员多年来的支持与付出，并希望新届理事继续携手推动道观发展，让古晋东嶽观在传承传统文化的同时，与时并进。
-
-另外，会员大会也选出24名新届理事，复选定于本月27日晚上举行。
-
-
----
 ### Pendirian GPS berhubung politik Persekutuan diumum tidak lama lagi
 
 *2026-12-21 12:18｜Nur Suhaida Muliyono*
@@ -186,62 +152,6 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 
 
 ---
-### “望仆号”国际书船抵古晋 沈桂贤：助推广阅读与英语文化交流
-
-*2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T143425.279.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
-
-砂副总理拿督阿玛沈桂贤表示，“望仆号”到访古晋，有助于推广阅读文化、提升英语水平及促进国际文化交流，进一步推动砂拉越人才发展。
-
-他说，该船汇聚来自35个国家的志愿者，而砂拉越拥有超过20个族群，充分体现多元文化交流的意义。
-
-他指出，古晋是不同种族及宗教信仰和谐共处的城市，民众彼此尊重，体现“团结之城”的精神。
-
-沈桂贤也强调，阅读是个人与社会发展的重要基础。书籍不仅能够启发思维、拓宽视野，也让人们接触不同理念、文化及各种可能性。
-
-他说，民众也能从书籍中汲取知识，将有价值的理念结合本地实际情况加以落实，让砂拉越在国家建设过程中与世界接轨。
-
-沈桂贤日前在古晋港务局辖下的朋岭码头，出席“望仆号”国际书船开幕仪式时，如是表示。
-
-他补充，提升读写能力也是砂总理推动时砂发展计划的重要一环，而“望仆号”不仅为志愿者提供交流平台，也让民众以合理价格获取优质教育及阅读资源。
-
-“望仆号”是一艘全长85.5米的海上书展船，由GBA Ships负责营运，展售超过2000种不同领域的书籍。
-
-该船于2026年12月20日至2027年1月3日停靠古晋朋岭码头，开放时间为每逢星期六至星期三，下午2时至晚上9时，最迟入场时间为晚上8时30分；星期四及星期五休馆。
-
-入场费为13岁至59岁访客每人2令吉，12岁及以下儿童，以及60岁及以上长者则免费入场。
-
-民众可通过线上售票网站预订入场券，相关链接也可通过“望仆号”马来西亚官方脸书及Instagram账号（@DoulosHopeMalaysia）的个人简介栏获取。
-
-
----
-### 国家元首御准副揆更替 卡立诺丁接掌职务
-
-*2026-12-21 10:49｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg?w=1200&ssl=1&quality=75"></div>
-
-（布城21日讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣御准国防部长拿督斯里莫哈末卡立诺丁出任新任副首相，接替今日辞职的拿督斯里阿末扎希。
-
-安华今午召开特别记者会时指出，国家元首也御准阿末扎希辞去副首相职务。
-
-他说，国家元首同时御准保留现有部长及副部长阵容，包括来自国阵的内阁成员，继续留在团结政府内阁服务。
-
-针对国阵宣布撤回对团结政府的支持，安华强调，联邦政府目前仍拥有稳固的国会多数支持，包括来自半岛、沙巴及砂拉越的国会议员，因此政府有坚实基础继续执政，直到本届国会任期结束。
-
-与此同时，安华也宣布调整内阁职务，并由他本人接手原由拿督斯里赛夫丁掌管的内政部长职务。
-
-他说，财政部秘书长丹斯里佐汉马末获委为财政部长，而赛夫丁则转任乡村及区域发展部长。
-
-此外，雪兰莪州务大臣拿督斯里阿米鲁丁沙里受委为首相署部长，有关委任将在雪兰莪新任州务大臣获委任后正式生效。
-
-安华也向阿末扎希表达谢意，感谢对方过去4年来在团结政府担任副首相兼乡村及区域发展部长期间所作出的贡献与服务。
-
-
----
 ### Kucing putih dengan hiasan Krismas cerminkan keharmonian masyarakat Sarawak
 
 *2026-12-21 12:21｜Nur Suhaida Muliyono*
@@ -271,6 +181,108 @@ Mengulas kos penyediaan busana berkenaan, Wee berkata, Majlis Bandaraya Kuching 
 Menurutnya, proses penyediaan busana itu dilakukan secara dalaman bermula daripada penghasilan idea dan rekaan, sebelum kain dibeli serta dijahit mengikut konsep yang ditetapkan.
 
 Tambahnya, perubahan busana maskot pada setiap musim perayaan memerlukan kreativiti bagi memastikan setiap rekaan tampil dengan kelainan, selain mencerminkan kepelbagaian sambutan perayaan dalam kalangan masyarakat Sarawak.-TVS
+
+
+---
+### UMNO, BN tolak lantikan Kabinet susulan pendirian tidak lagi bersama Kerajaan Persekutuan
+
+*2026-12-21 16:00｜更新：2026-12-21 23:08｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/0ec7ec6d-4ad1-4835-8951-0275f603ebed.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 21 Dis: UMNO dan Barisan Nasional (BN) menolak sebarang pelantikan Kabinet serta jawatan politik susulan pendirian gabungan itu untuk tidak lagi bersama Kerajaan Persekutuan.
+
+Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi berkata, semua Menteri dan Timbalan Menteri daripada parti itu telah meletakkan jawatan secara en bloc pagi ini, selaras dengan mandat yang diberikan kepada Pengerusi BN.
+
+“Majlis Kerja Tertinggi (MKT) UMNO sekali lagi menegaskan secara sebulat suara bahawa UMNO dan BN tidak lagi bersama Pakatan Harapan serta tidak lagi mendokong Perdana Menteri.
+
+“Semua Menteri dan Timbalan Menteri UMNO secara en bloc atau serentak telah meletakkan jawatan pagi tadi, selaras dengan mandat yang diberikan kepada Pengerusi BN.
+
+“Sebarang pengumuman rombakan Kabinet selepas itu tidak lagi relevan serta tidak ada kena-mengena dengan BN,” katanya pada sidang media selepas Mesyuarat MKT UMNO Malaysia di sini, malam ini.
+
+Terdahulu pada petang tadi, Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan Kabinet yang turut menyaksikan pelantikan Naib Presiden UMNO, Datuk Seri Mohamed Khaled Nordin sebagai Timbalan Perdana Menteri bagi menggantikan Ahmad Zahid.
+
+Dalam rombakan tersebut, Anwar turut mengumumkan beliau mengambil alih portfolio Menteri Dalam Negeri, manakala Datuk Seri Saifuddin Nasution Ismail dilantik sebagai Menteri Kemajuan Desa dan Wilayah serta Tan Sri Johan Mahmood Merican sebagai Menteri Kewangan, selain menyatakan kerajaan masih memiliki majoriti selesa di Parlimen.
+
+Kemelut politik terbaharu ini tercetus susulan kenyataan rasmi Ahmad Zahid pada pagi tadi yang mengumumkan keputusan UMNO dan BN menarik balik sokongan terhadap Kerajaan Perpaduan serta hilang kepercayaan terhadap kepimpinan Perdana Menteri.
+
+Langkah itu diambil selepas beliau mendakwa wujud cubaan menggantikannya sebagai Timbalan Perdana Menteri tanpa rundingan bersama kepimpinan tertinggi parti, yang disifatkan melanggar Perjanjian Penubuhan Kerajaan Perpaduan yang dimeterai pada 21 November 2022.
+
+“Pendirian UMNO tetap sama dan konsisten bahawa parti itu tiada hasrat untuk ‘tebuk atap’ atau menukar Perdana Menteri, sebaliknya berpandangan lebih molek jika Parlimen segera dibubarkan bagi mendapatkan mandat baharu daripada rakyat.
+
+“Sementara menantikan pembubaran Parlimen, Perdana Menteri boleh terus menakhodai Kerajaan Pakatan Harapan bersama blok terbesarnya, DAP, bagi memastikan pentadbiran kerajaan terus berfungsi,” katanya. – TVS.
+
+
+---
+### Kerajaan MADANI perlu kekal mentadbir sehingga parlimen dibubarkan - Nanta
+
+*2026-12-21 23:21｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-01.48.39.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 22 Dis: Gabungan Parti Sarawak (GPS) berpandangan bahawa Kerajaan MADANI perlu kekal mentadbir Malaysia sehingga Parlimen dibubarkan bagi memastikan kestabilan politik dan ekonomi dalam mendepani cabaran ekonomi semasa.
+
+Setiausaha Agung GPS Datuk Seri Alexander Nanta Linggi berkata gabungan politik itu melihat kesinambungan pentadbiran kerajaan sebagai perkara penting khususnya ketika negara berdepan pelbagai cabaran ekonomi.
+
+Beliau berkata GPS turut merafak sembah atas peranan Yang di-Pertuan Agong Sultan Ibrahim menyelesaikan kemelut politik itu.
+
+“Justeru, GPS berpandangan bahawa Kerajaan MADANI perlu kekal mentadbir negara sehingga Parlimen dibubarkan… GPS menghormati keputusan Barisan Nasional (BN) untuk menarik sokongan terhadap Kerajaan MADANI,” menurutnya dalam kenyataan hari ini.
+
+Terdahulu, Pengerusi BN Datuk Seri Dr Ahmad Zahid Hamidi mengumumkan keputusan untuk tidak lagi menyokong Kerajaan Perpaduan dan hilang kepercayaan terhadap Perdana Menteri Datuk Seri Anwar Ibrahim.
+
+Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.-TVS
+
+
+---
+### SPM bocor: Mahkamah Tinggi benar tiga guru masing-masing diikat jamin RM30,000
+
+*2026-12-21 14:13｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg?w=1200&ssl=1&quality=75"></div>
+
+IPOH, 21 Dis: Mahkamah Tinggi di sini hari ini membenarkan permohonan ikat jamin difailkan tiga guru lelaki yang berdepan pertuduhan berkaitan kes kebocoran soalan peperiksaan Sijil Pelajaran Malaysia 2026 sementara menunggu perbicaraan.
+
+Hakim Datuk Raja Ahmad Mohzanuddin Shah Raja Mohzan membenarkan K. Arivalagan, 60, A. Anbananthan, 48, dan Mohamad Azhar Ariffin, 47, masing-masing diikat jamin sebanyak RM30,000 dengan dua penjamin beserta sembilan syarat tambahan.
+
+Beliau berkata pada peringkat ini, prinsip undang-undang menetapkan bahawa ketiga-tiga tertuduh dianggap tidak bersalah sehingga kesalahannya dibuktikan di mahkamah.
+
+“Saya tahu ada pihak yang akan sukar menerima keputusan ini… kepada para pelajar, ibu bapa dan guru yang terjejas, saya ingin menegaskan bahawa keputusan untuk memberikan jaminan kepada tertuduh bukan bermakna mereka didapati tidak bersalah.
+
+“Ia juga bukan bermakna tiada sebarang kesalahan telah berlaku, atau segala usaha keras anda tidak dihargai atau perasaan anda dipandang sepi,” katanya.
+
+Raja Ahmad Mohzanuddin Shah juga berkata keputusan itu hanya bermaksud tertuduh dibenarkan menunggu hari perbicaraan di rumah dengan mematuhi syarat-syarat yang ketat berbanding berada di penjara selaras dengan prinsip undang-undang yang menganggap setiap tertuduh tidak bersalah sehingga dibuktikan sebaliknya.
+
+Beliau berkata dalam hal ini, pertuduhan terhadap mereka kekal dan prosiding perbicaraan akan diteruskan.
+
+Hakim itu berkata jika pendakwaan berjaya membuktikan kesnya, kesemua tertuduh akan disabitkan dan dijatuhi hukuman mengikut peruntukan undang-undang namun sekiranya pendakwaan gagal berbuat demikian, mereka akan dibebaskan.
+
+“Dalam apa jua keadaan, kebenaran akan ditentukan di mahkamah berdasarkan bukti dan bukannya spekulasi… itulah perlindungan sama yang diberikan oleh undang-undang kepada setiap individu.
+
+“Perlu juga difahami kelewatan hanya akan memanjangkan penderitaan semua pihak yang terlibat… justeru itu, saya memohon agar Mahkamah Sesyen menimbangkan untuk menetapkan tarikh perbicaraan lebih awal supaya kes ini dapat diputuskan secepat mungkin mengikut lunas keadilan, dan buat pelajar yang bakal menduduki semula peperiksaan pada Januari 2027, saya mendoakan agar anda beroleh kejayaan,” katanya.
+
+Berkaitan jaminan, beliau mengarahkan kesemua tertuduh agar menyerahkan pasport dan dokumen perjalanan lain kepada Mahkamah Sesyen, melaporkan diri secara bersemuka di balai polis berhampiran tempat tinggal masing-masing setiap dua minggu serta tidak membuat sebarang hantaran, menerbitkan atau memberikan sebarang komen berhubung fakta kes itu di media sosial atau kepada pihak media.
+
+“Mereka tidak boleh, sama ada secara langsung atau tidak, menghubungi, mengugut atau mengganggu mana-mana saksi pendakwaan, saksi lain atau pengadu yang terlibat dalam siasatan berkaitan; tidak boleh berkomunikasi dengan mana-mana tertuduh berhubung fakta kes kecuali melalui atau dengan kehadiran peguam.
+
+“Mereka juga tidak dibenarkan memasuki mana-mana kawasan sekolah, pusat peperiksaan atau premis pihak berkuasa peperiksaan sehingga peperiksaan ulangan kertas SPM pada Januari 2027 selesai; mereka juga hendaklah menetap di alamat seperti yang dinyatakan dalam afidavit masing-masing dan memaklumkan secara bertulis kepada pegawai penyiasat sekiranya berlaku sebarang perubahan alamat,” katanya.
+
+Raja Ahmad Mohzanuddin Shah juga berkata ketiga-tiga pemohon dilarang mengganggu, mengubah atau memusnahkan sebarang bukti berkaitan pertuduhan terhadap mereka, selain tidak dibenarkan meninggalkan Malaysia tanpa kebenaran mahkamah dan diwajibkan hadir ke Mahkamah Sesyen atau mana-mana prosiding berkaitan pada setiap tarikh yang ditetapkan tanpa gagal.
+
+Pendakwaan dikendalikan Timbalan Pendakwa Raya Datuk Badius Zaman Ahmad yang dibantu oleh Muhammad Zaki Abdul Kudos, Nor Azizah Aling, Nadia Mohd Izhar, Nasrul Hadi Abdul Ghani dan Yassinnisa Begam Seeni Mohaideen.
+
+Arivalagan diwakili peguam R. Babu Raj, Surinder Singh, Logaprieyan Arichandran serta Ashwini Sree Subramaniam, peguam Jeremiah Lawrence mewakili Anbananthan manakala Mohamad Azhar diwakili peguam Siti Salwa Jaafar.
+
+Terdahulu, pembelaan berhujah bahawa kesemua tertuduh wajar diberikan jaminan atas alasan mereka tidak mempunyai rekod jenayah, memberikan kerjasama sepanjang siasatan dan tiada risiko melarikan diri atau mengganggu saksi, selain membangkitkan faktor kesihatan dua pemohon yang memerlukan rawatan susulan.
+
+Bagaimanapun, Nasrul Hadi membantah permohonan jaminan atas alasan kes itu adalah serius kerana membabitkan kebocoran lapan kertas peperiksaan yang menjejaskan lebih 400,000 calon dan siasatan lanjut masih dijalankan.
+
+Beliau juga berhujah kemudahan rawatan di penjara adalah mencukupi bagi memenuhi keperluan kesihatan pemohon dan jika jaminan dibenarkan, pendakwaan mencadangkan jumlah melebihi RM50,000 bagi setiap pertuduhan serta beberapa syarat tambahan.
+
+Ketiga-tiga guru, yang masing-masing berdepan lapan pertuduhan dan dihadapkan ke Mahkamah Sesyen pada 7 Dis lepas, mengaku tidak bersalah melakukan perbuatan itu di bilik kebal Sekolah Menengah Kebangsaan Pinji, Jalan Pasir Puteh di sini antara 16 hingga 30 Nov lepas mengikut Seksyen 8(1)(d)(iii) Akta Rahsia Rasmi 1972.
+
+Jika sabit kesalahan, mereka berdepan hukuman penjara minimum setahun dan maksimum tujuh tahun.
+
+Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyifatkan fakta dalam kes itu sebagai luar biasa dan menjadi topik perbincangan seluruh negara. – TVS
 
 
 ---
@@ -390,6 +402,72 @@ Tambahnya, perubahan busana maskot pada setiap musim perayaan memerlukan kreativ
 
 
 ---
+### 古晋东嶽观改选理事会 方文祥蝉联主席
+
+*2026-12-21 10:53｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
+
+方文祥在致词时，特别感谢砂副总理拿督阿玛沈桂贤多年来关心及协助该观提升工程，同时感谢砂其他宗教事务单位给予拨款支持。
+
+他说，过去3年来，在沈桂贤及相关单位协助下，该观先后获得3次拨款，包括一次10万令吉及两次各45万令吉，累计达100万令吉。
+
+他指出，该观提升工程分为3个阶段，首阶段扩建感恩堂，以及第2阶段翻新屋顶，均已顺利完成。第3阶段则包括扩建阳台、兴建多用途礼堂及增设壁画，预计明年农历新年前全面竣工。
+
+他表示，随着第3阶段工程完成，道观设施及活动空间将进一步完善，为未来举办宗教、文化、教育及慈善活动提供更好的条件。
+
+方文祥也感谢社会各界善信长期以来的慷慨捐助，让各项提升工程得以逐步落实。他强调，道观不仅是善信膜拜祈福的场所，也应成为传承中华文化及服务社会的重要平台。
+
+谈及道观历史，他指出，古晋东嶽观主祀东嶽大帝，历史可追溯至上世纪50年代。当年先贤从中国福建莆田带着东嶽大帝画像来到古晋，从此落地生根，至今香火延续超过70年。
+
+他说，经过一代又一代先贤、理事及善信的努力，该观于2002年5月10日正式落成启用，成为融合传统与现代建筑风格的宗教场所。
+
+他强调，该观多年来持续举办传统宗教及文化活动，致力弘扬正信宗教信仰，并推动中华文化、传统习俗及孝道精神的传承。
+
+他认为，面对时代变迁，道观除了延续传统，也应积极吸引年轻一代参与，让老、中、青三代携手推动发展，同时加强慈善及社会公益工作，为社区作出更多贡献。
+
+他指出，一个组织的价值不仅在于建筑及设施是否完善，更重要的是成员能否团结合作、持续付出，为社会带来实际贡献。
+
+方文祥也感谢历届理事会、炉主、头家、妇女组、青年团及神事组成员，以及全体会员多年来的支持与付出，并希望新届理事继续携手推动道观发展，让古晋东嶽观在传承传统文化的同时，与时并进。
+
+另外，会员大会也选出24名新届理事，复选定于本月27日晚上举行。
+
+
+---
+### “望仆号”国际书船抵古晋 沈桂贤：助推广阅读与英语文化交流
+
+*2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T143425.279.png&q=75"></div>
+
+（古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
+
+砂副总理拿督阿玛沈桂贤表示，“望仆号”到访古晋，有助于推广阅读文化、提升英语水平及促进国际文化交流，进一步推动砂拉越人才发展。
+
+他说，该船汇聚来自35个国家的志愿者，而砂拉越拥有超过20个族群，充分体现多元文化交流的意义。
+
+他指出，古晋是不同种族及宗教信仰和谐共处的城市，民众彼此尊重，体现“团结之城”的精神。
+
+沈桂贤也强调，阅读是个人与社会发展的重要基础。书籍不仅能够启发思维、拓宽视野，也让人们接触不同理念、文化及各种可能性。
+
+他说，民众也能从书籍中汲取知识，将有价值的理念结合本地实际情况加以落实，让砂拉越在国家建设过程中与世界接轨。
+
+沈桂贤日前在古晋港务局辖下的朋岭码头，出席“望仆号”国际书船开幕仪式时，如是表示。
+
+他补充，提升读写能力也是砂总理推动时砂发展计划的重要一环，而“望仆号”不仅为志愿者提供交流平台，也让民众以合理价格获取优质教育及阅读资源。
+
+“望仆号”是一艘全长85.5米的海上书展船，由GBA Ships负责营运，展售超过2000种不同领域的书籍。
+
+该船于2026年12月20日至2027年1月3日停靠古晋朋岭码头，开放时间为每逢星期六至星期三，下午2时至晚上9时，最迟入场时间为晚上8时30分；星期四及星期五休馆。
+
+入场费为13岁至59岁访客每人2令吉，12岁及以下儿童，以及60岁及以上长者则免费入场。
+
+民众可通过线上售票网站预订入场券，相关链接也可通过“望仆号”马来西亚官方脸书及Instagram账号（@DoulosHopeMalaysia）的个人简介栏获取。
+
+
+---
 ### Sebulan menyamar pelanggan sebelum rompak kedai emas RM14.1 juta
 
 *2026-12-21 10:59｜更新：2026-12-21 11:01｜TVS*
@@ -453,3 +531,27 @@ Jelas beliau, barangan kemas tersebut ditemukan disorok di beberapa lokasi beras
 另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
 
 在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
+
+
+---
+### 国家元首御准副揆更替 卡立诺丁接掌职务
+
+*2026-12-21 10:49｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg?w=1200&ssl=1&quality=75"></div>
+
+（布城21日讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣御准国防部长拿督斯里莫哈末卡立诺丁出任新任副首相，接替今日辞职的拿督斯里阿末扎希。
+
+安华今午召开特别记者会时指出，国家元首也御准阿末扎希辞去副首相职务。
+
+他说，国家元首同时御准保留现有部长及副部长阵容，包括来自国阵的内阁成员，继续留在团结政府内阁服务。
+
+针对国阵宣布撤回对团结政府的支持，安华强调，联邦政府目前仍拥有稳固的国会多数支持，包括来自半岛、沙巴及砂拉越的国会议员，因此政府有坚实基础继续执政，直到本届国会任期结束。
+
+与此同时，安华也宣布调整内阁职务，并由他本人接手原由拿督斯里赛夫丁掌管的内政部长职务。
+
+他说，财政部秘书长丹斯里佐汉马末获委为财政部长，而赛夫丁则转任乡村及区域发展部长。
+
+此外，雪兰莪州务大臣拿督斯里阿米鲁丁沙里受委为首相署部长，有关委任将在雪兰莪新任州务大臣获委任后正式生效。
+
+安华也向阿末扎希表达谢意，感谢对方过去4年来在团结政府担任副首相兼乡村及区域发展部长期间所作出的贡献与服务。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T10:49:12+00:00</updated>
+  <updated>2026-12-22T11:03:09+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjqllvyeql4yo</id>
     <title>Sixth man jailed for sexual abuse of Joanne Young</title>
-    <updated>2026-12-22T10:47:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.
+    <updated>2026-12-22T11:03:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"/>
-    <summary>Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.</summary>
-    <published>2026-12-22T10:47:28+00:00</published>
+    <summary>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.</summary>
+    <published>2026-12-22T11:03:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
@@ -71,16 +71,6 @@
     <published>2026-12-22T06:00:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
-    <title>Key baby checks carried out by less qualified staff in parts of England, analysis finds</title>
-    <updated>2026-12-22T00:08:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
-    <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
-    <published>2026-12-22T00:08:36+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
     <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
     <updated>2026-12-22T01:03:42+00:00</updated>
@@ -89,6 +79,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cwlym70y08n7o"/>
     <summary>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.</summary>
     <published>2026-12-22T01:03:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
+    <title>Key baby checks carried out by less qualified staff in parts of England, analysis finds</title>
+    <updated>2026-12-22T00:08:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
+    <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
+    <published>2026-12-22T00:08:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do</id>
@@ -331,24 +331,14 @@
     <published>2026-12-22T10:12:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo</id>
-    <title>One rushed and one overturned - Aston Villa's red-card chaos</title>
-    <updated>2026-12-22T00:06:14+00:00</updated>
-    <content type="html"><![CDATA[<p>They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo</id>
+    <title>With Smith set to return, what are England's options?</title>
+    <updated>2026-12-22T10:52:44+00:00</updated>
+    <content type="html"><![CDATA[<p>With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo"/>
-    <summary>They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?</summary>
-    <published>2026-12-22T00:06:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
-    <title>Catchin' Sachin - predicting when Root might break run-scoring record</title>
-    <updated>2026-12-22T07:53:04+00:00</updated>
-    <content type="html"><![CDATA[<p>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o"/>
-    <summary>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.</summary>
-    <published>2026-12-22T07:53:04+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo"/>
+    <summary>With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.</summary>
+    <published>2026-12-22T10:52:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo</id>
@@ -361,14 +351,14 @@
     <published>2026-12-22T10:09:54+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
-    <title>Self, 17, wins thriller but Aspinall out of Worlds</title>
-    <updated>2026-12-21T23:15:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.
+    <id>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo</id>
+    <title>Man City appeal hearing concludes - this is what happens now</title>
+    <updated>2026-12-22T10:39:11+00:00</updated>
+    <content type="html"><![CDATA[<p>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o"/>
-    <summary>Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.</summary>
-    <published>2026-12-21T23:15:30+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo"/>
+    <summary>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?</summary>
+    <published>2026-12-22T10:39:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o</id>
@@ -379,5 +369,15 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o"/>
     <summary>Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.</summary>
     <published>2026-12-22T07:31:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo</id>
+    <title>One rushed and one overturned - Aston Villa's red-card chaos</title>
+    <updated>2026-12-22T00:06:14+00:00</updated>
+    <content type="html"><![CDATA[<p>They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo"/>
+    <summary>They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?</summary>
+    <published>2026-12-22T00:06:14+00:00</published>
   </entry>
 </feed>
