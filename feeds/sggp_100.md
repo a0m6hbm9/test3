@@ -110,7 +110,7 @@
 
 纪念越南人民军建军82周年（1944年12月22日—2026年12月22日）是回顾人民军光荣的建设、战斗与成长历程的契机，同时也彰显了建设革命化、正规化、精锐化、现代化及组织机构精简、高效、强大的军队的坚定决心，以满足新形势下保卫祖国的要求。面对世界和地区局势快速复杂的演变，当前亟需提升综合素质、实力和备战能力，确保军队在任何情况下都始终保持主动，不陷入被动或突如其来的局面。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/potal-doi-viet-nam-tuyen-truyen-giai-phong-quan-tien-than-cua-quan-doi-nhan-dan-viet-nam-anh-hung-7471082-876.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>1944年12月22日越南宣传解放军成立仪式。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/potal-doi-viet-nam-tuyen-truyen-giai-phong-quan-tien-than-cua-quan-doi-nhan-dan-viet-nam-anh-hung-7471082-876.jpg"></div><p align="center"><em>1944年12月22日越南宣传解放军成立仪式。图自越通社</em></p>
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/potal-71-nam-chien-thang-dien-bien-phu-xay-dung-dien-bien-ngay-cang-doi-moi-phat-trien-8013215-4581.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1954年5月7日17时30分，越南人民军的“决战决胜”旗在德卡斯特里掩体顶部迎风飘扬，结束了越南军民56昼夜坚强、勇敢、创造性的战斗。图自越通社</em></p>
 
@@ -191,6 +191,30 @@
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/vna-potal-an-tuong-man-dieu-binh-tren-bien-cua-luc-luong-vu-trang-tren-bien-8250596-9162.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年9月2日，越南海军军种在庆和省金兰海域举行海上武装力量阅兵式。人民海军、海警、边防部队、常备民兵海队携带多种现代化装备器材参加。图自海军军种/越通社发</em></p>
 
 標籤：越南人民军、建军82周年、1944年12月22日、苏林、党中央总书记、国家主席、中央军委、革命化正规化精锐化现代化、胡伯伯部队、奠边府大捷
+
+
+---
+### 12月22日上午PNJ金戒指价格跌至每两1亿2900万元
+
+*2026-12-22 11:50｜绒阮*
+
+12月22日上午，受国际金价走低拖累，国内黄金价格大幅下调。其中，富润金银珠宝公司（PNJ）对9999金戒指的调降幅度居全市场之首，卖出价下调至每两1亿2900万元。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/pnj03672-5069-7868jpg-1879-4920.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>PNJ金戒指价格跌至每两1亿2900万元。</em></p>
+
+同日上午9时左右，西贡金银珠宝公司（SJC）、富润金银珠宝公司（PNJ）、DOJI金银珠宝集团以及富贵公司等主要黄金品牌的SJC金条买入价和卖出价均较前一日下午收盘价同步下调每两100万元，挂牌价降至买入每两1亿3050万元、卖出每两1亿3450万元。
+
+在9999金戒指方面，PNJ公司买入价和卖出价均大幅下调每两150万元，报买入每两1亿2450万元、卖出每两1亿2900万元。目前，PNJ金戒指价格较其他大型黄金品牌低出约每两500万元至530万元。
+
+SJC公司亦将金戒指买入价和卖出价同步下调每两100万元，挂牌价为买入每两1亿3030万元、卖出每两1亿3430万元。
+
+与此同时，北部地区各黄金品牌的9999金戒指下调幅度相对较小。具体是，富贵集团及保信明珠公司买入价和卖出价均下调每两50万元至60万元，金戒指挂牌价维持在买入每两1亿3000万元、卖出每两1亿3400万元。
+
+国际市场方面，12月22日上午9时左右，Kitco交易平台现货黄金价格报每盎司3613.9美元，较前一交易日下跌6美元。按现行汇率折算，国际金价约合每两1亿1470万元。
+
+随着投资者在美联储关注的重要通胀报告出炉前保持谨慎观望情绪，国际金价已回落至每盎司3610美元附近。当前市场关注焦点集中在定于当地时间12月23日公布的美国11月个人消费支出（PCE）物价指数报告。
+
+標籤：国际市场、国內市场、Kitco交易平台、9999金戒指、SJC金条、西贡金银珠宝公司（SJC）、富润金银珠宝公司（PNJ）、DOJI金银珠宝集团、富贵公司、买入价
 
 
 ---
@@ -550,50 +574,6 @@
 
 
 ---
-### 越南经济2026年回顾与2027年展望：增长印记与新一轮发展的基础
-
-*2026-12-22 07:26*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/potal-tu-thuong-cang-sai-gon-den-sieu-cang-can-gio-8841077-8791-6371.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出口是越南经济增长的重要因素之一。图：越通社</em></p>
-
-据越通社报道，2026年接近尾声，越南经济呈现出诸多亮点。在世界经济形势持续复杂多变的背景下，越南经济仍保持积极增长势头。工业生产提速增长，进出口创下新纪录，外资吸引工作呈现积极势头，公共投资力度加大，消费和旅游业持续复苏，国家财政收入超出预算。
-
-值得注意的是，多项重要经济指标实现较高增幅，为越南迈入2027年继续实现两位数经济增长目标奠定基础并增强信心。
-
-2026年越南经济的一大亮点是增长速度逐季提升。据统计局数据，第一季度GDP同比增长8.15%，第二季度增长8.81%，第三季度增长9.95%。
-
-从地方层面看，2026年经济增长也呈现积极变化。据统计局12月初公布的估算数据，全国34个省级行政单位中，预计有20个省、市的地区生产总值（GRDP）实现两位数增长。其中，河内预计增长10.26%，胡志明市增长10.12%。
-
-工业生产是2026年经济增长的重要动力之一。值得注意的是，全国34个地方中有33个地方的工业生产实现增长。
-
-与工业生产同步，越南货物进出口总额首次突破1.1万亿美元，标志着越南贸易规模和经济融入程度迈上新台阶。
-
-2026年，越南吸引外国直接投资（FDI）也取得突出成果。截至11月30日，越南吸引的注册FDI总额达581.1亿美元，同比增长72.5%。实际到位资金估计达268亿美元，同比增长13.6%，创近五年来同期11个月实际到位外资额新高。
-
-随着FDI资金流入，公共投资继续发挥推动经济增长的重要动力作用。截至2026年12月10日，全国公共投资拨付了8419595亿越盾，达到政府总理下达计划的86.9%。
-
-除生产和投资外，国内市场继续成为2026年经济增长的重要支撑。国内购买力有所改善，贸易和服务活动保持积极增长势头。
-
-与此同时，旅游业继续成为一大亮点。前11个月，越南接待国际游客约2155万人次，同比增长12.6%，创下历年同期最高纪录。
-
-2026年越南经济一项值得肯定的成就是，在世界经济出现诸多不利因素的背景下，仍保持宏观经济稳定并控制通货膨胀。
-
-值得注意的是，2026年，穆迪评级机构将越南主权信用评级从Ba2上调至Ba1，评级展望为稳定。
-
-为2027年两位数增长目标奠定基础和注入动力
-
-在越南第十六届国会第二次会议上作政府报告时，政府总理黎明兴强调，2027年是加速、突破、积蓄势头、创造条件和增强动力的一年，以胜利落实党十四大决议。政府总理强调，要集中力量争取经济增长达到10%或以上，同时保持宏观经济稳定、控制通货膨胀、保障各项重大平衡；为国家新发展模式奠定基础，以科学技术、创新和数字化转型作为主要动力；同步建设和完善发展体制；有效动员和利用一切资源；营造有利环境，推动各经济成分强劲发展。
-
-迈入2027年，实现GDP两位数增长（10%或以上）的目标，对发展资源的动员、配置和使用质量及效率提出了更高要求。2026年取得的成果是重要的前提条件。然而，要长期保持较高增长速度，经济体需要继续发挥现有动力，同时依托科技、创新、数字化转型、劳动生产率和企业部门竞争力，培育新的增长动力。
-
-其中，公共投资需要继续发挥引领作用，重点投向具有较强互联互通和辐射带动效应的基础设施项目。吸引FDI需要更加紧密地与技术转让、配套产业发展以及提升国内企业能力相结合。国内市场需要得到更加有效的开发利用，成为经济增长的坚实支柱。
-
-2026年取得的突出成果表明，越南有基础带着信心和更高的增长愿景迈入2027年。在党的领导下，在政府果断、灵活施政，各级、各部门和地方协同配合，以及企业界和人民共同努力下，两位数增长目标有望成为推动整个经济实现突破的动力。
-
-標籤：越南2026年经济、2027年经济增长展望、GDP增长目标、地方经济、工业生产、外国直接投资、公共投资、宏观经济、控制通胀
-
-
----
 ### 世界银行批准两笔新贷款 助力越南推进可持续发展
 
 *2026-12-22 06:45｜更新：2026-12-22 10:37*
@@ -700,13 +680,13 @@
 ---
 ### 胡志明市平新坊一加油站突发大火
 
-*2026-12-21 20:23｜阮新*
+*2026-12-21 20:23｜更新：2026-12-21 21:11｜阮新*
 
 12月21日傍晚，胡志明市平新坊西麟街一家加油站突发大火，引起周边不少民众惊慌失措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-chay-cay-xang-tay-lan-binh-tan-0-8824-1492-9377-5876.jpg&q=75"></div><p align="center"><em>胡志明市平新坊一加油站突发大火</em></p>
-
 据初步消息，同日下午5时左右，民众发现位于西麟街的一加油站区域突发猛烈火势与浓烟。火势迅速蔓延，黑色烟柱直冲高空。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-chay-cay-xang-tay-lan-binh-tan-0-8824-1492-9377-5876.jpg&q=75"></div>
 
 在火灾发生过程中，现场传出接连不断的爆响声，令周边居民十分担忧。若干居民反映，事发地点附近区域一度出现停电情况。
 
@@ -858,6 +838,50 @@
 
 
 ---
+### 越南经济2026年回顾与2027年展望：增长印记与新一轮发展的基础
+
+*2026-12-22 07:26*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/potal-tu-thuong-cang-sai-gon-den-sieu-cang-can-gio-8841077-8791-6371.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出口是越南经济增长的重要因素之一。图：越通社</em></p>
+
+据越通社报道，2026年接近尾声，越南经济呈现出诸多亮点。在世界经济形势持续复杂多变的背景下，越南经济仍保持积极增长势头。工业生产提速增长，进出口创下新纪录，外资吸引工作呈现积极势头，公共投资力度加大，消费和旅游业持续复苏，国家财政收入超出预算。
+
+值得注意的是，多项重要经济指标实现较高增幅，为越南迈入2027年继续实现两位数经济增长目标奠定基础并增强信心。
+
+2026年越南经济的一大亮点是增长速度逐季提升。据统计局数据，第一季度GDP同比增长8.15%，第二季度增长8.81%，第三季度增长9.95%。
+
+从地方层面看，2026年经济增长也呈现积极变化。据统计局12月初公布的估算数据，全国34个省级行政单位中，预计有20个省、市的地区生产总值（GRDP）实现两位数增长。其中，河内预计增长10.26%，胡志明市增长10.12%。
+
+工业生产是2026年经济增长的重要动力之一。值得注意的是，全国34个地方中有33个地方的工业生产实现增长。
+
+与工业生产同步，越南货物进出口总额首次突破1.1万亿美元，标志着越南贸易规模和经济融入程度迈上新台阶。
+
+2026年，越南吸引外国直接投资（FDI）也取得突出成果。截至11月30日，越南吸引的注册FDI总额达581.1亿美元，同比增长72.5%。实际到位资金估计达268亿美元，同比增长13.6%，创近五年来同期11个月实际到位外资额新高。
+
+随着FDI资金流入，公共投资继续发挥推动经济增长的重要动力作用。截至2026年12月10日，全国公共投资拨付了8419595亿越盾，达到政府总理下达计划的86.9%。
+
+除生产和投资外，国内市场继续成为2026年经济增长的重要支撑。国内购买力有所改善，贸易和服务活动保持积极增长势头。
+
+与此同时，旅游业继续成为一大亮点。前11个月，越南接待国际游客约2155万人次，同比增长12.6%，创下历年同期最高纪录。
+
+2026年越南经济一项值得肯定的成就是，在世界经济出现诸多不利因素的背景下，仍保持宏观经济稳定并控制通货膨胀。
+
+值得注意的是，2026年，穆迪评级机构将越南主权信用评级从Ba2上调至Ba1，评级展望为稳定。
+
+为2027年两位数增长目标奠定基础和注入动力
+
+在越南第十六届国会第二次会议上作政府报告时，政府总理黎明兴强调，2027年是加速、突破、积蓄势头、创造条件和增强动力的一年，以胜利落实党十四大决议。政府总理强调，要集中力量争取经济增长达到10%或以上，同时保持宏观经济稳定、控制通货膨胀、保障各项重大平衡；为国家新发展模式奠定基础，以科学技术、创新和数字化转型作为主要动力；同步建设和完善发展体制；有效动员和利用一切资源；营造有利环境，推动各经济成分强劲发展。
+
+迈入2027年，实现GDP两位数增长（10%或以上）的目标，对发展资源的动员、配置和使用质量及效率提出了更高要求。2026年取得的成果是重要的前提条件。然而，要长期保持较高增长速度，经济体需要继续发挥现有动力，同时依托科技、创新、数字化转型、劳动生产率和企业部门竞争力，培育新的增长动力。
+
+其中，公共投资需要继续发挥引领作用，重点投向具有较强互联互通和辐射带动效应的基础设施项目。吸引FDI需要更加紧密地与技术转让、配套产业发展以及提升国内企业能力相结合。国内市场需要得到更加有效的开发利用，成为经济增长的坚实支柱。
+
+2026年取得的突出成果表明，越南有基础带着信心和更高的增长愿景迈入2027年。在党的领导下，在政府果断、灵活施政，各级、各部门和地方协同配合，以及企业界和人民共同努力下，两位数增长目标有望成为推动整个经济实现突破的动力。
+
+標籤：越南2026年经济、2027年经济增长展望、GDP增长目标、地方经济、工业生产、外国直接投资、公共投资、宏观经济、控制通胀
+
+
+---
 ### 苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
 
 *2026-12-22 07:20*
@@ -888,7 +912,7 @@
 
 阿塞拜疆、俄罗斯、白俄罗斯和捷克驻越南大使在接受越南通讯社采访时，高度评价越南的国际地位和影响力，对越南成功举行2027年亚太经合组织（APEC）领导人会议周充满信心。他们认为，这不仅是亚太地区的重要经济盛会，也是越南深化国际合作、发挥连接亚太与世界桥梁作用的重要契机。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/screenshot-2026-11-19-at-122443-1586-7949.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027 APEC“越南年”标志。图自越南外交部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fscreenshot-2026-11-19-at-122443-1586-7949.jpeg&q=75"></div><p align="center"><em>2027 APEC“越南年”标志。图自越南外交部</em></p>
 
 阿塞拜疆驻越南大使肖夫吉·梅赫季扎达（Shovgi Mehdizada）表示，越南是全球发展较快的国家之一，充分展现了其发展潜力、人力资源优势以及长期坚持既定发展路线取得的成效。他认为，2027年APEC领导人会议将为越南展示发展成就、国际声誉和大型国际活动组织能力提供重要平台。目前，富国岛各项会议配套工程正在加快建设。
 
@@ -926,7 +950,7 @@
 
 据越通社报道，《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》（VEFTA）经过14年的谈判正式签署，标志着越南国际经济融入进程迈出新步伐，为越南与发达经济体开展贸易和投资合作开辟了新的空间。作为越南签署的第18项自由贸易协定，VEFTA为拓展市场、提升竞争力以及推动2027年进出口增长创造了更多机遇。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-le-ky-hiep-dinh-thuong-mai-tu-do-giua-viet-nam-va-cac-nuoc-thanh-vien-hiep-hoi-mau-dich-tu-do-chau-au-5102-1048.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-le-ky-hiep-dinh-thuong-mai-tu-do-giua-viet-nam-va-cac-nuoc-thanh-vien-hiep-hoi-mau-dich-tu-do-chau-au-5102-1048.jpg&q=75"></div><p align="center"><em>2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。图自越通社</em></p>
 
 2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。该协定承诺范围全面，涵盖货物贸易、服务、投资、知识产权、政府采购和可持续发展等领域。
 
@@ -954,7 +978,7 @@
 
 据越通社报道，俄罗斯联邦科学院经济研究所高级专家、经济学博士阮国雄就越南完成与美国《互惠、公平和平衡贸易协定》（ART）谈判所产生的影响作出分析。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_21%2F1000044782-1900-4567.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_21/1000044782-1900-4567.jpg?w=800&ssl=1&quality=75"></div>
 
 越南与美国完成《互惠、公平和平衡贸易协定》（ART）谈判，并不仅仅是一项双边协议。这是一个重要信号，表明亚太地区经济秩序正在发生深刻重塑。
 
@@ -986,7 +1010,7 @@
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -1000,7 +1024,7 @@
 
 据越通社报道，关于拐卖儿童的杜撰故事、摆拍的暴力视频、歪曲政策的虚假信息、行政区划调整假地图、金价暴跌谣言以及有关劳动者权益的不实信息等均可能迅速传播，引发社会恐慌，对民众生活造成负面影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so-1-1722-5791.jpg&q=75"></div><p align="center"><em>谅山学生以短剧形式普及防范网络诈骗知识。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so-1-1722-5791.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山学生以短剧形式普及防范网络诈骗知识。图：越通社</em></p>
 
 网络空间为人们沟通交流、共享知识、获取信息以及传播美好价值提供了巨大机遇。然而，数字平台传播速度快、覆盖范围广、互动性强等特点也正被部分用户利用来散布虚假信息。
 
@@ -1032,7 +1056,7 @@
 
 政府党委副书记、35号指委会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指委会、指委会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-50-5826.jpg&q=75"></div><p align="center"><em>potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-50-5826.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc.jpg</em></p>
 
 政府党委副书记、35号指委会常务副主任赖春林在会上发表讲话。图自越通社
 
@@ -1059,34 +1083,6 @@
 在网络空间里，真正值得传播的不是耸人听闻、煽动对立或弄虚作假的内容，而是真相、仁爱与责任担当。切莫让谎言淹没真相，令美好价值在夹缝中艰难求存。
 
 標籤：越南、网络空间、拐卖儿童、歪曲政策、虚假信息、赖春林、政府党委35号指委会、新闻工作者协会、阮德利、数字平台
-
-
----
-### 党中央总书记、国家主席苏林会见中国全国政协主席王沪宁
-
-*2026-12-21 21:15*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-tong-bi-thu-chu-tich-nuoc-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236926-2-3994-4531.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林与中国全国政协主席王沪宁。图自越通社</em></p>
-
-据越通社报道，12月21日下午，越南党中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。
-
-会见中，苏林总书记、国家主席祝贺中国在以习近平同志为核心的中共中央领导下取得的许多重大和全面成就，相信中国将继续稳定、可持续发展，在中国特色社会主义事业中取得更多新成就。
-
-王沪宁主席祝贺越南人民在以苏林总书记、国家主席为首的越南党中央领导下取得的巨大、突出成就，强调中国党和国家相信越南党和国家、人民将胜利完成越南党十四大提出的各项目标，成功实现民族新发展纪元愿景。
-
-双方高度评价两党、两国关系近年来良好、全面的发展势头，其中高层接触，特别是两党、两国最高领导人之间的交流，对双边关系发挥特别重要的作用。
-
-苏林总书记、国家主席高度评价中国全国政协主席王沪宁此次访问的意义，这标志着中共二十大任期内中国所有主要领导人访问越南，充分体现中国对越关系的重视和优先。
-
-为进一步深化两党、两国关系，苏林总书记、国家主席建议双方保持高层战略交流，提升理论和实践研究合作水平，分享党建和国家治理经验交流，提高干部培训合作效果；继续在所有渠道、各级和两国地方扩大交流合作；保持沟通，妥善处理分歧。其中，中国政协和越南祖国阵线进一步发挥在巩固民意基础、推动两国和两国人民关系更加可持续发展中的重要作用。
-
-苏林总书记、国家主席希望双方加强发展战略对接，建议双方推动更加平衡、可持续贸易合作，中国为双边货物贸易，特别是越南农产品创造更便利条件，加快两国大型战略基础设施项目对接；推动科学技术合作、高素质人力资源培训。苏林总书记、国家主席建议中方继续支持、分享经验并与越方密切配合，确保2027年APEC“越南年”成功举办。
-
-王沪宁表示，中国党和国家始终重视发扬两党、两国“同志加兄弟”友好传统，优先发展对越关系。王沪宁肯定，中国愿与越南有效落实两党、两国最高领导人共识，巩固政治互信，推动理论合作以提高党的执政能力，深入各领域务实合作，加强两国战略基础设施对接，特别是铁路合作，推动文化、教育、旅游、民间交流领域合作。
-
-双方还就共同关心的地区和国际问题交换了意见，为维护地区和世界和平、稳定与发展作出贡献。
-
-標籤：苏林、王沪宁、越南党中央总书记、国家主席、中国全国政协主席、越中关系、习近平、中共中央、越南党十四大、2027年APEC“越南年”
 
 
 ---
@@ -2042,15 +2038,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2090,15 +2086,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2228,7 +2224,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 土耳其灾害和紧急情况管理局12月20日说，土耳其东部凡省当地时间12月20日零时36分发生5.7级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2266,7 +2262,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2382,7 +2378,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2420,7 +2416,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社援引《以色列时报》12月15日报道，耶路撒冷市中心一栋高层建筑14日晚发生火灾，53名被困人员全部获救，其中28人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 

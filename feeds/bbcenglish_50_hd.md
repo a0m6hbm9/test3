@@ -30,11 +30,19 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 
 
 ---
-### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
+### Mahmood's immigration rules threaten future of science in UK, academics warn
 
-*2026-12-21 21:13*
+*2026-12-22 05:06*
 
-Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
+
+
+---
+### Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'
+
+*2026-12-22 01:42*
+
+Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
 
 
 ---
@@ -46,11 +54,19 @@ Greece's culture minister says the discovery is "one of the most beautiful" mosa
 
 
 ---
-### Cambridge chancellor asked to step back after misconduct allegations
+### SpaceX successfully catches booster after Starship rocket launch
 
-*2026-12-21 18:53*
+*2026-12-21 22:13*
 
-The University Council says furthers concerns have been raised regarding Lord Chris Smith.
+The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
+
+
+---
+### Hundreds of thousands lose power in US as winter storm threatens Christmas travel
+
+*2026-12-22 03:36*
+
+More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
 
 
 ---
@@ -62,14 +78,6 @@ Israel's military says it was targeting Hamas fighters in the strikes, one of wh
 
 
 ---
-### SpaceX successfully catches booster after Starship rocket launch
-
-*2026-12-21 22:13*
-
-The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
-
-
----
 ### Man City appeal hearing concludes with outcome expected in January
 
 *2026-12-21 21:09*
@@ -78,19 +86,11 @@ Manchester City's appeal hearing against an independent commission's verdict tha
 
 
 ---
-### Two rides shut down by inspectors day before Glasgow carnival accident
+### Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
-*2026-12-21 17:15*
+*2026-12-21 21:13*
 
-The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
-
-
----
-### Greenland's PM says plan made in case he was seized by US
-
-*2026-12-21 16:47*
-
-Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
+Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
 
 ---
@@ -198,6 +198,30 @@ Sugar and fat are in while fibre is out - dietitians and personal trainers expla
 
 
 ---
+### Greenland's PM says plan made in case he was seized by US
+
+*2026-12-21 16:47*
+
+Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
+
+
+---
+### Cambridge chancellor asked to step back after misconduct allegations
+
+*2026-12-21 18:53*
+
+The University Council says furthers concerns have been raised regarding Lord Chris Smith.
+
+
+---
+### Two rides shut down by inspectors day before Glasgow carnival accident
+
+*2026-12-21 17:15*
+
+The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
+
+
+---
 ### US passes bill to ban prediction market bets on death and war
 
 *2026-12-22 02:55*
@@ -219,30 +243,6 @@ A 999 call from the Andrew Mountbatten-Windsor's security captures the moment th
 *2026-12-22 03:30*
 
 With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.
-
-
----
-### Man sentenced to jail in Japan after killing hamsters for 'crush videos'
-
-*2026-12-22 02:57*
-
-The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.
-
-
----
-### Hormuz ship attacks reach new weekly record
-
-*2026-12-21 14:02*
-
-Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
-
-
----
-### PM vows to take action after anonymous briefings against the King
-
-*2026-12-21 12:58*
-
-Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
 
 
 ---

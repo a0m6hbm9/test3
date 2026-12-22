@@ -1038,7 +1038,7 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b2bb64c1-3064-42ad-fdac-08df5c4820b1_w250_r1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb2bb64c1-3064-42ad-fdac-08df5c4820b1_w250_r1.jpg&q=75"></div>
 
 2026年12月21日《VOA今日焦点》重点新闻内容包括： 特朗普要求延长对中国干预美国大选调查，更多细节披露 ；参院民主党领导舒默列举民主党2027年首要任务：智能体优先追求自身目标，OpenAI暂停实验模型 ；罗伯托·马丁内斯将出任美国男足国家队主教练 ；华盛顿冬季文化节汇聚世界各国文化 ；美国植物园节日展览致敬美国国家公园与历史遗迹。
 

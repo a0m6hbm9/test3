@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/v/1FJ817hByc/
+
+*2026-12-22 05:03｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1FJ817hByc/
+
+
+---
+### https://www.facebook.com/share/v/1D6bPJQdy3/
+
+*2026-12-22 04:48｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1D6bPJQdy3/
+
+
+---
 ### https://www.facebook.com/share/v/1E4fecix9d/
 
 *2026-12-22 04:20｜Cofacts 真的假的（社群查核資料）*
@@ -1025,101 +1041,3 @@ https://youtube.com/shorts/9oa8NItb2bA?si=dgZpvbLU1tcJRFge
 *2026-12-21 11:32｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/XuPW9QtQypI?si=iOIUn5b2QQrvI8nx
-
-
----
-### 查
-
-*2026-12-21 11:32｜Cofacts 真的假的（社群查核資料）*
-
-查
-
-公司
-
-生
-
-查
-
-+
-
-殺警嫌二審逃死
-
-凃家二姊響應按喇叭表不滿
-
-並以中華民國政府名義,接受該公約。
-
-為此備具批准書,由本總統署名,鈴蓋
-
-國里,以昭信守。
-
-中華民國總統馬英九
-
-日本
-
-兇嫌
-
-外交部部長 歐鴻鍊
-
-中華民國九十八年五月十四日於台北
-
-二審改判無期/ )鳴笛15秒
-
-台灣為何難以判死刑?
-
-就是因為國民黨當年執政時簽署
-
-國際人權公約=支持逐步廢死
-
-並加速推動立院三讀國內合法化
-
-推動廢死就是國民黨
-
-
----
-### 6:38
-
-*2026-12-21 10:40｜Cofacts 真的假的（社群查核資料）*
-
-anemariezederkof@mail.dk》
-
-3000
-
-元(30張)
-
-總計金額:NT$ 90,000
-
-狀態:等待付款
-
-本人購買者:請勿手動嘗試
-
-付款。
-
-系統將依綁定「信用卡/簽
-
-帳金融
-
-卡」自動扣款並寄出。
-
-非本人授權者:ID帳號密碼
-
-可能外
-
-洩・請立即聯絡 Apple 支
-
-援中心
-
-取消該筆自動扣款訂單。
-
-Apple 支援官方客服 Line:
-
-支援中心 Line ID:
-
-@312xojcj
-
-寄件人不在你的聯絡人列表中。
-
-回報垃圾訊息
-
-iMessage
-
-| 4G734

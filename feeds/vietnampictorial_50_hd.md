@@ -40,11 +40,11 @@
 
 陪同王沪宁访问越南的有：中国全国政协副主席兼秘书长王东峰，中共中央对外联络部部长刘海星，中共中央委员、外交部党委书记齐玉等。 王沪宁，1955年10月生于山东省莱州市，汉族，1984年4月加入中国共产党，是第十六届、十七届中央委员，第十七届中央书记处书记（2007—2012），第十八届中央政治局委员（2012年起）并兼任中央全面深化改革委员会办公室主任（2014—2022）。 2017—2022年，担任第十九届中央政治局常委、中央书记处书记。自2022年10月起，是第二十届中央政治局常委，自2023年3月起成为中国人民政治协商会议全国委员会主席。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F422-7-41-36.png&q=75"></div><p align="center"><em>政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/422-7-41-36.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -96,7 +96,7 @@
 
 仪式上，越共中央总书记、国家主席苏林向公安部调查警察机关办公厅颁授了胡志明勋章和“人民武装力量英雄”称号，表彰该单位在革命事业、维护政治安全和社会治安秩序、建设和保卫祖国方面作出的重大贡献和取得的突出成就。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F422-7-41-36.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/422-7-41-36.png?w=1200&ssl=1&quality=75"></div>
 
 政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变
 
@@ -106,7 +106,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -168,7 +168,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -402,7 +402,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -464,7 +464,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -708,9 +708,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F04%2F29%2F116a253929-11-8-5.jpg&q=75"></div><p align="center"><em>将遗产化为资产 引领经济发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/28/le-minh-128-19-35-5328-20-38-12.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理在2026年秋季经济论坛上呼吁合作共创价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F28%2Fle-minh-128-19-35-5328-20-38-12.jpg&q=75"></div><p align="center"><em>黎明兴总理在2026年秋季经济论坛上呼吁合作共创价值</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/28/vna-potal-hoi-nghi-cap-cao-hop-tac-campuchia-lao-myanmar-viet-nam-clmv-lan-thu-12-918466628-22-59-7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越通社为CLMV和ACMECS峰会成功举办作出贡献</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fvna-potal-hoi-nghi-cap-cao-hop-tac-campuchia-lao-myanmar-viet-nam-clmv-lan-thu-12-918466628-22-59-7.jpg&q=75"></div><p align="center"><em>越通社为CLMV和ACMECS峰会成功举办作出贡献</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fpotal-dai-hoi-dai-bieu-hoi-huu-nghi-viet-nam-lb-nga-tpho-chi-minh-nhiem-ky-2026-2031-918242928-22-41-12.png&q=75"></div><p align="center"><em>推动民间对外交往朝着务实、高效方向发展</em></p>
 
@@ -736,7 +736,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -780,7 +780,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F422-7-41-36.png&q=75"></div><p align="center"><em>政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -920,7 +920,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -982,7 +982,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -1030,7 +1030,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -1078,7 +1078,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -1134,7 +1134,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -1212,7 +1212,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -1284,7 +1284,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -1366,7 +1366,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -1446,7 +1446,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -1532,7 +1532,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
@@ -2612,7 +2612,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div><p align="center"><em>在华越南侨胞愿贡献智慧、汇聚资源助力国家发展</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>在华越南侨胞愿贡献智慧、汇聚资源助力国家发展</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75"></div><p align="center"><em>越中鲜果供应链对接论坛为双方企业创造洽谈平台</em></p>
 
@@ -2650,7 +2650,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=1200&ssl=1&quality=75"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
@@ -2706,7 +2706,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=1200&ssl=1&quality=75"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
@@ -2758,7 +2758,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=1200&ssl=1&quality=75"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
@@ -2804,7 +2804,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -2852,7 +2852,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 

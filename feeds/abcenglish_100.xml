@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T04:16:46+00:00</updated>
+  <updated>2026-12-22T05:04:43+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,72 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038</id>
+    <title>Driver metres away from flames in Riverland fire</title>
+    <updated>2026-12-22T05:04:43+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>Firefighters are battling an uncontrolled fire in South Australia's Riverland, with a man saying he was forced to drive through thick smoke.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038"/>
+    <summary>Firefighters are battling an uncontrolled fire in South Australia's Riverland, with a man saying he was forced to drive through thick smoke.</summary>
+    <category term="Bushfires"/>
+    <category term="Extreme Weather Events"/>
+    <category term="Heatwaves"/>
+    <category term="Emergency Services"/>
+    <published>2026-12-22T05:04:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/baked-and-no-baked-gifts-wrap/107480628</id>
+    <title>Need a last-minute gift? Try these baked and no-bake goodies</title>
+    <updated>2026-12-22T05:04:29+00:00</updated>
+    <author>
+      <name>Jo Joyce</name>
+    </author>
+    <content type="html"><![CDATA[<p>There's nothing quite like a homemade gift and these easy treats are sure to be winners.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/baked-and-no-baked-gifts-wrap/107480628"/>
+    <summary>There's nothing quite like a homemade gift and these easy treats are sure to be winners.</summary>
+    <category term="Recipes"/>
+    <published>2026-12-22T05:04:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530</id>
+    <title>Independent MP pushes bill to kill off Hobart stadium</title>
+    <updated>2026-12-22T04:36:50+00:00</updated>
+    <author>
+      <name>Lucy MacDonald</name>
+    </author>
+    <content type="html"><![CDATA[<p>Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530"/>
+    <summary>Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.</summary>
+    <category term="State and Territory Parliament"/>
+    <category term="Urban Development and Planning"/>
+    <category term="Political Parties"/>
+    <category term="Sport"/>
+    <published>2026-12-22T04:36:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092</id>
+    <title>Long wait for landslip relief pays off with $50m package announced</title>
+    <updated>2026-12-22T04:31:11+00:00</updated>
+    <author>
+      <name>Ben Clifford and Carly Cook</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092"/>
+    <summary>The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.</summary>
+    <category term="Landslides"/>
+    <category term="Disaster and Emergency Response"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-22T04:31:11+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514</id>
-    <title>14yo boy who left man bleeding, convulsing after rock attack avoids detention</title>
+    <title>14yo boy who left man convulsing in Hungry Jacks attack spared detention</title>
     <updated>2026-12-22T04:16:46+00:00</updated>
     <author>
       <name>Lucy Murray</name>
@@ -123,7 +187,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124</id>
-    <title>Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave immediately'</title>
+    <title>Bushfire flares again on Flinders Island as threatened residents told to evacuate</title>
     <updated>2026-12-22T03:10:52+00:00</updated>
     <content type="html"><![CDATA[<p>Residents in some areas of Flinders Island are told to evacuate because of a bushfire that authorities say "could put lives in danger and threaten homes".
 </p>]]></content>
@@ -135,15 +199,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310</id>
-    <title>Breaking: Communities urged to leave immediately as fires near Ballarat close in</title>
+    <title>Communities urged to leave immediately as fires near Ballarat close in</title>
     <updated>2026-12-22T03:00:37+00:00</updated>
     <author>
-      <name>Anna McGuinness</name>
+      <name>Anna McGuinness and Jean Bell</name>
     </author>
-    <content type="html"><![CDATA[<p>Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.
+    <content type="html"><![CDATA[<p>People near Dereel, 30 kilometres south of Ballarat, are being told to leave immediately as two fast-running grassfires burn out of control.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"/>
-    <summary>Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.</summary>
+    <summary>People near Dereel, 30 kilometres south of Ballarat, are being told to leave immediately as two fast-running grassfires burn out of control.</summary>
     <category term="Bushfires"/>
     <category term="Heatwaves"/>
     <category term="Public Emergencies"/>
@@ -203,10 +267,10 @@
     <id>https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094</id>
     <title>Queensland's stormy skies expected to clear for Christmas</title>
     <updated>2026-12-22T01:31:06+00:00</updated>
-    <content type="html"><![CDATA[<p>The south-east is expected to see "decent showers" and thunderstorms after heavier than forecast rainfall overnight.
+    <content type="html"><![CDATA[<p>More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094"/>
-    <summary>The south-east is expected to see "decent showers" and thunderstorms after heavier than forecast rainfall overnight.</summary>
+    <summary>More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.</summary>
     <category term="Weather"/>
     <published>2026-12-22T01:31:06+00:00</published>
   </entry>
@@ -326,63 +390,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-21T23:36:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792</id>
-    <title>More than 330 older Victorians stranded in hospital</title>
-    <updated>2026-12-21T22:57:57+00:00</updated>
-    <author>
-      <name>Jean Bell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792"/>
-    <summary>Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.</summary>
-    <category term="Aged Care"/>
-    <category term="Doctors and Medical Professionals"/>
-    <category term="Health Policy"/>
-    <category term="Older People"/>
-    <published>2026-12-21T22:57:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/top-end-christmas-day-humid-rain-bom-monsoon/107523954</id>
-    <title>BOM predicts wet Christmas for Darwin as 'monsoon-like conditions' begin</title>
-    <updated>2026-12-21T22:36:38+00:00</updated>
-    <author>
-      <name>Roxanne Fitzgerald</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas, with monsoon-like conditions set in. Meanwhile, Alice Springs is set to get sunshine and a slight cool reprieve.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/top-end-christmas-day-humid-rain-bom-monsoon/107523954"/>
-    <summary>The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas, with monsoon-like conditions set in. Meanwhile, Alice Springs is set to get sunshine and a slight cool reprieve.</summary>
-    <category term="Weather Forecasts"/>
-    <category term="Rain"/>
-    <category term="Weather"/>
-    <published>2026-12-21T22:36:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768</id>
-    <title>The sand pile central to ending China's rare earths monopoly</title>
-    <updated>2026-12-21T21:59:37+00:00</updated>
-    <author>
-      <name>Joanna Prendergast and Chris Lewis</name>
-    </author>
-    <content type="html"><![CDATA[<p>As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768"/>
-    <summary>As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.</summary>
-    <category term="Mining and Metals Industry"/>
-    <published>2026-12-21T21:59:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688</id>
-    <title>UN recommends Catherine Pollard as interim secretary-general</title>
-    <updated>2026-12-21T21:44:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"/>
-    <summary>The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-21T21:44:22+00:00</published>
   </entry>
 </feed>

@@ -184,7 +184,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 10:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T164216.378.png?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）针对国阵决定退出团结政府，砂盟妇女组主席拿督斯里花蒂玛阿都拉强调，政治稳定必须继续成为各方的共同优先事项。
 
@@ -389,29 +389,3 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 他指出，美里道路安全理事会、警方、陆路交通局及相关机构也必须继续加强合作，共同降低交通事故风险。
 
 这项活动由美里省道路安全理事会联同陆路交通局、警方及Shell合作举办。
-
-
----
-### 婆航经济舱佳节不涨价 千元票价仅限商务舱
-
-*2026-12-21 04:36｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
-
-（吉隆坡21日讯）婆罗洲航空证实，古晋—吉隆坡航线的经济舱机票价格维持在374令吉88仙，即使在佳节期间也没有涨价。
-
-婆航首席执行员梅格阿迪安指出，近日在网络上广泛流传的上千令吉机票价格，实际上仅适用于商务舱。
-
-梅格阿迪安指出，该航线的经济舱机票需求殷切，部分日期的座位已被乘客提前预订一空。
-
-他呼吁乘客提早规划行程及预订机票，尤其是在佳节期间，以免因机票售罄而影响出行安排。
-
-“该航线的经济舱机票价格（包含所有费用）维持固定收费，而商务舱票价相较于市场价格，也具备竞争力。”
-
-婆罗洲航空强调，商务舱机票采用动态定价机制，根据市场供需调整价格，符合航空业惯例。
-
-婆航也解释，目前官方网站及手机应用程式所显示的部分航班票价为商务舱价格，主要是因为有关航班的经济舱座位已经售罄，仅剩商务舱座位可供预订。
-
-不过，截至12月20日，部分日期的航班仍有经济舱座位可供预订：
-
-婆航呼吁民众通过官方网站或手机应用程式，查询最新机票价格及座位供应情况。

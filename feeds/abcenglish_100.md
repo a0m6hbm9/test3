@@ -1,4 +1,44 @@
-### 14yo boy who left man bleeding, convulsing after rock attack avoids detention
+### Driver metres away from flames in Riverland fire
+
+*2026-12-22 05:04｜Matthew Ward Agius*
+
+Firefighters are battling an uncontrolled fire in South Australia's Riverland, with a man saying he was forced to drive through thick smoke.
+
+標籤：Bushfires、Extreme Weather Events、Heatwaves、Emergency Services
+
+
+---
+### Need a last-minute gift? Try these baked and no-bake goodies
+
+*2026-12-22 05:04｜Jo Joyce*
+
+There's nothing quite like a homemade gift and these easy treats are sure to be winners.
+
+標籤：Recipes
+
+
+---
+### Independent MP pushes bill to kill off Hobart stadium
+
+*2026-12-22 04:36｜Lucy MacDonald*
+
+Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.
+
+標籤：State and Territory Parliament、Urban Development and Planning、Political Parties、Sport
+
+
+---
+### Long wait for landslip relief pays off with $50m package announced
+
+*2026-12-22 04:31｜Ben Clifford and Carly Cook*
+
+The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.
+
+標籤：Landslides、Disaster and Emergency Response、Regional Communities
+
+
+---
+### 14yo boy who left man convulsing in Hungry Jacks attack spared detention
 
 *2026-12-22 04:16｜Lucy Murray*
 
@@ -68,7 +108,7 @@ There is a dire need for more homes in Perth, but residents fighting to save a r
 
 
 ---
-### Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave immediately'
+### Bushfire flares again on Flinders Island as threatened residents told to evacuate
 
 *2026-12-22 03:10*
 
@@ -78,11 +118,11 @@ Residents in some areas of Flinders Island are told to evacuate because of a bus
 
 
 ---
-### Breaking: Communities urged to leave immediately as fires near Ballarat close in
+### Communities urged to leave immediately as fires near Ballarat close in
 
-*2026-12-22 03:00｜Anna McGuinness*
+*2026-12-22 03:00｜Anna McGuinness and Jean Bell*
 
-Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.
+People near Dereel, 30 kilometres south of Ballarat, are being told to leave immediately as two fast-running grassfires burn out of control.
 
 標籤：Bushfires、Heatwaves、Public Emergencies
 
@@ -122,7 +162,7 @@ At no point in my life have I been what society would consider thin. And in summ
 
 *2026-12-22 01:31*
 
-The south-east is expected to see "decent showers" and thunderstorms after heavier than forecast rainfall overnight.
+More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.
 
 標籤：Weather
 
@@ -205,43 +245,3 @@ A specialist intelligence-gathering helicopter and a medium firefighting chopper
 Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.
 
 標籤：Cricket、Sport
-
-
----
-### More than 330 older Victorians stranded in hospital
-
-*2026-12-21 22:57｜Jean Bell*
-
-Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.
-
-標籤：Aged Care、Doctors and Medical Professionals、Health Policy、Older People
-
-
----
-### BOM predicts wet Christmas for Darwin as 'monsoon-like conditions' begin
-
-*2026-12-21 22:36｜Roxanne Fitzgerald*
-
-The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas, with monsoon-like conditions set in. Meanwhile, Alice Springs is set to get sunshine and a slight cool reprieve.
-
-標籤：Weather Forecasts、Rain、Weather
-
-
----
-### The sand pile central to ending China's rare earths monopoly
-
-*2026-12-21 21:59｜Joanna Prendergast and Chris Lewis*
-
-As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.
-
-標籤：Mining and Metals Industry
-
-
----
-### UN recommends Catherine Pollard as interim secretary-general
-
-*2026-12-21 21:44*
-
-The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.
-
-標籤：World Politics

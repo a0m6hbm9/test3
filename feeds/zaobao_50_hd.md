@@ -1,3 +1,33 @@
+### 今年首11个月33起公交员工遭肢体攻击案 巴士车长占多数
+
+*2026-12-22 12:32｜王辉雯*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eeff251123e395538cd73bc1f78deab2a2fbd339300264a01065c8dd00b8d831?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局强调，绝不容忍任何针对公交职员的骚扰或侵犯行为。当局正与公交业者及新加坡警察部队紧密合作，调查所有通报案件，并依法严惩涉案者。 （档案照片）</em></p>
+
+今年1月至11月，当局共接获33起公共交通员工遭肢体攻击的通报，其中大多数涉及 巴士车长 。
+
+陆路交通管理局 在回复《联合早报》询问时透露，在这33起案件中，有28起涉及巴士车长，其余的五起则涉及地铁或轻轨等公交职员。
+
+数据显示，2025年，当局共接到35起针对巴士车长的肢体暴力通报，多过2024年的26起。
+
+最近刚发生巴士车长遭乘客殴打的事件。据媒体报道，新捷运一名女巴士车长提醒一名乘客上车时付车资，结果却遭对方挥拳殴打两次。新捷运证实，这名车长被殴打后眼部红肿、牙齿断裂，事后被送往医院接受治疗。
+
+陆交局也强调，当局绝不容忍任何针对公交职员的骚扰或侵犯行为。当局正与公交业者及新加坡警察部队紧密合作，调查所有通报案件，并依法严惩涉案者。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f0ff8d4558313d9ea30cc553640fa9714bdb7a292c67b08fc0037450e7d04cd7?w=1200&ssl=1&quality=75"></div><p align="center"><em>提醒男乘客付车资 女巴士车长遭挥拳打伤</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eeb06bed1aa936b766034ced569b18974ca5a6e67969a5dc61a710c9a87f2e84?w=1200&ssl=1&quality=75"></div><p align="center"><em>要求路边停车被拒后拳打车长 男子被判监11个月</em></p>
+
+与此同时，公交业者也会为受影响的员工提供必要援助，包括心理辅导、医疗支援及法律协助。
+
+发言人说：“我们与公交业者和警察部队紧密合作，调查接获通报的事件，并依法严惩违例者。”
+
+陆交局在回复中也呼吁所有乘客共同抵制任何侵犯公共交通职员的行为，并在目睹类似事件时及时举报。“确保安全且愉快的通勤环境，人人有责。”
+
+標籤：巴士车长、巴士、殴打、陆路交通管理局
+
+
+---
 ### “悟空”拖50公斤行李现身狮城 热带穿甲直呼像进“炼丹炉”
 
 *2026-12-22 12:08｜何家炜*
@@ -238,7 +268,7 @@
 
 *2026-12-21 21:26｜郭培贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b?w=1200&ssl=1&quality=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
 
 在本地提供跨境汇款和amaze卡服务的Instarem，将在明年1月31日停办个人业务。公司也证实， 本月初的服务中断源于一起网络安全事故 ，但称事件没有造成客户资金损失或个人资料外泄。
 
@@ -250,7 +280,7 @@ Instarem母公司Nium首席执行官纳努（Prajit Nanu）上星期五（12月1
 
 Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有近3万名用户收到款项，未完成的汇款也已启动退款。公司表明，余额会全额退还，不收取费用；如果需要额外资料，公司会发电邮联系有关用户。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4?w=1200&ssl=1&quality=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
 
 用户目前可把手机应用更新至最新版本，登录查看过去12个月的交易记录、余额和账单，但无法进行交易。用户账号若有未使用的积分，将在明年1月31日前兑换成现金退还，详情会通过电邮通知。
 
@@ -270,7 +300,7 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 *2026-12-21 21:20｜李嘉敏*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511?w=1200&ssl=1&quality=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
 
 “我迷路了” “我坐过站了” “我需要座位”，这些看似简单的话语，对有沟通障碍的人而言，未必能轻易说出口。 易塔通 新推出的“沟通板”试行计划，让这些乘客只须指向板上的图像，就能向巴士车长和转换站职员传达需求。
 
@@ -282,9 +312,9 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 易塔通总裁卓文生受访时说，过去遇到有沟通障碍的乘客，职员有时会借助纸笔沟通，但在行驶的巴士上要这么做并不容易，而且对那些有读写困难的乘客也起不了作用。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6?w=1200&ssl=1&quality=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6&q=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa&q=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
 
 他说：“沟通板能让我们不必再靠猜测来理解乘客的需求，从而更好地为他们提供帮助。”
 
@@ -308,25 +338,37 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 
 ---
-### 新加坡卷入美国晶片管制风波 四个问题剖析我国处境
+### 安倍晋三纪念半身铜像在台南低调揭幕
 
-*2026-12-21 20:38｜林慧彦*
+*2026-12-22 13:02｜联合早报*
 
-新加坡卷入美国晶片管制风波 四个问题剖析我国处境 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05a78dd63e3fbfd7b40191ef79a4fd22ed4415b04d57b9d9756ff57996e03da6?w=1200&ssl=1&quality=75"></div><p align="center"><em>台南市山上区广济宫为感谢已故日本前首相安倍晋三生前对台湾的支持，设立一座安倍半身铜像，并于星期天（12月20日）低调举行揭幕仪式。 （陈亭妃脸书）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363?w=1200&ssl=1&quality=75"></div>
+已故日本前首相安倍晋三的纪念铜像在台湾台南市一座宫庙低调揭幕，民进党籍台南市长黄伟哲和候任市长陈亭妃等人出席仪式。
 
-新加坡卷入美国晶片管制风波 四个问题剖析我国处境
+综合台湾《联合报》《自由时报》报道，台南市山上区广济宫为感谢安倍晋三生前对台湾的支持，以公共艺术形式设置一座安倍纪念铜像，并于星期天（12月20日）举行揭幕仪式。
 
-12月21日，美国CBS《60分钟》播出专题节目，其中有前白宫官员认为，新加坡对晶片走私睁一只眼闭一只眼，国务资政尚穆根在节目中否认。当天，尚穆根与数码发展及新闻部长杨莉明接受CNA访问的内容也公开，进一步说明新加坡的立场。
+据与会人士透露，揭幕仪式由山上广济宫主办，日本台湾交流协会高雄事务所、安倍家乡日本山口县的代表，以及多名日本媒体记者也到场，但主办方事前并未对外发布采访通知。
 
-随着美国收紧先进晶片出口管制，并将新加坡列为转运风险较高的国家之一，新加坡未来获取美国高端晶片的渠道也可能受到影响。与此同时，美国媒体和国会议员持续追查晶片流向问题，也让新加坡面临商业与政治上的双重压力。
+除黄伟哲和陈亭妃外，台南市副市长姜淋煌、民进党籍立委郭国文等人也出席仪式。
 
-新加坡为什么会卷入这场风波？查得不严，会被质疑包庇；查得严，又可能被看成替美国执法。在中美科技脱钩的大环境下，新加坡“不选边站”的空间还剩多少？《联合早报》副总编辑韩咏红从四个问题切入，剖析新加坡的处境。
+根据以中日双语撰写的铜像设置缘起说明，安倍长期关怀台湾，珍视台日友情。冠病疫情期间，日本向台湾伸出援手，这段情谊深深感动当地民众，广济宫因此设立铜像，希望以艺术形式表达感谢。
 
-易塔通太和观试行“沟通板” 助有沟通障碍者独立出行
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a43970191d5fe99413e132fde694c66dae2c7e2b602fa61e7ad708e48c8cfa26?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：赖清德“习特会”前跪拜八田与一</em></p>
 
-標籤：新加坡、美国、中国、晶片、英伟达、美国议员、尚穆根、数据中心
+陈亭妃当天在脸书发文说，安倍是台湾重要的朋友，生前多次在国际场合为台湾发声，疫情期间更积极协助日本政府向台湾提供疫苗。
+
+她说：“这份在台湾需要帮助时伸出援手的情谊，我们始终铭记在心。”
+
+陈亭妃也说，台南与日本有着深厚的历史渊源，目前台南已与日本22个城市缔结友谊市关系，数量居全台各县市之冠。她未来将持续深化台南与日本在文化、旅游、教育及产业等领域的合作。
+
+安倍晋三生前积极推动台日关系，卸任首相后于2021年12月提出“台湾有事就是日本有事”的说法，引起北京强烈反弹。中国外交部当时紧急约见日本驻华大使，提出严正交涉。
+
+安倍于2022年7月在日本奈良市助选时遇刺身亡。
+
+这并非台湾首次为安倍设立纪念铜像。高雄市凤山区的红毛港保安堂也在2022年9月为安倍纪念铜像举行揭幕仪式。
+
+標籤：安倍晋三、台南、台湾、台日关系
 
 
 ---
@@ -496,7 +538,7 @@ Dataforce汽车行业分析师利青格（Julian Litzinger）说：“12月和1�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1ba0c7b1a271f30318c9f95b5d19c98668a3fa1ea4bcc29e6038947e23e9755?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：英伟达疑借合规变通 向涉华算力客户供货</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89&q=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89?w=1200&ssl=1&quality=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
 
 天阳科技明知上述信息未达到交易所法定披露标准，仍通过微信公众号发布消息，直至10月13日才发布《关于签订日常经营合同的公告》，补充具体情况。
 
@@ -588,7 +630,7 @@ DeepSeek也从11月27日起陆续在网页版和手机应用推出价格显示�
 
 *2026-12-22 09:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf693fad66ebeb85f0caee30b82023ce9d08e087efc4bcb701c1068e5fc440c5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海军辽宁舰编队星期一（12月21日）完成远海实战化训练，顺利返回山东青岛母港。图为在远海实战化训练中，海军辽宁舰编队舰载战斗机在甲板列阵。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf693fad66ebeb85f0caee30b82023ce9d08e087efc4bcb701c1068e5fc440c5?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海军辽宁舰编队星期一（12月21日）完成远海实战化训练，顺利返回山东青岛母港。图为在远海实战化训练中，海军辽宁舰编队舰载战斗机在甲板列阵。 （新华社）</em></p>
 
 中国海军辽宁舰编队星期一（12月21日）完成历时两个多月的远海实战化训练，返回青岛母港。日本军方派出军机和军舰跟监返航驶经宫古岛海域的辽宁舰编队。
 
@@ -600,9 +642,9 @@ DeepSeek也从11月27日起陆续在网页版和手机应用推出价格显示�
 
 日本海上自卫队的护卫舰和巡逻机实施了监视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc50e8e7816a3a4e04f9547a1957ba39a13bd140096ac9d66690d07c3c610d8b2&q=75"></div><p align="center"><em>日本防卫省：辽宁舰经宫古岛近海驶向东海</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c50e8e7816a3a4e04f9547a1957ba39a13bd140096ac9d66690d07c3c610d8b2?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本防卫省：辽宁舰经宫古岛近海驶向东海</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc93dcfa0bf7a38787922ff10175d1cfc9593581e91c862bb511b69717746d87d&q=75"></div><p align="center"><em>【视频】辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c93dcfa0bf7a38787922ff10175d1cfc9593581e91c862bb511b69717746d87d?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</em></p>
 
 据人民日报客户端报道，中国首艘航母辽宁舰编队在两个多月里，全程不靠港连轴转，先后在南中国海、苏禄海、苏拉威西海、西太平洋等海域开展训练，完成30项既定演练科目，创造长周期海上部署纪录。
 
@@ -614,49 +656,33 @@ DeepSeek也从11月27日起陆续在网页版和手机应用推出价格显示�
 
 
 ---
-### 中国黑客被指劫持美媒爆料专线 冒充记者套取机密文件
+### 英国探讨如何对AI征税 担忧机器取代人工冲击税收
 
-*2026-12-22 09:14｜联合早报*
+*2026-12-22 12:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d1aaeb9ae8183d857148854c316d3ec76960dbf4e8b809cb26e8efd9af9f9d2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>调查新闻机构Hewa Network发布报告称，疑似与中国政府有关联的黑客暗中接管美国媒体《截击》的保密爆料专线，冒充记者试图获取美国政府的敏感文件。图为网络黑客示意图。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c55935a04880eaeb835e17dacc340694810a30b545f24b9135ce2dd8ffce6717?w=1200&ssl=1&quality=75"></div><p align="center"><em>诺贝尔经济学奖得主约翰逊认为，在人工智能推动的经济变革中，各国政府最终需要重新平衡对劳动所得和资本所得的征税方式。 （路透社）</em></p>
 
-中国黑客被指暗中接管美国调查新闻媒体《截击》（The Intercept）的保密爆料专线，并冒充记者，试图获取美国政府的敏感文件。
+英国要求对人工智能征税的呼声日益高涨，担心这项技术可能给公共财政造成巨大缺口。
 
-据彭博社报道，调查新闻机构Hewa Network星期一（12月21日）发布报告称，多项数字取证结果指向中国，包括涉事设备的系统语言设为中文、时区设为中国时区，以及涉事人员使用中国的云端基础设施。
+彭博社报道，经济学家和政界人士警告称，如果人工智能（AI）导致收入从劳动者转向拥有和使用这项技术的企业，经济活动中可能有更大一部分将适用针对企业利润的较低税率。
 
-Hewa认为，这很可能是一起有针对性的情报搜集行动，而非旨在勒索钱财。
+智库IPPR星期二（12月22日）说，由于AI技术可能造成大量就业岗位流失，加上相关利润流向在海外纳税的企业，到2036-37财年这项技术可能导致英国公共财政出现高达1100亿英镑（约1827亿新元）的缺口。
 
-Hewa还说：“这次行动所采用的手法、涉及范围及目标的选择，强烈显示行动由与中国政府有关联的人员实施。”
+诺贝尔经济学奖得主约翰逊（Simon Johnson）认为，在人工智能推动的经济变革中，各国政府最终需要重新平衡对劳动所得和资本所得的征税方式。约翰逊担任英国新成立的人工智能经济研究所主席，监测AI对经济的影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff18cbdc17452fc4b626e5bd957c15a3381c4ddbe5ca50ddd0cec3dac9efc6a24&q=75"></div><p align="center"><em>美传中国黑客用AI攻入情报与执法机构系统</em></p>
+他说：“我们对劳动征税，却不对算力征税，因此企业在考虑要创造多少就业岗位时会将这一点纳入考量。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00d7cb9c13cf9557a99e902d69a9869abdd0d7ac3152994b9cede4614049dd27&q=75"></div><p align="center"><em>中国主要AI企业削弱新模型网络攻击能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c37ab6c1673e9ab16c47bc2379914efd8265abc957770b0954a1683b5afd609d?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌</em></p>
 
-Hewa是一家新成立的调查新闻机构，由曾在英国《卫报》、半岛电视台和人权观察组织调查团队任职的记者和技术人员创办。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e62b254e0e3ccf31ed1b3accc4adc3a90c50152516a7d945d5b45f9e0fa34d6d?w=1200&ssl=1&quality=75"></div><p align="center"><em>人工智能引发加密货币安全担忧 比特币跌至两年多来新低</em></p>
 
-据Hewa调查，《截击》通过加密即时通信平台Signal运营爆料专线，相关用户名可能因长期闲置而被停用。黑客今年2月前后重新注册这一用户名，得以冒充《截击》记者，与试图向该媒体爆料的人士交流。
+英国财政部也意识到这一问题，但迄今很少公开谈及相关计划。针对一项要求披露该领域工作情况的信息自由申请，英国财政部回应称，由于掌握的相关信息过多，无法作出具体答复。英国财政部尚未回复第二项申请，下个月是答复的最后期限。
 
-《截击》今年6月发现这一用户名已被第三方接管，随后将其从官网列有记者联系方式的页面上移除。
+英国税收结构凸显了这一挑战。英国税务海关总署（HMRC）在2025-26财年征收约9400亿英镑税款，其中所得税和国民保险缴款占比超过一半，而企业税收仅占11%。
 
-Hewa调查团队今年夏季获悉此事后，假扮美国情报机构的吹哨人，通过上述账号与对方取得联系，声称愿意泄露情报文件。在长达数周的交流中，调查团队发现，对方的活动时间与中国正常办公时间吻合。
+这一问题并非英国独有。国际货币基金组织的数据显示，发达经济体对劳动所得征收的平均税率约为30%，而对资本征收的税率约为20%。
 
-调查团队随后向对方发送一些伪造文件，并提议在英国伦敦一处公共场所，以双方不直接碰面的方式，交接一个据称存有机密资料的加密硬盘。
-
-调查人员事先在硬盘上暗装全球定位系统（GPS）追踪器，并在交接地点架设隐藏式摄像机。一名男子随后从伦敦海德公园的灌木丛中取走硬盘，辗转约三个小时后抵达伦敦东部一处住宅。Hewa怀疑，这处住宅是一个秘密行动据点。
-
-调查团队随后在自行搭建的网站上发布一篇虚构的新闻报道，附上取走硬盘男子的照片，并佯装担忧，将报道链接发送给对方。
-
-调查团队借此收集访问该网页的设备信息，发现其中一款智能手机几乎只在中国大陆销售。
-
-调查人员收集的部分互联网协议（IP）地址，也与一些云端服务有关。研究人员称，与中国政府有关联的黑客组织过去也曾使用这些服务，包括被多家网络威胁情报公司指为中国国家安全部承包商的RedHotel。
-
-《截击》是一家专注于国家安全、监控和政治课题的美国非营利新闻媒体，在美国国家安全局前雇员斯诺登泄密事件后，于2014年创立。
-
-《截击》首席运营官马卡拉（Miroslav Macala）说，调查结果反映出调查新闻机构面临的复杂威胁，并称公司已采取新的防护措施，防范此类攻击。
-
-这并非与中国政府有关联的黑客首次被指将新闻工作者列为攻击目标。加拿大多伦多大学公民实验室今年4月公布与国际调查记者同盟合作开展的调查结果，指两个与中国政府有关联的团伙针对记者和民间组织展开网络攻击，并冒充相关人士。
-
-標籤：黑客、黑客组织、中国、美国、媒体、记者
+標籤：英国、人工智能、税收
 
 
 ---
@@ -910,7 +936,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 他说：“在我的整个政治生涯中，我从未收受任何贿赂。”他也要求鲁比奥及其他美国官员公开说明他涉嫌哪些不当行为。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=1200&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cb48357ae7646d0aae3464758fa470c41dd83e35fdd805b04cc54fcc3be368e?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴领导人回应特朗普威胁 若遭袭击将奉上“人间地狱”</em></p>
 
@@ -946,7 +972,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 他警告，澳洲民众接到电话时，与他们交谈的可能是犯罪团伙用来发动新一轮网络攻击的AI机器人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499&q=75"></div><p align="center"><em>澳洲内政部遭网攻 零售与政务系统连环承压</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲内政部遭网攻 零售与政务系统连环承压</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
@@ -980,37 +1006,45 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 
 ---
-### 特朗普宣布对进口无烟煤征收100%关税
+### 华联企业子公司2740万元收购深圳医院 周二股价涨逾1%
 
-*2026-12-22 09:03｜联合早报*
+*2026-12-22 12:41｜萧梓卉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc86ee7a50a70b2335dcad1ada0849a870bdecca71669ad516b1aec052173a976%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤的数量及相关情况已威胁美国国家安全。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2f0bb3fdf4f5d7e56c4ecc61f667719dc3262e8a073c76d849ce321fe772616?w=1200&ssl=1&quality=75"></div><p align="center"><em>目前，华联企业已通过两家子公司持有深圳太子湾医院两家合资企业的50%股权。 （档案照片）</em></p>
 
-美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%关税，但与美国达成贸易协议的部分发达经济体可享有较低税率。
+华联企业 （OUE Limited）间接子公司OUEH (Prince Bay Development)（简称OUEH PBD）参与公开招标，收购深圳太子湾医院背后两家合资企业各持有的50%股权。
 
-综合法新社和新华社报道，特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤（Anthracite coal）的数量及相关情况已威胁美国国家安全。
+消息公布后，华联企业股价星期二（12月22日）早盘走高，涨幅超过1%。
 
-公告指出：“美国拥有丰富的优质无烟煤资源，但以不公平低价进口的外国无烟煤，过去几年显著增加，并持续侵占美国市场。”
+华联企业通过华联医疗（OUE Healthcare Limited）持有OUEH PBD。集团星期二开市前透露，这项收购总价约为1亿4140万元人民币（约2740万新元）。子公司已支付1410万元人民币的保证金，余款须在签署交易协议后的五个工作日内一次付清。
 
-新关税将于明年1月11日生效。英国的关税税率上限为10%，欧盟成员国、日本、韩国、台湾、瑞士及列支敦士登的税率上限则为15%。
+招标涉及各持有深圳太子湾医院50%股权的两家企业。负责医院营运的招商力宝医院管理（深圳）50%股权由深圳市招商创业有限公司出售；拥有医院土地和建筑物的乐活置业国际有限公司50%股权则由Golden Pinnacle出售。
 
-美国本身也是无烟煤出口国。美国商务部今年6月依据1962年《贸易扩展法》第232条启动国家安全调查，认定进口无烟煤威胁美国关键产业所需的国内生产能力，尤其是钢铁制造业。
+除了股权，OUEH PBD也会收购两家公司的股东贷款，分别为5090万元人民币和1500万元人民币。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a32fbd813f1566a2245865d8b41510e6669a64c64c5a82d9c7dc085fcce1f13&q=75"></div><p align="center"><em>美法院下令60天内更新系统 向小进口商退还非法征收关税</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e75ea37e05a1b781255d5b3211d0935373f96ce66122e98e3a0c775542ecaff?w=1200&ssl=1&quality=75"></div><p align="center"><em>华联企业以5340万元收购康威医疗27.4%股权</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2092ff3e197532654a1eb8ce78b2d0e572940e3c5e3ffa0239572c8513a0661c&q=75"></div><p align="center"><em>美印修订互惠贸易协定 印尼关税或降至18％</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b734dfcef5826fb793e48c2b5356b034e05acac615dd87b633dc3dc3de29ce52?w=1200&ssl=1&quality=75"></div><p align="center"><em>拟每股5分售出并私有化 华联医疗股价大涨23%</em></p>
 
-商务部也指控向美国出口无烟煤的国家存在不公平的贸易和劳工行为。
+由于两个卖方都是国有企业，隶属招商局蛇口工业区控股股份有限公司。有关股权转让必须通过公开招标程序进行。
 
-美国商务部援引的贸易数据显示，秘鲁去年占美国无烟煤进口量超过62%。世界银行数据显示，美国去年进口价值约4260万美元（约5541万新元）的无烟煤，主要来自秘鲁，其他来源包括英国、中国及加拿大。
+目前，华联企业已通过力宝医疗（Lippo Healthcare）持有力宝医院管理的另外50%股权，同时通过OUEH PBD持有乐活置业另外50%股权。
 
-白宫说，新关税措施有助于确保美国无烟煤生产具备商业可行性，这对于满足美国经济及国家安全需求至关重要。
+若收购顺利完成，华联企业在两家合资企业的持股比例将从50%增至100%。
 
-特朗普已指示美国商务部长及贸易代表与外国贸易伙伴展开或继续谈判，以解决进口量问题，并可能根据谈判结果调整关税。
+截至今年6月底上半年的未经审计业绩，在计入所得税及非控股权益前，收购相关股权录得约2920万元人民币亏损，相当于集团同期6440万元税前亏损的8.8%。
 
-无烟煤又称硬煤，碳含量高，能量密度居各类煤炭之首，也是钢铁制造业的重要原料。
+根据2025财年的形式上（pro forma）业绩计算，假设交易在2025年1月1日完成，集团净亏损将从2亿2090万元扩大至2亿4700万元。截至2025年底的每股净有形资产预计不会受到重大影响。
 
-標籤：美国、煤炭、关税
+集团董事会指出，全面收购两家合资企业的股权，有助消除现有合资架构下的决策僵局，让集团能更有效率地作出决策，让战略、营运和资本配置与集团整体方向保持一致。
+
+此外，深圳太子湾医院位于蛇口，预计能在大湾区医疗旅游业增长中获益。
+
+董事会认为，这项交易符合集团在亚太地区医疗保健领域的发展策略，并看好人口老龄化及居民可支配收入增加推动医疗保健支出上升所带来的发展机遇。
+
+截至中午12时休市，华联企业股价报0.89元，上涨1.14%。
+
+標籤：华联企业、收购、深圳、医院
 
 
 ---
@@ -1128,7 +1162,7 @@ IREIT全球子公司败诉 须赔偿前德国租户1170万元
 
 美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=1200&ssl=1&quality=75"></div>
 
 天然煤矿脱售印尼基础设施业务6.7%股权
 
@@ -1142,7 +1176,7 @@ IREIT全球子公司败诉 须赔偿前德国租户1170万元
 
 *2026-12-22 09:04｜萧梓卉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41f4f5f0a0053d94632c3d24a15aa82d5fe25d596d84b0350f53fd9a45e2d60a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>天然煤矿早前宣布，将旗下位于印度尼西亚南苏门答腊的综合运输道路及码头基础设施出租给第三方使用。 （天然煤矿提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41f4f5f0a0053d94632c3d24a15aa82d5fe25d596d84b0350f53fd9a45e2d60a?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然煤矿早前宣布，将旗下位于印度尼西亚南苏门答腊的综合运输道路及码头基础设施出租给第三方使用。 （天然煤矿提供）</em></p>
 
 天然煤矿集团（Geo Energy）子公司与瑞士私人大宗商品投资公司Resource Invest AG（简称ResInvest）签署协议，后者以1亿零50万美元（约1亿3074万新元）收购集团旗下印尼PT Marga Bara Jaya（简称MBJ）6.7%的股权。
 
@@ -1154,9 +1188,9 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 在满负荷运营状态下，MBJ预计每年可带来约5亿美元的额外收入，并为集团贡献超过2亿5000万美元的年度息税折摊前盈利（EBITDA）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77652bd083b26426951f0ef89c8c98f4601ffddf011f029f7ba6c60ad258242e&q=75"></div><p align="center"><em>天然煤矿等三股月底纳入iEdge Singapore Next 50</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/77652bd083b26426951f0ef89c8c98f4601ffddf011f029f7ba6c60ad258242e?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然煤矿等三股月底纳入iEdge Singapore Next 50</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F401a39ae554560e3f07c6980e82ba0ba682135e55a3365931984bfdd3f0a1096&q=75"></div><p align="center"><em>天然煤矿集团签第三方基建使用协议 预计可创收约4亿2700万元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/401a39ae554560e3f07c6980e82ba0ba682135e55a3365931984bfdd3f0a1096?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然煤矿集团签第三方基建使用协议 预计可创收约4亿2700万元</em></p>
 
 天然煤矿指出，ResInvest收购将加快公司转型为多元化、垂直整合的能源与基础设施集团，进一步拓展稳定的经常性收入来源及长期增长潜力。
 
@@ -1170,7 +1204,7 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 *2026-12-22 08:47｜萧梓卉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4afe848bb03bd4c705566dbd5cf70f53fc3f55519e2c1b46908fea5ba16320a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4afe848bb03bd4c705566dbd5cf70f53fc3f55519e2c1b46908fea5ba16320a?w=1200&ssl=1&quality=75"></div>
 
 圣诞佳节临近，市场交投静淡，美国大型科技股上涨带动三大股指在星期一（12月21日）集体走高。
 
@@ -1242,9 +1276,9 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 新加坡政府投资公司和国际金融公司（IFC）分别持有班丹金融服务16.7%和13.6%的股权，两者投资这家公司已有超过10年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6&q=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff6dda6ce23c39cae7988cccbc1b199079980335137a330eba9ff50b240c4bf7&q=75"></div><p align="center"><em>英国拟实施新税制 GIC等主权财富基金重审房地产投资</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff6dda6ce23c39cae7988cccbc1b199079980335137a330eba9ff50b240c4bf7?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国拟实施新税制 GIC等主权财富基金重审房地产投资</em></p>
 
 班丹金融服务是印度储备银行注册的核心投资公司（Core Investment Company，简称CIC），也是班丹集团的发起人及投资控股实体，旗下包括班丹金融控股和班丹银行。
 
@@ -1278,7 +1312,7 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 BMI答复《联合早报》询问时指出，新管制对新加坡零售型托管（retail colocation）数据中心的影响有限，因为这个市场的客户通常自行采购伺服机，且它们的高性能图形处理器（GPU）采购规模较小，主要用于本土需求用途。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0?w=1200&ssl=1&quality=75"></div><p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0&q=75"></div><p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa6eb3d908947de91fd84846eeec9c2646c49896d0f7a746f4623286affbc501&q=75"></div><p align="center"><em>杨莉明：新加坡尽力获取先进晶片 也致力于AI能力建设</em></p>
 
@@ -1358,35 +1392,33 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 
 ---
-### 一合环保控股执行主席以每股1.5分提出强制收购献议 拟保留上市地位
+### 安华召开公正党与希盟会议 料商讨政局对策
 
-*2026-12-21 21:45｜李娅宁*
+*2026-12-22 12:55｜联合早报*
 
-一合环保控股（Enviro-Hub Holdings）执行主席兼控股股东黄德华斥资约372万元增持公司股权，使他与一致行动方的合计持股比率从29.16%增至45.24%，触发强制收购献议。他将以每股1.5分的现金价格收购其余股票，并有意保留公司的上市地位。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/772fa3b4cc295a9ab33cbe2a480be3efcda8b9a5923acb6cda4484d0c9e46981?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华星期二（12月22日）上午到国家王宫见证新内阁成员宣誓就职仪式后，中午返回布城首相官邸召开公正党及希盟会议。 （法新社）</em></p>
 
-根据财务顾问ZICO Capital星期一（12月21日）代表献议人黄德华发布的文告，黄德华于上星期五（18日）通过协议交易向两名股东收购约1亿2505万股股票，并与另外九名股东签订买卖协议，收购约1亿2273万股股票。
+马来西亚首相安华接连召开人民公正党特别政治局会议及希盟领袖会议，预计将针对最新政局及内阁改组动向商讨对策。
 
-上述收购的股票合计约2亿4777万股，占公司已发行股票总数的16.08%，每股收购价为1.5分。
+《星洲日报》报道，公正党总秘书傅芝雅发出的通知指出，会议定于星期二（12月22日）中午12时至下午1时，在布城首相官邸举行。
 
-收购之后，由于黄德华与一致行动方的合计持股比率超过30%，根据《新加坡收购与合并守则》，他须对其余股票提出强制收购献议。若其余股东全数接受献议，收购金额将达约1266万元。
+另有消息指出，会议结束后，希盟兼公正党主席安华将在下午1时主持希盟领袖会议，与各盟党高层协调立场，并就接下来的政治布局与内阁稳定展开磋商。
 
-每股1.5分的献议价，比公司股票上星期四（17日）的最后成交价1.4分高出7.14%，较过去一个月的成交量加权平均股价高出15.38%，与过去三个月和六个月的平均股价持平，但比过去12个月的平均股价低11.76%。
+这两场闭门会议在马国政坛剧变隔日接连召开，备受外界关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
+国阵兼巫统主席阿末扎希星期一（21日）宣布对安华失去信心，撤回对团结政府的支持，且国阵全体正副部长同意辞职。首相安华同日下午随即宣布获国家元首御准改组内阁，并保留包括国阵在内的现有内阁阵容。
 
-这项收购献议的生效条件是，截至献议截止时，黄德华与一致行动方的合计持股须超过公司总投票权的50%。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f12946ad7425b9fa104408f49367d0a86ceb260b1a8e5121d5db25503ae1689d?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华改组内阁稳住政权 阿末扎希陷孤立 巫统进退两难</em></p>
 
-黄德华表示，目前有意保留一合环保控股的上市地位。他也无意对公司现有业务作出重大调整、重新调配固定资产，或在正常业务运营之外裁减员工。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d73fbbe3ddc31dd6cbe00cc67d7e2846676761d72c47dd03d4a99bf91cc9b6d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数</em></p>
 
-一合环保控股董事会同日发布文告回应说，公司将委任独立财务顾问，就收购献议向独立董事提供意见。
+不过，阿末扎希当晚主持巫统最高理事会会议后重申，党已一致议决拒绝接受任何内阁职位。
 
-正式献议文件将在公告发布后的14天至21天内发出。公司将在正式献议文件发出后的14天内向股东发出信函，说明独立财务顾问的意见及独立董事的建议。
+受委出任副首相的巫统副主席莫哈末卡立星期二上午缺席在国家王宫举行的宣誓就职仪式，为安华的内阁布局增添变数。
 
-一合环保控股在新交所主板挂牌，主要从事电子废弃物回收、金属提炼及废塑料回收等业务。
+截至中午12时，所有13名国阵正副部长当中，获官方证实或本人公开辞呈的仅有两人。他们分别是辞去副首相及乡村及区域发展部长职务的阿末扎希，以及星期一晚出席巫统最高理事会后，在社交媒体公开辞职信的工程部副部长阿末马斯兰。
 
-一合环保控股星期一闭市报0.017元，无起落。
-
-標籤：股市、股票
+標籤：马国政局、安华、希望联盟、人民公正党
 
 
 ---
@@ -1413,6 +1445,8 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e17b8bd38f09ee02e7301d2b6fb5c6843b134c76df992570a87ad9590c0e1ee?w=1200&ssl=1&quality=75"></div>
 
 莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数
+
+安华召开公正党与希盟会议 料商讨政局对策
 
 標籤：越南、原油、石油、能源安全
 
@@ -1464,7 +1498,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
 受访学者指出，若巫统坚持退出政府、放弃执政资源，党的日常运作及政治影响力将面临挑战。
 
@@ -1502,7 +1536,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
 阿末扎希也说，巫统无意“戳穿屋顶”来更换首相，因安华在民调中拥有56%的受欢迎度。戳穿屋顶（tebuk atap）是马国政坛惯用语，意指不经过选举而以其他有争议的方式推翻政府。
 
@@ -1520,7 +1554,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 22:28｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18a93e18404ea8f5a3f11ffef2b276263d3040b3d317f979a7516adfc9a42050%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巴生一家肉类批发公司凌晨遭洗劫，大批红酒不翼而飞，现场一片凌乱。 （星洲日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18a93e18404ea8f5a3f11ffef2b276263d3040b3d317f979a7516adfc9a42050?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚巴生一家肉类批发公司凌晨遭洗劫，大批红酒不翼而飞，现场一片凌乱。 （星洲日报）</em></p>
 
 马来西亚 巴生一家肉类批发公司遭洗劫，总值逾200万令吉（约62万新元）的名酒收藏一夜间被一扫而空，老板悬赏10万令吉现金抓拿窃贼。
 
@@ -1532,9 +1566,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 事主当天下午1时30分抵达公司时，才惊觉店面的自动闸门及大门已经打开，店内闭路电视系统也疑遭人切断。他进入店内检查后，赫然发现多件财物及珍贵名酒遭窃，现场更是一片凌乱，留下遭人翻箱倒柜的痕迹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82413a890cb5e1ab3a703b233df7887b1f5e3a287c563a6ac2b1866611ba46ef&q=75"></div><p align="center"><em>森州芙蓉金店劫案 两分钟抢442万新元金饰</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82413a890cb5e1ab3a703b233df7887b1f5e3a287c563a6ac2b1866611ba46ef?w=1200&ssl=1&quality=75"></div><p align="center"><em>森州芙蓉金店劫案 两分钟抢442万新元金饰</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c96ef8ba787f78e8101957633d29825f2df70b4a5c8aa293acbd27ecce7933a&q=75"></div><p align="center"><em>马国骨灰瓮连环盗窃案 继万富山庄后汝来孝恩园也失窃</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c96ef8ba787f78e8101957633d29825f2df70b4a5c8aa293acbd27ecce7933a?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国骨灰瓮连环盗窃案 继万富山庄后汝来孝恩园也失窃</em></p>
 
 事主接受《星洲日报》访问时说，这次遭窃的名酒全是个人珍藏，多年来悉心收藏的酒品如今被人偷走，令他感到十分痛心。
 
@@ -1546,7 +1580,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 22:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff896c40f6184e53cb5b6ee61213c102d24d00b25c95319f50e898b8e41a2e61b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>越南胡志明市一家纺织厂的工人在缝制衣服。越南预计今年全年出口将激增31.3%，远超政府原来的目标。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f896c40f6184e53cb5b6ee61213c102d24d00b25c95319f50e898b8e41a2e61b?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南胡志明市一家纺织厂的工人在缝制衣服。越南预计今年全年出口将激增31.3%，远超政府原来的目标。 （档案照片）</em></p>
 
 （河内综合电）受强劲外贸与生产带动， 越南 2026年全年出口预计激增31.3%，达6230亿至6250亿美元（约8112亿至8138亿新元），远超政府原定15%至16%的增长目标。
 
@@ -1558,9 +1592,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 据《越南新闻报》报道，市场普遍预期这项协议将缓解商业不确定性，并重启2026年因观望情绪而放缓的美国及外商投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5d26fe3e0e9c83cb72cbf27c0dd3c5621c08390136a655b7c57790c36ae9638&q=75"></div><p align="center"><em>越南今年出口料激增逾31% 越美贸易协议或重启外商投资</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5d26fe3e0e9c83cb72cbf27c0dd3c5621c08390136a655b7c57790c36ae9638?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南今年出口料激增逾31% 越美贸易协议或重启外商投资</em></p>
 
 根据预期安排，美国将对越南商品征收20%的对等关税，而非此前根据产能过剩调查拟议的最高35%附加关税。
 
@@ -1580,7 +1614,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 21:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e90b3386396cfe953308e7cbc1052392ec550efcc6ea4919385dca8bab5f3b1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年5月，工人在柔佛士年纳的Bridge Data Centres数据中心外铺设电缆。马国近年来吸引大量数据中心投资，其中柔佛州成为东南亚增长最快的数据中心枢纽。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e90b3386396cfe953308e7cbc1052392ec550efcc6ea4919385dca8bab5f3b1?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年5月，工人在柔佛士年纳的Bridge Data Centres数据中心外铺设电缆。马国近年来吸引大量数据中心投资，其中柔佛州成为东南亚增长最快的数据中心枢纽。 （路透社档案照片）</em></p>
 
 （八打灵再也综合讯） 马来西亚 为满足数据中心到2050年的太阳能发电需求，可能须要额外开辟约770平方公里或相当于一个新加坡的土地，建设太阳能发电设施。不过，如今美国加强晶片出口管制和海外算力出租限制，给 马国数据中心产业扩张和电力需求前景增添变数 。
 
@@ -1592,9 +1626,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 不过，这些设施每年预计只能发电14亿千瓦时，仅能满足数据中心每年用电需求量70亿千瓦时至120亿千瓦时的12%至20%。这意味着，谷歌在马国两座数据中心园区的耗电量，几乎将耗尽上述太阳能设施的全部发电量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb6e79827627fafb7a87ad072516345fd62f1daa303283525b5a7c575ff5ec99&q=75"></div><p align="center"><em>马国拟2040年起分阶段引入核能 应对电力需求高涨与净零排放目标</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb6e79827627fafb7a87ad072516345fd62f1daa303283525b5a7c575ff5ec99?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国拟2040年起分阶段引入核能 应对电力需求高涨与净零排放目标</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9847e930b8582e7a0f15426c15390f143518696e30b8a17ae502bb2aadc0ee6f&q=75"></div><p align="center"><em>吉隆坡主变电站失火 周边商场大学医院水务局受波及</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9847e930b8582e7a0f15426c15390f143518696e30b8a17ae502bb2aadc0ee6f?w=1200&ssl=1&quality=75"></div><p align="center"><em>吉隆坡主变电站失火 周边商场大学医院水务局受波及</em></p>
 
 报告指出，马国可再生能源、储能设施和电网等配套建设，已跟不上数据中心的扩张速度。
 
@@ -1673,33 +1707,3 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 路透社引述菲律宾大学政治学教授弗朗科（Jean Franco）分析，小马可斯选择索托为副手，是因为索托不仅在全国享有高知名度，而且年事已高，未来不太可能再竞逐公职；同时，他也在莎拉弹劾审讯中展现可靠盟友姿态。
 
 標籤：菲律宾、小马可斯、总统、弹劾
-
-
----
-### 泰南甲米救出240名移民 沙敦府加强泰马边境巡逻
-
-*2026-12-21 20:35｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e4d804c81f96475578be2d1db26d04e5b5467f07c3e446ca0b4338e2ab45b05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月18日，泰国警方在甲米府（Krabi）一座离岛的橡胶园内，发现一个疑是人口贩子用来囚禁移民的营地，里面有简易棚屋、枪械和食物等。 （路透社）</em></p>
-
-（曼谷综合电）在 泰国 南部热门旅游胜地 甲米府外海获救的非法移民增至240人 ，当局已向三名涉嫌贩运人口的泰国人发出逮捕令。
-
-甲米府（Krabi）警察局长披沙努星期一（12月21日）告诉路透社，当局正在筛查获救者，以确定哪些人是人口贩运受害者。警方接下来将展开逮捕行动，继续追查这个犯罪团伙。
-
-据《民族报》报道，甲米府当局星期天（20日）初步估计，约254名孟加拉人和缅甸 罗兴亚人 须接受筛查。当时，当局已将124人带回安置，同时安排从马岛（Koh Ma）接回另外约130人。当局已设立三个筛查中心，为经确认的受害者提供保护。
-
-路透社查阅的泰国警方内部报告显示，人口贩子以到马来西亚工作为诱饵，将付得起钱的非法移民送往马国，付不起钱的则遭扣押，每人须缴纳30万孟加拉塔卡（约3100新元）的赎金。
-
-这些移民每天仅获一餐，试图逃跑者会遭殴打，部分死者的遗体被抛入海里。报告没有列明死亡人数和死者身份。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a&q=75"></div><p align="center"><em>马国第二轮遣返行动 1450缅甸人乘军舰回国</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F341c2f4e8b3bb29a304bda5ce9757a581abcf2ca351e5ed6f86075ed1f1e4bbb&q=75"></div><p align="center"><em>泰无人岛发现逾120缅孟移民 警方展开人口贩运调查</em></p>
-
-这起案件于上星期四（17日）揭发。两名孟加拉男子被囚禁约75天后，上周四逃出营地，游到甲米府一个村庄求救。
-
-与马国接壤的沙敦府（Satun）已加强戒备，泰国国家公园巡逻人员加紧巡逻泰马海上边界附近的岛屿和海滩，防止人口贩子遗弃移民。
-
-2022年，59名罗兴亚人受骗，以为已抵达马国，实际上被遗弃在沙敦府一座离岛上，在缺乏食物和饮用水的情况下熬过五天才获救。
-
-標籤：泰国、难民、罗兴亚人、孟加拉、人口贩卖

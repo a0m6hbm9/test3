@@ -1,348 +1,278 @@
-### 航勤公司爆性騷案！　女員工淚控遭私密影像威脅 - 社會
+### 運動部明年續推「揮汗有禮」活動！　分4季發放「50元運動幣」每季限量200萬份 - 生活
 
-*2026-12-22 12:20｜華視新聞網*
+*2026-12-22 13:00｜華視新聞網*
 
-航勤公司爆性騷案！ 女員工淚控遭私密影像威脅
+明年續發「50元運動幣」 運動部曝新任務方案
 
-國籍航空所屬的航勤公司，爆出職場性騷擾爭議！一名女員工出面控訴，長期遭到同部門男同事言語辱罵，甚至拿私密影像威脅，還曾提出以性行為抵銷欠款。儘管公司今年8月調查認定涉及持續性職場性騷擾，女員工質疑，公司遲遲未明確告知懲處結果，男同事照常上班，自己卻被迫離職。桃園市勞動局已介入調查，釐清公司是否善盡雇主責任。
+<div align="center"><img src="https://www.cts.com.tw/data/images/29/48/65/b9/294865b9653292a379c3aae7dbd2165b.webp"></div><p align="center"><em>(圖/運動部 提供)</em></p>
 
-記者會被害人說：「那段時間我每天上班都很害怕，我很害怕手機會想，很害怕走進辦公室的時候，同事看我的眼神是用異樣的眼光。」聲淚俱下控訴，自己遭到職場性擾，當事人站上記者會，親自揭露遭遇，控訴長期遭到同部門男同事性騷擾，不僅言語辱罵，甚至拿私密影像威脅，讓她長期活在恐懼之中。
+運動部今（22）日舉辦「揮汗有禮」延續活動公開抽籤直播，並正式公布「116年揮汗有禮推動方案」，預計自明年1月18日起跑，全年規劃為4季，完成每週指定任務並通過審查，即可領取「50元運動幣」，每季限量200萬份。此外116年特別針對65歲以上長者調降部分門檻，希望可以讓更多民眾將運動融入日常生活。
 
-對話紀錄中可以看到，男同事不但以垃圾等字眼出言辱罵，甚至還威脅散布影片，讓她不堪其擾，被害女子指控，對方提出退還欠款換取一年性行為，直到2026年3月，仍持續傳訊息騷擾，讓她長期活在恐懼之中，而她也曾向公司反映。
+運動部表示，為帶動全民運動風氣，今年9月首度推出「揮汗有禮」活動，民眾完成指定運動任務並上傳紀錄，審核通過即可至超商、超市及量販店等合作通路兌換健康好禮。活動上線僅2週便吸引逾200萬人響應、累計上傳超過300萬筆運動紀錄，300萬份「50元揮汗有禮加碼券」迅速發放一空。
 
-經過調查，今年8月作出決議，認定涉及持續性職場性騷擾，但當事人質疑，公司始終沒有清楚告知懲處結果，對方仍然照常上班，自己卻得承受持續騷擾帶來的壓力，最後只能選擇離職，長榮航空企業工會顧問周聖凱說：「(公司)要保護受害者，制止加害者後續進行報復，也應該要對加害者做出正確的，合理的懲處。」
+為延續這股運動熱潮，運動部隨即推動「揮汗有禮」延續活動，將政策效益從「鼓勵開始運動」深化為「養成持續運動習慣」。經統計，最終共有56萬7,549人獲得金級證書（達9週以上）、62萬5,469人獲得銀級證書（達7週以上）、66萬4,167人獲得銅級證書（達5週以上），展現國人高度的運動參與熱忱。
 
-桃園市議員黃瓊慧說：「受害人卻在最後，在所有種種輿論的壓力之下離開了公司，那這樣子的調查結果到底算什麼。」黃瓊慧痛批，公司如果繼續沉默，就是告訴所有員工，性騷擾同事不用付出代價。
+運動部也在今日正式公布「116年揮汗有禮推動方案」，包括5大重點：
 
-對此桃園市勞動局表示，已分別訪談當事人及公司，案件仍在調查審議中，若認定雇主懲戒不當，將要求公司限期處置，若違反主管機關命令，可依法裁處2萬元到100萬元罰鍰，後續將持續追蹤，釐清公司是否善盡雇主責任。
+第一、參與資格與期程： 凡年滿16歲以上且於國內現有戶籍之國民皆可參加，另規劃開放取得永久居留許可資格等外籍人士亦可參加（開放日期將另行公告）。活動自116年1月18日起跑，全年規劃為4季、每季12週（共計48週），各季期程分別為：第一季1月18日至4月11日、第二季4月12日至7月4日、第三季7月5日至9月26日、第四季9月27日至12月19日。
 
-※尊重身體自主權！請撥打113、110※
+第二、每週任務與鼓勵高齡參與： 每週一至週日為一個任務週期，民眾可依自身體能擇一完成「單次運動30分鐘以上」、「單日累積8,000步以上」、「單次健走或跑步5公里以上」或「單次騎自行車15公里以上」並上傳紀錄。
+
+為鼓勵高齡者安心動起來，116年特別針對65歲以上長者調降部分門檻，單日步數調整為6,000步以上、單次健走或跑步3公里以上、單次騎自行車10公里以上，單次運動時間則維持30分鐘以上。
+
+第三、任務獎勵： 民眾完成每週指定任務並通過審查，即可領取「50元運動幣」，至全臺超商、量販店等合作通路折抵指定健康商品（每季限量200萬份，發完為止）。
+
+第四、全新「分級數位榮譽證書」： 116年同步推出不限名額的分級數位榮譽證書，依每週運動頻率分為「一般組」（每週至少上傳1次）及「專業組」（每週至少上傳3次）。各季期滿後獨立結算，累計通過審查達5週、7週及9週者，分別核發銅級、銀級及金級證書。累積四季收集之證書可拼組成一張完整的專屬圖樣。民眾憑證書可至合作店家享有「做運動」、「看比賽」及「添裝備」等分級專屬優惠，實際優惠依各季及店家公告為準。
+
+第五、使用期限與彈性機制： 50元運動幣及證書優惠使用期限皆至「次季截止日」止（第四季取得者須於116年12月31日前使用完畢）。
+
+此外，活動官網同步優化操作體驗，當週運動紀錄可延至次週一上傳，並於規定期間內提供「審核前抽換1次」及「駁回後補正1次」（需於當季結束前完成）的彈性機制，讓參與更便利。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/5a/c9/90/77/5ac990778c74b69fe2986ead04c0b94a.webp"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033107914.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108183.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
-
-標籤：航勤、威脅、控訴、性騷
+標籤：任務、運動部、運動幣、揮汗有禮
 
 
 ---
-### 拖吊車「疊疊樂」　2貨車相疊+拖1台　警開罰 - 綜合
+### SpaceX發射星艦　挑戰完整回收上下兩節火箭 - 國際
 
-*2026-12-22 12:20｜華視新聞網*
+*2026-12-22 12:55｜華視新聞網*
 
-拖吊車「疊疊樂」 2貨車相疊+拖1台 警開罰
+SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
-嘉義縣台82線有駕駛直擊前方的拖吊車竟上演「疊疊樂」，拖吊車車斗上疊了2台貨車，車尾處再拖拉第3台車，讓其他用路人看了心驚膽跳，紛紛躲得遠遠的，而警方看到後認定駕駛已違規，可依道交條例第30條，處3千元以上、1萬8千元以下罰鍰。
+美國太空探索科技公司SpaceX，21日在德州第16次測試發射旗下重型運載火箭SpaceX這次試飛將挑戰完整回收上下兩節火箭。下節助推器目前已順利返回發射塔，上節太空船則是預計在軌道上部署24枚星鏈衛星後，返回地球，如果上節太空船這次也能順利重返基地，將創下首次助推器與太空船都完整回收的創舉，未來有望大幅降低發射成本。
 
-前方一輛拖吊車行駛在路上，竟然上演「貨車疊疊樂」，車斗上載了一台藍色貨車，上頭再疊一輛，加裝帆布棚架的貨車，讓其他民眾看了，真的心驚膽跳，民眾說：「太離譜了啦，哪有人拖車車斗疊得這麼高，那會妨害別人的危險，這樣很危險，不應該這樣，遇到這種情形我會趕快閃躲。」
+火箭引擎點燃瞬間，濃濃白色煙霧從發射台四周猛烈竄出，轟隆巨響中，火箭緩緩拔地而起直衝雲霄，太空探索公司SpaceX，21日下午在德州南部，第16次測試發射旗下重型運載火箭，SpaceX直播說：「收到飛行控制中心的指令，猛禽引擎壓力良好，飛行軌跡良好，即將達到最大動圈速度。」
 
-21日下午，嘉義縣台82線上，有駕駛目擊，這台拖吊車大玩疊疊樂，在道路上一路行駛，以一般小貨車車高，大約1.9到2.1公尺來推算，加上底層拖吊車載台，以及中間貨車的高度，整體堆疊高度，保守估計可能超過4.5公尺，直逼紅綠燈號誌線，而且車尾處還拖著第三台貨車，相當危險。
+星艦不僅順利升空，更首度成功回收超級重型助推器，寫下重要里程碑，SpaceX直播說：「助推器成功降落，筷子(機械臂)抓住助推器了。」運用如同筷子的機械臂技術，星艦下節的助推器，成功重返星際基地，至於順利升空的星艦太空船，則是預計在軌道上部署24枚星鏈衛星後返回地球。
 
-非當事回收車業者莊先生說：「因為他一次載了三輛車，本身它車子重量就已經到了一個極限，頂多就可以載一台，一般回收業通常有專門的車殼的夾子車，就是像五爪的那個夾子，它那個車子本身的重量，它的載重就比較多，後面的斗子它的高度又比較高。」
+如果太空船也能順利重返基地，將代表星艦首次實現，助推器與太空船的完整回收，未來有望大幅降低發射成本，朝著人類登陸火星的目標再邁進一步，前NASA太空人焦立中說：「我想也許再8年左右，也許我們會看到人類首次在火星上行走。」
 
-嘉義縣警局交通隊副隊長林裕棠說：「依據道路交通管理處罰條例第30條規定，可處新台幣3千元以上，1萬8千元以下罰鍰。」再看一次這畫面，兩台貨車上下堆疊在一起，後頭又拖了一台，這樣的堆疊方式，一旦遇上緊急剎車，危險一觸即發，警方要依法開罰。
+美國總統川普，也在同天宣布，SpaceX創辦人馬斯克先前承諾，要送給美國兒童的2股股票，已經撥入所有已啟用的川普帳戶，美國總統川普說：「我們必須感謝一位了不起的人，在我心目中，他是偉大的人物，那就是馬斯克以及SpaceX。」路透社報導，總價超過28億美元，折合約新台幣925億元的首批股票，已經存入全美920萬名兒童的投資帳戶中。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611153101293.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610053086312.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610023085590.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
-
-標籤：拖吊車、違規、開罰、疊疊樂
+標籤：回收、火箭、SPACEX、星艦
 
 
 ---
-### 朝野聚焦殺警案判決　行政院長卓榮泰挺檢方上訴 - 政治
+### 國民黨搶北市議會龍頭　李乾龍陪同陳炳甫拜票 - 政治
 
-*2026-12-22 12:15｜華視新聞網*
+*2026-12-22 12:55｜華視新聞網*
 
-朝野聚焦殺警案判決 行政院長卓榮泰挺檢方上訴
+國民黨搶北市議會龍頭 李乾龍陪同陳炳甫拜票
 
-台南殺警案二審改判無期徒刑引發社會高度關注，行政院長卓榮泰表態，支持檢方提起第三審上訴，朝野立委也紛紛聲援殉職員警家屬，國民黨團除了號召街頭守夜，更提出修法，主張要檢討殺害、重傷警察等執法人員的假釋制度；民進黨團則聚焦法律適用與量刑爭議。
+台北市議會正副議長選舉進入倒數，國民黨力拚守住議會龍頭，今(22)日由黨副主席李乾龍陪同陳炳甫、葉林傳，接連拜會無黨籍議員，爭取支持。不過，當初選舉期間藍白攜手合作，如今卻因副議長人選各有堅持，選前藍白合，選後議會龍頭之爭能否再度攜手，成為投票前最大變數。
 
-行政院長卓榮泰說：「有程序可以救濟的情況底下，應該要窮盡各種力量，所以行政院完全支持檢方提起的第三審的上訴。」台南「殺警案」兇嫌「林信吾」，二審改判「無期徒刑」，引發社會譁然，行政院長卓榮泰表態支持檢方，立法院民進黨團，也聲援殉職員警家屬。
+握手寒暄，四人握手留下合影，國民黨台北市議長候選人陳炳甫，以及副議長候選人葉林傳，22日上午在黨副主席李乾龍陪同之下，親自登門拜會無黨籍新科議員陳怡潔，緊接著又拜訪議員徐立信，積極替正副議長選舉拉票，但這場拜會背後其實各有盤算。
 
-聲明中強調，不能讓員警犧牲了生命，卻讓家屬孤單地追尋正義，同時間國民黨團，除了發起守夜行動外，也要推動修法，呼籲檢討殺害、重傷警察等，執法人員的刑責跟假釋制度，並建立明確的「教化可能性」標準，避免讓診斷名稱，成為逃死理由，更進一步主張要補足警力，升級裝備及實戰訓練。
+台北市議員(無黨籍)陳怡潔說：「正副議長其實其實我們跟徐立信議員，其實都有同樣的共識，就是未來看哪一個候選人對於小黨，或者是無黨有更多的照顧，而且對市民的利益為最先優先。」當初選舉期間藍白攜手合作，如今選後進入議會龍頭之爭，雙方卻各有堅持。
 
-民眾黨團也率領黨團幹部，響應街頭行動，並提出加速排審「無期徒刑不得假釋」，刑法修正草案，(換)，民進黨團則著重在，釐清法律適用與量刑爭議，民眾黨主席黃國昌說：「台灣民眾黨會加速地推動，有關於無期徒刑不得假釋的立法之外，憲法法庭所做出來憲判8(號)的判決，是如何的在扭曲司法正義。」
+攤開這屆台北市議會61席次，國民黨拿下28席，民進黨則是23席，民眾黨的6席無黨籍2席，以及新黨與社民黨各1席，都成為關鍵少數，國民黨力拚守住議會龍頭，積極向各黨派爭取支持，但藍白合作卻先出現變數。
 
-另外，針對總統府祕書長潘孟安，坦言對「殺警案」判決無法接受，直言會建議總統賴清德，執行已判決確定的死刑案件，國民黨立委羅智強則直指，總統在最短時間內，就會槍決死刑犯，引發爭議，立委(國)羅智強說：「總統府發言人是說死刑執行由法務部，有其嚴謹的法定程序依法辦理，與賴總統無關那為什麼你的總統府祕書長要在立法院，跟大家講你會強力建議賴清德總統來去執行死刑。」
+民眾黨日前表態，推出自家議員張志豪角逐副議長，希望與陳炳甫組成藍正白副，若國民黨無法接受，不排除自行推出正副議長人選，民眾黨議員張志豪更透露，國民黨至今沒有進一步接觸，更直接點名台北市長蔣萬安，希望出面協調，台北市長蔣萬安說：「其實我們一直都有在溝通協調，但最後一定還是要尊重議會自治，以及各黨團的決定。」
 
-立委(民)莊瑞雄說：「潘孟安祕書長昨天的一個詢答那應該可以看得出來，那是他個人對於死刑執行他自己的一個看法，那不代表我們整個死刑的執行的職權是在總統府。」法務部則澄清，死刑定讞案件，由最高檢察署逐案審核，將會依法執行。
+台北市議長候選人(國)陳炳甫說：「我想目前沒有什麼破局不破局啦，我們都還在努力。」國民黨想守住議會龍頭還得跨過一道道協商難關，25日投票前藍白究竟能不能談出共識，仍有待觀察不到最後一刻誰也說不準。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114348.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114135.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Feb%2F89%2F36%2F22%2Feb8936225f36cfedf15d5806ece62058.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114349.jpg&q=75"></div>
-
-標籤：卓榮泰、上訴、爭議、修法、殺警案
+標籤：國民黨、議會、議長、李乾龍、陳炳甫
 
 
 ---
-### 北市消防車橫躺路中！　疑過彎失速.水車90度側翻 - 綜合
+### 關渡宮對面藏「超迷你」媽祖廟！　屋頂比成人還矮 - 綜合
 
-*2026-12-22 12:10｜華視新聞網*
+*2026-12-22 12:55｜華視新聞網*
 
-北市消防車橫躺路中！ 疑過彎失速.水車90度側翻
+關渡宮對面藏「超迷你」媽祖廟！ 屋頂比成人還矮
 
-台北市消防局龍山分隊一輛消防車，22日上午行經萬華區桂林路和梧州街口，疑似因轉彎速度太快，整輛90度側翻，一度占據車道。拖吊車出動趕緊把車輛扶正，不過副駕駛座的玻璃整片破碎，車身也有多處受損，好在兩名消防員沒受傷，台北市消防局表示，這輛車當時被開去加油要回分隊，目前車輛會先進廠檢修。
+台北市北投區，知名關渡宮，它的正對面，隱藏著一間比人還要矮的迷你媽祖廟，不過最近廟裡的銅製香爐遭竊，信眾急得上網協尋，為了避免再度遭竊，也將改用瓷製香爐。
 
-車來車往的萬華街頭，一輛消防車側翻躺在馬路中間，佔據一個車道，民眾紛紛繞道，現場碎玻璃散落一地，這一翻不只消防車右側窗戶摔到破裂，車身還有多處擦傷凹陷，拖吊車也緊急出動，把消防車拴上鐵鍊，吊臂一左一右慢慢把車輛扶正，記者VS.目擊民眾說：「突然開太快，轉彎太快了啦，水車太重，就突然倒下來，砰一聲，(人有沒有受傷)沒啦，人都沒事。」
+{華視新聞記者李思琪說：「提到台北的關渡宮，相信大家都不陌生，不過您知道嗎，在關渡宮的正對面，還有這間迷你的媽祖廟，究竟有多迷你，記者本人比它的屋頂，還要高。」鮮紅色廟身屋簷兩端翹起，兩側還刻有金色對聯，麻雀雖小五臟俱全。
 
-有目擊民眾看到翻車全程嚇了一跳，事故發生在22日上午，台北市萬華區，桂林路和梧州街口，一輛台北市消防局，龍山分隊的消防車，90度側翻橫躺在馬路中間，據了解這輛消防車當時沒出勤，只是把車開去加油，要回分隊的路途中，疑似因轉彎時沒減速不小心翻覆，還好駕駛座和副駕兩名消防員，自行脫困沒有大礙。
+座落在關渡碼頭旁的港口宮，供奉媽祖庇佑漁民出入平安，和對面氣派的關渡宮相比，顯得格外低調，關渡宮信徒說：「我來這邊很多次，幾乎每年過年也都會過來，那今天是走過來這邊，欸不曉得說這邊，還有一個宮在這裡，這應該是漁民在拜的。」
 
-平時任務就是前往火場救火的消防車，都會配備水箱，車輛重達約7.5公噸，如今疑似過彎沒注意翻車，台北市消防局表示，車輛將會先進廠檢修，後續交由警方協助釐清，詳細肇事原因。
+不過最近這間，迷你媽祖廟，卻疑似遭小偷盯上，三只茶杯一字排開，供桌上散落大片香灰，正中央只留下一圈圓形印記，原本擺在這裡的銅製香爐，竟然不翼而飛，附近居民說：「晚上這邊比較沒有人，但是就是，也沒有什麼監視器，因為它這裡很偏僻，這個附近的治安，稍微要維護一下，不然的話這麼好一個風景，其實有時候我們要走過來，我們也會怕。」
+
+宗教爆報貼文，找不到香爐下落，信眾21日上網發文協尋，目前先擺上臨時香爐，讓香客繼續參拜，至於新香爐，這回可得換個材質，記者VS.協助港口宮廟務人員說：「先用個臨時的啦，臨時的，那應該是不正常的人拿的啦，頭腦不正常啦，現在(銅)一公斤，大概100多塊，2-3公斤而已，(所以大概2-300塊而已)，對，2-300塊，香爐買好了，這次不買銅的，到時候給媽祖擲茭，用瓷的。」
+
+新買的瓷製香爐，就等擇日安爐，只是為了區區幾百塊，竟敢在媽祖眼皮子底下動手，也讓信眾直呼不可思議。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109238.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107366.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114527.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114525.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114507.jpg"></div>
-
-標籤：消防車、失速、側翻、過彎
+標籤：媽祖廟、關渡宮、遭竊
 
 
 ---
-### 攔救護車「稱被撞」　耽誤患者半小時！騎士恐罰3萬 - 綜合
+### 鹽琉線客輪撞「竹筏」　1男落海船員急丟救生圈救援 - 綜合
 
-*2026-12-22 12:05｜華視新聞網*
+*2026-12-22 12:55｜華視新聞網*
 
-攔救護車「稱被撞」 耽誤患者半小時！騎士恐罰3萬
+鹽琉線客輪撞「竹筏」 1男落海船員急丟救生圈救援
 
-新北市新店21日發生離譜攔車事件，一名男子騎車緊跟救護車，甚至直接擋在車前，當時救護車上還載著一名車禍傷患，男子卻遲遲不肯讓路，導致送醫過程整整延誤半小時，他跟警方供稱是被救護車碰撞到才會攔車理論，但員警調閱監視器，確認雙方並未發生碰撞，男子的行為恐怕已經觸法。
+屏東鹽埔漁港一艘開往小琉球的客輪，21日晚上才剛出港不久，就和海上另一艘竹筏碰撞，竹筏解體散落，上面一名男子漂流在海中央，幸好客輪上工作人員及時丟下救生圈救援。
 
-救護車一路鳴笛，一名男騎士卻緊跟在後，下一秒更直接擋在救護車前方，說什麼也不肯離開，雙方就這樣卡在路中，附近民眾見狀趕緊報警處理，目擊民眾說：「(騎士)下車去駕駛座那邊要開車門，他發現打不開又去副駕駛那邊，他發現都打不開就去把他車子，逆向騎回來擋在救護車前面。」
+船員說：「這裡這裡。」船上工作人員將救生圈奮力一丟，因為他們發現，海面上竟然有一名身穿紅色上衣的男子，載浮載沉等待救援，落海男子VS.船長說：「你怎麼沒開燈，我有閃燈啦，沒有，有啦。」被救起的男子一臉驚恐。
 
-事件就發生在新北市新店建國路上，21日早上9點多救護人員執行勤務時，遭到62歲劉姓男騎士當街攔車，當時救護車上是一名車禍受傷的患者，員警到場騎士供稱自己是遭救護車碰撞，才會攔車理論，但救護車駕駛表示根本沒碰撞到他，整個過程耽誤了半個小時，目擊民眾說：「那裡面還有一個病人，那如果是緊急的話真的是延誤到生命危險。」
+事情發生在21日晚上6點45分，一艘準備要由屏東鹽埔魚港，載客開往小琉球大福漁港的末班船，才剛出港不久，船隻就突然減速，隨即傳出碰撞聲響，船員立刻仔細查看，發現是一艘在夜間航行的小竹筏，疑似因為沒開燈，所以導致客輪視線不良，才會撞上去，造成竹筏解體。零件散落海上漂流，男子也只好抱著浮木等待救援，屏東縣交通旅遊處副處長張瑞裕說：「竹筏主人隨即被救起，人員皆平安，縣府也同步通報航港局釐清相關原因。」
 
-警方進一步調閱監視器還原事發經過，畫面顯示雙方一路都是直行，並沒有發生碰撞，騎士惡意攔車不只會被開罰，延誤傷患病患就醫，還得將面臨相關刑責，律師包盛顥說：「聽聞救護車鳴笛聲響而未立即避讓，最高可處三萬元罰鍰，導致病患錯過急救時效，病情加重或不幸亡故，另有可能涉及刑法強制罪，過失傷害.過失致死等罪。」
+第五岸巡隊鹽埔安檢所所長少校胡舜評說：「兩船人員均安，兩造已達成和解共識，後續由保險公司調解賠償事宜。」所幸男子成功被救起後，由客輪載回鹽埔漁港，所幸意外沒有造成任何人員傷亡，至於男子為何會出現在海上，疑似是因為11月到2月正是鰻苗捕撈季，想要出海捕鰻苗，卻不慎發生碰撞，但詳細原因還需等待相關單位釐清。
 
-救護車載運傷患和病患分秒必爭，即使發生糾紛也不該拿別人性命開玩笑，萬一耽誤患者送醫時間，恐怕就可能錯失搶救的黃金時機。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114545.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114544.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111111.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114546.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114525.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114507.jpg"></div>
-
-標籤：救護車、攔車、延誤、觸法
+標籤：竹筏、救援、落海、客輪
 
 
 ---
-### 盧秀燕發表「畢業報告」　　2028底牌仍未掀 - 政治
+### 準議員王妃倒數3天就任　搶先公布「免費選民服務」！全網驚嘆 - 生活
 
-*2026-12-22 12:05｜華視新聞網*
+*2026-12-22 12:47｜華視新聞網*
 
-盧秀燕發表「畢業報告」 2028底牌仍未掀
+準議員王妃倒數3天就任 搶先公布「免費選民服務」！全網驚嘆
 
-台中市長盧秀燕今(22) 日 主持任內最後一次市政會議，不過外界更關心卸任之後，她的下一步要往哪裡走？尤其選後國民黨內究責聲浪四起、立法院黨團更劍指黨主席鄭麗文，不過，盧秀燕選擇不介入權鬥、喊話黨內團結，私下也勤跑基層、備戰2028。國民黨副主席李乾龍就表示，願意出來為黨服務都樂觀其成。
+<div align="center"><img src="https://www.cts.com.tw/data/images/df/fe/ff/48/dffeff481338db55df6b96c645e2d465.webp"></div><p align="center"><em>圖／翻攝王妃臉書</em></p>
 
-台中市長盧秀燕說：「8年，2922個日子，我也把我人生最精華的歲月，獻給我最愛的城市，台中。」任內最後一次市政會議，台中市長盧秀燕，拿出8年前的競選面紙，細數任內施政成果，為8年市長生涯畫下句點。但比起政績總結外界更關注的，是卸任之後盧秀燕的下一步，台中市長盧秀燕說：「這8年以來，我用媽媽心來治理台中，治理市政就像持家一樣。」
+桃園市議員當選人「王妃天崩開局穿越整頓霸凌者佀廣洋」（簡稱王妃）倒數3天就任議員，沒想到，近日就搶先公開選民服務，竟是邀請30位律師線上駐點提供免費法律諮詢，時間固定於每週一、三的晚間7點至9點，引來不少網友大讚「真的有把人民放在心上」。
 
-從治理台中這個家到未來能否扮演，藍營整合關鍵角色，盧秀燕的政治動向也成國民黨選後焦點，面對黨內選後究責聲浪不斷，黨中央與立法院黨團矛盾浮上檯面，盧秀燕沒有加入倒鄭行列，反而主動與鄭麗文碰面，出面喊話團結試圖為黨內紛爭降溫，國民黨副主席李乾龍說：「從開始我就一直很支持她來選黨主席，願意出來為黨服務，為中華民國來服務，我想都樂觀其成。」
+王妃日前發文透露準備工作進度，表示已經找到服務處，感謝從大學就認識的好朋友協助她與屋主簽約溝通。她也興奮透露，服務處的裝潢將會可愛溫馨，喊話有需要可以常來找她。沒想到，相隔不久，她再分享進度，竟然是直接端出豪華律師名單，宣布服務處開張後，將會提供免費諮詢，特別邀請專業執業律師線上駐點，為大家提供最實用的法律建議。
 
-無意與黨中央開闢戰場，盧秀燕的態度讓黨內高層高度肯定，另一方面傳出她也啟動「加法戰略」，積極拜會地方首長議會及地方派系要角，並透過盧友會拓展政商人脈，從地方人脈到黨內關係逐步累積政治能量，但對於是否角逐2028總統大位，盧秀燕至今仍未鬆口也讓挺盧陣營開始著急。
+她也貼上報名網址，喊話民眾不論在生活或工作上，如果遇到說不清楚的法律糾紛或收到法院通知不知所措，千萬不要慌張，歡迎來找律師們聊聊。貼文一出，網友紛紛驚呼「妳的律師群也太強大了吧」、「妳這直接公布每位律師的名字太猛啦！超級公開透明」、「妳的律師名單也太多了吧！」、「不要一上來就這麼認真做事， 你要其他的議員臉往哪裡放」、「這選民服務太強啦」、「跨縣市可以嗎」、「哇太佛心了，是線上駐點，而且是免費，感謝王妃」。
 
-立委(國)賴士葆說：「我也公開建議，盧市長要抓住這個機會，向全民來展現她，要承擔的這樣的(意願)。」盧秀燕卸任倒數計時，媽媽市長華麗轉身後，何時揭開2028底牌，不只牽動個人政治前途，也牽動著國民黨未來的權力版圖。
+對此，王妃也表示，最近正慢慢學習如何組織團隊、建立制度，讓服務更有效率，目前有3個主要社群平台和信箱，儘管訊息海量，她仍盡力一則一則回應，因為每則訊息背後都可能是需要被重視的故事。她也說，希望不辜負大家的信任，將一步一步慢慢學習、進步，期盼能成為讓大家安心託付的民意代表。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b8/12/03/47/b81203472e14be1077204a6a93a83d2d.webp"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/77/d1/1a/b6/77d11ab6a0be18817414eac28e63585b.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106971.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114531.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
-
-標籤：國民黨、盧秀燕、卸任、市政會議
+標籤：律師、議員、桃園、服務處、免費、選民服務、諮詢、王妃
 
 
 ---
-### 限定冬至包！　餅鋪趕1.8萬顆　特殊造型寓意好彩頭 - 生活
+### 風大高樓「吹笛」　居民控擾半年　建商：勘查擬改善 - 綜合
 
-*2026-12-22 11:40｜華視新聞網*
+*2026-12-22 12:35｜華視新聞網*
 
-限定冬至包！ 餅鋪趕1.8萬顆 特殊造型寓意好彩頭
+風大高樓「吹笛」 居民控擾半年 建商：勘查擬改善
 
-台南限定的冬至傳統美食冬至包，每年都吸引不少民眾搶購！各家餅鋪、包子店忙著趕工，今年有店家光是預訂就做了一萬八千顆，甚至開放預訂不到兩天就全部額滿，還有民眾特地從北部詢問能不能寄送，就想吃這一味！
+台中豐原車站旁兩棟新蓋好的社區大樓，每當強風吹過，就會傳出宛如吹笛子的尖銳聲響，附近居民長達半年飽受噪音折磨，甚至難以入眠。建商初步研判，可能是焊接孔洞造成的聲響，將再次派員勘查改善，環保局也將函請都發局協助督促。
 
-民眾說：「台南的習俗啦要拜拜北部朋友會叫我寄去給他。」每到冬至，台南不少店家都會推出這款傳統冬至包，相傳是早年民眾製作湯圓後，捨不得浪費剩下的糯米糰才有冬至包的出現，文史工作者說：「台南中西區不只一家餅舖忙翻天，另一家同樣訂單滿滿。」
+大風呼嘯而過，伴隨宛如吹笛子的尖銳聲響，音量大到讓附近居民不堪其擾，循著聲音找尋源頭，發現噪音就來自這兩棟高樓建築，地點就在台中豐原車站旁的社區大樓，附近住戶說大約半年前，就開始出現這種笛聲噪音，當地住戶說：「晚上的時候就吹整晚的，睡眠品質會很差啊。」
 
-蒸好的菜包一顆顆裝進盒子裡，因為已經有預訂的客人準備上門取貨，沒訂到的消費者，也趕到現場碰碰運氣，民眾說：「事先預訂4盒。」、民眾說：「10買不到，要現場等散的。」儘管老闆沒日沒夜包個不停，但還是供不應求，現場想購買的民眾撲了個空，老闆說：「11月中我開放兩天給人家預訂一天半就訂完了17今年做了一萬八千顆。」
+拿出手機播放錄下的聲音，住戶無奈地說只要大風一刮，不分白天黑夜噪音就會響起，嚴重打擾睡眠，當地住戶說：「很大聲的那個，晚上就都是那麼大，到現在很久了也一直都沒改善啊。」向市府反映遲遲未能解決問題，住戶只盼相關單位能儘快介入改善。
 
-同樣位在台南中西區，老闆將高麗菜、鹹菜、芹菜和肉絲等配料，包進麵團裡，再捏成金元寶的形狀，一顆顆象徵好運，台南冬至包，每家形狀都不一樣，都是有吉祥寓意，也看得出這項台南傳統飲食文化，依舊深受民眾喜愛，一代接著一代傳承下去。
+當事建設公司發言人張小姐說：「焊接跟孔洞就兩個地方先下去做處理，那我們確實也有處理了，接下來就必須還要等有風，因為有風我們才能確定，是不是從這個方向處理是不是正確的。」建商解釋今年10月份就曾進行改善工程，沒想到成效不彰，目前已經要求施工廠商及建築師，再次到頂樓勘查研擬改善方案。
+
+環保局也表示日前派員到場稽查，確實聽見明顯風切聲，測得整體環境音量達65.6分貝，但由於當時風速過大，不符合噪音管制標準的量測條件，後續將函請建商研議改善，希望儘快消除擾人的風切聲，還給附近居民安寧的生活環境。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102901.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114544.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114545.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/3d/82/39/a5/3d8239a5d8f8fae0015fac95742efadb.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f7/1b/e6/06/f71be606a55fa492d002f3a84631e302.webp"></div>
-
-標籤：台南、搶購、冬至、特殊造型
+標籤：建商、噪音、高樓
 
 
 ---
-### 《黑白大廚：料理階級大戰》第3季正式預告釋出　「料理狂人」再度領軍出征 、鄭智善轉戰黑湯匙 - 娛樂
+### 鄭朝方佈局擬穩內借將　副縣長陳見賢可望留任 - 政治
 
-*2026-12-22 11:36｜華視新聞網*
+*2026-12-22 12:35｜華視新聞網*
 
-黑白大廚第3季正式預告曝 第1季熟面孔再度領軍出征
+鄭朝方佈局擬穩內借將 副縣長陳見賢可望留任
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4f/31/a8/42/4f31a842d5500971f8ffd92d43fa7f34.webp"></div><p align="center"><em>圖 / Netflix 提供</em></p>
+新竹縣長當選人鄭朝方，耶誕節即將就職，外界關注他的小內閣名單，不過到現在為止，還是強調穩健中漸變，似乎還沒定案；外傳雙副手可能會採取雙軌佈局，除了穩定組織之外，也要跟中央借將！所以新竹縣政壇，目前呼聲最高的，就是現任副縣長陳見賢，雖然他十月開始請假，目前沒有表態，但從以往和鄭家人的互動，似乎交情相當不錯。
 
-Netflix《黑白大廚：料理階級大戰》第3季今（22）日與韓國同步正式公開主視覺與正式預告。有別於前兩季以100位主廚為參賽主體的競賽形式，第3季將集結40間餐廳、共160位主廚，展開前所未見的料理對決。每間餐廳將派出由4位主廚組成的團隊參賽，賭上餐廳的名聲與榮譽，全力迎戰其他對手。製作人金銀芝分享本季全新賽制的構想：「我們常聽到主廚們提到，料理在現實中其實是一項團隊合作，廚房裡的團隊默契更是不可或缺。因此，我們認為讓各家餐廳以團隊形式同場較勁，將能創造出不同於個人競賽、更加緊張刺激的戲劇張力。」
+新竹縣副縣長陳見賢(2025.11.27)說：「以身為新竹縣民為榮，好不好。」新竹縣副縣長陳見賢去年底在縣議會，宣布投入縣長選舉幾十人大陣仗力挺，其中有個身影雖然站得非常邊邊角角，還是被認出來就是鄭朝方縣議員哥哥，鄭朝鐘當時的鄭朝方已經被外界點名，披綠袍選縣長而且雙方互動不只如此，大合照C位。
 
-Netflix指出，全新賽制讓4位主廚必須並肩合作、以團隊形式迎戰，也帶來更多意想不到的精彩看點。各隊隊長將肩負領導重任，帶領團隊朝完美料理邁進，而每支隊伍也將展現截然不同的領導風格、溝通默契與職場文化。有些廚房充滿活力，團隊合作自在流暢；有些則講求精準分工，運作如同精密儀器。究竟哪一種團隊合作模式能夠脫穎而出？隨著每一項任務展開，主廚們也將端出一道道超乎觀眾想像的料理。
+今年四月陳見賢雖然沒有獲藍營提名，但宴請包括鄭朝方等十三位鄉鎮市長，當時民進黨縣長人選鄭朝方呼聲很高，引發外界聯想即使彼此分屬藍綠兩黨，私下互動不錯鄭朝方勝選後跨黨借將，小內閣名單陳見賢很可能留任副縣長，新竹縣長當選人鄭朝方說：「府會和諧，所以呢副縣長的人選喔，在這一個功能上面，必須要發揮，因為呢，有牽涉到跨黨派的事情，所以我想要給雙方，多一點的空間。」
 
-Netflix表示，本季白湯匙餐廳陣容同樣星光熠熠，參賽名店包括由韓國知名中餐料理大師李連福主廚領軍的「木蘭」、連續10年獲得米其林一星肯定的韓式精緻料理餐廳「Bicena」、榮獲米其林一星的「Kang Minchul Restaurant（姜旻徹餐廳）」，以及連續4年獲得米其林二星肯定的「Soigné」。不僅如此，白湯匙的餐廳更包含呂敬來中式料理餐廳「紅寶閣」、韓國正統法餐「L'espoir」、獲米其林一星的「GAGGEN」、連續兩年獲米其林一星的「y'east」、年收打370億韓元的花園餐廳「三元花園」、連續兩年獲米其林二星的「Evett」。以上10家餐廳以白湯匙的角色加入競賽，讓本季賽事更加令人期待。
+陳見賢被視為新竹縣政壇關鍵操盤手，政治實力橫跨府會黨務還有基層社團，擁有深厚的組織網絡地方普遍都支持，他續任副縣長既熟悉也穩定府會運作，所以陳見賢動向備受矚目但他從十月，就請假到現在手機關機無法取得說法，鄭朝方的另一位副手可能向中央借將，新竹縣長當選人鄭朝方說：「我們效率革新，那對於整個行政團隊，還有組織的改變，當然是從穩健中來做漸變。」
 
-Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹飪狂人們」；第1季曾為白湯匙的鄭智善主廚，在本季中也成為黑湯匙「鄭師傅一體」一同參戰。究竟誰能成為下一位料理界新星？又有哪間餐廳能在這場激烈競賽中打響名號？《黑白大廚：料理階級大戰》第3季將於明年1月5日於Netflix全球獨家上線。
+地方重大建設高度仰賴中央資源挹注，如果透過借將強化跟中央政府的聯繫，在爭取建設經費同時搭建起關鍵橋樑，進而加速落實他第一任四年施政目標，和他用人唯才不分黨派理念不謀而合。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/6a/50/de/fe/6a50defe6cead9f8fd5d0266b26e922d.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114507.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
-
-標籤：Netflix、黑白大廚、鄭智善
-
-
----
-### 強冷空氣週五來襲「挑戰寒流」！　氣象署曝「最冷時段」：低溫探9度 - 氣象
-
-*2026-12-22 11:25｜華視新聞網*
-
-連假恐有「寒流」來襲 全台急凍「低溫探9度」
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
-
-今(22)日白天氣溫回升，中央氣象署表示，今日起到週四(24日)各地氣溫回暖，但到了週五(25日)行憲紀念日有強烈大陸冷氣團南下，先濕冷後乾冷，有機會達到寒流等級。週六(26日)、週日(27日)兩天全台明顯感受寒冷，中部以北及宜花地區低溫可能降到9度，南部及台東13度。週六3千公尺以上山區有零星降雪。
-
-中央氣象署技正謝佩芸表示，今適逢冬至，全台清晨最低溫在連江南竿以及新竹關西8.6度，苗栗西湖也測到9.8度低溫。白天起全台氣溫回升，北部及東半部高溫約20到23度，中南部則可以來到23至25度，整體感受較舒適。
-
-謝佩芸指出，明(23)、後(24)兩日白天高溫達舒適程度，但夜間清晨偏涼，早出晚歸要注意保暖。而到了週五下一波強冷空氣南下，從週五開始北部氣溫下降非常明顯，冷空氣強度可能更強，不排除達到寒流等級，因此週六、週日全台明顯感受寒冷，氣象署預估，中部以北、宜花地區低溫可能只有9-11度，南部及花東約13-14度。
-
-降雨部分，今明兩天迎風面基隆北海岸、東半部地區及恆春半島有局部短暫雨，今晚起大台北、南部地區及中部山區亦有零星短暫雨。週五、週六北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。週日起轉為乾冷天氣，僅東半部地區及恆春半島有零星短暫雨。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/e2/96/a5/38/e296a538bdbae4c135a47305b4d9498e.webp"></div>
-
-氣象署提醒，週六、週日中部以北及宜花高溫僅14至18度，南部及台東19至21度，澎湖18至20度，金門15至17度，馬祖10至12度；低溫部分，中部以北及宜花9至12度，南部及台東13至15度，澎湖16至17度，金門11至12度，馬祖9度。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/5f/a5/ab/d7/5fa5abd73401c5c82c64873da69c3523.webp"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110308.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611123100268.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
-
-標籤：寒流、天氣、冷氣團、降溫、氣象
-
-
----
-### 新北市好孕專車116年擴大與7大車隊及平台合作 - 產業
-
-*2026-12-22 11:23｜華視新聞網*
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3d/82/39/a5/3d8239a5d8f8fae0015fac95742efadb.webp"></div><p align="center"><em>新北市好孕專車116年擴大與7大車隊及平台合作</em></p>
-
-新北市全國首創的「好孕專車」自116年起將有暖心升級服務，整合LINE GO、Yoxi等7大合作車隊與叫車平台，並將線上申請、審核通知及叫車連結全面納入「我的新北市APP—好孕專車專區」，以數位科技串聯多元運輸資源，為孕產婦打造更即時、便利且友善的交通支持環境。
-
-新北市一路以來傾聽孕產家庭的聲音，在115年2月時，透過簡化申請程序、取消所得門檻限制，並延長使用期限及不限用途，讓每位孕媽咪每趟最高可申請250元，最多36趟的好孕乘車券可以使用，期盼孕媽咪無論是孕期產檢、日常外出，或是產後帶寶寶回診、打預防針都能安心搭乘。
-
-從116年1月1日起，新北好孕專車從原有3家車隊包含台灣大車隊、大都會及龍星車隊(後與台灣大車隊合併)，增加LINE GO、平安、Yoxi、大豐、聖惠，共有7家車隊及叫車平台可選擇。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3c/09/0b/2a/3c090b2ab17ff0518d89758f99c636d0.webp"></div>
-
-社會局長李美珍表示，此次擴大與車隊及平台合作，將從116年1月1日起開始施行，好孕專車在合作陣容與數位服務上都有升級。在合作擴大方面， 從原有3家車隊包含台灣大車隊、大都會車隊、龍星車隊(後併入台灣大車隊)增加LINE GO、平安大車隊、Yoxi、大豐車隊、聖惠車隊，合計共有7家車隊及叫車平台可供選擇。另外也與Uber積極洽談合作中，預計於116年上半年加入服務，以提供孕產婦更多元的乘車選擇。同時在智慧便民與多元叫車上，將申請及叫車功能整合至「我的新北市APP」，在好孕專車專區裡就可以送出申請，市府將透過簡訊及EMAIL通知審核完成，之後還可直接從我的新北市APP上跳轉至叫車平台，讓申請、審核、支付與叫車更加方便快速。
-
-116年新北市將好孕專車服務升級為更便利的工具，詳細資訊可至新北市政府社會局官網及臉書查看，期待透過暖心的服務，陪伴孕產家庭安心迎接新生命。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/2b/86/76/1c/2b86761c122157cb534ff5bbab5ac75b.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107321.jpg"></div>
-
-標籤：好孕專車
+標籤：副縣長、留任、陳見賢、鄭朝方
 
 
 ---
@@ -366,15 +296,15 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110111.jpg"></div>
 
 標籤：台鐵、台北車站、大廳、北車、移工、黑白格
 
@@ -386,7 +316,7 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 稱「投共不是投降」 翁曉玲嗆：現在是什麼時代了
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F99%2F45%2F55%2F609945553552749f3bc55b48dd433ac1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/60/99/45/55/609945553552749f3bc55b48dd433ac1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台南殺警案凶手林信吾一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。國民黨立委翁曉玲近日發文痛批總統賴清德，不過有網友留言提到翁曉玲主張「投共刑期降低」，翁曉玲則回應「投共不是投降！現在是什麼時代了」。
 
@@ -396,7 +326,7 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 對此，翁曉玲也留言回應稱「請你搞清楚法條中『投共』的意思好嗎！投共不是投降！現在是什麼時代了？民進黨政府動不動就給軍人扣『投共帽子』，看誰以後要去當軍人？民進黨最好趕快徵召青鳥、水滴從軍保台，相信大家定會支持提高軍人投共刑期，10年以上更好。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2Faa%2F8b%2F9a%2F89aa8b9aec3a416391fa18fbdc1501ee.webp&q=75"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/aa/8b/9a/89aa8b9aec3a416391fa18fbdc1501ee.webp"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
@@ -422,19 +352,19 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 傳接任李四川副手？ 張麗善：明朗化再向大家報告
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114135.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114135.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Feb%2F89%2F36%2F22%2Feb8936225f36cfedf15d5806ece62058.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113978.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113978.jpg"></div>
 
 標籤：投降、殺警案、投共、翁曉玲
 
@@ -456,19 +386,19 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 而週四(24日)北方高壓又有逐漸南下趨勢，25日台灣又轉為東北季風環境，26日至27日將受大陸冷氣團影響，再度降溫，而且冷空氣強度可能比這波更強，北部、東半部低溫可能降至10至12度，白天高溫約14至15度；其他地區低溫約13至14度，高溫仍有18至19度。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
 
 標籤：天氣、冷氣團、降溫、氣象、聖誕節
 
@@ -482,7 +412,7 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 冬至新吃法！「麥香紅茶煮湯圓」爆紅 網讚：超好吃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ce/8b/9b/5d/ce8b9b5da5c26c56c007a1b9b49970d1.webp"></div>
 
 明(22)日是冬至，剛好這幾天天氣冷颼颼，不少民眾已經買好湯圓回家做準備。而有網友在Threads上分享新吃法，用「麥香紅茶」當湯底，搭配上湯圓「超好吃」。貼文曝光後引發熱議，不少網友實驗後一致好評，也有人建議可以改用無糖紅茶，才不會太甜。
 
@@ -514,19 +444,19 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 防堵茲卡疫情！ 台中咬人狗坑步道封閉至1/17
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114144.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114002.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114144.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F32%2F3b%2Fb9%2Fbf323bb91c6244a8e6fc5a8cca457c4c.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/bf/32/3b/b9/bf323bb91c6244a8e6fc5a8cca457c4c.webp"></div>
 
 台南市開放大型重型機車停放路邊機車格 盼提升停車效率
 
@@ -534,33 +464,161 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 
 ---
-### 帛琉總統訪日本呼籲中國尊重　重申力挺台灣 - 國際
+### 航勤公司爆性騷案！　女員工淚控遭私密影像威脅 - 社會
 
-*2026-12-22 11:50｜華視新聞網*
+*2026-12-22 12:20｜華視新聞網*
 
-帛琉總統訪日本呼籲中國尊重 重申力挺台灣
+航勤公司爆性騷案！ 女員工淚控遭私密影像威脅
 
-台灣友邦帛琉的總統惠恕仁，這幾天為明年將登場的「太平洋島國峰會」造訪日本，先後會晤日本防衛大臣小泉進次郎，以及首相高市早苗。惠恕仁在日本接受專訪時，也再次提及帛琉和台灣的邦交，他強調沒有人該干涉帛琉與誰交好，呼籲中國尊重台帛關係。
+國籍航空所屬的航勤公司，爆出職場性騷擾爭議！一名女員工出面控訴，長期遭到同部門男同事言語辱罵，甚至拿私密影像威脅，還曾提出以性行為抵銷欠款。儘管公司今年8月調查認定涉及持續性職場性騷擾，女員工質疑，公司遲遲未明確告知懲處結果，男同事照常上班，自己卻被迫離職。桃園市勞動局已介入調查，釐清公司是否善盡雇主責任。
 
-帛琉總統惠恕仁說：「我用結婚來打個比方，我們在1999年互許終身，結為連理，沒有人應該說，如果你要跟我交朋友，就要跟其他人斷絕關係。」以結婚比喻台灣與帛琉的邦交，近日造訪日本的帛琉總統惠恕仁，21日接受日本媒體專訪，重申台灣是帛琉的堅定夥伴。
+記者會被害人說：「那段時間我每天上班都很害怕，我很害怕手機會想，很害怕走進辦公室的時候，同事看我的眼神是用異樣的眼光。」聲淚俱下控訴，自己遭到職場性擾，當事人站上記者會，親自揭露遭遇，控訴長期遭到同部門男同事性騷擾，不僅言語辱罵，甚至拿私密影像威脅，讓她長期活在恐懼之中。
 
-帛琉總統惠恕仁說：「(與台灣)，是基於互相尊重，自由，民主與法治的關係，身為台灣的夥伴我們感到驕傲。」惠恕仁強調，沒有人該干涉帛琉與誰交好，也要求不斷逼迫帛琉與台斷交的中國，尊重台帛外交關係。
+對話紀錄中可以看到，男同事不但以垃圾等字眼出言辱罵，甚至還威脅散布影片，讓她不堪其擾，被害女子指控，對方提出退還欠款換取一年性行為，直到2026年3月，仍持續傳訊息騷擾，讓她長期活在恐懼之中，而她也曾向公司反映。
 
-帛琉總統惠恕仁說：「所謂的夥伴關係，應該不包括對待他人不公，以及強迫和施壓。」惠恕仁還指出，中國船隻最近常在帛琉專屬經濟區，未經授權進行勘測，他呼籲中方遵守相關規則。
+經過調查，今年8月作出決議，認定涉及持續性職場性騷擾，但當事人質疑，公司始終沒有清楚告知懲處結果，對方仍然照常上班，自己卻得承受持續騷擾帶來的壓力，最後只能選擇離職，長榮航空企業工會顧問周聖凱說：「(公司)要保護受害者，制止加害者後續進行報復，也應該要對加害者做出正確的，合理的懲處。」
 
-惠恕仁也在21日會晤日本防衛大臣小泉進次郎，兩人確認將持續合作，維護自由開放的印太地區。帛琉和日本同時也是，2027年將登場的「第11屆太平洋島國峰會」共同主辦國，惠恕仁也想藉此機會，加強和太平洋重要夥伴的關係。
+桃園市議員黃瓊慧說：「受害人卻在最後，在所有種種輿論的壓力之下離開了公司，那這樣子的調查結果到底算什麼。」黃瓊慧痛批，公司如果繼續沉默，就是告訴所有員工，性騷擾同事不用付出代價。
+
+對此桃園市勞動局表示，已分別訪談當事人及公司，案件仍在調查審議中，若認定雇主懲戒不當，將要求公司限期處置，若違反主管機關命令，可依法裁處2萬元到100萬元罰鍰，後續將持續追蹤，釐清公司是否善盡雇主責任。
+
+※尊重身體自主權！請撥打113、110※
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108183.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610183091071.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
 
-標籤：帛琉、訪日、挺台、惠恕仁
+標籤：航勤、威脅、控訴、性騷
+
+
+---
+### 《黑白大廚：料理階級大戰》第3季正式預告釋出　「料理狂人」再度領軍出征 、鄭智善轉戰黑湯匙 - 娛樂
+
+*2026-12-22 11:36｜華視新聞網*
+
+黑白大廚第3季正式預告曝 第1季熟面孔再度領軍出征
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4f/31/a8/42/4f31a842d5500971f8ffd92d43fa7f34.webp"></div><p align="center"><em>圖 / Netflix 提供</em></p>
+
+Netflix《黑白大廚：料理階級大戰》第3季今（22）日與韓國同步正式公開主視覺與正式預告。有別於前兩季以100位主廚為參賽主體的競賽形式，第3季將集結40間餐廳、共160位主廚，展開前所未見的料理對決。每間餐廳將派出由4位主廚組成的團隊參賽，賭上餐廳的名聲與榮譽，全力迎戰其他對手。製作人金銀芝分享本季全新賽制的構想：「我們常聽到主廚們提到，料理在現實中其實是一項團隊合作，廚房裡的團隊默契更是不可或缺。因此，我們認為讓各家餐廳以團隊形式同場較勁，將能創造出不同於個人競賽、更加緊張刺激的戲劇張力。」
+
+Netflix指出，全新賽制讓4位主廚必須並肩合作、以團隊形式迎戰，也帶來更多意想不到的精彩看點。各隊隊長將肩負領導重任，帶領團隊朝完美料理邁進，而每支隊伍也將展現截然不同的領導風格、溝通默契與職場文化。有些廚房充滿活力，團隊合作自在流暢；有些則講求精準分工，運作如同精密儀器。究竟哪一種團隊合作模式能夠脫穎而出？隨著每一項任務展開，主廚們也將端出一道道超乎觀眾想像的料理。
+
+Netflix表示，本季白湯匙餐廳陣容同樣星光熠熠，參賽名店包括由韓國知名中餐料理大師李連福主廚領軍的「木蘭」、連續10年獲得米其林一星肯定的韓式精緻料理餐廳「Bicena」、榮獲米其林一星的「Kang Minchul Restaurant（姜旻徹餐廳）」，以及連續4年獲得米其林二星肯定的「Soigné」。不僅如此，白湯匙的餐廳更包含呂敬來中式料理餐廳「紅寶閣」、韓國正統法餐「L'espoir」、獲米其林一星的「GAGGEN」、連續兩年獲米其林一星的「y'east」、年收打370億韓元的花園餐廳「三元花園」、連續兩年獲米其林二星的「Evett」。以上10家餐廳以白湯匙的角色加入競賽，讓本季賽事更加令人期待。
+
+Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹飪狂人們」；第1季曾為白湯匙的鄭智善主廚，在本季中也成為黑湯匙「鄭師傅一體」一同參戰。究竟誰能成為下一位料理界新星？又有哪間餐廳能在這場激烈競賽中打響名號？《黑白大廚：料理階級大戰》第3季將於明年1月5日於Netflix全球獨家上線。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/6a/50/de/fe/6a50defe6cead9f8fd5d0266b26e922d.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114507.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
+
+標籤：Netflix、黑白大廚、鄭智善
+
+
+---
+### 新北市好孕專車116年擴大與7大車隊及平台合作 - 產業
+
+*2026-12-22 11:23｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/3d/82/39/a5/3d8239a5d8f8fae0015fac95742efadb.webp"></div><p align="center"><em>新北市好孕專車116年擴大與7大車隊及平台合作</em></p>
+
+新北市全國首創的「好孕專車」自116年起將有暖心升級服務，整合LINE GO、Yoxi等7大合作車隊與叫車平台，並將線上申請、審核通知及叫車連結全面納入「我的新北市APP—好孕專車專區」，以數位科技串聯多元運輸資源，為孕產婦打造更即時、便利且友善的交通支持環境。
+
+新北市一路以來傾聽孕產家庭的聲音，在115年2月時，透過簡化申請程序、取消所得門檻限制，並延長使用期限及不限用途，讓每位孕媽咪每趟最高可申請250元，最多36趟的好孕乘車券可以使用，期盼孕媽咪無論是孕期產檢、日常外出，或是產後帶寶寶回診、打預防針都能安心搭乘。
+
+從116年1月1日起，新北好孕專車從原有3家車隊包含台灣大車隊、大都會及龍星車隊(後與台灣大車隊合併)，增加LINE GO、平安、Yoxi、大豐、聖惠，共有7家車隊及叫車平台可選擇。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/3c/09/0b/2a/3c090b2ab17ff0518d89758f99c636d0.webp"></div>
+
+社會局長李美珍表示，此次擴大與車隊及平台合作，將從116年1月1日起開始施行，好孕專車在合作陣容與數位服務上都有升級。在合作擴大方面， 從原有3家車隊包含台灣大車隊、大都會車隊、龍星車隊(後併入台灣大車隊)增加LINE GO、平安大車隊、Yoxi、大豐車隊、聖惠車隊，合計共有7家車隊及叫車平台可供選擇。另外也與Uber積極洽談合作中，預計於116年上半年加入服務，以提供孕產婦更多元的乘車選擇。同時在智慧便民與多元叫車上，將申請及叫車功能整合至「我的新北市APP」，在好孕專車專區裡就可以送出申請，市府將透過簡訊及EMAIL通知審核完成，之後還可直接從我的新北市APP上跳轉至叫車平台，讓申請、審核、支付與叫車更加方便快速。
+
+116年新北市將好孕專車服務升級為更便利的工具，詳細資訊可至新北市政府社會局官網及臉書查看，期待透過暖心的服務，陪伴孕產家庭安心迎接新生命。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/2b/86/76/1c/2b86761c122157cb534ff5bbab5ac75b.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107321.jpg"></div>
+
+標籤：好孕專車
+
+
+---
+### 冷氣團影響至明晨　白天回溫迎風面仍有雨 - 氣象
+
+*2026-12-22 12:25｜華視新聞網*
+
+今(22)日大陸冷氣團減弱，但各地清晨仍偏冷，臺南以北及宜蘭低溫12到15度，高屏及花東約16到17度，尤其西半部及金門局部地區有9至11度低溫，請注意保暖；白天氣溫回升，宜花高溫約21、22度，其他地區則可以來到23至25度，整體感受較舒適；環境吹東北風轉東風，迎風面的基隆北海岸、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴的天氣，晚起有中層水氣移入，大臺北、南部地區及中部山區會有零星降雨機率。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+今「冬至」冷氣團續影響 白天回溫迎風面有雨
+
+下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
+
+連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
+
+今晨鋒面通過 中部以北大雨特報 午後雨緩
+
+冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
+
+入冬首波冷氣團今晚報到 全台有感降溫明後天最冷
+
+強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
+
+今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
+
+入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
+
+今北部.宜蘭整日冷 中部以北.宜花低溫12度
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114532.jpg"></div>
+
+最後市政會議！ 陳其邁感性致謝 拍畢業照離情依依
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
+
+拖吊車「疊疊樂」 2貨車相疊+拖1台 警開罰
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114531.jpg"></div>
+
+航勤公司爆性騷案！ 女員工淚控遭私密影像威脅
+
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -584,13 +642,13 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114427.jpg&q=75"></div>
 
@@ -638,13 +696,13 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
@@ -662,7 +720,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
@@ -676,13 +734,13 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -770,13 +828,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 農廢變綠金！鳳梨葉纖織衣製襪、葡萄藤種洋香瓜｜華視新聞雜誌
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
@@ -804,13 +862,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
@@ -822,53 +880,43 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 
 ---
-### 今「冬至」冷氣團續影響　白天回溫迎風面有雨 - 氣象
+### 強冷空氣週五來襲「挑戰寒流」！　氣象署曝「最冷時段」：低溫探9度 - 氣象
 
-*2026-12-22 08:25｜華視新聞網*
+*2026-12-22 11:25｜華視新聞網*
 
-今「冬至」冷氣團續影響 白天回溫迎風面有雨
+連假恐有「寒流」來襲 全台急凍「低溫探9度」
 
-今(22)日大陸冷氣團減弱，但各地清晨仍偏冷，臺南以北及宜蘭低溫12到15度，高屏及花東約16到17度，尤其西半部及金門局部地區有9至11度低溫，請注意保暖；白天氣溫回升，北部及東半部高溫約２０到２３度，中南部則可以來到23至25度，整體感受較舒適；環境吹東北風轉東風，迎風面的基隆北海岸、東半部地區及恆春半島有局部短暫雨，大臺北地區及南部山區也有零星降雨，桃園以南地區為多雲到晴的天氣。
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+今(22)日白天氣溫回升，中央氣象署表示，今日起到週四(24日)各地氣溫回暖，但到了週五(25日)行憲紀念日有強烈大陸冷氣團南下，先濕冷後乾冷，有機會達到寒流等級。週六(26日)、週日(27日)兩天全台明顯感受寒冷，中部以北及宜花地區低溫可能降到9度，南部及台東13度。週六3千公尺以上山區有零星降雪。
 
-冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
+中央氣象署技正謝佩芸表示，今適逢冬至，全台清晨最低溫在連江南竿以及新竹關西8.6度，苗栗西湖也測到9.8度低溫。白天起全台氣溫回升，北部及東半部高溫約20到23度，中南部則可以來到23至25度，整體感受較舒適。
 
-連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
+謝佩芸指出，明(23)、後(24)兩日白天高溫達舒適程度，但夜間清晨偏涼，早出晚歸要注意保暖。而到了週五下一波強冷空氣南下，從週五開始北部氣溫下降非常明顯，冷空氣強度可能更強，不排除達到寒流等級，因此週六、週日全台明顯感受寒冷，氣象署預估，中部以北、宜花地區低溫可能只有9-11度，南部及花東約13-14度。
 
-今北部.宜蘭整日冷 中部以北.宜花低溫12度
+降雨部分，今明兩天迎風面基隆北海岸、東半部地區及恆春半島有局部短暫雨，今晚起大台北、南部地區及中部山區亦有零星短暫雨。週五、週六北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。週日起轉為乾冷天氣，僅東半部地區及恆春半島有零星短暫雨。
 
-入冬首波冷氣團今晚報到 全台有感降溫明後天最冷
+<div align="center"><img src="https://www.cts.com.tw/data/images/e2/96/a5/38/e296a538bdbae4c135a47305b4d9498e.webp"></div>
 
-下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
+氣象署提醒，週六、週日中部以北及宜花高溫僅14至18度，南部及台東19至21度，澎湖18至20度，金門15至17度，馬祖10至12度；低溫部分，中部以北及宜花9至12度，南部及台東13至15度，澎湖16至17度，金門11至12度，馬祖9度。
 
-今白天雲量增各地有雨 越晚越冷低溫探15度
+<div align="center"><img src="https://www.cts.com.tw/data/images/5f/a5/ab/d7/5fa5abd73401c5c82c64873da69c3523.webp"></div>
 
-入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-今晨鋒面通過 中部以北大雨特報 午後雨緩
-
-今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114461.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
 
-美眾院通過晶片出口管制法案 AI晶片加裝定位
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114457.jpg"></div>
-
-創校130年！ 淡水國小4.8億新校舍啟用 侯友宜慶冬至入厝
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114456.jpg"></div>
-
-標籤：天氣、氣象、華視生活氣象
+標籤：寒流、天氣、冷氣團、降溫、氣象
 
 
 ---
@@ -908,13 +956,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
@@ -946,13 +994,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QyG9_-M-iZk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EPyMj9SCYhQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 

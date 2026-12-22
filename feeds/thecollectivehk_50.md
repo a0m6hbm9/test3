@@ -1,3 +1,41 @@
+### 黎智英入院｜傳肝臟發炎入院　警流動指揮車泊瑪麗醫院　政府：保障私隱不予透露
+
+*2026-12-22 12:33*
+
+據了解，被判囚 20 年、79 歲的前壹傳媒創辦人黎智英，因肝臟問題而被送往瑪麗醫院接受治療，情況穩定。政府發言人回覆傳媒查詢指，個別在囚人士私隱，懲教署會依法保障不予透露。
+
+據了解數日前入院 非網傳「危急」
+
+據了解，黎智英近日身體情況有變，要特別照顧，已入院數日，情況不是網上所傳的「危急」。瑪麗醫院羈留病房所在的樓層，有警員駐守，有人員身穿防彈背心。記者今早（22日）於瑪麗醫院觀察，K 座大樓外停車場停泊了衝鋒車、警方流動指揮車，大樓外亦有便衣警員戒備。
+
+《星島》引述消息指肝發炎情況穩定
+
+黎智英患病送院消息，最早於昨日在網上流傳，指其情況「危急」。《明報》昨日下午拍攝到瑪麗醫院，有大批警員駐守戒備，阻止記者拍攝外，亦登記在場記者資料。《星島日報》引述消息指，「近日有在囚人士因懷疑肝臟發炎，送往外間醫院接受診治，情況穩定」。
+
+政府發言人：在囚人私隱不予透露
+
+政府發言人回覆該傳媒查詢指，凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。發言人又指，懲教署一直嚴格按照法律規定，確保羈押環境安全、人道、合適和健康，包括合適和適時的醫療支援等。
+
+如有需要會轉介公立醫院跟進
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/IMG_9758-1024x768.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+發言人續稱，所有懲教院所都設有醫院或診療室，由衞生署派駐的醫生和擁有護理資格的懲教人員提供 24小時醫療服務。如醫生認為有醫療需要，會轉介個別在囚人士到公立醫院作進一步檢查及適當跟進。
+
+有眼疾、血壓高、脾臟腫大等
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+現年 79 歲的黎智英因「串謀勾結外國勢力」罪成，今年二月被判囚 20 年。法官在判詞曾透露其健康狀況，包括患有右眼眼疾、血壓高、體重下降、心悸、脾臟腫大等，亦曾表示牙痛、背痛、腰痛。黎在自 2025 年 9 月起，再出現聽力減退、甲溝炎和甲床剝離等情況。法官在量刑時亦表明，已考慮黎特健康因素，以及預料黎在獄中死亡的預期（prospect of dying in prison)。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
+
+
+---
 ### 李家超述職｜習近平：充分肯定工作　回應連任　特首：多謝關心
 
 *2026-12-21 18:39*
@@ -186,13 +224,13 @@ Search
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/02/LLALALLA-e1738759361239-500x263.jpg?v=1738759369"></div><p align="center"><em>Image 16: 黎智英</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1-e1797760070568-500x263.jpeg?v=1797760077"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 19</em></p>
 
 Prev Previous 友邦嘉年華｜周二如期開幕 機動遊戲牌照未能同日批出 主辦方：適時公布遊戲開放安排
 
@@ -202,7 +240,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -300,13 +338,13 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/02/LLALALLA-e1738759361239-500x263.jpg?v=1738759369"></div><p align="center"><em>Image 13: 黎智英</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1-e1797760070568-500x263.jpeg?v=1797760077"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 16</em></p>
 
 Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
 
@@ -314,7 +352,7 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -371,97 +409,5 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 今年「膳心辦館」門市再被食環放蛇取走兩盒「贈品」月餅，指盒上標籤缺供應商資料，又指「贈品」的說法，不影響署方按實際情況、整體交易安排及所掌握證據作出的執法判斷。宣布結業後，他們月初在社交媒體提及，再有食環署人員到店巡查。
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9071-1024x728.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
-
-
----
-### 精準騙案．豐澤｜苦主失逾八萬元　親述騙徒五部曲　稱退款要求「資金認證」引過數
-
-*2026-12-17 16:23*
-
-香港資訊保安節節敗退，市民個人資料失守，《集誌社》早前報道豐澤電器資料外洩，有騙徒致電客戶企圖「精準行騙」後，有苦主向《集誌社》憶述，本周接到騙徒來電，稱貨品出問題要退換，再轉到「銀聯」客服，聲稱透過 AI 理賠。苦主先用轉數快收到首筆 69 元賠償，再入資料做「資金認證」時，要用自己戶口「假過數」，最終變「真入錢」，損失逾八萬元。
-
-說出單據號碼 指耳機出問題回收理賠
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2079-1024x768.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-苦主希望公眾了解騙徒行騙的手法，向《集誌社》憶述，自己在周二（16日）接到一個 9 字頭來電，自稱是豐澤客戶服務員，說出了苦主的單據號碼、買了耳機。「客服」稱廠方指產品有問題要回收，跟苦主約好回收時間，再表示「賠償部」稍後會聯絡，並付以「賠償部」 whatsapp 號碼。
-
-_自稱「銀聯」的客服聯絡苦主，稱協助辦理退款。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/1a0c4420-f045-41e6-9c25-c861a9832735-2-693x1024.jpg"></div><p align="center"><em>Image 2</em></p>
-
-「客服」稱 AI 助理賠 不用入戶口號碼
-
-苦主表示，「賠償部」 whatsapp 頭像，是銀聯 unionpay 並有藍剔，其後有自稱「銀聯客服」致電，叫苦主 click 入連結，稱內有 AI 協助理賠，「話因為要比較 independent，我教你輸入指令，指示 AI 退款，唔需要輸入任何 password 、銀行戶口」。
-
-_苦主先收到 69 元「零頭」的退款，騙徒「客服」再進入第二步，要求提供銀行戶口結餘資料，做「資金認證」。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4605-936x1024.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-苦主開了電腦，「客服」在電話引導退款。苦主的耳機售價 2069 元，「客服」表示要分兩次退款，先退 69 元「零頭」，苦主提供了轉數快電話號碼，「入咗我戶口，我見到，我問點解唔係銀聯個 heading 退畀我，係個人名？佢話個尾數係咁樣退，之後嗰二千蚊，你就會見到銀聯。」苦主說：「當時佢講到豐澤個單 no，我就冇一個警戒心。」。
-
-_「客服」叫苦主輸入擁有的戶口及結餘，但無須輸入戶口號碼及密碼等。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4606-719x1024.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-苦主收了 69 元退款後，「客服」說要再做「資金認證」，「認證吓就叫你過錢」，「客服」叫苦主輸入戶口結餘數目入網頁，「我初頭求奇輸入，話有滙豐，求奇一個 balance，亂打，佢彈出嚟話錯，唔成功。個『客服』話可能未入齊其他戶口，叫諗晒其他戶口，打晒落去，齊晒先可能認證成功。打晒啲戶口同結餘，係唔需要講戶口冧巴，話呢個叫做『資金認證』」。
-
-_「客服」叫苦主做「資金認證」，存款入假的「虛擬戶口」，以取得「支付失敗」的截圖作憑證。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4602-727x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-苦主通過「資金認證」後，「客服」再表示，會有些虛擬戶口，會在 AI 彈出，叫苦主用自己戶口「假過數」做認證，「佢話呢啲戶口係假嘅，叫你輸入嗰啲銀碼都係假嘅，你最後會有個介面彈出嚟話重『支付失敗』，佢話做兩次就可，再由 AI 係你堆戶口度睇吓揀邊間銀行（入退款），你等個 AI 指示啦」。
-
-苦主第一次打了支付寶的結餘資料，網頁彈出一堆內地人名及類似支付寶數碼，「佢講到明係虛擬，係假戶口，我即刻問過客服，其實係咪做緊犯法嘢，佢話冇，話呢個係資金認證其中一個步驟，話我冇做過所以唔知。佢話跟住 AI 認證咁做，最後係會『支付失敗』，咁我做完個 Alipay 認證，最後係「支付失敗」。
-
-_苦主以花旗銀行戶口過數出現error，「客服」表示不是 failure，要求再用其他戶口一試。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_4604-730x1024.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-「客服」表示，再做第二次就可退款，方法是在自己多個戶口中，選一間銀行就可。這次網頁彈出了自己擁有戶口的其中兩間銀行，是渣打和花旗銀行，「AI 彈出話認證唔成功」。苦主回想，不幸中之大幸，是其中一個戶口是渣打，「渣打係我一㩒 transfer 佢即刻 block」，但「客服」說由於被 block ，見不到「失敗」的字眼，所以不能當是一個認證。
-
-AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗銀行的虛擬戶口號碼，客服叫在這些戶口輸入銀碼，苦主照打，花旗彈出 error 字眼，苦主對客服說，已是第二次認證成功，「客服仲話 error 唔同失敗，唔係 failure」。「呢堆客服，係講廣東話，同識少少英文，但英文唔係好叻」
-
-苦主當時已想放棄，「好想 cut 線」。「客服」叫最後再試滙豐銀行的戶口，「我跟佢資料輸入，佢話再出現「失敗」介面就冇問題，點知滙豐呢個就過數成功」，「佢成個玩法係令你覺得一路只會出現 error, error， 因為呢堆係虛擬戶口，令到你過錢動作已好似已麻木咗，因為佢由 alipay 開始玩起，叫你過廿蚊，佢講到明係過去虛擬戶口，講到明會失敗，叫你截圖失敗個畫面畀佢睇」。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_2073-768x1024-1.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-苦主：過數成功，客服就即刻 cut 線
-
-「過數成功，客服就即刻 cut 線」，最初聯絡苦主表示要收機的電話也再打不通，「兩個電話同一時間消失」。
-
-_豐澤早前向客戶發電郵表示有騙徒假冒職員行騙。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/355fc8a6-be0f-4153-bca1-51a40f91ed94-471x1024.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-豐澤叫「小心啲」
-
-苦主其後有問豐澤，有沒有記錄顯示，自己的單據已洩漏了給騙徒，豐澤說沒有。「豐澤冇話點樣幫我，剩係叫我小心啲，唔好提供密碼同戶口，其實全程冇叫我提供密碼同戶口（號碼）只不過我跟咗佢方法畀佢呃咗」。
-
-苦主回想，整個過程有兩名「演員」，「個『客服』演技好好，好有耐性，一路退款唔成功，傾咗兩個鐘」，「你咁樣『煲」兩個鐘，又唔係好巨大銀碼，我自己心諗，啲詐騙集團唔會嘥咁多時間『煲』你，原來佢哋真係咁樣演戲」。
-
-「佢哋話『知』，同埋都重視呢啲嘢，啲官方說話囉」。職員又對苦主說，如公司有產品要回收，正常是用電郵溝通，並表示正常會「原路退款」，「即係你用咩方法畀錢，就用返退嗰個方法退錢畀你，豐澤就咁樣回應」。
-
-豐澤：已知會私隱署
-
-豐澤回覆《集誌社》指，已知悉有可疑人士冒充職員或客服聯絡顧客，就事件已知會個人資料私隱專員公署，並繼續配合機構跟進。 豐澤又指，十分關注有關情況，並正調查事件，並已加強系統保安及相關防護措施。
-
-私隱署：大機構洩資料 損失最多逾 150 萬元
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804-1024x731.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-個人資料私隱專員公署早前回覆，指截至 12 月11 日，就大型機構資料外洩事故接獲 94 宗查詢及119 宗投訴，當中 46 宗查詢及 68 投訴發生在 11 月1 日至 12 月11 日期間。涉及損失金額由約港幣數千元至超過 150 萬元不等。
-
-公署初步資料顯示，涉及網絡攻擊資料外洩事故常見成因包括：應用程式界面（API）功能及／或金鑰管理不當；第三方服務供應商的系統或API 漏洞；網絡釣魚攻擊；存取控制措施不足；未修補的保安漏洞；密碼強度不足；及認證與授權機制欠妥。
-
-相關報道：
-
-資料外洩｜豐澤網購客戶資料失守 直擊騙徒如何「精準行騙」
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>

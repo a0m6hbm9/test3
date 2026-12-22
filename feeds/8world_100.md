@@ -1,3 +1,101 @@
+### 裕廊东执行共管公寓地段招标 预计可建735个单位
+
+*2026-12-22 12:43｜8world*
+
+摘要：建屋发展局推出位于裕廊东1道的执行共管公寓地段供发展商竞标，预计可兴建约735个住宅单位。
+
+这幅地段占地1万4931平方米，地契为99年，最高总楼面面积为7万4655平方米。
+
+这幅地段是今年下半年政府售地计划下九幅正选名单地段之一，投标将在明年4月6日中午12点截止。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/screenshot_2026-11-12_082551.png?w=800&ssl=1&quality=75"></div><p align="center"><em>建屋发展局。（图：建屋发展局）</em></p>
+
+建屋发展局推出位于裕廊东1道的一幅执行共管公寓地段供发展商竞标，预计可建造735个住宅单位。建屋局今天（22日）发表文告说，这幅地段是今年下半年政府售地计划下，九幅正选名单地段之一。地段占地1万4931平方米，地契为99年，最高总楼面面积为7万4655平方米，建筑高度上限介于110米至123米。投标将于明年4月6日中午12点截止。建屋局指出，地段的最终面积须视土地测量结果而定，实际建造的住宅单位数量也可能因发展商提出的方案而有所不同。
+
+標籤：裕廊东、执行公关公寓、建屋发展局
+
+
+---
+### ERP2.0明年开跑 陆交局提醒外国车注意收费调整
+
+*2026-12-22 11:13｜8world*
+
+摘要：新加坡2027年1月1日起正式过渡至ERP 2.0，外国注册车辆入境准证费和公路电子收费将调整。
+
+未安装智能行车器的外国车辆，在ERP运作日须缴每日固定费，摩托车3元，其他车辆10元。
+
+外国车辆每日入境准证费调至50元，摩托车7元。每次对等相应过路费为6.40元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/08/1715166942-image.jpg?w=800&ssl=1&quality=75"></div>
+
+陆路交通管理局提醒计划在明年起开车入境新加坡的外国注册车辆驾驶者，我国将在1月1日启用新一代公路电子收费系统（ERP 2.0），车辆的入境准证（VEP）费用及公路电子收费将有所调整。 陆路交通管理局今天(22日)在社交媒体Facebook发文提醒，没有安装智能行车器（On-Board Unit,OBU）的外国注册车辆，将在公路电子收费系统运作的日子缴付每日固定费用。 摩托车每天必须缴付3元，其他车辆则须缴付10元。驾驶人士可以在关卡通过自动通行卡（Autopass）来支付。 另外，外国注册汽车和摩托车的入境准证费也将从2027年1月1日开始调高。 其中，汽车的每日入境准证费将从35元调高到50元，摩托车则从4元调高到7元。汽车每次入境仍须缴付6.40元的对等公路收费（Reciprocal Road Charge，RRC）。 当局也说，周末和我国公共假日仍免缴车辆入境准证费。 至于亚细安注册车辆方面，外国货车通行准证则需缴付每月70元。巴士的公共服务车辆准证（PSVP）费用维持在每月5元，马来西亚注册德士的准证费则从每月2元调整为每趟行程15元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：ERP2.0、外国注册车辆、vep、外国车辆入境准证费
+
+
+---
+### 涉贪污和违反商标法令等罪 两名男子被控
+
+*2026-12-22 10:38｜8world*
+
+摘要：两名男子涉嫌贪污、欺骗、违反商标法令和付款服务法令，被控上庭。
+
+警方2023年4月突击碧山和义顺，查获查获估计市值超过37万元的1700多双仿冒鞋子，调查牵出疑似行贿案。
+
+中国籍男子刘阳面对14项控状；本地男子黄添荣被指收受赌场筹码、现金和运动鞋，面对两项贪污控状。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/09/screenshot_2025-10-09_at_4.03.28_pm.png?w=800&ssl=1&quality=75"></div>
+
+国家法院。（图：CNA/Koh Wan Ting）
+
+两名男子因涉嫌贪污、欺骗及违反商标法令和付款服务法令，今天（22日）被控上法庭。
+
+贪污调查局和新加坡警察部队发表联合文告说，两名男子分别是30岁的中国籍男子刘阳，以及36岁的本地男子黄添荣。
+
+刑事侦查局警员于2023年4月15日在碧山23街和义顺环路展开突击行动，查获估计市值超过37万元的1700多双仿冒鞋子，并在调查过程中发现刘阳疑似涉及贪污行为，因此将案件转交给贪污调查局进一步调查。
+
+调查揭露，刘阳被指向黄添荣行贿，以换取商业利益。
+
+黄添荣在案发时是Atlas TS Singapore真伪鉴定支援团队（Authentication Support team）的初级专员，并被派到总部位于美国的运动鞋、服装及配饰销售公司GOAT工作。
+
+刘阳被指在2022年11月到2023年2月期间，两度在马来西亚云顶向黄添荣提供价值不低于2万6000令吉的赌场筹码或现金，以谋取他在GOAT公司的商业利益。
+
+刘阳也涉嫌在2022年11月到2023年3月期间，在新加坡和马来西亚至少13次向黄添荣赠送总值不少于3320新元的正品运动鞋，以谋取同样的商业利益。
+
+根据文告，刘阳共面对14项控状，涉及贪污、欺骗、串谋销售和销售冒用注册商标的商品、教唆他人及以商业用途持有这类商品，以及非法经营跨境汇款服务。黄添荣则面对两项贪污罪控状。
+
+贪污调查局强调，我国对贪污行为采取零容忍态度。任何人一旦贪污罪成，可被判监禁长达五年，或罚款最高10万元，或两者兼施。
+
+如果新加坡公民在境外犯下贪污罪，其面对的惩罚也可同在境内犯法相同。
+
+警方也对侵犯知识产权的罪行表示高度重视。当局提醒公众，分销和销售仿冒商品都是严重罪行。
+
+根据商标法令，被告每项罪名一旦成立，可因每件冒用商标的商品或物品被罚款最高1万元，罚款总额顶限为10万元，或面对最长五年监禁，或两者兼施。
+
+根据刑事法典，欺骗罪一旦罪成，可被判坐牢最长三年，或罚款，或两者兼施。
+
+违反付款服务法令的罪名一旦成立，可被判罚款最高12万5000元，或坐牢最长三年，或两者兼施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：贪污案、corruption、欺骗案、cheating、违反商标法令、付款服务法令、贪污调查局、新加坡警察部队
+
+
+---
 ### 美国批准120亿美元对沙特军售案 涉及导弹预警系统
 
 *2026-12-22 12:00｜8world*
@@ -90,6 +188,8 @@
 
 United Nations Security Council
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：联合国安全理事会、United Nations Security Council
 
 
@@ -111,6 +211,8 @@ United Nations Security Council
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/01/whatsapp_image_2024-10-01_at_7.53.16_pm_1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>总理黄循财。（视频截图）</em></p>
 
 泰国前首相差瓦立（Chavalit Yongchaiyudh）昨天（21日）逝世。我国总理黄循财致函泰国首相兼内政部长阿努廷，代表新加坡政府向泰国人民表达深切哀悼。我国外交部今天（22日）发表文告说，黄总理在信函中表示，差瓦立在卓越的军事和政治生涯中，毕生致力于服务泰国。他为促进区域和平与稳定所作出的贡献，将永远被铭记。黄总理说，差瓦立是新加坡多年来珍视的老朋友，我国将铭记他在加强双边关系方面展现的远见和坚定承诺。为了表彰差瓦立在加强两国国防合作方面的贡献，新加坡在1998年曾向他颁发卓越功绩勋章（军事）。他也是首位获颁这项勋章的泰国人。差瓦立也曾同我国时任总理吴作栋建立新加坡与泰国强化伙伴关系，为两国关系开启新篇章。两人也共同启动公务员交流计划，至今仍是两国政府机构和民间密切联系的重要基石。黄总理说，差瓦立为泰国、新泰双边关系以及区域所作出的卓越贡献，将为人们所铭记。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 
 ---
@@ -170,6 +272,8 @@ United Nations Security Council
 
 美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%的关税。新关税定明年1月11日美国东岸时间凌晨12点01分生效。不过，日本、韩国、台湾、瑞士、列支敦士登和欧洲联盟成员国的无烟煤，所面对的总关税税率将以15%为上限，英国的税率则为10%。《路透社》报道，白宫发布的总统公告指出，无烟煤是炼钢的重要原料。美国虽然拥有丰富的优质无烟煤资源，但外国无烟煤的价格偏低，过去几年进口量显著增加。报道指出，由于美国进口的无烟煤不多，新措施短期内的影响可能有限。美国去年的无烟煤进口量为21万5000公吨，虽然比前年增加近一倍，但只有2023年的大约一半。美国仍是无烟煤净出口国，国内需求主要由本土煤矿供应。不过，美国去年的无烟煤产量下跌约9.5%，到450万公吨。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：进口、imports、无烟煤、anthracite coal
 
 
@@ -194,7 +298,7 @@ United Nations Security Council
 
 
 ---
-### 电信公司第一通和Circles.Life 今早出现网络问题
+### 电信公司第一通和Circles.Life 今早疑似出现网络问题
 
 *2026-12-22 10:56｜8world*
 
@@ -202,7 +306,7 @@ United Nations Security Council
 
 数据追踪网站Downdetector的数据显示，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题。
 
-第一通今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。
+第一通回复查询时，否认公司今早的移动通信服务出现中断。根据第一通网站的通知，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -212,7 +316,11 @@ United Nations Security Council
 
 本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。（图：Facebook/第一通)
 
-本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。 根据数据追踪网站Downdetector，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。《8视界新闻网》已向第一通和Circles.Life发出询问，以了解更多。
+本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络问题。 根据数据追踪网站Downdetector，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。
+
+然而第一通回复《8视界新闻网》查询时则表示，公司今早的移动通信网络服务没有出现中断。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题，同第一通的维修工作是否有关。 《8视界新闻网》已向Circles.Life发出询问，以了解更多。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：本地电信公司第一通、Circles.Life、网络故障
 
@@ -259,78 +367,6 @@ United Nations Security Council
 东陵坊购物中心表示，飘雪活动有助于加强商场同顾客和社区之间的联系，也鼓励访客年年回来。 随着新加坡越来越多商场推出飘雪体验，东陵坊如今面对的挑战，是如何让这项已有30年历史的传统继续保持吸引力。
 
 標籤：东陵坊购物中心、飘雪活动、乌节路圣诞
-
-
----
-### 两女子爬山意外发现亡友墓地 缅怀献唱《同桌的你》
-
-*2026-12-22 10:32｜8world*
-
-摘要：贵州两名女子爬山时意外发现5年前病逝的儿时好友墓地，在坟前唱歌悼念，视频走红。
-
-网民质疑两人带音响和话筒、且不知墓地位置，怀疑偶遇是事先安排。
-
-两人解释原本带设备回老家唱歌，因当地习俗女性不能随队上山送葬；村民和昔日班主任证实三人从小同窗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/china1.jpg?w=800&ssl=1&quality=75"></div>
-
-中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地。（图：红星新闻）
-
-中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地，在坟前合唱《同桌的你》等歌曲寄托哀思。视频走红后感动不少网民，却也被质疑是事先安排的。当地村民和老师证实，三人确实是从小一起长大的同窗好友。
-
-中国媒体《红星新闻》报道，事发地点位于贵州省贵阳市乌当区东风镇头堡村的二坡山。
-
-马女士和殷女士受访时澄清，发现好友墓地纯属巧合。两人原本约好另一名儿时好友唐先生本月 13 日一起唱歌，但对方临时有事，两人于是改去爬山。
-
-两人途中发现一条从未走过的小路，意外找到已故张姓好友的墓地，经反复核对墓碑上的信息后，确认墓主就是好友。
-
-马女士说，三人从小在同一个村庄长大，从学前班到小学都是同班同学。
-
-张女士五年前因病去世，年仅 37 岁，临终时两名好友都陪伴在她身边。
-
-由于好友生前喜欢唱歌，两人便在墓前献唱《同桌的你》和《童年》，缅怀昔日好友。
-
-视频在网上广传后，有网民质疑两人为何爬山时会随身携带音响和话筒，怀疑整场偶遇是事先策划的。
-
-马女士解释，她和妹妹的生日都是 12 月 12 日，当天特地带着音响和麦克风回老家唱歌给母亲听，隔天爬山时便顺手带上。
-
-她说，自己平时爬山也会带上音响、麦克风和零食，在户外唱歌自娱自乐。
-
-对于网民质疑两人为何不知道好友的墓地位置，马女士解释，按照当地习俗，女性送葬时只能送到村口，不能随送葬队伍上山，因此两人并不知道好友安葬在哪里。
-
-当地村民也证实，当地确实有只有男性才能上山送葬的习俗，三人也确实是从小一起长大的同学。
-
-三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
-
-標籤：china 中国、好友、爬山、坟墓、女子
-
-
----
-### 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
-
-*2026-12-22 10:15｜8world*
-
-摘要：马来西亚团结政府多名新内阁成员22日宣誓就职，受委副首相的巫统副主席卡立诺丁缺席。
-
-卡立诺丁助理称，巫统和国民阵线决定拒绝同希望联盟任何形式合作，因此他不会出席仪式。
-
-国民阵线21日宣布撤回对首相安华的支持；安华早前宣布兼任内政部长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-马国防长卡立诺丁。（图：美联社）
-
-马来西亚团结政府多名新内阁成员早上（22日）宣誓就职，受委副首相的巫统副主席卡立诺丁没有出席仪式。宣誓仪式定早上10点在国家王宫举行。卡立诺丁的一名助理接受马国《每日新闻》询问时证实，由于巫统和国民阵线决定拒绝同希望联盟进行任何形式的合作，因此卡立诺丁不会出席宣誓仪式。国民阵线昨天（21日）宣布撤回对首相安华的支持，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。
-
-標籤：马国国阵退出团结政府、卡立诺丁、Khaled Nordin、Malaysia、马来西亚
 
 
 ---
@@ -394,6 +430,8 @@ United Nations Security Council
 
 另外，新加坡保健服务集团合旗下综合诊疗所在农历新年除夕当天（2月5日）也只从早上8点开放到下午1点。登记截止时间也是上午11点30分。诊所在初一（2月6日）到初三（2月8日）都不会营业。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：新加坡保健服务集团、SingHealth Polyclinics、国立健保集团、NHG Polyclinics、圣诞、Christmas、元旦
 
 
@@ -429,6 +467,8 @@ United Nations Security Council
 我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
 
 National Environment Agency
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：骨痛热症、dengue、国家环境局、National Environment Agency
 
@@ -472,6 +512,8 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 至于SARA这个名字是怎么来的？其实是“SMRT AI Assistant for Real-time Accessibility”的缩写，意指提供实时无障碍协助的人工智能助手。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：SMRT、sara、地铁站、mrt
 
 
@@ -502,151 +544,27 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 
 ---
-### 移民与关卡局新通关概念获两项国际创新奖
+### 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-*2026-12-22 07:50｜8world*
+*2026-12-22 10:15｜8world*
 
-摘要：移民与关卡局新通关概念获2026年Gartner创新奖亚太区政府和大型企业组别奖项。
+摘要：马来西亚团结政府多名新内阁成员22日宣誓就职，受委副首相的巫统副主席卡立诺丁缺席。
 
-由市场调研机构Gartner颁发的奖项，旨在表彰那些以创新且卓有成效的方式运用技术，来解决业务挑战并构建竞争优势的机构。
+卡立诺丁助理称，巫统和国民阵线决定拒绝同希望联盟任何形式合作，因此他不会出席仪式。
 
-国务资政兼国家安全统筹部长及内政部长尚穆根发文祝贺时说，这正是良好创新的体现，通过善用科技为旅客带来实际好处，同时更有效地利用资源，让新加坡更安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_8.23.44_am.jpeg?w=800&ssl=1&quality=75"></div>
-
-我国移民与关卡局凭借新通关概念，在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。（图：Facebook/尚穆根）
-
-我国移民与关卡局凭借新通关概念（New Clearance Concept，简称NCC），在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。
-
-国务资政兼国家安全统筹部长及内政部长尚穆根昨天（21日）在Facebook发文祝贺移民与关卡局。他指出，两个组别分别收到来自全球各地的923和1005份参赛作品，移民与关卡局从中脱颖而出。
-
-由市场调研机构Gartner颁发的奖项，旨在表彰那些以创新且卓有成效的方式运用技术，来解决业务挑战并构建竞争优势的机构。得奖者由世界各地的评审选出。
-
-尚穆根说，新通关概念改变了我国保障边境安全的方式。自动化通关如今已成为常态，不仅让旅客更快捷顺畅地通关，也加强了我国的边境安全。
-
-自动化通关也让移民与关卡局人员不必再执行例行的人工通关工作，能够专注于更具价值的安保任务。
-
-尚穆根说，这正是良好创新的体现，通过善用科技为旅客带来实际好处，同时更有效地利用资源，让新加坡更安全。
-
-他也赞扬移民与关卡局和内政科技局（HTX）的表现，指两个机构让内政团队引以为傲。
-
-標籤：新通关概念、New Clearance Concept、移民与关卡局、Immigrations and Checkpoint Authority、内政科技局、HTX、Gartner创新奖、Gartner Eye on Innovation Awards
-
-
----
-### 二手车商挪用顾客款项认罪 30客户损失约116万元
-
-*2026-12-21 23:45｜8world*
-
-摘要：两家二手车公司的业主兼董事Ken Lee Thiam Hock挪用款项维持生意，导致30名受害者损失约116万元。
-
-部分顾客付钱买车后，汽车却因被告拖欠贷款而遭信贷公司拖走。
-
-被告承认八项控状，控方要求判监52个月，法庭将在明年1月21日下判。
+国民阵线21日宣布撤回对首相安华的支持；安华早前宣布兼任内政部长。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
-两家二手车交易公司的业主兼董事为维持生意，挪用顾客款项和贷款资金，导致30名受害者蒙受约116万元的损失，部分顾客付钱买车后，汽车却被信贷公司拖走。
+马国防长卡立诺丁。（图：美联社）
 
-据亚洲新闻台（CNA）报道，48岁的被告Ken Lee Thiam Hock是二手车公司Car Search和Cars Select的业主兼董事，共面对24项欺诈罪和六项刑事失信罪。
+马来西亚团结政府多名新内阁成员早上（22日）宣誓就职，受委副首相的巫统副主席卡立诺丁没有出席仪式。宣誓仪式定早上10点在国家王宫举行。卡立诺丁的一名助理接受马国《每日新闻》询问时证实，由于巫统和国民阵线决定拒绝同希望联盟进行任何形式的合作，因此卡立诺丁不会出席宣誓仪式。国民阵线昨天（21日）宣布撤回对首相安华的支持，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。
 
-被告星期一（21日）承认其中七项欺诈罪和一项刑事失信罪，其余控状将在判刑时一并考虑。
-
-案情显示，两家公司面对财务困难，被告也债台高筑，挪用了约156万元支付公司开销。
-
-被告在收购汽车后，会将汽车转到信贷公司名下，再以汽车作为抵押，取得最高相当于车价九成的贷款。汽车转售后，被告必须还清贷款，才能将汽车转到买家名下，否则汽车可能被信贷公司收回。
-
-一名女顾客在2024年以旧车标致5008换购丰田Harrier Hybrid，并额外支付首期款。被告却以这辆丰田汽车作为抵押取得贷款。女顾客虽然取走了车，却迟迟无法办理过户。汽车最终因被告拖欠贷款，于去年2月被拖走。
-
-另一名男子则在去年1月同意以旧车折价2万2500元，另付4万6000元购买丰田Previa。被告承诺一周内办理转名手续，却将款项挪作他用，汽车最终在同年3月被拖走。
-
-还有一名男子支付超过3万元，并以奔驰汽车换购沃尔沃S90汽车。被告奔驰汽车抵押取得6万元贷款，还清约3万6500元的旧车贷款后，将余款及男子支付的款项挪作他用。交易最终无法完成，男子原有的奔驰汽车及后来借他的丰田Camry汽车，也先后因被告拖欠贷款而被拖走。
-
-另有一名当时87岁的男子前年11月支付约6万2000元买英菲尼迪Q50汽车，款项却遭挪用，信贷公司一度要求他归还汽车。被告直到去年4月才还清贷款，办理过户。
-
-检察官指出，被告虽试图挽救生意，却拿顾客的财产作赌注，让他们在不知情的情况下为濒临倒闭的企业提供资金，要求判监52个月。
-
-辩方以被告曾设法融资挽救公司，并已向部分受害者作出部分赔偿为由，要求轻判，但未透露赔偿金额。
-
-法官指出，融资始终未能落实，并质疑被告究竟应该让生意继续经营多久。
-
-欺骗罪最高可判监十年及罚款，刑事失信罪则最高可判监20年及罚款。
-
-標籤：二手车、欺诈、second hand car、cheating
-
-
----
-### 一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周
-
-*2026-12-21 23:41｜8world*
-
-摘要：一名34岁马来西亚籍火锅店男服务员声称男厕肮脏，清洁工曾允许他在半夜借用女厕，却在一夜之间偷拍四名如厕女子，直到被其中一人发现并追赶。
-
-警方调查发现，他早在五天前也曾偷拍另一名女子，被告称因父亲频繁入院及与女友争吵而感到压力大，才犯下罪行。
-
-律师要求两项罪行的刑期同时执行，法官反问这岂不是意味着犯的罪越多、受到的惩罚反而越少，最终判他坐牢八个星期。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DFvbcx9nf&q=75"></div>
-
-手提电话相机。（示意图：Unsplash/Matthias Oberholzer）
-
-在商场火锅店工作的34岁马来西亚籍男子，嫌男厕“肮脏”，声称清洁工曾表示能在夜深人静时借用女厕，却伺机偷拍如厕女子，星期一（21日）被法官判处坐牢八个星期。
-
-被告承认两项偷窥罪，其余四项相关控状则由法官在下判时一并考虑。
-
-新传媒亚洲新闻台CNA报道，被告Soh Guan Wei案发时在武吉士（Bugis）一家购物中心的火锅店担任服务员。
-
-被告当天午夜到清晨约5点15分之间，三度进入女厕并偷拍四名女子。
-
-为了保护受害者，法官下令不得报道受害者身份。
-
-被告辩称，自己是因为男厕肮脏，所以才进女厕，并表示清洁工人曾告诉他，只要没人在使用女厕，半夜之后他都可以使用。
-
-法庭文件显示，被告当晚值班时，在半夜肚子痛，于是借用女厕。在如厕期间，有人进入左边的厕间。
-
-被告伺机将手机伸出厕间隔板偷拍。待女子离开厕所后，男被告才回到火锅店内工作。
-
-大约一小时后，被告称自己再度腹痛，便到商场七楼用女厕。在如厕期间，有几名女子进入厕所。
-
-同天清晨5点左右，被告到四楼女厕小解，不久后有一名女子使用旁边的厕间。
-
-被告偷拍时被女子发现，对方大喊并追赶他。被告逃出厕所后，躲进男厕旁的哺乳室，并在确认附近无人后，返回工作岗位。
-
-最后一名受害者向朋友讲述案发经过，随后向商场保安求助，要求观看闭路电视画面。
-
-当保安告知只有警方到场才能观看电眼画面时，受害者即刻报警。
-
-警方在同天清晨6点30分抵达事发购物中心，并将被告逮捕。
-
-调查也揭露，被告并非第一次犯案。他早在2月24日就在商场厕所偷拍另一名女子。
-
-警方在他的手机内发现一段长达40秒、拍到这名女子臀部裸露的影片。
-
-被告向警方表示，自己犯案是因为父亲频繁入院、与女朋友争吵而感到压力大。
-
-控方要求法官判处被告十个星期又四天的监禁，并指出被告在不同场合拍摄了多名正在如厕的受害者，对她们的隐私侵犯程度很高。
-
-主控官也指出，被告当天多次进入女厕，有一定程度是预谋犯案。
-
-被告的辩护律师请求法官从轻发落，并要求两项罪行的刑期同时执行。
-
-法官驳斥说：“刑期同时执行，等于是说他可以两罪都犯，却只需为其中一项罪行受罚。这会向公众传达什么信息？这岂不是说，犯的罪越多，受到的惩罚反而越少？”
-
-偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
-
-標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
+標籤：马国国阵退出团结政府、卡立诺丁、Khaled Nordin、Malaysia、马来西亚
 
 
 ---
@@ -744,7 +662,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
@@ -770,7 +688,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_at_11.01.20_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_at_11.01.20_pm.png%3Fitok%3D_967LKnO&q=75"></div>
 
 少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
 
@@ -794,7 +712,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DL9L_lEZK&q=75"></div>
 
 阿末扎希（前排中央）主持巫统最高理事会会议后，在新闻发布会上发言。（图：新海峡时报）
 
@@ -1254,13 +1172,61 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
 
 標籤：Greenland、格陵兰
+
+
+---
+### 两女子爬山意外发现亡友墓地 缅怀献唱《同桌的你》
+
+*2026-12-22 10:32｜8world*
+
+摘要：贵州两名女子爬山时意外发现5年前病逝的儿时好友墓地，在坟前唱歌悼念，视频走红。
+
+网民质疑两人带音响和话筒、且不知墓地位置，怀疑偶遇是事先安排。
+
+两人解释原本带设备回老家唱歌，因当地习俗女性不能随队上山送葬；村民和昔日班主任证实三人从小同窗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/china1.jpg?w=800&ssl=1&quality=75"></div>
+
+中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地。（图：红星新闻）
+
+中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地，在坟前合唱《同桌的你》等歌曲寄托哀思。视频走红后感动不少网民，却也被质疑是事先安排的。当地村民和老师证实，三人确实是从小一起长大的同窗好友。
+
+中国媒体《红星新闻》报道，事发地点位于贵州省贵阳市乌当区东风镇头堡村的二坡山。
+
+马女士和殷女士受访时澄清，发现好友墓地纯属巧合。两人原本约好另一名儿时好友唐先生本月 13 日一起唱歌，但对方临时有事，两人于是改去爬山。
+
+两人途中发现一条从未走过的小路，意外找到已故张姓好友的墓地，经反复核对墓碑上的信息后，确认墓主就是好友。
+
+马女士说，三人从小在同一个村庄长大，从学前班到小学都是同班同学。
+
+张女士五年前因病去世，年仅 37 岁，临终时两名好友都陪伴在她身边。
+
+由于好友生前喜欢唱歌，两人便在墓前献唱《同桌的你》和《童年》，缅怀昔日好友。
+
+视频在网上广传后，有网民质疑两人为何爬山时会随身携带音响和话筒，怀疑整场偶遇是事先策划的。
+
+马女士解释，她和妹妹的生日都是 12 月 12 日，当天特地带着音响和麦克风回老家唱歌给母亲听，隔天爬山时便顺手带上。
+
+她说，自己平时爬山也会带上音响、麦克风和零食，在户外唱歌自娱自乐。
+
+对于网民质疑两人为何不知道好友的墓地位置，马女士解释，按照当地习俗，女性送葬时只能送到村口，不能随送葬队伍上山，因此两人并不知道好友安葬在哪里。
+
+当地村民也证实，当地确实有只有男性才能上山送葬的习俗，三人也确实是从小一起长大的同学。
+
+三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
+
+標籤：china 中国、好友、爬山、坟墓、女子
 
 
 ---
@@ -2554,6 +2520,12 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/11/20260811_ls_twg-tea-miss-tea-mooncake-collection6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Miss Tea中秋初登场！领衔TWG Tea茶香月饼挑逗味蕾</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_vibes_replay2026_featureimage1920x1080.jpg%3Fitok%3Dlp9ALmX6&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera02.jpg%3Fitok%3DUeXOzPoB&q=75"></div><p align="center"><em>【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀</em></p>
+
 ---
 
 ---
@@ -2567,6 +2539,66 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：TWG Tea、2027新春攻略
+
+
+---
+### 3年送走3位至亲 佘诗曼早看淡生死立好遗嘱分配3323万身家
+
+*2026-12-22 13:02｜vibes by 8world*
+
+摘要：佘诗曼发长文证实母亲Lily离世，享寿76岁。近3年她接连送别舅父陈狄克、契爷许绍雄，如今再失至亲，打击沉重。
+
+经历亲友离世与钟丽淇病重风波后，佘诗曼更体会人生无常。她曾表示，面对生老病死要学会看淡，也要先接受现实，才能释怀。
+
+佘诗曼早前受访时透露已立好遗嘱，原计划把大部分资产留给母亲及两名兄弟。佘妈妈离世后，不少粉丝留言慰问，盼她节哀保重。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_charmaine-sheh-1.jpg?w=800&ssl=1&quality=75"></div>
+
+（综合讯）前天（20日），佘诗曼发长文证实 母亲Lily离世 ，享寿76岁，消息震惊演艺圈。从2024年起，她先后送别舅父陈狄克、 契爷许绍雄 ，如今又痛失挚爱母亲，连续3年经历丧亲之痛，加上早前好姐妹钟丽淇大病一度需送入深切治疗部，连串打击令粉丝心疼。据香港媒体报道，种种考验令佘诗曼更深刻体会人生无常。
+
+有传身家逾2亿港元（约3323万800新元）的佘诗曼，早前受访时曾自爆早已立好遗嘱，坦言担心一旦发生意外，辛苦赚来的积蓄会被浪费，希望能按个人意愿妥善运用。
+
+她当时透露，计划将大部分资产留给生命中最重要的3位至亲，分别为母亲及两名兄弟，如今痛失挚爱母亲，教人倍感唏嘘。面对接踵而来的生离死别，佘诗曼曾在采访中剖白如何面对丧亲情绪，提醒自己看淡生老病死：“生老病死都是一种规律，也是要放轻松，不要想得那么严重。当然死亡，其实是等于永远消失了，讲出来就好像很可怕，永远消失了！但其实这个永远消失是每一个人都会经历的事。全球这么多人口，其实是否可以不用看得那么重呢？”
+
+早前面对契爷 许绍雄离世 ，她曾谈到如何走出悲伤，直言必须先接受现实才能释怀：“其实你要接受了才能放下嘛。都是同一件事，你直接说要放下，讲起来容易……但你要接受了，去解开你脑中或者心里那个结，你才能释怀、放下。”
+
+不少网民与粉丝得知佘妈妈离世消息后，纷纷留言为佘诗曼加油，盼她保重身体，早日走出伤痛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_charmaine_sheh_01.jpg%3Fitok%3DLG2fnA0Y&q=75"></div><p align="center"><em>母亲抗病5年离世，佘诗曼发长文痛心道别：我们终于“毕业”……</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_charmainesheh.jpg%3Fitok%3DpoNG__eQ&q=75"></div><p align="center"><em>《金枝欲孽》“尔淳”撞脸Chiikawa角色，佘诗曼亲自认证！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_carinalau_charmainesheh.jpg%3Fitok%3DSPH2pr5D&q=75"></div><p align="center"><em>佘诗曼主动喊话想合作，刘嘉玲回应视后邀约</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_charmaine-sheh-1.jpg%3Fitok%3DgBHkEW8U&q=75"></div><p align="center"><em>与黄子华、林峯关系极度复杂 佘诗曼预告《雨夜之徒》：跟阿峯这次有点敌对</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_linyun_vod_01.png%3Fitok%3DKsX5C-Ne&q=75"></div><p align="center"><em>20261221_ent_linyun_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797697816-image.jpg%3Fitok%3D8XFJpoCu&q=75"></div><p align="center"><em>20261219_ENT_Performances-Weibo-Gala-2026_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_vibes_replay2026_featureimage1920x1080.jpg%3Fitok%3Dlp9ALmX6&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera02.jpg%3Fitok%3DUeXOzPoB&q=75"></div><p align="center"><em>【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：佘诗曼、Charmaine Sheh
 
 
 ---
@@ -2595,6 +2627,12 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 Richard Portnow的侄儿、侄女们昨天（21日）共同发出声明，悲痛表示：“我们怀着无比沉痛的心情，宣布挚爱的Richard Portnow叔叔突然离世的消息。他在佳节到来前夕，于洛杉矶意外离世。”
 
 家属透露Richard Portnow出生于纽约布鲁克林，长达40年的演艺生涯中，持续活跃于影视圈，参演过许多备受肯定的电影及电视作品。私底下的他也热爱收藏，尤其钟情于1940至1950年代的美国文化收藏品，以及1930至1940年代通俗杂志封面的原创油画。他曾在经典影集“The Sopranos”中饰演律师一角，也曾参演“Sister Act”、“Kindergarten Cop”等知名作品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_vibes_replay2026_featureimage1920x1080.jpg%3Fitok%3Dlp9ALmX6&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera02.jpg%3Fitok%3DUeXOzPoB&q=75"></div><p align="center"><em>【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀</em></p>
 
 ---
 
@@ -2676,7 +2714,7 @@ Lance Henriksen最广为人知的角色，包括“Aliens”系列电影中的�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_rainie-yang-li-ronghao-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_rainie-yang-li-ronghao-1.jpg%3Fitok%3DSCMGZnz2&q=75"></div>
 
 （综合讯）深圳演唱会那天，李荣浩没有坐在台下，而是直接走到控台，替老婆的现场音响把控细节。贴心归贴心，但外界传出的说法是：杨丞琳的演唱会门票未完售，得靠李荣浩的人气“大带小“，买秀方才愿意买单。一个在控台调音，一个在台上唱，这对夫妻的演唱会，如今被传成了一种互相拉抬的关系。
 
@@ -2692,13 +2730,13 @@ Lance Henriksen最广为人知的角色，包括“Aliens”系列电影中的�
 
 杨丞琳时常嘴甜地在舞台上感谢李荣浩，李荣浩日前还低调现身她于深圳的演唱会，为老婆的现场音响把控细节。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/18/20260918_ent_rainie-yang_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨丞琳庆祝结婚7周年！牵李荣浩超甜合影</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F18%2F20260918_ent_rainie-yang_01.jpg%3Fitok%3DNMGDkPx0&q=75"></div><p align="center"><em>杨丞琳庆祝结婚7周年！牵李荣浩超甜合影</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/20260707_ent_en-rainie-yang_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_en-rainie-yang_01.jpg%3Fitok%3D9vkXoCwX&q=75"></div><p align="center"><em>王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/20260610_ent_rainie-yang-the-treasured-voice-7_01.jpg?w=800&ssl=1&quality=50"></div><p align="center"><em>《天赐的声音7》回归声音本质，杨丞琳不忙着“突破”自己！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2F20260610_ent_rainie-yang-the-treasured-voice-7_01.jpg%3Fitok%3D_nZjJ6S6&q=75"></div><p align="center"><em>《天赐的声音7》回归声音本质，杨丞琳不忙着“突破”自己！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/04/20260604_ent_rainie-yang-li-ronghao.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨丞琳42岁生日！李荣浩连续12年准点放闪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F04%2F20260604_ent_rainie-yang-li-ronghao.jpg%3Fitok%3D5Xhnjfvk&q=75"></div><p align="center"><em>杨丞琳42岁生日！李荣浩连续12年准点放闪</em></p>
 
 ---
 
@@ -2713,58 +2751,6 @@ Lance Henriksen最广为人知的角色，包括“Aliens”系列电影中的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：杨丞琳、Rainie Yang、李荣浩、Li Ronghao、Li Rong Hao
-
-
----
-### 休息半年还没想回来！青峰亲揭停工原因 张钧甯Podcast意外成爆料现场
-
-*2026-12-22 08:11｜vibes by 8world*
-
-摘要：青峰近日在张钧甯的Podcast透露，2026年初进入“休眠／休息”状态的主因是突发性失声，目前仍未决定何时全面复工。
-
-青峰表示，失声可能与胃食道逆流、高压巡演、作息混乱、年龄变化及心理压力有关；即使戒口护嗓，停工后症状反而明显好转。
-
-青峰8月底休眠半年后，曾为《接招吧！制作人》打造并演唱主题曲《晴天娃娃》、现身MV，但至今没有展开巡演。
-
-虽然暂别舞台，青峰近期常更新IG，也与张钧甯拍搞笑短视频，网络互动相当活跃。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_wu-tsing-fong-2.jpg?w=800&ssl=1&quality=75"></div>
-
-（综合讯）辣、炸、甜、冰全戒了，睡前严格禁食，能做的都做了，嗓子还是出问题。结果一不工作，症状全好了。青峰2026年初宣布进入“休眠／休息”状态，8月底休眠半年后，受邀为电视剧《接招吧！制作人》量身打造并演唱主题曲《晴天娃娃》，同时现身MV，不过仍未进行巡演。近日，他到好友张钧甯的Podcast作客，终于把休息的主因说清楚：突发性失声。
-
-张钧甯最近尝试当Podcast主持人，第1集来宾就请到好友青峰和安溥。被问起复出进度，青峰坦言：“就是没有想做才在休息”，目前也不知道要休息多久。他说自己最喜欢做的事情还是做专辑，若问他是否有做专辑的想法，他其实有，甚至有几百个想法，可能可以做出几百张专辑，但现在的他就是不想做，“我觉得那些东西，就算没有发生，我也不觉得可惜，我此刻是面对这样的状态。”
-
-至于失声的原因，可能是胃食道逆流、长年高压巡演跟作息不规律导致，也有可能是年纪成长造成的退化，甚至是长期的心理压力。他表示当时为了保护嗓子，很多东西都不能吃，完全戒除辣、炸、甜、冰等刺激性食物，睡前严格禁食以防胃酸逆流，没想到这些症状，一不工作就都好了，让他笑说所以就持续选择不工作，这样身心灵都健康。嗓子的问题，答案显然不在喉咙，在行程表。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_wu-tsing-fong-1.jpg?w=800&ssl=1&quality=75"></div>
-
-虽然没出来唱歌给大家听，但最近的青峰在网上颇为活跃，时常更新IG，虽然都是前几年去旅游的照片，但粉丝对于他愿意“活网”已经相当感恩。他也搞笑拍摄短视频，揭露张钧甯是假面闺密，在网上的点阅非常好。视频一开头，青峰就指控张钧甯完全忘记曾演出过他的哪支MV，甚至问《我好想你》是谁的歌？下一秒青峰给予提示，他自己有演出一场戏，拍完之后换张钧甯拍，张钧甯马上一脸想起来的表情，很有自信地回答：“林柏宏、外星人”，让全场笑翻，青峰也搞笑接唱：“寂寞的外星人……”，而正确答案是《太空人》。青峰搞笑说，这样还是好朋友吗？并说他和张钧甯两个人可以准备去上中国中国综艺节目《后会友期》，因主题是找因心结断联的多年好友，重新上节目拾回友情。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/03/20260103_ent_qingfeng.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>当齐豫演唱会嘉宾遭“威胁”，吴青峰列出主办方5大罪状！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/20/20251220_ent_qing-feng-ella_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台北车站随机杀人酿4死，吴青峰、Ella等多位艺人心痛发声</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/18/20251018_ent_dee-hsu-wins-gba.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>小S复出夺奖大家看哭！阿信、杨丞琳、吴青峰发声力挺超暖</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/21/20250821_ent_wuqingfeng.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏打绿遭恩师林暐哲欺压多年，吴青峰深夜发文吐心声</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：吴青峰、张钧甯、Wu Tsing Fong、Ning Chang
 
 
 ---
@@ -3762,7 +3748,7 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/18/20261118_ls_food_3-ways-to-leave-gracefully-if-menu-is-too-expensive_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>走进餐厅翻开菜单才发现“吃不起”？3招脱身，既不尴尬又体面</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/15/20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg%3Fitok%3DBJU5OKSR&q=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
 
 ---
 

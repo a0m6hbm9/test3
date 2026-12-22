@@ -1,3 +1,103 @@
+### 樂富格仔山變道德經碣石園 地政總署：諮詢期未有反對意見
+
+*2026-12-21 07:31｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261221_1515-01.jpg"></div>
+
+（獨媒報導）坐落九龍城及樂富之間的「格仔山」（Checkerboard Hill），見證舊啟德機場歷史。該山名為九龍仔山，海拔高度約98米。斜坡上的紅白格源於1955年，當時舊啟德機場擴建跑道，山丘位於「13/31跑道」途經之處，當時「13跑道」的降落航道，須飛越「格仔山」並右轉47度對準跑道。當局將部分山邊削平並髹上紅白格，作為機師重要的目視導航標誌。啟德機場於1998年停用後，紅白格一度被灰色油漆及松樹遮蓋，直至2021年7月才重新髹上紅白格。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713829262_b1be609f62_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713829557_b6e3c29fde_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+該處能飽覽九龍甚至港島景色，吸引不少市民登上山頂平台，觀賞日落及夜景。不過「格仔山」上的平台，近月已變成「道德經碣石園」，引起熱議，認為道教與啟德機場的歷史不符。 地政總署網站顯示 ，該地面積1,030平方米，以短期租約形式批出予「省善真堂社會服務有限公司」，每月租金為8,170元，用作宗教用途，生效日期2025年3月3日，為期五年，期滿後可再續租。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55714810926_c04b8bf2ac_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+地政總署回覆《獨媒》查詢指，該地屬空置政府土地，載列於「可供短期使用的空置政府用地」名單上，供合資格非政府機構或社會企業申請作社區、機構或非牟利用途。在處理租約申請時，已按程序徵詢相關政策局及政府部門意見，並於2023年透過九龍城民政事務處進行地區諮詢，涵蓋地盤面積、擬議用途及批租年期等租約基本資料，期間並無收到反對意見。此外項目亦獲民青局支持，用途主要為「道德經碑林以弘揚道教文化」，承租機構可按租約條款及法例，自行擬訂及安排場地設計、布局及開放時間等運作細節。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720162206_311cb57fdc_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720574935_77a72d2045_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+美國白麻石打造碣石
+
+《獨媒》記者12月中到訪碣石園，入口處設有一塊方形石碑，碑上刻有「道德經碣石園緣起與設計說明」，指《道德經》對非道教背景的社會大眾較為陌生，故省善真堂創建碣石園，以弘揚《道德經》的真義與智慧，讓不同宗教及信仰人士有機會接近經典。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720304393_e4c29586f3_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+園內豎立九塊碣石，簡介指碣石選用美國白麻石打造，高達1.4米，長度介乎3至5米之間，單件重量3至5噸，在運輸與安裝條件限制下，碣石須先分割3至5件構件，運抵現場後再組裝，石上摹刻著名書法家趙孟頫手書《道德經》，排佈如展開經卷。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55715007874_7e74c6bfaa_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+碣石園設有12個閉路電視，連同照明裝置皆使用太陽能發電短燈柱頂貼上「道德經知多少」的二維碼，遊客掃描後可問答遊戲，有機會獲獎。範圍內原有的巨石，園方稱按租約規定須禁止市民攀爬，故安裝兩幅人工智能鐫刻圖景的圍欄阻隔，包括老子出函谷關之「紫氣東來」，以及聖賢交往之「孔子問道」。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720303783_f703803b1e_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720303803_ab878c5d3c_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+市民讚地方乾淨安全 惟碣石形狀設計不佳
+
+記者到訪當日，下午至傍晚日落時分人流不多，約十多名街坊及遊客短暫逗留。年逾七旬的郭先生獨自上山欣賞日落，指今年初亦曾到訪，當時正在施工，至近日始知碣石園落成，故特意再訪。郭先生指碣石園想法不錯，既可讓市民認識《道德經》，亦可欣賞風景，地方亦相當乾淨安全。
+
+不過他坦言碑石設計「核突」，笑著反問記者「你覺得咁嘅形狀、有字嘅石碑似咩？」又稱如果碣石改為雲形狀會更美觀。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720368109_f1874f8b17_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+年輕時的郭先生亦常到「格仔山」，憶述當時山頂為一片草地，「我哋成日夏天暑假嚟，四圍成座山玩，捉嗰啲蜻蜓、蟬、草蜢咁樣，兜好大個圈，下邊模範村咁咪走嚟走去，有山又有水」，山邊有一個「識轉雷達」，並指向白田邨。他稱飛機會從該方向駛入，經過「格仔山」再轉彎修正降落，距離之近，恍似伸手便能觸摸飛機，當年吸引不少市民上山「睇飛機」。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720161881_4665d42512_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+說著當年回憶，郭先生感嘆見證九龍仔變遷，笑言「講真我鍾意細個嗰時（格仔山）多啲」，但認為年代各有不同，舊事舊物無可避免消失。
+
+中五生梁同學趁學校假期，慕名前來「格仔山」觀光。他指園內環境尚算舒適，「我就唔係好清楚點解（格仔山）同道德經有關，不過幾有趣嘅，突然間有個碑刻咗啲字。」「唔係話以前係飛機場，就一定永遠都要同飛機相關嘅。」
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719194777_36a9b944b3_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720367699_13e902e262_b.jpg?w=1200&ssl=1&quality=75"></div>
+
+省善真堂指目的為宣揚道教
+
+省善真堂於11月21日在社交平台Facebook曾發帖介紹碣石園，指目的是令該園成為弘揚道家文化、傳承《道德經》重要地標，陳列園內九座石碑選用書畫家趙孟頫的字帖。《獨媒》曾邀約省善真堂訪問，至截稿未獲回覆。
+
+翻查立法會文件 ，地政總署曾回覆立法會議員查詢，指在2024年透過「可供短期使用的政府用地」計劃，向省善真堂批租該地，租約於翌年生效，用作道德經碑林弘揚道教文化。
+
+
+---
+### 中學文憑試禁戴智能眼鏡防作弊 鄧飛指防範於未然
+
+*2026-12-21 05:32｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261221_1325-01.jpg"></div>
+
+（獨媒報導）考評局日前出版《2027年文憑試考生手冊》，公布多項防作弊措施，包括不得佩戴智能眼鏡。教育界立法會議員鄧飛認為新措施非常好，能夠防範於未然，指本港公開考試作弊情況罕見，新措施屬超前部署。他稱目前數碼科技未能單憑智能眼鏡便能作弊，必須連結智能電話及平板電腦，而現時預先制定規則及適當地提升罰則，可以起阻嚇作用。
+
+考評局推出6項措施打擊科技作弊，包括禁止在試場範圍內佩戴或使用具AI或AR功能的眼鏡及各類智能穿戴裝置，亦不得將有關裝置放在桌上、抽屜內或身上。考評局表示，不論裝置是否已關掉，違規考生均會被取消全部考試成績。如涉及違法會轉交執法部門處理。
+
+抱信任考生態度 本港公開考試作弊較罕見
+
+鄧飛今早在港台節目表示，基本上抱著信任考生的態度，因為歷來在本港公開考試作弊較為罕見。他分析稱，所謂利用高科技作弊背後，涉及不同考場在不同時間開考，有人先取得考卷，再將答案發送給考生，另一情況則是預先知道題目後，利用高科技即場運算及分析，即變相提供貓紙，但就指對科技要求極高，因為既要輸入智能眼鏡，再作運算及查閱。
+
+鄧飛（資料圖片）
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/53832545809_5ba62512b6_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>鄧飛</em></p>
+
+被問到內地考場要求考生進場前要除下眼鏡作檢查，鄧飛就稱「暫時未去到咁樣嘅一步」，指考評局監考人員現時假若有懷疑，有權檢查考生眼鏡。
+
+指考評局考試非常嚴謹 具極高國際信譽
+
+對於早前在港舉行的日本語能力試驗（JLPT）有人透過微型耳機作弊，鄧飛稱該考試並非由考評局承辦，只屬民間性質，監考程度或不及專業機構，才讓人有機可乘。他強調，由考評局承辦的考試，在監考準則、流程方面均非常嚴謹，具有極高的國際信譽。
+
+在監考員方面，鄧飛認為人手未必需要大幅增加，培訓則可以考慮加強，但指現時監考員已有指引，試場主任在開考前亦會作簡介，及留意考生的眼鏡等物品是否有異樣。
+
+效法韓國設禁考期？ 鄧飛：應取得平衡
+
+至於罰則是否要加強，本港應否效法其他地區向違規考生設禁監期，鄧飛認為應取得平衡，指現時在韓國高考中使用人工智能設備等嚴重作弊行為的人，將被取消考試成績及10年內不得重考：「你禁佢10年，幾乎係你嗌佢唔好考。」
+
+另外，考生應在第一節筆試開考前45分鐘到達試場學校，在進入試場後毋須自行簽到，監考員會於開考後核實考生身份，並記錄出席情況。鄧飛稱或會對考生造成不便，但認為考生會習慣。
+
+
+---
 ### 遊走世界Jazz結他手莊軒偉 盼立足香港：我想擁抱呢個地方
 
 *2026-12-21 03:01｜獨媒報導*
@@ -16,7 +116,7 @@
 
 Eric 表示，如果想了解他，與其跟他聊天一小時，還不如看他演出一小時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720301284_9b11d3e8be_c.jpg&q=75"></div><p align="center"><em>DSCF7698</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720301284_9b11d3e8be_c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7698</em></p>
 
 Eric 喜愛爵士樂可即興表達。他解釋，音樂很多時候都講求「彈得啱」，但在爵士樂裏，同一首歌由不同人、甚至只是抱不同心情去彈，都可以不一樣。只要樂手之間有共同認知便可以在基礎上合奏，一起自由創作：「嗰種即興嘅感覺好符合我個人個性格，即係比較 free 少少，比較唔需要畀啲嘢框住咗。」
 
@@ -32,7 +132,7 @@ Eric 認為一個地方的聲音與城市特質息息相關。在香港成長、
 
 他坦言偏好荷蘭及北京爵士樂較含蓄的風格，亦與國內樂手在音樂上溝通得很好，但身處異地時，卻總是感到格格不入。除了語言不同，他亦不習慣內地「飲啤酒食烤串」的交際應酬。雖然音樂上的交流令他很滿足，卻難有交心好友。他直言就算能「一落機場就即刻轉到（講普通話）」，跟着說「牛逼」，但感覺像逢場作戲：「你始終你都係戲子⋯⋯唔係 from your heart 囉」。唯有回到香港用廣東話溝通才最舒服：「我攞支咪講嘢可以搞吓 gag ，喺大陸我點搞 gag 呀？普通話都講得唔係話⋯⋯（好地道）」更直言：「我擁抱香港粗口，擁抱香港嘢，擁抱香港文化，擁抱香港女仔！」隨即又笑着改口：「即係擁抱成個地方嘅 community 呀！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508940_b14fa315c3_c.jpg&q=75"></div><p align="center"><em>DSCF7750</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720508940_b14fa315c3_c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7750</em></p>
 
 重編經典廣東歌 望拉近與觀眾距離
 
@@ -46,7 +146,7 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 即使 Eric 自覺暫未被香港的主流聽眾理解，仍決定要在香港發展，望以自身經歷，為香港帶來新的聲音：「我依家嘅睇法就係我擁抱呢一種獨特，亦都希望帶住呢種獨特去⋯⋯我唔話改變啦，起碼可以影響到更加多香港人對 jazz guitar 嘅睇法。」長遠，他亦希望可慢慢擴闊大家對結他的想像，讓大家知道結他不一定只有像「Guitar Hero」一樣的炫技演出，或只附屬於樂隊的伴奏，而是可以像鋼琴一樣，能自己撐起整場演出的獨奏樂器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719128767_d7cc8e30be_c.jpg&q=75"></div><p align="center"><em>DSCF7773</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719128767_d7cc8e30be_c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7773</em></p>
 
 《莊軒偉爵士結他獨奏》 場次：1月17日 4:00pm 地點：香港藝穗會奶庫 票價：$250 購票： https://www.art-mate.net/doc/102628
 
@@ -54,9 +154,9 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 記者：Iris Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508975_59b9884e3f_c.jpg&q=75"></div><p align="center"><em>DSCF7730</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720508975_59b9884e3f_c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7730</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719129122_a3648f6ed4_c.jpg&q=75"></div><p align="center"><em>DSCF7693</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719129122_a3648f6ed4_c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7693</em></p>
 
 
 ---
@@ -130,7 +230,7 @@ AfD 成功佔領 Saxony-Anhalt 邦只是啟動禁制程序的觸發點，自2013
 
 《秒跳熟女》演出形式多樣，除戲劇外，還有舞蹈、觀眾互動及獨白等，內容涵蓋多個少女長大成人後要面對的人生課題，如生育、家庭、愛情、友情、夢想、生死及容貌焦慮等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194536_ab7b8da3cc_b.jpg&q=75"></div><p align="center"><em>DSCF8069</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194536_ab7b8da3cc_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF8069</em></p>
 
 ICU病房外延續與故友約定 合力籌備演出
 
@@ -146,29 +246,29 @@ ICU病房外延續與故友約定 合力籌備演出
 
 阿妹長大後，發現沒有甚麼比所愛的人可以健康的陪在身邊更重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194636_a4bd14495c_b.jpg&q=75"></div><p align="center"><em>DSCF7945</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194636_a4bd14495c_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7945</em></p>
 
 長大沒有清單 拒被「中女」定義
 
 劇名《秒跳熟女》意思是由少女一秒跳轉成為熟女的瞬間。但至於是哪一秒才變得成熟，三人認為沒有一條明確界線，而是可能由很多個驚覺「啊，我大個咗」的瞬間累積而成。Fannie是她們當中最擁抱女性身份的人。她把女性描述得像藝術品一樣，又指女人是世界上最美麗的生物，富有層次和質感，不同年齡的女性均有其獨特之美。在她的描述中，30多歲的女性未完全褪去少女特質，同時添上少許大人的成熟，格外珍貴美麗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194606_babd6db075_b.jpg&q=75"></div><p align="center"><em>DSCF7956</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194606_babd6db075_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7956</em></p>
 
 Fannie指出社會對男女存在雙重標準：「男人老係冇嘢，女人老少少、多條紋都畀人放大。」她坦言雖會受社會氛圍影響，但最重要是聽從自己內心：「我仍然都可以在意我自己條紋，但我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
 Fannie認為最重要是聽從自己內心：「我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713606440_cd9b279410_b.jpg&q=75"></div><p align="center"><em>DSCF7797</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713606440_cd9b279410_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7797</em></p>
 
 身處其中，三人都不願以中女定義自己，Buber表示自己甚至講不出「我是女人」，更認同自己是一個「大人、成年人」。長大對她來說並不是完成項目清單，而是不知不覺由一個狀態變成另一個狀態。Buber自言童年是「唔係好叻、蠢蠢哋、匿埋喺後邊自己同自己玩」的小孩，在長洲長大，每次出市區去陌生地方總會蕩失路，更曾因此錯過試鏡而「喊足兩個鐘」。
 
 後來她開始不再蕩失路，就算獨遊外地走錯路也不會再哭，甚至懂得享受行錯路的風景時，她就知道自己不再是「細路女」，正慢慢變成大人。現在，她是兒童戲劇導師，工作需要接觸很多不同性格的小朋友，令她想起小時候不被看見、無助的自己。課後，她會花很多時間與家長溝通，希望每個小朋友都能夠被看見、被欣賞。Buber享受現時的工作，希望能成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395034_ce84b74c14_b.jpg&q=75"></div><p align="center"><em>DSCF8023</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713395034_ce84b74c14_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF8023</em></p>
 
 Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小朋友都被看見，成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194691_c0bd2fe5d4_b.jpg&q=75"></div><p align="center"><em>DSCF7839</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194691_c0bd2fe5d4_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7839</em></p>
 
 寄語同路人 勇敢為自己作選擇
 
@@ -178,7 +278,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 她們希望透過這個作品可以陪伴那些正感到迷失的人，並向年紀相若的女性傳遞「You are not alone」的訊息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194551_3a3d82ea00_b.jpg&q=75"></div><p align="center"><em>DSCF8057</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194551_3a3d82ea00_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF8057</em></p>
 
 小Mag曾在劇目宣傳文案裡寫下「離卦」、「九運」，還按四人的生肖留下「赤馬紅羊金猴，中女必紅」的祝福。對於未來會否真的大紅大紫，三人並無很大執着，只盼隨着當下的節奏，繼續走自己的路。Buber指出，相比過去女性常處於被動位置，隨着社會開放、資訊流通，現代女性除了結婚生子外，還能看到更多可能，不再被困於社會對自己的期望之中，她鼓勵大家勇敢為自己作選擇：「除咗所謂最傳統結婚生仔嗰條路，我可唔可以揀我去working holiday、我去旅居、我去環遊世界，定係我要再讀多個 master，我去唔知邊度做啲咩？」她相信，只要「敢揀、敢做」，未來便充滿可能。
 
@@ -186,15 +286,15 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 場地支援：香港演藝人協會 記者：Iris Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713860697_528c7fc292_c.jpg&q=75"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713860697_528c7fc292_c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712212552_3facb087d4_b.jpg&q=75"></div><p align="center"><em>DSCF7813</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55712212552_3facb087d4_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7813</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395089_68066eac37_b.jpg&q=75"></div><p align="center"><em>DSCF7843</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713395089_68066eac37_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF7843</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713322498_7800b03bd3_b.jpg&q=75"></div><p align="center"><em>DSCF8051</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713322498_7800b03bd3_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF8051</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713394954_c3184d9ab7_b.jpg&q=75"></div><p align="center"><em>DSCF8066</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713394954_c3184d9ab7_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DSCF8066</em></p>
 
 
 ---
@@ -214,7 +314,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 另外，霍震霆亦曾出任中國香港足球總會會長達26年，在2023年卸任，現為足總名譽會長。在霍震霆卸任後，原任主席貝鈞奇接任足總會長一職，原任副主席兼霍震霆的二子霍啟山則出任主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713994558_5bb11d9e53_b.jpg&q=75"></div><p align="center"><em>005</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713994558_5bb11d9e53_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>005</em></p>
 
 王敏超、邱達根等任副會長 黃寶基成義務秘書長
 
@@ -222,7 +322,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在卸任會長後，霍震霆改任港協暨奧委會永遠名譽會長。港協暨奧委會形容，霍震霆自1998年起擔任港協暨奧委會會長，多年來積極推動香港體育發展及維護中國香港在國際體壇的參賽地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713870956_099383f80e_b.jpg&q=75"></div><p align="center"><em>001</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713870956_099383f80e_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>001</em></p>
 
 霍啟剛：加強體育界與其他界別跨界合作
 
@@ -230,7 +330,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在新聞稿中，港協暨奧委會稱根據《組織章程細則》，委員選舉以投票方式進行，所有正式個人會員和正式屬會會員均擁有表決權。港協暨奧委會董事會亦為選舉委員成立選舉委員會，負責監督提名及選舉過程。港協暨奧委會感謝選舉委員會提供專業意見，並感謝所有會員及候選人的積極支持和合作，令是次選舉得以在公平、公正及公開的情況下順利進行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714283260_d14ea4d783_b.jpg&q=75"></div><p align="center"><em>006</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55714283260_d14ea4d783_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>006</em></p>
 
 
 ---
@@ -244,7 +344,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 本身是九巴母公司載通昨日稱，系統全程收費料約6元，亦將於九巴設轉乘優惠。全程行車時間將為10分鐘，每日服務時間為早上6時至凌晨1時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713052941_56981692da_b.jpg&q=75"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713052941_56981692da_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
 
 啟德系統採用中國中車提供的膠輪式智能軌道快運系統，毋須鋪設路軌及架設架空電纜。綠色智軌將負責系統的融資、設計、建造、營運及維修。當局同時批出沿線三幅用地的物業發展權，作為項目的財務資助。
 
@@ -310,7 +410,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 獵人書店就稱，雖然將迎來最後營業日，但指不需太傷感：「我哋唔會就咁遠去的⋯⋯會有復刊消息嘅，等到時ready了再同大家講！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712085237_25c159c697_h.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55712085237_25c159c697_h.jpg?w=1200&ssl=1&quality=75"></div>
 
 本地的獨立書店今年可謂風雨飄搖。 四間書店先後被指涉出售具煽動意圖刊物等罪 ，負責人及店員被捕，包括一拳書館、獵人書店、留下書舍及田園書屋。其中，留下書舍已經結業，田園書局亦已宣布會在租約期滿後結業。
 
@@ -326,9 +426,9 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 （獨媒報導）有網民昨日在社交網站圖文並茂，稱「食中午飯，見到個人好面善，但又講唔出口咩名」，圖中人疑為民政及青年事務局局長麥美娟。不過，麥美娟昨晚上澄清，指該兩張圖片均由AI虛構而成，並稱「其實我是不喝凍奶茶的」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713136409_d4250594de_b.jpg&q=75"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713136409_d4250594de_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712939336_da1e30ca9d_b.jpg&q=75"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55712939336_da1e30ca9d_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
 
 麥美娟昨晚以「有圖有真相？」為題發文，稱今日接獲不少朋友訊息「約食飯」，更喚其不要再一個人吃午飯，兼且有圖為證。
 
@@ -348,7 +448,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 陳文宜
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474693_ef564bb29c_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711474693_ef564bb29c_b.jpg?w=1200&ssl=1&quality=75"></div>
 
 調查於今年7月至11月進行，包括收回125份有效問卷（57%為受惠方、43%為資助方）、四場聚焦小組及四次深入訪談，共接觸逾170名來自慈善機構、社企、企業、基金會、家族辦公室及影響力投資平台的持份者。
 
@@ -358,7 +458,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 譚穎茜
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474688_69d209a2d0_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711474688_69d209a2d0_b.jpg?w=1200&ssl=1&quality=75"></div>
 
 至於如何說服商界投資社福項目亦可帶來回報？譚穎茜坦言，並非所有社福項目均適合採取有關建議，但銀髮經濟、SEN評估、「平安三寶」（「平安紙」、持久授權書及預設醫療指示）及退休資金配置等均具發展潛力，可透過相關項目創造收益，再將利潤用以支援弱勢社群。她認為社福界亦須轉變思維，以更多元化的方式創造收入，並透過市場力量促進資源配對。
 
@@ -416,6 +516,96 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 
 ---
+### 藝術治療師辦「成長痛」互動展覽 動身動手動耳連結自己：覺察就是改變的開始
+
+*2026-12-16 04:47｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261216_1235-01.jpg"></div>
+
+（獨媒報導）由學生時代的學業壓力、人際關係，到長大後要成為初級大人，我們總會經歷各種困難，面對那些痛楚，到底可以怎麼辦？藝術治療機構 Not a gallery 近來舉辦以「成長痛」為主題的展覽，透過參與式藝術裝置、工作坊和即興互動劇場等，引領大家從他人身上，慢慢也重新看見自己，並在彼此故事中發現：成長原來有萬千種可能。
+
+動動身讓情緒流動
+
+拿起帶著幽幽藍光的電筒，揭開展覽其中一個房間的布幕，迎面的是一片漆黑，與不同大小的波波，參觀者可以邊走邊推動圓球，並用藍光照向其中的圖案與號碼，再在黑板上找到對應的自救方法。策展人梁靜韻（Gigi）說：「我們要一路走，才可以walk through the blues。」——身體動起來後，情緒才更有機會流動變化。
+
+展覽的不同區域，設計了各種要動手、動耳的元素，「我們希望大家一起去玩。」下一間名為「鬆土，破土」的房間，逢周末更可現場登記挖沙、揼石膏活動，進一步用不同感官體驗把壓力瀉走。
+
+親手破開執念石膏後，可獲得NFC禮物，內有各個大人小朋友的智慧錄音。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55710143917_a7339a90a1_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2</em></p>
+
+每個人的感受都是真實的
+
+那些壓力，可以是成長期間帶來的信念：「我不能相信別人。」但這房間牆壁上的石膏裝置，就展示了破開限制後、人生中可能出現的另一句：「我可以選擇誰值得信任。」
+
+信任、陪伴，亦是許多大人回望少年時，心中的渴望與痛。Gigi說展覽以成長痛為題，其實是取自一種醫學現象：3至12歲的小朋友有時會出現莫名的肢體疼痛。那種旁人未必理解的痛，恰如心理上的痛——許多旁人看來的小事，都有機會造成各種情緒：「每一個人經歷的感受都是真實的。」Gigi希望展覽可以令大家發現彼此：「原來大家都是在一起suffering，或者原來做了這些事情會令到自己感覺好一點。」
+
+這些年來她收集了不同年齡人士的心聲卡，發現對學生而言重要的學業困擾，往往成年人回望時都不那麼覺得；而學生很多時都想有人陪伴、理解。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711323709_b0a837b9a2_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>3</em></p>
+
+容許、探索情緒的空間
+
+「世上沒有一按止痛鍵，但覺察就是改變的開始。」展覽的文案如是說。Gigi成長中也面對許多與家人互不理解的痛，幸而當時有寫日記的習慣，每當憤懣時，她更會亂塗亂畫至整頁都是，「我覺得容許自己有那個很憤怒的空間，和很怨念的自己去出現，是幫了我捱得過青春期。」——沒有壓抑至崩潰，也沒有把憤怒藏到自己也不知道而無從入手，長大後的她才能透過各種方法，重新去理解自己的需要、情緒的緣由，一步步解開繩結。
+
+因此她總鼓勵大家寫日記，「如果沒有將覺察練習成一種技能，慢慢我們就會被很多生活的事情一直推著走。」而覺察，其實就是回到內心。她發現自己和許多人一樣總會說「很累」，慢慢這個「累」彷彿變成了一個防護罩，「封鎖了所有東西——我很累所以我感受不到、不想解釋、不想去接觸……」但如果容許自己發掘其他詞彙、去理解當中發生了什麼：是不夠睡？還是太多事情要做？才會知道要怎樣調整。
+
+Gigi很鼓勵參觀者真的身體力行：「去走、去看、來揼碎（石膏）、去聽聲音、去錄音。」經驗了這些，獲得的會體感會更完整。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711539840_f160fb6445_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>4</em></p>
+
+轉化的關鍵：與人連結
+
+展覽中的各種感官元素，正讓大家可以重新打開感受體，重新連結——她發現轉化痛苦的關鍵，都離不開與人連結，「而那個人可以是你自己。」因此展覽的第一間房「香港人為何不快樂？」心聲卡區域，正是希望讓參觀者藉他人故事，慢慢看見自己。在不同房間經歷各種抒解後，到最後一間房則可接通他人，聆聽別人留下的善意故事語音——有雨天時陌生人的「友誼之遮」、或是在平常的日子裡遇上好買家，然後也可以錄下自己遇過的善意。
+
+旁邊還有一道拍賣牆，放著募集回來的「成長信物」，當中盛載著各種轉捩故事：追星、愛情、想要的人生……此外周末還有即興互動劇場可供預約，參加者可選擇代入髮型師、咖啡師或紋身師，做一回聆聽職人，回應由演員飾演的客人之煩惱。
+
+在壓力彷彿快要爆的時候，想起、聽聽一些善意，空氣會否不再一樣？
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711323874_e8fffdbe1e_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>5</em></p>
+
+一起受苦也浪漫
+
+「這裡其實有很多材料都是取自各位香港人。」Gigi笑著說。「我們就好像收賣佬一樣。」收買著痛苦，也收買著善意，於是她能夠說著說著，不禁微笑：「有時覺得一起在這裡受苦都是一件幾浪漫的事。」浪漫在於，也有各種力量在迴盪。她希望大家在展覽中也能帶走這份能量。
+
+在收集各種故事的過程中，她發現每個人轉化困難的方法都不同，她沒法說做某件事就一定可以，「我可以去做的，就是告訴你：原來其他香港人試過這些方法，如果你願意的話，可以來跟我們一起去找，一起去面對這個成長痛。」
+
+《成長痛》Growing Up Hurts 日期：2026.12.10 - 2027.01.24 時間：12:00 - 19:00 地點：中環砵甸乍街45號 H Code高座9樓 *免費參觀，須預約登記： https://forms.gle/N19BRiKiLRGjZ7SD6 *周末即興互動劇場《一場對話》需另外預約： https://www.art-mate.net/doc/101574?name=%E3%80%90%E6%88%90%E9%95%B7%E7%...
+
+場內有100個自救方法，不必每種都找出來，「如果有一個方法，你覺得很想回去試的，那就去試一下。」
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711129936_afccbcfefd_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>6</em></p>
+
+拍賣收益將捐至NGO智樂兒童遊樂協會（Playright），「其實玩是很重要的。」梳理情緒也可以有不同方式，藝術治療中的玩、探索，也是一種方法。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711255613_4395a9b6aa_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>7</em></p>
+
+團隊明白每個人有自己的步伐，在報到處可選擇「可以傾」和「不想傾」手帶，對於不同的展區，參加者也可以按自身情況決定參不參與。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711129916_db619742eb_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>8</em></p>
+
+Gigi也發現部份學生不想主動講，但很想人主動關心，卻無人來問，她在想如果彼此多講、多問，可能香港人的抑鬱狀態會有不同？
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711129911_77a1f5f036_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>9</em></p>
+
+Gigi發現每個世代經歷的困苦、在苦惱的事都不同，「我們都很希望透過這個展覽，大家可以看到不同世代的香港人。」心聲卡區域亦有空白卡可讓人留聲。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711539885_d756ce1a3f_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>10</em></p>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711255663_fdabb40677_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11</em></p>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711323769_d4a5e4d56a_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12</em></p>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55710143797_7347574bd4_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>13</em></p>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55711323649_9c88b606e3_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>14</em></p>
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55710143742_ccbfdfba1c_b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>15</em></p>
+
+撰文：黃妍萍 相片：黃妍萍、受訪者提供
+
+
+---
 ### 以色列新政府成立 內塔尼亞胡19年以色列總理生涯告終
 
 *2026-12-16 01:49｜蘇菲亞*
@@ -467,87 +657,3 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 此外，不少分析亦期望，在國際社會日益反以的情緒下，新政府對國際救援組織和記者，或會表現得稍為友善。屬中間派的外交部長 Yair Lapid 近日亦放話批評加沙目前的狀況是違反人道的災難，強調新政府不會製造人道苦難以作為反恐武器，亦期望未來重建國際關係。
 
 本網歡迎各界投稿，文章內容為作者個人意見，並不代表本網立場。
-
-
----
-### 何韻詩指吳靄儀已成旅程最好導師 新書獲對方肯定感圓滿
-
-*2026-12-15 09:32｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261215_1720-01.jpg"></div>
-
-（獨媒報導）歌手何韻詩周六出版新書《南岸少年時》，指前日送書予前法律界立法會議員吳靄儀，對方在昨日已看完，並獲得其肯定。何韻詩形容，吳靄儀已間接成為其這趟旅程的最好導師及教練，「沒有她從旁的鼓勵和打氣，整個過程以至成品，也許又很不一樣了」，能從吳靄儀口中得到肯定，「讓這個章節更是圓滿了」。
-
-何韻詩與吳靄儀同為已停止運作的《立場新聞》董事，二人在2021年12月曾被警方國安處拘捕。此外，他們與天主教香港教區榮休主教陳日君樞機、前嶺南大學文化研究系客席副教授許寶強，及前立法會議員何秀蘭為「612人道支援基金」信託人，被指沒有遵從《社團條例》規定註冊，經審訊被裁定罪成判罰款，今年10月向終審法院申請終極上訴許可。
-
-「那時我們常見面，也同在適應著環境的轉變」
-
-何韻詩今日在社交網站發文，指昨日收到吳靄儀的訊息，表示已經看完其新書，稱能獲得對新書的肯定，「感覺就像阿Den從校長手上獲發畢業優異證書般振奮」。
-
-在帖文中，何韻詩指由新碟的第一首歌《威廉》開始，吳靄儀已是其忠實前排座上客，往往是最先聽和看到新作品的人。她提到「那時我們常見面，也同在適應著環境的轉變」，自己常常在載吳靄儀回家的路程上分享創作近況，又透露當時在創作上少不免面對著許多困惑，並努力探索著不同的方法，希望能走出困局。
-
-感謝吳靄儀在旁撥開濃霧 「聊天過後就覺得很有希望」
-
-此外，何韻詩表示，吳靄儀總是先細心聆聽，然後輕鬆兩三句，「就把我的迷思鬆開」。她續稱那時已在同步寫歌寫文字，每逢有新歌新詞，都會先跟吳分享。
-
-何韻詩又提到，吳靄儀為人坦白，「好就好，不夠好也絕對不會亂讚」，但或許有一點偏心吧，所以很少說不好，但凡聽到新作總是鼓掌，有時比其更興奮，在其對自己能力存疑時，吳靄儀總是在旁為其撥開濃霧，「讓我往往在跟她聊天過後就覺得很有希望，並有新一股力量繼續堅持下去」。
-
-何韻詩社交媒體圖片
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709754399_b677b967aa_b.jpg&q=75"></div><p align="center"><em>957943963_1110073915441694_6916464370427136726_n</em></p>
-
-呼籲支持者支持吳靄儀新書
-
-談到新書《南岸少年時》，何韻詩指該書的初稿亦最先到吳靄儀手上，對方會很認真地把整疊稿印出來並作出評價，而在寫作期間遇上阻滯時，需要先把寫作放一旁，吳亦會著其先別急，「先把事情做好，再回來，或者對書寫也會有新的啟發，結果又被她說中了」。
-
-何韻詩最後提到，吳靄儀已間接成為其這趟旅程的最好導師及教練，「沒有她從旁的鼓勵和打氣，整個過程以至成品，也許又很不一樣了」，並呼籲支持者支持吳靄儀、同樣在下周六出版的新書《光影流年》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709967920_c501840e2a_b.jpg&q=75"></div><p align="center"><em>958292493_1033470239802866_8276631756832748025_n</em></p>
-
-
----
-### 環保署：WEEE·PARK電器捐贈系統遭黑客入侵 涉5,400名申請人資料
-
-*2026-12-15 06:01｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261215_1358-01.jpg"></div>
-
-（獨媒報導）本港接連發生資訊保安事故，最新中招的是另一政府部門環境保護署。環保署今日公布，昨日接獲廢電器電子產品處理及回收設施WEEE·PARK承辦商通報，發現其電器捐贈申請系統被黑客非法進入，涉及約5,400名申請人的個人資料，包括姓名、電話號碼、地址及部分身份證明文件號碼，及約1,300名協助申請的社工或非政府機構人員的聯絡資料。
-
-署方稱承辦商在發現事件後，已即時採取措施中斷相關系統的運作及相關電腦伺服器的對外連接，防止黑客進一步入侵，並已向警方報案及通知個人資料私隱專員公署。
-
-環保署表示，WEEE·PARK的電器捐贈申請系統主要用作收集及處理捐贈申請，將收集到而仍可運作的舊電器修復後，再轉贈給有需要人士或家庭。該系統由承辦商自資開發及擁有，現正進行內部測試，尚未推出使用。
-
-署方稱初步調查顯示，事件涉及約5,400名申請人的個人資料，包括姓名、電話號碼、地址及部分身份證明文件號碼，及約1,300名協助申請的社工或非政府機構人員的聯絡資料。
-
-環保署稱高度關注 承辦商7日內提交報告
-
-環保署表示高度關注事件，已即時要求承辦商就事件進行深入調查並在7日內提交報告。承辦商正陸續通知受影響人士。
-
-此外，環保署稱會徵詢個人資料私隱專員公署的意見，並與承辦商全面檢視事件，以及進一步加強承辦商電腦系統的保護措施，以防止同類事件再次發生。
-
-
----
-### eClass指昨遭惡意攻擊 今全日暫停雲端服務
-
-*2026-12-15 03:49｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261215_1145-01.jpg"></div>
-
-（獨媒報導）本港多間中小學、幼稚園採用的網上教育平台 eClass發通告，指昨日發現有人進行惡意攻擊，經進一步調查及風險評估後，為保障學校系統及資料安全，決定今日全日暫停雲端服務，服務恢復時間將視乎工作進展及保安評估結果而定，會適時公布。
-
-eClass昨日起出現大規模死機，有家長昨日在社交網站Threads表示，未能登入eClass，多間學校今早發公告，指eClass系統遭到網絡攻擊，今日全日停用，更有學校要用紙本點名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709232436_d90683fcc4_b.jpg&q=75"></div><p align="center"><em>signal-2026-12-15-104653</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709643350_dc849fd01a_b.jpg&q=75"></div><p align="center"><em>signal-2026-12-15-110105</em></p>
-
-eClass公司向受影響學校表示，昨日發現有人進行惡意攻擊，經進一步調查及風險評估後，為保障學校系統及資料安全，需要更多時間進行保安檢查及相關處理工作。
-
-就事件向學校致歉 建議學校暫時將系統下線
-
-在eClass系統暫停期間，受影響學校的家長不能登入eClass 應用程式及網頁，家長亦暫時不能簽收及瀏覽eClass系統內的通告及知悉子女的到校時間。
-
-另外，eClass就事件向學校致歉，指由於系統存在需要處理的保安漏洞，強烈建議學校暫時將eClass系統下線，直至另行通知。
-
-《獨媒》已就eClass遭惡意攻擊向教育局查詢，包括受影響的學校數目，及局方會否跟進事件。

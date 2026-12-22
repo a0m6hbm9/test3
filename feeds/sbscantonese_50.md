@@ -1,3 +1,11 @@
+### 【醫家等你Call】為何不吃肉血脂仍偏高？
+
+*2026-12-22 16:08*
+
+不吃肉，是否就代表血脂一定健康？一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，甘油三酯高達 6.1，壞膽固醇亦偏高。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【聖誕甜品新選擇】黑芝麻牛油麻糬蛋糕
 
 *2026-12-22 14:48*
@@ -387,11 +395,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 13:38*
 
 澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再次成為四大超市中，價格最低的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【派對小食】韓式海鮮韭菜煎餅
-
-*2026-12-16 11:46*
-
-今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「韓式海鮮韭菜煎餅」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese

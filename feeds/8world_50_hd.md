@@ -1,3 +1,97 @@
+### 裕廊东执行共管公寓地段招标 预计可建735个单位
+
+*2026-12-22 12:43｜8world*
+
+摘要：建屋发展局推出位于裕廊东1道的执行共管公寓地段供发展商竞标，预计可兴建约735个住宅单位。
+
+这幅地段占地1万4931平方米，地契为99年，最高总楼面面积为7万4655平方米。
+
+这幅地段是今年下半年政府售地计划下九幅正选名单地段之一，投标将在明年4月6日中午12点截止。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/12/screenshot_2026-11-12_082551.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>建屋发展局。（图：建屋发展局）</em></p>
+
+建屋发展局推出位于裕廊东1道的一幅执行共管公寓地段供发展商竞标，预计可建造735个住宅单位。建屋局今天（22日）发表文告说，这幅地段是今年下半年政府售地计划下，九幅正选名单地段之一。地段占地1万4931平方米，地契为99年，最高总楼面面积为7万4655平方米，建筑高度上限介于110米至123米。投标将于明年4月6日中午12点截止。建屋局指出，地段的最终面积须视土地测量结果而定，实际建造的住宅单位数量也可能因发展商提出的方案而有所不同。
+
+標籤：裕廊东、执行公关公寓、建屋发展局
+
+
+---
+### ERP2.0明年开跑 陆交局提醒外国车注意收费调整
+
+*2026-12-22 11:13｜8world*
+
+摘要：新加坡2027年1月1日起正式过渡至ERP 2.0，外国注册车辆入境准证费和公路电子收费将调整。
+
+未安装智能行车器的外国车辆，在ERP运作日须缴每日固定费，摩托车3元，其他车辆10元。
+
+外国车辆每日入境准证费调至50元，摩托车7元。每次对等相应过路费为6.40元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/08/1715166942-image.jpg?w=1200&ssl=1&quality=75"></div>
+
+陆路交通管理局提醒计划在明年起开车入境新加坡的外国注册车辆驾驶者，我国将在1月1日启用新一代公路电子收费系统（ERP 2.0），车辆的入境准证（VEP）费用及公路电子收费将有所调整。 陆路交通管理局今天(22日)在社交媒体Facebook发文提醒，没有安装智能行车器（On-Board Unit,OBU）的外国注册车辆，将在公路电子收费系统运作的日子缴付每日固定费用。 摩托车每天必须缴付3元，其他车辆则须缴付10元。驾驶人士可以在关卡通过自动通行卡（Autopass）来支付。 另外，外国注册汽车和摩托车的入境准证费也将从2027年1月1日开始调高。 其中，汽车的每日入境准证费将从35元调高到50元，摩托车则从4元调高到7元。汽车每次入境仍须缴付6.40元的对等公路收费（Reciprocal Road Charge，RRC）。 当局也说，周末和我国公共假日仍免缴车辆入境准证费。 至于亚细安注册车辆方面，外国货车通行准证则需缴付每月70元。巴士的公共服务车辆准证（PSVP）费用维持在每月5元，马来西亚注册德士的准证费则从每月2元调整为每趟行程15元。
+
+標籤：ERP2.0、外国注册车辆、vep、外国车辆入境准证费
+
+
+---
+### 涉贪污和违反商标法令等罪 两名男子被控
+
+*2026-12-22 10:38｜8world*
+
+摘要：两名男子涉嫌贪污、欺骗、违反商标法令和付款服务法令，被控上庭。
+
+警方2023年4月突击碧山和义顺，查获查获估计市值超过37万元的1700多双仿冒鞋子，调查牵出疑似行贿案。
+
+中国籍男子刘阳面对14项控状；本地男子黄添荣被指收受赌场筹码、现金和运动鞋，面对两项贪污控状。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/09/screenshot_2025-10-09_at_4.03.28_pm.png?w=1200&ssl=1&quality=75"></div>
+
+国家法院。（图：CNA/Koh Wan Ting）
+
+两名男子因涉嫌贪污、欺骗及违反商标法令和付款服务法令，今天（22日）被控上法庭。
+
+贪污调查局和新加坡警察部队发表联合文告说，两名男子分别是30岁的中国籍男子刘阳，以及36岁的本地男子黄添荣。
+
+刑事侦查局警员于2023年4月15日在碧山23街和义顺环路展开突击行动，查获估计市值超过37万元的1700多双仿冒鞋子，并在调查过程中发现刘阳疑似涉及贪污行为，因此将案件转交给贪污调查局进一步调查。
+
+调查揭露，刘阳被指向黄添荣行贿，以换取商业利益。
+
+黄添荣在案发时是Atlas TS Singapore真伪鉴定支援团队（Authentication Support team）的初级专员，并被派到总部位于美国的运动鞋、服装及配饰销售公司GOAT工作。
+
+刘阳被指在2022年11月到2023年2月期间，两度在马来西亚云顶向黄添荣提供价值不低于2万6000令吉的赌场筹码或现金，以谋取他在GOAT公司的商业利益。
+
+刘阳也涉嫌在2022年11月到2023年3月期间，在新加坡和马来西亚至少13次向黄添荣赠送总值不少于3320新元的正品运动鞋，以谋取同样的商业利益。
+
+根据文告，刘阳共面对14项控状，涉及贪污、欺骗、串谋销售和销售冒用注册商标的商品、教唆他人及以商业用途持有这类商品，以及非法经营跨境汇款服务。黄添荣则面对两项贪污罪控状。
+
+贪污调查局强调，我国对贪污行为采取零容忍态度。任何人一旦贪污罪成，可被判监禁长达五年，或罚款最高10万元，或两者兼施。
+
+如果新加坡公民在境外犯下贪污罪，其面对的惩罚也可同在境内犯法相同。
+
+警方也对侵犯知识产权的罪行表示高度重视。当局提醒公众，分销和销售仿冒商品都是严重罪行。
+
+根据商标法令，被告每项罪名一旦成立，可因每件冒用商标的商品或物品被罚款最高1万元，罚款总额顶限为10万元，或面对最长五年监禁，或两者兼施。
+
+根据刑事法典，欺骗罪一旦罪成，可被判坐牢最长三年，或罚款，或两者兼施。
+
+违反付款服务法令的罪名一旦成立，可被判罚款最高12万5000元，或坐牢最长三年，或两者兼施。
+
+標籤：贪污案、corruption、欺骗案、cheating、违反商标法令、付款服务法令、贪污调查局、新加坡警察部队
+
+
+---
 ### 美国批准120亿美元对沙特军售案 涉及导弹预警系统
 
 *2026-12-22 12:00｜8world*
@@ -21,10 +115,6 @@
 《路透社》报道，美国国务院发文告说，沙特要求购买的设备包括弹道导弹预警卫星、卫星地面控制站，以及其他通信安全装置和通信设备。国务院已在本月18日正式通知国会有关军售案。
 
 也门胡塞武装组织9月夺取也门红海沿岸的战略要地，并向重要国际航运通道曼德海峡推进后，沙特和胡塞之间的战事就不断升级。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：美国、United States、Saudi Arabia、ballistic missile、导弹
 
@@ -70,10 +160,6 @@
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
 
@@ -118,10 +204,6 @@
 
 泰国前首相差瓦立（Chavalit Yongchaiyudh）昨天（21日）逝世。我国总理黄循财致函泰国首相兼内政部长阿努廷，代表新加坡政府向泰国人民表达深切哀悼。我国外交部今天（22日）发表文告说，黄总理在信函中表示，差瓦立在卓越的军事和政治生涯中，毕生致力于服务泰国。他为促进区域和平与稳定所作出的贡献，将永远被铭记。黄总理说，差瓦立是新加坡多年来珍视的老朋友，我国将铭记他在加强双边关系方面展现的远见和坚定承诺。为了表彰差瓦立在加强两国国防合作方面的贡献，新加坡在1998年曾向他颁发卓越功绩勋章（军事）。他也是首位获颁这项勋章的泰国人。差瓦立也曾同我国时任总理吴作栋建立新加坡与泰国强化伙伴关系，为两国关系开启新篇章。两人也共同启动公务员交流计划，至今仍是两国政府机构和民间密切联系的重要基石。黄总理说，差瓦立为泰国、新泰双边关系以及区域所作出的卓越贡献，将为人们所铭记。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 
 ---
 ### 美国邮政署遭网络攻击 黑客声称窃取多个数据库资料
@@ -156,10 +238,6 @@
 
 目前不清楚邮政署的网袭事件是否同微软安全漏洞有关。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：美国、United States、cyberattack、US Postal Service
 
 
@@ -184,10 +262,6 @@
 
 美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%的关税。新关税定明年1月11日美国东岸时间凌晨12点01分生效。不过，日本、韩国、台湾、瑞士、列支敦士登和欧洲联盟成员国的无烟煤，所面对的总关税税率将以15%为上限，英国的税率则为10%。《路透社》报道，白宫发布的总统公告指出，无烟煤是炼钢的重要原料。美国虽然拥有丰富的优质无烟煤资源，但外国无烟煤的价格偏低，过去几年进口量显著增加。报道指出，由于美国进口的无烟煤不多，新措施短期内的影响可能有限。美国去年的无烟煤进口量为21万5000公吨，虽然比前年增加近一倍，但只有2023年的大约一半。美国仍是无烟煤净出口国，国内需求主要由本土煤矿供应。不过，美国去年的无烟煤产量下跌约9.5%，到450万公吨。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：进口、imports、无烟煤、anthracite coal
 
 
@@ -208,15 +282,11 @@
 
 “希望无论大家喜欢什么口味的汤圆，都能在冬至这一天，和家人及挚爱亲友一起享用汤圆，共度温馨时光。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：冬至、黄循财、Lawrence Wong
 
 
 ---
-### 电信公司第一通和Circles.Life 今早出现网络问题
+### 电信公司第一通和Circles.Life 今早疑似出现网络问题
 
 *2026-12-22 10:56｜8world*
 
@@ -224,7 +294,7 @@
 
 数据追踪网站Downdetector的数据显示，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题。
 
-第一通今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。
+第一通回复查询时，否认公司今早的移动通信服务出现中断。根据第一通网站的通知，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -234,11 +304,9 @@
 
 本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。（图：Facebook/第一通)
 
-本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。 根据数据追踪网站Downdetector，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。《8视界新闻网》已向第一通和Circles.Life发出询问，以了解更多。
+本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络问题。 根据数据追踪网站Downdetector，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+然而第一通回复《8视界新闻网》查询时则表示，公司今早的移动通信网络服务没有出现中断。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题，同第一通的维修工作是否有关。 《8视界新闻网》已向Circles.Life发出询问，以了解更多。
 
 標籤：本地电信公司第一通、Circles.Life、网络故障
 
@@ -284,91 +352,7 @@
 
 东陵坊购物中心表示，飘雪活动有助于加强商场同顾客和社区之间的联系，也鼓励访客年年回来。 随着新加坡越来越多商场推出飘雪体验，东陵坊如今面对的挑战，是如何让这项已有30年历史的传统继续保持吸引力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：东陵坊购物中心、飘雪活动、乌节路圣诞
-
-
----
-### 两女子爬山意外发现亡友墓地 缅怀献唱《同桌的你》
-
-*2026-12-22 10:32｜8world*
-
-摘要：贵州两名女子爬山时意外发现5年前病逝的儿时好友墓地，在坟前唱歌悼念，视频走红。
-
-网民质疑两人带音响和话筒、且不知墓地位置，怀疑偶遇是事先安排。
-
-两人解释原本带设备回老家唱歌，因当地习俗女性不能随队上山送葬；村民和昔日班主任证实三人从小同窗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/china1.jpg?w=1200&ssl=1&quality=75"></div>
-
-中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地。（图：红星新闻）
-
-中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地，在坟前合唱《同桌的你》等歌曲寄托哀思。视频走红后感动不少网民，却也被质疑是事先安排的。当地村民和老师证实，三人确实是从小一起长大的同窗好友。
-
-中国媒体《红星新闻》报道，事发地点位于贵州省贵阳市乌当区东风镇头堡村的二坡山。
-
-马女士和殷女士受访时澄清，发现好友墓地纯属巧合。两人原本约好另一名儿时好友唐先生本月 13 日一起唱歌，但对方临时有事，两人于是改去爬山。
-
-两人途中发现一条从未走过的小路，意外找到已故张姓好友的墓地，经反复核对墓碑上的信息后，确认墓主就是好友。
-
-马女士说，三人从小在同一个村庄长大，从学前班到小学都是同班同学。
-
-张女士五年前因病去世，年仅 37 岁，临终时两名好友都陪伴在她身边。
-
-由于好友生前喜欢唱歌，两人便在墓前献唱《同桌的你》和《童年》，缅怀昔日好友。
-
-视频在网上广传后，有网民质疑两人为何爬山时会随身携带音响和话筒，怀疑整场偶遇是事先策划的。
-
-马女士解释，她和妹妹的生日都是 12 月 12 日，当天特地带着音响和麦克风回老家唱歌给母亲听，隔天爬山时便顺手带上。
-
-她说，自己平时爬山也会带上音响、麦克风和零食，在户外唱歌自娱自乐。
-
-对于网民质疑两人为何不知道好友的墓地位置，马女士解释，按照当地习俗，女性送葬时只能送到村口，不能随送葬队伍上山，因此两人并不知道好友安葬在哪里。
-
-当地村民也证实，当地确实有只有男性才能上山送葬的习俗，三人也确实是从小一起长大的同学。
-
-三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：china 中国、好友、爬山、坟墓、女子
-
-
----
-### 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
-
-*2026-12-22 10:15｜8world*
-
-摘要：马来西亚团结政府多名新内阁成员22日宣誓就职，受委副首相的巫统副主席卡立诺丁缺席。
-
-卡立诺丁助理称，巫统和国民阵线决定拒绝同希望联盟任何形式合作，因此他不会出席仪式。
-
-国民阵线21日宣布撤回对首相安华的支持；安华早前宣布兼任内政部长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-马国防长卡立诺丁。（图：美联社）
-
-马来西亚团结政府多名新内阁成员早上（22日）宣誓就职，受委副首相的巫统副主席卡立诺丁没有出席仪式。宣誓仪式定早上10点在国家王宫举行。卡立诺丁的一名助理接受马国《每日新闻》询问时证实，由于巫统和国民阵线决定拒绝同希望联盟进行任何形式的合作，因此卡立诺丁不会出席宣誓仪式。国民阵线昨天（21日）宣布撤回对首相安华的支持，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：马国国阵退出团结政府、卡立诺丁、Khaled Nordin、Malaysia、马来西亚
 
 
 ---
@@ -399,10 +383,6 @@
 网民在小红书发布的照片显示，事发地点是一间咖啡店，警方封锁了部分户外用餐区，封锁范围内搭起了一个蓝色帐篷。
 
 现场还有数名公众，以及救护车和消防车辆。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：马西岭、Marsiling、咖啡店、coffeeshop
 
@@ -435,10 +415,6 @@
 两家集团旗下的综合诊疗所都将在圣诞节和元旦当天关闭。
 
 另外，新加坡保健服务集团合旗下综合诊疗所在农历新年除夕当天（2月5日）也只从早上8点开放到下午1点。登记截止时间也是上午11点30分。诊所在初一（2月6日）到初三（2月8日）都不会营业。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：新加坡保健服务集团、SingHealth Polyclinics、国立健保集团、NHG Polyclinics、圣诞、Christmas、元旦
 
@@ -516,10 +492,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 至于SARA这个名字是怎么来的？其实是“SMRT AI Assistant for Real-time Accessibility”的缩写，意指提供实时无障碍协助的人工智能助手。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：SMRT、sara、地铁站、mrt
 
 
@@ -546,171 +518,31 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 从2016年至2024年9月底，管委会共收到35起投诉，其中20起与针灸及艾灸治疗有关，占总数的57%。 这20起投诉中，14起涉及火针、火罐、艾灸及热灯治疗，造成13起严重灼伤1及1起严重鼻出血。 管委员会因此制定新指引，更清楚地说明临床实践中治疗方法的使用。 新指引是在经征询本地中医专业团体及保健卫生部的意见和建议后制定。管委会提醒中医师，必须遵守新指引、《道德守则与指引》、《针灸及其他相关治疗的一般咨询》，以及其他相关文件所列明的要求和标准。 截至去年底，我国共有3349名注册中医师，以及266名注册针灸师。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：中医管理委员会、《针灸治疗方法咨询》、针灸、艾灸
 
 
 ---
-### 移民与关卡局新通关概念获两项国际创新奖
+### 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-*2026-12-22 07:50｜8world*
+*2026-12-22 10:15｜8world*
 
-摘要：移民与关卡局新通关概念获2026年Gartner创新奖亚太区政府和大型企业组别奖项。
+摘要：马来西亚团结政府多名新内阁成员22日宣誓就职，受委副首相的巫统副主席卡立诺丁缺席。
 
-由市场调研机构Gartner颁发的奖项，旨在表彰那些以创新且卓有成效的方式运用技术，来解决业务挑战并构建竞争优势的机构。
+卡立诺丁助理称，巫统和国民阵线决定拒绝同希望联盟任何形式合作，因此他不会出席仪式。
 
-国务资政兼国家安全统筹部长及内政部长尚穆根发文祝贺时说，这正是良好创新的体现，通过善用科技为旅客带来实际好处，同时更有效地利用资源，让新加坡更安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_8.23.44_am.jpeg?w=1200&ssl=1&quality=75"></div>
-
-我国移民与关卡局凭借新通关概念，在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。（图：Facebook/尚穆根）
-
-我国移民与关卡局凭借新通关概念（New Clearance Concept，简称NCC），在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。
-
-国务资政兼国家安全统筹部长及内政部长尚穆根昨天（21日）在Facebook发文祝贺移民与关卡局。他指出，两个组别分别收到来自全球各地的923和1005份参赛作品，移民与关卡局从中脱颖而出。
-
-由市场调研机构Gartner颁发的奖项，旨在表彰那些以创新且卓有成效的方式运用技术，来解决业务挑战并构建竞争优势的机构。得奖者由世界各地的评审选出。
-
-尚穆根说，新通关概念改变了我国保障边境安全的方式。自动化通关如今已成为常态，不仅让旅客更快捷顺畅地通关，也加强了我国的边境安全。
-
-自动化通关也让移民与关卡局人员不必再执行例行的人工通关工作，能够专注于更具价值的安保任务。
-
-尚穆根说，这正是良好创新的体现，通过善用科技为旅客带来实际好处，同时更有效地利用资源，让新加坡更安全。
-
-他也赞扬移民与关卡局和内政科技局（HTX）的表现，指两个机构让内政团队引以为傲。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：新通关概念、New Clearance Concept、移民与关卡局、Immigrations and Checkpoint Authority、内政科技局、HTX、Gartner创新奖、Gartner Eye on Innovation Awards
-
-
----
-### 二手车商挪用顾客款项认罪 30客户损失约116万元
-
-*2026-12-21 23:45｜8world*
-
-摘要：两家二手车公司的业主兼董事Ken Lee Thiam Hock挪用款项维持生意，导致30名受害者损失约116万元。
-
-部分顾客付钱买车后，汽车却因被告拖欠贷款而遭信贷公司拖走。
-
-被告承认八项控状，控方要求判监52个月，法庭将在明年1月21日下判。
+国民阵线21日宣布撤回对首相安华的支持；安华早前宣布兼任内政部长。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
-两家二手车交易公司的业主兼董事为维持生意，挪用顾客款项和贷款资金，导致30名受害者蒙受约116万元的损失，部分顾客付钱买车后，汽车却被信贷公司拖走。
+马国防长卡立诺丁。（图：美联社）
 
-据亚洲新闻台（CNA）报道，48岁的被告Ken Lee Thiam Hock是二手车公司Car Search和Cars Select的业主兼董事，共面对24项欺诈罪和六项刑事失信罪。
+马来西亚团结政府多名新内阁成员早上（22日）宣誓就职，受委副首相的巫统副主席卡立诺丁没有出席仪式。宣誓仪式定早上10点在国家王宫举行。卡立诺丁的一名助理接受马国《每日新闻》询问时证实，由于巫统和国民阵线决定拒绝同希望联盟进行任何形式的合作，因此卡立诺丁不会出席宣誓仪式。国民阵线昨天（21日）宣布撤回对首相安华的支持，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。
 
-被告星期一（21日）承认其中七项欺诈罪和一项刑事失信罪，其余控状将在判刑时一并考虑。
-
-案情显示，两家公司面对财务困难，被告也债台高筑，挪用了约156万元支付公司开销。
-
-被告在收购汽车后，会将汽车转到信贷公司名下，再以汽车作为抵押，取得最高相当于车价九成的贷款。汽车转售后，被告必须还清贷款，才能将汽车转到买家名下，否则汽车可能被信贷公司收回。
-
-一名女顾客在2024年以旧车标致5008换购丰田Harrier Hybrid，并额外支付首期款。被告却以这辆丰田汽车作为抵押取得贷款。女顾客虽然取走了车，却迟迟无法办理过户。汽车最终因被告拖欠贷款，于去年2月被拖走。
-
-另一名男子则在去年1月同意以旧车折价2万2500元，另付4万6000元购买丰田Previa。被告承诺一周内办理转名手续，却将款项挪作他用，汽车最终在同年3月被拖走。
-
-还有一名男子支付超过3万元，并以奔驰汽车换购沃尔沃S90汽车。被告奔驰汽车抵押取得6万元贷款，还清约3万6500元的旧车贷款后，将余款及男子支付的款项挪作他用。交易最终无法完成，男子原有的奔驰汽车及后来借他的丰田Camry汽车，也先后因被告拖欠贷款而被拖走。
-
-另有一名当时87岁的男子前年11月支付约6万2000元买英菲尼迪Q50汽车，款项却遭挪用，信贷公司一度要求他归还汽车。被告直到去年4月才还清贷款，办理过户。
-
-检察官指出，被告虽试图挽救生意，却拿顾客的财产作赌注，让他们在不知情的情况下为濒临倒闭的企业提供资金，要求判监52个月。
-
-辩方以被告曾设法融资挽救公司，并已向部分受害者作出部分赔偿为由，要求轻判，但未透露赔偿金额。
-
-法官指出，融资始终未能落实，并质疑被告究竟应该让生意继续经营多久。
-
-欺骗罪最高可判监十年及罚款，刑事失信罪则最高可判监20年及罚款。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：二手车、欺诈、second hand car、cheating
-
-
----
-### 一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周
-
-*2026-12-21 23:41｜8world*
-
-摘要：一名34岁马来西亚籍火锅店男服务员声称男厕肮脏，清洁工曾允许他在半夜借用女厕，却在一夜之间偷拍四名如厕女子，直到被其中一人发现并追赶。
-
-警方调查发现，他早在五天前也曾偷拍另一名女子，被告称因父亲频繁入院及与女友争吵而感到压力大，才犯下罪行。
-
-律师要求两项罪行的刑期同时执行，法官反问这岂不是意味着犯的罪越多、受到的惩罚反而越少，最终判他坐牢八个星期。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DFvbcx9nf&q=75"></div>
-
-手提电话相机。（示意图：Unsplash/Matthias Oberholzer）
-
-在商场火锅店工作的34岁马来西亚籍男子，嫌男厕“肮脏”，声称清洁工曾表示能在夜深人静时借用女厕，却伺机偷拍如厕女子，星期一（21日）被法官判处坐牢八个星期。
-
-被告承认两项偷窥罪，其余四项相关控状则由法官在下判时一并考虑。
-
-新传媒亚洲新闻台CNA报道，被告Soh Guan Wei案发时在武吉士（Bugis）一家购物中心的火锅店担任服务员。
-
-被告当天午夜到清晨约5点15分之间，三度进入女厕并偷拍四名女子。
-
-为了保护受害者，法官下令不得报道受害者身份。
-
-被告辩称，自己是因为男厕肮脏，所以才进女厕，并表示清洁工人曾告诉他，只要没人在使用女厕，半夜之后他都可以使用。
-
-法庭文件显示，被告当晚值班时，在半夜肚子痛，于是借用女厕。在如厕期间，有人进入左边的厕间。
-
-被告伺机将手机伸出厕间隔板偷拍。待女子离开厕所后，男被告才回到火锅店内工作。
-
-大约一小时后，被告称自己再度腹痛，便到商场七楼用女厕。在如厕期间，有几名女子进入厕所。
-
-同天清晨5点左右，被告到四楼女厕小解，不久后有一名女子使用旁边的厕间。
-
-被告偷拍时被女子发现，对方大喊并追赶他。被告逃出厕所后，躲进男厕旁的哺乳室，并在确认附近无人后，返回工作岗位。
-
-最后一名受害者向朋友讲述案发经过，随后向商场保安求助，要求观看闭路电视画面。
-
-当保安告知只有警方到场才能观看电眼画面时，受害者即刻报警。
-
-警方在同天清晨6点30分抵达事发购物中心，并将被告逮捕。
-
-调查也揭露，被告并非第一次犯案。他早在2月24日就在商场厕所偷拍另一名女子。
-
-警方在他的手机内发现一段长达40秒、拍到这名女子臀部裸露的影片。
-
-被告向警方表示，自己犯案是因为父亲频繁入院、与女朋友争吵而感到压力大。
-
-控方要求法官判处被告十个星期又四天的监禁，并指出被告在不同场合拍摄了多名正在如厕的受害者，对她们的隐私侵犯程度很高。
-
-主控官也指出，被告当天多次进入女厕，有一定程度是预谋犯案。
-
-被告的辩护律师请求法官从轻发落，并要求两项罪行的刑期同时执行。
-
-法官驳斥说：“刑期同时执行，等于是说他可以两罪都犯，却只需为其中一项罪行受罚。这会向公众传达什么信息？这岂不是说，犯的罪越多，受到的惩罚反而越少？”
-
-偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
+標籤：马国国阵退出团结政府、卡立诺丁、Khaled Nordin、Malaysia、马来西亚
 
 
 ---
@@ -754,10 +586,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 系统也设有团体申报功能，方便旅客为随行儿童及受抚养人提交资料。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：马来西亚、Malaysia、入境、MyNIISe、新版
 
 
@@ -788,10 +616,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 同一个海域上个月17日也曾发生3.2级地震。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：马来西亚、Malaysia、峇株巴辖、地震、earthquake、Batu Pahat
 
 
@@ -816,17 +640,13 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
 
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：马来西亚、Malaysia
 
@@ -846,15 +666,11 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_at_11.01.20_pm.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_at_11.01.20_pm.png%3Fitok%3D_967LKnO&q=75"></div>
 
 少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
 
 泰国一名少年被拍到多次舔舐7-11便利店内饮料机的喷嘴，引发网民对公共卫生的担忧。便利店营运商已要求涉事分店立即清洁和消毒设备，并表示不排除采取法律行动。 泰国媒体Thaiger报道，这段约10秒的视频据称最初发布在TikTok，随后由Facebook专页YalaToDay分享视频截图。 画面显示，一名少年走到店内的刨冰及饮料机前，拿起饮料机喷嘴，多次用嘴唇和舌头接触喷嘴，同时对着镜头嬉笑。另 一人似乎也曾上前试图阻止他。 由于饮料机喷嘴供不同顾客使用，视频曝光后引来网民纷纷批评。不少人担心少年的行为可能污染设备，危及其他顾客的健康与安全。 泰国7-Eleven便利店营运商CP All于20日在相关帖文下留言，就事件及由此引起的公众不安致歉。公司强调，食品和饮料的卫生、清洁及安全始终是首要考量。 公司表示，已着手调查事件，并要求涉事分店立即对设备进行消毒，同时加强各分店的卫生监管。公司也强调，不会对可能损害消费者信心的行为置之不理，目前正搜集相关资料，以评估是否采取法律行动。 目前，涉事者的身份及视频拍摄地点尚未获得官方确认，事发日期也仍不清楚。 CP All过去也曾针对旗下便利店发生的争议事件采取法律行动。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：CP ALL、7-11、刨冰、lick、舔
 
@@ -874,7 +690,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DL9L_lEZK&q=75"></div>
 
 阿末扎希（前排中央）主持巫统最高理事会会议后，在新闻发布会上发言。（图：新海峡时报）
 
@@ -896,13 +712,7 @@ BN Withdraws Support For Unity Government
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
-
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
@@ -922,7 +732,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -947,8 +757,6 @@ BN Withdraws Support For Unity Government
 2023年12月12日，他在内阁改组中转任国防部长。2025年马来西亚担任亚细安轮值主席国期间，他也负责主持亚细安国防部长会议。
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
@@ -1090,10 +898,6 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：考卷、外泄、SPM、保释
 
 
@@ -1150,10 +954,6 @@ BN Withdraws Support For Unity Government
 
 泰国当局也正调查贩毒集团是否有成员在邻国活动。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：冰毒、毒品、drugs、走私
 
 
@@ -1175,10 +975,6 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 澳大利亚内政部长伯克（Tony Burke）警告，澳洲可能面临第二波网络攻击，呼吁民众保持警惕。澳洲过去几个星期接连遭到网袭，导致银行服务瘫痪、机密资料外泄，多个政府机构的网络系统也遭入侵。澳洲总理阿尔巴尼斯今天（22日）将主持紧急会议，同各州和领地领导人商讨如何应对接连发生的网络犯罪事件。内政部长伯克在会议召开前，接受《澳洲广播公司》访问时警告，犯罪集团可能利用在近期网络攻击中窃取的资料，发动新一轮攻击。他说，犯罪分子如今可以利用高度逼真的人工智能语音冒充客服人员，骗取民众的信任，进而诱使他们上传资料，造成更严重的资料外泄事件。他提醒民众，接到的电话可能来自犯罪集团操控的人工智能语音机器人，目的是发动新一轮网络攻击。澳洲网络安全公司IronSights汇整的数据显示，单是这个月，当地就有超过90个机构发生网络安全事件。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：cyberattack、Australia、网络攻击、澳大利亚
 
@@ -1204,10 +1000,6 @@ BN Withdraws Support For Unity Government
 
 朝鲜劳动党已采取措施，加强国家的核态势，并誓言扩充和力量。《朝鲜中央通讯社》报道，为期四天的劳动党第九届中央委员会第三次扩大全体会议上星期五（18日）召开。这是朝鲜例行年末党内会议的一部分，旨在总结工作表现和确定下一年的政策重点。最高领导人金正恩在会上表示，朝鲜的核反应战备状态令人非常满意，但地缘政治局势发展，使加强核力量变得日益重要。他重申，朝鲜的核武库不容谈判，拥核国地位也不可逆转。他强调，朝鲜绝不容忍并将彻底遏制敌对势力撼动朝鲜宪法和战略地位、单方面改变现状的企图。他说，朝鲜已采取额外的果断措施，加强核态势，但没有透露详情。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：North Korea、朝鲜、nuclear force
 
 
@@ -1231,10 +1023,6 @@ BN Withdraws Support For Unity Government
 2026年12月21日，美国太空探索技术公司（SpaceX）在得克萨斯州星舰基地进行星舰（Starship）第16次试飞。（图：路透社）
 
 美国太空探索科技公司（SpaceX）的星舰（Starship）展开第16次试飞，希望实现同步回收飞船和助推器，为打造可完全重复使用的火箭系统，迈出关键的一步。星舰昨天（21日）下午从得克萨斯州发射升空。几分钟后，助推器同飞船分离，返回发射基地，并由发射塔的机械臂成功接住。飞船则继续飞往太空，预计绕地球飞行数圈，释放24颗星链（Starlink）卫星后，在今天（22日）下午尝试返回发射基地。如果成功回收飞船，将是公司实现火箭完全重复使用的重要里程碑，有望大幅降低发射成本。公司未来也计划利用星舰执行登月和火星探索任务。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：SpaceX、starship
 
@@ -1268,10 +1056,6 @@ BN Withdraws Support For Unity Government
 
 艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
 
 
@@ -1296,10 +1080,6 @@ BN Withdraws Support For Unity Government
 
 以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：以色列、Israel、Gaza、卡萨地带
 
 
@@ -1321,10 +1101,6 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：US Visa、签证、中国共产党、美国
 
@@ -1350,10 +1126,6 @@ BN Withdraws Support For Unity Government
 
 美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
 
@@ -1372,17 +1144,61 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：Greenland、格陵兰
+
+
+---
+### 两女子爬山意外发现亡友墓地 缅怀献唱《同桌的你》
+
+*2026-12-22 10:32｜8world*
+
+摘要：贵州两名女子爬山时意外发现5年前病逝的儿时好友墓地，在坟前唱歌悼念，视频走红。
+
+网民质疑两人带音响和话筒、且不知墓地位置，怀疑偶遇是事先安排。
+
+两人解释原本带设备回老家唱歌，因当地习俗女性不能随队上山送葬；村民和昔日班主任证实三人从小同窗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/china1.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地。（图：红星新闻）
+
+中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地，在坟前合唱《同桌的你》等歌曲寄托哀思。视频走红后感动不少网民，却也被质疑是事先安排的。当地村民和老师证实，三人确实是从小一起长大的同窗好友。
+
+中国媒体《红星新闻》报道，事发地点位于贵州省贵阳市乌当区东风镇头堡村的二坡山。
+
+马女士和殷女士受访时澄清，发现好友墓地纯属巧合。两人原本约好另一名儿时好友唐先生本月 13 日一起唱歌，但对方临时有事，两人于是改去爬山。
+
+两人途中发现一条从未走过的小路，意外找到已故张姓好友的墓地，经反复核对墓碑上的信息后，确认墓主就是好友。
+
+马女士说，三人从小在同一个村庄长大，从学前班到小学都是同班同学。
+
+张女士五年前因病去世，年仅 37 岁，临终时两名好友都陪伴在她身边。
+
+由于好友生前喜欢唱歌，两人便在墓前献唱《同桌的你》和《童年》，缅怀昔日好友。
+
+视频在网上广传后，有网民质疑两人为何爬山时会随身携带音响和话筒，怀疑整场偶遇是事先策划的。
+
+马女士解释，她和妹妹的生日都是 12 月 12 日，当天特地带着音响和麦克风回老家唱歌给母亲听，隔天爬山时便顺手带上。
+
+她说，自己平时爬山也会带上音响、麦克风和零食，在户外唱歌自娱自乐。
+
+对于网民质疑两人为何不知道好友的墓地位置，马女士解释，按照当地习俗，女性送葬时只能送到村口，不能随送葬队伍上山，因此两人并不知道好友安葬在哪里。
+
+当地村民也证实，当地确实有只有男性才能上山送葬的习俗，三人也确实是从小一起长大的同学。
+
+三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
+
+標籤：china 中国、好友、爬山、坟墓、女子
 
 
 ---
@@ -1405,10 +1221,6 @@ BN Withdraws Support For Unity Government
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -1444,10 +1256,6 @@ BN Withdraws Support For Unity Government
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：香港、Hong Kong、股票交易
 
 
@@ -1474,10 +1282,6 @@ BN Withdraws Support For Unity Government
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：气温、香港天文台、寒冷天气
 
 
@@ -1503,10 +1307,6 @@ BN Withdraws Support For Unity Government
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：出口管制、中国企业、中国外交部、US Senate
 
@@ -1535,10 +1335,6 @@ BN Withdraws Support For Unity Government
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1606,10 +1402,6 @@ BN Withdraws Support For Unity Government
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
 
@@ -1637,10 +1429,6 @@ BN Withdraws Support For Unity Government
 湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：积雪、交通管制、强降雪、heavy snow
 
@@ -1750,10 +1538,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 王毅指出，当前人工智能发展突飞猛进，但全球治理碎片化问题仍较突出。各国应当以团结合作姿态，拥抱人工智能带来的重大机遇，应对人工智能伴生的各种风险。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：人工智能、中国、世界人工智能合作组织
 
 
@@ -1802,10 +1586,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
 
@@ -1833,9 +1613,5 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797908110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chinafriends</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797905119-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府

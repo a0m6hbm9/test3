@@ -24,7 +24,7 @@
 
 昨天早上，扎希以国阵主席身份宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接、news malaysia
 
@@ -59,8 +59,6 @@ RelatedNews Recommended
 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】、news malaysia
 
@@ -160,7 +158,7 @@ RelatedNews Recommended
 
 此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭充公。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：主嫌大卫乌丁再延扣6天助查、news malaysia
 
@@ -232,8 +230,6 @@ RelatedNews Recommended
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
-
 標籤：马希迪曼俊：沙盟挺团结政府至任期届满、news malaysia
 
 
@@ -263,8 +259,6 @@ RelatedNews Recommended
 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定、news malaysia
 
@@ -299,8 +293,6 @@ RelatedNews Recommended
 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】、news malaysia
 
@@ -338,6 +330,38 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 
 ---
+### 旺罗斯迪辞去MPUPK特别顾问职
+
+*2026-12-22 13:07｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=800&ssl=1&quality=75"></div>
+
+（北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
+
+他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
+
+“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
+
+他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
+
+旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
+
+巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
+
+RelatedNews Recommended
+
+空军基地运毒案：主嫌大卫乌丁再延扣6天助查
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=800&ssl=1&quality=75"></div>
+
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
+
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
+
+
+---
 ### 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 *2026-12-22 11:03｜BERNAMA*
@@ -359,8 +383,6 @@ RelatedNews Recommended
 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐、news malaysia
 
@@ -395,40 +417,6 @@ RelatedNews Recommended
 阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
 
 標籤：新财长佐汉马末宣誓就任上议员、news malaysia
-
-
----
-### 安华返首相署商政局 · 陆兆福赛夫丁也在场
-
-*2026-12-21 18:21｜BERNAMA*
-
-安华返首相署商政局 · 陆兆福赛夫丁也在场
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a?w=800&ssl=1&quality=75"></div>
-
-（布城21日马新社讯）首相兼希盟主席拿督斯里安华今午约3时回到首相署，预料将召开会议，应对国阵撤回对团结政府的支持所牵动的局势。
-
-较早前，据媒体报道，首相一整个上午身在布城以外，并不在其办公厅，不过，消息指出，他将于下午召开会议，并公布他领导的政府的最新进展。
-
-马新社记者现场观察发现，载有交通部长兼民主行动党秘书长陆兆福的车辆，也驶入首相署范围。
-
-据了解，内政部长兼希盟总秘书拿督斯里赛夫丁早已在首相署内等候。
-
-媒体人员一早就守候在首相署外，以掌握团结政府内阁随着国阵作出上述决定后的最新事态发展。
-
-据现场观察，首相和副首相办公厅所在的政府行政中心今日仍如常运作，惟首相署周边较平日略显冷清。
-
-截至中午12时30分，未见任何内阁成员现身，仅见政府首席秘书丹斯里山苏阿兹里的车辆驶入该行政大楼
-
-RelatedNews Recommended
-
-空军基地运毒案：主嫌大卫乌丁再延扣6天助查
-
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
-
-標籤：安华返首相署商政局 · 陆兆福赛夫丁也在场、news malaysia
 
 
 ---
@@ -898,8 +886,6 @@ RelatedNews Recommended
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
-
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
@@ -923,8 +909,6 @@ RelatedNews Recommended
 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1159,8 +1143,6 @@ RelatedNews Recommended
 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
 
 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-21T23:49:00+00:00</updated>
+  <updated>2026-12-22T04:51:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf</id>
+    <title>Australia says 'offshore', 'opportunistic' criminals behind hacks</title>
+    <updated>2026-12-22T04:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
+</p>]]></content>
+    <link href="https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.</summary>
+    <category term="News"/>
+    <published>2026-12-22T04:51:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf</id>
     <title>US: House approves restrictions on chip exports</title>
@@ -168,10 +179,10 @@
     <id>https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: One in 10 people have to work over Christmas</title>
     <updated>2026-12-21T09:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.
+    <content type="html"><![CDATA[<p>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.</summary>
+    <summary>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.</summary>
     <category term="News"/>
     <published>2026-12-21T09:34:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.</summary>
     <category term="News"/>
     <published>2026-12-21T05:40:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf</id>
-    <title>Gunmen kill several in shooting as Colombia sees surge in violence</title>
-    <updated>2026-12-21T00:21:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.
-</p>]]></content>
-    <link href="https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.</summary>
-    <category term="News"/>
-    <published>2026-12-21T00:21:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</id>

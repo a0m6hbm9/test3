@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-22T14:48:00+11:00</updated>
+  <updated>2026-12-22T16:08:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/why-vegetarians-can-still-have-high-blood-lipid-levels/szt70ug50</id>
+    <title>【醫家等你Call】為何不吃肉血脂仍偏高？</title>
+    <updated>2026-12-22T16:08:00+11:00</updated>
+    <content type="html"><![CDATA[<p>不吃肉，是否就代表血脂一定健康？一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，甘油三酯高達 6.1，壞膽固醇亦偏高。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/why-vegetarians-can-still-have-high-blood-lipid-levels/szt70ug50"/>
+    <summary><![CDATA[不吃肉，是否就代表血脂一定健康？一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，甘油三酯高達 6.1，壞膽固醇亦偏高。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-22T16:08:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-black-sesame-butter-mochi-cake/3lwaz5wba</id>
     <title>【聖誕甜品新選擇】黑芝麻牛油麻糬蛋糕</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chinese-candidates-result-in-victorian-state-election-2026/i87f99ubk"/>
     <summary><![CDATA[今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese <br>]]></summary>
     <published>2026-12-10T17:24:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-kids-are-still-getting-around-australias-social-media-ban-as-first-penalty-issued/ilah23mb4</id>
-    <title>16歲以下社交媒體禁令實施一年 有青少年指可輕易避規</title>
-    <updated>2026-12-10T12:56:00+11:00</updated>
-    <content type="html"><![CDATA[<p>澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-kids-are-still-getting-around-australias-social-media-ban-as-first-penalty-issued/ilah23mb4"/>
-    <summary><![CDATA[澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-10T12:56:00+11:00</published>
   </entry>
 </feed>

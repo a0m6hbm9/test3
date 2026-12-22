@@ -2,7 +2,7 @@
 
 *2026-12-22 09:17｜更新：2026-12-22 09:27｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2lzlsi9KVtiq_z5mJdEldFpCk1RNfCdzf9gd5gFU7d6Q/1.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2lzlsi9KVtiq_z5mJdEldFpCk1RNfCdzf9gd5gFU7d6Q/1.png.webp"></div>
 
 2026年12月22日星期二 09:17
 
@@ -770,7 +770,7 @@ Dragon Capital公司ESG部门负责人阮日河芝博士建议，应形成可靠
 
 *2026-12-21 20:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFGUZw0Vs8ZAOd8SQ4aCFWQ/img.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFGUZw0Vs8ZAOd8SQ4aCFWQ/img.jpg.webp"></div>
 
 根据2027—2028年越柬双边贸易促进协定，自2027年1月1日起，柬埔寨对从越南进口的芒果、菠萝、山竹、西瓜及部分蔬菜、水果等农产品实行零关税优惠政策。
 
@@ -878,7 +878,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 20:28｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpL5xosRRkZaoBGKHSLDvrounHNMXoDEFsKEC2j1meWbqLY3aICYzfygh7XNecXbp-DlPJ6EKsuFabdN_AJ4zJlCf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpL5xosRRkZaoBGKHSLDvrounHNMXoDEFsKEC2j1meWbqLY3aICYzfygh7XNecXbp-DlPJ6EKsuFabdN_AJ4zJlCf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long.jpg.webp"></div>
 
 据越通社报道，根据广宁市人民议会新通过的决议，国内外游客每年11月23日和24日可免费游览下龙湾、拜子龙湾以及广宁省部分旅游景点和博物馆。
 
@@ -922,7 +922,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 12月19日，广治省SCI向越风电厂项目在向越乡正式开工建设。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpiHmljvzUtzdwdSCkoQOxGiljLicGzKNe5S4CbsYK2F_-6O7vHBvGiZL5fyFwX0UC9xm60rNs_KBcetVNeCTjrqQpNUTXwnc3_YHeYBVO3ek/vnanet-potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpiHmljvzUtzdwdSCkoQOxGiljLicGzKNe5S4CbsYK2F_-6O7vHBvGiZL5fyFwX0UC9xm60rNs_KBcetVNeCTjrqQpNUTXwnc3_YHeYBVO3ek/vnanet-potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet.jpg.webp"></div>
 
 据越通社报道，该项目由SCI广治股份公司投资建设，总投资逾1.3万亿越盾，装机容量26兆瓦，占地约16.9公顷。电厂将安装6台采用丹麦维斯塔斯（Vestas）技术的风力发电机组，预计年发电量达8242万千瓦时。项目还将配套建设变电站及约7.4公里长的110千伏输电线路。
 
@@ -948,7 +948,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 20:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpHvVXMkTxmoDiZTvT2oPryk2VeLx3A939MHQ2__2XX9UwHTThni7EwXOuFFxzl-kIUnPSBNVulEF2lUqeiE9ahlIemDnVaTnxYovnOqiMPBzxcbx8JKZUqCEow_0szO7N/vnanet-potal-ha-noi-lua-chon-quy-mo-toi-uu-hieu-suat-su-dung-dien-mat-troi-mai-nha.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpHvVXMkTxmoDiZTvT2oPryk2VeLx3A939MHQ2__2XX9UwHTThni7EwXOuFFxzl-kIUnPSBNVulEF2lUqeiE9ahlIemDnVaTnxYovnOqiMPBzxcbx8JKZUqCEow_0szO7N/vnanet-potal-ha-noi-lua-chon-quy-mo-toi-uu-hieu-suat-su-dung-dien-mat-troi-mai-nha.jpg.webp"></div>
 
 世行（WB）执行董事会近日批准两笔新融资，旨在支持越南撬动私人资本、夯实经济基础并拓展可再生能源基础设施，从而推动可持续发展、创造更多高质量就业岗位。
 
@@ -1410,11 +1410,11 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSJ5v7UOsiU-oIB7f_iHw3EJ_qCQ0WvAxDacU64z4HPug/lao.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-2026年12月21日星期一 22:20
+2026年12月18日星期五 18:29
 
-苏林总书记、国家主席向民兵自卫队授予一级军功勋章【组图】
+全国抗战日80周年：党和国家领导人入陵瞻仰胡志明主席遗容【组图】
 
-值此越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，越共中央军委、国防部在河内举行一级军功勋章授勋仪式暨民兵自卫队先进典型见面会。
+值此纪念全国抗战日80周年（1946年12月19日—2026年12月19日）之际，12月18日上午，越共中央委员会、国家主席、国会、政府代表团前往向胡志明主席陵敬献花圈和入陵瞻仰胡志明主席遗容，并在北山路英雄烈士纪念碑上香，缅怀各位英雄烈士。
 
 標籤：越共中央总书记、国家主席、苏林、会见、老挝人民革命党中央办公厅主任、佩·蓬皮帕、'越共中央总书记、佩·蓬皮帕'
 

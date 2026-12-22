@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T03:30:59+00:00</updated>
+  <updated>2026-12-22T05:06:48+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,14 +51,24 @@
     <published>2026-12-22T00:08:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
-    <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
-    <updated>2026-12-21T21:13:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+    <id>https://www.bbc.co.uk/news/articles/c5y44dn09g93o</id>
+    <title>Mahmood's immigration rules threaten future of science in UK, academics warn</title>
+    <updated>2026-12-22T05:06:48+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
-    <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
-    <published>2026-12-21T21:13:41+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o"/>
+    <summary>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.</summary>
+    <published>2026-12-22T05:06:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckddd7d41nljo</id>
+    <title>Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'</title>
+    <updated>2026-12-22T01:42:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckddd7d41nljo"/>
+    <summary>Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.</summary>
+    <published>2026-12-22T01:42:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
@@ -71,14 +81,24 @@
     <published>2026-12-21T17:59:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm866lx6d0n4o</id>
-    <title>Cambridge chancellor asked to step back after misconduct allegations</title>
-    <updated>2026-12-21T18:53:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The University Council says furthers concerns have been raised regarding Lord Chris Smith.
+    <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
+    <title>SpaceX successfully catches booster after Starship rocket launch</title>
+    <updated>2026-12-21T22:13:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"/>
-    <summary>The University Council says furthers concerns have been raised regarding Lord Chris Smith.</summary>
-    <published>2026-12-21T18:53:31+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cqg77970yn5lo"/>
+    <summary>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.</summary>
+    <published>2026-12-21T22:13:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq6228l377mdo</id>
+    <title>Hundreds of thousands lose power in US as winter storm threatens Christmas travel</title>
+    <updated>2026-12-22T03:36:05+00:00</updated>
+    <content type="html"><![CDATA[<p>More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq6228l377mdo"/>
+    <summary>More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.</summary>
+    <published>2026-12-22T03:36:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo</id>
@@ -91,16 +111,6 @@
     <published>2026-12-21T22:44:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
-    <title>SpaceX successfully catches booster after Starship rocket launch</title>
-    <updated>2026-12-21T22:13:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqg77970yn5lo"/>
-    <summary>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.</summary>
-    <published>2026-12-21T22:13:31+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo</id>
     <title>Man City appeal hearing concludes with outcome expected in January</title>
     <updated>2026-12-21T21:09:37+00:00</updated>
@@ -111,24 +121,14 @@
     <published>2026-12-21T21:09:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crjee28d0pn8o</id>
-    <title>Two rides shut down by inspectors day before Glasgow carnival accident</title>
-    <updated>2026-12-21T17:15:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
+    <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
+    <title>Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'</title>
+    <updated>2026-12-21T21:13:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crjee28d0pn8o"/>
-    <summary>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.</summary>
-    <published>2026-12-21T17:15:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
-    <title>Greenland's PM says plan made in case he was seized by US</title>
-    <updated>2026-12-21T16:47:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6reed4zxn88o"/>
-    <summary>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.</summary>
-    <published>2026-12-21T16:47:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo"/>
+    <summary>Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.</summary>
+    <published>2026-12-21T21:13:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
@@ -261,6 +261,36 @@
     <published>2026-12-21T00:36:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
+    <title>Greenland's PM says plan made in case he was seized by US</title>
+    <updated>2026-12-21T16:47:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6reed4zxn88o"/>
+    <summary>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.</summary>
+    <published>2026-12-21T16:47:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm866lx6d0n4o</id>
+    <title>Cambridge chancellor asked to step back after misconduct allegations</title>
+    <updated>2026-12-21T18:53:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The University Council says furthers concerns have been raised regarding Lord Chris Smith.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"/>
+    <summary>The University Council says furthers concerns have been raised regarding Lord Chris Smith.</summary>
+    <published>2026-12-21T18:53:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crjee28d0pn8o</id>
+    <title>Two rides shut down by inspectors day before Glasgow carnival accident</title>
+    <updated>2026-12-21T17:15:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crjee28d0pn8o"/>
+    <summary>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.</summary>
+    <published>2026-12-21T17:15:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6y88941pj2vo</id>
     <title>US passes bill to ban prediction market bets on death and war</title>
     <updated>2026-12-22T02:55:57+00:00</updated>
@@ -289,36 +319,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crlyy43184q7o"/>
     <summary>With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.</summary>
     <published>2026-12-22T03:30:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo</id>
-    <title>Man sentenced to jail in Japan after killing hamsters for 'crush videos'</title>
-    <updated>2026-12-22T02:57:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo"/>
-    <summary>The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.</summary>
-    <published>2026-12-22T02:57:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn002vzxyg9o</id>
-    <title>Hormuz ship attacks reach new weekly record</title>
-    <updated>2026-12-21T14:02:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"/>
-    <summary>Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.</summary>
-    <published>2026-12-21T14:02:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1jjlkn8254o</id>
-    <title>PM vows to take action after anonymous briefings against the King</title>
-    <updated>2026-12-21T12:58:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1jjlkn8254o"/>
-    <summary>Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.</summary>
-    <published>2026-12-21T12:58:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo</id>

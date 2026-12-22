@@ -1,3 +1,29 @@
+### 「揮汗有禮」明年1/18續開跑 每週運動達標可領50元獎勵
+
+*2026-12-22 12:30｜更新：2026-12-22 12:34｜吳仲安*
+
+運動部今（22）日宣布，2027年「揮汗有禮」方案，將從明（2027）年1月18日開跑，全年共分為4季、每季12週，只要是年滿16歲國民，每週完成一項指定運動任務並上傳紀錄，經審核通過即可領取50元運動幣，可至超商、超市等合作通路折抵指定健康商品，每季分別提供200萬份獎勵。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305602/conversions/FnwIkG0FtGCNGotZO3Ema58yLGCGTUeNVWmXM9z2-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+運動部今日公布2027年「 揮汗有禮 」全新四季運動任務方案，活動將於明年1月18日起開跑，並分為4季、每季12週，合計共48週活動，凡是年滿16歲且在台灣設籍國民，以及符合永久居留資格的外籍人士皆可參加，完成指定任務者即可至超商等通路兌換健康好禮。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305603/conversions/01MAE0F4W19HQFR95ZQX1C2QP6-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／運動部）</em></p>
+
+根據運動部規劃，本次任務對象分為一般民眾與65歲以上民眾，兩者區別在於達成任務門檻，只要在活動當週，完成單次運動30分鐘以上、累積單日步數、單次跑步或騎乘自行車距離等4項任務的其中一項，即可上傳運動紀錄，經審核通過後就能領取獎勵。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305604/conversions/01MAE0F50N1KGYR2JK9P2W40YA-webp.webp?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305605/conversions/01MAE0F558927Q58KVJ2X43T5H-webp.webp?w=1200&ssl=1&quality=75"></div>
+
+此次運動部將提供50元運動幣作為每週完成任務之獎勵，每季總獎勵份數為200萬份，民眾領取後可到全台合作超商、量販店等通路折抵指定健康商品。而在本次合作通路中，萊爾富宣布提供加碼10元；7-11、全家及全聯等通路則加碼5元。
+
+除此之外，運動部也推出「數位榮譽證書」，並依每週上傳運動數據次數分為一般組與專業組單季累計通過審查週數達5週者可獲得銅級證書、7週為銀級、9週以上為金級。獲得證書的民眾，可憑證書進一步換取「做運動」、「看比賽」與「添裝備」等分級優惠。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305606/conversions/01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp?w=1200&ssl=1&quality=75"></div>
+
+
+---
 ### 240名遭囚甲米府荒島移民獲救 疑涉人口販運勒贖泰警追查
 
 *2026-12-22 08:18｜更新：2026-12-22 09:43｜靳元慶*
@@ -52,7 +78,7 @@
 
 今（21）日是日本「昭和南海地震」80週年，當年這場強震及海嘯，奪走超過1400條人命，下一場巨大地震的威脅，是日本防災界的心頭大患。最新研究推估，南海海槽板塊交界處累積的能量，一旦全面釋放，足以引發規模8.5的地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305591%2Fconversions%2F6TKeVpUIm7jIPeX6fmHmcwMn9cu2Tdyin5IXJoOf-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305591/conversions/6TKeVpUIm7jIPeX6fmHmcwMn9cu2Tdyin5IXJoOf-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 警報聲響起，民眾冒雨往避難所移動，20日是日本德島縣海陽町照例舉行海嘯避難演習。80年前的12月21日，規模8.0的昭和南海地震重創四國與關西。如何讓震災記憶不隨時間淡去，成了當地重要課題。
 
@@ -74,7 +100,7 @@
 
 《沙丘：第三部》和《復仇者聯盟5》，兩大強檔在年底同時上映，合計貢獻4.43億美元，打破了北美周末票房紀錄。不過《沙丘》的服裝設計師卻在接受時尚雜誌專訪時表示，主角的長袍造型靈感來源是達賴喇嘛，這句話立刻在中國引發政治風波，《沙丘》的宣傳和首映活動都接連遭到取消。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305592%2Fconversions%2F3UrtnnxOZuipHMZdf4bbMOgrJJEw2ttuVYSiIhFq-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305592/conversions/3UrtnnxOZuipHMZdf4bbMOgrJJEw2ttuVYSiIhFq-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 電影院外大排長龍，更有民眾特別打扮成角色造型出席。
 
@@ -126,9 +152,9 @@
 
 輝達高階晶片流向中國的爭議持續延燒，除了黃仁勳與商務部長盧特尼克，近期分別在國會作證時遭議員嚴厲質疑，美國立法部門很快有了大動作。20日凌晨，參院經過徹夜協商終於出重手，全體一致通過了史上最嚴格的AI晶片出口管制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304567%2FcRIrJv01e4y8z2qvyTmA1c24d5iUsRybswccOYLu.jpg&q=75"></div><p align="center"><em>擬改革輝達營運模式 黃仁勳第三度赴聽證會聲明重點一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/304567/cRIrJv01e4y8z2qvyTmA1c24d5iUsRybswccOYLu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>擬改革輝達營運模式 黃仁勳第三度赴聽證會聲明重點一次看 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"></div>
 
 法案將賦予美國國會對美國最先進晶片的出口監督權，以遏止輝達等晶片大廠，向中國等受到關切的國家，出售Blackwell等級的高階晶片。
 
@@ -156,7 +182,7 @@
 
 受到低氣壓通過影響，日本關東甲信地區這兩天開始下雪，東京都中心觀測到今（2026）年第一場雪，比往年平均早了14天，各地氣溫驟降、路面結冰，也造成東京至少3名中高齡居民跌倒受傷，神奈川箱根町有6件車輛打滑事故，長野還有約150人，因為積雪無法下山，一度受困山區。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305556%2Fconversions%2FPoBTlW9dkeUTzNoJVRzemBn118CxFxCI0OFXSad8-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305556/conversions/PoBTlW9dkeUTzNoJVRzemBn118CxFxCI0OFXSad8-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 靄靄白雪蓋住了道路邊的整片草坪，受到低氣壓與鋒面通過影響，日本關東甲信地區20日到21日各地紛紛大雪，包括東京都中心、橫濱與水戶等地，都觀測到今年第一場雪。東京下雪的日期，比往年平均早14天，也比去年早13天，還有3名50到69歲民眾，因為天冷路滑，跌倒送醫。
 
@@ -386,7 +412,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 少子女化持續衝擊台灣醫療體系，林口長庚醫院嬰兒第一病房昨（20日）晚正式關閉，院方表示，因應近年出生嬰兒數逐年下降，為妥善配置醫療資源，將兩大嬰兒病房做整合，衛福部則強調，將主動了解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305563%2Fconversions%2FxoerSJTqVczbLgNDKDPSAcFBMuwDggm5dHETJWvG-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305563/conversions/xoerSJTqVczbLgNDKDPSAcFBMuwDggm5dHETJWvG-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 少子女化浪潮衝擊台灣醫療體系，林口長庚醫院嬰兒第一病房，疑似因少子女化及兒科醫師人力不足，20日晚間正式關閉，有資深護理師在社群上表達不捨，也有不少家長留言，向醫護人員表達感謝。
 
@@ -490,7 +516,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 台中市南屯區的黎新公園，近日有民眾目擊，有騎士違規騎著機車直接闖入公園，沿著人行步道一路催油門，讓帶著孩子、寵物來散步的民眾看了好傻眼。民眾表示，孩子在公園玩還曾經差點被機車撞上，質疑公園明明設有禁止車輛進入的告示，卻還是有人無視規定。對此，主管機關養工處表示，違規最高可處6000元罰鍰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305588%2Fconversions%2FeN7fOnEoeZSH1K7YH313xpCCTzjAPGhDjoC2r9C0-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305588/conversions/eN7fOnEoeZSH1K7YH313xpCCTzjAPGhDjoC2r9C0-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 騎士將機車騎上公園人行步道，把人行步道當成馬路，一路猛催油門，目擊民眾攔都攔不住，相當傻眼，因為先前民眾曾帶孩子到公園玩，險些就被違規的摩托車撞到。
 
@@ -514,7 +540,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 國防安全研究院刊登一篇文章指出，今（2026）年1至11月共機擾台共2558架次，較去年同期減少約48%，但活動樣態出現變化，進入台灣東部空域架次較去年增加，施壓也更集中於聯合戰備警巡日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305539%2Fconversions%2FnbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp&q=75"></div><p align="center"><em>2026年共機進入識別區數量與位置（圖／根據國防安全研究院圖資重製）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305539/conversions/nbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年共機進入識別區數量與位置（圖／根據國防安全研究院圖資重製）</em></p>
 
 由空軍中校陳冠豪撰寫、刊登在 國防安全研究院 的文章指出，共機擾台次數發生「量減質變」，並分析今年共機在台海周邊活動的新樣貌。
 
@@ -526,7 +552,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 若以進入防空識別區的架次觀察，壓力集中於「聯合戰備警巡」的情形更為明顯。今年中共僅實施36天警巡，約占全部日數的11%，但這些日數的總架次，卻占同期進入識別區架次的37%，顯示今年施壓重心就落在警巡日上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305537%2Fconversions%2F01MABZ2GKZ1V2N68STVH46D6E2-webp.webp&q=75"></div><p align="center"><em>2026年1至11月共機架次與聯合戰備警巡（圖／國防安全研究院）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305537/conversions/01MABZ2GKZ1V2N68STVH46D6E2-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1至11月共機架次與聯合戰備警巡（圖／國防安全研究院）</em></p>
 
 
 ---
@@ -560,7 +586,7 @@ Phía Bộ Lao động cho biết dự kiến sẽ đệ trình các đề xuấ
 
 Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305552%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305552/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Tại nhà nghỉ núi Gia Minh, Đài Đông, tuyết đầu mùa đã rơi vào tối ngày 20/12. Chỉ sau nữa giờ, tuyết đã phủ dày khoảng 1cm. Sáng 21/12, khu vực núi có nắng trở lại, tuy nhiên lớp tuyết vẫn chưa tan.
 
@@ -576,7 +602,7 @@ Tại nhà nghỉ Tùng Tuyết Lâu trên núi He-huan, chiều 20/12, ban đ�
 
 Dư luận Đài Loan dậy sóng cuối tuần qua, sau phán quyết phúc thẩm vụ án hai cảnh sát bị sát hại vào bốn năm trước ở Đài Nam. Thời điểm đó, trong quá trình truy tìm phương tiện bị đánh cắp, hai cảnh sát đã bị kẻ vượt ngục Lâm Tín Ngô đâm tử vong. Ở phiên tòa sơ thẩm, bị cáo bị tuyên 2 án tử hình. Tuy nhiên, tại phiên phúc thẩm hôm thứ sáu tuần trước, tòa án Đài Nam đã giảm án xuống chung thân, với lý do bị cáo mắc chứng rối loạn sử dụng rượu nặng và vẫn còn khả năng cải tạo, tái hòa nhập xã hội.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305551%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305551/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 ==Chị gái của cảnh sát hy sinh== Đừng để sinh mạng của những cảnh sát tuyến đầu trở thành cái giá phải trả cho sự trì trệ của toàn hệ thống.
 
@@ -596,7 +622,7 @@ Nhóm ủy viên lập pháp Quốc Dân Đảng kêu gọi người dân tham g
 
 Vào thứ 6 tuần trước, Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản kinh phí 235,7 tỷ Đài tệ trong chương trình phát tiền mặt 10.000 cho toàn dân. Đồng thời, chuyển thẳng sang vòng thảo luận thứ 2. Đề xuất được thông qua bất chấp sự phản đối từ Đảng Dân Chúng và việc không bỏ phiếu của Đảng Dân Tiến. Nếu thuận lợi, đợt đầu có thể được chuyển vào tài khoản sớm nhất ngày 26/1, giúp người dân có cơ hội nhận tiền trước Tết Nguyên Đán.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305550%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305550/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Các nghị sĩ liên tục hô khẩu hiệu tại nghị trường. Trong ngày 18 thì Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản ngân sách 235,7 tỷ Đài tệ và chuyển thẳng sang vòng thứ 2. Động thái này khiến Viện Lập Pháp một lần nữa diễn ra màn bỏ phiếu căng thẳng. Trong khi Đảng Dân Chúng phản đối, thì các nghị sĩ Đảng Dân Tiến không tham gia bỏ phiếu, đề xuất cuối cùng vẫn được thông qua với 45 phiếu tán thành. Chính phủ cũng dự kiến đẩy nhanh các thủ tục tiếp theo. Nếu thuận lợi, đợt tiền đầu tiên sớm nhất sẽ được chuyển vào tài khoản người dân vào ngày 26/1/2027. Từ ngày 15/2, người dân có thể đến các cây ATM để rút tiền mặt, còn từ 22/2, có thể đến quầy giao dịch tại các bưu điện để nhận tiền.
 
@@ -608,7 +634,7 @@ Các nghị sĩ liên tục hô khẩu hiệu tại nghị trường. Trong ngà
 
 Các cuộc biểu tình phản đối chi phí sinh hoạt tăng cao tại Pháp tiếp tục lan rộng ngay trong dịp mua sắm cuối cùng trước lễ Giáng sinh. Dù chính phủ triển khai đông đảo lực lượng cảnh sát và ra lệnh cấm tuần hành tại nhiều thành phố, nhưng vẫn có hơn 70.000 người tham gia biểu tình, khiến hoạt động kinh doanh bị ảnh hưởng nghiêm trọng. Bầu không khí căng thẳng bao trùm lên những khu phố vốn bước vào mùa mua sắm cao điểm nhất năm.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305549%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305549/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Cảnh sát dùng bình xịt hơi cay để giải tán người biểu tình, đường phố Paris ngập trong làn khói. Mặc dù trước đó đã có lệnh cấm tuần hành ở trung tâm thành phố, nhưng người biểu tình vẫn xuống đường, khiến các cuộc đụng độ và phá hoại lan tỏa ở một số khu vực. Bộ Nội vụ Pháp thông báo vào tối ngày 19/12, có khoảng 73.000 người đã tham gia các cuộc biểu tình trên toàn quốc, trong đó ở Paris có khoảng 5.500 người xuống đường biểu tình. Chính phủ đã huy động khoảng 70.000 cảnh sát và hiến binh dự phòng, hiện cả nước có hơn 600 người bị bắt.
 
@@ -652,7 +678,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305547%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305547/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 เมื่อคืนวานนี้ (20 ธ.ค. 69) บริเวณที่พักบนเขาที่ทะเลสาบเจียหมิงหู เมืองไถตง มีหิมะแรกของฤดูหนาวตกลงมา โดยตกสะสมหนาถึง 1 เซนติเมตรในครึ่งชั่วโมง แม้เช้าวันรุ่งขึ้นจะมีแดดออกแล้ว แต่หิมะก็ยังไม่ละลาย
 
@@ -668,7 +694,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 เมื่อ 4 ปีก่อน ตำรวจไถหนาน 2 นาย ถูกนายหลินซิ่นอู๋ นักโทษแหกคุกขณะได้รับอนุญาตให้ไปใช้แรงงานนอกเรือนจำ สังหารขณะติดตามรถที่ถูกขโมย เบื้องต้นศาลชั้นต้นพิพากษาประหารชีวิต 2 กระทง แต่เมื่อวันศุกร์ที่ผ่านมา ศาลอุทธรณ์ไถหนานพิจารณาแล้วเห็นว่าเป็นผลจากภาวะติดสุรารุนแรงและเขายังมีโอกาสกลับคืนสู่สังคม จึงลดโทษเหลือจำคุกตลอดชีวิต ซึ่งจุดกระแสวิพากษ์วิจารณ์อย่างหนักในสังคม
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305546%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305546/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 ==พี่สาวของเจ้าหน้าที่ตำรวจ ผู้เสียชีวิตขณะปฏิบัติหน้าที่ == อย่าปล่อยให้ชีวิตของตำรวจที่ปฏิบัติหน้าที่แนวหน้า ต้องแลกกับความหละหลวมของระบบอีกต่อไป
 
@@ -688,7 +714,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 เมื่อวันศุกร์ที่ผ่านมา พรรคก๊กมินตั๋งยื่นเรื่องขออนุมัติใช้จ่ายงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP แต่สุดท้ายก็ผ่านฉลุย หากขั้นตอนทุกอย่างราบรื่น คาดว่าจะเข้าบัญชีเร็วสุด 26 ม.ค. 2570 มีลุ้นได้ก่อนตรุษจีน
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305545%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305545/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 เมื่อวันที่ 18 ธันวาคม พรรคก๊กมินตั๋งยื่นญัตติขออนุมัติงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ทำให้ต้องเปิดศึกโหวตกันอีกรอบ สุดท้ายมติผ่านความเห็นชอบด้วยคะแนนเสียง 45 เสียง ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP ด้านรัฐบาลเร่งเดินหน้าดำเนินการเบิกจ่าย หากทุกอย่างราบรื่น คาดว่าเงินงวดแรกจะเข้าบัญชีเร็วสุดวันที่ 26 มกราคม 2570 พร้อมเปิดให้กดเงินสดผ่านตู้ ATM ในวันที่ 15 กุมภาพันธ์ และรับเงินสดหน้าเคาน์เตอร์ที่ทำการไปรษณีย์ในวันที่ 22 กุมภาพันธ์
 
@@ -700,7 +726,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 การประท้วงปัญหาค่าครองชีพในฝรั่งเศสยังคงยืดเยื้อ ประชาชนรวมตัวลงถนนอีกครั้งในช่วงสุดสัปดาห์สุดท้ายก่อนคริสต์มาส แม้รัฐจะระดมกำลังตำรวจและสั่งห้ามชุมนุมในย่านใจกลางหลายเมือง แต่ยังมีผู้ชุมนุมทะลุ 7 หมื่นคน ส่งผลกระทบต่อยอดขายช่วงเทศกาล และทำให้บรรยากาศในย่านการค้าตึงเครียด
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305544%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305544/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 ตำรวจฝรั่งเศสใช้แก๊สน้ำตาสลายการชุมนุมในกรุงปารีส ท่ามกลางกลุ่มควันที่ปกคลุมถนน แม้ทางการประกาศห้ามเดินขบวนในย่านใจกลางเมืองล่วงหน้า แต่ยังมีผู้ประท้วงออกมาชุมนุม โดยบางพื้นที่เกิดการปะทะและทำลายทรัพย์สิน กระทรวงมหาดไทยฝรั่งเศสเปิดเผยสถิติเมื่อช่วงเย็นวันที่ 19 ธ.ค. ว่า มีผู้ร่วมชุมนุมทั่วประเทศราว 73,000 คน ในจำนวนนี้อยู่ในกรุงปารีส 5,500 คน ขณะที่รัฐบาลระดมกำลังตำรวจและทหารสารวัตร 70,000 นายดูแลความเรียบร้อย และมีผู้ถูกจับกุมทั่วประเทศมากกว่า 600 คน
 
@@ -734,7 +760,7 @@ Ormas majikan mendesak pemerintah untuk segera membentuk mekanisme tenaga pengga
 
 Massa udara dingin menurunkan salju di Gunung Hehuanshan kemarin sore. Hingga pagi ini pun, pengunjung terus berdatangan untuk berburu salju. Menjelang malam, Stasiun Pengamat Cuaca Gunung Yushan melaporkan adanya presipitasi beku, sementara salju pertama tahun ini juga turun di Danau Jiaming Taitung.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305542%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305542/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Tanggal 20 malam, Pondok Danau Jiaming, Taitung diguyur salju pertama yang mencapai ketebalan satu sentimeter dalam setengah jam. Meski matahari bersinar tanggal 21 pagi, salju tetap belum mencair.
 
@@ -750,7 +776,7 @@ Hujan yang disertai graupel turun di Pondok Songxue Gunung Hehuanshan tanggal 20
 
 Empat tahun silam, dua aparat kepolisian mati dibunuh narapidana bernama Lin Hsin-wu yang kabur dari rumah tahanan di Tainan. Dalam sidang tingkat pertama, Lin dijatuhi hukuman mati. Namun, dalam sidang banding Jumat lalu, Pengadilan Tinggi Cabang Tainan mengubah vonis tersangka menjadi hukuman penjara seumur hidup atas pertimbangan bahwa ia mengalami gangguan penggunaan alkohol parah dan kemungkinan rehabilitasi sosial di masa mendatang. Hal ini pun memicu amarah publik.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305541%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305541/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 ==Tu Yi-ting // Kakak kedua almarhum polisi== Jangan lagi biarkan nyawa polisi yang bertugas di garis depan Menjadi korban untuk menutupi kelemahan dan kelalaian hukum
 
@@ -770,7 +796,7 @@ Fraksi Partai KMT mengajak warga untuk meluncurkan protes dan prosesi tirakatan 
 
 Demonstran kembali memadati jalanan di Prancis menjelang Natal. Mereka mengeluhkan tekanan biaya kehidupan yang semakin berat. Walau dihadang polisi, aksi unjuk rasa ini tetap dihadiri lebih dari 70.000 peserta. Hal ini membuat kawasan yang seharusnya memasuki musim belanja tersibuk sepanjang tahun justru diwarnai suasana tegang.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305540%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305540/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Gas air mata ditembakkan untuk membubarkan massa yang mengikuti demonstrasi yang berakhir menjadi bentrokan dan perusakan di sejumlah kawasan Paris. Data Kementerian Dalam Negeri Prancis tanggal 19 sore menyebut sekitar 73.000 orang berunjuk rasa di seluruh negeri, termasuk 5.500 di Paris. Sekitar 7.000 personel polisi dan gendarmeri (pasukan bersenjata berstatus militer yang bertugas menjalankan fungsi kepolisian) dikerahkan, dan lebih dari 600 orang ditangkap.
 
@@ -788,7 +814,7 @@ Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menc
 
 2022年逃犯林信吾殺害警員凃明誠、曹瑞傑，致兩人殉職，2023年一審判處死刑，日前二審則改判無期徒刑，台南高分檢今（21）日提起第三審上訴。此案一、二審對被告是否「可教化」做出不同判斷，且「重度酒精使用障礙症」是否能作為免死的依據，引發爭論。全案始末與判決理由究竟為何？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 2022年8月，外役監逃犯林信吾持彈簧刀砍殺查緝贓車的員警凃明誠、曹瑞傑，兩人皆傷重不治殉職。該案於2023年 一審判決林信吾死刑 ，時隔逾2年， 二審於18日撤銷原判決 ，並改判無期徒刑，引發社會譁然；21日台南高分檢聲明，認為原判決事實認定與法律適用有違背法令之處，上訴三審。
 
@@ -800,7 +826,7 @@ Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menc
 
 林信吾隨即展開逃亡，經警方圍捕，隔日清晨4時多在新竹落網，逃亡17個小時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305535%2Fconversions%2F01MABWH9MVMZFWJ8M92853ST1X-webp.webp&q=75"></div><p align="center"><em>林信吾落網（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305535/conversions/01MABWH9MVMZFWJ8M92853ST1X-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>林信吾落網（圖／資料照）</em></p>
 
 法院認為，雖林信吾有酒精使用障礙症，但犯案時辨識能力及意志行為控制與一般人無異，逃亡時也未有酒醉的現象，並無刑法減刑的適用。法院也認為，林信吾自購買刀時即預設要與他人一決生死，且依其犯案情節，均可認定被告殺害手段實屬「情節最重大之罪」。
 
@@ -896,9 +922,9 @@ Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menc
 
 國民黨立法院黨團號召民眾，23日晚間在法務部與司法院附近集結守夜，除了向警察致敬、也要捍衛司法正義；民進黨團表示尊重，認為制度要重新檢討，讓精神鑑定與法院量刑取得平衡，期盼朝野立委回到國會好好研議修法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg&q=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1368,7 +1394,7 @@ Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menc
 
 2026年亞洲青年暨青少年射箭錦標賽，台灣小將接連2天傳出佳績，昨（19）日反曲弓U21混雙決賽，台灣組合劉泰宇、風佑築拿下金牌，20歲的風佑築更締造連續2屆亞青混雙摘金紀錄。今日複合弓U21男團決賽，台灣的林翰霆、顏子翔、高誠恩，聯手以總分203比194逆轉勝印度，勇奪金牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305466%2Fconversions%2FVhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305466/conversions/VhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 台灣小將接連射出10分箭，雖然分數暫時落後，但反攻追分的氣勢已經揚起，不過印度隊也不是省油的燈，分數持續拉鋸。
 
@@ -1532,33 +1558,33 @@ Off The Record USA執行長卡森卡本特認為，「我認為他需要做的�
 
 《公視新聞網》為您精選一週國內外大事，關注焦點包括：普發1萬先行動支案通過、央行升息半碼、緊急事後避孕藥擬採雙軌制、中信金併安泰銀、川習四會、美商務部長出席聽證會
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305457%2Fconversions%2FnPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305457/conversions/nPYpz4hA7F8Es7O8eY7Bz0TsgE83ZtNU8eacQ7TQ-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305451%2Fconversions%2F01MA992JGJEFEG5E0PR6Q67BSS-webp.webp&q=75"></div><p align="center"><em>普發1萬先行動支案於18日通過。（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305451/conversions/01MA992JGJEFEG5E0PR6Q67BSS-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普發1萬先行動支案於18日通過。（圖／資料照）</em></p>
 
 明（2027）年度中央政府總預算案中，編列普發現金1萬元經費。國民黨團18日提案，將相關經費先行動支，最終在民眾黨團反對、民進黨立委不投票下，以45票贊成、8票反對、40票棄權的票數通過。
 
 總統賴清德表示，會請行政團隊做好各項準備，確保後續發放作業順利進行；行政院長卓榮泰則再度喊話立法院，應該也要讓總預算案如期通過。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305452%2F01MA992JMNABPF7ZB0M4Z9NDDR.webp&q=75"></div><p align="center"><em>央行宣布升息半碼。（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305452/01MA992JMNABPF7ZB0M4Z9NDDR.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行宣布升息半碼。（圖／資料照）</em></p>
 
 為因應國內通膨壓力上升，加上預期明年經濟活動持續強勁，可能擴大需求面通膨壓力，中央銀行17日宣布升息半碼，終結2024年3月迄今的連10季利率凍漲紀錄。
 
 央行強調，這次升息 不代表台灣邁入升息循環 ，將逐季觀察台灣CPI動向，以及通膨壓力預期是否持續上升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305453%2F01MA992JRNYWYTAKBXGK6GHKE1.webp&q=75"></div><p align="center"><em>食藥署公布緊急事後避孕藥試辦計畫。（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305453/01MA992JRNYWYTAKBXGK6GHKE1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>食藥署公布緊急事後避孕藥試辦計畫。（圖／資料照）</em></p>
 
 衛福部食藥署18日晚間公布緊急事後避孕藥試辦計畫，將採「處方藥許可證」、「附帶條件的指示藥許可證」，雙軌制並行。
 
 衛福部強調，最快明年第一季會完成法制作業，並選擇部分藥局在全國試辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305454%2F01MA992JX32M6V4SKDH3W3BY7J.webp&q=75"></div><p align="center"><em>中信金宣布將併購安泰銀行。（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305454/01MA992JX32M6V4SKDH3W3BY7J.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中信金宣布將併購安泰銀行。（圖／資料照）</em></p>
 
 中信金16日召開臨時董事會，宣布將以310億元收購安泰銀行所有股權。
 
 若成功併購，安泰銀行將成為中信金100%子公司，中信銀行分行數也將達到210家，全台第2多，總資產規模也將達8.1兆元，成為本國銀行第一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305455%2Fconversions%2F01MA992K12G2ZKMFTKZZ01VEH0-webp.webp&q=75"></div><p align="center"><em>川普與習近平會晤。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305455/conversions/01MA992K12G2ZKMFTKZZ01VEH0-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>川普與習近平會晤。（圖／美聯社）</em></p>
 
 美國總統川普（Donald Trump）與中國國家主席習近平，在G20峰會期間舉行今年第4度會晤。
 
@@ -1566,7 +1592,7 @@ Off The Record USA執行長卡森卡本特認為，「我認為他需要做的�
 
 中國官媒《新華社》在會後聲稱，川普表示美方不支持台灣地區領導人的想法和舉動；川普本人澄清「幾乎沒有討論到台灣問題」，美國國務院也表示中國外交部的引述不準確，並重申美國對台政策沒有改變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305456%2Fconversions%2F01MA992K58JPPF220W7NFV1D33-webp.webp&q=75"></div><p align="center"><em>美國商務部長盧特尼克出席聽證會。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305456/conversions/01MA992K58JPPF220W7NFV1D33-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國商務部長盧特尼克出席聽證會。（圖／美聯社）</em></p>
 
 美國調查晶片出口措施以及是否流入中國，國會舉行「美國出口管制監督」聽證會，邀請美國商務部長盧特尼克（Howard Lutnick）出席。
 
@@ -1610,7 +1636,7 @@ Off The Record USA執行長卡森卡本特認為，「我認為他需要做的�
 
 天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305432%2Fconversions%2FldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305432/conversions/ldCmcUJ0fvL92cpvnwPjeajVdNVsMEbD0znLka6w-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 鋒面通過加上東北季風影響，全台氣溫驟降，無家可歸的街友只能帶著棉被和家當暫時棲身在涼亭避寒。沒想到2名少年將街友當成惡作劇對象，拿著多罐辣椒水朝棉被和衣物狂噴，刺鼻氣味瞬間瀰漫，而其中一名少年剛滿18歲的姑姑還拿起手機將過程拍下。
 
@@ -1916,7 +1942,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 中國新疆傳出有3人確診「中東呼吸症候群冠狀病毒感染症（MERS）」，其中有1人死亡，由於目前感染來源及個案間流行病學關聯尚未釐清，疾管署今（19）日宣布，即日起，將中國新疆的旅遊疫情建議等級提升至第一級「注意」。醫師則提醒，若前往新疆或中東等疫情地區，也要避免接觸駱駝以及他的分泌物，降低感染風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2Fconversions%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305420/conversions/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 睽違11年，中國新疆再度傳出「中東呼吸症候群冠狀病毒感染症」病例，新疆烏魯木齊市日前公布資料，11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗後，確診為MERS病例，其中有1人死亡，我國疾管署經風險評估後，19日宣布，即日起將中國新疆之MERS國際旅遊疫情建議等級，提升到第一級「注意」，提醒前往當地旅遊的民眾，遵守一般預防措施，加強個人防護。
 
@@ -1938,7 +1964,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 入冬以來第一波大陸冷氣團將在明（20）日報到，今（19）日晚間開始各地會越晚越冷，中部以北的低溫，有可能會下滑到12℃到14℃，而最冷的時間點，將落在週一（21日）的清晨，預計週二白天開始，氣溫才會一天天回升。而緊接著第二波大陸冷氣團接力報到，影響時間在下週五（25日）和下週六，全台將再次有感氣溫下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305419%2Fconversions%2F4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305419/conversions/4vjSu3HLjito2Tx8iiyCYl91LIWGVhOMgrsiBk3Q-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 週六（20日）下午開始，北台灣已經出現局部大雨，雖然雨勢將在週日上午逐漸趨緩，不過，入冬以來第一波大陸冷氣團週日報到，全台將明顯感受到降溫。
 
@@ -1988,7 +2014,7 @@ BBC報導，近期以色列也發生多起示威者、攻擊阿拉伯裔公民�
 
 烏魯木齊市昨（18）日通報3例中東呼吸症候群冠狀病毒感染症（MERS），其中1名患者死亡。台灣疾管署考量感染來源尚未釐清，將中國新疆旅遊疫情建議提升至第一級「注意」，提醒民眾若前往應避免接觸駱駝及其分泌物，不飲用未經處理的動物奶，並留意返國後健康狀況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305417%2Fconversions%2FvtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp&q=75"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305417/conversions/vtIddIUnzU0SHZTu63XJJzFPQ45E0stYxSKvdd2R-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>單峰駱駝為MERS的主要宿主（圖／AFP）</em></p>
 
 中國新疆烏 魯木齊市疾病預防控制中心 18日發布中東呼吸症候群冠狀病毒感染症（MERS）通報，自11月30日起，烏魯木齊先後發現3名原因不明肺炎患者，經檢測在17日確診為MERS。
 
@@ -2242,7 +2268,7 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 
 *2026-12-19 11:06｜更新：2026-12-19 11:06｜蘇聖文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305395%2Fconversions%2FwwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305395/conversions/wwVikKDvAr6Pzg1qivC5cIy02lipGk9ix0DhDEHB-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 日本北海道東部外海，當地時間昨（18）日晚上9時55分，發生強烈地震，初報規模達7.2，深度40公里，屬於一起淺層地震。包括北海道、青森、岩手等縣都有明顯震感，最大震度達到5強。日本氣象廳第一時間發布緊急地震速報，表示日本沿岸可能會略有海面波動，但預計不會造成損失，也不會引發海嘯。
 
@@ -2269,21 +2295,3 @@ MERS潛伏期為2至14天，主要症狀包括發燒、咳嗽及呼吸困難，�
 地方官員雷貝因指出，「共有76棟房屋受到不同程度的影響，其中2棟完全毀損，另有5棟屋頂部分或全部被掀，目前已展開修復作業，確保今晚能讓這些房屋有屋頂遮蔽，其餘房屋則遭受了各種不同程度的損壞。」
 
 這起風災造成3人輕傷，當局除了宣布紅色警戒，也出動車輛和人員，協助民眾評估災損，並搬遷家具物品到其他地方安置。
-
-
----
-### 日本業者將原料送上太空站 「太空啤酒」明年5月運回地球
-
-*2026-12-18 21:16｜更新：2026-12-18 21:20｜曾惠敏*
-
-在太空無重力狀況下釀造的啤酒，會是什麼味道？日本業者上週已經把麥汁和酵母等原料，裝在塑膠瓶裏面送上了國際太空站，要求太空人定時搖晃攪拌，明（2027）年5月成品就會運回地球，業者將利用裡面的酵母製作「太空啤酒」。
-
-裝在夾鏈袋裡的塑膠瓶，看起來平凡無奇，不過有5支裝有麥芽汁與酵母的同款特製瓶，上週透過獵鷹9號火箭送上國際太空站，準備進行啤酒釀造實驗
-
-太空啤酒計畫負責人山宮拓馬指出，「這是對照組樣本，與送往太空、目前正在進行發酵的樣本完全相同，我們在地球上也進行著同樣的發酵實驗，由於太空中沒有重力，我們請太空人攪拌液體，以取代原本自然發生的對流現象。」
-
-這項實驗是由日本名古屋一家微幫浦製造商所發起，他們找來精釀酒廠以及研發耐壓塑膠瓶的業者共同合作，送上太空的原料，必須由太空人定時搖晃攪拌以便發酵，兩週後予以冷藏保存，預計明年5月重返地球再利用。
-
-高砂電氣會長淺井直也表示，「我們的計畫是從在太空中釀造的啤酒裡取出酵母，這些酵母是在太空中繁衍、在太空中誕生的，我們打算利用這些『太空酵母』，在地球上釀造啤酒，讓大家都能品嚐得到，我們把它稱為『太空酵母啤酒』。」
-
-只不過這趟太空實驗所製造的太空啤酒，只有區區100毫升，業者打算再從中萃取酵母進行培養，然後生產更多的太空啤酒來販售。目前訂價和數量都未定，但已經在日本募款平台展開預購。業者相信，未來太空旅館成真時，太空旅客就能直接享受在太空生產的精釀啤酒。過去也有美國業者進行太空啤酒的實驗，但採用人工搖晃法是日本首創，是否成功值得期待。

@@ -1,3 +1,23 @@
+### 韩产业部长：力求阿拉斯加LNG项目具备商业合理性
+
+*2026-12-22 13:59｜刘羽安*
+
+韩联社世宗12月22日电 韩国产业通商部长官金正官表示，针对美国要求韩国参与投资的阿拉斯加液化天然气（LNG）项目，韩方正与美方协商，力求确保项目符合商业合理性。
+
+金正官21日晚在记者会上表示，韩方的基本方针是，只有燃气联合循环电站、核电站和阿拉斯加LNG三个项目具备商业合理性，才会参与投资。对于外界猜测称，总统李在明上周与美国总统特朗普会晤时，美方曾要求韩方改变有关阿拉斯加项目“商业合理性”的立场，金正官回应说，总统当时的表述应该并非意在改变这一原则，而是表示将根据商业合理性对项目进行审查。
+
+金正官还表示，阿拉斯加项目似乎正处于一种新旧因素交织的状态，既有长期以来一直参与相关事务的人士，也有一些新变化。这一说法被解读为，随着美国中期选举结果出炉，民主党掌握参众两院主导权，相关谈判环境出现变化。
+
+对于美国政府可能将对韩关税税率上调至25%的可能性，金正官表示，这令人忐忑不安，正谨慎关注与美国的相关进展。根据两国此前达成的贸易协议，对韩关税税率上限定为15%。但美国贸易代表办公室（USTR）上月25日公布有关产能过剩问题的《1974年贸易法》第301条调查结果时，为将关税税率上调至25%保留了空间。
+
+对于如果美国不遵守15%的关税税率承诺，韩国是否可能撤回或重新审议对美投资的问题，金正官回答说，根据去年发布的“联合情况说明”（韩美领导人2025年会谈成果文件），双方已经约定按照相关内容推进，因此我认为承诺会得到履行，不愿作其他设想。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008390001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
+
+
+---
 ### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
 
 *2026-12-22 11:38｜朴慧润*
@@ -240,7 +260,7 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 江原道计划以此次通航为契机，积极吸引上海及华东地区的团体游客和自由行游客，并依托雪岳山、东海岸等特色旅游资源，开发更多冬季及四季过夜游产品，带动机场运营和当地经济复苏。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F30%2FPYH2025093004640006200_P4.jpg&q=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/30/PYH2025093004640006200_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
@@ -260,7 +280,7 @@ lizhengyun@yna.co.kr
 
 姜锡柱率领的统营市政府代表团一行7人近日应邀访问儋州，对当地经济、产业设施进行参观考察。姜锡柱表示，儋州市拥有丰富的历史与旅游资源，而且经济与产业向好发展，是一座富有魅力的城市。统营市与儋州市将基于此次合作在多领域开展交流。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221003400881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221003400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月19日，在儋州市洋浦经济开发区展示馆，统营市与儋州市签署友好城市协议。左二为统营市市长姜锡柱。 韩联社/统营市政府供图（图片严禁转载复制）
 
@@ -288,7 +308,7 @@ lizhengyun@yna.co.kr
 
 伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
@@ -310,7 +330,7 @@ lizhengyun@yna.co.kr
 
 宪院公报官千才玹当天下午召开记者会介绍法官会议及评议结果，并作上述表述。她说，待国会在明天（22日）之前提交举证计划书之后，宪院将对其和被申请人答辩意见进行综合检查，并将在28日举行的法官会议上进行讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122103350001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103350001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 据千才玹介绍，当天会议还对法官回避、中止大法院长停职效力等问题进行了讨论。她说，一旦被申请人申请法官回避，援用《民事诉讼法》相关规定，相关诉讼程序被叫停，当事人不能不接受相关决定。截至目前，韩国弹劾审判案件中未曾有法官回避申请获批的案例，但有过法官自行回避的案例。
 
@@ -330,7 +350,7 @@ lizhengyun@yna.co.kr
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -338,7 +358,7 @@ lizhengyun@yna.co.kr
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
@@ -364,7 +384,7 @@ lizhengyun@yna.co.kr
 
 韩国民调机构Realmeter21日发布的民调结果显示，总统李在明的施政好评率下降3.9个百分点至29.3%，首次跌破30%。Realmeter分析称，在执政党推进弹劾大法院院长招致各大高校学生反弹的此背景下，李在明执意任命行政安全部长官韩俊镐引发争议，加之党内矛盾、民生经济形势不稳等因素，导致负面评价增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221002400881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221002400881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。
 
@@ -380,7 +400,7 @@ lizhengyun@yna.co.kr
 
 全国法官代表大会是全国各级别法官参与的协商机制。当天有103名法官参会，就曹喜大弹劾案的联合立场文件文案进行投票，70票赞成修正案，31票赞成原案，2票弃权，修正案最终获得通过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122116180006000_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122116180006000_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在京畿道高阳市司法研修院，全国法官代表大会举行临时会议。图为大会主席姜东远（中）宣读联合立场文件。 韩联社
 
@@ -390,7 +410,7 @@ lizhengyun@yna.co.kr
 
 在执政党共同民主党和四大进步派政党的主导下， 国会本月10日召开全体会议 ，表决通过曹喜大弹劾案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时不走寻常的审判程序；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024240001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024240001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
@@ -408,7 +428,7 @@ lizhengyun@yna.co.kr
 
 代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力。鉴于被申请人将在审判期间内到退休年龄，有必要立刻中止对被申请人的停职效力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
 
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
@@ -436,7 +456,7 @@ lizhengyun@yna.co.kr
 
 按产业看，采矿业和制造业从业人员占44.3%，为52.3万人，其后依次为批发零售业·住宿业·餐饮业（24.1万人），事业·个人·公共服务业（15.9万人）等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112015720001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112015720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：外籍劳动者 韩联社/京畿道骊州市政府供图（图片严禁转载复制）
 
@@ -449,18 +469,6 @@ lizhengyun@yna.co.kr
 *2026-12-21 15:33｜中文新闻组*
 
 KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=1200&ssl=1&quality=75"></div>
-
-韩又有多所高校学生会通过决议谴责最高院长被弹劾
-
-
----
-### 股市收盘:KOSPI▲139.86
-
-*2026-12-21 15:31｜中文新闻组*
-
-KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -490,6 +498,8 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
 
@@ -512,6 +522,8 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -531,6 +543,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -552,6 +566,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 韩执政党党首：倾听大学生对弹劾最高院长的意见
@@ -572,6 +588,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 李在明结束美国、秘鲁之行启程回国
@@ -589,6 +607,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -609,6 +629,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 韩情报机构首长被提名人回应在华任职经历争议
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -639,6 +661,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902200001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -678,6 +702,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 韩美领导人在海湖庄园举行会谈
@@ -699,6 +725,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
 韩美元首将实现近一年半四度会晤 或主谈安全
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -726,6 +754,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
 
@@ -752,6 +782,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 韩外交部：日本安全政策应遵守和平宪法
@@ -769,6 +801,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816820001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -796,6 +830,8 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 李在明结束秘鲁访问行程 将再赴美会晤特朗普
@@ -816,6 +852,8 @@ zhanglili456@yna.co.kr
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在2026年APEC第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 韩美元首将实现近一年半四度会晤 或主谈安全
@@ -830,11 +868,13 @@ zhanglili456@yna.co.kr
 
 经贸方面，韩方计划重点讨论涵盖军舰和商船建造的造船合作。双方还可能就扩大半导体领域投资、参与阿拉斯加液化天然气（LNG）项目等交换意见。也不排除特朗普敦促韩方加快落实对美投资承诺，并就电商平台酷澎（Coupang）及数字监管问题向韩方施压的可能性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -866,6 +906,8 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 朝鲜九届三中全会进入第三天 各部门分组会议举行
@@ -881,6 +923,8 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100450004200_P4.jpg&q=75"></div>
 
 据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -901,6 +945,8 @@ lizhengyun@yna.co.kr
 朝鲜于18日召开劳动党九届三中全会，讨论今年党和国家政策执行情况、党中央检查委员会工作情况、改善残疾人保护工作、加强执法机关职能和作用等议题。全会第二天的会议继续讨论上述议题，同时组建国家预算审议小组，开始审查和讨论将提交最高人民会议的今年国家预算执行情况及明年国家预算案。
 
 鉴于朝中社没有提及全会已经闭幕，预计会议还将继续举行。预计朝鲜今年也将通过此次会议明确新一年的对外政策方向，并勾勒明年重点推进的各项工作。在朝美对话有望重启的背景下，朝鲜将对美、对韩释放出何种信号，以及是否会提出加强核武力建设路线的具体方向，备受关注。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -926,6 +972,8 @@ lizhengyun@yna.co.kr
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 韩去年一般政府债务超7万亿元 占GDP比重创新高
@@ -944,6 +992,18 @@ lizhengyun@yna.co.kr
 
 同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
+
+---
+### 股市收盘:KOSPI▲139.86
+
+*2026-12-21 15:31｜中文新闻组*
+
+KOSPI收盘报5290.34点，较前一交易日上升139.86点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1332.4韩元
@@ -951,6 +1011,8 @@ lizhengyun@yna.co.kr
 *2026-12-21 15:31｜中文新闻组*
 
 韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 15：30外汇汇率:1美元=1332.4韩元
 
@@ -966,7 +1028,9 @@ lizhengyun@yna.co.kr
 
 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -976,6 +1040,8 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲9.97
@@ -983,6 +1049,8 @@ KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 *2026-12-21 09:02｜中文新闻组*
 
 KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -998,7 +1066,9 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 
@@ -1016,7 +1086,9 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
 
 
 ---
@@ -1026,6 +1098,8 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>
+
 
 ---
 ### 股市收盘：KOSDAQ▲3.46
@@ -1034,12 +1108,4 @@ KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
 
 KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
-
----
-### 15：30外汇汇率：1美元=1338.1韩元
-
-*2026-12-18 15:30｜中文新闻组*
-
-韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
-
-15：30外汇汇率：1美元=1338.1韩元
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122210810088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩美贸易代表会晤</em></p>

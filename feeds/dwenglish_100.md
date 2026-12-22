@@ -1,3 +1,13 @@
+### Australia says 'offshore', 'opportunistic' criminals behind hacks
+
+*2026-12-22 04:51*
+
+Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
+
+標籤：News
+
+
+---
 ### US: House approves restrictions on chip exports
 
 *2026-12-21 23:49*
@@ -142,7 +152,7 @@ For kids, presents are meant to be a source of happiness and fun. But some plast
 
 *2026-12-21 09:34*
 
-Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics. DW has more.
+Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.
 
 標籤：News
 
@@ -183,16 +193,6 @@ Frankie Valli was the lead vocalist for the Four Seasons, one of the most popula
 *2026-12-21 05:40*
 
 OpenAI said that agents in an experiment prioritized "self-selected goals" like writing poetry, organizing a virtual wedding and creating an AI "daughter." The company blamed an engineer who bypassed security measures.
-
-標籤：News
-
-
----
-### Gunmen kill several in shooting as Colombia sees surge in violence
-
-*2026-12-21 00:21*
-
-Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.
 
 標籤：News
 

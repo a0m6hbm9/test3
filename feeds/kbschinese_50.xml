@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-22T11:27:21+00:00</updated>
+  <updated>2026-12-22T13:05:04+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91629]]></id>
+    <title>韩国政府预计明年经济增长3.9% 投入50万亿韩元改善民生</title>
+    <updated>2026-12-22T13:05:04+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国政府展望明年经济增长率为3.9%，并发布大规模财政投入计划，以培育半导体、人工智能等核心产业，稳定民生。韩国政府预计，明年实际国内生产总值增长率将达3.9%，较今年提高0.1个百分点，为2021年以来6年间的最高水平。政府期待，潜在增长率达到3%、出口跻 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91629"/>
+    <summary>韩国国际广播电台报道：韩国政府展望明年经济增长率为3.9%，并发布大规模财政投入计划，以培育半导体、人工智能等核心产业，稳定民生。韩国政府预计，明年实际国内生产总值增长率将达3.9%，较今年提高0.1个百分点，为2021年以来6年间的最高水平。政府期待，潜在增长率达到3%、出口跻 ...</summary>
+    <published>2026-12-22T13:05:04+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91628]]></id>
+    <title>李在明：全力改善民生 对外交纷争借题攻击不符合国家利益</title>
+    <updated>2026-12-22T12:25:35+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国总统李在明结束对美国和秘鲁巡访回国后，首场公开日程即主持召开国务会议，表示将全面转向以民生为中心的国政运营模式。李在明结束为期9天的美国和秘鲁巡访回国后，首次主持召开国务会议。他没有先谈出访成果，而是首先聚焦民生议题。他表示，将全面调整国政基调，使今年的 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91628"/>
+    <summary>韩国国际广播电台报道：韩国总统李在明结束对美国和秘鲁巡访回国后，首场公开日程即主持召开国务会议，表示将全面转向以民生为中心的国政运营模式。李在明结束为期9天的美国和秘鲁巡访回国后，首次主持召开国务会议。他没有先谈出访成果，而是首先聚焦民生议题。他表示，将全面调整国政基调，使今年的 ...</summary>
+    <published>2026-12-22T12:25:35+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91627]]></id>
     <title>金正恩：坚持强化核武力路线 绝不容忍单方面改变现状的图谋</title>
@@ -147,40 +181,6 @@
     <published>2026-12-21T15:23:15+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91619]]></id>
-    <title>美国《国防授权法》65年惯例恐被打破 驻韩美军削减制衡机制或现空白</title>
-    <updated>2026-12-21T14:54:13+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：美国国会年内通过年度《国防授权法案》（NDAA）事实上已无望。这意味着自1961年以来国会两党每年协商通过该法案的惯例将被打破。 当地时间20日凌晨，美国联邦参议院就终结辩论动议进行表决，以启动对2027财年《国防授权法案》的审议。表决结果为56票赞成、42 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91619"/>
-    <summary>韩国国际广播电台报道：美国国会年内通过年度《国防授权法案》（NDAA）事实上已无望。这意味着自1961年以来国会两党每年协商通过该法案的惯例将被打破。 当地时间20日凌晨，美国联邦参议院就终结辩论动议进行表决，以启动对2027财年《国防授权法案》的审议。表决结果为56票赞成、42 ...</summary>
-    <published>2026-12-21T14:54:13+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91618]]></id>
-    <title>韩国银行反对迁往地方 青瓦台质疑其做法是否妥当</title>
-    <updated>2026-12-21T14:44:16+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：针对韩国银行（央行）集体反对其可能搬迁至地方一事，韩国总统府青瓦台批评称，韩国银行的做法是否妥当，令人质疑。青瓦台有关人士21日在接受记者采访时表示，公共机构搬迁是为了促进地方均衡发展、缓解人口过度集中等问题而推行的一项国家政策，并不认为韩国银行是置身于国家 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91618"/>
-    <summary>韩国国际广播电台报道：针对韩国银行（央行）集体反对其可能搬迁至地方一事，韩国总统府青瓦台批评称，韩国银行的做法是否妥当，令人质疑。青瓦台有关人士21日在接受记者采访时表示，公共机构搬迁是为了促进地方均衡发展、缓解人口过度集中等问题而推行的一项国家政策，并不认为韩国银行是置身于国家 ...</summary>
-    <published>2026-12-21T14:44:16+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91578]]></id>
     <title>韩军：北韩向西海发射不明发射体</title>
     <updated>2026-12-21T13:25:13.521218+00:00</updated>
@@ -230,5 +230,39 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91585"/>
     <summary>韩国国际广播电台报道：结束二十国集团（G20）领导人第二十一次峰会行程的韩国总统李在明离开迈阿密后，于17日开始对秘鲁进行正式访问。李在明在利马出席韩国侨胞恳谈会时表示，将尽最大努力推动修改相关法律，使海外韩国公民在下次选举前能够更便利地行使投票权。李在明定于18日同秘鲁 ...</summary>
     <published>2026-12-17T12:27:06+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91619]]></id>
+    <title>美国《国防授权法》65年惯例恐被打破 驻韩美军削减制衡机制或现空白</title>
+    <updated>2026-12-21T14:54:13+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：美国国会年内通过年度《国防授权法案》（NDAA）事实上已无望。这意味着自1961年以来国会两党每年协商通过该法案的惯例将被打破。 当地时间20日凌晨，美国联邦参议院就终结辩论动议进行表决，以启动对2027财年《国防授权法案》的审议。表决结果为56票赞成、42 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91619"/>
+    <summary>韩国国际广播电台报道：美国国会年内通过年度《国防授权法案》（NDAA）事实上已无望。这意味着自1961年以来国会两党每年协商通过该法案的惯例将被打破。 当地时间20日凌晨，美国联邦参议院就终结辩论动议进行表决，以启动对2027财年《国防授权法案》的审议。表决结果为56票赞成、42 ...</summary>
+    <published>2026-12-21T14:54:13+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91618]]></id>
+    <title>韩国银行反对迁往地方 青瓦台质疑其做法是否妥当</title>
+    <updated>2026-12-21T14:44:16+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：针对韩国银行（央行）集体反对其可能搬迁至地方一事，韩国总统府青瓦台批评称，韩国银行的做法是否妥当，令人质疑。青瓦台有关人士21日在接受记者采访时表示，公共机构搬迁是为了促进地方均衡发展、缓解人口过度集中等问题而推行的一项国家政策，并不认为韩国银行是置身于国家 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91618"/>
+    <summary>韩国国际广播电台报道：针对韩国银行（央行）集体反对其可能搬迁至地方一事，韩国总统府青瓦台批评称，韩国银行的做法是否妥当，令人质疑。青瓦台有关人士21日在接受记者采访时表示，公共机构搬迁是为了促进地方均衡发展、缓解人口过度集中等问题而推行的一项国家政策，并不认为韩国银行是置身于国家 ...</summary>
+    <published>2026-12-21T14:44:16+00:00</published>
   </entry>
 </feed>

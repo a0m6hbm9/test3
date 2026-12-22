@@ -1,3 +1,11 @@
+### 【醫家等你Call】為何不吃肉血脂仍偏高？
+
+*2026-12-22 16:08*
+
+不吃肉，是否就代表血脂一定健康？一名年輕人吃素 3 年，平時亦有做健身運動，最近體檢卻發現血脂嚴重超標，甘油三酯高達 6.1，壞膽固醇亦偏高。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【聖誕甜品新選擇】黑芝麻牛油麻糬蛋糕
 
 *2026-12-22 14:48*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 17:24*
 
 今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 16歲以下社交媒體禁令實施一年 有青少年指可輕易避規
-
-*2026-12-10 12:56*
-
-澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。 #sbsaudiopodcast #sbscantonese #cantonese
