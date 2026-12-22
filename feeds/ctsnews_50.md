@@ -142,7 +142,7 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 *2026-12-22 12:55｜華視新聞網*
 
-鹽琉線客輪撞「竹筏」 1男落海船員急丟救生圈救援
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114552.jpg"></div><p align="center"><em>鹽琉線客輪撞「竹筏」 1男落海船員急丟救生圈救援</em></p>
 
 屏東鹽埔漁港一艘開往小琉球的客輪，21日晚上才剛出港不久，就和海上另一艘竹筏碰撞，竹筏解體散落，上面一名男子漂流在海中央，幸好客輪上工作人員及時丟下救生圈救援。
 
@@ -152,11 +152,11 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 第五岸巡隊鹽埔安檢所所長少校胡舜評說：「兩船人員均安，兩造已達成和解共識，後續由保險公司調解賠償事宜。」所幸男子成功被救起後，由客輪載回鹽埔漁港，所幸意外沒有造成任何人員傷亡，至於男子為何會出現在海上，疑似是因為11月到2月正是鰻苗捕撈季，想要出海捕鰻苗，卻不慎發生碰撞，但詳細原因還需等待相關單位釐清。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114545.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/db/14/b6/9d/db14b69d49599b8251d784c542e78d87.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114544.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f9/f7/24/64/f9f72464e2fd7c2dee7f46fdc6f2966d.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114546.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114645.jpg"></div>
 
 標籤：竹筏、救援、落海、客輪
 
@@ -422,59 +422,31 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 
 ---
-### 國道追撞事故「前3高廠牌車型」曝光　別過度信賴「ADAS智駕輔助系統」 - 生活
+### 網傳2040年全面禁售燃油汽機車？　交通部5大澄清 - 政治
 
-*2026-12-22 15:57｜華視新聞網*
+*2026-12-22 16:44｜華視新聞網*
 
-國道追撞事故「前3高廠牌車型」曝光 別過度信賴「ADAS智駕輔助系統」
+網傳2040年全面禁售燃油汽機車？ 交通部5大澄清
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f9/f7/24/64/f9f72464e2fd7c2dee7f46fdc6f2966d.webp"></div><p align="center"><em>圖／資料照</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d5/f1/9b/ac/d5f19bac4c71cd6def012fcd40aa07a6.webp"></div><p align="center"><em>圖 / 交通部</em></p>
 
-交通部今（22）日公布110年至115年第3季追撞國道緩撞車事故率前3高之車輛廠牌車型，依序為VOLVO XC90、FORD FOCUS及VOLVO XC60，並針對車輛業者發布安全通告，要求該3家業者秉持企業社會責任，檢討並落實安全改善措施，預防駕駛人過度信賴、錯誤認知或不當使用駕駛輔助系統。同時公布「使用駕駛輔助系統安全指引」及「駕駛輔助宣導影片」，要求業者落實交車時對車主之教育宣導，並運用影片提供駕駛車輛之正確觀念。
+針對近日媒體報導政府將自2030年起限制燃油汽機車安全審驗，並於2040年全面禁售燃油汽機車，交通部今（22）日澄清，政府並無禁售燃油汽機車的政策，也未規劃透過車輛安全審驗制度限制燃油汽機車販售，民眾現有車輛的使用權益不受影響。
 
-交通部指出，近年配備自動緊急煞車及主動車距控制巡航等駕駛輔助系統ADAS之車輛日益普及，高速公路發生多起駕駛人開啟系統功能後，疏於注意車前狀況，進而追撞國道移動性施工車輛（緩撞車）之事故，交通部已會同高速公路局、公路局、財團法人車輛安全審驗中心從「人、車、路」三面向推動多項事故防制精進作為，經依據高速公路局事故統計分析，追撞國道緩撞車事故前3名事故率最高的車輛廠牌型號分別為VOLVO XC90、FORD FOCUS及VOLVO XC60。
+交通部表示，推動運具電動化是我國2050淨零轉型的重要策略之一，其中，2040年電動小客車及電動機車新車市售比達100%，是政府的努力目標，並非燃油汽機車的禁售時程，更不代表民眾必須汰換現有車輛。
 
-交通部表示，因此發布安全通告要求業者，全面落實於銷售端推廣正確使用駕駛輔助系統之宣導、建立駕駛輔助系統完善防呆機制以避免駕駛人誤用，並定期辦理安全駕駛體驗及實務操作訓練活動，建立民眾及車主正確使用觀念，駕駛人仍隨時應注意車前狀況正確使用ADAS系統。
+有關外界關注2030年起限制燃油汽機車安全審驗，以及燃油汽機車安全審驗合格證明效期最晚核定至2039年底等內容，交通部說明，這是今年10月車安中心邀集車輛產業相關公協會，就淨零轉型議題進行研商時所提出的討論方案，相關內容僅屬討論及意見蒐集，並非交通部既定政策，也未決定實施。
 
-交通部說明，今日同時公布「使用駕駛輔助系統安全指引」，指引區分民眾版及業者版，交通部要求車輛業者自指引發布日起半個月內，要對所屬經銷商銷售人員落實業者版教育訓練並留存紀錄，銷售時正確傳達系統操作方式，避免消費者錯誤認知。
+交通部指出，運具電動化的推動，必須兼顧產業發展、民眾需求及實際使用條件。未來將持續與經濟部、環境部等相關部會合作，透過產業輔導、購車誘因及完善充換電設施等作法，提升電動車的市場競爭力與使用便利性，創造讓民眾願意選擇電動車的條件。
 
-另外，交通部也表示，為強化車主使用安全意識，交通部也要求業者自指引發布日起1個月內，在交車時要交付民眾版指引給車主，並透過宣導影片、完整說明系統操作規範提供民眾正確觀念，並請車主簽收確認、留存紀錄，才能完成交車程序。
+交通部重申，不會禁售燃油汽機車，推動淨零轉型的方向也不會改變。政府將務實推動運具電動化，持續與產業及各界溝通，廣納意見，讓轉型步伐符合產業發展及民眾實際需求。
 
-交通部補充，現行車輛配備之駕駛輔助系統ADAS皆屬Level 2等級輔助駕駛，駕駛人仍應負完全駕駛責任。為建立駕駛人正確使用ADAS系統之觀念，交通部偕同中華民國汽車安全協會、台灣區車輛工業同業公會、台北市汽車代理商業同業公會、財團法人車輛安全審驗中心、公路局及高速公路局製作宣導影片，說明系統在「與前車速差大」、「前車外型特殊」、「前車未行駛於車道正中間」、「前車行駛間突然轉向或切入」、「行駛路型特殊」及「特殊路況或天候」等六大極限情境下無法有效識別，並提醒民眾切勿過度依賴系統，行車時應全程專注路況。影片除可作為業者交車宣導影片外，也提供有需求單位作為宣導使用。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108398.jpg"></div>
 
-交通部提醒，ADAS駕駛輔助系統非屬自動駕駛系統，特別呼籲上述車型及所有配備該等功能系統之車主，行駛國道務必隨時注意車前路況、手握方向盤並留意系統作動極限，切勿過度依賴。一旦不慎追撞緩撞車，不僅可能造成現場施工人員及自身嚴重傷害，肇事駕駛更將面臨危險駕駛等刑責，以及高額緩撞車與相關車損賠償，請用路人務必謹慎使用，共同維護自身與他人之生命財產安全。
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114664.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611303106886.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/db/14/b6/9d/db14b69d49599b8251d784c542e78d87.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611263105434.jpg"></div>
-
-標籤：事故、國道、交通部、系統、廠牌、車型
-
-
----
-### 告別陪伴25年的台北市議會　秦慧珠揭市長備詢台小秘密 - 政治
-
-*2026-12-22 15:36｜華視新聞網*
-
-告別陪伴25年的台北市議會 秦慧珠揭市長備詢台小秘密
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/8b/53/96/97/8b5396977a4d90cf526e62bf17aba1ee.webp"></div><p align="center"><em>圖片翻攝自 秦慧珠 YouTube</em></p>
-
-連任失敗的國民黨台北市議員秦慧珠近期轉型經營社群平台當「老網紅」，秦慧珠今（22）日上傳新一集內容，開箱陪伴她25年的台北市議會，帶大家參觀 議場， 並公開 市長備詢台上的小秘密。
-
-秦慧珠表示， 再過三天，她就要離開工作了25年的台北市議會。 今天特別來到熟悉的議場，拍拍照片、錄錄影片，也向這個陪伴她多年的地方好好告別。
-
-秦慧珠指出，心中難免有些感傷，但人生就是如此，每一個階段都有不同的風景，也有不同的任務。 離開之前，想帶大家參觀一下台北市議會的議場，看看議長、市長、議員及議事人員的座位，也讓大家了解平常議員是如何進行質詢的。
-
-秦慧珠提到，還要跟大家分享一個小秘密， 大家看議會質詢時，有沒有注意到，市長在備詢台上回答問題，常常會低頭看螢幕？這兩塊螢幕究竟有什麼不同的功能？市長到底在看些什麼？ 今天就由她親自帶大家開箱，一探究竟。
-
-秦慧珠說，在這個議場裡，有過激烈的交鋒，有過據理力爭，也留下了許多難忘的回憶。如今即將離開，還真是有些捨不得。「 再見了，陪伴我25年的台北市議會！」
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108562.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612043108470.jpg"></div>
-
-標籤：台北、台北市議會、秦慧珠、蔣萬安
+標籤：交通部、汽機車
 
 
 ---
@@ -570,36 +542,6 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 
 ---
-### 規律運動有好康！　「麟洋配」抽5萬人獲500元運動幣 - 運動
-
-*2026-12-22 15:00｜華視新聞網*
-
-規律運動有好康！ 「麟洋配」抽5萬人獲500元運動幣
-
-還記得今年九月，運動部推出「揮汗有禮」的活動嗎？2026年來到尾聲，今(22)日運動部長李洋跟昔日搭檔王齊麟久違同台，一起抽出5萬多位，規律運動的幸運兒，獲得500元的運動幣。而大家也很關心，明年這個好康活動還會不會繼續。李洋就公布了116年活動方案，每週運動就能拿到50元運動幣，而且獎勵延續一年四季。
-
-一顆顆的號碼球，在開獎機裡飛呀飛。年末尾牙抽獎季來臨，而今天這項好禮，屬於有規律運動的你。主持人說：「首先，第一個號碼。」主持人，首先第一個號碼，運動部長李洋、跟昔日搭檔王齊麟，羽球黃金男雙「麟洋配」再度同台。為今年度推出的揮汗有禮活動，圓滿收尾。
-
-從56萬多位，累積完成9週以上運動任務，取得金級證書的民眾裡，抽出5萬1千多人，得到500元運動幣。運動部長李洋說：「我們很關注民眾對這件事情的看法，所以我們其實包含剛剛講的，中籤的部分，其實他是有超過5萬(人)的，大家這麼踴躍地來參與，我們也希望說可以讓更多人一起體驗運動幣的樂趣。」
-
-記者陳威樺說：「透過簡單的運動建立健康習慣，而這個揮汗有禮的活動，明年還要繼續，達標的規則其實沒有太大改變，不過獎勵的方式要延續到一年四季。」
-
-累積8000步、跑步5公里、騎單車15公里，或是任何運動30分鐘，達標運動任務的門檻不變。從116年起，每週完成任務後，就能兌換50元運動幣，一年分成4季，每季都有200萬份。而運動幣可以到健身房消費、租借場地，或是看體育賽事、添購裝備，在運動的世界裡不斷循環。
-
-運動部長李洋說：「像我們明年分成四季，我們希望說每一季都持續運動，所以我們最重要的是推動規律運動這件事情，了解到用戶的一些數據分析，年齡層的部分，所以我們才希望說，藉由一個更加(具體)目標族群的部分，希望讓他(長者)可以走出家門。」
-
-結合大數據分析，新的一年，針對65歲以上銀髮族長者，也增設相對應的達標門檻。另外再加碼推出不限額的數位榮譽證書，放送更多優惠。循循善誘，建立運動DNA，打造人人動起來的健康社會。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114585.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/29/48/65/b9/294865b9653292a379c3aae7dbd2165b.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114622.jpg"></div>
-
-標籤：王齊麟、李洋、麟洋配、運動部、運動幣
-
-
----
 ### 冷氣團影響至明晨　白天回溫迎風面仍有雨 - 氣象
 
 *2026-12-22 12:25｜華視新聞網*
@@ -664,9 +606,9 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114427.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114427.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
@@ -744,7 +686,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114336.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114336.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -854,7 +796,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
@@ -898,7 +840,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=1"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 

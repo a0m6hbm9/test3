@@ -686,13 +686,51 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
-*2026-12-21 12:53*
+*2026-12-21 12:53｜BERNAMA*
 
-|
+石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+（吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
+
+他说，国家石油相关收入自2022年的820亿令吉逐年下降，至2023年的750亿令吉、2024年的620亿令吉，以及2025年的580亿令吉。
+
+不过，随着政府致力于巩固国家收入基础，联邦政府对石油收入的依赖程度，已从2022年占总收入的28%，减至2026年的约15%。
+
+“政府已成功控制对石油收入的依赖程度，接下来，我们将尽可能把占比维持在15%的水平，以避免国家财政状况过度受到油价波动的影响。”
+
+他今日在国会上议院会议，回答聂莫哈末上议员的附加提问，即一旦我国石油收入持续大幅下降，政府将采取何种财政应急方案。
+
+刘镇东指出，政府将继续采取措施巩固收入基础，以降低国际油价波动对国家财政状况的影响。
+
+针对采矿与采石业萎缩对国家非税收入和马来西亚国际信用评级造成的财务影响的提问，他说，最新统计资料显示，该领域未出现持续萎缩的情况。
+
+他说，反之，在天然气产量强劲增长的带动下，该领域于2026年上半年取得3.2%的增长。
+
+今年全年，采矿与采石业预计增长2.6%，高于2025年的0.6%，并预计于2027年取得1.2%的增长。
+
+无论如何，他说，该领域的增长前景仍取决于石油与天然气产量的复苏情况，以及营运中断的风险。
+
+此外，刘镇东指出，穆迪评级（Moody's Ratings）和标普全球评级（S&P Global Ratings）分别维持大马主权信用评级在A3和A-，评级展望均为稳定。
+
+他说，惠誉评级（Fitch Ratings）已于今年12月1日，将大马主权信用评级展望从“稳定”上调至“正面”，并维持我国BBB+的信用评级。
+
+“这些信用评级有助于增强投资者对大马稳健信用前景的信心，而我国2026年发行总值15亿美元的全球伊斯兰债券，也印证了这一点。
+
+“本次伊斯兰债券发行创下史上最低利差，获得4.7倍超额认购，并获得全球优质机构投资者超过95亿美元的认购需求，创下历史新高。”
+
+他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
+
+政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
 
 ---
@@ -768,51 +806,11 @@ RelatedNews Recommended
 
 
 ---
-### 尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
-
-*2026-12-22 09:05｜BERNAMA*
-
-尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e648c38bd36f05c4843b0d6f01a4c775610e6496c4212?w=1200&ssl=1&quality=75"></div>
-
-（古晋21日马新社讯）砂拉越政党联盟（GPS）宣传主任拿督斯里阿都卡林说，他尊重国阵总辞的决定，并指国阵有权决定在团结政府中的去留。
-
-他对马新社说，国阵撤回对团结政府的支持可能引发不确定性，尤其是在国家行政方面。
-
-“该情况可能导致外国投资者对大马的经济管理能力失去信心，人民也将受到影响。”
-
-不过，他说，鉴于国阵撤回支持并未导致政府失去国会多数支持，因此，首相拿督斯里安华应继续掌政，直至本届国会任期届满为止。
-
-阿都卡林说，国人希望国家政治稳定及和平，而非继续受困于政治乱局。
-
-他提到，人民已对政党及领袖之间持续不断的纷争，以及仿佛永无止境的选举感到厌倦。
-
-副首相拿督斯里阿末扎希今早毫无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
-
-扎希以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
-
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
-
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
-
-部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
-
-標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】、news malaysia
-
-
----
 ### 强化中小微企业生态系统·企合部扩大融资市场准入
 
-*2026-12-20 14:00*
+*2026-12-20 14:00｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -855,6 +853,14 @@ RelatedNews Recommended
 该框架涵盖重新界定中小微企业，检讨沿用逾10年的中小微企业定义；保障现金流，避免企业受到款项拖欠和延迟付款问题影响，以及推动“人工智能赋能中小微企业”（AI for SMEs），协助企业运用AI技术降低成本和提高生产力。
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
 
 ---
@@ -986,13 +992,39 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
-*2026-12-15 18:17*
+*2026-12-15 18:17｜BERNAMA*
 
-|
+税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
+
+内陆税收局今日发文告说，这项服务已开放使用，纳税人如今可同时委任最多两名来自同一家或不同事务所的税务代理，以处理不同的税务事务。
+
+税收局指出，配合1967年所得税法令、1976年产业盈利税法令、1967年石油（所得税）法令及1990年纳闽商业活动税法令4项法令的修订，新规定将于2027年1月1日生效，但纳税人及税务代理将获6个月过渡期。
+
+“在过渡期间，仍允许使用纸本CP55表格委任税务代理、授予及撤销其权限，直至2027年7月1日才停用。”
+
+它说，这项服务也允许纳税人使用所委任税务代理的事务所地址，作为正式通讯地址，而所授予的权限及许可也适用于该事务所的员工。
+
+“税务代理也可代表纳税人亲临税收局柜台或办事处处理事务，以及与税收局官员讨论及商谈税务事宜。”
+
+另一方面，税收局指出，此前通过纸本表格委任税务代理，并符合既定条件的纳税人，将自动获得委任税务代理的选项。
+
+该局说，这项安排适用于在截至2026年9月30日的12个月内，曾由税务代理代为提交电子表格的纳税人。
+
+“纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
+
+它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
 
 ---
@@ -1074,39 +1106,7 @@ RelatedNews Recommended
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24｜BERNAMA*
-
-用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=1200&ssl=1&quality=75"></div>
-
-（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
-
-据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
-
-尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
-
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
-
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
-
-部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
-
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
-
-
----
-### 拉赫蒙结束访问离马
-
-*2026-12-12 12:13*
+*2026-12-14 16:24*
 
 |
 
@@ -1116,15 +1116,29 @@ RelatedNews Recommended
 
 国际
 
-12/12/2026 12:13 PM
+14/12/2026 04:24 PM
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+
+（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
+
+据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
+
+尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
+
+KEYWORDS
+
+
+---
+### 拉赫蒙结束访问离马
+
+*2026-12-12 12:13｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
 拉赫蒙及代表团于早上11时登机，并由作为侍从部长的卫生部长拿督斯里祖基菲里阿末博士送行。
-
-塔吉克驻马大使阿尔达舍尔亦到场送行。
 
 拉赫蒙此行旨在加强双边关系，并放眼扩大两国在贸易、投资和再生能源等重点领域的合作。
 
@@ -1142,7 +1156,13 @@ RelatedNews Recommended
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-KEYWORDS
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：拉赫蒙结束访问离马、news malaysia
 
 
 ---
@@ -1226,9 +1246,19 @@ KEYWORDS
 ---
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11 12:47｜BERNAMA*
+*2026-12-11 12:47*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+11/12/2026 12:47 PM
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1256,13 +1286,7 @@ KEYWORDS
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
+KEYWORDS
 
 
 ---
@@ -1390,13 +1414,27 @@ RelatedNews Recommended
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14｜BERNAMA*
+*2026-12-18 11:14*
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+商讯
+
+18/12/2026 11:14 AM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
+年度回 顾
+
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
+
+全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1408,29 +1446,37 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
+全球舞台
+
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
+
+庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
+关于 GTCFX
+
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
+风险提 示
+
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
+
+媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
+本公告所附照片可通过以下链接获取：
+
 SOURCE: GTC Global Trade Capital Co. Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+--BERNAMA
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：表彰年度成就、news malaysia
+KEYWORDS
 
 
 ---

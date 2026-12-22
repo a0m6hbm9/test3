@@ -134,11 +134,13 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 ---
 ### 苗栗老茶廠二代返鄉敲茶磚 讓遊客從手作認識酸柑茶
 
-*2026-12-22 14:47｜更新：2026-12-22 15:40｜張鈺昀*
+*2026-12-22 14:47｜更新：2026-12-22 16:50｜張鈺昀*
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797922046.webp?w=800&ssl=1&quality=70"></div>
 
 【張鈺昀 / 苗栗報導】位在苗栗明德水庫旁逾60年歷史的「南昌製茶廠」，近年由第二代茶廠繼承人陳美玉返鄉接手，在外地經營服飾店近20年的她，因不捨家中酸柑茶手藝失傳，決定回來接棒並創立「養茶三味」，她透過木槌撞茶與手作體驗，將繁瑣的酸柑茶九蒸九曬轉化為適合大眾參與的課程，讓遊客能親手參與製作與敲碎茶磚，認識客家酸柑茶。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>沒有虎頭柑也能體驗！苗栗「養茶三味」改用檸檬做酸柑茶</em></p>
 
 現年60歲的陳美玉回憶，早期苗栗明德茶區是全台前兩大的產區，南昌製茶廠由父親與同輩的兄弟們共同經營，每逢採茶製茶旺季甚至會外聘台南玉井的婦女們駐廠採茶製茶近一個月，村裡的小孩也都會來茶廠打工幫忙。
 
@@ -370,7 +372,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-20 18:52｜更新：2026-12-21 10:38｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2026-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2026-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 【洪藝晅、范修語／屏東報導】客家公共傳播基金會2025年報暨諮詢座談會首度走訪北、中、南、東四地，透過會議聆聽全台客家鄉親的心聲與建議。今天（20日）於屏東內埔的六堆客家文化園區舉行最終場，客傳會董事長宋廷棟表示：「客傳會是公共媒體，所以需要有公民參與和意見。」他指出，過去南部等地的鄉親對客傳會的運作較為陌生，今年首度將年會移師六堆舉辦，期盼能透過舉辦多元活動及講客廣播電臺節目，提升客傳會的能見度。
 
@@ -530,7 +532,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797830127.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839829-e1797840175433.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台東縣政府委託台東大學辦理「115年度托育人員職前訓練市區B班」，為在地培育托育服務的人才。台東縣政府提供</em></p>
 

@@ -174,14 +174,6 @@ For families experiencing grief, Christmas can be a poignant reminder of those t
 
 
 ---
-### Large mosaic unearthed at school where Aristotle taught Alexander the Great
-
-*2026-12-21 17:59*
-
-Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
-
-
----
 ### Man City appeal hearing concludes with outcome expected in January
 
 *2026-12-21 21:09*
@@ -211,14 +203,6 @@ Israel's military says it was targeting Hamas fighters in the strikes, one of wh
 *2026-12-22 02:55*
 
 Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
-
-
----
-### Listen: Andrew heard in background of 'hostile threat' 999 call
-
-*2026-12-21 17:55*
-
-A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.
 
 
 ---

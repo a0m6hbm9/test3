@@ -1,3 +1,57 @@
+### 港股高收15點　公用股造好　晶片及AI相關股份大跌
+
+*2026-12-22 16:40*
+
+added by RTHK
+
+港股高收15點 公用股造好 晶片及AI相關股份大跌
+
+2026-12-22 HKT 16:40
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882470_1_20261222162204.jpg?w=800&ssl=1&quality=65"></div>
+
+科技指數收市急挫近3%，多隻晶片及AI相關股份大跌。（港台圖片）
+
+港股全日窄幅波動，恒生指數高低點數波幅不足190點，收市報22230點，升15點。主板成交額近1699億元。 科技指數急挫近3%，收報3545點。ATMXJ跌近1%至逾3%，阿里巴巴表現較差。中芯及華虹跌近7%至逾8%，是表現最差兩隻藍籌股；長飛光纖光纜、中際旭創、智譜大跌近13%至近14%。 地產、金融、公用股上升，中電、華潤電力及電能實業升逾2%至逾3%；重磅股滙控及友邦分別升逾1%和2%，內銀內險股亦造好。 編輯：宋家樑
+
+
+---
+### 機電署向友邦嘉年華4部機動遊戲機發出許可證　會不定時突擊巡查
+
+*2026-12-22 16:35*
+
+added by RTHK
+
+機電署向友邦嘉年華4部機動遊戲機發出許可證 會不定時突擊巡查
+
+2026-12-22 HKT 16:35
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882471_1_20261222165106.jpg?w=800&ssl=1&quality=75"></div>
+
+主辦單位表示，今日開放的4部機動遊戲，包括幸運小黃鴨、雷霆快車、袋鼠塔及碰碰車。（梁禎祥攝）
+
+位於中環海濱的友邦嘉年華，5時向公眾開放。主辦單位表示，今日開放4部機動遊戲。 機電工程署表示，已向4部機動遊戲機發出使用及操作許可證，會繼續和主辦單位保持聯繫，並按照法例規定，在確保公眾安全的前提下，檢查相關機動遊戲機，及審批使用及操作許可證申請。 署方表示，在嘉年華活動期間，會不定時進行突擊巡查，若發現機動遊戲機出現問題，會要求主辦機構即時處理，並安排檢測員進行覆檢。 主辦單位表示，今日開放的4部機動遊戲，包括幸運小黃鴨、雷霆快車、袋鼠塔及碰碰車。主辦單位又說，安全一直是首要考慮，其餘機動遊戲正進行測試，若有最新消息會盡快公布。 主辦單位指，持有12月22日、23日或24日嘉年華門票的人士，門票於原定日期或2027年2月21日或之前任何一天均繼續有效。 編輯：任順熙
+
+
+---
+### 中銀保險發起「香港黃金及貴重物品共保池」明年1月起正式運作
+
+*2026-12-22 16:32*
+
+added by RTHK
+
+中銀保險發起「香港黃金及貴重物品共保池」明年1月起正式運作
+
+2026-12-22 HKT 16:32
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882466_1_20261222154905.jpg?w=800&ssl=1&quality=75"></div>
+
+中銀保險發起「香港黃金及貴重物品共保池」，與本港主流中資及本地保險機構簽署框架協議。 （公司圖片）
+
+中銀集團保險牽頭發起「香港黃金及貴重物品共保池」，有助填補區域超大額黃金承保能力的市場空白，增強香港大宗商品及金融基礎設施的風險韌性，鞏固提升香港國際金融中心及國際黃金交易樞紐地位，是匯聚中資、港資及國際頂尖機構協同效應的重要里程碑。 中銀保險與特殊風險承保機構安盛信利擔任聯席首席承保人，與本港主流中資及本地保險機構，包括中國太平洋保險（香港）、招商永隆保險、亞洲保險、中國太平保險（香港）及中國人民保險（香港）正式簽署框架協議。明年1月起正式運作。 共保池單一風險地址總承保限額達10億美元，覆蓋香港黃金及貴金屬倉儲、現金及貴重物品押運及大型珠寶製造批發等核心領域，為香港實體黃金生態圈提供穩健、高效的專屬風險保障支持。 中銀保險表示，近年特區政府全力推進國際黃金交易中心建設，加速佈局高標準黃金倉儲和交割基礎設施，市場對大額、專業化黃金及貴重物品風險保障的需求日益迫切，期望構建「本地承保能力+國際技術標準」的市場化共保機制。 編輯：宋家樑
+
+
+---
 ### 國家安全展覽廳擴建　下周一起暫停開放至明年第二季重新啓用
 
 *2026-12-22 16:13*
@@ -21,6 +75,18 @@ added by RTHK
 中環友邦嘉年華下午先開放予部分團體 至少十部機動遊戲暫未開放
 
 2026-12-22 HKT 16:04
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882468_1_20261222164925.jpg?w=800&ssl=1&quality=75"></div>
+
+主辦單位表示，場內各項籌備工作仍進展良好，目前正進行最後階段的測試，會在開幕前公布可投入服務的機動遊戲設施。（任浩鋒攝）
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882468_3_20261222165255.jpg?w=800&ssl=1&quality=75"></div>
+
+至少10部機動遊戲暫未開放使用，相關機動遊戲張貼「正作最後準備及檢查」的告示。（任浩鋒攝）
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882468_2_20261222165255.jpg?w=800&ssl=1&quality=75"></div>
+
+有數部機動遊戲投入服務，多人輪候遊玩。（梁禎祥攝）
 
 位於中環海濱的友邦嘉年華下午率先開放予部分團體入場，並將在下午5時向公眾開放。現場觀察，至少10部機動遊戲暫未開放使用，相關機動遊戲張貼「正作最後準備及檢查」的告示，另有數部機動遊戲投入服務，多人輪候遊玩。 主辦單位較早前在社交專頁表示，部分設施受全球船期延誤影響，場內各項籌備工作仍進展良好，目前正進行最後階段的測試，會在開幕前公布可投入服務的機動遊戲設施。主辦單位說，為預留更多時間完成相關測試工作，會調整未來兩日開放時間。 當局早前表示，公眾安全是政府的首要考慮。相關的機動遊戲機須在主辦單位進行組裝、測試等工作後，由機電工程署按照進行檢查及發出使用及操作許可證。完成審批前，這些機動遊戲機不能提供給市民使用。 編輯：任順熙
 
@@ -84,7 +150,7 @@ added by RTHK
 
 2026-12-22 HKT 14:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882461_1_20261222145842.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882461_1_20261222145842.jpg?w=800&ssl=1&quality=75"></div>
 
 商務部批評美方泛化「國家安全」，嚴重破壞國際經貿秩序。（商務部網站截圖）
 
@@ -118,7 +184,7 @@ added by RTHK
 
 2026-12-22 HKT 14:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882458_1_20261222144210.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882458_1_20261222144210.jpg?w=800&ssl=1&quality=75"></div>
 
 首爾綜合指數收市報5173點，跌116點，跌幅2.21%。（法新社資料圖片）
 
@@ -134,7 +200,7 @@ added by RTHK
 
 2026-12-22 HKT 14:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882457_1_20261222143921.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882457_1_20261222143921.jpg?w=800&ssl=1&quality=75"></div>
 
 日經指數收市報61013點，跌425點，跌幅0.69%。（交易所圖片）
 
@@ -150,7 +216,7 @@ added by RTHK
 
 2026-12-22 HKT 14:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882456_1_20261222141648.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882456_1_20261222141648.jpg?w=800&ssl=1&quality=75"></div>
 
 台灣加權指數收市報38667點，跌853點，跌幅2.16%。（港台圖片）
 
@@ -168,7 +234,7 @@ added by RTHK
 
 2026-12-22 HKT 14:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882455_1_20261222141117.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882455_1_20261222141117.jpg?w=800&ssl=1&quality=75"></div>
 
 再有獨立投票顧問建議新世界發展股東投票贊成供股，為集團提供足夠財務靈活性。（港台圖片）
 
@@ -186,7 +252,7 @@ added by RTHK
 
 2026-12-22 HKT 13:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882453_1_20261222145904.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882453_1_20261222145904.jpg?w=800&ssl=1&quality=75"></div>
 
 廉署早前起訴一間工程公司東主及其「合資格人士」串謀詐騙消防處，以批准該公司申請成為註冊消防裝置承辦商。（港台圖片）
 
@@ -204,7 +270,7 @@ added by RTHK
 
 2026-12-22 HKT 13:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882447_1_20261222130442.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882447_1_20261222130442.jpg?w=800&ssl=1&quality=75"></div>
 
 截至今年3月，政府已發行約2293億港元等值的基建債，資金已全數分配或預留予基建項目，涵蓋20項北部都會區項目。（港台圖片）
 
@@ -222,7 +288,7 @@ added by RTHK
 
 2026-12-22 HKT 13:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882444_1_20261222122820.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882444_1_20261222122820.jpg?w=800&ssl=1&quality=75"></div>
 
 廖嘉豪認為，即使聯儲局取消前瞻指引，亦不會對市場造成很大衝擊。（新華社資料圖片）
 
@@ -240,7 +306,7 @@ added by RTHK
 
 2026-12-22 HKT 13:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882450_1_20261222130935.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882450_1_20261222130935.jpg?w=800&ssl=1&quality=60"></div>
 
 港股下午初段升幅收窄，恒生指數較早時報22238點，升23點，升幅0.11%。（港台圖片）
 
@@ -258,7 +324,7 @@ added by RTHK
 
 2026-12-22 HKT 13:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882451_1_20261222131237.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882451_1_20261222131237.jpg?w=800&ssl=1&quality=75"></div>
 
 政府2026年賣地收入逾156億元，按年升8成，創4年新高。（港台圖片）
 
@@ -276,7 +342,7 @@ added by RTHK
 
 2026-12-22 HKT 13:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882448_1_20261222140705.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882448_1_20261222140705.jpg?w=800&ssl=1&quality=75"></div>
 
 小組預計，屆時各陸路口岸的人流及車流將顯著增加，尤其星期日下午至傍晚時段，將是回港人流高峰。（港台圖片）
 
@@ -294,7 +360,7 @@ added by RTHK
 
 2026-12-22 HKT 12:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882445_1_20261222140634.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882445_1_20261222140634.jpg?w=800&ssl=1&quality=75"></div>
 
 衞生署呼籲市民切勿購買或服用圖示的口服產品，因該產品含有未標示受管制的藥物成分。（政府新聞處）
 
@@ -312,7 +378,7 @@ added by RTHK
 
 2026-12-22 HKT 12:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882443_1_20261222121239.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882443_1_20261222121239.jpg?w=800&ssl=1&quality=75"></div>
 
 恒指半日收報22262點，升47點。（港台圖片）
 
@@ -328,7 +394,7 @@ added by RTHK
 
 2026-12-22 HKT 12:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882442_1_20261222120752.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882442_1_20261222120752.jpg?w=800&ssl=1&quality=75"></div>
 
 上證指數半日報3607點，跌17點，跌幅0.47%。（港台圖片）
 
@@ -346,7 +412,7 @@ added by RTHK
 
 2026-12-22 HKT 11:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882440_1_20261222114601.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882440_1_20261222114601.jpg?w=800&ssl=1&quality=75"></div>
 
 美國國會眾議院通過收緊人工智能晶片出口管制法案。（路透社資料圖片）
 
@@ -364,11 +430,11 @@ added by RTHK
 
 2026-12-22 HKT 11:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882439_1_20261222120806.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882439_1_20261222120806.jpg?w=800&ssl=1&quality=75"></div>
 
 有菜檔負責人表示，近日天氣凍，來貨價和菜價提升，預計多一、兩成生意，但不及往年。（梁禎祥攝）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882439_2_20261222120806.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882439_2_20261222120806.jpg?w=800&ssl=1&quality=75"></div>
 
 今日是冬至，不少市民早上到街市買餸，準備晚上與家人聚餐。（伍思平攝）
 
@@ -386,15 +452,15 @@ added by RTHK
 
 2026-12-22 HKT 11:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882438_1_20261222113746.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882438_1_20261222113746.jpg?w=800&ssl=1&quality=70"></div>
 
 山坡上方屋苑的停車場圍欄被撞毀。（廖漢榮攝）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882438_2_20261222120714.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882438_2_20261222120714.jpg?w=800&ssl=1&quality=75"></div>
 
 事發時小巴駛至羅便臣道附近，突然有一架黑色私家車「從天而降」，跌在小巴前方，小巴司機立刻煞車，但收掣不及，碰到私家車車頭。（廖漢榮攝）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882438_3_20261222140535.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882438_3_20261222140535.jpg?w=800&ssl=1&quality=75"></div>
 
 一架私家車懷疑由屋苑山坡墮下，四輪朝天起火，司機現場證實死亡。（廖漢榮攝）
 
@@ -438,7 +504,7 @@ added by RTHK
 
 2026-12-22 HKT 10:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882431_1_20261222103619.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882431_1_20261222103619.jpg?w=800&ssl=1&quality=75"></div>
 
 日經指數半日報61489點，升50點，升幅0.08%。（日本交易所圖片）
 
@@ -456,7 +522,7 @@ added by RTHK
 
 2026-12-22 HKT 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882430_1_20261222105554.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882430_1_20261222105554.jpg?w=800&ssl=1&quality=75"></div>
 
 東涌道兩車相撞 輕型貨車女乘客送院後不治（網上圖片）
 
@@ -474,7 +540,7 @@ added by RTHK
 
 2026-12-22 HKT 10:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882429_1_20261222103624.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882429_1_20261222103624.jpg?w=800&ssl=1&quality=75"></div>
 
 金正恩表示，朝鮮進入應對最新威脅的戰備態勢。（路透社）
 
@@ -492,7 +558,7 @@ added by RTHK
 
 2026-12-22 HKT 10:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882428_1_20261222105643.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882428_1_20261222105643.jpg?w=800&ssl=1&quality=75"></div>
 
 港鐵大學站對開今早近9時有小巴撞欄。（網上圖片）
 
@@ -510,7 +576,7 @@ added by RTHK
 
 2026-12-22 HKT 10:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882426_1_20261222095141.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882426_1_20261222095141.jpg?w=800&ssl=1&quality=75"></div>
 
 澳洲央行政策會議紀錄顯示，委員認為，貨幣政策需要在一段時間內維持限制性。（新華社資料圖片）
 
@@ -526,7 +592,7 @@ added by RTHK
 
 2026-12-22 HKT 09:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882424_1_20261222094306.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882424_1_20261222094306.jpg?w=800&ssl=1&quality=75"></div>
 
 人行公開市場開展2470億元人民幣隔夜逆回購操作，單日轉為淨回籠1490億元。（港台圖片）
 
@@ -542,7 +608,7 @@ added by RTHK
 
 2026-12-22 HKT 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882423_1_20261222094033.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882423_1_20261222094033.jpg?w=800&ssl=1&quality=75"></div>
 
 上證指數較早時報3625點，升不足1點。（港台圖片）
 
@@ -558,7 +624,7 @@ added by RTHK
 
 2026-12-22 HKT 09:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882425_1_20261222094752.jpg&q=75"></div><p align="center"><em>寒冷天氣警告取消</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882425_1_20261222094752.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>寒冷天氣警告取消</em></p>
 
 寒冷天氣警告在早上9時45分取消。 編輯︰張萬燕
 
@@ -1633,45 +1699,3 @@ added by RTHK
 郭嘉昆說，日本不斷強化進攻性軍事力量，嚴重背離日方承諾的「專守防衛」原則。（外交部）
 
 在北京，外交部發言人郭嘉昆說，日本防衛費已經連續14年增長，日本政府修訂「安保三文件」，進一步將防衛費增幅提至戰後最高水平。 他說，日本不斷強化進攻性軍事力量，嚴重背離日方承諾的「專守防衛」原則，嚴重違背日方應遵守的國際義務，嚴重挑戰戰後國際秩序，威脅地區和平穩定。中方注意到此舉已經引發日本國內的廣泛擔憂和周邊鄰國的強烈警惕。日本現政權在強軍擴武的道路上越走越遠，究竟要把國家引向何方，值得日本各界深思。國際社會更應高度警惕，共同遏制日本再軍事化。 編輯：方潤南
-
-
----
-### 陳國基：對工作表現優秀公務員會給予肯定和加許
-
-*2026-12-21 17:09*
-
-added by RTHK
-
-陳國基：對工作表現優秀公務員會給予肯定和加許
-
-2026-12-21 HKT 17:09
-
-公務員優質服務獎勵計劃舉行頒獎禮。 署理行政長官陳國基致辭時表示，本屆政府致力推動政府治理體系改革，推進獎罰分明的制度，對工作表現優秀的公務員會給予肯定和加許。 他形容，公務員隊伍整體優秀、專業和盡責，政府必須維護這份得來不易的聲譽，對行為操守和工作表現保持清晰和嚴謹的要求，個別人員如有違法違紀行為，當局必定依法依規嚴肅處理，絕不姑息，這既是維護公務員隊伍聲譽，亦是維護市民對政府的信心，強調政府會嚴明紀律，維持公眾對公務員隊伍的信心，並以優質服務回應社會期望。 陳國基說，今屆獎勵計劃共有120份參賽項目，很高興見到公務員在崗位上勇於突破，發揮「以結果為目標」和「同一個政府」的團隊精神。 他說，優質的公共服務是凝聚民心、發展經濟和改善民生的基礎，持續提升政府治理效能是時代賦予特區的重任，每一位公務員都應該以此為使命，身體力行。 編輯：任順熙
-
-
----
-### 李家超：特區政府制定香港首個五年規劃　主動對接國家十五五規劃
-
-*2026-12-21 17:05*
-
-added by RTHK
-
-李家超：特區政府制定香港首個五年規劃 主動對接國家十五五規劃
-
-2026-12-21 HKT 17:05
-
-國家主席習近平在北京中南海瀛台聽取行政長官李家超述職報告。 李家超表示，衷心感謝國家主席習近平和中央政府一年以來對香港的關懷和支持。他說，過去一年帶領特區管治團隊堅定不移貫徹一國兩制方針，堅持和完善行政主導，落實愛國者治港原則，堅定維護國家安全，全力拼經濟、謀發展、促改革、惠民生，推動香港從由亂到治走向由治及興，穩步向前邁進。 李家超說，今年9月特區政府制定並公布香港第一個五年規劃，主動對接國家十五五規劃，更好融入和服務國家發展大局，將發展機遇轉化為具體部署，確保一張藍圖繪到底。 編輯：譚佩貞
-
-
----
-### 習近平：中央充分肯定李家超和特區政府工作
-
-*2026-12-21 17:00*
-
-added by RTHK
-
-習近平：中央充分肯定李家超和特區政府工作
-
-2026-12-21 HKT 17:00
-
-在北京，國家主席習近平在中南海瀛台聽取行政長官李家超述職報告。 習近平坐在長枱中央位置，李家超坐在他右側的第一個位。 習近平對李家超表示，一年來他認真履行職責，帶領特區政府全面準確貫徹一國兩制方針，堅定維護國家主權、安全和發展利益，堅持和完善行政主導，提升依法治理效能，舉行選舉委員會選舉，編制發布香港首個五年發展規劃，著力破解經濟民生難題，不斷增強香港國際競爭力，香港由治及興的良好局面進一步鞏固。前段時間，李家超帶團參加了亞太經合組織會議 ，香港亦承辦了亞太經合組織財長會，中央對他和特區政府工作充分肯定。 習近平表示，李家超和特區政府還要堅持愛國者治港原則，更好統籌發展和安全，保持香港大局穩定，落實好五年發展規劃，鞏固提升傳統優勢，增強發展新動能，為中國式現代化、全面推進中華民族偉大復興作出新貢獻。 坐在習近平左側一方有三名中共中央政治局常委，國務院總理李強、中央辦公廳主任蔡奇和副總理丁薛祥，兩名政治局委員，統戰部部長李干杰和政法委書記陳文清亦有出席。坐在習近平右側一方的官員，除了李家超，還有中央港澳辦主任、國務院港澳辦主任夏寶龍、港澳辦分管日常工作的副主任徐啟方、中聯辦主任周霽，以及特首辦主任葉文娟。 編輯：任順熙

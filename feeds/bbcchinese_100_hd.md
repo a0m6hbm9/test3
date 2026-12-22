@@ -60,13 +60,89 @@
 
 
 ---
+### 霍爾木茲海峽船舶襲擊密度再創新高——BBC數據分析
+
+*2026-12-22 08:47｜托馬斯·科普蘭（Thomas Copeland）*
+
+據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6269/live/54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一艘油輪在霍爾木茲海峽起火</em></p>
+
+BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Maritime Trade Operations, UKMTO）的數據發現，據報在霍爾木茲海峽（Strait of Hormuz；荷莫茲海峽）及其周邊海域遇襲的船隻數量創下新高。
+
+12月14日至20日期間，至少有13艘船隻遇襲，其中大部分是運油輪。自美國和以色列與伊朗的戰爭於2月爆發以來，這是 UKMTO 接獲通報的每週襲擊事件數量最高紀錄。該辦公室隸屬英國皇家海軍（Royal Navy），負責監察涉及船舶安全的事件。
+
+專家表示，伊朗已擴大襲擊的地理範圍，試圖干擾由美國主導、護送油輪船隊通過霍爾木茲海峽的軍事行動。
+
+但數據顯示，儘管伊朗近幾個月發動襲擊，通過這條關鍵海灣航道的船隻數量，以及從該地區運出的原油數量，至今尚未受到顯著影響。
+
+智庫國際危機組織（International Crisis Group）的伊朗問題專家阿里·瓦埃茲（Ali Vaez）表示，這是伊朗試圖打破美國自7月中旬起對其港口實施封鎖的計劃「第一階段」。
+
+他補充說：「隨着新一屆美國國會將於兩週後就職，德黑蘭很可能很快採取更大膽的行動。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3eab/live/a1447e20-fd44-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em></p>
+
+根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
+
+風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
+
+這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/519b/live/1548cf60-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
+
+伊朗伊斯蘭革命衛隊海軍上星期五（12月18日）警告，進行「未經授權」船對船轉運的船隻，將受到「不受任何限制」的監視。
+
+根據 Vanguard 的資料，油輪 Mooni 號於12月16日在富查伊拉（Fujairah）對開的船對船轉運區域錨泊期間遭無人機擊中。經核實的影片顯示，船員在船上奮力撲救火災，其後獲另一艘船隻救起。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/43b7/live/8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em></p>
+
+圖像加註文字， 經核實的影片顯示，油輪Mooni號在富查伊拉對開海域遇襲後起火。
+
+Vanguard 的資料顯示，除了霍爾木茲海峽及其周邊海域的船隻遇襲外，本週至少有四艘船隻在海灣最北端的伊拉克對開海域遭投射物擊中受損。
+
+儘管近期襲擊事件頻繁，但美國海軍數據顯示，12月至今，美國平均每天「協助」約33艘船隻通過霍爾木茲海峽，數字與11月大致相同，並較10月略有增加。
+
+倫敦大學學院（University College London）的美伊關係專家克里斯蒂安·埃默里博士（Dr Christian Emery）表示：「伊朗正試圖反覆強調一個訊息：能源市場採取的應對措施，例如船對船轉運和美軍護航，雖然已成功恢復霍爾木茲海峽大部分的原油運輸量，但成本和風險都太高，無法成為可持續的長期解決方案。」
+
+貿易情報公司 Kpler 的數據顯示，最近一個月，經霍爾木茲海峽運輸的石油數量維持在每天約1170萬桶。
+
+儘管伊朗發動襲擊，這個數字仍相當於戰前平均運輸量的約68%，僅略低於前一個月的水平。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1559/live/e3fa04a0-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em></p>
+
+這個數字並不包括伊朗的石油出口。由於美國封鎖伊朗港口，該國的石油出口已完全停頓。
+
+埃默里表示，單看原油運輸量可能會「產生誤導」，因為液化天然氣（LNG）、航空燃油和柴油等其他燃料產品的出口量，仍遠低於戰前水平。
+
+分析師表示，全球液化天然氣供應通常約有五分之一來自中東，而卡塔爾等主要生產國的出口量下降，推動天然氣批發價格上漲。
+
+包括沙特阿拉伯和阿聯酋在內的一些國家，已利用陸上輸油管道，將原油輸送至紅海和阿曼灣的港口出口，繞過霍爾木茲海峽。
+
+Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表示：「事實上，12月至今，從中東整體運出的石油數量，較10月和11月略高。伊朗的襲擊實際上並未對該地區的石油出口量造成明顯影響。」
+
+這有助解釋為何油價跌至8月以來的最低水平，布蘭特原油星期一的交易價格約為每桶87美元（583元人民幣；2881元新台幣）。
+
+法拉克沙希表示：「市場越來越有信心，激烈戰事不會再度爆發。我們認為，這種既非戰爭、亦非和平的僵局將持續整個2027年。」
+
+補充報導：貝琪・戴爾（Becky Dale）、艾莉森·本傑明（Alison Benjamin）
+
+圖像製作：湯姆·希爾（Tom Shiel）、約翰·沃爾頓（John Walton）
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e14e/live/02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em></p>
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：石油和天然氣工業、荷莫茲海峽、伊朗、波斯灣、中東、航海事故、海戰、英國、美國、貿易
+
+
+---
 ### AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗
 
 *2026-12-22 04:23｜更新：2026-12-22 04:23｜卡切拉·史密斯（Cachella Smith）*
 
 這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
 
@@ -174,7 +250,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe0d9%2Flive%2F94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp&q=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
 
 圖像加註文字， 羅·米切爾（Ro Mitchell）說，參加派對會讓她感到恐慌。
 
@@ -194,7 +270,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptk56q.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
 
 患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
 
@@ -210,7 +286,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 「如果我悄悄去洗手間，做一些呼吸練習讓自己冷靜下來，根本不會有人注意到。別人對你的關注，遠遠不如你想像中多。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5dc8%2Flive%2Fa3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp&q=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5dc8/live/a3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
 
 圖像加註文字， 奧利維亞·德魯里（Olivia Drewery）說，她經常不得不在活動當天決定缺席。
 
@@ -242,7 +318,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 她建議，隨後可以透過閱讀以夏季為背景的書籍、觀看相關電影來「轉移注意力」，並「打破聖誕節必須完美的觀念」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fd1%2Flive%2F3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp&q=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fd1/live/3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
 
 圖像加註文字， 路易絲說，一些小調整就能讓聖誕節過得愉快得多。
 
@@ -264,7 +340,7 @@ BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭�
 
 從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb67c%2Flive%2F640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b67c/live/640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
 
 圖像來源， PRImageFactory / iStock / Getty Images Plus
 
@@ -326,7 +402,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/425c/live/8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
 圖像加註文字， 國際學術資源訪問專用通道頁面
 
@@ -346,7 +422,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4764/live/fed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
 圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
@@ -356,7 +432,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ddb8/live/33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
 香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
@@ -372,7 +448,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ddf/live/aa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
 
 山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
 
@@ -402,7 +478,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9a7/live/30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -458,7 +534,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/07d6/live/3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -470,7 +546,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5769/live/13608300-fd27-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 
@@ -516,7 +592,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4b/live/fa701870-f956-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
 
 圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
 
@@ -534,7 +610,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/77ee/live/98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
 
 圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
 
@@ -554,7 +630,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d99d/live/cede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
 
 圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
 
@@ -574,7 +650,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0469/live/e4649650-f960-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
 
 圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
 
@@ -596,7 +672,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e47d/live/0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
 
 圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
 
@@ -662,7 +738,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 背景傳來餐廳嘈雜的聲音，忙碌的酒保說：「我聽得出那是人工智能，而且表現不錯，我其實不介意。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7dd8%2Flive%2F4d548af0-faef-11f1-a992-c729a2a68608.png.webp&q=75"></div><p align="center"><em>聊天機械人解釋電話對話內容的資訊面板截圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7dd8/live/4d548af0-faef-11f1-a992-c729a2a68608.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聊天機械人解釋電話對話內容的資訊面板截圖。</em></p>
 
 圖像加註文字， 這個以「Lucy」為名、配有人​​工智能生成圖片的聊天機械人，即時提供了通話摘要。
 
@@ -694,7 +770,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 英國保險業協會提醒消費者，不要把重要的行政事務交由聊天機械人透過電話代辦，並表示：「請確保自己了解這項新技術的優點與風險，並始終親自閱讀保單文件。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F66b1%2Flive%2F2e0eb6c0-faef-11f1-a992-c729a2a68608.png.webp&q=75"></div><p align="center"><em>Meta的Muse毛茸茸的角色正在通電話。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/66b1/live/2e0eb6c0-faef-11f1-a992-c729a2a68608.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Meta的Muse毛茸茸的角色正在通電話。</em></p>
 
 圖像加註文字， Meta的Muse聊天機械人可代用戶撥打電話。
 
@@ -913,72 +989,6 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：日本、中日關係、防衛戰、高市早苗、中國
-
-
----
-### 以色列反政府示威演變成暴力衝突 數十人受傷
-
-*2026-12-20 06:01｜哈夫莎·哈利勒（Hafsa Khalil）*
-
-前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv6rtp.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：示威者走上特拉維夫街頭，抗議新政府（英文影片）</em></p>
-
-數以千計右翼示威者周六（12月19日）走上特拉維夫（Tel Aviv）街頭，投擲石塊、縱火及燃放煙花，抗議以色列新任總理加迪·艾森科特（Gadi Eisenkot）。
-
-警方表示，43名警員受傷。警方施放水炮及催淚氣體控制人群，並拘捕45人。部分示威者被拍到踩踏艾森科特的照片，或高喊「阿拉伯人去死」。
-
-以色列總理本雅明·內塔尼亞胡（Benjamin Netanyahu）上周在國會表決後被罷免，他呼籲民眾持續示威，直至艾森科特領導、在阿拉伯政黨支持下組成的聯合政府倒台。內塔尼亞胡表示，政府應該擁有「穩固的猶太人多數」。
-
-艾森科特在近期發生針對阿拉伯人的暴力事件後，呼籲各方保持冷靜。
-
-《以色列時報》形容，周六晚上的集會是至今反對艾森科特的「規模最大、暴力程度最嚴重」的一次。該報引述警方數字指，事件中有34人送院，包括13名受傷警員。
-
-該報表示，警方宣布示威結束，並於凌晨約3時30分重開道路。
-
-以色列歷來在任時間最長的領導人內塔尼亞胡周六表示，這是一場為保衛家園而進行的「抗爭」。
-
-他在向集會人群發表的視像講話中說：「我們會在國會、街頭及各處，為我們的身份認同和生存本身而抗爭。」
-
-他在集會上表示：「一個由左派人士和恐怖主義支持者組成的政府已在以色列掌權，他們正試圖摧毀以色列。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
-
-圖像加註文字， 示威者在特拉維夫一條遭封鎖的道路上圍着營火聚集，抗議右翼活動人士反對以色列新組成的政府。
-
-以色列新任國家安全部長亞伊爾·戈蘭（Yair Golan）指責內塔尼亞胡「煽動仇恨、暴力和混亂」。
-
-他說：「我們不會讓他只因為無法接受落敗和失去權力，就把以色列拖入內戰。」
-
-《國土報》報道，內塔尼亞胡稱戈蘭為「法西斯主義的國內獨裁部長」，並指控他對右翼示威者使用「前所未有的暴力」。
-
-當地媒體報道，當天較早時，示威者將國會議長馬坦·卡哈納（Matan Kahana）困在一幢建築物內約四小時，警方其後將他救出。
-
-近期的集會中，以色列示威者多次襲擊阿拉伯裔公民。他們約佔以色列人口的五分之一。
-
-上周，示威演變成暴力事件，有阿拉伯裔駕駛者被人從車內拉出，現場有人高喊種族歧視口號，包括「阿拉伯人去死」。
-
-當地媒體報道，一名電單車騎士因此發生意外，一輛載有女性的汽車遭人砸毀，另有一名巴士司機遇襲，被迫棄車離開。
-
-艾森科特當時呼籲各方緩和緊張局勢，並表示這類事件已經越過「紅線」。
-
-他周五表示：「襲擊公民、毆打並令他們受傷，無論他們是猶太人還是阿拉伯人，都是完全不能接受的，我對此予以譴責。」
-
-他又補充，示威是民主制度下的「基本權利」，而他支持這項權利。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd48c%2Flive%2F25856a10-fc36-11f1-80d4-1358368ddddf.jpg.webp&q=75"></div><p align="center"><em>示威人群高舉標語牌和以色列國旗。</em></p>
-
-圖像加註文字， 以色列反對派領袖本雅明·內塔尼亞胡的支持者聚集在以色列特拉維夫的卡普蘭街。
-
-戈蘭同樣表示，以色列容許「示威自由和言論自由」，但警告指，「示威與私刑暴行之間有明確界線」。
-
-他說：「過去一周發生的事是一種全新而危險的現象。對無辜阿拉伯裔公民施以私刑並不是示威。」
-
-外長亞伊爾·拉皮德（Yair Lapid）表示，他對事件感到「羞恥」，並指責前總理及其盟友「公然試圖令國家陷入混亂」。
-
-內塔尼亞胡亦譴責針對阿拉伯裔人口的襲擊事件。這些人通常自稱為以色列的巴勒斯坦公民。
-
-標籤：加迪·艾森科特、Benjamin Netanyahu、以色列
 
 
 ---

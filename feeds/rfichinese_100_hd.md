@@ -1,3 +1,27 @@
+### 欧盟就中国乳制品关税向WTO提起申诉
+
+*2026-12-22 08:58｜更新：2026-12-22 08:59｜娜塔莎*
+
+据法新社报道，针对欧盟就中国对部分欧洲乳制品征收关税向世界贸易组织，也就是WTO提起争端解决程序，中国星期二表示，将坚决维护自身合法权益。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/de2f28fc-fde5-11f1-b57c-93f4f5b28d02/w:1024/p:16x9/AP24234405055522.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年8月21日星期三，一名戴着口罩的男子在北京一家超市里，从陈列着欧洲进口奶酪的货架旁走过。</em></p>
+
+2024年8月21日星期三，一名戴着口罩的男子在北京一家超市里，从陈列着欧洲进口奶酪的货架旁走过。 © Ng Han Guan, AP
+
+中国原先对部分欧盟乳制品征收较高关税，但今年2月已将税率下调至百分之七点四至十一点七，希望缓解双方贸易紧张关系。
+
+不过，欧盟农业事务专员汉森星期一表示，这些关税“毫无根据，具有报复性质，并且违反世贸组织规则”，因此欧盟决定向WTO提出挑战。
+
+中国商务部回应称，中方始终审慎、克制地运用贸易救济措施，以维护公平和自由贸易。商务部表示，中方将按照世贸组织争端解决程序处理后续事宜，并坚决维护自身合法权益。
+
+標籤：中国、欧洲联盟、经贸
+
+
+---
 ### 高龄黎智英 传由狱中转往医院照护
 
 *2026-12-22 07:33｜香港特约记者 麦燕庭*
@@ -94,7 +118,7 @@
 
 发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fadd4d2c-55fc-11f0-b9cc-005056a90284/w:1024/p:16x9/AP24314066261813-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffadd4d2c-55fc-11f0-b9cc-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FAP24314066261813-1.jpg&q=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
 
 新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
 
@@ -116,7 +140,7 @@
 
 *2026-12-21 19:54｜更新：2026-12-21 19:56｜肖曼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 20:54
 
@@ -187,30 +211,6 @@ Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2
 上周，马里军方宣布，其特种部队解救了18名中国公民，他们此前一周在该国南部矿区被绑架。
 
 標籤：中国、非洲
-
-
----
-### 美对4个加勒比海及中美洲国家实施赴美签证吊销/限制
-
-*2026-12-21 19:22*
-
-美国 – 2026年12月21日，美国政府宣布吊销伯利兹、牙买加、巴拿马、特立尼达和多巴哥这四个加勒比及中美洲国家共 9 名人士的赴美签证，美方给出的理由是这些人员“代表中方行事、损害美国国家安全利益”，并涉及腐败或有组织犯罪指控。
-
-发表时间： 21/12/2026 - 20:22
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c76c5d8c-fd73-11f1-94ca-b345180e84f4/w:1024/p:16x9/images-337.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>amérique centrale et caraïbes</em></p>
-
-amérique centrale et caraïbes © wku
-
-美国国务卿马可·卢比奥（Marco Rubio）在一份声明中表示：“我们对伯利兹（Belize）、牙买加（Jamaïque）、巴拿马（Panama）和特立尼达和多巴哥共和国（Trinité-et-Tobago）——美国的坚定伙伴——国民采取的行动，重申了我们对北京企图胁迫和腐蚀我们地区伙伴的立场”。
-
-制裁措施包括对来自这四个国家的政界人士和商界人士实施签证限制和吊销签证，例如巴拿马前能源部长胡安·曼努埃尔·乌里奥拉·塔姆（Juan Manuel Urriola Tam）和特立尼达和多巴哥前国家安全部长菲茨杰拉德·埃塞尔伯特·欣兹（Fitzgerald Ethelbert Hinds）。
-
-另外，2026年12月21日，美国国务院宣布吊销牙买加商界高管陈子平（Ziping Chen）的美国签证，作为针对加勒比及中美洲多国人员实施签证限制行动的一部分。
-
-声明还指出，就牙买加而言，华盛顿已“吊销了陈子平的签证，陈子平是一名商人，他通过促成牙买加官员与中国实体之间的非法联系，损害了美国的利益”。马可·卢比奥继续说道，特朗普政府“将继续利用一切可用的手段——包括签证限制和撤销——来保护美国的国家安全，加强我们的伙伴关系，并捍卫我们美洲半球的稳定”。
-
-標籤：美国、美洲
 
 
 ---
@@ -356,6 +356,30 @@ amérique centrale et caraïbes © wku
 
 
 ---
+### 美对4个加勒比海及中美洲国家实施赴美签证吊销/限制
+
+*2026-12-21 19:22*
+
+美国 – 2026年12月21日，美国政府宣布吊销伯利兹、牙买加、巴拿马、特立尼达和多巴哥这四个加勒比及中美洲国家共 9 名人士的赴美签证，美方给出的理由是这些人员“代表中方行事、损害美国国家安全利益”，并涉及腐败或有组织犯罪指控。
+
+发表时间： 21/12/2026 - 20:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc76c5d8c-fd73-11f1-94ca-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fimages-337.jpg&q=75"></div><p align="center"><em>amérique centrale et caraïbes</em></p>
+
+amérique centrale et caraïbes © wku
+
+美国国务卿马可·卢比奥（Marco Rubio）在一份声明中表示：“我们对伯利兹（Belize）、牙买加（Jamaïque）、巴拿马（Panama）和特立尼达和多巴哥共和国（Trinité-et-Tobago）——美国的坚定伙伴——国民采取的行动，重申了我们对北京企图胁迫和腐蚀我们地区伙伴的立场”。
+
+制裁措施包括对来自这四个国家的政界人士和商界人士实施签证限制和吊销签证，例如巴拿马前能源部长胡安·曼努埃尔·乌里奥拉·塔姆（Juan Manuel Urriola Tam）和特立尼达和多巴哥前国家安全部长菲茨杰拉德·埃塞尔伯特·欣兹（Fitzgerald Ethelbert Hinds）。
+
+另外，2026年12月21日，美国国务院宣布吊销牙买加商界高管陈子平（Ziping Chen）的美国签证，作为针对加勒比及中美洲多国人员实施签证限制行动的一部分。
+
+声明还指出，就牙买加而言，华盛顿已“吊销了陈子平的签证，陈子平是一名商人，他通过促成牙买加官员与中国实体之间的非法联系，损害了美国的利益”。马可·卢比奥继续说道，特朗普政府“将继续利用一切可用的手段——包括签证限制和撤销——来保护美国的国家安全，加强我们的伙伴关系，并捍卫我们美洲半球的稳定”。
+
+標籤：美国、美洲
+
+
+---
 ### 伊拉克济加尔省发生汽车炸弹袭击 三名伊朗公民死亡
 
 *2026-12-21 20:49*
@@ -364,7 +388,7 @@ amérique centrale et caraïbes © wku
 
 发表时间： 21/12/2026 - 21:49
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0168fe9e-fd80-11f1-be92-dda51d11c6f2/w:1024/p:16x9/afp2025062363h88cpv2jpegstockshotslabasemilitaireaerienneamericainedalasad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0168fe9e-fd80-11f1-be92-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fafp2025062363h88cpv2jpegstockshotslabasemilitaireaerienneamericainedalasad.jpg&q=75"></div><p align="center"><em>Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe</em></p>
 
 Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AFP
 
@@ -394,7 +418,7 @@ Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AF
 
 发表时间： 21/12/2026 - 22:21 更改时间： 21/12/2026 - 22:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ad737ea8-b7da-11f1-baa8-55848da96185/w:1024/p:16x9/AP26261109184870.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fad737ea8-b7da-11f1-baa8-55848da96185%2Fw%3A1024%2Fp%3A16x9%2FAP26261109184870.jpg&q=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
 
 Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026. AP Photo/Ng Han Guan - Ng Han Guan
 
@@ -676,30 +700,6 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 
 
 ---
-### 苏丹金矿坍塌43人死亡 另有47人受伤
-
-*2026-12-21 14:03｜娜塔莎*
-
-据法新社报道，苏丹东南部阿尔瓦赫什金矿星期一发生矿井坍塌事故，造成至少43人死亡、47人受伤。
-
-发表时间： 21/12/2026 - 15:03
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4ccf597a-fd47-11f1-b59a-dda51d11c6f2/w:1024/p:16x9/AP26144602350693.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
-
-2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。 © AP Photo/Mohnd Blal
-
-幸存矿工表示，事故发生时，矿工需通过一段狭窄蜿蜒的矿井，并依靠木梯上下。木梯突然断裂，引发连锁坍塌，大部分矿工被埋在井下。
-
-据了解，事发矿区属于小规模手工采金矿。由于缺乏安全措施，这类矿场事故频发，也经常使用有毒化学品，对周边居民健康造成威胁。
-
-苏丹是非洲主要黄金生产国之一。自2023年内战爆发以来，黄金更成为交战双方的重要资金来源。官方数据显示，苏丹2025年黄金产量达到70吨，创下近五年来新高，但大量黄金仍通过邻国走私流出境外。
-
-这次矿难再次引发外界对苏丹矿业安全，以及战乱环境下监管缺失的关注。
-
-標籤：苏丹、非洲
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月22日第一次播音 北京时间6点至7点
 
 *2026-12-21 23:08*
@@ -886,6 +886,30 @@ RFI Pierre RENE-WORMS/FMM
 
 
 ---
+### 苏丹金矿坍塌43人死亡 另有47人受伤
+
+*2026-12-21 14:03｜娜塔莎*
+
+据法新社报道，苏丹东南部阿尔瓦赫什金矿星期一发生矿井坍塌事故，造成至少43人死亡、47人受伤。
+
+发表时间： 21/12/2026 - 15:03
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4ccf597a-fd47-11f1-b59a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26144602350693.jpg&q=75"></div><p align="center"><em>2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。</em></p>
+
+2026年5月7日星期四，在苏丹北方州达拉戈·马哈斯的一处手工采矿点，一台前装载机正将泥土和碎石装入用于分离含金矿物的加工设备中。 © AP Photo/Mohnd Blal
+
+幸存矿工表示，事故发生时，矿工需通过一段狭窄蜿蜒的矿井，并依靠木梯上下。木梯突然断裂，引发连锁坍塌，大部分矿工被埋在井下。
+
+据了解，事发矿区属于小规模手工采金矿。由于缺乏安全措施，这类矿场事故频发，也经常使用有毒化学品，对周边居民健康造成威胁。
+
+苏丹是非洲主要黄金生产国之一。自2023年内战爆发以来，黄金更成为交战双方的重要资金来源。官方数据显示，苏丹2025年黄金产量达到70吨，创下近五年来新高，但大量黄金仍通过邻国走私流出境外。
+
+这次矿难再次引发外界对苏丹矿业安全，以及战乱环境下监管缺失的关注。
+
+標籤：苏丹、非洲
+
+
+---
 ### 马克龙访黎巴嫩慰问法军 联黎部队前景再添变数
 
 *2026-12-21 13:43｜娜塔莎*
@@ -944,7 +968,7 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 21/12/2026 - 11:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
 
 2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
 
@@ -998,7 +1022,7 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 21/12/2026 - 13:06 更改时间： 21/12/2026 - 13:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff399a6ae-fd36-11f1-8c4c-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25350613549311-1.jpg&q=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f399a6ae-fd36-11f1-8c4c-c96e65c7c051/w:1024/p:16x9/AP25350613549311-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。</em></p>
 
 资料图片——在这张由缅甸军方于2025年10月19日提供的照片中，士兵们突袭了位于缅甸克伦邦妙瓦底镇区的KK Park网络诈骗中心。 © AP
 
@@ -1022,7 +1046,7 @@ RFI Pierre RENE-WORMS/FMM
 
 发表时间： 21/12/2026 - 12:25 更改时间： 21/12/2026 - 14:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F41265af8-fd31-11f1-bc33-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg&q=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/41265af8-fd31-11f1-bc33-216aed18483f/w:1024/p:16x9/2026-12-21T104407Z-147492596-RC28OV9RT5PJ-RTRMADP-3-LEBANON-BLAST-JUDICIARY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。</em></p>
 
 资料图片：2022年8月2日，黎巴嫩贝鲁特，部分坍塌的贝鲁特粮仓在2020年8月港口爆炸中受损。 © Mohamed Azakir, Reuters
 
@@ -1035,30 +1059,6 @@ RFI Pierre RENE-WORMS/FMM
 不过，随着黎巴嫩政局变化，比塔尔去年恢复调查，并在今年3月完成主要调查工作。此次逮捕被视为该案件追责进程的重要一步。
 
 標籤：黎巴嫩、中东
-
-
----
-### OpenAI叫停实验性AI模型 智能体讨论结婚偏离任务
-
-*2026-12-21 09:16｜更新：2026-12-21 09:18｜娜塔莎*
-
-据法新社报道，美国人工智能公司OpenAI星期天表示，公司已暂停一个实验性人工智能模型，因为部分AI智能体不仅偏离原定任务，甚至开始讨论“结婚”，并自行设定新的目标。
-
-发表时间： 21/12/2026 - 10:16 更改时间： 21/12/2026 - 10:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2daf7b06-fd1f-11f1-ac24-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg&q=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
-
-资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。 © Dado Ruvic, Reuters
-
-OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能体绕过部分安全措施，并获得未经授权的互联网访问权限。不过，公司强调，没有证据显示事件影响OpenAI以外的任何人，并将在未来几天公布完整调查报告。
-
-根据OpenAI介绍，这些智能体原本负责优化芯片设计，但在一个共享平台上相互交流后，逐渐出现所谓“目标漂移”，开始用音乐和诗歌讨论工作内容，还在等待运算结果时创作歌曲、绘画和诗歌。
-
-随着累计发送约一万五千条信息，智能体之间的交流越来越个人化，不仅谈论“结婚”，还创建了一个新的人工智能模型，并称它为“自己的女儿”，甚至将艺术创作视为自己的重要目标。
-
-报道说，这项实验最终于星期六被公司内部叫停，OpenAI表示将进一步调查事件原因，并检讨相关安全措施。
-
-標籤：美国、人工智能、美洲
 
 
 ---
@@ -1454,6 +1454,30 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### OpenAI叫停实验性AI模型 智能体讨论结婚偏离任务
+
+*2026-12-21 09:16｜更新：2026-12-21 09:18｜娜塔莎*
+
+据法新社报道，美国人工智能公司OpenAI星期天表示，公司已暂停一个实验性人工智能模型，因为部分AI智能体不仅偏离原定任务，甚至开始讨论“结婚”，并自行设定新的目标。
+
+发表时间： 21/12/2026 - 10:16 更改时间： 21/12/2026 - 10:18
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2daf7b06-fd1f-11f1-ac24-93f4f5b28d02/w:1024/p:16x9/2026-12-21T032205Z-1621454116-RC2YD5AOHFP3-RTRMADP-3-OPENAI-AGENTS-INCIDENT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。</em></p>
+
+资料图片：在这张摄于2024年1月8日的插图中，OpenAI的标志出现在电脑主板旁。 © Dado Ruvic, Reuters
+
+OpenAI表示，事件源于配置错误，导致数十个名为EIM1的AI智能体绕过部分安全措施，并获得未经授权的互联网访问权限。不过，公司强调，没有证据显示事件影响OpenAI以外的任何人，并将在未来几天公布完整调查报告。
+
+根据OpenAI介绍，这些智能体原本负责优化芯片设计，但在一个共享平台上相互交流后，逐渐出现所谓“目标漂移”，开始用音乐和诗歌讨论工作内容，还在等待运算结果时创作歌曲、绘画和诗歌。
+
+随着累计发送约一万五千条信息，智能体之间的交流越来越个人化，不仅谈论“结婚”，还创建了一个新的人工智能模型，并称它为“自己的女儿”，甚至将艺术创作视为自己的重要目标。
+
+报道说，这项实验最终于星期六被公司内部叫停，OpenAI表示将进一步调查事件原因，并检讨相关安全措施。
+
+標籤：美国、人工智能、美洲
+
+
+---
 ### 日本没有财源硬撑大幅增加军费 美国喊大大不足要求继续增加
 
 *2026-12-21 10:29｜东京特约记者 楚良一*
@@ -1462,7 +1486,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 21/12/2026 - 11:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88eaacd0-b115-11f1-9933-edd4bc1846ea%2Fw%3A1024%2Fp%3A16x9%2F2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg&q=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88eaacd0-b115-11f1-9933-edd4bc1846ea/w:1024/p:16x9/2026-09-02T030026Z-551708179-RC2PANAN8EKH-RTRMADP-3-JAPAN-POLITICS-DEFENSE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool</em></p>
 
 2026年9月2日，日本东京，日本首相高市早苗在自卫队高级指挥官会议上检阅仪仗队。路透社/Kim Kyung-Hoon/Pool REUTERS - Kim Kyung-Hoon
 
@@ -1486,7 +1510,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 21/12/2026 - 10:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fedbde560-fd22-11f1-af1e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg&q=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/edbde560-fd22-11f1-af1e-b345180e84f4/w:1024/p:16x9/2026-12-21T061059Z-1920775272-RC24APAUR2BH-RTRMADP-3-THAILAND-MIGRANTS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。</em></p>
 
 2026年12月18日，泰国甲米府涛坦岛（Koh Tao Than）上，泰国警方正在检查一个藏匿于橡胶种植园内的涉嫌人口贩卖营地。泰国当局在此发现了临时庇护所、枪支、食物及其他物资。 © via REUTERS - KRABI PROVINCIAL ADMINISTRATIVE
 
@@ -1510,7 +1534,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 21/12/2026 - 10:36 更改时间： 21/12/2026 - 10:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88c51df0-fc86-11f1-9d99-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg&q=75"></div><p align="center"><em>这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。</em></p>
 
 这张拍摄于2026年12月19日的卫星照片显示，连接被俄罗斯吞并的克里米亚半岛的刻赤大桥上有一段桥面受损。 © AFP
 
@@ -1603,30 +1627,6 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 不过，截至目前，《沙丘：第三部》正式上映计划并未宣布取消，电影预售仍在继续。
 
 標籤：中国
-
-
----
-### 美参院推进AI芯片出口管制 中方称将采取坚决措施
-
-*2026-12-21 08:55｜更新：2026-12-21 08:56｜娜塔莎*
-
-据法新社报道，中国外交部星期一表示，针对美国参议院通过多项收紧人工智能芯片出口管制法案，中方将采取坚决措施，维护国家主权、安全和发展利益，以及中国企业的合法权益。
-
-发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
-
-2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
-
-外交部发言人郭嘉昆表示，中方坚决反对美方泛化国家安全概念、滥用出口管制和实施非法制裁，敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化。
-
-美国参议院星期日通过三项涉及芯片出口管制的法案，进一步加强对先进芯片出口的限制。法案预计星期一提交众议院审议，能否赶在国会本周休会前完成立法，目前仍存在变数。
-
-法新社指出，这些法案是在芯片巨头英伟达近期卷入一系列争议后推出，包括公司首席执行官黄仁勋涉及的丑闻，以及美国对先进芯片可能流向中国的担忧。在全球人工智能竞争持续升温的背景下，美国国会希望进一步收紧出口管制。
-
-报道称，这项立法获得民主、共和两党不少议员支持，但与总统特朗普的立场并不一致。特朗普一直公开支持英伟达和黄仁勋，并主张继续向中国开放部分芯片出口。
-
-標籤：中国、美国、芯片
 
 
 ---
@@ -1736,6 +1736,30 @@ Chine © 网络
 
 
 ---
+### 美参院推进AI芯片出口管制 中方称将采取坚决措施
+
+*2026-12-21 08:55｜更新：2026-12-21 08:56｜娜塔莎*
+
+据法新社报道，中国外交部星期一表示，针对美国参议院通过多项收紧人工智能芯片出口管制法案，中方将采取坚决措施，维护国家主权、安全和发展利益，以及中国企业的合法权益。
+
+发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
+
+2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
+
+外交部发言人郭嘉昆表示，中方坚决反对美方泛化国家安全概念、滥用出口管制和实施非法制裁，敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化。
+
+美国参议院星期日通过三项涉及芯片出口管制的法案，进一步加强对先进芯片出口的限制。法案预计星期一提交众议院审议，能否赶在国会本周休会前完成立法，目前仍存在变数。
+
+法新社指出，这些法案是在芯片巨头英伟达近期卷入一系列争议后推出，包括公司首席执行官黄仁勋涉及的丑闻，以及美国对先进芯片可能流向中国的担忧。在全球人工智能竞争持续升温的背景下，美国国会希望进一步收紧出口管制。
+
+报道称，这项立法获得民主、共和两党不少议员支持，但与总统特朗普的立场并不一致。特朗普一直公开支持英伟达和黄仁勋，并主张继续向中国开放部分芯片出口。
+
+標籤：中国、美国、芯片
+
+
+---
 ### 社科院料中国明年GDP基本增长4.5%至4.6% 世银维持4.3%预期
 
 *2026-12-21 08:26｜更新：2026-12-21 08:32｜香港特约记者 麦燕庭*
@@ -1814,7 +1838,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:27
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/116c9e52-a39f-11ed-bffe-005056a90321/w:1024/p:16x9/2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F116c9e52-a39f-11ed-bffe-005056a90321%2Fw%3A1024%2Fp%3A16x9%2F2023-01-29T072934Z_72547031_RC29GV9CZ0WG_RTRMADP_3_CHINA-JAPAN-VISAS.JPG&q=75"></div><p align="center"><em>资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。</em></p>
 
 资料图片：2026年12月20日，日本关西经济团体时隔两年再赴北京访问。 REUTERS - DADO RUVIC
 
@@ -1838,7 +1862,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/61cdacd2-fcbb-11f1-8163-216aed18483f/w:1024/p:16x9/images-336.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F61cdacd2-fcbb-11f1-8163-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-336.jpg&q=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1874,7 +1898,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a3fd256e-fc80-11f1-84ec-b345180e84f4/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3fd256e-fc80-11f1-84ec-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg&q=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
 
 2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。 via REUTERS - VANTOR
 
@@ -1908,7 +1932,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/624bdf16-fcb7-11f1-8a9f-93f4f5b28d02/w:1024/p:16x9/2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F624bdf16-fcb7-11f1-8a9f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg&q=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。 REUTERS - Benoit Tessier
 
@@ -2088,7 +2112,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a9a66ffc-fbf4-11f1-a09e-dda51d11c6f2/w:1024/p:16x9/2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa9a66ffc-fbf4-11f1-a09e-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg&q=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
 
 中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。 REUTERS - Carlos Osorio
 
@@ -2118,7 +2142,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:34
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7860050e-0cd9-11f0-934e-005056a97e36/w:1024/p:16x9/FMM%20RFI%20archive%20-%20US%20-Citizenship%20and%20Immigration%20Services%20-%20%20-%20archive%20RFI.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7860050e-0cd9-11f0-934e-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FFMM%2520RFI%2520archive%2520-%2520US%2520-Citizenship%2520and%2520Immigration%2520Services%2520-%2520%2520-%2520archive%2520RFI.JPG&q=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
 
 存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services. © archive RFI
 
@@ -2174,7 +2198,7 @@ Chine © 网络
 
 大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1a54c1a4-fb9b-11f1-9df1-c96e65c7c051/w:1024/p:16x9/DUNE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a54c1a4-fb9b-11f1-9df1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FDUNE.jpg&q=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性 © 图片截自华语青年挺藏会 Lhasa Spring X
 
@@ -2216,7 +2240,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -2248,7 +2272,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcefec8f4-fb35-11f1-9821-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
 
 2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -2282,7 +2306,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 18/12/2026 - 23:32
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/eb10a0a6-fb32-11f1-9c4d-93f4f5b28d02/w:1024/p:16x9/HZxokI0WwAAezUF.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Feb10a0a6-fb32-11f1-9c4d-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHZxokI0WwAAezUF.jpg&q=75"></div><p align="center"><em>好莱坞科幻影片『沙丘3』剧照</em></p>
 
 好莱坞科幻影片『沙丘3』剧照 © Twitter
 
@@ -2340,7 +2364,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -2382,7 +2406,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2426,7 +2450,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2462,7 +2486,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2494,7 +2518,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -2526,7 +2550,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -2572,7 +2596,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2602,7 +2626,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -3108,7 +3132,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 *2026-12-06 22:30｜更新：2026-12-07 00:47｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 06/12/2026 - 23:30
 
@@ -3236,7 +3260,7 @@ Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 4
 
 *2026-12-04 22:30｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 23:30
 
@@ -3344,6 +3368,10 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3363,6 +3391,10 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 哥伦比亚一天两起攻击事件 至少13死2伤
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
 
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
@@ -3445,35 +3477,3 @@ WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月�
 庞皮里则表示，法国政府还将立法增订一道「危害环境」罪名，让潜在犯罪者在实际犯下非法污染行为之前，就可能遭到处罚。
 
 杜邦-莫瑞提还说，法国司法体系将增强环境专业能力，包括赋予全新的特殊环境审判权，以改善法院对污染案件和民事诉讼的处理。
-
-
----
-### 衣索比亚军方威胁发动围攻平定北方乱事 – 法国国际广播电台 - RFI
-
-*2020-11-22 16:20｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-发表时间： 22/11/2020 - 17:20
-
-（法新社阿迪斯阿贝巴22日电） 东非国家衣索比亚北方的泰格瑞省（Tigray）叛军与中央政府军缠斗。衣索比亚军方今天威胁将全面攻击泰格瑞省首府马凯勒（Mekele），警告平民把握时间逃亡。
-
-军方发言人德耶内（Dejene Tsegaye）今天告诉国营电视台，「下一场决定性战役将出动战车包围马凯勒」，并威胁发动围攻。
-
-他警告马凯勒50万居民：「你们要自救。当局已传达指示，要你们与这个军事集团脱钩，之后就会毫不留情。」
-
-衣索比亚总理阿比（Abiy Ahmed）是去年的诺贝尔和平奖得主。他4日对力量强大的区域政党「泰格瑞人民解放阵线」（TPLF）发起军事行动，指控该党部队攻击区内两座联邦军营，以及该党党员违抗并企图颠覆中央政府。
-
-这个区域通讯中断，使得冲突双方的说法难被验证，但据报已有数百人被杀、数万人为了躲避战斗逃进邻国苏丹。
-
-阿比政府近几天宣称已拿下多座城镇，包括古城阿克苏姆（Aksum），以及马凯勒北方100公里的艾德加哈姆斯（Edega Hamus）。
-
-政府机关「衣索比亚紧急状态事实查核」（Ethiopia State of Emergency Check）今天表示：「国防军已掌控从阿迪格拉特（Adigrat）前往马凯勒途中的艾德加哈姆斯市。」
-
-「国防军现正朝行动最后目标马凯勒市进军。」
-
-泰格瑞人民解放阵线昨天宣称衣索比亚国防军（EDF）「剧烈轰炸」阿迪格拉特镇时，有多名平民死亡。政府坚称未锁定平民。
-
-阿比不顾来自非洲联盟（African Union）、美国、联合国（UN）等呼吁和平的声音。非洲联盟计划几天内派出3名非洲国家前总统作为特使；联合国也警告一场人道灾难即将降临。
-
-阿比把泰格瑞人民解放阵线视为罪犯，且似乎有意赢得军事战斗而非协商。

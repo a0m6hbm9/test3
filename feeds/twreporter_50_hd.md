@@ -3258,7 +3258,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓河流與微生物在影像中留下痕跡。這些不僅是為了證明影像能多奇異，更是提醒觀者：影像不只是被取得的結果，也可以是一段仍在發生的過程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111937-2a92eda24aa1b1e5c44b636ceac47ad4-mobile.jpg&q=75"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）</em></p>
 

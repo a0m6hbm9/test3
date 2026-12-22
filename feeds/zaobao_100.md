@@ -1,3 +1,45 @@
+### 新加坡企业网络理赔通报激增 保险须与防范并重
+
+*2026-12-22 16:39｜周岳翔*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/054053b1152f0b44c6ddef398c97bcd681b7480a9e935b42c9cd95c31aa52692?w=800&ssl=1&quality=75"></div><p align="center"><em>保险业者说，近期一连串网络攻击和系统中断事件发生后，本地企业的咨询量大幅增加，亚洲整体需求比去年显著增加。 （路透社）</em></p>
+
+随着 网络攻击 事件频传，新加坡 企业 对网络 保险 的关注明显升温。有保险业者收到的网络理赔通报近月来大幅增加。受访业者和商团鼓励企业把网络保险纳入风险管理体系，并辅以严格的防范措施。
+
+昆士兰保险（QBE）答复《联合早报》询问时说，近期一连串网络攻击和系统中断事件发生后，本地企业的咨询量大幅增加，亚洲整体需求也比去年显著增加。
+
+昆士兰保险亚洲区网络业务主管拉塞尔—维克（Sam Russell-Vick）指出，公司今年第四季的理赔量比前九个月激增。在新加坡，公司9月以来收到的月均网络理赔通报，是今年此前各月的三倍多。“造成业务中断的 网络安全 事件自2023年以来逐年增加，预计今年底和明年还会继续上升。”
+
+不过，与不同合作伙伴为企业提供网络保险的星展银行说，企业对网络保险的需求保持稳定，第四季并未出现明显激增。
+
+星展银行中小企业银行主管陈希雯受访时说，随着越来越多企业推进数码转型，它们也越来越意识到防范网络风险的重要性。“我们观察到，各行各业都对网络保险表现出兴趣。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e751d3284b19ab1d769d620ef9324478fb62490b699e7e951960a109c050c2b?w=800&ssl=1&quality=75"></div><p align="center"><em>金融业索偿案创新高 诈骗索偿中位数5000元 投诉者过半51岁以上</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c5adce2d470046ff111a2b040a2f3cf11e1392a7fa889851bb69f239b6a91d7?w=800&ssl=1&quality=75"></div><p align="center"><em>金融业索偿案创20年新高 诈骗相关索偿激增55％</em></p>
+
+新加坡工商联合总会首席国际商务官兼智慧企业官李一帆也鼓励企业把网络保险纳入网络风险管理。“对大多数企业而言，问题已不再是会不会发生安全事故，而是一旦发生事故，企业是否有能力承担应对费用。”
+
+他指出，遭受攻击的企业须聘请专业人员调查和恢复系统，寻求法律意见通知个人资料保护委员会和顾客，还会蒙受业务中断损失，甚至面对顾客索偿。
+
+李一帆说，网络保险的核心价值在于承担这些应对费用，许多保单提供全天候事故应对支援。企业应仔细查看保单的承保范围，包括赔偿上限和不保事项。
+
+不过他强调，单靠保险无法确保企业安全，“保险不能阻止攻击，也无法挽回顾客已失去的信任”。他认为，防范才是重中之重，企业应实施多重身份认证、定期更新系统、加强员工培训，并演练事故应对计划。
+
+昆士兰保险上星期二（12月15日）发布的调查显示，49%的新加坡企业领袖说，所属机构在过去12个月内曾遭遇网络攻击或网络安全事故。最常见的是钓鱼电邮和信息（58%），其次是恶意软件（46%）、人工智能生成或克隆语音骗局（40%），以及勒索软件（30%）。40%的本地受访者说，人工智能使钓鱼攻击更难察觉。
+
+这项调查由市场调研机构Opinium Research在今年9月14日至10月6日进行，访问了澳大利亚、加拿大、英国、美国、瑞典和新加坡六国的2500名企业决策者，其中250人来自新加坡。
+
+调查显示，只有48%的新加坡机构已正式记录哪些岗位、职能或部门最容易成为网络罪犯的入侵切入点，低于澳大利亚的54%和美国的53%。只有38%的本地机构已为所有已识别的高风险岗位提供针对性的网络安全培训，比率在六个市场中最低。
+
+拉塞尔—维克说，这种情况既令人担忧，也情有可原。经济形势严峻时，中小企业往往须把资源优先投入其他更紧迫的事务。“然而，近期全球多起重大网络攻击事件说明，无论企业规模大小，都无法置身事外。所有机构都已成为攻击目标。”
+
+他呼吁企业保持良好的网络卫生，包括建立严格的身份与访问权限管控、及时修补漏洞，以及充分演练事故应对和业务连续性计划。
+
+標籤：企业、保险、网络攻击、网络安全、资料外泄、保险业
+
+
+---
 ### 一身红袍汗流浃背 退休男街头送欢乐
 
 *2026-12-22 16:11｜何家炜*
@@ -314,31 +356,69 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 
 ---
-### 政府彻查超速国际及另三公司 一公司地址竟是咖啡店
+### 中国抢先从卫星发射导弹 美防企高管称迎来“斯普特尼克时刻”
 
-*2026-12-22 14:25｜刘慧祺*
+*2026-12-22 16:47｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/4fe61ef0d989c27e55a56605b9bf6a36bb15990fcd33bb1fec0f9725a3ed397e?w=800&ssl=1&quality=75"></div><p align="center"><em>Luxuriate Your Life的公司注册地址竟是一家在直落布兰雅一带的咖啡店。 （陈佳怡摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/585ec372ffd6c8014fdaa4a4b33101134039b9fcdf7920a13e5d5748769f30e5?w=800&ssl=1&quality=75"></div><p align="center"><em>中国据报今年10月从“试验三十三号”卫星发射拦截弹，尝试拦截地面发射的导弹。图为美国太空情报公司Vantor于11月10日拍摄的试验三十三号卫星，展开后总跨度约10米。 （路透社）</em></p>
 
-政府根据《公司法》委派调查官对超速国际和另三家公司展开深入调查，其中一家公司Luxuriate Your Life的注册地址竟是一间咖啡店。《新明日报》记者星期二（12月22日）早上走访时，经理称对地址被注册一事不知情，咖啡店也与涉案公司无关联。
+中国据报今年10月在全球率先尝试从在轨卫星发射导弹，拦截地面发射的导弹，抢在美国之前展示天基导弹拦截技术。美国防务企业高管形容，这是新一轮太空竞赛的“斯普特尼克时刻”（Sputnik moment）。
 
-财政部 星期一（21日）发出的文告指出，总理公署部长兼财政部及国家发展部第二部长 英兰妮 ，已委任企业顾问公司nTan创办人 陈运琼 为调查官，调查超速国际（Megaspeed）、Monster Investment、Aurica，以及Luxuriate Your Life四家本地公司。
+路透社星期二（12月22日）刊登分析报道指出，尽管中国“试验三十三号”卫星发射的拦截弹在地球大气层中烧毁，未能击中任何一枚从地面发射的测试导弹，但中国已借此展示美国总统特朗普承诺通过预计耗资1850亿美元（约2406亿新元）的“金穹”导弹防御计划发展的一项技术。
 
-根据早前报道，Luxuriate Your Life今年7月因服务器虚假申报案被控两项罪名，其幕后控制人李明也被控向超微虚报将服务器租给超速国际等公司。这家公司成立于2021年，是家通信公司，业务也包括数据中心。
+这一进展凸显中国日益增强的太空军事能力，以及中美两国争夺太空主导权的竞争不断升级。双方的竞争涵盖太空武器、卫星监视和通信，以及未来几年的载人登月计划。
 
-《新明日报》记者根据会计与企业管制局（ACRA）记录，星期二早上走访公司位于直落布兰雅弯第10座组屋底层的注册地址时，发现该处是名为Bgain 10 Eating House的咖啡店。
+美国防务企业True Anomaly首席执行官罗杰斯形容：“这是一个斯普特尼克时刻。”
 
-记者联络上负责咖啡店的区域经理柯先生，他受访时称对此事不知情，而咖啡店与Luxuriate Your Life公司并无关联，也不清楚为何地址会被用于注册。
+苏联1957年成功发射全球首颗人造卫星斯普特尼克一号，令美国措手不及，也暴露出两国之间的技术差距，进而引爆冷战时期的太空竞赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece&q=75"></div><p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2da67201a575bad77dd8e7bc07a5d50b8875f3564c8f67ebd12907539596902e?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：太空将成为中美较量新战场？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1580ba95555495d80ca695f1e0cc75bbc11457c2368d5c702d1b061d14e925e?w=800&ssl=1&quality=75"></div><p align="center"><em>受委调查官陈运琼 拥有丰富专业知识</em></p>
+罗杰斯说，中国此次试验展示了“美国尚未拥有或尚未展示的能力。这只是冰山一角”。罗杰斯的公司已获得五角大楼的合同，为金穹计划研发天基拦截器。
 
-此外，记者中午也走访了Luxuriate Your Life公司一名女董事的住家，记者通过大门处的对讲机找女董事时，一名女子接通并转交给另一名女子。记者确认女董事的名字时，这名女子“哦”了一声，不过当记者表明身份，并询问她的董事身份时，对方却没了声音，接着就是自称是女佣的女子回应，表示雇主出门了，在忙着，不知何时有空。
+路透社率先披露中国此次试验后，特朗普政府和美国军方官员接连公开表态，试图消除外界对美国相关能力的疑虑。各国正竞相研发能够摧毁敌方卫星、拦截导弹，甚至打击地面目标的轨道武器。
 
-完整报道，请翻阅2026年12月22日的《新明日报》。
+五角大楼在回复路透社的声明中证实：“10月下旬，中国通过从轨道平台发射导弹，测试了一套天基导弹防御系统。”
 
-標籤：英伟达、晶片、英兰妮、民生民声
+五角大楼称，北京过去10年一直在研发能够从轨道上攻击卫星和拦截导弹的武器。美国目前也正加紧研发，争取明年进行类似试验。
+
+中国尚未证实进行过上述试验。中国国防部发言人蒋斌12月8日回应相关报道时，重申中国一贯主张和平利用太空，反对太空武器化和太空军备竞赛，也反对任何无端渲染所谓“中国太空威胁”的行为。
+
+不过，无论对中国还是美国而言，构建类似金穹的导弹防御系统，都面临巨大的技术和财政挑战。
+
+美国企业研究所高级研究员哈里森指出，由于卫星不断绕地球运行，要确保任何时候都有拦截器处于能够击落导弹的适当位置，就需要部署数千个搭载武器的航天器。
+
+他说：“如果你的对手发射两枚导弹，那么你在轨道上部署的这类卫星数量就必须翻倍。”
+
+多名熟悉金穹计划的企业高管和行业人士匿名透露，与中国相比，美国的政府采购规则和政治障碍拖慢了研发进度。北京对本国航天产业拥有更强的控制力。
+
+金穹计划延续了美国前总统里根上世纪80年代提出的“星球大战”计划构想，即在太空轨道上部署武器，摧毁来袭的核导弹。美国当年因技术和财政障碍放弃这一构想，但随着可重复使用火箭技术取得进展及卫星成本下降，这一构想如今更具可行性。
+
+与此同时，俄罗斯也在加大太空军事活动力度。北约情报机构认为，莫斯科计划今年发射一颗搭载核武器的卫星，俄方已否认这一说法。
+
+随着美中俄三国太空军备竞赛加速，美国正寻求与盟友加强合作。美国太空司令部和太空军领导人本月早前在挪威与多个盟国代表会面，讨论加强联合太空行动，以阻吓俄罗斯在太空部署核武器。
+
+標籤：中国、美国、太空、导弹、中美关系
+
+
+---
+### 中国外交部：中俄双边贸易额预计再创历史新高
+
+*2026-12-22 16:30｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+俄罗斯驻华大使莫尔古洛夫在接受中国官媒专访时表示，预计中俄双边贸易额今年底将有望突破3000亿美元（3900亿新元），中国外交部对此回应时说，中国今年经贸往来保持稳定向好态势，双边贸易额预计再创历史新高。
+
+中国外交部发言人郭嘉昆星期二（12月22日）在例行记者会上回答有关中俄经贸提问时说，今年以来，在两国元首战略引领下，中俄各领域务实合作取得丰硕成果，经贸往来保持稳定向好态势，双边贸易额预计再创历史新高。
+
+他表示，中方愿同俄方一道持续深化互利合作，更好助力两国各自的发展振兴。
+
+在《环球时报》上星期六（12月19日）刊发的专访中，莫尔古洛夫说，今年前11个月，俄中双边贸易额同比增长约三分之一，达到近2720亿美元。预计到今年底，双边贸易额将十分接近、甚至有望突破3000亿美元大关。这一目标在两三年前似乎还难以实现。
+
+另据俄罗斯卫星通讯社报道，中国海关总署发布的数据，今年1至11月，中俄贸易额为2717.95亿美元，同比增长33.4%。其中中国对俄罗斯出口1215.37亿美元，增长32.5%；俄罗斯输华1502.58亿美元，增长34.2%。中俄11月贸易额为289.44亿美元，其中中国对俄罗斯出口123亿美元，俄罗斯输华166.44亿美元。
+
+標籤：中俄关系、贸易
 
 
 ---
@@ -563,74 +643,6 @@ RTX PRO 5500是一款符合美国出口管制规定的晶片，但随着美国�
 中国商务部今年2月12日公布反补贴调查终裁结果，宣布自2月13日起，对上述产品征收7.4%至11.7%的反补贴税，为期五年。最终税率显著低于去年12月初裁时确定的21.9%至42.7%的临时反补贴税保证金比率。
 
 標籤：中欧关系、中国商务部、财经看点
-
-
----
-### 月之暗面推适配中国国产晶片的低成本AI模型
-
-*2026-12-22 14:32｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce3a2e1befcb1730a2e21e9abfccac5f564e633dc3042237209f6d86d5ca2704?w=800&ssl=1&quality=75"></div><p align="center"><em>中国人工智能初创公司月之暗面（Moonshot AI）星期二（12月22日）推出轻量级模型Kimi K3.2 Flash，称已针对华为、阿里巴巴等企业研发的国产晶片完成适配和优化。 （路透社档案照片）</em></p>
-
-美国国会通过进一步收紧对华先进晶片出口管制的法案之际，中国人工智能（AI）初创公司月之暗面推出旗下首款轻量级Flash模型，称已针对华为、阿里巴巴等中国科技巨头研发的国产晶片完成适配和优化。
-
-综合法新社、彭博社和中国IT之家报道，月之暗面星期二（12月22日）宣布推出Kimi K3.2 Flash模型，主打高速、低成本，力求在速度、成本和性能之间取得更好的平衡。
-
-月之暗面称，新模型已针对华为昇腾950DT、阿里巴巴旗下平头哥研发的真武890等国产晶片进行适配和优化，可充分发挥国产晶片的算力，在不影响模型输出质量的情况下高效完成推理任务。
-
-Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理图片和视频，适用于文档处理、信息提取、内容分类等高频任务，以及实时助手、浏览器操作等对响应速度要求较高的应用场景。
-
-月之暗面也坦言，新模型在处理较复杂任务时，表现仍不及旗下旗舰模型K3.1 Pro，与其他前沿模型相比也存在明显差距。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3f263f1d4c5c504f8d100d3051260a70ac5dfaaea5cd6dc21acb87ed3c750e7?w=800&ssl=1&quality=75"></div><p align="center"><em>月之暗面据报在华租用英伟达顶级AI晶片 涉违反美国管制规定</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fcf473c4ec7b28174e60226647a6a6cc6d4622d2716c530eb7760a6def84b22?w=800&ssl=1&quality=75"></div><p align="center"><em>月之暗面发布K3模型首个重大升级 降低网络攻击能力</em></p>
-
-不过，新模型的调用成本大幅降低。通过应用程序编程接口（API）调用新模型，每百万输入词元收费2元（人民币，下同，约0.39新元），每百万输出词元收费8元，较今年10月发布的K3.1 Pro标准版分别低约85%和88%。
-
-新模型从星期二起陆续在Kimi网页版、手机应用及编程工具等平台上线，预计24小时内向所有用户开放。月之暗面也将在未来几周开放API及模型权重。
-
-中国其他科技企业也在竞相推出成本更低的AI模型。腾讯星期一（12月21日）宣布旗下混元轻量级模型Hy4.1 flash开放公测申请，称新模型在日常办公任务中的表现略优于上个月推出的旗舰模型Hy4，成本却仅为后者的十二分之一。
-
-中国AI企业加快推出低成本模型之际，美国正进一步收紧对华先进晶片及半导体制造设备的出口管制。
-
-美国国会星期一通过《2026年出口管制现代化法案》，旨在进一步限制中国获取先进AI晶片及相关制造技术。法案接下来将交由美国总统特朗普签署。
-
-標籤：月之暗面、中国、人工智能、财经看点、AI
-
-
----
-### 中共政治局常委会要求确保甘肃地震灾民安全过冬
-
-*2026-12-22 14:07｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b902fa99cef047951d9aaad51d047e347975a45d34132cf229b47d76b5da7d8?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局常委会要求加强甘肃地震灾民集中安置区的用火用电安全管理，确保灾民安全温暖过冬。图为12月14日，甘肃省白银市会宁县一处民宅在地震中倒塌，瓦砾上覆盖着积雪。 （路透社）</em></p>
-
-甘肃会宁发生5.8级地震造成至少62人死亡后，中共总书记习近平主持召开政治局常委会会议，要求加强灾民集中安置区的用火用电安全管理，防止发生火灾和一氧化碳中毒等事故，确保灾民安全温暖过冬。
-
-据新华社报道，中共中央政治局常委会星期二（12月22日）召开会议，研究部署甘肃会宁抗震救灾工作。习近平主持会议并发表讲话。
-
-会议指出，这次甘肃会宁地震发生在黄土高原丘陵沟壑区，造成重大人员伤亡。在中共中央领导下，有关地方和部门高效应对，国家综合性消防救援队伍、解放军、武警部队以及中国安能等央企的救援力量全力施救，抗震救灾工作取得阶段性成效。
-
-会议强调，各级政府和有关部门要坚持人民至上、生命至上，发扬不怕疲劳、连续作战的精神，“把困难估计得更充分一些，把工作做得更细致一些，坚决打赢抗震救灾这场硬仗”。
-
-会议要求，全力救治每一名伤员，保障急需药品、医疗器械等医疗资源供应，千方百计减少因伤死亡和致残的情况。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/796bf993e90c842bc4aecba3be55542b192d4a573b80a285fb1f1bc7e31bd077?w=800&ssl=1&quality=55"></div><p align="center"><em>甘肃小震大灾 港媒：伤亡数字折射中国发展中国家底色</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d74a308bb9dc5b108e8c2deb6297afc8e987ef9c191d1e774faa7a740be6d19?w=800&ssl=1&quality=75"></div><p align="center"><em>破坏能量较大 专家：甘肃会宁5.8级地震为逆冲型破裂</em></p>
-
-会议也要求，做好灾民安置工作，调运充足的救灾物资，保障灾民基本生活，加强集中安置区的用火用电安全管理，防止发生火灾和一氧化碳中毒等事故。同时加强垃圾污水处理和卫生防疫，加强关注老年人和儿童等群体的需求，确保灾民安全温暖过冬。
-
-会议还要求，抓紧完成灾情核查和损失评估，加强地质评估和风险防范，科学制定灾后恢复重建方案。
-
-会议强调，时值岁末年初，各级党委和政府要坚决扛起“促一方发展、保一方平安”的政治责任，聚焦重点领域、突出风险和薄弱环节，深入排查整治风险隐患，维护民众生命财产安全和社会大局稳定。
-
-甘肃省白银市会宁县12月14日清晨5时13分发生5.8级地震，震源深度10公里。据新华社此前报道，地震造成甘肃60人遇难，毗邻的宁夏回族自治区也有两人遇难。
-
-地震发生时，正在美国出席二十国集团（G20）峰会的习近平作出指示，部署人员搜救和伤员救治等工作。中共政治局委员、中国国务院副总理刘国中随后率国务院工作组赶赴甘肃和宁夏灾区，指导抗震救灾工作。
-
-標籤：中共中央政治局、甘肃、地震、中国、中国政治、习近平
 
 
 ---
@@ -972,7 +984,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-22 15:54｜罗美琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a985925fa66b6fcf13e3cd772fed79e0a9f943b64d101f24a20b4f1b3a5d1155?w=800&ssl=1&quality=75"></div><p align="center"><em>麦凯勒（David McKellar）将出任莱坊（Knight Frank）新加坡首席执行官。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a985925fa66b6fcf13e3cd772fed79e0a9f943b64d101f24a20b4f1b3a5d1155?w=800&ssl=1&quality=75"></div><p align="center"><em>即将出任莱坊（Knight Frank）新加坡首席执行官的麦凯勒（David McKellar），有超过23年的亚太区房地产行业经验，包括15年在新加坡。 （档案照片）</em></p>
 
 新加坡的房地产咨询公司再有人事变动。世邦魏理仕（CBRE）咨询与交易服务联席主管麦凯勒（David McKellar）已辞职，并将出任莱坊（Knight Frank）新加坡首席执行官。
 
@@ -2082,6 +2094,34 @@ Nike has terminated its partnership with Houston Rockets star Kevin Durant, effe
 
 
 ---
+### 政府彻查超速国际及另三公司 一公司地址竟是咖啡店
+
+*2026-12-22 14:25｜刘慧祺*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/4fe61ef0d989c27e55a56605b9bf6a36bb15990fcd33bb1fec0f9725a3ed397e?w=800&ssl=1&quality=75"></div><p align="center"><em>Luxuriate Your Life的公司注册地址竟是一家在直落布兰雅一带的咖啡店。 （陈佳怡摄）</em></p>
+
+政府根据《公司法》委派调查官对超速国际和另三家公司展开深入调查，其中一家公司Luxuriate Your Life的注册地址竟是一间咖啡店。《新明日报》记者星期二（12月22日）早上走访时，经理称对地址被注册一事不知情，咖啡店也与涉案公司无关联。
+
+财政部 星期一（21日）发出的文告指出，总理公署部长兼财政部及国家发展部第二部长 英兰妮 ，已委任企业顾问公司nTan创办人 陈运琼 为调查官，调查超速国际（Megaspeed）、Monster Investment、Aurica，以及Luxuriate Your Life四家本地公司。
+
+根据早前报道，Luxuriate Your Life今年7月因服务器虚假申报案被控两项罪名，其幕后控制人李明也被控向超微虚报将服务器租给超速国际等公司。这家公司成立于2021年，是家通信公司，业务也包括数据中心。
+
+《新明日报》记者根据会计与企业管制局（ACRA）记录，星期二早上走访公司位于直落布兰雅弯第10座组屋底层的注册地址时，发现该处是名为Bgain 10 Eating House的咖啡店。
+
+记者联络上负责咖啡店的区域经理柯先生，他受访时称对此事不知情，而咖啡店与Luxuriate Your Life公司并无关联，也不清楚为何地址会被用于注册。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece?w=800&ssl=1&quality=75"></div><p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1580ba95555495d80ca695f1e0cc75bbc11457c2368d5c702d1b061d14e925e?w=800&ssl=1&quality=75"></div><p align="center"><em>受委调查官陈运琼 拥有丰富专业知识</em></p>
+
+此外，记者中午也走访了Luxuriate Your Life公司一名女董事的住家，记者通过大门处的对讲机找女董事时，一名女子接通并转交给另一名女子。记者确认女董事的名字时，这名女子“哦”了一声，不过当记者表明身份，并询问她的董事身份时，对方却没了声音，接着就是自称是女佣的女子回应，表示雇主出门了，在忙着，不知何时有空。
+
+完整报道，请翻阅2026年12月22日的《新明日报》。
+
+標籤：英伟达、晶片、英兰妮、民生民声
+
+
+---
 ### 今年首11个月33起公交员工遭肢体攻击案 巴士车长占多数
 
 *2026-12-22 12:32｜王辉雯*
@@ -2346,7 +2386,7 @@ Nike has terminated its partnership with Houston Rockets star Kevin Durant, effe
 
 *2026-12-21 21:26｜郭培贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b?w=800&ssl=1&quality=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
 
 在本地提供跨境汇款和amaze卡服务的Instarem，将在明年1月31日停办个人业务。公司也证实， 本月初的服务中断源于一起网络安全事故 ，但称事件没有造成客户资金损失或个人资料外泄。
 
@@ -2358,7 +2398,7 @@ Instarem母公司Nium首席执行官纳努（Prajit Nanu）上星期五（12月1
 
 Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有近3万名用户收到款项，未完成的汇款也已启动退款。公司表明，余额会全额退还，不收取费用；如果需要额外资料，公司会发电邮联系有关用户。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4?w=800&ssl=1&quality=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
 
 用户目前可把手机应用更新至最新版本，登录查看过去12个月的交易记录、余额和账单，但无法进行交易。用户账号若有未使用的积分，将在明年1月31日前兑换成现金退还，详情会通过电邮通知。
 
@@ -2378,7 +2418,7 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 *2026-12-21 21:20｜李嘉敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511?w=800&ssl=1&quality=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
 
 “我迷路了” “我坐过站了” “我需要座位”，这些看似简单的话语，对有沟通障碍的人而言，未必能轻易说出口。 易塔通 新推出的“沟通板”试行计划，让这些乘客只须指向板上的图像，就能向巴士车长和转换站职员传达需求。
 
@@ -2390,9 +2430,9 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 易塔通总裁卓文生受访时说，过去遇到有沟通障碍的乘客，职员有时会借助纸笔沟通，但在行驶的巴士上要这么做并不容易，而且对那些有读写困难的乘客也起不了作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6&q=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6?w=800&ssl=1&quality=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa&q=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
 
 他说：“沟通板能让我们不必再靠猜测来理解乘客的需求，从而更好地为他们提供帮助。”
 
@@ -2422,7 +2462,7 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 新加坡卷入美国晶片管制风波 四个问题剖析我国处境 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363?w=800&ssl=1&quality=75"></div>
 
 新加坡卷入美国晶片管制风波 四个问题剖析我国处境
 
@@ -2442,13 +2482,13 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 *2026-12-21 20:28｜郑智浩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc574a8c86aeb91a8eca44d7f47078687c681aab8ca564a0a68b417b3bbd8e4a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人力部调查显示，采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。 （何家俊摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c574a8c86aeb91a8eca44d7f47078687c681aab8ca564a0a68b417b3bbd8e4a1?w=800&ssl=1&quality=75"></div><p align="center"><em>人力部调查显示，采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。 （何家俊摄）</em></p>
 
 新加坡企业对 人工智能 的应用持续扩大并深化，在这同时，有意减少招聘或缩减人手的雇主显著增加。
 
 人力部 星期一（12月21日）公布 今年第三季《劳动市场报告》 ，并披露企业采纳人工智能（AI）的季度调查结果。采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e7ea94f2900b541755c9c84292baa14c19b77c7e59003f65f2364bd983efcc5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e7ea94f2900b541755c9c84292baa14c19b77c7e59003f65f2364bd983efcc5?w=800&ssl=1&quality=75"></div>
 
 其中，在日常业务运作中深度应用AI的企业占比从3.8%增至10.2%；尚未采用但计划引入AI的企业占比，也从7.4%升至12.9%，反映业界对AI的应用持续扩大。
 
@@ -2456,9 +2496,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 另有56.6%采纳AI的企业透露，AI应用已对入门级员工产生影响，显示AI正在重塑入门级职能和流程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521&q=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521?w=800&ssl=1&quality=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e&q=75"></div><p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e?w=800&ssl=1&quality=75"></div><p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em></p>
 
 人力部指出，当前采纳AI的企业比率仍不高，但有意减少招聘和缩减人手的企业占比上升，这值得关注。我国劳动力需求或随AI应用日益普及而变化，企业可能增设新职位、重新设计现有工作，或以更少人手维持运营。
 
@@ -2488,7 +2528,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-21 20:05｜谢慧平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F795acd4522989ac3cc96b9d8fbdeb5c4e6c2387e0c982ef0a205eb174bf17faf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>永续发展与环境部长傅海燕星期一在脸书贴文说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。” （取自傅海燕脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/795acd4522989ac3cc96b9d8fbdeb5c4e6c2387e0c982ef0a205eb174bf17faf?w=800&ssl=1&quality=75"></div><p align="center"><em>永续发展与环境部长傅海燕星期一在脸书贴文说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。” （取自傅海燕脸书）</em></p>
 
 我国委任第二批由13名独立专家和五家企业组成的专家团，协助新加坡在核能领域建立能力，为明年接受国际原子能机构的评估做准备。
 
@@ -2500,9 +2540,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 第一批专家团 在今年10月公布，由咨询公司组成，负责开展详细的研究与分析；第二批专家团则汇聚了经验丰富的核能专家，为政府的评估工作提供专业建议和独立视角。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb06410684b19d69cb329ba429154afc529fbbb8a7df462f8e0b30768bbe9d104&q=75"></div><p align="center"><em>初步研究：若建地下核废料封存库 新加坡没有地质障碍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b06410684b19d69cb329ba429154afc529fbbb8a7df462f8e0b30768bbe9d104?w=800&ssl=1&quality=75"></div><p align="center"><em>初步研究：若建地下核废料封存库 新加坡没有地质障碍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70448ffc1306a8dd2b1cfa20b1dfc2c53d20a58f1932bda8cefb93b2a5838d93&q=75"></div><p align="center"><em>政府委聘顾问团 为我国考虑发展核能做准备</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70448ffc1306a8dd2b1cfa20b1dfc2c53d20a58f1932bda8cefb93b2a5838d93?w=800&ssl=1&quality=75"></div><p align="center"><em>政府委聘顾问团 为我国考虑发展核能做准备</em></p>
 
 能源局说，这两个专家团发挥互补作用，都将支持新加坡明年接受国际原子能机构“综合核基础设施评估”（Integrated Nuclear Infrastructure Review，简称INIR）第一阶段评估的准备工作。
 
@@ -2512,7 +2552,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 据报道，我国已着手准备自评报告，汇报在这些领域的进展。原子能机构预计在明年派专家来新实地考察一周，给予初步评估，并在明年或后年发布最终报告，提出改进建议。能源局会在最终报告出炉后对外公布。到时，我国可根据评估结果，判断自身的准备情况，从而决定是否采纳核能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ab1ae22c86376e7cf1204a2091dc3c89d8a737b232bef5ac64b1e77eb91d2a0&q=75"></div><p align="center"><em>永续发展与环境部长傅海燕（右二）不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。（取自傅海燕脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ab1ae22c86376e7cf1204a2091dc3c89d8a737b232bef5ac64b1e77eb91d2a0?w=800&ssl=1&quality=75"></div><p align="center"><em>永续发展与环境部长傅海燕（右二）不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。（取自傅海燕脸书）</em></p>
 
 永续发展与环境部长 傅海燕 星期一（12月21日）在社交媒体发文时透露，她不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。
 
@@ -2530,33 +2570,71 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
-### 受委调查官陈运琼 拥有丰富专业知识
+### 月之暗面推适配中国国产晶片的低成本AI模型
 
-*2026-12-21 19:53｜林伟杰*
+*2026-12-22 14:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f7bd37d4846d81b5fd99ab84470b83f484963234ea5835efefa922487bc8d?w=800&ssl=1&quality=75"></div><p align="center"><em>陈运琼运用自己的工作经验和专业知识为社会服务，曾在2021年获颁公共服务奖章。 （律政部提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce3a2e1befcb1730a2e21e9abfccac5f564e633dc3042237209f6d86d5ca2704?w=800&ssl=1&quality=75"></div><p align="center"><em>中国人工智能初创公司月之暗面（Moonshot AI）星期二（12月22日）推出轻量级模型Kimi K3.2 Flash，称已针对华为、阿里巴巴等企业研发的国产晶片完成适配和优化。 （路透社档案照片）</em></p>
 
-获政府委任调查云服务商“超速国际”的调查官陈运琼，是一名在审计、企业融资、企业咨询与重组及法务调查方面拥有丰富经验的专业人士。
+美国国会通过进一步收紧对华先进晶片出口管制的法案之际，中国人工智能（AI）初创公司月之暗面推出旗下首款轻量级Flash模型，称已针对华为、阿里巴巴等中国科技巨头研发的国产晶片完成适配和优化。
 
-国务资政兼国家安全统筹部长及内政部长 尚穆根 接受亚洲新闻台（CNA）访问时宣布，我国将对总部设在新加坡的超速国际（Megaspeed）采取进一步行动。
+综合法新社、彭博社和中国IT之家报道，月之暗面星期二（12月22日）宣布推出Kimi K3.2 Flash模型，主打高速、低成本，力求在速度、成本和性能之间取得更好的平衡。
 
-财政部紧接着在星期一（12月21日）发文告说，总理公署部长兼财政部及国家发展部第二部长 英兰妮 ，已委任咨询公司nTan Corporate Advisory总裁陈运琼为调查官。
+月之暗面称，新模型已针对华为昇腾950DT、阿里巴巴旗下平头哥研发的真武890等国产晶片进行适配和优化，可充分发挥国产晶片的算力，在不影响模型输出质量的情况下高效完成推理任务。
 
-陈运琼是一名特许会计师，他在创办自己的咨询公司之前，曾出任两家国际知名审计与会计事务所的合伙人及领导职务，同时也曾是新电信、星狮集团和胜科工业等多家企业的独立董事。
+Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理图片和视频，适用于文档处理、信息提取、内容分类等高频任务，以及实时助手、浏览器操作等对响应速度要求较高的应用场景。
 
-他创办并担任总裁的 nTan Corporate Advisory 是一家精品企业咨询公司，专门提供企业财务与重组咨询，也提供财务调查及争议与诉讼相关的咨询服务。
+月之暗面也坦言，新模型在处理较复杂任务时，表现仍不及旗下旗舰模型K3.1 Pro，与其他前沿模型相比也存在明显差距。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece&q=75"></div><p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3f263f1d4c5c504f8d100d3051260a70ac5dfaaea5cd6dc21acb87ed3c750e7?w=800&ssl=1&quality=75"></div><p align="center"><em>月之暗面据报在华租用英伟达顶级AI晶片 涉违反美国管制规定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27fc5bae7e3d196590ae8303643abbcf501df9a0f6fbda8403d807400a584e26&q=75"></div><p align="center"><em>新加坡只是超速国际记账中心 尚穆根：参与业务环节完全合法</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fcf473c4ec7b28174e60226647a6a6cc6d4622d2716c530eb7760a6def84b22?w=800&ssl=1&quality=75"></div><p align="center"><em>月之暗面发布K3模型首个重大升级 降低网络攻击能力</em></p>
 
-律政部于2025年4月委任他为新加坡知识产权局（IPOS）主席。他是在2019年4月加入知识产权局董事部，并在2020年担任副主席。
+不过，新模型的调用成本大幅降低。通过应用程序编程接口（API）调用新模型，每百万输入词元收费2元（人民币，下同，约0.39新元），每百万输出词元收费8元，较今年10月发布的K3.1 Pro标准版分别低约85%和88%。
 
-陈运琼还运用自己的工作经验和专业知识为社会服务。在2015年至2024年间，他曾担任义顺市镇理事会的投资与财务委员会主席。
+新模型从星期二起陆续在Kimi网页版、手机应用及编程工具等平台上线，预计24小时内向所有用户开放。月之暗面也将在未来几周开放API及模型权重。
 
-他也曾是国立大学医学组织的董事兼组织审计与风险委员会的主席、全国癌症中心研究基金理事会成员，及保健卫生部控股（MOH Holdings）审计与风险委员会成员。他在2021年获颁公共服务奖章，表扬他在医疗保健领域做出的贡献。
+中国其他科技企业也在竞相推出成本更低的AI模型。腾讯星期一（12月21日）宣布旗下混元轻量级模型Hy4.1 flash开放公测申请，称新模型在日常办公任务中的表现略优于上个月推出的旗舰模型Hy4，成本却仅为后者的十二分之一。
 
-標籤：英伟达、晶片、尚穆根、英兰妮
+中国AI企业加快推出低成本模型之际，美国正进一步收紧对华先进晶片及半导体制造设备的出口管制。
+
+美国国会星期一通过《2026年出口管制现代化法案》，旨在进一步限制中国获取先进AI晶片及相关制造技术。法案接下来将交由美国总统特朗普签署。
+
+標籤：月之暗面、中国、人工智能、财经看点、AI
+
+
+---
+### 中共政治局常委会要求确保甘肃地震灾民安全过冬
+
+*2026-12-22 14:07｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b902fa99cef047951d9aaad51d047e347975a45d34132cf229b47d76b5da7d8?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局常委会要求加强甘肃地震灾民集中安置区的用火用电安全管理，确保灾民安全温暖过冬。图为12月14日，甘肃省白银市会宁县一处民宅在地震中倒塌，瓦砾上覆盖着积雪。 （路透社）</em></p>
+
+甘肃会宁发生5.8级地震造成至少62人死亡后，中共总书记习近平主持召开政治局常委会会议，要求加强灾民集中安置区的用火用电安全管理，防止发生火灾和一氧化碳中毒等事故，确保灾民安全温暖过冬。
+
+据新华社报道，中共中央政治局常委会星期二（12月22日）召开会议，研究部署甘肃会宁抗震救灾工作。习近平主持会议并发表讲话。
+
+会议指出，这次甘肃会宁地震发生在黄土高原丘陵沟壑区，造成重大人员伤亡。在中共中央领导下，有关地方和部门高效应对，国家综合性消防救援队伍、解放军、武警部队以及中国安能等央企的救援力量全力施救，抗震救灾工作取得阶段性成效。
+
+会议强调，各级政府和有关部门要坚持人民至上、生命至上，发扬不怕疲劳、连续作战的精神，“把困难估计得更充分一些，把工作做得更细致一些，坚决打赢抗震救灾这场硬仗”。
+
+会议要求，全力救治每一名伤员，保障急需药品、医疗器械等医疗资源供应，千方百计减少因伤死亡和致残的情况。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/796bf993e90c842bc4aecba3be55542b192d4a573b80a285fb1f1bc7e31bd077?w=800&ssl=1&quality=55"></div><p align="center"><em>甘肃小震大灾 港媒：伤亡数字折射中国发展中国家底色</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d74a308bb9dc5b108e8c2deb6297afc8e987ef9c191d1e774faa7a740be6d19?w=800&ssl=1&quality=75"></div><p align="center"><em>破坏能量较大 专家：甘肃会宁5.8级地震为逆冲型破裂</em></p>
+
+会议也要求，做好灾民安置工作，调运充足的救灾物资，保障灾民基本生活，加强集中安置区的用火用电安全管理，防止发生火灾和一氧化碳中毒等事故。同时加强垃圾污水处理和卫生防疫，加强关注老年人和儿童等群体的需求，确保灾民安全温暖过冬。
+
+会议还要求，抓紧完成灾情核查和损失评估，加强地质评估和风险防范，科学制定灾后恢复重建方案。
+
+会议强调，时值岁末年初，各级党委和政府要坚决扛起“促一方发展、保一方平安”的政治责任，聚焦重点领域、突出风险和薄弱环节，深入排查整治风险隐患，维护民众生命财产安全和社会大局稳定。
+
+甘肃省白银市会宁县12月14日清晨5时13分发生5.8级地震，震源深度10公里。据新华社此前报道，地震造成甘肃60人遇难，毗邻的宁夏回族自治区也有两人遇难。
+
+地震发生时，正在美国出席二十国集团（G20）峰会的习近平作出指示，部署人员搜救和伤员救治等工作。中共政治局委员、中国国务院副总理刘国中随后率国务院工作组赶赴甘肃和宁夏灾区，指导抗震救灾工作。
+
+標籤：中共中央政治局、甘肃、地震、中国、中国政治、习近平
 
 
 ---
@@ -2935,74 +3013,6 @@ Dataforce汽车行业分析师利青格（Julian Litzinger）说：“12月和1�
 文章最后提到，美国的法案也引起盟友的反感，布鲁塞尔正酝酿对美国动用“反胁迫工具”，想要实际落地没那么容易，很可能搬起石头砸自己的脚。归根结底，这是美国的内耗，它拖不住中国前进的脚步。
 
 標籤：中美科技战、中美博弈、中美关系
-
-
----
-### DeepSeek据报将首次向普通用户收费 采按量计费模式
-
-*2026-12-22 09:38｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75e78827a920a76fa4592fa4c8c06163ee0efba87144f23cbaf9c0ace5114688?w=800&ssl=1&quality=75"></div><p align="center"><em>中国人工智能初创公司深度求索（DeepSeek）据报即将首次向普通用户推出付费服务，用户用完免费额度后，可自行选择按实际使用量付费。 （路透社档案照片）</em></p>
-
-中国人工智能（AI）初创公司深度求索（DeepSeek）据报即将首次向普通用户推出付费服务。与主流AI助手普遍采用的包月订阅制不同，DeepSeek将按实际使用量收费。
-
-综合中国科技媒体《晚点LatePost》、中新经纬和第一财经星期一（12月21日）报道，DeepSeek即将在网页版和手机应用推出付费功能，但默认仍为免费模式。
-
-用户用完免费额度后，可自行开启付费功能，并在免费和付费模式之间切换。收费标准将参考DeepSeek面向开发者的应用程序编程接口（API）定价，付费用户后续还可享有其他权益。
-
-此前，DeepSeek主要通过向开发者收取API调用费获得收入。
-
-第一财经就此向DeepSeek求证，但尚未获回应。报道说，DeepSeek官方渠道尚未发布收费公告，也未说明免费额度，普通用户目前仍可免费与DeepSeek对话。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46cbb2329bc43ccb320649ef58360dc02223cdc5018eef1c41679ef2435a76bf?w=800&ssl=1&quality=75"></div><p align="center"><em>DeepSeek因算力不足限额使用 引免费模式可持续性疑虑</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92ded0da7d42c683459d47a6e60d21a4f6e8cd7fae4d4750ed10f13486882686?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中国AI大模型经历“至暗时刻”？</em></p>
-
-不过，DeepSeek上个月已陆续收紧免费用户的使用额度，引发外界对其是否将向普通用户收费的猜测。
-
-《科创板日报》等媒体此前报道，DeepSeek从11月中旬起将网页版和手机应用的单次输入上限缩减至约4万字，并限制每日对话使用量。多名用户也收到提示，称因“算力不足，不再支持超过7天不活跃的长对话”。
-
-DeepSeek也从11月27日起陆续在网页版和手机应用推出价格显示功能。用户每轮对话结束后，均可查看当次对话消耗的词元（Token）数量、对应单价及预估费用。
-
-词元是AI大模型处理和生成文本的基本单位，也是目前大模型厂商计算服务费用的主要依据。
-
-第一财经记者实测发现，向DeepSeek发送一句简单的问候语“Hi”，按非高峰时段价格计算，这轮对话的预估费用仅为0.00018元（人民币，下同，约0.000035新元）。其他简单的日常互动，视使用时段而定，每轮对话的预估费用约为0.01元至0.03元。
-
-随着大模型能力不断提升、应用场景日趋复杂，提供AI服务所需的算力成本也日益加重企业的运营负担。中国多家AI企业近年来陆续探索商业化路径，在保留基础功能免费的同时，向使用进阶功能或需要更高使用额度的用户收费。
-
-字节跳动旗下AI助手豆包今年6月公布专业版收费方案，推出每月68元、200元和500元三档连续包月配套。阿里巴巴旗下千问也在今年8月推出办公助理专业会员订阅服务，连续包月收费介于19元至128元。
-
-標籤：深度求索、人工智能、中国、财经看点
-
-
----
-### 日本派舰机跟监返航驶经宫古岛海域辽宁舰编队
-
-*2026-12-22 09:19｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf693fad66ebeb85f0caee30b82023ce9d08e087efc4bcb701c1068e5fc440c5?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海军辽宁舰编队星期一（12月21日）完成远海实战化训练，顺利返回山东青岛母港。图为在远海实战化训练中，海军辽宁舰编队舰载战斗机在甲板列阵。 （新华社）</em></p>
-
-中国海军辽宁舰编队星期一（12月21日）完成历时两个多月的远海实战化训练，返回青岛母港。日本军方派出军机和军舰跟监返航驶经宫古岛海域的辽宁舰编队。
-
-据日本共同社报道，日本防卫省统合幕僚监部星期一发布消息称，中国海军航母辽宁舰上星期六（12月19日）经冲绳本岛和宫古岛之间海域北上驶向东海。
-
-防卫省10月曾表示，辽宁舰经相同海域南下驶入太平洋，之后驶往了南中国海。
-
-日本军方称，上星期五（12月18日）晚11时左右，在宫古岛以东约150公里海域发现辽宁舰行踪，该舰此后向北航行。10月与辽宁舰一同行动的导弹驱逐舰等共三艘舰船也在12月18日至19日陆续驶往东海。
-
-日本海上自卫队的护卫舰和巡逻机实施了监视。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c50e8e7816a3a4e04f9547a1957ba39a13bd140096ac9d66690d07c3c610d8b2?w=800&ssl=1&quality=75"></div><p align="center"><em>日本防卫省：辽宁舰经宫古岛近海驶向东海</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c93dcfa0bf7a38787922ff10175d1cfc9593581e91c862bb511b69717746d87d?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</em></p>
-
-据人民日报客户端报道，中国首艘航母辽宁舰编队在两个多月里，全程不靠港连轴转，先后在南中国海、苏禄海、苏拉威西海、西太平洋等海域开展训练，完成30项既定演练科目，创造长周期海上部署纪录。
-
-报道称，演练科目包括制空防空、对海突击、联合火力打击、空海体系对抗及远海综合救援等。训练期间，外方舰机频繁抵近侦察、跟踪监视，辽宁舰编队全程保持高度戒备，并迅速组织舰载机战斗起飞，应对外方舰机的危险行径。报道未说明外方舰机来自哪些国家。
-
-中国海军10月14日宣布，组织辽宁舰编队赴西太平洋相关海域开展训练。辽宁舰上一次前往西太平洋开展训练是在今年5月19日。辽宁舰编队随后于6月22日返回青岛母港，结束历时40余天的远海训练。
-
-標籤：辽宁号航母、解放军
 
 
 ---

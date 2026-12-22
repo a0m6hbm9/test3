@@ -1680,6 +1680,52 @@ Photo credit: Yuz.uz
 
 
 ---
+### 麻籽出口增92%！哈萨克斯坦外贸额破1300亿美元
+
+*2026-12-22 12:31*
+
+中文
+
+* 分析
+
+12:31, 22 12月 2026
+
+（哈萨克国际通讯社讯）2026年1月至10月，哈萨克斯坦对外贸易总额达1308亿美元，同比增长11.3%。其中，出口额增长17.6%，进口额增长3.5%。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/f19f7d0d-c101-4ec9-a00a-846134c566ab.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Транзит пен экспортты ұлғайту үшін елімізде жаңа көлік-логистика орталықтары құрылады</em></p>
+
+Фото: Kazinform/ЖИ
+
+据哈萨克斯坦贸易和一体化部新闻处消息，全国出口总额达到765亿美元，进口额为543亿美元。受此推动，贸易顺差由上年同期的126亿美元扩大至222亿美元。
+
+数据显示，对外贸易总额增量的约86%由出口拉动。出口收入的增加主要得益于石油、铜、铀、白银等商品价格的上涨。与此同时，原油在总出口中的占比从51.1%下降至49.2%。
+
+高附加值产品出口也在稳步增长，主要包括冶金产品以及农产品深加工制品。
+
+其中，农工产品出口表现尤为亮眼：
+
+* 小麦： 增长24.4%，达16亿美元；
+
+* 葵花籽油： 增长54.8%，达8.237亿美元；
+
+* 饲料： 增长49.3%，达7.418亿美元；
+
+* 小麦粉： 增长32.8%，达5.313亿美元；
+
+* 亚麻籽： 增长92%，达4.971亿美元。
+
+今年前10个月，葵花籽油成功跻身哈萨克斯坦十大出口商品之列。累计对海外出口葵花籽油82.37万吨，较上年同期增长40%。此外，哈萨克斯坦还出口了近700万吨小麦、180万吨面粉以及320万吨饲料。
+
+在贸易伙伴方面，中国、俄罗斯和意大利继续位居哈萨克斯坦主要贸易伙伴前列。报告期内，哈萨克斯坦与中国的贸易额为306亿美元，与俄罗斯为235亿美元，与意大利为142亿美元。上述三国合计占哈萨克斯坦对外贸易总额的52.2%。
+
+此外，土耳其、法国、荷兰和乌兹别克斯坦也是哈萨克斯坦的重要贸易伙伴。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 阿拉木图跻身联合国城市数字化服务全球15强
 
 *2026-12-18 07:29*
@@ -1970,11 +2016,17 @@ Photo credit: Yuz.uz
 ---
 ### 阿塞拜疆和格鲁吉亚将货运列车跨境通行时间缩短近一半
 
-*2026-08-04 09:31｜木合塔尔 木拉提*
+*2026-08-04 09:31*
+
+中文
+
+* 分析
+
+09:31, 04 8月 2026
 
 （哈萨克国际通讯社讯） 阿塞拜疆和格鲁吉亚日前就优化铁路跨境运输流程达成一系列协议，预计可将货运列车通过两国边境的时间缩短近一半，并进一步提升中间走廊国际运输线路的物流效率。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007142857im_/https:/img.inform.kz/kazinform-photobank/media/2026-08-03/6d3f8a8b-8b8f-4341-9e40-9d2e17c6a435.webp?w=800&quality=75"></div><p align="center"><em>Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-08-03/6d3f8a8b-8b8f-4341-9e40-9d2e17c6a435.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Әзербайжан мен Грузия жүк пойыздарының шекарадан өту уақытын екі есеге қысқартады</em></p>
 
 Фото: Азертадж
 
@@ -1991,6 +2043,10 @@ Photo credit: Yuz.uz
 此前有消息称，格鲁吉亚和土耳其已正式启用货运电子许可证系统。
 
 此外，哈通社此前还曾报道，格鲁吉亚计划建设一条通往阿塞拜疆和亚美尼亚边境的高速公路。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2064,7 +2120,7 @@ Legacy multi-author rendering via news.Authors removed
 
 （哈萨克国际通讯社讯）美国与巴西之间的贸易争端进一步升级。自7月22日起，美国开始对部分巴西进口商品加征25%的关税。新关税措施预计将影响巴西每年约70亿至110亿美元的对美出口额，占巴西对美国出口总额的18%至26%。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007125055im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp?w=800&quality=1"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007125055im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/2341ed0e-cd65-48b9-a0c2-2a2b2c480101.webp?w=800&quality=75"></div><p align="center"><em>АҚШ Бразилия тауарларына 25% баж салығын енгізді</em></p>
 
 Фото: Kazinform
 
@@ -2178,11 +2234,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 欧洲高温天气致逾1.2万人死亡
 
-*2026-07-17 09:55｜更新：2026-07-17 10:10｜木合塔尔 木拉提*
+*2026-07-17 09:55*
+
+中文
+
+* 分析
+
+09:55, 17 7月 2026
 
 （哈萨克国际通讯社讯）6月底席卷西欧的极端高温天气已造成超过1.2万人死亡。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010050804im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-16/c44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp?w=800&quality=75"></div><p align="center"><em>аптап ыстық</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-16/c44f5ca9-3c10-441b-9b7e-ed58e34c3a58.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: аптап ыстық</em></p>
 
 Фото: Magnific
 
@@ -2192,7 +2254,7 @@ Legacy multi-author rendering via news.Authors removed
 
 世界卫生组织欧洲区域办事处主任汉斯·克鲁格表示，此类死亡事件中的大部分原本可以避免。
 
-“许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
+> “许多国家政府仍将高温视为普通天气现象，而非公共卫生紧急事件。今年夏天已经清楚表明，这种认识可能带来怎样的后果。”他说。
 
 6月22日至28日期间，德国部分地区气温超过41摄氏度。同期，德国约有2.39万人死亡，较两周前增加7100人。
 
@@ -2200,13 +2262,15 @@ Legacy multi-author rendering via news.Authors removed
 
 专家指出，随着气候变化加剧，极端高温天气可能更加频繁且持续时间更长。提前做好医疗卫生系统准备，并及时向公众发布预警，是减少人员伤亡的重要措施。
 
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
 
 ---
 ### 伊朗称打击驻科威特和约旦美军基地 中东局势进一步升级
 
 *2026-07-16 11:05｜更新：2026-07-16 11:06｜木合塔尔 木拉提*
-
-<div align="center"><img src="http://web.archive.org/web/20260810135618im_/https://img.inform.kz/kazinform-photobank/media/2026-07-16/f32c0458-930d-4e9f-8350-8964c2e142df.webp"></div>
 
 （哈萨克国际通讯社讯）随着美国与伊朗之间的军事冲突持续升级，紧张局势正向波斯湾地区其他国家蔓延。伊朗方面表示，已向驻扎有美军的科威特和约旦境内军事目标发射导弹和无人机。
 
@@ -2221,37 +2285,3 @@ Legacy multi-author rendering via news.Authors removed
 受中东局势升级影响，国际油价已连续第四个交易日上涨。市场普遍担忧，美国与伊朗之间的军事对抗可能导致霍尔木兹海峡的石油运输受到冲击。
 
 截至昨日收盘，布伦特原油（Brent）价格报每桶84.95美元，美国西得克萨斯中质原油（WTI）价格报每桶79.60美元。
-
-
----
-### 12月18日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
-
-*2026-12-21 19:50*
-
-中文
-
-* 分析
-
-19:50, 21 12月 2026
-
-（ 哈萨克国际通讯社讯 ）哈萨克斯坦证券交易所（KASE）公布了12月18日外币兑坚戈的最新平均汇率与现货市场交易统计结果。
-
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-11/b4dd1010-faf5-48e2-9de1-a2f803854772.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: теңге, доллар</em></p>
-
-Фото: Kazinform/ЖИ
-
-在本次现货市场交易中，共有34个KASE成员参与。
-
-根据现货市场交易结果：
-
-* 美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 463.85 坚戈（较前一交易日上涨 0.75 坚戈）。外汇交易总额为 468,853.56 千美元（减少 141,537.00 千美元）。交易过程中，最高报价为 1 : 464.77 坚戈，最低报价为 1 : 462.51 坚戈。
-
-* 欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 495.87 坚戈（较前一交易日下跌 0.84 坚戈）。外汇交易总额为 1,784.01 千欧元（减少 7,282.51 千欧元）。交易过程中，最高报价为 1 : 497.16 坚戈，最低报价为 1 : 494.55 坚戈。
-
-* 卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5847 坚戈（较前一交易日上涨 0.0005 坚戈）。外汇交易总额为 1,183,609.55 千卢布（减少 255,817.94 千卢布）。交易过程中，最高报价为 1 : 5.6098 坚戈，最低报价为 1 : 5.4785 坚戈。
-
-* 人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 69.1598 坚戈（较前一交易日上涨 0.0224 坚戈）。外汇交易总额为 39,781.80 千人民币（增加 1,694.97 千人民币）。交易过程中，最高报价为 1 : 69.2350 坚戈，最低报价为 1 : 69.0140 坚戈。
-
-木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>

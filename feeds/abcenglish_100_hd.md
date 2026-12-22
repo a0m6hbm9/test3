@@ -172,7 +172,7 @@ There is a dire need for more homes in Perth, but residents fighting to save a r
 
 *2026-12-22 03:10*
 
-Residents in some areas of Flinders Island are told to evacuate because of a bushfire, while at the other end of the state, people have been airlifted off the Three Capes Track because of a different fire threat.
+Bushfire-weary residents of Flinders Island have again been on alert, while at the other end of Tasmania, people have been airlifted off the Three Capes Track because of a different fire threat.
 
 標籤：Bushfires、Heatwaves
 

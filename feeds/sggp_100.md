@@ -1862,7 +1862,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1958,7 +1958,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -2624,64 +2624,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 越南能源安全保障面临“试金石”考验
-
-*2026-12-22 08:15*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu-9013431-9562-2001.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>位于金瓯省永厚乡的和平2-1号风电厂和和平4号风电厂效果图。图自越通社</em></p>
-
-据越通社报道，2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。
-
-党中央政治局在2025年9月3日颁布的《关于到2030年保障国家能源安全及2045年愿景的第70号《决议》中，确立了主动作为、未雨绸缪地防范的思维，并提出“牢牢保障国家能源安全是基础，能源必须先行一步”的观点。2026年第一季度能源危机风险加剧之际，政治局于2026年3月20日继续发布第14号《结论》，要求在任何情况下都必须确保成品油供应，绝不允许供应链中断。
-
-在此基础上，越南政府部署了多项调控举措：2026年3月6日发布的第36号《决议》为越南国家工业与能源集团（Petrovietnam）在原油买卖、进出口方面赋予了更大自主权，并建立了灵活的价格调整机制；2026年3月19日发布的第55号《决议》进一步完善了随市场波动的成品油价格调控机制；2026年3月11日签发的第22号电文强调严防供应断链；2026年3月4日颁布的第385号《决定》成立了国家能源安全保障工作组，建立了跨部门协调机制。
-
-在调控供应和价格的同时，国会和政府还针对汽油、柴油和航空燃油实施了优惠进口关税、环境保护税、增值税及特别消费税等税收措施，并向成品油价格平抑基金提供财政预算垫付。2026年3月26日，政府总理颁布第482号《决定》，对相关税率作出临时规定；3月27日，又颁布第483号《决定》，向工商部追加2026年财政预算支出8万亿元，用于垫付成品油价格平抑基金。
-
-面对国际油价及越盾兑美元汇率波动，国会于2026年4月12日通过2026年第19号《决议》，对汽油、柴油和航空燃油税收作出若干规定。政府继续延长部分优惠进口关税、环境保护税和增值税税率的适用期限，并规定自2026年11月1日至2027年3月31日期间，各类汽油的特别消费税税率均为0%。此前，政府和工贸部还指示自2026年6月1日起在全国范围内推进生物汽油替代矿物汽油。
-
-紧扣中央指示，工商部要求全力保障供应、维持分销系统畅通运行，并责成各主力进口企业严格执行进口配额，杜绝局部短缺。得益于上述调控措施，越南国内市场供应得到切实保障，目前越南成品油价格在周边接壤国家中处于较低水平。
-
-越南石油协会（VINPA）主席裴玉宝博士指出，成品油类商品在居民消费价格指数（CPI）一篮子商品中的权重占4.53%，其中汽油单独占4.49%。将汽油特别消费税降至0%，既切实减轻了民众负担，又为控制通胀和稳定宏观经济提供了有力支撑。
-
-据财政部统计局数据显示，2026年11月越南CPI同比增长3.14%，创2026年2月以来最低水平。11月燃料价格同比增长5.04%，而前一个月曾同比上涨35.03%；零售成品油价格下降约17%—26%，加之汽油特别消费税下调，有效降低了运输、物流和生产成本。电价下调2%，预计为经济节约成本约1.5万亿元。总体来看，前11个月CPI同比增长4.44%，紧贴国会下达的约4.5%的目标。
-
-在企业层面，越南国家工业与能源集团保持榕桔和宜山两座炼油厂稳定、连续且超负荷运行。当宜山炼化厂主要来自科威特的原油供应因中东冲突受阻时，越南国家工业与能源集团积极与国际合作伙伴对接补充油源，协助宜山炼油化工有限责任公司（NSRP）增签购油合同；同时提出拓宽供应渠道的机制，并建议暂停原油出口以优先保障国内炼化需求。
-
-在贸易与分销环节，越南石油总公司（PVOIL）实现进口来源多元化，并自2026年4月起在全系统提前推广销售E5和E10生物汽油，早于全国统一实施时间节点。越南炼油石化总公司（BSR）将榕桔炼油厂负荷维持在设计产能的120%以上，同时配合恢复并运营榕桔生物燃料厂，保障E10汽油调配所需的乙醇原料供应，助力减少对进口燃料的依赖。
-
-越南油气协会主席阮国十博士认为，越南国家工业与能源集团建立了涵盖油气开采、炼化和销售的完整产业链，有效降低了越南对能源进口的依赖，减轻了贸易收支、汇率和外汇储备面临的压力。同时，在国际能源价格上涨的情况下，各炼油厂和燃气发电厂保持稳定运行，也有助于控制企业生产经营成本，减轻能源价格上涨对经济的影响。
-
-经济专家吴智龙副教授指出，越南需通过实现供应来源、进口市场、合作伙伴及运输通道多元化，不断提升自主能力和抵御外部冲击的韧性；全面增强开采、炼化、储备和分销能力，倡导节约高效用能并逐步发展新能源。同时，要进一步完善针对战略领域主力国有企业的体制机制和政策，为企业自主制定战略、开展投资、筹集与配置资源、选择合作伙伴以及推进符合发展导向的项目创造有利条件。
-
-標籤：越南、能源安全、中东冲突、国际成品油市场、越南国家工业与能源集团、Petrovietnam、汽油特别消费税、CPI、生物汽油、西贡解放日报
-
-
----
-### 巨石滚落阻塞庆黎岭道路
-
-*2026-12-21 19:55*
-
-一块巨石突然从庆黎岭（庆和省27C国道）上方边坡滚落至路面，存在交通安全隐患。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/1797855663750-7778421333005044824-7778421333005044824-h-3913-8157.jpg?w=800&ssl=1&quality=45"></div><p align="center"><em>职能力量凿开巨石，清理路面。图：庆和省建设厅</em></p>
-
-12月21日下午3时30分左右，一块巨石突然从庆和省庆黎岭27C国道第53公里处的上方边坡滚落至路面，地点靠近几尊菩萨像。
-
-事故导致多辆途经车辆受阻。目睹这一情况的多名乘客经过该路段时显得十分担忧。
-
-据初步消息，事故发生时，当地没有下雨。不过，此前庆黎岭地区曾多次出现零星降雨。
-
-接报后，庆和省建设厅立即要求道路养护单位尽快处理落石，确保交通畅通。该巨石体积约为3至5立方米，施工单位将其凿成小块后移离路面。
-
-当日下午4时45分左右，落石清理工作完成，27C号国道庆黎岭路段恢复通车。
-
-此前，庆黎岭的山体滑坡情况较为复杂，尤其是在持续强降雨过后。
-
-標籤：巨石、滚落、庆黎岭、庆和省、27C国道、交通安全、庆和省建设厅、山体滑坡、落石清理、西贡解放日报
-
-
----
 ### 胡志明市领导值圣诞节之际走访慰问越南南方基督教会
 
 *2026-12-21 18:45｜秋红*
@@ -2764,13 +2706,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月21日上午，由于气温下降，老街省沙巴国家旅游区番西邦峰顶出现轻度霜冻。这是今年冬季番西邦峰顶出现的首场霜冻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fsuong-muoi-dinh-fansipan-4260-7538-6496.jpeg&q=75"></div><p align="center"><em>12月21日清晨出现霜冻，在道路、上下石阶以及供游客观赏云海的木平台上覆上一层薄薄的白霜。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/suong-muoi-dinh-fansipan-4260-7538-6496.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月21日清晨出现霜冻，在道路、上下石阶以及供游客观赏云海的木平台上覆上一层薄薄的白霜。图：越通社</em></p>
 
 12月21日上午7时，沙巴气象站测得最低气温降至5.3摄氏度。番西邦峰顶区域气温降至0摄氏度以下，形成霜冻。霜冻于12月21日凌晨时分出现，在道路、上下石阶以及供游客赏云的木平台上覆上一层薄薄的白霜。
 
 同日上午8时30分许，霜冻与冰霜逐渐消融。此时太阳缓缓升起，白色云海在山脚下翻涌浮现，构成一幅令人难忘的景象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fsuong-muoi-dinh-fansipan-21122026-763-4599.jpeg&q=75"></div><p align="center"><em>suong-muoi-dinh-fansipan-21122026.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/suong-muoi-dinh-fansipan-21122026-763-4599.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>suong-muoi-dinh-fansipan-21122026.jpeg</em></p>
 
 12月21日清晨出现的霜冻，在道路、上下石阶及供游客赏云的木平台上覆上一层薄薄的白霜。图：越通社
 
@@ -2778,7 +2720,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 目前，影响老街省的冷空气仍在继续加强。据预报，从12月21日夜间至22日上午，番西邦峰区域气温仍将维持低位，这里很可能继续出现霜冻，且强度更大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fsuong-muoi-dinh2-5526-4817.jpeg&q=75"></div><p align="center"><em>suong-muoi-dinh2.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/suong-muoi-dinh2-5526-4817.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>suong-muoi-dinh2.jpeg</em></p>
 
 12月21日上午8时30分左右，番西邦峰顶上的霜冻逐渐消融。图：越通社
 
@@ -2822,13 +2764,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月21日上午，国防部副部长阮文熊上将在河内举行的内务部门2026年工作总结以及2027年任务开展会议上通报上述消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fdsc-2200-8635-3597-3443-8036.jpg&q=75"></div><p align="center"><em>政府总理黎明兴出席会议。图：杜忠</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/dsc-2200-8635-3597-3443-8036.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府总理黎明兴出席会议。图：杜忠</em></p>
 
 阮文熊上将表示，2026年，参与加大烈士遗骸搜寻、归集和身份确认工作（500个昼夜战役）的各支力量，已在重点和核心区域完成2万2100公顷的地雷、炸弹和爆炸物排除工作，完成100%指标。
 
 为服务烈士遗骸身份确认工作，国防部已指导投资改造、升级并新建2座规模较大、现代化的烈士遗骸样本储存馆，确保能够接收、保存并长期储存战役中采集的全部样本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fdsc-2269-6331-1997-3180-8573.jpg&q=75"></div><p align="center"><em>thuong-tuong-nguyen-van-gau-thong-tin-ve-tien-do-chien-dich-500-ngay-dem.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/dsc-2269-6331-1997-3180-8573.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>thuong-tuong-nguyen-van-gau-thong-tin-ve-tien-do-chien-dich-500-ngay-dem.jpg</em></p>
 
 ﻿阮文熊上将通报"500个昼夜战役"进展情况。图：杜忠
 
@@ -2846,7 +2788,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月20日，共青团胡志明市市委与市少先队委员会在胡志明市法律大学以“城市少儿呼唤情感之名”为主题举办了胡志明市少儿委员会第十八次会议。斯次会议吸引了131名少儿代表参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-ky-hop-lan-thu-18-hoi-dong-tre-em-tphcm-dien-ra-ngay-20-12-8589-7402.jpg&q=75"></div><p align="center"><em>胡志明市少儿委员会第十八次会议于12月20日举行。图：锦雪</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/anh-ky-hop-lan-thu-18-hoi-dong-tre-em-tphcm-dien-ra-ngay-20-12-8589-7402.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市少儿委员会第十八次会议于12月20日举行。图：锦雪</em></p>
 
 会上，少儿代表们围绕议题展开热烈交流，并从儿童自身的视角提出了多项心理健康关爱解决方案。
 
@@ -2854,7 +2796,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 平盛坊黎文八初学校八年级第6班学生黎黄芳玲希望进一步加强家庭与学校在学生关爱与教育方面的协同配合。她还建议搭建名为“倾听情绪——倾听自己”的在线信息平台，帮助孩子们主动学习相关知识，分享学习与生活中的困惑与烦恼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-em-nguyen-dang-dang-danh-thao-luan-tai-ky-hop-2724-7947.jpg&q=75"></div><p align="center"><em>1-Em Nguyễn Đặng Đăng Danh thảo luận tại kỳ họp.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/1-em-nguyen-dang-dang-danh-thao-luan-tai-ky-hop-2724-7947.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Em Nguyễn Đặng Đăng Danh thảo luận tại kỳ họp.jpg</em></p>
 
 ﻿阮邓登名同学在会上参与讨论。图：锦雪
 
@@ -2864,10 +2806,74 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 胡志明市少儿委员会第十八次会议进一步彰显了共青团组织在代表少年儿童心声、关爱保护儿童权益以及推动儿童参与相关事务方面的重要作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F2-chu-tich-hoi-dong-doi-tphcm-trinh-thi-hien-tran-phat-bieu-tai-ky-hop-8872-9096.jpg&q=75"></div><p align="center"><em>2-Chủ tịch Hội đồng Đội TPHCM Trịnh Thị Hiền Trân phát biểu tại kỳ họp.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/2-chu-tich-hoi-dong-doi-tphcm-trinh-thi-hien-tran-phat-bieu-tai-ky-hop-8872-9096.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Chủ tịch Hội đồng Đội TPHCM Trịnh Thị Hiền Trân phát biểu tại kỳ họp.jpg</em></p>
 
 ﻿胡志明市少先队委员会主席郑氏贤珍在会上发言。图：锦雪
 
 自2017年起，胡志明市成为全国首批试行推行“少儿委员会”模式的省市之一，并坚持定期召开会议。历经多次会议实践，该模式已逐步成为连接少年儿童与各级领导以及承担儿童保护、关爱和教育职责的机关组织之间的重要桥梁。
 
 標籤：胡志明市、胡志明市少先队委员会、郑氏贤珍、少儿委员会、共青团胡志明市市委、胡志明市少儿委员会第十八次会议、平盛坊、黎文八初学校、平兴乡、平兴小学校
+
+
+---
+### 国会常务副主席杜文战走访慰问胡志明市教区总主教座堂
+
+*2026-12-20 19:47｜意玲*
+
+12月20日下午，值2026年圣诞节暨2027年元旦即将来临之际，由党中央政治局委员、国会常务副主席杜文战率领的党、国家、越南祖国阵线及胡志明市代表团已前往胡志明市教区总主教座堂走访慰问并致以节日祝贺。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/anh-doan-dai-bieu-cua-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-toa-tong-giam-muc-tphcm-7246-6224.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党、国家、越南祖国阵线及胡志明市代表团走访慰问胡志明市教区总主教座堂。图：越勇</em></p>
+
+随团参加慰问的有：党中央委员、中央民运、阵线和各团体党委副书记阮光德；党中央委员、民族与宗教部常务副部长阮怀英；党中央委员、胡志明市市委副书记、市人民议会主席武文明。
+
+越南主教团主席、胡志明市总教区总主教若瑟·阮能以及胡志明市总教区各位神职人士热情接待代表团一行。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/1-dong-chi-do-van-chien-uy-vien-bo-chinh-tri-pho-chu-tich-thuong-truc-quoc-hoi-tham-chuc-mung-giang-sinh-tai-toa-tong-giam-muc-tphcm-2340-951.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Đồng chí Đỗ Văn Chiến, Ủy viên Bộ Chính trị, Phó Chủ tịch Thường trực Quốc hội, thăm, chúc mừng Giáng sinh tại Tòa Tổng Giám mục TPHCM.jpg</em></p>
+
+﻿党中央政治局委员、国会常务副主席杜文战在胡志明市总主教座堂走访并祝贺圣诞节。图：越勇
+
+杜文战同志代表党、国家、越南祖国阵线和胡志明市领导，向若瑟·阮能总主教以及胡志明市总教区全体主教、神父、修士、修女和广大天主教同胞致以亲切问候，祝愿大家度过一个平安、幸福的2026年圣诞佳节。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/2-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-tham-hoi-chuc-mung-giang-sinh-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-7859-1016.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM thăm hỏi, chúc mừng Giáng sinh các vị chức sắc thuộc Tổng Giáo phận TPHCM.jpg</em></p>
+
+﻿党、国家、越南祖国阵线及胡志明市代表团向胡志明市总教区各位神职人士致以圣诞问候与祝福。图：越勇
+
+国会常务副主席杜文战高度评价各位神职人士和天主教同胞在践行“益于道法、利于人世”生活方针方面作出的务实贡献，积极与各级政府和越南祖国阵线携手推进社会民生保障工作。
+
+这种仁爱博爱精神通过关爱贫困群体、帮助困难家庭等诸多具体行动得到了生动体现。
+
+迈向2027年新年，杜文战同志希望各位神职人士及修道人士继续动员广大天主教同胞同心协力，与全国人民一道推动国家可持续发展，为家家户户、人人带来温饱幸福的生活。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/3-doan-dai-bieu-dang-nha-nuoc-mttq-viet-nam-va-tphcm-chup-anh-luu-niem-cung-cac-vi-chuc-sac-thuoc-tong-giao-phan-tphcm-1798-4810.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Đoàn đại biểu Đảng, Nhà nước, MTTQ Việt Nam và TPHCM chụp ảnh lưu niệm cùng các vị chức sắc thuộc ﻿Tổng Giáo phận TPHCM.jpg</em></p>
+
+﻿党、国家、越南祖国阵线及胡志明市代表团与胡志明市总教区神职人士合影留念。图：越勇
+
+若瑟·阮能总主教对党、国家、越南祖国阵线及胡志明市领导长期以来给予天主教同胞的关怀表示衷心感谢，并对过去一年国家在社经发展等方面取得的显着成就，以及越南在国际舞台上的地位和威望日益提升深感振奋。
+
+若瑟·阮能总主教肯定，越南天主教同胞始终努力做遵纪守法的好公民，积极为社会发展贡献力量，并携手保护共同的生态环境。
+
+標籤：胡志明市、胡志明市总教区神职人士、若瑟·阮能总主教、天主教同胞、杜文战、国会常务副主席、阮光德、阮怀英、武文明、2026年圣诞节暨2027年元旦
+
+
+---
+### 自12月20日晚起 南部地区夜间及清晨转为微凉
+
+*2026-12-20 17:20｜福厚*
+
+据南部气象水文台消息，自12月20日晚上至21日，冷空气将对南部地区产生轻微影响，导致夜间气温下降约1至2摄氏度。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/img-4818-8345-7903-4427-8257.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>预报未来10天，南部地区天气以晴为主，最高气温普遍在32至35摄氏度，局地超过35摄氏度。示意图：黄雄</em></p>
+
+据此，南部东区北面区域若干地方在夜间及清晨将出现微凉体感。白天酷热程度有所减弱，天气较前几日更为宜人。
+
+该气象机关预报，未来10天内，南部地区天气仍以晴朗为主，最高气温普遍维持在32至35度之间，有的地区超过35度。南部东区仍可能出现局部酷热天气，但强度较12月中旬有所缓和。
+
+即日起至12月24日期间，南部东区北面区域以及西面沿海地区午后至傍晚有出现局部雷阵雨的可能。夜间及清晨最低气温普遍为22至26度，沿海局部地区在26度以上。自12月21日至24日以及12月27日至29日期间，最低气温呈进一步下降趋势，南部东区北面若干地方将感到微凉。
+
+在海上，自12月20日至22日，从林同至金瓯海域将有5至6级东北风，阵风7至8级。从林同至胡志明市海域风力达6级、有时7级，阵风8至9级，海浪高达2至4米，海上波涛汹涌。
+
+从金瓯至安江海域出现3至4级东北风至东风，自12月21日至22日风力增强至4级、有时5级，海浪普遍高达1至2米。
+
+气象机关发出警报，在从林同至金瓯海域作业的所有船只均有遭受强风大浪影响的风险。广大渔民及海上作业船只需密切关注天气演变，主动采取各项安全防范措施。
+
+標籤：南部地区、金瓯至安江海域、气象机关、林同至金瓯海域、林同至胡志明市海域、海上波涛汹涌、渔民、海上作业船只、酷热天气、南部气象水文台

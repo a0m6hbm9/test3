@@ -1,3 +1,137 @@
+### 冬至汤圆销售冷热不一 有甜品店排长龙有摊贩生意跌至少两成
+
+*2026-12-22 16:44｜许凯菱*
+
+摘要：今天是冬至。不少公众一早就出门购买汤圆，准备和亲友一起过节。有甜品店迎来排队人潮，但也有业者向记者反映，今年冬至的生意不如往年，下跌至少两成。
+
+清晨6点天还没亮，位于美芝路黄金熟食中心的糖水档口“糖心糖水”就已经开始忙碌起来。为了满足冬至的需求，业者特地提早两个半小时，在早上8点左右就开档售卖汤圆。
+
+豆先生位于长堤坊的分店，今早则迎来排队人龙。业者表示今年冬至适逢工作日，到店里购买汤圆的顾客明显比去年多，也有不少企业订购大量汤圆，在公司举办庆祝会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_4.43.27_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+
+摊主邓兰燕特地提早两个半小时开档，从早上8点左右开始卖汤圆。（图：许凯菱）
+
+今天是冬至。不少公众一早就出门购买汤圆，准备和亲友一起过节。有甜品店迎来排队人潮，但也有业者向记者反映，今年冬至的生意不如往年，下跌至少两成。
+
+清晨6点，天还没亮，美芝路黄金熟食中心的“糖心糖水”甜品摊就已经忙碌起来。为了应付冬至的需求，业者特地提早两个半小时，在早上8点左右就开档售卖汤圆。
+
+摊主邓兰燕告诉《8视界新闻网》，她平时只售卖其他甜品，每年冬至才会售卖龙眼汤圆和姜汤汤圆。
+
+“我平时没有卖汤圆，只有冬至（才卖）。这些顾客都是老顾客，所以我每年冬至都会做的。”
+
+邓兰燕透露，不少熟客早早就下了订单，甚至有顾客一口气订购了66盒汤圆。不过，由于成本上涨，汤圆也跟着涨价，加上熟食中心人流减少，她估计今年冬至的生意下跌至少两成。
+
+邓兰燕说：“我看今年好像很安静，没有什么人潮，你看现在也没有什么人潮。前几年平时这个时候就有人排队了。今年是比较静了。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_4.43.43_pm_1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+连锁甜品店豆先生位于兀兰长堤坊的分店出现排队人龙。（图：许凯菱）
+
+豆先生位于兀兰长堤坊的分店，今早则迎来排队人龙。据记者现场观察，前来购买汤圆的顾客越来越多。
+
+豆先生首席营运长兼执行董事许添顺受访时表示，今年冬至适逢工作日，到店购买汤圆的顾客明显比去年多，也有不少企业订购大量汤圆，让员工一起庆祝冬至。
+
+许添顺说：“像普通分店可能会增加两到三个同事去帮忙，甚至我们总公司的同事也下来帮忙管理排队队伍，让大家排队比较顺利一点，然后当然我们有特别的一些司机在准备补货这些。”
+
+他预计，今年冬至期间的整体汤圆销量将比平时增加两到三成。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
+標籤：汤圆、冬至、winter solstice
+
+
+---
+### 黑龙江被揭宰销濒死病猪 食品局：今年未从当地进口猪肉制品
+
+*2026-12-22 13:12｜8world*
+
+摘要：中国黑龙江省屠宰场被揭涉嫌宰杀并出售病猪，新加坡食品局表示黑龙江省并未获准向我国出口冷藏或冷冻猪肉。
+
+食品局说，黑龙江省当地两家获准出口加工猪肉产品的企业今年也未有相关进口到我国。
+
+食品局已联系中国当局确认认可企业是否受影响，并强调进口猪肉及制品须来自认可来源，抵境后接受检查检测。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/05/2025-09-05_18h33_21.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>猪肉。（图：法新社）</em></p>
+
+中国黑龙江省近期被揭发有屠宰场涉嫌宰杀并出售病猪。新加坡食品局说，尽管当地有两家企业获准向我国出口加工猪肉制品，但今年至今这两家企业均未向我国出口相关产品。 黑龙江省哈尔滨市早前有屠宰场被揭发宰杀和销售濒死病猪，中国国务院食品安全委员会办公室等四个部门约谈哈尔滨市政府主要负责人，要求彻查事件，严惩违法犯罪行为。 新加坡食品局在回复《8视界新闻网》询问时指出，已联系中国有关当局了解情况。 当局也强调，黑龙江省并未获准向我国出口冷藏或冷冻猪肉。 “当地虽然有两家企业获食品局批准，可向我国出口加工猪肉制品，但我国今年至今并未从这两家企业进口相关产品。” 食品局同时补充，这两家企业必须从获食品局批准的屠宰场采购猪肉。 食品局表示，当局采取以科学为依据、符合国际标准的风险管理方式，确保食品安全。 “在我国，包括猪肉及猪肉制品在内、须接受较严格监管的食品，必须从获认可的来源进口。这主要是因为这类产品可能携带动物疾病及食源性疾病的病原体，影响公众和动物健康，以及国际贸易。” 食品局也说，进口食品在运抵我国时，须接受例行检查和检测。不符合我国食品安全要求的产品，将不获准在本地销售。 食品局已联系中国有关当局，以确认获食品局认可的企业是否受到事件波及，并将继续关注事态发展。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
+標籤：猪肉、进口猪肉、黑龙江、冷冻猪肉、中国猪肉
+
+
+---
+### 美国收紧对华AI晶片管制 如何影响中国科技企业
+
+*2026-12-22 16:21｜8world*
+
+摘要：美国国会通过新法案，进一步限制中国企业获取美国先进AI晶片，法案待特朗普签署。
+
+限制涵盖在中国运营企业及部分中国企业海外子公司，英伟达B200、B300和AMD同级晶片料受影响。
+
+法案也收紧通过海外数据中心和云端服务取得算力的途径，并寻求限制盟友向中国出口先进晶片制造设备。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/us.jpg?w=1200&ssl=1&quality=75"></div>
+
+美国将禁止向在中国开展业务的企业出口性能最强的人工智能晶片。（图：路透社）
+
+美国国会通过新法案进一步收紧中国企业获取美国先进人工智能（AI）晶片的渠道。除了直接出口受限，中国科技企业通过海外子公司和数据中心取得先进晶片及算力，也将面对更严格的限制。
+
+路透社报道，法案将部分现有出口管制措施纳入法律，并收紧中国企业在海外获取算力的途径。法案已获美国参众两院通过，目前等待总统特朗普签署。
+
+根据法案，美国将拒绝向在中国运营的企业出口AI领域性能最强的晶片。
+
+法案没有点名具体型号，但按照设定的技术门槛，英伟达（Nvidia）的B200和B300处理器，以及美国竞争对手超微半导体（AMD）性能相当的晶片，都将受到限制。
+
+法案也将实际上禁止向美国国防部一份涉嫌与中国军方有关联的企业名单中的公司，其海外子公司出口这类晶片。这些企业包括阿里巴巴、腾讯、百度和华为。
+
+其他中国企业的海外子公司也将面对更严格的出口审批，相关申请原则上将被拒绝，但个别交易仍可能获批。这项原则也适用于更多性能较低的先进晶片。
+
+英伟达H200目前是美国允许中国购买的最先进晶片。根据美国今年1月推出的规定，获批准的中国客户仍可购买这款晶片。
+
+新法案下，H200仍可在获得美国政府批准后出售，但对华出货量将受到限制，并须提前通知美国国会。
+
+不过，英伟达去年11月表示已停止向中国出货H200，北京方面也不鼓励企业购买。
+
+中国企业或转向国产晶片，但国产晶片目前仍面对生产和性能方面的挑战。中国企业也可能继续使用性能较低的美国晶片。
+
+消息人士透露，英伟达已暂停向中国供应多款符合现有美国出口规定的晶片，包括L20、RTX Pro 5000和RTX Pro 6000D，并取消RTX Pro 5500的试供货计划。英伟达暂停出货的原因尚不明确，而新法案并不会自动禁止所有这些产品。
+
+近年来，中国科技企业越来越多地通过海外数据中心使用英伟达先进晶片，无须直接进口晶片。
+
+美国上个月推出的新规，要求向为中国企业提供大量算力的海外数据中心供应特定晶片，须事先获得美国政府批准。
+
+新法案将进一步管制中国企业通过云端服务远程使用先进晶片的途径，甚至可能影响美国境内提供的算力服务。不过，新增限制的具体范围，仍取决于美国商务部制定的门槛。
+
+新法案也寻求进一步限制美国盟友向中国出口先进晶片制造设备。
+
+这可能影响中芯国际、长鑫存储和长江存储等中国半导体制造商。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
+標籤：H200晶片、美国、新法案、chip、China
+
+
+---
 ### 拖格罗厘横锁整条车道 26岁男司机涉无照驾驶被捕
 
 *2026-12-22 16:05｜8world*
@@ -15,6 +149,8 @@
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_4.03.06_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 一辆重型拖车清晨在义顺2道发生事故，导致整辆罗厘卡在路中央，挡住了一整条马路，一名26岁男司机因涉嫌在没有合格驾驶执照的情况下驾驶，以及驾驶没有投保的车辆而被捕。 网民向《8视界新闻网》发送的视频显示，这辆载满建材的拖格罗厘卡在义顺2道的马路上。 由于拖车车身较长，车头和车身几乎呈折叠状，横卡在马路中央，至少四条车道被堵住，导致早晨交通高峰时段的车流受阻。 即时通讯软件Telegram的交通资讯频道早上8点20分左右发布讯息，指由于发生交通意外，途经义顺环路（Yishun Ring Road）的807和811号巴士服务受到延误。 警方答复《8视界新闻网》询问时证实，当局今天清晨5点10分接获通报，指这辆拖车在义顺2道朝伦多道方向行驶时，疑似自行打滑发生事故。 “一名26岁男司机印涉嫌在没有合格驾驶执照的情况下驾驶，以及驾驶没有投保的车辆而被捕。” 警方也说，这起事故没有造成人员受伤，警方调查仍在进行中。 《8视界新闻网》记者早上8点半左右经过受影响路段时，拖车已被移走，交通恢复正常。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -48,6 +184,8 @@
 
 有鉴于此，安华表示，在有关课题进一步明朗化之前，他将暂缓作出任何决定，尤其是涉及内阁领导阵容的安排。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：马来西亚、Malaysia、安华、马国国阵退出团结政府
@@ -78,6 +216,8 @@
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
@@ -107,6 +247,8 @@
 科威特军方在X社交平台发文说，防空部队正在应对威胁。
 
 伊朗革命卫队则发声明说，这次袭击是为回应美国侵犯伊朗领空，以及美军试图攻击伊朗南部贾斯克（Jask）地区多个地点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -144,6 +286,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 近年来，美国多个州已分别就儿童安全问题，起诉Roblox。公司目前在美国面临超过200起诉讼。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：Roblox、美国联邦贸易委员会、美国、United States
@@ -164,7 +308,7 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_2.51.13_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_2.51.13_pm.jpeg%3Fitok%3Dx-iUW0S4&q=75"></div>
 
 人力部为加强雇主对相关安全规定的认识，在今年9月至11月展开580多次执法行动，在检查过程中发现，叉车操作方面有待改善的主要问题。（图：Facebook/人力部）
 
@@ -185,10 +329,6 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 当局提醒，雇主和委托方必须确保只有受过培训的操作员才能操作叉车，并妥善保养叉车，在使用前进行检查，以及落实适当的安全措施。
 
 雇主和委托方也应制定有效的工作场所交通管理计划，明确划分车辆行驶路线、行人走道和过路处，并实施适当的车速管制措施，确保叉车、其他车辆和行人的安全。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/06/istock-1886894287.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年起本地叉车操作员 须参加升级版叉车操作员复训课程</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：叉车、叉车操作员、forklift、人力部、Ministry of Manpower、复训
 
@@ -216,6 +356,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 充电设施扩建也推动电动车销量增长。法国截至今年10月，已有20万个电动车充电点，同比增加13%，数量在欧洲仅次于荷兰和德国。有分析认为政府提供的购车优惠，是刺激电动车买气的重要因素，但这股热潮未来在没有补助的情况下能否持续仍是未知数。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：法国、France、电动车、electric car
@@ -236,7 +378,7 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div>
 
 评论员认为，卡立诺丁拒任副首相有助巩固党内地位，但恐面对违抗“王命”的指责。（图：星报）
 
@@ -258,7 +400,7 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 不过，他指出，即使巫统的做法具有法理依据，在政治层面上仍难免面对不尊重元首或违抗 “ 王命 ” 的指责。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/malay.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fmalay.jpg%3Fitok%3Dl5xlvVPM&q=75"></div>
 
 巫统副主席卡立诺丁（左）出席巫统最高理事会会议后的记者会。
 
@@ -312,47 +454,11 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 另外四名男子因性侵受害者的罪名成立，被判坐牢9年到14年不等。还有第五名男子星期二接受判刑。这起案件同法国的另一起案件相似。两名受害女子曾在这个月见面，警告其他女性也可能面临类似风险。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：英国、United Kingdom、sex crime
-
-
----
-### 国阵退出团结政府 消息人士：巫统将全面备战大选
-
-*2026-12-22 14:23｜8world*
-
-摘要：消息人士称，巫统和国阵21日撤回对安华政府的支持后，政治重心已转向全面备战第16届全国大选。
-
-巫统将重新评估全国和州选情、选区实力及候选人安排，霹雳和彭亨州选举或成部署重点。
-
-巫统据报将以“蓝色浪潮”为政治主轴，加快党内整合、选区部署、政治合作和基层动员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_umno.jpg?w=1200&ssl=1&quality=75"></div>
-
-随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。（图：《中国报》）
-
-消息人士透露，随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。此外，巫统内部据称也相信副主席卡立诺丁会以党的整体利益为考量，作出对巫统最有利的决定。
-
-马国媒体《中国报》引述消息人士报道，随着巫统和国阵昨天（21日）宣布撤回对安华政府的支持，加上各州联委会陆续表态支持党主席阿末扎希，并要求尽快举行全国大选，巫统的政治重心已从参与执政转向备战选举。
-
-巫统接下来将从全国和州层面重新评估选情、选区实力及候选人安排，其中霹雳和彭亨州选举可能成为部署重点，尤其是彭亨州。
-
-据报道，巫统将重新以今年9月党代表大会提出的“蓝色浪潮”作为政治主轴，并参考国阵近期在柔佛、森美兰和马六甲州选举取得的成绩，制定选举策略。
-
-距离最迟须在2028年2月举行的第16届全国大选仅剩一年多，巫统将加快党内整合、选区部署、政治合作及基层动员等工作。
-
-另一方面，巫统副主席卡立诺丁的政治动向备受关注。
-
-消息人士指出，党内对这名资深领袖仍有一定信任，相信他会审时度势，以党的整体利益为重，作出对巫统最有利的决定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、巫统、UMNO
 
 
 ---
@@ -388,57 +494,11 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 根据瑞士洛桑国际管理发展学院（IMD）的排名，我国今年的科技基础设施排名全球第二，去年则在世界数码竞争力排名中位居全球第三。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：2026年新加坡公共部门成效检讨报告、SPOR
-
-
----
-### 防网络攻击致银行服务中断 加拿大吁民众家中备现金
-
-*2026-12-22 13:38｜8world*
-
-摘要：加拿大政府呼吁民众在家中保留适量现金，以应对网络攻击导致银行账户、提款机或电子支付暂时无法使用。
-
-总理卡尼警告，AI发展可能加剧网络安全风险；加拿大近期已发生多起网络攻击和资料外泄事件。
-
-存款保险说明一度引发焦虑；当局澄清金融机构遭网络攻击时，符合资格的存款仍受保障，专家建议做好准备但不必恐慌。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/gotolgvguzjb7hj4avtx7gumya.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大元。（图：路透社）</em></p>
-
-如果银行户头突然无法使用，甚至提款机和电子支付系统暂时中断，手头有现金可能成为应急关键。加拿大政府近日呼吁民众在家中储备适量现金，以应对网络攻击等突发情况。
-
-英国广播公司（BBC）报道，加拿大总理卡尼（Mark Carney）警告，人工智能（AI）技术迅速发展，可能加剧网络安全风险，网络攻击甚至可能导致城市地区在一段时间内失去数字服务。
-
-加拿大近期接连发生网络攻击事件，包括联邦出口管制系统近12万5000份文件遭未经授权访问、支付网络Interac遇袭，以及亚伯达省约35万名居民的个人资料可能外泄。
-
-加拿大政府本月发布家庭应急准备指南，建议民众使用强密码、为重要账户启用多重身份验证、备妥重要文件及紧急电话号码，并事先与家人约定集合地点，以防手机无法使用。
-
-政府也提醒民众提防利用AI技术进行的诈骗电话及网络钓鱼攻击，并建议家中保留“适量现金”，以便在一段时间无法使用银行账户时应急。
-
-加拿大政府此次呼吁，正值民众对银行存款安全产生疑虑之际。
-
-加拿大存款保险公司（CDIC）上周发出通知，指出其存款保险虽然为银行倒闭时符合资格的存款提供一定额度的保障，但不涵盖因诈骗、盗窃或网络攻击造成的损失。
-
-有关通知在社交媒体引发焦虑，促使财政部长商鹏飞（François-Philippe Champagne）周六晚出面安抚民众，强调政府全力保障民众存款，并支持负责保护金融体系的机构及监管单位。
-
-该机构随后为相关声明引发的疑虑道歉，并澄清，即使金融机构遭遇网络攻击，符合资格的存款仍受到保障。
-
-多伦多都会大学网络安全专家芬利（Charles Finlay）认为，尽管网络威胁令人担忧，但加拿大发生大规模银行倒闭的可能性不高。
-
-他说，加拿大金融体系受到严格监管，也具备强大的网络安全能力，民众不太可能一觉醒来，发现银行户头余额突然归零。
-
-他认为，民众预留一些现金，以应对提款机或网上银行暂时无法使用的情况，是审慎的做法。
-
-他给民众最重要的建议是：“做好准备，不要恐慌。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：加拿大、现金、网络安全、网络攻击、银行、Canada
 
 
 ---
@@ -486,6 +546,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 虽然65岁及以上独居年长者的人数，从2021年的6万4500人增加至2025年的8万8400人，但独居年长者占整体年长人口的比例仍相对稳定。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：2026年新加坡公共部门成效检讨报告、SPOR
@@ -526,6 +588,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 不过，整体回收率则从2021年的55%，下降至2025年的52%。按照目前的垃圾处置速度，实马高垃圾埋置场预计将在2035年达到容量上限。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：2026年新加坡公共部门成效检讨报告、SPOR
@@ -560,6 +624,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 社会凝聚力方面，过去五年来，每十名新加坡人当中，就有九人强烈认同自己的新加坡人身份。去年通过慈善捐款平台Giving.sg筹得的善款达1亿零490万元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：2026年新加坡公共部门绩效检讨报告、SPOR
@@ -581,6 +647,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 ---
 
 建屋发展局推出位于裕廊东1道的一幅执行共管公寓地段供发展商竞标，预计可建造735个住宅单位。建屋局今天（22日）发表文告说，这幅地段是今年下半年政府售地计划下，九幅正选名单地段之一。地段占地1万4931平方米，地契为99年，最高总楼面面积为7万4655平方米，建筑高度上限介于110米至123米。投标将于明年4月6日中午12点截止。建屋局指出，地段的最终面积须视土地测量结果而定，实际建造的住宅单位数量也可能因发展商提出的方案而有所不同。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -605,6 +673,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/08/1715166942-image.jpg?w=1200&ssl=1&quality=75"></div>
 
 陆路交通管理局提醒计划在明年起开车入境新加坡的外国注册车辆驾驶者，我国将在1月1日启用新一代公路电子收费系统（ERP 2.0），车辆的入境准证（VEP）费用及公路电子收费将有所调整。 陆路交通管理局今天(22日)在社交媒体Facebook发文提醒，没有安装智能行车器（On-Board Unit,OBU）的外国注册车辆，将在公路电子收费系统运作的日子缴付每日固定费用。 摩托车每天必须缴付3元，其他车辆则须缴付10元。驾驶人士可以在关卡通过自动通行卡（Autopass）来支付。 另外，外国注册汽车和摩托车的入境准证费也将从2027年1月1日开始调高。 其中，汽车的每日入境准证费将从35元调高到50元，摩托车则从4元调高到7元。汽车每次入境仍须缴付6.40元的对等公路收费（Reciprocal Road Charge，RRC）。 当局也说，周末和我国公共假日仍免缴车辆入境准证费。 至于亚细安注册车辆方面，外国货车通行准证则需缴付每月70元。巴士的公共服务车辆准证（PSVP）费用维持在每月5元，马来西亚注册德士的准证费则从每月2元调整为每趟行程15元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -658,6 +728,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 违反付款服务法令的罪名一旦成立，可被判罚款最高12万5000元，或坐牢最长三年，或两者兼施。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：贪污案、corruption、欺骗案、cheating、违反商标法令、付款服务法令、贪污调查局、新加坡警察部队
@@ -682,57 +754,49 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 泰国前首相差瓦立（Chavalit Yongchaiyudh）昨天（21日）逝世。我国总理黄循财致函泰国首相兼内政部长阿努廷，代表新加坡政府向泰国人民表达深切哀悼。我国外交部今天（22日）发表文告说，黄总理在信函中表示，差瓦立在卓越的军事和政治生涯中，毕生致力于服务泰国。他为促进区域和平与稳定所作出的贡献，将永远被铭记。黄总理说，差瓦立是新加坡多年来珍视的老朋友，我国将铭记他在加强双边关系方面展现的远见和坚定承诺。为了表彰差瓦立在加强两国国防合作方面的贡献，新加坡在1998年曾向他颁发卓越功绩勋章（军事）。他也是首位获颁这项勋章的泰国人。差瓦立也曾同我国时任总理吴作栋建立新加坡与泰国强化伙伴关系，为两国关系开启新篇章。两人也共同启动公务员交流计划，至今仍是两国政府机构和民间密切联系的重要基石。黄总理说，差瓦立为泰国、新泰双边关系以及区域所作出的卓越贡献，将为人们所铭记。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 
 ---
-### 捧汤圆送冬至祝福 总理揭自己最爱这一口味
+### 国阵退出团结政府 消息人士：巫统将全面备战大选
 
-*2026-12-22 11:00｜8world*
+*2026-12-22 14:23｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/pm_dongzhi_wishes.jpg?w=1200&ssl=1&quality=75"></div>
+摘要：消息人士称，巫统和国阵21日撤回对安华政府的支持后，政治重心已转向全面备战第16届全国大选。
 
-黄总理送上冬至祝福。（图：Facebook/黄循财）
+巫统将重新评估全国和州选情、选区实力及候选人安排，霹雳和彭亨州选举或成部署重点。
 
-冬至吃汤圆，你最喜欢什么口味？趁着今天（22日）冬至，总理黄循财发视频祝贺国人冬至快乐，还透露自己最爱的是黑芝麻汤圆。
-
-黄总理今天在Facebook发布冬至视频，手捧一碗汤圆，给大家送上暖心祝福。
-
-他也笑着同大家分享自己最喜欢的汤圆口味，那就是黑芝麻。
-
-“希望无论大家喜欢什么口味的汤圆，都能在冬至这一天，和家人及挚爱亲友一起享用汤圆，共度温馨时光。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：冬至、黄循财、Lawrence Wong
-
-
----
-### 电信公司第一通和Circles.Life 今早疑似出现网络问题
-
-*2026-12-22 10:56｜8world*
-
-摘要：本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。
-
-数据追踪网站Downdetector的数据显示，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题。
-
-第一通回复查询时，否认公司今早的移动通信服务出现中断。根据第一通网站的通知，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。
+巫统据报将以“蓝色浪潮”为政治主轴，加快党内整合、选区部署、政治合作和基层动员。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/m1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3DqKOk-gnL&q=75"></div>
 
-本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。（图：Facebook/第一通)
+随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。（图：《中国报》）
 
-本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络问题。 根据数据追踪网站Downdetector，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。
+消息人士透露，随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。此外，巫统内部据称也相信副主席卡立诺丁会以党的整体利益为考量，作出对巫统最有利的决定。
 
-然而第一通回复《8视界新闻网》查询时则表示，公司今早的移动通信网络服务没有出现中断。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题，同第一通的维修工作是否有关。 《8视界新闻网》已向Circles.Life发出询问，以了解更多。
+马国媒体《中国报》引述消息人士报道，随着巫统和国阵昨天（21日）宣布撤回对安华政府的支持，加上各州联委会陆续表态支持党主席阿末扎希，并要求尽快举行全国大选，巫统的政治重心已从参与执政转向备战选举。
+
+巫统接下来将从全国和州层面重新评估选情、选区实力及候选人安排，其中霹雳和彭亨州选举可能成为部署重点，尤其是彭亨州。
+
+据报道，巫统将重新以今年9月党代表大会提出的“蓝色浪潮”作为政治主轴，并参考国阵近期在柔佛、森美兰和马六甲州选举取得的成绩，制定选举策略。
+
+距离最迟须在2028年2月举行的第16届全国大选仅剩一年多，巫统将加快党内整合、选区部署、政治合作及基层动员等工作。
+
+另一方面，巫统副主席卡立诺丁的政治动向备受关注。
+
+消息人士指出，党内对这名资深领袖仍有一定信任，相信他会审时度势，以党的整体利益为重，作出对巫统最有利的决定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
-標籤：本地电信公司第一通、Circles.Life、网络故障
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、巫统、UMNO
 
 
 ---
@@ -751,6 +815,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 ---
 
 马来西亚团结政府多名新内阁成员早上（22日）宣誓就职，受委副首相的巫统副主席卡立诺丁没有出席仪式。宣誓仪式定早上10点在国家王宫举行。卡立诺丁的一名助理接受马国《每日新闻》询问时证实，由于巫统和国民阵线决定拒绝同希望联盟进行任何形式的合作，因此卡立诺丁不会出席宣誓仪式。国民阵线昨天（21日）宣布撤回对首相安华的支持，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -798,6 +864,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 
 系统也设有团体申报功能，方便旅客为随行儿童及受抚养人提交资料。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：马来西亚、Malaysia、入境、MyNIISe、新版
@@ -829,6 +897,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 这是峇株巴辖附近海域今年9月22日也曾发生4.4级地震，是柔佛州今年录得的最强地震。当时，柔佛、马六甲、森美兰、雪兰莪、布城和吉隆坡都有震感。
 
 同一个海域上个月17日也曾发生3.2级地震。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -889,6 +959,8 @@ Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问�
 少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
 
 泰国一名少年被拍到多次舔舐7-11便利店内饮料机的喷嘴，引发网民对公共卫生的担忧。便利店营运商已要求涉事分店立即清洁和消毒设备，并表示不排除采取法律行动。 泰国媒体Thaiger报道，这段约10秒的视频据称最初发布在TikTok，随后由Facebook专页YalaToDay分享视频截图。 画面显示，一名少年走到店内的刨冰及饮料机前，拿起饮料机喷嘴，多次用嘴唇和舌头接触喷嘴，同时对着镜头嬉笑。另 一人似乎也曾上前试图阻止他。 由于饮料机喷嘴供不同顾客使用，视频曝光后引来网民纷纷批评。不少人担心少年的行为可能污染设备，危及其他顾客的健康与安全。 泰国7-Eleven便利店营运商CP All于20日在相关帖文下留言，就事件及由此引起的公众不安致歉。公司强调，食品和饮料的卫生、清洁及安全始终是首要考量。 公司表示，已着手调查事件，并要求涉事分店立即对设备进行消毒，同时加强各分店的卫生监管。公司也强调，不会对可能损害消费者信心的行为置之不理，目前正搜集相关资料，以评估是否采取法律行动。 目前，涉事者的身份及视频拍摄地点尚未获得官方确认，事发日期也仍不清楚。 CP All过去也曾针对旗下便利店发生的争议事件采取法律行动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1078,6 +1150,50 @@ BN Withdraws Support For Unity Government
 
 
 ---
+### 防网络攻击致银行服务中断 加拿大吁民众家中备现金
+
+*2026-12-22 13:38｜8world*
+
+摘要：加拿大政府呼吁民众在家中保留适量现金，以应对网络攻击导致银行账户、提款机或电子支付暂时无法使用。
+
+总理卡尼警告，AI发展可能加剧网络安全风险；加拿大近期已发生多起网络攻击和资料外泄事件。
+
+存款保险说明一度引发焦虑；当局澄清金融机构遭网络攻击时，符合资格的存款仍受保障，专家建议做好准备但不必恐慌。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fgotolgvguzjb7hj4avtx7gumya.jpg%3Fitok%3DDv3fHzLY&q=75"></div><p align="center"><em>加拿大元。（图：路透社）</em></p>
+
+如果银行户头突然无法使用，甚至提款机和电子支付系统暂时中断，手头有现金可能成为应急关键。加拿大政府近日呼吁民众在家中储备适量现金，以应对网络攻击等突发情况。
+
+英国广播公司（BBC）报道，加拿大总理卡尼（Mark Carney）警告，人工智能（AI）技术迅速发展，可能加剧网络安全风险，网络攻击甚至可能导致城市地区在一段时间内失去数字服务。
+
+加拿大近期接连发生网络攻击事件，包括联邦出口管制系统近12万5000份文件遭未经授权访问、支付网络Interac遇袭，以及亚伯达省约35万名居民的个人资料可能外泄。
+
+加拿大政府本月发布家庭应急准备指南，建议民众使用强密码、为重要账户启用多重身份验证、备妥重要文件及紧急电话号码，并事先与家人约定集合地点，以防手机无法使用。
+
+政府也提醒民众提防利用AI技术进行的诈骗电话及网络钓鱼攻击，并建议家中保留“适量现金”，以便在一段时间无法使用银行账户时应急。
+
+加拿大政府此次呼吁，正值民众对银行存款安全产生疑虑之际。
+
+加拿大存款保险公司（CDIC）上周发出通知，指出其存款保险虽然为银行倒闭时符合资格的存款提供一定额度的保障，但不涵盖因诈骗、盗窃或网络攻击造成的损失。
+
+有关通知在社交媒体引发焦虑，促使财政部长商鹏飞（François-Philippe Champagne）周六晚出面安抚民众，强调政府全力保障民众存款，并支持负责保护金融体系的机构及监管单位。
+
+该机构随后为相关声明引发的疑虑道歉，并澄清，即使金融机构遭遇网络攻击，符合资格的存款仍受到保障。
+
+多伦多都会大学网络安全专家芬利（Charles Finlay）认为，尽管网络威胁令人担忧，但加拿大发生大规模银行倒闭的可能性不高。
+
+他说，加拿大金融体系受到严格监管，也具备强大的网络安全能力，民众不太可能一觉醒来，发现银行户头余额突然归零。
+
+他认为，民众预留一些现金，以应对提款机或网上银行暂时无法使用的情况，是审慎的做法。
+
+標籤：加拿大、现金、网络安全、网络攻击、银行、Canada
+
+
+---
 ### 美国批准120亿美元对沙特军售案 涉及导弹预警系统
 
 *2026-12-22 12:00｜8world*
@@ -1092,7 +1208,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/2026-12-09t031821z_2_lynxmpemb804v_rtroptp_4_iran-crisis-saudi-yemen-attack.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-09t031821z_2_lynxmpemb804v_rtroptp_4_iran-crisis-saudi-yemen-attack.jpg%3Fitok%3DVTXdxLOn&q=75"></div>
 
 沙特阿拉伯的地标建筑王国中心大厦。（图：路透社）
 
@@ -1101,6 +1217,8 @@ BN Withdraws Support For Unity Government
 《路透社》报道，美国国务院发文告说，沙特要求购买的设备包括弹道导弹预警卫星、卫星地面控制站，以及其他通信安全装置和通信设备。国务院已在本月18日正式通知国会有关军售案。
 
 也门胡塞武装组织9月夺取也门红海沿岸的战略要地，并向重要国际航运通道曼德海峡推进后，沙特和胡塞之间的战事就不断升级。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1122,13 +1240,9 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/04/2025-11-03t183645z_1_lynxmpela20x4_rtroptp_4_aid-un.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国安全理事会。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F04%2F2025-11-03t183645z_1_lynxmpela20x4_rtroptp_4_aid-un.jpg%3Fitok%3Dp7zbw_hU&q=75"></div><p align="center"><em>联合国安全理事会。（图：路透社）</em></p>
 
 联合国安全理事会通过决议，建议任命代理秘书长暂时领导联合国两个月。有关任命有待联合国大会表决。获安理会推荐的代理秘书长人选是目前主管联合国的管理战略、政策和合规事务的副秘书长波拉德（Ctherine Pollard）。此举是确保联合国不会在现任秘书长古特雷斯月底卸任后，陷入群龙无首的局面。目前没有迹象显示，联合国大会会否决这项任命。波拉德的任期将从明年1月1日持续到2月28日。，新任秘书长的遴选工作陷入僵局，目前没有任何候选人能够获得安理会五个常任理事国的一致支持。
-
-United Nations Security Council
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：联合国安全理事会、United Nations Security Council
 
@@ -1150,7 +1264,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t234238z_2_lynxmpembk1v5_rtroptp_4_usa-cyber-post-office.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t234238z_2_lynxmpembk1v5_rtroptp_4_usa-cyber-post-office.jpg%3Fitok%3D5uVtIQ6u&q=75"></div>
 
 2023年11月30日，美国加利福尼亚州洛杉矶的美国邮政署（USPS）最大邮件处理设施内，员工忙着为一年中最繁忙的年终寄送旺季做准备。（图：路透社）
 
@@ -1165,6 +1279,8 @@ United Nations Security Council
 较早前， 《路透社》报道 ，黑客利用微软互联网信息服务软件（IIS）近期被揭露的安全漏洞，对美国至少80个政府机构发动网络攻击。
 
 目前不清楚邮政署的网袭事件是否同微软安全漏洞有关。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1186,11 +1302,13 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75"></div>
 
 2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）
 
 美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%的关税。新关税定明年1月11日美国东岸时间凌晨12点01分生效。不过，日本、韩国、台湾、瑞士、列支敦士登和欧洲联盟成员国的无烟煤，所面对的总关税税率将以15%为上限，英国的税率则为10%。《路透社》报道，白宫发布的总统公告指出，无烟煤是炼钢的重要原料。美国虽然拥有丰富的优质无烟煤资源，但外国无烟煤的价格偏低，过去几年进口量显著增加。报道指出，由于美国进口的无烟煤不多，新措施短期内的影响可能有限。美国去年的无烟煤进口量为21万5000公吨，虽然比前年增加近一倍，但只有2023年的大约一半。美国仍是无烟煤净出口国，国内需求主要由本土煤矿供应。不过，美国去年的无烟煤产量下跌约9.5%，到450万公吨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1214,6 +1332,8 @@ United Nations Security Council
 
 澳大利亚内政部长伯克（Tony Burke）警告，澳洲可能面临第二波网络攻击，呼吁民众保持警惕。澳洲过去几个星期接连遭到网袭，导致银行服务瘫痪、机密资料外泄，多个政府机构的网络系统也遭入侵。澳洲总理阿尔巴尼斯今天（22日）将主持紧急会议，同各州和领地领导人商讨如何应对接连发生的网络犯罪事件。内政部长伯克在会议召开前，接受《澳洲广播公司》访问时警告，犯罪集团可能利用在近期网络攻击中窃取的资料，发动新一轮攻击。他说，犯罪分子如今可以利用高度逼真的人工智能语音冒充客服人员，骗取民众的信任，进而诱使他们上传资料，造成更严重的资料外泄事件。他提醒民众，接到的电话可能来自犯罪集团操控的人工智能语音机器人，目的是发动新一轮网络攻击。澳洲网络安全公司IronSights汇整的数据显示，单是这个月，当地就有超过90个机构发生网络安全事件。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：cyberattack、Australia、网络攻击、澳大利亚
@@ -1236,31 +1356,11 @@ United Nations Security Council
 
 朝鲜劳动党已采取措施，加强国家的核态势，并誓言扩充和力量。《朝鲜中央通讯社》报道，为期四天的劳动党第九届中央委员会第三次扩大全体会议上星期五（18日）召开。这是朝鲜例行年末党内会议的一部分，旨在总结工作表现和确定下一年的政策重点。最高领导人金正恩在会上表示，朝鲜的核反应战备状态令人非常满意，但地缘政治局势发展，使加强核力量变得日益重要。他重申，朝鲜的核武库不容谈判，拥核国地位也不可逆转。他强调，朝鲜绝不容忍并将彻底遏制敌对势力撼动朝鲜宪法和战略地位、单方面改变现状的企图。他说，朝鲜已采取额外的果断措施，加强核态势，但没有透露详情。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：North Korea、朝鲜、nuclear force
-
-
----
-### SpaceX成功回收星舰助推器 飞船将尝试返回发射基地
-
-*2026-12-22 07:44｜8world*
-
-摘要：SpaceX星舰21日展开第16次试飞，目标是同步回收飞船和助推器。
-
-助推器与飞船分离后返回得州发射基地，并由发射塔机械臂成功接住。
-
-飞船预计绕地飞行数圈、释放24颗星链卫星后，22日下午尝试返回基地；成功将是完全重复使用火箭的重要里程碑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-美国太空探索科技公司（SpaceX）的星舰（Starship）展开第16次试飞，希望实现同步回收飞船和助推器，为打造可完全重复使用的火箭系统，迈出关键的一步。星舰昨天（21日）下午从得克萨斯州发射升空。几分钟后，助推器同飞船分离，返回发射基地，并由发射塔的机械臂成功接住。飞船则继续飞往太空，预计绕地球飞行数圈，释放24颗星链（Starlink）卫星后，在今天（22日）下午尝试返回发射基地。如果成功回收飞船，将是公司实现火箭完全重复使用的重要里程碑，有望大幅降低发射成本。公司未来也计划利用星舰执行登月和火星探索任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
-標籤：SpaceX、starship
 
 
 ---
@@ -1303,6 +1403,8 @@ United Nations Security Council
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1354,6 +1456,8 @@ United Nations Security Council
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：china 中国、好友、爬山、坟墓、女子
@@ -1379,6 +1483,8 @@ United Nations Security Council
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1416,6 +1522,8 @@ United Nations Security Council
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：香港、Hong Kong、股票交易
@@ -1444,6 +1552,8 @@ United Nations Security Council
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：气温、香港天文台、寒冷天气
@@ -1471,6 +1581,8 @@ United Nations Security Council
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1501,6 +1613,8 @@ United Nations Security Council
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1570,6 +1684,8 @@ United Nations Security Council
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：中国、China、结婚、骗婚、marriage、彩礼
@@ -1599,6 +1715,8 @@ United Nations Security Council
 湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1678,10 +1796,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 她说，日后若再遇到类似的玩笑，她会反问对方：“你会向一名白人提出这样的问题吗？你会这样问一名男性吗？”
 
-她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
-
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
@@ -1714,6 +1828,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 王毅指出，当前人工智能发展突飞猛进，但全球治理碎片化问题仍较突出。各国应当以团结合作姿态，拥抱人工智能带来的重大机遇，应对人工智能伴生的各种风险。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：人工智能、中国、世界人工智能合作组织
@@ -1737,6 +1853,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
@@ -1767,6 +1885,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797920112-image.jpg%3Fitok%3DrDN-69b_&q=75"></div><p align="center"><em>msiacabinet</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
