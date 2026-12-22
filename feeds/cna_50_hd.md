@@ -32,6 +32,46 @@
 
 
 ---
+### 烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標
+
+*2026-12-23 02:04｜洪啓原*
+
+（中央社基輔22日綜合外電報導）烏克蘭總統澤倫斯基說，基輔已使用新型國產FP-7彈道飛彈首度成功打擊一個俄羅斯軍事目標。他另與美國總統川普通話，隨後發文說基輔將在不久的未來收到新一批關鍵防空彈藥。
+
+路透社報導，澤倫斯基（Volodymyr Zelenskyy）今天在社群媒體X平台發布一段黑白畫面影片，顯示一枚疑似FP-7彈道飛彈擊中目標。
+
+飛彈製造商「火點」（Fire Point）隨後在社群媒體貼文說，這枚飛彈擊中俄羅斯占領的烏克蘭南部赫松州（Kherson）一處俄軍無人機部隊基地。
+
+澤倫斯基今年10月宣布FP-7飛彈首度投入實戰，但未說明具體地點，也未透露此次行動是否成功。
+
+Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏克蘭規模最大長程無人機製造商，也正在製造巡弋飛彈和彈道飛彈。
+
+這家公司表示，FP-7飛彈射程為250公里，正著手研發一款更大型且射程更遠的FP-9飛彈，將足以打擊莫斯科。
+
+澤倫斯基與川普（Donald Trump）通話後在社群媒體Telegram發文說，烏克蘭預計於不久的未來收到新一批關鍵防空彈藥。
+
+他說：「謝謝美方針對防空做的決定…攔截飛彈的供應又有新進展，預計很快就會送達。」（編譯： 洪啓原 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澤倫斯基、赫松州、基輔、烏克蘭、俄羅斯、川普
+
+
+---
 ### 烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使
 
 *2026-12-23 01:52｜張正芊*
@@ -251,52 +291,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：湯圓、沈伯洋、民進黨、露營、九合一選舉、Threads
-
-
----
-### 美國會通過最嚴晶片管制法案 學者：中國AI發展恐放緩
-
-*2026-12-22 22:57｜廖文綺*
-
-（中央社記者 廖文綺 台北22日電）美國國會通過晶片出口管制法案，將使中國更難獲取晶片與高階算力，學者認為，這將使中國人工智慧（AI）發展放緩，可能拖慢2至3年，但在中國國產晶片仍無法滿足需求的情況下，仍會想辦法走私，並將精力放在研發國產設備上，以避免日後遭到圍堵。
-
-美國參、眾兩院20、21日先後以壓倒性多數通過「現代化出口管制法案」（Export Controls Modernization Act），它整合3部法案，分別是人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）。接下來將送交美國總統川普簽署。
-
-中華經濟研究院第一研究所所長劉孟俊接受中央社訪問時指出，新法案與過去最大的差別，主要在於美國現在不只管制晶片，也管制算力。過往中資到海外設立資料中心取得算力再傳回中國，但現在無法取得高階算力的情況下，中國的AI發展可能會放慢。
-
-中華經濟研究院副研究員王國臣向中央社表示，這項法案推出後，中國取得晶片將更困難，尤其是走私嚴加控管，以及管制海外算力租用，會對中國AI模型造成衝擊。但他認為，「道高一尺，魔高一丈」，中國還是會找到辦法走私或租用算力，只是技巧會變得更加複雜，且會對台灣與韓國形成壓力。
-
-他指出，以中國企業不惜花高價走私晶片以及租用海外算力來看，中國國產晶片發展明顯無法滿足需求。且在深紫外光曝光機（DUV）等設備不足的情況下，「產能開不出」。在此情況下，中國仍只能依靠走私取得先進晶片。
-
-王國臣引述國外專業機構指出，這項法案至少會拖累中國AI發展2至3年。但他也強調，中國不追求最頂尖的AI模型，而是以中低階發展為主，並且具有價格優勢，仍可拓展全球市場，取得影響力。
-
-劉孟俊則表示很難斷定中國AI發展會因此落後幾年，但他認為未來中國只能把精力放在國產設備的發展上，以防止遭到圍堵。他預估，中國將朝向低階晶片串聯，或是華為「韜（τ）定律」等方向發展，繞過美國的管制。
-
-對於中國方面對這項法案的反制作為，劉孟俊認為中國多少一定會反制，「因為中國現在一直覺得自己是大國崛起，怎麼可以像其他小國一樣忍氣吞聲？」而稀土仍是中國目前最大的籌碼，其他籌碼似乎不多。
-
-王國臣則認為，中國還是會表態，但主要是在「嘴上反制」，不一定會採取實際舉措。尤其明年即將舉行中共21大，再加上中國國家主席習近平本就追求「晶片自主」，不見得為此與美國撕破臉，他預測美中仍會保持表面和諧。但他也說，若美國國會持續緊逼，中國可能被迫採取動作。
-
-王國臣還指出，這項法案主要會給負責執行的中階官員帶來壓力，若官員無法達成「晶片自主」的要求，或過去依賴海外算力「膨風」的AI發展成果被揭穿，可能會引發內部的一波整肅。
-
-劉孟俊認為，這項法案對「中美建設性戰略穩定關係」勢必會有影響，後續可觀察5月川習會後中美成立的「貿易委員會」與「投資委員會」是否繼續運作。若經貿對話維持，代表風險還在控管當中。但若是美國國會在科技方面的立場過於強硬，則可能使關係冷卻，仍有待後續觀察。（編輯：陳鎧妤）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：現代化出口管制法案、人工智慧、美國國會、劉孟俊、習近平、王國臣、中國
 
 
 ---
@@ -840,57 +834,11 @@
 
 
 ---
-### 韓美達共識　2027年初公布戰時作戰指揮權移交目標年分
-
-*2026-12-22 21:30｜更新：2026-12-22 21:42｜洪培英*
-
-（中央社首爾22日綜合外電報導）韓國國防部今天指出，韓美兩國國防部已就戰時作戰指揮權移交的目標年分達成共識，雙方計劃在明年初舉行的第58次韓美安保會議（SCM）上正式公布具體時間。
-
-韓聯社報導，韓國國防部官員今天在記者會上宣布本月15日韓美防長會談成果時，透露上述消息。
-
-這名官員表示，韓美防長會談在討論同盟相關議題方面取得重大進展。
-
-韓美防長會談後發布的聯合聲明寫道，兩個盟國「期待推進有關進一步現代化（韓美）同盟的討論，包括宣布作戰指揮權移交的目標年分」。
-
-韓國國防部官員說：「將這項內容明確寫入聯合聲明，旨在傳達雙方已就目標時程達成共識。此事明確載入書面文件具有重大意義，這反映出雙方都對此抱持高度信心。」
-
-該官員並未透露戰時作戰指揮權移交的具體目標年分。不過韓聯社報導，據悉，韓美已就2028年移交的目標達成共識。
-
-至於外界揣測移交完成後將採取「平行式指揮結構」，且韓美聯合司令部可能解散等說法，這名官員予以否認，強調完全不屬實。
-
-另一方面，路透社報導，一名韓國高階官員今天表示，韓美領導人上週會面後，雙方將重啟安全議題工作層級會談，討論內容包括核動力潛艦等議題。
-
-這名官員指出，相關會談過去一年來曾兩度中斷，原因是華府將會談與幾項問題掛鉤，包括華府認為韓國在美投資進度延宕、對情報合作的疑慮，以及美國科技公司的監管問題。
-
-不過該官員補充，隨著相關問題逐步取得進展，華府已不再將這些問題與安全議題會談掛鉤。
-
-雙方也預計重啟有關鈾濃縮及再處理的會談。（編譯： 洪培英 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：核動力潛艦、韓國國防部
-
-
----
 ### 研究：中國施壓西藏農牧民轉業　扶貧為名強迫勞動
 
 *2026-12-22 12:39｜更新：2026-12-22 13:04｜盧映孜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1231_wmkn_80244177289937_0.jpg&q=75"></div><p align="center"><em>2024年2月1日，西藏浪卡子縣牧民抱著一隻羔羊走在羊群前方。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1231_wmkn_80244177289937_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年2月1日，西藏浪卡子縣牧民抱著一隻羔羊走在羊群前方。 （中新社）</em></p>
 
 （中央社華盛頓21日綜合外電報導）根據基於相關政府文件與官媒報導的最新研究，中國當局以強制就業及懲罰手段迫使西藏農牧民轉為受薪工作，相關計畫以扶貧為名，卻存在國家強迫勞動的高度風險。
 
@@ -937,6 +885,52 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：強迫勞動、美國、西藏、中國外交部、人權觀察
+
+
+---
+### 美國會通過最嚴晶片管制法案 學者：中國AI發展恐放緩
+
+*2026-12-22 22:57｜廖文綺*
+
+（中央社記者 廖文綺 台北22日電）美國國會通過晶片出口管制法案，將使中國更難獲取晶片與高階算力，學者認為，這將使中國人工智慧（AI）發展放緩，可能拖慢2至3年，但在中國國產晶片仍無法滿足需求的情況下，仍會想辦法走私，並將精力放在研發國產設備上，以避免日後遭到圍堵。
+
+美國參、眾兩院20、21日先後以壓倒性多數通過「現代化出口管制法案」（Export Controls Modernization Act），它整合3部法案，分別是人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）。接下來將送交美國總統川普簽署。
+
+中華經濟研究院第一研究所所長劉孟俊接受中央社訪問時指出，新法案與過去最大的差別，主要在於美國現在不只管制晶片，也管制算力。過往中資到海外設立資料中心取得算力再傳回中國，但現在無法取得高階算力的情況下，中國的AI發展可能會放慢。
+
+中華經濟研究院副研究員王國臣向中央社表示，這項法案推出後，中國取得晶片將更困難，尤其是走私嚴加控管，以及管制海外算力租用，會對中國AI模型造成衝擊。但他認為，「道高一尺，魔高一丈」，中國還是會找到辦法走私或租用算力，只是技巧會變得更加複雜，且會對台灣與韓國形成壓力。
+
+他指出，以中國企業不惜花高價走私晶片以及租用海外算力來看，中國國產晶片發展明顯無法滿足需求。且在深紫外光曝光機（DUV）等設備不足的情況下，「產能開不出」。在此情況下，中國仍只能依靠走私取得先進晶片。
+
+王國臣引述國外專業機構指出，這項法案至少會拖累中國AI發展2至3年。但他也強調，中國不追求最頂尖的AI模型，而是以中低階發展為主，並且具有價格優勢，仍可拓展全球市場，取得影響力。
+
+劉孟俊則表示很難斷定中國AI發展會因此落後幾年，但他認為未來中國只能把精力放在國產設備的發展上，以防止遭到圍堵。他預估，中國將朝向低階晶片串聯，或是華為「韜（τ）定律」等方向發展，繞過美國的管制。
+
+對於中國方面對這項法案的反制作為，劉孟俊認為中國多少一定會反制，「因為中國現在一直覺得自己是大國崛起，怎麼可以像其他小國一樣忍氣吞聲？」而稀土仍是中國目前最大的籌碼，其他籌碼似乎不多。
+
+王國臣則認為，中國還是會表態，但主要是在「嘴上反制」，不一定會採取實際舉措。尤其明年即將舉行中共21大，再加上中國國家主席習近平本就追求「晶片自主」，不見得為此與美國撕破臉，他預測美中仍會保持表面和諧。但他也說，若美國國會持續緊逼，中國可能被迫採取動作。
+
+王國臣還指出，這項法案主要會給負責執行的中階官員帶來壓力，若官員無法達成「晶片自主」的要求，或過去依賴海外算力「膨風」的AI發展成果被揭穿，可能會引發內部的一波整肅。
+
+劉孟俊認為，這項法案對「中美建設性戰略穩定關係」勢必會有影響，後續可觀察5月川習會後中美成立的「貿易委員會」與「投資委員會」是否繼續運作。若經貿對話維持，代表風險還在控管當中。但若是美國國會在科技方面的立場過於強硬，則可能使關係冷卻，仍有待後續觀察。（編輯：陳鎧妤）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：現代化出口管制法案、人工智慧、美國國會、劉孟俊、習近平、王國臣、中國
 
 
 ---

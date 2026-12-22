@@ -526,7 +526,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -746,7 +746,7 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -832,7 +832,7 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -924,7 +924,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -974,7 +974,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1022,7 +1022,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1090,7 +1090,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1166,7 +1166,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1214,7 +1214,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1262,7 +1262,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1306,7 +1306,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1382,7 +1382,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1466,7 +1466,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2476,7 +2476,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2536,7 +2536,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2614,7 +2614,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2818,7 +2818,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 

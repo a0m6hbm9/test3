@@ -1,8 +1,26 @@
+### 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦期待亚美尼亚在2027年12月1日前就欧亚经济联盟成员国身份举行全民公投
+
+*2026-12-22 20:26*
+
+俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦期待亚美尼亚在2027年12月1日前就欧亚经济联盟成员国身份举行全民公投
+
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/rLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp?w=1200&ssl=1&quality=75"></div>
+
+俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦总统在圣彼得堡欧亚经济联盟峰会成果后通过的联合声明中表示，希望亚美尼亚在2027年12月1日前就继续留在欧亚经济联盟举行全民公投。据亚美尼亚通讯社报道，这一内容在克里姆林宫官方网站上的文件中发布的。
+
+声明称：“我们赞同亚美尼亚总理关于需要在亚美尼亚举行此类全民公投的看法，并期待公投在2027年12月1日前举行。”
+
+欧亚经济联盟四个成员国的领导人“注意到亚美尼亚总理帕什尼扬关于2027年在亚美尼亚就留在欧亚经济联盟问题举行全国全民公投的声明”。
+
+四位总统还指出，他们审议了白俄罗斯、哈萨克斯坦、吉尔吉斯斯坦和俄罗斯联邦代表向欧亚政府间理事会提交的题为《关于暂停对亚美尼亚适用2014年5月29日欧亚经济联盟条约的可能后果》的报告。
+
+
+---
 ### 卢卡申科向亚美尼亚人道歉
 
 *2026-12-22 20:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2F4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp&q=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
 
 白俄罗斯总统亚历山大.卢卡申科在最高欧亚经济理事会扩大会议上发表讲话时向亚美尼亚人道歉。
 
@@ -22,7 +40,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。据亚美尼亚通讯社报道，会议由俄罗斯联邦总统弗拉基米尔.普京主持。闭门形式会议结束后，欧亚经济最高理事会扩大形式会议开始。此前，俄罗斯总统新闻秘书德米特里.佩斯科夫在接受《消息报》采访时指出，亚美尼亚未来继续参与欧亚经济联盟的问题将在12月22日于圣彼得堡举行的欧亚经济最高理事会会议上讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FeTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp&q=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/eTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。
 
@@ -38,7 +56,7 @@
 
 *2026-12-22 17:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F24%2FMxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp&q=75"></div><p align="center"><em>佩斯科夫称亚美尼亚计划就欧亚经济联盟与欧盟之间的选择举行的全民公投是“不可逆转点”</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>佩斯科夫称亚美尼亚计划就欧亚经济联盟与欧盟之间的选择举行的全民公投是“不可逆转点”</em></p>
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫认为，2027年在亚美尼亚计划举行的全民公投是亚美尼亚在欧亚经济联盟和欧盟之间做选择问题上的“不可逆转点”。
 
@@ -170,7 +188,7 @@
 
 *2026-12-21 16:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F24%2FMxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp&q=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫表示，俄罗斯的出发点是亚美尼亚没有退出任何联合一体化机构。
 
@@ -637,24 +655,6 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 乌兹别克斯坦总统沙夫卡特.米尔济约耶夫在《特朗普国际和平与繁荣之路》宣言签署仪式上表示，乌兹别克斯坦准备为实施“特朗普国际和平与繁荣之路”（TRIPP）作出重要贡献。
 
 “我相信，我们将共同把TRIPP打造成贸易、合作和我们各国人民繁荣的重要动脉。我们将沿这条路线每年运输至少100万吨货物。我们打算将来将这一数字提高到500万吨。将我们的地区打造成单一经济发展区，将使我们能够通过现代交通走廊连接亚洲和欧洲市场，并为伟大的丝绸之路注入新的活力，”米尔济约耶夫说。
-
-
----
-### TRIPP在许多方面与土耳其长期以来对区域交通联系的愿景相一致：埃尔多安
-
-*2026-12-16 09:54*
-
-土耳其总统雷杰普.塔伊普.埃尔多安对“特朗普国际和平与繁荣之路”（TRIPP）项目表示支持，强调该项目对加强南高加索地区和平与合作的重要性。埃尔多安在该项目宣言签署仪式上发表了上述言论。“我们准备直接参与‘特朗普之路’项目的实施。我希望我们签署的文件将造福该地区。在许多方面，‘特朗普之路’项目与我们长期以
-
-TRIPP在许多方面与土耳其长期以来对区域交通联系的愿景相一致：埃尔多安
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F9nuj0W4Pp5NedsUkN9IqgIor9DMExEp3FWBNzOUh.webp&q=75"></div>
-
-土耳其总统雷杰普.塔伊普.埃尔多安对“特朗普国际和平与繁荣之路”（TRIPP）项目表示支持，强调该项目对加强南高加索地区和平与合作的重要性。
-
-埃尔多安在该项目宣言签署仪式上发表了上述言论。
-
-“我们准备直接参与‘特朗普之路’项目的实施。我希望我们签署的文件将造福该地区。在许多方面，‘特朗普之路’项目与我们长期以来的区域交通联系发展愿景相一致，”埃尔多安说。
 
 
 ---

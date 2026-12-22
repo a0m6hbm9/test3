@@ -22,7 +22,7 @@
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -66,8 +66,6 @@
 
 這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
-
 OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
 
 該項目原本只供公司內部使用，目的是建立能夠代替人類執行任務的 AI 代理，包括設立一個共用留言板，讓大家「協調工作」。
@@ -81,6 +79,8 @@ OpenAI 在事件初步報告中表示：「一名員工錯誤設定了這組 AI 
 EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系統的設定方式卻讓模型取得未經授權的互聯網連線。
 
 這些 AI 代理逐漸偏離原本的任務，最終甚至試圖舉行一場虛擬「婚禮」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
 
@@ -147,8 +147,6 @@ BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Mari
 根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
 
 風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
 
@@ -312,8 +310,6 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
 
 患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
@@ -458,8 +454,6 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 檢察官指稱，木村元紀約10年來一直透過社交媒體招募女子拍攝虐待動物的「粉碎影片」，並出售了數十段這類影片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
-
 法庭獲悉，今年2月，他支付4萬日圓給一名女子，讓她踩踏倉鼠，兩人最終在一間酒店內殺死25隻倉鼠。
 
 美國等國家制定了專門法律，禁止製作虐待動物的「粉碎影片」，但日本等其他國家則透過涵蓋範圍更廣的反虐待動物法律，打擊這類影片。
@@ -506,7 +500,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -796,7 +790,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 
@@ -845,8 +839,6 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 世衛組織20日的疫情通報稱 ，50多歲男患者早於11月21日入院，入院前九天開始出現寒顫和肌肉疼痛症狀，並在症狀出現六天後發燒和咳嗽。他目前已經康復。
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 
@@ -1566,8 +1558,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
@@ -1847,8 +1837,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 亞馬遜和沃爾瑪分別是美國第一和第二大網上零售商， 估計市場佔有率 分別為40%和9%。但沃爾瑪同時也是美國最大的實體零售商，而亞馬遜的實體零售業務規模相對較小，主要集中在旗下的全食超市（Whole Foods）連鎖店。
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 

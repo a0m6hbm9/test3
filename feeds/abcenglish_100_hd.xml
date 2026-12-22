@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T18:00:00+00:00</updated>
+  <updated>2026-12-22T18:57:19+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,103 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370</id>
+    <title>One dead another missing in drowning incident in Victoria</title>
+    <updated>2026-12-22T18:57:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370"/>
+    <summary>Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night.</summary>
+    <category term="Drownings"/>
+    <published>2026-12-22T18:57:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/ndis-external-legal-fees-hit-record-high/107517808</id>
+    <title>NDIS agency spends record $70m on external lawyers to fight participants</title>
+    <updated>2026-12-22T18:42:28+00:00</updated>
+    <author>
+      <name>Nas Campanella and Evan Young</name>
+    </author>
+    <content type="html"><![CDATA[<p>The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/ndis-external-legal-fees-hit-record-high/107517808"/>
+    <summary>The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.</summary>
+    <category term="People With Disability"/>
+    <category term="Government"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-22T18:42:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504</id>
+    <title>Antisemitism envoy defends report after 'whitewash', 'deficient' comments</title>
+    <updated>2026-12-22T18:37:20+00:00</updated>
+    <author>
+      <name>Barbara Miller and Victoria Pengilley</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as "important and authoritative".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504"/>
+    <summary>The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as "important and authoritative".</summary>
+    <category term="Royal Commissions"/>
+    <category term="Terrorism"/>
+    <category term="Racism"/>
+    <published>2026-12-22T18:37:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732</id>
+    <title>Chanel Contos on starting a national movement about consent</title>
+    <updated>2026-12-22T18:30:00+00:00</updated>
+    <author>
+      <name>Adelaide Miller</name>
+    </author>
+    <content type="html"><![CDATA[<p>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732"/>
+    <summary>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.</summary>
+    <category term="Education Policy"/>
+    <category term="Political Campaigns"/>
+    <published>2026-12-22T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/travel-quiz-december-23/107501978</id>
+    <title>All aboard for this week's travel quiz</title>
+    <updated>2026-12-22T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/travel-quiz-december-23/107501978"/>
+    <summary>Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?</summary>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-22T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690</id>
+    <title>Taxi Santa spreads joy in tough times despite sweltering heat</title>
+    <updated>2026-12-22T18:30:00+00:00</updated>
+    <author>
+      <name>Aiden McNamara</name>
+    </author>
+    <content type="html"><![CDATA[<p>A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690"/>
+    <summary>A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".</summary>
+    <category term="Christmas"/>
+    <published>2026-12-22T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270</id>
+    <title>NDIS provider slammed over failure to pay workers properly</title>
+    <updated>2026-12-22T18:14:28+00:00</updated>
+    <author>
+      <name>Sandy Powell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270"/>
+    <summary>Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.</summary>
+    <category term="Industrial Relations"/>
+    <published>2026-12-22T18:14:28+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098</id>
     <title>Australians risk disease and death due to cooling costs in extreme heat</title>
@@ -21,25 +118,6 @@
     <category term="Heating and Cooling"/>
     <category term="Renewable Energy"/>
     <category term="Indigenous Australians"/>
-    <published>2026-12-22T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102</id>
-    <title>Children are quitting sport earlier as families feel cost pinch</title>
-    <updated>2026-12-22T18:00:00+00:00</updated>
-    <author>
-      <name>Marnie Vinall</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102"/>
-    <summary>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.</summary>
-    <category term="Cost of Living"/>
-    <category term="Sport"/>
-    <category term="Community Organisations"/>
-    <category term="Tennis"/>
-    <category term="Swimming"/>
-    <category term="Australian Rules Football"/>
     <published>2026-12-22T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -101,13 +179,32 @@
     <author>
       <name>Julian Fell and Gina McKeon</name>
     </author>
-    <content type="html"><![CDATA[<p>'Daniel Walker' convinced Australians to invest in a scam, then became a witness in an Australian court case.
+    <content type="html"><![CDATA[<p>"Daniel Walker" convinced Australians to invest in a scam, then became a witness in an Australian court case.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366"/>
-    <summary>'Daniel Walker' convinced Australians to invest in a scam, then became a witness in an Australian court case.</summary>
+    <summary>"Daniel Walker" convinced Australians to invest in a scam, then became a witness in an Australian court case.</summary>
     <category term="Scams and Fraud"/>
     <category term="Internet"/>
     <category term="International Law"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102</id>
+    <title>Children are quitting sport earlier as families feel cost pinch</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Marnie Vinall</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102"/>
+    <summary>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.</summary>
+    <category term="Cost of Living"/>
+    <category term="Sport"/>
+    <category term="Community Organisations"/>
+    <category term="Tennis"/>
+    <category term="Swimming"/>
+    <category term="Australian Rules Football"/>
     <published>2026-12-22T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -260,101 +357,5 @@
     <summary>A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.</summary>
     <category term="Crime"/>
     <published>2026-12-22T07:26:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772</id>
-    <title>Three capital cities peak near 40C but rain could dampen Christmas in parts of Australia</title>
-    <updated>2026-12-22T06:31:20+00:00</updated>
-    <content type="html"><![CDATA[<p>An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772"/>
-    <summary>An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.</summary>
-    <category term="Weather"/>
-    <published>2026-12-22T06:31:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722</id>
-    <title>Cool change won't hit Melbourne until after midnight</title>
-    <updated>2026-12-22T06:13:28+00:00</updated>
-    <author>
-      <name>Alex Sinnott, Erin Somerville, Jean Bell, Tyrone Dalton, and Lua Ikenasio</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722"/>
-    <summary>Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.</summary>
-    <category term="Weather"/>
-    <published>2026-12-22T06:13:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056</id>
-    <title>Search for missing light plane west of Brisbane to resume in morning</title>
-    <updated>2026-12-22T05:57:08+00:00</updated>
-    <content type="html"><![CDATA[<p>A search and rescue operation for a small private plane that failed to reach its destination in the Darling Downs, west of Brisbane, has been stood down for the evening.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056"/>
-    <summary>A search and rescue operation for a small private plane that failed to reach its destination in the Darling Downs, west of Brisbane, has been stood down for the evening.</summary>
-    <category term="Air Incidents"/>
-    <published>2026-12-22T05:57:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654</id>
-    <title>Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct</title>
-    <updated>2026-12-22T05:54:28+00:00</updated>
-    <author>
-      <name>Emma Field</name>
-    </author>
-    <content type="html"><![CDATA[<p>One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654"/>
-    <summary>One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.</summary>
-    <category term="Agriculture"/>
-    <category term="Vegetable Growing"/>
-    <category term="Supermarkets"/>
-    <published>2026-12-22T05:54:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/teens-sentenced-manslaughter-shellharbour-train-station/107523980</id>
-    <title>Teens sentenced over fatal ambush of intellectually disabled man</title>
-    <updated>2026-12-22T05:44:41+00:00</updated>
-    <author>
-      <name>Grace Crivellaro and Brooke Chandler</name>
-    </author>
-    <content type="html"><![CDATA[<p>Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/teens-sentenced-manslaughter-shellharbour-train-station/107523980"/>
-    <summary>Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.</summary>
-    <category term="Youth Crime"/>
-    <category term="Crime"/>
-    <category term="Sentencing"/>
-    <published>2026-12-22T05:44:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038</id>
-    <title>Storms blow across SA as firefighters work on Riverland blazes</title>
-    <updated>2026-12-22T05:04:43+00:00</updated>
-    <content type="html"><![CDATA[<p>A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038"/>
-    <summary>A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.</summary>
-    <category term="Bushfires"/>
-    <category term="Extreme Weather Events"/>
-    <category term="Heatwaves"/>
-    <category term="Emergency Services"/>
-    <published>2026-12-22T05:04:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/baked-and-no-baked-gifts-wrap/107480628</id>
-    <title>Need a last-minute gift? Try these baked and no-bake goodies</title>
-    <updated>2026-12-22T05:04:29+00:00</updated>
-    <author>
-      <name>Jo Joyce</name>
-    </author>
-    <content type="html"><![CDATA[<p>There's nothing quite like a homemade gift and these easy treats are sure to be winners.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/baked-and-no-baked-gifts-wrap/107480628"/>
-    <summary>There's nothing quite like a homemade gift and these easy treats are sure to be winners.</summary>
-    <category term="Recipes"/>
-    <published>2026-12-22T05:04:29+00:00</published>
   </entry>
 </feed>

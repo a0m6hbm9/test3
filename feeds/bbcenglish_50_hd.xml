@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T17:58:06+00:00</updated>
+  <updated>2026-12-22T19:01:53+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,34 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjqllvyeql4yo</id>
-    <title>Sixth man jailed for sexual abuse of Joanne Young</title>
-    <updated>2026-12-22T14:15:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
+    <id>https://www.bbc.co.uk/news/articles/c6vgglnmgjymo</id>
+    <title>Police hunt seventh suspect in Joanne Young case</title>
+    <updated>2026-12-22T19:01:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"/>
-    <summary>Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.</summary>
-    <published>2026-12-22T14:15:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
-    <title>Burnham says men and boys need to call out abuse after Joanne Young case</title>
-    <updated>2026-12-22T17:29:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"/>
-    <summary>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".</summary>
-    <published>2026-12-22T17:29:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
-    <title>Man convicted of threatening Andrew Mountbatten-Windsor</title>
-    <updated>2026-12-22T16:02:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw200mzxd5y2o"/>
-    <summary>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.</summary>
-    <published>2026-12-22T16:02:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6vgglnmgjymo"/>
+    <summary>Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.</summary>
+    <published>2026-12-22T19:01:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cre33wvjq8qno</id>
@@ -49,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno"/>
     <summary>The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.</summary>
     <published>2026-12-22T15:18:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
+    <title>Man convicted of threatening Andrew Mountbatten-Windsor</title>
+    <updated>2026-12-22T16:02:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw200mzxd5y2o"/>
+    <summary>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.</summary>
+    <published>2026-12-22T16:02:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
@@ -99,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo"/>
     <summary>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.</summary>
     <published>2026-12-22T06:15:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
+    <title>Trump confirms deal to sell historic building near White House to his library foundation</title>
+    <updated>2026-12-22T18:59:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"/>
+    <summary>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.</summary>
+    <published>2026-12-22T18:59:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
@@ -241,14 +241,24 @@
     <published>2026-12-22T11:33:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjn55ze74y5vo</id>
+    <title>Source of Mers virus cases in China remains unexplained</title>
+    <updated>2026-12-22T18:28:47+00:00</updated>
+    <content type="html"><![CDATA[<p>No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"/>
+    <summary>No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.</summary>
+    <published>2026-12-22T18:28:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c8755641ylxeo</id>
     <title>At least 23 killed in second deadly mudslide in Peru</title>
-    <updated>2026-12-22T17:43:13+00:00</updated>
+    <updated>2026-12-22T18:26:43+00:00</updated>
     <content type="html"><![CDATA[<p>It comes just five days after at least 25 people were killed in another landslide in the country.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c8755641ylxeo"/>
     <summary>It comes just five days after at least 25 people were killed in another landslide in the country.</summary>
-    <published>2026-12-22T17:43:13+00:00</published>
+    <published>2026-12-22T18:26:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
@@ -271,14 +281,14 @@
     <published>2026-12-22T00:50:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck799nqplw8eo</id>
-    <title>Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss</title>
-    <updated>2026-12-22T16:41:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.
+    <id>https://www.bbc.co.uk/news/articles/ck5yy3g28epgo</id>
+    <title>Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer</title>
+    <updated>2026-12-22T14:47:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck799nqplw8eo"/>
-    <summary>Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.</summary>
-    <published>2026-12-22T16:41:08+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck5yy3g28epgo"/>
+    <summary>Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.</summary>
+    <published>2026-12-22T14:47:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck0jjwgley8do</id>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ck0jjwgley8do"/>
     <summary>The England star receives the freedom of Dudley at the Black Country Living Museum.</summary>
     <published>2026-12-22T17:29:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck5yy3g28epgo</id>
-    <title>Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer</title>
-    <updated>2026-12-22T14:47:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck5yy3g28epgo"/>
-    <summary>Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.</summary>
-    <published>2026-12-22T14:47:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -333,12 +333,12 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno</id>
     <title>Brook to come out of retirement to face Eubank in Manchester</title>
-    <updated>2026-12-22T16:37:29+00:00</updated>
+    <updated>2026-12-22T18:46:10+00:00</updated>
     <content type="html"><![CDATA[<p>Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno"/>
     <summary>Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.</summary>
-    <published>2026-12-22T16:37:29+00:00</published>
+    <published>2026-12-22T18:46:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
@@ -351,14 +351,14 @@
     <published>2026-12-22T07:53:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o</id>
-    <title>Newcastle centre Hutchison retires aged 28</title>
-    <updated>2026-12-22T12:38:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.
+    <id>https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o</id>
+    <title>Ruiz leaves Brighton after only four months</title>
+    <updated>2026-12-22T18:54:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o"/>
-    <summary>Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.</summary>
-    <published>2026-12-22T12:38:44+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o"/>
+    <summary>Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.</summary>
+    <published>2026-12-22T18:54:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>

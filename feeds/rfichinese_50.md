@@ -1,3 +1,33 @@
+### 俄罗斯揭幕一座纪念俄朝士兵的纪念碑
+
+*2026-12-22 19:06*
+
+俄罗斯 – 2026年12月22日，俄罗斯在库尔斯克市举行仪式，正式揭幕了一座纪念俄朝士兵的纪念碑，以表彰曾参与对抗乌克兰军队行动的朝鲜军人。莫斯科方面盛赞与朝鲜的“坚定友谊”。
+
+发表时间： 22/12/2026 - 20:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c6a0be6c-fe3a-11f1-a0d4-dda51d11c6f2/w:1024/p:16x9/hqdefault-8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie</em></p>
+
+Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie © YouTube
+
+韩国方面估计，约有2000名朝鲜士兵为俄罗斯作战而牺牲，而基辅方面则认为这一数字更高。
+
+雕塑由莫斯科格列科夫军事艺术家工作室制作，安放在库尔斯克市铁路区国际大街的一处公园内；普京此前在11月会见朝鲜劳动党中央书记赵甬元时曾表示计划于年底前揭幕。
+
+自2022年2月俄罗斯在乌克兰发动大规模攻势以来，朝鲜已成为俄罗斯最亲密的军事和政治盟友之一。俄罗斯国防部长安德烈·别洛乌索夫（Andreï Belooussov）在库尔斯克市为这座雕像揭幕，朝鲜军方官员也出席了揭幕仪式。
+
+安德烈·别洛乌索夫在俄罗斯国防部发布的一段视频中说道：雕像描绘了一名朝鲜士兵手持步枪和朝鲜国旗，与一名俄罗斯士兵并肩作战。“库尔斯克地区的行动展现了我们的团结和坚定友谊”。
+
+2024年，乌克兰军队在俄罗斯库尔斯克地区发动了反击。别洛乌索夫说道：“今天，我们再次并肩而立，共同面对当前的挑战和威胁，捍卫我们国家的主权”。
+
+普京于2024年访问朝鲜，显著加强了两国关系。西方和乌克兰都声称朝鲜向俄罗斯提供武器。
+
+这两个国家是世界上受制裁最严重的国家之一。俄罗斯对乌克兰的军事行动已持续近五年。
+
+標籤：俄罗斯、国际
+
+
+---
 ### 未来的特朗普博物馆正收购红十字会总部大楼 民主党震惊
 
 *2026-12-22 17:41*
@@ -54,6 +84,36 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 
 ---
+### 马拉多纳死亡案：六名被定罪的医护人员将提起上诉
+
+*2026-12-22 18:33*
+
+美洲 – 阿根廷布宜诺斯艾利斯省圣伊西德罗法院于2026年12月22日对马拉多纳死亡案作出宣判，6名医护人员均被定罪（判处3年至10年监禁），6人均表示要上诉，且在所有上诉程序完成前暂不入狱。6名被定罪的医护人员都表示他们将提起上诉。
+
+发表时间： 22/12/2026 - 19:33
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1f88c146-fe36-11f1-ba94-b345180e84f4/w:1024/p:16x9/RQDXLJP36FGF3IJEPMCVSVHXU4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026</em></p>
+
+Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP - TOMAS CUESTA
+
+阿根廷布宜诺斯艾利斯省圣伊西德罗法院对阿根廷足球传奇迭戈·马拉多纳死亡案件宣判，6名涉案医疗人员被判处3年至10年监禁。
+
+法院判决马拉多纳的私人医生、神经外科医生莱奥波尔多·卢克，精神科医生阿古斯蒂娜・科萨乔夫以及马拉多纳的家庭护理协调员南希・福里尼间接故意杀人罪成立，分别被判处10年、9年和8年监禁。另外3名医护人员过失致人死亡罪成立，分别被判处4年和3年监禁。
+
+2020年11月25日，马拉多纳在位于布宜诺斯艾利斯省蒂格雷的住所去世，终年60岁。尸检结果显示，马拉多纳死于心力衰竭。其亲属认为，负责照护马拉多纳的医疗人员应对其死亡承担责任。
+
+马拉多纳在2020年11月初接受了脑部手术。术后，马拉多纳在布宜诺斯艾利斯郊外的一处住宅内休养，由包括六名被告在内的医疗团队照料。据法新社报道，检方指控六名被告在此期间无视马拉多纳出现的腹胀、水肿等病症。马拉多纳去世时的住所没有除颤器、呼吸机和医用病床，也没有待命的救护车。
+
+12月22日，马拉多纳长女达尔玛在宣判后告诉包括法新社在内的记者：“这让他得以安息。” 六名医护人员被判处最高十年监禁。
+
+39岁的达尔玛·马拉多纳和她的妹妹吉安娜一起说道：“我们觉得，这一判决让他得以安息，也让我们能够卸下此前一直背负的沉重负担——为他伸张正义。”
+
+经过六个月的审判，两姐妹以及马拉多纳与不同伴侣所生的另外三个孩子都出席了在圣伊西德罗法院宣读的判决。
+
+標籤：阿根廷、美洲
+
+
+---
 ### 法国2027年借债创新高 达3400亿欧元
 
 *2026-12-22 16:09｜娜塔莎*
@@ -62,7 +122,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -86,7 +146,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 15:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7356a078-fe17-11f1-8a25-216aed18483f/w:1024/p:16x9/2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7356a078-fe17-11f1-8a25-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg&q=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
 
 2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。 © Tyrone Siu, Reuters
 
@@ -112,7 +172,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 
@@ -130,49 +190,23 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 
 ---
-### 欧洲央行吁民众备现金 防范网络攻击风险
+### 欧股收红
 
-*2026-12-22 14:03｜更新：2026-12-22 14:04｜娜塔莎*
+*2026-12-22 18:08｜RFI - 法国国际广播电台*
 
-据法新社报道，随着网络攻击事件不断增加，欧洲央行再次呼吁民众在家中准备一定数量的现金，以防银行卡支付系统或银行服务因网络攻击而中断。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 22/12/2026 - 15:03 更改时间： 22/12/2026 - 15:04
+（法新社伦敦22日电） 美国国会通过严格的晶片出口管制法案，将使中国更难获取晶片与高阶算力，拖累美国科技股盘中应声下挫，欧股主要指数因科技股占比较低、不受影响，今天终场收红。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7cefc6c0-fe10-11f1-8d54-93f4f5b28d02/w:1024/p:16x9/AP19029534227538.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张2015年3月4日（星期三）的资料照片中，德国法兰克福展出了新版20欧元纸币。</em></p>
+将 RFI 添加到 Google 收藏夹中
 
-资料图片——在这张2015年3月4日（星期三）的资料照片中，德国法兰克福展出了新版20欧元纸币。 © AP - Michael Probst
+以便在搜索结果中优先显示 RFI 的内容。
 
-欧洲央行表示，现金在支付基础设施受损时仍然发挥关键作用。无论是银行遭遇网络攻击，还是停电、天灾等突发事件，都可能导致电子支付暂时无法使用。央行强调，即使银行系统受攻击，民众存款不会因此消失，但可能面临支付延误，因此保留现金可应付购买食物等基本生活所需。
+伦敦FTSE 100指数上涨48.87点或0.45%，收报10802.32点。
 
-欧盟委员会建议，家庭应准备足够应付危机初期72小时的应急物资和现金。荷兰、奥地利和芬兰等国则建议，每名家庭成员预留约70至100欧元现金。
+法兰克福DAX指数上扬152.96点或0.59%，收在25939.93点。
 
-数据显示，欧洲银行向央行通报的网络安全事件今年增加一倍，由45宗增至90宗。近期，葡萄牙最大银行、法国农业信贷银行等金融机构也相继遭遇网络攻击，令金融系统面对的网络安全风险持续升温。
-
-標籤：欧洲、欧元区
-
-
----
-### 马克龙会晤黎巴嫩总统 聚集真主党与维和部署
-
-*2026-12-22 10:09｜更新：2026-12-22 13:34｜娜塔莎*
-
-据法新社报道，法国总统马克龙星期二在黎巴嫩首都贝鲁特会晤总统奥恩，表达对黎巴嫩政府的支持，并讨论联合国驻黎巴嫩临时部队，也就是联黎部队未来撤离后的安全安排。
-
-发表时间： 22/12/2026 - 11:09 更改时间： 22/12/2026 - 14:34
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/600c70b6-fe0c-11f1-a968-c96e65c7c051/w:1024/p:16x9/2026-12-22T120808Z-1957813823-RC2ZCPALKBDP-RTRMADP-3-LEBANON-FRANCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日，法国总统埃马纽埃尔·马克龙和黎巴嫩总统约瑟夫·奥恩在黎巴嫩贝鲁特总统府会晤前合影留念。</em></p>
-
-2026年12月22日，法国总统埃马纽埃尔·马克龙和黎巴嫩总统约瑟夫·奥恩在黎巴嫩贝鲁特总统府会晤前合影留念。 © via REUTERS - YOAN VALAT
-
-这是马克龙第四次正式访问黎巴嫩。他星期一先到黎巴嫩南部探望法国籍联合国维和人员，并警告地区冲突已陷入僵局，呼吁黎巴嫩真主党解除武装，同时要求以色列撤出黎南部地区。
-
-目前，黎巴嫩政府正推动真主党缴械，这是以色列与黎巴嫩今年六月在美国斡旋下达成协议的一部分。真主党则强烈反对，并于日前在贝鲁特举行大规模示威。以色列则表示，只有真主党解除武装，才会撤出仍控制的黎巴嫩南部地区。
-
-随着联黎部队将于本月底开始逐步撤离，马克龙警告，当地可能出现“安全真空”，并建议成立新的多国部队，协助黎巴嫩军方维持南部地区稳定。
-
-分析认为，联黎部队撤离后的安排，以及如何推动真主党缴械，将成为马克龙与奥恩会谈的重要议题。
-
-標籤：马克龙、法国、黎巴嫩、中东
+巴黎CAC 40指数挺升45.53点或0.55%，收8267.09点。
 
 
 ---
@@ -288,25 +322,49 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 
 ---
-### 海事机构：天然气运输船在阿联外海遭不明物击中
+### 欧洲央行吁民众备现金 防范网络攻击风险
 
-*2026-12-22 11:02｜RFI - 法国国际广播电台*
+*2026-12-22 14:03｜更新：2026-12-22 14:04｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+据法新社报道，随着网络攻击事件不断增加，欧洲央行再次呼吁民众在家中准备一定数量的现金，以防银行卡支付系统或银行服务因网络攻击而中断。
 
-海事机构：天然气运输船在阿联外海遭不明物击中
+发表时间： 22/12/2026 - 15:03 更改时间： 22/12/2026 - 15:04
 
-（法新社杜拜22日电） 一家航运监测机构今天表示，一艘天然气运输船在荷莫兹海峡（Strait of Hormuz）附近遇袭，船上起火。中东战争延烧10个月之际，这是接连发生的攻击事件之一。
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7cefc6c0-fe10-11f1-8d54-93f4f5b28d02/w:1024/p:16x9/AP19029534227538.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张2015年3月4日（星期三）的资料照片中，德国法兰克福展出了新版20欧元纸币。</em></p>
 
-将 RFI 添加到 Google 收藏夹中
+资料图片——在这张2015年3月4日（星期三）的资料照片中，德国法兰克福展出了新版20欧元纸币。 © AP - Michael Probst
 
-以便在搜索结果中优先显示 RFI 的内容。
+欧洲央行表示，现金在支付基础设施受损时仍然发挥关键作用。无论是银行遭遇网络攻击，还是停电、天灾等突发事件，都可能导致电子支付暂时无法使用。央行强调，即使银行系统受攻击，民众存款不会因此消失，但可能面临支付延误，因此保留现金可应付购买食物等基本生活所需。
 
-英国海事贸易行动办公室（UKMTO）表示，这艘液化天然气（LNG）运输船在阿拉伯联合大公国东岸柯法干（Khor Fakkan）东南方7纱Γ遭「不明抛射物」击中。
+欧盟委员会建议，家庭应准备足够应付危机初期72小时的应急物资和现金。荷兰、奥地利和芬兰等国则建议，每名家庭成员预留约70至100欧元现金。
 
-这个英国海事机构表示，攻击引发「火势，目前已扑灭」，船员均安。
+数据显示，欧洲银行向央行通报的网络安全事件今年增加一倍，由45宗增至90宗。近期，葡萄牙最大银行、法国农业信贷银行等金融机构也相继遭遇网络攻击，令金融系统面对的网络安全风险持续升温。
 
-伊朗一直试图限制船舶通行这条战略水道，并锁定在美国保护下、行经伊朗认定未经授权航线的船只发动攻击。
+標籤：欧洲、欧元区
+
+
+---
+### 马克龙会晤黎巴嫩总统 聚集真主党与维和部署
+
+*2026-12-22 10:09｜更新：2026-12-22 13:34｜娜塔莎*
+
+据法新社报道，法国总统马克龙星期二在黎巴嫩首都贝鲁特会晤总统奥恩，表达对黎巴嫩政府的支持，并讨论联合国驻黎巴嫩临时部队，也就是联黎部队未来撤离后的安全安排。
+
+发表时间： 22/12/2026 - 11:09 更改时间： 22/12/2026 - 14:34
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/600c70b6-fe0c-11f1-a968-c96e65c7c051/w:1024/p:16x9/2026-12-22T120808Z-1957813823-RC2ZCPALKBDP-RTRMADP-3-LEBANON-FRANCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日，法国总统埃马纽埃尔·马克龙和黎巴嫩总统约瑟夫·奥恩在黎巴嫩贝鲁特总统府会晤前合影留念。</em></p>
+
+2026年12月22日，法国总统埃马纽埃尔·马克龙和黎巴嫩总统约瑟夫·奥恩在黎巴嫩贝鲁特总统府会晤前合影留念。 © via REUTERS - YOAN VALAT
+
+这是马克龙第四次正式访问黎巴嫩。他星期一先到黎巴嫩南部探望法国籍联合国维和人员，并警告地区冲突已陷入僵局，呼吁黎巴嫩真主党解除武装，同时要求以色列撤出黎南部地区。
+
+目前，黎巴嫩政府正推动真主党缴械，这是以色列与黎巴嫩今年六月在美国斡旋下达成协议的一部分。真主党则强烈反对，并于日前在贝鲁特举行大规模示威。以色列则表示，只有真主党解除武装，才会撤出仍控制的黎巴嫩南部地区。
+
+随着联黎部队将于本月底开始逐步撤离，马克龙警告，当地可能出现“安全真空”，并建议成立新的多国部队，协助黎巴嫩军方维持南部地区稳定。
+
+分析认为，联黎部队撤离后的安排，以及如何推动真主党缴械，将成为马克龙与奥恩会谈的重要议题。
+
+標籤：马克龙、法国、黎巴嫩、中东
 
 
 ---
@@ -366,7 +424,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 13:05
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d8767f86-fdff-11f1-8d00-93f4f5b28d02/w:1024/p:16x9/2026-12-21T160858Z-2127979183-RC2FCPAR52LA-RTRMADP-3-MALAYSIA-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，在马来西亚吉隆坡，马来西亚副总理兼巫统主席艾哈迈德·扎希德·哈米迪与该党最高理事会成员一同，在巫统决定撤回对总理安华政府的支持并让其部长退出内阁后举行的新闻发布会上高呼口号。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd8767f86-fdff-11f1-8d00-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T160858Z-2127979183-RC2FCPAR52LA-RTRMADP-3-MALAYSIA-POLITICS.jpg&q=75"></div><p align="center"><em>2026年12月21日，在马来西亚吉隆坡，马来西亚副总理兼巫统主席艾哈迈德·扎希德·哈米迪与该党最高理事会成员一同，在巫统决定撤回对总理安华政府的支持并让其部长退出内阁后举行的新闻发布会上高呼口号。</em></p>
 
 2026年12月21日，在马来西亚吉隆坡，马来西亚副总理兼巫统主席艾哈迈德·扎希德·哈米迪与该党最高理事会成员一同，在巫统决定撤回对总理安华政府的支持并让其部长退出内阁后举行的新闻发布会上高呼口号。 © Hasnoor Hussain, Reuters
 
@@ -386,7 +444,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 11:16
 
@@ -460,7 +518,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 11:03 更改时间： 22/12/2026 - 11:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d2004f26-fdee-11f1-a37f-dda51d11c6f2/w:1024/p:16x9/2026-12-21T151640Z-1695123802-RC2FCPAVG67E-RTRMADP-3-ISRAEL-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，以色列总理加迪·艾森科特在耶路撒冷的以色列议会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd2004f26-fdee-11f1-a37f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T151640Z-1695123802-RC2FCPAVG67E-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75"></div><p align="center"><em>2026年12月21日，以色列总理加迪·艾森科特在耶路撒冷的以色列议会。</em></p>
 
 2026年12月21日，以色列总理加迪·艾森科特在耶路撒冷的以色列议会。 © Ronen Zvulun, Reuters
 
@@ -484,7 +542,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 10:53 更改时间： 22/12/2026 - 10:55
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/904bb148-fded-11f1-b64d-dda51d11c6f2/w:1024/p:16x9/2026-12-10T090945Z-41570503-RC2B6OADTQ5K-RTRMADP-3-CHINA-DEEPSEEK-IPO.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：这张摄于2026年10月19日的插图中，展示了Deepseek的标志和一个键盘。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904bb148-fded-11f1-b64d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T090945Z-41570503-RC2B6OADTQ5K-RTRMADP-3-CHINA-DEEPSEEK-IPO.jpg&q=75"></div><p align="center"><em>资料图片：这张摄于2026年10月19日的插图中，展示了Deepseek的标志和一个键盘。</em></p>
 
 资料图片：这张摄于2026年10月19日的插图中，展示了Deepseek的标志和一个键盘。 © Dado Ruvic, Reuters
 
@@ -510,7 +568,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 10:52 更改时间： 22/12/2026 - 15:58
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2205ecec-2bc2-11f1-bb61-005056a97e36/w:1024/p:16x9/CHINE-JAPON-DRAPEAUX.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2205ecec-2bc2-11f1-bb61-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCHINE-JAPON-DRAPEAUX.jpg&q=75"></div><p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em></p>
 
 Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou. AP - Eugene Hoshiko
 
@@ -546,7 +604,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 22/12/2026 - 10:38 更改时间： 22/12/2026 - 13:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0f51eb06-f489-11f1-b0ef-f11af202405b/w:1024/p:16x9/AP26343706155592.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Держсекретар США вважає деякі висловлення Зеленського невдячними щодо США</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0f51eb06-f489-11f1-b0ef-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2FAP26343706155592.jpg&q=75"></div><p align="center"><em>Держсекретар США вважає деякі висловлення Зеленського невдячними щодо США</em></p>
 
 Держсекретар США вважає деякі висловлення Зеленського невдячними щодо США © Rod Lamkey / AP
 
@@ -599,56 +657,6 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 就在袭击发生前一天，伊朗首都德黑兰附近一辆汽车发生爆炸，造成两人死亡。美国媒体报道称，其中一名死者是一名负责伊朗化学武器项目的科学家，但伊朗官方未证实有关说法。
 
 標籤：伊朗、美国、伊拉克、中东
-
-
----
-### 欧盟批评美国芯片出口新法 损害成员国自主权
-
-*2026-12-22 09:20｜更新：2026-12-22 09:22｜娜塔莎*
-
-据美联社报道，美国国会通过限制半导体制造设备出口的新法案后，欧盟星期二表示遗憾，认为有关措施侵犯欧洲国家在出口管制和国家安全方面的自主决策权。
-
-发表时间： 22/12/2026 - 10:20 更改时间： 22/12/2026 - 10:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe0dd420c-fde8-11f1-80e1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T225639Z-906495091-RC2A9PA2CQQ3-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年12月16日，欧洲理事会主席安东尼奥·科斯塔在比利时布鲁塞尔举行的欧盟特别峰会上出席新闻发布会并发表讲话。</em></p>
-
-2026年12月16日，欧洲理事会主席安东尼奥·科斯塔在比利时布鲁塞尔举行的欧盟特别峰会上出席新闻发布会并发表讲话。 © Stephanie Lecocq, Reuters
-
-这项名为《硬体技术管制多边协调法案》，简称 MATCH法案 ，旨在进一步限制向中国及其他被美国视为对手国家出售先进芯片制造设备。目前法案已获美国国会两院通过，等待总统特朗普签署生效。
-
-欧盟理事会主席安东尼奥·科斯塔（António Costa）表示，欧盟支持防止关键技术外流、维护经济安全，但反对具有域外效力的出口管制措施，认为这并非盟友之间应采取的做法。
-
-法案预计将进一步影响荷兰半导体设备制造商阿斯麦（ASML）向中国销售和维修部分光刻机。ASML表示，正评估法案影响，强调国会表决不会立即改变公司业务，但警告新规定可能削弱公司履行在华服务义务的能力，并扰乱全球半导体供应链。
-
-荷兰首相罗布·耶滕（Rob Jetten）也批评法案“没有必要，也不明智”，表示荷兰将继续反对任何损害本国和欧盟主权的措施。
-
-標籤：欧洲联盟、美国、芯片、欧洲
-
-
----
-### 美研究指西藏就业政策涉强制劳动 中方斥为谣言
-
-*2026-12-22 09:13｜更新：2026-12-22 09:14｜娜塔莎*
-
-据美联社报道，一项最新研究指出，中国当局在西藏推行所谓扶贫和就业政策时，涉嫌通过强制和惩罚性措施，推动藏族农牧民转向受薪工作，存在由国家主导强制劳动的高风险。
-
-发表时间： 22/12/2026 - 10:13 更改时间： 22/12/2026 - 10:14
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faaf27aaa-fde7-11f1-927a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26355466466012.jpg&q=75"></div><p align="center"><em>2026年7月23日星期四，在中国西部西藏自治区，在政府为外国记者组织的参观活动中，当地居民站在山南附近的一群牦牛旁。</em></p>
-
-2026年7月23日星期四，在中国西部西藏自治区，在政府为外国记者组织的参观活动中，当地居民站在山南附近的一群牦牛旁。 © AP Photo/Ng Han Guan
-
-这项研究由美国非营利机构“共产主义受难者纪念基金会”中国研究主任郑国恩，也就是阿德里安·曾兹（Adrian Zenz）撰写，主要依据中国政府公开文件和官方媒体报道进行分析。研究认为，地方政府通过反复上门劝说、以补贴作为要挟，甚至限制行动自由等方式，迫使部分藏族居民接受工作安排。不过，报告并未取得劳工本人证词，也没有认定所有劳动力转移都属于强制劳动。
-
-中国外交部回应美联社查询时，形容郑国恩是“伪学者”，批评他和所属机构长期炮制针对中国的谣言、谎言和虚假信息，毫无公信力，不值一驳。
-
-根据西藏自治区官方数据，二零二五年已有六十六万名农牧民实现转移就业，约占农村人口近三成；当局计划二零二六年继续推动至少六十四万人转移就业，其中六成以上由政府统一组织。
-
-研究还引用多份地方政府文件称，一些地区曾禁止土地或牲畜规模较小的农户独立耕作或放牧，统一安排他们从事建筑、养殖或种植等工作，并将土地和牲畜交由其他人员集中管理。部分官方文件还将部分居民形容为“懒惰”，对未完成就业目标者实施职业培训、削减补贴，甚至列入“黑名单”。
-
-分析认为，这项研究可能进一步推动美国和欧盟加强对中国涉嫌强制劳动问题的制裁。中国政府则一再否认存在强制劳动，强调相关措施属于职业培训、促进就业和扶贫政策。
-
-標籤：西藏、中国
 
 
 ---
@@ -854,6 +862,56 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 
 ---
+### 欧盟批评美国芯片出口新法 损害成员国自主权
+
+*2026-12-22 09:20｜更新：2026-12-22 09:22｜娜塔莎*
+
+据美联社报道，美国国会通过限制半导体制造设备出口的新法案后，欧盟星期二表示遗憾，认为有关措施侵犯欧洲国家在出口管制和国家安全方面的自主决策权。
+
+发表时间： 22/12/2026 - 10:20 更改时间： 22/12/2026 - 10:22
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e0dd420c-fde8-11f1-80e1-216aed18483f/w:1024/p:16x9/2026-12-16T225639Z-906495091-RC2A9PA2CQQ3-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月16日，欧洲理事会主席安东尼奥·科斯塔在比利时布鲁塞尔举行的欧盟特别峰会上出席新闻发布会并发表讲话。</em></p>
+
+2026年12月16日，欧洲理事会主席安东尼奥·科斯塔在比利时布鲁塞尔举行的欧盟特别峰会上出席新闻发布会并发表讲话。 © Stephanie Lecocq, Reuters
+
+这项名为《硬体技术管制多边协调法案》，简称 MATCH法案 ，旨在进一步限制向中国及其他被美国视为对手国家出售先进芯片制造设备。目前法案已获美国国会两院通过，等待总统特朗普签署生效。
+
+欧盟理事会主席安东尼奥·科斯塔（António Costa）表示，欧盟支持防止关键技术外流、维护经济安全，但反对具有域外效力的出口管制措施，认为这并非盟友之间应采取的做法。
+
+法案预计将进一步影响荷兰半导体设备制造商阿斯麦（ASML）向中国销售和维修部分光刻机。ASML表示，正评估法案影响，强调国会表决不会立即改变公司业务，但警告新规定可能削弱公司履行在华服务义务的能力，并扰乱全球半导体供应链。
+
+荷兰首相罗布·耶滕（Rob Jetten）也批评法案“没有必要，也不明智”，表示荷兰将继续反对任何损害本国和欧盟主权的措施。
+
+標籤：欧洲联盟、美国、芯片、欧洲
+
+
+---
+### 美研究指西藏就业政策涉强制劳动 中方斥为谣言
+
+*2026-12-22 09:13｜更新：2026-12-22 09:14｜娜塔莎*
+
+据美联社报道，一项最新研究指出，中国当局在西藏推行所谓扶贫和就业政策时，涉嫌通过强制和惩罚性措施，推动藏族农牧民转向受薪工作，存在由国家主导强制劳动的高风险。
+
+发表时间： 22/12/2026 - 10:13 更改时间： 22/12/2026 - 10:14
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/aaf27aaa-fde7-11f1-927a-c96e65c7c051/w:1024/p:16x9/AP26355466466012.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年7月23日星期四，在中国西部西藏自治区，在政府为外国记者组织的参观活动中，当地居民站在山南附近的一群牦牛旁。</em></p>
+
+2026年7月23日星期四，在中国西部西藏自治区，在政府为外国记者组织的参观活动中，当地居民站在山南附近的一群牦牛旁。 © AP Photo/Ng Han Guan
+
+这项研究由美国非营利机构“共产主义受难者纪念基金会”中国研究主任郑国恩，也就是阿德里安·曾兹（Adrian Zenz）撰写，主要依据中国政府公开文件和官方媒体报道进行分析。研究认为，地方政府通过反复上门劝说、以补贴作为要挟，甚至限制行动自由等方式，迫使部分藏族居民接受工作安排。不过，报告并未取得劳工本人证词，也没有认定所有劳动力转移都属于强制劳动。
+
+中国外交部回应美联社查询时，形容郑国恩是“伪学者”，批评他和所属机构长期炮制针对中国的谣言、谎言和虚假信息，毫无公信力，不值一驳。
+
+根据西藏自治区官方数据，二零二五年已有六十六万名农牧民实现转移就业，约占农村人口近三成；当局计划二零二六年继续推动至少六十四万人转移就业，其中六成以上由政府统一组织。
+
+研究还引用多份地方政府文件称，一些地区曾禁止土地或牲畜规模较小的农户独立耕作或放牧，统一安排他们从事建筑、养殖或种植等工作，并将土地和牲畜交由其他人员集中管理。部分官方文件还将部分居民形容为“懒惰”，对未完成就业目标者实施职业培训、削减补贴，甚至列入“黑名单”。
+
+分析认为，这项研究可能进一步推动美国和欧盟加强对中国涉嫌强制劳动问题的制裁。中国政府则一再否认存在强制劳动，强调相关措施属于职业培训、促进就业和扶贫政策。
+
+標籤：西藏、中国
+
+
+---
 ### 欧盟就中国乳制品关税向WTO提起申诉
 
 *2026-12-22 08:58｜更新：2026-12-22 08:59｜娜塔莎*
@@ -912,7 +970,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 22/12/2026 - 08:30
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/54e03318-fdd9-11f1-91e3-216aed18483f/w:1024/p:16x9/22-12-%E4%BB%8A%E5%B9%B4%E8%87%B3%E5%B0%91%E6%9C%89130%E5%AE%B6%E6%96%B0%E5%85%AC%E5%8F%B8%E5%9C%A8%E6%B8%AF%E4%B8%8A%E5%B8%82-%E9%9B%86%E8%B5%84523-8%E4%BA%BF%E7%BE%8E%E5%85%83-%E4%BB%A4%E9%A6%99%E6%B8%AF%E6%88%90%E4%B8%BA%E6%96%B0%E8%82%A1%E9%9B%86%E8%B5%84%E9%A2%9D%E5%85%A8%E7%90%83%E7%AC%AC%E4%BA%8C%E4%BD%8D-%E6%9C%89%E5%85%B3%E6%88%90%E7%BB%A9-%E5%B0%9A%E6%9C%AA%E5%8C%85%E6%8B%AC%E6%9C%80%E6%96%B0%E6%96%BC%E6%9C%AC%E6%9C%8818%E6%97%A5%E5%9C%A8%E6%B8%AF%E4%B8%8A%E5%B8%82%E7%9A%84%E6%B7%B1%E5%9C%B3%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BC%81%E4%B8%9A-%E6%99%B6%E5%AD%98%E7%A7%91%E6%8A%80-%E4%B8%AD%E4%BC%A6%E5%BE%8B%E5%B8%88.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F54e03318-fdd9-11f1-91e3-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F22-12-%25E4%25BB%258A%25E5%25B9%25B4%25E8%2587%25B3%25E5%25B0%2591%25E6%259C%2589130%25E5%25AE%25B6%25E6%2596%25B0%25E5%2585%25AC%25E5%258F%25B8%25E5%259C%25A8%25E6%25B8%25AF%25E4%25B8%258A%25E5%25B8%2582-%25E9%259B%2586%25E8%25B5%2584523-8%25E4%25BA%25BF%25E7%25BE%258E%25E5%2585%2583-%25E4%25BB%25A4%25E9%25A6%2599%25E6%25B8%25AF%25E6%2588%2590%25E4%25B8%25BA%25E6%2596%25B0%25E8%2582%25A1%25E9%259B%2586%25E8%25B5%2584%25E9%25A2%259D%25E5%2585%25A8%25E7%2590%2583%25E7%25AC%25AC%25E4%25BA%258C%25E4%25BD%258D-%25E6%259C%2589%25E5%2585%25B3%25E6%2588%2590%25E7%25BB%25A9-%25E5%25B0%259A%25E6%259C%25AA%25E5%258C%2585%25E6%258B%25AC%25E6%259C%2580%25E6%2596%25B0%25E6%2596%25BC%25E6%259C%25AC%25E6%259C%258818%25E6%2597%25A5%25E5%259C%25A8%25E6%25B8%25AF%25E4%25B8%258A%25E5%25B8%2582%25E7%259A%2584%25E6%25B7%25B1%25E5%259C%25B3%25E5%25AD%2598%25E5%2582%25A8%25E8%258A%25AF%25E7%2589%2587%25E4%25BC%2581%25E4%25B8%259A-%25E6%2599%25B6%25E5%25AD%2598%25E7%25A7%2591%25E6%258A%2580-%25E4%25B8%25AD%25E4%25BC%25A6%25E5%25BE%258B%25E5%25B8%2588.jpg&q=75"></div><p align="center"><em>今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。</em></p>
 
 今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。 © 麦燕庭提供
 
@@ -938,7 +996,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 21/12/2026 - 19:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日美国参议院民主党领袖舒默Chuck Schumer</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75"></div><p align="center"><em>2026年12月18日美国参议院民主党领袖舒默Chuck Schumer</em></p>
 
 2026年12月18日美国参议院民主党领袖舒默Chuck Schumer REUTERS - Evelyn Hockstein
 
@@ -966,43 +1024,17 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 
 ---
-### “辽宁舰”航母完成两个多月远海战备训练返航 创中国海军海上部署纪录
-
-*2026-12-21 17:04｜更新：2026-12-21 17:04｜林兰*
-
-路透社报道，中国海军周一表示，中国航母“辽宁舰”完成了持续两个多月的远海战备训练任务，于周一返回位于青岛的母港，时长创下中国海军海上部署记录。
-
-发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffadd4d2c-55fc-11f0-b9cc-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FAP24314066261813-1.jpg&q=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
-
-新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
-
-报道指，中国希望增强军队在远离本土海域开展军事行动的能力。中国航母编队的此类远海部署也受到日本和菲律宾等地区国家的密切关注。
-
-作为年度例行训练计划的一部分，“辽宁号“海军航母编队10月14日前往西太平洋。中国海军声明表示，此次部署期间，航母编队完成了30项预定训练任务，在远海进行持续作战的能力取得“新的进展”。
-
-航母编队不靠港，先后在南中国海、苏禄海、苏拉威西海以及西太平洋等海域进行训练， 训练科目包括制空防空、海上打击、联合火力打击、空海体系对抗及搜救演练等。
-
-中国海军表示，此次部署标志着航母编队在远海实战化行动能力取得了多项突破，但并没有进一步说明具体内容。
-
-声明还称，在此次部署期间，外国军舰和军机曾接近并监视该编队。针对其所称的危险行动，“辽宁舰”出动舰载战斗机予以应对。
-
-標籤：中国、军备
-
-
----
 ### 柏林飞鸿 - 德国2026年回顾：经济步履蹒跚，默茨民众支持率大跌
 
 *2026-12-22 12:30｜柏林特约记者 丹兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62c6aefc-6ffe-11ed-9b7a-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259F%258F%25E6%259E%2597%25E9%25A3%259E%25E9%25B8%25BF-berlinpsd.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/62c6aefc-6ffe-11ed-9b7a-005056bf30b7/w:480/p:1x1/carre-3000-%E6%9F%8F%E6%9E%97%E9%A3%9E%E9%B8%BF-berlinpsd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 13:30
 
 2026年即将过去，德国度过了一个什么样的年头呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc238b7cc-cfef-11f1-aeb5-bba4eee3dc72%2Fw%3A1024%2Fp%3A16x9%2FAP26295456444383.jpg&q=75"></div><p align="center"><em>Germany's Chancellor Friedrich Merz speaks during a press conference at the Berlin Process Leaders' Summit in Sveti Stefan, Montenegro, Thursday, Oct. 22, 2026. (AP Photo/Risto Bozovic)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c238b7cc-cfef-11f1-aeb5-bba4eee3dc72/w:1024/p:16x9/AP26295456444383.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Germany's Chancellor Friedrich Merz speaks during a press conference at the Berlin Process Leaders' Summit in Sveti Stefan, Montenegro, Thursday, Oct. 22, 2026. (AP Photo/Risto Bozovic)</em></p>
 
 Germany's Chancellor Friedrich Merz speaks during a press conference at the Berlin Process Leaders' Summit in Sveti Stefan, Montenegro, Thursday, Oct. 22, 2026. (AP Photo/Risto Bozovic) AP Photo/Risto Bozovic - Risto Bozovic
 
@@ -1032,13 +1064,13 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-21 15:45｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 16:45
 
 12月13日至17日，日本首相高市早苗赴美国出席G20迈阿密峰会，日本认为这是高市首相在外交上大显身手的舞台，而她遇到的两个最大的问题是，在日中关系越来越冷却的情况下，能不能有与中国高层对话的机会，再一个就是面对构成前所未有的最大战略挑战的中国，能不能得到唯一的同盟国美国的支持，而在这最重要的两个方面，都没有得到她希望得到相应的回应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。</em></p>
 
 2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。 © via REUTERS - OLI SCARFF摄影
 
@@ -1098,13 +1130,13 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-21 10:20｜更新：2026-12-21 11:36｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 11:20
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 上集，我们谈到她如何踏入新闻媒体，以及那三年多失去自由的日子。这一集，我们将继续与成蕾探讨中国媒体环境的变化、新闻自由空间的收窄，以及北京如何透过跨境镇压，持续影响她在海外的工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F77a6d930-fd32-11f1-884f-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26134094954003.jpg&q=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/77a6d930-fd32-11f1-884f-b345180e84f4/w:1024/p:16x9/AP26134094954003.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
 
 2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。 AP Photo/Rod McGuirk - Rod McGuirk
 
@@ -1186,13 +1218,13 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-19 10:49｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 11:49
 
 2026年中国大专院校毕业生人数达1,270万人，创下新高，中国青年失业率已逼近20 %。更有网友戏称，毕业即失业，渐渐成为常态。不是个人不够努力是大环境这样，能够有工作不容易。但真的是如此吗？看看微博上中国网友们如何议论现今求职市场？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fec41e3bc-61f0-11f1-92ac-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F000-49NL3FQ.jpg&q=75"></div><p align="center"><em>Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ec41e3bc-61f0-11f1-92ac-005056a90284/w:1024/p:16x9/000-49NL3FQ.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025.</em></p>
 
 Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025. AFP - -
 
@@ -1248,13 +1280,13 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -1292,13 +1324,13 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 *2026-12-18 11:49｜艾娃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F161493b2-10d4-11ea-9c80-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fdrapeau-francophonie_0.jpg&q=75"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/161493b2-10d4-11ea-9c80-005056a99247/w:480/p:1x1/drapeau-francophonie_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
 
 发表时间： 18/12/2026 - 12:49
 
 热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83f8c334-e396-11f1-a581-ff16da94d1fe%2Fw%3A1024%2Fp%3A16x9%2F000-D6ZV23C.jpg&q=75"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/83f8c334-e396-11f1-a581-ff16da94d1fe/w:1024/p:16x9/000-D6ZV23C.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
 
 2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。 AFP - DIMITAR DILKOFF
 
@@ -1335,6 +1367,32 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 对于法国而言，这不仅能拓展电子游戏产业的国际伙伴，也意味着通过数字创意产业，进一步扩大法语文化的全球影响力。
 
 標籤：法语圈、国际、法语世界
+
+
+---
+### “辽宁舰”航母完成两个多月远海战备训练返航 创中国海军海上部署纪录
+
+*2026-12-21 17:04｜更新：2026-12-21 17:04｜林兰*
+
+路透社报道，中国海军周一表示，中国航母“辽宁舰”完成了持续两个多月的远海战备训练任务，于周一返回位于青岛的母港，时长创下中国海军海上部署记录。
+
+发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fadd4d2c-55fc-11f0-b9cc-005056a90284/w:1024/p:16x9/AP24314066261813-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
+
+新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
+
+报道指，中国希望增强军队在远离本土海域开展军事行动的能力。中国航母编队的此类远海部署也受到日本和菲律宾等地区国家的密切关注。
+
+作为年度例行训练计划的一部分，“辽宁号“海军航母编队10月14日前往西太平洋。中国海军声明表示，此次部署期间，航母编队完成了30项预定训练任务，在远海进行持续作战的能力取得“新的进展”。
+
+航母编队不靠港，先后在南中国海、苏禄海、苏拉威西海以及西太平洋等海域进行训练， 训练科目包括制空防空、海上打击、联合火力打击、空海体系对抗及搜救演练等。
+
+中国海军表示，此次部署标志着航母编队在远海实战化行动能力取得了多项突破，但并没有进一步说明具体内容。
+
+声明还称，在此次部署期间，外国军舰和军机曾接近并监视该编队。针对其所称的危险行动，“辽宁舰”出动舰载战斗机予以应对。
+
+標籤：中国、军备
 
 
 ---
@@ -1466,7 +1524,7 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -1494,7 +1552,7 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 
 发表时间： 21/12/2026 - 22:11 更改时间： 21/12/2026 - 22:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0c15f204-fd83-11f1-afb6-216aed18483f/w:1024/p:16x9/images-338.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c15f204-fd83-11f1-afb6-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-338.jpg&q=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
 
 Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a © Facebook
 
@@ -1507,56 +1565,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 随着此次航线的开通，中国东方航空目前运营着36条C919航线，通达17个城市19个机场，其中包括自2025年1月1日起开通的香港航线。自2023年5月28日首航以来，其20架C919飞机已累计完成超过35,000个商业航班，运送旅客超过500万人次。据中国商飞（COMAC）称，C919飞机于2026年12月10日达到1000万旅客运输量里程碑。
 
 標籤：经济、中国
-
-
----
-### 中国向毛里塔尼亚提供2亿元人民币援助
-
-*2026-12-21 21:06*
-
-中国 – 中国定期向毛里塔尼亚提供财政、技术和外交支持，其中最引人注目的是2026年底中国向毛里塔尼亚捐赠的2亿元人民币（约合12.6亿新乌吉亚/毛里塔尼亚卢比，或近2800万美元），这笔捐款将用于快速实施的经济和社会项目。
-
-发表时间： 21/12/2026 - 22:06
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e843ea2-fd82-11f1-a59d-216aed18483f/w:1024/p:16x9/934564096-2374379770062154-2663062834267494251-n.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires.</em></p>
-
-Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires. © facebook
-
-2026年12月3日，毛里塔尼亚经济事务部与中国驻毛里塔尼亚大使馆在努瓦克肖特签署了这项无偿援助协议。该笔资金将用于开展低成本、有针对性的项目，直接改善毛里塔尼亚民众生活水平。
-
-两国于2026年6月29日签署了一份谅解备忘录，旨在部分免除毛里塔尼亚的债务（此前，双方在2024年中非合作论坛和总统访问期间作出了承诺，并于2024年10月在毛里塔尼亚经济发展部网站上公布了相关协议）。
-
-两国于1965年建立了伙伴关系，在努瓦克肖特开展了多项标志性项目，例如自治港（“友谊港”）和奥林匹克体育场。另外在卫生、农业、渔业、交通运输、青年/体育、教育（包括孔子学院）等领域持续提供支持，并偶尔捐赠设备。
-
-標籤：毛里塔尼亚、非洲
-
-
----
-### 4名“巴勒斯坦行动”（Palestine Action）成员被禁入境美国
-
-*2026-12-21 21:03*
-
-美国 – 美国国务院周一宣布，将禁止四名英国亲巴勒斯坦组织“巴勒斯坦行动”（Palestine Action）成员入境美国，这是其“打击极左翼及其关联恐怖主义”政策的一部分。
-
-发表时间： 21/12/2026 - 22:03
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef53cb7e-fd81-11f1-b0ef-c96e65c7c051/w:1024/p:16x9/AP26308516738797.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste.</em></p>
-
-Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste. © Jordan Pettitt/PA via AP
-
-英国政府于2025年7月将“巴勒斯坦行动”列为“恐怖组织”并予以取缔。英国政府称，这是对该组织唯一“有效”的措施，因为该组织在政府看来绝非“非暴力”组织。
-
-此前，“巴勒斯坦行动”曾发起多件破坏事件，包括同年6月对英国皇家空军基地的袭击以及2024年8月对以色列武器公司埃尔比特系统（Elbit Systems）的袭击。
-
-华盛顿方面于去年8月宣布将采取同样的措施，并解释说，根据美国政府的说法，“巴勒斯坦行动”“为恐怖主义行为提供了实质性帮助或支持”。在周一的声明中，美国国务院并未具体说明哪些成员受到入境限制的影响。
-
-“今天的决定旨在保护美国领土，禁止从事恐怖活动或经济破坏活动的外国公民入境，”该部门在声明中补充道。该组织的联合创始人胡达·阿莫里(Huda Ammori)就伦敦的决定向法院提起诉讼，英国最高法院于11月听取了双方的陈述，但尚未确定裁决日期。
-
-自禁令生效以来，该组织定期组织集会，导致多名参与者被捕。根据英国法律，任何支持该组织的言论都将受到法律制裁。据“捍卫陪审团”(Defend Our Juries)组织10月底的统计，自该组织被禁以来，已有近4000人被捕。
-
-据联合国新闻报道，联合国人权事务高级专员沃尔克·蒂尔克曾指出，将“巴勒斯坦行动”列为恐怖组织属于“滥用反恐法”，担忧这会过度限制非暴力抗议与言论自由。
-
-標籤：巴勒斯坦、美洲
 
 
 ---

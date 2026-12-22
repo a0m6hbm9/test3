@@ -46,7 +46,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 22 December 2026 1:18 pm
 
-Updated 12 hrs ago, 5:03 pm
+Updated 13 hrs ago, 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 
@@ -276,7 +276,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Published 21 December 2026 4:02 pm
 
-Updated 1 day ago, 5:27 pm
+Updated 2 days ago, 5:27 pm
 
 聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
 

@@ -1312,7 +1312,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 据Politico报道，乌克兰和欧盟签署了一项加强国防工业和无人机生产的协议。在此之前，泽连斯基再次批评美国总统特朗普，公开拒绝在乌克兰举行选举，并侮辱俄罗斯领导人普京。专家认为，泽连斯基正变得越来越难以预测。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25479f3a3ca98400068171.png&q=75"></div><p align="center"><em>“因不知该怎么办而乱转”：泽连斯基在与欧洲达成新协议背景下如何批评美国</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25479f3a3ca98400068171.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“因不知该怎么办而乱转”：泽连斯基在与欧洲达成新协议背景下如何批评美国</em></p>
 
 美国政治新闻网（Politico）报道，泽连斯基和欧盟委员会主席冯德莱恩签署了一项防务协议，旨在加强欧盟与基辅的工业合作，并为无人机生产领域的协议奠定基础。
 
@@ -1334,7 +1334,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “对泽连斯基来说，这项协议是将乌克兰国防工业与其欧洲伙伴国防部门更紧密联系起来的机会，尽管文件某些条款目前仅以草案形式存在。”Politico指出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25482c3a3ca98400068173.jpg&q=75"></div><p align="center"><em>泽连斯基和欧盟委员会主席冯德莱恩 AP</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25482c3a3ca98400068173.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基和欧盟委员会主席冯德莱恩 AP</em></p>
 
 俄罗斯国家杜马议员奥列格·马特维切夫在接受RT采访时对新的乌克兰—欧洲协议的实施前景持怀疑态度。
 
@@ -1354,7 +1354,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “那就让他做吧。让他举行选举。那里根本没有选举。我们经历过许多战争，我们没有推迟选举……”美国总统说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25484d11d4b369970b1c48.jpg&q=75"></div><p align="center"><em>美国总统特朗普 AP</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25484d11d4b369970b1c48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普 AP</em></p>
 
 俄罗斯常驻欧安组织代表德米特里·波良斯基将泽连斯基不愿举行选举与意图继续军事冲突联系起来。
 
@@ -1372,7 +1372,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 奥列格·马特维切夫则推测，基辅政权头目公开反对特朗普，也是试图迎合欧洲的反特朗普情绪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25487ba91e2002410193b7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25487ba91e2002410193b7.jpg?w=1200&ssl=1&quality=75"></div>
 
 “泽连斯基反对特朗普和普京，把他们归入同一个阵营。从而为反对特朗普的媒体——首先在欧洲和美国——提供信息理由和叙事。按照泽连斯基、欧洲当局和美国民主党的看法，特朗普应该放弃自己的政策。这就是泽连斯基所追求的主要目标。”马特维切夫说。
 
@@ -1388,7 +1388,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 西方媒体承认，欧洲试图把二十国集团会议变成对俄罗斯施压场合的努力失败了。据欧盟观察家和美国广播公司新闻记者评估，峰会核心人物是普京，他通过视频向与会者发表讲话，而弗拉基米尔·泽连斯基则遭到羞辱。《周刊》指出美国和欧洲在乌克兰问题上立场不一致。《每日电讯报》嘲讽英国首相安迪·伯纳姆无能。与此同时，MS Now对俄罗斯代表团团长谢尔盖·拉夫罗夫所受关注感到愤怒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b25404e96ffde18680ef1f4.png&q=75"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25404e96ffde18680ef1f4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
 
 美国和欧洲媒体数周来一直竭力炒热对迈阿密二十国集团会议的关注。但显然有些事情偏离了计划：峰会结束后，西方媒体中充斥着委屈和愤怒。
 
@@ -1410,7 +1410,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “给人的印象是他并不完全了解情况，他第一次读到某些东西，并对内容感到惊讶。”斯坦利嘲讽伯纳姆说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b254200111c1d43520f4ff4.png&q=75"></div><p align="center"><em>“普京发言后伯纳姆受辱：首相所能拿出的‘最佳表现’显然不够” © 网站截图</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b254200111c1d43520f4ff4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“普京发言后伯纳姆受辱：首相所能拿出的‘最佳表现’显然不够” © 网站截图</em></p>
 
 与此同时，塞浦路斯记者亚历克斯·赫里斯托福鲁认为，当晚“最大的明珠”是默茨说出的，当时他声称：“在乌克兰，你们不是在跟纳粹作战。我们也不是纳粹。请不要诉诸我们已经留在过去的那部分历史。”
 
@@ -1428,7 +1428,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 文章作者声称，特朗普团队如此友好的接待破坏了西方“投入金钱、精力和资源孤立俄罗斯”的“关键战略目标”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b25423748aebb6b4d0ebbe4.png&q=75"></div><p align="center"><em>“邀请俄罗斯参加二十国集团会议是个错误。一张照片就是证明。” © 网站截图</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b25423748aebb6b4d0ebbe4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“邀请俄罗斯参加二十国集团会议是个错误。一张照片就是证明。” © 网站截图</em></p>
 
 据《华盛顿邮报》援引一名匿名高级外交官的话报道，在公开会议后的简短私人午餐期间，特朗普与领导人交谈，并称泽连斯基是解决冲突道路上的主要障碍。据消息源说，美国总统表示，弗拉基米尔·泽连斯基的要求过于激进。
 

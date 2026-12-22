@@ -1,24 +1,8 @@
-### Sixth man jailed for sexual abuse of Joanne Young
+### Police hunt seventh suspect in Joanne Young case
 
-*2026-12-22 14:15*
+*2026-12-22 19:01*
 
-Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
-
-
----
-### Burnham says men and boys need to call out abuse after Joanne Young case
-
-*2026-12-22 17:29*
-
-Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
-
-
----
-### Man convicted of threatening Andrew Mountbatten-Windsor
-
-*2026-12-22 16:02*
-
-Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
 
 
 ---
@@ -27,6 +11,14 @@ Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava n
 *2026-12-22 15:18*
 
 The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+
+
+---
+### Man convicted of threatening Andrew Mountbatten-Windsor
+
+*2026-12-22 16:02*
+
+Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
 
 
 ---
@@ -67,6 +59,14 @@ Many viewers were angered that the scene was only shown on screens branded as Di
 *2026-12-22 06:15*
 
 The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
+
+
+---
+### Trump confirms deal to sell historic building near White House to his library foundation
+
+*2026-12-22 18:59*
+
+Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 
 
 ---
@@ -182,9 +182,17 @@ Andy Burnham says new guidance will help parents who are facing pressure to buy 
 
 
 ---
+### Source of Mers virus cases in China remains unexplained
+
+*2026-12-22 18:28*
+
+No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.
+
+
+---
 ### At least 23 killed in second deadly mudslide in Peru
 
-*2026-12-22 17:43*
+*2026-12-22 18:26*
 
 It comes just five days after at least 25 people were killed in another landslide in the country.
 
@@ -206,11 +214,11 @@ From hosting the whole family to a day by themselves, here's why people are choo
 
 
 ---
-### Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss
+### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
 
-*2026-12-22 16:41*
+*2026-12-22 14:47*
 
-Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.
+Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
 
 
 ---
@@ -219,14 +227,6 @@ Rubiales was convicted for kissing captain Jenni Hermoso without her consent aft
 *2026-12-22 17:29*
 
 The England star receives the freedom of Dudley at the Black Country Living Museum.
-
-
----
-### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
-
-*2026-12-22 14:47*
-
-Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
 
 
 ---
@@ -256,7 +256,7 @@ Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half 
 ---
 ### Brook to come out of retirement to face Eubank in Manchester
 
-*2026-12-22 16:37*
+*2026-12-22 18:46*
 
 Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.
 
@@ -270,11 +270,11 @@ With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, B
 
 
 ---
-### Newcastle centre Hutchison retires aged 28
+### Ruiz leaves Brighton after only four months
 
-*2026-12-22 12:38*
+*2026-12-22 18:54*
 
-Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.
+Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.
 
 
 ---

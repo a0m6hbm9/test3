@@ -38,19 +38,15 @@
 
 
 ---
-### 共和国总统下达指示，派遣医疗队将受伤球迷转运回阿尔及利亚
+### 持续发力与严惩一切威胁国民经济行为的决心
 
-*2026-12-21*
+*2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
+持续发力与严惩一切威胁国民经济行为的决心
 
-阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
+2026年十二月22日 周二 20:09
 
-共和国总统下达指示，派遣医疗队将受伤球迷转运回阿尔及利亚
-
-2026年十二月21日 周一 11:04
-
-阿尔及尔——据共和国总统府公报，共和国总统阿卜杜勒马吉德·特本先生于周日指示总理，通过陆路派遣医疗救援队。此前，阿尔及尔穆卢迪亚足球俱乐部 (MCA) 的球迷在兄弟国家突尼斯共和国境内遭遇交通事故，其中一人不幸遇难。此次派遣医疗队旨在将伤者从事故现场直接转运至阿尔及利亚。
+阿尔及尔——国家正通过一系列威慑性与惩治性措施和规定，坚定推进打击跨境走私商品（尤其是补贴商品）的行动，旨在遏制这一损害国民经济的犯罪现象。
 
 
 ---
@@ -96,29 +92,25 @@
 
 
 ---
+### 在阿尔及尔举办系列学术讲座与交流活动
+
+*2026-12-22*
+
+2026年十二月22日 周二 19:44
+
+阿尔及尔——据内政与地方政府部发布的消息，作为中华人民共和国广东行政学院代表团访问阿尔及利亚日程的一部分，今天（周二）在阿尔及尔举办了一系列学术讲座与交流活动。
+
+
+---
 ### 彰显长期反恐经验的成果
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb45491ab46aa95ba7b6df56defa62ee7.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b45491ab46aa95ba7b6df56defa62ee7.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月22日 周二 17:31
 
 阿尔及尔——专家和分析人士高度赞赏人民国民军参谋部军安部门成功解救六名中国公民。这六名中国公民此前已被马里“萨赫勒伊斯兰国”武装恐怖组织绑架一年多。分析人士指出，此次行动体现了阿尔及利亚在反恐领域积累的长期经验。
-
-
----
-### 国民议会：阿尔及利亚－埃及议会友好小组成立
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde4ef76a8e33fd3a7c922145eefe47e7.webp&q=75"></div>
-
-国民议会：阿尔及利亚－埃及议会友好小组成立
-
-2026年十二月22日 周二 17:27
-
-阿尔及尔——周二，阿尔及利亚－埃及议会友好小组在国民议会（APN）正式成立，旨在进一步巩固两国之间的特殊关系。
 
 
 ---
@@ -136,11 +128,27 @@
 
 
 ---
+### 共和国总统下达指示，派遣医疗队将受伤球迷转运回阿尔及利亚
+
+*2026-12-21*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b293b4707b6e20f573e6f73b3628bfbc.webp?w=800&ssl=1&quality=75"></div>
+
+阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
+
+共和国总统下达指示，派遣医疗队将受伤球迷转运回阿尔及利亚
+
+2026年十二月21日 周一 11:04
+
+阿尔及尔——据共和国总统府公报，共和国总统阿卜杜勒马吉德·特本先生于周日指示总理，通过陆路派遣医疗救援队。此前，阿尔及尔穆卢迪亚足球俱乐部 (MCA) 的球迷在兄弟国家突尼斯共和国境内遭遇交通事故，其中一人不幸遇难。此次派遣医疗队旨在将伤者从事故现场直接转运至阿尔及利亚。
+
+
+---
 ### 共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F98dceb0548c05106cd38c39d75ce8776.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/98dceb0548c05106cd38c39d75ce8776.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
 
@@ -154,7 +162,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F69001336389044420e098b1fdba24f44.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/69001336389044420e098b1fdba24f44.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统下令消除所有可能阻碍联合项目实施的困难
 
@@ -168,7 +176,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F52dd245a26b54ebd1d09483aeff18ece.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/52dd245a26b54ebd1d09483aeff18ece.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统下令自周一开始开通抗癌药物进口绿色通道
 
@@ -182,7 +190,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8fe747c100cb71423c759fef954d47cc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/8fe747c100cb71423c759fef954d47cc.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统对预算执行结算法的通过时间安排表示满意
 
@@ -196,7 +204,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbfe4a26a524d332967c620d27a56a2f3.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/bfe4a26a524d332967c620d27a56a2f3.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统赞扬财政部门所作出的努力，并对该国通货膨胀率得到有效控制表示满意
 
@@ -210,7 +218,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd2ff66c9af3394b58926f5c4bb54c886.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d2ff66c9af3394b58926f5c4bb54c886.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月21日 周一 09:28
 
@@ -222,7 +230,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fecf3b1f6a896c95af01b95955e5a6f73.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ecf3b1f6a896c95af01b95955e5a6f73.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
 
@@ -236,11 +244,35 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2075442e2ceed6a9d4c09808cc2b1a1e.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 16:26
 
 阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生周日主持召开部长会议，审议并讨论各部门提交的多项专题报告，共和国总统府发布的一份公报称。
+
+
+---
+### 布费德什会见美国驻阿尔及利亚大使馆临时代办
+
+*2026-12-22*
+
+布费德什会见美国驻阿尔及利亚大使馆临时代办
+
+2026年十二月22日 周二 19:55
+
+阿尔及尔——议会下院发布公报称，国民议会（APN）议长哈利达·布费德什周二会见了美国驻阿尔及利亚大使馆临时代办马克·夏皮罗。
+
+
+---
+### 埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
+
+*2026-12-22*
+
+埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
+
+2026年十二月22日 周二 19:30
+
+阿尔及尔——周二在阿尔及尔举办的首届埃米尔·阿卜杜勒-卡迪尔国际研讨会的与会者重点阐述了这一历史人物作为文明对话桥梁以及和平共处启发性典范的作用。
 
 
 ---
@@ -253,6 +285,20 @@
 2026年十二月22日 周二 17:48
 
 阿尔及尔——外交部发布公报称，受共和国总统阿卜杜勒-马吉德·特本指派，国务部长、外交、海外侨民及非洲事务部长艾哈迈德·阿塔夫于周二抵达莫斯科，出席部长级第七届阿俄合作论坛会议。
+
+
+---
+### 国民议会：阿尔及利亚－埃及议会友好小组成立
+
+*2026-12-22*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de4ef76a8e33fd3a7c922145eefe47e7.webp?w=800&ssl=1&quality=75"></div>
+
+国民议会：阿尔及利亚－埃及议会友好小组成立
+
+2026年十二月22日 周二 17:27
+
+阿尔及尔——周二，阿尔及利亚－埃及议会友好小组在国民议会（APN）正式成立，旨在进一步巩固两国之间的特殊关系。
 
 
 ---
@@ -312,17 +358,59 @@
 
 
 ---
-### 迎接在突尼斯遭遇交通事故的阿尔及尔穆卢迪亚足球俱乐部球迷
+### 布维拉：蒂克日达雪景吸引越来越多游客
 
-*2026-12-21*
+*2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0dfad09b87ce41ad8ed2dbe7ad9f7015.webp&q=75"></div>
+2026年十二月22日 周二 20:02
 
-迎接在突尼斯遭遇交通事故的阿尔及尔穆卢迪亚足球俱乐部球迷
+布维拉——过去两天，朱尔朱拉山脉高地及蒂克日达（Tikjda，位于布维拉东北部）一带降下大雪。周二一早，这里便吸引了大批游客，其中包括来自周边省份、前来欣赏大自然在冬季奉上的美景的家庭。
 
-2026年十二月21日 周一 11:33
 
-埃尔塔尔夫——据该省政府部门消息，当地政府于周日夜间至周一凌晨，在埃尔阿尤恩(El Ayoun)边境口岸接待了第一批阿尔及尔穆卢迪亚足球俱乐部（MCA）球迷。这些球迷此前在突尼斯共和国境内遭遇交通事故。当地政府还了解了他们的健康状况。
+---
+### 第八届撒哈拉旅游国际节闭幕
+
+*2026-12-22*
+
+2026年十二月22日 周二 19:18
+
+阿德拉尔——在阿德拉尔举行为期三天的第八届撒哈拉旅游国际节各项活动于周一晚间在绚丽多彩的艺术氛围中落下帷幕，期间还向表现优异的参与者颁发了奖项。
+
+
+---
+### 布泽格扎强调采取综合视角以强化水安全并应对气候挑战的重要性
+
+*2026-12-22*
+
+布泽格扎强调采取综合视角以强化水安全并应对气候挑战的重要性
+
+2026年十二月22日 周二 19:08
+
+阿尔及尔——水利部长卢内斯·布泽格扎周二表示，该部门在水资源管理方面正采取全面且前瞻性的国家视角，其核心在于多元化供水来源、盘活现有设施、增强蓄水与调水能力、加快项目推进以及合理化用水，从而强化国家水安全。
+
+
+---
+### 库伊德里主持药用胶囊生产工业单位落成典礼
+
+*2026-12-22*
+
+库伊德里主持药用胶囊生产工业单位落成典礼
+
+2026年十二月22日 周二 18:56
+
+西迪贝勒阿巴斯——制药工业部长瓦西姆·库伊德里周二在西迪贝勒阿巴斯省主持了专门生产空心硬质药用胶囊工业单位的落成典礼。
+
+
+---
+### 发布2026年度工作总结并签署多项行业协议
+
+*2026-12-22*
+
+发布2026年度工作总结并签署多项行业协议
+
+2026年十二月22日 周二 18:42
+
+阿尔及尔——阿尔及利亚航空公司集团机构会议于周二在阿尔及尔开幕。此次会议旨在发布该集团2026年度业务活动总结，并同步签署多项行业协议。
 
 
 ---
@@ -338,71 +426,11 @@
 
 
 ---
-### 雷济格参观全国出口企业展台
-
-*2026-12-22*
-
-2026年十二月22日 周二 18:21
-
-阿尔及尔——对外贸易与出口促进部长卡迈勒·雷济格周二参观了参加阿尔及利亚产品展销会（FPA）的全国出口企业展台，详细了解了这些企业的业务活动，以及它们为扩大出口、拓展海外商业合作伙伴网络所作的努力。
-
-
----
-### 瓦解由迪拜遥控的国际可卡因走私网络
-
-*2026-12-22*
-
-2026年十二月22日 周二 18:12
-
-马德里——西班牙内政部发布消息称，西班牙国民警卫队瓦解了一个专门从事从南美走私可卡因并由迪拜遥控的国际犯罪网络，该网络与向欧洲运送逾2.5吨该类毒品有关。
-
-
----
-### 巴达里呼吁经济界人士推动科研领域创新产品的价值转化
-
-*2026-12-22*
-
-巴达里呼吁经济界人士推动科研领域创新产品的价值转化
-
-2026年十二月22日 周二 18:04
-
-阿尔及尔——高教与科学研究部发布公报称，高教与科学研究部长卡迈勒·巴达里周二在阿尔及尔呼吁经济界人士和工业企业进一步参与高校与科研机构创新产品的价值转化，以期为国民经济创造附加值。
-
-
----
-### 贝尔迈赫迪在阿尔及尔主持首届埃米尔·阿卜杜勒-卡迪尔国际研讨会开幕式
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F88c3e3fd2046bc75eb0b54a7f6afcf65.webp&q=75"></div>
-
-贝尔迈赫迪在阿尔及尔主持首届埃米尔·阿卜杜勒-卡迪尔国际研讨会开幕式
-
-2026年十二月22日 周二 17:55
-
-阿尔及尔——宗教事务与捐赠部长优素福·贝尔迈赫迪周二在阿尔及尔主持了首届埃米尔·阿卜杜勒-卡迪尔国际研讨会的开幕式。该研讨会旨在阐明阿尔及利亚宗教自由所依托的历史、文明与宪法根基。
-
-
----
-### 阿尔及利亚拳击联合会正式加入世界拳击理事会
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4dfe527ed9eda84ffe34f1e6d887a8af.webp&q=75"></div>
-
-阿尔及利亚拳击联合会正式加入世界拳击理事会
-
-2026年十二月22日 周二 13:59
-
-阿尔及尔——阿尔及利亚拳击联合会宣布，已正式加入世界拳击理事会（WBC）。后者是负责管理职业拳击运动的主要国际组织之一。阿尔及利亚拳击联合会在一份公报中公布了这一消息。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -426,7 +454,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -450,7 +478,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -474,7 +502,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -498,7 +526,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -518,7 +546,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=800&ssl=1&quality=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 
@@ -535,59 +563,3 @@
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
 2026年十二月18日 周五 16:15
-
-
----
-### 呼吁阿尔及利亚企业在非洲推广其产品和项目
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fda6f3b50e0ec6d85ab379aaf814ce3a1.webp&q=75"></div>
-
-呼吁阿尔及利亚企业在非洲推广其产品和项目
-
-2026年十二月22日 周二 12:49
-
-阿尔及尔——阿尔及利亚企业被呼吁积极参与下一届非洲内部贸易博览会（IATF 2027）。该博览会计划于2027年12月5日至11日在尼日利亚拉各斯举行，旨在推广本国产品和项目，发展商业贸易往来，并把握整个非洲大陆范围内的合作伙伴关系机遇。该活动的负责人于周日在阿尔及尔强调了这一点。
-
-
----
-### 阿尔及利亚促进投资的方面经验向坦桑尼亚代表团进行介绍
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F47e86bbd4f5a25b6c32be766598bf911.webp&q=75"></div>
-
-阿尔及利亚促进投资的方面经验向坦桑尼亚代表团进行介绍
-
-2026年十二月22日 周二 11:41
-
-阿尔及尔——阿尔及利亚投资促进局（AAPI）于周一在阿尔及尔向坦桑尼亚代表团介绍了阿尔及利亚在促进投资的经验，以及为改善营商环境、增强对国内外投资吸引力而实施的改革措施。
-
-
----
-### 第22届阿尔及利亚《古兰经》诵读与吟诵奖国际预选赛正式启动
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4fbc397357804771568eca5007a719a0.webp&q=75"></div>
-
-第22届阿尔及利亚《古兰经》诵读与吟诵奖国际预选赛正式启动
-
-2026年十二月22日 周二 11:04
-
-阿尔及尔——宗教事务与宗教基金部部长优素福·贝勒梅赫迪（Youcef Belmehdi）于周一在阿尔及尔正式启动第22届阿尔及利亚《古兰经》诵读与吟诵奖国际预选赛。本届赛事在共和国总统阿卜杜勒马吉德·特本先生的高度赞助下举行。
-
-
----
-### 数字化最高专员公署会见中华人民共和国广东行政学院代表团
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbb4f84534d65426419958e7a9d5265ce.webp&q=75"></div>
-
-数字化最高专员公署会见中华人民共和国广东行政学院代表团
-
-2026年十二月21日 周一 20:06
-
-阿尔及尔——据数字化最高专员公署发布的一份声明称，数字化最高专员梅里亚姆·本·穆卢德今天周一会见了中华人民共和国广东行政学院代表团，会上介绍了阿尔及利亚在数字化转型与数字治理方面所作的努力。

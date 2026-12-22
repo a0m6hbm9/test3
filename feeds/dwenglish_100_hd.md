@@ -1,3 +1,13 @@
+### Lebanon: Ex-president Michel Aoun slams port blast indictment
+
+*2026-12-22 18:38*
+
+Aoun said "I am the one who accuses" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.
+
+標籤：News
+
+
+---
 ### Hezbollah's protests grow as Lebanon, Israel push disarmament
 
 *2026-12-22 17:11*
@@ -183,16 +193,6 @@ The measures aim to keep China from acquiring chips vital to the artificial inte
 *2026-12-22 04:51*
 
 Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
-
-標籤：News
-
-
----
-### Iraq: Kataib Hezbollah commander killed in drone strike — reports
-
-*2026-12-21 21:39*
-
-Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.
 
 標籤：News
 

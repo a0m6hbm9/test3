@@ -1,3 +1,73 @@
+### One dead another missing in drowning incident in Victoria
+
+*2026-12-22 18:57*
+
+Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night.
+
+標籤：Drownings
+
+
+---
+### NDIS agency spends record $70m on external lawyers to fight participants
+
+*2026-12-22 18:42｜Nas Campanella and Evan Young*
+
+The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.
+
+標籤：People With Disability、Government、Government and Politics
+
+
+---
+### Antisemitism envoy defends report after 'whitewash', 'deficient' comments
+
+*2026-12-22 18:37｜Barbara Miller and Victoria Pengilley*
+
+The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as "important and authoritative".
+
+標籤：Royal Commissions、Terrorism、Racism
+
+
+---
+### Chanel Contos on starting a national movement about consent
+
+*2026-12-22 18:30｜Adelaide Miller*
+
+The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
+
+標籤：Education Policy、Political Campaigns
+
+
+---
+### All aboard for this week's travel quiz
+
+*2026-12-22 18:30*
+
+Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?
+
+標籤：Travel and Tourism
+
+
+---
+### Taxi Santa spreads joy in tough times despite sweltering heat
+
+*2026-12-22 18:30｜Aiden McNamara*
+
+A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".
+
+標籤：Christmas
+
+
+---
+### NDIS provider slammed over failure to pay workers properly
+
+*2026-12-22 18:14｜Sandy Powell*
+
+Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.
+
+標籤：Industrial Relations
+
+
+---
 ### Australians risk disease and death due to cooling costs in extreme heat
 
 *2026-12-22 18:00*
@@ -5,16 +75,6 @@
 Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.
 
 標籤：Heating and Cooling、Renewable Energy、Indigenous Australians
-
-
----
-### Children are quitting sport earlier as families feel cost pinch
-
-*2026-12-22 18:00｜Marnie Vinall*
-
-Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
-
-標籤：Cost of Living、Sport、Community Organisations、Tennis、Swimming、Australian Rules Football
 
 
 ---
@@ -52,9 +112,19 @@ Every federal MP and senator will be equipped with a personal duress alarm under
 
 *2026-12-22 18:00｜Julian Fell and Gina McKeon*
 
-'Daniel Walker' convinced Australians to invest in a scam, then became a witness in an Australian court case.
+"Daniel Walker" convinced Australians to invest in a scam, then became a witness in an Australian court case.
 
 標籤：Scams and Fraud、Internet、International Law
+
+
+---
+### Children are quitting sport earlier as families feel cost pinch
+
+*2026-12-22 18:00｜Marnie Vinall*
+
+Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
+
+標籤：Cost of Living、Sport、Community Organisations、Tennis、Swimming、Australian Rules Football
 
 
 ---
@@ -175,73 +245,3 @@ Supermarket giant Coles has won a landmark legal challenge before the Australian
 A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.
 
 標籤：Crime
-
-
----
-### Three capital cities peak near 40C but rain could dampen Christmas in parts of Australia
-
-*2026-12-22 06:31*
-
-An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.
-
-標籤：Weather
-
-
----
-### Cool change won't hit Melbourne until after midnight
-
-*2026-12-22 06:13｜Alex Sinnott, Erin Somerville, Jean Bell, Tyrone Dalton, and Lua Ikenasio*
-
-Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.
-
-標籤：Weather
-
-
----
-### Search for missing light plane west of Brisbane to resume in morning
-
-*2026-12-22 05:57*
-
-A search and rescue operation for a small private plane that failed to reach its destination in the Darling Downs, west of Brisbane, has been stood down for the evening.
-
-標籤：Air Incidents
-
-
----
-### Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct
-
-*2026-12-22 05:54｜Emma Field*
-
-One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.
-
-標籤：Agriculture、Vegetable Growing、Supermarkets
-
-
----
-### Teens sentenced over fatal ambush of intellectually disabled man
-
-*2026-12-22 05:44｜Grace Crivellaro and Brooke Chandler*
-
-Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.
-
-標籤：Youth Crime、Crime、Sentencing
-
-
----
-### Storms blow across SA as firefighters work on Riverland blazes
-
-*2026-12-22 05:04*
-
-A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.
-
-標籤：Bushfires、Extreme Weather Events、Heatwaves、Emergency Services
-
-
----
-### Need a last-minute gift? Try these baked and no-bake goodies
-
-*2026-12-22 05:04｜Jo Joyce*
-
-There's nothing quite like a homemade gift and these easy treats are sure to be winners.
-
-標籤：Recipes

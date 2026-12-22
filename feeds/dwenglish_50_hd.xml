@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T17:11:00+00:00</updated>
+  <updated>2026-12-22T18:38:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf</id>
+    <title>Lebanon: Ex-president Michel Aoun slams port blast indictment</title>
+    <updated>2026-12-22T18:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Aoun said "I am the one who accuses" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.
+</p>]]></content>
+    <link href="https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Aoun said "I am the one who accuses" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.</summary>
+    <category term="News"/>
+    <published>2026-12-22T18:38:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf</id>
     <title>Hezbollah's protests grow as Lebanon, Israel push disarmament</title>
@@ -218,17 +229,6 @@
     <summary>Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.</summary>
     <category term="News"/>
     <published>2026-12-22T04:51:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf</id>
-    <title>Iraq: Kataib Hezbollah commander killed in drone strike — reports</title>
-    <updated>2026-12-21T21:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.
-</p>]]></content>
-    <link href="https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.</summary>
-    <category term="News"/>
-    <published>2026-12-21T21:39:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
