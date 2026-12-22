@@ -1,3 +1,205 @@
+### 马国明年起启用新版数码入境卡 外国旅客须申报健康资料
+
+*2026-12-22 09:28｜8world*
+
+摘要：马来西亚将从2027年1月1日起分阶段启用新版数码入境卡系统，须申报的外国旅客须在抵境前3天内完成。
+
+新版入境卡包括行程资料和健康申报；部分长期居留或特定跨境证件持有人可获部分或完全豁免。
+
+新加坡公民原本无需填写入境卡，新增健康申报后是否适用仍待马国当局说明。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+马来西亚将从2027年1月1日起，分阶段启用新版数码入境卡（Malaysia Digital Arrival Card，简称MDAC）申报系统。（图：马新社）
+
+马来西亚将从2027年1月1日起，分阶段启用新版数码入境卡（Malaysia Digital Arrival Card，简称MDAC）申报系统，并新增健康申报项目。所有须提交数码入境卡的外国旅客，必须在抵达前的三天内完成相关申报。
+
+马新社报道，马国内政部发文告指出，符合申报规定的非公民旅客，须通过国家综合移民系统（ National Integrated Immigration System ，简称 NIISe ）的 MyNIISe 2.0 手机应用程序或 NIISe 门户网站提交数码入境卡。
+
+新版数码入境卡将包含两项主要内容，分别是行程资料申报和健康申报，两者都须在抵达马国前完成。
+
+内政部指出，外交及公务护照持有者、马国永久居民及长期准证持有者，将豁免行程资料申报，但仍须完成健康申报。
+
+文莱普通身份证明书（ GCI ）持有者、使用文莱与马来西亚频繁旅客通关便利机制者、泰国边境通行证持有者，以及印尼跨境通行证（ PLB ）持有者，则完全豁免提交数码入境卡。
+
+新加坡公民原本无需填写马国数码入境卡，但马国明年起新增健康申报后，新加坡旅客是否也须申报，仍有待当局进一步说明。
+
+《 8 视界新闻网》已向有关当局询问，新安排是否适用于所有新加坡公民。
+
+持有电子护照的旅客，可下载 MyNIISe 2.0 应用程序，提交数码入境卡。
+
+旅客也可通过马国移民局官方网站进入 NIISe 门户网站进行申报，包括持有非晶片护照的人士。
+
+当局鼓励旅客使用 MyNIISe 应用程序。除了提交入境卡，应用程序也具备二维码生成功能，让符合资格的旅客在指定关卡使用自动通关闸门，并可查询出入境记录。
+
+系统也设有团体申报功能，方便旅客为随行儿童及受抚养人提交资料。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：马来西亚、Malaysia、入境、MyNIISe、新版
+
+
+---
+### 柔佛峇株巴辖附近海域发生3.2级地震 无海啸风险
+
+*2026-12-22 09:27｜8world*
+
+马来西亚柔佛州峇株巴辖附近海域早上（22日）发生3.2级地震。《星报》报道，马国气象局发表文告说，地震发生在早上7点10分左右，震中位于峇株巴辖西南方约24公里处，震源深度约为10公里。地震没有引发海啸风险。这是峇株巴辖附近海域今年9月22日也曾发生4.4级地震，是柔佛州今年录得的最强地震。当时，柔佛、马六甲、森美兰、雪兰莪、布城和吉隆坡都有震感。同一个海域上个月17日也曾发生3.2级地震。
+
+摘要：马来西亚柔佛州峇株巴辖附近海域22日早上发生3.2级地震。
+
+地震约早上7点10分发生，震中在峇株巴辖西南约24公里，震源深度约10公里；未引发海啸风险。
+
+同一海域9月22日曾发生4.4级地震，为柔佛州今年最强地震；上月17日也发生3.2级地震。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/istock-2249443361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+马来西亚柔佛州峇株巴辖附近海域早上（22日）发生3.2级地震。
+
+《星报》报道，马国气象局发表文告说，地震发生在早上7点10分左右，震中位于峇株巴辖西南方约24公里处，震源深度约为10公里。地震没有引发海啸风险。
+
+这是峇株巴辖附近海域今年9月22日也曾发生4.4级地震，是柔佛州今年录得的最强地震。当时，柔佛、马六甲、森美兰、雪兰莪、布城和吉隆坡都有震感。
+
+同一个海域上个月17日也曾发生3.2级地震。
+
+標籤：马来西亚、Malaysia、峇株巴辖、地震、earthquake、Batu Pahat
+
+
+---
+### 马国新内阁今宣誓 国阵撤回支持添变数
+
+*2026-12-22 09:23｜8world*
+
+摘要：马来西亚团结政府多名新内阁成员22日早上将在国家王宫宣誓就职。
+
+国民阵线21日宣布撤回对首相安华的支持，并拒绝接受任何政府官职。
+
+安华改组内阁，自己兼任内政部长；国防部长卡立诺丁是否会出任副首相并出席宣誓，备受关注。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+马来西亚团结政府多名新内阁成员早上（22日）将在国家元首苏丹依布拉欣的见证下，宣誓就职。《新海峡时报》报道，宣誓仪式定早上10点在国家王宫举行。国民阵线昨天（21日）宣布撤回对首相安华的支持，并表明不会接受包括副首相在内的任何政府官职，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。安华也委任来自巫统的国防部长卡立诺丁出任副首相。随着国阵宣布退出团结政府，卡立诺丁是否会出席宣誓仪式，成为外界关注的焦点。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：马来西亚、Malaysia
+
+
+---
+### 来临圣诞和元旦 部分综合诊疗所将调整营业时间
+
+*2026-12-22 08:18｜8world*
+
+摘要：圣诞和元旦期间，新加坡保健服务集团与国立健保集团旗下综合诊疗所将调整营业时间。
+
+新保集团诊疗所24日和31日开放至下午1点，上午11点30分截止登记；圣诞节和元旦关闭。
+
+国立健保集团诊疗所24日和31日开放至下午12点30分，中午12点截止登记；圣诞节和元旦关闭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_9.23.14_am.jpeg?w=800&ssl=1&quality=75"></div>
+
+来临圣诞和元旦期间，新加坡保健服务集团综合诊疗所和国立健保集团综合诊疗所下的综合诊疗所将调整营业时间。（图：Facebook/新加坡保健服务集团综合诊疗所、国立健保集团综合诊疗所）
+
+来临圣诞和元旦期间，新加坡保健服务集团综合诊疗所（SingHealth Polyclinics）和国立健保集团综合诊疗所（National Healthcare Group Polyclinics）下的综合诊疗所将调整营业时间。
+
+根据新加坡保健服务集团综合诊疗所的Facebook帖文，旗下诊所在圣诞前夕（24日）和元旦前夕（31日）的营业时间将调整至早上8点到下午1点。登记截止时间为上午11点30分。
+
+国立健保集团综合诊疗所（National Healthcare Group Polyclinics）旗下诊所则将在这两天从早上8点开放至中午12点30分，登记截止时间为中午12点。
+
+两家集团旗下的综合诊疗所都将在圣诞节和元旦当天关闭。
+
+另外，新加坡保健服务集团合旗下综合诊疗所在农历新年除夕当天（2月5日）也只从早上8点开放到下午1点。登记截止时间也是上午11点30分。诊所在初一（2月6日）到初三（2月8日）都不会营业。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
+標籤：新加坡保健服务集团、SingHealth Polyclinics、国立健保集团、NHG Polyclinics、圣诞、Christmas、元旦
+
+
+---
+### 李家超赴北京述职 习近平肯定港府过去一年表现
+
+*2026-12-22 09:15｜8world*
+
+摘要：香港特首李家超21日在北京向中国国家主席习近平述职，工作表现获肯定。
+
+习近平赞扬港府落实“一国两制”、维护国家利益，并依法举行选举委员会选举。
+
+习近平也肯定香港发表经济民生蓝图、出席亚太经合组织会议及举办财长会议的表现。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/15/lijiachao.png?w=800&ssl=1&quality=75"></div>
+
+香港行政长官李家超回应黎智英裁決。（图：星岛网）
+
+香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：香港、Hong Kong、Xi Jinping、习近平
+
+
+---
+### 本地骨痛热症病例连续三周上升 全岛五个黑区
+
+*2026-12-22 07:25｜8world*
+
+摘要：本地骨痛热症病例连续三个星期上升，截至13日的一周内共通报123起病例，比前一周多11起，今年累计病例已达3478起。
+
+全岛目前有17个骨痛热症活跃区，包括五个黑区，其中宏茂桥4道和5道一带仍是最大黑区，累计28起病例。
+
+其余四个黑区分别位于宏茂桥2道、西利那德径一带、高德礼道和亨士利道一带、山景道和山景弯一带，以及兀兰工业区；我国目前没有兹卡病毒和基孔肯雅病毒感染群。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+本地骨痛热症病例连续三个星期上升。截至上个星期六（19日）的一周内，共通报123起骨痛热症病例，比前一个星期多了11起。
+
+国家环境局的最新数据显示，截至昨天（21日）目前，本地今年已累计通报3478起骨痛热症病例。
+
+全岛目前有17个骨痛热症活跃区，当中包括五个累计出现至少十起病例的黑区。
+
+最大黑区依旧是宏茂桥4道和5道一带，累计病例达28起。
+
+其次是宏茂桥2道和西利那德径（Serenade Walk）一带以及高德礼道（Cowdray Avenue）和亨士利道（Hemsley Avenue）一带，分别累计24起和17起病例。
+
+另外两个黑区则位于山景道（Hillview Avenue）和山景弯（Hillview Crescent）一带以及兀兰工业区一带，各累计15起和10起病例。
+
+我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
+
+標籤：骨痛热症、dengue、国家环境局、National Environment Agency
+
+
+---
 ### 搭地铁添新帮手 SMRT明年3月底前料20站设AI助手
 
 *2026-12-22 08:53｜8world*
@@ -14,7 +216,7 @@ SMRT与科大讯飞新加坡合作，调整曾在泰国机场使用的技术，�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fsmrt_sara.jpg%3Fitok%3DaRPKBPDw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/smrt_sara.jpg?w=800&ssl=1&quality=75"></div>
 
 人工智能助手SARA。（图：Facebook/SMRT）
 
@@ -36,6 +238,10 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 至于SARA这个名字是怎么来的？其实是“SMRT AI Assistant for Real-time Accessibility”的缩写，意指提供实时无障碍协助的人工智能助手。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
 標籤：SMRT、sara、地铁站、mrt
 
 
@@ -54,7 +260,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港多家证券行发生未经客户授权的股票交易事件，涉及金额超过3500万港元。香港证券及期货事务监察委员会正联同警方展开调查。
 
@@ -88,13 +294,17 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-536746725.jpg%3Fitok%3D3IxfP4h8&q=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-536746725.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
 
 中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock）
 
 近年来，与针灸及艾灸治疗有关的投诉有所增加。中医管理委员会发布新指导，详细列明本地注册中医师可使用和不应使用的针灸及其他相关治疗方法，以保障患者安全。新指引明年1月1日起生效。 保健卫生部属下的中医管理委员会（Traditional Chinese Medicine Practitioners Board，简称TCMPB）上个月1日发布《针灸治疗方法咨询》，为注册中医师，包括注册针灸师，提供针灸及其他相关治疗的务实指引，并避免使用可能对患者造成伤害的较高风险针灸及其他相关治疗方法，以保障病人安全，并促进临床实践的一致性。 新指引将针灸及艾灸治疗分为两类：一类是被视为普遍可接受、允许中医师使用的方法，例如皮肤针法、拔罐和穴位贴敷疗法等。 另一类是较高风险、中医师不得使用的方法，例如将针具加热至通红后刺入穴位或患处，将溶液注射到穴位，或将艾柱直接置于皮肤上点燃进行治疗等疗法。 这类疗法可能对患者造成灼伤、疤痕及有较高感染风险，也可能缺乏充分的安全性及临床疗效证据，或超出管委会所确定可接受的专业标准。 管委会指出，一些针灸治疗方法可能载录于其他国家出版的文献或教科书，但如果这些治疗方法并没有纳入本地受认可中医院校的课程，而中医师也没有在本地注册资格考试中接受有关方法的能力评估，这些疗法将被视为较高风险疗法，不得在本地使用。 在针灸治疗用针具方面，中医师不得使用皮下注射针或注射针进行点刺或其他传统中医治疗，以免对患者可能带来更高的伤害及并发症的风险。 中医师也有责任确保针灸治疗中所使用的任何设备或医疗器械，都已获卫生科学局、国家环境局或本地其他相关机构批准，并取得所需的执照或授权。而使用相关设备或医疗器械的中医师，也必须接受培训。
 
 从2016年至2024年9月底，管委会共收到35起投诉，其中20起与针灸及艾灸治疗有关，占总数的57%。 这20起投诉中，14起涉及火针、火罐、艾灸及热灯治疗，造成13起严重灼伤1及1起严重鼻出血。 管委员会因此制定新指引，更清楚地说明临床实践中治疗方法的使用。 新指引是在经征询本地中医专业团体及保健卫生部的意见和建议后制定。管委会提醒中医师，必须遵守新指引、《道德守则与指引》、《针灸及其他相关治疗的一般咨询》，以及其他相关文件所列明的要求和标准。 截至去年底，我国共有3349名注册中医师，以及266名注册针灸师。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
 
 標籤：中医管理委员会、《针灸治疗方法咨询》、针灸、艾灸
 
@@ -114,7 +324,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_8.23.44_am.jpeg%3Fitok%3D-dhyd9XS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_8.23.44_am.jpeg?w=800&ssl=1&quality=75"></div>
 
 我国移民与关卡局凭借新通关概念，在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。（图：Facebook/尚穆根）
 
@@ -131,6 +341,10 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 尚穆根说，这正是良好创新的体现，通过善用科技为旅客带来实际好处，同时更有效地利用资源，让新加坡更安全。
 
 他也赞扬移民与关卡局和内政科技局（HTX）的表现，指两个机构让内政团队引以为傲。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
 
 標籤：新通关概念、New Clearance Concept、移民与关卡局、Immigrations and Checkpoint Authority、内政科技局、HTX、Gartner创新奖、Gartner Eye on Innovation Awards
 
@@ -150,9 +364,11 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3DTeP7oFK-&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 澳大利亚内政部长伯克（Tony Burke）警告，澳洲可能面临第二波网络攻击，呼吁民众保持警惕。澳洲过去几个星期接连遭到网袭，导致银行服务瘫痪、机密资料外泄，多个政府机构的网络系统也遭入侵。澳洲总理阿尔巴尼斯今天（22日）将主持紧急会议，同各州和领地领导人商讨如何应对接连发生的网络犯罪事件。内政部长伯克在会议召开前，接受《澳洲广播公司》访问时警告，犯罪集团可能利用在近期网络攻击中窃取的资料，发动新一轮攻击。他说，犯罪分子如今可以利用高度逼真的人工智能语音冒充客服人员，骗取民众的信任，进而诱使他们上传资料，造成更严重的资料外泄事件。他提醒民众，接到的电话可能来自犯罪集团操控的人工智能语音机器人，目的是发动新一轮网络攻击。澳洲网络安全公司IronSights汇整的数据显示，单是这个月，当地就有超过90个机构发生网络安全事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：cyberattack、Australia、网络攻击、澳大利亚
 
@@ -172,163 +388,13 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t223229z_3_lynxmpembk1ou_rtroptp_4_northkorea-nuclear.jpg%3Fitok%3DK14Gc--P&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t223229z_3_lynxmpembk1ou_rtroptp_4_northkorea-nuclear.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年11月26日，朝鲜领导人金正恩视察核材料生产和武器研究设施，并呼吁扩大部署战术核武器。（图：朝中社）
 
 朝鲜劳动党已采取措施，加强国家的核态势，并誓言扩充和力量。《朝鲜中央通讯社》报道，为期四天的劳动党第九届中央委员会第三次扩大全体会议上星期五（18日）召开。这是朝鲜例行年末党内会议的一部分，旨在总结工作表现和确定下一年的政策重点。最高领导人金正恩在会上表示，朝鲜的核反应战备状态令人非常满意，但地缘政治局势发展，使加强核力量变得日益重要。他重申，朝鲜的核武库不容谈判，拥核国地位也不可逆转。他强调，朝鲜绝不容忍并将彻底遏制敌对势力撼动朝鲜宪法和战略地位、单方面改变现状的企图。他说，朝鲜已采取额外的果断措施，加强核态势，但没有透露详情。
 
 標籤：North Korea、朝鲜、nuclear force
-
-
----
-### SpaceX成功回收星舰助推器 飞船将尝试返回发射基地
-
-*2026-12-22 07:44｜8world*
-
-摘要：SpaceX星舰21日展开第16次试飞，目标是同步回收飞船和助推器。
-
-助推器与飞船分离后返回得州发射基地，并由发射塔机械臂成功接住。
-
-飞船预计绕地飞行数圈、释放24颗星链卫星后，22日下午尝试返回基地；成功将是完全重复使用火箭的重要里程碑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t212728z_1_lynxmpembk1pm_rtroptp_4_spacex-starship.jpg%3Fitok%3D_Q5kKxV-&q=75"></div>
-
-2026年12月21日，美国太空探索技术公司（SpaceX）在得克萨斯州星舰基地进行星舰（Starship）第16次试飞。（图：路透社）
-
-美国太空探索科技公司（SpaceX）的星舰（Starship）展开第16次试飞，希望实现同步回收飞船和助推器，为打造可完全重复使用的火箭系统，迈出关键的一步。星舰昨天（21日）下午从得克萨斯州发射升空。几分钟后，助推器同飞船分离，返回发射基地，并由发射塔的机械臂成功接住。飞船则继续飞往太空，预计绕地球飞行数圈，释放24颗星链（Starlink）卫星后，在今天（22日）下午尝试返回发射基地。如果成功回收飞船，将是公司实现火箭完全重复使用的重要里程碑，有望大幅降低发射成本。公司未来也计划利用星舰执行登月和火星探索任务。
-
-標籤：SpaceX、starship
-
-
----
-### 特朗普将会晤以色列新总理艾森科特 商讨伊朗局势
-
-*2026-12-22 07:24｜8world*
-
-摘要：特朗普将于22日在海湖庄园会见以色列总理艾森科特，讨论对伊朗战争下一步和区域稳定。
-
-议题包括防止伊朗取得核武、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势。
-
-美国也有意设立试点区域，推动以色列从黎巴嫩南部撤军；这是艾森科特上任后首次访美。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgadi.jpg%3Fitok%3DBtSiqIoq&q=75"></div>
-
-现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
-
-美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。
-
-《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。
-
-双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。
-
-随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。
-
-艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
-
-標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
-
-
----
-### 以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡
-
-*2026-12-22 07:16｜8world*
-
-摘要：以色列炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成3人死亡。
-
-卡萨民防部门说，死者包括1名男子、1名女子和1名孩童。
-
-以军称袭击目标是两名武装分子；联合国近东巴勒斯坦难民救济和工程处另指，卡萨城一处已停运设施遭两枚炮弹击中，无人伤亡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg%3Fitok%3DmEUVeyNG&q=75"></div>
-
-2026年12月21日，加沙市一栋收容流离失所巴勒斯坦人的联合国近东救济工程处建筑，据当地民防部门称遭以色列空袭。（图：路透社）
-
-以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
-
-標籤：以色列、Israel、Gaza、卡萨地带
-
-
----
-### 美国撤销九人签证 指他们在拉美地区代表中国共产党行事
-
-*2026-12-22 07:14｜8world*
-
-摘要：美国对加勒比海和拉丁美洲9人实施签证限制，指他们代表中国共产党行事。
-
-受影响者来自伯利兹、牙买加、巴拿马、特立尼达和多巴哥，包括多名前官员。
-
-美国国务卿卢比奥称，此举旨在反对北京胁迫和腐蚀美国区域伙伴，并维护西半球稳定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
-
-標籤：US Visa、签证、中国共产党、美国
-
-
----
-### 黄仁勋年终信向员工致歉 英伟达加强合规管理
-
-*2026-12-22 07:09｜8world*
-
-摘要：黄仁勋称英伟达必须维持AI晶片领先优势，并加强合规管理和技术保护。
-
-英伟达正招聘首席合规官，董事会也新设合规委员会，以应对黄仁勋婚外情及相关安全疑虑。
-
-黄仁勋向员工道歉，并承诺加强AI模型安全、透明度及同政策制定者合作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg%3Fitok%3DihGs6yjM&q=75"></div>
-
-2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
-
-美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
-
-
----
-### 格陵兰总理坦言曾担心步马杜罗后尘 遭美军抓捕
-
-*2026-12-22 07:05｜8world*
-
-摘要：格陵兰自治政府总理尼尔森透露，曾担心自己会像马杜罗一样被美军抓走。
-
-今年1月，美军突袭加拉加斯并抓走马杜罗后，格陵兰因特朗普多次表明有意取得控制权而高度警觉。
-
-尼尔森和格陵兰外交部长埃格德当时讨论防范措施和应急预案，确保自治政府能继续运作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
-
-格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
-
-格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
-
-標籤：Greenland、格陵兰
 
 
 ---
@@ -373,6 +439,10 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 法官指出，融资始终未能落实，并质疑被告究竟应该让生意继续经营多久。
 
 欺骗罪最高可判监十年及罚款，刑事失信罪则最高可判监20年及罚款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
 
 標籤：二手车、欺诈、second hand car、cheating
 
@@ -439,6 +509,8 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 法官驳斥说：“刑期同时执行，等于是说他可以两罪都犯，却只需为其中一项罪行受罚。这会向公众传达什么信息？这岂不是说，犯的罪越多，受到的惩罚反而越少？”
 
 偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
 
@@ -586,6 +658,8 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 此外，有地住宅供应有限，加上业主财务状况稳健，预计能为房价提供支撑，避免大幅下跌。博纳产业预计，明年优质洋房及高价有地住宅的价格将保持稳定。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
 標籤：优质洋房、有地住宅、GCB、landed property
 
 
@@ -664,88 +738,6 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 
 ---
-### 人工智能冲击就业市场 杨涴淩：须确保员工从转型中受益
-
-*2026-12-21 21:45｜8world*
-
-摘要：针对越来越多本地企业采用人工智能，并减少招聘或缩减人手的现象，全国职工总会助理秘书长杨涴淩指出，这反映员工对生计、工作保障和未来职业前景的真实担忧。
-
-杨涴淩今天（21日）在Facebook发文表示，尽管人工智能逐渐改变企业的运作方式，但我国仍须确保员工在未来职场发展中占有一席之地。
-
-她呼吁企业加强员工培训，并确保年轻人仍有机会进入职场、累积经验，并逐步建立自己的职业生涯。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"></div>
-
-全国职工总会助理秘书长杨涴淩。（图：人民行动党）
-
-针对越来越多本地企业采用人工智能，并减少招聘或缩减人手的现象，全国职工总会助理秘书长杨涴淩指出，这反映员工对生计、工作保障和未来职业前景的真实担忧。
-
-《8视界新闻网》报道 ，人力部今天（21日）发布的第三季《劳动力市场报告》显示，本地企业采用人工智能的比率，从第一季的21.1%上升至第三季的26.6%。
-
-采用人工智能的企业当中，减少招聘的企业比率，从第一季的8.5%上升至第三季的19.9%；缩减人手的企业比率，也从6.2%增加至16.1%。
-
-杨涴淩今天（21日）在 社交媒体Facebook发布贴文 表示，尽管人工智能逐渐改变企业的运作方式，但我国仍须确保员工在未来的发展中占有一席之地。
-
-她说：“人工智能的应用必须与劳动力转型同步进行。雇主应及早让员工参与讨论，投入资源培训员工、重新设计工作岗位，并确保员工也能分享生产力提升所带来的成果。”
-
-她也关注到人工智能对即将步入职场的年轻人所带来的影响，尤其是在采用人工智能的企业当中，超过半数表示人工智能已对初级员工造成影响。
-
-根据报告，初级专业人士、经理、执行人员及技师（PMET）的职位空缺，从6月份的3万1700个减少到9月份的3万个。
-
-她表示：“我们必须确保年轻人依然拥有有意义的就业机会，能够进入职场、累积经验，并建立自己的职业生涯，而初级职位正是培养明日资深专业人士和领导人才的起点。”
-
-杨涴淩也欢迎政府加强就业支援，并表示全国职工总会将继续与三方合作伙伴紧密合作，确保员工在转型过程中获得所需的支持。
-
-標籤：杨涴淩、人工智能、就业市场、labour market
-
-
----
-### 资深外交官柏罕加福获委任为我国驻美国大使
-
-*2026-12-21 20:03｜8world*
-
-摘要：资深外交官柏罕加福（Burhan Gafoor）获委任为我国下一任驻美国大使，接替前交通部长吕德耀。
-
-柏罕加福拥有近40年的外交经验，过去10年担任我国常驻联合国纽约总部代表。
-
-他早年曾担任外交部北美司司长，负责发展和加强新加坡与美国的伙伴关系。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FHK1_5879.jpeg%3Fitok%3D0Jq4-bpD&q=70"></div>
-
-总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
-
-过去10年担任新加坡常驻联合国代表的柏罕加福（Burhan Gafoor）获委任为我国驻美国大使。
-
-新加坡外交部今天（21日）作出宣布这项人事任命。柏罕加福将接替自2003年6月起担任我国驻美国大师的前交通部长吕德耀。 柏罕加福于1988年加入外交部，拥有近40年的外交经验。他早年曾担任外交部北美司司长，负责发展和加强新加坡与美国的伙伴关系。
-
-柏罕加福过去十年担任我国常驻联合国纽约总部代表。在这之前，他于2014年至2016年出任我国驻澳洲最高专员，并于2010年至2014年出任气候变化谈判首席谈判代表。
-
-他也曾于2007年至2010年出任我国驻法国及葡萄牙大使，并于2004年至2007年担任我国常驻联合国日内瓦办事处代表，同时兼任我国驻土耳其大使。
-
-2004年至2006年期间，他也代表新加坡担任总部设在维也纳的国际原子能机构（IAEA）理事会理事。
-
-柏罕加福曾于2006年3月主持世界知识产权组织外交会议，促成《商标法新加坡条约》获得通过。
-
-他也曾于在2002年至2004年担任时任总理吴作栋的新闻秘书。
-
-柏罕加福毕业于新加坡国立大学，拥有社会科学荣誉学士学位，主修政治学。他随后取得美国哈佛大学肯尼迪政府学院公共行政硕士学位，以及法国国家行政学院的公共行政文凭。
-
-他曾于2001年获颁公共行政奖章（银），并于2013年获颁公共行政奖章（金）。
-
-柏罕加福与妻子Zarina Varukatty育有两名儿子。
-
-標籤：新加坡驻美国大使、ambassador、United States of America、柏罕加福、Burhan Gafoor
-
-
----
 ### 泰国少年舔7-11饮料机喷嘴 引发卫生疑虑
 
 *2026-12-21 23:01｜8world*
@@ -798,6 +790,8 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 BN Withdraws Support For Unity Government
 
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
@@ -805,10 +799,6 @@ BN Withdraws Support For Unity Government
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
-
-安华换副首相为何换人不换党？ 分析：或意在分化巫统
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
@@ -828,7 +818,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -854,9 +844,7 @@ BN Withdraws Support For Unity Government
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
@@ -891,8 +879,6 @@ BN Withdraws Support For Unity Government
 值得注意的是，今午刚获宣布出任副首相的国防部长兼巫统副主席卡立诺丁，截至截稿为止，仍未见其现身巫统总部。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
 
 標籤：马国国阵退出团结政府
 
@@ -1026,6 +1012,10 @@ BN Withdraws Support For Unity Government
 
 砂拉越政党联盟尊重国阵退出团结政府及集体辞职的决定，但强调，只要安华仍获得国会多数议员支持，就应继续担任首相。 马国媒体 Newswav 报道，砂盟（GPS）宣传主任阿都卡林表示，国阵有权决定是否继续留在团结政府，他尊重国阵撤回支持及集体辞职的决定。 不过，他提醒，国阵此举可能为马国政局带来不确定性，尤其影响国家行政运作，也可能令外国投资者对政府管理经济的能力失去信心，最终波及人民。 阿都卡林指出，既然国阵撤回支持并未导致团结政府失去国会多数议席，首相安华就应继续执政，直至本届国会任期结束。 他说，人民真正期待的是政治稳定与社会安宁，而不是政党和领袖之间无休止的争斗，以及一场接一场的选举。他认为，民众早已对持续不断的政治纷争感到疲倦。 副首相阿末扎希今早（21日）突然宣布，国阵决定退出团结政府，并撤回对安华的支持与信任。他以国阵主席身份发表声明说，国阵所有正副部长已同意跟随他辞去政府职务。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
+
 標籤：马国国阵退出团结政府、马来西亚、安华、Malaysia、Anwar、GPS、砂拉越政党联盟
 
 
@@ -1094,125 +1084,171 @@ BN Withdraws Support For Unity Government
 
 安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
 
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
-
-
----
-### 即使国阵议员全数撤回 安华仍有望继续执政
-
-*2026-12-21 17:13｜8world*
-
-摘要：马来西亚国阵宣布撤回对团结政府的支持，政局震荡；首相安华仍有望凭126席保住执政。
-
-若国阵30名国会议员全数撤回支持，安华将失去国会三分之二多数，但仍掌握简单多数。
-
-若仅巫统26席撤回支持、其他国阵议员留队，安华支持席位可达130席；砂盟23席成为关键。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
-
-马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
-
-马国媒体《星洲日报》报道，根据国会下议院现有席次分布，安华原获149名国会议员支持，随着马国政府于今年10月29日与部分反对党及独立国会议员签署信任与供应协议（CSA），支持人数进一步增至156人。
-
-若国阵30名国会议员全数撤回支持，其余国会议员维持原有立场，安华仍可获得126名国会议员支持，虽失去国会三分之二多数优势，但仍掌握简单多数。
-
-目前，国会下议院222个议席中，有4席悬空，实际在籍国会议员为218人。国阵目前拥有30个国会议席，其中巫统占26席、马华2席，国大党及沙巴人民团结党各占1席。倘若只有巫统26名国会议员撤回支持，其余4名国阵国会议员继续支持安华，后者则可获得130名国会议员支持。
-
-BN Withdraws Support For Unity Government
-
-【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
-巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
-
-安华换副首相为何换人不换党？ 分析：或意在分化巫统
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
 
 ---
-### 失踪19岁马国少女证实在台湾 父亲吁删寻人帖
+### SpaceX成功回收星舰助推器 飞船将尝试返回发射基地
 
-*2026-12-21 16:50｜8world*
+*2026-12-22 07:44｜8world*
 
-摘要：马国19岁失踪少女黄鑫汇已确认人在安全状态，父亲21日称接获台湾领事馆正式通知。
+摘要：SpaceX星舰21日展开第16次试飞，目标是同步回收飞船和助推器。
 
-父亲感谢民众在寻人期间的关心、转发与协助。
+助推器与飞船分离后返回得州发射基地，并由发射塔机械臂成功接住。
 
-为保护女儿隐私，他呼吁公众停止转发并删除寻人贴文和照片。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
-
-马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
-
-马国19岁失踪少女黄鑫汇的父亲透过个人Facebook发文，证实已接获台湾领事馆的正式通知，确认女儿的下落且目前人身安全。《东方日报》报道，黄鑫汇的父亲今天（21日）下午在Facebook发文报平安，促请各界放心，并感谢民众在女儿失踪期间给予的关心、转发与协助。
-
-为顾及女儿的隐私，以及避免继续浪费公共资源，他也呼吁公众停止转发，并删除相关的寻人贴文及照片。
-
-19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
-
-19岁马国少女赴台失联 据报涉诈骗被警方逮捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
-
-標籤：失踪少女、missing、寻人启事
-
-
----
-### 国阵宣布退出团结政府后 安华今天在首相署召开会议
-
-*2026-12-21 16:12｜8world*
-
-摘要：马来西亚国阵宣布退出团结政府后，首相安华预计21日在布城首相署大厦召开会议。
-
-据报道，民主行动党秘书长陆兆福和首相高级政治顾问扎富睿等人已进入大楼。
-
-外界相信，会议与国阵撤回支持、对安华领导失去信心有关；安华暂未直接回应。
+飞船预计绕地飞行数圈、释放24颗星链卫星后，22日下午尝试返回基地；成功将是完全重复使用火箭的重要里程碑。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t212728z_1_lynxmpembk1pm_rtroptp_4_spacex-starship.jpg?w=800&ssl=1&quality=75"></div>
 
-马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
+2026年12月21日，美国太空探索技术公司（SpaceX）在得克萨斯州星舰基地进行星舰（Starship）第16次试飞。（图：路透社）
 
-《新海峡时报》报道，安华预计将在不久后召开记者会。
+美国太空探索科技公司（SpaceX）的星舰（Starship）展开第16次试飞，希望实现同步回收飞船和助推器，为打造可完全重复使用的火箭系统，迈出关键的一步。星舰昨天（21日）下午从得克萨斯州发射升空。几分钟后，助推器同飞船分离，返回发射基地，并由发射塔的机械臂成功接住。飞船则继续飞往太空，预计绕地球飞行数圈，释放24颗星链（Starlink）卫星后，在今天（22日）下午尝试返回发射基地。如果成功回收飞船，将是公司实现火箭完全重复使用的重要里程碑，有望大幅降低发射成本。公司未来也计划利用星舰执行登月和火星探索任务。
 
-较早前，报道说，进入首相署大楼的包括民主行动党秘书长陆兆福、首相高级政治顾问扎富睿。
+標籤：SpaceX、starship
 
-外界相信，会议同国阵宣布撤回对团结政府的支持，并对安华的领导失去信心有关。
 
-《星洲网》报道，安华下午1点多在社交网站Facebook发文，宣扬团结政府在国际社会上的表现，未回应国阵退出政府一事。
+---
+### 特朗普将会晤以色列新总理艾森科特 商讨伊朗局势
 
-BN Withdraws Support For Unity Government
+*2026-12-22 07:24｜8world*
 
-【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+摘要：特朗普将于22日在海湖庄园会见以色列总理艾森科特，讨论对伊朗战争下一步和区域稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+议题包括防止伊朗取得核武、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势。
 
-巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
+美国也有意设立试点区域，推动以色列从黎巴嫩南部撤军；这是艾森科特上任后首次访美。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+本摘要由AI辅助生成，仅供参考
 
-安华换副首相为何换人不换党？ 分析：或意在分化巫统
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/gadi.jpg?w=800&ssl=1&quality=75"></div>
 
-標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
+现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
+
+美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。
+
+《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。
+
+双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。
+
+随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。
+
+艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
+
+標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
+
+
+---
+### 以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡
+
+*2026-12-22 07:16｜8world*
+
+摘要：以色列炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成3人死亡。
+
+卡萨民防部门说，死者包括1名男子、1名女子和1名孩童。
+
+以军称袭击目标是两名武装分子；联合国近东巴勒斯坦难民救济和工程处另指，卡萨城一处已停运设施遭两枚炮弹击中，无人伤亡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年12月21日，加沙市一栋收容流离失所巴勒斯坦人的联合国近东救济工程处建筑，据当地民防部门称遭以色列空袭。（图：路透社）
+
+以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：以色列、Israel、Gaza、卡萨地带
+
+
+---
+### 美国撤销九人签证 指他们在拉美地区代表中国共产党行事
+
+*2026-12-22 07:14｜8world*
+
+摘要：美国对加勒比海和拉丁美洲9人实施签证限制，指他们代表中国共产党行事。
+
+受影响者来自伯利兹、牙买加、巴拿马、特立尼达和多巴哥，包括多名前官员。
+
+美国国务卿卢比奥称，此举旨在反对北京胁迫和腐蚀美国区域伙伴，并维护西半球稳定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：US Visa、签证、中国共产党、美国
+
+
+---
+### 黄仁勋年终信向员工致歉 英伟达加强合规管理
+
+*2026-12-22 07:09｜8world*
+
+摘要：黄仁勋称英伟达必须维持AI晶片领先优势，并加强合规管理和技术保护。
+
+英伟达正招聘首席合规官，董事会也新设合规委员会，以应对黄仁勋婚外情及相关安全疑虑。
+
+黄仁勋向员工道歉，并承诺加强AI模型安全、透明度及同政策制定者合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
+
+美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
+標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
+
+
+---
+### 格陵兰总理坦言曾担心步马杜罗后尘 遭美军抓捕
+
+*2026-12-22 07:05｜8world*
+
+摘要：格陵兰自治政府总理尼尔森透露，曾担心自己会像马杜罗一样被美军抓走。
+
+今年1月，美军突袭加拉加斯并抓走马杜罗后，格陵兰因特朗普多次表明有意取得控制权而高度警觉。
+
+尼尔森和格陵兰外交部长埃格德当时讨论防范措施和应急预案，确保自治政府能继续运作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=800&ssl=1&quality=75"></div>
+
+格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
+
+格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
+
+標籤：Greenland、格陵兰
 
 
 ---
@@ -1230,7 +1266,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fcover_image.png%3Fitok%3D0AUMzZWJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/cover_image.png?w=800&ssl=1&quality=75"></div>
 
 美国西雅图塔科马国际机场受降雪天气影响，航班一度暂停起降，多趟航班被取消。（图：路透社）
 
@@ -1256,7 +1292,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F21%2Fistock-157333811.jpg%3Fitok%3DGWobqg9N&q=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
 
 美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
 
@@ -1265,6 +1301,10 @@ BN Withdraws Support For Unity Government
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
 中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
 
 
 ---
@@ -1312,7 +1352,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
 
 乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
 
@@ -1327,30 +1367,6 @@ BN Withdraws Support For Unity Government
 乌克兰武装部队总司令则表示，乌军今年已夺回至少1200平方公里的领土。
 
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
-### 李家超赴北京述职 习近平肯定港府过去一年表现
-
-*2026-12-22 09:15｜8world*
-
-摘要：香港特首李家超21日在北京向中国国家主席习近平述职，工作表现获肯定。
-
-习近平赞扬港府落实“一国两制”、维护国家利益，并依法举行选举委员会选举。
-
-习近平也肯定香港发表经济民生蓝图、出席亚太经合组织会议及举办财长会议的表现。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F15%2Flijiachao.png%3Fitok%3DI_NzhdYP&q=75"></div>
-
-香港行政长官李家超回应黎智英裁決。（图：星岛网）
-
-香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-標籤：香港、Hong Kong、Xi Jinping、习近平
 
 
 ---
@@ -1688,8 +1704,6 @@ artificial intelligence
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
 
-妈祖（林默）的身份证照片。（图：中国新闻社）
-
 標籤：妈祖、mazu、曼谷、Bangkok
 
 
@@ -1739,6 +1753,10 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
@@ -2196,6 +2214,8 @@ English Premier League
 
 无论目标大小，我国新一代选手都已蓄势待发，朝着更快、更高、更强的目标迈进。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
 標籤：珊蒂、Shanti Pereira、黄颉歆、Maxine Wong、黄喆𪥰、Ng Zhe Nin、运动员
 
 
@@ -2477,6 +2497,10 @@ Lynn在纪录片中谈及这段往事，也流露出深深的自责。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261116_ent_c_harmaine_sheh_01.jpg.jpg%3Fitok%3DI5E5znLl&q=75"></div><p align="center"><em>霸气“Man姐”秒变小粉丝！佘诗曼粉红造型现身BIGBANG演唱会，追星模样成焦点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ent_charmaine-sheh_01.jpg%3Fitok%3Dex2acm99&q=75"></div><p align="center"><em>《新闻女王3》确定开拍 ！“Man姐”佘诗曼尚未答应参演，原因曝光</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797696308-image.jpg%3Fitok%3DY8z6fw3J&q=75"></div><p align="center"><em>20261219_ENT_Xin-Liu-Azora-Chin_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F1797695747-image.jpg%3Fitok%3DtyDTer_B&q=75"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -2916,6 +2940,122 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 
 ---
+### 澳门猪扒包变新加坡味！Cloudfields携手Champion Bolo Bun， 咖啡排骨夹菠萝包2027年1月11日开卖
+
+*2026-12-22 09:41｜吴淑慧*
+
+摘要：Cloudfields联手Champion Bolo Bun推出农历新年限定“Coffee Meets Bolo”，把咖啡排骨夹进菠萝包，搭配achar沙律，2027年1月11日至2月28日发售，售价$28。
+
+这道联名菜取材自本地煮炒咖啡排骨，结合焦糖洋葱、芥末蛋黄酱与招牌咖啡酱汁，主打甜、酸、脆交错的口感层次。
+
+配合开幕1周年，Cloudfields把10道新菜纳入全天候菜单，包括Kaya French Toast、Mooping Benny、多款Pancake，以及Khao Soi Carbonara和Mapo Udon。
+
+Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新年期间2月5日营业至2pm，2月6日休息，2月7日恢复正常。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+
+澳门猪扒包吃得多，但用Champion Bolo Bun的菠萝包来夹新加坡煮炒的咖啡排骨，你试过没？位于Tan Boon Liat Building的餐厅Cloudfields，配合农历新年与本地烘焙品牌Champion Bolo Bun联手，推出限定新品 “Coffee Meets Bolo” ，从2027年1月11日至2月28日独家开卖，售价 $28 。
+
+这道联名菜灵感来自新加坡煮炒摊常见的咖啡排骨：栗子猪里脊拍薄、腌制后裹上薄脆面衣油炸，再淋上Cloudfields招牌咖啡酱汁。酱汁用红糖、黑酱油、伍斯特酱（Worcestershire sauce）和米醋熬成，甜中带微酸。猪扒夹进Champion Bolo Bun的菠萝包里，配上焦糖洋葱和芥末蛋黄酱；旁边还有混合生菜、胡萝卜丝和黄瓜丝拌成的achar沙律，撒上花生碎，一口咬下有两种脆感。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-1.jpg?w=800&ssl=1&quality=55"></div>
+
+Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向。配合开幕1周年，餐厅也推出10道新菜，全部纳入全天候菜单。早餐桌灵感的有 Kaya French Toast（$24） ，班兰咖椰抹在brioche上，配温泉蛋、cheddar和枫糖培根，再撒椰子碎和黑胡椒；泰式烤肉串启发的 Mooping Benny（$28） ，用mooping猪肉饼代替火腿做班尼迪克蛋，配青芒果slaw、水波蛋和荷兰酱。
+
+喜欢炒蛋的可以选 Truffle Brie（$28） ，松露蘑菇酱、Cantorel Brie和嫩菠菜铺在黑麦酸种上； Crispy Prawn Brunch Taco（$26） 则把虾酱、番茄salsa和牛油果慕斯放在tortilla上，再加一颗太阳蛋。
+
+松饼方面共有四款， Golden Pancake（$20） 配whipped butter、枫糖浆和crème Chantilly； Strawberry Pancake（$22） 加草莓果酱、杏仁碎。
+
+2026年12月28日起再添 Banoffee Pancake（$22） ，有焦糖香蕉、butterscotch和巧克力碎，以及咸味的 Savoury Pancake（$22） ，配miso burnt butter、培根、太阳蛋、樱桃番茄和马斯卡彭芝士（whipped mascarpone）。松饼用酵母发酵面糊，加入希腊酸奶、鸡蛋和牛奶，每天新鲜制作，口感轻盈蓬松。
+
+面食方面，2026年12月30日起有 Khao Soi Carbonara（$28） ，把泰北咖喱面变成carbonara：宽面条（fettuccine）拌泰式咖喱酱（khao soi）、蟹肉和帕玛森芝士，配软壳蟹、腌芥菜、黄皱叶菊苣和鱼籽，上面用炸mee pok代替传统脆面。另一道 Mapo Udon（$25） 则借四川麻婆豆腐，乌冬配牛肉肉酱、豆腐泡沫、花椒和韭菜，麻辣过瘾。
+
+地址：Tan Boon Liat Building, 313A Outram Road, #02-01, Singapore 169074 时间：10am – 10pm 农历新年期间，2月5日营业至2pm，2月6日休息，2月7日恢复平常营业时间。 预订： inline.app
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/20261125_ls_cloudmills-7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Cloudmills圣诞烘焙＋Cloudfields火鸡大餐！两家一起收进圣诞清单</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/18/20260518_ls_cloudfields-alfresco-dining.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>藏在陈文烈大厦的宝藏餐厅！Cloudfields推出米其林主厨限定菜单</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797696308-image.jpg%3Fitok%3DY8z6fw3J&q=75"></div><p align="center"><em>20261219_ENT_Xin-Liu-Azora-Chin_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F1797695747-image.jpg%3Fitok%3DtyDTer_B&q=75"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Cloudfields、Champion Bolo Bun、2027新春攻略
+
+
+---
+### “Aliens”主教、“The Terminator”刑警 86岁Lance Henriksen逝世，家属声明证实
+
+*2026-12-22 09:22｜vibes by 8world*
+
+摘要：曾出演“Aliens”系列、“The Terminator”和“Close Encounters of the Third Kind”的Lance Henriksen，于2026年12月17日在华盛顿州离世，享寿86岁。
+
+家属发声明证实死讯，形容Lance Henriksen一生热爱创作与冒险，既是投入的演员，也醉心诗歌与说故事。
+
+Lance Henriksen以“Aliens”中的Bishop等角色广为人知，累积超过250项演出记录，身后留下2名子女及家人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_lance-henriksen-1.jpg?w=800&ssl=1&quality=75"></div>
+
+（综合讯）在“Aliens”里那个冷静的人造人“主教”，走了。曾出演“Aliens”系列电影、“The Terminator”及“Close Encounters of the Third Kind”的Lance Henriksen，于17日在华盛顿州辞世，享寿86岁。
+
+家属透过Lance Henriksen的社交媒体账号发布声明，证实他于2026年12月17日离世，声明写道：“Lance Henriksen于2026年12月17日辞世，留下我们所有人，替他走过的人生旅程赞叹不已。”
+
+声明续称：“在纽约长大的Lance Henriksen，年轻时曾看过一部传记电影，从此确立了自己的人生方向。那部电影让他意识到，他不愿意只过着如同简单的三幕剧一般的人生，他想要活过‘1000种人生’。在长达86年的岁月里，他确实做到了。”
+
+声明还指出，身为一名全心投入的电影演员、一名痴迷于诗歌创作的诗人，以及一名天生的说故事者，Lance Henriksen总是渴望展开新的冒险，他拥有与众不同的能力，能够毫无保留地投入每个崭新的当下与创作计划，热爱在创作上冒险，尽管拥有极为独立的性格，却也喜欢与其他艺术家一起密谋，构思彼此合作的各种可能。
+
+声明也强调：“家人与朋友将永远记得他的慷慨、他那顽皮且时常不拘礼俗的幽默感，以及他无所畏惧的心。”
+
+Lance Henriksen最广为人知的角色，包括“Aliens”系列电影中的人造人主教“Bishop”、James Cameron执导的“The Terminator”中的刑警“Hal Vukovich”，以及Steven Spielberg于1977年执导的电影“Close Encounters of the Third Kind”中的“Robert”。
+
+他也曾在香港导演吴宇森执导的动作电影“Hard Target”中，与Jean-Claude Van Damme演对手戏，并在“The Quick and the Dead”中与Gene Hackman、Russell Crowe及Leonardo DiCaprio共同演出。 在电视领域，他也曾出演“Cagney & Lacey”、“The A-Team”、“NCIS”、“Hannibal”、“The Blacklist”、“Grey’s Anatomy”及“Criminal Minds”。他最近一项演出记录，是在2026年独立恐怖电影“Awaken the Reaper”中饰演“Deacon Tom”，并与Louis Gossett Jnr演对手戏。
+
+根据网络电影资料库的个人资料，他累积了超过250项演出记录。Lance Henriksen身后留下2名子女Alcamy与Sage、女婿Drew及外孙Lazlo。
+
+一个说想活过1000种人生的人，最后用250多项演出纪录，把这句话演完了……
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797696308-image.jpg%3Fitok%3DY8z6fw3J&q=75"></div><p align="center"><em>20261219_ENT_Xin-Liu-Azora-Chin_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F1797695747-image.jpg%3Fitok%3DtyDTer_B&q=75"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Lance Henriksen
+
+
+---
 ### TWG Tea推火羊年红茶与菠萝国王饼 2026年12月28日开卖，买茶送红包封套
 
 *2026-12-22 08:57｜吴淑慧*
@@ -2934,25 +3074,25 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 农历新年快到，TWG Tea也端出应景新品！配合火羊年，品牌推出限量版“Red Mountain Tea”（红山茶），包装以抢眼的深红与金色为主，印上优雅的山羊图案，茶罐本身就像一件收藏品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-1.jpg%3Fitok%3DuBdjF6qO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-1.jpg?w=800&ssl=1&quality=75"></div>
 
 这款来自Grand Mode Tea Collection的高海拔红茶，茶汤呈明亮琥珀红色，入口有熟莓果和柔和焦糖香，再带一点佛手柑与香草豆的细致气息，尾韵丝滑悠长。
 
 Red Mountain Tea每罐100g售价$50，2026年12月28日起在全岛TWG Tea沙龙与精品店及官网发售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-2.jpg%3Fitok%3DLNrksfft&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-2.jpg?w=800&ssl=1&quality=70"></div>
 
 配合新茶，TWG Tea也推出限定版8个装的Red Mountain Tea红包封套，同样以深红配金色，寓意丰盛、活力与好运。2026年12月28日起，凡购买Red Mountain Tea，即可获赠一套8个红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。品牌同时推荐搭配传统宜兴紫砂茶壶，1.2ℓ售价$188，让茶香与茶具相得益彰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-3.jpg%3Fitok%3Dz_sg8VN1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-3.jpg?w=800&ssl=1&quality=75"></div>
 
 Traditional King’s Cale Infused with Almond Tea（图：商家提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-4.jpg%3Fitok%3DVRWLPv2y&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-4.jpg?w=800&ssl=1&quality=75"></div>
 
 Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
@@ -2960,11 +3100,11 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 国王饼切片堂食每片$14，配冰淇淋$18；整个20cm国王饼可供6至8人享用，售价$56，2027年1月3日至31日在全岛TWG Tea沙龙与精品店发售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2F20261106_ls_twg-tea-2026-twelfth-night-advent-calendar.jpg%3Fitok%3DWhDLVqq2&q=75"></div><p align="center"><em>TWG Tea佳节日历送礼添惊喜！茶香从圣诞飘到新年</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/20261106_ls_twg-tea-2026-twelfth-night-advent-calendar.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>TWG Tea佳节日历送礼添惊喜！茶香从圣诞飘到新年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F202601001_ls_twg-tea-gallery.jpg%3Fitok%3Dhh2LiJpN&q=75"></div><p align="center"><em>茶迷出国前来这里！全球最大TWG Tea门店进驻樟宜机场，首设茶博物馆还有限定茶品</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/01/202601001_ls_twg-tea-gallery.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>茶迷出国前来这里！全球最大TWG Tea门店进驻樟宜机场，首设茶博物馆还有限定茶品</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F11%2F20260811_ls_twg-tea-miss-tea-mooncake-collection6.jpg%3Fitok%3DW0LXzzbt&q=75"></div><p align="center"><em>Miss Tea中秋初登场！领衔TWG Tea茶香月饼挑逗味蕾</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/11/20260811_ls_twg-tea-miss-tea-mooncake-collection6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Miss Tea中秋初登场！领衔TWG Tea茶香月饼挑逗味蕾</em></p>
 
 ---
 
@@ -2998,9 +3138,9 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_david_eunghao_taypinghui_rurusama.jpg%3Fitok%3DoP6P9ktL&q=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_david_eunghao_taypinghui_rurusama.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
 
 Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance），邀来角色扮演者（ Cosplayer ） Rurusama ，以及出生于柬埔寨、从小在本地长大的 David 黄豪担纲主演。资深阿哥 郑斌辉 、许美珍、陈建彬及金银姬等也加盟演出。
 
@@ -3036,13 +3176,13 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 《遗产》（ The Inheritance ）已经在 viu 及金刚媒体平台上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_tay_pinghui_01.png%3Fitok%3DDcP1Y4R0&q=75"></div><p align="center"><em>短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261203_ent_tay_pinghui_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F13%2F20260813_ent_taypinghui.jpg%3Fitok%3D9G6rKRJn&q=75"></div><p align="center"><em>“她用尽所有力量与病魔搏斗”……郑斌辉悲曝母亲癌逝</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/13/20260813_ent_taypinghui.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“她用尽所有力量与病魔搏斗”……郑斌辉悲曝母亲癌逝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F02%2F20250902_ent_kopitiamdays.jpg%3Fitok%3DEo4E7Urd&q=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/02/20250902_ent_kopitiamdays.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F23%2F20250523_ent_taypinghui_01.jpg%3Fitok%3DhLSrZElK&q=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/23/20250523_ent_taypinghui_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
 
 ---
 
@@ -3076,7 +3216,7 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_ailee-and-choi-si-hun-1.jpg%3Fitok%3DoA63JvvP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_ailee-and-choi-si-hun-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）韩国女歌手Ailee离婚了！她2025年4月与Netflix恋爱实境节目“Single's Inferno”（《单身即地狱》）出身的男星崔时训举行婚礼，没想到相隔仅1年8个月，双方就宣告婚姻告终。
 
@@ -3090,11 +3230,11 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 崔时训则是演员出身，2021年参加恋爱实境节目“Single's Inferno”第1季打开知名度，近年淡出演艺圈，将事业重心转向餐饮及多频道网络等相关产业。如今两人登记结婚约2年4个月、举办婚礼约1年8个月后，正式宣告婚姻画下句点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F23%2F20260623_ent_ailee_01.jpg%3Fitok%3DX3WEPDhD&q=75"></div><p align="center"><em>试管疗程后身体亮红灯，Ailee自曝持续出血、腹痛！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/23/20260623_ent_ailee_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>试管疗程后身体亮红灯，Ailee自曝持续出血、腹痛！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F14%2F20240514_ent_ailee-choi-si-hun_01.jpeg%3Fitok%3Da7Rz3LnO&q=75"></div><p align="center"><em>Ailee未婚夫身份曝光 原来是“Single's Inferno”的他！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/14/20240514_ent_ailee-choi-si-hun_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ailee未婚夫身份曝光 原来是“Single's Inferno”的他！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F19%2F20240319_ent_ailee.jpg%3Fitok%3DG2ye4pjL&q=60"></div><p align="center"><em>韩国铁肺歌后Ailee认爱 计划2025年嫁圈外男友</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/19/20240319_ent_ailee.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>韩国铁肺歌后Ailee认爱 计划2025年嫁圈外男友</em></p>
 
 ---
 
@@ -3126,7 +3266,7 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_rainie-yang-li-ronghao-1.jpg%3Fitok%3DSCMGZnz2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_rainie-yang-li-ronghao-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）深圳演唱会那天，李荣浩没有坐在台下，而是直接走到控台，替老婆的现场音响把控细节。贴心归贴心，但外界传出的说法是：杨丞琳的演唱会门票未完售，得靠李荣浩的人气“大带小“，买秀方才愿意买单。一个在控台调音，一个在台上唱，这对夫妻的演唱会，如今被传成了一种互相拉抬的关系。
 
@@ -3142,13 +3282,13 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 杨丞琳时常嘴甜地在舞台上感谢李荣浩，李荣浩日前还低调现身她于深圳的演唱会，为老婆的现场音响把控细节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F18%2F20260918_ent_rainie-yang_01.jpg%3Fitok%3DNMGDkPx0&q=75"></div><p align="center"><em>杨丞琳庆祝结婚7周年！牵李荣浩超甜合影</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/18/20260918_ent_rainie-yang_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨丞琳庆祝结婚7周年！牵李荣浩超甜合影</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F20260707_ent_en-rainie-yang_01.jpg%3Fitok%3D9vkXoCwX&q=75"></div><p align="center"><em>王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/20260707_ent_en-rainie-yang_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>王翊恩因紧张表现失准，《天赐的声音7》舞台喊停 杨丞琳自揭低潮经历暖心打气</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2F20260610_ent_rainie-yang-the-treasured-voice-7_01.jpg%3Fitok%3D_nZjJ6S6&q=75"></div><p align="center"><em>《天赐的声音7》回归声音本质，杨丞琳不忙着“突破”自己！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/20260610_ent_rainie-yang-the-treasured-voice-7_01.jpg?w=800&ssl=1&quality=50"></div><p align="center"><em>《天赐的声音7》回归声音本质，杨丞琳不忙着“突破”自己！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F04%2F20260604_ent_rainie-yang-li-ronghao.jpg%3Fitok%3D5Xhnjfvk&q=75"></div><p align="center"><em>杨丞琳42岁生日！李荣浩连续12年准点放闪</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/04/20260604_ent_rainie-yang-li-ronghao.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨丞琳42岁生日！李荣浩连续12年准点放闪</em></p>
 
 ---
 
@@ -3182,7 +3322,7 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_wu-tsing-fong-2.jpg%3Fitok%3Dxcs_WDus&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_wu-tsing-fong-2.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）辣、炸、甜、冰全戒了，睡前严格禁食，能做的都做了，嗓子还是出问题。结果一不工作，症状全好了。青峰2026年初宣布进入“休眠／休息”状态，8月底休眠半年后，受邀为电视剧《接招吧！制作人》量身打造并演唱主题曲《晴天娃娃》，同时现身MV，不过仍未进行巡演。近日，他到好友张钧甯的Podcast作客，终于把休息的主因说清楚：突发性失声。
 
@@ -3190,17 +3330,17 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 至于失声的原因，可能是胃食道逆流、长年高压巡演跟作息不规律导致，也有可能是年纪成长造成的退化，甚至是长期的心理压力。他表示当时为了保护嗓子，很多东西都不能吃，完全戒除辣、炸、甜、冰等刺激性食物，睡前严格禁食以防胃酸逆流，没想到这些症状，一不工作就都好了，让他笑说所以就持续选择不工作，这样身心灵都健康。嗓子的问题，答案显然不在喉咙，在行程表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_wu-tsing-fong-1.jpg%3Fitok%3DVCP_6cVQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_wu-tsing-fong-1.jpg?w=800&ssl=1&quality=75"></div>
 
 虽然没出来唱歌给大家听，但最近的青峰在网上颇为活跃，时常更新IG，虽然都是前几年去旅游的照片，但粉丝对于他愿意“活网”已经相当感恩。他也搞笑拍摄短视频，揭露张钧甯是假面闺密，在网上的点阅非常好。视频一开头，青峰就指控张钧甯完全忘记曾演出过他的哪支MV，甚至问《我好想你》是谁的歌？下一秒青峰给予提示，他自己有演出一场戏，拍完之后换张钧甯拍，张钧甯马上一脸想起来的表情，很有自信地回答：“林柏宏、外星人”，让全场笑翻，青峰也搞笑接唱：“寂寞的外星人……”，而正确答案是《太空人》。青峰搞笑说，这样还是好朋友吗？并说他和张钧甯两个人可以准备去上中国中国综艺节目《后会友期》，因主题是找因心结断联的多年好友，重新上节目拾回友情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F03%2F20260103_ent_qingfeng.jpg%3Fitok%3DW8ymp53j&q=75"></div><p align="center"><em>当齐豫演唱会嘉宾遭“威胁”，吴青峰列出主办方5大罪状！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/03/20260103_ent_qingfeng.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>当齐豫演唱会嘉宾遭“威胁”，吴青峰列出主办方5大罪状！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F20%2F20251220_ent_qing-feng-ella_01.jpg%3Fitok%3DHMQIDQ--&q=75"></div><p align="center"><em>台北车站随机杀人酿4死，吴青峰、Ella等多位艺人心痛发声</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/20/20251220_ent_qing-feng-ella_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台北车站随机杀人酿4死，吴青峰、Ella等多位艺人心痛发声</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F18%2F20251018_ent_dee-hsu-wins-gba.jpg%3Fitok%3DHS5qiY_V&q=75"></div><p align="center"><em>小S复出夺奖大家看哭！阿信、杨丞琳、吴青峰发声力挺超暖</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/18/20251018_ent_dee-hsu-wins-gba.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>小S复出夺奖大家看哭！阿信、杨丞琳、吴青峰发声力挺超暖</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F21%2F20250821_ent_wuqingfeng.jpg%3Fitok%3DIeXm_O9S&q=75"></div><p align="center"><em>苏打绿遭恩师林暐哲欺压多年，吴青峰深夜发文吐心声</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/21/20250821_ent_wuqingfeng.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏打绿遭恩师林暐哲欺压多年，吴青峰深夜发文吐心声</em></p>
 
 ---
 
@@ -3232,7 +3372,7 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_blue-lan-1.jpg%3Fitok%3D13Wj9fJd&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_blue-lan-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）两个大男人，从热炒店一路聊到1am，最后干脆一起“回家”。蓝正龙2023年与周幼婷结束9年婚姻后，恢单至今3年，夜生活零异性，这回被台湾媒体捕获的行程，可说是“左右为男”，阳气超重。
 
@@ -3246,9 +3386,13 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 工作之外，蓝正龙今年参与《请世界吃桌》再受瞩目，节目中负责任及暖男行动让他加满观众缘，一对儿女平时跟着妈妈同住，周幼婷也正式复出拍戏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F10%2F25%2F20231025_ent_bluelan_jadechou.jpg%3Fitok%3DCyDi815A&q=75"></div><p align="center"><em>离婚1年半，蓝正龙和周幼婷复合？</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/10/25/20231025_ent_bluelan_jadechou.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>离婚1年半，蓝正龙和周幼婷复合？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F26%2F20240326_ent_bluelan.jpg%3Fitok%3Dd-M3uhNi&q=75"></div><p align="center"><em>钱包掉路边被民众捡到 蓝正龙发文感谢：已领回</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/26/20240326_ent_bluelan.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>钱包掉路边被民众捡到 蓝正龙发文感谢：已领回</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F1797696308-image.jpg%3Fitok%3DY8z6fw3J&q=75"></div><p align="center"><em>20261219_ENT_Xin-Liu-Azora-Chin_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F1797695747-image.jpg%3Fitok%3DtyDTer_B&q=75"></div><p align="center"><em>20261219_ENT_LiNanXing-HongHuiFang-Yvonne-vod_01</em></p>
 
 ---
 
@@ -3284,7 +3428,7 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_coriander-pens-1.jpg%3Fitok%3DGKHFTjeQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_coriander-pens-1.jpg?w=800&ssl=1&quality=75"></div>
 
 台湾雄狮文具在2026台湾文博会上，把大家熟悉的“台湾味”装进文具里，首次推出以香菜、九层塔、麻油、大蒜等料理香气为灵感的“调味奇异笔”，以及以奶茶、百香果冰茶、红茶等饮品香气为主题的“香味柔彩笔”。其中讨论度最高的“香菜笔”，展期间迅速完售，不只在Threads、FB等社交媒体掀起讨论，也受到多家媒体报道，成为今年最有“味道”的文博会新品之一。
 
@@ -3294,13 +3438,13 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 
 目前“调味奇异笔”与“香味柔彩笔”都已在雄狮文具官方商城开放预购，依订单成立顺序安排出货。想挑战香菜笔，或是想收集奶茶、红茶香气的人，可以留意官方消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F18%2F20260618_ls_haidilao-1.jpg%3Fitok%3DzYU1Jd_Q&q=75"></div><p align="center"><em>香菜控终极考验！海底捞推出限定“香菜全席”，汤底、饮品全是它</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/18/20260618_ls_haidilao-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香菜控终极考验！海底捞推出限定“香菜全席”，汤底、饮品全是它</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F24%2F20260224_ls_coriander_hate_international_day.jpg%3Fitok%3D9HHmAfLg&q=75"></div><p align="center"><em>2月24日“国际讨厌香菜日”这一天，怎么“庆祝”？</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/24/20260224_ls_coriander_hate_international_day.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2月24日“国际讨厌香菜日”这一天，怎么“庆祝”？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F20251030_ls_coriander-bingsu_01.png%3Fitok%3DbD2eACof&q=75"></div><p align="center"><em>香菜冰沙来袭，清香还是崩溃？</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/20251030_ls_coriander-bingsu_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香菜冰沙来袭，清香还是崩溃？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F05%2F20250505_ls_durianchips_01.jpg%3Fitok%3D4YO4Ln2r&q=75"></div><p align="center"><em>榴梿薯片 VS 香菜玉米饼：你敢挑战吗？</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/05/20250505_ls_durianchips_01.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>榴梿薯片 VS 香菜玉米饼：你敢挑战吗？</em></p>
 
 ---
 
@@ -3315,100 +3459,6 @@ Ailee于2012年凭借歌曲“Heaven”出道，凭着极具爆发力的唱功�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：香菜、台湾雄狮文具
-
-
----
-### 台语歌手蔡义德遇车祸大腿断成4截 深夜心碎发声：比死还难受
-
-*2026-12-22 07:27｜vibes by 8world*
-
-摘要：蔡义德10日凌晨返家途中遇严重车祸，右大腿骨断成4截；同车女儿蔡多多一度昏迷2天，所幸目前已苏醒。
-
-蔡义德经历8小时手术及输血，住院第11天仍称“疼痛加倍”，直言右腿骨折与卧床生活最难熬，后续还需时间修复。
-
-蔡义德感谢警消、台中荣总医疗团队及亲友关心，并宣布原定12月26、27日于台中举行的“声声不息”演唱会延期。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_cai-yi-de-1.jpg%3Fitok%3D3-mbjMrT&q=75"></div>
-
-（综合讯）台语歌手蔡义德10日凌晨返家途中发生严重车祸，右大腿骨断成4截，同车的女儿蔡多多也一度昏迷2天，所幸后来已苏醒。蔡义德昨天（21日）发文吐露养伤心情，坦言到了车祸后第11天依然“疼痛加倍”，但也告诉自己：“不管怎样，我一定要撑过去。”
-
-他回忆9日结束台南的活动后搭车回家，女儿的手机侦测到事故发生在10日12.23am。当时车辆与对向来车相撞，旋转两圈后又撞上路旁电线杆，他形容事发瞬间觉得自己可能就要没命了，心里还惦记着女儿和同车助理是否平安，也特别感谢警消到场抢救。
-
-历经8小时手术及输血，转入病房后才慢慢苏醒。他坦言住院最难熬的两件事，一是右腿骨折、全身疼痛，二是连大小便都得在病床上处理，让他直呼“苦不堪言”，漫漫长夜让他度日如年，也忍不住感叹：“没想到断腿的痛苦是比死还难受。”
-
-蔡义德感谢台中荣总医疗团队照顾，也谢谢龙千玉、翁立友、秀兰玛雅等演艺圈好友和各界关心。但因右大腿伤势严重，还需要一段时间复原，等状况稳定后再登门道谢。他原订12月26、27日在台中中兴大学惠荪堂举办的“声声不息”演唱会也已宣布延期。
-
-12/9台南活动结束返家 多多IPhone手机侦测到12/10凌晨12.23am 车祸当下，晴天霹雳一瞬间命可能就没有了。没想到断腿的痛苦是比死还难受。感谢现场警消人员辛苦的抢救。心想多多及车上助理，是否安全？
-
-历经了8个小时的输血开刀 转入病房慢慢苏醒后 人生最难熬的两件事。 右腿骨折全身疼痛的煎熬及病床上大小号处理！ It was miserable.
-
-慢慢长夜度日如年时间仿佛瞬间过得特别缓慢这次的车祸真是不幸中的大幸。感谢上苍保佑得以存活下来！今天已经第11天了疼痛加倍我需继续努力。不管怎样，我一定要撑过去。感恩台中荣总王舜平主任及荣总医疗团队们的细心照顾 谢谢傅云庆院长杰亮副院长炯祺副院长李茂盛院长林子杰主任王仲琪主任庄李和主任黄金隆主任裘坤元主任郑文郁主任、杨孟寅主任黄大医师等的探视与关怀！
-
-感谢各界亲朋好友满满的温度与爱的关怀 谢谢台塑瑞瑜姐 善志哥 张丽善县长沈国荣资政颜清标董事长许淑华县长王惠美县长黄凯议长怡岳副议长谢谢龙姐立友哥玛雅以及演艺圈好友们的加油打气！
-
-因为这次车祸右大腿受创严重。需要有点时间修复让我状况稳定，再行登门感谢。最后如有遗漏的地方，请大家见谅。我知道各界各地有很多很多好朋友他们都很关心我的状况。义德非常非常感恩大家！有大家的加油，义德会努力赶快好起来的。最后祝福大家出入平安。 一切顺心如意，让大家担心了感恩大家的关心！谢谢感恩
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：蔡义德
-
-
----
-### 《搞笑演唱会》许卿焕亲笔信宣布结婚，还透露要当爸爸了！
-
-*2026-12-22 07:15｜vibes by 8world*
-
-摘要：韩国喜剧演员许卿焕21日通过IG亲笔信宣布喜讯，以“一家三口”一次公开结婚和即将当爸的消息。
-
-许卿焕表示，未婚妻并非演艺圈人士，两人正谨慎筹备婚礼，希望外界理解并尊重隐私。
-
-许卿焕也说，婚后会更成熟承担家庭责任，同时继续以喜剧演员身份为观众带来欢乐。
-
-许卿焕2007年经KBS公开招募出道，早年凭《搞笑演唱会》打开知名度，近年活跃于综艺节目。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_heo-kyung-hwan-1.jpg%3Fitok%3DWUZGtnD0&q=75"></div>
-
-（综合讯）“一家三口”，许卿焕用这4个字，把两件喜事一次说完了。韩国知名喜剧演员许卿焕昨天（21日）在个人IG公开亲笔信，亲自向外界分享结婚消息，透露自己已经遇见想携手共度一生的伴侣，两人在筹备婚事的过程中，也迎来了新生命。结婚与当爸，一次公布。
-
-他在信中提到，能亲自向长期支持自己、一直期待他结婚的粉丝报告此事，让他感到相当开心又激动，也坦言这次消息来得突然，可能让不少人感到意外，不过由于自己比较晚步入婚姻，未来会更加成熟地经营家庭，与另一半携手迎接新生活。
-
-至于未婚妻的身份，许卿焕表示女方并非演艺圈人士，因此希望能好好保护彼此的隐私，目前也正谨慎准备婚礼相关事宜，他同时向外界喊话，希望大家能理解两人的考量，并给予祝福与支持。
-
-他也提到未来除了会以一家之主的身份承担更多责任，也会继续以喜剧演员的身份带给观众欢乐，不忘一路以来支持他的粉丝。
-
-许卿焕2007年透过KBS第22期公开招募喜剧演员出道，早年凭借《搞笑演唱会》中的《四个男人》、《乞丐的品格》等单元打开知名度，并以招牌口头禅累积人气，近年则转战综艺圈，曾参与《穷游豪华团》、《我家的熊孩子》、《玩什么好呢？》等节目。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：许卿焕、Heo Kyung Hwan
 
 
 ---
@@ -4084,46 +4134,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 
 ---
-### 食谱：砂煲药材肉骨茶
-
-*2026-12-21 15:39｜vibes by 8world*
-
-材料：猪排骨/600g五花肉（切大块）300g生姜/3片料酒/少许清水/2000ml肉骨茶药材包/1包带皮大蒜/3个生抽/2汤匙老抽/1汤匙蚝油/1汤匙冰糖/1小块鲜香菇（洗净划花刀）/5朵腐竹（泡软切段）/2根豆卜/8个金针菇/1小把枸杞/1小把盐/适量生菜/适量做法：1. 排骨和五花肉冷水下锅，加入几片姜及少许料酒，以大火煮开后焯水5分钟，撇去浮沫，捞出用温水洗净备用。2. 砂煲加入清水，放入肉骨茶药材包、大蒜及焯水后的排骨和五花肉。以大火煮滚后，加入生抽、老抽、蚝油及冰糖。3. 转小火加盖炖煮约60分钟，让药材香气充分释放，肉类慢慢吸收汤汁，汤底香浓醇厚。4. 先加入香菇、腐竹及豆卜，继续炖煮15分钟。再加入金针菇和枸杞，再煮5分钟，适量加盐调味。5. 加入生菜，稍微烫熟即可关火。热腾腾的砂煲肉骨茶，可配上白饭、油条及蒜米辣椒黑酱油享用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_food_herbal-bak-kut-teh-recipe.jpeg%3Fitok%3DG7u78WG2&q=75"></div>
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-猪排骨/600g 五花肉（切大块）300g 生姜/3片 料酒/少许 清水/2000ml 肉骨茶药材包/1包 带皮大蒜/3个 生抽/2汤匙 老抽/1汤匙 蚝油/1汤匙 冰糖/1小块 鲜香菇（洗净划花刀）/5朵 腐竹（泡软切段）/2根 豆卜/8个 金针菇/1小把 枸杞/1小把 盐/适量 生菜/适量
-
-1. 排骨和五花肉冷水下锅，加入几片姜及少许料酒，以大火煮开后焯水5分钟，撇去浮沫，捞出用温水洗净备用。 2. 砂煲加入清水，放入肉骨茶药材包、大蒜及焯水后的排骨和五花肉。以大火煮滚后，加入生抽、老抽、蚝油及冰糖。 3. 转小火加盖炖煮约60分钟，让药材香气充分释放，肉类慢慢吸收汤汁，汤底香浓醇厚。 4. 先加入香菇、腐竹及豆卜，继续炖煮15分钟。再加入金针菇和枸杞，再煮5分钟，适量加盐调味。 5. 加入生菜，稍微烫熟即可关火。热腾腾的砂煲肉骨茶，可配上白饭、油条及蒜米辣椒黑酱油享用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ls_food_spicy-petai-with-pork-belly-in-tamarind-sauce-recipe.jpeg%3Fitok%3D8Mx4wao3&q=75"></div><p align="center"><em>食谱：香辣臭豆炒五花肉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F20261001_ls_food_hakka-red-glutinous-rice-wine-pork-recipe.jpeg%3Fitok%3DgHeY5mIy&q=75"></div><p align="center"><em>食谱：客家糯米红糟肉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F21%2F20260821_ls_food_garlic-pork-belly-slices-recipe.jpeg%3Fitok%3D8ryQhT83&q=75"></div><p align="center"><em>食谱：蒜香花肉片</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F14%2F20260714_ls_food_garlic-fried-pork-ribs-recipes.jpeg%3Fitok%3Dv0NJQp7P&q=75"></div><p align="center"><em>食谱：蒜香炸骨排</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2F20260407_ls_food_baked-beer-ribs-recipe.jpeg%3Fitok%3DYTysPqL-&q=75"></div><p align="center"><em>食谱：烤啤酒排骨</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：食谱大全、食谱、猪肉、肉骨茶
-
-
----
 ### 手机再普及，一个号码背后也有隐私和分寸
 
 *2026-12-21 15:15｜高明*
@@ -4306,13 +4316,13 @@ Justin Timberlake首揭3岁遭性侵经历！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg%3Fitok%3DyJ0Tdz41&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 这个小动作，暴露了你对效率、秩序与生活质感的偏好！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg%3Fitok%3DlPvDnosi&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg?w=800&ssl=1&quality=75"></div>
 
 你讨厌繁琐流程，遇到问题习惯先干起来再慢慢调整，结果比形式重要。
 
@@ -4332,19 +4342,19 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 一盘海南鸡饭，测出你的处事风格和生活节奏！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png%3Fitok%3Dwy3UpopA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png?w=800&ssl=1&quality=75"></div>
 
 手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png%3Fitok%3DI981ZIpj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png?w=800&ssl=1&quality=75"></div>
 
 从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg?w=800&ssl=1&quality=75"></div>
 
 买单时，你会看一眼总额就付钱，还是仔细核对明细？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png?w=800&ssl=1&quality=75"></div>
 
 【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
 
@@ -4365,3 +4375,83 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：quiz、心理测验、心理、心理学、性格分析、喝水
+
+
+---
+### 【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
+
+*2026-12-20 21:07｜李宛纹*
+
+摘要：新山Sutera Mall即日起至12月31日推出年末系列活动，从圣诞嘉年华一路延续到跨年倒数，主打亲子玩乐、购物市集与舞台演出。
+
+“Jingle & Joy 圣诞嘉年华”设有约40尺高圣诞树、Icy Pixies玩雪乐园和室内圣诞市集，周末安排圣诞老人见面会、歌舞与魔术表演。
+
+12月31日“Sutera Together - MUSICHELLA 2027”邀来DIOR大颖、EMI萧洳晶、KOPI林国伟等登台，由暴牙菇 Jaspers和Say Say陈晰晰主持。
+
+商场跨年夜首次加入100架无人机灯光秀与大型烟火倒数；“哈CHILL市集”则从即日至12月31日开放，集结超过80个餐饮摊位和多项表演。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera04.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>体验雪地活动，小朋友最喜欢铲雪（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>室内滑雪橇（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera05.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>飘雪体验（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera06.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>极光打卡区（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera08.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>儿童漂移赛车（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera07.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>气球屋（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera09.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>玩游戏集章可以拿小礼物（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>室内圣诞市集有超过40个摊位（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera12.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>这里可以找到很多圣诞装饰和礼品（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera11.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>来这里逛逛买礼物、寻找特色美食（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera13.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>最近常在市集看到火山石烤肠（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera14.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>消费满RM188可以参加抽奖，一楼询问柜台也提供礼物免费包装服务（图：李宛纹）</em></p>
+
+新山Sutera Mall从圣诞一路热闹到跨年，先有玩雪乐园、圣诞市集和各种表演，到了12月31日还有大型跨年派对、无人机灯光秀和烟火倒数！如果还没安排好年尾倒数要去哪里，不妨把这里列入行程！
+
+今年商场打造了浓浓的圣诞氛围，还有约40尺高的圣诞树，圣诞打卡点也不少！最吸引小朋友的是Icy Pixies玩雪乐园，在新山也能体验雪地活动！现场有滑雪橇、堆雪人、飘雪体验、冰雪游乐区，还有极光打卡区、气球屋和漂移赛车等。门票从RM29.90（约S$9.30）起，想体验“雪地”乐趣的朋友可以安排起来！
+
+另外还有室内圣诞市集，超过40个摊位，可以逛圣诞小物、买礼物、寻找特色美食。周末有圣诞颂歌、舞蹈、魔术表演、圣诞老人见面会等节目。购物也有福利，消费满RM188可以参加抽奖，有机会赢取按摩椅和电子产品等礼品，还提供免费礼物包装。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera18.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>除了大型跨年烟火秀，今年首次加入100架无人机灯光秀（图：Sutera Mall提供）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera16.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>到时现场还有Live Band、DJ、舞蹈及各类表演（图：Sutera Mall提供）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera17.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>近几年Sutera Mall举办的倒数活动人潮不少（图：Sutera Mall提供）</em></p>
+
+圣诞过后还有更精彩的！今年Sutera Mall 将举办大型音乐节主题跨年派对，陪大家一起倒数迎接2027年！压轴嘉宾请来马来西亚人气歌手DIOR大颖，还有EMI萧洳晶、KOPI林国伟等歌手轮番登台。主持阵容也很有看头，由新加坡搞笑达人暴牙菇 Jaspers和新山美食博主 Say Say陈晰晰联手主持。现场还有Live Band、DJ、舞蹈团队、街舞及各类精彩表演，节目相当丰富。
+
+今年最特别的是首次加入100架无人机灯光秀，用灯光和创意图案点亮夜空，最后还有大型跨年烟火秀！想象一下跟大家一起倒数，在烟火中迎接2027年，气氛肯定很热闹！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera20.jpg?w=800&ssl=1&quality=75"></div>
+
+这里是新山最大型的倒数市集（图：Sutera Mall提供）
+
+跨年期间还有长达14天的户外市集（5pm-12am），超过80个餐饮摊位，各种美食和饮料可以慢慢逛、慢慢吃。这里也是新山最大型的倒数市集，期间有Live Band、街头小丑、街舞比赛、火焰表演，以及 DJ Otak-otak 演出。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：新山、Sutera Mall、圣诞2026

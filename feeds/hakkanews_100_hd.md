@@ -2896,7 +2896,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-15.webp&q=75"></div><p align="center"><em>特別前來觀賞的萬能科技大學教授蔡元謙表示，掏空並不影響觀賞，仍是目前為止最精彩的作品。朱愷元攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 文化局強調，該作品本身很堅固，會發生基座遭掏空應是受到年度大潮影響，海沙被大潮帶走的效果加劇；另文化局也表示，因作品本身結構很穩定，若運用人工填沙補填，會較為耗時、耗能。文化局也於官網公告表示，經主辦單位與藝術團隊現場評估，目前作品整體結構仍屬穩固，暫無傾倒疑慮，並提醒旅客保持安全距離、留意通行路況，及注意潮汐及海象變化。
 

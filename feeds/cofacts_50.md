@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/v/1GuW1L4nUt/
+
+*2026-12-22 01:47｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1GuW1L4nUt/
+
+
+---
+### https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa
+
+*2026-12-22 01:24｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa
+
+
+---
 ### http://www.youtube.com/watch?v=EE3qLa26nyM
 
 *2026-12-22 00:50｜Cofacts 真的假的（社群查核資料）*
@@ -1185,29 +1201,3 @@ HATE MAGAZINE
 大笑話 卸任前8天繼續騙
 
 捷運8年0公分 捷運動工7條齊發
-
-
----
-### 保護您的 Apple ID 帳號安全，防止帳號被鎖定。
-
-*2026-12-21 08:30｜Cofacts 真的假的（社群查核資料）*
-
-保護您的 Apple ID 帳號安全，防止帳號被鎖定。
-
-Apple 偵測到您的帳戶有不正常的購買行為且登入裝置異常，有一筆訂單目前處於等待付款狀態。紀錄顯示您在 2026/12/21 提交了 30 張 Apple Store 禮品卡（每張 3000 元），總計金額 NT$ 90,000，但因付款失敗導致交易未成功。
-
-若此交易非您授權，您的 ID 帳號密碼可能已經外洩，請在 2026/12/21 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
-
-如果您本人確實購買，請不要手動嘗試付款，系統會自動從綁定的「信用卡 / 簽帳金融卡」扣款並寄出。
-
-支援中心客服 Line：https://line.me/ti/p/~@040wxhax
-
-支援中心 Line ID：@040wxhax
-
-
----
-### 只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY
-
-*2026-12-21 07:58｜Cofacts 真的假的（社群查核資料）*
-
-只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY

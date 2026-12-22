@@ -1,3 +1,205 @@
+### 马国明年起启用新版数码入境卡 外国旅客须申报健康资料
+
+*2026-12-22 09:28｜8world*
+
+摘要：马来西亚将从2027年1月1日起分阶段启用新版数码入境卡系统，须申报的外国旅客须在抵境前3天内完成。
+
+新版入境卡包括行程资料和健康申报；部分长期居留或特定跨境证件持有人可获部分或完全豁免。
+
+新加坡公民原本无需填写入境卡，新增健康申报后是否适用仍待马国当局说明。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+马来西亚将从2027年1月1日起，分阶段启用新版数码入境卡（Malaysia Digital Arrival Card，简称MDAC）申报系统。（图：马新社）
+
+马来西亚将从2027年1月1日起，分阶段启用新版数码入境卡（Malaysia Digital Arrival Card，简称MDAC）申报系统，并新增健康申报项目。所有须提交数码入境卡的外国旅客，必须在抵达前的三天内完成相关申报。
+
+马新社报道，马国内政部发文告指出，符合申报规定的非公民旅客，须通过国家综合移民系统（ National Integrated Immigration System ，简称 NIISe ）的 MyNIISe 2.0 手机应用程序或 NIISe 门户网站提交数码入境卡。
+
+新版数码入境卡将包含两项主要内容，分别是行程资料申报和健康申报，两者都须在抵达马国前完成。
+
+内政部指出，外交及公务护照持有者、马国永久居民及长期准证持有者，将豁免行程资料申报，但仍须完成健康申报。
+
+文莱普通身份证明书（ GCI ）持有者、使用文莱与马来西亚频繁旅客通关便利机制者、泰国边境通行证持有者，以及印尼跨境通行证（ PLB ）持有者，则完全豁免提交数码入境卡。
+
+新加坡公民原本无需填写马国数码入境卡，但马国明年起新增健康申报后，新加坡旅客是否也须申报，仍有待当局进一步说明。
+
+《 8 视界新闻网》已向有关当局询问，新安排是否适用于所有新加坡公民。
+
+持有电子护照的旅客，可下载 MyNIISe 2.0 应用程序，提交数码入境卡。
+
+旅客也可通过马国移民局官方网站进入 NIISe 门户网站进行申报，包括持有非晶片护照的人士。
+
+当局鼓励旅客使用 MyNIISe 应用程序。除了提交入境卡，应用程序也具备二维码生成功能，让符合资格的旅客在指定关卡使用自动通关闸门，并可查询出入境记录。
+
+系统也设有团体申报功能，方便旅客为随行儿童及受抚养人提交资料。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：马来西亚、Malaysia、入境、MyNIISe、新版
+
+
+---
+### 柔佛峇株巴辖附近海域发生3.2级地震 无海啸风险
+
+*2026-12-22 09:27｜8world*
+
+马来西亚柔佛州峇株巴辖附近海域早上（22日）发生3.2级地震。《星报》报道，马国气象局发表文告说，地震发生在早上7点10分左右，震中位于峇株巴辖西南方约24公里处，震源深度约为10公里。地震没有引发海啸风险。这是峇株巴辖附近海域今年9月22日也曾发生4.4级地震，是柔佛州今年录得的最强地震。当时，柔佛、马六甲、森美兰、雪兰莪、布城和吉隆坡都有震感。同一个海域上个月17日也曾发生3.2级地震。
+
+摘要：马来西亚柔佛州峇株巴辖附近海域22日早上发生3.2级地震。
+
+地震约早上7点10分发生，震中在峇株巴辖西南约24公里，震源深度约10公里；未引发海啸风险。
+
+同一海域9月22日曾发生4.4级地震，为柔佛州今年最强地震；上月17日也发生3.2级地震。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/istock-2249443361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+马来西亚柔佛州峇株巴辖附近海域早上（22日）发生3.2级地震。
+
+《星报》报道，马国气象局发表文告说，地震发生在早上7点10分左右，震中位于峇株巴辖西南方约24公里处，震源深度约为10公里。地震没有引发海啸风险。
+
+这是峇株巴辖附近海域今年9月22日也曾发生4.4级地震，是柔佛州今年录得的最强地震。当时，柔佛、马六甲、森美兰、雪兰莪、布城和吉隆坡都有震感。
+
+同一个海域上个月17日也曾发生3.2级地震。
+
+標籤：马来西亚、Malaysia、峇株巴辖、地震、earthquake、Batu Pahat
+
+
+---
+### 马国新内阁今宣誓 国阵撤回支持添变数
+
+*2026-12-22 09:23｜8world*
+
+摘要：马来西亚团结政府多名新内阁成员22日早上将在国家王宫宣誓就职。
+
+国民阵线21日宣布撤回对首相安华的支持，并拒绝接受任何政府官职。
+
+安华改组内阁，自己兼任内政部长；国防部长卡立诺丁是否会出任副首相并出席宣誓，备受关注。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+马来西亚团结政府多名新内阁成员早上（22日）将在国家元首苏丹依布拉欣的见证下，宣誓就职。《新海峡时报》报道，宣誓仪式定早上10点在国家王宫举行。国民阵线昨天（21日）宣布撤回对首相安华的支持，并表明不会接受包括副首相在内的任何政府官职，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。安华也委任来自巫统的国防部长卡立诺丁出任副首相。随着国阵宣布退出团结政府，卡立诺丁是否会出席宣誓仪式，成为外界关注的焦点。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：马来西亚、Malaysia
+
+
+---
+### 来临圣诞和元旦 部分综合诊疗所将调整营业时间
+
+*2026-12-22 08:18｜8world*
+
+摘要：圣诞和元旦期间，新加坡保健服务集团与国立健保集团旗下综合诊疗所将调整营业时间。
+
+新保集团诊疗所24日和31日开放至下午1点，上午11点30分截止登记；圣诞节和元旦关闭。
+
+国立健保集团诊疗所24日和31日开放至下午12点30分，中午12点截止登记；圣诞节和元旦关闭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_9.23.14_am.jpeg?w=800&ssl=1&quality=75"></div>
+
+来临圣诞和元旦期间，新加坡保健服务集团综合诊疗所和国立健保集团综合诊疗所下的综合诊疗所将调整营业时间。（图：Facebook/新加坡保健服务集团综合诊疗所、国立健保集团综合诊疗所）
+
+来临圣诞和元旦期间，新加坡保健服务集团综合诊疗所（SingHealth Polyclinics）和国立健保集团综合诊疗所（National Healthcare Group Polyclinics）下的综合诊疗所将调整营业时间。
+
+根据新加坡保健服务集团综合诊疗所的Facebook帖文，旗下诊所在圣诞前夕（24日）和元旦前夕（31日）的营业时间将调整至早上8点到下午1点。登记截止时间为上午11点30分。
+
+国立健保集团综合诊疗所（National Healthcare Group Polyclinics）旗下诊所则将在这两天从早上8点开放至中午12点30分，登记截止时间为中午12点。
+
+两家集团旗下的综合诊疗所都将在圣诞节和元旦当天关闭。
+
+另外，新加坡保健服务集团合旗下综合诊疗所在农历新年除夕当天（2月5日）也只从早上8点开放到下午1点。登记截止时间也是上午11点30分。诊所在初一（2月6日）到初三（2月8日）都不会营业。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
+標籤：新加坡保健服务集团、SingHealth Polyclinics、国立健保集团、NHG Polyclinics、圣诞、Christmas、元旦
+
+
+---
+### 李家超赴北京述职 习近平肯定港府过去一年表现
+
+*2026-12-22 09:15｜8world*
+
+摘要：香港特首李家超21日在北京向中国国家主席习近平述职，工作表现获肯定。
+
+习近平赞扬港府落实“一国两制”、维护国家利益，并依法举行选举委员会选举。
+
+习近平也肯定香港发表经济民生蓝图、出席亚太经合组织会议及举办财长会议的表现。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/15/lijiachao.png?w=800&ssl=1&quality=75"></div>
+
+香港行政长官李家超回应黎智英裁決。（图：星岛网）
+
+香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：香港、Hong Kong、Xi Jinping、习近平
+
+
+---
+### 本地骨痛热症病例连续三周上升 全岛五个黑区
+
+*2026-12-22 07:25｜8world*
+
+摘要：本地骨痛热症病例连续三个星期上升，截至13日的一周内共通报123起病例，比前一周多11起，今年累计病例已达3478起。
+
+全岛目前有17个骨痛热症活跃区，包括五个黑区，其中宏茂桥4道和5道一带仍是最大黑区，累计28起病例。
+
+其余四个黑区分别位于宏茂桥2道、西利那德径一带、高德礼道和亨士利道一带、山景道和山景弯一带，以及兀兰工业区；我国目前没有兹卡病毒和基孔肯雅病毒感染群。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+本地骨痛热症病例连续三个星期上升。截至上个星期六（19日）的一周内，共通报123起骨痛热症病例，比前一个星期多了11起。
+
+国家环境局的最新数据显示，截至昨天（21日）目前，本地今年已累计通报3478起骨痛热症病例。
+
+全岛目前有17个骨痛热症活跃区，当中包括五个累计出现至少十起病例的黑区。
+
+最大黑区依旧是宏茂桥4道和5道一带，累计病例达28起。
+
+其次是宏茂桥2道和西利那德径（Serenade Walk）一带以及高德礼道（Cowdray Avenue）和亨士利道（Hemsley Avenue）一带，分别累计24起和17起病例。
+
+另外两个黑区则位于山景道（Hillview Avenue）和山景弯（Hillview Crescent）一带以及兀兰工业区一带，各累计15起和10起病例。
+
+我国目前没有出现兹卡病毒和基孔肯雅病毒感染群。
+
+標籤：骨痛热症、dengue、国家环境局、National Environment Agency
+
+
+---
 ### 搭地铁添新帮手 SMRT明年3月底前料20站设AI助手
 
 *2026-12-22 08:53｜8world*
@@ -14,7 +216,7 @@ SMRT与科大讯飞新加坡合作，调整曾在泰国机场使用的技术，�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fsmrt_sara.jpg%3Fitok%3DaRPKBPDw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/smrt_sara.jpg?w=800&ssl=1&quality=75"></div>
 
 人工智能助手SARA。（图：Facebook/SMRT）
 
@@ -36,6 +238,10 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 至于SARA这个名字是怎么来的？其实是“SMRT AI Assistant for Real-time Accessibility”的缩写，意指提供实时无障碍协助的人工智能助手。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
 標籤：SMRT、sara、地铁站、mrt
 
 
@@ -54,7 +260,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港多家证券行发生未经客户授权的股票交易事件，涉及金额超过3500万港元。香港证券及期货事务监察委员会正联同警方展开调查。
 
@@ -88,13 +294,17 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-536746725.jpg%3Fitok%3D3IxfP4h8&q=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-536746725.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
 
 中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock）
 
 近年来，与针灸及艾灸治疗有关的投诉有所增加。中医管理委员会发布新指导，详细列明本地注册中医师可使用和不应使用的针灸及其他相关治疗方法，以保障患者安全。新指引明年1月1日起生效。 保健卫生部属下的中医管理委员会（Traditional Chinese Medicine Practitioners Board，简称TCMPB）上个月1日发布《针灸治疗方法咨询》，为注册中医师，包括注册针灸师，提供针灸及其他相关治疗的务实指引，并避免使用可能对患者造成伤害的较高风险针灸及其他相关治疗方法，以保障病人安全，并促进临床实践的一致性。 新指引将针灸及艾灸治疗分为两类：一类是被视为普遍可接受、允许中医师使用的方法，例如皮肤针法、拔罐和穴位贴敷疗法等。 另一类是较高风险、中医师不得使用的方法，例如将针具加热至通红后刺入穴位或患处，将溶液注射到穴位，或将艾柱直接置于皮肤上点燃进行治疗等疗法。 这类疗法可能对患者造成灼伤、疤痕及有较高感染风险，也可能缺乏充分的安全性及临床疗效证据，或超出管委会所确定可接受的专业标准。 管委会指出，一些针灸治疗方法可能载录于其他国家出版的文献或教科书，但如果这些治疗方法并没有纳入本地受认可中医院校的课程，而中医师也没有在本地注册资格考试中接受有关方法的能力评估，这些疗法将被视为较高风险疗法，不得在本地使用。 在针灸治疗用针具方面，中医师不得使用皮下注射针或注射针进行点刺或其他传统中医治疗，以免对患者可能带来更高的伤害及并发症的风险。 中医师也有责任确保针灸治疗中所使用的任何设备或医疗器械，都已获卫生科学局、国家环境局或本地其他相关机构批准，并取得所需的执照或授权。而使用相关设备或医疗器械的中医师，也必须接受培训。
 
 从2016年至2024年9月底，管委会共收到35起投诉，其中20起与针灸及艾灸治疗有关，占总数的57%。 这20起投诉中，14起涉及火针、火罐、艾灸及热灯治疗，造成13起严重灼伤1及1起严重鼻出血。 管委员会因此制定新指引，更清楚地说明临床实践中治疗方法的使用。 新指引是在经征询本地中医专业团体及保健卫生部的意见和建议后制定。管委会提醒中医师，必须遵守新指引、《道德守则与指引》、《针灸及其他相关治疗的一般咨询》，以及其他相关文件所列明的要求和标准。 截至去年底，我国共有3349名注册中医师，以及266名注册针灸师。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
 
 標籤：中医管理委员会、《针灸治疗方法咨询》、针灸、艾灸
 
@@ -114,7 +324,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_8.23.44_am.jpeg%3Fitok%3D-dhyd9XS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_8.23.44_am.jpeg?w=800&ssl=1&quality=75"></div>
 
 我国移民与关卡局凭借新通关概念，在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。（图：Facebook/尚穆根）
 
@@ -131,6 +341,10 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 尚穆根说，这正是良好创新的体现，通过善用科技为旅客带来实际好处，同时更有效地利用资源，让新加坡更安全。
 
 他也赞扬移民与关卡局和内政科技局（HTX）的表现，指两个机构让内政团队引以为傲。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
 
 標籤：新通关概念、New Clearance Concept、移民与关卡局、Immigrations and Checkpoint Authority、内政科技局、HTX、Gartner创新奖、Gartner Eye on Innovation Awards
 
@@ -150,9 +364,11 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3DTeP7oFK-&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 澳大利亚内政部长伯克（Tony Burke）警告，澳洲可能面临第二波网络攻击，呼吁民众保持警惕。澳洲过去几个星期接连遭到网袭，导致银行服务瘫痪、机密资料外泄，多个政府机构的网络系统也遭入侵。澳洲总理阿尔巴尼斯今天（22日）将主持紧急会议，同各州和领地领导人商讨如何应对接连发生的网络犯罪事件。内政部长伯克在会议召开前，接受《澳洲广播公司》访问时警告，犯罪集团可能利用在近期网络攻击中窃取的资料，发动新一轮攻击。他说，犯罪分子如今可以利用高度逼真的人工智能语音冒充客服人员，骗取民众的信任，进而诱使他们上传资料，造成更严重的资料外泄事件。他提醒民众，接到的电话可能来自犯罪集团操控的人工智能语音机器人，目的是发动新一轮网络攻击。澳洲网络安全公司IronSights汇整的数据显示，单是这个月，当地就有超过90个机构发生网络安全事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：cyberattack、Australia、网络攻击、澳大利亚
 
@@ -172,163 +388,13 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t223229z_3_lynxmpembk1ou_rtroptp_4_northkorea-nuclear.jpg%3Fitok%3DK14Gc--P&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t223229z_3_lynxmpembk1ou_rtroptp_4_northkorea-nuclear.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年11月26日，朝鲜领导人金正恩视察核材料生产和武器研究设施，并呼吁扩大部署战术核武器。（图：朝中社）
 
 朝鲜劳动党已采取措施，加强国家的核态势，并誓言扩充和力量。《朝鲜中央通讯社》报道，为期四天的劳动党第九届中央委员会第三次扩大全体会议上星期五（18日）召开。这是朝鲜例行年末党内会议的一部分，旨在总结工作表现和确定下一年的政策重点。最高领导人金正恩在会上表示，朝鲜的核反应战备状态令人非常满意，但地缘政治局势发展，使加强核力量变得日益重要。他重申，朝鲜的核武库不容谈判，拥核国地位也不可逆转。他强调，朝鲜绝不容忍并将彻底遏制敌对势力撼动朝鲜宪法和战略地位、单方面改变现状的企图。他说，朝鲜已采取额外的果断措施，加强核态势，但没有透露详情。
 
 標籤：North Korea、朝鲜、nuclear force
-
-
----
-### SpaceX成功回收星舰助推器 飞船将尝试返回发射基地
-
-*2026-12-22 07:44｜8world*
-
-摘要：SpaceX星舰21日展开第16次试飞，目标是同步回收飞船和助推器。
-
-助推器与飞船分离后返回得州发射基地，并由发射塔机械臂成功接住。
-
-飞船预计绕地飞行数圈、释放24颗星链卫星后，22日下午尝试返回基地；成功将是完全重复使用火箭的重要里程碑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t212728z_1_lynxmpembk1pm_rtroptp_4_spacex-starship.jpg%3Fitok%3D_Q5kKxV-&q=75"></div>
-
-2026年12月21日，美国太空探索技术公司（SpaceX）在得克萨斯州星舰基地进行星舰（Starship）第16次试飞。（图：路透社）
-
-美国太空探索科技公司（SpaceX）的星舰（Starship）展开第16次试飞，希望实现同步回收飞船和助推器，为打造可完全重复使用的火箭系统，迈出关键的一步。星舰昨天（21日）下午从得克萨斯州发射升空。几分钟后，助推器同飞船分离，返回发射基地，并由发射塔的机械臂成功接住。飞船则继续飞往太空，预计绕地球飞行数圈，释放24颗星链（Starlink）卫星后，在今天（22日）下午尝试返回发射基地。如果成功回收飞船，将是公司实现火箭完全重复使用的重要里程碑，有望大幅降低发射成本。公司未来也计划利用星舰执行登月和火星探索任务。
-
-標籤：SpaceX、starship
-
-
----
-### 特朗普将会晤以色列新总理艾森科特 商讨伊朗局势
-
-*2026-12-22 07:24｜8world*
-
-摘要：特朗普将于22日在海湖庄园会见以色列总理艾森科特，讨论对伊朗战争下一步和区域稳定。
-
-议题包括防止伊朗取得核武、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势。
-
-美国也有意设立试点区域，推动以色列从黎巴嫩南部撤军；这是艾森科特上任后首次访美。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgadi.jpg%3Fitok%3DBtSiqIoq&q=75"></div>
-
-现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
-
-美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。
-
-《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。
-
-双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。
-
-随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。
-
-艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
-
-標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
-
-
----
-### 以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡
-
-*2026-12-22 07:16｜8world*
-
-摘要：以色列炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成3人死亡。
-
-卡萨民防部门说，死者包括1名男子、1名女子和1名孩童。
-
-以军称袭击目标是两名武装分子；联合国近东巴勒斯坦难民救济和工程处另指，卡萨城一处已停运设施遭两枚炮弹击中，无人伤亡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg%3Fitok%3DmEUVeyNG&q=75"></div>
-
-2026年12月21日，加沙市一栋收容流离失所巴勒斯坦人的联合国近东救济工程处建筑，据当地民防部门称遭以色列空袭。（图：路透社）
-
-以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
-
-標籤：以色列、Israel、Gaza、卡萨地带
-
-
----
-### 美国撤销九人签证 指他们在拉美地区代表中国共产党行事
-
-*2026-12-22 07:14｜8world*
-
-摘要：美国对加勒比海和拉丁美洲9人实施签证限制，指他们代表中国共产党行事。
-
-受影响者来自伯利兹、牙买加、巴拿马、特立尼达和多巴哥，包括多名前官员。
-
-美国国务卿卢比奥称，此举旨在反对北京胁迫和腐蚀美国区域伙伴，并维护西半球稳定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
-
-標籤：US Visa、签证、中国共产党、美国
-
-
----
-### 黄仁勋年终信向员工致歉 英伟达加强合规管理
-
-*2026-12-22 07:09｜8world*
-
-摘要：黄仁勋称英伟达必须维持AI晶片领先优势，并加强合规管理和技术保护。
-
-英伟达正招聘首席合规官，董事会也新设合规委员会，以应对黄仁勋婚外情及相关安全疑虑。
-
-黄仁勋向员工道歉，并承诺加强AI模型安全、透明度及同政策制定者合作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg%3Fitok%3DihGs6yjM&q=75"></div>
-
-2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
-
-美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
-
-
----
-### 格陵兰总理坦言曾担心步马杜罗后尘 遭美军抓捕
-
-*2026-12-22 07:05｜8world*
-
-摘要：格陵兰自治政府总理尼尔森透露，曾担心自己会像马杜罗一样被美军抓走。
-
-今年1月，美军突袭加拉加斯并抓走马杜罗后，格陵兰因特朗普多次表明有意取得控制权而高度警觉。
-
-尼尔森和格陵兰外交部长埃格德当时讨论防范措施和应急预案，确保自治政府能继续运作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
-
-格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
-
-格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
-
-標籤：Greenland、格陵兰
 
 
 ---
@@ -373,6 +439,10 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 法官指出，融资始终未能落实，并质疑被告究竟应该让生意继续经营多久。
 
 欺骗罪最高可判监十年及罚款，刑事失信罪则最高可判监20年及罚款。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
 
 標籤：二手车、欺诈、second hand car、cheating
 
@@ -439,6 +509,8 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 法官驳斥说：“刑期同时执行，等于是说他可以两罪都犯，却只需为其中一项罪行受罚。这会向公众传达什么信息？这岂不是说，犯的罪越多，受到的惩罚反而越少？”
 
 偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
 
@@ -586,6 +658,8 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 此外，有地住宅供应有限，加上业主财务状况稳健，预计能为房价提供支撑，避免大幅下跌。博纳产业预计，明年优质洋房及高价有地住宅的价格将保持稳定。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
 標籤：优质洋房、有地住宅、GCB、landed property
 
 
@@ -664,88 +738,6 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 
 ---
-### 人工智能冲击就业市场 杨涴淩：须确保员工从转型中受益
-
-*2026-12-21 21:45｜8world*
-
-摘要：针对越来越多本地企业采用人工智能，并减少招聘或缩减人手的现象，全国职工总会助理秘书长杨涴淩指出，这反映员工对生计、工作保障和未来职业前景的真实担忧。
-
-杨涴淩今天（21日）在Facebook发文表示，尽管人工智能逐渐改变企业的运作方式，但我国仍须确保员工在未来职场发展中占有一席之地。
-
-她呼吁企业加强员工培训，并确保年轻人仍有机会进入职场、累积经验，并逐步建立自己的职业生涯。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"></div>
-
-全国职工总会助理秘书长杨涴淩。（图：人民行动党）
-
-针对越来越多本地企业采用人工智能，并减少招聘或缩减人手的现象，全国职工总会助理秘书长杨涴淩指出，这反映员工对生计、工作保障和未来职业前景的真实担忧。
-
-《8视界新闻网》报道 ，人力部今天（21日）发布的第三季《劳动力市场报告》显示，本地企业采用人工智能的比率，从第一季的21.1%上升至第三季的26.6%。
-
-采用人工智能的企业当中，减少招聘的企业比率，从第一季的8.5%上升至第三季的19.9%；缩减人手的企业比率，也从6.2%增加至16.1%。
-
-杨涴淩今天（21日）在 社交媒体Facebook发布贴文 表示，尽管人工智能逐渐改变企业的运作方式，但我国仍须确保员工在未来的发展中占有一席之地。
-
-她说：“人工智能的应用必须与劳动力转型同步进行。雇主应及早让员工参与讨论，投入资源培训员工、重新设计工作岗位，并确保员工也能分享生产力提升所带来的成果。”
-
-她也关注到人工智能对即将步入职场的年轻人所带来的影响，尤其是在采用人工智能的企业当中，超过半数表示人工智能已对初级员工造成影响。
-
-根据报告，初级专业人士、经理、执行人员及技师（PMET）的职位空缺，从6月份的3万1700个减少到9月份的3万个。
-
-她表示：“我们必须确保年轻人依然拥有有意义的就业机会，能够进入职场、累积经验，并建立自己的职业生涯，而初级职位正是培养明日资深专业人士和领导人才的起点。”
-
-杨涴淩也欢迎政府加强就业支援，并表示全国职工总会将继续与三方合作伙伴紧密合作，确保员工在转型过程中获得所需的支持。
-
-標籤：杨涴淩、人工智能、就业市场、labour market
-
-
----
-### 资深外交官柏罕加福获委任为我国驻美国大使
-
-*2026-12-21 20:03｜8world*
-
-摘要：资深外交官柏罕加福（Burhan Gafoor）获委任为我国下一任驻美国大使，接替前交通部长吕德耀。
-
-柏罕加福拥有近40年的外交经验，过去10年担任我国常驻联合国纽约总部代表。
-
-他早年曾担任外交部北美司司长，负责发展和加强新加坡与美国的伙伴关系。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FHK1_5879.jpeg%3Fitok%3D0Jq4-bpD&q=70"></div>
-
-总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
-
-过去10年担任新加坡常驻联合国代表的柏罕加福（Burhan Gafoor）获委任为我国驻美国大使。
-
-新加坡外交部今天（21日）作出宣布这项人事任命。柏罕加福将接替自2003年6月起担任我国驻美国大师的前交通部长吕德耀。 柏罕加福于1988年加入外交部，拥有近40年的外交经验。他早年曾担任外交部北美司司长，负责发展和加强新加坡与美国的伙伴关系。
-
-柏罕加福过去十年担任我国常驻联合国纽约总部代表。在这之前，他于2014年至2016年出任我国驻澳洲最高专员，并于2010年至2014年出任气候变化谈判首席谈判代表。
-
-他也曾于2007年至2010年出任我国驻法国及葡萄牙大使，并于2004年至2007年担任我国常驻联合国日内瓦办事处代表，同时兼任我国驻土耳其大使。
-
-2004年至2006年期间，他也代表新加坡担任总部设在维也纳的国际原子能机构（IAEA）理事会理事。
-
-柏罕加福曾于2006年3月主持世界知识产权组织外交会议，促成《商标法新加坡条约》获得通过。
-
-他也曾于在2002年至2004年担任时任总理吴作栋的新闻秘书。
-
-柏罕加福毕业于新加坡国立大学，拥有社会科学荣誉学士学位，主修政治学。他随后取得美国哈佛大学肯尼迪政府学院公共行政硕士学位，以及法国国家行政学院的公共行政文凭。
-
-他曾于2001年获颁公共行政奖章（银），并于2013年获颁公共行政奖章（金）。
-
-柏罕加福与妻子Zarina Varukatty育有两名儿子。
-
-標籤：新加坡驻美国大使、ambassador、United States of America、柏罕加福、Burhan Gafoor
-
-
----
 ### 泰国少年舔7-11饮料机喷嘴 引发卫生疑虑
 
 *2026-12-21 23:01｜8world*
@@ -798,6 +790,8 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 BN Withdraws Support For Unity Government
 
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
@@ -805,10 +799,6 @@ BN Withdraws Support For Unity Government
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
-
-安华换副首相为何换人不换党？ 分析：或意在分化巫统
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
@@ -828,7 +818,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -854,9 +844,7 @@ BN Withdraws Support For Unity Government
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
@@ -891,8 +879,6 @@ BN Withdraws Support For Unity Government
 值得注意的是，今午刚获宣布出任副首相的国防部长兼巫统副主席卡立诺丁，截至截稿为止，仍未见其现身巫统总部。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
 
 標籤：马国国阵退出团结政府
 
@@ -1026,6 +1012,10 @@ BN Withdraws Support For Unity Government
 
 砂拉越政党联盟尊重国阵退出团结政府及集体辞职的决定，但强调，只要安华仍获得国会多数议员支持，就应继续担任首相。 马国媒体 Newswav 报道，砂盟（GPS）宣传主任阿都卡林表示，国阵有权决定是否继续留在团结政府，他尊重国阵撤回支持及集体辞职的决定。 不过，他提醒，国阵此举可能为马国政局带来不确定性，尤其影响国家行政运作，也可能令外国投资者对政府管理经济的能力失去信心，最终波及人民。 阿都卡林指出，既然国阵撤回支持并未导致团结政府失去国会多数议席，首相安华就应继续执政，直至本届国会任期结束。 他说，人民真正期待的是政治稳定与社会安宁，而不是政党和领袖之间无休止的争斗，以及一场接一场的选举。他认为，民众早已对持续不断的政治纷争感到疲倦。 副首相阿末扎希今早（21日）突然宣布，国阵决定退出团结政府，并撤回对安华的支持与信任。他以国阵主席身份发表声明说，国阵所有正副部长已同意跟随他辞去政府职务。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
+
 標籤：马国国阵退出团结政府、马来西亚、安华、Malaysia、Anwar、GPS、砂拉越政党联盟
 
 
@@ -1094,125 +1084,171 @@ BN Withdraws Support For Unity Government
 
 安华说，国家元首再次谕令必须继续维护国家政治稳定和行政运作的延续性，并始终将人民的利益和福祉置于首位。
 
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
-
-
----
-### 即使国阵议员全数撤回 安华仍有望继续执政
-
-*2026-12-21 17:13｜8world*
-
-摘要：马来西亚国阵宣布撤回对团结政府的支持，政局震荡；首相安华仍有望凭126席保住执政。
-
-若国阵30名国会议员全数撤回支持，安华将失去国会三分之二多数，但仍掌握简单多数。
-
-若仅巫统26席撤回支持、其他国阵议员留队，安华支持席位可达130席；砂盟23席成为关键。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
-
-马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
-
-马国媒体《星洲日报》报道，根据国会下议院现有席次分布，安华原获149名国会议员支持，随着马国政府于今年10月29日与部分反对党及独立国会议员签署信任与供应协议（CSA），支持人数进一步增至156人。
-
-若国阵30名国会议员全数撤回支持，其余国会议员维持原有立场，安华仍可获得126名国会议员支持，虽失去国会三分之二多数优势，但仍掌握简单多数。
-
-目前，国会下议院222个议席中，有4席悬空，实际在籍国会议员为218人。国阵目前拥有30个国会议席，其中巫统占26席、马华2席，国大党及沙巴人民团结党各占1席。倘若只有巫统26名国会议员撤回支持，其余4名国阵国会议员继续支持安华，后者则可获得130名国会议员支持。
-
-BN Withdraws Support For Unity Government
-
-【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
-巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
-
-安华换副首相为何换人不换党？ 分析：或意在分化巫统
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
 
 ---
-### 失踪19岁马国少女证实在台湾 父亲吁删寻人帖
+### SpaceX成功回收星舰助推器 飞船将尝试返回发射基地
 
-*2026-12-21 16:50｜8world*
+*2026-12-22 07:44｜8world*
 
-摘要：马国19岁失踪少女黄鑫汇已确认人在安全状态，父亲21日称接获台湾领事馆正式通知。
+摘要：SpaceX星舰21日展开第16次试飞，目标是同步回收飞船和助推器。
 
-父亲感谢民众在寻人期间的关心、转发与协助。
+助推器与飞船分离后返回得州发射基地，并由发射塔机械臂成功接住。
 
-为保护女儿隐私，他呼吁公众停止转发并删除寻人贴文和照片。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
-
-马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
-
-马国19岁失踪少女黄鑫汇的父亲透过个人Facebook发文，证实已接获台湾领事馆的正式通知，确认女儿的下落且目前人身安全。《东方日报》报道，黄鑫汇的父亲今天（21日）下午在Facebook发文报平安，促请各界放心，并感谢民众在女儿失踪期间给予的关心、转发与协助。
-
-为顾及女儿的隐私，以及避免继续浪费公共资源，他也呼吁公众停止转发，并删除相关的寻人贴文及照片。
-
-19岁马国少女赴台失联 父亲辟谣：女儿不在警察局
-
-19岁马国少女赴台失联 据报涉诈骗被警方逮捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
-
-標籤：失踪少女、missing、寻人启事
-
-
----
-### 国阵宣布退出团结政府后 安华今天在首相署召开会议
-
-*2026-12-21 16:12｜8world*
-
-摘要：马来西亚国阵宣布退出团结政府后，首相安华预计21日在布城首相署大厦召开会议。
-
-据报道，民主行动党秘书长陆兆福和首相高级政治顾问扎富睿等人已进入大楼。
-
-外界相信，会议与国阵撤回支持、对安华领导失去信心有关；安华暂未直接回应。
+飞船预计绕地飞行数圈、释放24颗星链卫星后，22日下午尝试返回基地；成功将是完全重复使用火箭的重要里程碑。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t212728z_1_lynxmpembk1pm_rtroptp_4_spacex-starship.jpg?w=800&ssl=1&quality=75"></div>
 
-马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
+2026年12月21日，美国太空探索技术公司（SpaceX）在得克萨斯州星舰基地进行星舰（Starship）第16次试飞。（图：路透社）
 
-《新海峡时报》报道，安华预计将在不久后召开记者会。
+美国太空探索科技公司（SpaceX）的星舰（Starship）展开第16次试飞，希望实现同步回收飞船和助推器，为打造可完全重复使用的火箭系统，迈出关键的一步。星舰昨天（21日）下午从得克萨斯州发射升空。几分钟后，助推器同飞船分离，返回发射基地，并由发射塔的机械臂成功接住。飞船则继续飞往太空，预计绕地球飞行数圈，释放24颗星链（Starlink）卫星后，在今天（22日）下午尝试返回发射基地。如果成功回收飞船，将是公司实现火箭完全重复使用的重要里程碑，有望大幅降低发射成本。公司未来也计划利用星舰执行登月和火星探索任务。
 
-较早前，报道说，进入首相署大楼的包括民主行动党秘书长陆兆福、首相高级政治顾问扎富睿。
+標籤：SpaceX、starship
 
-外界相信，会议同国阵宣布撤回对团结政府的支持，并对安华的领导失去信心有关。
 
-《星洲网》报道，安华下午1点多在社交网站Facebook发文，宣扬团结政府在国际社会上的表现，未回应国阵退出政府一事。
+---
+### 特朗普将会晤以色列新总理艾森科特 商讨伊朗局势
 
-BN Withdraws Support For Unity Government
+*2026-12-22 07:24｜8world*
 
-【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
+摘要：特朗普将于22日在海湖庄园会见以色列总理艾森科特，讨论对伊朗战争下一步和区域稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+议题包括防止伊朗取得核武、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势。
 
-巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
+美国也有意设立试点区域，推动以色列从黎巴嫩南部撤军；这是艾森科特上任后首次访美。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+本摘要由AI辅助生成，仅供参考
 
-安华换副首相为何换人不换党？ 分析：或意在分化巫统
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/gadi.jpg?w=800&ssl=1&quality=75"></div>
 
-標籤：马国国阵退出团结政府、Anwar Ibrahim、安华
+现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
+
+美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。
+
+《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。
+
+双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。
+
+随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。
+
+艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
+
+標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
+
+
+---
+### 以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡
+
+*2026-12-22 07:16｜8world*
+
+摘要：以色列炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成3人死亡。
+
+卡萨民防部门说，死者包括1名男子、1名女子和1名孩童。
+
+以军称袭击目标是两名武装分子；联合国近东巴勒斯坦难民救济和工程处另指，卡萨城一处已停运设施遭两枚炮弹击中，无人伤亡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年12月21日，加沙市一栋收容流离失所巴勒斯坦人的联合国近东救济工程处建筑，据当地民防部门称遭以色列空袭。（图：路透社）
+
+以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：以色列、Israel、Gaza、卡萨地带
+
+
+---
+### 美国撤销九人签证 指他们在拉美地区代表中国共产党行事
+
+*2026-12-22 07:14｜8world*
+
+摘要：美国对加勒比海和拉丁美洲9人实施签证限制，指他们代表中国共产党行事。
+
+受影响者来自伯利兹、牙买加、巴拿马、特立尼达和多巴哥，包括多名前官员。
+
+美国国务卿卢比奥称，此举旨在反对北京胁迫和腐蚀美国区域伙伴，并维护西半球稳定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
+
+標籤：US Visa、签证、中国共产党、美国
+
+
+---
+### 黄仁勋年终信向员工致歉 英伟达加强合规管理
+
+*2026-12-22 07:09｜8world*
+
+摘要：黄仁勋称英伟达必须维持AI晶片领先优势，并加强合规管理和技术保护。
+
+英伟达正招聘首席合规官，董事会也新设合规委员会，以应对黄仁勋婚外情及相关安全疑虑。
+
+黄仁勋向员工道歉，并承诺加强AI模型安全、透明度及同政策制定者合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=800&ssl=1&quality=75"></div>
+
+2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
+
+美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DEXEemGoI&q=75"></div><p align="center"><em>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</em></p>
+
+標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
+
+
+---
+### 格陵兰总理坦言曾担心步马杜罗后尘 遭美军抓捕
+
+*2026-12-22 07:05｜8world*
+
+摘要：格陵兰自治政府总理尼尔森透露，曾担心自己会像马杜罗一样被美军抓走。
+
+今年1月，美军突袭加拉加斯并抓走马杜罗后，格陵兰因特朗普多次表明有意取得控制权而高度警觉。
+
+尼尔森和格陵兰外交部长埃格德当时讨论防范措施和应急预案，确保自治政府能继续运作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=800&ssl=1&quality=75"></div>
+
+格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
+
+格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）曾担心自己会像委内瑞拉前总统马杜罗（Nicolas Maduro）一样，被美军抓走。尼尔森是在接受《丹麦公共广播公司》访问时，透露这点。今年1月初，美军展开行动，突袭加拉加斯（Caracas），抓走委内瑞拉时任总统马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦自治领地，美国总统特朗普曾多次表明有意取得格陵兰的控制权。马杜罗被捕后，特朗普曾告诉记者，不论格陵兰愿不愿意，美国都会采取行动，否则俄罗斯和中国就会接管格陵兰，美国不会和中、俄两国做邻居。尼尔森和格陵兰外交部长埃格德（Mute Egede）说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能继续运作。埃格德说，那段期间不时会感到绝望，几乎无法入眠。
+
+標籤：Greenland、格陵兰
 
 
 ---
@@ -1230,7 +1266,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fcover_image.png%3Fitok%3D0AUMzZWJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/cover_image.png?w=800&ssl=1&quality=75"></div>
 
 美国西雅图塔科马国际机场受降雪天气影响，航班一度暂停起降，多趟航班被取消。（图：路透社）
 
@@ -1256,7 +1292,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F21%2Fistock-157333811.jpg%3Fitok%3DGWobqg9N&q=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
 
 美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
 
@@ -1265,6 +1301,10 @@ BN Withdraws Support For Unity Government
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
 中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
 
 
 ---
@@ -1312,7 +1352,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
 
 乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
 
@@ -1327,30 +1367,6 @@ BN Withdraws Support For Unity Government
 乌克兰武装部队总司令则表示，乌军今年已夺回至少1200平方公里的领土。
 
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
-### 李家超赴北京述职 习近平肯定港府过去一年表现
-
-*2026-12-22 09:15｜8world*
-
-摘要：香港特首李家超21日在北京向中国国家主席习近平述职，工作表现获肯定。
-
-习近平赞扬港府落实“一国两制”、维护国家利益，并依法举行选举委员会选举。
-
-习近平也肯定香港发表经济民生蓝图、出席亚太经合组织会议及举办财长会议的表现。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F15%2Flijiachao.png%3Fitok%3DI_NzhdYP&q=75"></div>
-
-香港行政长官李家超回应黎智英裁決。（图：星岛网）
-
-香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-標籤：香港、Hong Kong、Xi Jinping、习近平
 
 
 ---
@@ -1688,8 +1704,6 @@ artificial intelligence
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimage_1.png%3Fitok%3DgV_w-IjK&q=75"></div>
 
-妈祖（林默）的身份证照片。（图：中国新闻社）
-
 標籤：妈祖、mazu、曼谷、Bangkok
 
 
@@ -1739,6 +1753,10 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+巫统拒绝安华内阁改组 不接受副首相及其他官职
+
+今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 

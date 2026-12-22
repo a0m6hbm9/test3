@@ -1,3 +1,23 @@
+### Driver killed as car overturns on Mid-levels
+
+*2026-12-22 09:22*
+
+added by RTHK
+
+Driver killed as car overturns on Mid-levels
+
+2026-12-22 HKT 09:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
+
+Police say a private car had reportedly overturned on the junction of Robinson Road and Old Peak Road and caught fire. Photo: RTHK
+
+A driver was confirmed dead at the scene after the private car overturned and caught fire in a fatal traffic accident on Mid-Levels. The incident happened at around 7.45 on Tuesday morning Police said it was reported that a private car had overturned and caught fire, with the driver trapped inside at the junction of Robinson Road and Old Peak Road. Police and rescue personnel rushed to the scene, and the driver was confirmed dead after the fire was put out. Part of the road at the scene had to be temporarily closed. Reports say the car crashed through an exterior wall at a nearby housing estate.
+
+Edited by Nazvi Careem
+
+
+---
 ### SpaceX targets first double catch after rocket launch
 
 *2026-12-22 09:08*
@@ -979,21 +999,5 @@ Vance faces hecklers as he makes his case in Phoenix
 US Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix. Photo: Reuters
 
 US Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month's midterm elections. "I hear the few ankle biters out there.… I know that there are a few people who wish that we had made even more progress over the last couple of years," he said, acknowledging the boos. "And I see a few of them out there chanting right now." Soon after Vance took the stage at the Phoenix Convention Centre to a remix of the Southern rock anthem "Free Bird," clusters of young men in the crowd began chanting "Never Vance" and "End the War." The vice president quickly confronted his detractors at Turning Point USA's AmericaFest conference, normally friendly territory for Republicans. "Here’s my challenge to you: rather than interrupt the speech that all these thousands of people came to hear, why don’t you get your ass on up here and speak for yourself?" Vance said, singling out one individual shouting at him. Louder chants of "JD" and "USA, USA, USA" eventually drowned out the protesters, as security escorted several men from the venue. Vance then delivered a roughly 40-minute speech in which he retold his family story and pitched his populist vision, assailing illegal immigration and aspects of corporate America, drawing frequent applause alongside intermittent jeers. Vance, widely viewed as a leading contender to be the Republican Party's presidential nominee, has used recent public appearances to lay out a broad political philosophy heading into the 2028 presidential election. As in previous speeches, he suggested immigrants in the country illegally were robbing Americans of quality public services, and he criticized the Republican establishment for cozying up to big business at the expense of everyday Americans. "Stop being cheap dates to corporate America," Vance told the crowd in Phoenix. "Fight for the American businesses that align with our values and support our people." The gathering followed major Republican losses in November's midterm elections, which were fuelled partly by a sharp shift toward Democrats among Gen Z voters, born roughly between 1997 and 2012, a core constituency of Turning Point's events. Vance's comments on corporate America drew occasional boos, suggesting his vision is controversial in a Republican Party that once held free-market principles sacred. Some protesters called on Vance to end the US-Israeli war with Iran, a deeply unpopular conflict that has divided the conservative movement. The vice president did not reference the war on Saturday, although previously he blamed the conflict for last month's electoral setback for Republicans. Preston Paris, 21, a Georgia State University student, was among those escorted out by security. He said he and others nearby booed Vance and chanted slogans against him and the Iran war. They also shouted "McEntee," a reference to John McEntee, a former Trump White House aide and conservative social media influencer who has generated some buzz among the online right as a possible, albeit long-shot, presidential contender. "We wanted to make our voices heard regarding JD Vance, in that we don't support him at all," said Paris, who dismissed Vance as "not fit for any sort of office." Saturday's address was Vance's third major speech in recent weeks promoting an economic populist vision focused on helping working Americans afford homes, raise families and achieve financial security rather than simply touting economic growth. The message, criticised as socialist by some within Trump's Maga movement, is aimed at winning back young voters disillusioned by the high cost of living. Invoking the late Charlie Kirk, the founder of Turning Point USA, Vance said Republican leaders owed young Americans solutions to their economic struggles, though he did not offer specific proposals. "We owe them the kind of economy that, whether they have grand ambitions like Charlie or simpler ambitions, can produce the kind of good jobs that allow them to support a family, to buy a house, and to build wealth in the United States of America." (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### More cyberattacks ahead, HKPC warns
-
-*2026-12-20 13:22*
-
-added by RTHK
-
-More cyberattacks ahead, HKPC warns
-
-2026-12-20 HKT 13:22
-
-Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly reported cases and more than 7.5 million personal data records compromised, the Hong Kong Productivity Council (HKPC) said on Sunday. Speaking on Commercial Radio, the HKPC's Executive Director Edmond Lai said he foresees a continued upward trend and warned of increased risks over the upcoming Christmas and New Year holiday season. He urged companies to exercise utmost precaution and put holiday response rosters in place. "If something does happen, who is responsible during the holiday? That person has to make sure they are monitoring their communications devices at all times and can respond immediately," Lai said. Lai stressed the need for human oversight when deploying artificial intelligence. "We really emphasise one thing — when businesses use AI, humans must be involved, especially when making important decisions," Lai stressed. The council rolled out internal AI training this year through its "AI 100" programme, where every staff member receives training guided by an AI specialist to solve real workplace problems and develop solutions usable across departments. Lai said the council plans to introduce "AI 100+" next year to incorporate AI agents. "We will have a new AI 100+ programme next year that brings in AI agents. The risks are greater because they can execute tasks for you, so you need proper controls in place yet you really do need them to further boost productivity and even transform your operating model. It brings both risks and opportunities, so we want to try it ourselves first." Lai added that organisations would increasingly need versatile, cross-disciplinary talent. "Our surveys show the talent businesses will need most in the future are multi-skilled people who understand both these technologies and industry knowledge, so we are helping them build those skills," Lai said. Also speaking on the radio programme, Cola Lam, General Manager of the Digital Trust and AI Transformation Division at the HKPC, stressed the importance of foundational AI literacy and understanding AI risks, rather than focusing only on specific tools and chasing the latest model. Last month, the government rolled out 18 measures to address cybersecurity risks including free, one-time AI-powered security scans for high-risk systems operated by small and medium-sized enterprises and NGOs. Lam urged eligible organisations to apply as soon as possible and said a report detailing risk levels would be provided following the initial scan. Organisations would then be given three to four months to implement remediation measures before a follow-up scan is conducted.
 
 Edited by Tony Sabine

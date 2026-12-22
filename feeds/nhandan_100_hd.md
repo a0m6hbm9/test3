@@ -2394,54 +2394,6 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 
 ---
-### 越共中央总书记、国家主席苏林：以全国抗战日精神推动国家强盛发展
-
-*2026-12-19 16:35｜更新：2026-12-19 17:13｜Nhan Dan Online*
-
-12月19日上午，越南共产党中央委员会、越南社会主义共和国国会、国家主席、政府、越南祖国阵线中央委员会和河内市在河内隆重举行全国抗战日80周年（1946年12月19日—2026年12月19日）纪念典礼。
-
-越共中央总书记、国家主席苏林出席纪念典礼并发表讲话。
-
-越共中央总书记、国家主席苏林强调，值此全国抗战日80周年之际，我们共同回顾先辈保卫祖国的历史教训，从而增强自豪感和信心，更加坚定地在新阶段国家建设、保卫和发展事业中发扬12月19日的精神和意志；深切缅怀伟大的胡志明主席、革命前辈、各位英雄烈士，以及一代又一代为祖国独立自由、人民幸福献出生命的广大同胞、同志和人民武装力量官兵。
-
-越共中央总书记、国家主席苏林指出，在《全国抗战号召书》中，胡志明主席强调：“ 我们要和平，我们必须忍让。但我们越忍让，法国殖民者越得寸进尺……”
-
-为了维护和平，越南共产党和胡志明主席坚持谈判，抓住每一个机会，哪怕是最微小的机会。3月6日签署的《初步协定》、胡志明主席访问法国以及1946年9月14日签署的《临时协定》，都是越南方面善意的证明。
-
-法国殖民者步步紧逼，越南刚刚赢得的独立就越发受到威胁。1946年12月18日至19日，越共中央常务委员会在胡志明主席主持下，决定在全国范围内发动抗战。
-
-胡志明主席向全国同胞发出号召，不分老幼、男女、宗教、党派和民族。这一号召面向全国，但每个人都感到胡伯伯在召唤自己，都清楚地认识到自己在救国事业中的责任。这就是12月19日精神！
-
-越共中央总书记、国家主席苏林强调，回顾充满艰辛却又无比光荣的历程，我们更加深刻地认识到，党的正确领导是决定越南革命胜利的首要因素。在最艰难的时刻，党始终相信人民、依靠人民，与人民一道承担一切艰辛和牺牲。
-
-越共中央总书记、国家主席苏林指出，12月19日精神至今仍具有重要意义，仍然是我们继续奋发向上的重要精神力量。在新的阶段，我们更加需要“全国抗战日精神”。
-
-越共中央总书记、国家主席苏林强调，必须维护和平稳定的环境，以维护国家独立和主权，建设和发展国家。坚持独立、自主、自强、多边化、多样化的对外路线，在国际法基础上通过和平方式解决分歧。越南始终是国际社会的朋友、可信赖的伙伴、积极和负责任的成员，愿为和平、合作与发展事业作出贡献。
-
-必须重视建设全民国防体系、人民安全体系和全民国防阵势，建设革命化、正规化、精锐化、现代化的人民军队和人民公安力量。
-
-越共中央总书记、国家主席苏林指出，必须坚定意志和决心，推动国家快速、可持续发展，牢牢把握民族的未来。党和国家始终重视对教育、科技的投入，为越南人民掌握关键技术创造条件，使越南企业能够自主设计、制造产品，并将产品推向世界市场。
-
-越共中央总书记、国家主席苏林要求，必须赢得民心，发挥全民族大团结的力量。每个党委、每个国家机关、每名干部和党员，特别是主要负责人，都必须了解人民在担忧什么、期盼什么，哪些有利于人民的事情尚未落实，哪些给人民造成不便和损失的问题尚未纠正。属于哪个层级、哪个个人职责范围内的事情，就必须彻底解决。向人民作出的承诺，就必须兑现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBIpegYIT8EVTohBmOWRbRa5%2F15.jpg.avif&q=75"></div><p align="center"><em>15.jpg</em></p>
-
-越共中央总书记、国家主席苏林同党和国家领导人及原领导人出席全国抗战日80周年纪念典礼。
-
-加强党的建设和整顿，坚决开展反腐败、反浪费、反不正之风斗争，保护那些敢想敢干、为共同利益勇于担当的干部，同样是为了维护人民对党的信任。只有党保持纯洁、坚强有力，与人民保持血肉联系，才能凝聚全民族的力量。
-
-越共中央总书记、国家主席苏林强调，秉持全国抗战日的意志和精神，我们决心维护独立与自由，维护和平，建设和发展强盛国家，让越南国土上的每一个家庭都能安宁、富足、幸福。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCO-H8RAvQT_WwysJYaKIWBKVFIFii0rklw0B1xUJAp3u%2F13-8969.jpg.avif&q=75"></div><p align="center"><em>13-8969.jpg</em></p>
-
-越南青年一代代表杨燕如在纪念典礼上发言。
-
-在纪念典礼上，河内国家大学外语大学学生杨燕如代表青年一代发言，表达了对伟大的胡志明主席、光荣的党、各位英雄烈士、越南英雄母亲、伤病军人以及为民族独立自由作出贡献和牺牲的全国同胞的无限感恩之情。（完）
-
-標籤：全国抗战日、苏林、胡志明、12月19日精神、全民族大团结、'全国抗战日、全民族大团结'
-
-
----
 ### 越南政府总理黎明兴会见中国全国政协主席王沪宁
 
 *2026-12-21 16:52｜Nhan Dan Online*
@@ -2474,7 +2426,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-21 11:54｜更新：2026-12-21 14:13｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIixWtTr475a2qaaoVHARcg7uWafxWO0-rtqzZLnhpDFUBXS7IKKOLx03z_kYWHubIxxH1uc3XIQNGA5DkBPBShy%2Fpotal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIixWtTr475a2qaaoVHARcg7uWafxWO0-rtqzZLnhpDFUBXS7IKKOLx03z_kYWHubIxxH1uc3XIQNGA5DkBPBShy/potal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 关于拐卖儿童的杜撰故事、摆拍的暴力视频、歪曲政策的虚假信息、行政区划调整假地图、金价暴跌谣言以及有关劳动者权益的不实信息等均可能迅速传播，引发社会恐慌，对民众生活造成负面影响。
 
@@ -2538,7 +2490,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-21 11:03｜更新：2026-12-21 14:12｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgEjaaK1YhKy6DqgD-X1Obt5WLDSGOwMcujGp4t5bKWsHkEws6ykL3yr-CpOmbUbvwu7qx43YGZw_wkjR4T9-m3jAfVSCjIzpIx4f1C_gwRGg%2Fpotal-khanh-hoa-chinh-thuc-van-hanh-chinh-quyen-dia-phuong-2-cap.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgEjaaK1YhKy6DqgD-X1Obt5WLDSGOwMcujGp4t5bKWsHkEws6ykL3yr-CpOmbUbvwu7qx43YGZw_wkjR4T9-m3jAfVSCjIzpIx4f1C_gwRGg/potal-khanh-hoa-chinh-thuc-van-hanh-chinh-quyen-dia-phuong-2-cap.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越共中央检查委员会近日发布2026年12月19日第05-HD/UBKTTW号指导文件，就按照越共中央书记处2026年9月30日关于表彰、重用和保护敢想敢做敢为担当干部机制的第220-QĐ/TW号规定，对受保护干部不予处分及免除、减轻党纪责任的审议程序和手续作出具体规范。
 
@@ -2556,7 +2508,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-21 10:52｜更新：2026-12-21 11:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj20Sjzweda2QX3sY0HfzsW9amPoXLwqPTeB7lOfIlTa7662foUMWbQOXyJT62u_QhGUAgWPc5AdgTRs6yNIz9kObuyzuGCIZXHpsoqleCNxLRdbcNUWRL0k9DlQ7PqQHQ%2F102823-vna-potal-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-stand.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIj20Sjzweda2QX3sY0HfzsW9amPoXLwqPTeB7lOfIlTa7662foUMWbQOXyJT62u_QhGUAgWPc5AdgTRs6yNIz9kObuyzuGCIZXHpsoqleCNxLRdbcNUWRL0k9DlQ7PqQHQ/102823-vna-potal-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-stand.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 将外交工作同国防、安全一道确定为“重要、常态化”任务是党的领导思维中的重要转变，适应新形势下国家发展与保卫工作的要求。外交工作不仅致力于维护和平、提升国家地位，还必须为引进资源、技术、拓展市场以及把握切实发展机遇开路。
 
@@ -2602,7 +2554,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 定化成为中央安全区（ATK）的中心。胡志明主席、越共中央、政府以及许多中央机关曾在此开展工作，领导抗战。屯市安全区在越北战区中占有重要地位，是胡志明主席和中央领导同志在抗战期间开展革命活动的重要场所。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMhnqf6SuBCBLCRIlveGovn%2F1-6498.jpg.avif&q=75"></div><p align="center"><em>屯市中央安全区中心乡义佐乡的居民采用传统方式收获当地特色糯米。（图片来源：俊山）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMhnqf6SuBCBLCRIlveGovn/1-6498.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>屯市中央安全区中心乡义佐乡的居民采用传统方式收获当地特色糯米。（图片来源：俊山）</em></p>
 
 1948年6月，胡志明主席在定化中央安全区撰写了《爱国竞赛号召书》，由此发起了声势浩大的爱国竞赛运动，将爱国精神转化为战斗、生产和服务抗战的具体行动。
 
@@ -2614,13 +2566,13 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 2026年7月31日，在太原省的牵线协调下，TISCO与12家项目投资方及有钢材需求的企业签署合作备忘录，相关工程和项目的钢材需求量达16.8万吨。仅一周多后的8月8日，TISCO又与6家项目投资方签署合作协议，钢材总需求量达7.5万吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMn7Nel2-ReABogZYfTLvZy%2F10-5010.jpg.avif&q=75"></div><p align="center"><em>太原省领导参观太原钢铁股份公司的轧钢厂。（图片来源：太原省人民委员会）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zMn7Nel2-ReABogZYfTLvZy/10-5010.jpg.avif"></div><p align="center"><em>太原省领导参观太原钢铁股份公司的轧钢厂。（图片来源：太原省人民委员会）</em></p>
 
 逐步战胜困难后，2026年前10个月，TISCO工业生产总值达到12.21万亿多越南盾，完成全年计划的113%；总营业收入超过16.7万亿越南盾，完成全年计划的106%；轧制钢材销量超过81万吨，完成全年计划的103%。税前利润超过372亿越南盾，完成全年计划的583%。
 
 在定化中央安全区和屯市安全区，胡志明主席、越共中央、政府及中央各机关在抗法战争时期留下深刻印记的革命历史遗迹，正得到太原省及中央有关部门的高度重视和修缮保护，逐渐成为传承革命传统、开展爱国主义教育的“红色革命旧址”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zOf7kl4I-vtogI6ZHvO6YpN%2F5-2962.jpg.avif&q=75"></div><p align="center"><em>太原省领导检查、督促并指导当地建设和交通项目。（图片来源：太原省人民委员会）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zOf7kl4I-vtogI6ZHvO6YpN/5-2962.jpg.avif"></div><p align="center"><em>太原省领导检查、督促并指导当地建设和交通项目。（图片来源：太原省人民委员会）</em></p>
 
 屯市安全区中心乡——义佐乡党委书记马允抗表示，在省的大力支持下，该乡正在实施5个项目，投资总额超过750亿越南盾，以迎来胡志明主席和越共中央、政府迁驻越北根据地80周年纪念活动。这些工程包括：那军—板歌道路、义佐—安丰道路、那军和板歌遗迹停车场、连接3C号国道与那军—板歌道路的桥梁，以及义佐小学和初中。这些工程将为推动当地经济发展、历史旅游和教育事业注入新的动力。
 
@@ -2636,7 +2588,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 这些发展动力推动太原省2026年前三季度地区生产总值（GRDP）增长11.24%，在本地区9个地方中位居第一，在全国34个省市中排名第六。值得注意的是，第三季度增长率达13.96%，表明该省发展势头持续向好，并在今年最后几个月进一步提速。太原也是本地区唯一一个预计2026年实现两位数增长目标的地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FJ9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zPTnTv5355TM-iGc9LRlhhD%2F9-4420.jpg.avif&q=75"></div><p align="center"><em>太原海关干部检查货物并办理通关手续。（图片来源：俊山）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zPTnTv5355TM-iGc9LRlhhD/9-4420.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>太原海关干部检查货物并办理通关手续。（图片来源：俊山）</em></p>
 
 在太原省建省195周年（1831.11.4—2026.11.4）纪念典礼上，太原省委书记郑春长强调，经过40年实施国家革新事业，太原在经济社会发展方面取得了诸多成就，确立了其作为越南北部山区和中游地区乃至全国工业、教育培训、医疗卫生、科学技术中心的地位。
 
@@ -2662,7 +2614,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 除取得成果外，国会主席陈青敏指出，林同省需坦诚看待2026年10%增长目标未实现的不足、限制和原因。在2026年剩余几天内，全省需高度集中，力争拨付全部被分配的公共投资项目资金，增加国家预算收入，成功举办大叻花卉节，同时确保民众安稳过年，特别是少数民族同胞、偏远地区民众。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1wR26C5UL1IwUTwO5ieqTzo%2F261220a13.png.avif&q=75"></div><p align="center"><em>261220a13.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1wR26C5UL1IwUTwO5ieqTzo/261220a13.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261220a13.png</em></p>
 
 国会主席陈青敏走访林同省大叻市林园坊Dalat Hasfarm有限责任公司。（图片来源：越通社）
 
@@ -2682,7 +2634,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月20日上午，越南公安部在河内隆重举行调查警察机关办公厅传统日75周年（1951年12月31日—2026年12月31日）纪念仪式，并向办公厅颁授胡志明勋章和“人民武装力量英雄”称号。越共中央总书记、国家主席苏林出席并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_odBScWZBO4rBKy6EoJvSeg%2F261220tbt05.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_odBScWZBO4rBKy6EoJvSeg/261220tbt05.png.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，越共中央公安党委、公安部的领导和指导，以及各部委、有关部门和地方政府的协调配合与支持，为调查警察机关办公厅队伍的成长和发展创造了有利条件，使其能够满足各项任务要求。
 
@@ -2942,7 +2894,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在两国即将迎来建立外交关系60周年之际，总领事强调了此次活动的重要意义，并表示相信，活动中共同分享的友谊之味将有助于进一步巩固团结情谊，同时为班迭棉吉省与越南各地方之间开展更多务实合作创造机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA2q-DcDoDg0W7ubVUKe2FG%2Famp1.jpg.avif&q=75"></div><p align="center"><em>amp1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA2q-DcDoDg0W7ubVUKe2FG/amp1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>amp1.jpg</em></p>
 
 各位代表参观活动现场的美食展位。
 
@@ -2956,7 +2908,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在介绍为此次活动准备的菜肴时，班迭棉吉省省长乌姆·列特雷(Oum Reatrey)表示，通过介绍每道菜肴的制作方法、食材和独特风味，该省希望向各位代表和国际友人展示高棉传统美食文化的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAda8qbpP7GbBxScra6wgib%2Fcamp1.jpg.avif&q=75"></div><p align="center"><em>camp1.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAda8qbpP7GbBxScra6wgib/camp1.jpg.avif"></div><p align="center"><em>camp1.jpg</em></p>
 
 出席活动的各位代表合影留念。
 
@@ -2978,7 +2930,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 婉转的官贺民歌、飘逸的传统奥黛、每个家庭中延续的越南语，抑或端上国际餐桌的一碗越南河粉等，正不断拉近越南文化与世界友人的距离。在对外融入与民族文化推广中充分发挥侨胞的作用，是当前凝聚合力、提升国家软实力的重要要求之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULnEy2_jjCg6GUbbXyl5rZv8XG8fCSmVKghKMP9LMzuzQ%2F1-2984.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULnEy2_jjCg6GUbbXyl5rZv8XG8fCSmVKghKMP9LMzuzQ/1-2984.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 值此第五届全球海外越南人会议之际，优秀侨胞代表团前往北宁省都庙上香，欣赏官贺民歌，了解东湖画，并体验当地传统手工艺村。
 
@@ -3012,7 +2964,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-16 18:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA%2Ftaihiensua.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA/taihiensua.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
@@ -3046,7 +2998,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 日前，国际艺术周在柬埔寨白马省Kep West举行，涵盖艺术展示、风筝节、绘画展览、露天电影放映、音乐交流和社区交流等丰富多彩的活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw%2F1612kep.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jHrW-Y7WuNesKnYWXV0EZV8J-EiPuD2kk4_qeYTS7rkw/1612kep.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南驻柬埔寨大使阮明武偕夫人出席活动。白马省省长索姆·皮塞特（Som Piseth）和柬埔寨国土规划与建设部国务秘书彭索帕尔（Pen Sophal）在开幕式上致辞时，高度评价此次活动在促进文化艺术交流和宣传推介白马省旅游潜力方面的重要意义。
 
@@ -3082,7 +3034,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 2026年是文化艺术活动丰富多彩的一年，举办了多项规模较大、影响广泛、意义突出的活动，反映了文化生活的变化，以及越南弘扬传统价值、推动创新和融入国际社会所作出的努力。回顾一年来的文化艺术活动，12月11日，越南文化、体育与旅游部公布了《2026年文化、体育和旅游十大代表性事件》。这些事件从15项候选事件中产生，评选依据包括新闻媒体代表现场投票和公众网络投票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByQRY6RGmW1IW2AbibxyLen2fR9e7Pmbf8f_qDuSVNlfwPRJ8n6iKLIn-qokBOFsrsinsXPZEmRdSZZOciGqUzWV2vd_ElI-QNhuPq8p3e0pt%2Fvna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg.avif&q=75"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByQRY6RGmW1IW2AbibxyLen2fR9e7Pmbf8f_qDuSVNlfwPRJ8n6iKLIn-qokBOFsrsinsXPZEmRdSZZOciGqUzWV2vd_ElI-QNhuPq8p3e0pt/vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem.jpg</em></p>
 
 展示灵感源自越南传统美术和纹样的奥黛设计作品。（图片来源：越通社）
 
@@ -3112,7 +3064,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在朗松小修院，各位代表听取了有关这座具有东西方文化交融特色的建筑工程形成与发展历程的介绍，同时了解了朗松印刷厂所发挥的作用。通过展出的图片、文献资料、早期印刷书籍及各类出版物，代表们有机会进一步了解一个多世纪前这片土地上的印刷、出版和知识传播活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH%2F1512gl2.jpg.avif&q=75"></div><p align="center"><em>1512gl2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QszGkh3P1ZOBH5CQVSyAHH/1512gl2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1512gl2.jpg</em></p>
 
 各位代表在银塔合影。
 
@@ -3120,17 +3072,17 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 此次参观行程的一大亮点是传统艺术体验与交流活动。各位代表了解了传统戏剧的化妆艺术，亲身体验绘制戏剧脸谱，并欣赏了具有代表性的传统戏剧选段。融合唱腔、表演、舞蹈和传统武术的精彩演出，展现了昔日武术之乡平定传统戏剧艺术的魅力。 e
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx%2F1512gl3.jpg.avif&q=75"></div><p align="center"><em>1512gl3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx/1512gl3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1512gl3.jpg</em></p>
 
 各位代表参观文化名人陶晋祠。
 
 通过此次参观体验活动，嘉莱省不仅向国际友人推介了富有历史文化价值的景点，还促进了当地文化遗产、文化特色和传统的传播。这也是2027年APEC非正式高官会系列配套活动中的一项务实举措，有助于宣传嘉莱省的地方风貌与人民形象，给国际代表留下美好印象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QBBCasF4fwy0nfB1ijLuep%2F1512gl4.jpg.avif&q=75"></div><p align="center"><em>1512gl4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5QBBCasF4fwy0nfB1ijLuep/1512gl4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1512gl4.jpg</em></p>
 
 众多代表参与体验活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SbcGounOVHEoWx-93QfOyb%2F1512gl5.jpg.avif&q=75"></div><p align="center"><em>1512gl5.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5SbcGounOVHEoWx-93QfOyb/1512gl5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1512gl5.jpg</em></p>
 
 各位代表欣赏传统戏剧表演。
 
@@ -3152,7 +3104,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在多边层面上，越南设定了推动至少3项文化倡议和决议获得通过的目标；充分发挥“文化促进可持续发展国际十年”倡议国的引领作用，并主动参加联合国教科文组织（UNESCO）各执行机构席位竞选。与此同时，扩大打击非法贩运、追索原属越南文化财产的国际合作，并为发展中国家提供文化遗产保护技术援助。 拓展国际合作伙伴，携手宣传推广越南国家形象与风土人情
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE%2Fvnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif&q=75"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE/vnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
 
 到2035年，该战略提出的目标是：与每一个全面战略伙伴和战略伙伴至少建立1项长期文化合作项目，实现常态化实施并拥有共同合作成果及具体协调机制；在至少50个重点地区维持常态化联络枢纽；新签或升级至少10项文化产业合作协定与协议，以助力国内企业和组织拓展国际市场。
 
@@ -3178,7 +3130,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 展厅内，荷花、玫瑰和自然风光等主题作品引人注目。作品以单色调为主，却依然绚丽明快，给人以亲切之感，传递积极向上的精神。值得一提的是，部分作品创作于近10年前，但首次向公众展出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GxCVN_vDCGc2bVdZqtBCv6%2Fhson9560.jpg.avif&q=75"></div><p align="center"><em>画家阮氏金德（身穿黄色奥黛）向各位代表介绍参展画作的内涵。（组委会供图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GxCVN_vDCGc2bVdZqtBCv6/hson9560.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>画家阮氏金德（身穿黄色奥黛）向各位代表介绍参展画作的内涵。（组委会供图）</em></p>
 
 画家阮氏金德自幼便与绘画结下不解之缘。成年后，她继续参加绘画短期培训课程。凭借丰富的生活阅历、对艺术的热爱和勤奋好学的精神，她广泛涉猎西方与东方、古典与现代等不同绘画风格，逐步形成了自己的艺术风格。
 
@@ -3194,7 +3146,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 画家阮氏金德分享说：“我希望Butta不仅是一个社交平台，更能为建设更加人文、更有温度的数字环境贡献一份力量，让慈悲、善意和相互理解超越单纯的互动层面。因为归根结底，人类需要的不仅是一个更加智能的世界，更是一个充满关爱、更加和平的世界。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GyvGqrdZ9MaFuIKlF8oXbh%2Fhson0283.jpg.avif&q=75"></div><p align="center"><em>画家阮氏金德与参与画展的大学生和志愿者合影。（组委会供图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GyvGqrdZ9MaFuIKlF8oXbh/hson0283.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>画家阮氏金德与参与画展的大学生和志愿者合影。（组委会供图）</em></p>
 
 作为一位积极参与社会公益活动的画家，阮氏金德表示，未来将重点发展Butta社交平台，努力使其成为用户日常生活的一部分。
 
@@ -3202,7 +3154,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 佛教社交平台Butta于2018年获得原来越南通讯与传媒部颁发的运营许可证，由越南佛教教会负责运营，旨在建设一个服务于全球佛教信众的数字平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_F3hEfmO8Gspr3_FguwUKhA%2Fhson9378.jpg.avif&q=75"></div><p align="center"><em>展览一角。（组委会供图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_F3hEfmO8Gspr3_FguwUKhA/hson9378.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>展览一角。（组委会供图）</em></p>
 
 除具备与主流社交平台类似的互动、个人内容发布等功能外，Butta还整合了OTT服务，支持语音通话、短信、视频通话、直播以及多人在线交流等功能。
 
@@ -3224,7 +3176,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-01 19:46｜更新：2026-12-01 22:16｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKpWm-sC0NhtXOSBBkxwzc3VWWlVZMWLiUJjLihHoW_oQ%2Fmomuong-moviaphutho.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKpWm-sC0NhtXOSBBkxwzc3VWWlVZMWLiUJjLihHoW_oQ/momuong-moviaphutho.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
@@ -3241,3 +3193,43 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 今后，越南和各地方将继续与社区协调落实保护计划，为巫师开展实践活动、向下一代传授相关知识和技能创造条件，为促进这一遗产在社区生活中延续作出贡献。（完）
 
 標籤：联合国教科文组织、芒族芒巫仪式、非物质文化遗产、'联合国教科文组织、非物质文化遗产'
+
+
+---
+### 2026年河内国际电影节正式开幕
+
+*2026-11-29 10:53｜Nhan Dan Online*
+
+11月28日晚，第八届河内国际电影节开幕式在河内市越南展览中心（VEC）隆重举行，吸引了1000多名国内外代表、嘉宾、艺术家、电影人、制片人及电影爱好者出席。
+
+越共中央书记处书记、政府副总理范氏清茶，越共中央委员、文化体育与旅游部部长林氏芳清，与中央各机关和河内市领导以及国内外艺术家、导演、电影工作者和电影人一同出席电影节开幕式。
+
+政府副总理范氏清茶在开幕式上致辞时表示，在数字时代，电影日益彰显其对文化产业、创意经济和国家软实力的重要作用。越南提出目标，到2030年文化产业对国内生产总值（GDP）的贡献率达7%，其中电影需要发挥先锋带头作用。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCEmhbbfIVJmC3mDMbZb184GTrL2yG7qhywORiBirWKHJ/ptt1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ptt1.jpg</em></p>
+
+政府副总理范氏清茶在开幕式上致辞。（邱明 摄）
+
+范氏清茶副总理强调：“越南政府始终珍视人才、鼓励创新，承诺营造有利环境，推动各项艺术创意变为现实。我们希望国际合作伙伴、艺术家和电影人加强交流对接，分享知识、技术与经验，携手实施更多有价值的项目，推动越南电影日益深度融入国际社会，为世界电影产业的发展作出应有贡献。”
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCEmhbbfIVJmC3mDMbZb184HaAQqQhUq5enKCLRsQNgzG/3-2217.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>3-2217.jpg</em></p>
+
+河内市人民委员会副主席武秋河在电影节上致欢迎辞。（邱明 摄）
+
+河内市人民委员会副主席武秋河在致欢迎辞时表示，在各文化产业门类中，电影被河内市确定为重点发展领域之一。河内市始终期待迎接国内外艺术家、电影人及合作伙伴的新创意与创新项目，从而推出高质量、富有吸引力的作品，让观众有机会欣赏具有鲜明印记、富含人文价值的代表性电影佳作，拉近不同文化之间的距离。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCEmhbbfIVJmC3mDMbZb184FcUNpj-UNF-LtzfqGpZ_U7/4-3472.jpg.avif"></div><p align="center"><em>4-3472.jpg</em></p>
+
+开幕式上充满传统文化特色的文艺节目。（邱明 摄）
+
+第八届河内国际电影节致力于推介越南及世界在电影语言上具有创新印记、富含人文价值的代表性电影作品，同时发掘并表彰越南及国际电影界的新锐人才。
+
+第八届河内国际电影节于11月28日至12月2日举行，规模较上届进一步扩大，活动内容丰富多彩。本届电影节以“电影——连接——发展”为主题理念，汇聚了来自41个国家和地区的124部影片。在为期五天的时间里，从电影院、展览空间到河内市的街区与公园，首都公众将有更多机会欣赏电影佳作、与艺术家见面互动，并感受国际电影盛会的浓厚氛围。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCEmhbbfIVJmC3mDMbZb184FX6YXaBrPqA1LIa9D6Oa_D/5-1453.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>5-1453.jpg</em></p>
+
+本次电影节是向国际友人推广越南电影的契机。（邱明 摄）
+
+电影节框架内的活动包括：庆祝电影节暨越南文化日电影周、“人民艺术家通过首都题材电影作品留下的印记”展览、“镜头下的河内”展览、“日本电影聚焦：动画电影创作与发展政策”和“向国际市场推广与对接越南电影”两场专题研讨会、电影电视与数字内容展、电影项目市场以及面向与会代表的参观活动等。（完）
+
+標籤：艺术家、国内外电影人、越南电影日、2026年河内国际电影节、制片人、'艺术家、制片人'

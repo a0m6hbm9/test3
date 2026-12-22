@@ -132,29 +132,11 @@
 
 
 ---
-### BN tidak lagi sokong Kerajaan Perpaduan - Ahmad Zahid
-
-*2026-12-21 01:30｜Azib Zikry Abdul Halim*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T093000.898.png&q=75"></div>
-
-KUALA LUMPUR, 21 Dis: Semua Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) mengambil keputusan untuk meletakkan jawatan dalam kabinet serta-merta.
-
-Pengerusi BN, Datuk Seri Dr Ahmad Zahid Hamidi berkata, langkah itu diambil serentak dengan ketetapan Majlis Kerja Tertinggi (MKT) serta persetujuan ketua-ketua parti komponen BN untuk tidak lagi menyokong Kerajaan Perpaduan dan menarik balik kepercayaan terhadap Perdana Menteri, Datuk Seri Anwar Ibrahim.
-
-Ahmad Zahid menjelaskan bahawa tindakan Perdana Menteri menghubungi salah seorang pimpinan tertinggi UMNO bagi menawarkan jawatan Timbalan Perdana Menteri bagi menggantikan beliau, dengan majlis angkat sumpah dijadualkan pada Selasa disifatkan sebagai tidak bertanggungjawab.
-
-“Tindakan tersebut jelas melanggar Perkara 5 dan 9 dalam Perjanjian Penubuhan Kerajaan Perpaduan bertarikh 21 November 2022 yang menetapkan bahawa sebarang pelantikan jawatan kabinet mesti mendapat persetujuan kepimpinan tertinggi parti masing-masing,” katanya menerusi kenyataan media sebentar tadi.
-
-Berita lanjut menyusul. – TVS.
-
-
----
 ### Pendirian GPS berhubung politik Persekutuan diumum tidak lama lagi
 
 *2026-12-21 12:18｜Nur Suhaida Muliyono*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T201557.083.png?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 21 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg dijangka mengeluarkan kenyataan rasmi bagi pihak Gabungan Parti Sarawak (GPS) dalam masa terdekat berhubung perkembangan politik semasa di peringkat Persekutuan.
 
@@ -186,7 +168,7 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 
 *2026-12-21 09:00｜Farah Elisabeth*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T164216.378.png?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 21 Dis: Gabungan Parti Sarawak (GPS) kekal komited menyokong Kerajaan Perpaduan sehingga tamat penggal Parlimen semasa meskipun Barisan Nasional (BN) memutuskan untuk menarik diri daripada kerajaan itu.
 
@@ -208,7 +190,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 04:31｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-21T111300.967.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
 
@@ -232,7 +214,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 10:29｜更新：2026-12-21 10:30｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）古晋德教会济兴善社秉持德教精神，长期将中医义诊及施医赠药列为慈善服务之一，为社区有需要的民众提供医疗援助，传递关怀与温暖。
 
@@ -250,7 +232,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂同心善堂在古晋成立59年来，始终秉持主神宋大峰祖师“慈悲济世、扶危济困、诸善奉行”的精神，不分种族与背景，持续关怀及援助弱势群体。
 
@@ -286,7 +268,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 叶耀星也感谢古晋南市市政局官员的配合与协调，并表示将继续与相关政府部门及机构紧密合作，确保获批的发展项目真正惠及圣淘沙区居民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg&q=25"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg?w=800&ssl=1&quality=25"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
 
 
 ---
@@ -314,7 +296,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 08:45｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0188.jpg.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0188.jpg.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤披露，耗资24亿令吉的砂拉越河分洪道计划预计于2027年动工，以降低石角及古晋市区周边的水灾风险。
 
@@ -366,7 +348,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 04:44｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （美里21日讯）美里地区致命车祸案件持续增加，2026年1月至11月共发生55宗致命车祸，较去年同期的40宗增加37.5%。
 
@@ -400,7 +382,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 04:36｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日讯）婆罗洲航空证实，古晋—吉隆坡航线的经济舱机票价格维持在374令吉88仙，即使在佳节期间也没有涨价。
 
@@ -426,7 +408,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 04:01｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日讯）尽管国阵宣布撤回对团结政府的支持，但首相拿督斯里安华领导的团结政府，仍拥有稳固及合法的执政授权。
 

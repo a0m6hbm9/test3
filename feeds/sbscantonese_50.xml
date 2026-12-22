@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-22T12:17:00+11:00</updated>
+  <updated>2026-12-22T12:37:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-faces-cyberattack-surge-despite-repeated-warnings-to-federal-government/j986kcz2p</id>
+    <title>澳洲網絡攻擊浪潮不斷 政府自身保安漏洞曾屢遭警告</title>
+    <updated>2026-12-22T12:37:00+11:00</updated>
+    <content type="html"><![CDATA[<p>近期澳洲掀起一波嚴重網絡攻擊浪潮，大型企業與政府部門相繼中招，影響民生與關鍵服務。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-faces-cyberattack-surge-despite-repeated-warnings-to-federal-government/j986kcz2p"/>
+    <summary><![CDATA[近期澳洲掀起一波嚴重網絡攻擊浪潮，大型企業與政府部門相繼中招，影響民生與關鍵服務。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-22T12:37:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-most-popular-baby-names-2025-trends/ba296debc</id>
     <title>澳洲嬰兒改名新趨勢 阿拉伯語名字人氣急升</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/on-top-of-the-world/4klx41s7j"/>
     <summary><![CDATA[Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生，成功登上珠穆朗瑪峰峰頂的人。她的人生故事要追溯至其家族在印度及斐濟的歷史。<br /><br />#sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines]]></summary>
     <published>2026-12-16T11:11:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-16122026/of4i3d79a</id>
-    <title>SBS廣東話新聞 (2026 年 12 月 16 日)</title>
-    <updated>2026-12-16T10:53:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-16122026/of4i3d79a"/>
-    <summary><![CDATA[2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-16T10:53:00+11:00</published>
   </entry>
 </feed>

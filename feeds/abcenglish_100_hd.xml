@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T01:18:57+00:00</updated>
+  <updated>2026-12-22T01:31:06+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094</id>
+    <title>Queensland's stormy skies expected to clear for Christmas</title>
+    <updated>2026-12-22T01:31:06+00:00</updated>
+    <content type="html"><![CDATA[<p>The south-east is expected to see "decent showers" and thunderstorms after heavier than forecast rainfall overnight.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094"/>
+    <summary>The south-east is expected to see "decent showers" and thunderstorms after heavier than forecast rainfall overnight.</summary>
+    <category term="Weather"/>
+    <published>2026-12-22T01:31:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/man-charged-over-alleged-axe-attack-appears-in-court/107526798</id>
+    <title>Man charged over alleged axe attack faces court</title>
+    <updated>2026-12-22T01:25:51+00:00</updated>
+    <author>
+      <name>Nikki Sorbello</name>
+    </author>
+    <content type="html"><![CDATA[<p>Matthew John Harkins appears in court charged with two counts of attempted murder.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/man-charged-over-alleged-axe-attack-appears-in-court/107526798"/>
+    <summary>Matthew John Harkins appears in court charged with two counts of attempted murder.</summary>
+    <category term="Courts"/>
+    <category term="Domestic Violence"/>
+    <published>2026-12-22T01:25:51+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232</id>
     <title>Emergency services responding to workplace incident in Adelaide parklands</title>
@@ -39,7 +65,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/western-health-blunder-leaves-patients-without-follow-ups/107524464</id>
-    <title>Technology glitch at a major Melbourne health service leaves patients without follow-ups</title>
+    <title>Tech bungle at major Melbourne health service leaves patients without follow-ups</title>
     <updated>2026-12-22T01:13:43+00:00</updated>
     <author>
       <name>Antonia O'Flaherty</name>
@@ -209,7 +235,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846</id>
-    <title>Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path</title>
+    <title>Tough on crime and scrapping Treaty? Victoria is about to walk a well-worn path</title>
     <updated>2026-12-21T20:49:55+00:00</updated>
     <author>
       <name>Matt Garrick</name>
@@ -309,12 +335,12 @@ Follow the day's financial news and insights from our specialist business report
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396</id>
-    <title>Police investigate fatal shooting in Geelong</title>
+    <title>Man arrested following fatal Geelong shooting</title>
     <updated>2026-12-21T20:08:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Victoria Police are searching for those involved in a fatal shooting in Geelong.
+    <content type="html"><![CDATA[<p>A 30-year-old man is under arrest following a fatal shooting in Geelong.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396"/>
-    <summary>Victoria Police are searching for those involved in a fatal shooting in Geelong.</summary>
+    <summary>A 30-year-old man is under arrest following a fatal shooting in Geelong.</summary>
     <category term="Crime"/>
     <published>2026-12-21T20:08:22+00:00</published>
   </entry>
@@ -345,32 +371,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Basketball"/>
     <category term="Sport"/>
     <published>2026-12-21T19:52:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/thousands-older-australians-stranded-in-hospital-beds/107513074</id>
-    <title>Thousands of older Australians stranded for months in public hospital beds</title>
-    <updated>2026-12-21T19:47:21+00:00</updated>
-    <author>
-      <name>Janelle Miles and Emma Pollard</name>
-    </author>
-    <content type="html"><![CDATA[<p>Despite dozens of calls to aged care facilities across more than 120 kilometres, his family has been unable to find him a placement.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/thousands-older-australians-stranded-in-hospital-beds/107513074"/>
-    <summary>Despite dozens of calls to aged care facilities across more than 120 kilometres, his family has been unable to find him a placement.</summary>
-    <category term="Older People"/>
-    <category term="Healthcare Facilities"/>
-    <published>2026-12-21T19:47:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394</id>
-    <title>Smith urges Australia to find 'old-school' cricket after Adelaide loss</title>
-    <updated>2026-12-21T19:37:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Steve Smith has urged Australia to rediscover playing "old-school Test cricket" so the team can snap out of a concerning run of form.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/steve-smith-urges-australia-to-find-old-school-cricket/107526394"/>
-    <summary>Steve Smith has urged Australia to rediscover playing "old-school Test cricket" so the team can snap out of a concerning run of form.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-21T19:37:53+00:00</published>
   </entry>
 </feed>

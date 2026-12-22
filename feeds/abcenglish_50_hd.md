@@ -1,3 +1,23 @@
+### Queensland's stormy skies expected to clear for Christmas
+
+*2026-12-22 01:31*
+
+The south-east is expected to see "decent showers" and thunderstorms after heavier than forecast rainfall overnight.
+
+標籤：Weather
+
+
+---
+### Man charged over alleged axe attack faces court
+
+*2026-12-22 01:25｜Nikki Sorbello*
+
+Matthew John Harkins appears in court charged with two counts of attempted murder.
+
+標籤：Courts、Domestic Violence
+
+
+---
 ### Emergency services responding to workplace incident in Adelaide parklands
 
 *2026-12-22 01:18*
@@ -18,7 +38,7 @@ Canberra locals have captured dramatic footage of a police pursuit through multi
 
 
 ---
-### Technology glitch at a major Melbourne health service leaves patients without follow-ups
+### Tech bungle at major Melbourne health service leaves patients without follow-ups
 
 *2026-12-22 01:13｜Antonia O'Flaherty*
 
@@ -138,7 +158,7 @@ The versatile character actor known for playing the android Bishop in the Alien 
 
 
 ---
-### Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path
+### Tough on crime and scrapping Treaty? Victoria is about to walk a well-worn path
 
 *2026-12-21 20:49｜Matt Garrick*
 
@@ -198,11 +218,11 @@ The ASX is poised for a fourth consecutive day of gains after Wall Street advanc
 
 
 ---
-### Police investigate fatal shooting in Geelong
+### Man arrested following fatal Geelong shooting
 
 *2026-12-21 20:08*
 
-Victoria Police are searching for those involved in a fatal shooting in Geelong.
+A 30-year-old man is under arrest following a fatal shooting in Geelong.
 
 標籤：Crime
 
@@ -225,23 +245,3 @@ Plates overflow with donated food, children play on the lawn, and for some peopl
 Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.
 
 標籤：Basketball、Sport
-
-
----
-### Thousands of older Australians stranded for months in public hospital beds
-
-*2026-12-21 19:47｜Janelle Miles and Emma Pollard*
-
-Despite dozens of calls to aged care facilities across more than 120 kilometres, his family has been unable to find him a placement.
-
-標籤：Older People、Healthcare Facilities
-
-
----
-### Smith urges Australia to find 'old-school' cricket after Adelaide loss
-
-*2026-12-21 19:37*
-
-Steve Smith has urged Australia to rediscover playing "old-school Test cricket" so the team can snap out of a concerning run of form.
-
-標籤：Cricket、Sport

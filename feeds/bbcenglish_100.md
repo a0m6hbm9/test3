@@ -24,7 +24,7 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 ---
 ### US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
-*2026-12-21 22:52*
+*2026-12-22 01:35*
 
 Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 
@@ -126,11 +126,11 @@ From hosting the whole family to a day by themselves, here's why people are choo
 
 
 ---
-### Watch: A look back at Frankie Valli's life and biggest hits
+### Why Canada is asking citizens to keep cash on hand
 
-*2026-12-21 05:41*
+*2026-12-21 23:02*
 
-The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
+New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.
 
 
 ---
@@ -142,11 +142,11 @@ Many relationships start at work, despite there being a host of emotional and pr
 
 
 ---
-### How to spot the peak of the Ursid meteor shower this week
+### Watch: A look back at Frankie Valli's life and biggest hits
 
-*2026-12-21 15:00*
+*2026-12-21 05:41*
 
-The peak of the last meteor shower of the year is set to light up the night sky this week.
+The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
 
 
 ---

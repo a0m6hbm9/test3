@@ -1,3 +1,11 @@
+### 澳洲網絡攻擊浪潮不斷 政府自身保安漏洞曾屢遭警告
+
+*2026-12-22 12:37*
+
+近期澳洲掀起一波嚴重網絡攻擊浪潮，大型企業與政府部門相繼中招，影響民生與關鍵服務。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲嬰兒改名新趨勢 阿拉伯語名字人氣急升
 
 *2026-12-22 12:17*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 11:12*
 
 2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 10 日)
-
-*2026-12-10 10:56*
-
-2026 年 12 月 10 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

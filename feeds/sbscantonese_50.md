@@ -1,3 +1,11 @@
+### 澳洲網絡攻擊浪潮不斷 政府自身保安漏洞曾屢遭警告
+
+*2026-12-22 12:37*
+
+近期澳洲掀起一波嚴重網絡攻擊浪潮，大型企業與政府部門相繼中招，影響民生與關鍵服務。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲嬰兒改名新趨勢 阿拉伯語名字人氣急升
 
 *2026-12-22 12:17*
@@ -387,11 +395,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 11:11*
 
 Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生，成功登上珠穆朗瑪峰峰頂的人。她的人生故事要追溯至其家族在印度及斐濟的歷史。 #sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 16 日)
-
-*2026-12-16 10:53*
-
-2026 年 12 月 16 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

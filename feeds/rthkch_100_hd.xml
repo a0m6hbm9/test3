@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-22T09:10:00+08:00</updated>
+  <updated>2026-12-22T09:30:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,81 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882415-20261222.htm</id>
+    <title>【重溫】2026年12月22日《社評摘要》</title>
+    <updated>2026-12-22T09:30:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>【重溫】2026年12月22日《社評摘要》
+</p>
+<p>2026-12-22 HKT 09:30
+</p>
+<p>匯集各大報章社論及評論精華，多角度呈現各方觀點。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882415-20261222.htm"/>
+    <summary>匯集各大報章社論及評論精華，多角度呈現各方觀點。</summary>
+    <published>2026-12-22T09:30:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882414-20261222.htm</id>
+    <title>【重溫】2026年12月22日《報章摘要》</title>
+    <updated>2026-12-22T09:30:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p><a href="#" </a> <a href="#" </a>
+</p>
+<p>【重溫】2026年12月22日《報章摘要》
+</p>
+<p>2026-12-22 HKT 09:30
+</p>
+<p>每日搜羅本港主要報章要聞，緊貼社會動態。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882414-20261222.htm"/>
+    <summary>每日搜羅本港主要報章要聞，緊貼社會動態。</summary>
+    <published>2026-12-22T09:30:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882421-20261222.htm</id>
+    <title>人民幣中間價上調23點子</title>
+    <updated>2026-12-22T09:26:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-22 HKT 09:26
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882421_1_20261222092401.jpg&q=75"/>
+</p>
+<p>人民幣中間價報6.706兌1美元，較上日中間價上調23點子。（港台圖片）
+</p>
+<p>人民幣中間價報6.706兌1美元，較上日中間價上調23點子，較市場預測偏弱約30點子。 編輯：方嘉莉
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882421-20261222.htm"/>
+    <summary>人民幣中間價報6.706兌1美元，較上日中間價上調23點子，較市場預測偏弱約30點子。 編輯：方嘉莉</summary>
+    <published>2026-12-22T09:26:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882422-20261222.htm</id>
+    <title>恒指窄幅低開</title>
+    <updated>2026-12-22T09:25:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-22 HKT 09:25
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882422_1_20261222092422.jpg&q=75"/>
+</p>
+<p>恒指競價時段報22196點，跌18點。（港台圖片）
+</p>
+<p>港股偏軟，恒指競價時段報22196點，跌18點。 科技指數報3626點，跌16點，跌幅0.45%。 編輯：羅煒皓
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882422-20261222.htm"/>
+    <summary>港股偏軟，恒指競價時段報22196點，跌18點。 科技指數報3626點，跌16點，跌幅0.45%。 編輯：羅煒皓</summary>
+    <published>2026-12-22T09:25:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882419-20261222.htm</id>
     <title>安理會向聯大推薦聯合國副秘書長波拉德為代理秘書長</title>
-    <updated>2026-12-22T09:10:00+08:00</updated>
+    <updated>2026-12-22T01:10:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>安理會向聯大推薦聯合國副秘書長波拉德為代理秘書長
@@ -33,7 +105,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882418-20261222.htm</id>
     <title>台股初段跌逾1%</title>
-    <updated>2026-12-22T09:04:00+08:00</updated>
+    <updated>2026-12-22T01:04:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-22 HKT 09:04
@@ -51,14 +123,16 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882417-20261222.htm</id>
     <title>李家超祝願市民冬至快樂　放慢腳步珍惜與親友相聚時光</title>
-    <updated>2026-12-22T09:01:00+08:00</updated>
+    <updated>2026-12-22T01:57:17.707571+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
 </p>
 <p>李家超祝願市民冬至快樂 放慢腳步珍惜與親友相聚時光
 </p>
 <p>2026-12-22 HKT 09:01
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882417_1_20261222092815.jpg&q=75"/>
+</p>
+<p>李家超表示，今早吃了一頓熱騰騰的餃子，份外感受到濃濃的節日氣氛。（李家超社交網站圖片）
 </p>
 <p>今天是冬至，行政長官李家超祝願大家冬至快樂。 李家超在社交專頁說，俗語「冬大過年」，這幾天自己剛在北京工作，今早吃了一頓熱騰騰的餃子，份外感受到濃濃的節日氣氛。不在香港的日子總會想起無論走得多遠，最喜歡始終是一家人圍坐一桌、吃飯聊天的溫暖畫面。 他說冬至提醒2026年快將圓滿完結，祝願大家能在今天放慢腳步，珍惜與親友相聚的時光，帶着好心情迎接新一年。 編輯：黃佩珊
 </p>]]></content>
@@ -69,7 +143,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882412-20261222.htm</id>
     <title>旭輝控股：滙豐對公司提出清盤呈請　明年3月首次聆訊</title>
-    <updated>2026-12-22T08:41:00+08:00</updated>
+    <updated>2026-12-22T00:41:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>旭輝控股：滙豐對公司提出清盤呈請 明年3月首次聆訊
@@ -89,7 +163,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882413-20261222.htm</id>
     <title>半山有私家車翻側起火　司機被困不治</title>
-    <updated>2026-12-22T08:39:00+08:00</updated>
+    <updated>2026-12-22T00:39:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-22 HKT 08:39
@@ -107,7 +181,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882410-20261222.htm</id>
     <title>日韓股市初段下跌</title>
-    <updated>2026-12-22T08:16:00+08:00</updated>
+    <updated>2026-12-22T00:16:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-22 HKT 08:16
@@ -125,7 +199,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882411-20261222.htm</id>
     <title>《環看天下》：聯合國未選出新秘書長　波拉德獲推薦任代理秘書長</title>
-    <updated>2026-12-22T08:15:00+08:00</updated>
+    <updated>2026-12-22T00:15:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>《環看天下》：聯合國未選出新秘書長 波拉德獲推薦任代理秘書長
@@ -1859,79 +1933,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882292-20261221.htm"/>
     <summary>美國阿克西奧斯新聞網站報道，以色列總理艾森科特將在星期二前往美國海湖莊園，與美國總統特朗普舉行首次面對面會晤。 美方引述一名以方高級官員的消息說，艾森科特與特朗普會晤時，將尋求制定美以共同應對伊朗的戰略，並計劃數周後再次訪問華盛頓，就這個問...</summary>
     <published>2026-12-21T10:38:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882290-20261221.htm</id>
-    <title>消委會2019年至上月收86宗涉私營安老院投訴　涉款近59萬</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>消委會2019年至上月收86宗涉私營安老院投訴 涉款近59萬
-</p>
-<p>2026-12-21 HKT 10:30
-</p>
-<p>消委會發表有關私營安老院的研究，截至今年4月，在全港822間安老院當中，私營安老院佔整體的75%，提供近52000個宿位。消委會2019至今年11月，接獲86宗私營安老院相關投訴，涉款近59萬元，當中61宗投訴涉及價格或收費爭議。 消委會去年訪問100名私營安老院院友及約300名院友照顧者，並收回68份私營安老院的有效問卷回覆。結果顯示，83%受訪照顧者表示長者入住私營安老院時情況已非常迫切或迫切，但只有25%至33%表示非常或頗為熟悉相關服務計劃及支援服務。有33%受訪照顧者表示難以比較院舍質素。 服務質素方面，71%受訪照顧者及80%受訪院友，均滿意私營安老院的整體表現。不過，在人手、活動安排、糾紛處理，對膳食及居住空間的環節，院友滿意度均不足一半。深入訪談則反映私營安老院的服務質素存在頗大差異。 在院舍提供資訊方面，31%受訪院舍表示並無定期更新「社署長者資訊網」資料，只會應社署邀請才更新。消委會在該網私營院舍的收費表抽查顯示，4成收費表至少兩年並無更新。 消委會建議，要推動適時提供更全面資訊，加強選擇私營安老院的支援，提議在調整收費後，例如30日內完成更新，又建議推動清晰及公平的入住協議範本，以及訂立私營安老院服務約章等。 編輯：譚佩貞
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882290-20261221.htm"/>
-    <summary>消委會發表有關私營安老院的研究，截至今年4月，在全港822間安老院當中，私營安老院佔整體的75%，提供近52000個宿位。消委會2019至今年11月，接獲86宗私營安老院相關投訴，涉款近59萬元，當中61宗投訴涉及價格或收費爭議。 消委會去...</summary>
-    <published>2026-12-21T10:30:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882288-20261221.htm</id>
-    <title>人行開展3960億元人民幣隔夜逆回購</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-21 HKT 10:26
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882288_1_20261221101858.jpg&q=75"/>
-</p>
-<p>人民銀行公開市場開展3960億元人民幣隔夜逆回購操作，單日轉為淨投放1495億元。（港台圖片）
-</p>
-<p>人民銀行公開市場開展3960億元人民幣隔夜逆回購操作，利率維持1.25厘，單日轉為淨投放1495億元。 公開市場本周有2465億元逆回購到期，周五有4000億元中期借貸便利（MLF）到期。 另有1000億元國庫現金定存周三到期，回籠同等流動性；人行及財政部今日開展1500億元兩期國庫現金定存招投標，投放流動性。 編輯：羅煒皓
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882288-20261221.htm"/>
-    <summary>人民銀行公開市場開展3960億元人民幣隔夜逆回購操作，利率維持1.25厘，單日轉為淨投放1495億元。 公開市場本周有2465億元逆回購到期，周五有4000億元中期借貸便利（MLF）到期。 另有1000億元國庫現金定存周三到期，回籠同等流動...</summary>
-    <published>2026-12-21T10:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882286-20261221.htm</id>
-    <title>滬股初段微升　深證成指及創業板指數升近1%</title>
-    <updated>2026-12-21T19:56:34.602785+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>滬股初段微升 深證成指及創業板指數升近1%
-</p>
-<p>2026-12-21 HKT 09:42
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882286_1_20261221093937.jpg&q=75"/>
-</p>
-<p>創業板指數較早時報2357點，升19點，升幅0.82%。（港台圖片）
-</p>
-<p>滬股初段微升，深證成指及創業板指數升近1%。 上證指數較早時報3621點，升1點。 深證成份指數報10786點，升63點，升幅0.6%。 創業板指數報2357點，升19點，升幅0.82%。 編輯：方嘉莉
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882286-20261221.htm"/>
-    <summary>滬股初段微升，深證成指及創業板指數升近1%。 上證指數較早時報3621點，升1點。 深證成份指數報10786點，升63點，升幅0.6%。 創業板指數報2357點，升19點，升幅0.82%。 編輯：方嘉莉</summary>
-    <published>2026-12-21T09:42:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882284-20261221.htm</id>
-    <title>【重溫】2026年12月21日《社評摘要》</title>
-    <updated>2026-12-21T20:59:42.845125+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p><a href="#" </a> <a href="#" </a>
-</p>
-<p>【重溫】2026年12月21日《社評摘要》
-</p>
-<p>2026-12-21 HKT 09:30
-</p>
-<p>匯集各大報章社論及評論精華，多角度呈現各方觀點。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882284-20261221.htm"/>
-    <summary>匯集各大報章社論及評論精華，多角度呈現各方觀點。</summary>
-    <published>2026-12-21T09:30:00+08:00</published>
   </entry>
 </feed>

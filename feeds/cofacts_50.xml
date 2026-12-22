@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T00:50:10.378000+00:00</updated>
+  <updated>2026-12-22T01:47:16.376000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/oafejxip5co</id>
+    <title>https://www.facebook.com/share/v/1GuW1L4nUt/</title>
+    <updated>2026-12-22T01:47:16.376000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1GuW1L4nUt/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/oafejxip5co"/>
+    <summary>https://www.facebook.com/share/v/1GuW1L4nUt/</summary>
+    <published>2026-12-22T01:47:16.376000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/2zidq3st4e1hk</id>
+    <title>https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa</title>
+    <updated>2026-12-22T01:24:30.430000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2zidq3st4e1hk"/>
+    <summary>https://youtube.com/shorts/Fcj5c86E_f0?si=fifOOkCFkhmUYAEa</summary>
+    <published>2026-12-22T01:24:30.430000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/33zcs9btxlubv</id>
     <title>http://www.youtube.com/watch?v=EE3qLa26nyM</title>
@@ -1442,41 +1468,5 @@
     <link href="https://cofacts.tw/article/2jnsl6IBEY7yIwhpBut4"/>
     <summary>厭</summary>
     <published>2026-12-21T09:25:57.492000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/324f009rvzqrq</id>
-    <title>保護您的 Apple ID 帳號安全，防止帳號被鎖定。</title>
-    <updated>2026-12-21T08:30:53.829000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>保護您的 Apple ID 帳號安全，防止帳號被鎖定。
-</p>
-<p>Apple 偵測到您的帳戶有不正常的購買行為且登入裝置異常，有一筆訂單目前處於等待付款狀態。紀錄顯示您在 2026/12/21 提交了 30 張 Apple Store 禮品卡（每張 3000 元），總計金額 NT$ 90,000，但因付款失敗導致交易未成功。
-</p>
-<p>若此交易非您授權，您的 ID 帳號密碼可能已經外洩，請在 2026/12/21 23:59 前聯絡 Apple 支援中心取消該筆自動扣款訂單。
-</p>
-<p>如果您本人確實購買，請不要手動嘗試付款，系統會自動從綁定的「信用卡 / 簽帳金融卡」扣款並寄出。
-</p>
-<p>支援中心客服 Line：https://line.me/ti/p/~@040wxhax
-</p>
-<p>支援中心 Line ID：@040wxhax
-</p>]]></content>
-    <link href="https://cofacts.tw/article/324f009rvzqrq"/>
-    <summary>保護您的 Apple ID 帳號安全，防止帳號被鎖定。</summary>
-    <published>2026-12-21T08:30:53.829000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1t2m8rfesheux</id>
-    <title>只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY</title>
-    <updated>2026-12-21T07:58:23.457000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1t2m8rfesheux"/>
-    <summary>只是一張紙？新型毒品「生命之紙」流竄台灣，家長必看6大偽裝與5大警訊 | 媽媽寶寶 | LINE TODAY</summary>
-    <published>2026-12-21T07:58:23.457000+00:00</published>
   </entry>
 </feed>

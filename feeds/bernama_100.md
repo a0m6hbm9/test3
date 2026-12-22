@@ -174,7 +174,7 @@ RelatedNews Recommended
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe520ca8407f3f9fd2d93a9203276d7006b28fda59003f-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
 
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
@@ -199,10 +199,6 @@ RelatedNews Recommended
 RelatedNews Recommended
 
 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe520ca8407f3f9fd2d93a9203276d7006b28fda59003f-medium&q=75"></div>
-
-国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定
 
 標籤：马希迪曼俊：沙盟挺团结政府至任期届满、news malaysia
 
@@ -336,13 +332,47 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 
 ---
+### 新财长佐汉马末宣誓就任上议员
+
+*2026-12-22 09:41｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）新任财政部长丹斯里佐汉马末今早在国会上议院，宣誓就任上议员。
+
+他与另外两名新任上议员，在上议院主席拿督斯里阿旺比米面前，宣誓就职。
+
+阿旺比米在致词时欢迎3名新任上议员，并指出佐汉马末是获国家元首苏丹依布拉欣委任，任期从12月21日至2029年12月20日，为期3年。
+
+他相信，佐汉马末的经验将有助于加强上议院的服务，尤其是在财政管理、经济政策及人力资本发展方面。
+
+首相拿督斯里安华昨日宣布卸下财长职，改兼任内政部长，至于财政部秘书长佐汉马末则获元首御准出任新任财长。
+
+现年54岁的佐汉于2023年2月受委为财政部秘书长，他毕业于剑桥大学，拥有一等荣誉学位，同时具备英格兰及威尔士特许会计师公会（ICAEW）的特许会计师资格。
+
+他也曾担任财政部国家预算主任，以及马来西亚人才机构总执行长。
+
+另外，苏丹依德理斯教育大学（UPSI）讲师柏翠西亚加宁博士，以及诗巫乡区议会（MDLBS）主席森普莱彼得斯恩莱，也宣誓就任上议员。
+
+阿旺比米指出，两人也由元首委任，任期为3年，从12月22日起至2029年12月21日。
+
+他说，柏翠西亚曾担任教师及苏丹依德理斯教育大学语言讲师，其经验将丰富有关教育的辩论，以及提升伊班族的语言与文化地位。
+
+阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
+
+標籤：新财长佐汉马末宣誓就任上议员、news malaysia
+
+
+---
 ### 安华返首相署商政局 · 陆兆福赛夫丁也在场
 
 *2026-12-21 18:21｜BERNAMA*
 
 安华返首相署商政局 · 陆兆福赛夫丁也在场
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a?w=800&ssl=1&quality=75"></div>
 
 （布城21日马新社讯）首相兼希盟主席拿督斯里安华今午约3时回到首相署，预料将召开会议，应对国阵撤回对团结政府的支持所牵动的局势。
 
@@ -372,7 +402,7 @@ RelatedNews Recommended
 
 土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F933dc5713f6a618a3db662a71f1f04cc640a925d0bdd3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/933dc5713f6a618a3db662a71f1f04cc640a925d0bdd3?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）当国阵总辞并撤回对团结政府的支持与对首相拿督斯里安华的信任，引发政坛震荡之际，土著团结党表明愿意支持安华的领导，以确保团结政府延续执政。
 
@@ -391,44 +421,6 @@ RelatedNews Recommended
 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
 標籤：土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作、news malaysia
-
-
----
-### 【国阵总辞】巫统三高层共进退辞政府机构职
-
-*2026-12-21 14:44｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4bea2d6e54ece2ba86add485f48e648f6b28cacb65d77&q=75"></div>
-
-（吉隆坡21日马新社讯）随着副首相拿督斯里阿末扎希宣布国阵总辞后，巫统总秘书拿督阿斯拉夫及最高理事拿督斯里里扎马力甘也宣布共进退，辞去政府机构高职。
-
-阿斯拉夫是人民信托局（MARA）主席，他在面子书发文说，他在担任MARA主席接近4年，为民族服务及肩负委托之后，作出这项决定。
-
-“到了我该卸任的时候。真主啊！祈求您接纳我的一切善行，让我在后世持续获得善报。”
-
-阿斯拉夫曾担任首相署（宗教事务）副部长，他在2023年受委为MARA主席。
-
-另外，里扎马力甘则在一篇文告，宣布辞去大马对外贸易发展局（MATRADE）主席职，即时生效。
-
-“我受委为MATRADE主席，是基于巫统与国阵参与团结政府的身份。
-
-“因此，当巫统与国阵不再参与国家行政阵营时，我若继续担任这项政治委任职务，将是不恰当的，也有违政治尊严原则。”
-
-他坚持认为，官职并非一切，但对政党的忠诚、领导层的尊严，以及巫统与国阵的集体决定，都凌驾于任何个人利益之上。
-
-“接下来，我将继续为人民提供最好的服务，尤其是甲抛峇底选区的人民，同时以一个具建设性、有原则及负责任的反对党阵营身份，继续捍卫巫统与国阵的议程。”
-
-另一方面，联邦土地统一及复兴公司（FELCRA）董事局主席拿督斯里阿末嘉兹兰也在面子书发布视频表明他将签署辞职信，即日生效，以配合阿末扎希宣布的决定。
-
-“我祈愿FELCRA持续发展，并获得一名新的领导人。我已尽力做到最好及作出规划，以便FELCRA处于正轨。”
-
-也是国阵吉兰丹州主席的阿末嘉兹兰曾在2021年和2023年，受委为FELCRA主席。
-
-阿末扎希今早毫无预警的宣布国阵总辞，撤回对团结政府的支持与对首相拿督斯里安华的信任。
-
-扎希今日以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
-
-標籤：【国阵总辞】巫统三高层共进退辞政府机构职、news malaysia
 
 
 ---
@@ -600,7 +592,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe520ca8407f3f9fd2d93a9203276d7006b28fda59003f-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
@@ -1158,13 +1150,27 @@ RelatedNews Recommended
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14｜BERNAMA*
+*2026-12-18 11:14*
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+商讯
+
+18/12/2026 11:14 AM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
+年度回 顾
+
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
+
+全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1176,23 +1182,37 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
+全球舞台
+
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
+
+庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
+关于 GTCFX
+
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
+风险提 示
+
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
+
+媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
+本公告所附照片可通过以下链接获取：
+
 SOURCE: GTC Global Trade Capital Co. Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-標籤：表彰年度成就、news malaysia
+--BERNAMA
+
+KEYWORDS
 
 
 ---

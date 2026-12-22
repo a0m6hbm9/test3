@@ -1,10 +1,30 @@
+### 韩国高粱酒进口额创26年新高 价格走高成主因
+
+*2026-12-22 10:47｜刘羽安*
+
+韩联社首尔12月22日电 今年以来，韩国高粱酒进口量降至12年来最低，但进口额创下2000年以来新高。
+
+据韩国关税厅（海关）22日公布的数据，今年1月至11月，韩国高粱酒进口额为1747万美元，较去年同期的1625万美元增长7.5%。以前11个月为准，今年高粱酒进口额创2000年以来26年间新高。同期，高粱酒进口量为5833吨，较去年同期的6052吨减少3.6%。自2022年达到7044吨后，高粱酒进口量已连续4年下降，今年降至2014年以来的最低水平。
+
+进口量减少而进口额增加，主要是由于进口单价上涨。高粱酒平均进口单价由去年同期的每公斤2.69美元升至今年的2.99美元，涨幅达11.5%。这一价格为2000年以来最高水平，是10年前（每公斤1.08美元）的2.8倍。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+
+朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+
+韩国高粱酒进口额创26年新高 价格走高成主因
+
+
+---
 ### 朝鲜劳动党九届三中全会实施党政军高层人事调整
 
 *2026-12-22 10:23｜朴慧润*
 
 韩联社首尔12月22日电 据朝中社22日发布的公报，在前一天闭幕的劳动党第九届中央委员会第三次全会上，朝鲜对党政军核心领导班子实施人事任免，劳动党中央委员会书记朱昌日被提名为最高人民会议常任委员会委员长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F04%2FPCM20261222000004990_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/22/04/PCM20261222000004990_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：朱昌日（左）和郑京择 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -14,7 +34,7 @@
 
 此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2024%2F01%2F01%2F16%2FPCM20240101000016990_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2024/01/01/16/PCM20240101000016990_P4.jpg?w=800&ssl=1&quality=70"></div>
 
 资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -28,13 +48,13 @@
 
 韩联社首尔12月22日电 韩国大法院（最高法院）院长曹喜大弹劾案引发的争议持续发酵，继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会连夜通过决议，谴责曹喜大弹劾案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F05%2FPCM20261222000005990_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/22/05/PCM20261222000005990_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：各大高校举行学生大会，就“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
 延世大学学生会当天凌晨0时40分许宣布召开学生大会，就“关于谴责国会弹劾最高院院长的决议案”进行投票。2780名学生参加投票，其中2714人（97.6%）投赞成票，由此决议案获得通过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222000300881_06_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222000300881_06_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月22日下午，中央大学举行学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
@@ -44,7 +64,7 @@
 
 在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时未走寻常的审判程序；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222000300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222000300881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月22日下午，延世大学学生会召开学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
@@ -64,7 +84,7 @@
 
 金正恩表示，对于敌对势力企图动摇朝鲜宪法和战略地位、单方面改变现状的行径，我们绝不容忍，将予以彻底遏制。他声称，朝鲜的武装力量结构已发生变化，新组建的部队已装备新型武器系统，并进入应对最新威胁的战备状态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201320004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201320004200_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 朝中社12月22日报道称，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行，金正恩在会上发表“重要讲话”。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -74,7 +94,7 @@
 
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
 
@@ -442,34 +462,6 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 
 ---
-### LE SSERAFIM第二轮世巡圆满落幕
-
-*2026-12-21 15:29｜尹洪京*
-
-韩联社首尔12月21日电 经纪公司SOURCE MUSIC21日表示，旗下女团LE SSERAFIM于19至20日在日本大阪京瓷巨蛋开唱，为第二轮世界巡演“PUREFLOW”画上圆满句号。
-
-LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。她们发表感言称，本轮世巡是我们得以进一步成长的宝贵篇章，这些经验会成为组合未来发展的基础。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221001800881_03_i_P4.jpg&q=75"></div>
-
-资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
-
-RESCENE和aespa分别成为韩中最红K-POP歌手
-
-防弹少年团和CORTIS荣膺MAMA大奖
-
-LE SSERAFIM《HOT》Spotify播放量破2亿
-
-LE SSERAFIM《Smart》MV播放量破2亿次
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
-
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
-
-LE SSERAFIM第二轮世巡圆满落幕
-
-
----
 ### 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
 *2026-12-21 15:16｜全寅庆*
@@ -554,10 +546,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
-
 
 ---
 ### 韩执政党党首：倾听大学生对弹劾最高院长的意见
@@ -577,10 +565,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 金民锡强调，近两年来，解决司法机关违法、违宪问题的呼声持续不断，其中包括弹劾大法院长，但国会其间始终保持了克制。国会认为，若继续对有关情况放任不管，将无法挽救民主秩序与司法部门的未来，而且这也是一种渎职行为，故作出弹劾决定。
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
 
 
 ---
@@ -649,10 +633,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
 
 
 ---
@@ -740,10 +720,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
-
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
 
@@ -769,10 +745,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 当地时间12月18日，在迈阿密国际机场，康京和（左一）和任雄淳（左二）为李在明接机。 韩联社
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
 
 
 ---
@@ -1014,10 +986,6 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
-
 
 ---
 ### 股市开盘:KOSPI▲62.46
@@ -1048,7 +1016,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 
@@ -1066,7 +1034,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 
 ---
@@ -1091,9 +1059,5 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 *2026-12-18 15:30｜中文新闻组*
 
 韩元对美元汇率报1338.1，较前一交易日上升6.7韩元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201930088100_P2.jpg&q=75"></div><p align="center"><em>朝鲜九届三中扩大全会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122202720088100_P2.jpg&q=75"></div><p align="center"><em>釜山大学学生反对弹劾最高院长</em></p>
 
 15：30外汇汇率：1美元=1338.1韩元

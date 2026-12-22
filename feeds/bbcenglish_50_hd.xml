@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T01:03:42+00:00</updated>
+  <updated>2026-12-22T01:35:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -43,12 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
     <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
-    <updated>2026-12-21T22:52:24+00:00</updated>
+    <updated>2026-12-22T01:35:15+00:00</updated>
     <content type="html"><![CDATA[<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
     <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
-    <published>2026-12-21T22:52:24+00:00</published>
+    <published>2026-12-22T01:35:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
@@ -171,14 +171,14 @@
     <published>2026-12-22T00:50:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
-    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
-    <updated>2026-12-21T05:41:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
+    <id>https://www.bbc.co.uk/news/articles/cm3eejk80n51o</id>
+    <title>Why Canada is asking citizens to keep cash on hand</title>
+    <updated>2026-12-21T23:02:47+00:00</updated>
+    <content type="html"><![CDATA[<p>New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
-    <summary>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.</summary>
-    <published>2026-12-21T05:41:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm3eejk80n51o"/>
+    <summary>New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.</summary>
+    <published>2026-12-21T23:02:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
@@ -191,14 +191,14 @@
     <published>2026-12-22T00:01:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c6742x7npkywo</id>
-    <title>How to spot the peak of the Ursid meteor shower this week</title>
-    <updated>2026-12-21T15:00:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The peak of the last meteor shower of the year is set to light up the night sky this week.
+    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
+    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
+    <updated>2026-12-21T05:41:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c6742x7npkywo"/>
-    <summary>The peak of the last meteor shower of the year is set to light up the night sky this week.</summary>
-    <published>2026-12-21T15:00:51+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
+    <summary>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.</summary>
+    <published>2026-12-21T05:41:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro</id>

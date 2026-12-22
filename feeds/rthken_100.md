@@ -1,3 +1,23 @@
+### Driver killed as car overturns on Mid-levels
+
+*2026-12-22 09:22*
+
+added by RTHK
+
+Driver killed as car overturns on Mid-levels
+
+2026-12-22 HKT 09:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
+
+Police say a private car had reportedly overturned on the junction of Robinson Road and Old Peak Road and caught fire. Photo: RTHK
+
+A driver was confirmed dead at the scene after the private car overturned and caught fire in a fatal traffic accident on Mid-Levels. The incident happened at around 7.45 on Tuesday morning Police said it was reported that a private car had overturned and caught fire, with the driver trapped inside at the junction of Robinson Road and Old Peak Road. Police and rescue personnel rushed to the scene, and the driver was confirmed dead after the fire was put out. Part of the road at the scene had to be temporarily closed. Reports say the car crashed through an exterior wall at a nearby housing estate.
+
+Edited by Nazvi Careem
+
+
+---
 ### SpaceX targets first double catch after rocket launch
 
 *2026-12-22 09:08*
@@ -1969,23 +1989,3 @@ An inquiry into the deadly Bondi shootings concluded that there was an “enduri
 An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish Australians face a "significant and continuing" threat in a climate of antisemitism. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens wounded when a father and son allegedly opened fire at a Jewish festival on Sydney's famous Bondi Beach last December. An elderly woman wounded in the attack died last month from complications, bringing the death toll to 16. The killings on a beach emblematic of Australians' love of the sea stirred widespread anger over the failure to shield Jewish Australians from harm. In the wake of the shooting, Prime Minister Anthony Albanese tasked a royal commission with investigating the killings and the circumstances surrounding them, as well as antisemitism in Australia and what could be done to strengthen social cohesion. The high-powered inquiry, led by former High Court Justice Virginia Bell, heard from hundreds of witnesses and received more than 20,000 submissions. On Friday, it found "no reasonable basis" to say intelligence failures led to the attack, but said there was an "enduring" threat to Jewish Australians. The report issued 74 recommendations including that all police forces in Australia establish an armed rapid response capacity and provide antisemitism training to officers. Albanese told journalists the report exposed the "scale of antisemitism" in Australia and promised to adopt its recommendations. After several long-running pro-Palestinian protests on Australian campuses in the wake of the Gaza conflict, the report recommended that universities take steps to ban protest encampments and exclude individuals not connected with campus life. "Acceptance of student protest as part of university life does not entail the right to camp on university property," it said, adding that campus activism had been linked with Jewish students and academics being abused and threatened. The Royal Commission also pointed to a "flawed" process that had led deceased shooter Sajid Akram to obtain a firearms license. New South Wales police "did not act with maximum effectiveness in determining to issue the firearms license to the deceased shooter," it said. Despite strong criticism from the Jewish community of coverage of Israel and Gaza by publicly funded broadcasters, the commission "did not find objective evidence to support a finding of bias or lack of balance". However, it pointed a finger at tech giants, with witnesses reporting "abhorrent antisemitic abuse" was widespread on social media. Facebook and Instagram owner Meta has weakened its policies on content removal, and trust and safety staff for the platforms "are typically not based in Australia and, as a general observation, their tolerance for extreme antisemitic content is high," it said. Although Australia was a world leader in seeking to regulate social media, effective enforcement is "a challenge that needs to be addressed", it added. The report recommended a licensing scheme "for persons responsible for an online service". Albanese also announced that the Australian Security and Intelligence Organisation (ASIO) will receive a AU$310 million funding boost to deal with new forms of radicalisation, including online threats. The commission urged Australian states that have rejected a national Gun Buy-Back Scheme announced by Albanese after the attack to accept it. New South Wales state has begun buying back weapons, but conservative rural lawmakers and the far-right party One Nation have campaigned against the scheme, with Queensland and the Northern Territory refusing to participate. The commissioner said reducing the number of weapons circulating is "an obvious and important preventative measure" but the scheme "depends on the cooperation of the states and territories". "The death toll in the eight minutes of terror at Bondi Beach on 14 December 2025 should give pause to Australians in other jurisdictions who question the need to adopt such measures," the report said. Albanese said the report showed the impact of high-powered weapons, causing the loss of life of 10 people in 29 seconds. He said it was "extraordinary" his government had been criticised by political opponents for seeking gun reform in the wake of the tragedy. (AFP)
 
 Edited by Nazvi Careem
-
-
----
-### 'Au Revoir': France-born pandas head to China
-
-*2026-12-18 08:21*
-
-added by RTHK
-
-'Au Revoir': France-born pandas head to China
-
-2026-12-18 HKT 08:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881989_1_20261218082108.jpg&q=75"></div>
-
-The departure of the two pandas was planned as part of a French-Chinese cooperation programme for the conservation of the species. Photo: Reuters
-
-The last two giant pandas in France departed for China on Thursday, marking the first time there have been none on French soil since 2012, with a new pair not due to arrive until January. Around a dozen devoted fans of the pandas arrived at the ZooParc de Beauval in Saint-Aignan overnight to watch the twins, Yuan Dudu and Huan Lili, who were born there in 2021, loaded into crates marked with the message "have a safe trip". "We're very sad; it really hits us hard, but we had to say goodbye," said 77-year-old fan Michel Julien, who was wearing a bucket hat featuring a panda. The pandas were put onto a specialised truck that left the zoo at 5.40 am local time under police escort. They took off from Paris-Charles de Gaulle Airport aboard an Air China plane shortly after 2 pm heading to the Chengdu Research Base of Giant Panda Breeding in southwestern China. Nearly 180 kilogrammes of bamboo and supplies of water were provided for their journey. The animals are accompanied by French and Chinese keepers. Rodolphe Delord, director of the Beauval zoo, described the moment as "the end of a chapter". He also voiced his "great pride" that the two females were born in France – a milestone that has sparked significant public enthusiasm ever since. "We knew from the moment they were born that they would eventually return" to China, he added. Their departure was planned as part of a French-Chinese cooperation programme for the conservation of the species. Chen Li, minister at the Chinese Embassy in France, said messages and photos posted on social media showed how attached the French public had become to the twins. He described the cooperation on giant panda conservation as "a vivid illustration of the friendship between China and France." The twins, who underwent medical checks with their keepers in preparation for the journey, are the latest offspring of the pair of giant pandas that arrived at Beauval in 2012 and departed in late 2025. Their older brother Yuan Meng, the first panda born in France, in 2017, had already returned to China in 2023. "It's going to feel strange to see the panda enclosure empty," remarked their keeper, Delphine Pouvreau. "But we know it's only temporary." In early December, Beauval announced a new pair would arrive from China in January: a four-year-old male, Ziyu, and a three-year-old female, Xingyun. They are expected to be introduced to the public in early February and will be in France for 10 years. (AFP/Xinhua)
-
-Edited by Cecil Wong
