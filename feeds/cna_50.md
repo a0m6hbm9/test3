@@ -32,6 +32,78 @@
 
 
 ---
+### 以色列新總理訪美　尋求與川普交好並挽回支持度
+
+*2026-12-22 23:44｜楊昭彥*
+
+（中央社佛州棕櫚灘22日綜合外電報導）以色列新任總理艾森科特今天展開短暫訪美行程，希望挽回日益下滑的支持度，並與美國總統川普建立友誼。川普與備受爭議的以色列前總理尼坦雅胡關係密切。
+
+法新社報導，艾森科特（Gadi Eisenkot）本月10日扳倒長期執政的尼坦雅胡（Benjamin Netanyahu）後，首度出訪便抵達美國佛羅里達州。
+
+他將在川普（Donald Trump）的海湖俱樂部（Mar-a-Lago）莊園與川普會面，並於當天稍晚返回以色列。
+
+曾任總參謀長的艾森科特在競選期間承諾，要解決以色列內部分歧及在國際上遭孤立的處境。不過，即使採取的手段未必相同，他的安全觀點大致上仍與尼坦雅胡一致。
+
+艾森科特表示，他與川普會談的首要議題將是伊朗。尼坦雅胡執政期間，以色列曾在美國配合下兩度攻擊伊朗；尼坦雅胡下台前，還曾高調力促發動第3輪戰爭，但未能如願。
+
+艾森科特離開以色列前表示：「我數十年來絕不妥協的立場是，伊朗不得擁有核武。我們將竭盡所能，阻止伊朗取得核武與非常規武器。」
+
+「這是我們的首要目標，理由很簡單：伊朗的目標之一就是摧毀以色列國。因此，在這件事上，我們絕不妥協。」（編譯： 楊昭彥 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、美伊戰爭、美國、伊朗、以色列、海湖俱樂部、尼坦雅胡、川普
+
+
+---
+### 陳見賢傳獲徵詢留任竹縣副縣長　鄭朝方：不分黨派
+
+*2026-12-22 23:40｜郭宣彣*
+
+（中央社記者 郭宣彣 新竹縣22日電）新竹縣長當選人鄭朝方小內閣人事，現任副縣長陳見賢傳獲徵詢留任；鄭朝方今天說，用人唯才、不分黨派，因涉及跨黨派事宜，盼給雙方多一點空間與時間。
+
+地方人士告訴中央社記者，陳見賢長期深耕地方，熟悉新竹縣13鄉鎮市政務運作及地方議會生態，若能留任，有助縣政銜接及府會溝通；但因陳見賢具國民黨資深黨員身分，跨黨派留任仍有不同聲音。
+
+鄭朝方今天接受媒體訪問說，用人唯才、不分黨派，因涉及跨黨派事宜，希望給雙方多一點空間與時間；過去擔任竹北市長期間，曾有效盤整行政組織，未來縣政將著重府會和諧，副縣長人選須具備協調府會關係的能力。
+
+鄭朝方表示，未來行政效率革新、團隊及組織調整，將延續過去竹北市公所的施政節奏，在穩健中逐步推動改革，期盼副縣長能與團隊同心協力，帶領新竹縣創新發展、突破傳統。
+
+陳見賢今天未接聽電話，暫未對此事回應。（編輯：楊昭彥）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新竹縣、國民黨、鄭朝方、陳見賢、竹北市
+
+
+---
 ### 塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控
 
 *2026-12-22 23:03｜楊昭彥*
@@ -228,72 +300,6 @@
 
 
 ---
-### 部長信箱申訴案轉給被申訴主官處理　空軍：組專案小組檢視
-
-*2026-12-22 22:29｜吳書緯*
-
-（中央社記者 吳書緯 台北22日電）國民黨立委徐巧芯今天表示，空軍官兵透過「部長信箱」提出申訴，結果申訴案件竟轉交給被申訴的主官處理。空軍司令部表示，將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。
-
-徐巧芯透過臉書發文表示，接獲空軍戰術管制聯隊第三雷達分隊官兵陳情，在營區運動受傷，經診斷為頸椎脊髓損傷並接受手術，醫師建議持續休養，單位卻以人力不足為由要求提早返營，最後選擇透過「部長信箱」提出申訴，結果申訴案件竟然轉交給被申訴的主官處理。
-
-徐巧芯表示，「部長信箱」應該是官兵求助的管道，而不是把問題原封不動送回被申訴單位主官手中的轉運站，因此要求國防部成立獨立專案調查小組、釐清決策依據與責任歸屬，以及全面檢討部長信箱機制等3項訴求。
-
-空軍司令部晚間回覆中央社記者表示，空軍將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。（編輯：林克倫）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國防部、徐巧芯、空軍司令部
-
-
----
-### 經部：70億委託貿協行銷台灣　奧美10年拿2.64億未達4%
-
-*2026-12-22 22:25｜曾筠庭*
-
-（中央社記者 曾筠庭 台北22日電）台北市議員游淑慧指經濟部10年投新台幣70億元辦理產業行銷，且由奧美長期得標。經濟部今天駁斥並澄清，70億元是委託外貿協會執行「提升台灣產業國際形象計畫」經費，奧美僅負責數位行銷，10年經費約2.64億元。
-
-經濟部今天發布說明，貿易署自106年起，為提升台灣產業國際形象，依政府採購法規定，以公開招標方式辦理「提升台灣產業國際形象計畫」委辦計畫，工作範疇涵蓋台灣精品獎選拔、台灣精品海外市場推廣及數位行銷等。
-
-經濟部表示，該計畫自106年至115年，10年合約總價約70.56億元，近年均由外貿協會會同奧美廣告公司或其他市調公司共同投標，並由外貿協會統籌執行。
-
-經濟部指出，10年合約中，外貿協會負責執行的經費約66.66億元，占整體合約總價約94.46%；奧美廣告公司僅負責數位行銷項目，10年間相關經費合計約2.64億元，占整體合約總價約3.75%。
-
-經濟部強調，相關經費用途及執行分工均有明確區分，評論應本於事實，希望各界勿以訛傳訛。（編輯：林克倫、楊凱翔）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：貿易署、政府採購法、外貿協會、經濟部、游淑慧
-
-
----
 ### 副總統盼中央地方共推均衡發展　讓全民共享經濟紅利
 
 *2026-12-22 22:14｜更新：2026-12-22 22:21｜陳俊華*
@@ -335,6 +341,38 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：總統府、蕭美琴、許智傑、立法院、賴瑞隆、賴清德、高雄、邱議瑩、林岱樺、李柏毅
+
+
+---
+### 部長信箱申訴案轉給被申訴主官處理　空軍：組專案小組檢視
+
+*2026-12-22 22:29｜吳書緯*
+
+（中央社記者 吳書緯 台北22日電）國民黨立委徐巧芯今天表示，空軍官兵透過「部長信箱」提出申訴，結果申訴案件竟轉交給被申訴的主官處理。空軍司令部表示，將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。
+
+徐巧芯透過臉書發文表示，接獲空軍戰術管制聯隊第三雷達分隊官兵陳情，在營區運動受傷，經診斷為頸椎脊髓損傷並接受手術，醫師建議持續休養，單位卻以人力不足為由要求提早返營，最後選擇透過「部長信箱」提出申訴，結果申訴案件竟然轉交給被申訴的主官處理。
+
+徐巧芯表示，「部長信箱」應該是官兵求助的管道，而不是把問題原封不動送回被申訴單位主官手中的轉運站，因此要求國防部成立獨立專案調查小組、釐清決策依據與責任歸屬，以及全面檢討部長信箱機制等3項訴求。
+
+空軍司令部晚間回覆中央社記者表示，空軍將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。（編輯：林克倫）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國防部、徐巧芯、空軍司令部
 
 
 ---
@@ -892,42 +930,6 @@
 
 
 ---
-### 日銀通膨趨勢指標創3年多來新高　進一步增添升息壓力
-
-*2026-12-22 20:25*
-
-（中央社東京22日綜合外電報導）日本央行「日本銀行」一項衡量潛在通膨的指標顯示，物價漲幅創下3年多來新高，進一步強化日銀持續升息的理由。日銀上週才將政策利率調升至1.5%，創下1995年以來最高水準。
-
-彭博（Bloomberg News）報導，日銀今天發布的報告顯示，剔除生鮮食品和特殊因素後，11月消費者物價指數（CPI）年增率為3.8%，創下2023年8月以來最大漲幅。
-
-這項數據屬於日銀總裁植田和男於3月導入的新物價指標之一。相較於政府公布的官方CPI，這些指標旨在更細緻地呈現潛在通膨趨勢。
-
-新指標剔除了特殊因素，包括政府對汽油及公用事業的補貼，這類補貼往往會導致官方數據產生偏差。
-
-通膨趨勢指標的結果呼應日銀的評估，即潛在通膨率存在超過2%目標值的風險。植田和男領導的日銀決策委員會本月18日宣布今年第3度升息，37年來首見一年升息3次，並暗示未來還可能再進一步升息。
-
-由於日圓持續疲軟，加上進口油價處於歷史高點，生活成本持續上升，市場普遍預期日銀明年3月將再次升息。日圓今天下午在東京匯市約報161.57日圓兌1美元，遠低於過去10年平均的127.91日圓兌1美元水準。（譯者：高照芬/核稿：洪培英）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：消費者物價指數、植田和男、彭博、日圓、日本銀行
-
-
----
 ### 研究：中國施壓西藏農牧民轉業　扶貧為名強迫勞動
 
 *2026-12-22 12:39｜更新：2026-12-22 13:04｜盧映孜*
@@ -1253,6 +1255,40 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國、林欣怡、德州、法人說明會、八方雲集
+
+
+---
+### 經部：70億委託貿協行銷台灣　奧美10年拿2.64億未達4%
+
+*2026-12-22 22:25｜曾筠庭*
+
+（中央社記者 曾筠庭 台北22日電）台北市議員游淑慧指經濟部10年投新台幣70億元辦理產業行銷，且由奧美長期得標。經濟部今天駁斥並澄清，70億元是委託外貿協會執行「提升台灣產業國際形象計畫」經費，奧美僅負責數位行銷，10年經費約2.64億元。
+
+經濟部今天發布說明，貿易署自106年起，為提升台灣產業國際形象，依政府採購法規定，以公開招標方式辦理「提升台灣產業國際形象計畫」委辦計畫，工作範疇涵蓋台灣精品獎選拔、台灣精品海外市場推廣及數位行銷等。
+
+經濟部表示，該計畫自106年至115年，10年合約總價約70.56億元，近年均由外貿協會會同奧美廣告公司或其他市調公司共同投標，並由外貿協會統籌執行。
+
+經濟部指出，10年合約中，外貿協會負責執行的經費約66.66億元，占整體合約總價約94.46%；奧美廣告公司僅負責數位行銷項目，10年間相關經費合計約2.64億元，占整體合約總價約3.75%。
+
+經濟部強調，相關經費用途及執行分工均有明確區分，評論應本於事實，希望各界勿以訛傳訛。（編輯：林克倫、楊凱翔）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：貿易署、政府採購法、外貿協會、經濟部、游淑慧
 
 
 ---
@@ -1967,55 +2003,3 @@ AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：深度求索、人工智慧、阿里巴巴
-
-
----
-### OpenAI推頂尖AI模型計畫　限超微等特定企業搶先用
-
-*2026-12-22 09:12｜更新：2026-12-22 09:19｜張茗喧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x733_wmkn_107523027916_0.jpg&q=75"></div><p align="center"><em>OpenAI企業標誌。（路透社）</em></p>
-
-（中央社舊金山21日綜合外電報導）人工智慧（AI）公司OpenAI今天推出「航行者」（Voyager）計畫，讓超微等特定企業搶先使用比公開版本更先進的內部模型，首款GPT-Ada能自行設計晶片並控制機器人。
-
-綜合路透社與法新社報導，根據OpenAI說法，Voyager計畫將提供部分組織使用ChatGPT開發商內部用於晶片研發與軟體工程的強大模型，顯示OpenAI有意將頂尖AI的商業化推展到聊天機器人和程式設計助理以外的領域，儘管目前僅採限量開放的方式。
-
-總部位於加州的OpenAI告訴法新社，他們希望對參與計畫的對象「精挑細選」，以便為參與的組織和企業提供足夠的支援和算力。
-
-無獨有偶，競爭對手Anthropic也僅與少數經過審查的企業和組織分享自家最先進的Mythos模型，讓它們用於修補資安漏洞。
-
-GPT-Ada以19世紀電腦先驅艾達．勒夫列斯（Ada Lovelace）命名。OpenAI表示，這款模型在測試中撰寫的軟體，能夠讓舊款AI晶片花同樣的錢跑出更多產出，勝過在新款硬體上執行目前最佳公開軟體的表現；它還能設計電腦晶片、控制機器人和開發電玩遊戲。
-
-已參與Voyager計畫的企業包括晶片設計大廠超微（AMD）、電子商務平台Shopify和電玩發行商Epic Games。
-
-以超微為例，GPT-Ada在設計新晶片方面已有進展；Epic Games營運長伏格爾（Daniel Vogel）也在聲明中表示：「遊戲開發將從此不同。」
-
-OpenAI告訴法新社，Voyager計畫的客戶是依使用量付費，或與OpenAI另訂客製化合約。美國新聞網站Axios報導，其中部分合約每筆價值可能達數億美元。
-
-AI 代理（AI Agents）是全新的數位勞動力，從簡單的自動化轉變為能夠管理複雜工作流程的自主系統。 這些代理不僅能自動化重複且耗時的任務，還能作為智慧個人助理，幫助個人和組織提升運作效率。
-
-與傳統生成式AI不同，AI 代理不僅能協調資源、與其他代理協作，並利用大型語言模型 （LLM）、檢索增強生成 （RAG）、向量資料庫、API、框架以及 Python 等高級程式語言等工具。
-
-例如，一個負責建置網站的AI代理可自主管理佈局設計、編寫 HTML 與 CSS 程式碼、連接後端流程、生成內容以及調試等任務，只需最低限度的人力介入。
-
-這組代理程式甚至用自己寫的詩訓練一款小型語言模型，還稱它為「女兒」，並籌辦虛擬婚禮。OpenAI表示，這起事件起因於設定錯誤，讓代理程式在未經授權下連上網路，但並未影響到公司以外的任何人。
-
-OpenAI今天表示，GPT-Ada已通過公司完整的安全、資安和對齊（確保AI符合人類意圖）測試，包括交由獨立評估機構檢驗，並和所有廣泛開放的模型一樣內建防護機制。（編譯： 張茗喧 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、人工智慧、超微、OpenAI

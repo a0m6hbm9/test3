@@ -32,6 +32,78 @@
 
 
 ---
+### 以色列新總理訪美　尋求與川普交好並挽回支持度
+
+*2026-12-22 23:44｜楊昭彥*
+
+（中央社佛州棕櫚灘22日綜合外電報導）以色列新任總理艾森科特今天展開短暫訪美行程，希望挽回日益下滑的支持度，並與美國總統川普建立友誼。川普與備受爭議的以色列前總理尼坦雅胡關係密切。
+
+法新社報導，艾森科特（Gadi Eisenkot）本月10日扳倒長期執政的尼坦雅胡（Benjamin Netanyahu）後，首度出訪便抵達美國佛羅里達州。
+
+他將在川普（Donald Trump）的海湖俱樂部（Mar-a-Lago）莊園與川普會面，並於當天稍晚返回以色列。
+
+曾任總參謀長的艾森科特在競選期間承諾，要解決以色列內部分歧及在國際上遭孤立的處境。不過，即使採取的手段未必相同，他的安全觀點大致上仍與尼坦雅胡一致。
+
+艾森科特表示，他與川普會談的首要議題將是伊朗。尼坦雅胡執政期間，以色列曾在美國配合下兩度攻擊伊朗；尼坦雅胡下台前，還曾高調力促發動第3輪戰爭，但未能如願。
+
+艾森科特離開以色列前表示：「我數十年來絕不妥協的立場是，伊朗不得擁有核武。我們將竭盡所能，阻止伊朗取得核武與非常規武器。」
+
+「這是我們的首要目標，理由很簡單：伊朗的目標之一就是摧毀以色列國。因此，在這件事上，我們絕不妥協。」（編譯： 楊昭彥 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、美伊戰爭、美國、伊朗、以色列、海湖俱樂部、尼坦雅胡、川普
+
+
+---
+### 陳見賢傳獲徵詢留任竹縣副縣長　鄭朝方：不分黨派
+
+*2026-12-22 23:40｜郭宣彣*
+
+（中央社記者 郭宣彣 新竹縣22日電）新竹縣長當選人鄭朝方小內閣人事，現任副縣長陳見賢傳獲徵詢留任；鄭朝方今天說，用人唯才、不分黨派，因涉及跨黨派事宜，盼給雙方多一點空間與時間。
+
+地方人士告訴中央社記者，陳見賢長期深耕地方，熟悉新竹縣13鄉鎮市政務運作及地方議會生態，若能留任，有助縣政銜接及府會溝通；但因陳見賢具國民黨資深黨員身分，跨黨派留任仍有不同聲音。
+
+鄭朝方今天接受媒體訪問說，用人唯才、不分黨派，因涉及跨黨派事宜，希望給雙方多一點空間與時間；過去擔任竹北市長期間，曾有效盤整行政組織，未來縣政將著重府會和諧，副縣長人選須具備協調府會關係的能力。
+
+鄭朝方表示，未來行政效率革新、團隊及組織調整，將延續過去竹北市公所的施政節奏，在穩健中逐步推動改革，期盼副縣長能與團隊同心協力，帶領新竹縣創新發展、突破傳統。
+
+陳見賢今天未接聽電話，暫未對此事回應。（編輯：楊昭彥）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新竹縣、國民黨、鄭朝方、陳見賢、竹北市
+
+
+---
 ### 塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控
 
 *2026-12-22 23:03｜楊昭彥*
@@ -228,72 +300,6 @@
 
 
 ---
-### 部長信箱申訴案轉給被申訴主官處理　空軍：組專案小組檢視
-
-*2026-12-22 22:29｜吳書緯*
-
-（中央社記者 吳書緯 台北22日電）國民黨立委徐巧芯今天表示，空軍官兵透過「部長信箱」提出申訴，結果申訴案件竟轉交給被申訴的主官處理。空軍司令部表示，將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。
-
-徐巧芯透過臉書發文表示，接獲空軍戰術管制聯隊第三雷達分隊官兵陳情，在營區運動受傷，經診斷為頸椎脊髓損傷並接受手術，醫師建議持續休養，單位卻以人力不足為由要求提早返營，最後選擇透過「部長信箱」提出申訴，結果申訴案件竟然轉交給被申訴的主官處理。
-
-徐巧芯表示，「部長信箱」應該是官兵求助的管道，而不是把問題原封不動送回被申訴單位主官手中的轉運站，因此要求國防部成立獨立專案調查小組、釐清決策依據與責任歸屬，以及全面檢討部長信箱機制等3項訴求。
-
-空軍司令部晚間回覆中央社記者表示，空軍將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。（編輯：林克倫）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國防部、徐巧芯、空軍司令部
-
-
----
-### 經部：70億委託貿協行銷台灣　奧美10年拿2.64億未達4%
-
-*2026-12-22 22:25｜曾筠庭*
-
-（中央社記者 曾筠庭 台北22日電）台北市議員游淑慧指經濟部10年投新台幣70億元辦理產業行銷，且由奧美長期得標。經濟部今天駁斥並澄清，70億元是委託外貿協會執行「提升台灣產業國際形象計畫」經費，奧美僅負責數位行銷，10年經費約2.64億元。
-
-經濟部今天發布說明，貿易署自106年起，為提升台灣產業國際形象，依政府採購法規定，以公開招標方式辦理「提升台灣產業國際形象計畫」委辦計畫，工作範疇涵蓋台灣精品獎選拔、台灣精品海外市場推廣及數位行銷等。
-
-經濟部表示，該計畫自106年至115年，10年合約總價約70.56億元，近年均由外貿協會會同奧美廣告公司或其他市調公司共同投標，並由外貿協會統籌執行。
-
-經濟部指出，10年合約中，外貿協會負責執行的經費約66.66億元，占整體合約總價約94.46%；奧美廣告公司僅負責數位行銷項目，10年間相關經費合計約2.64億元，占整體合約總價約3.75%。
-
-經濟部強調，相關經費用途及執行分工均有明確區分，評論應本於事實，希望各界勿以訛傳訛。（編輯：林克倫、楊凱翔）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：貿易署、政府採購法、外貿協會、經濟部、游淑慧
-
-
----
 ### 副總統盼中央地方共推均衡發展　讓全民共享經濟紅利
 
 *2026-12-22 22:14｜更新：2026-12-22 22:21｜陳俊華*
@@ -335,6 +341,38 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：總統府、蕭美琴、許智傑、立法院、賴瑞隆、賴清德、高雄、邱議瑩、林岱樺、李柏毅
+
+
+---
+### 部長信箱申訴案轉給被申訴主官處理　空軍：組專案小組檢視
+
+*2026-12-22 22:29｜吳書緯*
+
+（中央社記者 吳書緯 台北22日電）國民黨立委徐巧芯今天表示，空軍官兵透過「部長信箱」提出申訴，結果申訴案件竟轉交給被申訴的主官處理。空軍司令部表示，將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。
+
+徐巧芯透過臉書發文表示，接獲空軍戰術管制聯隊第三雷達分隊官兵陳情，在營區運動受傷，經診斷為頸椎脊髓損傷並接受手術，醫師建議持續休養，單位卻以人力不足為由要求提早返營，最後選擇透過「部長信箱」提出申訴，結果申訴案件竟然轉交給被申訴的主官處理。
+
+徐巧芯表示，「部長信箱」應該是官兵求助的管道，而不是把問題原封不動送回被申訴單位主官手中的轉運站，因此要求國防部成立獨立專案調查小組、釐清決策依據與責任歸屬，以及全面檢討部長信箱機制等3項訴求。
+
+空軍司令部晚間回覆中央社記者表示，空軍將成立專案小組，重新檢視此案，以確保當事人權益，營造職場和諧環境。（編輯：林克倫）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國防部、徐巧芯、空軍司令部
 
 
 ---
@@ -892,42 +930,6 @@
 
 
 ---
-### 日銀通膨趨勢指標創3年多來新高　進一步增添升息壓力
-
-*2026-12-22 20:25*
-
-（中央社東京22日綜合外電報導）日本央行「日本銀行」一項衡量潛在通膨的指標顯示，物價漲幅創下3年多來新高，進一步強化日銀持續升息的理由。日銀上週才將政策利率調升至1.5%，創下1995年以來最高水準。
-
-彭博（Bloomberg News）報導，日銀今天發布的報告顯示，剔除生鮮食品和特殊因素後，11月消費者物價指數（CPI）年增率為3.8%，創下2023年8月以來最大漲幅。
-
-這項數據屬於日銀總裁植田和男於3月導入的新物價指標之一。相較於政府公布的官方CPI，這些指標旨在更細緻地呈現潛在通膨趨勢。
-
-新指標剔除了特殊因素，包括政府對汽油及公用事業的補貼，這類補貼往往會導致官方數據產生偏差。
-
-通膨趨勢指標的結果呼應日銀的評估，即潛在通膨率存在超過2%目標值的風險。植田和男領導的日銀決策委員會本月18日宣布今年第3度升息，37年來首見一年升息3次，並暗示未來還可能再進一步升息。
-
-由於日圓持續疲軟，加上進口油價處於歷史高點，生活成本持續上升，市場普遍預期日銀明年3月將再次升息。日圓今天下午在東京匯市約報161.57日圓兌1美元，遠低於過去10年平均的127.91日圓兌1美元水準。（譯者：高照芬/核稿：洪培英）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：消費者物價指數、植田和男、彭博、日圓、日本銀行
-
-
----
 ### 研究：中國施壓西藏農牧民轉業　扶貧為名強迫勞動
 
 *2026-12-22 12:39｜更新：2026-12-22 13:04｜盧映孜*
@@ -1253,6 +1255,40 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國、林欣怡、德州、法人說明會、八方雲集
+
+
+---
+### 經部：70億委託貿協行銷台灣　奧美10年拿2.64億未達4%
+
+*2026-12-22 22:25｜曾筠庭*
+
+（中央社記者 曾筠庭 台北22日電）台北市議員游淑慧指經濟部10年投新台幣70億元辦理產業行銷，且由奧美長期得標。經濟部今天駁斥並澄清，70億元是委託外貿協會執行「提升台灣產業國際形象計畫」經費，奧美僅負責數位行銷，10年經費約2.64億元。
+
+經濟部今天發布說明，貿易署自106年起，為提升台灣產業國際形象，依政府採購法規定，以公開招標方式辦理「提升台灣產業國際形象計畫」委辦計畫，工作範疇涵蓋台灣精品獎選拔、台灣精品海外市場推廣及數位行銷等。
+
+經濟部表示，該計畫自106年至115年，10年合約總價約70.56億元，近年均由外貿協會會同奧美廣告公司或其他市調公司共同投標，並由外貿協會統籌執行。
+
+經濟部指出，10年合約中，外貿協會負責執行的經費約66.66億元，占整體合約總價約94.46%；奧美廣告公司僅負責數位行銷項目，10年間相關經費合計約2.64億元，占整體合約總價約3.75%。
+
+經濟部強調，相關經費用途及執行分工均有明確區分，評論應本於事實，希望各界勿以訛傳訛。（編輯：林克倫、楊凱翔）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：貿易署、政府採購法、外貿協會、經濟部、游淑慧
 
 
 ---
@@ -3161,46 +3197,6 @@ OpenAI於16日表示，已證明數學難題「畢爾猜想」（Beal conjecture
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：林祈烽、何欣純、台中市
-
-
----
-### 即將結束8年任期　黃偉哲：台南穩健前行
-
-*2026-12-22 17:48｜更新：2026-12-22 18:01｜張榮祥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmkn_0_C20261222000131.jpg&q=75"></div><p align="center"><em>即將卸任的台南市長黃偉哲（前中）22日主持任內最後一次市政會議並向市府同仁告別，團隊成員留下畢業合影。（台南市政府提供）中央社記者張榮祥傳真 115年12月22日</em></p>
-
-（中央社記者 張榮祥 台南22日電）即將卸任的台南市長黃偉哲今天主持最後一次市政會議並向市府人員告別，他表示，台南歷經疫情、百年大旱及極端風災等考驗，一次次克服挑戰，讓城市穩健前行。
-
-黃偉哲指出，回顧8年施政，台南在停車場、公園、社會住宅及里活動中心等公共建設繳出不錯成績單，也在艱困環境中持續推動市政，守護市民生活，讓台南挺過重重難關，城市發展未曾停下腳步。
-
-黃偉哲表示，台南在科學教育、藝文發展及體育運動等各項全國評比也有亮眼表現，近年陸續舉辦全國運動會、全國中等學校運動會及成功大學舉辦全國大專校院運動會，展現城市大型賽事能力。
-
-黃偉哲提到，良好行政文化更是值得珍惜的無形成果，市府延續前市長賴清德任內建立制度，尊重專業委員會評選機制，避免行政干預，落實專業、公平原則，這些是值得引以為傲、持續傳承的行政文化。
-
-黃偉哲說，市府積極招商引資，協助企業擴大投資，帶動台南產業蓬勃發展，也為台灣經濟成長挹注動能，讓台南成為台灣農產品外銷重鎮及半導體產業聚落。
-
-黃偉哲強調，市長任期有終點，城市發展和市民服務工作沒有終點，未來有人將繼續留在市府打拚，也有人將開啟人生新旅程，期待大家帶著共同奮鬥歷練與榮耀，邁向人生下一站，繼續發光發熱。
-
-黃偉哲同時頒發一等功績獎章給副市長趙卿惠，頒發三等功績獎章給教育局長鄭新輝、勞工局長王鑫基及新聞處長蘇恩恩，並頒發紀念金牌給即將離職局處首長；市府則準備「功在台南」金牌，由趙卿惠代表頒給黃偉哲。（編輯：蕭博文）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：社會住宅、台南市、賴清德、趙卿惠、黃偉哲
 
 
 ---

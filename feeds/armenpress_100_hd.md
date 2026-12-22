@@ -4,7 +4,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。据亚美尼亚通讯社报道，会议由俄罗斯联邦总统弗拉基米尔.普京主持。闭门形式会议结束后，欧亚经济最高理事会扩大形式会议开始。此前，俄罗斯总统新闻秘书德米特里.佩斯科夫在接受《消息报》采访时指出，亚美尼亚未来继续参与欧亚经济联盟的问题将在12月22日于圣彼得堡举行的欧亚经济最高理事会会议上讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2Fgd2Hk6k9SW5Tw3QtVLTJYAT2F3e1FQqvtkhEKCxf.webp&q=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FeTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp&q=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。
 

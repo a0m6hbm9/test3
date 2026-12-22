@@ -290,7 +290,7 @@
 
 新北第20座運動中心啟用！ 板橋光復運動中心試營運14天全館免費
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2F25%2F39%2Fbf%2Fab2539bf4e8de523de93dfa1c8f63535.webp&q=1"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2F25%2F39%2Fbf%2Fab2539bf4e8de523de93dfa1c8f63535.webp&q=75"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
 
 繼蘆洲三民運動中心啟用後，新北市迎來第20座國民運動中心，「板橋光復國民運動中心」於21日正式啟用，並從即日起至1月3日展開為期14天試營運全館設施免費體驗，還有一系列免費體驗課程，歡迎市民朋友踴躍一起來運動。
 

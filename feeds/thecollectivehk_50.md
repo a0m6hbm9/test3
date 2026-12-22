@@ -1,22 +1,10 @@
 ### 47人案｜11 被告申終極上訴許可　終院 12.24 頒決定
 
-*2026-12-22 15:46*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-22 * 3:46 pm * 集誌社記者
-
-分享：
+*2026-12-22 15:46｜集誌社記者*
 
 47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，司法機構資料顯示，終審法院將於本周四 12 月 24 日平安夜當天早上 10 時宣布決定，預計需時 5 分鐘。當日除法官霍兆剛外，其餘兩名法官李義及林文瀚均正在休假。
 
-_11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-1024x538.jpeg"></div><p align="center"><em>Image 6</em></p>
+11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）
 
 11 名提上訴被告為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。 案件本月初聆訊 ，法官李義當天表示，就五項上訴庭批出證明書的法律議題，傾向就其中四項法律議題批出上訴許可。另有 8 名被告爭議案件涉實質及嚴重不公。
 
@@ -26,29 +14,13 @@ _11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 �
 
 相關報道： 47人案｜11 名被告申終極上訴許可 法庭押後頒決定 官：傾向就四法律議題批出許可
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 12</em></p>
-
-Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261222082852im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：47人案、終審法院、終極上訴許可
 
 
 ---
@@ -98,13 +70,11 @@ Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪�
 ---
 ### 李家超述職｜習近平：充分肯定工作　回應連任　特首：多謝關心
 
-*2026-12-21 18:39*
+*2026-12-21 18:39｜更新：2026-12-21 21:54｜集誌社記者*
 
 行政長官李家超今日（21日）下午，在中南海向國家主席習近平等中央領導人述職，是今屆政府任期內的最後一次述職。國家主席習近平一如過往四年，「充分肯定」李家超和特區政府的工作，指李家超認真履責、進一步鞏固香港由治及興的良好局面。習近平又提到李家超和政府「還要」保持香港大局穩定，有記者問特首是否意味連任？李家超沒正面回應，指目前正聚精會神處理落實五年規劃、回歸 30 年的工作，表示「多謝關心」。
 
-_特首李家超赴京述職，除國家主席習近平外，三名中共中央政治局常委，包括國務院總理李強、中央辦公廳主任蔡奇和副總理丁薛祥，兩名政治局委員，統戰部部長李干杰和政法委書記陳文清亦有出席。（新華社相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1.jpg"></div><p align="center"><em>Image 1</em></p>
+特首李家超赴京述職，除國家主席習近平外，三名中共中央政治局常委，包括國務院總理李強、中央辦公廳主任蔡奇和副總理丁薛祥，兩名政治局委員，統戰部部長李干杰和政法委書記陳文清亦有出席。（新華社相片）
 
 國家主席習近平表示，李家超一年來認真履行職責，帶領特區政府全面準確貫徹一國兩制方針，堅定維護國家主權、安全和發展利益，堅持和完善行政主導，提升依法治理效能，舉行選舉委員會選舉，編制發布香港首個《五年發展規劃》，著力破解經濟民生難題，不斷增強香港國際競爭力，「香港由治及興的良好局面進一步鞏固」。他又指前段時間，李家超帶團參加了亞太經合組織會議，香港亦承辦了亞太經合組織財長會，「中央對你和特別行政區政府的工作是充分肯定的」。
 
@@ -112,9 +82,7 @@ _特首李家超赴京述職，除國家主席習近平外，三名中共中央�
 
 李家超帶同施政報告述職，他表示感謝習近平與中央政府對香港的關愛和支持，指過去一年帶領特區管治團隊，堅定不移貫徹一國兩制方針，堅定和完成行政主導，落實愛國者治港原則，堅定維護國家安全，全力拼經濟、謀發展、促改革、為民生，推動香港從由亂到治，走向由治及興，穩步向前邁進。他又說，特區政府已制定和公布首個五年規劃，主動對接國家十五五規劃，更好融入國家發展大局，把發展機遇轉化為具體部署，「確保一張藍圖繪到底」。
 
-_李家超任內最後一次述職，外界關注他會否連任特首。（新華社相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee2.jpg"></div><p align="center"><em>Image 2</em></p>
+李家超任內最後一次述職，外界關注他會否連任特首。（新華社相片）
 
 習近平稱「還要保持大局穩定」意味連任？ 特首：多謝關心
 
@@ -132,7 +100,9 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261221192430im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：充分肯定、李家超述職、習近平
 
 
 ---
@@ -158,6 +128,30 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 
 ---
+### 寒冷天氣｜大帽山晚上錄得-0.5度　運輸署因寒冷閉大帽山道
+
+*2026-12-21 08:28｜更新：2026-12-21 08:55｜集誌社記者*
+
+寒流下，天文台今（21日）早錄得九度，連續第二日創入冬以來新低，大帽山昨（20日）晚一度錄得-0.5 度，運輸署今凌晨指，因寒冷天氣，全線封閉大帽山道。警員在山腳設路障，不准車輛及步行行山的市民進入。
+
+寒冷天氣警告由周六（19日）生效至今，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
+
+運輸署今日凌晨零時 52 分宣布，因寒冷天氣，大帽山道來回方向，近荃錦公路的全線封閉。已上山的車輛，警方呼籲離開。除了要在大帽山上班的人車之外，其餘的都不准進入。有行山市民也不能進入。記者清晨在山腳以温度計錄得，氣温約 2 度。早上七時許，天文台錄得大帽上約 3.2 度；大老山約 3.5 度；昂坪約 3 度。
+
+十年前的一月，寒流下大帽山結霜，當時不少市民到大帽山、飛鵝山體驗結霜，結果因地面冰凍濕滑，逾 200 人被困，消防上山救援時，也因地面跣腳，拯救困難。
+
+天氣再凍，習慣了晨泳的市民，仍然無懼冷鋒，破曉時分，一躍入海，與寒流共舞。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261221010321im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：天氣
+
+
+---
 ### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
 
 *2026-12-20 17:47｜更新：2026-12-20 17:50｜集誌社記者*
@@ -171,6 +165,66 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 <div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220101011im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：圖輯
+
+
+---
+### 圖輯｜oh christmas tree
+
+*2026-12-19 23:48*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-12-19 * 11:48 pm * 集誌社記者
+
+分享：
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00199-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00432-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09617-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09666-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09731-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04965-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05032-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05587-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05741-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08419-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 19</em></p>
+
+Prev Previous 友邦嘉年華｜周二如期開幕 機動遊戲牌照未能同日批出 主辦方：適時公布遊戲開放安排
+
+Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 20</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -211,47 +265,3 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
-
-
----
-### 凍｜寒冷天氣警告生效　明日之後　預計高地氣溫或近冰點
-
-*2026-12-19 16:41*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 6</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-19 * 4:41 pm * 集誌社記者
-
-分享：
-
-天寒地凍，受強烈冬季季候風影響，今天（19日）一覺醒來，氣温驟降，寒冷天氣警告在 11 時 45 分生效。冷雨下寒風刺骨，下午近四時，氣温 16.8 度，天文台預計，明日 （20日）及後日（21日）早晚寒冷，市區最低氣溫在10、11度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07291-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07376-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS07739-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06860-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 16</em></p>
-
-Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 17</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619

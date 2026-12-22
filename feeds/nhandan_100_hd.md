@@ -2038,11 +2038,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhRqL2x1Vru1UY3IsbAas3u0ZqpISYmLExW11ANiCKdTg%2Fle-hoi-van-hoa.jpg.webp&q=75"></div>
 
-2026年12月11日星期五 10:24
+2026年12月22日星期二 09:17
 
 越南外汇和黄金市场的相关信息【图表新闻】
 
-2026年12月11日上午，越南国家银行所公布的越盾对美元的中心汇率为25689。
+2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
 
 標籤：越南、文化、旅游、数字平台、'越南、数字平台'
 

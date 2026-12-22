@@ -16,7 +16,7 @@ Rape Crisis warns that cases where women are drugged and abused are "significant
 ---
 ### Man convicted of threatening Andrew Mountbatten-Windsor
 
-*2026-12-22 15:11*
+*2026-12-22 16:02*
 
 Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
 
@@ -30,11 +30,19 @@ The boy will be sentenced next year after being found guilty of Lilly Jones' mur
 
 
 ---
-### PM says smartphones for young children like giving them cigarettes
+### Six members of Maradona's medical team guilty of contributing to his death
 
-*2026-12-22 11:33*
+*2026-12-22 15:51*
 
-Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
+The court has found six members of Maradona's medical team criminally responsible for his death in 2020.
+
+
+---
+### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+
+*2026-12-22 15:18*
+
+The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
 
 
 ---
@@ -54,11 +62,11 @@ Farmers are angry store vegetable bags are being sold for 1p while they struggle
 
 
 ---
-### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+### PM says smartphones for young children like giving them cigarettes
 
-*2026-12-22 15:18*
+*2026-12-22 11:33*
 
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
 
 
 ---
@@ -67,14 +75,6 @@ The strikes on bridges come as Ukraine says it has successfully launched a new d
 *2026-12-22 10:12*
 
 Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
-
-
----
-### Judges to deliver verdict in trial over Maradona's death
-
-*2026-12-22 15:23*
-
-The court will rule whether six members of Maradona's medical team were criminally responsible for his death.
 
 
 ---
@@ -174,19 +174,19 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 
 
 ---
-### Jude Bellingham takes his nan to civic honour ceremony
-
-*2026-12-22 15:38*
-
-The England star receives the freedom of Dudley at the Black Country Living Museum.
-
-
----
 ### Watch: Winter solstice sunrise celebrations at Stonehenge
 
 *2026-12-22 10:03*
 
 There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
+
+
+---
+### Jude Bellingham takes his nan to civic honour ceremony
+
+*2026-12-22 15:38*
+
+The England star receives the freedom of Dudley at the Black Country Living Museum.
 
 
 ---
@@ -238,11 +238,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Man Utd target Watkins has 'no interest' in Premier League return
+### It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?
 
-*2026-12-22 10:12*
+*2026-12-22 15:33*
 
-Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Manchester United and Tottenham.
+The 2022 World Cup was different to those that went before - but what can we expect in 2034?
 
 
 ---

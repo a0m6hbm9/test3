@@ -1,3 +1,13 @@
+### UN appoints first interim secretary-general in 65 years
+
+*2026-12-22 16:16*
+
+The United Nations has appointed Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She also becomes the first woman to lead the world body, even if briefly.
+
+標籤：News
+
+
+---
 ### Syrian mother, daughter stuck at Munich Airport amid asylum dispute
 
 *2026-12-22 15:24*
@@ -183,16 +193,6 @@ For the first time, the far-right AfD has taken control of a state government in
 *2026-12-21 19:48*
 
 Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation. Polar bear sightings are rare in Iceland, where the animals are not native.
-
-標籤：News
-
-
----
-### UK man gets life sentence for drugging, raping his wife
-
-*2026-12-21 15:10*
-
-Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges. These involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.
 
 標籤：News
 

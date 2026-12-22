@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T14:05:47+00:00</updated>
+  <updated>2026-12-22T16:17:01+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,29 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304</id>
+    <title>Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation</title>
+    <updated>2026-12-22T16:17:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Rights groups have expressed "grave concern" over Lai's "rapidly worsening" condition and "serious fears for his life".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304"/>
+    <summary>Rights groups have expressed "grave concern" over Lai's "rapidly worsening" condition and "serious fears for his life".</summary>
+    <category term="Crime"/>
+    <category term="Media Industry"/>
+    <published>2026-12-22T16:17:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082</id>
+    <title>Diego Maradona's medical team convicted over footballing great's death</title>
+    <updated>2026-12-22T15:48:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082"/>
+    <summary>Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.</summary>
+    <category term="Courts"/>
+    <published>2026-12-22T15:48:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402</id>
     <title>Sixth man jailed over sexual abuse of British woman Joanne Young</title>
@@ -330,40 +353,5 @@
     <category term="Government and Politics"/>
     <category term="Federal Parliament"/>
     <published>2026-12-22T03:14:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478</id>
-    <title>Greens leader defends 'malicious and wrong' social media post</title>
-    <updated>2026-12-22T03:13:16+00:00</updated>
-    <author>
-      <name>Joshua Boscaini</name>
-    </author>
-    <content type="html"><![CDATA[<p>David Shoebridge defends a social media post he wrote this year about Jewish community security funding after it was singled out in the antisemitism royal commission's final report.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478"/>
-    <summary>David Shoebridge defends a social media post he wrote this year about Jewish community security funding after it was singled out in the antisemitism royal commission's final report.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Government and Politics"/>
-    <category term="Parliament"/>
-    <category term="The Greens"/>
-    <published>2026-12-22T03:13:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298</id>
-    <title>Battle to protect bushland from bulldozers amid housing crisis</title>
-    <updated>2026-12-22T03:12:22+00:00</updated>
-    <author>
-      <name>Pip Waller</name>
-    </author>
-    <content type="html"><![CDATA[<p>There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298"/>
-    <summary>There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.</summary>
-    <category term="Urban Development and Planning"/>
-    <category term="Housing Construction Industry"/>
-    <category term="Construction and Real Estate Industry"/>
-    <category term="Environmental Impacts"/>
-    <category term="Housing Policy"/>
-    <published>2026-12-22T03:12:22+00:00</published>
   </entry>
 </feed>

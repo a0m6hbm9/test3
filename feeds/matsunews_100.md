@@ -1,3 +1,215 @@
+### 連江縣獲「災防金鐸獎」　王忠銘赴政院受獎　強調打造更安全韌性馬祖
+
+*2026-12-23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232748_58.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232658_83.jpg&q=75"></div>
+
+連江縣政府榮獲115年災防金鐸獎卓越執行團隊，縣長王忠銘前往行政院接受表揚。（圖：縣府）
+
+【本報訊】行政院昨（22）日115年災害防救演習災防金鐸獎頒獎，連江縣政府憑藉完善的演習規劃、跨單位協調及務實的應變整備成果，榮獲「卓越執行團隊」殊榮，縣長王忠銘親自出席授獎，接受行政院長卓榮泰頒發獎項，肯定縣府團隊在災害防救工作的努力與付出。 王忠銘表示，這份榮譽屬於縣府各局處、四鄉五島公所和所有協力單位，也代表連江面對災害的應變能力越來越強。他表示，離島地形特殊，交通和救援資源又比較有限，所以縣府更要做好準備、加強合作，災害一來才能馬上應變，保護鄉親的生命財產安全。 「災防金鐸獎」的名稱，來自「金鐸警世」這句古語，也有發號施令的意思。這個獎看的不是演習有沒有做到零缺點，而是在「有狀況設定、沒有劇本」的情況下，團隊能不能真正測出應變能力，老實面對不足，事後檢討改進，讓防災工作一次比一次好。 近年中央積極改革防災演練，引進美國的「國土安全演習與評估計畫」（HSEEP），並透過全國講習和訓練，統一演練的規劃和評估標準。過去演習常常照本宣科、偏重表演，現在則是模擬貼近真實的災害情境，實際看看各單位會怎麼應變、怎麼協調，從中找出問題。 連江縣政府今年8月的城鎮韌性（防空）演習，以及9月的災害防救演習，都採用這套模式，測試各單位遇到突發狀況時，如何指揮調度、整合資源和互相支援。縣府也全面清點四鄉五島能動用的人力和物資，同時讓參與人員更了解新型態戰爭和複合式災害帶來的挑戰，提高危機意識。 王忠銘強調，防災沒有最好，只有更好。馬祖位在離島，面對天災、意外和各種複合式危機，平時就要準備充足，透過一次次演習找出弱點、補強不足。縣府未來會持續深化和中央、軍方、民間及各防救災單位的合作，整合資源，爭取更長的防守時間和更大的救援空間，打造安全又有韌性的馬祖。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程　建議導入AI智慧生產
+
+*2026-12-23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232925_14.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232926_59.jpg&q=75"></div>
+
+國發會主委葉俊顯22日訪視馬祖酒廠二廠工程統包案，並提出結合科技應用與產業轉型方向。（圖：馬祖酒廠）
+
+【本報訊】國家發展委員會主委葉俊顯昨（22）日率國土區域離島發展處處長黃文彥等人前往馬祖酒廠南竿二廠新建工程現場視察，了解工程規劃及未來營運方向，並就智慧化生產、製程自動化及觀光工廠等面向提出建議，期盼結合科技應用與產業轉型，提升馬祖高粱酒產業競爭力。 此次視察由馬祖酒廠總經理劉九銘進行簡報，說明南竿二廠整體規劃、空間配置及未來營運方向，內容包括製酒區、包裝區及倉儲區等設施規劃，讓訪視團隊了解新廠未來生產流程及產能布局。 葉俊顯表示，南竿二廠是提升馬祖高粱酒產能及推動產業升級的重要建設，未來除持續改善機械設備與製程外，也可進一步導入感測監控、製程數據分析及AI智慧決策等技術，擴大自動化與智慧化應用，將傳統固態釀造工藝與現代科技結合，在維持酒品質穩定的同時，提高生產效率及作業安全，也有助於因應離島人力不足的挑戰。 葉俊顯另指出，南竿二廠鄰近福澳港客運碼頭，具有發展觀光體驗的地理優勢，未來可評估規劃觀光工廠及手作體驗，結合製酒流程與馬祖釀酒文化，讓遊客深入認識高粱酒的製作過程，並串聯周邊商家及觀光資源，拓展產業附加價值。 縣府表示，馬祖酒廠是地方重要特色產業，南竿二廠興建除肩負擴充產能的任務，也是傳統產業轉型及觀光發展的重要契機。未來將持續朝智慧化生產及多元觀光體驗方向規劃，結合科技應用與地方資源，並透過中央與地方合作，為馬祖特色產業創造更多發展可能。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 王忠銘要求施政貼近民眾生活　各項工作安全優先
+
+*2026-12-23｜鄭綿綿*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222233027_16.jpg&q=75"></div>
+
+連江縣政府昨日召開115年第31次主管週報，由縣長王忠銘主持。（圖／文：鄭綿綿）
+
+【記者鄭綿綿報導】連江縣政府昨（22）日召開115年第31次主管週報，由縣長王忠銘主持。王忠銘縣長要求擴大爭取各離島智慧交通建置、加速小三通琅岐航線銜接，並推動人工智慧行政應用與閩東語生活化。王忠銘強調，施政應貼近民眾生活，透過創新思維提升服務品質，同時將安全落實於每項工作，讓縣府公共事務兼顧服務效能與第一線工作安全。 針對道路安全部分，縣長王忠銘指示交通旅遊局，除南竿既有建置外，應盤點中央智慧交通及道路改善計畫，提前規劃北竿、莒光、東引相關需求，掌握補助時程、爭取經費。他指出，觀光旺季交通事故風險更須重視，應將智慧交通列為重點工作。交旅局表示，復國路導引線已完成劃設，反光鏡與標誌牌將配合到貨裝設，非號誌路口警示系統則納入明年度智慧運輸計畫提報。 小三通方面，縣府已協調既有航商支援12月琅岐航班，持續維繫旅客往來。王忠銘強調，琅岐是重要交通航線，要求交旅局積極與主政的航港局協調，儘速確立後續營運及經費銜接方案，不能等到航班出現空窗才處理；並應該掌握好航商船舶整備、營運許可及履約情形，由中央與地方同步加速作業，保障鄉親交通需求。 智慧行政部分，王忠銘關切主計處運用AI簡化表格及追蹤作業的測試情形，要求先透過實際操作確認可行性，遇到困難提出檢討，成熟後再擴大運用。他肯定同仁主動開發系統的用心，指示人事處予以鼓勵，並要求行政處彙整各局處智慧交通、智慧行政成果，逐步建立系統化紀錄，讓科技應用確實提升行政效率與服務品質。 母語推廣也是會議重點。王忠銘要求將閩東語傳承納入重要施政工作，鼓勵同仁嘗試使用閩東語報告，並研議每週訂定一天為母語日，增加日常使用機會。教育處表示，已建置國小一年級至高中三年級線上學習課程，可多加利用自主學習。王忠銘並提出，可結合校園活動與廣播推廣閩東語，透過固定時段、持續練習，讓母語從課堂延伸至生活。 會中邀請規劃設計顧問公司主持人許晉誌，以「城鄉治理的反思」進行專題簡報，分享國父紀念館、嘉義市道將圳及新北市府中廣場等案例，說明如何整合水環境、綠地、人行空間與地方文化。許晉誌指出，空間規劃應先思考使用者、使用時間及活動需求，結合軟硬體設計，並透過跨局處協作，串聯規劃、設計與施工，營造適合不同年齡層使用的公共環境。 王忠銘聽取分享後表示，城市治理成果能否獲得認同，關鍵在於民眾是否有感、是否貼近生活。他期許各單位借鏡其他縣市經驗，提早與各鄉鄉長討論地方需求，朝「一鄉一特色」提出具體計畫，將地方特色融入公共空間與建設，讓各鄉發展展現自身優勢。 王忠銘最後勉勵同仁勇於提出對機關有幫助的創意，改變舊有思維，也提醒各單位落實「安全第一」。無論警消勤務、道路清掃或鋸樹作業，都應依標準程序執行，確實使用防護設備；清潔人員穿著反光背心、鋸樹人員配戴護目鏡等細節，都不能省略，主管應督促落實，兼顧服務效能與第一線工作安全。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 縣府創意提案表揚　4件獲獎方案有助提升行政效能與品質
+
+*2026-12-23｜鄭綿綿*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222233200_48.jpg&q=75"></div>
+
+連江縣政府昨日表揚115年第2次創意提案獲獎同仁與單位。（圖／文：鄭綿綿）
+
+【記者鄭綿綿報導】連江縣政府昨（22）日表揚115年第2次創意提案獲獎同仁與單位，由縣長王忠銘頒獎，共計有優等、甲等各2件獲獎。包含教育處王映蘋、主計處獲優等，消防局陳志青、衛生局徐碩為獲甲等，提案涵蓋大型賽會經驗傳承、採購核銷流程精進、無人機空拍建模及高風險個案跨網追蹤，從行政減負、資訊整合到科技應用，提出提升縣政效率與服務品質的具體作法。 頒獎典禮於昨日在縣府舉行。本次獲獎包括3項個人獎及1項團體獎，肯定同仁從工作現場發掘問題、提出改善方案。教育處王映蘋以「建構大型賽會各相關單位標準作業程序（SOP）與跨局處雲端資料庫」獲優等，針對承辦人異動造成經驗流失、歷史資料分散等問題，規劃編製各部門作業指引，整合公文、預算、採購及檢討紀錄，建立雲端知識庫與標準交接制度，縮短新手摸索期，降低籌備疏漏，並可延伸運用於馬祖馬拉松、跨年等活動。 主計處則以「以表代簽、行政減負：採購檢核表與領據簽辦單流程之精進作為」獲團體優等。透過修訂工程、勞務及財物採購經費結報檢核表，強化工程估驗款與實際進度核對，追蹤補助款請款情形；另將領據要件、補助來源及分期請款資訊整合為簽辦單，減少重複確認與補件，兼顧行政效率及內部控管。 連江縣消防局甲等獲獎者陳志青提出「無人機自動巡航空拍建築場景AI＋3D建模」，結合無人機空拍、人工智慧與三維建模，展現消防業務導入科技工具的創意。連江縣衛生局徐碩為則提出，打破系統壁壘：在地化輕量級「跨網共案資訊儀表板與自動化通報協定」，亦獲甲等獎；規劃整合衛政、社政及警政等單位的個案追蹤狀態，以去識別化代碼、風險燈號及訪視日期共享必要資訊，搭配逾期未更新提醒，減少電話往返聯繫與通報空窗，讓第一線人員能投入更多時間於個案服務。 縣府指出，四項提案從日常業務出發，將分散經驗轉化為可傳承的資源，並以表單及數位工具協作。也鼓勵同仁持續提出可行方案，讓行政創新逐步落實為鄉親感受得到的服務。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 國發會主委葉俊顯訪馬　王忠銘盼持續支持離島建設
 
 *2026-12-22｜馮紹夫*
@@ -14,39 +226,39 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -56,13 +268,13 @@
 
 *2026-12-22｜馮紹夫*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> ShareThis BEGIN ShareThis END 馮印樂相隔12年再度當選東引鄉長，王忠銘頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長兼縣選舉委員會主任委員王忠銘21日頒發東引鄉長馮印樂當選證書。王忠銘恭喜馮印樂再次獲得鄉親肯定，當選東引鄉長，並特別準備傳統禮餅，分享當選喜悅。各當選人當選證書已頒發完成，預定於12月25日上午舉行宣誓就職典禮。 馮印樂曾任東引鄉第8、9屆鄉長，此次相隔12年再度投入選舉，獲得選民支持，重返鄉長職務。王忠銘21日頒發當選證書，並以傳統禮餅表達祝賀，恭喜馮印樂順利當選，期勉未來持續為東引鄉親服務。 馮印樂表示，未來將持續以地方需求為施政重點，積極爭取東引交通改善，並推動簡化緊急醫療後送流程，提高緊急醫療救援效率；此外，也將爭取交通補助、改善社會福利等，努力提升鄉親生活品質，為東引地方發展打拚。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> ShareThis BEGIN ShareThis END 馮印樂相隔12年再度當選東引鄉長，王忠銘頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長兼縣選舉委員會主任委員王忠銘21日頒發東引鄉長馮印樂當選證書。王忠銘恭喜馮印樂再次獲得鄉親肯定，當選東引鄉長，並特別準備傳統禮餅，分享當選喜悅。各當選人當選證書已頒發完成，預定於12月25日上午舉行宣誓就職典禮。 馮印樂曾任東引鄉第8、9屆鄉長，此次相隔12年再度投入選舉，獲得選民支持，重返鄉長職務。王忠銘21日頒發當選證書，並以傳統禮餅表達祝賀，恭喜馮印樂順利當選，期勉未來持續為東引鄉親服務。 馮印樂表示，未來將持續以地方需求為施政重點，積極爭取東引交通改善，並推動簡化緊急醫療後送流程，提高緊急醫療救援效率；此外，也將爭取交通補助、改善社會福利等，努力提升鄉親生活品質，為東引地方發展打拚。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> ShareThis BEGIN ShareThis END 馮印樂相隔12年再度當選東引鄉長，王忠銘頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長兼縣選舉委員會主任委員王忠銘21日頒發東引鄉長馮印樂當選證書。王忠銘恭喜馮印樂再次獲得鄉親肯定，當選東引鄉長，並特別準備傳統禮餅，分享當選喜悅。各當選人當選證書已頒發完成，預定於12月25日上午舉行宣誓就職典禮。 馮印樂曾任東引鄉第8、9屆鄉長，此次相隔12年再度投入選舉，獲得選民支持，重返鄉長職務。王忠銘21日頒發當選證書，並以傳統禮餅表達祝賀，恭喜馮印樂順利當選，期勉未來持續為東引鄉親服務。 馮印樂表示，未來將持續以地方需求為施政重點，積極爭取東引交通改善，並推動簡化緊急醫療後送流程，提高緊急醫療救援效率；此外，也將爭取交通補助、改善社會福利等，努力提升鄉親生活品質，為東引地方發展打拚。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 馮印樂相隔12年再度當選東引鄉長，王忠銘頒發當選證書。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長兼縣選舉委員會主任委員王忠銘21日頒發東引鄉長馮印樂當選證書。王忠銘恭喜馮印樂再次獲得鄉親肯定，當選東引鄉長，並特別準備傳統禮餅，分享當選喜悅。各當選人當選證書已頒發完成，預定於12月25日上午舉行宣誓就職典禮。 馮印樂曾任東引鄉第8、9屆鄉長，此次相隔12年再度投入選舉，獲得選民支持，重返鄉長職務。王忠銘21日頒發當選證書，並以傳統禮餅表達祝賀，恭喜馮印樂順利當選，期勉未來持續為東引鄉親服務。 馮印樂表示，未來將持續以地方需求為施政重點，積極爭取東引交通改善，並推動簡化緊急醫療後送流程，提高緊急醫療救援效率；此外，也將爭取交通補助、改善社會福利等，努力提升鄉親生活品質，為東引地方發展打拚。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -78,39 +290,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -120,13 +332,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-22*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 ShareThis BEGIN ShareThis END 針對12月19日東莒猛澳漁港浮動平台及基樁等設施，疑遭港區工程施工廠商所操作之拖航無動力工作平台船碰撞受損，並波及周邊漁船一案，連江縣政府說明如下： 本府獲報後高度重視港區設施與漁民作業安全，已於第一時間正式函文港務及相關主管單位，調閱12月19日當日船舶進出港紀錄、AIS航行軌跡資料及港區監視影像等佐證資料，以全面釐清事故發生經過與責任歸屬。 同時，本府亦已正式發文督促該工程主辦機關及肇事施工廠商，務必負起公有財產損害之修復責任，儘速完成浮動平台及基樁修繕作業，恢復原有設施功能。若廠商未依限妥善修復，本府將依《民法》第213條及《連江縣縣有財產管理自治條例》第63條規定，依法逕行求償，絕不寬貸。 後續本府將持續追蹤修復進度，並要求施工單位加強海象評估與港區內作業安全管制，確保漁民上下船及船隻停泊之權益與安全獲得保障。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 ShareThis BEGIN ShareThis END 針對12月19日東莒猛澳漁港浮動平台及基樁等設施，疑遭港區工程施工廠商所操作之拖航無動力工作平台船碰撞受損，並波及周邊漁船一案，連江縣政府說明如下： 本府獲報後高度重視港區設施與漁民作業安全，已於第一時間正式函文港務及相關主管單位，調閱12月19日當日船舶進出港紀錄、AIS航行軌跡資料及港區監視影像等佐證資料，以全面釐清事故發生經過與責任歸屬。 同時，本府亦已正式發文督促該工程主辦機關及肇事施工廠商，務必負起公有財產損害之修復責任，儘速完成浮動平台及基樁修繕作業，恢復原有設施功能。若廠商未依限妥善修復，本府將依《民法》第213條及《連江縣縣有財產管理自治條例》第63條規定，依法逕行求償，絕不寬貸。 後續本府將持續追蹤修復進度，並要求施工單位加強海象評估與港區內作業安全管制，確保漁民上下船及船隻停泊之權益與安全獲得保障。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 ShareThis BEGIN ShareThis END 針對12月19日東莒猛澳漁港浮動平台及基樁等設施，疑遭港區工程施工廠商所操作之拖航無動力工作平台船碰撞受損，並波及周邊漁船一案，連江縣政府說明如下： 本府獲報後高度重視港區設施與漁民作業安全，已於第一時間正式函文港務及相關主管單位，調閱12月19日當日船舶進出港紀錄、AIS航行軌跡資料及港區監視影像等佐證資料，以全面釐清事故發生經過與責任歸屬。 同時，本府亦已正式發文督促該工程主辦機關及肇事施工廠商，務必負起公有財產損害之修復責任，儘速完成浮動平台及基樁修繕作業，恢復原有設施功能。若廠商未依限妥善修復，本府將依《民法》第213條及《連江縣縣有財產管理自治條例》第63條規定，依法逕行求償，絕不寬貸。 後續本府將持續追蹤修復進度，並要求施工單位加強海象評估與港區內作業安全管制，確保漁民上下船及船隻停泊之權益與安全獲得保障。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 ShareThis BEGIN ShareThis END 針對12月19日東莒猛澳漁港浮動平台及基樁等設施，疑遭港區工程施工廠商所操作之拖航無動力工作平台船碰撞受損，並波及周邊漁船一案，連江縣政府說明如下： 本府獲報後高度重視港區設施與漁民作業安全，已於第一時間正式函文港務及相關主管單位，調閱12月19日當日船舶進出港紀錄、AIS航行軌跡資料及港區監視影像等佐證資料，以全面釐清事故發生經過與責任歸屬。 同時，本府亦已正式發文督促該工程主辦機關及肇事施工廠商，務必負起公有財產損害之修復責任，儘速完成浮動平台及基樁修繕作業，恢復原有設施功能。若廠商未依限妥善修復，本府將依《民法》第213條及《連江縣縣有財產管理自治條例》第63條規定，依法逕行求償，絕不寬貸。 後續本府將持續追蹤修復進度，並要求施工單位加強海象評估與港區內作業安全管制，確保漁民上下船及船隻停泊之權益與安全獲得保障。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復
 
@@ -142,39 +354,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -194,39 +406,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -236,7 +448,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-21｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232417_11.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232417_11.jpg&q=75"></div>
 
 【記者馮紹夫報導】連江縣《廢棄車輛清理自治條例》今年7月1日正式實施，擴大廢棄車輛認定及清理範圍，讓過去受限於法規、難以處理的廢棄車輛有了明確法源依據。根據環境資源局統計，自治條例上路至11月底，已有23輛廢棄車輛透過新法新增的處理機制完成移置，顯示新法已逐步發揮成效。 過去地區廢棄車輛清理主要依循既有法規，處理範圍較受限制，對於停放在公園、空地、港區、產業道路及其他公共空間的廢棄車輛，經常因缺乏明確法源而難以處理。此次透過制定自治條例，將公共區域認定範圍擴大，並納入具有公共使用性質的私設道路及其他公私有土地，讓廢棄車輛清理作業更具彈性，也能處理過去難以介入的案件。 根據環資局統計，今年1月至11月全縣共查報267輛廢棄汽、機車輛，完成移置142輛。其中，自治條例7月實施後至11月底，共查報161輛，完成移置77輛，另有84輛尚未完成移置；其中23輛為新法實施後新增可處理的案件，並已完成移置，約占7月至11月移置總數3成。 環資局指出，新法除擴大廢棄車輛適用範圍，也明定車輛經通知限期清理後，即使車主僅將車輛移離原停放位置，但仍占用道路或公共區域，仍視為未完成清理，避免車主藉由短距離移車規避查處。此外，公寓大廈共有部分及私有土地如有廢棄車輛，管理組織或土地所有人自行清理有困難，也可向縣府申請協助。 環資局表示，後續將持續加強廢棄車輛巡查、查報及移置作業，並與警察機關、各鄉公所及相關土地管理單位合作，加速處理長期占用公共空間的廢棄車輛。也呼籲民眾勿任意棄置車輛，應依規定辦理報廢及回收，共同維護馬祖環境整潔與公共空間品質。
 
@@ -244,39 +456,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -286,7 +498,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232630_50.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232630_50.jpg&q=75"></div>
 
 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 判決指出，潘姓男子於114年10月1日攜帶海洛因2錢及安非他命1兩，搭機從台北松山機場抵達南竿，並在地區將毒品販售給姜姓男子，另多次透過郵寄及面交方式，在桃園、台中等地進行毒品交易。童姓男子則涉嫌共同販毒，4次透過郵寄方式，將毒品從台灣寄送給姜姓男子，完成毒品交易。鄭姓男子從台灣攜帶總毛重約48.84公克的第二級毒品甲基安非他命入境馬祖，藏放於南竿介壽村住處，伺機販售。葉姓男子則透過新臺馬輪，將8公克甲基安非他命從台灣運送至南竿福澳港區，再交付給陳姓及鄭姓男子。 警方因姜姓男子於另案偵查時供出毒品來源，進一步循線追查，於115年3月30日持法院核發的搜索票，分別前往潘、童、鄭、葉姓男子住處及相關處所執行搜索，查扣相關毒品及證物，進而查獲整起案件。全案由海巡署偵防分署連江查緝隊、桃園市政府警察局平鎮分局及連江縣警察局移送連江地檢署偵辦，經檢察官偵查後提起公訴。 法院審理後，潘姓男子因販賣第一級毒品，判處有期徒刑8年；另2次販賣第二級毒品，各判處有期徒刑5年2月，合併應執行有期徒刑10年，並沒收扣案物及犯罪所得9萬6000元。童姓男子因共同販賣第二級毒品共4罪，各判處有期徒刑3年。 鄭姓男子因意圖販賣而持有第二級毒品，判處有期徒刑2年8月；另涉及2起轉讓禁藥案件，各判處有期徒刑6月，這2罪合併應執行8個月，相關扣案物依法沒收或沒收銷燬。葉姓男子則因運輸第二級毒品，判處有期徒刑2年10月，並沒收扣案物及犯罪所得3000元。
 
@@ -294,39 +506,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -336,7 +548,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232757_93.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232757_93.jpg&q=75"></div>
 
 環資局機車定檢抽獎12月23日登場，多項好禮等民眾帶回家（圖：環資局）
 
@@ -346,39 +558,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -388,9 +600,9 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-21｜鄭綿綿*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232955_82.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232955_82.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232956_41.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232956_41.jpg&q=75"></div>
 
 實踐全齡共融、落實運動平權，連江縣特教資源中心日前受邀赴臺發表「適應運動」成果，展現馬祖特色。（圖：連江縣政府特教資源中心）
 
@@ -400,39 +612,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -442,7 +654,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220233600_68.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220233600_68.jpg&q=75"></div>
 
 連江縣12月22日辦理環境景觀治理講座。（圖：圖亞圖創意整合公司）
 
@@ -452,39 +664,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -494,7 +706,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219232938_31.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219232938_31.JPG&q=75"></div>
 
 張永江議長捐贈100萬元作為東引白馬尊王廟修繕經費，希望為家鄉信仰中心盡一份心力，也感謝東引鄉親多年來的厚愛與支持。（圖／文：陳其敏）
 
@@ -504,39 +716,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -546,9 +758,9 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233053_62.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233053_62.JPG&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233054_36.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233054_36.JPG&q=75"></div>
 
 連江縣長王忠銘偕同議長張永江致送當選證書給東引鄉新當選的地方民代及村長，分享當選喜悅。（圖／文：陳其敏）
 
@@ -558,39 +770,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -600,19 +812,19 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚 ShareThis BEGIN ShareThis END 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏） 【本報訊】連江縣長王忠銘成功連任，19日偕同議長張永江到東引鄉，除代表中央選舉委員會及連江縣選舉委員會，向新當選的縣議員、鄉民代表及村長致送當選證書外，也把握行程展開謝票，向東引鄉親表達感謝，感謝大家在選舉期間給予支持與肯定。 王忠銘表示，連任是鄉親對他的信任與託付，未來將持續秉持服務的初衷，努力推動縣政及地方建設，不辜負鄉親的期待。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 王忠銘東引謝票 感謝鄉親支持、持續為馬祖打拚
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233157_76.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233157_76.JPG&q=75"></div>
 
 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏）
 
@@ -624,39 +836,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -666,7 +878,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233426_40.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233426_40.jpg&q=75"></div>
 
 【本報訊】冬季東北季風增強，海象不佳影響海上交通，新臺馬輪近期連續停航，造成台灣寄往馬祖的郵包延誤，尤其生鮮蔬果等具有時效性的物資，更讓民眾擔心久候腐壞。鄉親透過馬祖日報「馬上處理」反映，希望縣府及郵局協調貨輪協助疏運，並建立替代運輸機制。全港通航業19日回應表示，目前與郵局已有類似貨輪轉運的合作條款，但實際啟動仍須考量貨輪艙位、郵局人力及車輛調度，以及貨物進港時間等條件，並非客輪停航、貨輪開航就能立即轉運。 署名「島民」的鄉親於12月17日以「我等的蘋果還不來」為題投書指出，新臺馬輪近期因海象不佳連續停航，導致郵包運送受到影響，但期間仍有貨輪正常開航，因而建議相關單位評估利用貨輪協助運送郵件。投書並引用馬祖日報2020年相關報導，提及過去曾協調新華1號等貨輪載運郵件應急，希望相關單位比照過往經驗，適時啟動替代運輸措施。 投書民眾表示，蔬菜、水果等生鮮物資具有保存期限，若只能等待客輪恢復航行，恐怕貨物尚未送達就已經腐壞，因此希望了解，當客輪停航而貨輪仍能正常開航時，縣府及郵局能否協調貨輪協助運送郵包，並針對冬季海運不穩定的情況，研議易腐壞物資優先疏運或其他替代方案。 對此，全港通航業表示，由於目前尚不清楚投書鄉親的貨物採取何種寄運方式，因此就實際運作情形說明。新臺馬輪若預期將有連續多日停航，通常會提前發布相關訊息，建議民眾如有急件或具短期時效性的商品，可在可預期的停航期間改採郵局快捷寄送，但須符合郵局相關尺寸及寄運規定，也可洽詢其他貨運業者，選擇較合適的運送方式，以降低貨物延誤風險。 至於客輪與貨輪之間的轉運機制，業者指出，目前與郵局已有類似轉運條款，但由於新臺馬輪及臺馬之星的航班安排較貨船密集，因此平時較少有啟動轉運的機會。若遇客輪連續停航，確有透過貨輪協助疏運郵包的需求，仍須先確認貨輪當下是否有足夠艙位，以及郵局現場人員、車輛能否配合貨輪進貨時間，及時將郵包籠車轉運上船。 業者也提醒，貨輪艙位有限，若未事先確認載運空間，或對可承載數量評估錯誤，可能造成部分貨物無法上船，只能留在碼頭等待下一航次。如此一來，未能及時轉運的郵包，最終抵達時間甚至可能比等待客輪復航還晚，因此轉運作業必須審慎評估，並非只要貨輪有開航就能全面接手郵包運輸。 在郵包收運及存放作業方面，全港通航業進一步說明，基隆郵局目前是將每日收取的郵包裝入籠車，再逐日運送至新臺馬輪儲放，並非集中存放在郵局內等待船班；至於其他物流公司、民營貨運行及菜商等業者的貨物，則採取新臺馬輪有開航才收貨的方式辦理。 業者並強調，目前並無任何條款規定物流公司、貨運行或商販的貨物必須由新臺馬輪承運，各業者可依客輪、貨輪實際開航情況或停航預告，自行選擇適合的運輸工具。 另外，針對今年海上運輸情形，全港通表示，截至12月19日回覆時的紀錄，新臺馬輪今年基隆往馬祖航次已開航209天，臺馬之星開航60天，合計269天，預估至年底兩艘船合計可開航約275天。業者指出，若排除颱風及強烈東北季風影響，海上運輸幾乎每天都有航班。 對於民眾關心的郵包延誤及替代運輸問題，業者表示，若有相關疑問或運送需求，可撥打全港通航業服務電話0836-77077洽詢。
 
@@ -674,39 +886,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -716,19 +928,19 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20｜蔡夢玲*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 不到一年 東莒猛澳港漁船浮動平台再遭撞擊 ShareThis BEGIN ShareThis END 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲） 【記者蔡夢玲報導】東莒猛澳港漁船浮動平台再度遭撞！昨（19）日有船主發現停泊在浮動平台旁的船隻受損，除了浮動平台固定鋼柱明顯傾斜、部分浮筒移位，還有2艘小船受到波及。 今年2月猛澳港漁船浮動平台就曾遭施工船撞擊，事隔不到一年，又發生類似情況，除了平台本身受損，也讓漁民上下船多了幾分不便。 目前猛澳港內工程仍持續進行，盼相關單位在工程施作期間，能多加留意浮動平台及周邊船隻的安全，讓漁民也能安心停泊船隻。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 不到一年 東莒猛澳港漁船浮動平台再遭撞擊
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233616_68.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233616_68.jpg&q=75"></div>
 
 猛澳港漁船浮動平台再遭撞擊，固定鋼柱明顯傾斜，停泊一旁的2艘小船也受到波及。（圖／文：蔡夢玲）
 
@@ -740,39 +952,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -782,7 +994,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232008_92.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232008_92.jpg&q=75"></div>
 
 連江縣強韌臺灣計畫成果獲評特優，6組單位及人員獲防災表揚。（圖：連江縣消防局）
 
@@ -792,39 +1004,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -834,17 +1046,17 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿傳意外事故 原因尚待釐清 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫） 【本報訊】連江縣長、縣選舉委員會主任委員王忠銘18日前往頒發縣議員當選證書，林明揚、曹丞君正式領取當選證書。王忠銘恭喜兩位當選人順利連任，期許未來持續為民喉舌、反映民意，與縣府攜手推動地方建設，為馬祖發展共同努力。 王忠銘昨天在縣選委會總幹事曾玉花陪同下，前往頒發縣議員當選證書。林明揚由家人陪同親自領取，曹丞君因人不在馬祖，則由家人代為領證。 王忠銘恭喜兩位議員連任成功，肯定其獲得鄉親支持與肯定，也期許當選人未來在議會持續發揮監督與建言功能，扮演民意與政府之間的溝通橋梁，與縣府共同為縣政建設及馬祖未來發展打拚。 王忠銘今天將前往東引鄉，持續頒發各級公職人員當選證書，完成當選證書頒發作業。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232143_53.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232143_53.jpg&q=75"></div>
 
 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫）
 
@@ -856,39 +1068,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -898,19 +1110,19 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 ShareThis BEGIN ShareThis END 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供） 【本報訊】連江縣議員曹爾章連任成功，為感謝鄉親支持與肯定，決定將選舉補助款全數捐贈馬祖家扶中心，將選民託付化為實際行動，協助地方弱勢家庭，讓愛心持續在馬祖傳遞。 曹爾章表示，「取之於民，用之於民」，馬祖家扶中心長期投入弱勢家庭扶助工作，提供生活照顧及各項必要協助，是地方重要的社會支持力量。此次順利連任，深感鄉親支持的情誼與託付，因此決定將選舉補助款全數捐出，希望透過實際行動回饋社會，讓資源用在更需要幫助的地方，促成善的循環。 此外，曹爾章也將友人提供的新竹特產轉贈南竿各級學校及馬祖家扶中心，與師生及受扶助家庭分享這份心意，讓關懷不只停留在捐款，也透過物資分享傳遞溫暖。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232337_60.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232337_60.jpg&q=75"></div>
 
 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供）
 
@@ -922,39 +1134,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -964,7 +1176,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232609_57.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232609_57.JPG&q=75"></div>
 
 【本報訊】東北季風持續影響，馬祖近來天氣濕冷，各島低溫已下探至12、13度，寒意明顯。中央氣象署預報，週六（19日）晚間起，隨著鋒面通過及入冬以來最強冷氣團南下，各地氣溫將明顯下降，北部及離島地區首當其衝。馬祖原本已相當寒冷，這波強冷空氣來襲，低溫可能進一步跌破10度，提醒鄉親及早做好保暖準備。 根據中央氣象署預報，今天白天鋒面逐漸接近，北部地區有短暫陣雨，中部、東半部及恆春半島也有局部短暫陣雨，其他地區則有零星降雨。隨著鋒面於晚間通過，冷氣團開始南下，週日至週一清晨將是這波冷空氣影響最明顯的時段，各地氣溫明顯下滑，天氣轉為濕冷。 氣象署指出，週六晚間至週日上午，中部以北地區降雨較為廣泛且持續，並有局部較大雨勢發生的機率；週日下午起雨勢逐漸趨緩，但冷空氣威力持續發揮，北部及宜蘭地區整天偏冷，高溫僅約15度。週日深夜至週一清晨冷空氣最強，中部以北及花蓮局部地區低溫有機會降至12度左右，南部及台東也僅14度上下。 馬祖方面，近期受到東北季風影響，各島氣溫已降至12、13度，加上風勢及濕度影響，體感溫度更加寒冷。這波入冬最強冷氣團接續南下，馬祖氣溫還會進一步下降，低溫可能跌破10度，寒冷程度將達寒流等級，尤其夜間及清晨寒意更為明顯。 氣象署提醒，民眾應留意氣溫變化，適時增添衣物，尤其長者及心血管疾病患者，更要注意頭頸部及四肢保暖，避免氣溫驟降造成身體不適；使用電暖器及瓦斯熱水器時，也應注意用電安全與室內通風。此外，東北季風增強期間，馬祖及沿海空曠地區風勢較強，海面浪大，民眾應避免前往海邊活動。
 
@@ -972,39 +1184,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1014,7 +1226,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217231852_79.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217231852_79.jpg&q=75"></div>
 
 連江政府召開年度治安會報，盤點全年治安成果。（圖／文：馮紹夫）
 
@@ -1024,39 +1236,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1066,7 +1278,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232039_31.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232039_31.jpg&q=75"></div>
 
 民航局長何淑萍昨（17）日至國會辦公室拜會立委陳雪生，就北竿機場擴建及「邊建邊飛」方案，說明後續規劃。（圖：立委陳雪生辦公室）
 
@@ -1076,39 +1288,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1118,17 +1330,17 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18｜馮紹夫*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫） 【記者馮紹夫報導】連江縣長、縣選舉委員會主任委員王忠銘17日代表中央選舉委員會頒發縣議員當選證書，向當選議員曹以標、林惠萍、曹爾章表達祝賀，並特別準備傳統禮餅，與議員當選人分享當選喜悅。議員當選人林明揚、曹丞君的當選證書則將另擇日期頒發。 縣長王忠銘在副縣長陳冠人、縣選委會總幹事曾玉花等人陪同下，前往頒發當選證書，親自向當選議員道賀，並與當選人及家人合影留念，記錄這份榮耀時刻。 王忠銘表示，恭喜各位當選人順利獲得鄉親支持，期盼未來在議會問政及地方建設上持續努力，與縣府攜手合作，共同為馬祖發展及鄉親福祉打拚。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232322_78.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232322_78.jpg&q=75"></div>
 
 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫）
 
@@ -1140,251 +1352,87 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 東北季風接連發威　新臺馬輪21或22日有機會開航
-
-*2026-12-18*
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232558_31.JPG?w=800&ssl=1&quality=75"></div>
-
-北台灣海面及北部海峽近期海象惡劣，過去10天台馬長程船班僅成行一趟。（圖：資料照片）
-
-【本報訊】東北季風持續影響北台灣海域，台馬長程船班航行備受考驗。過去10天來，台馬航線僅在12日晚間趁著短暫海象空檔勉強開航一班，隨後又因風浪過大連續停航，截至昨（17）日已再度停航5天。根據目前氣象預報，新臺馬輪最快要到21日或22日才有機會恢復船班。 根據中央氣象署海象預報，近期北台灣海面及北部海峽風浪持續偏大，東北季風帶來的強風及長浪，使新臺馬輪難以取得適合航行的海象條件。雖然21、22日前後風浪預料稍有減弱，可能出現短暫開航機會，但是否能夠成行，仍須視當時實際海象狀況而定。 預報顯示，24日起東北季風又將再度增強，北部海域風浪可能隨之轉大。隨著東北季風一波接著一波，12月下旬海象起伏難定，適合新臺馬輪航行的時間相當有限，台馬船班仍可能因海象不佳而頻繁停航。 台馬長程船班是馬祖居民往返台灣的重要交通管道，接連停航不僅打亂民眾返台、返馬行程，也增加人員及物資運輸的不確定性。提醒有搭船需求的民眾，密切留意新臺馬輪航班公告及中央氣象署最新海象預報，提前做好行程調整準備。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
 
 ---
-### 世華取得馬祖酒廠台灣總經銷　明年元旦起展開合作
+### 社論／國發會是離島建設的重要推手
 
-*2026-12-17｜馮紹夫*
+*2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001112_77.jpg?w=800&ssl=1&quality=75"></div>
-
-世華企業股份有限公司取得馬祖酒廠台灣總經銷，自明年1月1日起展開合作。（圖／文：馮紹夫）
-
-【記者馮紹夫報導】馬祖酒廠台灣地區產品總經銷公開招商甄選結果出爐，由「世華企業股份有限公司」取得經銷權，雙方預計自民國116年1月1日起正式展開合作，將結合世華企業的酒品通路經營經驗，逐步拓展馬祖酒品在台灣的銷售據點，並強化品牌行銷，提升市場能見度。 世華企業總經理黎科銓16日下午2時率領管服部協理賴慶富、商品部協理郭沂叡、協理劉鴻銓、經理張肇龍及課長許必祥等人，在馬祖酒廠董事長高漢瑜、總經理劉九銘陪同下，前往縣府拜會縣長王忠銘。雙方就馬祖酒品在台灣市場的通路布局、品牌推廣及未來合作方向交換意見，世華團隊也分享酒品行銷與通路經營經驗。王忠銘也期待在既有基礎上持續找尋突破，拓展白酒市場提高整體營收。 馬祖酒廠董事長高漢瑜表示，世華企業及長期支持酒廠的各通路夥伴，都是拓展市場的重要力量。未來酒廠將持續把關產品釀造品質，投入品牌經營與行銷資源，並與各通路夥伴攜手提升馬祖酒品的品牌價值，讓市場經營成果由合作夥伴共享。 高漢瑜指出，合作啟動後，雙方將定期檢視終端銷售情形及通路庫存，適時調整供貨與促銷策略，穩健拓展銷售據點，提升馬祖酒品在台灣市場的能見度與競爭力。 世華企業總經理黎科銓表示，世華設有專責酒品部門，具備酒類商品行銷及通路經營經驗，未來將依據不同通路的客群特性與市場需求，與馬祖酒廠共同規劃產品組合及行銷推廣活動，讓更多消費者認識馬祖酒品，並能透過各地銷售通路就近選購，為雙方建立長期穩定的合作關係。
+國家發展委員會主委葉俊顯日前率領團隊來馬，實地考察地方產業建設與發展現況，這趟考察行程不僅是中央部會了解地方需求的重要機會，更彰顯國發會在離島建設政策、資源整合及跨部會協調上的關鍵角色。對於地理位置特殊、人口規模有限、財政自主能力不足的馬祖而言，中央政府的支持從來不是額外的恩惠，而是維繫離島基本建設、促進區域均衡發展的重要力量。 中央政府推動離島建設，核心精神在於縮短城鄉差距，讓離島居民享有與臺灣本島相近的生活品質與公共服務。從交通改善、港埠建設、道路整建，到醫療照護、教育資源及觀光環境提升，每一項建設都與居民日常生活息息相關。然而，離島建設不能只看年度預算投入多少，更應重視政策是否具有延續性、工程是否符合地方實際需求，以及各項建設完成後能否真正發揮效益。 國發會作為國家整體發展政策的重要規劃機關，除扮演經費分配者外，更應積極成為中央與地方之間的溝通橋梁。尤其馬祖許多重大建設涉及多個中央部會，地方政府即使提出完整計畫，也可能因行政程序、預算編列或權責分工而延宕。國發會若能主動整合各部會資源，建立有效的協調機制，協助地方排除執行障礙，將能使中央政策真正落實於地方，避免計畫停留在紙上。 另一方面，馬祖未來發展不能僅依賴公共建設，更應思考如何建立具有自主性的地方經濟。現階段連江縣產業以酒廠及觀光為兩大發展重點，兩者各有基礎，也具有相當潛力，但面對市場競爭、人口結構改變及旅遊型態轉變，傳統產業必須持續升級。酒廠應朝品牌深化、產品創新及市場拓展方向努力；觀光產業則應從單純追求遊客人次，轉向重視旅遊品質、文化體驗、深度旅遊及地方特色，讓遊客願意停留更久，也讓觀光收益真正回流地方。 此外，離島發展最根本的課題仍然是人口與生活，沒有穩定的人口，就難以支撐產業；沒有完善的醫療、教育、交通及社會照顧，就難以吸引青年返鄉與人才留鄉。 因此，中央對馬祖的支持，不能只著眼於大型工程，也應重視日常生活所需的公共服務。如何改善離島交通便利性、提升醫療量能、增加青年就業機會，以及提供在地家庭更完善的生活支持，都是國發會與相關部會應共同面對的課題。 離島不是國家發展的邊陲，更不應因人口少、財政規模小，就在資源分配上受到忽略。馬祖的發展不只是連江縣的地方事務，也關係國家區域均衡、海洋發展及整體國土安全。國發會肩負國家發展政策整合的重任，更應成為離島建設的重要推手。期待中央與地方持續建立良好的合作夥伴關係，讓政策有延續、建設有進度、產業有出路、居民有希望。唯有如此，馬祖才能從仰賴中央資源的建設階段，逐步邁向產業自主、環境永續與生活安定的長遠發展。
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 北竿各級地方公職人員當選證書頒發
-
-*2026-12-17｜鄭禮頤*
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001351_63.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001351_33.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001351_65.jpg?w=800&ssl=1&quality=75"></div>
-
-縣長王忠銘16日上午偕同代理秘書長陳明傑、民政社會處處長曾玉花前往北竿，頒發縣議員、鄉民代表及村長當選證書。（圖／文：鄭禮頤）
-
-【記者鄭禮頤報導】為迎接新一屆地方公職人員就職，縣長王忠銘16日上午偕同代理秘書長陳明傑、民政社會處處長曾玉花前往北竿，親自將當選證書送到各當選人手中，並表達祝賀。 王忠銘一行先後前往縣議員周瑞國家中及謝秉軒服務處，隨後來到北竿鄉公所，聯合頒發鄉民代表及村長當選證書，並與大家合影留念，現場氣氛融洽。 此次領取當選證書的有縣議員謝秉軒、周瑞國；鄉民代表王芳瑤、王建華、詹庭語、王冠予、王長源；村長王若蓉、林建中、陳世朝、王院國、陳添坤及邱靜智。（排列順序女性優先、其餘依得票數排列） 本屆當選人中，除了順利連任的熟面孔，也有首度當選及重返地方民意機關的成員。一紙當選證書，代表著鄉親的支持與託付。隨著新任期即將展開，未來4年，從縣政、鄉政建設到村落大小事，都有賴各級地方公職人員相互協調與合作，一起為地方的未來打拚。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 縣長頒發南竿鄉代表、村長當選證書
-
-*2026-12-17｜鄭綿綿*
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217001519_18.jpg?w=800&ssl=1&quality=75"></div>
-
-縣長王忠銘頒發當選證書給新任南竿鄉民代表及村長。（圖／文：鄭綿綿）
-
-【記者鄭綿綿報導】連江縣選舉委員會昨（16）日下午在縣政府舉行南竿鄉民代表及村長當選證書頒發典禮，由縣長王忠銘親自頒發當選證書，給新任鄉民代表包括陳錦泰、陳彥錡、李忠堅、曹爾淼、曹雅評及李哲宇，與復興村長陳玉媛、福澳村長陳震森、珠螺村長吳健明、仁愛村長黃寶清及津沙村長劉用順等，正式取得鄉代表及村長當選資格。 縣長王忠銘表示，當選證書須在宣誓就職前完成頒發，因此近期陸續安排各鄉頒證行程，昨日上午赴北竿頒證，下午接續辦理南竿鄉代表及村長頒證，讓各位當選人順利銜接就職程序。 王忠銘也說明，縣議員當選證書由中央選舉委員會核發，由他代為頒發；鄉民代表及村長當選證書則由地方選舉委員會核發。將於12月25日宣誓就職。 典禮先由鄉民代表依序領證，再頒發村長當選證書，王忠銘逐一與當選人合影並表達恭喜。他指出，難得代表與村長齊聚，也安排共同合照，為新一屆地方民選公職人員留下歷史紀錄。也期勉所有當選人為民喉舌，攜手為地方建設與鄉親需求努力，帶動南竿鄉的發展。 此次當選的南竿鄉民代表包括林紹馨、陳錦泰、陳彥錡、李忠堅、曹爾淼、曹雅評及李哲宇。當選南竿鄉村長包括復興村長陳玉媛、福澳村長陳震森、珠螺村長吳健明、仁愛村長黃寶清、津沙村長劉用順、介壽村長陳美貴、清水村長陳善安、馬祖村長陳智偉及四維村長侯全寶。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1400,39 +1448,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1448,39 +1496,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1496,39 +1544,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1544,39 +1592,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1592,39 +1640,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1640,39 +1688,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1688,39 +1736,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1736,39 +1784,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1784,39 +1832,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1832,39 +1880,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1880,39 +1928,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1928,39 +1976,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -1976,39 +2024,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2024,39 +2072,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2072,39 +2120,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2120,39 +2168,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2168,39 +2216,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2216,39 +2264,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2264,39 +2312,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2312,39 +2360,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2360,39 +2408,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2408,39 +2456,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2456,39 +2504,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2504,87 +2552,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 社論／投下神聖一票　讓馬祖越來越好
-
-*2026-11-28*
-
-今天是115年地方公職人員選舉投票日，鄉親將透過手中神聖的一票，選出未來四年代表地方、服務鄉親的公職人員。選舉不僅是民主制度的重要展現，更是地方發展的關鍵時刻，每一張選票，都承載著人民對公共事務的期待，也代表著對馬祖未來的一份責任。 回顧馬祖民主發展歷程，民國81年解除戰地政務，正式邁入地方自治的新階段，從過去軍事管制下的特殊行政體制，到今日由民選首長與民意代表共同參與地方治理，這段轉變不僅是政治制度的改革，更是馬祖社會發展的重要里程碑。數十年來，地方自治制度逐步成熟，鄉親透過選舉參與公共事務，表達民意、監督施政，也在一次次選舉中累積民主經驗，建立屬於馬祖的民主文化。 從戰地前線走向觀光島嶼，馬祖的發展並非一蹴可幾，無論是基礎建設、交通運輸、醫療照護、教育文化，或是近年積極推動的觀光產業、文化資產保存及地方創生等，都需要政府部門長期投入，也需要地方民意機關的監督與協助。歷年來，無論是地方首長或民意代表，都在不同時期、不同崗位上參與地方建設，為馬祖發展留下各自的努力與貢獻，這些累積構成了今日馬祖持續向前的重要基礎。 然而，民主從來不是選出公職人員就算完成任務，選舉只是起點，真正的考驗在於當選之後，能否將競選期間的承諾化為具體政策，能否傾聽不同聲音，能否站在整體地方利益思考問題，並以負責任的態度回應民眾需求。尤其馬祖具有離島地理條件、人口規模有限及資源分布不均等特殊性，許多公共政策無法完全比照台灣本島，從交通、醫療、教育到產業發展，都需要更貼近地方實際需求的治理思維。 面對未來，馬祖仍有許多重要課題亟待解決。如何改善對外交通與島際運輸，提升醫療資源及長照服務，讓年輕人願意返鄉、留鄉發展，如何兼顧觀光產業與自然生態，讓文化資產不只是觀光招牌，而能真正融入居民生活，都是地方政府與民意代表必須共同面對的責任。此外，人口老化、青年外流、公共設施維護及財政資源運用，也需要長遠規劃，而不是僅以短期建設成果作為施政成績。 馬祖是一個大家共同生活、共同打拚的家園，四鄉五島各有不同條件與需求，但無論居住在哪一座島嶼，大家對美好生活的期待並無二致。民主的可貴，在於每個人的聲音都值得被尊重，每一張選票都有平等的價值。今天，請鄉親珍惜自己的選舉權，踴躍前往投票所，理性思考、慎重選擇，為自己、也為馬祖的未來投下神聖一票。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2612,39 +2612,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2654,13 +2654,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-21*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 連江縣衛生局11月食品抽驗及專案稽查結果 抽驗27件全數合格 ShareThis BEGIN ShareThis END 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 連江縣衛生局11月食品抽驗及專案稽查結果 抽驗27件全數合格 ShareThis BEGIN ShareThis END 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 連江縣衛生局11月食品抽驗及專案稽查結果 抽驗27件全數合格 ShareThis BEGIN ShareThis END 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 連江縣衛生局11月食品抽驗及專案稽查結果 抽驗27件全數合格 ShareThis BEGIN ShareThis END 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 連江縣衛生局11月食品抽驗及專案稽查結果 抽驗27件全數合格
 
@@ -2676,39 +2676,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2718,13 +2718,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-21*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> ShareThis BEGIN ShareThis END 【本報訊】入冬最強冷氣團持續發威，馬祖氣溫再創入冬新低。繼20日清晨出現8度低溫後，今天清晨氣溫進一步降至6.8度，寒意逼人。所幸天氣逐漸轉晴，揮別連日陰雨，隨著白天陽光露臉，氣溫可望略為回升。 受強烈冷氣團南下影響，馬祖近日氣溫明顯下滑，清晨低溫接連探底。氣象署也發布低溫特報，提醒民眾做好保暖措施，尤其長者、幼童及心血管疾病患者，更應留意氣溫變化，避免長時間暴露在寒冷環境中。 氣象署提醒，使用瓦斯熱水器及電暖器具時，應注意室內通風及用電安全，預防一氧化碳中毒及電氣事故；外出應適時添加衣物，特別注意兒童頭、頸、手、腳等部位保暖，並慎防低溫引發呼吸道及心血管疾病。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> ShareThis BEGIN ShareThis END 【本報訊】入冬最強冷氣團持續發威，馬祖氣溫再創入冬新低。繼20日清晨出現8度低溫後，今天清晨氣溫進一步降至6.8度，寒意逼人。所幸天氣逐漸轉晴，揮別連日陰雨，隨著白天陽光露臉，氣溫可望略為回升。 受強烈冷氣團南下影響，馬祖近日氣溫明顯下滑，清晨低溫接連探底。氣象署也發布低溫特報，提醒民眾做好保暖措施，尤其長者、幼童及心血管疾病患者，更應留意氣溫變化，避免長時間暴露在寒冷環境中。 氣象署提醒，使用瓦斯熱水器及電暖器具時，應注意室內通風及用電安全，預防一氧化碳中毒及電氣事故；外出應適時添加衣物，特別注意兒童頭、頸、手、腳等部位保暖，並慎防低溫引發呼吸道及心血管疾病。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> ShareThis BEGIN ShareThis END 【本報訊】入冬最強冷氣團持續發威，馬祖氣溫再創入冬新低。繼20日清晨出現8度低溫後，今天清晨氣溫進一步降至6.8度，寒意逼人。所幸天氣逐漸轉晴，揮別連日陰雨，隨著白天陽光露臉，氣溫可望略為回升。 受強烈冷氣團南下影響，馬祖近日氣溫明顯下滑，清晨低溫接連探底。氣象署也發布低溫特報，提醒民眾做好保暖措施，尤其長者、幼童及心血管疾病患者，更應留意氣溫變化，避免長時間暴露在寒冷環境中。 氣象署提醒，使用瓦斯熱水器及電暖器具時，應注意室內通風及用電安全，預防一氧化碳中毒及電氣事故；外出應適時添加衣物，特別注意兒童頭、頸、手、腳等部位保暖，並慎防低溫引發呼吸道及心血管疾病。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【本報訊】入冬最強冷氣團持續發威，馬祖氣溫再創入冬新低。繼20日清晨出現8度低溫後，今天清晨氣溫進一步降至6.8度，寒意逼人。所幸天氣逐漸轉晴，揮別連日陰雨，隨著白天陽光露臉，氣溫可望略為回升。 受強烈冷氣團南下影響，馬祖近日氣溫明顯下滑，清晨低溫接連探底。氣象署也發布低溫特報，提醒民眾做好保暖措施，尤其長者、幼童及心血管疾病患者，更應留意氣溫變化，避免長時間暴露在寒冷環境中。 氣象署提醒，使用瓦斯熱水器及電暖器具時，應注意室內通風及用電安全，預防一氧化碳中毒及電氣事故；外出應適時添加衣物，特別注意兒童頭、頸、手、腳等部位保暖，並慎防低溫引發呼吸道及心血管疾病。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -2740,39 +2740,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2782,13 +2782,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -2800,39 +2800,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2842,13 +2842,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果 ShareThis BEGIN ShareThis END 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！ 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習成果
 
@@ -2866,39 +2866,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2908,13 +2908,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-20*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 冬最強冷氣團發威 馬祖今晨低溫下探8.1度 ShareThis BEGIN ShareThis END 【本報訊】今年入冬最強冷氣團南下，馬祖今（20）日清晨氣溫明顯下探，中央氣象署馬祖測站上午7時20分測得最低氣溫8.1度，加上東北季風帶來陰雨天氣，濕冷感更加明顯，最低體感溫度僅約2至4度，寒意逼人。 根據氣象署觀測資料，馬祖清晨持續降雨，上午8時累積雨量達8.5毫米，氣溫維持在8度上下。提醒民眾外出務必做好保暖措施，並留意低溫及濕滑路面帶來的影響。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 冬最強冷氣團發威 馬祖今晨低溫下探8.1度
 
@@ -2930,39 +2930,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -2972,13 +2972,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 連江縣交通旅遊局-12/20臨時加班機即時資訊 ShareThis BEGIN ShareThis END 連江縣交通旅遊局-12/20臨時加班機即時資訊 --------------------------- 14:20松山飛往南竿 15:55南竿飛回松山 松山往返南竿將於今（19）日即時開放各通路訂位，歡迎鄉親利用華信航空全球資訊網、華信航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：412-8008 (手機請先撥02)。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 連江縣交通旅遊局-12/20臨時加班機即時資訊
 
@@ -2996,39 +2996,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3038,13 +3038,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis BEGIN ShareThis END 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。 白馬尊王廟主任委員劉增榮表示，感謝張永江議長長期關心地方廟宇及各項建設，在即將卸下公職之際，仍不忘回饋家鄉，以實際行動支持廟宇修繕，廟方深表感謝。 從國中畢業後跟隨兄長出海討海，到走進議會殿堂，並連任三屆議長，張永江走過25年的從政歷程。如今即將卸下議長職務，對他而言，這筆捐款不僅是對家鄉信仰中心的支持，也是一份感念鄉親多年情誼的心意。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉
 
@@ -3064,39 +3064,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3106,13 +3106,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 ShareThis BEGIN ShareThis END 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。 王忠銘表示，此行除了親自向當選人表達祝賀，也期勉大家珍惜選民所託付的榮譽與責任，未來持續為鄉親努力。他也特別準備傳統禮餅，與當選人及家人分享當選的喜悅，讓祝賀增添一份地方傳統的人情味。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅
 
@@ -3130,39 +3130,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3196,39 +3196,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3258,39 +3258,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3300,13 +3300,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-17*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 南北竿新設測速照相進行測試 預計明年4月1日啟動 ShareThis BEGIN ShareThis END 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南北竿新設測速照相進行測試 預計明年4月1日啟動
 
@@ -3320,39 +3320,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3388,39 +3388,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3448,39 +3448,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3510,39 +3510,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3552,13 +3552,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-15*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 縣府爭取116年高雄-馬祖航線第三航班說明 ShareThis BEGIN ShareThis END 縣府爭取116年馬祖-高雄航線第三航班說明 一、經統計今（115）年度高馬航線既有之2個定期航班，平均載客率穩定維持在8成以上，顯示兩地往返旅運需求相當熱絡。為進一步疏運旺季人潮，經本府積極向華信航空爭取增班，華信航空同意於明年4月至9月旅遊旺季期間，採「加班機」方式先行試辦第3班次。 二、馬高航線第三航班固定航線爭取一直是縣府既定目標，因航空公司航權分配及班機調度影響，現階段仍無法配合全年度實施，需逐步調整運能因應。 三、本府將持續與航空公司進行整體營運與載客成效評估，朝向「全年固定航班」規劃實施,感謝鄉親與旅客對高馬航線的支持與關心。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 縣府爭取116年高雄-馬祖航線第三航班說明
 
@@ -3578,39 +3578,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3620,19 +3620,19 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-14*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 3位鄉長連任成功 縣選委會頒發鄉長當選證書 ShareThis BEGIN ShareThis END 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。 典禮由王忠銘親自頒證，縣選委會總幹事曾玉花、代理秘書長陳明傑也到場觀禮。典禮過程簡單隆重。王忠銘恭喜3位鄉長連任當選，也期勉他們在新任期持續投入地方建設，與鄉親攜手為家鄉打拚，帶動各鄉發展。 縣選委會表示，預定19日前往東引，頒發當地縣議員、鄉長、鄉民代表及村長的當選證書。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 3位鄉長連任成功 縣選委會頒發鄉長當選證書
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214165054_82.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214165054_82.jpg&q=75"></div>
 
 【本報訊】連江縣選舉委員會今（14）日在縣府一樓貴賓室舉行第13屆鄉長當選證書頒發典禮，由縣選委會主委王忠銘分別頒發證書給南竿鄉長林志東、北竿鄉長吳金平及莒光鄉長陳樂禮，3人順利連任，正式取得鄉長當選資格。
 
@@ -3646,39 +3646,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3688,19 +3688,19 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-14*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214121056_63.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214121056_63.jpg&q=75"></div>
 
 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。
 
@@ -3712,39 +3712,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3774,39 +3774,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3816,13 +3816,13 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-13｜蔡夢玲*
 
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 22 日 農曆冬月十四 li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 23 日 農曆冬月十五 li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 南竿雲高: 能見度: 北竿雲高: 能見度:
 
-中華民國 115 年 12 月 22 日 農曆冬月十四
+中華民國 115 年 12 月 23 日 農曆冬月十五
 
-li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 東莒猛澳漁港浮動平台遭碰撞受損 縣府已函請相關單位釐清責任並督促廠商限期修復 馬祖跨年晚會提供北竿雙向接駁船 即起開放登記 廢棄車輛清理新法實施 23輛難以處理車完成移置 馬祖查獲運毒案 4人均遭判刑 斥資81萬 縣警局更新員警防寒裝備 選舉補助款化為公益力量 林志東、陳玉媛回饋地方 北竿傳意外事故 原因尚待釐清 強烈冷氣團發威 馬祖入冬最低溫6.8度 北竿親子遊憩區恢復開放 孩子假日放電好去處 東莒家園提前歡度耶誕 親子共享甜蜜時光 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 王忠銘要求施政貼近民眾生活 各項工作安全優先 縣府創意提案表揚 4件獲獎方案有助提升行政效能與品質 國發會主委葉俊顯訪馬 王忠銘盼持續支持離島建設 王忠銘頒發馮印樂東引鄉長當選證書 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 回應飼主期待 新臺馬輪將規劃「寵物友善專區」 搭錯船的美麗體驗 日本遊客意外多玩一個島 馬中征戰屏東盃全國棒球賽 首戰2比7不敵白河商工 斥資81萬 縣警局更新員警防寒裝備 Re: 小三通票種說明 Re: 問個資訊怎麼那麼難 Re: 請問村長人呢 Re: 東海明珠請落實查票 Re: 新台馬寵物友善區 Re: 海運停航超商包裹卡關逾一週，籲請縣府協調建立空運或替代疏運機制 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 ShareThis BEGIN ShareThis END
 
@@ -3836,39 +3836,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3898,39 +3898,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -3962,39 +3962,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -4022,39 +4022,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -4084,39 +4084,39 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
 
@@ -4128,9 +4128,9 @@ ShareThis BEGIN ShareThis END
 
 《馬祖閩東語字辭典》發表會暨紀念展覽 見證母語傳承
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261211175835_48.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211175835_48.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261211175851_65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261211175851_65.jpg&q=75"></div>
 
 【本報訊】為緬懷陳高志老師辭世一周年，今（11）日於馬祖梅石藝文中心舉辦《馬祖閩東語字辭典》發表會暨紀念展覽，邀請家屬、教育界及關心馬祖文化的各界人士參與。活動結合書籍發表、導讀與展覽，回顧老師投入閩東語研究、教育及文化保存的足跡，讓其對家鄉與母語的深情，透過文字與聲音持續傳遞。代理秘書長陳明傑代表縣長王忠銘出席，與關心馬祖文化的各界人士，共同見證字辭典問世，回顧陳高志投入母語研究、教育及文化保存的足跡。
 
@@ -4148,38 +4148,38 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=800&ssl=1&quality=1"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260104142036_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260922115400_52.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>疫苗宣導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260728110209_62.png?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭教育中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261102115356_47.png?w=800&ssl=1&quality=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730093222_61.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260731101254_74.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260730144416_46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3智慧水管家×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260417160923_18.png?w=800&ssl=1&quality=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260328114508_60.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260831142756_42.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8消防局</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260917141134_65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261021161109_98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261221151807_96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260907154726_69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞

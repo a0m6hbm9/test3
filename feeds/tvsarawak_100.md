@@ -120,36 +120,6 @@
 
 
 ---
-### UMNO, BN tolak lantikan Kabinet susulan pendirian tidak lagi bersama Kerajaan Persekutuan
-
-*2026-12-21 16:00｜更新：2026-12-21 23:08｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F0ec7ec6d-4ad1-4835-8951-0275f603ebed.jpeg&q=75"></div>
-
-KUALA LUMPUR, 21 Dis: UMNO dan Barisan Nasional (BN) menolak sebarang pelantikan Kabinet serta jawatan politik susulan pendirian gabungan itu untuk tidak lagi bersama Kerajaan Persekutuan.
-
-Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi berkata, semua Menteri dan Timbalan Menteri daripada parti itu telah meletakkan jawatan secara en bloc pagi ini, selaras dengan mandat yang diberikan kepada Pengerusi BN.
-
-“Majlis Kerja Tertinggi (MKT) UMNO sekali lagi menegaskan secara sebulat suara bahawa UMNO dan BN tidak lagi bersama Pakatan Harapan serta tidak lagi mendokong Perdana Menteri.
-
-“Semua Menteri dan Timbalan Menteri UMNO secara en bloc atau serentak telah meletakkan jawatan pagi tadi, selaras dengan mandat yang diberikan kepada Pengerusi BN.
-
-“Sebarang pengumuman rombakan Kabinet selepas itu tidak lagi relevan serta tidak ada kena-mengena dengan BN,” katanya pada sidang media selepas Mesyuarat MKT UMNO Malaysia di sini, malam ini.
-
-Terdahulu pada petang tadi, Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan rombakan Kabinet yang turut menyaksikan pelantikan Naib Presiden UMNO, Datuk Seri Mohamed Khaled Nordin sebagai Timbalan Perdana Menteri bagi menggantikan Ahmad Zahid.
-
-Dalam rombakan tersebut, Anwar turut mengumumkan beliau mengambil alih portfolio Menteri Dalam Negeri, manakala Datuk Seri Saifuddin Nasution Ismail dilantik sebagai Menteri Kemajuan Desa dan Wilayah serta Tan Sri Johan Mahmood Merican sebagai Menteri Kewangan, selain menyatakan kerajaan masih memiliki majoriti selesa di Parlimen.
-
-Kemelut politik terbaharu ini tercetus susulan kenyataan rasmi Ahmad Zahid pada pagi tadi yang mengumumkan keputusan UMNO dan BN menarik balik sokongan terhadap Kerajaan Perpaduan serta hilang kepercayaan terhadap kepimpinan Perdana Menteri.
-
-Langkah itu diambil selepas beliau mendakwa wujud cubaan menggantikannya sebagai Timbalan Perdana Menteri tanpa rundingan bersama kepimpinan tertinggi parti, yang disifatkan melanggar Perjanjian Penubuhan Kerajaan Perpaduan yang dimeterai pada 21 November 2022.
-
-“Pendirian UMNO tetap sama dan konsisten bahawa parti itu tiada hasrat untuk ‘tebuk atap’ atau menukar Perdana Menteri, sebaliknya berpandangan lebih molek jika Parlimen segera dibubarkan bagi mendapatkan mandat baharu daripada rakyat.
-
-“Sementara menantikan pembubaran Parlimen, Perdana Menteri boleh terus menakhodai Kerajaan Pakatan Harapan bersama blok terbesarnya, DAP, bagi memastikan pentadbiran kerajaan terus berfungsi,” katanya. – TVS.
-
-
----
 ### Kerajaan MADANI perlu kekal mentadbir sehingga parlimen dibubarkan - Nanta
 
 *2026-12-21 23:21｜Bernama*
@@ -183,6 +153,30 @@ Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada
 另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
 
 在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
+
+
+---
+### 沈桂贤：国选或提前举行 砂须做好准备
+
+*2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
+
+（古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
+
+他表示，根据法律规定，一旦全国大选举行，砂也必须参与，并不能获得豁免。
+
+“国会本届5年任期预计将在明年这个时候届满。因此，无论如何，明年这个时候都有可能举行全国大选。”
+
+他指出，全国大选究竟会提前举行，还是稍后举行，仍取决于政局的发展，但砂拉越必须做好充分准备。
+
+沈桂贤昨晚出席古晋浮罗岸大白猫雕像圣诞及元旦新装推介仪式后，接受媒体访问时，如是表示。
+
+另一方面，沈桂贤认为，联邦政局的变化未必会立即影响砂争取卫生自主权的进程。
+
+他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
+
+他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
 
 
 ---
@@ -275,30 +269,6 @@ Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada
 他也澄清，过去更换节庆服装时若出现轻微延误，并不代表市政局不尊重其他节庆，而是制作及调整过程需要时间。
 
 黄鸿圣补充，每逢不同节庆更换大白猫雕像服装，都需要发挥创意，让每套设计各具特色，同时呈现砂丰富多元的节庆文化。
-
-
----
-### 沈桂贤：国选或提前举行 砂须做好准备
-
-*2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
-
-（古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
-
-他表示，根据法律规定，一旦全国大选举行，砂也必须参与，并不能获得豁免。
-
-“国会本届5年任期预计将在明年这个时候届满。因此，无论如何，明年这个时候都有可能举行全国大选。”
-
-他指出，全国大选究竟会提前举行，还是稍后举行，仍取决于政局的发展，但砂拉越必须做好充分准备。
-
-沈桂贤昨晚出席古晋浮罗岸大白猫雕像圣诞及元旦新装推介仪式后，接受媒体访问时，如是表示。
-
-另一方面，沈桂贤认为，联邦政局的变化未必会立即影响砂争取卫生自主权的进程。
-
-他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
-
-他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
 
 
 ---

@@ -1,3 +1,23 @@
+### Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation
+
+*2026-12-22 16:17*
+
+Rights groups have expressed "grave concern" over Lai's "rapidly worsening" condition and "serious fears for his life".
+
+標籤：Crime、Media Industry
+
+
+---
+### Diego Maradona's medical team convicted over footballing great's death
+
+*2026-12-22 15:48*
+
+Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
+
+標籤：Courts
+
+
+---
 ### Sixth man jailed over sexual abuse of British woman Joanne Young
 
 *2026-12-22 14:05*
@@ -225,23 +245,3 @@ Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they
 Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.
 
 標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Greens leader defends 'malicious and wrong' social media post
-
-*2026-12-22 03:13｜Joshua Boscaini*
-
-David Shoebridge defends a social media post he wrote this year about Jewish community security funding after it was singled out in the antisemitism royal commission's final report.
-
-標籤：Royal Commissions、Government and Politics、Parliament、The Greens
-
-
----
-### Battle to protect bushland from bulldozers amid housing crisis
-
-*2026-12-22 03:12｜Pip Waller*
-
-There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.
-
-標籤：Urban Development and Planning、Housing Construction Industry、Construction and Real Estate Industry、Environmental Impacts、Housing Policy
