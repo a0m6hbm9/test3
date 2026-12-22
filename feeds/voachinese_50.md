@@ -920,35 +920,71 @@ G20峰会观察：美方掌握三大议程，中国配合度与美国新国会�
 
 
 ---
-### 美国官员对VOA表示：中方不准确引述特朗普总统有关台湾的言论
+### 下任联合国秘书长遴选深陷僵局，安理会推荐过渡时期负责人
 
-*2026-12-18 15:57｜林枫*
+*2026-12-22 13:13｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb66d4479-3947-4ea8-b2b4-af01ffa5e67a_cx0_cy6_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普多拉尔国家度假村举行的二十国集团(G20)领导人峰会双边晚宴开始前，美国总统唐纳德·特朗普与中国国家主席习近平合影。(2026年12月15日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd2a2e157-cb92-4ee2-b3f2-65406c34d346_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年12月21日，美国纽约联合国总部，圭亚那外交官凯瑟琳·波拉德抵达安理会会议厅。此前，安理会已建议任命她为联合国代理秘书长，任期为两个月。</em></p>
 
-一名美国官员星期五(12月18日)书面回复美国之音(VOA)说，中国外交部在美中领导人会晤后发布的通报，不准确地引述了唐纳德·特朗普(Donald Trump)总统有关台湾总统赖清德的言论。这名官员重申，美国的对台政策没有改变。
+在下任联合国秘书长遴选深陷僵局之后，联合国安理会星期一(12月21日)一致推荐由一位资深内部人士担任过渡时期的负责人，负责管理未来两个月内联合国的事务。自7月以来，安理会已经进行了11轮意向性投票，但各大国仍未能就联合国新任领导人的人选达成共识。
 
-“我们无意披露总统的私下谈话，但这是中国外交部不准确的引述，”这名美国官员说。美方此前曾向 路透社 作出同样表态。这名官员没有说明，美方认为不准确的是引述的措辞、所传达的意思，还是两者都有。
+此次任命临时负责人，正值联合国面临严峻挑战之际。过去一年，联合国在多场重大冲突的和平斡旋中影响力受到削弱，同时还因美国等主要出资国大幅削减拨款而面临严重的资金压力。
 
-“我们的对台政策没有改变。美国仍坚持其一个中国政策，这一政策以《台湾关系法》、三个联合公报和‘六项保证’为指导，”这名官员说。
+联合国现任秘书长安东尼奥·古特雷斯(Antonio Guterres)的任期将于12月31日结束，而《联合国宪章》对于如何处理领导职位空缺问题并未作出规定。此前，也从未出现过秘书长任期届满时尚无继任者人选的情况。
 
-这名官员还说：“我们继续与印太地区的朋友和盟友站在一起，推进我们共同的繁荣、安全和价值观--这其中也包括台湾。”
+安理会星期一通过了一项决议，向联合国大会推荐由来自圭亚那的联合国资深官员凯瑟琳·波拉德(Catherine Pollard)出任代理秘书长，任期从2027年1月1日到2月28日。预计，拥有193位成员的联合国大会将在未来几天内就此进行投票。决议同时明确表示，代理秘书长将不被考虑任命为下一任秘书长。
 
-特朗普星期二(12月15日)在佛罗里达州多拉尔举行的二十国集团(G20)峰会结束后，设私人晚宴款待中国国家主席习近平。中国外交部在会后通报中说，习近平阐述了中方在台湾问题上的立场，并称特朗普表示，美方“不支持台湾地区领导人的想法和举动”。这一说法显然指的是赖清德。
+安理会的决议并未明确说明波拉德在担任代理秘书长期间的具体职责。巴基斯坦常驻联合国代表赛义德·海德尔·沙阿(Syed Haider Shah)告诉美联社：“大家心照不宣的是，她将负责处理日常事务；至于任何长期性的事项，想必都会留待新一届领导班子上任后再行处理。”
 
-一名美国官员星期三(12月16日)曾对美国之音表示，美国不支持任何单方面改变台海现状的做法。美方当时没有就中方引述是否准确作出说明。特朗普同一天接受路透社采访时说，他与习近平没有过多谈及台湾。
+波拉德出生于1960年，拥有会计专业背景，从2019年开始，一直担任联合国负责管理战略、政策和合规事务的副秘书长。尽管任期可能非常短暂，现年66岁的波拉德将成为联合国81年历史上首位女性领导人。
 
-星期五，在中国外交部例行记者会上，日本《朝日新闻》记者问，这一说法是特朗普的原话，还是中方的概括。外交部发言人郭嘉昆没有直接回答，只说：“中方已经发布中美元首互动的消息，你可以查阅。”
+美国还没有对波德拉出任代理秘书长发表任何公开评论。但中国常驻联合国代表傅聪大使在接受中国媒体采访时对此表示，波拉德女士工作能力很强，有长时间的联合国工作经验，中方将全力支持她作为代理秘书长的工作，也期待着进一步加强与联合国之间的合作。
 
-台湾大陆委员会副主任委员沈有忠星期五指责北京歪曲美方言论，并指出，应关注华盛顿明确表达的立场：美国的对台政策不变，并反对单方面改变现状。
+路透社采访的联合国专家形容波拉德是一位精明干练、直言不讳的管理者。她曾协助联合国应对严重的流动性危机，并有望在寻找古特雷斯正式继任者期间，维持联合国的正常运转。
 
-美国国务院发言人汤米·皮戈特(Tommy Pigott)在另一次有关G20峰会的美国之音采访中，拒绝透露两位领导人私下交谈的内容。他说，特朗普此前公开提到，预计会谈及超级智能(通常称为人工智能或AI)、能源和贸易。对于经贸问题，皮戈特请以美国贸易代表的说法为准，没有宣布新的协议。
+前联合国官员丹尼尔·萨夫兰-洪(Daniel Safran-Hon)告诉路透社：“波拉德女士是一位非常有能力的联合国资深人士，但在两个月的任期内，恐怕无人能够充分胜任这一角色。由于该职位的产生方式及其短暂的任期，她将无法做出重大的政治或管理决策。”
 
-这场晚宴是特朗普和习近平今年第四次会晤。皮戈特说，两国领导人保持沟通，有助于管控分歧、寻找可以达成共识的议题。“不进行这样的对话，才是不负责任的，”他告诉美国之音。
+波拉德于1989年加入联合国，在组织内部一路晋升。她此前担任的职务多侧重于预算监督，而非和平与安全事务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+12月16日，安理会成员就古特雷斯继任者人选进行了第11轮非正式投票，但仍然无法产生明确结果，因为至少有一个拥有否决权的常任理事国对主要候选人持反对态度。
 
-標籤：美国、美中关系、每日要闻、2026 G20 Miami Summit
+目前受到最多关注的两位候选人分别是阿联酋外交官拉娜·努赛贝(Lana Nusseibeh)和哥斯达黎加前副总统丽贝卡·格林斯潘(Rebeca Grynspan)，但两人都未能获得安理会五个常任理事国--美国、俄罗斯、中国、英国和法国--的一致支持。
+
+一个候选人若要成功当选，需在由15个成员国组成的安理会中获得至少9张赞成票，且不能遭到五个常任理事国中任何一国的否决。
+
+美国国务卿马尔科·卢比奥12月9日在年终记者会上被问到相关问题时表示，美国不反对拉美人出任联合国秘书长，但是有一个常任理事国非常反对。他没有明确指出是哪个国家。
+
+曾任联合国高级官员、并在2016年参与过秘书长竞选的苏珊娜·马尔科拉(Susana Malcorra)告诉路透社：“这让联合国陷入了非常糟糕的境地。如果联合国成员国连自己的领导人选都无法确定，人们会怎么看待联合国？这削弱了联合国。”
+
+路透社的报道指出，无论最终由谁出任秘书长，都将接手一个面临重重挑战的联合国。这些挑战包括：联合国在多场冲突中难以发挥有效作用；美国削减对联合国的资金支持；随着华盛顿退出数十个联合国机构及相关机制，联合国的影响力进一步受到削弱；此外，联合国还面临精简机构、提高效率和加强问责的巨大压力。
+
+標籤：联合国事务、每日要闻
+
+
+---
+### 美众议院331比0通过芯片管制法案　中国买、租、造芯片全被卡
+
+*2026-12-22 13:07｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6452c69c-a260-4ef5-857b-08df5c4514b2_w250_r1.png&q=75"></div><p align="center"><em>美众议院331比0通过芯片管制法案 中国买、租、造芯片全被卡</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5ae998a5-6c5e-4099-857a-08df5c4514b2_cx0_cy21_cw0_w100_r6.jpg&q=75"></div>
+
+美国众议院、参议院相继通过芯片管制法案，众议院甚至是以331比0的绝对优势通过。法案内容大幅提升管制力度，中国能购买的芯片规格大降，甚至需要商务部批准，并提前通知国会；要在第三地通过租用算力来训练模型，可能也要获得美国许可；针对生产芯片的相关设备，管制也将进一步收紧。 今年特朗普与习近平多次会面，并积极寻求改善与中国的关系。这份由国会以压倒性多数通过的法案，特朗普究竟会不会签署？中国又将如何反制？值得后续关注。 #矢板明夫印太时事三分钟
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9c36fec2-8273-4c7e-21f0-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>「视中国最大战略挑战」日本军费8年增2.4倍</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1217</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c05d3cb-a252-4852-0e88-08df3efe32e2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1216</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F49251be8-a2e4-4a67-9a24-08df3efe2be5_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1215</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1214</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1210</em></p>
+
+標籤：矢板明夫印太时事三分钟
 
 
 ---
@@ -961,6 +997,10 @@ G20峰会观察：美方掌握三大议程，中国配合度与美国新国会�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9c36fec2-8273-4c7e-21f0-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
 
 12月18号日本防卫省提出今后五年的防卫力量整备计画，2027年开始的5年中，日本的防卫预算将高达66.3兆日币，作为对比，2019年度由安倍晋三内阁提出的军费为5年27.47兆、2023年度由岸田内阁提出的军费是5年43兆，来到2027年则会变成66兆，等于说在8年间增长2.4倍，其中最主要的改变就是，日本如今把中国定位为「前所未有的最大战略挑战」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6452c69c-a260-4ef5-857b-08df5c4514b2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1222</em></p>
+
+美众议院331比0通过芯片管制法案 中国买、租、造芯片全被卡
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1217</em></p>
 
@@ -982,35 +1022,7 @@ G20峰会观察：美方掌握三大议程，中国配合度与美国新国会�
 
 杨有林30年贪22亿 习近平反腐没效果？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ff0e11c-314e-4eed-e644-08df3f2283ee_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1209</em></p>
-
-立委赴中修法纳管遭挡1447次 台湾国会三党在吵什么？
-
 標籤：矢板明夫印太时事三分钟
-
-
----
-### 原声带：薛健：公开劝习近平交权，他做了那根“出头的锥子”
-
-*2026-12-20 01:00｜萧雨*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57e45fb1-99ef-416a-0ce9-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>原声带：薛健：公开劝习近平交权，他做了那根“出头的锥子”</em></p>
-
-2018年， 年仅28岁的薛健接手文峰集团，迎来了商业生涯的高峰。然而那时的他，感受到的不是成功的喜悦而是恐惧。在薛健看来，2018年是一个分水岭。那一年习近平修宪取消国家主席任期限制。同年《监察法》出台，民营企业家也可能成为留置对象。薛健回忆，身边的朋友吃一顿饭少了一个，再吃一顿饭又少了一个，第二天睡醒又少了一个。没有人知道下一个会是谁。2022年薛健离开中国，移居日本。四年后他向习近平发出了一封近万字的公开信。信的措辞温和而克制，但薛健说，字字都带着血泪。从改革开放的受益者到自称流亡的海外企业家。薛健经历了怎样的人生转折，曾经生活在恐惧中的他，为什么选择站出来做这颗“出头的锥子”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18e6501c-f247-4283-99c9-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：王丹｜20岁进秦城 我们一路看中国断崖式倒退</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe19551aa-634e-4050-f1fe-08df3efe22be_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>《原声带》罗胜春｜爱的代价：从岁月静好到颠覆者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcee2f4fb-664c-40d5-0f6c-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：伍雷 (下)｜从热血律师到吊证流亡 我不会在共产党面前掉眼泪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d6e2618-417b-4da3-0c19-08df3efe32e2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>原声带：伍雷 (上)｜逃离中国，逃不出中共的手掌心——揭开中共跨境镇压内幕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbfe26d3b-0374-41a2-c09e-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>roll the tape hu ping</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F098630d1-34a8-490c-ccd1-08df13be6519_w33_r1.png&q=75"></div><p align="center"><em>roll the tape xin lijian</em></p>
-
-標籤：原声带
 
 
 ---

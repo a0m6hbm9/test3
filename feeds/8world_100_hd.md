@@ -1,3 +1,89 @@
+### 马国网媒：国家元首拒见国阵主席阿末扎希
+
+*2026-12-22 21:18｜8world*
+
+摘要：消息人士称，马来西亚国家元首苏丹依布拉欣22日拒绝会见国阵兼巫统主席阿末扎希。
+
+阿末扎希21日宣布撤回对团结政府支持，称首相安华未协商就计划撤换其副首相职务。
+
+安华说元首已同意阿末扎希辞职，并任命卡立诺丁接任；巫统随后决定退出联合政府。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3D1Sawjdm1&q=75"></div>
+
+马来西亚国家元首苏丹依布拉欣。（图：Facebook/Sultan Ibrahim Sultan Iskandar）
+
+消息人士透露，马来西亚国家元首苏丹依布拉欣拒绝国阵兼巫统主席阿末扎希的觐见请求。
+
+网媒“自由今日大马”（Free Malaysia Today）引述消息人士报道，国家元首苏丹依布拉欣今天（22日）早上拒绝会见阿末扎希，理由是阿末扎希违背了苏丹维护政治稳定和政府连续性的号召。
+
+根据消息人士的说法，国家元首今早拒绝了阿末扎希的会面请求，他原本希望向陛下解释当前的情况。
+
+阿末扎希昨天（21日）早上宣布撤回对团结政府的支持，并指责首相安华计划在未与党内领导层协商的情况下，撤换他的副首相职务。
+
+安华同天晚些时候指出，国家元首已同意阿末扎希辞去副首相职务，并任命巫统副主席卡立诺丁接任，同时保留包括国阵成员在内的部长和副部长。
+
+安华也指出，苏丹依布拉欣重申维护政治稳定和政府连续性的必要，并将人民的利益和福祉放在首位。
+
+可是，阿末扎希当晚宣布，巫统最高理事会一致同意退出联合政府，并拒绝所有内阁任命的决定。
+
+標籤：马国国阵退出团结政府
+
+
+---
+### 夜间遛狗遭两只未系牵引绳拳师犬攻击 饲主和柴犬受伤
+
+*2026-12-22 21:10｜8world*
+
+摘要：本地一名饲主申诉，他和妻子晚上带着四只柴犬出门散步时，遭两只未系牵引绳的拳师犬攻击，导致他和其中一只柴犬受伤。
+
+饲主也声称，这并非两只拳师犬首次攻击其他狗只和居民，附近居民此前也曾就类似事件向有关当局举报。
+
+国家公园局证实，正在调查相关事件。如果狗主人没有确保狗儿在公共场所系上牵引绳，一旦罪成，可被判处最高5000元的罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_boxer_attack_shiba.jpg%3Fitok%3DXYNn8N3N&q=75"></div>
+
+夜间遛狗遭两只未系牵引绳拳师犬攻击。（图：Instagram/sgfollowsall）
+
+本地一名饲主申诉，他和妻子晚上带着四只柴犬出门散步时，遭两只未系牵引绳的拳师犬攻击，导致他和其中一只柴犬受伤。国家公园局证实，正在调查相关事件。 社交媒体账号sgfollowsall转载饲主的贴文和视频。饲主透露，事发于本月19日晚上9点30分左右，他和妻子如常带着四只柴犬在住家附近散步，突然发现两只未系牵引绳的拳师犬从一条支路跑出。 妻子及时带着其中两只柴犬逃回家中，他和另外两只柴犬却被困在一条死胡同内。 饲主说，他起初勉强挡住其中一只拳师犬的攻击，但随着另一只拳师犬加入，两只狗不断轮番扑向他和他的宠物。他试图踢开狗只，但对方仍不断发起攻击。 两只拳师犬的饲主直到事发后才出现。遇袭饲主和其中一只柴犬受伤，柴犬的身体和尾巴均受伤。 饲主也声称，这并非两只拳师犬首次攻击其他狗儿和居民，附近居民此前也曾就类似事件向有关当局举报。
+
+国家公园局执法与调查署署长郭瑞菁回复《8视界新闻网》询问时说，当局知悉涉及两只未系牵引绳狗儿的疑似咬伤事件，并严正看待这类事件。目前调查仍在进行中，当局也已联系相关人士。 她指出，根据《2024年动物与飞禽（猫狗执照与管制）条例》第22条，狗儿在公共场所必须系上牵引绳，并由负责看管狗儿的人妥善管控，以确保公众和宠物的安全。 如果狗儿被发现四处游荡，或狗主人没有确保狗儿在公共场所系上牵引绳，并受到妥善管控，狗主人一旦罪成，可被判罚款最高5000元。
+
+標籤：国家公园局、NParks、拳师犬、柴犬、攻击
+
+
+---
+### CapitaStar应用程序及相关服务暂无法使用 恢复后将补发积分
+
+*2026-12-22 21:03｜8world*
+
+摘要：CapitaStar手机应用程序及相关服务暂时无法使用，团队正努力尽快恢复服务。
+
+会员通过已绑定的付款方式进行的符合条件的交易，将在服务恢复后获补发相应积分。
+
+CapitaStar暂未公布服务中断的原因及预计恢复服务的时间。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_capitastar_apps.jpg%3Fitok%3D8NZnLp-m&q=75"></div>
+
+CapitaStar应用程序及相关服务暂无法使用。
+
+凯德集团旗下的会员奖励计划CapitaStar手机应用程序及相关服务暂时无法使用，团队正努力尽快恢复服务。CapitaStar在官方网站发布通知说，会员通过已绑定的付款方式进行的符合条件的交易，将在服务恢复后获补发相应积分。会员可查阅常见问题解答，以了解更多详情。CapitaStar也就服务中断造成的不便致歉，并感谢会员的耐心等候和体谅。《8视界新闻网》已联系凯德集团了解进一步详情。
+
+標籤：凯德集团、CapitaLand、capitastar
+
+
+---
 ### 胡塞武装指沙特空袭萨那郊区营地 酿13死18伤
 
 *2026-12-22 20:38｜8world*
@@ -11,6 +97,8 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_204409.png%3Fitok%3DTgzTLgBd&q=75"></div><p align="center"><em>沙特阿拉伯发动空袭。（图：法新社）</em></p>
 
 也门胡塞武装组织指责沙特阿拉伯对首都萨那郊区的一个营地发动空袭，造成至少13人死亡、18人受伤。
 
@@ -282,38 +370,6 @@ Pang Seng Meng。（图：CNA/Wallace Woon）
 
 
 ---
-### 马国19岁少女赴台失联 台湾检方证实涉诈骗遭羁押
-
-*2026-12-22 19:31｜8world*
-
-摘要：马来西亚19岁女子黄鑫汇在台湾失联后，台中地检署证实她涉嫌诈骗等罪嫌，16日被收押禁见。
-
-检方称，第六警分局15日拘提黄鑫汇到案；检方讯后认定罪嫌重大，声押禁见获准。
-
-家属称她本月6日离家后辗转告知人在台湾，并称受骗、护照不在身；16日起完全失联。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_193425.png%3Fitok%3DOtihDqS6&q=75"></div><p align="center"><em>黄鑫汇。（图：TVBS）</em></p>
-
-马来西亚19岁女子黄鑫汇被家属通报在台湾失联 ，台中地检署证实她因涉嫌诈骗等罪嫌已于16日被收押禁见。
-
-台湾媒体《ETtoday新闻云》报道，台中地检署表示，此案由第六警分局报请检方指挥，15日拘提黄鑫汇到案。检方16日讯后，认定黄鑫汇涉嫌诈骗等罪嫌重大，向法院声押禁见并获准。
-
-黄鑫汇的父亲黄进华表示，女儿本月6日随一名男子离家，称要赴吉隆坡受训，后来又称无法使用WhatsApp，只能通过Instagram联系。黄进华发现异常后，表示要前往吉隆坡接女儿，女儿才坦承其实人在台湾。
-
-黄进华说，女儿表示是在网上找到台湾的工作，抵达后才发现受骗，设法脱身后因没有护照，需申办临时护照。原本双方约定17日前返马，期间仅通过一两次简短视频电话，其余多以文字联系，但自16日起便完全失联。
-
-家属透露，曾接获不明人士来电，指控黄鑫汇在台湾偷走8万令吉（约2万5000新元）后离开，并要求赔偿。由于无法与女儿联系，家属无法查证相关指控的真伪。
-
-家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
-
-標籤：失联、missing person、马国女子
-
-
----
 ### Grab明年起调高平台与合作伙伴费 召车及配送服务均上涨
 
 *2026-12-22 18:32｜8world*
@@ -522,105 +578,35 @@ Johor Bahru-Singapore Rapid Transit System
 
 
 ---
-### 汤东线和滨海市区线新站周六启用 新车厂提升列车维修效率
+### 马国19岁少女赴台失联 台湾检方证实涉诈骗遭羁押
 
-*2026-12-22 16:56｜李怡桦*
+*2026-12-22 19:31｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fimg_4157_16x9_hd.jpg%3Fitok%3Ddx2Mo0my&q=75"></div>
+摘要：马来西亚19岁女子黄鑫汇在台湾失联后，台中地检署证实她涉嫌诈骗等罪嫌，16日被收押禁见。
 
-SMRT汤申-东海岸线列车工程维修副经理蒂亚娜和团队利用车轮磨损预测模型，监测列车车轮状况，提前掌握维修需求。（图：李怡桦）
+检方称，第六警分局15日拘提黄鑫汇到案；检方讯后认定罪嫌重大，声押禁见获准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F156bbd6c-dcef-40a0-97e0-b52800bc7629%2Fimage.jpg%3Ft%3D1797939285%26size%3DMedium&q=75"></div>
-
-汤申-东海岸线第五阶段和滨海市区线第三阶段延长线，将在这个星期六通车。全球首座四合一综合车厂、东海岸综合车厂到时也将全面投入运作。记者李怡桦走访车厂，了解工程人员的筹备工作。
-
-汤申—东海岸线第五阶段和滨海市区线第三阶段延长线将在这个星期六（26日）通车。随着三个地铁新站启用，东海岸综合车厂也将全面投入运作，进一步提升两条地铁线的列车停放和维修能力，让列车调度更灵活。
-
-新路段通车在即，两家地铁业者做了哪些准备？《8视界新闻网》记者走进东海岸综合车厂，了解幕后工程团队如何为通车做好准备。
-
-为迎接汤东线新路段通车，SMRT工程团队除了在勿洛南站和双溪勿洛站进行列车故障模拟演练，也在东海岸综合车厂安装新的车轮修整设备。
-
-列车车轮经过长期使用会出现磨损，工程人员须定期修整车轮，恢复车轮原有的轮廓，让列车平稳行驶。
-
-除了引进新设备，工程团队也采用车轮磨损预测模型，提前掌握车轮的磨损状况，预测何时需要进行维修，从而更有效地安排维修工作。
-
-SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：“过去，汤东线第一至第四阶段的列车每三个星期就须送回车厂。配合第五阶段通车，我们利用新的车轮修整设备和车轮磨损预测模型，提前发现车轮磨损的迹象，并预测车轮的维修需求。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fimg_4184_16x9_hd.jpg%3Fitok%3D2M3qVRHO&q=75"></div>
-
-新捷运滨海市区线系统工程团队在东海岸综合车厂测试无线电通信系统，确保新地铁站启用后，通信系统能可靠、顺畅地运作。（图：李怡桦）
-
-新捷运工程团队则负责将锡林站、双溪勿洛站和东海岸综合车厂的无线电通信系统，接入滨海市区线现有的通信网络。
-
-团队重点测试三套系统，包括让乘客直接联系营运控制中心的紧急通信系统、供工作人员联系的无线电通信系统，以及设在隧道内、协助人员安全疏散的蓝灯系统。
-
-工程团队从今年9月起，每个星期进行严格测试，随着通车日期临近，测试也增至每天进行，以排查无线电信号覆盖盲区和频率干扰等问题。团队也模拟列车在隧道内发生故障等紧急情况，进一步完善应急程序。
-
-新捷运滨海市区线系统工程师西拉祖丁（Sirajuddin）说：“对我们而言，最大的成就不只是让系统顺利运作，而是让乘客能够安全、可靠、顺畅地出行，无须担心出现任何问题。”
-
-西拉祖丁也指出，随着东海岸综合车厂投入运作，列车调动和维修工作将更具灵活性。
-
-过去，为了维修而在卡利巴株车厂和博览站之间调动列车，须耗时约50分钟。如今，列车从东海岸综合车厂前往博览站只需五到十分钟，让工程人员有更多时间进行维修。
-
-陆路交通管理局表示，东海岸综合车厂将与汤东线现有的万礼车厂，以及滨海市区线现有的卡利巴株车厂相辅相成，增加列车停放和维修容量，以应付两条地铁线持续扩展的需求。
-
-随着两条地铁线各有两座车厂提供支持，地铁业者可根据营运需求，更灵活地在线路两端调派列车或安排列车返回车厂。
-
-新增的维修设施和提升后的维修能力，也有助业者更主动、及时地进行列车维修工作。
-
-陆交局指出，这些措施将增强两条地铁线的营运韧性，确保我国地铁网络不断扩展的同时，继续为乘客提供可靠的地铁服务。
-
-標籤：东海岸综合车厂、East Coast Integrated Depot、SBS Transit、SMRT、汤申-东海岸线 Thomson-East Coast Line、地铁滨海市区线、新捷运
-
-
----
-### 冬至汤圆销售冷热不一 有甜品店排长龙有摊贩生意跌至少两成
-
-*2026-12-22 16:44｜许凯菱*
-
-摘要：今天是冬至。不少公众一早就出门购买汤圆，准备和亲友一起过节。有甜品店迎来排队人潮，但也有业者向记者反映，今年冬至的生意不如往年，下跌至少两成。
-
-清晨6点天还没亮，位于美芝路黄金熟食中心的糖水档口“糖心糖水”就已经开始忙碌起来。为了满足冬至的需求，业者特地提早两个半小时，在早上8点左右就开档售卖汤圆。
-
-豆先生位于长堤坊的分店，今早则迎来排队人龙。业者表示今年冬至适逢工作日，到店里购买汤圆的顾客明显比去年多，也有不少企业订购大量汤圆，在公司举办庆祝会。
+家属称她本月6日离家后辗转告知人在台湾，并称受骗、护照不在身；16日起完全失联。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_4.43.27_pm.jpeg%3Fitok%3DN-y3psni&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_193425.png%3Fitok%3DOtihDqS6&q=75"></div><p align="center"><em>黄鑫汇。（图：TVBS）</em></p>
 
-摊主邓兰燕特地提早两个半小时开档，从早上8点左右开始卖汤圆。（图：许凯菱）
+马来西亚19岁女子黄鑫汇被家属通报在台湾失联 ，台中地检署证实她因涉嫌诈骗等罪嫌已于16日被收押禁见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F8dbf3083-1446-445f-affa-b528009465cb%2Fimage.jpg%3Ft%3D1797930173%26size%3DMedium&q=75"></div>
+台湾媒体《ETtoday新闻云》报道，台中地检署表示，此案由第六警分局报请检方指挥，15日拘提黄鑫汇到案。检方16日讯后，认定黄鑫汇涉嫌诈骗等罪嫌重大，向法院声押禁见并获准。
 
-今天是冬至。不少人一早就出门购买汤圆。 有甜品店迎来排队人潮，但也有业者向记者许凯菱反映，今年冬至的生意下跌至少两成。
+黄鑫汇的父亲黄进华表示，女儿本月6日随一名男子离家，称要赴吉隆坡受训，后来又称无法使用WhatsApp，只能通过Instagram联系。黄进华发现异常后，表示要前往吉隆坡接女儿，女儿才坦承其实人在台湾。
 
-今天是冬至。不少公众一早就出门购买汤圆，准备和亲友一起过节。有甜品店迎来排队人潮，但也有业者向记者反映，今年冬至的生意不如往年，下跌至少两成。
+黄进华说，女儿表示是在网上找到台湾的工作，抵达后才发现受骗，设法脱身后因没有护照，需申办临时护照。原本双方约定17日前返马，期间仅通过一两次简短视频电话，其余多以文字联系，但自16日起便完全失联。
 
-清晨6点，天还没亮，美芝路黄金熟食中心的“糖心糖水”甜品摊就已经忙碌起来。为了应付冬至的需求，业者特地提早两个半小时，在早上8点左右就开档售卖汤圆。
+家属透露，曾接获不明人士来电，指控黄鑫汇在台湾偷走8万令吉（约2万5000新元）后离开，并要求赔偿。由于无法与女儿联系，家属无法查证相关指控的真伪。
 
-摊主邓兰燕告诉《8视界新闻网》，她平时只售卖其他甜品，每年冬至才会售卖龙眼汤圆和姜汤汤圆。
+家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
-“我平时没有卖汤圆，只有冬至（才卖）。这些顾客都是老顾客，所以我每年冬至都会做的。”
-
-邓兰燕透露，不少熟客早早就下了订单，甚至有顾客一口气订购了66盒汤圆。不过，由于成本上涨，汤圆也跟着涨价，加上熟食中心人流减少，她估计今年冬至的生意下跌至少两成。
-
-邓兰燕说：“我看今年好像很安静，没有什么人潮，你看现在也没有什么人潮。前几年平时这个时候就有人排队了。今年是比较静了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_4.43.43_pm_1.jpeg%3Fitok%3DHd2Srg4G&q=75"></div>
-
-连锁甜品店豆先生位于兀兰长堤坊的分店出现排队人龙。（图：许凯菱）
-
-豆先生位于兀兰长堤坊的分店，今早则迎来排队人龙。据记者现场观察，前来购买汤圆的顾客越来越多。
-
-豆先生首席营运长兼执行董事许添顺受访时表示，今年冬至适逢工作日，到店购买汤圆的顾客明显比去年多，也有不少企业订购大量汤圆，让员工一起庆祝冬至。
-
-许添顺说：“像普通分店可能会增加两到三个同事去帮忙，甚至我们总公司的同事也下来帮忙管理排队队伍，让大家排队比较顺利一点，然后当然我们有特别的一些司机在准备补货这些。”
-
-他预计，今年冬至期间的整体汤圆销量将比平时增加两到三成。
-
-標籤：汤圆、冬至、winter solstice
+標籤：失联、missing person、马国女子
 
 
 ---
@@ -654,19 +640,17 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 BN Withdraws Support For Unity Government
 
+元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div><p align="center"><em>传阿末扎希威胁开除不服从党员</em></p>
+
 行动党重申支持安华政府 陆兆福：巫统退出又来怪行动党
 
 议员有权拒入阁 马国学者：缺席宣誓不应视为不忠
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_at_4.41.54_pm.png%3Fitok%3DBvZHcHH4&q=75"></div>
-
-安华斥责国阵违背承诺 未支持团结政府完成五年任期
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_180911.png%3Fitok%3DE473xPTB&q=75"></div>
-
-分析：国阵撤回支持 安华面临政治挑战也迎来改革契机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_anwar_visits_bangkok.jpg%3Fitok%3D0uJw_m7v&q=75"></div>
 
 標籤：马国国阵退出团结政府、陆兆福、Anthony Loke
 
@@ -712,12 +696,6 @@ BN Withdraws Support For Unity Government
 
 他解释，即使国会议员是根据联邦宪法第 43 （ 2 ）（ b ）条文，在首相建议下获得委任，仍有权拒绝接受职位，或在上任后辞职。法律也没有机制可以强迫任何人在违背个人意愿的情况下宣誓就职。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_180911.png%3Fitok%3DE473xPTB&q=75"></div><p align="center"><em>安华斥责国阵违背承诺 未支持团结政府完成五年任期</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_anwar_visits_bangkok.jpg%3Fitok%3D0uJw_m7v&q=75"></div><p align="center"><em>分析：国阵撤回支持 安华面临政治挑战也迎来改革契机</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fjohan.jpg%3Fitok%3DYmpyPKK4&q=75"></div><p align="center"><em>【新闻人物】从财政部秘书长升任马国财长 佐汉有何来头？</em></p>
-
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar
 
 
@@ -754,19 +732,19 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div><p align="center"><em>传阿末扎希威胁开除不服从党员</em></p>
+
+行动党重申支持安华政府 陆兆福：巫统退出又来怪行动党
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fweb_9.png%3Fitok%3Dae-838Lo&q=75"></div>
+
 议员有权拒入阁 马国学者：缺席宣誓不应视为不忠
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_at_4.41.54_pm.png%3Fitok%3DBvZHcHH4&q=75"></div>
-
-安华斥责国阵违背承诺 未支持团结政府完成五年任期
-
-分析：国阵撤回支持 安华面临政治挑战也迎来改革契机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_anwar_visits_bangkok.jpg%3Fitok%3D0uJw_m7v&q=75"></div>
-
-【新闻人物】从财政部秘书长升任马国财长 佐汉有何来头？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fjohan.jpg%3Fitok%3DYmpyPKK4&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
 
@@ -1001,42 +979,6 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马来西亚、巫统、马国国阵退出团结政府、评论
-
-
----
-### 国阵退出团结政府 消息人士：巫统将全面备战大选
-
-*2026-12-22 14:23｜8world*
-
-摘要：消息人士称，巫统和国阵21日撤回对安华政府的支持后，政治重心已转向全面备战第16届全国大选。
-
-巫统将重新评估全国和州选情、选区实力及候选人安排，霹雳和彭亨州选举或成部署重点。
-
-巫统据报将以“蓝色浪潮”为政治主轴，加快党内整合、选区部署、政治合作和基层动员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3DqKOk-gnL&q=75"></div>
-
-随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。（图：《中国报》）
-
-消息人士透露，随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。此外，巫统内部据称也相信副主席卡立诺丁会以党的整体利益为考量，作出对巫统最有利的决定。
-
-马国媒体《中国报》引述消息人士报道，随着巫统和国阵昨天（21日）宣布撤回对安华政府的支持，加上各州联委会陆续表态支持党主席阿末扎希，并要求尽快举行全国大选，巫统的政治重心已从参与执政转向备战选举。
-
-巫统接下来将从全国和州层面重新评估选情、选区实力及候选人安排，其中霹雳和彭亨州选举可能成为部署重点，尤其是彭亨州。
-
-据报道，巫统将重新以今年9月党代表大会提出的“蓝色浪潮”作为政治主轴，并参考国阵近期在柔佛、森美兰和马六甲州选举取得的成绩，制定选举策略。
-
-距离最迟须在2028年2月举行的第16届全国大选仅剩一年多，巫统将加快党内整合、选区部署、政治合作及基层动员等工作。
-
-另一方面，巫统副主席卡立诺丁的政治动向备受关注。
-
-消息人士指出，党内对这名资深领袖仍有一定信任，相信他会审时度势，以党的整体利益为重，作出对巫统最有利的决定。
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、巫统、UMNO
 
 
 ---
@@ -2340,6 +2282,74 @@ English Premier League
 
 
 ---
+### BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
+
+*2026-12-22 20:35｜吴淑慧*
+
+韩国天团BTS（防弹少年团）今晚（22日）迎来新加坡演唱会最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
+
+摘要：韩国天团BTS（防弹少年团）今晚（22日）举行新加坡演唱会最终场，为一连4场演出画下句点。
+
+美国人气网红IShowSpeed惊喜现身，并在演唱会开场的火焰环节登场，成为最终场意外亮点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
+
+新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
+
+郑斌辉参演网络短剧大反派，理财投资只信自己
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+韩国天团BTS（防弹少年团）今晚（22日）迎来最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！
+
+根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。
+
+完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
+
+View this post on Instagram
+
+BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-2.jpg%3Fitok%3DLf44EWl9&q=75"></div>
+
+BTS“ARIRANG”新加坡站：不负盛名，不负热爱
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
+
+ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DyuicYxuj&q=75"></div>
+
+林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div>
+
+【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
+
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：BTS、BTS热浪
+
+
+---
 ### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
 
 *2026-12-22 17:54｜吴淑慧*
@@ -2354,9 +2364,9 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 ---
 
-新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
+BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
 
-BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
+新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
 
 郑斌辉参演网络短剧大反派，理财投资只信自己
 
@@ -2387,64 +2397,6 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：新柔地铁、RTS Link
-
-
----
-### BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
-
-*2026-12-22 10:28｜吴淑慧*
-
-摘要：BTS结束吉隆坡演出后，于12月14日抵新，为4场国家体育场Arirang演唱会做准备；截至12月22日，已完成3场，最后一场今晚举行。
-
-12月15日至21日期间，成员先后被目击现身Myeong In Jip、滨海湾金沙、老巴刹和Balenciaga，也品尝沙爹等本地美食。
-
-V的IG照片被粉丝认出拍于万态野生动物世界Exploria；J-Hope随后也晒出与V、Jungkook同游新加坡环球影城的照片与视频。
-
-BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐饮、购物和景点，之后将转往雅加达。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-韩国天团 BTS（防弹少年团） 4场国家体育场演唱会已经完成3场，昨天（21日）休息一天，今天（22日）将迎来最后一场，之后转往雅加达。7位成员RM、Jin、Suga、J-Hope、Jimin、V和Jungkook难得全团在新加坡，粉丝想巧遇并非不可能。vibes整理了他们抵新后的行踪，看看你去过哪些同款地点。
-
-BTS 结束吉隆坡周末演唱会后，12月14日抵达樟宜机场，为4场Arirang演唱会做准备。
-
-12月15日，成员们被拍到从South Bridge Road的韩国餐厅Myeong In Jip离开，这家店是 BTS The City Arirang Singapore 的官方合作餐厅。据悉，他们品尝了腌猪排骨、辛奇锅、腌蟹拌饭、鲳鱼生鱼片、酱油腌韩国生蟹和辣酱腌生蟹等。这家店本来就受韩国人欢迎，也有K-pop渊源，SEVENTEEN成员去过，J-Hope之前在新加坡办个人演出时也光顾过。
-
-12月16日，J-Hope和V被拍到在滨海湾金沙逛精品店，还去了V担任全球品牌大使的Celine。同一天傍晚， Jungkook与J-Hope、V一起出现在老巴刹（Lau Pa Sat） ，3人尝试了沙爹等本地美食。Jungkook则在昨天（21日），也就是周末两场演唱会后，现身Balenciaga。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-1.jpg%3Fitok%3DI-2zml-8&q=75"></div>
-
-12月20日，眼尖粉丝在V的IG照片堆中发现一个写着“Best Photo Spot”的地面标记，确认是万态野生动物世界景点Exploria，也是 BTS City Arirang Singapore全岛庆祝活动 的打卡点之一，不过当时还有谁同行并不清楚。
-
-昨天（21日）晚上，J-Hope在IG贴出与V、Jungkook在新加坡环球影城玩得开心的照片和视频。
-
-从韩国餐厅、国家美术馆、滨海湾金沙到老巴刹、Exploria和环球影城，BTS这趟狮城行不只唱歌，也把新加坡玩了一圈。最后一场演唱会就在今天（22日），粉丝如果还想偶遇，或许可以留意这些地点，但记得保持礼貌，给他们一点私人空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DyuicYxuj&q=75"></div><p align="center"><em>ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div><p align="center"><em>林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bts.png%3Fitok%3DDfgc4cdB&q=75"></div><p align="center"><em>梁杰财举殡，BTS全员齐发声！RM哀悼：愿你安息</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：BTS、BTS热浪
 
 
 ---
@@ -2582,39 +2534,49 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 
 ---
-### 黄景瑜典礼聊天“嘴型曝恋情”？沈腾一个点头，胡先煦、李宛妲关系成公开秘密
+### BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
 
-*2026-12-22 06:22｜vibes by 8world*
+*2026-12-22 10:28｜吴淑慧*
 
-摘要：“腾讯星光大赏”上，沈腾与黄景瑜的一段互动被网友读唇后，意外再度引发胡先煦、李宛妲恋情讨论。
+摘要：BTS结束吉隆坡演出后，于12月14日抵新，为4场国家体育场Arirang演唱会做准备；截至12月22日，已完成3场，最后一场今晚举行。
 
-胡先煦与李宛妲自2021年合作《异人之下》后屡传绯闻，之后多次被拍到出入住所、共用助理和座车。
+12月15日至21日期间，成员先后被目击现身Myeong In Jip、滨海湾金沙、老巴刹和Balenciaga，也品尝沙爹等本地美食。
 
-两人近来还被拍到唱K后牵手拥抱，并传出同居，但至今未正面回应，双方工作室也未作说明。
+V的IG照片被粉丝认出拍于万态野生动物世界Exploria；J-Hope随后也晒出与V、Jungkook同游新加坡环球影城的照片与视频。
+
+BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐饮、购物和景点，之后将转往雅加达。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_johnny-huang-2.jpg%3Fitok%3DU7UuUMCX&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-（综合讯）一段典礼上的闲聊，因为嘴型被读出来，意外成了恋情解密现场。前天（20日） “腾讯星光大赏” 上，沈腾座位被安排在黄景瑜身边，只见他落座后，立刻就转头对后排的李宛妲打招呼。接着，一旁的黄景瑜疑似开口问道：“她是小胡（胡先煦）的女朋友吗？” 沈腾对此点头示意。这段视频引发网友疯狂转发、解读，更有不少人指出胡先煦和李宛妲的关系“应该圈内都知道”。对此，胡先煦与李宛妲双方的工作室至今持续冷处理。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-2.jpg%3Fitok%3DLJpaBzU0&q=75"></div>
 
-胡先煦与李宛妲在2021年拍摄电影《异人之下》时传出绯闻，2022年爆出因戏生情，尽管两人都没有做出回应，但女方在2024年被拍到频繁进出男方的住处，甚至共用助理和座车。
+韩国天团 BTS（防弹少年团） 4场国家体育场演唱会已经完成3场，昨天（21日）休息一天，今天（22日）将迎来最后一场，之后转往雅加达。7位成员RM、Jin、Suga、J-Hope、Jimin、V和Jungkook难得全团在新加坡，粉丝想巧遇并非不可能。vibes整理了他们抵新后的行踪，看看你去过哪些同款地点。
 
-到了隔年，两人直接被狗仔拍到在唱完KTV后，当街牵手、拥抱；两个月前还传出已同居，感情似乎相当稳定。
+BTS 结束吉隆坡周末演唱会后，12月14日抵达樟宜机场，为4场Arirang演唱会做准备。
 
-两人虽从未正面回应，但却屡次被拍到亲密互动。没想到，这段未被证实的恋情，竟在 “腾讯星光大赏” 上，因沈腾和黄景瑜的一段互动，变成“公开的秘密”。
+12月15日，成员们被拍到从South Bridge Road的韩国餐厅Myeong In Jip离开，这家店是 BTS The City Arirang Singapore 的官方合作餐厅。据悉，他们品尝了腌猪排骨、辛奇锅、腌蟹拌饭、鲳鱼生鱼片、酱油腌韩国生蟹和辣酱腌生蟹等。这家店本来就受韩国人欢迎，也有K-pop渊源，SEVENTEEN成员去过，J-Hope之前在新加坡办个人演出时也光顾过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_johnny-huang-1.jpg%3Fitok%3D3et6JhKp&q=75"></div>
+12月16日，J-Hope和V被拍到在滨海湾金沙逛精品店，还去了V担任全球品牌大使的Celine。同一天傍晚， Jungkook与J-Hope、V一起出现在老巴刹（Lau Pa Sat） ，3人尝试了沙爹等本地美食。Jungkook则在昨天（21日），也就是周末两场演唱会后，现身Balenciaga。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F11%2F20260411_ent_johnny-huang-wang-yuwen.jpg%3Fitok%3DRD3fmgZj&q=75"></div><p align="center"><em>黄景瑜、王玉雯深夜约会被拍！绯闻引热议，工作室回应两人关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-1.jpg%3Fitok%3DI-2zml-8&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F23%2F20260123_ent_johnnyhuang.jpg%3Fitok%3DQJTFIRpS&q=75"></div><p align="center"><em>黄景瑜成为中国009号太空游客，预计2028年首飞！</em></p>
+12月20日，眼尖粉丝在V的IG照片堆中发现一个写着“Best Photo Spot”的地面标记，确认是万态野生动物世界景点Exploria，也是 BTS City Arirang Singapore全岛庆祝活动 的打卡点之一，不过当时还有谁同行并不清楚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F25%2F20250825_ent_xukai.jpg%3Fitok%3DPzzbnY6o&q=75"></div><p align="center"><em>许凯被爆私下讲合作艺人坏话，包括杨幂、黄景瑜、谭松韵等</em></p>
+昨天（21日）晚上，J-Hope在IG贴出与V、Jungkook在新加坡环球影城玩得开心的照片和视频。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F22%2F20231022_ent_dilraba-huangjingyu.jpg%3Fitok%3DfBZyXKEA&q=75"></div><p align="center"><em>中国网红爆男女顶流未婚生子 网疯猜迪丽热巴、黄景瑜！</em></p>
+从韩国餐厅、国家美术馆、滨海湾金沙到老巴刹、Exploria和环球影城，BTS这趟狮城行不只唱歌，也把新加坡玩了一圈。最后一场演唱会就在今天（22日），粉丝如果还想偶遇，或许可以留意这些地点，但记得保持礼貌，给他们一点私人空间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DyuicYxuj&q=75"></div><p align="center"><em>ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div><p align="center"><em>林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bts.png%3Fitok%3DDfgc4cdB&q=75"></div><p align="center"><em>梁杰财举殡，BTS全员齐发声！RM哀悼：愿你安息</em></p>
 
 ---
 
@@ -2628,7 +2590,7 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：黄景瑜、Johnny Huang、胡先煦、Hu Xianxu、沈腾、Shen Teng、腾讯星光大赏
+標籤：BTS、BTS热浪
 
 
 ---
@@ -2695,72 +2657,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：TWG Tea、2027新春攻略
-
-
----
-### BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
-
-*2026-12-22 20:35｜吴淑慧*
-
-韩国天团BTS（防弹少年团）今晚（22日）迎来新加坡演唱会最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
-
-摘要：韩国天团BTS（防弹少年团）今晚（22日）举行新加坡演唱会最终场，为一连4场演出画下句点。
-
-美国人气网红IShowSpeed惊喜现身，并在演唱会开场的火焰环节登场，成为最终场意外亮点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
-
-郑斌辉参演网络短剧大反派，理财投资只信自己
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-3.jpg%3Fitok%3D3djiD2q9&q=75"></div>
-
-韩国天团BTS（防弹少年团）今晚（22日）迎来最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！
-
-根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。
-
-完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
-
-View this post on Instagram
-
-BTS“ARIRANG”新加坡站：不负盛名，不负热爱
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
-
-ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DyuicYxuj&q=75"></div>
-
-林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div>
-
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：BTS、BTS热浪
 
 
 ---
@@ -3268,9 +3164,9 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 ---
 
-新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
+BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
 
-BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
+新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
 
 郑斌辉参演网络短剧大反派，理财投资只信自己
 
@@ -4567,3 +4463,79 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：艾薇、Ivy Lee
+
+
+---
+### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
+
+*2026-12-09 12:15｜陈秋如*
+
+摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
+
+Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
+
+Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
+
+Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
+
+Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
+
+顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
+
+初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
+
+Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
+
+Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
+
+Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
+
+不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
+
+对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
+
+她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
+
+拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=75"></div>
+
+在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
+
+对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
+
+她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
+
+从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
+
+或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
+
+日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75"></div><p align="center"><em>Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Game On、Dreamers!、G.O.D、Akairi

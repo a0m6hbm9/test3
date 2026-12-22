@@ -40,13 +40,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2a%2Fd8%2F800490fd458b8aa4de2ce039b07b%2F20231224001881622757-original.jpg&q=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
 
 2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
 
 Published 22 December 2026 1:18 pm
 
-Updated 7 hrs ago, 5:03 pm
+Updated 8 hrs ago, 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 

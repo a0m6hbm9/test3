@@ -2,7 +2,7 @@
 
 *2026-12-22 10:55*
 
-Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany.
+Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.
 
 標籤：News
 

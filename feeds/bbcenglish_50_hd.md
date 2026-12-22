@@ -8,7 +8,7 @@ Mohammed Hassan was one of the men who attacked Joanne Young after she was drugg
 ---
 ### Burnham says men and boys need to call out abuse after Joanne Young case
 
-*2026-12-22 12:18*
+*2026-12-22 13:31*
 
 Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
 
@@ -30,6 +30,14 @@ Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose
 
 
 ---
+### Watch: Winter solstice sunrise celebrations at Stonehenge
+
+*2026-12-22 10:03*
+
+There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
+
+
+---
 ### PM says smartphones for young children like giving them cigarettes
 
 *2026-12-22 11:33*
@@ -38,11 +46,11 @@ Andy Burnham says new guidance will help parents who are facing pressure to buy 
 
 
 ---
-### Watch: Winter solstice sunrise celebrations at Stonehenge
+### Avengers: Doomsday post-credits scene added to all screenings after outcry
 
-*2026-12-22 10:03*
+*2026-12-22 12:51*
 
-There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
+Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
 
 
 ---
@@ -54,11 +62,11 @@ As the government considers benefit reforms, we meet young people trying to over
 
 
 ---
-### US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
+### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
 
-*2026-12-22 11:56*
+*2026-12-22 12:11*
 
-The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
+Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
 
 
 ---
@@ -70,14 +78,6 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 
 
 ---
-### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
-
-*2026-12-22 12:11*
-
-Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-
-
----
 ### Iranians tell of escalating torture and executions
 
 *2026-12-22 06:00*
@@ -86,11 +86,11 @@ Rights groups say Iran has intensified its use of torture against detainees sinc
 
 
 ---
-### US Congress passes AI chip export restrictions in wake of Nvidia scandal
+### US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
 
-*2026-12-22 11:42*
+*2026-12-22 11:56*
 
-China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
 
 
 ---
@@ -182,11 +182,35 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 
 
 ---
+### Jude Bellingham and his nan take vintage car ride as he receives civic honour
+
+*2026-12-22 13:15*
+
+The England star receives the freedom of Dudley at the Black Country Living Museum.
+
+
+---
+### Serbia blast death toll rises to 20 as Russia continues to deny involvement
+
+*2026-12-22 12:57*
+
+Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
+
+
+---
 ### Key baby checks carried out by less qualified staff in parts of England, analysis finds
 
 *2026-12-22 00:08*
 
 Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+
+
+---
+### Paedophile ex-MP Donaldson is 'skilled manipulator', review finds
+
+*2026-12-22 12:29*
+
+The report into his time in the UUP was commissioned after his conviction for child sex offences.
 
 
 ---
@@ -198,35 +222,11 @@ Official data show the government borrowed £8.7bn last month, while economic gr
 
 
 ---
-### Mahmood's immigration rules threaten future of science in UK, academics warn
+### US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
-*2026-12-22 08:59*
+*2026-12-22 12:47*
 
-More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
-
-
----
-### Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'
-
-*2026-12-22 01:42*
-
-Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
-
-
----
-### Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids
-
-*2026-12-22 03:30*
-
-With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.
-
-
----
-### Singapore jails man who punched passenger for reclining seat on flight
-
-*2026-12-22 09:11*
-
-Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
+China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
 
 
 ---
@@ -278,8 +278,8 @@ Thomas Tuchel must find a long-term replacement for England striker Harry Kane. 
 
 
 ---
-### One rushed and one overturned - Aston Villa's red-card chaos
+### Richarlison agrees to join Trabzonspor from Tottenham
 
-*2026-12-22 00:06*
+*2026-12-22 13:27*
 
-They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?
+Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.

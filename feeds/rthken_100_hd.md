@@ -1,3 +1,39 @@
+### Sixth man jailed for sex assault in Pelicot-like case
+
+*2026-12-22 20:47*
+
+added by RTHK
+
+Sixth man jailed for sex assault in Pelicot-like case
+
+2026-12-22 HKT 20:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882494_1_20261222203006.jpg&q=75"></div>
+
+People carry placards to support Joanne Young outside Winchester Crown Court ahead of the sentencing of her ex-husband Philip Young. Photo: Reuters
+
+A judge on Tuesday sentenced the final defendant in the landmark trial of men who raped or sexually assaulted a British woman, Joanne Young, while she was drugged, to eight years in prison. The British woman's husband, Philip Young, received a life term on Monday after pleading guilty to sedating her and advertising online for men to have unprotected sex with her while she was unconscious as well as other offences. He will have to spend at least 24 years in prison. The case featured on the front pages of almost all British newspapers on Tuesday after Joanne Young voluntarily relinquished her right to anonymity to expose the horrors of her case, similar to that of France's Gisèle Pelicot. She was hailed as a "hero of our times" by judge Pushpinder Saini, who condemned the "utter depravity" of her husband's actions. On Tuesday morning the judge sentenced Mohammed Hassan, a 38-year-old Amazon warehouse manager, for one offence of sexual assault by touching, at Winchester Crown Court in southwestern England. Hassan chose not to give evidence at the trial and gave a "no comment" statement to police. The judge said in sentencing remarks aired on a live video feed that from messages exchanged, "I infer that you said yes to unprotected sex" with the victim. Four other men who responded to Young's advertisements and raped or sexually assaulted her received sentences on Monday of between nine and 14 years. There was no evidence the five men expected a non-consensual encounter, but when they entered the bedroom, it would have been obvious that the victim was unable to consent and they went ahead regardless, the judge told them. The incident involving Hassan in February 2023 was the first time that Joanne Young woke up and found out her husband had been bringing other men to have sex with her. She recalled during her cross-examination she woke up to find "two people" in her bedroom while she was blindfolded and restrained, believing one of them to be her husband. "One was touching my wrist and the other giving me oral sex," said Young. The next morning, her husband was apologetic and said he had been looking on "forums" and had "invited someone around the house to watch us have sex", the mother-of-three told police. Hassan was the only defendant not shown in a video recording of offending made by Philip Young. Wiltshire Police said the investigation was ongoing to identify another suspect partly seen in a video. (AFP)
+
+
+---
+### Evening News on TV32 - Dec 22
+
+*2026-12-22 20:31*
+
+Top stories for Tuesday, Dec 22, 2026 &...
+
+added by RTHK
+
+Evening News on TV32 - Dec 22
+
+2026-12-22 HKT 20:31
+
+- A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope. - Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice. - China warns of countermeasures if the US restricts the export of semi-conductor chips.
+
+Top stories for Tuesday, Dec 22, 2026
+
+
+---
 ### Flu bout leaves unvaccinated three-year-old critical
 
 *2026-12-22 18:39*
@@ -1929,45 +1965,5 @@ Intangible cultural heritage bears honour for its reps
 The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of the association
 
 The first batch of bearers for items on the Representative List of the Intangible Cultural Heritage of Hong Kong has been named, with 21 individuals and 15 groups recognised across 18 traditions. The items cover a wide range of local performing arts, festivals and traditional craftsmanship. They include Cantonese opera; Hakka Unicorn Dance in Hang Hau in Sai Kung; Quanzhen Temples Taoist Ritual Music; Tai O Dragon Boat Water Parade; Yu Lan Festival of the Hong Kong Chiu Chow Community; Cheung Chau Jiao Festival; the Tai Hang and Pok Fu Lam fire dragon dances; Wong Tai Sin Belief and Customs; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; and the Yu Lan Festival. Traditional crafts and skills recognised include the Arts of the Guqin, the technique of making Hong Kong cheongsam and Kwan Kwa wedding costumes, the Hong Kong-style milk tea making technique, paper crafting, bamboo theatre building, and Guangcai – the Canton Famille Rose Porcelain making technique. The bearers will be awarded certificates, and the list will be uploaded to the Intangible Cultural Heritage Office's website. The mechanism for recognising bearers was announced in the chief executive's 2024 Policy Address as part of the effort promote the safeguarding and passing on of intangible cultural heritage. Candidates were assessed on their mastery of techniques and the role they played in passing on these traditions – requiring at least 20 years of inheritance and practical experience in Hong Kong. They were also required to be patriotic and demonstrate excellence in both moral integrity and the practice of the items on the Representative List. Judith Ng, head of the Intangible Cultural Heritage Office, said officials took reference from the assessment mechanisms of the country and Guangdong. "Applicants for national intangible cultural heritage bearer have to have more than 25 years of inheritance and practical experience, while Guangdong requires 20 years of experience," she said. "Since Hong Kong and Guangdong have similar traditional cultural customs and social development, we referred to Guangdong's requirements that applicants must accumulate more than 20 years of practical experience." To help the public better understand the bearers and their crafts, the office will film a series of promotional videos in the coming months. Ng said she believed the list would help the bearers gain greater recognition and participate in community events to promote their respective fields. As for the remaining six items on the Representative List that currently have no bearers, including the Tin Hau Festival and Nanyin – the southern tunes, she said some saw no applications, while others did not meet the assessment criteria.
-
-Edited by Tony Sabine
-
-
----
-### More comprehensive elderly services to arrest declines
-
-*2026-12-18 17:38*
-
-added by RTHK
-
-More comprehensive elderly services to arrest declines
-
-2026-12-18 HKT 17:38
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882047_1_20261218153736.jpg&q=75"></div>
-
-The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK
-
-The Health Bureau will roll out its new elderly wellness services across district health centres from December 30. The services initially target seniors aged 65 to 69 as well as former patients of the Department of Health's elderly health centres who have joined the district health network. The programme covers seven screening domains: cognition, mobility, vision, nutrition, hearing, urinary problems and psychological health. Speaking at a media briefing on Friday, Commissioner for Primary Healthcare Pang Fei-chau said the scheme aims to provide comprehensive, early and all-round care to detect functional declines sooner. "Referencing the WHO's Icope model, we believe that through screening across several major domains ... we can improve their quality of life and physical health status," he said, referring to the World Health Organization's integrated care for older people framework, which is an evidence-based approach to supporting seniors' physical and mental health. The scheme aims to reach 120,000 seniors in its first year of rollout. Under the care model, participants first undergo a health risk assessment at a district health centre nurse clinic, then receive tailored services based on the results. Also speaking at the briefing Wong Yeung-shan, dean of the Jockey Club School of Public Health and Primary Care at Chinese University, said the selected age group represents the "golden time" for early detection and intervention. "Because the physical and mental functions of most seniors are actually still good, though they may have mild decline, if we can detect it early, refer them early, and intervene early, there is the best chance of delaying or even reversing that decline," he said.
-
-Edited by Tony Sabine
-
-
----
-### Hang Seng Index rises as mainland markets end flat
-
-*2026-12-18 17:24*
-
-added by RTHK
-
-Hang Seng Index rises as mainland markets end flat
-
-2026-12-18 HKT 17:24
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882050_1_20261218163918.jpg&q=75"></div>
-
-The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
-
-Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares after an overnight tech surge on Wall Street, as a fading policy boost kept investors cautious. In Hong Kong, the benchmark Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 but was down one percent for the week. The tech index inched down one point to 3,552 while the China enterprises index was 42 points, or 0.56 percent, up at 7,514. Up north, the Shanghai Composite Index ended up three points, or 0.1 percent, at 3,619 on turnover of 620.42 billion yuan. The Shenzhen Component Index slipped 90 points, or 0.8 percent, to 10,722 on turnover of 726.21 billion yuan while the ChiNext Index fell 28 points, or 1.2 percent, to 2,338 on turnover of 332.87 billion yuan. The mixed finishes came after US stocks rallied sharply overnight, with technology stocks extending gains for a second straight session, largely on the back of semiconductor stocks, and investors snapped up stocks that were pummelled during a two-month selloff. The mainland's tech-focused Star 50 Index rose up to two percent before paring most of its gains to end 0.3 percent higher. Memory chip giant CXMT climbed 2.1 percent. Earlier reports of potential US-China cooperation in the chip sector, alongside Micron's announcement of a strategic partnership with Apple, helped improve sentiment, said Wu Dilin, a research strategist at Pepperstone. Several other AI-related developments also gave the rebound a fundamental basis, she said. The lift in chip sentiment globally is limited in China. "We remain neutral on Chinese equities at the index level for 2027 and continue to prefer A-shares over offshore," Morgan Stanley analysts said. The December Politburo meeting and the Central Economic Work Conference had reinforced capital-market stabilisation as an explicit policy priority, reaffirming their view that the A-share cycle trough was largely behind, they said. However, the initial sentiment boost has largely faded, and measured fiscal support is unlikely to drive a broad-based earnings recovery, the analysts said. In Tokyo, the Nikkei ended 716 points, or 1.2 percent, up at 60,482, with chip-equipment maker Advantest climbing almost five percent higher. In Seoul, the Kospi ended three points, or 0.06 percent, lower at 5,150 for the day but up 1.7 percent for the week, with chipmaker Samsung Electronics slipping 0.5 percent while peer SK Hynix inched up 0.08 percent. The benchmark is up 1.7 percent for the week. (Agencies)
 
 Edited by Tony Sabine

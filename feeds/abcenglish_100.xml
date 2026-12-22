@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T12:31:40+00:00</updated>
+  <updated>2026-12-22T13:32:24+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,13 +11,26 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198</id>
+    <title>Serbia blast death toll climbs to 20, as Russia continues to deny involvement</title>
+    <updated>2026-12-22T13:32:24+00:00</updated>
+    <content type="html"><![CDATA[<p>US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"/>
+    <summary>US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-22T13:32:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172</id>
-    <title>Breaking: Leave now bushfire warning for Launceston suburb</title>
+    <title>Breaking: Shelter indoors bushfire warning for Launceston suburb</title>
     <updated>2026-12-22T12:31:40+00:00</updated>
-    <content type="html"><![CDATA[<p>An evacuation warning for people to leave immediately has been issued to people in a suburban area Launceston due to a bushfire threat.
+    <content type="html"><![CDATA[<p>A warning for people to take shelter indoors has been issued to people in a suburban area Launceston due to a bushfire threat.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172"/>
-    <summary>An evacuation warning for people to leave immediately has been issued to people in a suburban area Launceston due to a bushfire threat.</summary>
+    <summary>A warning for people to take shelter indoors has been issued to people in a suburban area Launceston due to a bushfire threat.</summary>
+    <category term="Bushfires"/>
     <published>2026-12-22T12:31:40+00:00</published>
   </entry>
   <entry>
@@ -357,24 +370,5 @@
     <category term="Heatwaves"/>
     <category term="Public Emergencies"/>
     <published>2026-12-22T03:00:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958</id>
-    <title>NDIS fraud taskforce 'weeding out' NT public servants</title>
-    <updated>2026-12-22T02:57:03+00:00</updated>
-    <author>
-      <name>James Elton</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958"/>
-    <summary>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.</summary>
-    <category term="People With Disability"/>
-    <category term="Federal Government"/>
-    <category term="Scams and Fraud"/>
-    <category term="NT CLP"/>
-    <category term="Corporate Crimes"/>
-    <category term="Public Sector"/>
-    <published>2026-12-22T02:57:03+00:00</published>
   </entry>
 </feed>

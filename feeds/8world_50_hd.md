@@ -1,3 +1,89 @@
+### 马国网媒：国家元首拒见国阵主席阿末扎希
+
+*2026-12-22 21:18｜8world*
+
+摘要：消息人士称，马来西亚国家元首苏丹依布拉欣22日拒绝会见国阵兼巫统主席阿末扎希。
+
+阿末扎希21日宣布撤回对团结政府支持，称首相安华未协商就计划撤换其副首相职务。
+
+安华说元首已同意阿末扎希辞职，并任命卡立诺丁接任；巫统随后决定退出联合政府。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3D1Sawjdm1&q=75"></div>
+
+马来西亚国家元首苏丹依布拉欣。（图：Facebook/Sultan Ibrahim Sultan Iskandar）
+
+消息人士透露，马来西亚国家元首苏丹依布拉欣拒绝国阵兼巫统主席阿末扎希的觐见请求。
+
+网媒“自由今日大马”（Free Malaysia Today）引述消息人士报道，国家元首苏丹依布拉欣今天（22日）早上拒绝会见阿末扎希，理由是阿末扎希违背了苏丹维护政治稳定和政府连续性的号召。
+
+根据消息人士的说法，国家元首今早拒绝了阿末扎希的会面请求，他原本希望向陛下解释当前的情况。
+
+阿末扎希昨天（21日）早上宣布撤回对团结政府的支持，并指责首相安华计划在未与党内领导层协商的情况下，撤换他的副首相职务。
+
+安华同天晚些时候指出，国家元首已同意阿末扎希辞去副首相职务，并任命巫统副主席卡立诺丁接任，同时保留包括国阵成员在内的部长和副部长。
+
+安华也指出，苏丹依布拉欣重申维护政治稳定和政府连续性的必要，并将人民的利益和福祉放在首位。
+
+可是，阿末扎希当晚宣布，巫统最高理事会一致同意退出联合政府，并拒绝所有内阁任命的决定。
+
+標籤：马国国阵退出团结政府
+
+
+---
+### 夜间遛狗遭两只未系牵引绳拳师犬攻击 饲主和柴犬受伤
+
+*2026-12-22 21:10｜8world*
+
+摘要：本地一名饲主申诉，他和妻子晚上带着四只柴犬出门散步时，遭两只未系牵引绳的拳师犬攻击，导致他和其中一只柴犬受伤。
+
+饲主也声称，这并非两只拳师犬首次攻击其他狗只和居民，附近居民此前也曾就类似事件向有关当局举报。
+
+国家公园局证实，正在调查相关事件。如果狗主人没有确保狗儿在公共场所系上牵引绳，一旦罪成，可被判处最高5000元的罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_boxer_attack_shiba.jpg%3Fitok%3DXYNn8N3N&q=75"></div>
+
+夜间遛狗遭两只未系牵引绳拳师犬攻击。（图：Instagram/sgfollowsall）
+
+本地一名饲主申诉，他和妻子晚上带着四只柴犬出门散步时，遭两只未系牵引绳的拳师犬攻击，导致他和其中一只柴犬受伤。国家公园局证实，正在调查相关事件。 社交媒体账号sgfollowsall转载饲主的贴文和视频。饲主透露，事发于本月19日晚上9点30分左右，他和妻子如常带着四只柴犬在住家附近散步，突然发现两只未系牵引绳的拳师犬从一条支路跑出。 妻子及时带着其中两只柴犬逃回家中，他和另外两只柴犬却被困在一条死胡同内。 饲主说，他起初勉强挡住其中一只拳师犬的攻击，但随着另一只拳师犬加入，两只狗不断轮番扑向他和他的宠物。他试图踢开狗只，但对方仍不断发起攻击。 两只拳师犬的饲主直到事发后才出现。遇袭饲主和其中一只柴犬受伤，柴犬的身体和尾巴均受伤。 饲主也声称，这并非两只拳师犬首次攻击其他狗儿和居民，附近居民此前也曾就类似事件向有关当局举报。
+
+国家公园局执法与调查署署长郭瑞菁回复《8视界新闻网》询问时说，当局知悉涉及两只未系牵引绳狗儿的疑似咬伤事件，并严正看待这类事件。目前调查仍在进行中，当局也已联系相关人士。 她指出，根据《2024年动物与飞禽（猫狗执照与管制）条例》第22条，狗儿在公共场所必须系上牵引绳，并由负责看管狗儿的人妥善管控，以确保公众和宠物的安全。 如果狗儿被发现四处游荡，或狗主人没有确保狗儿在公共场所系上牵引绳，并受到妥善管控，狗主人一旦罪成，可被判罚款最高5000元。
+
+標籤：国家公园局、NParks、拳师犬、柴犬、攻击
+
+
+---
+### CapitaStar应用程序及相关服务暂无法使用 恢复后将补发积分
+
+*2026-12-22 21:03｜8world*
+
+摘要：CapitaStar手机应用程序及相关服务暂时无法使用，团队正努力尽快恢复服务。
+
+会员通过已绑定的付款方式进行的符合条件的交易，将在服务恢复后获补发相应积分。
+
+CapitaStar暂未公布服务中断的原因及预计恢复服务的时间。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_capitastar_apps.jpg%3Fitok%3D8NZnLp-m&q=75"></div>
+
+CapitaStar应用程序及相关服务暂无法使用。
+
+凯德集团旗下的会员奖励计划CapitaStar手机应用程序及相关服务暂时无法使用，团队正努力尽快恢复服务。CapitaStar在官方网站发布通知说，会员通过已绑定的付款方式进行的符合条件的交易，将在服务恢复后获补发相应积分。会员可查阅常见问题解答，以了解更多详情。CapitaStar也就服务中断造成的不便致歉，并感谢会员的耐心等候和体谅。《8视界新闻网》已联系凯德集团了解进一步详情。
+
+標籤：凯德集团、CapitaLand、capitastar
+
+
+---
 ### 胡塞武装指沙特空袭萨那郊区营地 酿13死18伤
 
 *2026-12-22 20:38｜8world*
@@ -11,6 +97,8 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_204409.png%3Fitok%3DTgzTLgBd&q=75"></div><p align="center"><em>沙特阿拉伯发动空袭。（图：法新社）</em></p>
 
 也门胡塞武装组织指责沙特阿拉伯对首都萨那郊区的一个营地发动空袭，造成至少13人死亡、18人受伤。
 
@@ -282,38 +370,6 @@ Pang Seng Meng。（图：CNA/Wallace Woon）
 
 
 ---
-### 马国19岁少女赴台失联 台湾检方证实涉诈骗遭羁押
-
-*2026-12-22 19:31｜8world*
-
-摘要：马来西亚19岁女子黄鑫汇在台湾失联后，台中地检署证实她涉嫌诈骗等罪嫌，16日被收押禁见。
-
-检方称，第六警分局15日拘提黄鑫汇到案；检方讯后认定罪嫌重大，声押禁见获准。
-
-家属称她本月6日离家后辗转告知人在台湾，并称受骗、护照不在身；16日起完全失联。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_193425.png%3Fitok%3DOtihDqS6&q=75"></div><p align="center"><em>黄鑫汇。（图：TVBS）</em></p>
-
-马来西亚19岁女子黄鑫汇被家属通报在台湾失联 ，台中地检署证实她因涉嫌诈骗等罪嫌已于16日被收押禁见。
-
-台湾媒体《ETtoday新闻云》报道，台中地检署表示，此案由第六警分局报请检方指挥，15日拘提黄鑫汇到案。检方16日讯后，认定黄鑫汇涉嫌诈骗等罪嫌重大，向法院声押禁见并获准。
-
-黄鑫汇的父亲黄进华表示，女儿本月6日随一名男子离家，称要赴吉隆坡受训，后来又称无法使用WhatsApp，只能通过Instagram联系。黄进华发现异常后，表示要前往吉隆坡接女儿，女儿才坦承其实人在台湾。
-
-黄进华说，女儿表示是在网上找到台湾的工作，抵达后才发现受骗，设法脱身后因没有护照，需申办临时护照。原本双方约定17日前返马，期间仅通过一两次简短视频电话，其余多以文字联系，但自16日起便完全失联。
-
-家属透露，曾接获不明人士来电，指控黄鑫汇在台湾偷走8万令吉（约2万5000新元）后离开，并要求赔偿。由于无法与女儿联系，家属无法查证相关指控的真伪。
-
-家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
-
-標籤：失联、missing person、马国女子
-
-
----
 ### Grab明年起调高平台与合作伙伴费 召车及配送服务均上涨
 
 *2026-12-22 18:32｜8world*
@@ -522,105 +578,35 @@ Johor Bahru-Singapore Rapid Transit System
 
 
 ---
-### 汤东线和滨海市区线新站周六启用 新车厂提升列车维修效率
+### 马国19岁少女赴台失联 台湾检方证实涉诈骗遭羁押
 
-*2026-12-22 16:56｜李怡桦*
+*2026-12-22 19:31｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fimg_4157_16x9_hd.jpg%3Fitok%3Ddx2Mo0my&q=75"></div>
+摘要：马来西亚19岁女子黄鑫汇在台湾失联后，台中地检署证实她涉嫌诈骗等罪嫌，16日被收押禁见。
 
-SMRT汤申-东海岸线列车工程维修副经理蒂亚娜和团队利用车轮磨损预测模型，监测列车车轮状况，提前掌握维修需求。（图：李怡桦）
+检方称，第六警分局15日拘提黄鑫汇到案；检方讯后认定罪嫌重大，声押禁见获准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F156bbd6c-dcef-40a0-97e0-b52800bc7629%2Fimage.jpg%3Ft%3D1797939285%26size%3DMedium&q=75"></div>
-
-汤申-东海岸线第五阶段和滨海市区线第三阶段延长线，将在这个星期六通车。全球首座四合一综合车厂、东海岸综合车厂到时也将全面投入运作。记者李怡桦走访车厂，了解工程人员的筹备工作。
-
-汤申—东海岸线第五阶段和滨海市区线第三阶段延长线将在这个星期六（26日）通车。随着三个地铁新站启用，东海岸综合车厂也将全面投入运作，进一步提升两条地铁线的列车停放和维修能力，让列车调度更灵活。
-
-新路段通车在即，两家地铁业者做了哪些准备？《8视界新闻网》记者走进东海岸综合车厂，了解幕后工程团队如何为通车做好准备。
-
-为迎接汤东线新路段通车，SMRT工程团队除了在勿洛南站和双溪勿洛站进行列车故障模拟演练，也在东海岸综合车厂安装新的车轮修整设备。
-
-列车车轮经过长期使用会出现磨损，工程人员须定期修整车轮，恢复车轮原有的轮廓，让列车平稳行驶。
-
-除了引进新设备，工程团队也采用车轮磨损预测模型，提前掌握车轮的磨损状况，预测何时需要进行维修，从而更有效地安排维修工作。
-
-SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：“过去，汤东线第一至第四阶段的列车每三个星期就须送回车厂。配合第五阶段通车，我们利用新的车轮修整设备和车轮磨损预测模型，提前发现车轮磨损的迹象，并预测车轮的维修需求。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fimg_4184_16x9_hd.jpg%3Fitok%3D2M3qVRHO&q=75"></div>
-
-新捷运滨海市区线系统工程团队在东海岸综合车厂测试无线电通信系统，确保新地铁站启用后，通信系统能可靠、顺畅地运作。（图：李怡桦）
-
-新捷运工程团队则负责将锡林站、双溪勿洛站和东海岸综合车厂的无线电通信系统，接入滨海市区线现有的通信网络。
-
-团队重点测试三套系统，包括让乘客直接联系营运控制中心的紧急通信系统、供工作人员联系的无线电通信系统，以及设在隧道内、协助人员安全疏散的蓝灯系统。
-
-工程团队从今年9月起，每个星期进行严格测试，随着通车日期临近，测试也增至每天进行，以排查无线电信号覆盖盲区和频率干扰等问题。团队也模拟列车在隧道内发生故障等紧急情况，进一步完善应急程序。
-
-新捷运滨海市区线系统工程师西拉祖丁（Sirajuddin）说：“对我们而言，最大的成就不只是让系统顺利运作，而是让乘客能够安全、可靠、顺畅地出行，无须担心出现任何问题。”
-
-西拉祖丁也指出，随着东海岸综合车厂投入运作，列车调动和维修工作将更具灵活性。
-
-过去，为了维修而在卡利巴株车厂和博览站之间调动列车，须耗时约50分钟。如今，列车从东海岸综合车厂前往博览站只需五到十分钟，让工程人员有更多时间进行维修。
-
-陆路交通管理局表示，东海岸综合车厂将与汤东线现有的万礼车厂，以及滨海市区线现有的卡利巴株车厂相辅相成，增加列车停放和维修容量，以应付两条地铁线持续扩展的需求。
-
-随着两条地铁线各有两座车厂提供支持，地铁业者可根据营运需求，更灵活地在线路两端调派列车或安排列车返回车厂。
-
-新增的维修设施和提升后的维修能力，也有助业者更主动、及时地进行列车维修工作。
-
-陆交局指出，这些措施将增强两条地铁线的营运韧性，确保我国地铁网络不断扩展的同时，继续为乘客提供可靠的地铁服务。
-
-標籤：东海岸综合车厂、East Coast Integrated Depot、SBS Transit、SMRT、汤申-东海岸线 Thomson-East Coast Line、地铁滨海市区线、新捷运
-
-
----
-### 冬至汤圆销售冷热不一 有甜品店排长龙有摊贩生意跌至少两成
-
-*2026-12-22 16:44｜许凯菱*
-
-摘要：今天是冬至。不少公众一早就出门购买汤圆，准备和亲友一起过节。有甜品店迎来排队人潮，但也有业者向记者反映，今年冬至的生意不如往年，下跌至少两成。
-
-清晨6点天还没亮，位于美芝路黄金熟食中心的糖水档口“糖心糖水”就已经开始忙碌起来。为了满足冬至的需求，业者特地提早两个半小时，在早上8点左右就开档售卖汤圆。
-
-豆先生位于长堤坊的分店，今早则迎来排队人龙。业者表示今年冬至适逢工作日，到店里购买汤圆的顾客明显比去年多，也有不少企业订购大量汤圆，在公司举办庆祝会。
+家属称她本月6日离家后辗转告知人在台湾，并称受骗、护照不在身；16日起完全失联。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_4.43.27_pm.jpeg%3Fitok%3DN-y3psni&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_193425.png%3Fitok%3DOtihDqS6&q=75"></div><p align="center"><em>黄鑫汇。（图：TVBS）</em></p>
 
-摊主邓兰燕特地提早两个半小时开档，从早上8点左右开始卖汤圆。（图：许凯菱）
+马来西亚19岁女子黄鑫汇被家属通报在台湾失联 ，台中地检署证实她因涉嫌诈骗等罪嫌已于16日被收押禁见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F8dbf3083-1446-445f-affa-b528009465cb%2Fimage.jpg%3Ft%3D1797930173%26size%3DMedium&q=75"></div>
+台湾媒体《ETtoday新闻云》报道，台中地检署表示，此案由第六警分局报请检方指挥，15日拘提黄鑫汇到案。检方16日讯后，认定黄鑫汇涉嫌诈骗等罪嫌重大，向法院声押禁见并获准。
 
-今天是冬至。不少人一早就出门购买汤圆。 有甜品店迎来排队人潮，但也有业者向记者许凯菱反映，今年冬至的生意下跌至少两成。
+黄鑫汇的父亲黄进华表示，女儿本月6日随一名男子离家，称要赴吉隆坡受训，后来又称无法使用WhatsApp，只能通过Instagram联系。黄进华发现异常后，表示要前往吉隆坡接女儿，女儿才坦承其实人在台湾。
 
-今天是冬至。不少公众一早就出门购买汤圆，准备和亲友一起过节。有甜品店迎来排队人潮，但也有业者向记者反映，今年冬至的生意不如往年，下跌至少两成。
+黄进华说，女儿表示是在网上找到台湾的工作，抵达后才发现受骗，设法脱身后因没有护照，需申办临时护照。原本双方约定17日前返马，期间仅通过一两次简短视频电话，其余多以文字联系，但自16日起便完全失联。
 
-清晨6点，天还没亮，美芝路黄金熟食中心的“糖心糖水”甜品摊就已经忙碌起来。为了应付冬至的需求，业者特地提早两个半小时，在早上8点左右就开档售卖汤圆。
+家属透露，曾接获不明人士来电，指控黄鑫汇在台湾偷走8万令吉（约2万5000新元）后离开，并要求赔偿。由于无法与女儿联系，家属无法查证相关指控的真伪。
 
-摊主邓兰燕告诉《8视界新闻网》，她平时只售卖其他甜品，每年冬至才会售卖龙眼汤圆和姜汤汤圆。
+家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
-“我平时没有卖汤圆，只有冬至（才卖）。这些顾客都是老顾客，所以我每年冬至都会做的。”
-
-邓兰燕透露，不少熟客早早就下了订单，甚至有顾客一口气订购了66盒汤圆。不过，由于成本上涨，汤圆也跟着涨价，加上熟食中心人流减少，她估计今年冬至的生意下跌至少两成。
-
-邓兰燕说：“我看今年好像很安静，没有什么人潮，你看现在也没有什么人潮。前几年平时这个时候就有人排队了。今年是比较静了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_4.43.43_pm_1.jpeg%3Fitok%3DHd2Srg4G&q=75"></div>
-
-连锁甜品店豆先生位于兀兰长堤坊的分店出现排队人龙。（图：许凯菱）
-
-豆先生位于兀兰长堤坊的分店，今早则迎来排队人龙。据记者现场观察，前来购买汤圆的顾客越来越多。
-
-豆先生首席营运长兼执行董事许添顺受访时表示，今年冬至适逢工作日，到店购买汤圆的顾客明显比去年多，也有不少企业订购大量汤圆，让员工一起庆祝冬至。
-
-许添顺说：“像普通分店可能会增加两到三个同事去帮忙，甚至我们总公司的同事也下来帮忙管理排队队伍，让大家排队比较顺利一点，然后当然我们有特别的一些司机在准备补货这些。”
-
-他预计，今年冬至期间的整体汤圆销量将比平时增加两到三成。
-
-標籤：汤圆、冬至、winter solstice
+標籤：失联、missing person、马国女子
 
 
 ---
@@ -654,19 +640,17 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 BN Withdraws Support For Unity Government
 
+元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div><p align="center"><em>传阿末扎希威胁开除不服从党员</em></p>
+
 行动党重申支持安华政府 陆兆福：巫统退出又来怪行动党
 
 议员有权拒入阁 马国学者：缺席宣誓不应视为不忠
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_at_4.41.54_pm.png%3Fitok%3DBvZHcHH4&q=75"></div>
-
-安华斥责国阵违背承诺 未支持团结政府完成五年任期
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_180911.png%3Fitok%3DE473xPTB&q=75"></div>
-
-分析：国阵撤回支持 安华面临政治挑战也迎来改革契机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_anwar_visits_bangkok.jpg%3Fitok%3D0uJw_m7v&q=75"></div>
 
 標籤：马国国阵退出团结政府、陆兆福、Anthony Loke
 
@@ -712,12 +696,6 @@ BN Withdraws Support For Unity Government
 
 他解释，即使国会议员是根据联邦宪法第 43 （ 2 ）（ b ）条文，在首相建议下获得委任，仍有权拒绝接受职位，或在上任后辞职。法律也没有机制可以强迫任何人在违背个人意愿的情况下宣誓就职。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_180911.png%3Fitok%3DE473xPTB&q=75"></div><p align="center"><em>安华斥责国阵违背承诺 未支持团结政府完成五年任期</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_anwar_visits_bangkok.jpg%3Fitok%3D0uJw_m7v&q=75"></div><p align="center"><em>分析：国阵撤回支持 安华面临政治挑战也迎来改革契机</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fjohan.jpg%3Fitok%3DYmpyPKK4&q=75"></div><p align="center"><em>【新闻人物】从财政部秘书长升任马国财长 佐汉有何来头？</em></p>
-
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar
 
 
@@ -754,19 +732,19 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
+元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div><p align="center"><em>传阿末扎希威胁开除不服从党员</em></p>
+
+行动党重申支持安华政府 陆兆福：巫统退出又来怪行动党
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fweb_9.png%3Fitok%3Dae-838Lo&q=75"></div>
+
 议员有权拒入阁 马国学者：缺席宣誓不应视为不忠
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_at_4.41.54_pm.png%3Fitok%3DBvZHcHH4&q=75"></div>
-
-安华斥责国阵违背承诺 未支持团结政府完成五年任期
-
-分析：国阵撤回支持 安华面临政治挑战也迎来改革契机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_anwar_visits_bangkok.jpg%3Fitok%3D0uJw_m7v&q=75"></div>
-
-【新闻人物】从财政部秘书长升任马国财长 佐汉有何来头？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fjohan.jpg%3Fitok%3DYmpyPKK4&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
 
@@ -1001,42 +979,6 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马来西亚、巫统、马国国阵退出团结政府、评论
-
-
----
-### 国阵退出团结政府 消息人士：巫统将全面备战大选
-
-*2026-12-22 14:23｜8world*
-
-摘要：消息人士称，巫统和国阵21日撤回对安华政府的支持后，政治重心已转向全面备战第16届全国大选。
-
-巫统将重新评估全国和州选情、选区实力及候选人安排，霹雳和彭亨州选举或成部署重点。
-
-巫统据报将以“蓝色浪潮”为政治主轴，加快党内整合、选区部署、政治合作和基层动员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3DqKOk-gnL&q=75"></div>
-
-随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。（图：《中国报》）
-
-消息人士透露，随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。此外，巫统内部据称也相信副主席卡立诺丁会以党的整体利益为考量，作出对巫统最有利的决定。
-
-马国媒体《中国报》引述消息人士报道，随着巫统和国阵昨天（21日）宣布撤回对安华政府的支持，加上各州联委会陆续表态支持党主席阿末扎希，并要求尽快举行全国大选，巫统的政治重心已从参与执政转向备战选举。
-
-巫统接下来将从全国和州层面重新评估选情、选区实力及候选人安排，其中霹雳和彭亨州选举可能成为部署重点，尤其是彭亨州。
-
-据报道，巫统将重新以今年9月党代表大会提出的“蓝色浪潮”作为政治主轴，并参考国阵近期在柔佛、森美兰和马六甲州选举取得的成绩，制定选举策略。
-
-距离最迟须在2028年2月举行的第16届全国大选仅剩一年多，巫统将加快党内整合、选区部署、政治合作及基层动员等工作。
-
-另一方面，巫统副主席卡立诺丁的政治动向备受关注。
-
-消息人士指出，党内对这名资深领袖仍有一定信任，相信他会审时度势，以党的整体利益为重，作出对巫统最有利的决定。
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、巫统、UMNO
 
 
 ---

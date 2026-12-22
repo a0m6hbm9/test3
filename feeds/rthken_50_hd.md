@@ -1,3 +1,39 @@
+### Sixth man jailed for sex assault in Pelicot-like case
+
+*2026-12-22 20:47*
+
+added by RTHK
+
+Sixth man jailed for sex assault in Pelicot-like case
+
+2026-12-22 HKT 20:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882494_1_20261222203006.jpg&q=75"></div>
+
+People carry placards to support Joanne Young outside Winchester Crown Court ahead of the sentencing of her ex-husband Philip Young. Photo: Reuters
+
+A judge on Tuesday sentenced the final defendant in the landmark trial of men who raped or sexually assaulted a British woman, Joanne Young, while she was drugged, to eight years in prison. The British woman's husband, Philip Young, received a life term on Monday after pleading guilty to sedating her and advertising online for men to have unprotected sex with her while she was unconscious as well as other offences. He will have to spend at least 24 years in prison. The case featured on the front pages of almost all British newspapers on Tuesday after Joanne Young voluntarily relinquished her right to anonymity to expose the horrors of her case, similar to that of France's Gisèle Pelicot. She was hailed as a "hero of our times" by judge Pushpinder Saini, who condemned the "utter depravity" of her husband's actions. On Tuesday morning the judge sentenced Mohammed Hassan, a 38-year-old Amazon warehouse manager, for one offence of sexual assault by touching, at Winchester Crown Court in southwestern England. Hassan chose not to give evidence at the trial and gave a "no comment" statement to police. The judge said in sentencing remarks aired on a live video feed that from messages exchanged, "I infer that you said yes to unprotected sex" with the victim. Four other men who responded to Young's advertisements and raped or sexually assaulted her received sentences on Monday of between nine and 14 years. There was no evidence the five men expected a non-consensual encounter, but when they entered the bedroom, it would have been obvious that the victim was unable to consent and they went ahead regardless, the judge told them. The incident involving Hassan in February 2023 was the first time that Joanne Young woke up and found out her husband had been bringing other men to have sex with her. She recalled during her cross-examination she woke up to find "two people" in her bedroom while she was blindfolded and restrained, believing one of them to be her husband. "One was touching my wrist and the other giving me oral sex," said Young. The next morning, her husband was apologetic and said he had been looking on "forums" and had "invited someone around the house to watch us have sex", the mother-of-three told police. Hassan was the only defendant not shown in a video recording of offending made by Philip Young. Wiltshire Police said the investigation was ongoing to identify another suspect partly seen in a video. (AFP)
+
+
+---
+### Evening News on TV32 - Dec 22
+
+*2026-12-22 20:31*
+
+Top stories for Tuesday, Dec 22, 2026 &...
+
+added by RTHK
+
+Evening News on TV32 - Dec 22
+
+2026-12-22 HKT 20:31
+
+- A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope. - Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice. - China warns of countermeasures if the US restricts the export of semi-conductor chips.
+
+Top stories for Tuesday, Dec 22, 2026
+
+
+---
 ### Flu bout leaves unvaccinated three-year-old critical
 
 *2026-12-22 18:39*
@@ -941,45 +977,5 @@ Panthers, Jaguars clinch NFL playoff berths with wins
 The Carolina Panthers beat the Cincinnati Bengals 45-20 to claim their second straight NFC South division title. Photo: Reuters
 
 The Carolina Panthers and Jacksonville Jaguars clinched NFL playoff berths with impressive victories on Sunday while the New York Giants boosted their divisional lead with a fightback triumph. Carolina's Bryce Young completed 23-of-31 passes for 340 yards and four touchdowns and Chuba Hubbard ran for 100 yards and two touchdowns to power the Panthers (8-6) over visiting Cincinnati 45-20. Young became the first quarterback in Carolina history with four TD passes in consecutive games. "It's all of us. I rely on my teammates and my coaching staff, the work they put in during the week," Young said. "It's fun to win this. I'm super grateful to be part of the team. So proud of the team, a real team win." The Panthers also needed a loss by Tampa Bay to clinch the NFC South division crown and New Orleans made that happen, the Saints rolling on the road 32-20 aided by five Buccaneers turnovers. Audric Estime ran for 57 yards and two touchdowns, Travis Etienne ran for a touchdown and Spencer Rattler threw for one as the Saints (4-10) snapped a five-game losing streak and the Bucs fell to 5-9. Jacksonville quarterback Trevor Lawrence was sidelined by a concussion but the Jaguars managed a 16-10 victory at Houston to clinch the AFC South division crown. Cam Little kicked three field goals, Bhayshul Tuten scored on a four-yard run and the Jacksonville defenders forced three turnovers to spark the Jaguars (10-4). Conference leaders San Francisco (13-1) and Buffalo (12-2) had already clinched playoff berths. Green Bay's Jordan Love threw for 215 yards and two touchdowns and ran for another score in a 28-7 Packers home victory over Miami, stretching the Dolphins' losing skid to eight games and preventing Chicago from clinching a playoff berth. The Giants (8-5-1) rallied to beat visiting Cleveland 21-13 and stretch their NFC East lead. Cam Skattebo and Tyrone Tracy each ran for touchdowns and JJ McCarthy threw for another to secure the victory while the Browns (8-6) stayed one game behind AFC North leader Cincinnati. Atlanta's Andy Dalton threw three touchdown passes, the last to Zachariah Branch with 25 seconds remaining, and flipped a game-winning two-point conversion to Chris Blair to give the Falcons a 22-21 triumph at Washington. The Falcons snapped a six-game losing streak and dropped the Commanders two games behind the Giants in the NFC East. Tyler Loop's 43-yard field goal with 15 seconds remaining in the fourth quarter lifted Baltimore level with Pittsburgh at 13-13 and a scoreless over-time left the teams deadlocked in a tie. The Steelers (8-5-1) stayed a half-game behind Cincinnati while Baltimore (4-9-1) had a winless streak extended to nine games. Cam Ward threw for 249 yards and two touchdowns to lead Tennessee over visiting Indianapolis 20-14. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Hundreds of Santas race for charity in Kosovo
-
-*2026-12-21 07:50*
-
-added by RTHK
-
-Hundreds of Santas race for charity in Kosovo
-
-2026-12-21 HKT 07:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882274_1_20261221075040.jpg&q=75"></div>
-
-People dressed up as Santa raced to raise money for children and families in need. Photo: Reuters
-
-About a thousand people dressed as Santa Claus ran through the streets of Kosovo's capital Pristina Sunday for a race to raise money for children in need. "I'm an old Santa Claus, and he's a little Santa Claus," 72-year-old Ali Totaj, said as he held his nephew's hand. Both were dressed in full Santa costumes. Two of his grandchildren had also taken part in the race, while he stayed behind with the youngest, he said. "As a grandfather, I always try to grant their wishes!" he added. The parade was being held for an 11th year in a row – and it is growing "bigger every year", said its organiser, 37-year-old Youssouf Islami. "When we started, there were about a hundred Santas," he said. Dressed in red hats and wearing white beards, people were racing in support of Pristina's hematology-oncology department where children with serious illnesses receive treatment. Others also dedicated their free time to the fundraiser. Professional dancer Luljeta Ademu, 39, said she was helping for a fourth time by performing ballet. "It's a humanitarian cause, and both parents and children are very happy about it," she said. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Baby dies of cold in Gaza, fourth since November
-
-*2026-12-21 07:41*
-
-added by RTHK
-
-Baby dies of cold in Gaza, fourth since November
-
-2026-12-21 HKT 07:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882271_1_20261221074158.jpg&q=75"></div>
-
-Many people in Gaza struggle to stay warm at night as their makeshift homes are buffeted by strong winds. File photo: Reuters
-
-A baby died of hypothermia in Gaza on Sunday, the health ministry said, the fourth such death since last month, during the territory's fourth winter since the start of the war. The 38-day-old baby girl "was taken to Al-Rantisi Hospital in Gaza City" in the territory's north "suffering from hypothermia", health ministry spokesman Zaher al-Wahidi told AFP. She died on Sunday "as a result of the intense cold", he added, "bringing to four the number of infants who have died of the cold since the start of winter". On Saturday, Wahidi said a 33-day-old baby died of the cold a day earlier, "after having spent six days in intensive care" at Nasser Hospital in Khan Yunis in the south of the Hamas-controlled territory. The first infant death recorded this winter was a nine-month-old killed in mid-November of hypothermia after days of harsh weather and flooding in Gaza that displaced thousands of Palestinians living in tents. On December 10, an 11-day-old died of hypothermia, among five people who died from weather-related causes in the territory that day, medics and the health ministry said. While temperatures often reach 20C in the daytime, they drop below 10C at night. Coupled with heavy rains and strong winds, much of Gaza's largely displaced population has been left vulnerable in their makeshift homes and tents. Last winter, at least 11 infants died of hypothermia in the territory devastated by war. According to UNICEF, some 1.7 million of the territory's displaced people, out of its 2.1 million population, live in tents, makeshift shelters or damaged buildings. (AFP)
 
 Edited by Cecil Wong

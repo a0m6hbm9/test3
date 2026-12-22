@@ -1,8 +1,20 @@
-### Breaking: Leave now bushfire warning for Launceston suburb
+### Serbia blast death toll climbs to 20, as Russia continues to deny involvement
+
+*2026-12-22 13:32*
+
+US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.
+
+標籤：World Politics、Unrest, Conflict and War
+
+
+---
+### Breaking: Shelter indoors bushfire warning for Launceston suburb
 
 *2026-12-22 12:31*
 
-An evacuation warning for people to leave immediately has been issued to people in a suburban area Launceston due to a bushfire threat.
+A warning for people to take shelter indoors has been issued to people in a suburban area Launceston due to a bushfire threat.
+
+標籤：Bushfires
 
 
 ---
@@ -233,13 +245,3 @@ Bushfire-weary residents of Flinders Island have again been on alert, while at t
 People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.
 
 標籤：Bushfires、Heatwaves、Public Emergencies
-
-
----
-### NDIS fraud taskforce 'weeding out' NT public servants
-
-*2026-12-22 02:57｜James Elton*
-
-The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.
-
-標籤：People With Disability、Federal Government、Scams and Fraud、NT CLP、Corporate Crimes、Public Sector

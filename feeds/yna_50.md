@@ -446,8 +446,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 韩执政党最高委员崔民熙被中止党员权利两年
 
 
@@ -471,8 +469,6 @@ lizhengyun@yna.co.kr
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -519,8 +515,6 @@ lizhengyun@yna.co.kr
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -582,8 +576,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 
 ---
 ### 李在明结束美国、秘鲁之行启程回国
@@ -601,8 +593,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -623,8 +613,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 韩情报机构首长被提名人回应在华任职经历争议
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -694,8 +682,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 
 ---
 ### 韩美领导人在海湖庄园举行会谈
@@ -717,8 +703,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
 韩美元首将实现近一年半四度会晤 或主谈安全
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -745,8 +729,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 韩美元首将实现近一年半四度会晤 或主谈安全
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
@@ -818,8 +800,6 @@ zhanglili456@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 
 ---
 ### 股市开盘:KOSPI▼28.71
@@ -827,8 +807,6 @@ zhanglili456@yna.co.kr
 *2026-12-22 09:02｜中文新闻组*
 
 KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -838,8 +816,6 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▲12.27
@@ -847,8 +823,6 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 *2026-12-21 15:33｜中文新闻组*
 
 KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -858,8 +832,6 @@ KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
 KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1332.4韩元
@@ -867,8 +839,6 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 *2026-12-21 15:31｜中文新闻组*
 
 韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 15：30外汇汇率:1美元=1332.4韩元
 
@@ -894,8 +864,6 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲9.97
@@ -903,8 +871,6 @@ KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 *2026-12-21 09:02｜中文新闻组*
 
 KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
 
 
 ---
@@ -984,8 +950,6 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 2026年12月16日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122223650088100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
-
 2026年12月22日韩国主要报纸头条新闻
 
 
@@ -1037,5 +1001,3 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 2017年 韩国忠清北道堤川市一栋8层建筑发生火灾，造成29人遇难，26人受伤。
 
 2019年 韩国棋手李世乭退役赛1胜2负不敌人工智能韩豆，结束了他24年零5个月的职业生涯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261222%2Fck_339_20261222213100_P2.jpg&q=75"></div><p align="center"><em>首尔大学召开学生大会</em></p>
