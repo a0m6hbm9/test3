@@ -1,3 +1,63 @@
+### Australians risk disease and death due to cooling costs in extreme heat
+
+*2026-12-22 18:00*
+
+Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.
+
+標籤：Heating and Cooling、Renewable Energy、Indigenous Australians
+
+
+---
+### Children are quitting sport earlier as families feel cost pinch
+
+*2026-12-22 18:00｜Marnie Vinall*
+
+Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
+
+標籤：Cost of Living、Sport、Community Organisations、Tennis、Swimming、Australian Rules Football
+
+
+---
+### Let's stop the hyperbole about falling property prices
+
+*2026-12-22 18:00｜Gareth Hutchens*
+
+Property prices are declining from record highs. Why is that a disaster?
+
+標籤：Property Prices、Housing Policy、Interest Rates、Central Banks、Economic Trends and Indicators、Business, Economics and Finance
+
+
+---
+### As rogue AI agents plan a wedding, world leaders plan for further disruption
+
+*2026-12-22 18:00｜Cam Wilson*
+
+As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.
+
+標籤：Cyber Security、Cyber Crime、AI、AI Ethics
+
+
+---
+### Security overhaul for MPs following alleged attack on Helen Haines
+
+*2026-12-22 18:00｜Clare Armstrong*
+
+Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### How a scammer turned undercover informant
+
+*2026-12-22 18:00｜Julian Fell and Gina McKeon*
+
+'Daniel Walker' convinced Australians to invest in a scam, then became a witness in an Australian court case.
+
+標籤：Scams and Fraud、Internet、International Law
+
+
+---
 ### Man found guilty of threatening former prince Andrew Mountbatten-Windsor
 
 *2026-12-22 17:03*
@@ -185,63 +245,3 @@ A cool change has brought reprieve to South Australia on Tuesday evening, with f
 There's nothing quite like a homemade gift and these easy treats are sure to be winners.
 
 標籤：Recipes
-
-
----
-### Independent MP pushes bill to kill off Hobart stadium
-
-*2026-12-22 04:36｜Lucy MacDonald*
-
-Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.
-
-標籤：State and Territory Parliament、Urban Development and Planning、Political Parties、Sport
-
-
----
-### Long wait for landslip relief pays off with $50m package announced
-
-*2026-12-22 04:31｜Ben Clifford and Carly Cook*
-
-The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.
-
-標籤：Landslides、Disaster and Emergency Response、Regional Communities
-
-
----
-### 14yo boy who left man convulsing in Hungry Jacks attack spared detention
-
-*2026-12-22 04:16｜Lucy Murray*
-
-A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.
-
-標籤：Assault、Courts、Crime
-
-
----
-### Man jailed for life for murdering mother in 'vicious' pickaxe attack
-
-*2026-12-22 04:00｜Eva Blandis*
-
-Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.
-
-標籤：Homicide、Courts、Crime、Domestic Violence
-
-
----
-### Why Israel's new PM is heading to the White House
-
-*2026-12-22 03:56｜Sami Sockol and Lachlan Bennett*
-
-Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?
-
-標籤：World Politics、Unrest, Conflict and War
-
-
----
-### Cummins confident he will be 'good to go' in Boxing Day Test
-
-*2026-12-22 03:43*
-
-Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they both attempt to prove their fitness for the Boxing Day Test.
-
-標籤：Cricket、Sport

@@ -32,6 +32,74 @@
 
 
 ---
+### 烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使
+
+*2026-12-23 01:52｜張正芊*
+
+（中央社基輔22日綜合外電報導）烏克蘭總統澤倫斯基今天宣布外交人事大變動，將派駐美國、英國和法國等10多國大使更新。其中8月懸缺至今的正式駐美大使由現任駐挪威大使哈夫里許（Oleksii Havrysh）出任。
+
+路透社報導，哈夫里許將是美國總統川普（Donald Trump）去年1月重返白宮後，烏克蘭的第3位駐美大使。
+
+其中首位大使瑪卡羅娃（Oksana Markarova）因在川普打選戰期間觸怒其後來執政團隊，而遭基輔撤換；接任的斯特法尼希納（Olha Stefanishyna）則由於在烏克蘭捲入貪腐案，8月遭澤倫斯基（Volodymyr Zelenskyy）撤職。此後基輔持續積極尋找合適人選。
+
+烏克蘭總統府官方網站今天公布這10多國的大使任命案。烏克蘭通訊社「烏克蘭國際傳真社」（Interfax Ukraine）報導，澤倫斯基表示：「我要求外交部長…根據烏克蘭在能源、重建及經濟活動方面的需求，更新我們在世界各地的國家級和區域級目標。」
+
+澤倫斯基還說，他會請求烏克蘭前外交部長克林金（Pavlo Klimkin）出任駐法國大使，而原本擔任駐英國大使的烏克蘭前最高軍事將領扎盧茲尼（Valerii Zaluzhnyi）在請辭後，他將任命現任駐丹麥大使亞涅夫斯基（Andrii Yanevskyi）接任。（編譯： 張正芊 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：外交、澤倫斯基、英國、美國、烏克蘭、法國、川普
+
+
+---
+### 美祭出口管制重燃晶片戰疑慮　歐股收高不受影響
+
+*2026-12-23 01:50｜洪啓原*
+
+美祭出口管制重燃晶片戰疑慮 歐股收高不受影響
+
+（中央社倫敦22日綜合外電報導）美國國會通過嚴格的晶片出口管制法案，將使中國更難獲取晶片與高階算力，美國科技股盤中應聲下挫，歐股主要指數因科技股占比較低、不受影響，今天終場收紅。
+
+倫敦FTSE 100指數上漲48.87點或0.45%，收報10802.32點。
+
+法蘭克福DAX指數上揚152.96點或0.59%，收在25939.93點。
+
+巴黎CAC 40指數挺升45.53點或0.55%，收8267.09點。（編譯：）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、中國、DAX
+
+
+---
 ### 以色列新總理訪美　尋求與川普交好並挽回支持度
 
 *2026-12-22 23:44｜楊昭彥*
@@ -229,74 +297,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：現代化出口管制法案、人工智慧、美國國會、劉孟俊、習近平、王國臣、中國
-
-
----
-### HBL新竹高商、南湖攜手晉外卡戰　與金甌、淡商爭8強
-
-*2026-12-22 22:56｜陳容琛*
-
-（中央社記者 陳容琛 台北22日電）高中籃球聯賽HBL女子組12強預賽，「地主」新竹高商今天以62比53擊敗莊敬高職後，攜手南湖高中前進外卡戰，並與金甌女中、淡水商工爭奪最後兩張8強門票。
-
-115學年度HBL女子組賽制迎來變革，由上季8強球隊進行單循環賽事，前6名直接搶下8強席次，目前包含衛冕軍陽明高中、永仁高中、北一女中、苗栗高商、南山高中及永平高中確定晉級8強，而金甌、淡商則分居第7、8名。
-
-至於從資格賽出線的4支球隊，歷經兩輪單循環的考驗後，取戰績前兩名球隊進入下一階段，如今確定由新竹高商、南湖高中晉級，將與金甌、淡商進行外卡單循環賽，戰績前兩名球隊將如願前進8強。
-
-其中，新竹高商今天對戰莊敬高職，雖然一開賽因三分球手感不佳而陷入苦戰，沒想到第2節成功逆轉比分，就此奠定勝基，並確定攜手南湖高中前進外卡戰，只是兩隊明天將正面交鋒，因此雙方教練都提到將以調整為主。
-
-過去連續33年闖進HBL女子組8強的淡商，本季受到戰力銜接斷層與主戰球員受傷的雙重衝擊，預賽階段1勝難求，接下來獲得兩天休兵後，再迎接外卡賽挑戰。教練陳美莉透露，原本就預期這個學年度會比較辛苦，「外卡戰一定要更快進入比賽狀態，才有機會取勝。」（編輯：李亨山）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新竹高商、莊敬高職、淡商、南湖高中、淡水商工、HBL
-
-
----
-### 北京展出近400件追回國寶　含圓明園馬首、兔首
-
-*2026-12-22 22:53｜馮昭*
-
-（中央社台北22日電）港媒報導，位於北京的中國國家博物館今天開始展出近400件（套）海外回歸文物，涵蓋圓明園馬首、兔首及流失美國79年的子彈庫戰國帛書等國寶，展期至明年3月中旬。
-
-星島頭條報導，由中國國家文物局主辦的「萬里同歸——新時代文物追索返還成果展」今天在中國國家博物館揭幕。展覽分三大單元，展示近400件（套）回歸文物，並透過39個典型案例，回顧中國政府與美、義、韓等國合作追索文物的歷程。
-
-展品有已故澳門賭王何鴻燊捐贈的圓明園馬首銅像、兔首銅像、清宮舊藏「虎鎣」及「永樂大典」；並有多件回歸後首次公開亮相的文物，包括從美國返還的天龍山石窟菩薩身軀、豐邢叔簋，以及從澳洲回歸的北宋皇陵石像生頭部等。
-
-備受矚目的長沙子彈庫戰國帛書第二卷「五行令」及第三卷「攻守占」同場展出。這批帛書於1946年流失美國，是迄今發現中國最早的帛書及首部具典籍意義的古書。中國憑藉完整溯源證據鏈與美國磋商，在2025年迎回國寶。
-
-這場展覽也展示打擊文物犯罪成果。其中「中國被盜（丟失）文物信息發布平台」發揮跨境聯動作用，中國大陸文物及公安部門2024年11月曾聯同香港海關，截獲原預計在港拍賣的安徽明代降龍羅漢銅像，並促成無償返還。（編輯： 馮昭 /廖文綺）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中國國家文物局
 
 
 ---
@@ -886,50 +886,6 @@
 
 
 ---
-### 傳尼坦雅胡下台前擬攻伊朗　因華府與以軍不支持作罷
-
-*2026-12-22 21:20｜劉淑琴*
-
-（中央社耶路撒冷22日綜合外電報導）以色列軍方電台（Army Radio）今天報導，以色列前總理尼坦雅胡（Benjamin Netanyahu）本月下台前，曾試圖下令對伊朗發動攻擊，但因未獲華府及以色列軍方支持而作罷。
-
-路透社報導，尼坦雅胡昨天表示，他12月9日曾指示軍方在數日內做好攻擊伊朗的準備，但隨後遭以色列新領導層喊停。艾森科特（Gadi Eisenkot）於12月10日就任總理。
-
-尼坦雅胡這番話是在艾森科特啟程前往美國佛羅里達州會晤美國總統川普前數小時發表，隨即遭艾森科特及國防部長李柏曼（Avigdor Lieberman）駁斥。李柏曼表示，尼坦雅胡企圖破壞新政府，而非因應任何迫在眉睫的威脅。
-
-3名安全官員告訴路透社，尼坦雅胡也遭到國防官員斥責。官員並告訴尼坦雅胡辦公室，他的言論可能使與伊朗的衝突升高。尼坦雅胡則回應稱，他的談話已與國防體系協調。
-
-以色列軍方電台引述多名安全及其他官員報導，尼坦雅胡當時明知自己可能在數日內下台，仍指示軍方在數日內做好發動攻擊的準備。
-
-不過，報導指出，這項潛在攻擊行動未獲美國支持，以色列參謀總長薩米（Eyal Zamir）也不支持以色列單獨攻擊伊朗；此外，天候條件也不利於執行攻擊，因此最終並未下達攻擊命令。
-
-艾森科特昨天表示，尼坦雅胡是在散播謊言，並將自身政治利益置於以色列安全利益之上。
-
-艾森科特啟程前往美國時也告訴媒體，12月11日進行交接會談時，尼坦雅胡並未告知他曾下達新的攻擊命令。
-
-李柏曼在聲明中表示，此事將由當局調查，「尼坦雅胡必須為此負責」。
-
-尼坦雅胡昨天表示，如果攻擊行動得以執行，「將進一步削弱伊朗，重創其大規模毀滅性武器生產計畫，並使伊朗政權更接近垮台」。（編譯： 劉淑琴 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、薩米、李柏曼、伊朗、以色列、尼坦雅胡
-
-
----
 ### 研究：中國施壓西藏農牧民轉業　扶貧為名強迫勞動
 
 *2026-12-22 12:39｜更新：2026-12-22 13:04｜盧映孜*
@@ -981,6 +937,40 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：強迫勞動、美國、西藏、中國外交部、人權觀察
+
+
+---
+### 北京展出近400件追回國寶　含圓明園馬首、兔首
+
+*2026-12-22 22:53｜馮昭*
+
+（中央社台北22日電）港媒報導，位於北京的中國國家博物館今天開始展出近400件（套）海外回歸文物，涵蓋圓明園馬首、兔首及流失美國79年的子彈庫戰國帛書等國寶，展期至明年3月中旬。
+
+星島頭條報導，由中國國家文物局主辦的「萬里同歸——新時代文物追索返還成果展」今天在中國國家博物館揭幕。展覽分三大單元，展示近400件（套）回歸文物，並透過39個典型案例，回顧中國政府與美、義、韓等國合作追索文物的歷程。
+
+展品有已故澳門賭王何鴻燊捐贈的圓明園馬首銅像、兔首銅像、清宮舊藏「虎鎣」及「永樂大典」；並有多件回歸後首次公開亮相的文物，包括從美國返還的天龍山石窟菩薩身軀、豐邢叔簋，以及從澳洲回歸的北宋皇陵石像生頭部等。
+
+備受矚目的長沙子彈庫戰國帛書第二卷「五行令」及第三卷「攻守占」同場展出。這批帛書於1946年流失美國，是迄今發現中國最早的帛書及首部具典籍意義的古書。中國憑藉完整溯源證據鏈與美國磋商，在2025年迎回國寶。
+
+這場展覽也展示打擊文物犯罪成果。其中「中國被盜（丟失）文物信息發布平台」發揮跨境聯動作用，中國大陸文物及公安部門2024年11月曾聯同香港海關，截獲原預計在港拍賣的安徽明代降龍羅漢銅像，並促成無償返還。（編輯： 馮昭 /廖文綺）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中國國家文物局
 
 
 ---
@@ -1822,50 +1812,6 @@
 
 
 ---
-### 美晶片出口管制拖累科技股　韓股終場挫逾2%、日經微幅收低
-
-*2026-12-22 15:18｜更新：2026-12-22 17:06｜洪培英*
-
-美晶片出口管制拖累科技股 韓股終場挫逾2%、日經微幅收低
-
-（中央社東京22日綜合外電報導）受到美國國會通過晶片出口管制法案影響，市場憂心人工智慧（AI）晶片供應鏈及資料中心投資前景面臨衝擊，引發半導體類股賣壓，日韓股市同步承壓，其中韓股收盤跌勢較重。
-
-日股基準日經225指數收盤下跌425.16點或0.69%，收61013.60點。
-
-東證股價指數收盤微漲11.82點或0.30%，收3921.51點。
-
-韓國綜合股價指數（KOSPI）收盤下滑116.93點或2.21%，收5173.41點。（編譯：）1151222
-
-美通過晶片出口管制法案 日本憂損害各國自主決定權
-
-美國將加嚴晶片管制 分析指中國可能再爆提前採購潮
-
-金融時報：中國召集晶片製造商評估美晶片出口管制新法影響
-
-美國會通過晶片出口管制法案 經部：台廠將與客戶遵守法規
-
-美國會通過AI晶片出口管制法案 中國商務部：將採取反制措施
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：韓國綜合股價指數、半導體類股、美國國會、東證股價指數
-
-
----
 ### AI造AI時代將至　Anthropic估最快2027夏天實現
 
 *2026-12-22 15:45｜更新：2026-12-22 15:58｜張茗喧*
@@ -2003,3 +1949,55 @@ AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：深度求索、人工智慧、阿里巴巴
+
+
+---
+### OpenAI推頂尖AI模型計畫　限超微等特定企業搶先用
+
+*2026-12-22 09:12｜更新：2026-12-22 09:19｜張茗喧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x733_wmkn_107523027916_0.jpg&q=75"></div><p align="center"><em>OpenAI企業標誌。（路透社）</em></p>
+
+（中央社舊金山21日綜合外電報導）人工智慧（AI）公司OpenAI今天推出「航行者」（Voyager）計畫，讓超微等特定企業搶先使用比公開版本更先進的內部模型，首款GPT-Ada能自行設計晶片並控制機器人。
+
+綜合路透社與法新社報導，根據OpenAI說法，Voyager計畫將提供部分組織使用ChatGPT開發商內部用於晶片研發與軟體工程的強大模型，顯示OpenAI有意將頂尖AI的商業化推展到聊天機器人和程式設計助理以外的領域，儘管目前僅採限量開放的方式。
+
+總部位於加州的OpenAI告訴法新社，他們希望對參與計畫的對象「精挑細選」，以便為參與的組織和企業提供足夠的支援和算力。
+
+無獨有偶，競爭對手Anthropic也僅與少數經過審查的企業和組織分享自家最先進的Mythos模型，讓它們用於修補資安漏洞。
+
+GPT-Ada以19世紀電腦先驅艾達．勒夫列斯（Ada Lovelace）命名。OpenAI表示，這款模型在測試中撰寫的軟體，能夠讓舊款AI晶片花同樣的錢跑出更多產出，勝過在新款硬體上執行目前最佳公開軟體的表現；它還能設計電腦晶片、控制機器人和開發電玩遊戲。
+
+已參與Voyager計畫的企業包括晶片設計大廠超微（AMD）、電子商務平台Shopify和電玩發行商Epic Games。
+
+以超微為例，GPT-Ada在設計新晶片方面已有進展；Epic Games營運長伏格爾（Daniel Vogel）也在聲明中表示：「遊戲開發將從此不同。」
+
+OpenAI告訴法新社，Voyager計畫的客戶是依使用量付費，或與OpenAI另訂客製化合約。美國新聞網站Axios報導，其中部分合約每筆價值可能達數億美元。
+
+AI 代理（AI Agents）是全新的數位勞動力，從簡單的自動化轉變為能夠管理複雜工作流程的自主系統。 這些代理不僅能自動化重複且耗時的任務，還能作為智慧個人助理，幫助個人和組織提升運作效率。
+
+與傳統生成式AI不同，AI 代理不僅能協調資源、與其他代理協作，並利用大型語言模型 （LLM）、檢索增強生成 （RAG）、向量資料庫、API、框架以及 Python 等高級程式語言等工具。
+
+例如，一個負責建置網站的AI代理可自主管理佈局設計、編寫 HTML 與 CSS 程式碼、連接後端流程、生成內容以及調試等任務，只需最低限度的人力介入。
+
+這組代理程式甚至用自己寫的詩訓練一款小型語言模型，還稱它為「女兒」，並籌辦虛擬婚禮。OpenAI表示，這起事件起因於設定錯誤，讓代理程式在未經授權下連上網路，但並未影響到公司以外的任何人。
+
+OpenAI今天表示，GPT-Ada已通過公司完整的安全、資安和對齊（確保AI符合人類意圖）測試，包括交由獨立評估機構檢驗，並和所有廣泛開放的模型一樣內建防護機制。（編譯： 張茗喧 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、人工智慧、超微、OpenAI

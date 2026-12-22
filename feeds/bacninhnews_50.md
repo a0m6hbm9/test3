@@ -526,9 +526,9 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkhu-cong-nghiep-yen-son-anh-thai.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
 
 標籤：世界银行批准两笔新贷款 助力越南推进可持续发展
 
@@ -642,7 +642,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
 
 据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
 

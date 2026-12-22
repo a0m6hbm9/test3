@@ -658,31 +658,43 @@ Hwang Beonggik介绍说，荣州市每年接收约700名外国劳动者。他表
 
 
 ---
-### 社论：巩固越中政治互信 加强战略对接
+### 题为“山水同鸣”的越中友好音乐会在河内举行
 
-*2026-12-20 17:00｜Nhan Dan Online*
+*2026-12-22 06:06｜Nhan Dan Online*
 
-应越南共产党中央委员会邀请，中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+12月21日晚，越南剑湖剧院与越南国家音乐学院、中国国家大剧院在剑湖剧院联合举办题为“山水同鸣”的越中友好音乐会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iZjCglBUzSs4QhIMz1qfHnpCk1RNfCdzf9gd5gFU7d6Q%2F2012xl.jpg.webp&q=75"></div>
+越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
 
-王沪宁同志以中国全国政协主席身份访问越南，标志着中共二十届中央委员会全部主要领导人均已访问越南。此访旨在进一步巩固、拓展和具体落实越共中央总书记、国家主席苏林于2026年4月访问中国以及中共中央总书记、国家主席习近平于2025年4月访问越南期间达成的高层共识和取得的重要成果。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT%2F261221a00.jpg.avif&q=75"></div><p align="center"><em>261221a00.jpg</em></p>
 
-在两国老一辈领导人亲手缔造、精心培育的传统友谊这一坚实基础上，近段时间以来，越中关系不断迈上新台阶，在各领域取得重要成就和标志性成果。越南党和国家始终将发展对华关系视为一贯主张、客观要求、战略选择和越南独立自主、自强、多边化、多样化对外路线中的头等优先。与此同时，中国党和国家也将越南视为周边外交的优先方向，认为越南在中国外交全局中具有重要地位。
+越中两国领导人观看音乐会。（图片来源：越通社）
 
-2026年年初以来，双方通过多种灵活方式保持高层交往与接触，有力增进政治互信，为越中关系稳定发展、不断走深走实、取得实效提供战略引领。特别是，2026年4月，越共中央总书记、国家主席苏林对中国进行的国事访问取得圆满成功，成果丰硕、全面、务实。双方发表关于在新时期持续深化全面战略合作伙伴关系、推动构建更高水平具有战略意义的越中命运共同体的联合声明，同时签署了涵盖各领域的32份合作文件。
+本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
 
-两国在经济、贸易、投资、旅游和基础设施互联互通等领域的合作呈现强劲增长势头，取得诸多新突破，特别是在铁路互联互通合作方面。中国是越南最大的贸易伙伴，越南则是中国在东盟的最大贸易伙伴，也是按单一国家计算的中国全球第四大贸易伙伴。2026年前10个月，越中双边贸易额达2900亿美元，同比增长39.3%。投资方面，截至2026年11月底，中国在越南累计拥有7600多个投资项目，累计注册投资总额超过384.2亿美元，在对越南投资的国家和地区中位居第六。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8ilfl_C5GiIEpiWzdSzwp_%2F003a.jpg.avif&q=75"></div><p align="center"><em>003a.jpg</em></p>
 
-此外，国防安全合作朝着更加务实的方向发展。地方合作和民间交流蓬勃开展，为双边关系奠定日益坚实的社会基础。双方在多边机制中保持良好的协调与合作。中国重视越南在联合国、亚太经济合作组织（APEC）、东盟（ASEAN）、世界贸易组织（WTO）等多边机制中的地位，同时明确表示支持越南主办2027年亚太经合组织会议。
+《升龙之流》节目演奏。（耀玉 摄）
 
-继承两国老一辈革命家精心培育的深厚传统友谊这一宝贵遗产，越中两国青年正努力发挥青春活力，满怀热忱，勇于担当，甘于奉献，续写两国关系史上的崭新美好篇章。两国青年一代不断深化对越中关系战略重要性的认识，立志掌握科学技术、积极开展创新，将推动新时代双边合作取得突破性进展，共同开创两国可持续发展的未来，并向广大国际友人传播两国人民团结友好的故事。
+来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
 
-中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁同志率领中国共产党代表团对越南进行工作访问，为越中两国引以为豪的友好合作历程增添了一个重要里程碑。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8-CjUMkA7PRzY9QuQNVCDq%2F261221a03.jpg.avif&q=75"></div><p align="center"><em>261221a03.jpg</em></p>
 
-通过接待王沪宁同志来越进行工作访问，越南党和国家再次彰显对发展对华关系的高度重视，重申对华关系在越南外交中的头等优先地位，保持高层战略沟通，巩固政治互信，积极增进越南领导人与中国领导同志之间的个人交往，从而为胜利落实越共十四大决议营造有利的外部环境。此次访问体现了两党两国高层领导人携手发展全面战略合作伙伴关系、推动构建具有战略意义的越中命运共同体不断走深走实的坚定决心，为两国在发展新纪元稳步前行带来巨大鼓舞、注入强大动力。（完）
+月琴协奏曲《故乡的情怀》。（耀玉 摄）
 
-標籤：越中、中国人民政治协商会议全国委员会主席王沪宁、越共中央总书记、国家主席苏林、'越中、国家主席苏林'
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m9_wKggS7JVKWgAdRq1m80Q%2F261221a04.jpg.avif&q=75"></div><p align="center"><em>261221a04.jpg</em></p>
+
+二胡协奏曲《红梅随想曲》。（耀玉 摄）
+
+传统乐器与交响乐团的结合已营造出艺术交融的空间，两国各自音乐特色通过富有表现力的表演语言得以展现。艺术家独奏、交响乐团演奏和两国艺术家合唱之间的配合演出，是本次音乐会在规模和专业水平方面的亮点，体现了越南和中国艺术团之间的对接。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m_IkuDOkeLk_tYizDcVSatz%2F261221a05.jpg.avif&q=75"></div><p align="center"><em>261221a05.jpg</em></p>
+
+越南艺术家范庆玉演唱《河内人》歌曲。（耀玉 摄）
+
+通过音乐这一共同语言，题为“山水同鸣”的越中友好音乐会传递两国人民之间友谊、团结和相互理解的寄语，为深化越中友好关系和加强越双边文化交流作出应有贡献。（完）
+
+標籤：越中友谊、越中关系、友好音乐会、'越中友谊、友好音乐会'
 
 
 ---
@@ -2018,13 +2030,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-22 09:17｜更新：2026-12-22 09:27｜Nhan Dan Online*
 
+2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2lzlsi9KVtiq_z5mJdEldFpCk1RNfCdzf9gd5gFU7d6Q%2F1.png.webp&q=75"></div>
 
-2026年12月22日星期二 09:17
+2026年12月07日星期一 20:28
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月7日越南证券市场数据一览 【图表新闻】
 
-2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.80点和226.51点。
 
 標籤：越南外汇、黄金市场、中心汇率、'越南外汇、中心汇率'
 
@@ -2056,11 +2070,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg8TwP21Yt4nBH9uL0Gd6s7YDm3U4ie7f6BG_2UK-ZA1A%2Fty-gia-1612.png.webp&q=75"></div>
 
-2026年12月04日星期五 09:08
+2026年12月02日星期三 15:28
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月2日越南证券市场数据一览 【图表新闻】
 
-2026年12月4日上午，越南国家银行所公布的越盾对美元的中心汇率为25700。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1669.74点和225.36点。
 
 標籤：汇率中心、美元、人民币、越南盾、黄金价格、'汇率中心、黄金价格'
 
@@ -2163,6 +2177,34 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 21日晚，中共中央政治局常委、全国政协主席王沪宁和中国共产党代表团、中国驻越南大使何炜出席了《山水同鸣》中越友好音乐会。越南领导代表一同参加。（完）
 
 標籤：王沪宁访越、中共高层全访、战略基础设施、铁路合作、农产品贸易、2027 APEC、祖国阵线与政协、'王沪宁访越、祖国阵线与政协'
+
+
+---
+### 社论：巩固越中政治互信 加强战略对接
+
+*2026-12-20 17:00｜Nhan Dan Online*
+
+应越南共产党中央委员会邀请，中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iZjCglBUzSs4QhIMz1qfHnpCk1RNfCdzf9gd5gFU7d6Q%2F2012xl.jpg.webp&q=75"></div>
+
+王沪宁同志以中国全国政协主席身份访问越南，标志着中共二十届中央委员会全部主要领导人均已访问越南。此访旨在进一步巩固、拓展和具体落实越共中央总书记、国家主席苏林于2026年4月访问中国以及中共中央总书记、国家主席习近平于2025年4月访问越南期间达成的高层共识和取得的重要成果。
+
+在两国老一辈领导人亲手缔造、精心培育的传统友谊这一坚实基础上，近段时间以来，越中关系不断迈上新台阶，在各领域取得重要成就和标志性成果。越南党和国家始终将发展对华关系视为一贯主张、客观要求、战略选择和越南独立自主、自强、多边化、多样化对外路线中的头等优先。与此同时，中国党和国家也将越南视为周边外交的优先方向，认为越南在中国外交全局中具有重要地位。
+
+2026年年初以来，双方通过多种灵活方式保持高层交往与接触，有力增进政治互信，为越中关系稳定发展、不断走深走实、取得实效提供战略引领。特别是，2026年4月，越共中央总书记、国家主席苏林对中国进行的国事访问取得圆满成功，成果丰硕、全面、务实。双方发表关于在新时期持续深化全面战略合作伙伴关系、推动构建更高水平具有战略意义的越中命运共同体的联合声明，同时签署了涵盖各领域的32份合作文件。
+
+两国在经济、贸易、投资、旅游和基础设施互联互通等领域的合作呈现强劲增长势头，取得诸多新突破，特别是在铁路互联互通合作方面。中国是越南最大的贸易伙伴，越南则是中国在东盟的最大贸易伙伴，也是按单一国家计算的中国全球第四大贸易伙伴。2026年前10个月，越中双边贸易额达2900亿美元，同比增长39.3%。投资方面，截至2026年11月底，中国在越南累计拥有7600多个投资项目，累计注册投资总额超过384.2亿美元，在对越南投资的国家和地区中位居第六。
+
+此外，国防安全合作朝着更加务实的方向发展。地方合作和民间交流蓬勃开展，为双边关系奠定日益坚实的社会基础。双方在多边机制中保持良好的协调与合作。中国重视越南在联合国、亚太经济合作组织（APEC）、东盟（ASEAN）、世界贸易组织（WTO）等多边机制中的地位，同时明确表示支持越南主办2027年亚太经合组织会议。
+
+继承两国老一辈革命家精心培育的深厚传统友谊这一宝贵遗产，越中两国青年正努力发挥青春活力，满怀热忱，勇于担当，甘于奉献，续写两国关系史上的崭新美好篇章。两国青年一代不断深化对越中关系战略重要性的认识，立志掌握科学技术、积极开展创新，将推动新时代双边合作取得突破性进展，共同开创两国可持续发展的未来，并向广大国际友人传播两国人民团结友好的故事。
+
+中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁同志率领中国共产党代表团对越南进行工作访问，为越中两国引以为豪的友好合作历程增添了一个重要里程碑。
+
+通过接待王沪宁同志来越进行工作访问，越南党和国家再次彰显对发展对华关系的高度重视，重申对华关系在越南外交中的头等优先地位，保持高层战略沟通，巩固政治互信，积极增进越南领导人与中国领导同志之间的个人交往，从而为胜利落实越共十四大决议营造有利的外部环境。此次访问体现了两党两国高层领导人携手发展全面战略合作伙伴关系、推动构建具有战略意义的越中命运共同体不断走深走实的坚定决心，为两国在发展新纪元稳步前行带来巨大鼓舞、注入强大动力。（完）
+
+標籤：越中、中国人民政治协商会议全国委员会主席王沪宁、越共中央总书记、国家主席苏林、'越中、国家主席苏林'
 
 
 ---
@@ -3008,7 +3050,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 展厅内，荷花、玫瑰和自然风光等主题作品引人注目。作品以单色调为主，却依然绚丽明快，给人以亲切之感，传递积极向上的精神。值得一提的是，部分作品创作于近10年前，但首次向公众展出。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GxCVN_vDCGc2bVdZqtBCv6/hson9560.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>画家阮氏金德（身穿黄色奥黛）向各位代表介绍参展画作的内涵。（组委会供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GxCVN_vDCGc2bVdZqtBCv6%2Fhson9560.jpg.avif&q=75"></div><p align="center"><em>画家阮氏金德（身穿黄色奥黛）向各位代表介绍参展画作的内涵。（组委会供图）</em></p>
 
 画家阮氏金德自幼便与绘画结下不解之缘。成年后，她继续参加绘画短期培训课程。凭借丰富的生活阅历、对艺术的热爱和勤奋好学的精神，她广泛涉猎西方与东方、古典与现代等不同绘画风格，逐步形成了自己的艺术风格。
 
@@ -3024,7 +3066,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 画家阮氏金德分享说：“我希望Butta不仅是一个社交平台，更能为建设更加人文、更有温度的数字环境贡献一份力量，让慈悲、善意和相互理解超越单纯的互动层面。因为归根结底，人类需要的不仅是一个更加智能的世界，更是一个充满关爱、更加和平的世界。”
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GyvGqrdZ9MaFuIKlF8oXbh/hson0283.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>画家阮氏金德与参与画展的大学生和志愿者合影。（组委会供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_GyvGqrdZ9MaFuIKlF8oXbh%2Fhson0283.jpg.avif&q=75"></div><p align="center"><em>画家阮氏金德与参与画展的大学生和志愿者合影。（组委会供图）</em></p>
 
 作为一位积极参与社会公益活动的画家，阮氏金德表示，未来将重点发展Butta社交平台，努力使其成为用户日常生活的一部分。
 
@@ -3032,7 +3074,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 佛教社交平台Butta于2018年获得原来越南通讯与传媒部颁发的运营许可证，由越南佛教教会负责运营，旨在建设一个服务于全球佛教信众的数字平台。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_F3hEfmO8Gspr3_FguwUKhA/hson9378.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>展览一角。（组委会供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagZ05fdFiDrmu52Aijcd7_F3hEfmO8Gspr3_FguwUKhA%2Fhson9378.jpg.avif&q=75"></div><p align="center"><em>展览一角。（组委会供图）</em></p>
 
 除具备与主流社交平台类似的互动、个人内容发布等功能外，Butta还整合了OTT服务，支持语音通话、短信、视频通话、直播以及多人在线交流等功能。
 
@@ -3054,7 +3096,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-01 19:46｜更新：2026-12-01 22:16｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKpWm-sC0NhtXOSBBkxwzc3VWWlVZMWLiUJjLihHoW_oQ/momuong-moviaphutho.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKpWm-sC0NhtXOSBBkxwzc3VWWlVZMWLiUJjLihHoW_oQ%2Fmomuong-moviaphutho.jpg.webp&q=75"></div>
 
 据越南文化、体育与旅游部文化遗产局12月1日下午的消息，当地时间12月1日15时02分（越南时间14时02分），在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过了第21.COM 7.a.4号决定，将越南芒族“芒巫仪式”（Mo Mường）列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
@@ -3124,7 +3166,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在多边层面上，越南设定了推动至少3项文化倡议和决议获得通过的目标；充分发挥“文化促进可持续发展国际十年”倡议国的引领作用，并主动参加联合国教科文组织（UNESCO）各执行机构席位竞选。与此同时，扩大打击非法贩运、追索原属越南文化财产的国际合作，并为发展中国家提供文化遗产保护技术援助。 拓展国际合作伙伴，携手宣传推广越南国家形象与风土人情
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE/vnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmacFi9PdlyBGAoeFAuW7dfrvg70ct2ZDDBYFiPU_Mdt1F5Vt_gGgpLLjnVNxn-ReEogO--ddBdcm5F0xpDbU9HE%2Fvnanet-potal-le-hoi-viet-nam-tai-nhat-ban.jpg.avif&q=75"></div><p align="center"><em>2026年日本“越南节”开幕式上的欢迎文艺演出。</em></p>
 
 到2035年，该战略提出的目标是：与每一个全面战略伙伴和战略伙伴至少建立1项长期文化合作项目，实现常态化实施并拥有共同合作成果及具体协调机制；在至少50个重点地区维持常态化联络枢纽；新签或升级至少10项文化产业合作协定与协议，以助力国内企业和组织拓展国际市场。
 
@@ -3307,27 +3349,3 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 另一方面，优先打造多样化旅游产品，包括演艺与遗产、电影与旅游目的地、音乐与节庆活动相结合的产品，以及美食旅游、夜间旅游和会奖旅游（MICE）产品。旅游推广和宣传活动也将朝着专业化、重点化方向推进，加强市场研究和数据应用，为需求预测和政策制定提供依据等。（完）
 
 標籤：越南旅游、'越南旅游'
-
-
----
-### 文化照亮国民前行之路：越南茶——UNESCO国际茶日上的文化桥梁
-
-*2026-12-11 18:26｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o%2Fvnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp&q=75"></div>
-
-越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
-
-越南常驻UNESCO大使阮氏云英在活动上发言时强调，在越南，茶不仅是一种饮品，还是文化生活和民族特色不可或缺的一部分。越南茶产业还具有重要的经济社会意义，为许多农村和山区社区创造生计。
-
-越南是世界领先茶叶生产和出口国之一，拥有白茶、绿茶、红茶和乌龙茶等多种特色产品。越南茶叶产品目前销往70多个国家和地区，为宣传国家形象和文化价值作出贡献。
-
-在国际茶日上，越南茶以多种风味和特色亮相，反映各地区自然条件、原料和生产传统的多样性。
-
-在越南茶展位，游客有机会品尝各类绿茶、白茶、红茶、乌龙茶、太原茶和山雪古树茶。
-
-通过UNESCO国际茶日，越南茶有更多机会接触国际公众，同时介绍文化价值、本土知识和悠久传统。从越南人生活中熟悉的饮品，茶杯正成为增进了解、促进文化交流和扩大越南与世界友人合作的桥梁。
-
-越南保持世界第五大茶叶生产和出口国地位，拥有从北部中游山区到西原，包括太原、富寿、林同、河江等地。2024年茶叶种植面积约12.8万公顷，2025年出口量达136952吨，出口额近2.38亿美元。（完）
-
-標籤：UNESCO、国际茶日、越南茶、桥梁、'UNESCO、桥梁'

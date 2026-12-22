@@ -22,7 +22,7 @@
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -147,6 +147,8 @@ BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Mari
 根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
 
 風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
 
@@ -310,6 +312,8 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
 
 患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
@@ -453,6 +457,8 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 日本放送協會（NHK）報導，法院指出，雖然木村元紀最初製作「粉碎影片」是為了「滿足自己的慾望」，但影片帶來的利潤令他逐漸養成「習慣性行為」。
 
 檢察官指稱，木村元紀約10年來一直透過社交媒體招募女子拍攝虐待動物的「粉碎影片」，並出售了數十段這類影片。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 法庭獲悉，今年2月，他支付4萬日圓給一名女子，讓她踩踏倉鼠，兩人最終在一間酒店內殺死25隻倉鼠。
 
@@ -790,7 +796,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 
@@ -1560,6 +1566,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
@@ -1839,6 +1847,8 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 亞馬遜和沃爾瑪分別是美國第一和第二大網上零售商， 估計市場佔有率 分別為40%和9%。但沃爾瑪同時也是美國最大的實體零售商，而亞馬遜的實體零售業務規模相對較小，主要集中在旗下的全食超市（Whole Foods）連鎖店。
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 

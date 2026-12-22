@@ -72,7 +72,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/04f61c3b9a907c5daea01be3589e4736.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F04f61c3b9a907c5daea01be3589e4736.webp&q=75"></div>
 
 总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
 
@@ -86,7 +86,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ddfb56f45b20d2dee43c2a810e1d4d57.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fddfb56f45b20d2dee43c2a810e1d4d57.webp&q=75"></div>
 
 阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
 
@@ -100,7 +100,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b45491ab46aa95ba7b6df56defa62ee7.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb45491ab46aa95ba7b6df56defa62ee7.webp&q=75"></div>
 
 2026年十二月22日 周二 17:31
 
@@ -112,7 +112,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de4ef76a8e33fd3a7c922145eefe47e7.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde4ef76a8e33fd3a7c922145eefe47e7.webp&q=75"></div>
 
 国民议会：阿尔及利亚－埃及议会友好小组成立
 
@@ -126,7 +126,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/c5d364f9de0bd6164c12f22be68c1d78.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc5d364f9de0bd6164c12f22be68c1d78.webp&q=75"></div>
 
 阿塔夫会见中华人民共和国驻阿尔及利亚大使
 
@@ -248,7 +248,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/f743166fbfccd6a24d3aa0594354eaf8.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff743166fbfccd6a24d3aa0594354eaf8.webp&q=75"></div>
 
 2026年十二月22日 周二 17:48
 
@@ -260,7 +260,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/a968132ec0d2afd958afc32a35b3b175.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa968132ec0d2afd958afc32a35b3b175.webp&q=75"></div>
 
 首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
 
@@ -274,7 +274,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de358009a57349b1a853b342eafe9266.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde358009a57349b1a853b342eafe9266.webp&q=75"></div>
 
 阿尔及利亚-阿曼苏丹国议会友好小组正式成立
 
@@ -288,7 +288,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b58378f61694be9a7b5d0c016f5d5c77.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb58378f61694be9a7b5d0c016f5d5c77.webp&q=75"></div>
 
 共和国总统在部长会议上作出的各项决定，体现了国家持续推进改革与发展进程的努力
 
@@ -316,7 +316,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/0dfad09b87ce41ad8ed2dbe7ad9f7015.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0dfad09b87ce41ad8ed2dbe7ad9f7015.webp&q=75"></div>
 
 迎接在突尼斯遭遇交通事故的阿尔及尔穆卢迪亚足球俱乐部球迷
 
@@ -374,7 +374,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/88c3e3fd2046bc75eb0b54a7f6afcf65.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F88c3e3fd2046bc75eb0b54a7f6afcf65.webp&q=75"></div>
 
 贝尔迈赫迪在阿尔及尔主持首届埃米尔·阿卜杜勒-卡迪尔国际研讨会开幕式
 
@@ -388,7 +388,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/4dfe527ed9eda84ffe34f1e6d887a8af.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4dfe527ed9eda84ffe34f1e6d887a8af.webp&q=75"></div>
 
 阿尔及利亚拳击联合会正式加入世界拳击理事会
 
@@ -542,7 +542,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/da6f3b50e0ec6d85ab379aaf814ce3a1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fda6f3b50e0ec6d85ab379aaf814ce3a1.webp&q=75"></div>
 
 呼吁阿尔及利亚企业在非洲推广其产品和项目
 
@@ -556,7 +556,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/47e86bbd4f5a25b6c32be766598bf911.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F47e86bbd4f5a25b6c32be766598bf911.webp&q=75"></div>
 
 阿尔及利亚促进投资的方面经验向坦桑尼亚代表团进行介绍
 
@@ -570,7 +570,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/4fbc397357804771568eca5007a719a0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4fbc397357804771568eca5007a719a0.webp&q=75"></div>
 
 第22届阿尔及利亚《古兰经》诵读与吟诵奖国际预选赛正式启动
 

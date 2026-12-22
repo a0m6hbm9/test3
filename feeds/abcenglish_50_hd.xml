@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T17:03:17+00:00</updated>
+  <updated>2026-12-22T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,106 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098</id>
+    <title>Australians risk disease and death due to cooling costs in extreme heat</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098"/>
+    <summary>Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.</summary>
+    <category term="Heating and Cooling"/>
+    <category term="Renewable Energy"/>
+    <category term="Indigenous Australians"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102</id>
+    <title>Children are quitting sport earlier as families feel cost pinch</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Marnie Vinall</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102"/>
+    <summary>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.</summary>
+    <category term="Cost of Living"/>
+    <category term="Sport"/>
+    <category term="Community Organisations"/>
+    <category term="Tennis"/>
+    <category term="Swimming"/>
+    <category term="Australian Rules Football"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/falling-property-prices-hyperbole-housing-correction/107523518</id>
+    <title>Let's stop the hyperbole about falling property prices</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Gareth Hutchens</name>
+    </author>
+    <content type="html"><![CDATA[<p>Property prices are declining from record highs. Why is that a disaster?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/falling-property-prices-hyperbole-housing-correction/107523518"/>
+    <summary>Property prices are declining from record highs. Why is that a disaster?</summary>
+    <category term="Property Prices"/>
+    <category term="Housing Policy"/>
+    <category term="Interest Rates"/>
+    <category term="Central Banks"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Business, Economics and Finance"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736</id>
+    <title>As rogue AI agents plan a wedding, world leaders plan for further disruption</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Cam Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736"/>
+    <summary>As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="AI"/>
+    <category term="AI Ethics"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042</id>
+    <title>Security overhaul for MPs following alleged attack on Helen Haines</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Clare Armstrong</name>
+    </author>
+    <content type="html"><![CDATA[<p>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042"/>
+    <summary>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366</id>
+    <title>How a scammer turned undercover informant</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Julian Fell and Gina McKeon</name>
+    </author>
+    <content type="html"><![CDATA[<p>'Daniel Walker' convinced Australians to invest in a scam, then became a witness in an Australian court case.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366"/>
+    <summary>'Daniel Walker' convinced Australians to invest in a scam, then became a witness in an Australian court case.</summary>
+    <category term="Scams and Fraud"/>
+    <category term="Internet"/>
+    <category term="International Law"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308</id>
     <title>Man found guilty of threatening former prince Andrew Mountbatten-Windsor</title>
@@ -256,98 +356,5 @@
     <summary>There's nothing quite like a homemade gift and these easy treats are sure to be winners.</summary>
     <category term="Recipes"/>
     <published>2026-12-22T05:04:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530</id>
-    <title>Independent MP pushes bill to kill off Hobart stadium</title>
-    <updated>2026-12-22T04:36:50+00:00</updated>
-    <author>
-      <name>Lucy MacDonald</name>
-    </author>
-    <content type="html"><![CDATA[<p>Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530"/>
-    <summary>Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.</summary>
-    <category term="State and Territory Parliament"/>
-    <category term="Urban Development and Planning"/>
-    <category term="Political Parties"/>
-    <category term="Sport"/>
-    <published>2026-12-22T04:36:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092</id>
-    <title>Long wait for landslip relief pays off with $50m package announced</title>
-    <updated>2026-12-22T04:31:11+00:00</updated>
-    <author>
-      <name>Ben Clifford and Carly Cook</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092"/>
-    <summary>The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.</summary>
-    <category term="Landslides"/>
-    <category term="Disaster and Emergency Response"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-22T04:31:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514</id>
-    <title>14yo boy who left man convulsing in Hungry Jacks attack spared detention</title>
-    <updated>2026-12-22T04:16:46+00:00</updated>
-    <author>
-      <name>Lucy Murray</name>
-    </author>
-    <content type="html"><![CDATA[<p>A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514"/>
-    <summary>A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.</summary>
-    <category term="Assault"/>
-    <category term="Courts"/>
-    <category term="Crime"/>
-    <published>2026-12-22T04:16:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/sa-man-sentenced-to-life-in-prison-for-killing-mother/107527028</id>
-    <title>Man jailed for life for murdering mother in 'vicious' pickaxe attack</title>
-    <updated>2026-12-22T04:00:51+00:00</updated>
-    <author>
-      <name>Eva Blandis</name>
-    </author>
-    <content type="html"><![CDATA[<p>Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/sa-man-sentenced-to-life-in-prison-for-killing-mother/107527028"/>
-    <summary>Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.</summary>
-    <category term="Homicide"/>
-    <category term="Courts"/>
-    <category term="Crime"/>
-    <category term="Domestic Violence"/>
-    <published>2026-12-22T04:00:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590</id>
-    <title>Why Israel's new PM is heading to the White House</title>
-    <updated>2026-12-22T03:56:37+00:00</updated>
-    <author>
-      <name>Sami Sockol and Lachlan Bennett</name>
-    </author>
-    <content type="html"><![CDATA[<p>Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590"/>
-    <summary>Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-22T03:56:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464</id>
-    <title>Cummins confident he will be 'good to go' in Boxing Day Test</title>
-    <updated>2026-12-22T03:43:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they both attempt to prove their fitness for the Boxing Day Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464"/>
-    <summary>Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they both attempt to prove their fitness for the Boxing Day Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-22T03:43:18+00:00</published>
   </entry>
 </feed>

@@ -2,8 +2,6 @@
 
 *2026-12-22 17:13*
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。 照片：Radio-Canada / Ivanoh Demers
@@ -548,8 +546,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 美國以色列與伊朗戰爭
@@ -862,9 +858,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -2236,8 +2230,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2650,8 +2642,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 以哈戰事
@@ -3040,8 +3030,6 @@ Le navire Concience (Photo d'archives)
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
@@ -3160,8 +3148,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3264,8 +3250,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3353,8 +3337,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
-
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
 
 
 ---
@@ -3446,8 +3428,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3524,9 +3504,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -3816,9 +3794,7 @@ Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du Ne
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -4458,8 +4434,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
@@ -5086,8 +5060,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5179,8 +5151,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
-
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
 
 
 ---
@@ -5294,9 +5264,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -5378,9 +5346,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -5472,9 +5438,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -5565,8 +5529,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
-
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
 
 
 ---
@@ -5680,9 +5642,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -5778,9 +5738,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -6018,9 +5976,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
-
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：« 我們的金融機構和監管機構是世界上最值得信賴的機構之一。 »
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 
 ---
@@ -6106,8 +6062,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6191,5 +6145,3 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供）
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
-
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。

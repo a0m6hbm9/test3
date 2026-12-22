@@ -22,22 +22,6 @@ Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava n
 
 
 ---
-### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
-
-*2026-12-22 06:15*
-
-The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
-
-
----
-### Six members of Maradona's medical team guilty of contributing to his death
-
-*2026-12-22 16:48*
-
-Maradona died while recovering at home from brain surgery to remove a blood clot.
-
-
----
 ### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
 
 *2026-12-22 15:18*
@@ -46,11 +30,19 @@ The strikes on bridges come as Ukraine says it has successfully launched a new d
 
 
 ---
-### Avengers: Doomsday post-credits scene added to all screenings after outcry
+### Six members of Maradona's medical team guilty of contributing to his death
 
-*2026-12-22 12:51*
+*2026-12-22 17:58*
 
-Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
+Maradona died while recovering at home from brain surgery to remove a blood clot.
+
+
+---
+### Pair jailed for stealing cars worth £2.6m to ship to UAE
+
+*2026-12-22 17:41*
+
+Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
 
 
 ---
@@ -62,11 +54,19 @@ Farmers are angry store vegetable bags are being sold for 1p while they struggle
 
 
 ---
-### PM says smartphones for young children like giving them cigarettes
+### Avengers: Doomsday post-credits scene added to all screenings after outcry
 
-*2026-12-22 11:33*
+*2026-12-22 12:51*
 
-Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
+Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
+
+
+---
+### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
+
+*2026-12-22 06:15*
+
+The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
 
 
 ---
@@ -110,19 +110,19 @@ BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard
 
 
 ---
-### Inside the benefits hotspot where young people are fighting to escape joblessness
-
-*2026-12-22 06:00*
-
-As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
-
-
----
 ### On the front line of the fight to stop Ebola spreading in DR Congo
 
 *2026-12-22 07:35*
 
 Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
+
+
+---
+### Inside the benefits hotspot where young people are fighting to escape joblessness
+
+*2026-12-22 06:00*
+
+As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
 
 
 ---
@@ -134,11 +134,11 @@ Rights groups say Iran has intensified its use of torture against detainees sinc
 
 
 ---
-### Why I'm choosing to spend Christmas alone
+### Watch: Winter solstice sunrise celebrations at Stonehenge
 
-*2026-12-22 00:50*
+*2026-12-22 10:03*
 
-From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.
+There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
 
 
 ---
@@ -174,27 +174,19 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 
 
 ---
-### Watch: Winter solstice sunrise celebrations at Stonehenge
+### PM says smartphones for young children like giving them cigarettes
 
-*2026-12-22 10:03*
+*2026-12-22 11:33*
 
-There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
-
-
----
-### Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss
-
-*2026-12-22 16:41*
-
-Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.
+Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
 
 
 ---
-### Serbia blast death toll rises to 20 as Russia continues to deny involvement
+### At least 23 killed in second deadly mudslide in Peru
 
-*2026-12-22 12:57*
+*2026-12-22 17:43*
 
-Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
+It comes just five days after at least 25 people were killed in another landslide in the country.
 
 
 ---
@@ -206,19 +198,19 @@ Israel's new prime minister flies to Florida on a trip which will set the tone o
 
 
 ---
-### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
+### Why I'm choosing to spend Christmas alone
 
-*2026-12-22 14:47*
+*2026-12-22 00:50*
 
-Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
+From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.
 
 
 ---
-### Key baby checks carried out by less qualified staff in parts of England, analysis finds
+### Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss
 
-*2026-12-22 00:08*
+*2026-12-22 16:41*
 
-Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.
 
 
 ---
@@ -227,6 +219,14 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 *2026-12-22 17:29*
 
 The England star receives the freedom of Dudley at the Black Country Living Museum.
+
+
+---
+### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
+
+*2026-12-22 14:47*
+
+Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
 
 
 ---
@@ -280,6 +280,6 @@ Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of
 ---
 ### Hood sees off Noppert again to reach third round
 
-*2026-12-22 16:55*
+*2026-12-22 17:56*
 
 Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.

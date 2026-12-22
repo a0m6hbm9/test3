@@ -28,11 +28,11 @@ Power moves on the Horn of Africa threaten to rattle the entire region. The lay 
 
 
 ---
-### UN appoints first interim secretary-general in 65 years
+### UN Security Council taps first interim secretary-general in 65 years
 
 *2026-12-22 16:16*
 
-The United Nations has appointed Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She also becomes the first woman to lead the world body, even if briefly.
+The United Nations Security Council has recommended Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She would become the first woman to lead the world body, even if briefly.
 
 標籤：News
 
