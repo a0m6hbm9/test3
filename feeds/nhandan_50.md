@@ -34,7 +34,7 @@
 
 此外，瑞典电影学院还赠送了影片《美国在越南的战争罪行》——这是世界上唯一一部记录1967年在斯德哥尔摩（瑞典）和哥本哈根（丹麦）举行的“罗素国际法庭”审判美帝国主义的珍贵纪录片。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eGPe7KSTBeTtjneL2HcAgu/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eGPe7KSTBeTtjneL2HcAgu/3.jpg.avif"></div><p align="center"><em>3.jpg</em></p>
 
 越南电影学院院长了解瑞典电影学院馆藏的涉越影片档案。（图片来源：VFI）
 
@@ -44,7 +44,7 @@
 
 此前，12月16日，越南电影学院代表团前往越南驻瑞典大使馆开展工作交流。范氏金花大使和黎氏河院长会见了导演博·奥伦（Bo Öhlén）夫妇，并对他们在保存和捐赠涉越影像资料方面所作出的宝贵贡献致以深切谢意。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_cx5ZnmM8_0Gd0edPuUgQaF/4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_cx5ZnmM8_0Gd0edPuUgQaF/4.jpg.avif"></div><p align="center"><em>4.jpg</em></p>
 
 越南电影学院代表团与越南驻瑞典大使馆座谈，并会见导演博·奥伦夫妇致谢。（图片来源：VFI）
 
@@ -64,7 +64,7 @@
 
 越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT/261221a00.jpg.avif"></div><p align="center"><em>261221a00.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT/261221a00.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261221a00.jpg</em></p>
 
 越中两国领导人观看音乐会。（图片来源：越通社）
 
@@ -100,7 +100,7 @@
 
 *2026-12-21 23:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR1NP8kcnx4e2RpVWrzdsDNJ_qCQ0WvAxDacU64z4HPug/cam.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnR1NP8kcnx4e2RpVWrzdsDNJ_qCQ0WvAxDacU64z4HPug/cam.jpg.webp"></div>
 
 据越通社报道，12月21日下午，越共中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。
 
@@ -318,7 +318,7 @@
 
 12月21日下午，越共中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDgjsmQpXoaYVDAQDVS2CXyMvBIhHaFY6FFXTULvk1Y2dA/261220btmh01.png.avif"></div><p align="center"><em>越南祖国阵线中央委员会主席裴氏明怀和中国全国政协主席王沪宁。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDgjsmQpXoaYVDAQDVS2CXyMvBIhHaFY6FFXTULvk1Y2dA/261220btmh01.png.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南祖国阵线中央委员会主席裴氏明怀和中国全国政协主席王沪宁。</em></p>
 
 越南祖国阵线中央委员会主席裴氏明怀同中国全国政协主席王沪宁举行会谈【组图】
 
@@ -360,7 +360,7 @@
 
 *2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQRUepkxdGsuDukaVFSLON3NKB0gdM-PVSYsjYzY-EqIA/untitled.png.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQRUepkxdGsuDukaVFSLON3NKB0gdM-PVSYsjYzY-EqIA/untitled.png.webp?w=800&ssl=1&quality=75"></div>
 
 12月21日，越共中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。
 
@@ -700,7 +700,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 当工业发展与各地区优势紧密结合时，投资资源将有力推动农村经济结构转型，提升劳动力价值并增强省内市场购买力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-33ckmfgRbHXUsS-rnKtFNkmJ2q5R2N6VFFzo5XCwDJpI-ITmxLgFH13zeaupUO5XatDTFToulHkHJnaqzfZ1GmupCk1RNfCdzf9gd5gFU7d6Q/potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/1m3IjV-hxG4wukFxXgaIEqX0dOnw4kgTtkcvJgrw-33ckmfgRbHXUsS-rnKtFNkmJ2q5R2N6VFFzo5XCwDJpI-ITmxLgFH13zeaupUO5XatDTFToulHkHJnaqzfZ1GmupCk1RNfCdzf9gd5gFU7d6Q/potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg.avif"></div><p align="center"><em>potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te.jpg</em></p>
 
 位于宣光省安山乡的J-Star Vina有限责任公司的生产活动。（图片来源：越通社）
 
@@ -744,7 +744,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 *2026-12-21 22:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLAgj6YVNMbzIPpe9beOXybAyn2gLZsHvDVC2JYRHVdPq8J-EiPuD2kk4_qeYTS7rkw/11.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLAgj6YVNMbzIPpe9beOXybAyn2gLZsHvDVC2JYRHVdPq8J-EiPuD2kk4_qeYTS7rkw/11.jpg.webp"></div>
 
 自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。这是越南建设国家碳市场进程中的重要里程碑，为参与全球碳市场、推动绿色经济发展开辟了新机遇。
 
@@ -770,7 +770,7 @@ Dragon Capital公司ESG部门负责人阮日河芝博士建议，应形成可靠
 
 *2026-12-21 20:31｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFGUZw0Vs8ZAOd8SQ4aCFWQ/img.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFGUZw0Vs8ZAOd8SQ4aCFWQ/img.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 根据2027—2028年越柬双边贸易促进协定，自2027年1月1日起，柬埔寨对从越南进口的芒果、菠萝、山竹、西瓜及部分蔬菜、水果等农产品实行零关税优惠政策。
 
@@ -900,7 +900,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 20:27｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTm282760-20PNJWEgmB5d08-TN0iIrvLkN1Xe7WkLrlB5Dt4tNnmqA5wfvVcmOHW4/khong-khi-giang-sinh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnTm282760-20PNJWEgmB5d08-TN0iIrvLkN1Xe7WkLrlB5Dt4tNnmqA5wfvVcmOHW4/khong-khi-giang-sinh.jpg.webp"></div>
 
 据越通社报道，值此2026年圣诞节之际，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会，向各位神职人员、教职人员、修道者以及全体天主教和福音教信教群众致以节日贺信，祝家家户户、人人皆迎一个平安、温暖、蒙受天主厚恩的圣诞节，并在民族大团结中紧密相连。
 
@@ -922,7 +922,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 12月19日，广治省SCI向越风电厂项目在向越乡正式开工建设。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpiHmljvzUtzdwdSCkoQOxGiljLicGzKNe5S4CbsYK2F_-6O7vHBvGiZL5fyFwX0UC9xm60rNs_KBcetVNeCTjrqQpNUTXwnc3_YHeYBVO3ek/vnanet-potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSnD_hWQXfpaEiHmalCZaKpiHmljvzUtzdwdSCkoQOxGiljLicGzKNe5S4CbsYK2F_-6O7vHBvGiZL5fyFwX0UC9xm60rNs_KBcetVNeCTjrqQpNUTXwnc3_YHeYBVO3ek/vnanet-potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，该项目由SCI广治股份公司投资建设，总投资逾1.3万亿越盾，装机容量26兆瓦，占地约16.9公顷。电厂将安装6台采用丹麦维斯塔斯（Vestas）技术的风力发电机组，预计年发电量达8242万千瓦时。项目还将配套建设变电站及约7.4公里长的110千伏输电线路。
 
@@ -984,7 +984,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席2026年二十国集团峰会首日各项活动。峰会由美国总统唐纳德·特朗普主持，G20成员国领导人及受邀国家高级领导人出席。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7/2.jpg.avif"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo_BT-F10GW0D8PupzFbzhe7/2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2.jpg</em></p>
 
 越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。（图片来源：越通社）
 
@@ -1004,7 +1004,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 越共中央总书记、国家主席苏林出席2026年全球技术论坛并发表讲话。该论坛在二十国集团峰会前夕举行，汇聚了世界各国领导人、代表性企业以及学者和科学家，共同探讨人工智能、能源、数字资产以及塑造前沿技术的规则等议题。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp/4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPMmmCYngxmma_oN2S2DzEp/4.jpg.avif"></div><p align="center"><em>4.jpg</em></p>
 
 越共中央总书记、国家主席苏林在2026年全球技术论坛上发表讲话。（图片来源：越通社）
 
@@ -1058,7 +1058,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 双方一致同意进一步加强在地区和国际场合，特别是东盟和联合国的密切合作和立场协调，巩固和发挥东盟中心作用，建设强大、团结的东盟共同体。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ/10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zP-Zsqz2Pf89jqtCIYnfiSJ/10.jpg.avif"></div><p align="center"><em>10.jpg</em></p>
 
 越共中央总书记、国家主席苏林会见印度尼西亚总统普拉博沃·苏比安托。（图片来源：越通社）
 
@@ -1150,7 +1150,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 特朗普总统对苏林总书记、国家主席出席G20峰会表示欢迎，表达了对越南国家和人民的喜爱，高度评价越南经济社会发展所取得的成就以及国际地位的不断提升。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA/19.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>19.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/dyA4fZRzbF0ygzb83TOqqHawVCyM2ampECqMBdINzo-PQ4OAkdeICKINhZiACIRA/19.jpg.avif"></div><p align="center"><em>19.jpg</em></p>
 
 特朗普总统高度评价越南为推动双边经贸关系发展所展现的诚意和作出的切实努力，欢迎两国企业达成大额合同和协议，并相信结束ART协定谈判将为双方开辟更多新的合作机遇。
 
@@ -1208,7 +1208,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 越共中央总书记、国家主席苏林表示，越南正大力推进制度、基础设施和人力资源三大战略突破，朝着2045年成为高收入发达国家的目标迈进。越南优先吸引与技术转让、人才培养以及同本土企业联结挂钩的投资项目，愿积极为外国投资者深化与越南合作伙伴对接提供支持。苏林总书记、国家主席建议进一步推动双向投资，并诚挚邀请美国企业界赴越出席2027 APEC年系列活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B/24.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>24.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOcZlV2Q1ZT6dOPAXBRMs-B/24.jpg.avif"></div><p align="center"><em>24.jpg</em></p>
 
 苏林总书记、国家主席与美国企业领导人。（图片来源：越通社）
 
@@ -1558,7 +1558,7 @@ LEFASO副主席兼秘书长潘氏青春表示，近期关于结束《越南—�
 
 *2026-12-21 20:32｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ_5mxT0vje8YXR_QEw-mW7mFLzBh14Wvk0x9fM_m6xxA/phatgiao.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQ_5mxT0vje8YXR_QEw-mW7mFLzBh14Wvk0x9fM_m6xxA/phatgiao.jpg.webp"></div>
 
 据越通社报道，值此越南佛教协会成功举办第十届全国佛教代表大会（2026—2031年任期）暨协会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教协会代表团。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T01:59:48+00:00</updated>
+  <updated>2026-12-22T03:04:51+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -171,6 +171,16 @@
     <published>2026-12-22T00:50:11+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw077e72y5mxo</id>
+    <title>The Papers: 'He has broken me' and 'Silence isn't an option'</title>
+    <updated>2026-12-22T03:04:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw077e72y5mxo"/>
+    <summary>The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.</summary>
+    <published>2026-12-22T03:04:51+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3eejk80n51o</id>
     <title>Why Canada is asking citizens to keep cash on hand</title>
     <updated>2026-12-21T23:02:47+00:00</updated>
@@ -189,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
     <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
     <published>2026-12-22T00:01:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9144zv6ej3xo</id>
-    <title>Watch: A look back at Frankie Valli's life and biggest hits</title>
-    <updated>2026-12-21T05:41:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9144zv6ej3xo"/>
-    <summary>The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.</summary>
-    <published>2026-12-21T05:41:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro</id>
@@ -263,12 +263,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6y88941pj2vo</id>
     <title>US passes bill to ban prediction market bets on death and war</title>
-    <updated>2026-12-22T01:59:48+00:00</updated>
+    <updated>2026-12-22T02:55:57+00:00</updated>
     <content type="html"><![CDATA[<p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6y88941pj2vo"/>
     <summary>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</summary>
-    <published>2026-12-22T01:59:48+00:00</published>
+    <published>2026-12-22T02:55:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo</id>

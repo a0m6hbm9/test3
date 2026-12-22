@@ -24,7 +24,7 @@
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】、news malaysia
 
@@ -174,8 +174,6 @@ RelatedNews Recommended
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
-
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
@@ -198,7 +196,7 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：马希迪曼俊：沙盟挺团结政府至任期届满、news malaysia
 
@@ -226,7 +224,7 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定、news malaysia
 
@@ -258,7 +256,7 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】、news malaysia
 
@@ -332,6 +330,32 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 
 ---
+### 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
+
+*2026-12-22 11:03｜BERNAMA*
+
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）首相拿督斯里安华与夫人拿督斯里旺阿兹莎医生今日向全国华社献上冬至祝福。
+
+安华在面子书发文说，他希望这个蕴含浓厚家庭价值的节日，继续成为人们团聚、增进情谊，以及与挚爱共度美好时光的契机。
+
+“愿制作和享用汤圆的传统，能继续弘扬我国多元社会的团结精神与和谐氛围。冬至快乐！”
+
+冬至是华人传统节日，标志着冬季的开始，这天是全年白昼最短、黑夜最长的一天。
+
+RelatedNews Recommended
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+
+逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+
+標籤：安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐、news malaysia
+
+
+---
 ### 新财长佐汉马末宣誓就任上议员
 
 *2026-12-22 09:41｜BERNAMA*
@@ -360,7 +384,7 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
 
 標籤：新财长佐汉马末宣誓就任上议员、news malaysia
 
@@ -390,37 +414,9 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：安华返首相署商政局 · 陆兆福赛夫丁也在场、news malaysia
-
-
----
-### 土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作
-
-*2026-12-21 12:21｜BERNAMA*
-
-土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/933dc5713f6a618a3db662a71f1f04cc640a925d0bdd3?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡21日马新社讯）当国阵总辞并撤回对团结政府的支持与对首相拿督斯里安华的信任，引发政坛震荡之际，土著团结党表明愿意支持安华的领导，以确保团结政府延续执政。
-
-土团党主席丹斯里慕尤丁指出，当前政局的发展，要求各方将国家稳定和人民福祉置于政党政治利益之上。
-
-他今日发文告说，土团党也随时准备与团结政府展开协商，善用信任与供应协议（CSA）机制，作为展开建设性和互相尊重合作的基础。
-
-“我相信，通过成熟的政治、开放的心态和共识，各方能够妥善处理所有分歧，以保障国家的稳定、繁荣和未来。”
-
-较早前，副首相兼国阵主席在一篇文告说，国阵的所有正副部长已决定，并与巫统党主席兼国阵主席达成一同辞官的共识。
-
-扎希透露，巫统一名最高理事告诉他，将受委为副首相以取代这名巫统兼国阵主席。
-
-RelatedNews Recommended
-
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
-
-標籤：土团党挺安华政府继续执政 · 慕尤丁：随时展开协商合作、news malaysia
 
 
 ---
@@ -592,7 +588,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
@@ -888,7 +884,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -910,7 +906,7 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1142,7 +1138,7 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

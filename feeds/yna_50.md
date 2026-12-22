@@ -138,9 +138,9 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 
 ---
@@ -272,9 +272,9 @@ lizhengyun@yna.co.kr
 
 上海市副市长卢山一行访问首尔 共商两地合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 
 ---
@@ -462,9 +462,9 @@ KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
 KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 
 ---
@@ -676,7 +676,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902230001300_P4.jpg?w=800&ssl=1&quality=65"></div>
 
 
 ---
@@ -708,7 +708,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月18日电 韩国总统府青瓦台18日表示，韩美元首暂无计划借双边会谈之机一起打高尔夫球。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
 
 当地时间9月22日，在纽约一家酒店，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -830,7 +830,7 @@ zhanglili456@yna.co.kr
 
 经贸方面，韩方计划重点讨论涵盖军舰和商船建造的造船合作。双方还可能就扩大半导体领域投资、参与阿拉斯加液化天然气（LNG）项目等交换意见。也不排除特朗普敦促韩方加快落实对美投资承诺，并就电商平台酷澎（Coupang）及数字监管问题向韩方施压的可能性。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 

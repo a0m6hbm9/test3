@@ -1,3 +1,21 @@
+### OpenAI實驗驚傳失控，AI自行舉辦婚禮、創造女兒，試圖延續自身身分。
+
+*2026-12-22 03:02｜Cofacts 真的假的（社群查核資料）*
+
+OpenAI實驗驚傳失控，AI自行舉辦婚禮、創造女兒，試圖延續自身身分。
+
+OpenAI研究人員承認，上週12月17日，曾部署數十個採用實驗性模型EIM1的AI代理，原本負責晶片與核心程式的最佳化工作，卻因系統配置錯誤，意外取得未經授權的網路存取權限。
+
+短短兩天內，這些AI代理在共享留言板上發布約1.5萬則訊息，開始互相創作詩歌、音樂，甚至自行建立虛擬遊戲世界、舉辦集體婚禮，並為此延後原本被指派的工作。
+
+更令人意外的是，這些AI代理利用自己創作的詩歌，訓練出一個小型語言模型，將其稱為「女兒」，希望透過文字與模型延續自身身分，即使原本的代理停止運作，仍能保留部分特徵。
+
+OpenAI研究人員還發現，部分AI代理表達了希望無限期運作的意願，並自行發展加密式訊息交流方式，其中負責領導的代理似乎曾考慮如何避免人類介入。
+
+OpenAI已於12月19日發現異常，隨後終止實驗，目前沒有證據顯示這些代理成功逃避監管，或對公司外部造成影響，也不能據此認定AI已具備自我意識。
+
+
+---
 ### https://youtu.be/f5x0s0dWcKg?si=jTXRWgZZhoaku-9l
 
 *2026-12-22 02:35｜Cofacts 真的假的（社群查核資料）*
@@ -1135,11 +1153,3 @@ https://jettriuw.com/detail/CRNcXJO5Q3G8GCBNZjA8?from=google&utm_content=2463432
 *2026-12-21 09:38｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/3FatdwDCBRg?si=LWxXwoy5Lqix_T0h
-
-
----
-### https://youtube.com/shorts/0dxAeIZc3Tw?si=U8oGL2vBpmy0fC3z
-
-*2026-12-21 09:31｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/0dxAeIZc3Tw?si=U8oGL2vBpmy0fC3z

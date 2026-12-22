@@ -126,6 +126,14 @@ From hosting the whole family to a day by themselves, here's why people are choo
 
 
 ---
+### The Papers: 'He has broken me' and 'Silence isn't an option'
+
+*2026-12-22 03:04*
+
+The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.
+
+
+---
 ### Why Canada is asking citizens to keep cash on hand
 
 *2026-12-21 23:02*
@@ -139,14 +147,6 @@ New cyber-attack preparedness guidelines in Canada have sparked a conversation o
 *2026-12-22 00:01*
 
 Many relationships start at work, despite there being a host of emotional and professional risks.
-
-
----
-### Watch: A look back at Frankie Valli's life and biggest hits
-
-*2026-12-21 05:41*
-
-The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.
 
 
 ---
@@ -200,7 +200,7 @@ Sugar and fat are in while fibre is out - dietitians and personal trainers expla
 ---
 ### US passes bill to ban prediction market bets on death and war
 
-*2026-12-22 01:59*
+*2026-12-22 02:55*
 
 Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
 

@@ -1,3 +1,109 @@
+### 特朗普宣布对进口无烟煤征收100%关税 明年1月生效
+
+*2026-12-22 11:04｜8world*
+
+摘要：美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%关税，明年1月11日生效。
+
+日本、韩国、台湾、瑞士、列支敦士登和欧盟成员国税率上限为15%，英国为10%。
+
+报道指美国无烟煤进口量不大，短期影响可能有限；美国仍是无烟煤净出口国。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=800&ssl=1&quality=75"></div>
+
+2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）
+
+美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%的关税。新关税定明年1月11日美国东岸时间凌晨12点01分生效。不过，日本、韩国、台湾、瑞士、列支敦士登和欧洲联盟成员国的无烟煤，所面对的总关税税率将以15%为上限，英国的税率则为10%。《路透社》报道，白宫发布的总统公告指出，无烟煤是炼钢的重要原料。美国虽然拥有丰富的优质无烟煤资源，但外国无烟煤的价格偏低，过去几年进口量显著增加。报道指出，由于美国进口的无烟煤不多，新措施短期内的影响可能有限。美国去年的无烟煤进口量为21万5000公吨，虽然比前年增加近一倍，但只有2023年的大约一半。美国仍是无烟煤净出口国，国内需求主要由本土煤矿供应。不过，美国去年的无烟煤产量下跌约9.5%，到450万公吨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：进口、imports、无烟煤、anthracite coal
+
+
+---
+### 捧汤圆送冬至祝福 总理揭自己最爱这一口味
+
+*2026-12-22 11:00｜8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/pm_dongzhi_wishes.jpg?w=800&ssl=1&quality=75"></div>
+
+黄总理送上冬至祝福。（图：Facebook/黄循财）
+
+冬至吃汤圆，你最喜欢什么口味？趁着今天（22日）冬至，总理黄循财发视频祝贺国人冬至快乐，还透露自己最爱的是黑芝麻汤圆。
+
+黄总理今天在Facebook发布冬至视频，手捧一碗汤圆，给大家送上暖心祝福。
+
+他也笑着同大家分享自己最喜欢的汤圆口味，那就是黑芝麻。
+
+“希望无论大家喜欢什么口味的汤圆，都能在冬至这一天，和家人及挚爱亲友一起享用汤圆，共度温馨时光。”
+
+標籤：冬至、黄循财、Lawrence Wong
+
+
+---
+### 电信公司第一通和Circles.Life 今早出现网络问题
+
+*2026-12-22 10:56｜8world*
+
+摘要：本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。
+
+数据追踪网站Downdetector的数据显示，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题。
+
+第一通今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/m1.jpg?w=800&ssl=1&quality=75"></div>
+
+本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。（图：Facebook/第一通)
+
+本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。 根据数据追踪网站Downdetector，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。《8视界新闻网》已向第一通和Circles.Life发出询问，以了解更多。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：本地电信公司第一通、Circles.Life、网络故障
+
+
+---
+### 东陵坊购物中心飘雪30年 节庆人潮能否带动商家生意？
+
+*2026-12-22 10:39｜8world*
+
+摘要：东陵坊自1996年起举办飘雪活动，这项活动今年迎来30周年，每年吸引不少家庭前来体验白色圣诞节。
+
+虽然节庆活动能吸引人潮，但未必带动销售额。部分商家圣诞期间销售额增加超过五成，但也有商家表示生意没有明显变化。
+
+专家指出，商场的长期品牌效益比短期收入更重要。节庆活动有助商场建立特色、培养顾客忠诚度，并可能在长远推动租赁需求和租金收入。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/xmas_mall.jpg?w=800&ssl=1&quality=75"></div>
+
+东陵坊购物中心（Tanglin Mall）的招牌飘雪活动迎来30周年。（图：CNA/Syamil Sapari）
+
+东陵坊购物中心（Tanglin Mall）的招牌飘雪活动迎来30周年，每年吸引不少家庭前来体验白色圣诞节。不过，节庆活动虽然能为购物中心带来人潮，却不一定能直接带动商家生意。受访专家指出，这类活动的价值不只是短期收入，也包括建立品牌特色和培养顾客忠诚度。 新传媒亚洲新闻台CNA报道，东陵坊购物中心自1996年起举办飘雪活动，是本地首家推出这类体验的商场，如今已发展成包括圣诞老人见面会、讲故事活动、嘉年华游戏和圣诞市集等一系列庆祝活动。 75岁的安检人员Joseph Paul过去五年来，每年都会带着孙女前来观赏这个商场的泡沫和人造雪表演。 他说：“这个地方真的很有圣诞气氛。” 36岁的Bernard Johnson三年前首次带妻儿观赏飘雪表演，之后便每年回来。他认为，活动让人感到快乐，也带来怀旧的感觉。
+
+新加坡国立大学商学院助理教授李中琳指出，在网上购物盛行的时代，圣诞活动为消费者提供了前往实体商场的理由，也可能让他们逗留更长时间，顺道用餐或购物。 东陵坊购物中心内的连锁餐饮店星巴克分店值班主管Rahim Rahman表示，圣诞期间是最繁忙的时段，不少顾客会在飘雪表演结束后前来消费。 他估计，晚间会增加约10到20笔交易，每天销售额增加约300元到500元。 泳装精品店Sandbar的店员Nisa A也估计，圣诞期间的销售额比其他时间增加超过五成。 不过，时装精品店Paris Chic表示，顾客人数没有明显增加，生意主要仍来自熟客。 Tanamera Coffee and Roastery咖啡馆主管Asher Ahamat也发现，虽然节庆期间有更多家庭到访商场，但咖啡馆的销售额没有变化。 东陵坊购物中心表示，飘雪活动期间确实吸引更多访客，不少人也会在表演结束后留下来用餐，但商场没有提供具体人流数据。 专家指出，即使访客只是为了参加免费活动而来，也可能因为这次体验而更加熟悉商场，进而影响日后的购物决定。
+
+举办大型节庆活动需要投入设计、制作、物流、安装和人力等成本，采用知名品牌或卡通人物主题，也可能涉及授权费。 今年，本地多家购物中心同知名品牌合作推出圣诞活动。 例如爱雍·乌节（ION Orchard）同奢侈品牌迪奥合作打造圣诞装置，威士玛广场（Wisma Atria）则推出哈利波特主题装饰和灯光秀。 新达城的节庆活动以《飞天小女警》和《熊熊遇见你》为主题，凯德投资也同星巴克合作，在旗下16家购物中心展开圣诞活动。 李中琳教授指出，这类商业合作可以帮助商场营运商分担部分开支，规模较大的营运商也可以把设计和营销成本分摊到旗下多个物业，从而受惠于规模经济效益。 部分商场也设法延长装饰的使用时间，以提高成本效益。 例如，裕廊坊和宏茂桥坊的卡通圣诞装饰，将保留至农历新年。 东陵坊购物中心则表示，飘雪机器由商场拥有，并交由内部团队操作和维修，以控制营运成本。
+
+虽然节庆活动能吸引消费者，但要衡量实际投资回报并不容易。 威士玛广场表示，自今年圣诞装饰安装以来，商场客流量比去年同期增加接近9%。 根据乌节路商联会的数据，乌节路在年终节庆期间通常吸引约500万到600万人次。 商联会的官方信用卡合作伙伴万事达卡，去年圣诞活动期间在13家参与商场记录超过190万笔交易，比2024年增加40%，消费额也上升约26%。 不过，商联会强调，这些数字只反映特定活动的表现，不能代表节庆活动对乌节路整体零售销售额的影响。 专家指出，商场除了关注人流和销售额，也会衡量访客逗留时间、社交媒体互动，以及顾客是否再次到访等指标。 从长远来看，成功的节庆活动也可能帮助商场吸引租户、提高出租率，并增加租金收入。
+
+专家认为，对东陵坊这类长期举办招牌节庆活动的购物中心而言，活动的价值不一定能单凭短期销售额衡量。 李中琳教授指出，一项持续数十年的活动可以成为商场品牌的一部分，并与顾客建立情感联系，而这种联系并不容易被竞争对手复制。 东陵坊购物中心表示，飘雪活动有助于加强商场同顾客和社区之间的联系，也鼓励访客年年回来。 随着新加坡越来越多商场推出飘雪体验，东陵坊如今面对的挑战，是如何让这项已有30年历史的传统继续保持吸引力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：东陵坊购物中心、飘雪活动、乌节路圣诞
+
+
+---
 ### 两女子爬山意外发现亡友墓地 缅怀献唱《同桌的你》
 
 *2026-12-22 10:32｜8world*
@@ -12,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/china.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/china1.jpg?w=800&ssl=1&quality=75"></div>
 
 中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地。（图：红星新闻）
 
@@ -42,8 +148,6 @@
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
-
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -62,7 +166,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=65"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 马国防长卡立诺丁。（图：美联社）
 
@@ -176,8 +280,6 @@
 
 同一个海域上个月17日也曾发生3.2级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
-
 標籤：马来西亚、Malaysia、峇株巴辖、地震、earthquake、Batu Pahat
 
 
@@ -202,7 +304,7 @@
 
 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=65"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
@@ -269,8 +371,6 @@
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -358,42 +458,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 
 ---
-### 香港13家证券行发生未经授权股票交易 涉逾3500万港元
-
-*2026-12-22 08:42｜8world*
-
-摘要：香港13家证券行发生未经授权股票交易，17日卖出约3580万港元环球战略集团股票，证监会联同警方调查。
-
-2家证券行已取消约765万港元交易；其余11家冻结约2815万港元交易所得。
-
-港交所称一家证券行暂停交易，多家通报网络安全问题；金管局要求全港银行立即检查网络安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-香港多家证券行发生未经客户授权的股票交易事件，涉及金额超过3500万港元。香港证券及期货事务监察委员会正联同警方展开调查。
-
-《彭博社》报道，香港证监会昨天（21日）表示，13家证券行上星期四（17日）在未经授权的情况下，卖出总值大约3580万港元的环球战略集团股票。
-
-其中两家证券行已取消总值约765万港元的交易，其余11家则冻结了大约2815万港元的交易所得。
-
-香港交易所透露，已有一家证券行主动暂停交易，多家证券行也通报面对网络安全问题。
-
-其中，鸿昇证券透露，公司的交易系统遭入侵，导致部分客户账户出现未经授权交易。第一上海证券也怀疑遭到网络入侵，可能导致客户资料外泄。
-
-港交所正密切关注事态发展，以确保市场稳定运作。
-
-另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
-
-標籤：香港、Hong Kong、股票交易
-
-
----
 ### 中医针灸治疗指引明年1月生效 保障病人安全
 
 *2026-12-22 08:04｜8world*
@@ -408,7 +472,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-536746725.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-536746725.jpg%3Fitok%3D3IxfP4h8&q=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
 
 中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock）
 
@@ -436,7 +500,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_8.23.44_am.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_8.23.44_am.jpeg%3Fitok%3D-dhyd9XS&q=75"></div>
 
 我国移民与关卡局凭借新通关概念，在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。（图：Facebook/尚穆根）
 
@@ -474,7 +538,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DAJ6cahE3&q=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
 
 两家二手车交易公司的业主兼董事为维持生意，挪用顾客款项和贷款资金，导致30名受害者蒙受约116万元的损失，部分顾客付钱买车后，汽车却被信贷公司拖走。
 
@@ -501,8 +565,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 法官指出，融资始终未能落实，并质疑被告究竟应该让生意继续经营多久。
 
 欺骗罪最高可判监十年及罚款，刑事失信罪则最高可判监20年及罚款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：二手车、欺诈、second hand car、cheating
 
@@ -570,7 +632,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
 
 標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
 
@@ -613,146 +675,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 当局将继续同公共交通业者合作，提醒乘客以礼相待，尊重公共交通从业人员。
 
 標籤：公共交通、public transport、公共交通从业员、Public Transport Workers、巴士车长、bus captain、肢体攻击、abuse
-
-
----
-### 超速国际案扩大调查 三家受查公司是何背景？
-
-*2026-12-21 22:38｜陈舒航*
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=800&ssl=1&quality=75"></div>
-
-我国委派调查员对超速国际（Megaspeed）和另外三家公司Monster Investment私人有限公司、Aurica私人有限公司和Luxuriate Your Life私人有限公司展开调查。（图：法新社）
-
-我国委派调查员 对超速国际（Megaspeed）和另外三家公司Monster Investment私人有限公司、Aurica私人有限公司和Luxuriate Your Life私人有限公司展开调查。
-
-这三家公司经营什么业务？与超速国际及早前的晶片转运案件有何关联？《8视界新闻网》查阅会计与企业管制局（ACRA）的企业注册资料，并结合早前的案件资料，梳理三家受查公司的背景及相关企业之间的关系。
-
-Aurica私人有限公司近期也被美国 列入出口管制名单 。
-
-据亚洲新闻台CNA报道，Aurica也直接持有A-Speed Infotech的股权，并通过Aperia Cloud Services间接持有Aperia International的股权。
-
-今年7月，Aurica持股的这两家公司因涉及虚报可能装有英伟达晶片的服务器的去向而 被控 。
-
-这 两家公司 近期也被美国列入出口管制名单。
-
-根据我国企业注册资料，Aurica成立于2010年2月，主要从事投资控股业务，也从事电脑软件批发业务，实缴资本超过775万元。
-
-公司的两名股东分别是新加坡人Wee Lee King和中国籍的Wei Desen，两人各持有一半股权。 Wee Lee King也是Aurica的唯一董事，同时担任A-Speed Infotech和Aperia International的董事。
-
-Aurica的注册地址位于宏茂桥62街3号Link@AMK大楼的01-46号单位，美国商务部工业与安全局公布的文件显示，A-Speed Infotech和Aperia International所列地址也是同一个单位。
-
-Luxuriate Your Life同样涉及 虚报可能装有英伟达晶片的服务器 的去向而被控。
-
-企业注册资料显示，Luxuriate Your Life成立于2021年1月，主要从事电信服务转售业务，也从事数据中心业务，实缴资本为10万元。
-
-公司的注册地址位于直落布兰雅弯第10座组屋。
-
-新加坡籍的Chin Michelle持有公司九成股权，其余一成股权由中国籍的Zhao Yuanyuan持有。后者也是公司的唯一董事。
-
-不过，警方针对诈欺案的调查发现，一名叫Li Ming的男子是公司的实际控制人。
-
-他并没有被列在企业注册资料的股东和董事名单中。
-
-Li Ming涉嫌向超微电脑作出虚假陈述，声称自己是Luxuriate Your Life的职员，公司将持有所购的服务器，再出租给其他公司。
-
-Luxuriate Your Life因此面对两项诈欺控状。
-
-有报道指，Li Ming也是 超速国际的幕后关键人物 ，深入参与公司的业务及重大决策。他多年前已同超速国际前高管黄乐及其丈夫康伟合作。
-
-企业注册资料显示，超速国际主席兼首席执行长James Tan Yong Pong自2019年8月起担任Monster Investment的董事，目前是公司的唯一董事和股东。
-
-James Tan Yong Pong也是超速国际母公司Swiftdata的唯一股东。
-
-Monster Investment成立于2011年3月，主要从事投资控股业务，注册地址位于裕廊东的Vision Exchange，实缴资本为1000美元。
-
-财政部今天（21日）发文告说，财政部及国家发展部第二部长英兰妮昨天（20日）根据《1967年公司法令》第九部分条文，委任企业顾问公司nTan创办人陈运琼（Nicky Tan Ng Kuang）为调查员，彻查超速国际、Aurica、Monster Investment和Luxuriate Your Life四家公司。
-
-国务资政兼国家安全统筹部长及内政部长尚穆根指出，我国早在2025年初就开始调查多个涉嫌虚假申报的企业和个人。这些企业涉嫌申报晶片供自身使用，却将晶片转交他人。当局在调查过程中发现这些企业同超速国际存在关联，所以也对超速国际展开调查。
-
-超速国际这个月1日向会计与企业管制局（ACRA）提交的财务报表显示，公司在2025财年的营收和资产大幅增加，引发外界对这家公司及相关实体的活动范围和规模的疑问。
-
-標籤：超速国际、Megaspeed、人工智能晶片、出口管制、Aurica、Luxuriate Your Life、Monster Investment
-
-
----
-### 优质洋房平均尺价创21年来新高 高价有地住宅全年交易额创新高
-
-*2026-12-21 22:21｜8world*
-
-摘要：本地优质洋房今年下半年的平均土地尺价达2137元，创2005年有相关交易记录以来的半年度新高，交易量也比上半年增加45.5%。
-
-高价有地住宅市场今年的全年交易量和总值也双双创下新高。今年共售出179间高价有地住宅，总值达26亿3000万元，平均土地尺价也创新高。交易量同比增加7.2%，总值则上涨13%。
-
-经济增长放缓及借贷成本上升等不确定因素影响，明年高档有地住宅交易或放缓。但我国政经稳定，加上供应有限及业主财务稳定，预计将继续支撑房价。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/23/queenastridpark01.jpg?w=800&ssl=1&quality=75"></div>
-
-优质洋房。（图：Samuel Isaac Chua/EdgeProp Singapore）
-
-本地一项房地产调查显示，今年下半年，本地优质洋房（Good Class Bungalows）的平均土地尺价达到2137元，创下自2005年有相关交易记录以来的半年度新高。尽管市场面对不确定因素，买家对高价有地住宅的需求依然保持稳健。
-
-博纳产业（PropNex）今天（21日）公布的2026年下半年优质洋房及有地住宅报告显示，截至12月1日，优质洋房市场下半年共录得16宗交易，总值4亿6690万元。相较于上半年的11宗交易及3亿3210万元的交易额，交易量和交易额分别增加了45.5%和40.6%。
-
-与此同时，今年下半年优质洋房的平均土地尺价达到2137元，比去年同期上涨10.4%，也比今年上半年上升约0.9%。与2021年上半年的1689元相比，平均土地尺价累计上涨26.5%。
-
-不过，若以全年表现来看，今年优质洋房市场共录得27宗交易，成交总值为7亿9900万元，比去年减少20.8%，交易量也下滑一成。交易量和交易额分别比过去五年的年均水平低约34.5%和32%。
-
-今年下半年成交价最高的优质洋房，位于白宫园优质洋房区（White House Park GCB Area）的大威路（Dalvey Road），在9月以5600万元成交。洋房占地超过1万8000平方英尺，平均尺价约3029元。
-
-另一方面，成交价达1000万元及以上、不包括优质洋房在内的高价有地住宅市场，今年的全年交易表现也创下新高。
-
-今年共售出179间高价有地住宅，总值26亿3000万元。交易量同比增加7.2%，交易额则上涨13%，两者均比2021年至2025年的年均水平高出约36%。
-
-这类住宅的平均土地尺价也同比上涨2.2%，达到2269元，创至少2020年以来的新高。
-
-不过，高价有地住宅市场在上半年表现强劲后，下半年交易有所放缓，共录得73宗交易，总值约10亿2000万元，交易量和交易额分别比上半年减少31.1%和36.8%。
-
-展望明年，优质洋房和高价有地住宅市场或面对阻力。经济增长放缓、借贷成本上升、地缘政治局势紧张、能源价格上涨及市场不确定性，可能令买家在购买高价房地产时更加谨慎。
-
-不过，我国政局和经济稳定，加上本地富裕买家，包括企业老板，预计将继续支撑市场需求。新公民持续增加，也可能扩大有资格购买有地住宅的买家群体。
-
-此外，有地住宅供应有限，加上业主财务状况稳健，预计能为房价提供支撑，避免大幅下跌。博纳产业预计，明年优质洋房及高价有地住宅的价格将保持稳定。
-
-標籤：优质洋房、有地住宅、GCB、landed property
-
-
----
-### 商场室内垃圾桶装太阳能板引热议 管理层：属室内外两用设计
-
-*2026-12-21 22:10｜8world*
-
-摘要：有网民发现淡滨尼世纪广场的室内垃圾桶装有太阳能板，引发讨论。
-
-商场管理层解释，这类智能垃圾桶在室内使用普通电力，在室外则利用太阳能发电，并具备垃圾压缩和远程监测功能。
-
-星狮地产已在旗下四家商场引进这类垃圾桶，并计划最迟在明年第一季扩大使用范围。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/design_untitled_31.png?w=800&ssl=1&quality=75"></div>
-
-淡滨尼世纪广场管理者表示，自今年9月已经在购物中心内应用四个智能垃圾箱。（图：Facebook/Complaint Singapore、星狮地产新加坡）
-
-有公众发现淡滨尼世纪广场（Century Square）出现装有太阳能板的垃圾桶，纳闷要如何在缺少阳光的室内环境使用。商场管理层表示，这类智能垃圾桶采用混合供电系统，适用于室内和室外环境，还能传送垃圾容量等数据。 注意到这个不寻常垃圾桶的网民在社媒发布数张照片，并逗趣发文：“太阳能垃圾桶在商场里哪来的阳光？而且垃圾桶为什么需要太阳能板？我需要答案。” 照片中可以看到灰黑色的垃圾桶上方装有太阳能板，还有显示当前电量和容量的小屏幕。 一些网民留言认同“你的问题很合理”“我也想知道答案”，不过也有网民调侃“其实这是变形金刚”。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/smart_bin_at_outdoor_area_of_century_square.jpg?w=800&ssl=1&quality=75"></div>
-
-在世纪广场户外的智能垃圾桶能直接用阳光发电。（图：星狮地产新加坡）
-
-管理世纪广场的星狮地产新加坡（Frasers Property Singapore）答复《8视界新闻网》询问时表示，公司是在今年9月开始，在旗下四家商场使用这类智能垃圾桶，包括后港坊、Tampines 1以及中峇鲁广场。 零售业董事陈万龙表示，这些垃圾桶运用物联网技术及感应器，将所在位置和垃圾容量等数据传送到后台系统，让清洁团队得以远程确认垃圾桶的容量，并在需要时派员清理，使工作更有效率。 此外，垃圾桶还有压缩功能，能够将废弃品压缩，使得垃圾桶的容量较一般垃圾桶增加三倍。 至于网民对供电方式的疑问，陈万龙解释，这类智能垃圾桶采用混合供电系统，在室内使用普通电力，在室外则利用太阳能发电。 公司计划最迟明年第一季，逐步在旗下更多商场增设这类垃圾桶。 星狮地产指出，这是公司智能管理的其中一项举措。除了智能垃圾桶，公司也在旗下商场安装感应器，记录厕所的使用人数，并设置二维码，让公众即时提供反馈。系统会在有需要时自动通知清洁团队，并利用人工智能分析数据，优化日常清洁安排和人手调配。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/sensor_at_ceiling_to_track_restroom_visitor_numbers.jpg?w=800&ssl=1&quality=75"></div>
-
-商场也在洗手间入口处设置感应器，实时观察使用者人数，必要时警惕清洁人员进行整理。（图：星狮地产新加坡）
-
-標籤：淡滨尼世纪广场、century square、绿色科技、太阳能板、智能垃圾桶、星狮地产、Frasers Property Singapore
 
 
 ---
@@ -810,7 +732,7 @@ BN Withdraws Support For Unity Government
 
 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/11/24/istock-1194637902_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新内阁今宣誓 国阵撤回支持添变数</em></p>
 
@@ -836,7 +758,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=65"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -861,12 +783,6 @@ BN Withdraws Support For Unity Government
 2023年12月12日，他在内阁改组中转任国防部长。2025年马来西亚担任亚细安轮值主席国期间，他也负责主持亚细安国防部长会议。
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/11/24/istock-1194637902_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新内阁今宣誓 国阵撤回支持添变数</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div><p align="center"><em>巫统拒绝安华内阁改组 不接受副首相及其他官职</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
@@ -1190,6 +1106,8 @@ BN Withdraws Support For Unity Government
 
 以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
 標籤：以色列、Israel、Gaza、卡萨地带
 
 
@@ -1208,9 +1126,11 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=800&ssl=1&quality=65"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
 
 標籤：US Visa、签证、中国共产党、美国
 
@@ -1284,6 +1204,8 @@ BN Withdraws Support For Unity Government
 
 北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
 標籤：Seattle、西雅图、大雪、heavy snow
 
 
@@ -1314,6 +1236,8 @@ BN Withdraws Support For Unity Government
 
 中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
 
 ---
 ### 韩国白菜丰收价格暴跌 数千农民上街抗议促政府稳定菜价
@@ -1342,39 +1266,43 @@ BN Withdraws Support For Unity Government
 
 协会会长坦言，国内消费需求下滑，加上大量进口泡菜涌入，进一步挤压本土市场。为缓解供过于求的困境，韩国政府正收购1万吨秋季白菜作储备，同时通过补贴农户减少3万吨白菜流入市场。农业部门表示，如果泡菜腌制季节结束后，菜价依然低迷，将考虑增加冬季白菜的收购量。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
+
 標籤：泡菜、Kimchi、农民、白菜、价格暴跌
 
 
 ---
-### 乌称东部反攻再夺回100平方公里 行动至今收复约400平方公里
+### 香港13家证券行发生未经授权股票交易 涉逾3500万港元
 
-*2026-12-21 22:16｜8world*
+*2026-12-22 08:42｜8world*
 
-摘要：乌克兰称东部反攻再夺回100平方公里土地，行动至今收复约400平方公里。
+摘要：香港13家证券行发生未经授权股票交易，17日卖出约3580万港元环球战略集团股票，证监会联同警方调查。
 
-乌军称在顿涅茨克州和卢甘斯克州收复多个村庄，并摧毁俄军推进据点。
+2家证券行已取消约765万港元交易；其余11家冻结约2815万港元交易所得。
 
-反攻行动即将结束；乌方说接下来将迎来决定战争命运的顿巴斯争夺战。
+港交所称一家证券行暂停交易，多家通报网络安全问题；金管局要求全港银行立即检查网络安全。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=65"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
+香港多家证券行发生未经客户授权的股票交易事件，涉及金额超过3500万港元。香港证券及期货事务监察委员会正联同警方展开调查。
 
-《路透社》报道，乌克兰陆军第三军团指挥官比列茨基（Andrii Biletskyi）在社交媒体平台Telegram发文说，乌军在“维瓦尔第行动”（Vivaldi operation）的最后阶段，在顿涅茨克州和卢甘斯克州收复多个村庄，并摧毁俄军原本计划用来进一步推进的据点，造成俄军重大人员损失。
+《彭博社》报道，香港证监会昨天（21日）表示，13家证券行上星期四（17日）在未经授权的情况下，卖出总值大约3580万港元的环球战略集团股票。
 
-这项反攻行动在今年春末展开。比列茨基说，行动即将结束，乌军接下来将迎来决定整场战争命运的顿巴斯争夺战。
+其中两家证券行已取消总值约765万港元的交易，其余11家则冻结了大约2815万港元的交易所得。
 
-俄罗斯在和平谈判中一直要求乌克兰从俄军尚未占领的顿巴斯地区撤军，但乌克兰表明，不会放弃目前控制的领土。
+香港交易所透露，已有一家证券行主动暂停交易，多家证券行也通报面对网络安全问题。
 
-芬兰一家冲突分析组织的数据显示，俄军今年首11个月控制的土地面积增加了562平方公里，增幅远低于去年的4232平方公里。
+其中，鸿昇证券透露，公司的交易系统遭入侵，导致部分客户账户出现未经授权交易。第一上海证券也怀疑遭到网络入侵，可能导致客户资料外泄。
 
-乌克兰武装部队总司令则表示，乌军今年已夺回至少1200平方公里的领土。
+港交所正密切关注事态发展，以确保市场稳定运作。
 
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
+另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
+
+標籤：香港、Hong Kong、股票交易
 
 
 ---

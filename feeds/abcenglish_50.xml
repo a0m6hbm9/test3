@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T02:06:13+00:00</updated>
+  <updated>2026-12-22T03:00:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,55 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310</id>
+    <title>Breaking: Communities urged to leave immediately as fires near Ballarat close in</title>
+    <updated>2026-12-22T03:00:37+00:00</updated>
+    <author>
+      <name>Anna McGuinness</name>
+    </author>
+    <content type="html"><![CDATA[<p>Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"/>
+    <summary>Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-22T03:00:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958</id>
+    <title>NDIS fraud taskforce 'weeding out' NT public servants</title>
+    <updated>2026-12-22T02:57:03+00:00</updated>
+    <author>
+      <name>James Elton</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crack down on bureaucrats allegedly leveraging their position for personal gain.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958"/>
+    <summary>The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crack down on bureaucrats allegedly leveraging their position for personal gain.</summary>
+    <category term="People With Disability"/>
+    <category term="Federal Government"/>
+    <category term="Scams and Fraud"/>
+    <category term="NT CLP"/>
+    <category term="Corporate Crimes"/>
+    <category term="Public Sector"/>
+    <published>2026-12-22T02:57:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032</id>
+    <title>Australians urged to buy only what they need amid wave of cyber attacks</title>
+    <updated>2026-12-22T02:42:25+00:00</updated>
+    <author>
+      <name>Holly Tregenza and Courtney Gould</name>
+    </author>
+    <content type="html"><![CDATA[<p>The warning comes as intelligence agencies blame criminals, not foreign states, for the recent wave of cyber attacks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032"/>
+    <summary>The warning comes as intelligence agencies blame criminals, not foreign states, for the recent wave of cyber attacks.</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-22T02:42:25+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/perspective-on-embracing-my-body-this-summer/107343006</id>
     <title>This is what recovering from an eating disorder in summer looks like</title>
@@ -53,12 +102,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232</id>
-    <title>Emergency services responding to workplace incident in Adelaide parklands</title>
+    <title>Emergency services attend workplace incident in Adelaide parklands</title>
     <updated>2026-12-22T01:18:57+00:00</updated>
-    <content type="html"><![CDATA[<p>SafeWork SA says it was notified of the incident on East Terrace about 10am.
+    <content type="html"><![CDATA[<p>Acting Police Commissioner Linda Williams says a "very tragic incident" has occurred but she has yet to be briefed because the the incident is still unfolding.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232"/>
-    <summary>SafeWork SA says it was notified of the incident on East Terrace about 10am.</summary>
+    <summary>Acting Police Commissioner Linda Williams says a "very tragic incident" has occurred but she has yet to be briefed because the the incident is still unfolding.</summary>
     <category term="Workplace Accidents and Incidents"/>
     <category term="Police"/>
     <category term="Ambulance Service"/>
@@ -71,10 +120,10 @@
     <author>
       <name>Madeleine Rojahn</name>
     </author>
-    <content type="html"><![CDATA[<p>Canberra locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
+    <content type="html"><![CDATA[<p>Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890"/>
-    <summary>Canberra locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.</summary>
+    <summary>Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.</summary>
     <category term="Police"/>
     <published>2026-12-22T01:15:35+00:00</published>
   </entry>
@@ -327,50 +376,5 @@
     <category term="Science"/>
     <category term="Conservation"/>
     <published>2026-12-21T20:30:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828</id>
-    <title>Live: ASX gains as RBA warns of 'challenging' 2027</title>
-    <updated>2026-12-21T20:23:51+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>The ASX is holding onto early gains after Wall Street posted a fourth consecutive day in the black. The RBA's December board minutes show members are hopeful higher interest rates are "working", but uncertainty abounds for 2027. Follow the day's financial news and insights from our specialist business reporters on the live blog.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"/>
-    <summary>The ASX is holding onto early gains after Wall Street posted a fourth consecutive day in the black. The RBA's December board minutes show members are hopeful higher interest rates are "working", but uncertainty abounds for 2027. Follow the day's financial news and insights from our specialist business reporters on the live blog.</summary>
-    <category term="Stock Market"/>
-    <category term="Economic Trends and Indicators"/>
-    <category term="Personal Finance"/>
-    <category term="Cost of Living"/>
-    <category term="Interest Rates"/>
-    <published>2026-12-21T20:23:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396</id>
-    <title>Man arrested following fatal Geelong shooting</title>
-    <updated>2026-12-21T20:08:22+00:00</updated>
-    <content type="html"><![CDATA[<p>A 30-year-old man is under arrest following a fatal shooting in Geelong.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396"/>
-    <summary>A 30-year-old man is under arrest following a fatal shooting in Geelong.</summary>
-    <category term="Crime"/>
-    <published>2026-12-21T20:08:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716</id>
-    <title>Why wait til Christmas? Town's monthly dinners tackle 'crippling' isolation</title>
-    <updated>2026-12-21T20:01:29+00:00</updated>
-    <author>
-      <name>Emily Doak</name>
-    </author>
-    <content type="html"><![CDATA[<p>Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716"/>
-    <summary>Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.</summary>
-    <category term="Community and Cultural Events"/>
-    <category term="Churches"/>
-    <category term="Rural and Remote Communities"/>
-    <published>2026-12-21T20:01:29+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,33 @@
+### Breaking: Communities urged to leave immediately as fires near Ballarat close in
+
+*2026-12-22 03:00｜Anna McGuinness*
+
+Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.
+
+標籤：Bushfires
+
+
+---
+### NDIS fraud taskforce 'weeding out' NT public servants
+
+*2026-12-22 02:57｜James Elton*
+
+The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crack down on bureaucrats allegedly leveraging their position for personal gain.
+
+標籤：People With Disability、Federal Government、Scams and Fraud、NT CLP、Corporate Crimes、Public Sector
+
+
+---
+### Australians urged to buy only what they need amid wave of cyber attacks
+
+*2026-12-22 02:42｜Holly Tregenza and Courtney Gould*
+
+The warning comes as intelligence agencies blame criminals, not foreign states, for the recent wave of cyber attacks.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
 ### This is what recovering from an eating disorder in summer looks like
 
 *2026-12-22 02:06｜Skye Cusack*
@@ -28,11 +58,11 @@ Matthew John Harkins appears in court charged with two counts of attempted murde
 
 
 ---
-### Emergency services responding to workplace incident in Adelaide parklands
+### Emergency services attend workplace incident in Adelaide parklands
 
 *2026-12-22 01:18*
 
-SafeWork SA says it was notified of the incident on East Terrace about 10am.
+Acting Police Commissioner Linda Williams says a "very tragic incident" has occurred but she has yet to be briefed because the the incident is still unfolding.
 
 標籤：Workplace Accidents and Incidents、Police、Ambulance Service
 
@@ -42,7 +72,7 @@ SafeWork SA says it was notified of the incident on East Terrace about 10am.
 
 *2026-12-22 01:15｜Madeleine Rojahn*
 
-Canberra locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
+Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
 
 標籤：Police
 
@@ -215,33 +245,3 @@ An Adelaide woman who racked up a $7,000 energy bill debt says moving into an en
 Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.
 
 標籤：Marine Biology、Science、Conservation
-
-
----
-### Live: ASX gains as RBA warns of 'challenging' 2027
-
-*2026-12-21 20:23｜Jessica Irvine*
-
-The ASX is holding onto early gains after Wall Street posted a fourth consecutive day in the black. The RBA's December board minutes show members are hopeful higher interest rates are "working", but uncertainty abounds for 2027. Follow the day's financial news and insights from our specialist business reporters on the live blog.
-
-標籤：Stock Market、Economic Trends and Indicators、Personal Finance、Cost of Living、Interest Rates
-
-
----
-### Man arrested following fatal Geelong shooting
-
-*2026-12-21 20:08*
-
-A 30-year-old man is under arrest following a fatal shooting in Geelong.
-
-標籤：Crime
-
-
----
-### Why wait til Christmas? Town's monthly dinners tackle 'crippling' isolation
-
-*2026-12-21 20:01｜Emily Doak*
-
-Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.
-
-標籤：Community and Cultural Events、Churches、Rural and Remote Communities

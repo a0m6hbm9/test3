@@ -203,35 +203,3 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>
-
-
----
-### 韩国警察厅国家搜查本部长回应利益冲突质疑：韩俊镐长官清楚该做什么、不该做什么
-
-*2026-12-21 14:00*
-
-韩国国际广播电台报道：针对外界对警方调查行政安全部长官韩俊镐一事可能存在利益冲突的担忧，韩国警察厅国家搜查本部本部长洪石基表示，韩俊镐了解自身的法定权限范围。 洪石基21日在例行记者会上表示，韩俊镐在人事听证会上也作过不少表态，对《政府组织法》、《警察法》以及《重大犯罪调查厅法》 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>
-
-
----
-### 曹喜大方面拟提交130页答辩书 韩国宪法裁判所召开法官会议
-
-*2026-12-21 13:26*
-
-韩国国际广播电台报道：韩国大法院院长曹喜大弹劾审判21日起进入正式日程。曹喜大方面拟于当天向宪法裁判所（宪法法院）提交长达130页的答辩书，国会方面也已组建代理律师团，着手准备审判。宪法裁判所21日召开法官会议。这是国会通过对曹喜大的弹劾追诉案后，宪法裁判所召开的第二次法 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>
