@@ -1,3 +1,19 @@
+### 【聖誕甜品新選擇】黑芝麻牛油麻糬蛋糕
+
+*2026-12-22 14:48*
+
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「黑芝麻牛油麻糬蛋糕」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 2025年新州HSC學校排名 昔日霸主重奪榜首
+
+*2026-12-22 14:43*
+
+新州 HSC 考試成績已放榜，今年有哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲網絡攻擊不斷 政府自身保安漏洞曾屢遭警告
 
 *2026-12-22 12:37*
@@ -779,19 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 12:56*
 
 澳洲全球首創，針對 16 歲以下兒童的社交媒體禁令，實施滿一年。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 澳洲家庭消費縮減 你的生活水平是否正在倒退 ?
-
-*2026-12-10 12:24*
-
-財長查默斯 (Jim Chalmers) 將於明天 (12 月 11 日) 公布《年中經濟及財政展望》(MYEFO)。他早前向外界披露的資料顯示，澳洲經濟增長和家庭消費將會下降，大家又是否覺得自己的生活水平正在下降？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 邦迪恐襲一周年 SBS紀錄片《BONDI: 7 Minutes That Changed Australia》
-
-*2026-12-10 11:12*
-
-2025 年 12 月 14 日，雪梨猶太社群聚集在邦迪海灘 (Bondi Beach)，慶祝猶太教光明節 (Hanukkah) 期間發生恐怖襲擊，事件造成 15 人死亡，超過 40 人受傷，震撼全澳洲。 #sbsaudiopodcast #sbscantonese #cantonese #sbsondemand

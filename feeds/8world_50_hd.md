@@ -1,3 +1,23 @@
+### 泰国前首相逝世 黄总理致函表示哀悼
+
+*2026-12-22 11:39｜8world*
+
+摘要：泰国前总理差瓦立昨天（21日）逝世，黄循财总理致函泰国首相阿努廷，代表新加坡政府向泰国人民表达深切慰问。
+
+黄循财形容差瓦立是新加坡多年来珍视的老朋友，肯定他为加强新泰双边关系及促进区域和平与稳定所作出的贡献。
+
+差瓦立生前推动新泰联合军事演习、强化伙伴关系及公务员交流计划，并于1998年成为首位获颁新加坡卓越功绩勋章（军事）的泰国人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/01/whatsapp_image_2024-10-01_at_7.53.16_pm_1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理黄循财。（视频截图）</em></p>
+
+泰国前首相差瓦立（Chavalit Yongchaiyudh）昨天（21日）逝世。我国总理黄循财致函泰国首相兼内政部长阿努廷，代表新加坡政府向泰国人民表达深切哀悼。我国外交部今天（22日）发表文告说，黄总理在信函中表示，差瓦立在卓越的军事和政治生涯中，毕生致力于服务泰国。他为促进区域和平与稳定所作出的贡献，将永远被铭记。黄总理说，差瓦立是新加坡多年来珍视的老朋友，我国将铭记他在加强双边关系方面展现的远见和坚定承诺。为了表彰差瓦立在加强两国国防合作方面的贡献，新加坡在1998年曾向他颁发卓越功绩勋章（军事）。他也是首位获颁这项勋章的泰国人。差瓦立也曾同我国时任总理吴作栋建立新加坡与泰国强化伙伴关系，为两国关系开启新篇章。两人也共同启动公务员交流计划，至今仍是两国政府机构和民间密切联系的重要基石。黄总理说，差瓦立为泰国、新泰双边关系以及区域所作出的卓越贡献，将为人们所铭记。
+
+
+---
 ### 美国邮政署遭网络攻击 黑客声称窃取多个数据库资料
 
 *2026-12-22 10:34｜8world*
@@ -208,7 +228,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 马国防长卡立诺丁。（图：美联社）
 
@@ -346,7 +366,7 @@
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=1200&ssl=1&quality=75"></div>
 
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
@@ -476,7 +496,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-536746725.jpg%3Fitok%3D3IxfP4h8&q=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-536746725.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock） 图: iStock</em></p>
 
 中医管理委员会发布《针灸治疗方法咨询》，为注册中医师和注册针灸师，提供针灸及其他相关治疗的务实指引。（图：iStock）
 
@@ -502,7 +522,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_8.23.44_am.jpeg%3Fitok%3D-dhyd9XS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_8.23.44_am.jpeg?w=1200&ssl=1&quality=75"></div>
 
 我国移民与关卡局凭借新通关概念，在2026年Gartner创新奖（Gartner Eye on Innovation Awards）中，夺得政府和大型企业组别的亚太区奖项。（图：Facebook/尚穆根）
 
@@ -538,7 +558,7 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DAJ6cahE3&q=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
 
 两家二手车交易公司的业主兼董事为维持生意，挪用顾客款项和贷款资金，导致30名受害者蒙受约116万元的损失，部分顾客付钱买车后，汽车却被信贷公司拖走。
 
@@ -636,46 +656,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 
 ---
-### 今年首11个月33起公共交通员工遭袭 巴士车长占逾八成
-
-*2026-12-21 23:16｜8world*
-
-摘要：陆路交通管理局今年首11个月共接获33起公共交通从业人员遭肢体攻击的通报，其中28起涉及巴士车长，占逾八成。
-
-去年全年共有35起巴士车长遭肢体攻击的个案，比前年的26起增加约35%。
-
-陆交局强调，绝不容忍任何形式的骚扰或欺凌行为，将同公共交通业者和警方合作调查及提控涉案者，并呼吁乘客尊重公共交通从业人员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_231552.png%3Fitok%3DOTKlrVjv&q=75"></div>
-
-民众在雨中排队上巴士。（图：CNA/Lan Yu）
-
-我国今年首11个月共接获33起公共交通从业人员遭肢体攻击的通报，其中超过八成涉及巴士车长。
-
-陆路交通管理局今天（21日）答复新传媒亚洲新闻台CNA询问时表示，今年1月至11月接获的33起个案中，有28起涉及巴士车长，其余五起涉及轨道交通从业人员。
-
-当局去年全年共接获35起巴士车长遭肢体攻击的通报，比前年的26起增加约35%。
-
-最新数据是在一名 新捷运女巴士车长遭乘客挥拳攻击 后公布的。这名女车长因提醒一名乘客上车后支付车资，结果遭对方挥拳打了两下。
-
-新捷运表示，女车长被打后眼睛红肿，牙齿也被打缺一角，被送往医院接受治疗。
-
-陆交局表示，绝不容忍任何形式的骚扰或欺凌公共交通从业人员的行为。
-
-“我们同公共交通业者和新加坡警察部队紧密合作，调查接获通报的事件，并提控违法者。”
-
-陆交局说，公共交通业者也为受影响的员工提供援助，包括辅导、医疗支援，以及在必要时提供法律援助。
-
-当局将继续同公共交通业者合作，提醒乘客以礼相待，尊重公共交通从业人员。
-
-標籤：公共交通、public transport、公共交通从业员、Public Transport Workers、巴士车长、bus captain、肢体攻击、abuse
-
-
----
 ### 泰国少年舔7-11饮料机喷嘴 引发卫生疑虑
 
 *2026-12-21 23:01｜8world*
@@ -736,6 +716,8 @@ BN Withdraws Support For Unity Government
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=1200&ssl=1&quality=75"></div>
+
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
@@ -756,7 +738,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -781,8 +763,6 @@ BN Withdraws Support For Unity Government
 2023年12月12日，他在内阁改组中转任国防部长。2025年马来西亚担任亚细安轮值主席国期间，他也负责主持亚细安国防部长会议。
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
@@ -984,6 +964,28 @@ BN Withdraws Support For Unity Government
 
 
 ---
+### 联合国秘书长遴选陷僵局 安理会建议波拉德暂代职务
+
+*2026-12-22 11:41｜8world*
+
+摘要：联合国安理会通过决议，建议任命副秘书长波拉德为代理秘书长，仍待联合国大会表决。
+
+波拉德若获通过，将在明年1月1日至2月28日暂时领导联合国，避免古特雷斯月底卸任后出现领导空缺。
+
+新任秘书长遴选陷入僵局，目前没有候选人获得安理会5个常任理事国一致支持。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/04/2025-11-03t183645z_1_lynxmpela20x4_rtroptp_4_aid-un.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国安全理事会。（图：路透社）</em></p>
+
+联合国安全理事会通过决议，建议任命代理秘书长暂时领导联合国两个月。有关任命有待联合国大会表决。获安理会推荐的代理秘书长人选是目前主管联合国的管理战略、政策和合规事务的副秘书长波拉德（Ctherine Pollard）。此举是确保联合国不会在现任秘书长古特雷斯月底卸任后，陷入群龙无首的局面。目前没有迹象显示，联合国大会会否决这项任命。波拉德的任期将从明年1月1日持续到2月28日。，新任秘书长的遴选工作陷入僵局，目前没有任何候选人能够获得安理会五个常任理事国的一致支持。
+
+標籤：联合国安全理事会、United Nations Security Council
+
+
+---
 ### 澳洲警告恐遭第二波网络攻击 AI语音诈骗风险升高
 
 *2026-12-22 07:55｜8world*
@@ -998,7 +1000,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3DTeP7oFK-&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 澳大利亚内政部长伯克（Tony Burke）警告，澳洲可能面临第二波网络攻击，呼吁民众保持警惕。澳洲过去几个星期接连遭到网袭，导致银行服务瘫痪、机密资料外泄，多个政府机构的网络系统也遭入侵。澳洲总理阿尔巴尼斯今天（22日）将主持紧急会议，同各州和领地领导人商讨如何应对接连发生的网络犯罪事件。内政部长伯克在会议召开前，接受《澳洲广播公司》访问时警告，犯罪集团可能利用在近期网络攻击中窃取的资料，发动新一轮攻击。他说，犯罪分子如今可以利用高度逼真的人工智能语音冒充客服人员，骗取民众的信任，进而诱使他们上传资料，造成更严重的资料外泄事件。他提醒民众，接到的电话可能来自犯罪集团操控的人工智能语音机器人，目的是发动新一轮网络攻击。澳洲网络安全公司IronSights汇整的数据显示，单是这个月，当地就有超过90个机构发生网络安全事件。
 
@@ -1020,7 +1022,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t223229z_3_lynxmpembk1ou_rtroptp_4_northkorea-nuclear.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t223229z_3_lynxmpembk1ou_rtroptp_4_northkorea-nuclear.jpg%3Fitok%3DK14Gc--P&q=75"></div>
 
 2026年11月26日，朝鲜领导人金正恩视察核材料生产和武器研究设施，并呼吁扩大部署战术核武器。（图：朝中社）
 
@@ -1044,7 +1046,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t212728z_1_lynxmpembk1pm_rtroptp_4_spacex-starship.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t212728z_1_lynxmpembk1pm_rtroptp_4_spacex-starship.jpg%3Fitok%3D_Q5kKxV-&q=75"></div>
 
 2026年12月21日，美国太空探索技术公司（SpaceX）在得克萨斯州星舰基地进行星舰（Starship）第16次试飞。（图：路透社）
 
@@ -1068,7 +1070,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/gadi.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgadi.jpg%3Fitok%3DBtSiqIoq&q=75"></div>
 
 现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
 
@@ -1100,7 +1102,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg%3Fitok%3DmEUVeyNG&q=75"></div>
 
 2026年12月21日，加沙市一栋收容流离失所巴勒斯坦人的联合国近东救济工程处建筑，据当地民防部门称遭以色列空袭。（图：路透社）
 
@@ -1124,7 +1126,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
 
@@ -1146,7 +1148,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg%3Fitok%3DihGs6yjM&q=75"></div>
 
 2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
 
@@ -1170,7 +1172,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
 
@@ -1201,34 +1203,6 @@ BN Withdraws Support For Unity Government
 北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
 
 標籤：Seattle、西雅图、大雪、heavy snow
-
-
----
-### 美国国会通过出口管制法案 进一步限制中国获取先进晶片
-
-*2026-12-22 06:49｜8world*
-
-美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。众议院在当地时间昨天（21日）以331票赞成、零票反对，通过法案。参议院早前也一致通过有关法案。法案将交由总统特朗普签署生效。法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
-
-摘要：美国众议院21日以331票赞成、零票反对，通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
-
-参议院早前也一致通过法案，接下来将交由总统特朗普签署生效。
-
-法案将加强国会对先进晶片出口的监管、要求企业追踪晶片流向，并促盟友限制对华出售晶片制造设备；中国敦促美国勿将经贸问题政治化。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
-
-美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
-
-众议院在当地时间昨天（21日）以331票赞成、零票反对，通过法案。参议院早前也一致通过有关法案。
-
-法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
-
-中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
 
 
 ---

@@ -398,11 +398,11 @@
 
 * 新加坡总理黄循财与越共中央总书记、国家主席苏林会晤中分享了日前访问越南、出席两国总理年度会晤以及参加越新工业园区（VSIP）成立30周年纪念仪式的丰硕成果；高度评价两国在战略思维与战略愿景方面拥有诸多契合点；同时表示希望在2027年两国分别担任亚太经合组织（APEC）和东盟（ASEAN）轮值主席国期间加强密切协调与配合。 两国领导人重申，下定决心继续保持双边关系的强劲发展势头，持续维护两国高层之间的经常性接触，以便及时就推动双边关系的举措深入交换意见，推动越南与新加坡全面战略伙伴关系日益走深走实，成为助力两国在新阶段成功实现各自发展目标的重要动力。 * 同俄罗斯外交部长谢尔盖·维克托罗维奇·拉夫罗夫（Sergey Viktorovich Lavrov）交谈时，越共中央总书记、国家主席苏林高度评价双方在不断推动越俄全面战略伙伴关系发展方面取得的丰硕成果。俄外长拉夫罗夫强调，苏林总书记、国家主席于2026年9月对俄罗斯联邦进行的国事访问，是越俄传统友谊与全面战略伙伴关系的新里程碑；并重申越南始终是俄罗斯联邦在亚太地区政策中值得信赖的优先伙伴。 在各场会见中，各国领导人均对越南成功签署关于结束越南与美国对等、公平与平衡贸易协定（ART）谈判的联合声明感到高兴并致以热烈祝贺。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F422-7-41-36.png&q=75"></div><p align="center"><em>政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/422-7-41-36.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F322-7-41-34.png&q=75"></div><p align="center"><em>越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F122-7-41-31.png&q=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文</em></p>
 
@@ -454,7 +454,7 @@
 
 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F422-7-41-36.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/422-7-41-36.png?w=1200&ssl=1&quality=75"></div>
 
 政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变
 
@@ -464,7 +464,7 @@
 
 越南政府常务副总理范家足会见柬埔寨副首相兼国家禁毒委主席奈萨文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F222-7-41-32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/222-7-41-32.png?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 

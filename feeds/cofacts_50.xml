@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T03:38:25.175000+00:00</updated>
+  <updated>2026-12-22T03:41:03.836000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,27 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/18c7abega3iml</id>
+    <title>辛苦了!今天的夠用嗎?</title>
+    <updated>2026-12-22T03:41:03.836000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>辛苦了!今天的夠用嗎?
+</p>
+<p>20萬可分48期月繳5000
+</p>
+<p>當天過件 有工作就可辦理
+</p>
+<p>0983512652 胡明安
+</p>
+<p>✅搜尋手機線上客服⬆️
+</p>]]></content>
+    <link href="https://cofacts.tw/article/18c7abega3iml"/>
+    <summary>辛苦了!今天的夠用嗎?</summary>
+    <published>2026-12-22T03:41:03.836000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/tf6c0t3rt9fy</id>
     <title>金主自營,債務整合</title>
@@ -1415,18 +1436,5 @@
     <link href="https://cofacts.tw/article/bzkwmKIBEY7yIwhpkex1"/>
     <summary>6:37</summary>
     <published>2026-12-21T10:40:49.518000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2v5wsatyt824h</id>
-    <title>LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.googl…</title>
-    <updated>2026-12-21T10:24:42.047000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.google/JULcX7FytNwZw6nPB
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2v5wsatyt824h"/>
-    <summary>LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.google/JULcX7FytNwZw6nPB</summary>
-    <published>2026-12-21T10:24:42.047000+00:00</published>
   </entry>
 </feed>

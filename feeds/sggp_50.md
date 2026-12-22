@@ -72,6 +72,38 @@
 
 
 ---
+### 胡志明市：成立联乡辅助小组为基层赋能
+
+*2026-12-22 10:57｜文明*
+
+胡志明市市委近日发行关于乡级干部辅助工作，其中明确指导按照“手把手传帮带”方针成立各“联乡辅助小组”的第811号《公文》。
+
+据此，胡志明市市委常务处要求市委各专职参谋和襄理机构主动梳理乡级单位面临的困难、梗阻及辅助需求；同时选派具备相应能力和丰富经验的干部参加“联乡辅助小组”的党建工作。
+
+胡志明市委组织处负责汇总情况，并就“联乡辅助小组”的组织运行方案提出参谋建议。
+
+《公文》也明确指出，辅助小组将分批次在各乡轮流驻点，秉持“手把手传帮带”方针，直接指引和协助处理卷宗文件及具体实务工作；并协调将相关数据、业务资料及典型实践案例更新至国家“数字扫盲运动”平台上的虚拟助手和在线操作手册中。
+
+胡志明市人委会负责成立各“联乡辅助小组”，直接协助乡级干部履行职责，重点向条件较为艰苦、人力资源匮乏以及专业业务能力受限的地区倾斜。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/can-bo-trung-tam-phuc-vu-hanh-chinh-cong-phuong-thu-duc-tiep-nguoi-dan-den-lam-thu-tuc-hanh-chinh-7454-6077.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Cán bộ Trung tâm Phục vụ hành chính công phường Thủ Đức tiếp người dân đến làm thủ tục hành chính.jpg</em></p>
+
+﻿守德坊公共行政服务中心干部接待前来办理行政手续的群众。图：越勇
+
+胡志明市越南祖国阵线委员会及市各社政团体组织负责全面梳理乡级祖国阵线和各社政团体在工作中遇到的困难、堵点及辅助需求；同时组建相应的“联乡辅助小组”，直接协助乡级干部开展工作，确保与党建工作及政府行政系统各领域的辅助行动同步推进、协同发力。
+
+胡志明市干部学院负责面向全市168个坊、乡、特区的乡级干部和公务员组织深度培训，及时更新知识体系、实操技能与业务规范。培训内容聚焦辅助需求高、日常易发多发困难与梗阻的重点领域，强化实操演练、突发情况处置及具体事务办理指导，确保培训务实高效、契合岗位职责要求；同时选派专业讲师加入“联乡辅助小组”。
+
+各乡、坊、特区党委要主动复查并明确界定不同领域、不同岗位干部和公务员的具体辅助与培训需求；组织开展业务培训和知识更新，全面提升干部队伍的专业业务水平与履职执行能力，以适应新形势下的任务要求；同时推荐具备过硬能力和丰富工作经验的乡级干部、专员参与“联乡辅助小组”。
+
+胡志明市委常务处要求各级党委、机关和单位于2027年1月10日前上报第一阶段辅助工作成果。
+
+胡志明市委常务处提议由市委组织处牵头，协调市委各专职参谋和襄理机构、市越南祖国阵线委员会、市各社政团体组织、市人委会党委及胡志明市干部学院共同做好跟踪督促落实工作；接收并汇总有关辅助领域及党建工作联乡辅助小组人员构成的建议；配合开展辅助与培训需求排查；及时向市委常务处建言献策以破解困难梗阻；按规定做好成果汇总、评估及报告工作。
+
+標籤：胡志明市、胡志明市干部学院、手把手传帮带、联乡辅助小组、胡志明市市委常务处、市委各专职参谋和襄理机构、市人委会、数字扫盲运动、在线操作手册、全市168个坊
+
+
+---
 ### 越南人民军建军82周年 建设精干、强大、现代化的人民军队
 
 *2026-12-22 10:26*
@@ -162,6 +194,110 @@
 
 
 ---
+### 胡志明市汤圆飘香迎冬至
+
+*2026-12-22 08:31｜趣儿*
+
+民间素有“冬至大过年”之说。12月22日冬至当天一早，胡志明市各街市专门售卖汤圆的小摊格外热闹，不少市民趁着节日选购汤圆，准备与家人共享应节美食，处处洋溢着浓浓的节日气氛。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_22/c0984894-0a2a-45f6-88b2-6fae433e5e38-2849-834.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>华人汤圆小摊前，顾客选购汤圆。</em></p>
+
+汤圆是冬至不可或缺的传统应节食品，圆圆的外形寓意团圆美满。对胡志明市华人家庭而言，冬至不仅是共享美食的节日，更是阖家团聚、联络亲情的重要时刻。这一代代延续下来的节庆习俗，体现了华人对中华传统文化的珍视，也让团圆的美好寓意融入日常生活。
+
+除了传统的节庆食品，现代人也通过手机传递冬至祝福。打开手机，各种冬至问候与祝福图片映入眼帘，其中以造型圆润、表情俏皮的“可爱”汤圆图案最为常见，搭配“冬至快乐”“阖家团圆”等温馨字句，让人感受到浓浓的节日暖意。亲友之间互送祝福，线上线下相互呼应，也为传统冬至增添了几分趣味与温馨。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_22/30126f38-102e-4ce7-b189-19de414da12d-3370-6625.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Nguoi_hoa</em></p>
+
+郑氏宗祠为冬至祭祖准备汤圆。
+
+为迎接冬至，不少甜品店及汤圆小摊早在节前几天便开始忙碌起来。部分专营甜品的店铺甚至在冬至当天只售卖汤圆。许多小贩提前备料，一家人齐上阵，揉粉、搓圆、包馅、捏制，各司其职，为应付节日期间的需求而忙得不亦乐乎。
+
+冬至前夕的12月21日晚，鸣凤坊陈贵街、杜玉石街及平泰坊森德街一带已率先热闹起来。尤其是陈贵街靠近白铁街市的一段，沿街约有近10个汤圆小摊。部分小摊为了让顾客品尝到新鲜制作的汤圆，现场包馅、下锅烹煮，摊前热气腾腾，吸引不少路人驻足选购。
+
+当晚约9时，陈贵街一家经营汤圆数十年的华人小摊前，仍有不少顾客排队等候。尽管需要等待，顾客们依然乐意购买。其中，有些顾客早在数日前便已预订，专程前来取货；也有市民趁着节前热闹的气氛，临时前来选购汤圆应节。
+
+汤圆口味丰富，包括芝麻、花生、红豆及绿豆馅，每粒售价8000元。至于小巧玲珑、没有馅料的小汤圆，则按勺出售，每勺1万元。除了汤圆，小摊还售卖年糕、金黄片糖及甜大包等传统应节食品。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_22/cc8d4f90-5aee-48bf-86b4-5f2fbe84c696-587-3223.jpeg?w=800&ssl=1&quality=75"></div>
+
+小汤圆每勺售价1万元。
+
+一颗颗热乎乎、圆滚滚的汤圆，配上香浓椰汁和芝麻，入口软糯香甜，令人食指大动。对华人而言，冬至吃汤圆不仅是味蕾上的节日享受，更承载着团圆、祈福的美好寓意。无论是家人围坐共享汤圆，还是通过手机向亲友送上节日祝福，都传递着团圆与关怀。通过家庭聚餐、传统食品制作及节庆习俗的延续，华人社区将中华传统文化一代接一代传承下来，让传统节日融入日常生活，也让浓厚的乡情与文化根脉得以延续。
+
+標籤：冬至、汤圆、胡志明市、鸣凤坊、陈贵街、杜玉石街、平泰坊、森德街、白铁街市、华人习俗
+
+
+---
+### 胡志明市清晨凉爽宜人，傍晚和夜间谨防雷阵雨
+
+*2026-12-22 10:54｜刘念*
+
+12月22日清晨，胡志明市的天气较前几日凉爽宜人，多个地区气温降至约23摄氏度。清晨的凉爽天气，让外出锻炼、上班和上学的民众感到舒适。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/thoitiet4-7522-1907.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市清晨凉爽宜人，傍晚和夜间谨防雷阵雨。</em></p>
+
+据南部气象水文台消息，来自北方的增强冷空气继续向南扩散，对胡志明市及南部各省市的天气产生轻微影响。此次冷空气影响期间，夜间和清晨气温较前几日下降约1至2摄氏度，天气更加舒适。不过，白天胡志明市仍有强烈阳光，傍晚和夜间可能出现反季节雷阵雨。
+
+预计胡志明市及南部各地天气晴朗，最低气温普遍为23摄氏度，最高气温约34摄氏度。尽管受到冷空气影响，白天气温仍维持在较高水平。
+
+临近圣诞节期间，南部地区昼夜温差仍然明显。东南部地区北部的一些地方清晨可能会感到微凉，而白天仍可能出现局部炎热天气。
+
+值得注意的是，12月22日和23日两天，胡志明市及南部各省市傍晚和夜间可能出现反季节雷阵雨。尤其是12月23日，降雨范围和雨量可能有所增加，民众需防范局部强降雨，以及伴随出现的龙卷风、雷电和强阵风。
+
+从现在到12月底，冷空气可能于12月24日至25日及28日至29日前后继续增强，使南部地区夜间和清晨气温略有下降。不过，这几股冷空气强度不足以导致该地区大范围出现寒冷天气。
+
+民众参加户外娱乐和圣诞庆祝活动时，应经常关注天气预报信息，主动防范突发雷阵雨。此外，晴朗干燥的天气仍会增加居民区、生产和经营场所发生火灾及爆炸事故的风险。
+
+標籤：胡志明市、12月22日、天气预报、南部气象水文台、增强冷空气、反季节雷阵雨、昼夜温差、圣诞节、强降雨、火灾风险
+
+
+---
+### 《山水同鸣》中越友好音乐会颂扬越中友谊
+
+*2026-12-22 10:28*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/potal-hoa-nhac-huu-nghi-viet-nam-trung-quoc-212650070-9237312-8840-7799.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《山水同鸣》中越友好音乐会在河内还剑湖剧院举行。图自越通社</em></p>
+
+据越通社报道，《山水同鸣》中越友好音乐会12月21日晚在河内还剑湖剧院举行。越南共产党中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，国会常务副主席杜文战，公安部长梁三光大将，外交部长黎怀忠，中共中央政治局常委、全国政协主席王沪宁，中国驻越南大使何炜等越中双方领导代表参加活动。
+
+以越中两国山河之美、人文风貌、历史传统与文化底蕴为灵感，《山水同鸣》在西方交响乐精髓与东方传统艺术价值相融合的基础上打造而成。演出汇聚了来自还剑湖剧院、中国国家大剧院以及越南国家音乐学院的艺术家同台献艺。
+
+据主办方介绍，《山水同鸣》中越友好音乐会为越中两国艺术家提供了相聚交流、互学互鉴、深化表演艺术领域专业合作的契机。该活动通过音乐语言传递两国人民之间的友谊、纽带与相互理解，助力促进两国文化交流，进一步深化越中友好关系。
+
+標籤：《山水同鸣》、中越友好音乐会、越中友谊、还剑湖剧院、裴氏明怀、杜文战、梁三光、黎怀忠、王沪宁、何炜
+
+
+---
+### 越南人民军：为独立、和平与发展而战的军队
+
+*2026-12-22 09:48*
+
+据越通社报道，越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、社经发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qk_3Ee06lvR4dSFcw0gZLSOUNnE1MirxNG9ksvam3mKvZaKUIySsyMHrRM2Iq_pnwLllY-vcwfs4vVqTMCgZIuXdolvwNpvvzaXKRLs5_Es/vnanet_02-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1947年初，胡志明主席看望在全面抗战初期保卫河内的一个“决死军”单位。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRnwPrcN4PMt8Timqu7EdqzBylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_03-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>奠边府胜利是抗法战争中越南军事艺术的杰出典范和高峰，也是越南人民军经过10年建设、战斗和光荣胜利（1944-1954）后飞跃发展的明证。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkNUa_5HeGIUcnzUaCznNIBylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_04-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1954年10月10日上午，越南部队从各城门进入解放首都，结束9年长期抗法。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRnb5A_r-RJlgoCRvCRo_C_qL-MQvHeo1JKwuw9s2nXgt6Mnj-OJ-kIdMcEnJmqdVNs/vnanet_05-quan-doi-nhan-dan-viet-nam-ava.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1975年4月30日11时30分，解放军坦克攻占西贡伪总统府——傀儡集团最后巢穴。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkdEYahbKKm5t8ch9Mn2chTylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_06-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>在履行国际义务的10多年中，越南志愿军完成了崇高的历史使命，帮助柬埔寨人民摆脱波尔布特种族灭绝制度。图中：1983年5月2日上午，金边市民依依惜别完成国际义务、启程回国的越南志愿军第4军团——九龙兵团干部战士。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkCvN5XPhUwxCFl7pUHw1vYylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_08-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>落实党的对外方针，越南是国际社会的好朋友、可信赖伙伴和积极负责任成员，国防部决定派遣越南人民军力量赴土耳其参与人道主义援助和灾害救援（2023年2月）。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRlf_L8yTj_SH5GeVMZrNa0tylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_09-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南人民海军日益现代化（庆和省金兰）。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkJO0kYdFngptb7UijwcYgVylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_10-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>海军空军在南部大陆架DK1海上高脚屋训练保卫海洋岛屿主权。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRlQ_OEPngSj-4XP5ukvb0MUylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_11-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>近年来，越南人民军参与联合国维和行动并取得许多重要成果，有助于提升越南在国际上的地位和信誉。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRmPlVK6P2jtcbywdjl6s_nIylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_12-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>长山导弹综合体（VCS-01）是由军队工业电信集团（Viettel）研究、设计、制造的海岸发射导弹综合体，在2026年越南国际防务展上展出。图自越通社</em></p>
+
+標籤：越南、越南人民军、越南宣传解放军、胡志明主席、奠边府胜利
+
+
+---
 ### 从基层筑牢坚强国防基础
 
 *2026-12-22 09:45｜更新：2026-12-22 09:52｜胡志明市司令部政委阮成忠少将*
@@ -223,86 +359,6 @@
 胡志明市武装力量累计开展逾200项民运工作活动，吸引1万9481人次干部、战士参与。全军投入约95亿元经费用于关爱优抚政策家庭、有功者及困难群众，新建和修缮情义屋、温情屋、战友屋合计52间。
 
 標籤：胡志明市、坊、乡、特区、两级地方政府、军事、国防工作、民心阵地、“零元蔬菜”爱心模式、SOS志愿服务俱乐部
-
-
----
-### 《山水同鸣》中越友好音乐会颂扬越中友谊
-
-*2026-12-22 10:28*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/potal-hoa-nhac-huu-nghi-viet-nam-trung-quoc-212650070-9237312-8840-7799.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《山水同鸣》中越友好音乐会在河内还剑湖剧院举行。图自越通社</em></p>
-
-据越通社报道，《山水同鸣》中越友好音乐会12月21日晚在河内还剑湖剧院举行。越南共产党中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，国会常务副主席杜文战，公安部长梁三光大将，外交部长黎怀忠，中共中央政治局常委、全国政协主席王沪宁，中国驻越南大使何炜等越中双方领导代表参加活动。
-
-以越中两国山河之美、人文风貌、历史传统与文化底蕴为灵感，《山水同鸣》在西方交响乐精髓与东方传统艺术价值相融合的基础上打造而成。演出汇聚了来自还剑湖剧院、中国国家大剧院以及越南国家音乐学院的艺术家同台献艺。
-
-据主办方介绍，《山水同鸣》中越友好音乐会为越中两国艺术家提供了相聚交流、互学互鉴、深化表演艺术领域专业合作的契机。该活动通过音乐语言传递两国人民之间的友谊、纽带与相互理解，助力促进两国文化交流，进一步深化越中友好关系。
-
-標籤：《山水同鸣》、中越友好音乐会、越中友谊、还剑湖剧院、裴氏明怀、杜文战、梁三光、黎怀忠、王沪宁、何炜
-
-
----
-### 越南人民军：为独立、和平与发展而战的军队
-
-*2026-12-22 09:48*
-
-据越通社报道，越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、社经发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qk_3Ee06lvR4dSFcw0gZLSOUNnE1MirxNG9ksvam3mKvZaKUIySsyMHrRM2Iq_pnwLllY-vcwfs4vVqTMCgZIuXdolvwNpvvzaXKRLs5_Es/vnanet_02-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1947年初，胡志明主席看望在全面抗战初期保卫河内的一个“决死军”单位。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRnwPrcN4PMt8Timqu7EdqzBylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_03-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>奠边府胜利是抗法战争中越南军事艺术的杰出典范和高峰，也是越南人民军经过10年建设、战斗和光荣胜利（1944-1954）后飞跃发展的明证。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkNUa_5HeGIUcnzUaCznNIBylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_04-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1954年10月10日上午，越南部队从各城门进入解放首都，结束9年长期抗法。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRnb5A_r-RJlgoCRvCRo_C_qL-MQvHeo1JKwuw9s2nXgt6Mnj-OJ-kIdMcEnJmqdVNs/vnanet_05-quan-doi-nhan-dan-viet-nam-ava.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1975年4月30日11时30分，解放军坦克攻占西贡伪总统府——傀儡集团最后巢穴。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkdEYahbKKm5t8ch9Mn2chTylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_06-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>在履行国际义务的10多年中，越南志愿军完成了崇高的历史使命，帮助柬埔寨人民摆脱波尔布特种族灭绝制度。图中：1983年5月2日上午，金边市民依依惜别完成国际义务、启程回国的越南志愿军第4军团——九龙兵团干部战士。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkCvN5XPhUwxCFl7pUHw1vYylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_08-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>落实党的对外方针，越南是国际社会的好朋友、可信赖伙伴和积极负责任成员，国防部决定派遣越南人民军力量赴土耳其参与人道主义援助和灾害救援（2023年2月）。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRlf_L8yTj_SH5GeVMZrNa0tylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_09-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南人民海军日益现代化（庆和省金兰）。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkJO0kYdFngptb7UijwcYgVylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_10-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>海军空军在南部大陆架DK1海上高脚屋训练保卫海洋岛屿主权。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRlQ_OEPngSj-4XP5ukvb0MUylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_11-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>近年来，越南人民军参与联合国维和行动并取得许多重要成果，有助于提升越南在国际上的地位和信誉。图自越通社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRmPlVK6P2jtcbywdjl6s_nIylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_12-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>长山导弹综合体（VCS-01）是由军队工业电信集团（Viettel）研究、设计、制造的海岸发射导弹综合体，在2026年越南国际防务展上展出。图自越通社</em></p>
-
-標籤：越南、越南人民军、越南宣传解放军、胡志明主席、奠边府胜利
-
-
----
-### 胡志明市汤圆飘香迎冬至
-
-*2026-12-22 08:31｜趣儿*
-
-民间素有“冬至大过年”之说。12月22日冬至当天一早，胡志明市各街市专门售卖汤圆的小摊格外热闹，不少市民趁着节日选购汤圆，准备与家人共享应节美食，处处洋溢着浓浓的节日气氛。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_22/c0984894-0a2a-45f6-88b2-6fae433e5e38-2849-834.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>华人汤圆小摊前，顾客选购汤圆。</em></p>
-
-汤圆是冬至不可或缺的传统应节食品，圆圆的外形寓意团圆美满。对胡志明市华人家庭而言，冬至不仅是共享美食的节日，更是阖家团聚、联络亲情的重要时刻。这一代代延续下来的节庆习俗，体现了华人对中华传统文化的珍视，也让团圆的美好寓意融入日常生活。
-
-除了传统的节庆食品，现代人也通过手机传递冬至祝福。打开手机，各种冬至问候与祝福图片映入眼帘，其中以造型圆润、表情俏皮的“可爱”汤圆图案最为常见，搭配“冬至快乐”“阖家团圆”等温馨字句，让人感受到浓浓的节日暖意。亲友之间互送祝福，线上线下相互呼应，也为传统冬至增添了几分趣味与温馨。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_22/30126f38-102e-4ce7-b189-19de414da12d-3370-6625.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Nguoi_hoa</em></p>
-
-郑氏宗祠为冬至祭祖准备汤圆。
-
-为迎接冬至，不少甜品店及汤圆小摊早在节前几天便开始忙碌起来。部分专营甜品的店铺甚至在冬至当天只售卖汤圆。许多小贩提前备料，一家人齐上阵，揉粉、搓圆、包馅、捏制，各司其职，为应付节日期间的需求而忙得不亦乐乎。
-
-冬至前夕的12月21日晚，鸣凤坊陈贵街、杜玉石街及平泰坊森德街一带已率先热闹起来。尤其是陈贵街靠近白铁街市的一段，沿街约有近10个汤圆小摊。部分小摊为了让顾客品尝到新鲜制作的汤圆，现场包馅、下锅烹煮，摊前热气腾腾，吸引不少路人驻足选购。
-
-当晚约9时，陈贵街一家经营汤圆数十年的华人小摊前，仍有不少顾客排队等候。尽管需要等待，顾客们依然乐意购买。其中，有些顾客早在数日前便已预订，专程前来取货；也有市民趁着节前热闹的气氛，临时前来选购汤圆应节。
-
-汤圆口味丰富，包括芝麻、花生、红豆及绿豆馅，每粒售价8000元。至于小巧玲珑、没有馅料的小汤圆，则按勺出售，每勺1万元。除了汤圆，小摊还售卖年糕、金黄片糖及甜大包等传统应节食品。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_22/cc8d4f90-5aee-48bf-86b4-5f2fbe84c696-587-3223.jpeg?w=800&ssl=1&quality=75"></div>
-
-小汤圆每勺售价1万元。
-
-一颗颗热乎乎、圆滚滚的汤圆，配上香浓椰汁和芝麻，入口软糯香甜，令人食指大动。对华人而言，冬至吃汤圆不仅是味蕾上的节日享受，更承载着团圆、祈福的美好寓意。无论是家人围坐共享汤圆，还是通过手机向亲友送上节日祝福，都传递着团圆与关怀。通过家庭聚餐、传统食品制作及节庆习俗的延续，华人社区将中华传统文化一代接一代传承下来，让传统节日融入日常生活，也让浓厚的乡情与文化根脉得以延续。
-
-標籤：冬至、汤圆、胡志明市、鸣凤坊、陈贵街、杜玉石街、平泰坊、森德街、白铁街市、华人习俗
 
 
 ---
@@ -538,30 +594,6 @@
 
 
 ---
-### 苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
-
-*2026-12-22 07:20*
-
-12月21日下午，越南党中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/tolam-6399-5762jpg-8395-5922.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文。图自越通社</em></p>
-
-据越通社报道，苏林总书记、国家主席在会晤中表示，越柬睦邻友好、传统友谊、全面合作、长期稳定关系拥有坚实的政治基础，历经多代培育，其中两党关系对两国各领域全面合作发挥战略导向作用。
-
-苏林总书记、国家主席高度评价近期双边关系积极发展步伐，强调需不断巩固两国政治互信，强化行动，将现有各项承诺和协议落到实处，其中确定连接两个经济体是重点，推动贸易、投资与双方潜力相称；相信健全、完善两国政府合作机制将为推动两国合作增添动力。
-
-苏林总书记、国家主席建议双方关心为越南企业在柬投资、扩大生产活动创造更多便利，为尽早实现双边贸易额达200亿美元目标作出贡献。他还建议双方推动教育培训和旅游领域合作，强调越南愿为柬埔寨民众赴越就医创造便利，同时希望柬方继续关心为在柬越裔创造便利。
-
-涅沙文热烈祝贺越南近年来在以苏林总书记、国家主席为首的越南共产党领导下取得的重要、全面成就，高度评价越南行政机构改革努力和成果。涅沙文表示，相信越南将实现既定战略目标，其中包括“两位数增长”和到2045年成为高收入发达国家。
-
-涅沙文真诚感谢越南党、国家和人民多年来给予柬埔寨的巨大帮助，为柬埔寨国家今天拥有和平、稳定和发展创造条件，特别高度评价越南公安部在打击犯罪，特别是毒品犯罪领域的合作。
-
-双方领导人强调将配合办好“2027年越柬友好年”活动，纪念两国建交60周年（1967年6月24日—2027年6月24日），从而为教育今世后代、传播两国民族传统团结友谊作出贡献。
-
-標籤：苏林、总书记、国家主席、柬埔寨王国副首相、涅沙文、越柬、柬埔寨、越南
-
-
----
 ### 世界银行批准两笔新贷款 助力越南推进可持续发展
 
 *2026-12-22 06:45｜更新：2026-12-22 10:37*
@@ -594,13 +626,13 @@
 
 值2026年圣诞节和2027年元旦之际，12月21日下午，由党中央政治局委员、胡志明市市委书记、胡志明市国会代表团团长陈留光率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会领导代表团走访慰问各模范组织和个人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/2aoborl1igdgbthdssu1wnvh7jwfivexpkrwc5ko9-2489-6385-3562-8339.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市委书记陈留光走访慰问约瑟夫·阮能总主教及各位宗教人士。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2F2aoborl1igdgbthdssu1wnvh7jwfivexpkrwc5ko9-2489-6385-3562-8339.jpg&q=75"></div><p align="center"><em>胡志明市委书记陈留光走访慰问约瑟夫·阮能总主教及各位宗教人士。图：越勇</em></p>
 
 在胡志明市总教区总主教府，胡志明市领导代表团向胡志明总教区总主教、越南主教团主席约瑟夫·阮能总主教致以圣诞祝福。
 
 代表团同时走访慰问并向胡志明市总教区辅理主教约瑟夫·裴功卓、胡志明市总教区辅理主教若望·巴蒂斯塔·阮光线、胡志明市总教区总代理兼主教座堂本堂神父依纳爵·胡文春以及胡志明市总教区总主教府办公厅主任保禄·武杜英科神父致以圣诞祝福。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/glyxtysvtpe/2026_12_21/2aoborl1ivcicn9nndpl8aylhxdt1smgmzuv8aa82-3123-4365.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委书记陈留光走访慰问约瑟夫·阮能总主教及各位宗教人士。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fglyxtysvtpe%2F2026_12_21%2F2aoborl1ivcicn9nndpl8aylhxdt1smgmzuv8aa82-3123-4365.jpg.webp&q=75"></div><p align="center"><em>胡志明市市委书记陈留光走访慰问约瑟夫·阮能总主教及各位宗教人士。图：越勇</em></p>
 
 ﻿胡志明市市委书记陈留光走访慰问约瑟夫·阮能总主教及各位宗教人士。图：越勇
 
@@ -610,7 +642,7 @@
 
 胡志明市市委书记希望约瑟夫·阮能总主教、各位主教、神父及天主教徒社群继续发扬团结精神，践行“遵从教规，造福人群”理念，携手为胡志明市不断发展贡献力量。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/squycgmv/2026_12_21/2aoborl1io4zadvt3qafohgctvkvkgpl5ud9kr8y10-9252-1717.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsquycgmv%2F2026_12_21%2F2aoborl1io4zadvt3qafohgctvkvkgpl5ud9kr8y10-9252-1717.jpg.webp&q=75"></div>
 
 约瑟夫·阮能总主教对代表团的到访表示欢迎，并向胡志明市领导和市民致以诚挚谢意和美好祝愿，祝愿大家身体健康，在建设胡志明市的事业中取得更多成就。
 
@@ -628,11 +660,11 @@
 
 据该厅报告， 2026年，胡志明市民族、信仰与宗教工作总体保持稳定。目前，本市共有43个少数民族，18万2572户、59万零715人；有13个获认可及登记活动的宗教、34个宗教组织、2805个宗教场所及逾288万名信徒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9372-1628-7799.jpeg&q=75"></div><p align="center"><em>民族与宗教部常务副部长阮怀英（左一）、市人委会主席黎国峰（右一）向获表彰的市民族与宗教厅表示祝贺。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9372-1628-7799.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>民族与宗教部常务副部长阮怀英（左一）、市人委会主席黎国峰（右一）向获表彰的市民族与宗教厅表示祝贺。</em></p>
 
 在民族政策方面，该厅为市人委会参谋推动近4万名符合条件的少数民族同胞享有100%医疗保险补助。该政策自2027年1月1日起实施，每年经费约810亿元。同时，拨出5万2518亿元，协助9万1228名少数民族学生、学员及研究生支付学习费用；并向困难同胞提供援助，累计关照1万6867人次，耗资逾1亿2740万元。此外，表彰来自38个坊、乡的532名威信者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9379-1519-317.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9379-1519-317.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
 
 民族与宗教部与市领导祝贺市民族与宗教厅获表彰。
 
@@ -640,7 +672,7 @@
 
 2026年，各民族及宗教团体积极关怀社群，开展修建大团结屋、扶贫济困等慈善公益活动，弘扬团结互助、济世益人的精神，其中华人同胞亦有不少受惠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9380-17-1395.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9380-17-1395.jpeg?w=800&ssl=1&quality=75"></div>
 
 获民族与宗教部表彰的单位。
 
@@ -648,7 +680,7 @@
 
 同时，市人委会主席黎国峰建议该厅进一步增强工作主动性，继承和发挥民族特色优势及潜力，加强有威信者队伍建设，充分发挥其作用，创新工作方式，进一步提高工作效能，为本市经济社会发展作出更大贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9378-5395-3134.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9378-5395-3134.jpeg?w=800&ssl=1&quality=75"></div>
 
 获民族与宗教部表彰的单位。
 
@@ -656,7 +688,7 @@
 
 会议另一重点是推出胡志明市民族与宗教部门数字信息系统（HCM-ISERA）。该系统覆盖全市168个坊、乡及特区，整合民族、宗教、政策法规及数字化转型等资料，现有数据库包括2515个宗教场所、1682个信仰场所及532名有威信者等信息。系统设有宗教、民族、政策法规、数字化转型及人工智能虚拟助手等功能，为各级管理机关、宗教组织及民众提供资料查询、政策咨询和公共服务，推动数据共享及行政管理现代化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9368-3127-6014.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9368-3127-6014.jpeg?w=800&ssl=1&quality=75"></div>
 
 胡志明市民族与宗教信息系统正式启用仪式。
 
@@ -674,11 +706,11 @@
 
 据初步消息，同日下午5时左右，民众发现位于西麟街的一加油站区域突发猛烈火势与浓烟。火势迅速蔓延，黑色烟柱直冲高空。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/anh-chay-cay-xang-tay-lan-binh-tan-0-8824-1492-9377-5876.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-chay-cay-xang-tay-lan-binh-tan-0-8824-1492-9377-5876.jpg&q=75"></div>
 
 在火灾发生过程中，现场传出接连不断的爆响声，令周边居民十分担忧。若干居民反映，事发地点附近区域一度出现停电情况。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/1-chay-cay-xang-tay-lan-binh-tan-11-268-3011-127-8777.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-chay-cay-xang-tay-lan-binh-tan-11-268-3011.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F1-chay-cay-xang-tay-lan-binh-tan-11-268-3011-127-8777.jpg&q=75"></div><p align="center"><em>1-chay-cay-xang-tay-lan-binh-tan-11-268-3011.jpg</em></p>
 
 ﻿西麟街一家加油站区域突发大火。图：民众提供
 
@@ -688,7 +720,7 @@
 
 截至同日晚上6时34分，火势基本得到控制。但职能力量仍继续喷水降温，彻底清理内部残存的阴燃点。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/2-chay-cay-xang-tay-lan-binh-tan-3725-3098-841-4104.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-chay-cay-xang-tay-lan-binh-tan-3725-3098.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F2-chay-cay-xang-tay-lan-binh-tan-3725-3098-841-4104.jpg&q=75"></div><p align="center"><em>2-chay-cay-xang-tay-lan-binh-tan-3725-3098.jpg</em></p>
 
 ﻿消防与救援警察接近火场控制火势。图：民众提供
 
@@ -768,7 +800,7 @@
 
 从这些潜力和优势出发，国会主席陈青敏指出该省四大突出发展支柱，包括发展连接高原与海洋的物流链；发展可再生能源、风电、太阳能；发展“上山下海”独特旅游生态体系；发展与绿色经济相结合的高科技农业。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-1-2826-9452.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-1-2826-9452.jpg&q=75"></div><p align="center"><em>国会主席陈青敏在会议上发表讲话。图自越通社</em></p>
 
 国会主席陈青敏建议林同省省委常务处研究、分析、深入评估这些潜力和优势，以制定今后5至10年发展战略，为两位数增长目标奠定坚实基础。
 
@@ -782,7 +814,7 @@
 
 同时，该省大力推进落实党中央政治局关于促进科技、创新和国家数字化转型取得突破性发展的第57号《决议》；彻底解决逾期文件、长期申诉案件；确保社会治安秩序；重视政治思想教育、锤炼道德品质；巩固、发扬整个党委和政治体系中的团结统一精神。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2-6875-1272.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2-6875-1272.jpg&q=75"></div><p align="center"><em>potal-chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-2.jpg</em></p>
 
 国会主席陈青敏走访林同省大勒市林园坊Dalat Hasfarm有限责任公司。图自越通社
 
@@ -804,7 +836,7 @@
 
 然而，由于进口增速高于出口，全年商品贸易平衡概算出现约70亿美元逆差。工商部指出，主要原因在于企业为扩大生产规模（尤其是电子产业领域）而大幅增加了原材料、零配件及机械设备的进口需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fanh-cang-gemalink-mot-trong-cang-nuoc-sau-don-tau-tren-200000-tan-vao-lam-hang-anh-thanh-huy-2166-2870-4081-185.jpg&q=75"></div><p align="center"><em>胡志明市Gemalink港口——能够接靠20万吨以上大型货轮装卸作业的深水港之一。图：成辉</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/anh-cang-gemalink-mot-trong-cang-nuoc-sau-don-tau-tren-200000-tan-vao-lam-hang-anh-thanh-huy-2166-2870-4081-185.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市Gemalink港口——能够接靠20万吨以上大型货轮装卸作业的深水港之一。图：成辉</em></p>
 
 从商品架构来看，加工制造业继续发挥主力军作用，出口额概算达5510亿美元，同比增长36.2%，占出口总额的88.3%。
 
@@ -812,7 +844,7 @@
 
 与科技类产品的强劲突破形成鲜明对比的是，传统产业增速较为温和，其中纺织成衣品仅增长1%，鞋类产品增长1.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2F1-img-4035-5368-2446-3114-2601.jpeg&q=75"></div><p align="center"><em>1-img-4035-5368-2446.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/1-img-4035-5368-2446-3114-2601.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-img-4035-5368-2446.jpeg</em></p>
 
 ﻿2026年，工业生产指数概算增长逾13%。示意图：福厚
 
@@ -823,6 +855,30 @@
 展望2027年，工商部设定出口增长15%、突破逾7170亿美元的目标；进口增长12%、达逾7060亿美元。全年进出口总额预计突破1万4000亿美元，力争实现近110亿美元的贸易顺差。
 
 標籤：越南、工商部、进出口、黎孟雄、出口额、进口额、商品零售总额及消费服务业营业收入、贸易顺差、贸易逆差
+
+
+---
+### 苏林总书记、国家主席会见柬埔寨王国副首相涅沙文
+
+*2026-12-22 07:20*
+
+12月21日下午，越南党中央总书记、国家主席苏林在河内会见了正在对越进行工作访问的柬埔寨王国副首相、人民党（CPP）常务委员会委员、国家禁毒委员会主席涅沙文。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/tolam-6399-5762jpg-8395-5922.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席会见柬埔寨王国副首相涅沙文。图自越通社</em></p>
+
+据越通社报道，苏林总书记、国家主席在会晤中表示，越柬睦邻友好、传统友谊、全面合作、长期稳定关系拥有坚实的政治基础，历经多代培育，其中两党关系对两国各领域全面合作发挥战略导向作用。
+
+苏林总书记、国家主席高度评价近期双边关系积极发展步伐，强调需不断巩固两国政治互信，强化行动，将现有各项承诺和协议落到实处，其中确定连接两个经济体是重点，推动贸易、投资与双方潜力相称；相信健全、完善两国政府合作机制将为推动两国合作增添动力。
+
+苏林总书记、国家主席建议双方关心为越南企业在柬投资、扩大生产活动创造更多便利，为尽早实现双边贸易额达200亿美元目标作出贡献。他还建议双方推动教育培训和旅游领域合作，强调越南愿为柬埔寨民众赴越就医创造便利，同时希望柬方继续关心为在柬越裔创造便利。
+
+涅沙文热烈祝贺越南近年来在以苏林总书记、国家主席为首的越南共产党领导下取得的重要、全面成就，高度评价越南行政机构改革努力和成果。涅沙文表示，相信越南将实现既定战略目标，其中包括“两位数增长”和到2045年成为高收入发达国家。
+
+涅沙文真诚感谢越南党、国家和人民多年来给予柬埔寨的巨大帮助，为柬埔寨国家今天拥有和平、稳定和发展创造条件，特别高度评价越南公安部在打击犯罪，特别是毒品犯罪领域的合作。
+
+双方领导人强调将配合办好“2027年越柬友好年”活动，纪念两国建交60周年（1967年6月24日—2027年6月24日），从而为教育今世后代、传播两国民族传统团结友谊作出贡献。
+
+標籤：苏林、总书记、国家主席、柬埔寨王国副首相、涅沙文、越柬、柬埔寨、越南
 
 
 ---
@@ -870,7 +926,7 @@
 
 据越通社报道，《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》（VEFTA）经过14年的谈判正式签署，标志着越南国际经济融入进程迈出新步伐，为越南与发达经济体开展贸易和投资合作开辟了新的空间。作为越南签署的第18项自由贸易协定，VEFTA为拓展市场、提升竞争力以及推动2027年进出口增长创造了更多机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-le-ky-hiep-dinh-thuong-mai-tu-do-giua-viet-nam-va-cac-nuoc-thanh-vien-hiep-hoi-mau-dich-tu-do-chau-au-5102-1048.jpg&q=75"></div><p align="center"><em>2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-le-ky-hiep-dinh-thuong-mai-tu-do-giua-viet-nam-va-cac-nuoc-thanh-vien-hiep-hoi-mau-dich-tu-do-chau-au-5102-1048.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。图自越通社</em></p>
 
 2026年10月18日，在党中央总书记、国家主席苏林的见证下，工商部长黎孟雄与欧洲自由贸易联盟（EFTA）四个成员国——瑞士、挪威、冰岛和列支敦士登的代表在河内正式签署VEFTA。该协定承诺范围全面，涵盖货物贸易、服务、投资、知识产权、政府采购和可持续发展等领域。
 
@@ -930,7 +986,7 @@
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -944,7 +1000,7 @@
 
 据越通社报道，关于拐卖儿童的杜撰故事、摆拍的暴力视频、歪曲政策的虚假信息、行政区划调整假地图、金价暴跌谣言以及有关劳动者权益的不实信息等均可能迅速传播，引发社会恐慌，对民众生活造成负面影响。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so-1-1722-5791.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山学生以短剧形式普及防范网络诈骗知识。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so-1-1722-5791.jpg&q=75"></div><p align="center"><em>谅山学生以短剧形式普及防范网络诈骗知识。图：越通社</em></p>
 
 网络空间为人们沟通交流、共享知识、获取信息以及传播美好价值提供了巨大机遇。然而，数字平台传播速度快、覆盖范围广、互动性强等特点也正被部分用户利用来散布虚假信息。
 
@@ -976,7 +1032,7 @@
 
 政府党委副书记、35号指委会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指委会、指委会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-50-5826.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-50-5826.jpg&q=75"></div><p align="center"><em>potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc.jpg</em></p>
 
 政府党委副书记、35号指委会常务副主任赖春林在会上发表讲话。图自越通社
 
@@ -1010,7 +1066,7 @@
 
 *2026-12-21 21:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-tong-bi-thu-chu-tich-nuoc-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236926-2-3994-4531.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林与中国全国政协主席王沪宁。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-tong-bi-thu-chu-tich-nuoc-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236926-2-3994-4531.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林与中国全国政协主席王沪宁。图自越通社</em></p>
 
 据越通社报道，12月21日下午，越南党中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。
 
@@ -1034,41 +1090,19 @@
 
 
 ---
-### 越南老街—中国红河国际自行车赛：深化双方友谊与合作
-
-*2026-12-21 20:42*
-
-据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
-
-老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
-
-本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
-
-本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
-
-闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。
-
-標籤：越南老街—中国红河国际自行车赛、两国一赛道、老街省、红河州、老街坊、甘塘坊、河口、山地越野自行车赛、公路自行车赛、西贡解放日报
-
-
----
 ### 从受理犯罪线索环节起严格监督 防止冤假错案
 
 *2026-12-21 15:10｜锦娘-双梅*
 
 12月21日上午，胡志明市人民检察院举行2027年人民检察工作开展会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1irrjsvvxam1dlliepkgvkrxcxliamyca-9439-8208.jpg&q=75"></div><p align="center"><em>胡志明市市委书记陈留光向市人民检察院领导集体颁发政府竞赛锦旗。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/2aoborl1irrjsvvxam1dlliepkgvkrxcxliamyca-9439-8208.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委书记陈留光向市人民检察院领导集体颁发政府竞赛锦旗。图：越勇</em></p>
 
 党中央政治局委员、胡志明市市委书记陈留光，党中央委员、最高人民检察院院长阮辉进，党中央委员、胡志明市市委常务副书记阮文得，党中央委员、胡志明市市委副书记、市人民议会主席武文明，以及市委常务处，市人民议会、市人委会和市越南祖国阵线委员会常务各位同志出席。
 
 胡志明市市委常务副书记阮文得在会上致辞时表示，在工作量大、辖区广、组织架构有多项调整的条件下，本市检察部门团结一心，主动创新领导和调度方式，取得了诸多积极成果。其中最为突出的是，完成全部139项工作指标，行使公诉权、监督侦查、起诉、审判的工作得到加强，对100%的刑事案件自立案起即开展检察监督；追诉阶段结案率达97.16%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jbe2x7eiamxrktydyfhppyrmxea7uqa8-4895-124.jpg&q=75"></div><p align="center"><em>pho-bi-thu-thuong-truc-thanh-uy-tphcm-nguyen-van-duoc-trao-bang-khen.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/2aoborl1jbe2x7eiamxrktydyfhppyrmxea7uqa8-4895-124.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>pho-bi-thu-thuong-truc-thanh-uy-tphcm-nguyen-van-duoc-trao-bang-khen.jpg</em></p>
 
 ﻿胡志明市市委常务副书记阮文得向市人民检察院院长黎文东颁发政府总理奖状。图：越勇
 
@@ -1076,7 +1110,7 @@
 
 阮文得副书记建议市检察部门继续加强党对检察工作的领导，贯彻并具体化各项主张与决议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jmej8agek7nlbfjkfhafpomo3usj4zyw-8048-1030.jpg&q=75"></div><p align="center"><em>-anh-viet-dung.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/2aoborl1jmej8agek7nlbfjkfhafpomo3usj4zyw-8048-1030.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>-anh-viet-dung.jpg</em></p>
 
 与会代表。图：越勇。
 
@@ -1096,7 +1130,7 @@
 
 胡志明市公安厅调查警察机关12月21日表示，已对丁英武（36岁，常住胡志明市富定坊）和邓高柏（42岁，常住胡志明市春和坊）作出紧急逮捕令，以调查 “民事交易中放高利贷”行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fimages-6157-3339.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_12_21/images-6157-3339.jpg?w=800&ssl=1&quality=75"></div>
 
 此前，在执行2027年丁未年春节期间打击和镇压罪犯高峰期的辖区巡逻和管控过程中，胡志明市安会东坊公安发现丁英武和邓高柏形迹可疑，遂进行行政检查。经检查两人手机，公安发现与高利贷活动相关的数据，随即传唤二人到派出所接受调查。
 
@@ -1118,7 +1152,7 @@
 
 12月15日，武潘黎阮成为胡志明市首批3名获司法厅颁发律师执业证书的人士之一。此次颁证依据国会关于试点实施公职律师制度的2026年第24号《决议》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2F3-luat-su-cong-6595-1003-8838-5661.jpg&q=75"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/3-luat-su-cong-6595-1003-8838-5661.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市司法厅厅长阮氏红幸（右三）于12月15日下午向胡志明市首批3名公职律师颁发执业证书。图：陈明</em></p>
 
 与武潘黎阮一同获颁证书的还有胡志明市西贡大学法学系主任武氏红燕副教授、博士，以及西贡大学法学系行政法与刑法科主任丁氏清娥博士。
 
@@ -1360,6 +1394,28 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
+### 越南老街—中国红河国际自行车赛：深化双方友谊与合作
+
+*2026-12-21 20:42*
+
+据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+
+老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
+
+本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+
+本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
+
+闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。
+
+標籤：越南老街—中国红河国际自行车赛、两国一赛道、老街省、红河州、老街坊、甘塘坊、河口、山地越野自行车赛、公路自行车赛、西贡解放日报
+
+
+---
 ### 宁平迎来数千名体育舞蹈选手参赛
 
 *2026-12-14 22:02*
@@ -1559,103 +1615,3 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 此次签署谅解备忘录是在老挝南部研究开发大型可再生能源项目的重要开端，有助于实现电源多元化，并推动越老双边能源合作朝着绿色、可持续和高效方向发展。
 
 標籤：越南、老挝、老挝中央投资促进与管理委员会、越老电力股份公司（VIETLAOPOWER）、阿速坡省、太阳能发电项目、储能电池系统（BESS）、输电线路、水电站、可再生能源项目
-
-
----
-### 55人疑似食物中毒 一面包店被暂停营业
-
-*2026-12-21 20:08｜德海*
-
-当地政府已要求河靖省一家面包店暂停生产和经营活动，直至专业职能机关作出正式调查结论为止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-co-quan-chuc-nang-tien-hanh-kiem-tra-tai-co-so-banh-my-t-q-2-9591-86.jpg&q=75"></div><p align="center"><em>职能机关在T. Q. 2面包店检查。</em></p>
-
-12月21日，在闻讯河靖省德明乡多名居民，其中包括学生出现疑似食物中毒症状后，德明乡人委会迅速成立工作组，对T. Q. 2面包店开展检查，以进一步查明原因。
-
-当地政府要求该店全面暂停生产和经营活动，直至专业机构出具正式结论；同时对相关原料及加工用具进行封存保管，以配合流行病学调查工作。同日，当地政府还组团前往鸿岭全科医院（德寿院区）看望、慰问患者并赠送慰问品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F1-mot-benh-nhan-dang-duoc-theo-doi-dieu-tri-tai-benh-vien-9167-9826.jpg&q=75"></div><p align="center"><em>1-Một bệnh nhân đang được theo dõi, điều trị tại bệnh viện.jpg</em></p>
-
-﻿一名患者正在医院接受观察和治疗。
-
-据德明乡人委会报告，自12月20日至21日上午，当地共有55名居民陆续出现腹痛、呕吐、腹泻及发烧等症状，并须前往医疗单位就诊。
-
-经核实，上述病例均曾在德明乡长春村的T. Q. 2面包店购买并食用过面包。该店店主为N.V.L.（1998年出生，暂住在长春村），每日生产并销售约200条面包。
-
-標籤：德明乡人委会、河靖省、德明乡、腹痛、呕吐、腹泻、发烧、长春村、T. Q. 2面包店、鸿岭全科医院
-
-
----
-### 吃对早餐有助改善脂肪肝、辅助控血脂 避开这3类错误搭配
-
-*2026-12-19 15:07*
-
-俗话说 “早餐要吃好，午餐要吃饱，晚餐要吃少” 早餐是一天中获取能量和营养的开始 但很多人对早餐的重视程度较低 要么匆匆应付了事 要么干脆不吃早餐 不好好吃早餐或者长期不吃早餐 既不利于血糖控制 还会增加患胃病 脂肪肝以及胆结石等疾病风险 你有没有想过 如果好好吃早餐身体会有什么改变？ 早餐怎么吃更健康？ 一起来看看吧～
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_19/jpeg-2758-3415.jpg?w=800&ssl=1&quality=20"></div><p align="center"><em>吃对早餐有助改善脂肪肝、辅助控血脂 避开这3类错误搭配</em></p>
-
-近期一项队列研究发现：合理的早餐模式有助于改善脂肪肝状态。坚持健康早餐模式的人群，脂肪肝加重风险下降约84%；长期采用不健康早餐模式的人群，脂肪肝加重风险升高13.7倍，肥胖相关指标、肝脏损伤相关化验指标也明显更高。
-
-研究人员解释，甜食往往含大量添加糖，加工肉制品含较多饱和脂肪酸，二者都会促使肝脏合成脂肪，还会诱发慢性炎症，持续损伤肝细胞。而全谷物、蔬菜、杂豆、坚果、奶制品、大豆制品、鱼虾等可以提供充足的膳食纤维与优质蛋白质，有助于延缓糖分吸收，减少脂肪在肝脏堆积，同时减轻低度炎症，降低肝脏负担。
-
-有研究发现，早餐吃得好，有助于减小腰围，有益心脏与血管健康，也能改善肾脏功能。但如果不好好吃早餐，容易出现体重上升、血脂升高等问题。
-
-该研究提示：早餐热量占全天总热量的20%～30%，早餐营养质量高的人群，心脏、代谢指标与肾脏功能相对更好。
-
-如果早餐热量过少或过多，同时营养质量不佳，不利于心脏与肾脏健康；热量异常叠加营养质量差，也会给心脏和肾脏带来叠加负担。
-
-早餐吃太素，缺少优质蛋白和适量脂肪，会提升胆囊结石、胆囊息肉的发生风险。
-
-原理是这类饮食很难刺激胆囊收缩素释放。经过一夜休息，胆囊已经储存了浓缩胆汁；缺少合适刺激时，胆囊收缩不足，胆汁排出不畅、浓度持续升高。久而久之，胆汁内胆固醇容易析出结晶，慢慢形成胆固醇结石或息肉。
-
-这里说的“早餐吃太素”，多指膳食结构严重缺少蛋白与脂肪，例如：稀饭配馒头这类高碳水化合物少脂肪组合、只吃水果代餐、不加奶和糖的黑咖啡等。
-
-长期不吃早餐，胃酸会侵蚀胃黏膜，引起胃炎、胃溃疡，还可能损伤食道。
-
-胆囊胆汁无法正常排出，浓缩后易形成胆结石。
-
-规律进食(尤其是含脂肪的早餐)是触发胆囊正常收缩、维持胆汁流动性与健康浓度的关键。
-
-长期不吃早餐，相当于让胆囊长期处于“静止淤积”状态，危害远大于偶尔吃太素。
-
-因此，我们不但要按时吃早餐，还要重视早餐的营养质量。
-
-牛奶、鸡蛋是优质蛋白来源，是很好的早餐食材。但只吃这两样，缺少碳水化合物，能量供给不足，容易疲惫；有肝肾基础疾病的人群，大量高蛋白饮食需要遵医嘱评估。建议搭配主食，营养更均衡。
-
-在食用牛奶、鸡蛋的同时，搭配少油少糖的面包、馒头或燕麦等主食帮助补充能量，搭配黄瓜、西红柿等帮助补充维生素和膳食纤维。
-
-清粥酱菜的搭配，缺少蛋白质摄入，营养不全面，并且酱菜含盐量较高，不建议长期大量食用。
-
-早餐如果想喝粥，可以选择杂粮粥，比清粥更营养，同时搭配一个煮鸡蛋、几片酱牛肉和一小碟拌青菜，丰富口感的同时，还能帮助补充蛋白质、维生素和膳食纤维等营养素，营养全面又均衡。
-
-烧饼、油条热量、脂肪含量偏高，其中油条经高温油炸，部分营养素遭到破坏。
-
-如果选择这类食物，当天午、晚餐尽量清淡少油；同时配上无糖豆浆、鸡蛋、青菜补足蛋白和维生素。
-
-起床后1~2小时内，避免长时间空腹导致胆汁过饱和。在7:00～8:00为宜。
-
-尽管每个人三餐总量可能有差异，但比例分配可参考3:4:3。
-
-食物中需要包含碳水化合物、优质蛋白质、健康脂肪、维生素及矿物质。
-
-搭配一：1个水煮蛋+1杯低脂牛奶+1片全麦面包(可涂少量坚果酱)+半根香蕉；或燕麦粥(含坚果碎)+无糖酸奶+少量蓝莓。
-
-搭配二：一小碗清汤面、一个荷包蛋、几片酱牛肉和200克青菜。
-
-搭配三：一杯原味豆浆、一个烧饼、一个煮鸡蛋、几片酱牛肉和一根黄瓜。
-
-搭配四：一杯牛奶、一个煮鸡蛋、两片全麦面包、一个西红柿和一小把坚果(核桃、松子等)。
-
-脂肪肝人群早餐优先选燕麦、杂粮馒头等主食，搭配奶制品、鸡蛋、瘦肉、蔬菜、坚果，尽量避开糕点、甜饮、加工肉制品。
-
-优质早餐有助于管理腰围、养护血管与肾脏，合理搭配也有益于肝脏代谢。
-
-2.你常吃的这些早餐搭配，其实不太健康：
-
-时间：起床后1~2小时内，在7:00～8:00为宜；
-
-搭配：食物中需要包含碳水化合物、蛋白质、健康脂肪、维生素及矿物质。
-
-脂肪肝人群减少糕点、甜饮、加工肉制品，多选燕麦、杂粮、蔬果、奶制品。
-
-標籤：健康饮食、早餐、脂肪肝、控血脂、胆固醇、蛋白质、膳食纤维、维生素、营养素、碳水化合物

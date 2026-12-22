@@ -34,7 +34,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102080%2F80%2F1020808054_0%3A117%3A3227%3A1932_1920x0_80_0_0_a818ee34378257ec66e852e709d0aa93.jpg.webp&q=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:117:3227:1932_1920x0_80_0_0_e17581f24b21982b7a219b305f2d0523.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月22日电 美国众议院临时议长比尔·海曾加根据投票结果宣布，众院继参议院之后批准了一项法案，加强对向中国及其他一些国家出口先进人工智能（AI）芯片的管制。
 
@@ -42,7 +42,7 @@ MIA „Rossiya Segodnya“
 
 美国商务部6月曾表示，已堵住一个潜在的法律漏洞，该漏洞允许通过第三国向受美国武器禁运的国家出口先进芯片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0e%2F1071255454_0%3A70%3A883%3A423_1920x0_80_0_0_8159c63d9876170ddda73c34cf2c4798.jpg.webp&q=75"></div><p align="center"><em>“九章四号”问世 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/0e/1071255454_0:70:883:423_1920x0_80_0_0_8b73da7212128dedf0c480446c1ba66a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“九章四号”问世 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -194,15 +194,15 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 欧盟已就中国对其乳制品征收关税一事向世贸组织提起申诉
+### 欧盟就中国对其乳制品征收关税向世贸组织提起申诉
 
-*2026-12-22 09:36｜俄罗斯卫星通讯社*
+*2026-12-22 09:36｜更新：2026-12-22 12:14｜俄罗斯卫星通讯社*
 
 欧盟委员会网站发布消息称，欧盟委员会已就中国对欧盟乳制品征收关税一事向世界贸易组织（WTO）提起申诉。
 
-欧盟委员会指出：“今天，欧盟委员会在世界贸易组织框架内启动了磋商程序，就中国对进口实施反补贴税提出质疑。”
+欧盟委员会指出：“今天，欧盟委员会在世界贸易组织框架内启动磋商程序，就中国对实施最终反补贴税提出质疑。”
 
-欧盟和中国将有最多两个月的时间来寻求双方都能接受的解决方案。欧盟委员会表示，如果磋商失败，欧盟可能会要求成立世贸组织专家组来评估此案的实质内容。
+欧盟和中国将有最多两个月的时间寻求双方都能接受的解决方案。欧盟委员会表示，如果磋商失败，欧盟可能会要求成立世贸组织专家组来评估此案的实质内容。
 
 欧盟委员会指出：“欧盟高度重视以规则为基础的贸易，因为此类规则能够保障确定性和可预测性，包括农业领域。因此，欧盟委员会正在履行其承诺，通过打击不公平竞争行为，积极捍卫欧盟乳制品行业的利益和共同农业政策。”
 
@@ -1764,7 +1764,7 @@ MIA „Rossiya Segodnya“
 
 普京强调，俄罗斯认为独联体盟友之间密切、多方面的合作是其成员国成功发展和繁荣的关键。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102946%2F43%2F1029464356_0%3A0%3A2830%3A1132_1920x0_80_0_0_37b3160560d3ce4e50ee1e1a07b03351.jpg&q=75"></div><p align="center"><em>圣彼得堡 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102946/43/1029464356_0:0:2830:1132_1920x0_80_0_0_37b3160560d3ce4e50ee1e1a07b03351.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣彼得堡 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1800,7 +1800,7 @@ MIA „Rossiya Segodnya“
 
 表示：“在如此繁忙的一年即将结束之际，我们能够在友好轻松的氛围中，与朋友们一起，在非正式的场合总结我们在独联体框架内的共同工作，制定未来发展规划，并讨论当前的国际问题，这非常重要。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102946%2F43%2F1029464356_0%3A0%3A2830%3A1132_1920x0_80_0_0_37b3160560d3ce4e50ee1e1a07b03351.jpg&q=75"></div><p align="center"><em>圣彼得堡 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102946/43/1029464356_0:0:2830:1132_1920x0_80_0_0_37b3160560d3ce4e50ee1e1a07b03351.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣彼得堡 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2052,7 +2052,7 @@ MIA „Rossiya Segodnya“
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2070,7 +2070,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 

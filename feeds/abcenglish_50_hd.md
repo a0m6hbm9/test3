@@ -1,6 +1,16 @@
+### Cummins confident he will be 'good to go' in Boxing Day Test
+
+*2026-12-22 03:43*
+
+Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they both attempt to prove their fitness for the Boxing Day Test.
+
+標籤：Cricket、Sport
+
+
+---
 ### Breaking: Angus Taylor unveils shadow cabinet shake-up with new AI portfolio
 
-*2026-12-22 03:14*
+*2026-12-22 03:14｜Courtney Gould*
 
 Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.
 
@@ -44,7 +54,7 @@ Residents in some areas of Flinders Island are told to evacuate because of a bus
 
 Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.
 
-標籤：Bushfires、Heatwaves
+標籤：Bushfires、Heatwaves、Public Emergencies
 
 
 ---
@@ -235,13 +245,3 @@ The costly run-out of Cameron Green during Australia's failed run chase in Adela
 The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.
 
 標籤：Arts, Culture and Entertainment、Movies
-
-
----
-### Tough on crime and scrapping Treaty? Victoria is about to walk a well-worn path
-
-*2026-12-21 20:49｜Matt Garrick*
-
-A majority conservative government with a mandate to fix crime, and a Labor party reduced to rubble — the NT got there before Victoria, and the Country Liberal Party's past two years in power could offer a blueprint for Jess Wilson's new Coalition government.
-
-標籤：NT CLP、Liberals、Political Leadership

@@ -1,3 +1,19 @@
+### 辛苦了!今天的夠用嗎?
+
+*2026-12-22 03:41｜Cofacts 真的假的（社群查核資料）*
+
+辛苦了!今天的夠用嗎?
+
+20萬可分48期月繳5000
+
+當天過件 有工作就可辦理
+
+0983512652 胡明安
+
+✅搜尋手機線上客服⬆️
+
+
+---
 ### 金主自營,債務整合
 
 *2026-12-22 03:38｜Cofacts 真的假的（社群查核資料）*
@@ -2509,11 +2525,3 @@ iMessage
 回報垃圾訊息
 
 624
-
-
----
-### https://www.facebook.com/share/r/1F8BnS6jbf/?mibextid=wwXIfr
-
-*2026-12-20 13:49｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1F8BnS6jbf/?mibextid=wwXIfr

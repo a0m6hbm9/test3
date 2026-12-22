@@ -1,8 +1,8 @@
 ### 砂盟支持昌明政府续执政至国会解散
 
-*2026-12-22 03:31｜Siaw Yan*
+*2026-12-22 03:31｜更新：2026-12-22 03:54｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-22-113056.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-GPS-ALEXANDERNANTALINGGI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋22日讯） 砂政党联盟（GPS）认为，昌明政府应继续执政，直至国会解散，以维护国家政治与经济稳定。
 
@@ -162,7 +162,7 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 
 *2026-12-21 09:00｜Farah Elisabeth*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T164216.378.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
 
 KUCHING, 21 Dis: Gabungan Parti Sarawak (GPS) kekal komited menyokong Kerajaan Perpaduan sehingga tamat penggal Parlimen semasa meskipun Barisan Nasional (BN) memutuskan untuk menarik diri daripada kerajaan itu.
 

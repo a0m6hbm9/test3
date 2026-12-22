@@ -76,6 +76,36 @@
 
 
 ---
+### 金正恩強調貫徹落實核武力強化路線
+
+*2026-12-22 11:13｜澳廣視 TDM（澳門廣播電視）*
+
+朝鮮勞動黨第九屆中央委員會第三次擴大全會周一閉幕，朝鮮領袖金正恩稱，要把朝鮮的自衛國防力量提升到世界最強水平，將堅持並貫徹落實核武力強化路線。
+
+朝鮮官方朝中社發表全會新聞公報，指會上通過決議，進一步採取對加強國家核態勢的後續措施。
+
+金正恩發表講話時指，當前地緣政治因素，令核態勢強化的戰略意義及必要性更加突出，強調朝鮮將堅持並貫徹落實核武力強化路線。
+
+金正恩指，朝鮮的武力構成已發生變化，新部隊列裝新型武器系統，進入應對最新威脅的戰備態勢，又指絕不容忍並將徹底遏制敵對勢力單方面改變現狀的企圖。
+
+
+---
+### 聯合國安理會推薦波拉德為代理秘書長
+
+*2026-12-22 11:12｜澳廣視 TDM（澳門廣播電視）*
+
+聯合國安理會通過決議，建議聯合國大會任命副秘書長波拉德為代理秘書長，為期兩個月。中方指將全力支持波拉德，又指期待與聯合國加強合作。
+
+聯合國安理會當地周一在閉門會議上通過決議，建議聯合國大會任命副秘書長波拉德為代理秘書長，任期由明年1月1日至2月28日，為期兩個月。決議也明確指出，代理秘書長不會被考慮為下一任秘書長人選，因此在波拉德擔任代理秘書長期間，安理會將繼續推進秘書長遴選工作。有報道指，這次是自1961年以來首次未能及時選出新任秘書長。
+
+中國常駐聯合國代表傅聰受訪時表示，波拉德有長時間在聯合國工作的經驗，中方將全力支持她作為代理秘書長的工作，同時中方也期待與聯合國進一步加強合作。
+
+現年66歲的波拉德來自南美洲國家圭亞那，1989年加入聯合國，2019年起擔任聯合國主管管理戰略政策和合規事務副秘書長至今。
+
+現任聯合國秘書長古特雷斯任期在本月31日屆滿。根據《聯合國憲章》，聯合國秘書長由安理會推薦，聯合國大會任命。遴選程序上年11月已正式啟動，但截至目前，安理會舉行11輪意向性投票中，仍然未有候選人達推薦門檻。
+
+
+---
 ### 俄情報局指英法準備邁向對俄戰爭
 
 *2026-12-22 10:24｜澳廣視 TDM（澳門廣播電視）*
@@ -190,7 +220,7 @@
 
 *2026-12-22 07:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9d3df3841add514924227be483256aa3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9d3df3841add514924227be483256aa3.jpg&q=75"></div>
 
 (澳門電台消息) 格陵蘭自治政府總理尼爾森表示，曾憂慮有意接管格陵蘭的美國，會以綁架委內瑞拉時任總統馬杜羅的方式對付自己，政府一度制定應對預案。
 
@@ -218,7 +248,7 @@
 
 *2026-12-22 07:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2a726d9bf278486efbb517051eda664.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2a726d9bf278486efbb517051eda664.jpg&q=75"></div>
 
 (澳門電台消息) 國務院副總理何立峰會見訪華的日本關西經濟界代表團。他表示，加強經貿合作符合中日兩國共同利益，但需良好政治基礎，希望日本關西經濟界繼續發揚以民促官、以經促政傳統，推動日方遵守正確立場，為中日經貿合作創造良好條件。
 
@@ -232,11 +262,11 @@
 
 *2026-12-22 06:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/00f42b9e7c4a34cb996456d47bddb02d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00f42b9e7c4a34cb996456d47bddb02d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bff5fd80d16d683406407a71883004c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bff5fd80d16d683406407a71883004c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6b8183c2553476d94f9269998df4b33d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6b8183c2553476d94f9269998df4b33d.jpg&q=75"></div>
 
 (澳門電台消息) 10人涉嫌不法販運在關閘口岸被截，海關檢獲共 354件舊電子產品，市值約 23萬元。
 
@@ -326,7 +356,7 @@
 
 *2026-12-21 23:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d141da1423d2b49942c262c4837b7d06.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd141da1423d2b49942c262c4837b7d06.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局接獲內地通報 1例曾訪澳的登革熱確診病例，近日將在路氹新濠天地附近一帶風險區域採取滅蚊措施，風險區域 100米半徑範圍列為滅蚊工作區域，提醒居民注意有關安排。 (譚偉浩 梁婉琦)
 
@@ -386,7 +416,7 @@
 
 *2026-12-21 23:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38a6e69548d6544d1aff3c3651020182.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38a6e69548d6544d1aff3c3651020182.jpg&q=75"></div>
 
 (澳門電台消息) 運輸工務司司長辦公室表示，國家主席習近平在北京會見行政長官岑浩輝時強調，特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，並深入推進橫琴粵澳深度合作區建設，為中國式現代化全面推進中華民族偉大復興作出新的貢獻。
 
@@ -404,7 +434,7 @@
 
 *2026-12-21 23:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e993a1b64bcfc1c919f5776ae988f812.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe993a1b64bcfc1c919f5776ae988f812.jpg&q=75"></div>
 
 (澳門電台消息) 社會文化司司長辦公室表示，習近平主席對行政長官和特區政府的工作表示充分肯定，並對澳門特區的發展作出重要指示，令社文範疇全體同事備受鼓舞、倍感振奮。習主席的重要指示內涵豐富、高屋建瓴，具有極強的戰略性、指導性和實踐性，爲做好下一階段的各項工作指明了方向。社文範疇將始終以習主席的指示精神爲行動指南，在行政長官的堅強領導下，堅持“愛國者治澳”原則，以“三五”規劃為引領，更好統籌發展和安全，聚焦提升居民幸福感與獲得感，持續深化各領域改革創新，進一步釋放澳琴融合發展紅利，做實做細各項施政工作，保持澳門長期繁榮穩定。
 
@@ -422,7 +452,7 @@
 
 *2026-12-21 23:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/465e92a6925349915c2be208f8d03303.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F465e92a6925349915c2be208f8d03303.jpg&q=75"></div>
 
 (澳門電台消息) 保安司司長辦公室表示，行政長官岑浩輝今（21）日在北京向國家主席習近平述職。保安司司長陳子勁表示，習主席充分肯定行政長官和特區政府過去一年的工作，並就堅持“愛國者治澳”原則及澳門未來發展作出重要指示、寄予殷切期望，彰顯中央對澳門的高度信任與深切關懷，令保安範疇全體人員深受鼓舞。保安範疇必定把講話精神轉化為履職動力，持續護航“一國兩制”實踐行穩致遠。
 
@@ -440,7 +470,7 @@
 
 *2026-12-21 23:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/21e0c6ba9106fa6ec617dfd244d54f8f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F21e0c6ba9106fa6ec617dfd244d54f8f.jpg&q=75"></div>
 
 (澳門電台消息) 經濟財政司司長辦公室表示，國家主席習近平今（21）日在北京聽取澳門特區行政長官岑浩輝述職報告，充分肯定行政長官和特區政府的工作，並對澳門未來發展作出重要指示。經濟財政司司長吳惠嫻表示，習主席的重要講話充分體現中央對澳門特區的高度重視和殷切期望，經財團隊深受鼓舞，將認真學習、堅決貫徹落實習主席重要指示精神，在行政長官領導下，以更強的責任擔當和務實舉措，推動各項施政工作取得實效。
 
@@ -460,7 +490,7 @@
 
 *2026-12-21 23:00｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/20f80bc7ffa61715d7fd5cf8ef3d69ce.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F20f80bc7ffa61715d7fd5cf8ef3d69ce.jpg&q=75"></div>
 
 (澳門電台消息) 行政法務司司長辦公室表示，國家主席習近平12月21日聽取了澳門特區行政長官岑浩輝對於澳門當前形勢和特區政府工作情況的述職匯報，充分肯定了行政長官和特區政府的工作，並指示要堅持“愛國者治澳”原則，更好統籌發展和安全，深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新的貢獻。
 
@@ -480,7 +510,7 @@
 
 *2026-12-21 22:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd390a278c1d57a1e52313941e0dc5d0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd390a278c1d57a1e52313941e0dc5d0.jpg&q=75"></div>
 
 (澳門電台消息) 終審法院院長辦公室表示，12月21日下午，國家主席習近平在中南海會見了赴京述職的澳門特別行政區行政長官岑浩輝，聽取澳門當前形勢和特區政府工作情況的匯報，並發表重要講話。
 
@@ -500,7 +530,7 @@
 
 *2026-12-21 22:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c0046fb46dfc84e5732f51ae2148444.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c0046fb46dfc84e5732f51ae2148444.jpg&q=75"></div>
 
 (澳門電台消息) 立法會表示，國家主席習近平今日會見赴京述職的行政長官岑浩輝，對行政長官和特區政府的工作給予充分肯定，指示特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，為中國式現代化全面推進中華民族偉大復興做出新的貢獻。
 
@@ -584,7 +614,7 @@
 
 *2026-12-21 20:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F71e13a46623d39267b81f4de3ef1aadd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/71e13a46623d39267b81f4de3ef1aadd.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家財政部和應急管理部下達 36.6億元人民幣中央冬春臨時生活困難救助資金，重點向受災嚴重、高寒寒冷等地區傾斜，受惠人數達 2,152萬，切實解決基本生活困難，保障受災群眾安全溫暖過冬。
 
@@ -598,7 +628,7 @@
 
 *2026-12-21 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9bbd0afb46c5426de820e33980c25d9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9bbd0afb46c5426de820e33980c25d9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 國家教育部強化今年(2026年)全國碩士研究生考試的防作弊措施。央視報道，內地數間主要電商平台公然出售標榜“逃避考試安檢”的手機遮罩袋。報道引述專家稱，這類行為或涉及刑責，而電商審核則存在漏洞，考場亦應升級安檢。請點擊收聽鄭婉英報道。
 
@@ -787,35 +817,3 @@
 賽事安排在科威特中立場舉行，黃衫的艾納斯四強對艾科魯特，上半場35分鐘，由兩位星級外援炮製入球，沙迪奧文尼送給祖奧菲歷斯，左腳射遠柱入網，艾納斯領先1比0。有C朗拿度坐鎮的艾納斯，最近兩屆成功晉身決賽，但都失落冠軍，包括去年在香港，決賽射十二碼不敵吉達艾阿里。41歲的C朗拿度有可能完成今季後掛靴，所有爭標機會當然不放過，相隔3分鐘，這位葡萄牙球星送出助攻，沙迪奧文尼急停再起腳，領先兩球返回更衣室。雙方聯賽首循環交手，艾納斯主場贏5比3，這次贏得更清脆，換邊後再有數次具威脅攻門，只是未能把握好，結果維持贏2比0，連續兩屆決賽對吉達艾阿里。
 
 綠衫的吉達艾阿里四強面對艾卡迪沙，上半場由京特夫的入球先開紀錄。吉達艾阿里近年在聯賽未算是主要爭標分子，不過在盃賽卻能過關斬將，去年贏得亞冠精英及沙特超級盃冠軍。下半場英格蘭前鋒艾雲東尼為球隊擴大優勢，最終吉達艾阿里2比0擊敗尾段得十人應戰的艾卡迪沙，取得決賽席位。
-
-
----
-### 明冬至料低見10°C  氣溫將先升後降
-
-*2026-12-21 18:30｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffdeeaf361fdc694aa25205f31259e3fa.jpg&q=75"></div>
-
-(澳門電台消息) 氣象局改發黃色低溫提示，指出冬季季風正逐漸緩和，預料明天 (22日)冬至天氣寒冷，最低溫 10°C；隨後 2天氣溫會進一步回升，但早晚天氣清涼。
-
-氣象局預料，冬季季風補充將於週五 (25日)聖誕節抵達華南沿岸，氣溫再度下降，展望週末至下週初本澳天氣寒冷及日間晴朗乾燥。天氣預報顯示，週三及週四最低溫分別為 14°C及 15°C，週六再跌至 11°C，週日最低約 10°C。 (陳彩新 李芬艷)
-
-音頻：氣象局氣象技術員蔣子健講述天氣預測。
-
-
----
-### 習近平:中央充分肯定岑浩輝和特區政府工作
-
-*2026-12-21 17:56｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0e19cfcf6e68a6d86c30a0f1a629835.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/16247363468d94e22f86fadc386fe61e.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 國家主席習近平週一 (21日) 下午在中南海瀛台，會見到北京述職的行政長官岑浩輝，聽取他對澳門當前形勢和特區政府工作情況的匯報。
-
-習近平指出，一年來岑浩輝認真履行職責，帶領特區政府全面準確貫徹 “一國兩制”方針，堅定維護國家主權、安全、發展利益，堅持和完善行政主導，穩步推進公共行政改革及制定實施澳門新一個五年發展規劃，著力促進經濟適度多元發展，橫琴粵澳深度合作區建設取得新進展，各項事業持續進步，澳門亦承辦了亞太經合組織旅遊部長會議。中央對岑浩輝和特區政府的工作給予充分肯定。
-
-習近平強調，岑浩輝和特區政府要堅持 “愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，並深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新的貢獻。
-
-岑浩輝匯報時表示，今年 (2026年) 特區政府主動對接國家“十五五”規劃，編製實施澳門特區“三五”規劃，社會大局保持和諧穩定。明年 (2027年) 將以全面落實“三五”規劃為主線，統籌發展和安全，紮實推進經濟適度多元發展、加快橫琴深合區第二階段建設、深入推進公共行政改革及加快都市更新，加快推進都市更新，有效改善民生福祉，更好融入和服務國家發展大局，推動澳門特區各項事業再上新的台階。 (特派記者何霆軒於北京報道)

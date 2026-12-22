@@ -1,8 +1,6 @@
 ### 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
-*2026-12-22 11:26｜BERNAMA*
-
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+*2026-12-22 11:44｜BERNAMA*
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029?w=800&ssl=1&quality=75"></div>
 
@@ -18,9 +16,13 @@
 
 他说，一旦新大臣的任命获得雪兰莪苏丹沙拉夫丁殿下的御准，他将确保顺利完成权力交接工作。
 
-RelatedNews Recommended
+在今早的宣誓入阁仪式，改掌内政部的安华、交通部长陆兆福、国内贸易及生活成本部长拿督阿米占，以及武装部队总司令丹斯里马烈拉萨也有出席观礼。
 
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
+仪式首先由受委部长宣读就职及效忠誓词，随后签署正式委任文件，并由联邦法院首席大法官敦旺阿末法立、政府首席秘书丹斯里山苏阿兹里见证。
+
+尽管安华在昨天的内阁小改组中，宣布国防部长拿督斯里卡立诺丁接替国阵兼巫统主席拿督斯里阿末扎希出任副首相职，但巫统最高理事会昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
+
+昨天早上，扎希以国阵主席身份宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
 
@@ -602,45 +604,13 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
-*2026-12-21 12:53｜BERNAMA*
+*2026-12-21 12:53*
 
-石油收入占比降至15% · 财政逐步摆脱
+|
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-（吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
-
-他说，国家石油相关收入自2022年的820亿令吉逐年下降，至2023年的750亿令吉、2024年的620亿令吉，以及2025年的580亿令吉。
-
-不过，随着政府致力于巩固国家收入基础，联邦政府对石油收入的依赖程度，已从2022年占总收入的28%，减至2026年的约15%。
-
-“政府已成功控制对石油收入的依赖程度，接下来，我们将尽可能把占比维持在15%的水平，以避免国家财政状况过度受到油价波动的影响。”
-
-他今日在国会上议院会议，回答聂莫哈末上议员的附加提问，即一旦我国石油收入持续大幅下降，政府将采取何种财政应急方案。
-
-刘镇东指出，政府将继续采取措施巩固收入基础，以降低国际油价波动对国家财政状况的影响。
-
-针对采矿与采石业萎缩对国家非税收入和马来西亚国际信用评级造成的财务影响的提问，他说，最新统计资料显示，该领域未出现持续萎缩的情况。
-
-他说，反之，在天然气产量强劲增长的带动下，该领域于2026年上半年取得3.2%的增长。
-
-今年全年，采矿与采石业预计增长2.6%，高于2025年的0.6%，并预计于2027年取得1.2%的增长。
-
-无论如何，他说，该领域的增长前景仍取决于石油与天然气产量的复苏情况，以及营运中断的风险。
-
-此外，刘镇东指出，穆迪评级（Moody's Ratings）和标普全球评级（S&P Global Ratings）分别维持大马主权信用评级在A3和A-，评级展望均为稳定。
-
-他说，惠誉评级（Fitch Ratings）已于今年12月1日，将大马主权信用评级展望从“稳定”上调至“正面”，并维持我国BBB+的信用评级。
-
-“这些信用评级有助于增强投资者对大马稳健信用前景的信心，而我国2026年发行总值15亿美元的全球伊斯兰债券，也印证了这一点。
-
-“本次伊斯兰债券发行创下史上最低利差，获得4.7倍超额认购，并获得全球优质机构投资者超过95亿美元的认购需求，创下历史新高。”
-
-他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
-
-政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
-
-標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
 
 ---
@@ -760,50 +730,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
-### MIMOS研发转为市场导向 · 科技创新须解决实际问题
-
-*2026-12-17 10:40｜BERNAMA*
-
-MIMOS研发转为市场导向 · 科技创新须
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
-
-（吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
-
-MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免研究人员开发出仅满足自身需求的技术，即只达到实验室环境中的技术目标，却无法为最终用户带来实际价值。
-
-他早前接受马新社专访时说，过去研究人员往往根据自身的假设开发技术，却没有向业界利益相关者了解实际应用需求，导致研究成果往往无法满足市场需求。
-
-他说，在MIMOS主席兼集团总执行长沙阿苏克力博士的愿景推动下，这项转型也旨在让该机构摆脱完全依赖公共资金的模式，转型为具备财务自给能力的实体。
-
-“MIMOS目前实施的新方针，是从以研发为主导转向以市场为导向。我们正致力于改变研究人员的思维模式，让他们不再只专注于自己的构想，而是采取全面方针，解决业界所提出的问题。”
-
-哈兹安说，研究人员在新框架下必须从项目建议书的初期阶段，便与潜在用户接洽，包括各部门、政府机构及业界人士，以清楚了解营运方面的挑战，并取得市场承诺。
-
-为缩小实验室研究与商业化之间的差距，MIMOS成立一个专门单位，即战略财富资产队（SWAT）。
-
-这个由内部及外部专家组成的单位，负责在开发技术方案之前，找出业界真正面对的痛点，该单位也评估现有技术的市场潜力，并根据业界需求，配对合适的资金来源，包括政府拨款、私人领域投资及风险投资。
-
-哈兹安说，为协助微型及中小型企业满足全球买家的要求，MIMOS在第12大马计划下推行两项主要计划，以应对全球买家日益重视品质及生产流程透明度，而非低廉价格的趋势。
-
-这两项计划分别是工业4.0技术加速计划（I4TAP），重点推动工厂采用自动化及物联网（IoT）技术；以及工业4.0研发加速计划（I4RDAP），集合本地大学，根据微型及中小企面对的实际挑战，开发专门解决方案。
-
-哈兹安也重点介绍MIMOS通过以用户需求为导向的方针所开发的3项具有重大影响力的本地创新成果，即INSPECTRA、SMART LOCKUP，以及无试剂血液检测与生命体征分析仪（REVA）。
-
-他解释，INSPECTRA采用近红外光谱（NIR）技术，在棕油厂实时监测毛棕油品质，无需等待人工实验室检测结果。
-
-至于SMART LOCKUP则是与大马皇家警察部队合作开发，采用人工智能（AI）视频分析技术，侦测扣留者的攻击行为。
-
-在医疗领域，REVA可在约10秒内进行非侵入式血红素筛查，使用者只需将拇指放在仪器上，无需以针筒抽取血液。
-
-哈兹安也呼吁公务员、政府机构及微型及中小企，不必等到掌握全面的科技专业知识后才与MIMOS接洽，而应主动分享实际营运所面对的挑战，以便开发适当的科技解决方案。
-
-“研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
-
-標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
-
-
----
 ### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 *2026-12-15 18:17｜BERNAMA*
@@ -900,11 +826,19 @@ RelatedNews Recommended
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24｜BERNAMA*
+*2026-12-14 16:24*
 
-用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
+|
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+14/12/2026 04:24 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div><p align="center"><em>Image 4</em></p>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -912,13 +846,7 @@ RelatedNews Recommended
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-RelatedNews Recommended
-
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
-
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
+KEYWORDS
 
 
 ---
@@ -992,37 +920,21 @@ RelatedNews Recommended
 
 
 ---
-### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
-
-*2026-12-12 09:14｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
-
-（布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
-
-首相拿督斯里安华今日与塔吉克斯坦总统拉赫蒙召开联合记者会时强调，两国在影响穆斯林世界的重大地缘政治议题上立场一致，包括推动阿富汗和平的努力。
-
-“我们认同拉赫蒙总统和塔吉克斯坦在上述所有阿富汗相关议题上的承诺，也秉持坚定且有原则的立场，反对以色列每日在加沙和巴勒斯坦的暴行。”
-
-拉赫蒙从昨日起在大马展开为期3天的官访，旨在进一步巩固双边关系和深化两国合作。
-
-这是拉赫蒙继2003年进行工作访问，以及2014年进行国事访问后，第3次到访大马。
-
-安华赞赏塔吉克斯坦在协助解决邻国阿富汗内部冲突方面发挥积极作用，并强调穆斯林国家必须维护和平、尊重自由和秉持温和的伊斯兰价值观，以避免国内和外部，以及穆斯林与非穆斯林之间产生误解和冲突。
-
-他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
-
-“让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
-
-標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
-
-
----
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11 12:47｜BERNAMA*
+*2026-12-11 12:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+11/12/2026 12:47 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div><p align="center"><em>Image 4</em></p>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1050,7 +962,7 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
+KEYWORDS
 
 
 ---
@@ -1134,37 +1046,51 @@ FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能�
 ---
 ### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-*2026-12-18 18:03｜BERNAMA*
+*2026-12-18 18:03*
 
-Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
+|
 
-致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-马德里, Dec 18 (Bernama) --
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
-Multiverse Computing
+商讯
+
+18/12/2026 06:03 PM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+
+马德里, Dec 18 (Bernama) -- 致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 Xoople ，与欧洲领先的人工智能科技公司 Multiverse Computing 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
-RelatedNews Recommended
-
-偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
-
-安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
-
-標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
+KEYWORDS
 
 
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14｜BERNAMA*
+*2026-12-18 11:14*
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+商讯
+
+18/12/2026 11:14 AM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
+年度回 顾
+
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
+
+全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1176,23 +1102,37 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
+全球舞台
+
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
+
+庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
+关于 GTCFX
+
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
+风险提 示
+
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
+
+媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
+本公告所附照片可通过以下链接获取：
+
 SOURCE: GTC Global Trade Capital Co. Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-標籤：表彰年度成就、news malaysia
+--BERNAMA
+
+KEYWORDS
 
 
 ---
@@ -1248,9 +1188,7 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 ---
 ### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-*2026-12-16 15:54｜BERNAMA*
-
-第 21 届 PropertyGuru 亚洲不动产奖总决
+*2026-12-16 15:54*
 
 2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
 
@@ -1278,6 +1216,10 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
 
+完整获奖名单
+
+开发商奖项
+
 最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
 
 最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
@@ -1303,6 +1245,8 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
 
 最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
+
+开发项目奖项
 
 最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
 
@@ -1400,6 +1344,8 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
 
+设计奖项
+
 最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
 
 最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
@@ -1438,11 +1384,31 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
 
+个人奖项
+
 PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
+PROPERTYGURU 联系方式：
+
+关于 PROPERTYGURU 亚洲不动产奖： PropertyGuru 亚洲不动产奖创立于 2005 年，是该地区最具含金量、最负盛名的房地产奖项计划。亚洲不动产奖被公认为亚洲房地产行业的终极卓越标志。凭借由行业专家和可信监理机构组成的独立评审团，该奖项在公信力、道德标准、公平性和透明度方面享有无可比拟的声誉。
+
+2026 年，该奖项系列面向该地区主要房地产市场开放。盛大的颁奖晚宴将邀请行业领袖和主流媒体出席，并通过直播触达房地产经纪人和消费者。每个亚洲市场均设有涵盖绿色及可持续发展等各类别的奖项，表彰各市场的卓越成就。各本地奖项计划最终将汇聚于 2026 年 12 月 PropertyGuru 活动周期间、PropertyGuru 亚洲房地产峰会之后举行的 PropertyGuru 亚洲不动产奖总决赛。
+
+如需了解更多信息，请访问 AsiaPropertyAwards.com 。
+
+关于 PROPERTYGURU GROUP： PropertyGuru Group 是东南亚领先的1房地产科技公司，也是超过 3,000 万购房者每月2寻找理想家园的首选平台。PropertyGuru 为购房者提供超过 200 万条房源信息3、深度洞察和解决方案，助力其做出明智的购房决策。
+
+集团于 2007 年在新加坡成立，一直致力于为东南亚的购房者和卖家打造透明高效的房地产之旅。在过去 19 年中，PropertyGuru 已发展成为一家高增长房地产科技公司，拥有涵盖新加坡、马来西亚、越南、泰国等市场的领先房地产交易平台和屡获殊荣的移动应用，以及该地区规模最大、最受推崇的行业表彰平台——PropertyGuru 亚洲不动产 奖 、活动及出版物。
+
+如需了解更多关于 PropertyGuru 的信息，请访问 PropertyGuru.com.sg 和 PropertyGuruGroup.com ，或关注我们的社交媒体页面： Facebook 、 Instagram 、 Twitter 、 YouTube 和 LinkedIn 。
+
+1 基于 SimilarWeb 2025 年 1 月至 2025 年 12 月的数据。 2 基于 Google Analytics 2025 年 1 月至 2025 年 12 月的数据。 3 基于 2025 年 1 月至 2025 年 12 月的数据。
+
+SOURCE: PROPERTYGURU PTE. LTD.
+
+--BERNAMA
 
 
 ---

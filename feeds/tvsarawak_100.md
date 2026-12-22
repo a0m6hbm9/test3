@@ -1,8 +1,8 @@
 ### 砂盟支持昌明政府续执政至国会解散
 
-*2026-12-22 03:31｜Siaw Yan*
+*2026-12-22 03:31｜更新：2026-12-22 03:54｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-22-113056.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-GPS-ALEXANDERNANTALINGGI.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋22日讯） 砂政党联盟（GPS）认为，昌明政府应继续执政，直至国会解散，以维护国家政治与经济稳定。
 

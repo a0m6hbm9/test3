@@ -36,6 +36,212 @@
 
 
 ---
+### 傳將任張善政副手 饒慶鈴：請大家再給我一點時間
+
+*2026-12-22 11:45｜李先鳳*
+
+（中央社記者 李先鳳 台東縣22日電）外傳桃園市長張善政有意延攬台東縣長2屆將任滿的饒慶鈴擔任副市長，饒慶鈴今天表示，對台東還有割捨不掉的情感及使命感。「目前陷入長考及掙扎中，請大家再給我一點時間。」
+
+據媒體報導，桃園市長張善政近日徵詢本身為客家人、也擔任過議長的東部縣市女首長，希望她擔任副市長。據了解，鎖定人選為台東縣長2屆將任滿的饒慶鈴，張善政正在全力勸進中。
+
+對此，饒慶鈴今天表示，「首先謝謝張市長對我的厚愛」。有些事情尚未完成，對台東還有割捨不掉的情感以及使命感。原來就有一些規劃與承諾。
+
+饒慶鈴為國民黨籍，曾任台東縣議會議長，2018年當選台東縣長、2022年成功連任。饒慶鈴與張善政近年互動不少，張善政今年曾率市府團隊參訪2026台東博覽會，饒慶鈴也連續2年率縣府團隊赴桃園參加桃園主辦的台灣燈會、台灣設計展，雙方交流密切。（編輯：林恕暉）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：饒慶鈴、張善政、桃園市、台東縣
+
+
+---
+### AI風險難估推升保費看漲　保險業2027年面臨嚴峻考驗
+
+*2026-12-22 11:41｜更新：2026-12-22 11:53｜張茗喧*
+
+（中央社班加羅爾21日綜合外電報導）保險業花了數十年精算災害造成的損失，但人工智慧（AI）飛快進展正帶來更難評估的風險，網路險保費恐因此上漲，保險業2027年將面臨更嚴峻的考驗。
+
+路透社報導，信評機構標普全球評級（S&P Global Ratings）預估，2027年全球網路險保費最多將上漲5%，2028年漲幅則介於5%到10%。同時，慕尼黑再保險集團（Munich Re）估計，全球網路險市場規模將從去年的150億美元（約新台幣4964億元），成長到2030年的280億美元（約新台幣9265億元）。
+
+2份報告都指出，AI相關風險升高是原因之一。
+
+從AI系統在沒有人類監督下自行運作、網路攻擊日益精密，到可能動搖加密技術的科技進展，今年發生的種種事件，讓保險業者應該承保哪些風險、出事時由誰負責、保費應收多少錢，都成了問號。
+
+瑞士再保險研究所（Swiss Re Institute）負責人暨瑞士再保險集團首席經濟學家安仁禮（Jerome Haegeli）表示，網路險和責任險是受影響最大的領域，「這項技術帶來新的漏洞，以及究責方面的疑問」。
+
+今年稍早，OpenAI、Anthropic和Meta Platforms開發的AI代理程式紛紛傳出逃脫受控測試並駭入企業的消息，令保險業者警覺並重新檢視網路險保單。
+
+有別於傳統的AI聊天機器人，AI代理程式能獨立執行任務，有可能自行存取企業系統，或在未經人類直接批准下採取行動。
+
+這讓保險業者面臨諸多疑問，包括未經授權擅自行動的AI代理程式是否算是網路攻擊者，以及損失應由誰承擔。
+
+保險經紀公司怡安（Aon）全球網路解決方案負責人黎斯（Brent Rieth）表示：「我們需要了解這些代理程式獲准做哪些事、有哪些控管措施，以及萬一出錯可能造成多大的財務衝擊。」
+
+保險業者也擔心，企業越來越依賴少數幾家雲端運算供應商，而隨著AI應用擴大，這股趨勢可能加速。
+
+微軟（Microsoft）11月發生系統當機，全球企業和政府機關運作大受影響。儘管微軟表示當機與AI無關，但這起事件顯示，只要一家大型科技供應商出狀況，就可能同時波及眾多客戶。
+
+AI熱潮也帶動一波資料中心興建潮，為保險業帶來另一個潛在難題。
+
+根據國際能源總署（IEA）估計，主要受到AI算力需求推動，2030年全球在資料中心的投資金額可能達到4兆美元（約新台幣132.4兆元）。
+
+保險業者也正密切關注量子運算的進展，因為量子運算最終可能破解保護網路銀行、通訊軟體和軟體更新的加密技術，外界擔心在AI飛速發展下，現有的資安系統可能比預期更早出現破口。（編譯： 張茗喧 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：張茗喧、量子運算、人工智慧、微軟、保險業、國際能源總署
+
+
+---
+### 中華電AI構築保育　守住黑面琵鷺濕地和石虎回家路
+
+*2026-12-22 11:38｜更新：2026-12-22 11:56｜江明晏*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1598x900_wmky_0_C20261222000025.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中華電信透過AI與「海地星空」網路構築生物多樣性，包括守住黑面琵鷺及小燕鷗的濕地，也守住石虎回家的路。中央社記者江明晏攝 115年12月22日</em></p>
+
+（中央社記者 江明晏 台北22日電）中華電信透過AI與「海地星空」網路構築生物多樣性，守住黑面琵鷺及小燕鷗的濕地，也守住石虎回家的路。中華電表示，保育需要數據，數據仰賴網路，正是中華電信的優勢，也讓保育從「事後記錄」邁向「即時預警」。
+
+中華電信今天舉辦「AI構築韌性・島嶼迴聲共鳴」生物多樣性年終記者會，展現3年保育實績。2024年從台南七股濕地出發，3年來擴展為海陸空12項保育專案，今年新增7案，其中3案規劃建置中。
+
+中華電董事長簡志誠表示，真正的永續不只是報告裡的數字，「海地星空」網路過去連結人與人，如今更連結科技與自然；電信基地不只傳遞訊號、連結人與人的情感，也可以化身保育基地。
+
+中華電表示，台南七股濕地是AI保育的起點，2024年起攜手台灣黑面琵鷺保育學會建置5G與AI智慧監測系統，至今協助濕地人為入侵從每月8至12次大幅降至1次以下，今年系統升級至3.0，邁向「雙軌全年保育」，可辨識15種鳥類影像及33種鳥鳴聲紋，冬季守護瀕危黑面琵鷺，夏季為小燕鷗打造安全繁殖的「水上方舟」。
+
+七股濕地的成功模式，隨後延伸至陸地。中華電表示，在苗栗石虎路殺熱點，以邊緣AI攝影機偵測來車，即時發出人耳聽不見、石虎聽得見的高頻聲波，形成「隱形護欄」。台北與高雄的營運據點則化身原生植物方舟，另複製七股的成功經驗，明年在新北石碇，規劃以CityOS串聯千里眼、電子圍籬與環境感測，協助永安護龜巡守隊即時掌握食蛇龜棲地狀況。
+
+電信基地也能成為保育基地，中華電指出，苗栗三義電信基地緊鄰火炎山自然保留區，今年3月通過林保署認證，成為國內電信業首例「保育共生地」（OECM），基地旁更發現穿山甲覓食洞穴。在桃園復興，與泰雅部落共同撫育17.3公頃竹林，10月成全台首例通過環境部註冊申請審查的竹林經營碳匯專案。此外，2022年啟動的「8年15萬棵樹」計畫，至今累計種植10萬9503棵樹，達成率已73%。
+
+今年科技保育進一步延伸至海洋，中華電表示，在台東卑南鄉潮間帶，規劃與海洋保育署、台東大學合作設置長期監測樣區，以4G/5G即時回傳影像，結合AI自動辨識畫面中的招潮蟹並計算數量，協助研究人員掌握族群數量變化；海草復育方面，在澎湖與縣政府農漁局種苗繁殖場合作，建置AIoT水質監測服務等。（編輯：張均懋）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：保育、黑面琵鷺、石虎、中華電信
+
+
+---
+### 廢核平台反對核二再運轉　籲台電撤回計畫
+
+*2026-12-22 11:37｜張雄風*
+
+（中央社記者 張雄風 台北22日電）廢核平台今天發布聲明，反對核二廠再運轉，並強調廢除非核家園公投通過不代表完成社會溝通，呼籲台電撤回核二廠再運轉計畫、核安會應堅守獨立管制角色。
+
+行政院因應廢除非核家園公投結果，提出「環境基本法」及「氣候變遷因應法」修正草案，準備刪除「非核家園」相關文字。此外，台電公司已於18日向核能安全委員會提送「核二廠再運轉計畫」。
+
+全國廢核行動平台今天發表聲明，嚴正反對核二廠再運轉；呼籲立法委員善用預算審查與法案審議權，要求核安會拿出獨立管制機關應有的專業與責任，而非成為核電重啟的推手。
+
+廢核平台指出，行政院訂下「核廢有解」原則，但依核安會資料，核二兩部機的反應爐內仍各存放624束用過燃料，連同燃料池，總數超過1萬束；興建中的室外乾貯設施設計容量僅27組護箱、2349束；室內乾貯2025年才決標，最終處置場更是遙遙無期。
+
+廢核平台重申，核二廠位於新北市萬里，鄰近山腳斷層，在耐震與疏散問題沒有答案之前，再運轉計畫不應輕率推進。
+
+此外，廢核平台批評，公投通過不代表完成社會溝通，但公投通過後，行政院迅速將「核安無虞、核廢有解、社會共識」3原則入法，並刪除非核家園文字，台電隨即送出核二再運轉計畫，彷彿公投結果就是重啟的快速通行證，毫無政策評估的過程。
+
+廢核平台提出3大訴求，首先，台電應撤回核二廠再運轉計畫；在核二用過燃料移出方案、乾貯容量與最終處置場址有具體解方之前，核安會應堅守獨立管制角色，不應推進審查。
+
+第二，立法院應藉此次預算審查，要求核安會公開核二審查委員名單、專業背景與利益迴避資訊，納入地質、地震、緊急應變、公共衛生等跨領域專業，並完整公開審查中的不同意見及採納與否的理由。
+
+最後，立法院應盡速修正「核子事故緊急應變法」，將緊急應變計畫區擴大至30公里，並讓台北、新北、基隆居民實質參與核二再運轉決策。（編輯：吳素柔）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：核能安全委員會、全國廢核行動平台、核安會、核二廠、行政院、台電公司
+
+
+---
+### 伊拉克總理稱無人機襲車輛　傳美軍打擊伊朗目標
+
+*2026-12-22 11:31｜李佩珊*
+
+（中央社開羅21日綜合外電報導）美國新聞網站Axios報導美軍發動打擊鎖定伊朗分子後，伊拉克總理柴迪（Ali al-Zaidi）今天表示，一架無人機今天在伊拉克南部襲擊一輛汽車。
+
+路透社報導，伊拉克官方安全資訊處表示，在這輛燒毀的車內發現4具燒焦的遺體。伊朗駐巴斯拉（Basra）領事館則表示，3名伊朗公民在伊拉克南部濟加爾省（Dhi Qar）一場汽車爆炸中喪生，當局正在確認死者身分。
+
+柴迪指出，這起無人機襲擊「公然違反」國際法，已下令調查事件經過與責任歸屬。
+
+在美國總統川普支持下，柴迪一直大力打壓伊朗在伊拉克最強大的民兵盟友「真主黨旅」（Kataib Hezbollah）。
+
+真主黨旅發表聲明譴責這起襲車事件，並歸咎於所謂的「猶太復國主義與美國敵人」，並公布4名據稱在襲擊中喪生的人員名單。
+
+伊拉克安全資訊處表示，伊拉克武裝部隊絕不容許伊拉克領土淪為「算帳」的場所，也不會讓區域安全與穩定受到危害。
+
+伊朗半官方通訊社梅爾通訊社（Mehr）引述消息人士報導，德黑蘭已要求伊拉克就這起事件提出官方說明。
+
+路透社取得並核實的影片顯示，數十人聚集在濟加爾總醫院（Dhi Qar General Hospital）外。安全資訊處處長告訴伊拉克通訊社（Iraqi News Agency），被燒焦的罹難者遺體已被送往這間醫院。畫面中可見群眾揮舞拳頭，高喊「向美國說不」。（編譯： 李佩珊 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：柴迪、真主黨旅、美國、伊朗、伊拉克
+
+
+---
 ### 時隔3年半 川習三會後中國恢復鎵金屬輸美
 
 *2026-12-22 11:24｜邱國強*
@@ -114,119 +320,11 @@
 
 
 ---
-### DeepSeek將首次向普通用戶收費　採按量計費模式
-
-*2026-12-22 11:15｜更新：2026-12-22 11:18｜朱建陵*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmky_42712360788786_202502110043000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國人工智慧聊天機器人DeepSeek。（中央社檔案照片）</em></p>
-
-（中央社台北22日電）綜合中國媒體報導，中國人工智慧（AI）初創公司深度求索（DeepSeek）即將首次向普通使用者推出付費服務。與主流AI助手普遍採用的包月訂閱制不同，DeepSeek將按實際使用量收費。
-
-DeepSeek即將在網頁版和手機應用推出付費功能，但預設仍為免費模式。用戶用完免費額度後，可自行開啟付費功能，並在免費和付費模式之間切換。收費標準將參考DeepSeek面向開發者的應用程式設計發展介面（API）定價，付費用戶後續還可享有其他權益。
-
-此前，DeepSeek主要透過向開發者收取API調用費獲得收入。目前為止，DeepSeek官方管道尚未發布收費公告，也未說明免費額度，普通用戶目前仍可免費與DeepSeek對話。
-
-不過，DeepSeek上個月已陸續收緊免費用戶的使用額度，引發外界對其是否將向普通用戶收費的猜測。
-
-中國媒體此前報導，DeepSeek從11月中旬起將網頁版和手機應用的單次輸入上限縮減至約4萬字，並限制每日對話使用量。多名用戶也收到提示，稱因「算力不足，不再支持超過7天不活躍的長對話」。
-
-DeepSeek也從11月27日起陸續在網頁版和手機應用推出價格顯示功能。使用者每輪對話結束後，均可查看當次對話消耗的詞元（Token）數量、對應單價及預估費用。
-
-隨著大模型能力不斷提升、應用場景日趨複雜，提供AI服務所需的算力成本也日益加重企業的運營負擔。中國多家AI企業近年來陸續探索商業化路徑，在保留基礎功能免費的同時，向使用進階功能或需要更高使用額度的用戶收費。
-
-AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合台幣335元）、200元和500元三檔連續包月配套。阿里巴巴旗下千問也在今年8月推出辦公助理專業會員訂閱服務，連續包月收費介於19元至128元。（編輯： 朱建陵 /周慧盈）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：深度求索、人工智慧、阿里巴巴
-
-
----
-### 屏東竹田宮廟凌晨火警　8旬翁全身45%燒燙傷送醫
-
-*2026-12-22 11:15｜更新：2026-12-22 11:26｜李卉婷*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x900_wmkn_0_C20261222000017.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>屏東縣竹田鄉一處宮廟22日凌晨發生火警，消防人員獲報抵達，發現建物右側已冒出火煙，隨即布水線灌救。（屏東縣消防局提供）中央社記者李卉婷傳真 115年12月22日</em></p>
-
-（中央社記者 李卉婷 屏東縣22日電）屏東縣竹田鄉一處宮廟今天凌晨發生火警，消防人員獲報後緊急出動搶救，現場發現一名80歲男子倒臥屋外空地，身上有約45%二度燒燙傷，所幸意識清楚，起火原因調查中。
-
-屏東消防局表示，凌晨4時23分接獲民眾報案，指竹田鄉潮州路發生火警，立即派遣竹田、潮州及內埔分隊，共計出動6車10人趕赴現場。消防人員抵達後，發現起火建築物為一層樓宮廟，建物右側已冒出火煙，隨即拉水線展開灌救，避免火勢持續擴大。
-
-搶救過程中，消防人員在宮廟屋外空地發現一名80歲男性倒臥，經初步檢傷，男子意識清楚，但身體有約45%二度燒燙傷，傷勢不輕，消防人員立即由內埔分隊救護車將傷者送往潮州安泰醫院救治。
-
-經消防人員持續灌救，火勢在近1個小時後撲滅，初步估計燃燒面積約25平方公尺。至於宮廟起火原因，仍由消防局火災調查人員進一步勘查，釐清確切起火原因。（編輯：吳素柔）1151222
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x900_wmkn_0_C20261222000018.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>屏東縣竹田鄉一處宮廟22日凌晨發生火警，搶救過程中，消防人員在宮廟外空地發現一名80歲男性倒臥，身體有燒燙傷，立即送醫救治。（屏東消防局提供）中央社記者李卉婷傳真 115年12月22日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：宮廟、竹田鄉、屏東縣、屏東消防局、火警
-
-
----
-### 三貂角燈塔施工 23日起園區暫停開放
-
-*2026-12-22 11:11｜余曉涵*
-
-（中央社記者 余曉涵 台北22日電）航港局今天宣布，三貂角燈塔停車場、廣場等區域將進行改善工程，明天起至明年8月1日園區暫停開放，提醒旅客留意。
-
-1935年完工的三貂角燈塔位於新北市貢寮區三貂角，是台灣本島最東邊的燈塔，也是太平洋許多過往船隻重要的方向指標；燈塔內設有展覽室，展示台灣燈塔的史料與珍貴圖片，是受到旅客歡迎的熱門景點之一。
-
-交通部航港局今天發布新聞稿表示，為提供遊客安全、舒適遊憩環境及維護景點觀光品質，東北角及宜蘭海岸國家風景區管理處即日起至116年8月1日辦理三貂角燈塔停車場、廣場及極東觀景台步道等區域整體改善工程，並於12月23日起架設施工圍籬封閉相關施工區域。
-
-航港局表示，因應施工期間無法通行，三貂角燈塔園區將同步停止開放，並於工程完工後再行開放，請遊客留意相關公告資訊，並配合現場施工管制措施，勿擅自進入封閉區域。（編輯：張銘坤）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：交通部航港局、三貂角燈塔
-
-
----
 ### 台南殺警案　民進黨團聲明：對改判感痛心、支持檢提上訴
 
-*2026-12-22 11:10｜許維庭*
+*2026-12-22 11:10｜更新：2026-12-22 11:46｜許維庭*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1201x900_wmky_0_C20261222000023.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>明德外役監逃犯林信吾殺警案，一審判死刑，二審改判無期徒刑。民進黨立法院黨團幹事長莊瑞雄（左）、書記長范雲（右）22日發布聲明指出，對於二審改判結果，深感痛心與遺憾。支持檢方依法提起第三審上訴，進一步釐清法律適用及量刑爭議。中央社記者郭日曉攝 115年12月22日</em></p>
 
 （中央社記者 許維庭 台北22日電）明德外役監逃犯林信吾殺警案，一審判死刑，二審改判無期徒刑。民進黨立法院黨團今天發布聲明指出，對於二審改判結果，深感痛心與遺憾。黨團也說，尊重司法獨立，但司法判決也應接受社會公評，支持檢方依法提起第三審上訴，進一步釐清法律適用及量刑爭議。
 
@@ -257,42 +355,6 @@ AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：凃明誠、明德外役監、立法院、民進黨團、曹瑞傑、林信吾
-
-
----
-### 金融總會啟動金融大回饋評選　邀銀行證券保險業參與
-
-*2026-12-22 11:07｜更新：2026-12-22 11:21｜蘇思云*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x888_wmky_966151469551_202607290180000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為金管會2026年7月29日發布「金融業深化社會信任與回饋行動指引」。（中央社檔案照片）</em></p>
-
-（中央社記者 蘇思云 台北22日電）金管會推動金融大回饋，金融總會發布「116年度金融業深化社會信任與回饋行動優良案例評選活動要點」，銀行業、證券期貨業、保險業皆可於2027年4月底前報名參與，獲選優良案例者將出席明年下半年舉行的交流分享會。
-
-金管會今年7月29日發布「金融業深化社會信任與回饋行動指引」（金融大回饋指引），其中「鼓勵機制」規劃由金融總會舉辦金融大回饋經驗交流分享會，提升整體金融業投入社會公益的深度與廣度。
-
-經金管會指導，金融總會協同台灣金融研訓院、證券暨期貨市場發展基金會及保險事業發展中心研擬完成「116年度金融業深化社會信任與回饋行動優良案例評選活動要點」，並提報會議通過，另外函請銀行公會、證券商公會、證券投資信託暨顧問公會、期貨業公會、人壽保險公會及產物保險公會通知所屬會員機構踴躍報名。
-
-金融總會透過新聞稿指出，上述公會所屬會員機構在2026年推動（含以前年度開始推動並持續至今年）且符合金融大回饋指引精神的回饋作為者，都可就社會面、客戶面及員工面選擇1至3個面向，在2027年4月30日前報名參選。
-
-金融總會指出，獲選為優良案例的金融機構將受邀出席2027年下半年舉行的金融大回饋經驗交流分享會，透過優良案例交流，促進同業間相互學習，帶動更多金融業投入回饋社會工作。（編輯：林家嫻）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：金融總會、金管會
 
 
 ---
@@ -483,54 +545,6 @@ AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：公務人員考試法、台灣人口對策新戰略、育兒、張雅琳、性別平等工作法、立法院、考試院
-
-
----
-### 韓國瑜接見歐洲議會訪團　盼深化國會交流、科技合作
-
-*2026-12-21 22:06｜更新：2026-12-21 22:21｜黎婧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1244x900_wmky_0_C20261221000106.jpg&q=75"></div><p align="center"><em>立法院長韓國瑜（右3）21日由民進黨立委林月琴（右）、國民黨立委葛如鈞（右2）、民眾黨立委邱慧洳（左）陪同，在立法院歡迎「歐洲民主黨（EDP）歐洲議會議員團」一行，與會來賓合影留念。中央社記者謝佳璋攝 115年12月21日</em></p>
-
-（中央社記者 黎婧 台北21日電）立法院長韓國瑜今天接見「歐洲民主黨」（EDP）歐洲議會議員團，感謝歐洲議會長期在國際場域為台灣發聲。他表示，台歐經貿關係日益密切，台灣高科技產業也積極在德國、法國及捷克等國布局，期盼雙方持續深化國會交流與各領域合作。
-
-訪團由歐洲議會對中關係代表團主席艾洛格魯（Engin Eroglu）率領，這是他第3度訪台。民進黨立委林月琴、國民黨立委葛如鈞、民眾黨立委邱慧洳等人陪同接見。
-
-韓國瑜表示，這次特別安排3黨立委共同接待，展現立法院對台歐國會交流的重視。他今年曾赴英國與法國國會訪問，能與歷史悠久的歐洲各國議會交流，深受啟發。
-
-談到台歐經貿關係，韓國瑜指出，2025年雙邊貿易總額達762億歐元（約新台幣2.7兆元），歐洲也是台灣無人機最主要的出口市場；台灣學生赴歐洲留學，也有助促進雙方教育與文化交流，相信未來各領域交流的質與量都會持續提升。
-
-韓國瑜認為，台灣在高科技領域具有優勢，但在外交上，仍需要國際友人的關注、支持與交流。
-
-艾洛格魯表示，與首次訪台時相比，這次感受到台歐關係更加緊密。民主國家在選舉及民主制度運作上面臨諸多挑戰，民主夥伴應相互學習、緊密合作，除了深化經貿及國會交流，也盼加強雙方政黨間的互動。
-
-雙方交流時，林月琴關注兒少網路安全與數位性剝削防制等議題，盼借鏡歐盟監管跨國大型網路平台的做法及立法經驗。她也向訪賓介紹台灣冬至吃湯圓的習俗。艾洛格魯則說，他對台灣烏龍茶情有獨鍾，希望把台灣茶葉推廣到歐洲。
-
-葛如鈞指出，台灣具備半導體及算力優勢，歐洲擁有民主治理及法治經驗，雙方可共同打造兼具創新與安全的「民主科技防禦盾」（Democratic Technology Shield），並盼將人工智慧（AI）、機器人及高階製造等領域的合作，轉化為雙邊國會聯合倡議。
-
-邱慧洳感謝艾洛格魯邀請赴歐洲議會交流，期盼未來有機會成行。她表示，台灣與歐洲共享自由、民主、法治及人權等價值，盼雙方攜手捍衛民主自由。（編輯：王揚宇）1151221
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1246x900_wmky_0_C20261221000107.jpg&q=75"></div><p align="center"><em>立法院長韓國瑜（右）21日在立法院接見「歐洲民主黨（EDP）歐洲議會議員團」一行，起身向訪團成員致意。中央社記者謝佳璋攝 115年12月21日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1350x900_wmkn_0_C20261221000141.jpg&q=75"></div><p align="center"><em>立法院長韓國瑜（右）21日接見「歐洲民主黨」（EDP）歐洲議會議員團，感謝歐洲議會長期在國際場域為台灣發聲。（立法院提供）中央社記者黎婧傳真 115年12月21日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：邱慧洳、人工智慧、葛如鈞、韓國瑜、歐洲議會、立法院、林月琴
 
 
 ---
@@ -868,79 +882,27 @@ NATO盟國也提供空中支援。法國率先於10月底將「大西洋2型」�
 
 
 ---
-### 馬斯克與SpaceX贈股　920萬美國兒童喜收耶誕大禮
+### DeepSeek將首次向普通用戶收費　採按量計費模式
 
-*2026-12-22 09:02｜更新：2026-12-22 09:08｜劉文瑜*
+*2026-12-22 11:15｜更新：2026-12-22 11:18｜朱建陵*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1080x720_wmkn_974540848515_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SpaceX創辦人馬斯克（左）與美國總統川普（右）。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmky_42712360788786_202502110043000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國人工智慧聊天機器人DeepSeek。（中央社檔案照片）</em></p>
 
-（中央社棕櫚灘21日綜合外電報導）美國總統川普表示，億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已於今天撥入為美國兒童設立且已啟用的「川普帳戶」（Trump Accounts）。
+（中央社台北22日電）綜合中國媒體報導，中國人工智慧（AI）初創公司深度求索（DeepSeek）即將首次向普通使用者推出付費服務。與主流AI助手普遍採用的包月訂閱制不同，DeepSeek將按實際使用量收費。
 
-法新社報導，自該計畫於今年稍早啟動以來，所有已啟用的政府支持型投資帳戶都收到2股SpaceX股票。
+DeepSeek即將在網頁版和手機應用推出付費功能，但預設仍為免費模式。用戶用完免費額度後，可自行開啟付費功能，並在免費和付費模式之間切換。收費標準將參考DeepSeek面向開發者的應用程式設計發展介面（API）定價，付費用戶後續還可享有其他權益。
 
-SpaceX 11月宣布，將捐贈1股股票給每個帳戶，全球首富馬斯克也加碼捐贈相同數量的股票，也就是每個帳戶再獲贈1股。
+此前，DeepSeek主要透過向開發者收取API調用費獲得收入。目前為止，DeepSeek官方管道尚未發布收費公告，也未說明免費額度，普通用戶目前仍可免費與DeepSeek對話。
 
-川普在佛羅里達州棕櫚灘（Palm Beach）海湖俱樂部（Mar-a-Lago）出席活動時說：「我們鼓勵每位家長今天就為孩子申領川普帳戶，動作要快。」
+不過，DeepSeek上個月已陸續收緊免費用戶的使用額度，引發外界對其是否將向普通用戶收費的猜測。
 
-川普還說，他想「感謝一位非常了不起的人，在我看來，馬斯克是一位偉大人物，感謝他和SpaceX向所有已啟用的川普帳戶各捐出2股公司股票，這可是數十億美元。」
+中國媒體此前報導，DeepSeek從11月中旬起將網頁版和手機應用的單次輸入上限縮減至約4萬字，並限制每日對話使用量。多名用戶也收到提示，稱因「算力不足，不再支持超過7天不活躍的長對話」。
 
-SpaceX股價今天收在每股151.77美元。
+DeepSeek也從11月27日起陸續在網頁版和手機應用推出價格顯示功能。使用者每輪對話結束後，均可查看當次對話消耗的詞元（Token）數量、對應單價及預估費用。
 
-路透社報導，馬斯克與SpaceX今天開始將價值約28億美元（約新台幣925億元）的股票，存入全美920萬名兒童的投資帳戶中。
+隨著大模型能力不斷提升、應用場景日趨複雜，提供AI服務所需的算力成本也日益加重企業的運營負擔。中國多家AI企業近年來陸續探索商業化路徑，在保留基礎功能免費的同時，向使用進階功能或需要更高使用額度的用戶收費。
 
-川普帳戶是為未滿18歲者設立的稅務優惠投資帳戶，目的在於協助兒童累積儲蓄，約有7000萬名美國孩童符合資格。
-
-「紐約時報」指出，假如所有符合資格帳戶均獲認領，這項計畫總規模上看逾200億美元（約新台幣6600億元）。白宮和SpaceX目前尚未正式公布確切金額。
-
-白宮數據顯示，這項計畫啟動數月以來，超過7000萬個帳戶大多尚未啟用。有些家長不清楚這項計畫，有些則擔心因此失去政府福利，或無意認領以川普命名的帳戶。
-
-科技巨頭戴爾（Michael Dell）夫婦先前承諾捐出數十億美元，響應川普帳戶計畫，讓全美2500萬名兒童每人獲得250美元（約新台幣8260元）。戴爾上月底表示，他們資助的帳戶中，有超過90%尚未被認領。
-
-馬斯克表示，隨著更多家長為子女啟用帳戶，SpaceX與他個人每月將持續分批發放股票。（編譯： 劉文瑜 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：馬斯克、海湖俱樂部、股票、川普、太空探索科技公司
-
-
----
-### SpaceX星艦發射成功挑戰完整回收　助推器已順利返回
-
-*2026-12-22 08:42｜更新：2026-12-22 11:21｜屈享平*
-
-（中央社德州21日綜合外電報導）美國太空探索科技公司（SpaceX）星艦今天在德州發射成功，星艦這次試飛將首度挑戰完整回收上下兩節火箭，下節助推器目前已順利返回發射塔，上節太空船預計一天內回歸。
-
-綜合路透社與法新社報導，SpaceX今天在德州進行星艦（Starship）第16次試飛，力拚完整回收火箭上下兩節，也就是下節的超重型助推器與上節的太空船。目前下節助推器已順利返回，不到一天內，上節的太空船也將回歸同一發射塔。
-
-馬斯克（Elon Musk）旗下的SpaceX直播畫面顯示，這款高124公尺、全球最大的火箭，美東時間21日下午3時（台灣時間22日上午5時）過後，自德州海岸的星際基地（Starbase）直奔幾近無雲的晴朗天空。
-
-火箭升空後，上下兩節約在3分鐘分離，下節的助推器自行翻轉並緩緩降回發射塔，由伸出的機械「筷子臂」夾住。上節的太空船持續奔向軌道，預計繞行地球數圈並部署24顆星鏈（Starlink）衛星後，明天下午穿越炙熱的大氣層，嘗試自行返回發射塔。
-
-SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但下節助推器因燃料問題中止回收，改為濺落墨西哥灣（Gulf of Mexico）。
-
-目前就單一任務而言，不論是整艘星艦，或是整個垂直發射的軌道火箭系統，過去從未完成整體回收。
-
-若兩節火箭皆成功回收，將代表可重複使用軌道火箭的重大里程碑，預期可大幅降低每次發射成本，鞏固SpaceX在民間太空發射領域的主導地位。
-
-馬斯克將從助推器到太空船皆可完全回收的星艦，形容為「火箭技術的聖杯」，它可望為如飛機航班般的火箭發射鋪路。
-
-星艦是全球推力最強的火箭，其構想中的快速發射與回收能力，正是馬斯克發展星鏈衛星網路，以及未來建置軌道人工智慧（AI）資料處理中心星群計畫的核心。
-
-馬斯克曾表示，預期在2027年上半年達成每週發射1次星艦的節奏；SpaceX最快可望於明年2月起，自佛羅里達州的新發射台執行星艦任務。（編譯： 屈享平 ）1151222
+AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合台幣335元）、200元和500元三檔連續包月配套。阿里巴巴旗下千問也在今年8月推出辦公助理專業會員訂閱服務，連續包月收費介於19元至128元。（編輯： 朱建陵 /周慧盈）1151222
 
 ---
 
@@ -958,7 +920,7 @@ SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：人工智慧、星艦、德州、馬斯克、太空探索科技公司、SpaceX
+標籤：深度求索、人工智慧、阿里巴巴
 
 
 ---
@@ -1241,6 +1203,42 @@ SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：出口管制、北京
+
+
+---
+### 金融總會啟動金融大回饋評選　邀銀行證券保險業參與
+
+*2026-12-22 11:07｜更新：2026-12-22 11:21｜蘇思云*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x888_wmky_966151469551_202607290180000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為金管會2026年7月29日發布「金融業深化社會信任與回饋行動指引」。（中央社檔案照片）</em></p>
+
+（中央社記者 蘇思云 台北22日電）金管會推動金融大回饋，金融總會發布「116年度金融業深化社會信任與回饋行動優良案例評選活動要點」，銀行業、證券期貨業、保險業皆可於2027年4月底前報名參與，獲選優良案例者將出席明年下半年舉行的交流分享會。
+
+金管會今年7月29日發布「金融業深化社會信任與回饋行動指引」（金融大回饋指引），其中「鼓勵機制」規劃由金融總會舉辦金融大回饋經驗交流分享會，提升整體金融業投入社會公益的深度與廣度。
+
+經金管會指導，金融總會協同台灣金融研訓院、證券暨期貨市場發展基金會及保險事業發展中心研擬完成「116年度金融業深化社會信任與回饋行動優良案例評選活動要點」，並提報會議通過，另外函請銀行公會、證券商公會、證券投資信託暨顧問公會、期貨業公會、人壽保險公會及產物保險公會通知所屬會員機構踴躍報名。
+
+金融總會透過新聞稿指出，上述公會所屬會員機構在2026年推動（含以前年度開始推動並持續至今年）且符合金融大回饋指引精神的回饋作為者，都可就社會面、客戶面及員工面選擇1至3個面向，在2027年4月30日前報名參選。
+
+金融總會指出，獲選為優良案例的金融機構將受邀出席2027年下半年舉行的金融大回饋經驗交流分享會，透過優良案例交流，促進同業間相互學習，帶動更多金融業投入回饋社會工作。（編輯：林家嫻）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：金融總會、金管會
 
 
 ---

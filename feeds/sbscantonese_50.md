@@ -1,3 +1,19 @@
+### 【聖誕甜品新選擇】黑芝麻牛油麻糬蛋糕
+
+*2026-12-22 14:48*
+
+今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「黑芝麻牛油麻糬蛋糕」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 2025年新州HSC學校排名 昔日霸主重奪榜首
+
+*2026-12-22 14:43*
+
+新州 HSC 考試成績已放榜，今年有哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲網絡攻擊不斷 政府自身保安漏洞曾屢遭警告
 
 *2026-12-22 12:37*
@@ -379,19 +395,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 11:46*
 
 今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「韓式海鮮韭菜煎餅」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 全澳建築業缺14萬工人 專家質疑技術移民改革成效
-
-*2026-12-16 11:32*
-
-聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，紓緩住屋短缺問題。有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### On Top of the World - 【SBS Examines】《Our Pacific》登上世界之巔：首位斐濟出生的珠峰登頂者
-
-*2026-12-16 11:11*
-
-Shika Raju became the first Fiji born person to climb to the top of Mount Everest. However, her story doesn’t start in the Himalayas. It starts with her family’s history in India and Fiji. - Shika Raju 成為首位在斐濟出生，成功登上珠穆朗瑪峰峰頂的人。她的人生故事要追溯至其家族在印度及斐濟的歷史。 #sbsaudiopodcast - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines

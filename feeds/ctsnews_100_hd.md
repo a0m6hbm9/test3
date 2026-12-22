@@ -1,3 +1,31 @@
+### 帛琉總統訪日本呼籲中國尊重　重申力挺台灣 - 國際
+
+*2026-12-22 11:50｜華視新聞網*
+
+帛琉總統訪日本呼籲中國尊重 重申力挺台灣
+
+台灣友邦帛琉的總統惠恕仁，這幾天為明年將登場的「太平洋島國峰會」造訪日本，先後會晤日本防衛大臣小泉進次郎，以及首相高市早苗。惠恕仁在日本接受專訪時，也再次提及帛琉和台灣的邦交，他強調沒有人該干涉帛琉與誰交好，呼籲中國尊重台帛關係。
+
+帛琉總統惠恕仁說：「我用結婚來打個比方，我們在1999年互許終身，結為連理，沒有人應該說，如果你要跟我交朋友，就要跟其他人斷絕關係。」以結婚比喻台灣與帛琉的邦交，近日造訪日本的帛琉總統惠恕仁，21日接受日本媒體專訪，重申台灣是帛琉的堅定夥伴。
+
+帛琉總統惠恕仁說：「(與台灣)，是基於互相尊重，自由，民主與法治的關係，身為台灣的夥伴我們感到驕傲。」惠恕仁強調，沒有人該干涉帛琉與誰交好，也要求不斷逼迫帛琉與台斷交的中國，尊重台帛外交關係。
+
+帛琉總統惠恕仁說：「所謂的夥伴關係，應該不包括對待他人不公，以及強迫和施壓。」惠恕仁還指出，中國船隻最近常在帛琉專屬經濟區，未經授權進行勘測，他呼籲中方遵守相關規則。
+
+惠恕仁也在21日會晤日本防衛大臣小泉進次郎，兩人確認將持續合作，維護自由開放的印太地區。帛琉和日本同時也是，2027年將登場的「第11屆太平洋島國峰會」共同主辦國，惠恕仁也想藉此機會，加強和太平洋重要夥伴的關係。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610183091071.jpg"></div>
+
+標籤：帛琉、訪日、挺台、惠恕仁
+
+
+---
 ### 限定冬至包！　餅鋪趕1.8萬顆　特殊造型寓意好彩頭 - 生活
 
 *2026-12-22 11:40｜華視新聞網*
@@ -25,6 +53,38 @@
 <div align="center"><img src="https://www.cts.com.tw/data/images/f7/1b/e6/06/f71be606a55fa492d002f3a84631e302.webp"></div>
 
 標籤：台南、搶購、冬至、特殊造型
+
+
+---
+### 《黑白大廚：料理階級大戰》第3季正式預告釋出　「料理狂人」再度領軍出征 、鄭智善轉戰黑湯匙 - 娛樂
+
+*2026-12-22 11:36｜華視新聞網*
+
+黑白大廚第3季正式預告曝 第1季熟面孔再度領軍出征
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4f/31/a8/42/4f31a842d5500971f8ffd92d43fa7f34.webp"></div><p align="center"><em>圖 / Netflix 提供</em></p>
+
+Netflix《黑白大廚：料理階級大戰》第3季今（22）日與韓國同步正式公開主視覺與正式預告。有別於前兩季以100位主廚為參賽主體的競賽形式，第3季將集結40間餐廳、共160位主廚，展開前所未見的料理對決。每間餐廳將派出由4位主廚組成的團隊參賽，賭上餐廳的名聲與榮譽，全力迎戰其他對手。製作人金銀芝分享本季全新賽制的構想：「我們常聽到主廚們提到，料理在現實中其實是一項團隊合作，廚房裡的團隊默契更是不可或缺。因此，我們認為讓各家餐廳以團隊形式同場較勁，將能創造出不同於個人競賽、更加緊張刺激的戲劇張力。」
+
+Netflix指出，全新賽制讓4位主廚必須並肩合作、以團隊形式迎戰，也帶來更多意想不到的精彩看點。各隊隊長將肩負領導重任，帶領團隊朝完美料理邁進，而每支隊伍也將展現截然不同的領導風格、溝通默契與職場文化。有些廚房充滿活力，團隊合作自在流暢；有些則講求精準分工，運作如同精密儀器。究竟哪一種團隊合作模式能夠脫穎而出？隨著每一項任務展開，主廚們也將端出一道道超乎觀眾想像的料理。
+
+Netflix表示，本季白湯匙餐廳陣容同樣星光熠熠，參賽名店包括由韓國知名中餐料理大師李連福主廚領軍的「木蘭」、連續10年獲得米其林一星肯定的韓式精緻料理餐廳「Bicena」、榮獲米其林一星的「Kang Minchul Restaurant（姜旻徹餐廳）」，以及連續4年獲得米其林二星肯定的「Soigné」。不僅如此，白湯匙的餐廳更包含呂敬來中式料理餐廳「紅寶閣」、韓國正統法餐「L'espoir」、獲米其林一星的「GAGGEN」、連續兩年獲米其林一星的「y'east」、年收打370億韓元的花園餐廳「三元花園」、連續兩年獲米其林二星的「Evett」。以上10家餐廳以白湯匙的角色加入競賽，讓本季賽事更加令人期待。
+
+Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹飪狂人們」；第1季曾為白湯匙的鄭智善主廚，在本季中也成為黑湯匙「鄭師傅一體」一同參戰。究竟誰能成為下一位料理界新星？又有哪間餐廳能在這場激烈競賽中打響名號？《黑白大廚：料理階級大戰》第3季將於明年1月5日於Netflix全球獨家上線。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/6a/50/de/fe/6a50defe6cead9f8fd5d0266b26e922d.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114507.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
+
+標籤：Netflix、黑白大廚、鄭智善
 
 
 ---
@@ -56,7 +116,7 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
@@ -95,80 +155,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107321.jpg"></div>
 
 標籤：好孕專車
-
-
----
-### 陳水扁冬至吃湯圓　曬「獵奇梗圖」嚇壞全網！　笑喊：來芝圓大家 - 生活
-
-*2026-12-22 11:15｜華視新聞網*
-
-陳水扁冬至吃湯圓 曬「獵奇梗圖」嚇壞全網！ 笑喊：來芝圓大家
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f7/1b/e6/06/f71be606a55fa492d002f3a84631e302.webp"></div><p align="center"><em>圖／翻攝陳水扁臉書</em></p>
-
-今（22）日是冬至，不少人會應景吃湯圓祈求新的一年平安圓滿，而一向活耀社群的前總統陳水扁一早也發了一張把臉P在湯圓上的梗圖，笑喊「來『芝圓』大家！」頓時逗翻網友，但也紛紛直呼「看到我無法招架的圖」、「我們要過的是冬至，不是中元節....」。
-
-陳水扁今早在threads發文貼出一張梗圖，只見他把臉P在湯圓上，芝麻內餡從嘴巴噴湧而出，並配文寫下「今天冬至，阿扁用梗圖來『芝圓』大家！祝大家冬至快樂 平安順心 天天天圓！」雖然相當逗趣，但如此獵奇的畫面，也讓不少人嚇一大跳。
-
-許多網友看到，紛紛回應「扁爸，我們要過的是冬至，不是中元節....」、「我比當年被突襲檢查的公務員還怕」、「我沒有想過我會在阿扁爸爸的版面看到我無法招架的圖」、「阿扁巴巴請您不要這樣！我好多年沒有吃到湯圓了，您這張梗圖讓我有點害怕」、「誰來沒收阿扁的手機！」、「扁哥 你真的嚇到我了」、「一大早上班直接笑出來」、「這⋯這是湯馬士小火車翻版⋯」。
-
-就連兒子陳致中也來留言回應老爸，「請問眼鏡是可食的嗎」，其他網友見狀則急忙喊話「爸爸今天手機用太多了，幫他收一下」，對此，陳致中則回覆「還沒到晚上10:30欸」。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114144.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114002.jpg"></div>
-
-標籤：陳水扁、網友、湯圓、冬至、脆、梗圖
-
-
----
-### 施工未放警示標誌害路人「陷入泥沼」　北市捷運局致歉 - 生活
-
-*2026-12-22 11:08｜華視新聞網*
-
-施工未放警示標誌害路人「陷入泥沼」 北市捷運局致歉
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/95/ed/ae/b6/95edaeb6edfd6d7df65c0d08c2504784.webp"></div><p align="center"><em>圖片翻攝自 GoogleMaps</em></p>
-
-一名網友於社群平台上發文指出，他走在人行道與友人聊天時，意外陷入「泥沼」中，並在13度的夜晚被用高壓水槍噴洗。事後也發現，施工範圍並未放置警示標誌，因此想閃也閃不掉。對此，台北市捷運局也在貼文中回應致歉，不過卻被網友質疑「以為是反串」、「有打算幫忙洗跟賠償嗎？」、「不用對施工廠商開罰喔？」等。
-
-網友表示，他本來跟朋友沿著人行道聊天，突然前面一群工地師傅突然大叫，自己還沒反應過來，雙腳已經插進沒有乾的水泥裡。
-
-網友提到，最後也忘記怎麼爬上來，手機、包包、長褲等全部都是水泥，旁邊師傅快速用高壓水槍噴了一輪，而他自己事後想想完全閃不掉，因為在經過之前那裡完全沒有三角錐擋著，在13度的冬天就是玩了一把大泥巴跟高壓水槍，太刺激了。
-
-對此，台北市捷運局在貼文留言回應，本案係位於捷運東環段Y31站(臨洲子二號公園)工程範圍，當日正辦理工區大門出口人行道改善之混凝土澆置作業。
-
-台北市捷運局表示，對於在低溫天氣下行走於本市人行道時，因施工現場防護不足而誤踩未乾水泥、造成衣服、物品髒污及身體濕冷一事，謹致上最誠摯的歉意！
-
-台北市捷運局說，針對反映的施工安全疏失，捷運局高度重視，並已要求施工廠商辦理後續相關人行道混凝土澆置作業時，周邊必須設置完善的警示標誌、三角錐、連桿及夜間警示燈，並指派人員進行交通維持與引導。
-
-台北市捷運局表示，有關本次施工廠商未落實交維防護措施，將依契約規定辦理，並要求施工廠商立即全面檢討改善，確保行人通行安全。 再次感謝反映與體諒，捷運局將持續嚴格把關民眾通行的安全，避免類似情事再度發生。 圖片翻攝自 Threads
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3c/38/9a/39/3c389a3905d449383ba148960825c706.webp"></div><p align="center"><em>圖片翻攝自 Threads</em></p>
-
-而此留言則引發網友質疑「這回覆我以為是反串 結果是官方帳號嗎！？ 」、「這個回覆的溫度跟夜晚13度的水泥一樣」、「所以弄髒的衣物沒有打算幫忙洗跟賠償嗎？」、「不用賠償喔？不用對施工廠商開罰喔？」、「堪稱寒流級的歉意」等。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111903.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108561.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114351.jpg&q=75"></div>
-
-標籤：捷運、台北、施工
 
 
 ---
@@ -582,7 +568,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 今(21)日受大陸冷氣團影響，各地感受寒冷，本島今晨最低溫在南投名間測到9.3度低溫。中央氣象署表示，明(22)日起冷氣團逐漸減弱，清晨天氣仍偏冷，到了白天起氣溫回升。不過週五(25日)有另一大陸冷氣團南下，強度可能更強，預估達強烈大陸冷氣團等級，北部、東半部低溫可能降至10至12度，其他地區約13、14度。
 
@@ -666,6 +652,38 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 
 ---
+### 陳水扁冬至吃湯圓　曬「獵奇梗圖」嚇壞全網！　笑喊：來芝圓大家 - 生活
+
+*2026-12-22 11:15｜華視新聞網*
+
+陳水扁冬至吃湯圓 曬「獵奇梗圖」嚇壞全網！ 笑喊：來芝圓大家
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f7/1b/e6/06/f71be606a55fa492d002f3a84631e302.webp"></div><p align="center"><em>圖／翻攝陳水扁臉書</em></p>
+
+今（22）日是冬至，不少人會應景吃湯圓祈求新的一年平安圓滿，而一向活耀社群的前總統陳水扁一早也發了一張把臉P在湯圓上的梗圖，笑喊「來『芝圓』大家！」頓時逗翻網友，但也紛紛直呼「看到我無法招架的圖」、「我們要過的是冬至，不是中元節....」。
+
+陳水扁今早在threads發文貼出一張梗圖，只見他把臉P在湯圓上，芝麻內餡從嘴巴噴湧而出，並配文寫下「今天冬至，阿扁用梗圖來『芝圓』大家！祝大家冬至快樂 平安順心 天天天圓！」雖然相當逗趣，但如此獵奇的畫面，也讓不少人嚇一大跳。
+
+許多網友看到，紛紛回應「扁爸，我們要過的是冬至，不是中元節....」、「我比當年被突襲檢查的公務員還怕」、「我沒有想過我會在阿扁爸爸的版面看到我無法招架的圖」、「阿扁巴巴請您不要這樣！我好多年沒有吃到湯圓了，您這張梗圖讓我有點害怕」、「誰來沒收阿扁的手機！」、「扁哥 你真的嚇到我了」、「一大早上班直接笑出來」、「這⋯這是湯馬士小火車翻版⋯」。
+
+就連兒子陳致中也來留言回應老爸，「請問眼鏡是可食的嗎」，其他網友見狀則急忙喊話「爸爸今天手機用太多了，幫他收一下」，對此，陳致中則回覆「還沒到晚上10:30欸」。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114144.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=75"></div>
+
+標籤：陳水扁、網友、湯圓、冬至、脆、梗圖
+
+
+---
 ### 創校130年！　淡水國小4.8億新校舍啟用　侯友宜慶冬至入厝 - 綜合
 
 *2026-12-22 09:00｜華視新聞網*
@@ -693,38 +711,6 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114452.jpg&q=75"></div>
 
 標籤：侯友宜、國小、校舍、冬至、入厝
-
-
----
-### 凌晨嚴重車禍「腿骨斷四截」 蔡義德11天後首發聲：一瞬間命可能就沒了 - 娛樂
-
-*2026-12-22 09:38｜華視新聞網*
-
-凌晨嚴重車禍「腿骨斷四截」 蔡義德11天後首發聲：一瞬間命可能就沒了
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/c3/75/42/95/c3754295d0cc9b6339b548c11cbb9960.webp"></div><p align="center"><em>圖／翻攝蔡義德臉書</em></p>
-
-61歲台語歌手蔡義德10日凌晨結束台南演出，不慎於返家途中發生車禍，與對向來車猛烈碰撞，導致車頭幾乎全毀。他與同車女兒蔡多多也緊急送醫，其中他的傷勢嚴重，右大腿骨斷成四截，至今仍在治療，並於昨晚(21日)首度發聲。
-
-蔡義德發文回憶這場車禍，表示9日台南活動結束返家，女兒多多手機偵測到10日凌晨12點23分發生車禍，當下猛烈撞擊，讓他頓時感覺晴天霹靂，可能一瞬間命就沒了，但他仍擔憂女兒及車上助理是否安全。而在這場車禍中，他的傷勢嚴重，也讓他直呼「沒想到斷腿的痛苦是比死還難受」，並感謝現場警消人員辛苦的搶救。
-
-蔡義德透露，歷經8個小時的輸血開刀，轉入病房慢慢甦醒後，人生最難熬的兩件事，是右腿骨折全身疼痛的煎熬以及病床上大小號處理，直言苦不堪言。慢慢長夜度日如年，時間彷彿瞬間過得特別緩慢，但他也說，這次車禍真是不幸中的大幸，感謝上蒼保祐得以存活下來，今天已來到第11天，雖疼痛加倍，但仍需繼續努力，不管如何，自己一定要撐過去。
-
-最後蔡義德也一一感謝台中榮總的醫療團隊，和各界親朋好友的滿滿關懷，因為這次車禍造成右大腿受創嚴重，需要有點時間修復，喊話等自己狀況穩定，會再親自登門感謝大家。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a8/87/a0/3d/a887a03d1a10c8cd535ef4c989079221.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/37/f2/71/d3/37f271d37e6e34abe0f95c97518bf36e.webp"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114461.jpg&q=75"></div>
-
-標籤：歌手、治療、車禍、蔡義德、發文
 
 
 ---
@@ -928,11 +914,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 農廢變綠金！鳳梨葉纖織衣製襪、葡萄藤種洋香瓜｜華視新聞雜誌
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
@@ -960,11 +948,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
@@ -1010,7 +1000,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114461.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114461.jpg"></div>
 
 美眾院通過晶片出口管制法案 AI晶片加裝定位
 
@@ -1096,11 +1086,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
