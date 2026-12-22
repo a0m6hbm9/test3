@@ -524,7 +524,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
@@ -742,7 +742,7 @@
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -1020,9 +1020,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1166,7 +1166,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1304,9 +1304,9 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1378,11 +1378,11 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1920,7 +1920,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2F210-7-37-12.png&q=75"></div><p align="center"><em>巨型灯笼上的500张竹根雕刻人脸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F09%2F19-8-16-36.jpg&q=75"></div><p align="center"><em>越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/19-8-16-36.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南12岁杂技新秀在俄罗斯国际杂技节荣获金奖</em></p>
 
 標籤：大力推广大叻“千花之城”亲善好客、富有特色的形象
 

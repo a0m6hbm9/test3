@@ -132,11 +132,11 @@
 
 值此越南人民军建军82周年暨全民国防日37周年之际，12月22日下午，越共中央总书记、国家主席、中央军委书记苏林在河内会见了2026年军队优秀青年代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNctMmZPxrmZB5BH0l4FPxP/a2-bnd.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNctMmZPxrmZB5BH0l4FPxP%2Fa2-bnd.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席活动。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCNRq5pEuq9XdVU7kAE1_Y8J-EiPuD2kk4_qeYTS7rkw/a3-bnd-9118.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCNRq5pEuq9XdVU7kAE1_Y8J-EiPuD2kk4_qeYTS7rkw%2Fa3-bnd-9118.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOS1nOT0mGOXd7TvR2WnvUp8J-EiPuD2kk4_qeYTS7rkw/a4-bnd-4033.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表出席活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOS1nOT0mGOXd7TvR2WnvUp8J-EiPuD2kk4_qeYTS7rkw%2Fa4-bnd-4033.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表出席活动。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNjcRPrYtst90w7ykB2AqMb8J-EiPuD2kk4_qeYTS7rkw%2Fa5-bnd-7249.jpg.avif&q=75"></div>
 
@@ -172,9 +172,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIOdcF_EvFZY1-7G6x32ilp0jTKMoDlWnai0X4K9wQymw%2F20261222-bnd-7598.jpg.avif&q=75"></div><p align="center"><em>出席会见的越南代表。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTJpcljv_HA0TMrosltmkZwlZ71XW9Z46lgC4HE9dsOh8Q/20261222-bnd-1158.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在会见中发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTJpcljv_HA0TMrosltmkZwlZ71XW9Z46lgC4HE9dsOh8Q%2F20261222-bnd-1158.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏在会见中发表讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTLp7V8ANa4TTmYSS1SCR18qdAapCFRS9tQUlTtRdayrnA%2F20261222-bnd-2757.jpg.avif&q=1"></div><p align="center"><em>白俄罗斯驻越大使弗拉基米尔·巴拉维科夫在会见中发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTLp7V8ANa4TTmYSS1SCR18qdAapCFRS9tQUlTtRdayrnA%2F20261222-bnd-2757.jpg.avif&q=75"></div><p align="center"><em>白俄罗斯驻越大使弗拉基米尔·巴拉维科夫在会见中发表讲话。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTJVZ3yGoqj6O38q0naVUIpfECOgtCeG1_GYTU9ngoE9_A%2F20261222-bnd-7901.jpg.avif&q=75"></div><p align="center"><em>会见场景。</em></p>
 
@@ -618,43 +618,31 @@ Hwang Beonggik介绍说，荣州市每年接收约700名外国劳动者。他表
 
 
 ---
-### 题为“山水同鸣”的越中友好音乐会在河内举行
+### 社论：巩固越中政治互信 加强战略对接
 
-*2026-12-22 06:06｜Nhan Dan Online*
+*2026-12-20 17:00｜Nhan Dan Online*
 
-12月21日晚，越南剑湖剧院与越南国家音乐学院、中国国家大剧院在剑湖剧院联合举办题为“山水同鸣”的越中友好音乐会。
+应越南共产党中央委员会邀请，中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
 
-越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iZjCglBUzSs4QhIMz1qfHnpCk1RNfCdzf9gd5gFU7d6Q%2F2012xl.jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT%2F261221a00.jpg.avif&q=75"></div><p align="center"><em>261221a00.jpg</em></p>
+王沪宁同志以中国全国政协主席身份访问越南，标志着中共二十届中央委员会全部主要领导人均已访问越南。此访旨在进一步巩固、拓展和具体落实越共中央总书记、国家主席苏林于2026年4月访问中国以及中共中央总书记、国家主席习近平于2025年4月访问越南期间达成的高层共识和取得的重要成果。
 
-越中两国领导人观看音乐会。（图片来源：越通社）
+在两国老一辈领导人亲手缔造、精心培育的传统友谊这一坚实基础上，近段时间以来，越中关系不断迈上新台阶，在各领域取得重要成就和标志性成果。越南党和国家始终将发展对华关系视为一贯主张、客观要求、战略选择和越南独立自主、自强、多边化、多样化对外路线中的头等优先。与此同时，中国党和国家也将越南视为周边外交的优先方向，认为越南在中国外交全局中具有重要地位。
 
-本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
+2026年年初以来，双方通过多种灵活方式保持高层交往与接触，有力增进政治互信，为越中关系稳定发展、不断走深走实、取得实效提供战略引领。特别是，2026年4月，越共中央总书记、国家主席苏林对中国进行的国事访问取得圆满成功，成果丰硕、全面、务实。双方发表关于在新时期持续深化全面战略合作伙伴关系、推动构建更高水平具有战略意义的越中命运共同体的联合声明，同时签署了涵盖各领域的32份合作文件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8ilfl_C5GiIEpiWzdSzwp_%2F003a.jpg.avif&q=75"></div><p align="center"><em>003a.jpg</em></p>
+两国在经济、贸易、投资、旅游和基础设施互联互通等领域的合作呈现强劲增长势头，取得诸多新突破，特别是在铁路互联互通合作方面。中国是越南最大的贸易伙伴，越南则是中国在东盟的最大贸易伙伴，也是按单一国家计算的中国全球第四大贸易伙伴。2026年前10个月，越中双边贸易额达2900亿美元，同比增长39.3%。投资方面，截至2026年11月底，中国在越南累计拥有7600多个投资项目，累计注册投资总额超过384.2亿美元，在对越南投资的国家和地区中位居第六。
 
-《升龙之流》节目演奏。（耀玉 摄）
+此外，国防安全合作朝着更加务实的方向发展。地方合作和民间交流蓬勃开展，为双边关系奠定日益坚实的社会基础。双方在多边机制中保持良好的协调与合作。中国重视越南在联合国、亚太经济合作组织（APEC）、东盟（ASEAN）、世界贸易组织（WTO）等多边机制中的地位，同时明确表示支持越南主办2027年亚太经合组织会议。
 
-来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
+继承两国老一辈革命家精心培育的深厚传统友谊这一宝贵遗产，越中两国青年正努力发挥青春活力，满怀热忱，勇于担当，甘于奉献，续写两国关系史上的崭新美好篇章。两国青年一代不断深化对越中关系战略重要性的认识，立志掌握科学技术、积极开展创新，将推动新时代双边合作取得突破性进展，共同开创两国可持续发展的未来，并向广大国际友人传播两国人民团结友好的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8-CjUMkA7PRzY9QuQNVCDq%2F261221a03.jpg.avif&q=75"></div><p align="center"><em>261221a03.jpg</em></p>
+中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁同志率领中国共产党代表团对越南进行工作访问，为越中两国引以为豪的友好合作历程增添了一个重要里程碑。
 
-月琴协奏曲《故乡的情怀》。（耀玉 摄）
+通过接待王沪宁同志来越进行工作访问，越南党和国家再次彰显对发展对华关系的高度重视，重申对华关系在越南外交中的头等优先地位，保持高层战略沟通，巩固政治互信，积极增进越南领导人与中国领导同志之间的个人交往，从而为胜利落实越共十四大决议营造有利的外部环境。此次访问体现了两党两国高层领导人携手发展全面战略合作伙伴关系、推动构建具有战略意义的越中命运共同体不断走深走实的坚定决心，为两国在发展新纪元稳步前行带来巨大鼓舞、注入强大动力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m9_wKggS7JVKWgAdRq1m80Q%2F261221a04.jpg.avif&q=75"></div><p align="center"><em>261221a04.jpg</em></p>
-
-二胡协奏曲《红梅随想曲》。（耀玉 摄）
-
-传统乐器与交响乐团的结合已营造出艺术交融的空间，两国各自音乐特色通过富有表现力的表演语言得以展现。艺术家独奏、交响乐团演奏和两国艺术家合唱之间的配合演出，是本次音乐会在规模和专业水平方面的亮点，体现了越南和中国艺术团之间的对接。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m_IkuDOkeLk_tYizDcVSatz%2F261221a05.jpg.avif&q=75"></div><p align="center"><em>261221a05.jpg</em></p>
-
-越南艺术家范庆玉演唱《河内人》歌曲。（耀玉 摄）
-
-通过音乐这一共同语言，题为“山水同鸣”的越中友好音乐会传递两国人民之间友谊、团结和相互理解的寄语，为深化越中友好关系和加强越双边文化交流作出应有贡献。（完）
-
-標籤：越中友谊、越中关系、友好音乐会、'越中友谊、友好音乐会'
+標籤：越中、中国人民政治协商会议全国委员会主席王沪宁、越共中央总书记、国家主席苏林、'越中、国家主席苏林'
 
 
 ---
@@ -2138,34 +2126,6 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 
 ---
-### 社论：巩固越中政治互信 加强战略对接
-
-*2026-12-20 17:00｜Nhan Dan Online*
-
-应越南共产党中央委员会邀请，中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iZjCglBUzSs4QhIMz1qfHnpCk1RNfCdzf9gd5gFU7d6Q%2F2012xl.jpg.webp&q=75"></div>
-
-王沪宁同志以中国全国政协主席身份访问越南，标志着中共二十届中央委员会全部主要领导人均已访问越南。此访旨在进一步巩固、拓展和具体落实越共中央总书记、国家主席苏林于2026年4月访问中国以及中共中央总书记、国家主席习近平于2025年4月访问越南期间达成的高层共识和取得的重要成果。
-
-在两国老一辈领导人亲手缔造、精心培育的传统友谊这一坚实基础上，近段时间以来，越中关系不断迈上新台阶，在各领域取得重要成就和标志性成果。越南党和国家始终将发展对华关系视为一贯主张、客观要求、战略选择和越南独立自主、自强、多边化、多样化对外路线中的头等优先。与此同时，中国党和国家也将越南视为周边外交的优先方向，认为越南在中国外交全局中具有重要地位。
-
-2026年年初以来，双方通过多种灵活方式保持高层交往与接触，有力增进政治互信，为越中关系稳定发展、不断走深走实、取得实效提供战略引领。特别是，2026年4月，越共中央总书记、国家主席苏林对中国进行的国事访问取得圆满成功，成果丰硕、全面、务实。双方发表关于在新时期持续深化全面战略合作伙伴关系、推动构建更高水平具有战略意义的越中命运共同体的联合声明，同时签署了涵盖各领域的32份合作文件。
-
-两国在经济、贸易、投资、旅游和基础设施互联互通等领域的合作呈现强劲增长势头，取得诸多新突破，特别是在铁路互联互通合作方面。中国是越南最大的贸易伙伴，越南则是中国在东盟的最大贸易伙伴，也是按单一国家计算的中国全球第四大贸易伙伴。2026年前10个月，越中双边贸易额达2900亿美元，同比增长39.3%。投资方面，截至2026年11月底，中国在越南累计拥有7600多个投资项目，累计注册投资总额超过384.2亿美元，在对越南投资的国家和地区中位居第六。
-
-此外，国防安全合作朝着更加务实的方向发展。地方合作和民间交流蓬勃开展，为双边关系奠定日益坚实的社会基础。双方在多边机制中保持良好的协调与合作。中国重视越南在联合国、亚太经济合作组织（APEC）、东盟（ASEAN）、世界贸易组织（WTO）等多边机制中的地位，同时明确表示支持越南主办2027年亚太经合组织会议。
-
-继承两国老一辈革命家精心培育的深厚传统友谊这一宝贵遗产，越中两国青年正努力发挥青春活力，满怀热忱，勇于担当，甘于奉献，续写两国关系史上的崭新美好篇章。两国青年一代不断深化对越中关系战略重要性的认识，立志掌握科学技术、积极开展创新，将推动新时代双边合作取得突破性进展，共同开创两国可持续发展的未来，并向广大国际友人传播两国人民团结友好的故事。
-
-中共中央政治局常务委员会委员、中国人民政治协商会议全国委员会主席王沪宁同志率领中国共产党代表团对越南进行工作访问，为越中两国引以为豪的友好合作历程增添了一个重要里程碑。
-
-通过接待王沪宁同志来越进行工作访问，越南党和国家再次彰显对发展对华关系的高度重视，重申对华关系在越南外交中的头等优先地位，保持高层战略沟通，巩固政治互信，积极增进越南领导人与中国领导同志之间的个人交往，从而为胜利落实越共十四大决议营造有利的外部环境。此次访问体现了两党两国高层领导人携手发展全面战略合作伙伴关系、推动构建具有战略意义的越中命运共同体不断走深走实的坚定决心，为两国在发展新纪元稳步前行带来巨大鼓舞、注入强大动力。（完）
-
-標籤：越中、中国人民政治协商会议全国委员会主席王沪宁、越共中央总书记、国家主席苏林、'越中、国家主席苏林'
-
-
----
 ### 越南政府总理黎明兴会见中国全国政协主席王沪宁
 
 *2026-12-21 16:52｜Nhan Dan Online*
@@ -3303,3 +3263,29 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 为确保传统艺术教育活动得到切实与持续开展，2026年11月5日，兴安省教育培训厅颁布第4160/SGDĐT-GDMN号文件，要求各幼儿教育机构继续评估并发展已实施的相关模式，逐步将这项内容纳入儿童照护、养育和教育过程中的常态化活动。其中，重点将嘲剧、民歌、水上木偶戏、民族乐器和民间游戏等融入适合不同年龄段儿童的活动；加强与家庭、社区以及熟悉传统文化人士的合作，为孩子们拓展体验空间，让文化遗产保护传承之旅从幼儿园课堂起步，并在一代又一代人之间不断延续和传播。（完）
 
 標籤：越南、传统艺术、校园、兴安省、'越南、兴安省'
+
+
+---
+### 新马戏成为全球新趋势
+
+*2026-12-12 12:21｜更新：2026-12-12 18:25｜Nhan Dan Online*
+
+当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
+
+20世纪70年代在法国开展的探索实践，为20世纪80年代末兴起的“新马戏”潮流奠定了基础，也为当代马戏的发展开辟了道路。传统马戏往往突出杂技翻腾、抛接或空中飞人等单项技艺，而新马戏则将这些技艺融于同一舞台，让表演、舞蹈与音乐共同服务于叙事或主题表达。这一编排模式从欧洲起步，逐步得到世界各地的广泛接纳。
+
+编排方式的革新也伴随着对科技与题材的积极探索。在德国，龙卡利马戏团（Roncalli）运用全息三维投影技术在舞台上重现大象、骏马等动物形象，取代了真动物表演。在比利时，Circumstances艺术团直接从演员自身经历中汲取创作素材，例如由53至67岁演员出演的剧目《辉煌之躯》（Glorious Bodies），便以身体随岁月发生的自然变化为核心主题。
+
+在亚洲，各马戏团在继续发挥形体技巧优势的同时，也从科技与本土生活中发掘新素材。在中国，部分大型演出将机械装置引入节目，把机械运动与演员动作巧妙结合，例如武汉国际杂技艺术节上亮相的移动机械臂表演。而在日本，濑户内马戏工坊（Setouchi Circus Factory）则从当地自然风光与日常生活中汲取灵感，带领演员走上海岛、海滨、木工作坊等剧场以外的空间开展演出。
+
+在越南，马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。该剧源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境；在舞台之上，杂技动作与音乐水乳交融，生动再现了当地民众的劳作与生活节奏。这一编排理念随后在《À Ố秀》（À Ố show）和《Teh Dar》（格贺族语意为“围成圆圈”）中得到进一步延续与升华——前者展现越南南部从乡村到都市的变迁律动，后者则将高空杂技与传统民族乐器演奏相结合，勾勒出西原地区独特的文化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByf3znJBlmtN5fM7zCO_6YkTBGgTzdr6aYi23K9yeGnVQ%2Fxiec-tre.jpg.avif&q=75"></div><p align="center"><em>xiec-tre.jpg</em></p>
+
+马戏剧目《我的村庄》源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境。（图片来源：越通社）
+
+2012年成立于胡志明市的艺术企业Lune Production不仅推动《我的村庄》走向国际舞台（该剧在2009—2012年间于海外演出逾300场），还制作了《À Ố秀》和《Teh Dar》，开展常态化演出并组织多部作品赴海外巡演。据越南文化、体育与旅游部统计，2015—2017年间，《À Ố秀》演出近200场，吸引国际观众逾15万人次；结束欧洲巡演后，《Teh Dar》受邀参加了在中国香港举办的“亚艺无疆”艺术节。
+
+未来几年，除独立专场剧目外，新马戏还有望融入演唱会、音乐剧及多媒体演艺项目中，从而触达更多新兴观众群体，进一步拓展马戏艺术在文化产业发展中的作用。（完）
+
+標籤：新马戏、全球新趋势、'新马戏、全球新趋势'

@@ -218,11 +218,11 @@
 
 體育局指出，板橋光復運動中心除設置游泳池、健身房、羽球場、綜合球場及多功能教室等基礎運動設施外，更以「自由車」作為場館特色，設置專業自由車訓練室，結合自由車重點運動發展學校「光復高中」，提供競技選手專業訓練及一般民眾運動體驗使用，透過運動場館與學校運動發展相互串聯，讓全民運動與競技運動相輔相成，進一步厚植新北市基層運動人才培育量能。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/af/c0/e6/e8/afc0e6e891710aab1e2f407985130027.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fc0%2Fe6%2Fe8%2Fafc0e6e891710aab1e2f407985130027.webp&q=75"></div>
 
 除了豐富的運動設施，板橋光復運動中心更將運動元素轉化為藝術創作，以「從○開始」為公共藝術主題，將自由車的圓環意象、球體的運動軌跡與壺鈴造型融入場館空間，規劃《軌跡》、《自由》、《夜太美－板橋》及《登月計畫》等4件特色藝術作品，透過雕塑、動態裝置及數位互動體驗，讓民眾在運動之餘，也能感受藝術融入生活的趣味，為運動空間增添更多想像與活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610233093290.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610233093290.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F6f%2F1d%2F1d%2F496f1d1d538c48430c008c7151f88c68.webp&q=75"></div>
 
@@ -236,7 +236,7 @@
 
 明年續發「50元運動幣」 運動部曝新任務方案
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/29/48/65/b9/294865b9653292a379c3aae7dbd2165b.webp"></div><p align="center"><em>(圖/運動部 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F29%2F48%2F65%2Fb9%2F294865b9653292a379c3aae7dbd2165b.webp&q=75"></div><p align="center"><em>(圖/運動部 提供)</em></p>
 
 運動部今（22）日舉辦「揮汗有禮」延續活動公開抽籤直播，並正式公布「116年揮汗有禮推動方案」，預計自明年1月18日起跑，全年規劃為4季，完成每週指定任務並通過審查，即可領取「50元運動幣」，每季限量200萬份。此外116年特別針對65歲以上長者調降部分門檻，希望可以讓更多民眾將運動融入日常生活。
 
@@ -260,9 +260,9 @@
 
 此外，活動官網同步優化操作體驗，當週運動紀錄可延至次週一上傳，並於規定期間內提供「審核前抽換1次」及「駁回後補正1次」（需於當季結束前完成）的彈性機制，讓參與更便利。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5a/c9/90/77/5ac990778c74b69fe2986ead04c0b94a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2Fc9%2F90%2F77%2F5ac990778c74b69fe2986ead04c0b94a.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033107914.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107914.jpg&q=75"></div>
 
 標籤：任務、運動部、運動幣、揮汗有禮
 

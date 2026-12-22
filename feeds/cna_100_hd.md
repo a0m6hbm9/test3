@@ -236,7 +236,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 ---
 ### 標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失
 
-*2026-12-23 03:31｜更新：2026-12-23 06:12｜張正芊*
+*2026-12-23 03:31｜更新：2026-12-23 06:52｜張正芊*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1024x768_wmky_521266782188_c20260118000034.jpg&q=75"></div><p align="center"><em>標準普爾點名輝達的監督與治理缺失。圖為輝達台北內湖辦公室。（中央社檔案照片）</em></p>
 

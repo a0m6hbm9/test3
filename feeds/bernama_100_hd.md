@@ -418,43 +418,33 @@ RelatedNews Recommended
 
 
 ---
-### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
+### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
 
-*2026-12-16 18:53｜BERNAMA*
+*2026-12-21 18:19｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
+安华回顾2026年外交成果 · 大马在国际
 
-（拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
 
-7名年龄介于23至64岁的被告分别是阿尔西、拉曼迪巴汉、莫哈末西丁、阿瓦吉、胡欣阿拉瓦丁、阿诺东及弗雷迪阿拉瓦丁。
+（吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
 
-他们被控抵触3项法令，即1959/63年移民法令、军火法令（增刑）及1960年武器法令。
+首相兼财长拿督斯里安华在面子书发布视频说，马来西亚也扮演积极角色，致力构建更公平及包容的世界秩序，尤其是在全球面对各种动荡与不确定性之际。
 
-控状指出，所有被告未持合法通行证入境大马，抵触移民法令第6（1）（c）条文，一旦罪成，可被判罚款最高1万令吉或监禁长达5年，或两者兼施，另加鞭笞至少6下。
+他指出，我国善用一系列出访的机会，加上各大洲的国家领导访马，以促进跨越国界与文化的相互理解，并始终立足于国家利益和普世人道原则。
 
-所有被告也在军火法令（增刑）第8条文下，面对5项非法拥有军火的控罪，一旦罪成，可被判监禁最高14年及鞭笞至少6下。
+“有鉴于此，在世界日益动荡和充满不确定性之际，马来西亚坚持的立场是权力之争不应以牺牲人道精神为代价，分歧不应引发敌意，各方应共享繁荣。
 
-他们被控持有一把Colt M1911手枪、一支Colt AR-15 Model 613枪械、一支Bush Master XM15-E2S枪械、一支IWI Galil Ace 22N枪械，以及一把Turus 24/7 PRO手枪。
+“我们所建立的每一段友谊及合作，最终必定转化为让全民受惠的实际利益，无论是在经济机会、投资、教育，或掌握最先进的知识与技术方面。”
 
-阿尔西在相同法令及条文下，单独面对一项非法持有一把Glock 17手枪的控罪。
+安华在这段长达2分17秒的视频，分享他在菲律宾举行的东盟与美国特别峰会、在印度举行的第18届金砖国家领导人峰会、中国举行的第33届亚太经合组织峰会，以及菲律宾举行的第49届东盟峰会期间，为加强外交关系所作出的努力。
 
-所有被告也在武器法令第8（a）条文下，面对5项拥有枪械的控罪，一旦罪成，可被判监禁最高7年或罚款至少1万令吉，或两者兼施。
+视频展示的片段，包括安华与俄罗斯总统普汀进行双边会谈，以及为建立战略合作关系而到中国、日本、土库曼斯坦、土耳其及泰国展开官访，以及迎接官访我国的法国总统马克龙、印度总理莫迪和埃及总统塞西。
 
-他们被控在没有合法执照或准证的情况下，拥有28个枪械弹匣、6个手枪弹匣、97发9毫米子弹、25发ACP .45 Auto子弹及716发5.56毫米子弹。
+同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
-所有被告被指于2026年12月8日晚上8时20分，在丹绒巴都海岸犯下上述罪行。
+安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
-移民法令及军火法令（增刑）下的控状，在法官苏海拉面前宣读，武器法令下的控状则在推事诺阿斯拉夫面前宣读。
-
-所有控状以巴瑶语宣读，6名被告点头表示明白，不过，其中一名被告阿诺东告知苏海拉，他较习惯使用苏禄语。
-
-有鉴于此，法庭今日并未记录所有被告认罪与否，并将庭讯展延至明日，以便传召通译员，从而让被告表明是否认罪。
-
-本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
-
-较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
+標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
 
 ---
@@ -998,19 +988,9 @@ RelatedNews Recommended
 ---
 ### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
 
-*2026-12-12 09:14*
+*2026-12-12 09:14｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-12/12/2026 09:14 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1028,7 +1008,7 @@ RelatedNews Recommended
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-KEYWORDS
+標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
 
 ---
@@ -1148,25 +1128,27 @@ FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能�
 ---
 ### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-*2026-12-18 18:03*
+*2026-12-18 18:03｜BERNAMA*
 
-|
+Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+马德里, Dec 18 (Bernama) --
 
-商讯
-
-18/12/2026 06:03 PM
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
-
-马德里, Dec 18 (Bernama) -- 致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 Xoople ，与欧洲领先的人工智能科技公司 Multiverse Computing 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+Multiverse Computing
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
-KEYWORDS
+RelatedNews Recommended
+
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
+
+法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
+
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+
+標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
 
 ---
@@ -1262,7 +1244,9 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 ---
 ### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-*2026-12-16 15:54*
+*2026-12-16 15:54｜BERNAMA*
+
+第 21 届 PropertyGuru 亚洲不动产奖总决
 
 2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
 
@@ -1290,10 +1274,6 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
 
-完整获奖名单
-
-开发商奖项
-
 最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
 
 最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
@@ -1319,8 +1299,6 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
 
 最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
-
-开发项目奖项
 
 最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
 
@@ -1418,8 +1396,6 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
 
-设计奖项
-
 最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
 
 最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
@@ -1458,31 +1434,11 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
 
-个人奖项
-
 PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-PROPERTYGURU 联系方式：
-
-关于 PROPERTYGURU 亚洲不动产奖： PropertyGuru 亚洲不动产奖创立于 2005 年，是该地区最具含金量、最负盛名的房地产奖项计划。亚洲不动产奖被公认为亚洲房地产行业的终极卓越标志。凭借由行业专家和可信监理机构组成的独立评审团，该奖项在公信力、道德标准、公平性和透明度方面享有无可比拟的声誉。
-
-2026 年，该奖项系列面向该地区主要房地产市场开放。盛大的颁奖晚宴将邀请行业领袖和主流媒体出席，并通过直播触达房地产经纪人和消费者。每个亚洲市场均设有涵盖绿色及可持续发展等各类别的奖项，表彰各市场的卓越成就。各本地奖项计划最终将汇聚于 2026 年 12 月 PropertyGuru 活动周期间、PropertyGuru 亚洲房地产峰会之后举行的 PropertyGuru 亚洲不动产奖总决赛。
-
-如需了解更多信息，请访问 AsiaPropertyAwards.com 。
-
-关于 PROPERTYGURU GROUP： PropertyGuru Group 是东南亚领先的1房地产科技公司，也是超过 3,000 万购房者每月2寻找理想家园的首选平台。PropertyGuru 为购房者提供超过 200 万条房源信息3、深度洞察和解决方案，助力其做出明智的购房决策。
-
-集团于 2007 年在新加坡成立，一直致力于为东南亚的购房者和卖家打造透明高效的房地产之旅。在过去 19 年中，PropertyGuru 已发展成为一家高增长房地产科技公司，拥有涵盖新加坡、马来西亚、越南、泰国等市场的领先房地产交易平台和屡获殊荣的移动应用，以及该地区规模最大、最受推崇的行业表彰平台——PropertyGuru 亚洲不动产 奖 、活动及出版物。
-
-如需了解更多关于 PropertyGuru 的信息，请访问 PropertyGuru.com.sg 和 PropertyGuruGroup.com ，或关注我们的社交媒体页面： Facebook 、 Instagram 、 Twitter 、 YouTube 和 LinkedIn 。
-
-1 基于 SimilarWeb 2025 年 1 月至 2025 年 12 月的数据。 2 基于 Google Analytics 2025 年 1 月至 2025 年 12 月的数据。 3 基于 2025 年 1 月至 2025 年 12 月的数据。
-
-SOURCE: PROPERTYGURU PTE. LTD.
-
---BERNAMA
+標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
 ---

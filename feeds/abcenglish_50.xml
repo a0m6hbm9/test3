@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T22:31:07+00:00</updated>
+  <updated>2026-12-22T23:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264</id>
+    <title>The 'beauty comes out' as an all-abilities orchestra debuts new work</title>
+    <updated>2026-12-22T23:00:00+00:00</updated>
+    <author>
+      <name>Vanessa Milton</name>
+    </author>
+    <content type="html"><![CDATA[<p>The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264"/>
+    <summary>The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.</summary>
+    <category term="Orchestral Music"/>
+    <category term="Community Organisations"/>
+    <published>2026-12-22T23:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992</id>
     <title>Tensions rise over nursing change in isolated community</title>
@@ -64,7 +79,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216</id>
-    <title>Locals worried as seabed mining green-lit off WA's far northern coast</title>
+    <title>Seabed sand mining plan still worrying locals despite minister's sign-off</title>
     <updated>2026-12-22T22:00:48+00:00</updated>
     <author>
       <name>Natasha Clark</name>
@@ -357,19 +372,5 @@
     <category term="Christmas"/>
     <category term="Online Shopping"/>
     <published>2026-12-22T19:23:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386</id>
-    <title>Decline in youth crime in NSW prompts rebuke of media coverage, politicians</title>
-    <updated>2026-12-22T19:23:42+00:00</updated>
-    <author>
-      <name>Alexander Lewis</name>
-    </author>
-    <content type="html"><![CDATA[<p>A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386"/>
-    <summary>A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.</summary>
-    <category term="Youth Crime"/>
-    <published>2026-12-22T19:23:42+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,13 @@
+### The 'beauty comes out' as an all-abilities orchestra debuts new work
+
+*2026-12-22 23:00｜Vanessa Milton*
+
+The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.
+
+標籤：Orchestral Music、Community Organisations
+
+
+---
 ### Tensions rise over nursing change in isolated community
 
 *2026-12-22 22:31｜Jack Colantuono and Mim Hook*
@@ -38,7 +48,7 @@ US President Donald Trump says the government is selling the century-old Washing
 
 
 ---
-### Locals worried as seabed mining green-lit off WA's far northern coast
+### Seabed sand mining plan still worrying locals despite minister's sign-off
 
 *2026-12-22 22:00｜Natasha Clark*
 
@@ -235,13 +245,3 @@ Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the 
 With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.
 
 標籤：Retail Industry、Christmas、Online Shopping
-
-
----
-### Decline in youth crime in NSW prompts rebuke of media coverage, politicians
-
-*2026-12-22 19:23｜Alexander Lewis*
-
-A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.
-
-標籤：Youth Crime

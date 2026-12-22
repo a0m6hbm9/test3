@@ -240,6 +240,46 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 
 ---
+### 美参院传唤防长赫格塞斯就伊朗战争作证
+
+*2026-12-22 22:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社华盛顿22日电） 即将出任美国联邦参议院军事委员会主席的民主党籍参议员利德（Jack Reed）今天宣布，委员会已传唤美国国防部长赫格塞斯出席1月12日举行的听证会，就伊朗战争议题作证。
+
+发表时间： 22/12/2026 - 23:32
+
+参院军事委员会（Armed Services Committee）在传唤赫格塞斯（Pete Hegseth）的信中写道，这场听证会的目的是要听取有关「一开始的空袭、7月战事再起、在荷莫兹海峡（Strait of Hormuz）的封锁及时至今日的护航行动」相关证词。
+
+利德在声明中说，美方与伊朗交战已进入第10个月，美国国会却未曾就这场战争的理由、代价、行为或预期结果举行过任何公开听证会，委员会将以全面、严格方式检视这些事务。
+
+传唤信还提醒赫格塞斯「应准备说明，为何美国国防部未能针对一系列广泛的可预期状况拟定应变计画，包括伊朗对荷莫兹海峡的封锁，及对美国和盟邦与伙伴的设施采取报复」。
+
+
+---
+### 美股收低　费半重挫超过4%
+
+*2026-12-22 22:01｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社纽约22日电） 美国国会通过晶片出口管制法案，限制中国取得晶片与高阶算力后，北京扬言采取报复行动，引发外界担心美中重启晶片战，科技股应声下跌，美股今天多收低，其中费半重摔超过4%。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+道琼工业指数微跌18.60点或0.04%，收报49781.23点。
+
+标普500指数下挫31.09点或0.42%，收在7318.07点。
+
+那斯达克指数滑落271.30点或1.08%，收24745.98点。
+
+费城半导体指数大跌462.98点或4.57%，收9662.64点。
+
+
+---
 ### 标普调降辉达信评至AA-　点名监督与治理缺失
 
 *2026-12-22 20:32｜RFI - 法国国际广播电台*
@@ -303,56 +343,6 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 塞尔维亚当局尚未公布爆炸原因。最后几处火势扑灭后，检方已于上周展开调查。
 
 塞尔维亚也寻求国际协助，欧盟司法合作机构「欧洲检察署」（Eurojust）已派遣专家赴当地执行任务。
-
-
----
-### 墨小说家罗德里格斯写饮血杀人魔　被控启发犯罪遭逮
-
-*2026-12-22 14:34｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社瓜达拉哈拉21日电） 墨西哥去年9月发生一起谋杀案，犯嫌不久后即遭逮捕，但案件于本月出现意想不到的转折，检方今天指控作家罗德里格斯的吸血鬼题材小说启发犯罪，他已遭到逮捕。
-
-发表时间： 22/12/2026 - 15:34
-
-罗德里格斯（Sergio-Jesus Rodriguez）2013年出版的小说「以赛亚书34:14档案」（Expediente Is 34:14，暂译）描述的是一名饮血连续杀人犯专门在墨西哥西部哈里斯科州（Jalisco）首府瓜达拉哈拉（Guadalajara）攻击女高中生的故事。
-
-「墨西哥文学百科全书」（Enciclopedia de la Literatura en Mexico）描述这部小说时写道，主角不是一名普通罪犯，他嗜血成性、冷酷无情，还经常在受害者心脏部位留下诡异的符号，而当局承受庞大的政治压力，否认其事，并执意审查媒体报导，试图掩盖这些震撼瓜达拉哈拉都会区的惨痛事件。
-
-哈里斯科州检察官办公室在声明中称，这本书涉嫌「促使另一名男子试图模仿书中所述，据信因此导致一名年轻营养师于2025年9月丧命」。该名24岁女子遭一名18岁男子持刀刺杀。
-
-罗德里格斯于本月18日遭到逮捕，随后被控「美化或煽动犯罪」。
-
-检方表示，已搜索罗德里格斯的住处，查扣逾1000本这部小说。但当局并未禁止贩售这本书。
-
-59岁的罗德里格斯已出版逾15本着作，他是小说家及诗人，但大学是在他的出生地瓜达拉哈拉就读观光系。
-
-这起案件引发小说家暨编剧欧图诺（Antonio Ortuno）的批评。他在社群平台X发文写道，司法体系「竟然认为一个人可以因写作而获罪」，「闻所未闻」。
-
-根据墨西哥当局资料，今年1月至10月，墨西哥共有1826名女性遭谋杀，其中79人是在哈里斯科州遇害。
-
-
----
-### 马来西亚首相安华拒绝解散国会呼吁
-
-*2026-12-22 14:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社吉隆坡22日电） 马来西亚首相安华（Anwar Ibrahim）今天拒绝前盟友要求解散国会的呼吁，他并坚称，尽管他与一个重要政治阵营的联盟关系破裂，自己仍掌握稳固的国会多数支持。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-安华来自国民阵线（Barisan Nasional）及其主要政党巫统（UMNO）的前盟友，昨天宣布撤回对安华团结政府的支持，表示已不再信任安华。
-
-他们表示，所有担任内阁职务的成员都被视为已辞职，并敦促安华解散国会、提前举行大选。
-
-然而安华今天提醒昔日盟友，当初团结政府成立时，他们已同意支持他的政府执政5年。
-
-安华在脸书（Facebook）发文表示：「国会任期在届满前不会提前解散，政府也将完整执政5年。」
 
 
 ---
@@ -682,17 +672,83 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 
 
 ---
+### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月23日第一次播音 北京时间6点至7点
+
+*2026-12-22 23:11｜更新：2026-12-22 23:11*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+
+第一次播音 06:00 - 07:00（北京时间）
+
+法广2026年12月23日第一次播音 北京时间6点至7点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+
+第一次播音 北京时间 06:00-07:00 RFI
+
+法广2026年12月22日第一次播音 北京时间6点至7点
+
+法广2026年12月19日第一次播音北京时间6点至7点
+
+法广2026年12月18日第一次播音北京时间6点至7点
+
+法广2026年12月17日第一次播音北京时间6点至7点
+
+法广2026年12月16日第一次播音北京时间6点至7点
+
+標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
+### 法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？
+
+*2026-12-22 21:39｜林兰*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 22/12/2026 - 22:39
+
+“我们正在经历人类发动的最后一场战争”，周二《世界报》国际版报道重点是对乌克兰前国防部长米哈伊洛·费多罗夫（Mykhaïlo Fedorov）的专访，费多罗夫表示，乌克兰战争是人类历史上技术含量最高的一场战争，无人机、人工智能和自动化武器正在改变传统作战模式，未来战争机器人或将取代人类士兵。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8f41c3b6-8d94-11f0-829f-005056bfb2b6/w:1024/p:16x9/000-73VA4G3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>La start-up française Mistral AI réussi à lever 1,7 milliard d'euros.</em></p>
+
+La start-up française Mistral AI réussi à lever 1,7 milliard d'euros. © LIONEL BONAVENTURE / AFP
+
+35岁的费多罗夫曾担任乌克兰数字化转型部长4年，后转任国防部长六个月，在今年7月他被总统泽连斯基免职时曾引发全国抗议。离开政府后的费多罗夫刚刚在基辅创立了一家国防科技公司，其主要投资者是一家美国科技公司Palantir，计划整合无人机、导弹、软件和机器人技术，费多罗夫在专访中呼吁欧洲加入这一技术合作，提出建立一种由私人企业参与的“技术版北约”，共同应对俄罗斯威胁，保障欧洲安全。报纸同一版面专题报道乌克兰军队如何利用技术创新和“土法”，改造装甲车为被称为的“刺猬”，应对俄军充斥前线的无人机攻击。
+
+人工智能：在美国和中国的主导地位下，欧洲如何争取一席之地？
+
+《世界报》今天推出“法国的依赖”（La France sous dépendances）系列报道的第六篇，聚焦人工智能领域的欧洲技术主权问题，报道说，面向大众市场的AI模型之战已被美国企业赢得，而自2025年起，欧洲还面临着中国企业的竞争。但欧洲仍希望能够维持像Mistral AI这样本土人工智能企业的长期发展
+
+报道开辟就引用了美国科技界人士对欧洲的尖锐批评。美国AI及防务初创公司Anduril联合创始人特雷·斯蒂芬斯 斯蒂芬斯Trae Stephen在政治新闻媒体 POLITICO主办的全球AI对话会上说，“法国在科技领域没有什么任何有意义的进展。”另一美国公司Palantir首席执行官阿里克斯·卡普Alex Karp甚至指责欧洲在技术上“由半吊子和懦夫领导”。报道说，尽管他们都是特朗普的支持者，卡普公司此前因被法国政府派出在对内安全总局公共采购项目之外而 不满，但此类言论恰恰凸显了这样一个事实：在ChatGPT问世四年后，欧洲和法国在人工智能领域立足所面临的巨大挑战。
+
+法国总统马克龙近日在战争学院成立150周年纪念活动上警告，欧洲正进入一个关乎生存的关键时期，人工智能带来的变化如此迅速、如此令人目眩，不仅将改变战争模式，更预示我们将迎来一场“人类层面的变革”。
+
+报道写到，自今年夏季以来，一系列网络安全事件更加深我们意识到这项技术影响所有领域，包括国家安全，强化了我们在该领域维护主权的紧迫感，尽管如此，欧洲依赖的状况依然严峻，目前，在面向大众的AI助手市场基本由美国企业主导，OpenAI、Google、Anthropic和Meta，欧洲尚无任何企业拥有相当的市场份额。与此同时，中国企业迅速崛起。根据OpenRouter的数据，截至11月初，中国AI模型在全球AI模型使用量中的占比达到71%，美国企业为24%，其他国家和地区仅占5%。但从支出看，全球71%的资金仍由openAI谷歌等美国大型AI实验室获得。
+
+Mistral：欧洲不能依赖中国开源模型
+
+与搜索引擎、智能手机或社交媒体不同，欧洲仍希望在AI领域培育出具有技术实力的本土企业。Mistral AI成为欧洲AI自主战略的重要代表。文章介绍，该公司年中曾因被指落后于竞争对手而受到批评。11月和12月Mistral AI发布了三款模型，缩小了性能差距。马克龙将Mistral 称为欧洲的“公共产品”，呼吁各国团结一致，保障其资金和市场。文章还介绍了OVHcloud等其他尝试开发物理AI、语音、机器人和图像技术的欧洲初创企业，同时欧盟也启动Eifa，一项针对下一代开发的公私合作研究计划。Mistral和OVHcloud负责人都警告，欧洲不能依赖中国开源模型（尽管这些模型可以自由下载和修改），因为它们可能不会永远可用。
+
+为扶持本土企业，欧盟已开始在《云计算与人工智能发展法案》（CADA）中引入公共采购领域的“欧洲优先”原则，但法国认为法规约束力仍然不足，据多位欧洲业内人士指出，目前仍在讨论中的标准，实际上为美国云计算和人工智能巨头留下了通过当地实体维持市场主导地位的余地。报道也提到，欧盟正在探索的所谓 “第三条道路“，即面对美中，欧洲、加拿大、印度等“中等强国”加强合作。
+
+文章最后写到，欧洲领导人承认，实现完全的技术独立并不现实。因此主张采取更加务实的态度，马克龙本月初接受采访时就说，我们建数据中心、部署某些先进AI能力，离不开英伟达。他认为，关键是多元化供应商，同时增加与外国企业的合作。
+
+標籤：欧洲、人工智能、法国世界报
+
+
+---
 ### 要闻解说 - 艾森科特将首唔特朗普 寻求加强以美“特殊关系” 聚焦多重中东议题
 
 *2026-12-22 15:24｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 16:24
 
 美国总统唐纳德·特朗普将于周二（12月22号）在其海湖庄园接待以色列新任总理加迪·艾森科特，这将是两人首次面对面会晤。艾森科特称此行旨在 加强“与美国的特殊关系”。分析认为，他将力图展现自己如同前任内塔尼亚胡一样，是一位可靠且善于调解的合作伙伴，此次会晤可能会影响两个盟国处理涉及伊朗、加沙、叙利亚和黎巴嫩的冲突的方式，伊朗问题更是此次会晤的主突出议题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F35a25880-fdf4-11f1-a775-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FThi%25E1%25BA%25BFt-k%25E1%25BA%25BF-ch%25C6%25B0a-c%25C3%25B3-t%25C3%25AAn-2-1.png&q=75"></div><p align="center"><em>（合成图片）以色列新总理艾森克特（左），美国总统特朗普（右）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/35a25880-fdf4-11f1-a775-b345180e84f4/w:1024/p:16x9/Thi%E1%BA%BFt-k%E1%BA%BF-ch%C6%B0a-c%C3%B3-t%C3%AAn-2-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（合成图片）以色列新总理艾森克特（左），美国总统特朗普（右）</em></p>
 
 （合成图片）以色列新总理艾森克特（左），美国总统特朗普（右） © RFI
 
@@ -746,13 +802,13 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 
 *2026-12-22 14:59｜更新：2026-12-22 14:59｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 第二次播音 2026年12月22日 北京时间19点-20点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ace10f80-2170-11ea-a76b-005056a98db9/w:1024/p:16x9/micro_studio_issy_0_7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
 
 Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
@@ -774,13 +830,13 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 11:16
 
 美国国会对北京采取强硬路线，共和党和民主党一致通过限制向中国出口芯片的法案，接下来有何影响？成为周二12月22日法国主流日报头版关注焦点。《费加罗报》报道指出，在英伟达丑闻之后，该法案获得通过，意味着国会反对白宫所希望的与中国和解的政策。与此同时《回声报》分析也表示，美国国会再也不能容忍对华贸易的宽松政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7e24d96a-fcc4-11f1-9f06-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg&q=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7e24d96a-fcc4-11f1-9f06-216aed18483f/w:1024/p:16x9/2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
 
 图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。 REUTERS - Dado Ruvic
 
@@ -837,68 +893,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 就连美国总统特朗普也未能幸免。在指控浮出水面后，他仍然继续袒护黄仁勋。11月下旬，他甚至说服董事会恢复了这位被罢免的首席执行官的职务。他力挺黄仁勋的观点，即与其鼓励中国自主研发，不如向中国大量供应先进的人工智能芯片。但此后，风向发生了转变。
 
 標籤：中国、美国、芯片、法国报纸摘要
-
-
----
-### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月22日第一次播音 北京时间6点至7点
-
-*2026-12-21 23:08*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
-
-第一次播音 06:00 - 07:00（北京时间）
-
-法广2026年12月22日第一次播音 北京时间6点至7点
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/914f6a8c-4506-11ea-bf0b-005056a917b9/w:1024/p:16x9/di_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
-
-第一次播音 北京时间 06:00-07:00 RFI
-
-法广2026年12月19日第一次播音北京时间6点至7点
-
-法广2026年12月18日第一次播音北京时间6点至7点
-
-法广2026年12月17日第一次播音北京时间6点至7点
-
-法广2026年12月16日第一次播音北京时间6点至7点
-
-法广2026年12月15日第一次播音北京时间6点至7点
-
-標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
-
-
----
-### 法国世界报 - 《沙丘3》触中国政治红线？北京容忍门槛越来越低
-
-*2026-12-21 21:00｜林兰*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 21/12/2026 - 22:00
-
-今天《世界报》头版国内议题聚焦明年即将结束总统任期的马克龙，回顾其执政初曾承诺民主复兴，但任内却不断强化总统权力，不断绕过议会、借助宪法第49.3条强行推进立法，及至2024年6月未经与总理及两院议长商议，独自解散议会。头版标题就是“超级总统之弊”。国际议题重点集中于中东，关注黎巴嫩真主党周日在贝鲁特发动大规模示威，公开挑战政府解除其武装的决定，双方对峙加剧，同时，以色列下台前总理内塔尼亚胡及右翼盟友借街头抗议，质疑埃森科特的执政，周六连续第二个周末的千人集会引发激烈冲突。
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a65b3b38-fd80-11f1-8957-c96e65c7c051/w:1024/p:16x9/AP26353386771413.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。</em></p>
-
-2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。 AP Photo/Maria Teresa Hernandez - Maria Teresa Hernandez
-
-有关中国，好莱坞大片《沙丘3》因涉及中国敏感政治红线，在北京的首映被取消，电影能否按计划在月底上映也前景未卜。《世界报》发自北京的特约记者报道指，这是继姆巴佩风波不到两个月之后的又一类似事件，中国政治审查不断扩展至国外，其容忍门槛进一步降低。
-
-此次引发争议的并非影片情节或影人言论，而是影片服装设计师杰奎琳·韦斯特（Jacqueline West）在接受两家媒体采访时提及，自己在为主演保罗·厄崔迪设计服装时，曾以流亡西藏精神领袖达赖喇嘛形象汲取灵感，并因此选择了棕色调和厚重的织物。她在采访中说，希望赋予人物一种忧郁气质，让他成为一个近似达赖喇嘛式的人物：一个深思内省、而又肩负着世界重担的人“，
-
-但在中国，达赖喇嘛是北京长期视为危险分裂主义者的死敌，尽管他已放弃要求西藏独立，其形象在西藏受到严格禁止。
-
-12月19日，北京中国电影博物馆最先暂停原定的提前观影活动。随后，影片中国官方社交账号确认取消全部首映活动，理由是“放映安排调整”。而按计划，影片导演维伦纽瓦应出席这些放映活动，并接受媒体采访，随后参加红毯仪式，与影迷见面。中国官媒《环球时报》周日发文抨击，说“好莱坞是时候重新审视其对华基本原则了”，并警告：“不能一边从中国市场牟利，一边践踏中国的政治红线。”
-
-截至周日，影片是否能按计划于12月31日在中国上映仍不明确。报道指，在经济下滑背景下中国近几个月电影票房大幅下滑，而《沙丘3》和《复仇者联盟》等大片的引入被认为或有助于稳定市场，但这一风波使其上映前景变得复杂。尽管在各电影票务应用上，《沙丘3》仍然显示在售，但网友们已开始讨论其撤映的可能，同时也对此展开争论，有人赞同“抵制“，有人感到失望。一名云南网友抱怨道：“只是简单看一场电影都变得越来越难了。” 也有人疑惑说提问说：“一个幕后人员，谈论自己的设计理念，这真的有什么错吗？”
-
-尤其关注事件凸显的中国政治敏感性的外溢，写到，每每碰到政治话题，中国的敏感易怒已成为全球各大品牌、顶级运动员、国际明星以及好莱坞电影公司的恶梦。北京以政治敏感性为名，成功将其审查推向中国之外。报道回顾仅仅不到两个月前，法国足球明星姆巴佩遭遇的类似事件，因为在一段视频中姆巴佩将恶搞自己的毛泽东形象称为中国独裁者，一句话导致他失去中国东鹏、蒙牛与他的广告合作。耐克、昂跑、迪奥、宇舶等国际知名品牌也迅速删除了中国社交媒体上与他有关的宣传内容。姆巴佩本人、皇家马德里俱乐部以及西甲随后均作道歉，然而中国至今仍未恢复对西甲联赛的转播。
-
-报道说，这些制裁起到杀鸡儆猴的效果，制造了一种恐惧，在人们面对中国这个全球第二大济体是主动自我审查，即使是身处中国境外。
-
-而这种危机并非新鲜事，报道例举早在1997年迪斯尼因斯科塞斯执导一部讲述达赖喇嘛青年时代电影《昆顿》（Kundun），其在华项目长期受到影响。而西方品牌为保持在华市场也深谙其道，2016年，兰蔻就主动与支持香港抗议运动的歌手何韵诗切割，以平息北京不满。报道说，此前，激怒中国的往往是某些明确且批判性的言论，最典型是2019年，美国职业篮球联赛休斯敦火箭队高层达雷尔·莫雷发表支持香港示威言论后，NBA在中国的转播被暂停一年。而《沙丘3》事件显示，容忍底线更加降低，现在一个美学暗示或幕后笑话都可能迅速触发雷霆震怒和惩罚。
-
-標籤：中国、法国世界报
 
 
 ---
@@ -1704,6 +1698,40 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 
 ---
+### 法国世界报 - 《沙丘3》触中国政治红线？北京容忍门槛越来越低
+
+*2026-12-21 21:00｜林兰*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 21/12/2026 - 22:00
+
+今天《世界报》头版国内议题聚焦明年即将结束总统任期的马克龙，回顾其执政初曾承诺民主复兴，但任内却不断强化总统权力，不断绕过议会、借助宪法第49.3条强行推进立法，及至2024年6月未经与总理及两院议长商议，独自解散议会。头版标题就是“超级总统之弊”。国际议题重点集中于中东，关注黎巴嫩真主党周日在贝鲁特发动大规模示威，公开挑战政府解除其武装的决定，双方对峙加剧，同时，以色列下台前总理内塔尼亚胡及右翼盟友借街头抗议，质疑埃森科特的执政，周六连续第二个周末的千人集会引发激烈冲突。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a65b3b38-fd80-11f1-8957-c96e65c7c051/w:1024/p:16x9/AP26353386771413.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。</em></p>
+
+2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。 AP Photo/Maria Teresa Hernandez - Maria Teresa Hernandez
+
+有关中国，好莱坞大片《沙丘3》因涉及中国敏感政治红线，在北京的首映被取消，电影能否按计划在月底上映也前景未卜。《世界报》发自北京的特约记者报道指，这是继姆巴佩风波不到两个月之后的又一类似事件，中国政治审查不断扩展至国外，其容忍门槛进一步降低。
+
+此次引发争议的并非影片情节或影人言论，而是影片服装设计师杰奎琳·韦斯特（Jacqueline West）在接受两家媒体采访时提及，自己在为主演保罗·厄崔迪设计服装时，曾以流亡西藏精神领袖达赖喇嘛形象汲取灵感，并因此选择了棕色调和厚重的织物。她在采访中说，希望赋予人物一种忧郁气质，让他成为一个近似达赖喇嘛式的人物：一个深思内省、而又肩负着世界重担的人“，
+
+但在中国，达赖喇嘛是北京长期视为危险分裂主义者的死敌，尽管他已放弃要求西藏独立，其形象在西藏受到严格禁止。
+
+12月19日，北京中国电影博物馆最先暂停原定的提前观影活动。随后，影片中国官方社交账号确认取消全部首映活动，理由是“放映安排调整”。而按计划，影片导演维伦纽瓦应出席这些放映活动，并接受媒体采访，随后参加红毯仪式，与影迷见面。中国官媒《环球时报》周日发文抨击，说“好莱坞是时候重新审视其对华基本原则了”，并警告：“不能一边从中国市场牟利，一边践踏中国的政治红线。”
+
+截至周日，影片是否能按计划于12月31日在中国上映仍不明确。报道指，在经济下滑背景下中国近几个月电影票房大幅下滑，而《沙丘3》和《复仇者联盟》等大片的引入被认为或有助于稳定市场，但这一风波使其上映前景变得复杂。尽管在各电影票务应用上，《沙丘3》仍然显示在售，但网友们已开始讨论其撤映的可能，同时也对此展开争论，有人赞同“抵制“，有人感到失望。一名云南网友抱怨道：“只是简单看一场电影都变得越来越难了。” 也有人疑惑说提问说：“一个幕后人员，谈论自己的设计理念，这真的有什么错吗？”
+
+尤其关注事件凸显的中国政治敏感性的外溢，写到，每每碰到政治话题，中国的敏感易怒已成为全球各大品牌、顶级运动员、国际明星以及好莱坞电影公司的恶梦。北京以政治敏感性为名，成功将其审查推向中国之外。报道回顾仅仅不到两个月前，法国足球明星姆巴佩遭遇的类似事件，因为在一段视频中姆巴佩将恶搞自己的毛泽东形象称为中国独裁者，一句话导致他失去中国东鹏、蒙牛与他的广告合作。耐克、昂跑、迪奥、宇舶等国际知名品牌也迅速删除了中国社交媒体上与他有关的宣传内容。姆巴佩本人、皇家马德里俱乐部以及西甲随后均作道歉，然而中国至今仍未恢复对西甲联赛的转播。
+
+报道说，这些制裁起到杀鸡儆猴的效果，制造了一种恐惧，在人们面对中国这个全球第二大济体是主动自我审查，即使是身处中国境外。
+
+而这种危机并非新鲜事，报道例举早在1997年迪斯尼因斯科塞斯执导一部讲述达赖喇嘛青年时代电影《昆顿》（Kundun），其在华项目长期受到影响。而西方品牌为保持在华市场也深谙其道，2016年，兰蔻就主动与支持香港抗议运动的歌手何韵诗切割，以平息北京不满。报道说，此前，激怒中国的往往是某些明确且批判性的言论，最典型是2019年，美国职业篮球联赛休斯敦火箭队高层达雷尔·莫雷发表支持香港示威言论后，NBA在中国的转播被暂停一年。而《沙丘3》事件显示，容忍底线更加降低，现在一个美学暗示或幕后笑话都可能迅速触发雷霆震怒和惩罚。
+
+標籤：中国、法国世界报
+
+
+---
 ### “辽宁舰”航母完成两个多月远海战备训练返航 创中国海军海上部署纪录
 
 *2026-12-21 17:04｜更新：2026-12-21 17:04｜林兰*
@@ -1712,7 +1740,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 18:04 更改时间： 21/12/2026 - 18:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffadd4d2c-55fc-11f0-b9cc-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FAP24314066261813-1.jpg&q=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fadd4d2c-55fc-11f0-b9cc-005056a90284/w:1024/p:16x9/AP24314066261813-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。</em></p>
 
 新华社发布图片：中国常规动力航母“辽宁”号2024年10月下旬在南海首次与“山东”号航母（未在照片中出现）进行双航母编队演习。 AP - Pu Haiyang
 
@@ -1738,7 +1766,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 15:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff695c08-fd4b-11f1-b926-dda51d11c6f2/w:1024/p:16x9/21-12-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%88%86%E5%88%AB%E6%8E%A5%E8%A7%81%E8%B5%B4%E4%BA%AC%E8%BF%B0%E8%81%8C%E7%9A%84%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%9B%BE%E5%B7%A6-%E5%92%8C%E6%BE%B3%E9%97%A8%E7%89%B9%E9%A6%96%E5%B2%91%E6%B5%A9%E8%BE%89-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%84%B8%E4%B9%A6%E5%9B%BE%E7%89%87%E5%92%8C%E6%BE%B3%E5%B9%BF%E8%A7%86%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff695c08-fd4b-11f1-b926-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F21-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E5%2588%2586%25E5%2588%25AB%25E6%258E%25A5%25E8%25A7%2581%25E8%25B5%25B4%25E4%25BA%25AC%25E8%25BF%25B0%25E8%2581%258C%25E7%259A%2584%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%2592%258C%25E6%25BE%25B3%25E9%2597%25A8%25E7%2589%25B9%25E9%25A6%2596%25E5%25B2%2591%25E6%25B5%25A9%25E8%25BE%2589-%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E8%2584%25B8%25E4%25B9%25A6%25E5%259B%25BE%25E7%2589%2587%25E5%2592%258C%25E6%25BE%25B3%25E5%25B9%25BF%25E8%25A7%2586%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
 
 中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。 © 李家超脸书图片和澳广视片段截图
 
@@ -1774,7 +1802,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 11:48
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
 
 2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
 
@@ -1828,7 +1856,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/50c9182a-fd1c-11f1-8ed9-c96e65c7c051/w:1024/p:16x9/AP25036347886932.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
 
 2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
 
@@ -1880,7 +1908,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 09:26 更改时间： 21/12/2026 - 09:32
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ccf2a8e-fd18-11f1-875c-93f4f5b28d02/w:1024/p:16x9/2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ccf2a8e-fd18-11f1-875c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg&q=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
 
 2026年12月18日，上海圣诞集市。 © REUTERS - Go Nakamura摄影
 
@@ -1908,7 +1936,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 20/12/2026 - 23:27 更改时间： 20/12/2026 - 23:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7e24d96a-fcc4-11f1-9f06-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg&q=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7e24d96a-fcc4-11f1-9f06-216aed18483f/w:1024/p:16x9/2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
 
 图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。 REUTERS - Dado Ruvic
 
@@ -1974,7 +2002,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 20/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F61cdacd2-fcbb-11f1-8163-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-336.jpg&q=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/61cdacd2-fcbb-11f1-8163-216aed18483f/w:1024/p:16x9/images-336.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -2010,7 +2038,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F470f4154-fcba-11f1-b7ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg&q=75"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/470f4154-fcba-11f1-b7ec-dda51d11c6f2/w:1024/p:16x9/ve7AJfk-swed4kGqECcqRGoOuijEu-qfMjlQ1DI5UNQ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -2052,7 +2080,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3fd256e-fc80-11f1-84ec-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg&q=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a3fd256e-fc80-11f1-84ec-b345180e84f4/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
 
 2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。 via REUTERS - VANTOR
 
@@ -2086,7 +2114,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F624bdf16-fcb7-11f1-8a9f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg&q=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/624bdf16-fcb7-11f1-8a9f-93f4f5b28d02/w:1024/p:16x9/2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。 REUTERS - Benoit Tessier
 
@@ -2136,7 +2164,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 10:10 更改时间： 20/12/2026 - 12:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc5b4a106-c1ce-11f1-815e-ff8cff4603f0%2Fw%3A1024%2Fp%3A16x9%2F2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg&q=75"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c5b4a106-c1ce-11f1-815e-ff8cff4603f0/w:1024/p:16x9/2026-10-06T092129Z-257156183-RC23VNA3UWCG-RTRMADP-3-LAOS-CHINA-DEFENCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。</em></p>
 
 一张卫星图像显示，位于班坤的中国-老挝联合训练基地正在扩建跑道。 via REUTERS - Vantor
 
@@ -2190,7 +2218,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 23:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe3c47490-fbfe-11f1-abea-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg&q=75"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e3c47490-fbfe-11f1-abea-93f4f5b28d02/w:1024/p:16x9/2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。</em></p>
 
 在这张2026年12月18日发布的视频截图中，一艘船只正向船上起火的“奥里斯·索菲”号（ORIS SOFI）喷水灭火。据ARSVOM称，该船是一艘悬挂巴拿马国旗的石油和化学品油轮，起火地点位于罗马尼亚苏利纳运河以南6海里处，处于罗马尼亚领海范围内。 via REUTERS - ARSVOM Romanian Agency for Savin
 
@@ -2228,7 +2256,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 23:38 更改时间： 19/12/2026 - 23:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b32d64ec-fbfc-11f1-b536-dda51d11c6f2/w:1024/p:16x9/2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
 
 2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
 
@@ -2266,7 +2294,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa9a66ffc-fbf4-11f1-a09e-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg&q=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a9a66ffc-fbf4-11f1-a09e-dda51d11c6f2/w:1024/p:16x9/2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
 
 中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。 REUTERS - Carlos Osorio
 
@@ -2296,7 +2324,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7860050e-0cd9-11f0-934e-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FFMM%2520RFI%2520archive%2520-%2520US%2520-Citizenship%2520and%2520Immigration%2520Services%2520-%2520%2520-%2520archive%2520RFI.JPG&q=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7860050e-0cd9-11f0-934e-005056a97e36/w:1024/p:16x9/FMM%20RFI%20archive%20-%20US%20-Citizenship%20and%20Immigration%20Services%20-%20%20-%20archive%20RFI.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
 
 存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services. © archive RFI
 
@@ -2346,13 +2374,13 @@ Chine © 网络
 
 *2026-12-19 11:13｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 19/12/2026 - 12:13
 
 大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a54c1a4-fb9b-11f1-9df1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FDUNE.jpg&q=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1a54c1a4-fb9b-11f1-9df1-c96e65c7c051/w:1024/p:16x9/DUNE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性 © 图片截自华语青年挺藏会 Lhasa Spring X
 
@@ -2394,7 +2422,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -2426,7 +2454,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -2452,7 +2480,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -2476,7 +2504,7 @@ AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -2518,7 +2546,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2562,7 +2590,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2598,7 +2626,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2630,7 +2658,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -2662,7 +2690,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -2697,44 +2725,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 2012年首对大熊猫的到来极大提升了博瓦勒动物园的知名度。该园年接待游客人数从2010年代初的约60万人次增至2023年的200万人次，2023年营业额达1.13亿欧元。
 
 標籤：法国、中国、外交
-
-
----
-### 法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？
-
-*2026-12-22 21:39｜林兰*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 22/12/2026 - 22:39
-
-“我们正在经历人类发动的最后一场战争”，周二《世界报》国际版报道重点是对乌克兰前国防部长米哈伊洛·费多罗夫（Mykhaïlo Fedorov）的专访，费多罗夫表示，乌克兰战争是人类历史上技术含量最高的一场战争，无人机、人工智能和自动化武器正在改变传统作战模式，未来战争机器人或将取代人类士兵。
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8f41c3b6-8d94-11f0-829f-005056bfb2b6/w:1024/p:16x9/000-73VA4G3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>La start-up française Mistral AI réussi à lever 1,7 milliard d'euros.</em></p>
-
-La start-up française Mistral AI réussi à lever 1,7 milliard d'euros. © LIONEL BONAVENTURE / AFP
-
-35岁的费多罗夫曾担任乌克兰数字化转型部长4年，后转任国防部长六个月，在今年7月他被总统泽连斯基免职时曾引发全国抗议。离开政府后的费多罗夫刚刚在基辅创立了一家国防科技公司，其主要投资者是一家美国科技公司Palantir，计划整合无人机、导弹、软件和机器人技术，费多罗夫在专访中呼吁欧洲加入这一技术合作，提出建立一种由私人企业参与的“技术版北约”，共同应对俄罗斯威胁，保障欧洲安全。报纸同一版面专题报道乌克兰军队如何利用技术创新和“土法”，改造装甲车为被称为的“刺猬”，应对俄军充斥前线的无人机攻击。
-
-人工智能：在美国和中国的主导地位下，欧洲如何争取一席之地？
-
-《世界报》今天推出“法国的依赖”（La France sous dépendances）系列报道的第六篇，聚焦人工智能领域的欧洲技术主权问题，报道说，面向大众市场的AI模型之战已被美国企业赢得，而自2025年起，欧洲还面临着中国企业的竞争。但欧洲仍希望能够维持像Mistral AI这样本土人工智能企业的长期发展
-
-报道开辟就引用了美国科技界人士对欧洲的尖锐批评。美国AI及防务初创公司Anduril联合创始人特雷·斯蒂芬斯 斯蒂芬斯Trae Stephen在政治新闻媒体 POLITICO主办的全球AI对话会上说，“法国在科技领域没有什么任何有意义的进展。”另一美国公司Palantir首席执行官阿里克斯·卡普Alex Karp甚至指责欧洲在技术上“由半吊子和懦夫领导”。报道说，尽管他们都是特朗普的支持者，卡普公司此前因被法国政府派出在对内安全总局公共采购项目之外而 不满，但此类言论恰恰凸显了这样一个事实：在ChatGPT问世四年后，欧洲和法国在人工智能领域立足所面临的巨大挑战。
-
-法国总统马克龙近日在战争学院成立150周年纪念活动上警告，欧洲正进入一个关乎生存的关键时期，人工智能带来的变化如此迅速、如此令人目眩，不仅将改变战争模式，更预示我们将迎来一场“人类层面的变革”。
-
-报道写到，自今年夏季以来，一系列网络安全事件更加深我们意识到这项技术影响所有领域，包括国家安全，强化了我们在该领域维护主权的紧迫感，尽管如此，欧洲依赖的状况依然严峻，目前，在面向大众的AI助手市场基本由美国企业主导，OpenAI、Google、Anthropic和Meta，欧洲尚无任何企业拥有相当的市场份额。与此同时，中国企业迅速崛起。根据OpenRouter的数据，截至11月初，中国AI模型在全球AI模型使用量中的占比达到71%，美国企业为24%，其他国家和地区仅占5%。但从支出看，全球71%的资金仍由openAI谷歌等美国大型AI实验室获得。
-
-Mistral：欧洲不能依赖中国开源模型
-
-与搜索引擎、智能手机或社交媒体不同，欧洲仍希望在AI领域培育出具有技术实力的本土企业。Mistral AI成为欧洲AI自主战略的重要代表。文章介绍，该公司年中曾因被指落后于竞争对手而受到批评。11月和12月Mistral AI发布了三款模型，缩小了性能差距。马克龙将Mistral 称为欧洲的“公共产品”，呼吁各国团结一致，保障其资金和市场。文章还介绍了OVHcloud等其他尝试开发物理AI、语音、机器人和图像技术的欧洲初创企业，同时欧盟也启动Eifa，一项针对下一代开发的公私合作研究计划。Mistral和OVHcloud负责人都警告，欧洲不能依赖中国开源模型（尽管这些模型可以自由下载和修改），因为它们可能不会永远可用。
-
-为扶持本土企业，欧盟已开始在《云计算与人工智能发展法案》（CADA）中引入公共采购领域的“欧洲优先”原则，但法国认为法规约束力仍然不足，据多位欧洲业内人士指出，目前仍在讨论中的标准，实际上为美国云计算和人工智能巨头留下了通过当地实体维持市场主导地位的余地。报道也提到，欧盟正在探索的所谓 “第三条道路“，即面对美中，欧洲、加拿大、印度等“中等强国”加强合作。
-
-文章最后写到，欧洲领导人承认，实现完全的技术独立并不现实。因此主张采取更加务实的态度，马克龙本月初接受采访时就说，我们建数据中心、部署某些先进AI能力，离不开英伟达。他认为，关键是多元化供应商，同时增加与外国企业的合作。
-
-標籤：欧洲、人工智能、法国世界报
 
 
 ---

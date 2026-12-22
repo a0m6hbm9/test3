@@ -1,3 +1,23 @@
+### Maradona doctors get jail terms of up to 10 years
+
+*2026-12-23 06:55*
+
+added by RTHK
+
+Maradona doctors get jail terms of up to 10 years
+
+2026-12-23 HKT 06:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882507_2_20261223065521.jpg&q=75"></div>
+
+Maradona's neurosurgeon Leopoldo Luque (centre) was given the longest prison sentence of 10 years. Photo: Reuters
+
+An Argentine court on Tuesday held Diego Maradona's medical team criminally responsible for the star's 2020 death and sentenced them to up to 10 years in prison. The larger-than-life football legend died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery. All six medical professionals on trial for negligence causing his death were convicted, triggering rejoicing among fans gathered outside the courthouse and tears from the icon's family. Speaking to reporters, Dalma Maradona said the sentences allowed her father "to rest in peace" and allowed the family "to try to live without the heavy burden we've carried until today of seeking justice for him." Her sister Gianinna Maradona said she had "mixed feelings, because nothing can bring him back." All six defendants announced plans to appeal. Maradona died two weeks after being discharged from the hospital following successful surgery for a blood clot. His 2020 death plunged Argentina into mourning during the Covid pandemic, with tens of thousands defying social distancing rules to pay tribute to the man revered as "D10S," a play on the Spanish word for God and his number 10 jersey. Prosecutors argued during the six-month trial that his medical team ignored signs his health was rapidly deteriorating. The sentences issued were slightly lower than those sought by the state. Maradona's personal physician Leopoldo Luque, 45, psychiatrist Agustina Cosachov, 41, and medical coordinator Nancy Forlini, 57, were convicted of homicide with conditional intent, meaning they acted or failed to act, despite knowing their decisions could lead to Maradona's death. Luque was sentenced to 10 years in prison, Cosachov to nine and Forlini to eight. All three were banned from exercising medicine for a period equivalent to their sentences. Three other defendants were convicted on the lesser charge of involuntary manslaughter. Psychologist Carlos Diaz, an addiction expert who helped wean Maradona off alcohol and prescription drugs, was sentenced to four years' imprisonment. Nursing supervisor Mariano Perroni and night nurse Ricardo Almiron were given three-year suspended terms. Maradona's five children burst into tears as the verdicts were pronounced by the court in the Buenos Aires suburb of San Isidro, near the house where Maradona was found dead in bed. "We are very satisfied by the judgment," Patricio Ferrari told the press, adding that the evidence against the accused was "overwhelming." Maradona's eldest son, 40-year-old Diego Junior, flew in from his home in Italy for the verdicts and the former player's ex-wife Claudia Villafane was also present in court. The six defendants listened to the sentences impassively, with the exception of Diaz, who shook his head in disbelief. The four given custodial sentences will not be imprisoned until they have exhausted the appeals process. Emotions ran high throughout the trial, which examined the conditions in which Maradona was left to recover from surgery in a rented house. "It should have been like a hospital ward set up inside a home," prosecutor Patricio Ferrari said in his closing arguments. Instead, he said, the star was left to recuperate in "the most inadequate and reckless arrangement for medical care ever." Maradona's daughters told the court that doctors promised "therapeutic support staff, an ambulance, and medical equipment to be provided by the private health insurance company." But "none of that ever happened," Dalma, his eldest daughter, testified. The defendants blamed one another for shortcomings in Maradona's care and made clear that the former Naples and Argentina star was not an easy patient. A first trial was annulled in 2025 after it emerged that one of the judges had participated in a racy unauthorized documentary about the case. A seventh defendant, doctor Pedro Di Spagna, was acquitted after the charges against him were dropped, while an eighth, a nurse, will face a separate jury trial. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### US consumer confidence takes a dive in December
 
 *2026-12-23 06:42*
@@ -949,27 +969,5 @@ HKEX monitoring hack, rogue trades at brokerage
 Hong Kong Exchanges and Clearing (HKEX) on Monday said it was aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily. Hung Sing Securities said on Thursday its trading system had suffered an unauthorised third-party intrusion and that it had implemented temporary trading arrangements, including suspending online account operations and all online trading platforms and mobile app functions for its clients. A spokesman said the HKEX was committed to ensuring market resilience and continued sound operations, and was closely monitoring developments. The exchange also understands individual exchange participants have likewise reported cybersecurity problems, and it was continuing to maintain communication with all participants. It urged the industry to be well prepared to handle cybersecurity threats. The Securities and Futures Commission (SFC) said that, in relation to unauthorised trades involving individual brokers last Thursday, 13 brokerages handled a total of about HK$35.82 million of Global Strategic Group shares. Two of them, with the consent of both trading parties, cancelled about HK$7.65 million of trades. It said the other 11 brokerages that did not cancel trades have all agreed to submit suspicious transaction reports to the police, and have temporarily frozen a total of about HK$28.15 million in proceeds from the suspected trades, accounting for 99.9 percent of the total value of the uncancelled trades. The SFC said it is working closely with the police on the matter. Global Strategic Group suspended trading before the market opened on Monday morning. The company announced on Sunday that its auditor had raised questions over three prepayments made by the company, involving about 113 million yuan. The company said it had set up an independent board committee to conduct an investigation, and may delay the publication of its annual results for the financial year 2026. _____________________________
 
 Last updated: 2026-12-21 HKT 16:36
-
-Edited by Tony Sabine
-
-
----
-### Fight looms over bid to relocate central Bank of Korea
-
-*2026-12-21 12:40*
-
-South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of...
-
-added by RTHK
-
-Fight looms over bid to relocate central Bank of Korea
-
-2026-12-21 HKT 12:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882305_1_20261221121815.jpg&q=75"></div>
-
-Labour union members make their opposition to the relocation clear in a demonstration at the Bank of Korea's headquarters in Seoul. Photo: Reuters
-
-South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of Korea and the country's creditworthiness, after the central bank raised concerns about a possible move out of Seoul. "I would like them to explain what connection there is between relocating the Bank of Korea and the country's creditworthiness," a presidential office official said, adding that relocating the central bank would not undermine its independence. The bank's governor, Shin Hyun-song, has warned that moving the central bank would undermine its independence and damage South Korea's international credibility. Lee's government plans to move 44 government agencies to Sejong, about 120 kilometres south of Seoul, by 2031 as part of efforts to decentralise economic and political power and ease congestion in the capital. The government is scheduled to announce the next round of public institution relocations on Wednesday, with around 350 agencies under consideration. The presidential official declined to say whether the bank would be included. The presidential official said the bank, as a state institution, had an obligation to comply with national policies. The bank's labour union has threatened to hold a strike ballot if the institution is included in the government's relocation plans, potentially paving the way for the first walkout in its 76-year history. (Reuters)
 
 Edited by Tony Sabine

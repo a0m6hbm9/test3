@@ -256,7 +256,7 @@ The 2022 World Cup was different to those that went before - but what can we exp
 ---
 ### Anderson celebrates birthday with win over Smith
 
-*2026-12-22 21:55*
+*2026-12-22 22:59*
 
 Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
 

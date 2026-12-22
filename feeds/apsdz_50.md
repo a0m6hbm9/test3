@@ -98,7 +98,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2f8b1f0f931d5bbcd1ee41ca1f6ac95b.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2f8b1f0f931d5bbcd1ee41ca1f6ac95b.webp&q=75"></div>
 
 2026年十二月22日 周二 19:44
 
@@ -370,7 +370,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=40"></div>
 
 2026年十二月22日 周二 20:02
 
@@ -408,7 +408,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F77228a50c1e35e9d6c337f031de84794.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F77228a50c1e35e9d6c337f031de84794.webp&q=75"></div>
 
 库伊德里主持药用胶囊生产工业单位落成典礼
 

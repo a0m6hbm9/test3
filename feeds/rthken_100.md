@@ -1,3 +1,23 @@
+### Maradona doctors get jail terms of up to 10 years
+
+*2026-12-23 06:55*
+
+added by RTHK
+
+Maradona doctors get jail terms of up to 10 years
+
+2026-12-23 HKT 06:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882507_2_20261223065521.jpg&q=75"></div>
+
+Maradona's neurosurgeon Leopoldo Luque (centre) was given the longest prison sentence of 10 years. Photo: Reuters
+
+An Argentine court on Tuesday held Diego Maradona's medical team criminally responsible for the star's 2020 death and sentenced them to up to 10 years in prison. The larger-than-life football legend died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery. All six medical professionals on trial for negligence causing his death were convicted, triggering rejoicing among fans gathered outside the courthouse and tears from the icon's family. Speaking to reporters, Dalma Maradona said the sentences allowed her father "to rest in peace" and allowed the family "to try to live without the heavy burden we've carried until today of seeking justice for him." Her sister Gianinna Maradona said she had "mixed feelings, because nothing can bring him back." All six defendants announced plans to appeal. Maradona died two weeks after being discharged from the hospital following successful surgery for a blood clot. His 2020 death plunged Argentina into mourning during the Covid pandemic, with tens of thousands defying social distancing rules to pay tribute to the man revered as "D10S," a play on the Spanish word for God and his number 10 jersey. Prosecutors argued during the six-month trial that his medical team ignored signs his health was rapidly deteriorating. The sentences issued were slightly lower than those sought by the state. Maradona's personal physician Leopoldo Luque, 45, psychiatrist Agustina Cosachov, 41, and medical coordinator Nancy Forlini, 57, were convicted of homicide with conditional intent, meaning they acted or failed to act, despite knowing their decisions could lead to Maradona's death. Luque was sentenced to 10 years in prison, Cosachov to nine and Forlini to eight. All three were banned from exercising medicine for a period equivalent to their sentences. Three other defendants were convicted on the lesser charge of involuntary manslaughter. Psychologist Carlos Diaz, an addiction expert who helped wean Maradona off alcohol and prescription drugs, was sentenced to four years' imprisonment. Nursing supervisor Mariano Perroni and night nurse Ricardo Almiron were given three-year suspended terms. Maradona's five children burst into tears as the verdicts were pronounced by the court in the Buenos Aires suburb of San Isidro, near the house where Maradona was found dead in bed. "We are very satisfied by the judgment," Patricio Ferrari told the press, adding that the evidence against the accused was "overwhelming." Maradona's eldest son, 40-year-old Diego Junior, flew in from his home in Italy for the verdicts and the former player's ex-wife Claudia Villafane was also present in court. The six defendants listened to the sentences impassively, with the exception of Diaz, who shook his head in disbelief. The four given custodial sentences will not be imprisoned until they have exhausted the appeals process. Emotions ran high throughout the trial, which examined the conditions in which Maradona was left to recover from surgery in a rented house. "It should have been like a hospital ward set up inside a home," prosecutor Patricio Ferrari said in his closing arguments. Instead, he said, the star was left to recuperate in "the most inadequate and reckless arrangement for medical care ever." Maradona's daughters told the court that doctors promised "therapeutic support staff, an ambulance, and medical equipment to be provided by the private health insurance company." But "none of that ever happened," Dalma, his eldest daughter, testified. The defendants blamed one another for shortcomings in Maradona's care and made clear that the former Naples and Argentina star was not an easy patient. A first trial was annulled in 2025 after it emerged that one of the judges had participated in a racy unauthorized documentary about the case. A seventh defendant, doctor Pedro Di Spagna, was acquitted after the charges against him were dropped, while an eighth, a nurse, will face a separate jury trial. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### US consumer confidence takes a dive in December
 
 *2026-12-23 06:42*
@@ -1943,23 +1963,3 @@ Cuba has come under sustained economic pressures from US President Donald Trump'
 Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure campaign which has brought the economy to the brink of collapse. The United States began ramping up pressure on Cuba in January after overthrowing the president of nearby Venezuela. Washington cut off Cuba's fuel imports from Venezuela, its main supplier, and threatened tariffs on any countries that stepped in to fill the breach, claiming that Cuba posed an "extraordinary threat" to US national security. US President Donald Trump followed up by sanctioning most dealings with the Cuban state as part of his bid to bring down the six-decade-old communist regime. The fall in GDP forecast by Cuba this year exceeds that recorded during the Covid-19 pandemic, when the economy contracted by 10.9 percent. Annual inflation is expected to reach over 34 percent.
 
 Edited by Robert Kemp
-
-
----
-### 7.2 magnitude quake hits off northern Japan
-
-*2026-12-18 22:53*
-
-added by RTHK
-
-7.2 magnitude quake hits off northern Japan
-
-2026-12-18 HKT 22:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882094_1_20261218225355.jpg&q=75"></div>
-
-A laptop computer and a television screen in Tokyo display maps and breaking news reports of the quake off Hokkaido. Photo: The Yomiuri Shimbun via AFP
-
-A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said. The Japan Meteorological Agency said the quake on Friday night struck off the eastern coast of Hokkaido at a depth of 40 kilometres (25 miles). There was no danger of a tsunami. There were no immediate reports of damage or injuries from the quake. No abnormality was reported at a nuclear power plant in Aomori prefecture, just south of Hokkaido, the Nuclear Regulation Authority said. Japan is one of the world's most earthquake-prone countries. (AP)
-
-Edited by Edmond Fong

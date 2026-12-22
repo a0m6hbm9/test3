@@ -100,7 +100,7 @@
 
 *2026-12-22 20:40*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797959745_50489_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959745_50489_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯外交部长马克西姆·雷任科夫在圣彼得堡欧亚经济联盟峰会期间向记者表示，白俄罗斯完全支持欧亚经济联盟国际定位方面的工作。
 
@@ -210,13 +210,13 @@
 
 *2026-12-22 19:45*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797961445_50487_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_big.jpg&q=75"></div><p align="center"><em>Image 9</em></p>
 
 白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在圣彼得堡回答记者提问时，就欧洲是否应参加乌克兰冲突调解谈判表态。
 
 国家元首说：“要看讨论什么。普京总统完全正确：要讨论欧洲安全问题，就必须知道欧洲人想要什么。如果欧洲人谈欧洲安全，那么当然，没有欧洲怎么讨论这个安全？”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/4801-2_result-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F4801-2_result-1.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
 
 亚历山大·卢卡申科同时呼吁：“不要低估欧洲。这是高技术国家。因此需要与它们交谈和协商，我们有能力做到。所以我不排除近期能达成协议。我们无处可退。我们必须达成协议。”白俄罗斯领导人强调：“何况正如我常说的，战争在我们头脑中实际上已经结束。因此我们应从这里出发并朝这个方向走。既然说了‘A’，就应说‘B’，一步步走向实现和平。要进入我们小伙子们在那里（白通社注：在前线）所处的状态。”
 
@@ -286,7 +286,7 @@
 
 记者问国家元首关于普遍认为和平不可能早于春天实现的看法。白俄罗斯领导人说：“目前我和弗拉基米尔·弗拉基米罗维奇没有讨论这个问题，尽管昨天和今天在一般圈子里尽可能触及了这个问题。一个条件：如果弗拉基米尔·亚历山德罗维奇·泽连斯基朝着和平方向迈出步骤，那么我们可以在明年第一季度缔结和平，不必等到春天。问题全在乌克兰总统。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/4801-2_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F4801-2_result.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
 
 总统指出：“战争在头脑中已经结束（白通社注：战争）。但如果它在头脑中结束了，那么请相信，现实也不远了（白通社注：指现实中结束战争）。”他说：“我不想在这里预言这会在何时发生等等，我们会看到的。阻碍是一个人的立场，即弗拉基米尔·泽连斯基。现在必须坐到谈判桌前，确定我们今后如何行动。我认为俄罗斯总统有能力采取这些步骤。”
 
@@ -612,7 +612,7 @@
 
 *2026-12-21 13:35*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797849467_50443_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797849467_50443_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月21日电 白通社从白俄罗斯领导人新闻处获悉。白俄罗斯总统亚历山大·卢卡申科12月21日签署命令，落实第七届全白俄罗斯人民大会第三次会议关于宪法法院和最高法院组成的人事决定。
 
@@ -628,7 +628,7 @@
 
 *2026-12-21 14:01*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797852918_50446_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797852918_50446_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月21日电 白通社从白俄罗斯国家元首新闻处获悉。白俄罗斯总统亚历山大·卢卡申科12月21日签署第448号命令，设立“白俄罗斯民警110周年”纪念奖章。
 
@@ -648,19 +648,19 @@
 
 *2026-12-21 21:25*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797883485_50461_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797883485_50461_big.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
 
 白通社明斯克 12 月 21 日电 白通社报道。俄罗斯总统弗拉基米尔・普京在圣彼得堡独联体国家领导人非正式会晤上提议，在独联体把 2027 年定为 “开放太空时代 70 周年年”。
 
 谈到独联体各国在各方向的合作，这位俄罗斯领导人说：“还有一个高技术领域，我们各国保持着紧密协作，就是太空探索。这方面我们也积累了扎实的共同成果、经验和传统。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/6126_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F6126_result.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
 
 俄罗斯总统提醒说，2027 年是第一颗人造地球卫星上天 70 周年。人类历史的太空时代正是从那时开始的。弗拉基米尔・普京说：“之后苏联实现了首次载人航天飞行、首次太空行走，建起了第一座轨道站。这些成绩离不开所有加盟共和国的贡献。即将到来的周年是个好由头，不光回顾我们各国在太空的了不起的共同成就，还要把力量聚起来，活跃合作。所以，如果同事们支持，可以在独联体范围内宣布 2027 年为‘开放太空时代 70 周年年’。这是我们的共同功劳。”
 
 俄罗斯总统提议责成独联体执行委员会尽快就此准备议定书决定。他说：“我们的办公厅、外交部、对口部门和机构，则制定并落实相应活动的计划。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ST1_6672_result-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_6672_result-1.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
 
 弗拉基米尔・普京还说：“我认为，这一步除了别的意义，也能自然地融入独联体范围内正在开展的普及共同历史、守护历史记忆的工作。”
 
@@ -696,7 +696,7 @@
 
 *2026-12-21 15:15*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797852692_50448_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797852692_50448_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月21日电 白通社援引白俄罗斯驻布达佩斯大使馆消息报道。献给白俄罗斯国家元首亚历山大·卢卡申科的"我们的总统"一书英文版推介会在白俄罗斯驻布达佩斯大使馆举行。白通社记者报道。
 

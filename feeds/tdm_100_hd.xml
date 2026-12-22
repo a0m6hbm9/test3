@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-23T00:26:00+00:00</updated>
+  <updated>2026-12-23T06:53:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -193,6 +193,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275603"/>
     <published>2026-12-22T19:02:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275792</id>
+    <title>美烏總統通話 推進新一輪俄烏換俘</title>
+    <updated>2026-12-23T06:53:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F61304c9b06b659195ba6d624464b0375.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 烏克蘭總統澤連斯基表示，已與美國總統特朗普通電話，雙方討論俄烏繼續交換戰俘、假期停火，以及美國對烏克蘭提供防空支援等議題。
+</p>
+<p>澤連斯基在社交平台發文稱，烏方在美國協助下，已與俄羅斯達成新的戰俘交換協議，期待近日迎接 700名烏方人員回家，烏俄首階段假日停火協議亦將於當地週三 (23日) 晚起生效，元旦及俄羅斯東正教聖誕節期間亦計劃實現停火。
+</p>
+<p>澤連斯基並感謝美方推進防空攔截彈的交付，預計相關裝備近期運抵烏克蘭。他提到，雙方有討論重要的外交會談提案，會努力付諸實行，但未有透露具體細節。 (曾雪菲  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275792"/>
+    <published>2026-12-23T06:53:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275791</id>
@@ -2105,21 +2123,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275396"/>
     <published>2026-12-21T19:10:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275402</id>
-    <title>內地對澳進出口27年來總值5200億元</title>
-    <updated>2026-12-22T12:48:28.755080+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3f0ea7c0e7a1ba0998751c6e8e9fb32.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 拱北海關表示，澳門回歸祖國 27年來，內地對澳門進出口總值累計 5,295.3億元人民幣，年度貿易規模由 1999年的 60.8億元人民幣增長至2025年的 290億元人民幣，年均增速 6.2%。
-</p>
-<p>拱北海關指出，今年 (2026年) 1- 11月，內地對澳門進出口值 265.7億元人民幣，同比增長 2.3%。內地在保障澳門民生需求方面持續發揮重要作用，期內對澳門出口機電產品 74.3億元人民幣，機電產品取代紡織服裝成為最主要出口商品。(蔡鎮涵  黃翠婷)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275402"/>
-    <published>2026-12-21T19:05:00+00:00</published>
   </entry>
 </feed>

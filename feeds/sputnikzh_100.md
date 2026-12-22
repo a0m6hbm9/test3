@@ -986,42 +986,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 美国众议院支持加强对人工智能芯片出口的管制
-
-*2026-12-22 07:01｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-美国众议院支持加强对人工智能芯片出口的管制
-
-俄罗斯卫星通讯社华盛顿12月22日电 美国众议院临时议长比尔·海曾加根据投票结果宣布，众院继参议院之后批准了一项法案，加强对向中国及其他一些国家出口先进人工智能（AI）芯片的管制。 2026年12月22日, 俄罗斯卫星通讯社
-
-2026-12-22T07:01+0800
-
-他表示，有331名议员投票支持该法案。 他宣布：“法案通过了。” 现在该法案将送交美国总统特朗普签署。 文件规定赋予国会监督先进芯片出口的权力，要求企业对其进行追踪以打击走私，并收紧对美国盟友向中国供应芯片制造设备的限制。 美国商务部6月曾表示，已堵住一个潜在的法律漏洞，该漏洞允许通过第三国向受美国武器禁运的国家出口先进芯片。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102080%2F80%2F1020808054_0%3A117%3A3227%3A1932_1920x0_80_0_0_e17581f24b21982b7a219b305f2d0523.jpg&q=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-俄罗斯卫星通讯社华盛顿12月22日电 美国众议院临时议长比尔·海曾加根据投票结果宣布，众院继参议院之后批准了一项法案，加强对向中国及其他一些国家出口先进人工智能（AI）芯片的管制。
-
-文件规定赋予国会监督先进芯片出口的权力，要求企业对其进行追踪以打击走私，并收紧对美国盟友向供应芯片制造设备的限制。
-
-美国商务部6月曾表示，已堵住一个潜在的法律漏洞，该漏洞允许通过第三国向受美国武器禁运的国家出口先进芯片。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0e%2F1071255454_0%3A70%3A883%3A423_1920x0_80_0_0_8b73da7212128dedf0c480446c1ba66a.jpg&q=75"></div><p align="center"><em>“九章四号”问世 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：国际、美国、芯片、法律
-
-
----
 ### 中国国务院副总理：中日加强经贸合作符合双方共同利益但需良好政治基础
 
 *2026-12-22 09:25｜俄罗斯卫星通讯社*
@@ -1042,7 +1006,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Zhanna Manukyan
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F07%2F1e%2F1031874102_0%3A221%3A1600%3A1121_1920x0_80_0_0_9e64f7c89c9e0793218a0bab2ff60f80.jpg&q=75"></div><p align="center"><em>中国国务院副总理：中日加强经贸合作符合双方共同利益但需良好政治基础 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/07/1e/1031874102_0:221:1600:1121_1920x0_80_0_0_9e64f7c89c9e0793218a0bab2ff60f80.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务院副总理：中日加强经贸合作符合双方共同利益但需良好政治基础 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 据新华社报道，12月21日下午，中共中央政治局委员、国务院副总理何立峰在人民大会堂会见日本关西经济界访华团。何立峰表示，中日两国互为重要近邻，加强经贸合作符合双方共同利益但需良好政治基础。
 
@@ -1050,7 +1014,7 @@ MIA „Rossiya Segodnya“
 
 访华团团长松本正义表示，日本经济界高度重视对华经贸合作，愿秉持对华友好合作传统，继续同中方扩大交流，推动经贸合作深化发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F1a%2F1074357314_0%3A1094%3A2048%3A1913_1920x0_80_0_0_b7f68b77b2fb7f33150c0f48bde2c994.jpg&q=75"></div><p align="center"><em>高市早苗 - 俄罗斯卫星通讯社, 1920, 26.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/1a/1074357314_0:1094:2048:1913_1920x0_80_0_0_b7f68b77b2fb7f33150c0f48bde2c994.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>高市早苗 - 俄罗斯卫星通讯社, 1920, 26.11.2026</em></p>
 
 专家：中日症结不在沟通机会，而在日方未拿出纠错行动
 
@@ -1080,11 +1044,49 @@ MIA „Rossiya Segodnya“
 
 这些关税对法国、意大利、荷兰、丹麦和爱尔兰的影响最大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103037%2F69%2F1030376989_0%3A412%3A3059%3A1636_1920x0_80_0_0_46bafd4cf7632c85afa714dac474d7f1.jpg&q=75"></div><p align="center"><em>专家：中国对欧盟乳制品征税出于产业保护与贸易博弈双重考量 - 俄罗斯卫星通讯社, 1920, 14.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103037%2F69%2F1030376989_0%3A412%3A3059%3A1636_1920x0_80_0_0_2fff3561b2c10026beb613c212d09b44.jpg.webp&q=75"></div><p align="center"><em>专家：中国对欧盟乳制品征税出于产业保护与贸易博弈双重考量 - 俄罗斯卫星通讯社, 1920, 14.02.2026</em></p>
 
 专家：中国对欧盟乳制品征税出于产业保护与贸易博弈双重考量
 
 標籤：国际、财经、中国、欧盟、乳制品、关税
+
+
+---
+### 中国成功发射微厘空间低轨卫星系统07组01星02星
+
+*2026-12-22 07:25｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+中国成功发射微厘空间低轨卫星系统07组01星02星
+
+据央视新闻报道，12月22日，中国在酒泉卫星发射中心成功发射微厘空间低轨卫星系统07组01星、02星。 2026年12月22日, 俄罗斯卫星通讯社
+
+2026-12-22T07:25+0800
+
+报道称，12月22日2时37分，中国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是快舟一号甲运载火箭的第31次飞行。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074760939_2%3A0%3A1278%3A718_1920x0_80_0_0_05c313c5fbe7fa26c0dbff728f899885.jpg&q=75"></div><p align="center"><em>中国成功发射微厘空间低轨卫星系统07组01星02星 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+据央视新闻报道，12月22日，中国在酒泉卫星发射中心成功发射微厘空间低轨卫星系统07组01星、02星。
+
+报道称，12月22日2时37分，在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。
+
+此次任务是快舟一号甲运载火箭的第31次飞行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441150_0%3A122%3A2000%3A922_1920x0_80_0_0_52a9de0993de67d6ea0c06e1b0d93569.jpg&q=75"></div><p align="center"><em>一家中国国企将为哈萨克斯坦建造一颗通信卫星及卫星测控地面设施 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
+
+一家中国国企将为哈萨克斯坦建造一颗通信卫星及卫星测控地面设施
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：中国、发射、卫星、航天
 
 
 ---
@@ -1448,44 +1450,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 中国成功发射微厘空间低轨卫星系统07组01星02星
-
-*2026-12-22 07:25｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-中国成功发射微厘空间低轨卫星系统07组01星02星
-
-据央视新闻报道，12月22日，中国在酒泉卫星发射中心成功发射微厘空间低轨卫星系统07组01星、02星。 2026年12月22日, 俄罗斯卫星通讯社
-
-2026-12-22T07:25+0800
-
-报道称，12月22日2时37分，中国在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是快舟一号甲运载火箭的第31次飞行。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074760939_2%3A0%3A1278%3A718_1920x0_80_0_0_05c313c5fbe7fa26c0dbff728f899885.jpg&q=75"></div><p align="center"><em>中国成功发射微厘空间低轨卫星系统07组01星02星 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-据央视新闻报道，12月22日，中国在酒泉卫星发射中心成功发射微厘空间低轨卫星系统07组01星、02星。
-
-报道称，12月22日2时37分，在酒泉卫星发射中心使用快舟一号甲运载火箭，成功将微厘空间低轨卫星系统07组01星、02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。
-
-此次任务是快舟一号甲运载火箭的第31次飞行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441150_0%3A122%3A2000%3A922_1920x0_80_0_0_52a9de0993de67d6ea0c06e1b0d93569.jpg&q=75"></div><p align="center"><em>一家中国国企将为哈萨克斯坦建造一颗通信卫星及卫星测控地面设施 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
-
-一家中国国企将为哈萨克斯坦建造一颗通信卫星及卫星测控地面设施
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：中国、发射、卫星、航天
-
-
----
 ### 专家：除俄罗斯外，中国也将成为北约的目标
 
 *2026-12-21 22:00｜俄罗斯卫星通讯社*
@@ -1500,7 +1464,7 @@ MIA „Rossiya Segodnya“
 
 专家说：“未来的战争在很大程度上将是网络部队、网络空间之间的冲突，”他认为，将网络战概念纳入其学说，表明在接下来的一段时期，北约的目标除了俄罗斯之外，还将包括中国：“通过这些网络战，北约将试图实现削弱或损害中国工业和生产技术的构想。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F01%2F1b%2F1038565433_0%3A409%3A3076%3A1639_1920x0_80_0_0_ba448c6908a82213cbf56c6c118527e3.jpg&q=75"></div><p align="center"><em>北约 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/01/1b/1038565433_0:409:3076:1639_1920x0_80_0_0_ba448c6908a82213cbf56c6c118527e3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北约 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 媒体：尽管北约承认俄罗斯不构成威胁但仍不断扩充军备
 
@@ -1522,11 +1486,51 @@ MIA „Rossiya Segodnya“
 
 上海垣信卫星科技有限公司（SpaceSail） 计划在2030年前在轨道部署15000颗卫星。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F0a%2F1064435063_0%3A236%3A1787%3A950_1920x0_80_0_0_f8a35fa51004768fd42a8414477ddda9.jpg&q=75"></div><p align="center"><em>加拿大总理马克∙卡尼 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/0a/1064435063_0:236:1787:950_1920x0_80_0_0_f8a35fa51004768fd42a8414477ddda9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大总理马克∙卡尼 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 加总理：加拿大计划减少对美国“星链”的依赖
 
 標籤：中国、美国、巴西、国际、技术
+
+
+---
+### 全俄社会舆论研究中心负责人：俄罗斯公民在战争与和平问题上视普京为权威
+
+*2026-12-23 07:06｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+全俄社会舆论研究中心负责人：俄罗斯公民在战争与和平问题上视普京为权威
+
+俄罗斯卫星通讯社莫斯科12月23日电 全俄社会舆论研究中心总经理瓦列里·费奥多罗夫表示，俄罗斯人在战争与和平问题上视俄罗斯总统弗拉基米尔·普京为权威。 2026年12月23日, 俄罗斯卫星通讯社
+
+2026-12-23T07:06+0800
+
+费奥多罗夫在接受kp.ru采访时说：“我们（俄罗斯人）有一个在战争与和平、外交政策问题上非常信任的权威——这就是普京。至于外交和战略、国际关系，他的权威非常大。” 根据全俄社会舆论研究中心最新民调数据，大多数俄罗斯人（76.7%）信任俄罗斯总统普京，72.6%的受访者认可他作为国家元首的工作。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+© Sputnik / Kirill Zykov
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586001_0:4:1024:580_1920x0_80_0_0_d846ac0f8598299699042e6c895fc226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>弗拉基米尔·普京 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月23日电 全俄社会舆论研究中心总经理瓦列里·费奥多罗夫表示，俄罗斯人在战争与和平问题上视俄罗斯总统弗拉基米尔·普京为权威。
+
+费奥多罗夫在接受kp.ru采访时说：“我们（俄罗斯人）有一个在战争与和平、外交政策问题上非常信任的权威——这就是普京。至于外交和战略、国际关系，他的权威非常大。”
+
+根据全俄社会舆论研究中心最新数据，大多数俄罗斯人（76.7%）信任俄罗斯总统普京，72.6%的受访者认可他作为国家元首的工作。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/19/1074327929_0:72:2942:1249_1920x0_80_0_0_3a56c43b2cb62f8b43128a111d454d0f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统普京 - 俄罗斯卫星通讯社, 1920, 27.11.2026</em></p>
+
+民调：77.2%的俄罗斯人信任普京 72.3%的人认可其履职表现
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：俄罗斯、社会、总统
 
 
 ---
@@ -2426,6 +2430,26 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 法国内政部指示因恐怖威胁而在节日前加强安全
+
+*2026-12-23 06:57｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社巴黎12月23日电 法国BFMTV电视台12月22日援引发给各省省长的电报报道称，在恐怖威胁水平持续处于高位背景下，法国内政部长洛朗·努内兹指示地方当局在圣诞和新年节日前夕加强安全措施。
+
+报道称：“内政部长洛朗·努内兹要求各省省长随着圣诞和新年节日临近‘加强警惕措施’。”
+
+据BFMTV报道，内政部长表示该国恐怖威胁水平仍处于高位，并提醒称，一些恐怖组织曾号召在节日期间在法国发动独狼式袭击。其中，他下令加强对基督教宗教设施和庆祝圣诞节组织的集会活动的安全措施。
+
+该电视台报道，努内兹还下令，要求确保情报部门全面投入运作，并建立执法人员的“可见存在感”，特别是在商业街上，以防范抢劫风险。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102900/66/1029006691_0:0:1025:411_1920x0_80_0_0_e8392d172b9701e32d4bf6e09ed48af9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国内政部长：在12月19日的抗议活动共有800多人被逮捕 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+
+法国内政部长：在12月19日的抗议活动共有800多人被逮捕
+
+標籤：国际、法国、恐怖主义
+
+
+---
 ### 马斯克：从轨道返回的“星舰”两级都适合再次发射
 
 *2026-12-23 06:24｜俄罗斯卫星通讯社*
@@ -2438,7 +2462,7 @@ MIA „Rossiya Segodnya“
 
 他还强调，此次测试是人类历史上首次飞船在轨道飞行后完整返回。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/1c/1065714495_0:0:1350:541_1920x0_80_0_0_09b371a39cd29a464edf42eba8eb4974.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>“星舰”飞船 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/1c/1065714495_0:0:1350:541_1920x0_80_0_0_32b1601e591fba5ede915b7aeaffff96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“星舰”飞船 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 標籤：国际、科技、航天、伊隆•马斯克
 
@@ -2458,7 +2482,7 @@ MIA „Rossiya Segodnya“
 
 在2016年6月举行的全民公投中，52%的英国民众投票赞成退出欧盟。2020年1月31日，英国在加入欧盟47年后正式“脱欧”。“脱欧”过渡期于同年12月31日结束，在此期间，欧盟所有规范和法律仍在英国适用，英国公民可以按照简化程序出入境。自2021年1月1日起，英欧贸易与合作协议正式生效。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/14/1072406390_0:410:3072:1639_1920x0_80_0_0_b70ef685a9955e4c495e20a333f0e608.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体：英国首相希望让英国重返欧盟 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/14/1072406390_0:410:3072:1639_1920x0_80_0_0_03b8b29e4d44fc14e6779a45f06fabcd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体：英国首相希望让英国重返欧盟 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
 
 標籤：国际、英国、脱欧、方向
 
@@ -2518,7 +2542,7 @@ MIA „Rossiya Segodnya“
 
 12月19日，《华尔街日报》援引美国消息人士的话报道，美国将在未来几周向关塔那摩基地调派海军陆战队部队进行军事演习，以此作为向古巴施压的杠杆。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:410:3072:1639_1920x0_80_0_0_02e2bb64acae1adb6ded8dcc6d42d5c9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国五角大楼 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:410:3072:1639_1920x0_80_0_0_d402a7a5b6f5a353b7ecda5249c9e2c0.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美国五角大楼 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 美媒：五角大楼讨论针对古巴可能开展军事行动的方案
 
@@ -2622,7 +2646,7 @@ NASA发布消息说：“在计划进行的三次基础设施技术测试中的�
 
 今年10月，NASA领导层重申计划在2028年“阿耳忒弥斯4”号任务框架下实现宇航员登月。NASA局长艾萨克曼当时明确表示，登陆和随后部署永久月球站的目标区域仍是月球南极地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102444%2F06%2F1024440617_0%3A332%3A2500%3A1332_1920x0_80_0_0_d7f691efbb5c8097be9a9bf9b27370a3.jpg&q=75"></div><p align="center"><em>黑客利用人工智能攻击NASA及数十个美国部门 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102444/06/1024440617_0:332:2500:1332_1920x0_80_0_0_d7f691efbb5c8097be9a9bf9b27370a3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黑客利用人工智能攻击NASA及数十个美国部门 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 媒体：黑客利用人工智能攻击NASA及数十个美国部门
 
@@ -2650,7 +2674,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Konstantin Mikhalchevsky
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F1d%2F1041180657_0%3A161%3A3071%3A1888_1920x0_80_0_0_009539ea41822a9d3e821aa83c85c731.jpg&q=75"></div><p align="center"><em>普京：获取能源资源的便利给欧亚经济联盟成员国带来优势 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/1d/1041180657_0:161:3071:1888_1920x0_80_0_0_009539ea41822a9d3e821aa83c85c731.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：获取能源资源的便利给欧亚经济联盟成员国带来优势 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔·普京表示，欧亚经济联盟对于获取能源资源拥有最有利的条件，这为联盟成员国带来了优势。
 
@@ -2658,7 +2682,7 @@ MIA „Rossiya Segodnya“
 
 普京在扩大会议上表示：“在欧亚联盟内部获取的最有利和竞争条件，为我们各国的经济带来了显著优势”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074758653_0%3A608%3A3044%3A1826_1920x0_80_0_0_b6f4e5433341d87c93039635458cf194.jpg&q=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:608:3044:1826_1920x0_80_0_0_b6f4e5433341d87c93039635458cf194.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响
 
@@ -2696,7 +2720,7 @@ MIA „Rossiya Segodnya“
 
 普京表示：“我们国家之间的几乎所有结算都以本国货币进行，因此，俄罗斯与五个成员国伙伴的贸易中，超过98%的结算以本币进行，这使我们能够可靠保护进出口业务免受全球政治经济负面趋势的影响。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101364%2F62%2F1013646275_0%3A556%3A1461%3A1140_1920x0_80_0_0_b1269988a54cc81e6087b5f352db2b64.jpg&q=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:556:1461:1140_1920x0_80_0_0_b1269988a54cc81e6087b5f352db2b64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元
 
@@ -2728,13 +2752,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Evgeniy Biyatov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101935%2F29%2F1019352990_5%3A0%3A995%3A557_1920x0_80_0_0_752b4846a055b5c76e15a54050afbb99.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟成员国主要食品已完全实现自给自足 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101935/29/1019352990_5:0:995:557_1920x0_80_0_0_77f32a8e30dba567d7bac59357fc05b2.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟成员国主要食品已完全实现自给自足 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔•普京表示，欧亚经济联盟成员国主要食品已完全实现自给自足。
 
 普京在扩大会议上表示：“五国食品自给率已超过93%，包括谷物、猪肉、家禽、鸡蛋、牛奶、糖和植物油在内的主要食品，我们完全能够满足自身需求，无需从第三国进口。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074770322_0%3A104%3A1280%3A616_1920x0_80_0_0_c9de6f0d04cfe7d82b1e40fd668a6bbc.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有助于确保其成员国经济的稳定 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074770322_0:104:1280:616_1920x0_80_0_0_1c140e07251999dcea6aed33779db54c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有助于确保其成员国经济的稳定 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：欧亚经济联盟有助于确保其成员国经济的稳定
 
@@ -2766,7 +2790,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaliy Belousov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101364%2F62%2F1013646275_0%3A437%3A1461%3A1259_1920x0_80_0_0_610e7a423299411f5203ff70c8a6cc87.jpg&q=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:437:1461:1259_1920x0_80_0_0_610e7a423299411f5203ff70c8a6cc87.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统普京表示，2026年欧亚经济联盟国家间贸易总额预计将突破1000亿美元大关。
 
@@ -2776,7 +2800,7 @@ MIA „Rossiya Segodnya“
 
 2025年，欧亚经济联盟国家间的贸易额约为950亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A65%3A3074%3A1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg&q=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:65:3074:1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作
 

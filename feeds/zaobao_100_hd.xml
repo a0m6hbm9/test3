@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-23T05:00:00+08:00</updated>
+  <updated>2026-12-23T07:04:17+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -564,6 +564,70 @@
     <published>2026-12-22T18:25:36+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261223-10193913</id>
+    <title>彭博：美收紧英伟达晶片管制 中国AI企业加速转用国产晶片</title>
+    <updated>2026-12-23T07:04:17+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F221a0365ddf5f52a230039e6335c534b8fddebc63df80a99b6d4a5e94f62f5ea%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>随着美国进一步收紧对英伟达先进晶片的出口管制，中国人工智能企业正加速转用国产晶片，并通过优化模型设计等方式突破算力瓶颈。图为11月18日拍摄的示意图，电脑主板上摆放着英伟达标志和中国国旗。 （路透社档案照）</em>
+</p>
+<p>随着美国进一步收紧对英伟达先进晶片的出口管制，中国人工智能（AI）企业正加速转用国产晶片，并通过优化模型设计、开拓优质训练数据来源等方式，力求缩小与美国同行的技术差距。
+</p>
+<p>据彭博社星期三（12月23日）报道，英伟达首席执行官黄仁勋卷入晶片走私争议后，华盛顿多管齐下，阻止中国企业取得英伟达先进晶片，包括追查涉嫌走私晶片的团伙、增设出口限制，以及加大中国AI开发商通过境外数据中心使用英伟达硬件的难度。
+</p>
+<p>报道称，今年9月，中美顶尖AI模型在基准测试中的性能差距一度缩小至约3%，但随着美国收紧晶片管制，这一差距如今可能再度扩大。
+</p>
+<p>腾讯等中国科技巨头已警告，下一代旗舰模型的训练进度将放缓，阿里巴巴也预计云业务增速将放缓。
+</p>
+<p>彭博社访问了超过24名初创企业创办人、科技业员工和风险投资者。多数受访者对中国AI的发展持谨慎乐观态度，认为模型开发商必须进一步挖掘国产晶片的性能，并开拓新的数据来源，才能跟上美国OpenAI和Anthropic的步伐。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c5adeffd6ad3ca7bbf0fe9d1b08ea4f261ae83090546731e926a902408f6a38&q=75"/>
+</p>
+<p align="center"><em>美国国会通过人工智能晶片出口管制法案</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"/>
+</p>
+<p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em>
+</p>
+<p>部分初创企业则将业务重心转向受美国限制措施影响较小的产品，例如个人AI代理和智能设备。
+</p>
+<p>面对算力限制，MiniMax等中国AI企业正重新设计模型和训练系统，以适配国产晶片。
+</p>
+<p>知情人士说，MiniMax创办人闫俊杰本月在一场公司活动上透露，公司找到更高效利用华为昇腾和阿里巴巴旗下平头哥研发的国产晶片运行模型的方法，得以扩大强化学习规模，使新推出的M4模型超越竞争对手。
+</p>
+<p>MiniMax也将一款软件开源，让模型能将运行所需的大量信息储存在固态硬盘上，减少对昂贵的高带宽存储晶片的依赖。
+</p>
+<p>深度求索（DeepSeek）和月之暗面则越来越多地采用昇腾晶片，除了用来运行模型，也用于训练模型。
+</p>
+<p>另一些企业则尝试在不大幅增加算力需求的情况下提升模型性能。智谱上月发布的模型采用一种新设计，让模型在第二次推理时进一步完善先前的推理过程。该公司称，新模型的表现足以媲美规模超过其两倍的竞争对手模型。
+</p>
+<p>与此同时，随着美国加强防范中国企业通过模型蒸馏技术获取美国AI模型的能力，中国业界对优质训练数据的争夺也日益激烈。
+</p>
+<p>模型蒸馏是指利用性能更强的模型生成的内容，训练其他模型，从而提升后者的表现。
+</p>
+<p>字节跳动旗下Seed人工智能实验室主要负责人之一朱文佳引述业界估算说，美国顶尖AI实验室的预训练数据量可能已接近200万亿个词元，是中国同行的数倍。
+</p>
+<p>不过，在中国AI企业设法突破算力瓶颈之际，美国同行也在不断提升模型运行效率，对中国企业原有的成本优势构成挑战。
+</p>
+<p>据AI评测机构Artificial Analysis的数据，OpenAI最新旗舰模型GPT-6.3 Astra的一款较低阶版本，如今已在兼顾性能与运行效率方面，进入DeepSeek一度占据优势的领域。
+</p>
+<p>总部位于上海的咨询公司ZenGen Labs创办人麦格拉思说，值得中国AI实验室警惕的是，OpenAI等美国竞争对手的效率还在进一步提升，美国的中低阶模型已在中国企业过去主导的细分市场取得领先优势。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261223-10193913"/>
+    <summary>随着美国进一步收紧对英伟达先进晶片的出口管制，中国人工智能（AI）企业正加速转用国产晶片，并通过优化模型设计、开拓优质训练数据来源等方式，力求缩小与美国同行的技术差距。</summary>
+    <category term="AI"/>
+    <category term="中国"/>
+    <category term="美国"/>
+    <category term="晶片"/>
+    <category term="英伟达"/>
+    <category term="人工智能"/>
+    <category term="中美科技战"/>
+    <published>2026-12-23T07:04:17+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10192565</id>
     <title>杨丹旭：从走近舞台中央到站在舞台中央</title>
     <updated>2026-12-22T21:00:00+00:00</updated>
@@ -918,32 +982,6 @@
     <category term="湖南"/>
     <category term="烟花"/>
     <published>2026-12-22T18:20:33+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261222-10187753</id>
-    <title>解码中华：军工央企的红与黑</title>
-    <updated>2026-12-22T12:48:31.314442+00:00</updated>
-    <author>
-      <name>江华</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc1ee5f6c3a22d89487aef88ea7a864c64e8bf375f550543a2ad5091d9a78c8f%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>本次珠海航展适逢30周年，中国排出了庞大的参展阵容。图为12月12日中国空军歼-20A在珠海航展完成飞行表演后降落至停机坪，飞行员向观众挥手致意。 （中新社）</em>
-</p>
-<p>第十六届中国国际航空航天博览会，本月中在广东省珠海市闭幕。本次珠海航展适逢举办30周年，中国排出了庞大的参展阵容。空军展出了歼-20A、歼-35A两型隐身战机，以及运-20B大型远程运输机；海军的“航母舰载机五件套”，以及075型两栖攻击舰、055型万吨驱逐舰也集中亮相。曾经在武器装备领域与美俄存在巨大“代差”的中国，军力递进之迅猛，确属罕见。
-</p>
-<p>不过，在这背后，难掩另一个尴尬问题。那就是负责研发制造这些“大杀器”的军工企业负责人，在近年来的反腐风暴中，几乎被一网打尽。例如，中国核工业集团董事长余剑锋，中国航天科技集团董事长吴燕生，中国航天科工集团董事长袁洁，中国船舶集团董事长温刚，中国兵器工业集团董事长刘石泉，中国航空工业集团董事长谭瑞松，中国航空发动机集团董事长曹建国，中国工程物理研究院院长刘仓理，中国航空工业集团副总经理杨伟等，可谓不胜枚举。
-</p>
-<p>此外，出身军工系统的中共中央政治局委员马兴瑞、湖南省委书记许达哲、工信部部长金壮龙、中央军民融合发展委员会办公室常务副主任雷凡培、全国总工会党组书记徐留平等副国级、正部级高官，亦被拿下。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261222-10187753"/>
-    <summary>第十六届中国国际航空航天博览会，本月中在广东省珠海市闭幕。本次珠海航展适逢举办30周年，中国排出了庞大的参展阵容。空军展出了歼-20A、歼-35A两型隐身战机，以及运-20B大型远程运输机；海军的“航母舰载机五件套”，以及075型两栖攻击舰、055型万吨驱逐舰也集中亮相。曾经在武器装备领域与美俄存在巨大“代差”的中国，军力递进之迅猛，确属罕见。</summary>
-    <category term="中国"/>
-    <category term="中国政治"/>
-    <category term="中共反腐"/>
-    <category term="军事"/>
-    <category term="航空"/>
-    <published>2026-12-22T18:18:22+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261223-10193613</id>
@@ -3620,6 +3658,32 @@
     <published>2026-12-22T14:42:33+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261222-10187753</id>
+    <title>解码中华：军工央企的红与黑</title>
+    <updated>2026-12-22T12:48:31.314442+00:00</updated>
+    <author>
+      <name>江华</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc1ee5f6c3a22d89487aef88ea7a864c64e8bf375f550543a2ad5091d9a78c8f%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>本次珠海航展适逢30周年，中国排出了庞大的参展阵容。图为12月12日中国空军歼-20A在珠海航展完成飞行表演后降落至停机坪，飞行员向观众挥手致意。 （中新社）</em>
+</p>
+<p>第十六届中国国际航空航天博览会，本月中在广东省珠海市闭幕。本次珠海航展适逢举办30周年，中国排出了庞大的参展阵容。空军展出了歼-20A、歼-35A两型隐身战机，以及运-20B大型远程运输机；海军的“航母舰载机五件套”，以及075型两栖攻击舰、055型万吨驱逐舰也集中亮相。曾经在武器装备领域与美俄存在巨大“代差”的中国，军力递进之迅猛，确属罕见。
+</p>
+<p>不过，在这背后，难掩另一个尴尬问题。那就是负责研发制造这些“大杀器”的军工企业负责人，在近年来的反腐风暴中，几乎被一网打尽。例如，中国核工业集团董事长余剑锋，中国航天科技集团董事长吴燕生，中国航天科工集团董事长袁洁，中国船舶集团董事长温刚，中国兵器工业集团董事长刘石泉，中国航空工业集团董事长谭瑞松，中国航空发动机集团董事长曹建国，中国工程物理研究院院长刘仓理，中国航空工业集团副总经理杨伟等，可谓不胜枚举。
+</p>
+<p>此外，出身军工系统的中共中央政治局委员马兴瑞、湖南省委书记许达哲、工信部部长金壮龙、中央军民融合发展委员会办公室常务副主任雷凡培、全国总工会党组书记徐留平等副国级、正部级高官，亦被拿下。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261222-10187753"/>
+    <summary>第十六届中国国际航空航天博览会，本月中在广东省珠海市闭幕。本次珠海航展适逢举办30周年，中国排出了庞大的参展阵容。空军展出了歼-20A、歼-35A两型隐身战机，以及运-20B大型远程运输机；海军的“航母舰载机五件套”，以及075型两栖攻击舰、055型万吨驱逐舰也集中亮相。曾经在武器装备领域与美俄存在巨大“代差”的中国，军力递进之迅猛，确属罕见。</summary>
+    <category term="中国"/>
+    <category term="中国政治"/>
+    <category term="中共反腐"/>
+    <category term="军事"/>
+    <category term="航空"/>
+    <published>2026-12-22T18:18:22+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261222-10191859</id>
     <title>中国支持民企发起人工智能和集成电路等国家重大项目</title>
     <updated>2026-12-22T12:48:31.314442+00:00</updated>
@@ -4141,54 +4205,6 @@
     <category term="中国商务部"/>
     <category term="财经看点"/>
     <published>2026-12-22T14:50:03+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261222-10190369</id>
-    <title>月之暗面推适配中国国产晶片的低成本AI模型</title>
-    <updated>2026-12-22T12:48:31.314442+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce3a2e1befcb1730a2e21e9abfccac5f564e633dc3042237209f6d86d5ca2704%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>中国人工智能初创公司月之暗面（Moonshot AI）星期二（12月22日）推出轻量级模型Kimi K3.2 Flash，称已针对华为、阿里巴巴等企业研发的国产晶片完成适配和优化。 （路透社档案照片）</em>
-</p>
-<p>美国国会通过进一步收紧对华先进晶片出口管制的法案之际，中国人工智能（AI）初创公司月之暗面推出旗下首款轻量级Flash模型，称已针对华为、阿里巴巴等中国科技巨头研发的国产晶片完成适配和优化。
-</p>
-<p>综合法新社、彭博社和中国IT之家报道，月之暗面星期二（12月22日）宣布推出Kimi K3.2 Flash模型，主打高速、低成本，力求在速度、成本和性能之间取得更好的平衡。
-</p>
-<p>月之暗面称，新模型已针对华为昇腾950DT、阿里巴巴旗下平头哥研发的真武890等国产晶片进行适配和优化，可充分发挥国产晶片的算力，在不影响模型输出质量的情况下高效完成推理任务。
-</p>
-<p>Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理图片和视频，适用于文档处理、信息提取、内容分类等高频任务，以及实时助手、浏览器操作等对响应速度要求较高的应用场景。
-</p>
-<p>月之暗面也坦言，新模型在处理较复杂任务时，表现仍不及旗下旗舰模型K3.1 Pro，与其他前沿模型相比也存在明显差距。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa3f263f1d4c5c504f8d100d3051260a70ac5dfaaea5cd6dc21acb87ed3c750e7&q=75"/>
-</p>
-<p align="center"><em>月之暗面据报在华租用英伟达顶级AI晶片 涉违反美国管制规定</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fcf473c4ec7b28174e60226647a6a6cc6d4622d2716c530eb7760a6def84b22&q=75"/>
-</p>
-<p align="center"><em>月之暗面发布K3模型首个重大升级 降低网络攻击能力</em>
-</p>
-<p>不过，新模型的调用成本大幅降低。通过应用程序编程接口（API）调用新模型，每百万输入词元收费2元（人民币，下同，约0.39新元），每百万输出词元收费8元，较今年10月发布的K3.1 Pro标准版分别低约85%和88%。
-</p>
-<p>新模型从星期二起陆续在Kimi网页版、手机应用及编程工具等平台上线，预计24小时内向所有用户开放。月之暗面也将在未来几周开放API及模型权重。
-</p>
-<p>中国其他科技企业也在竞相推出成本更低的AI模型。腾讯星期一（12月21日）宣布旗下混元轻量级模型Hy4.1 flash开放公测申请，称新模型在日常办公任务中的表现略优于上个月推出的旗舰模型Hy4，成本却仅为后者的十二分之一。
-</p>
-<p>中国AI企业加快推出低成本模型之际，美国正进一步收紧对华先进晶片及半导体制造设备的出口管制。
-</p>
-<p>美国国会星期一通过《2026年出口管制现代化法案》，旨在进一步限制中国获取先进AI晶片及相关制造技术。法案接下来将交由美国总统特朗普签署。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261222-10190369"/>
-    <summary>美国国会通过进一步收紧对华先进晶片出口管制的法案之际，中国人工智能（AI）初创公司月之暗面推出旗下首款轻量级Flash模型，称已针对华为、阿里巴巴等中国科技巨头研发的国产晶片完成适配和优化。</summary>
-    <category term="月之暗面"/>
-    <category term="中国"/>
-    <category term="人工智能"/>
-    <category term="财经看点"/>
-    <category term="AI"/>
-    <published>2026-12-22T14:32:32+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261222-10192605</id>
