@@ -1,3 +1,43 @@
+### WA economy is sailing smoothly but global storms could rock the boat
+
+*2026-12-22 21:18｜Keane Bourke*
+
+Should global economic conditions wreak havoc on the WA economy, a state government used to excellent books could soon be scrimping and saving like the rest of us.
+
+標籤：Economy、State and Territory Government、State and Territory Parliament、Government and Politics
+
+
+---
+### Beirut blast indictment accuses ex-prime minister, 50 officials of murder
+
+*2026-12-22 21:06*
+
+An indictment over the 2020 Port of Beirut blast ‌has accused more than 50 former officials of murder, including the ‌country's former prime ‌minister.
+
+標籤：World Politics
+
+
+---
+### What a Gold Coast murder trial revealed about coercive control
+
+*2026-12-22 21:02｜Charmayne Allison*
+
+Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepdad was dead, and he was charged with his murder.
+
+標籤：Domestic Violence、Courts
+
+
+---
+### BOM watches possible Christmas Day cyclone in north Qld
+
+*2026-12-22 21:00｜Emily Anderson*
+
+A cold front will bring severe storms with large hail to southern parts of Queensland, while the far north is bracing for a possible cyclone.
+
+標籤：Weather
+
+
+---
 ### Remote NT support group helps locals 'learn to become better men'
 
 *2026-12-22 20:39｜Courtney Barrett Peters*
@@ -108,7 +148,7 @@ Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the 
 
 
 ---
-### Independent grocers welcome Christmas rush amid Woolworths cyber attack
+### Christmas 'rat race' for markets, fishers and butchers after Woolworths hack
 
 *2026-12-22 19:23｜Miriah Davis, Lauren Bohane, Kim Honan, Juno Robertson, and Declan Bowring*
 
@@ -128,7 +168,7 @@ A report following a year-long inquiry concluded that the tightening of bail law
 
 
 ---
-### South Korea emerges as key link in Australia's illicit tobacco chain
+### South Korean tip-off leads to seizure of 63 million black market cigarettes
 
 *2026-12-22 19:20｜Danny Tran*
 
@@ -205,43 +245,3 @@ The idea behind Chanel Contos's national movement came about a year before she l
 Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.
 
 標籤：Industrial Relations
-
-
----
-### Australians risk disease and death due to cooling costs in extreme heat
-
-*2026-12-22 18:00*
-
-Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.
-
-標籤：Heating and Cooling、Renewable Energy、Indigenous Australians
-
-
----
-### Let's stop the hyperbole about falling property prices
-
-*2026-12-22 18:00｜Gareth Hutchens*
-
-Property prices are declining from record highs. Why is that a disaster?
-
-標籤：Property Prices、Housing Policy、Interest Rates、Central Banks、Economic Trends and Indicators、Business, Economics and Finance
-
-
----
-### Children are quitting sport earlier as families feel cost pinch
-
-*2026-12-22 18:00｜Marnie Vinall*
-
-Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
-
-標籤：Cost of Living、Sport、Community Organisations、Tennis、Swimming、Australian Rules Football
-
-
----
-### How a scammer turned undercover informant
-
-*2026-12-22 18:00｜Julian Fell and Gina McKeon*
-
-"Daniel Walker" convinced Australians to invest in a scam, then became a witness in an Australian court case.
-
-標籤：Scams and Fraud、Internet、International Law

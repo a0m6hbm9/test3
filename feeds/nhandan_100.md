@@ -2030,15 +2030,13 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-22 09:17｜更新：2026-12-22 09:27｜Nhan Dan Online*
 
-2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2lzlsi9KVtiq_z5mJdEldFpCk1RNfCdzf9gd5gFU7d6Q%2F1.png.webp&q=75"></div>
 
-2026年12月07日星期一 20:28
+2026年12月22日星期二 09:17
 
-12月7日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.80点和226.51点。
+2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
 
 標籤：越南外汇、黄金市场、中心汇率、'越南外汇、中心汇率'
 
@@ -2070,11 +2068,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIg8TwP21Yt4nBH9uL0Gd6s7YDm3U4ie7f6BG_2UK-ZA1A%2Fty-gia-1612.png.webp&q=75"></div>
 
-2026年12月02日星期三 15:28
+2026年12月22日星期二 09:17
 
-12月2日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1669.74点和225.36点。
+2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
 
 標籤：汇率中心、美元、人民币、越南盾、黄金价格、'汇率中心、黄金价格'
 

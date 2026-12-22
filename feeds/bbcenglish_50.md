@@ -70,9 +70,17 @@ Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava n
 
 
 ---
+### Severe weather threatens busy US holiday travel
+
+*2026-12-22 20:45*
+
+Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+
+
+---
 ### Trump confirms deal to sell historic building near White House to his library foundation
 
-*2026-12-22 19:51*
+*2026-12-22 21:08*
 
 Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 
@@ -246,6 +254,14 @@ The 2022 World Cup was different to those that went before - but what can we exp
 
 
 ---
+### Anderson celebrates birthday with win over Smith
+
+*2026-12-22 21:15*
+
+Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
+
+
+---
 ### Brook to come out of retirement to face Eubank in Manchester
 
 *2026-12-22 18:46*
@@ -275,14 +291,6 @@ Ipswich Town are moving closer to appointing England assistant manager Anthony B
 *2026-12-22 07:53*
 
 With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
-
-
----
-### Hood sees off Noppert again to reach third round
-
-*2026-12-22 20:11*
-
-Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.
 
 
 ---

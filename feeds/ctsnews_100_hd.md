@@ -148,38 +148,6 @@
 
 
 ---
-### 林國漳公布首波小內閣　韓瑩接宜蘭首任女副縣長 - 政治
-
-*2026-12-22 19:50｜華視新聞網*
-
-林國漳公布首波小內閣 韓瑩接宜蘭首任女副縣長
-
-九合一大選後，各縣市人事布局備受關注，宜蘭縣準縣長林國漳公布首波小內閣名單，找來參選宜蘭市長失利的韓瑩，擔任副縣長！韓瑩過去在媒體圈及政界資歷豐富，成為宜蘭縣政史上最年輕，也是首位的女性副縣長。另外在桃園，外傳連任成功的市長張善政，屬意即將卸任台東縣長的饒慶鈴當第三副市長，饒慶鈴表示，目前還在掙扎中；準新北市長李四川，則有意延攬雲林縣長張麗善，成為副市長。
-
-主持人說：「宜蘭隊，紅不讓。」選前造勢大會車掃拜票，民進黨宜蘭縣長當選人林國漳，頻和同黨參選宜蘭市長的韓瑩同框，結果韓瑩沒能當選，但現在林國漳公布第一波小內閣名單，韓瑩確定成為宜蘭縣政史上，最年輕也是首位女性副縣長。
-
-時任民進黨發言人韓瑩(2024)說：「我過去呢在公視擔任過政治組的記者，還有晚間新聞的主播。」韓瑩過去政媒界資歷豐富，從新聞記者主播，後轉戰政壇成為民進黨發言人，現在即將成為宜蘭縣的副縣長，盼能為家鄉服務。
-
-而同樣值得關注的，還有副市長將增加至三名的桃園市，台東縣長饒慶鈴VS.桃園市長張善政(11/23)說：「(願望)當然是善政市長高票連任，我沒有禮物送給饒縣長，反而饒縣長在她生日，送給我一個最好的禮物，非常感謝她(是是是)。」
-
-桃園市長張善政，遞上蛋糕為台東縣長饒慶鈴慶生，投票前夕饒慶鈴選在生日當天，特地北上和張善政掃街，外界推測張善政有意延攬具客家背景的饒慶鈴，成為桃園市副市長。
-
-桃園市長張善政說：「尚未成功，還在努力，所以現在不便多說，如果能夠成功，再跟大家詳細報告。」對此饒慶鈴透過文字回應，感謝張市長厚愛，對台東還有割捨不掉的情感以及使命感，目前還在掙扎中。
-
-不過同樣被認為，有可能是副市長人選的，還有苗栗縣副縣長賴香伶，過去曾代表民眾黨參選桃園市長，同樣可能跨縣市擔任副縣長的大咖人選，還有雲林縣長張麗善。
-
-記者VS.雲林縣長張麗善(12/21)說：「(一身喜氣是有好事宣布嗎)沒有啦。」張麗善任期剩不到3天，現在外傳她將北漂到新北，成為李四川的副市長。雲林縣長張麗善(12/21)說：「一切呢等到明朗化的時候，再跟大家做報告。」大選過後地方人事布局，逐漸浮上檯面。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110308.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fda%2Fa8%2F9c%2F06%2Fdaa89c062bde6bb5b9142e5243733fa0.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104803.jpg&q=75"></div>
-
-標籤：宜蘭、小內閣、林國漳
-
-
----
 ### 屏東裝置藝術現「兩支雞腿」　28年老地標解密 - 綜合
 
 *2026-12-21 19:35｜華視新聞網*
@@ -262,9 +230,9 @@
 
 此外，活動官網同步優化操作體驗，當週運動紀錄可延至次週一上傳，並於規定期間內提供「審核前抽換1次」及「駁回後補正1次」（需於當季結束前完成）的彈性機制，讓參與更便利。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5a/c9/90/77/5ac990778c74b69fe2986ead04c0b94a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2Fc9%2F90%2F77%2F5ac990778c74b69fe2986ead04c0b94a.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033107914.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107914.jpg&q=1"></div>
 
 標籤：任務、運動部、運動幣、揮汗有禮
 
@@ -276,7 +244,7 @@
 
 Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨年」來了
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/28/62/fa/cf/2862facf433926da0747697fe7848536.webp"></div><p align="center"><em>圖片翻攝自 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute 臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F28%2F62%2Ffa%2Fcf%2F2862facf433926da0747697fe7848536.webp&q=75"></div><p align="center"><em>圖片翻攝自 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute 臉書</em></p>
 
 網友於 2023 年發起要在跨年夜當日「在大安森林公園一邊哭一邊跨年」活動，致敬電影《愛情萬歲》30 週年，意外引起網路關注，活動當日也吸引了百人到場響應。活動也吸引國家電影及視聽文化中心響應，進而舉辦「大安森林一邊哭（ 一邊看電影 ）一邊跨年」，首場活動更邀請到導演蔡明亮、主演楊貴媚及李康生到場，引發話題。而國家電影及視聽文化中心近日正式宣布今年也將舉辦「在大安森林公園一邊哭（一邊看電影）一邊跨年㊂ 」。
 
@@ -290,39 +258,13 @@ Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨�
 
 21:30 最後淚淚・Happy New Tear《愛情萬歲》4K數位修復版。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611013096150.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611013096150.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114596.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114592.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114592.jpg&q=75"></div>
 
 標籤：跨年、大安森林公園、國家電影及視聽文化中心
-
-
----
-### 審判瑕疵！網紅稱不會拋下病母　交保1年潛逃中國 - 社會
-
-*2026-12-22 18:40｜華視新聞網*
-
-審判瑕疵！網紅稱不會拋下病母 交保1年潛逃中國
-
-台中市一名擁有破萬粉絲的網紅「混血89」，去年受託處理債務糾紛，猛踹被害人頭部，導致對方重傷昏迷，被依重傷害未遂罪嫌羈押，事後聲稱家中生病母親需要照顧，被法官裁定8萬元交保，「混血89」一審時被判刑3年6個月。不過，由於一審法官曾參與聲押裁定，卻未依法迴避，導致審判程序出現瑕疵，因此在二審時撤銷判決、發回重審，從交保到重新開庭，前後長達一年，沒想到網紅早已棄保潛逃，還高調在社群平台分享自己在中國廣州的生活。
-
-當事網紅「混血89」說：「我跟你講，大陸物價是真的便宜。」在IG上有1.4萬名粉絲，綽號「混血89」的楊姓網紅，拍攝多支短影音，分享自己在中國廣州的生活，但看似光鮮亮麗的他，其實是一名通緝犯。
-
-當事網紅「混血89」說：「我『黑』是沒錯，但是這邊有比我更『黑』的人。」去年5月他受託處理債務糾紛，在台中太平一間旅館內，猛踹被害人頭部，導致對方重傷昏迷指數一度僅剩3分。
-
-法院考量他過去有多次通緝紀錄裁定羈押，不過網紅聲稱家中病母需要照顧，強調自己不可能拋下母親逃亡，同年11月8日獲8萬元交保，一審法院依重傷害未遂罪判刑3年6個月，網紅不服提起上訴，二審卻因一審法官未依法迴避，撤銷原判決發回重審，沒想到交保滿一年，法院重新開庭網紅卻未到庭，一查才發現人早已出境。
-
-從交保到二審撤銷判決，歷經半年時間，發回重審後，又等了將近半年才開庭，前後長達一年，官司還沒打完，網紅就已經棄保潛逃出境。非當事律師陳頂新說：「本件的情況，由於法官應迴避而沒有迴避，確實導致了審理期間的延長，此部分亦間接促成，被告可能有逃亡風險。」
-
-究竟為何審判程序被拉長，因為依照《法院組織法》規定，同一案件的聲押庭和審判庭，必須由不同法官負責，但本案丁姓法官曾裁定網紅羈押，卻又參與一審判決，導致審判程序出現瑕疵，遭二審發回更審，網紅棄保潛逃還囂張高調，分享境外生活，從審判程序出現瑕疵到被告出境逃匿，司法防逃機制是否周延，再度受到檢視。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fea%2F45%2Fa9%2Fdf%2Fea45a9df4f6c5b2b3b574a6e25813ad6.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F64%2Fa8%2F91%2F9c%2F64a8919c36a83dd75b5389194be40dbd.webp&q=75"></div>
-
-標籤：台中、中國、棄保、潛逃、網紅
 
 
 ---
@@ -422,7 +364,7 @@ Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114816.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114816.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 

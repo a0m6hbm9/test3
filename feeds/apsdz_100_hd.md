@@ -42,7 +42,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/1ebeefa33c986e66320fcb7c17d490bb.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1ebeefa33c986e66320fcb7c17d490bb.webp&q=75"></div>
 
 持续发力与严惩一切威胁国民经济行为的决心
 
@@ -260,7 +260,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/f3d07303e80d6b2d9ab9341adc44ad99.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff3d07303e80d6b2d9ab9341adc44ad99.webp&q=75"></div>
 
 布费德什会见美国驻阿尔及利亚大使馆临时代办
 
@@ -274,7 +274,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/003cb47779216e9edf0e6954c22e3fef.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F003cb47779216e9edf0e6954c22e3fef.webp&q=75"></div>
 
 埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
 
@@ -370,8 +370,6 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=75"></div>
-
 2026年十二月22日 周二 20:02
 
 布维拉——过去两天，朱尔朱拉山脉高地及蒂克日达（Tikjda，位于布维拉东北部）一带降下大雪。周二一早，这里便吸引了大批游客，其中包括来自周边省份、前来欣赏大自然在冬季奉上的美景的家庭。
@@ -381,8 +379,6 @@
 ### 第八届撒哈拉旅游国际节闭幕
 
 *2026-12-22*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/9a2ac2b00d409d1d334e0addfcb7faea.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月22日 周二 19:18
 
@@ -394,7 +390,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/6a76d97c11e6d7e6afbaf2abd2ffd72c.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6a76d97c11e6d7e6afbaf2abd2ffd72c.webp&q=75"></div>
 
 布泽格扎强调采取综合视角以强化水安全并应对气候挑战的重要性
 
@@ -408,8 +404,6 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/77228a50c1e35e9d6c337f031de84794.webp"></div>
-
 库伊德里主持药用胶囊生产工业单位落成典礼
 
 2026年十二月22日 周二 18:56
@@ -422,7 +416,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/02135365b891578a114b5c1b88302a9c.webp"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/02135365b891578a114b5c1b88302a9c.webp?w=1200&ssl=1&quality=75"></div>
 
 发布2026年度工作总结并签署多项行业协议
 
@@ -436,7 +430,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://www.aps.dz/cn/assets/article/ed16466030f50e5bdbeadaa7f980e41c.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fed16466030f50e5bdbeadaa7f980e41c.webp&q=75"></div>
 
 专家与协会高度评价共和国总统保护国民经济的决心
 

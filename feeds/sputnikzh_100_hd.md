@@ -770,19 +770,19 @@ MIA „Rossiya Segodnya“
 ---
 ### 俄军事专家：扎波罗热普列奥布拉任斯基大桥曾是乌军第聂伯河左岸部队的关键补给通道
 
-*2026-12-23 02:50｜俄罗斯卫星通讯社*
+*2026-12-23 02:50｜更新：2026-12-23 05:14｜俄罗斯卫星通讯社*
 
 俄罗斯国防部发布通报称，俄军对扎波罗热市的普列奥布拉任斯基大桥实施了打击。乌克兰武装部队此前经该桥调运军事装备和物资。据悉，这座桥是扎波罗热市区内仅存的几条仍可通行的跨第聂伯河通道之一。
 
-军事评论员、前战地记者阿列克谢·博尔津科在接受俄罗斯卫星通讯社采访时表示，普列奥布拉任斯基大桥曾是扎波罗热地区乌军第聂伯河左岸部队的关键补给通道。他指出，随着该桥遭袭，加之此前斜拉桥和第聂伯水电站坝顶上的道路受损，扎波罗热市左岸城区与位于第聂伯河右岸的主城区之间的交通联系实际上已被切断。
+军事评论员、前战地记者阿列克谢·博尔津科在接受俄罗斯卫星通讯社采访时表示，普列奥布拉任斯基大桥曾是扎波罗热地区乌军第聂伯河左岸部队的关键补给通道。他指出，由于该桥遭袭，加之此前斜拉桥和第聂伯水电站坝顶道路受损，扎波罗热市左岸城区与位于第聂伯河右岸的主城区之间的交通联系实际上已中断。
 
-这位专家表示：“这是一条非常重要的交通线，如今已被我们切断。乌军已无法运送某些重型装备，尤其是弹药补给也受到了影响。”
+这位专家表示：“这是一条非常重要的交通线，如今已被我们切断。乌军已无法运送某些重型装备，弹药补给也受到了影响。”
 
-他指出，经第聂伯罗彼得罗夫斯克绕行的路程约为180公里，而运送弹药的卡车车队也在途中被摧毁。
+他指出，经第聂伯罗彼得罗夫斯克绕行的路程约为180公里；此外，弹药运输车队也在途中被摧毁。
 
-博尔津科强调，普列奥布拉任斯基大桥早在苏联时期修建时就采用了所谓的三倍安全系数，而第聂伯河至今仍是乌克兰境内的重要分界线。他认为，如果早在2022年就摧毁第聂伯河上所有关键的过河通道，解放顿涅茨克人民共和国和卢甘斯克人民共和国的行动本可以更加从容、更加顺利。
+博尔津科强调，普列奥布拉任斯基大桥早在苏联时期修建时就采用了所称的三倍安全系数，而第聂伯河至今仍是乌克兰境内的重要分界线。他认为，如果早在2022年就摧毁第聂伯河上所有关键的过河通道，解放顿涅茨克人民共和国和卢甘斯克人民共和国的行动本可以更加顺利。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -808,7 +808,7 @@ MIA „Rossiya Segodnya“
 
 战报指出，俄军“第聂伯”军队集团部队继续消灭在扎波罗热州基洛沃居民点被包围的敌军，挫败了乌军在扎波罗热州奥达罗夫卡居民点的突围企图。过去一昼夜，乌军在该方向损失达20名军人、4辆汽车和2座电子战站。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -1466,6 +1466,46 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 索比亚宁：5架飞往莫斯科的无人机被国防部防空系统击落
+
+*2026-12-23 05:05｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+索比亚宁：5架飞往莫斯科的无人机被国防部防空系统击落
+
+俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁宣布，5架飞往莫斯科的无人机被国防部防空系统击落。 2026年12月23日, 俄罗斯卫星通讯社
+
+2026-12-23T05:05+0800
+
+索比亚宁在其Max平台频道上写道：“5架无人机被国防部防空系统击落。” 他还补充说，应急部门专家正在残骸坠落现场进行清理工作。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+© Ministry of Defence of the Russian Federation
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/09/1069680051_0:9:1281:729_1920x0_80_0_0_8aaac15fdb4cb257ac141c2f534cc31d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁宣布，5架飞往莫斯科的无人机被国防部防空系统击落。
+
+在其Max平台频道上写道：“5架无人机被国防部防空系统击落。”
+
+他还补充说，应急部门专家正在残骸坠落现场进行清理工作。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/0e/1073234490_0:410:3072:1639_1920x0_80_0_0_04f2eb4060672b9bb831109effcfe6c6.jpg?w=1200&ssl=1&quality=75"></div>
+
+俄罗斯国防部：防空部队一日内击落94架乌克兰无人机
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：军事、俄罗斯、莫斯科、无人机
+
+
+---
 ### 俄罗斯国防部：防空部队一日内击落94架乌克兰无人机
 
 *2026-12-23 04:23｜俄罗斯卫星通讯社*
@@ -1586,7 +1626,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexander Kryazhev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/1c/1039616981_0:1:3310:1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：基辅政权在谈判过程中没有表现出多大的灵活性 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F1c%2F1039616981_0%3A1%3A3310%3A1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg&q=75"></div><p align="center"><em>克宫：基辅政权在谈判过程中没有表现出多大的灵活性 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统新闻秘书佩斯科夫表示，基辅政权在乌克兰调解谈判进程中没有表现出多大的灵活性。
 
@@ -1624,7 +1664,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:0:3074:1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A0%3A3074%3A1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg&q=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 卫星通讯社莫斯科12月22日电 俄罗斯总统普京12月22日表示，世界上越来越多国家表示愿意与欧亚经济联盟合作。
 
@@ -1632,7 +1672,7 @@ MIA „Rossiya Segodnya“
 
 普京总统在大范围会议上说：“尊敬的各位同事，正如已经多次强调的那样，和我们的一体化行动正在受到海外的关注，越来越多的国家表示愿意与我们欧亚经济联盟建立互利关系，希望建立业务和商业联系。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/07/1072682877_0:310:3001:1510_1920x0_80_0_0_66191b0e9e9aa5fa1368455a6f628a35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F07%2F1072682877_0%3A310%3A3001%3A1510_1920x0_80_0_0_66191b0e9e9aa5fa1368455a6f628a35.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长
 
@@ -1664,7 +1704,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vladyslav Vodnev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/07/1072682877_0:66:3001:1754_1920x0_80_0_0_d56e3f690564211e05e25d4cf2f0be17.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F07%2F1072682877_0%3A66%3A3001%3A1754_1920x0_80_0_0_d56e3f690564211e05e25d4cf2f0be17.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 卫星通讯社圣彼得堡12月22日电 俄罗斯总统普京表示，欧亚经济联盟有效运转，并在不断促进成员国的经济增长。
 
@@ -1696,7 +1736,7 @@ MIA „Rossiya Segodnya“
 
 兰特拉托娃补充说，有记录显示，基辅政权代表对俄罗斯战俘施以电击酷刑，并在他们身上烙上三叉戟印记。她说：“你知道，就像纳粹分子在苏联时期战争期间给俄罗斯士兵打烙印一样，现在同样的法西斯行径正在重演。他们用特制的烙铁在这些士兵身上印上三叉戟标记。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/0a/1058298793_0:410:3072:1639_1920x0_80_0_0_224af3135cca665eac0877e51331b730.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F0a%2F1058298793_0%3A410%3A3072%3A1639_1920x0_80_0_0_224af3135cca665eac0877e51331b730.jpg&q=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验
 
@@ -1730,7 +1770,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“所有这些都为我们每个国家带来实际回报，积极影响关键的宏观经济指标，并有助于确保我们经济的稳定与韧性。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758954_0:326:3075:1556_1920x0_80_0_0_391def2b92ad09d92428019fd30fa5cc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>独联体国家领导人的非正式峰会于周一在圣彼得堡拉开帷幕 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074758954_0%3A326%3A3075%3A1556_1920x0_80_0_0_391def2b92ad09d92428019fd30fa5cc.jpg&q=75"></div><p align="center"><em>独联体国家领导人的非正式峰会于周一在圣彼得堡拉开帷幕 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：必须支持非洲国家对与欧亚建立联络的意向
 
@@ -1764,7 +1804,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Dmitry Astakhov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074231744_755%3A333%3A3108%3A1657_1920x0_80_0_0_0ec8f64568fb659b12eb9c1b7342991d.jpg&q=75"></div><p align="center"><em>俄总理米舒斯京 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074231744_755:333:3108:1657_1920x0_80_0_0_0ec8f64568fb659b12eb9c1b7342991d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄总理米舒斯京 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯总理米哈伊尔·米舒斯京表示，俄罗斯计划将人工智能（AI）技术应用于人民经济和生活的各个领域，为此需要强大的算力支撑。
 
@@ -1800,7 +1840,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“所有这些都为我们每个国家带来实际回报，积极影响关键的宏观经济指标，并有助于确保我们经济的稳定与韧性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_a091ac524e42adf230c110168d3e6e9a.jpg&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟
 
@@ -1838,7 +1878,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫在回答记者关于莫斯科是否期望柏林在收到有关乌克兰的资料后会改变立场的问题时说：“一切都将取决于柏林希望对这些资料进行多深入的了解。至少，我方已经确保德国领导人能够获取这些资料。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102198%2F62%2F1021986281_0%3A150%3A1001%3A550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102198/62/1021986281_0:150:1001:550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄外交部：德国试图通过支持基辅来掩盖乌克兰新纳粹主义的问题
 
@@ -1924,7 +1964,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Ng Han Guan
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074476581_0:0:2501:1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074476581_0%3A0%3A2501%3A1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg&q=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月份俄罗斯继续减少中国啤酒进口，进口额较10月份下降25%，至403万美元。
 
@@ -1960,7 +2000,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaly Timkiv
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101995/52/1019955232_0:330:2872:1945_1920x0_80_0_0_cb0965c5152dcd3760ad279411d89849.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101995%2F52%2F1019955232_0%3A330%3A2872%3A1945_1920x0_80_0_0_cb0965c5152dcd3760ad279411d89849.jpg&q=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，11月份俄罗斯对华大麦出口额达到创纪录的4590万美元。
 
@@ -2108,7 +2148,7 @@ MIA „Rossiya Segodnya“
 
 火灾导致热解装置数台设备受损。维修需要时间，加之冬季调试难度较大，因此决定明年一次性启动所有装置。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053634863_0:591:3072:1820_1920x0_80_0_0_1513ae1e4950d5e26d3e1794f076bcda.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯阿穆尔州州长瓦西里·奥尔洛夫 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053634863_0%3A591%3A3072%3A1820_1920x0_80_0_0_1513ae1e4950d5e26d3e1794f076bcda.jpg&q=75"></div><p align="center"><em>俄罗斯阿穆尔州州长瓦西里·奥尔洛夫 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
 
 俄州长：2027年后天然气产业集群将大大改变阿穆尔州宏观经济指标
 
@@ -2130,7 +2170,7 @@ MIA „Rossiya Segodnya“
 
 刘慈欣的其他作品也已被翻译成俄文，包括长篇小说《黑暗森林》《死神永生》《球状闪电》《超新星纪元》，以及短篇小说集《流浪地球》和《朝闻道》。这些作品大部分是从英文版转译而来的。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/0c/1074090891_0:72:1280:584_1920x0_80_0_0_ea24fcf75c68c67ef19b6bfc6d271ce5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国著名导演牟森 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0c%2F1074090891_0%3A72%3A1280%3A584_1920x0_80_0_0_ea24fcf75c68c67ef19b6bfc6d271ce5.jpg&q=75"></div><p align="center"><em>中国著名导演牟森 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
 
 中国导演牟森： 话剧《静静的顿河》一定会到中国巡演 希望能将契诃夫作品搬上舞台
 
@@ -2154,7 +2194,7 @@ MIA „Rossiya Segodnya“
 
 米努林娜表示，最大外资投资者-中国海尔集团已在鞑靼斯坦建成有六座工厂，并正继续扩大对当地的投资。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102854/77/1028547725_0:405:3072:1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102854%2F77%2F1028547725_0%3A405%3A3072%3A1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg&q=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验
 
@@ -2178,7 +2218,7 @@ MIA „Rossiya Segodnya“
 
 中国海关总署12月8日发布的统计数据显示，2026年1月至11月，中俄贸易总额达2717.96亿美元，同比增长33.4%。其中，前11个月，中国对俄罗斯出口1215.38亿美元，同比增长32.5%；中国自俄罗斯进口1502.58亿美元，同比增长34.2%。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/08/09/1052371017_0:397:3138:1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F08%2F09%2F1052371017_0%3A397%3A3138%3A1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png&q=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 俄罗斯建筑师考察中国成都城市规划实践经验
 
@@ -2202,7 +2242,7 @@ MIA „Rossiya Segodnya“
 
 首届全俄国际学术与实践会议“太极拳——人类非物质文化遗产•中华文明瑰宝”于2025年12月12日在莫斯科举行。此前中国传统太极拳研究会依托俄罗斯科学院中国与现代亚洲研究所开展活动。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069758814_0:410:3072:1639_1920x0_80_0_0_529f0adfe82026bd3c1f600b58bdc343.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069758814_0%3A410%3A3072%3A1639_1920x0_80_0_0_529f0adfe82026bd3c1f600b58bdc343.jpg&q=75"></div><p align="center"><em>中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行
 
@@ -2222,7 +2262,7 @@ MIA „Rossiya Segodnya“
 
 第二届全俄国际学术与实践会议“太极拳——人类非物质文化遗产•中华文明瑰宝”于2026年12月18日在莫斯科举行。本次国际学术会议由俄罗斯科学院中国与现代亚洲研究所、俄中友好协会与中国传统太极拳研究会共同主办。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/11/1069809779_0:43:3072:1272_1920x0_80_0_0_765f85e590d91d4dc75ee6ceff285549.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部发言人：俄罗斯人喜欢中国春节 - 俄罗斯卫星通讯社, 1920, 17.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F11%2F1069809779_0%3A43%3A3072%3A1272_1920x0_80_0_0_765f85e590d91d4dc75ee6ceff285549.jpg&q=75"></div><p align="center"><em>俄外交部发言人：俄罗斯人喜欢中国春节 - 俄罗斯卫星通讯社, 1920, 17.02.2026</em></p>
 
 標籤：俄中关系、文化、国际
 
@@ -2244,7 +2284,7 @@ MIA „Rossiya Segodnya“
 
 发言人表示，中俄友谊历久弥坚，两国合作前景广阔。展望2027年，相信在两国元首领航掌舵下，中俄双方将牢牢把握新时代发展机遇，夯实永久睦邻友好，深化全面战略协作，提升互利合作水平，不断推动两国各自发展振兴，完善全球治理。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/14/1071414383_0:140:1024:550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F14%2F1071414383_0%3A140%3A1024%3A550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg&q=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
 
 標籤：中国、俄罗斯、俄中关系、合作、友谊
 
@@ -2262,7 +2302,7 @@ MIA „Rossiya Segodnya“
 
 问：你们实验室目前有哪些技术和产品已经引起市场和落地应用的兴趣？
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/09/02/1043634026_0:410:3073:1639_1920x0_80_0_0_a9d06103c57757ddb239d6974070d593.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄能源部：俄煤炭行业扶持措施重心将转向刺激投资 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F02%2F1043634026_0%3A410%3A3073%3A1639_1920x0_80_0_0_a9d06103c57757ddb239d6974070d593.jpg&q=75"></div><p align="center"><em>俄能源部：俄煤炭行业扶持措施重心将转向刺激投资 - 俄罗斯卫星通讯社, 1920, 15.10.2026</em></p>
 
 俄能源部：俄煤炭行业扶持措施重心将转向刺激投资
 
@@ -2272,7 +2312,7 @@ MIA „Rossiya Segodnya“
 
 问：在你们中心学习对未来的职业生涯有什么帮助？学生能否在就读期间参与企业感兴趣的项目？
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101822/58/1018225869_0:138:2774:1248_1920x0_80_0_0_d902a13d67826fb38c58a148798f400d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>切尔尼科娃校长：俄罗斯国立科技大学工程技术中心竣工 - 俄罗斯卫星通讯社, 1920, 01.04.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101822%2F58%2F1018225869_0%3A138%3A2774%3A1248_1920x0_80_0_0_d902a13d67826fb38c58a148798f400d.jpg&q=75"></div><p align="center"><em>切尔尼科娃校长：俄罗斯国立科技大学工程技术中心竣工 - 俄罗斯卫星通讯社, 1920, 01.04.2026</em></p>
 
 俄莫斯科国立钢铁合金学院文凭将获得中国等国认证
 
@@ -2302,13 +2342,13 @@ MIA „Rossiya Segodnya“
 
 莫斯科市旅游委员会：中国位列赴莫斯科商务游客来源国前四
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074687813_0:241:2560:1681_1920x0_80_0_0_4a7475bee145cd65e42b5e9cdde98a04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科市旅游委员会：中国位列赴莫斯科商务游客来源国前四 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074687813_0%3A241%3A2560%3A1681_1920x0_80_0_0_4a7475bee145cd65e42b5e9cdde98a04.jpg&q=75"></div><p align="center"><em>莫斯科市旅游委员会：中国位列赴莫斯科商务游客来源国前四 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 莫斯科市旅游委员会主席叶夫根尼·科兹洛夫在全球会奖旅游大会（Meet Global MICE Congress）期间表示：“赴莫斯科商务客流的增速持续保持高位。2022年至2026年期间，这一增速实际上约为莫斯科整体客流增速的1.5倍。远程外国以‘商务出行’为目的赴莫斯科的客人数量实现了翻倍增长。”
 
 他指出：“来自远程外国的商务出行中，约三分之二集中在四个国家，分别是中国、印度、土耳其和越南。并且，这四个国家每四名赴莫斯科的中，就有一人是出于商务目的。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/0b/1e/1062913755_0:16:3075:1246_1920x0_80_0_0_88657af0a7b8d9b9013cd5b88dc911ad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0b%2F1e%2F1062913755_0%3A16%3A3075%3A1246_1920x0_80_0_0_88657af0a7b8d9b9013cd5b88dc911ad.jpg&q=75"></div><p align="center"><em>中国游客 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 中俄友好、和平与发展委员会：中国游客数量增长有望带动俄旅游产业发展
 
@@ -2317,6 +2357,68 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：中国、俄中关系、旅游、国际
+
+
+---
+### 斯洛伐克总理：部分欧盟国家希望乌克兰冲突持续下去，乌克兰政客不想和平
+
+*2026-12-23 05:38｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社布拉迪斯拉发电 斯洛伐克总理菲佐表示，部分欧洲联盟国家希望乌克兰冲突持续下去，因为它们能从中获利。他还表示，乌克兰政治领导层不想和平，因为他们从西方获得无限的资金资源，并且无需民主选举就能继续掌权。
+
+在接受斯洛伐克通讯社（TASR）采访时说：“欧盟内部有一些想要战争的国家，因为这对它们有利。”
+
+菲佐指出，这些国家之所以希望让乌克兰冲突继续，是因为它们在向基辅输送武器中赚钱。
+
+菲佐说：“我不相信乌克兰民众不想和平，人们当然不想要战争，他们会接受和平，哪怕是就在明天。如果有谁不想要和平，那就是乌克兰的政治领导人，因为他们有西方的无限资金资源，而且他们无需进行民主选举就能继续掌权。”
+
+菲佐指出，（达成）乌克兰和平协议将需要大量妥协和让步，基辅的政客应停止以西方国家的利益为指导，应去寻求解决这一局势。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/10/1059097408_0:567:3072:1796_1920x0_80_0_0_323bc615fe47a42557586ee468015d0b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>斯洛伐克总理菲佐 - 俄罗斯卫星通讯社, 1920, 27.09.2026</em></p>
+
+菲佐总理：斯洛伐克士兵不会参与北约挑起的与俄冲突
+
+標籤：国际、斯洛伐克、乌克兰、欧盟
+
+
+---
+### 黄仁勋承诺将只向那些经过核验的合作伙伴出售英伟达芯片
+
+*2026-12-23 05:23｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿电 此前陷入“违反美国出口法规”丑闻的英伟达公司（Nvidia）首席执行官黄仁勋承诺，英伟达将只向那些经过核验的公司和伙伴国家出售芯片。
+
+12月20日，参议院通过一项旨在加强对华及对其他一些国家出口先进人工智能（AI）芯片管制的法案。。
+
+黄仁勋在阐述调整时说：“代替出售产品，我们实质上将出租产品。这样一来，从国家安全角度出发，只要资产仍归我们所有，我们就能精确掌握其在整个生命周期的物理位置和数字状态。”
+
+美国商务部6月表示，堵住了一个潜在法律漏洞，该漏洞此前允许通过第三国向受美国武器禁运的国家出口先进芯片。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F1d%2F1069527380_0%3A410%3A3071%3A1638_1920x0_80_0_0_c7fb45cb5665ef47ee261fac5509ef97.jpg&q=75"></div><p align="center"><em>芯片 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+中国商务部：美方严重阻碍科技普惠发展与良性竞争
+
+標籤：国际、美国、芯片
+
+
+---
+### 美军南方司令部证实在古巴附近举行演习
+
+*2026-12-23 05:14｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿电 美军南方司令部向卫星社证实，美军正在古巴关塔那摩海军基地附近举行演习。
+
+12月22日早些时候，路透社报道，在加勒比海进行了一系列演习，其中包括关塔那摩基地附近。
+
+美军南方司令部发言人对卫星社说：“美军南方司令部正在加勒比海地区进行一系列海上和登陆演习，其中包括在古巴美国关塔那摩海军基地地区。”
+
+12月19日，《华尔街日报》援引美国消息人士的话报道，美国将在未来几周向关塔那摩基地调派海军陆战队部队进行军事演习，以此作为向古巴施压的杠杆。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:410:3072:1639_1920x0_80_0_0_02e2bb64acae1adb6ded8dcc6d42d5c9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国五角大楼 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+
+美媒：五角大楼讨论针对古巴可能开展军事行动的方案
+
+標籤：国际、军事、美国、古巴
 
 
 ---
@@ -2332,7 +2434,7 @@ MIA „Rossiya Segodnya“
 
 正如欧盟委员会主席乌尔苏拉·冯德莱恩此前宣布的那样，欧盟将于周二向乌克兰转移近 100 亿欧元，这是此前商定的 900 亿欧元贷款的一部分，这将使自 2022 年以来欧洲对基辅的支持总额达到 2660 亿欧元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102198%2F62%2F1021986281_0%3A150%3A1001%3A550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102198/62/1021986281_0:150:1001:550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄外交部：德国试图通过支持基辅来掩盖乌克兰新纳粹主义的问题
 
@@ -2639,25 +2741,3 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：胡塞武装、国际、沙特、石油天然气
-
-
----
-### 媒体：以色列将斥资8.77亿美元用于获取英伟达人工智能算力
-
-*2026-12-22 21:53｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社特拉维夫12月22日电 据以色列“ i24NEWS ”电视台报道，以色列与科技公司Nebius签署了一份为期六年、价值8.77亿美元的合同，这份合同将确保以色列获得用于发展人工智能（AI）的先进算力。
-
-合同规定，将使用英伟达最新处理器，来满足高校、政府机构以及企业的（算力）需求。
-
-大部分计算基础设施将部署在以色列境外。不过，为应对算力访问中断的情况，协议规定可将相关设施临时转移至以色列境内。
-
-预计，这批处理器将于2027年11月投入运行。高校、政府部门及私营企业之间的算力资源分配，将依据后续制定的专门机制执行。
-
-11月底，美国英伟达公司宣布与Crusoe、Highrise AI、Nebius和SDS AI四家合作伙伴共同扩建在以色列的基础设施。根据这项计划，计划部署超过20万颗英伟达图形处理器（GPU），用于训练人工智能模型。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0a/0d/1067868109_0:128:960:512_1920x0_80_0_0_73f13fc4c13d683441b93cbd9184ed99.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
-
-专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段
-
-標籤：以色列、国际、人工智能

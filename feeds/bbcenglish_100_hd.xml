@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T20:27:10+00:00</updated>
+  <updated>2026-12-22T21:15:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -101,14 +101,24 @@
     <published>2026-12-22T16:02:27+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crn88j3z3w00o</id>
+    <title>Severe weather threatens busy US holiday travel</title>
+    <updated>2026-12-22T20:45:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crn88j3z3w00o"/>
+    <summary>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.</summary>
+    <published>2026-12-22T20:45:49+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
     <title>Trump confirms deal to sell historic building near White House to his library foundation</title>
-    <updated>2026-12-22T19:51:49+00:00</updated>
+    <updated>2026-12-22T21:08:21+00:00</updated>
     <content type="html"><![CDATA[<p>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"/>
     <summary>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.</summary>
-    <published>2026-12-22T19:51:49+00:00</published>
+    <published>2026-12-22T21:08:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwy7780gjj2do</id>
@@ -321,6 +331,16 @@
     <published>2026-12-22T15:33:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
+    <title>Anderson celebrates birthday with win over Smith</title>
+    <updated>2026-12-22T21:15:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
+    <summary>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.</summary>
+    <published>2026-12-22T21:15:27+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno</id>
     <title>Brook to come out of retirement to face Eubank in Manchester</title>
     <updated>2026-12-22T18:46:10+00:00</updated>
@@ -359,16 +379,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o"/>
     <summary>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.</summary>
     <published>2026-12-22T07:53:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
-    <title>Hood sees off Noppert again to reach third round</title>
-    <updated>2026-12-22T20:11:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
-    <summary>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.</summary>
-    <published>2026-12-22T20:11:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
