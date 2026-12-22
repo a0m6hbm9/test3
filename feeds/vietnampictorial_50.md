@@ -1564,19 +1564,19 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 由此可见，新阶段九龙江三角洲的发展不仅要继续发挥农业优势，更要加快向生态农业、多元价值农业、精深加工、海洋经济、物流、科技和创新领域转型。其中，区域联动成为将各自优势转化为整体合力的重要条件；各增长极、重点城市、经济走廊以及生产和服务中心则应纳入统一的发展格局。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/1-222-12-8-20.png?w=800&ssl=1&quality=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F217-14-49-48.jpg&q=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/217-14-49-48.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75"></div><p align="center"><em>烟火气里的无界课堂</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/www26-12-41-19.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
 標籤：培育新动能推动九龙江三角洲 可持续发展
 
@@ -1880,7 +1880,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-59-29.png&q=75"></div><p align="center"><em>大力推广大叻千花之城亲善好客、富有特色的形象</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-7-54-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
 
@@ -1912,9 +1912,9 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-10-12-16.png&q=75"></div><p align="center"><em>从文化资源到越南IP：文学宝库蕴藏巨大潜力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-7-54-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/12/512-8-38-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F911-7-50-57.png&q=75"></div><p align="center"><em>让越南语在多元文化背景下薪火相传</em></p>
 
@@ -2744,19 +2744,19 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 分析人士认为，2027 APEC年的成功将体现在具体合作成果、东道主重任结束后各项倡议能否持续有效实施以及国际社会对越南发展成就和其为区域经济一体化进程所作贡献的认可等方面。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/1-222-12-8-20.png?w=800&ssl=1&quality=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F217-14-49-48.jpg&q=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/217-14-49-48.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-22-52-24.png&q=75"></div><p align="center"><em>培育新动能推动九龙江三角洲 可持续发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75"></div><p align="center"><em>烟火气里的无界课堂</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/www26-12-41-19.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
 標籤：2027 APEC年：越南为塑造区域议程作出贡献
 

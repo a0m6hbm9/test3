@@ -158,8 +158,6 @@ RelatedNews Recommended
 
 他也说，他希望与TikTok进行深入讨论能为媒体从业员带来正面进展，尤其是在确保主流媒体与网红在该平台享有更公平的机会方面。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium&q=75"></div>
 
 標籤：法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇、news malaysia
@@ -288,8 +286,6 @@ RelatedNews Recommended
 
 “民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
 
 
@@ -417,8 +413,6 @@ RelatedNews Recommended
 目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
 
 此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭充公。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：主嫌大卫乌丁再延扣6天助查、news malaysia
 
@@ -566,8 +560,6 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
@@ -624,8 +616,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -670,8 +660,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
@@ -715,8 +703,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
@@ -770,8 +756,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
 
@@ -806,8 +790,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
@@ -837,8 +819,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
@@ -884,8 +864,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
 
@@ -918,8 +896,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
 
@@ -948,8 +924,6 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
@@ -975,8 +949,6 @@ RelatedNews Recommended
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
@@ -1009,8 +981,6 @@ RelatedNews Recommended
 安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1052,8 +1022,6 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1079,8 +1047,6 @@ RelatedNews Recommended
 他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1117,8 +1083,6 @@ RelatedNews Recommended
 另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1176,8 +1140,6 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：news malaysia
 
 
@@ -1199,8 +1161,6 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1225,8 +1185,6 @@ RelatedNews Recommended
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
 
@@ -1270,8 +1228,6 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：表彰年度成就、news malaysia
 
 
@@ -1289,8 +1245,6 @@ AWING 深耕越南十年后战略焕新，推出
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
 AWING 的生态体系由四大商业解决方案构成：
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
@@ -1323,8 +1277,6 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 sarah.nicklin@henleyglobal.com
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
@@ -1526,8 +1478,6 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
@@ -1559,8 +1509,6 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1611,7 +1559,5 @@ NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施�
 NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia

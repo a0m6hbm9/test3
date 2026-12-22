@@ -8,7 +8,7 @@ Mohammed Hassan was one of the men who attacked Joanne Young after she was drugg
 ---
 ### Burnham says men and boys need to call out abuse after Joanne Young case
 
-*2026-12-22 15:40*
+*2026-12-22 17:29*
 
 Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
 
@@ -78,11 +78,19 @@ Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose
 
 
 ---
-### Major Xbox outage stops some gamers from logging in and playing games
+### Major Xbox outage resolved after gamers were unable to log in and play games
 
-*2026-12-22 15:01*
+*2026-12-22 17:21*
 
 Xbox said it was investigating and "working to get things back to normal as soon as possible".
+
+
+---
+### Things we learned (and some we didn't) in The Legend of Zelda movie trailer
+
+*2026-12-22 17:18*
+
+The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.
 
 
 ---
@@ -107,14 +115,6 @@ BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard
 *2026-12-22 06:00*
 
 As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
-
-
----
-### Man City appeal hearing concludes - this is what happens now
-
-*2026-12-22 10:39*
-
-It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
 
 
 ---
@@ -206,14 +206,6 @@ Israel's new prime minister flies to Florida on a trip which will set the tone o
 
 
 ---
-### Jude Bellingham takes his nan to civic honour ceremony
-
-*2026-12-22 15:38*
-
-The England star receives the freedom of Dudley at the Black Country Living Museum.
-
-
----
 ### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
 
 *2026-12-22 14:47*
@@ -227,6 +219,14 @@ Ferrari says he had skin cancer removed after it was spotted by make-up artists 
 *2026-12-22 00:08*
 
 Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+
+
+---
+### Jude Bellingham takes his nan to civic honour ceremony
+
+*2026-12-22 17:29*
+
+The England star receives the freedom of Dudley at the Black Country Living Museum.
 
 
 ---
@@ -278,8 +278,8 @@ Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of
 
 
 ---
-### The UFC fighter who also works as a paramedic
+### Hood sees off Noppert again to reach third round
 
-*2026-12-22 08:13*
+*2026-12-22 16:55*
 
-UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
+Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.

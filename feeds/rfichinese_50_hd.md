@@ -1,3 +1,59 @@
+### 未来的特朗普博物馆正收购红十字会总部大楼 民主党震惊
+
+*2026-12-22 17:41*
+
+美国 – 美国总统特朗普宣布，政府已同意以2500万美元的极低的价格，将位于华盛顿的美国红十字会历史总部大楼，出售给他筹建卸任总统图书馆的非营利基金会。此举引发民主党议员强烈反弹，众议员则称之为“令人震惊的腐败”。
+
+发表时间： 22/12/2026 - 18:41
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e4ab9096-fe2e-11f1-8c96-216aed18483f/w:1024/p:16x9/2QBLKIX3YZAQ7HFQLTE6ON5SQQ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président</em></p>
+
+La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président © Mandel NGAN / AFP
+
+据《华盛顿邮报》12月21日发表的一篇文章报道，特朗普政府已达成协议，将出售位于华盛顿特区市中心的一块土地，该地块目前是美国红十字会总部所在地，目的是建造美国总统博物馆。但这笔交易被红十字会和国会议员均称其非法。
+
+该物业邻近白宫，涵盖一整座街区与宏伟的白色大理石古典建筑。然而，华盛顿特区税务纪录显示，该物业2027年评估价值高达1亿1180万美元，出售价格甚至不到评估价值的四分之一。 总务署发言人Michael Tammero证实收到主动报价并签署了买卖协议，预计90天内完成交割。
+
+美国红十字会主席克利夫​​·霍尔茨（Cliff Holtz）在一份声明中表示，这样的交易“令人极其失望”，并补充说他事先并不知情。该人道主义组织在12月初发表的一份声明中抗议任何可能的收购，称其总部“是根据一系列始于1913年的国会决议设立的永久办公地点”。声明还补充道：“我们不知道有任何符合联邦法律的红十字会总部出售机制。”
+
+据《华盛顿邮报》报道，美国红十字会在出售后仍可继续使用该物业。该报称，此次交易价值2500万美元（约合2350万欧元），但这一估值被严重低估。
+
+负责管理联邦政府房地产资产的美国总务管理局（GSA）发言人告诉《华盛顿邮报》，此次交易“符合所有适用的联邦财产处置法律，维持了1913年颁布的保障该建筑继续作为美国红十字会永久总部的既有法律，并保留了与该物业相关的所有文物保护措施。”
+
+特朗普将于2029年初卸任，他正像历任总统一样用自己的名字留下一个“地标建筑”，这座图书馆类似于一座博物馆，用于保存和展示与其总统任期相关的文献和物品。这位共和党亿万富翁曾提及在佛罗里达州的一个项目，但据《华盛顿邮报》报道，他的同伙已就此项目与联邦政府谈判数周，试图收购美国红十字会所在的联邦土地，该机构所在地是一座气势宏伟白色新古典主义建筑。
+
+民主党众议员迈克·莱文（Mike Levin）在X网站上回应道：“这太令人愤慨了，我们将竭尽全力阻止它。”另一位众议员则称之为“令人震惊的腐败”。
+
+法国世界报报道说：特朗普正试图在首都留下自己的印记，从在白宫建造一个巨大的宴会厅到接管目前正在翻修的著名表演场所肯尼迪中心。
+
+標籤：政治、美洲
+
+
+---
+### 中国AI企业“月之暗面”推出新模型 称可适配国产芯片
+
+*2026-12-22 17:03｜林兰*
+
+在美国国会通过重要法案、大幅收紧中国获取美国最先进半导体之际，中国人工智能初创企业月之暗面（Moonshot AI）周二发布其首款轻量级人工智能模型“Kimi K3.2 Flash”，称该模型可在中国国产芯片上运行。
+
+发表时间： 22/12/2026 - 18:03
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a723fcd8-8807-11f1-9b48-005056bfb2b6/w:1024/p:16x9/2026-07-24T055038Z-1330043159-RC25KMA2C4G2-RTRMADP-3-USA-CHINA-MOONSHOT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026.</em></p>
+
+The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026. REUTERS - Florence Lo
+
+月之暗面表示，Kimi K3.2 Flash模型主要面向日常使用场景，在模型能力、运行速度和使用成本之间寻求最优平衡。公司在声明中指出，该模型“已经针对多种芯片进行适配和优化”，能够在使用华为、阿里巴巴等中国企业生产的先进芯片数据中心中运行。
+
+该公司还表示，新模型能够充分利用“某些国产芯片的计算能力”高效运行，“且不会造成模型质量的任何下降“。
+
+法新社报道，总部位于北京的月之暗面今年夏季因推出其备受关注的“Kimi K3”模型而震动科技界，周二发布的是该模型的轻量版。
+
+美国国会周一通过一项重要法案，旨在进一步限制最先进计算芯片的出口，法案主要针对中国。这些芯片是全球AI竞争的关键，目前在这一领域处于领先的美国希望保持自身优势。而在中国方面，则针对美国国会周一通过新法案表示，“必将坚决采取措施予以反制“。
+
+標籤：中国、人工智能、芯片
+
+
+---
 ### 法国2027年借债创新高 达3400亿欧元
 
 *2026-12-22 16:09｜娜塔莎*
@@ -6,7 +62,7 @@
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -30,7 +86,7 @@
 
 发表时间： 22/12/2026 - 15:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7356a078-fe17-11f1-8a25-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg&q=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7356a078-fe17-11f1-8a25-216aed18483f/w:1024/p:16x9/2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
 
 2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。 © Tyrone Siu, Reuters
 
@@ -56,7 +112,7 @@
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 
@@ -82,7 +138,7 @@
 
 发表时间： 22/12/2026 - 15:03 更改时间： 22/12/2026 - 15:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7cefc6c0-fe10-11f1-8d54-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP19029534227538.jpg&q=75"></div><p align="center"><em>资料图片——在这张2015年3月4日（星期三）的资料照片中，德国法兰克福展出了新版20欧元纸币。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7cefc6c0-fe10-11f1-8d54-93f4f5b28d02/w:1024/p:16x9/AP19029534227538.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片——在这张2015年3月4日（星期三）的资料照片中，德国法兰克福展出了新版20欧元纸币。</em></p>
 
 资料图片——在这张2015年3月4日（星期三）的资料照片中，德国法兰克福展出了新版20欧元纸币。 © AP - Michael Probst
 
@@ -104,7 +160,7 @@
 
 发表时间： 22/12/2026 - 11:09 更改时间： 22/12/2026 - 14:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F600c70b6-fe0c-11f1-a968-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T120808Z-1957813823-RC2ZCPALKBDP-RTRMADP-3-LEBANON-FRANCE-MACRON.jpg&q=75"></div><p align="center"><em>2026年12月22日，法国总统埃马纽埃尔·马克龙和黎巴嫩总统约瑟夫·奥恩在黎巴嫩贝鲁特总统府会晤前合影留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/600c70b6-fe0c-11f1-a968-c96e65c7c051/w:1024/p:16x9/2026-12-22T120808Z-1957813823-RC2ZCPALKBDP-RTRMADP-3-LEBANON-FRANCE-MACRON.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日，法国总统埃马纽埃尔·马克龙和黎巴嫩总统约瑟夫·奥恩在黎巴嫩贝鲁特总统府会晤前合影留念。</em></p>
 
 2026年12月22日，法国总统埃马纽埃尔·马克龙和黎巴嫩总统约瑟夫·奥恩在黎巴嫩贝鲁特总统府会晤前合影留念。 © via REUTERS - YOAN VALAT
 
@@ -117,54 +173,6 @@
 分析认为，联黎部队撤离后的安排，以及如何推动真主党缴械，将成为马克龙与奥恩会谈的重要议题。
 
 標籤：马克龙、法国、黎巴嫩、中东
-
-
----
-### 塞尔维亚炸药厂爆炸死亡人数升至20人
-
-*2026-12-22 13:32｜娜塔莎*
-
-据法新社AFP报道，塞尔维亚首都贝尔格莱德附近一家炸药厂发生爆炸后，死亡人数已升至至少20人。
-
-发表时间： 22/12/2026 - 14:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0e30e5d8-fe0c-11f1-a54a-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T155518Z-1371275399-RC2WAPADBRH6-RTRMADP-3-SERBIA-BLAST.jpg&q=75"></div><p align="center"><em>2026年12月19日，在塞尔维亚巴里奇，一家炸药厂发生爆炸，导致多栋房屋被毁，至少20人死亡。</em></p>
-
-2026年12月19日，在塞尔维亚巴里奇，一家炸药厂发生爆炸，导致多栋房屋被毁，至少20人死亡。 REUTERS - Marko Djurica
-
-爆炸于12月12日凌晨发生在位于贝尔格莱德西南约30公里的巴里奇镇，造成当地严重破坏，超过1800人受伤。红十字会表示，约有6000名居民因事故紧急撤离。
-
-塞尔维亚代理内政部长达契奇星期二表示，最新伤亡报告显示，死亡人数从此前的16人增加至20人，其中一人在医院不治，另外三人身份由法医机构确认。
-
-事故造成近200栋住宅完全损毁，超过2200栋建筑受到影响。目前，工程人员仍在评估当地建筑安全。
-
-这起爆炸也引发外交关注。《纽约时报》日前报道称，美国情报机构认为俄罗斯军事情报部门可能与事件有关。俄罗斯否认相关指控，称有关说法是西方媒体针对俄塞关系的“信息攻击”。欧盟则表示对此深感关切。
-
-標籤：塞尔维亚、欧洲
-
-
----
-### 日本关注外资购地安全风险 中国买家占比最高
-
-*2026-12-22 13:23｜更新：2026-12-22 13:23｜娜塔莎*
-
-据《日本时报》报道，日本政府一项最新调查显示，2025财政年度，外国个人及企业在日本国家安全敏感区域购置的房地产中，近半数买家来自中国及香港。
-
-发表时间： 22/12/2026 - 14:23 更改时间： 22/12/2026 - 14:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd4dfee92-fe0a-11f1-aa68-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-11-25T235224Z-1193183591-RC21POAP9VTE-RTRMADP-3-JAPAN-DATA-CENTRES.jpg&q=75"></div><p align="center"><em>2026年11月16日，在日本东京东北部的柏市，两座高31米（102英尺）的数据中心旁矗立着多栋住宅。</em></p>
-
-2026年11月16日，在日本东京东北部的柏市，两座高31米（102英尺）的数据中心旁矗立着多栋住宅。 © Issei Kato, Reuters
-
-调查涵盖日本自卫队基地、核电站及偏远边境岛屿等586个重点区域。数据显示，外国买家去年在这些地区购入约3649处土地及建筑单位，其中中国及香港买家占1688处，连续第三年位居首位，其后为台湾、韩国、美国和越南。
-
-东京是外国购置物业最多的地区，占总数超过四成。不过，日本政府表示，连续三年未发现外国购置物业对关键设施运作造成干扰的情况。
-
-日本国会近期通过新法，进一步加强对涉及国家安全地区房地产交易的监管。根据修法，部分指定区域未来将要求所有买家事先获得政府批准，被认为存在安全风险的个人或机构购置申请可能被禁止。
-
-日本政府表示，加强监管是为了应对包括无人机袭击等新的安全威胁。
-
-標籤：日本、中国、亚洲
 
 
 ---
@@ -302,6 +310,54 @@
 
 
 ---
+### 塞尔维亚炸药厂爆炸死亡人数升至20人
+
+*2026-12-22 13:32｜娜塔莎*
+
+据法新社AFP报道，塞尔维亚首都贝尔格莱德附近一家炸药厂发生爆炸后，死亡人数已升至至少20人。
+
+发表时间： 22/12/2026 - 14:32
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0e30e5d8-fe0c-11f1-a54a-93f4f5b28d02/w:1024/p:16x9/2026-12-19T155518Z-1371275399-RC2WAPADBRH6-RTRMADP-3-SERBIA-BLAST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，在塞尔维亚巴里奇，一家炸药厂发生爆炸，导致多栋房屋被毁，至少20人死亡。</em></p>
+
+2026年12月19日，在塞尔维亚巴里奇，一家炸药厂发生爆炸，导致多栋房屋被毁，至少20人死亡。 REUTERS - Marko Djurica
+
+爆炸于12月12日凌晨发生在位于贝尔格莱德西南约30公里的巴里奇镇，造成当地严重破坏，超过1800人受伤。红十字会表示，约有6000名居民因事故紧急撤离。
+
+塞尔维亚代理内政部长达契奇星期二表示，最新伤亡报告显示，死亡人数从此前的16人增加至20人，其中一人在医院不治，另外三人身份由法医机构确认。
+
+事故造成近200栋住宅完全损毁，超过2200栋建筑受到影响。目前，工程人员仍在评估当地建筑安全。
+
+这起爆炸也引发外交关注。《纽约时报》日前报道称，美国情报机构认为俄罗斯军事情报部门可能与事件有关。俄罗斯否认相关指控，称有关说法是西方媒体针对俄塞关系的“信息攻击”。欧盟则表示对此深感关切。
+
+標籤：塞尔维亚、欧洲
+
+
+---
+### 日本关注外资购地安全风险 中国买家占比最高
+
+*2026-12-22 13:23｜更新：2026-12-22 13:23｜娜塔莎*
+
+据《日本时报》报道，日本政府一项最新调查显示，2025财政年度，外国个人及企业在日本国家安全敏感区域购置的房地产中，近半数买家来自中国及香港。
+
+发表时间： 22/12/2026 - 14:23 更改时间： 22/12/2026 - 14:23
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d4dfee92-fe0a-11f1-aa68-c96e65c7c051/w:1024/p:16x9/2026-11-25T235224Z-1193183591-RC21POAP9VTE-RTRMADP-3-JAPAN-DATA-CENTRES.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月16日，在日本东京东北部的柏市，两座高31米（102英尺）的数据中心旁矗立着多栋住宅。</em></p>
+
+2026年11月16日，在日本东京东北部的柏市，两座高31米（102英尺）的数据中心旁矗立着多栋住宅。 © Issei Kato, Reuters
+
+调查涵盖日本自卫队基地、核电站及偏远边境岛屿等586个重点区域。数据显示，外国买家去年在这些地区购入约3649处土地及建筑单位，其中中国及香港买家占1688处，连续第三年位居首位，其后为台湾、韩国、美国和越南。
+
+东京是外国购置物业最多的地区，占总数超过四成。不过，日本政府表示，连续三年未发现外国购置物业对关键设施运作造成干扰的情况。
+
+日本国会近期通过新法，进一步加强对涉及国家安全地区房地产交易的监管。根据修法，部分指定区域未来将要求所有买家事先获得政府批准，被认为存在安全风险的个人或机构购置申请可能被禁止。
+
+日本政府表示，加强监管是为了应对包括无人机袭击等新的安全威胁。
+
+標籤：日本、中国、亚洲
+
+
+---
 ### 马来西亚政局动荡 安华拒解散国会
 
 *2026-12-22 12:05｜娜塔莎*
@@ -310,7 +366,7 @@
 
 发表时间： 22/12/2026 - 13:05
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd8767f86-fdff-11f1-8d00-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T160858Z-2127979183-RC2FCPAR52LA-RTRMADP-3-MALAYSIA-POLITICS.jpg&q=75"></div><p align="center"><em>2026年12月21日，在马来西亚吉隆坡，马来西亚副总理兼巫统主席艾哈迈德·扎希德·哈米迪与该党最高理事会成员一同，在巫统决定撤回对总理安华政府的支持并让其部长退出内阁后举行的新闻发布会上高呼口号。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d8767f86-fdff-11f1-8d00-93f4f5b28d02/w:1024/p:16x9/2026-12-21T160858Z-2127979183-RC2FCPAR52LA-RTRMADP-3-MALAYSIA-POLITICS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，在马来西亚吉隆坡，马来西亚副总理兼巫统主席艾哈迈德·扎希德·哈米迪与该党最高理事会成员一同，在巫统决定撤回对总理安华政府的支持并让其部长退出内阁后举行的新闻发布会上高呼口号。</em></p>
 
 2026年12月21日，在马来西亚吉隆坡，马来西亚副总理兼巫统主席艾哈迈德·扎希德·哈米迪与该党最高理事会成员一同，在巫统决定撤回对总理安华政府的支持并让其部长退出内阁后举行的新闻发布会上高呼口号。 © Hasnoor Hussain, Reuters
 
@@ -330,7 +386,7 @@
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 11:16
 
@@ -404,7 +460,7 @@
 
 发表时间： 22/12/2026 - 11:03 更改时间： 22/12/2026 - 11:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd2004f26-fdee-11f1-a37f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T151640Z-1695123802-RC2FCPAVG67E-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75"></div><p align="center"><em>2026年12月21日，以色列总理加迪·艾森科特在耶路撒冷的以色列议会。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d2004f26-fdee-11f1-a37f-dda51d11c6f2/w:1024/p:16x9/2026-12-21T151640Z-1695123802-RC2FCPAVG67E-RTRMADP-3-ISRAEL-POLITICS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，以色列总理加迪·艾森科特在耶路撒冷的以色列议会。</em></p>
 
 2026年12月21日，以色列总理加迪·艾森科特在耶路撒冷的以色列议会。 © Ronen Zvulun, Reuters
 
@@ -428,7 +484,7 @@
 
 发表时间： 22/12/2026 - 10:53 更改时间： 22/12/2026 - 10:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904bb148-fded-11f1-b64d-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T090945Z-41570503-RC2B6OADTQ5K-RTRMADP-3-CHINA-DEEPSEEK-IPO.jpg&q=75"></div><p align="center"><em>资料图片：这张摄于2026年10月19日的插图中，展示了Deepseek的标志和一个键盘。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/904bb148-fded-11f1-b64d-dda51d11c6f2/w:1024/p:16x9/2026-12-10T090945Z-41570503-RC2B6OADTQ5K-RTRMADP-3-CHINA-DEEPSEEK-IPO.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：这张摄于2026年10月19日的插图中，展示了Deepseek的标志和一个键盘。</em></p>
 
 资料图片：这张摄于2026年10月19日的插图中，展示了Deepseek的标志和一个键盘。 © Dado Ruvic, Reuters
 
@@ -454,7 +510,7 @@
 
 发表时间： 22/12/2026 - 10:52 更改时间： 22/12/2026 - 15:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2205ecec-2bc2-11f1-bb61-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCHINE-JAPON-DRAPEAUX.jpg&q=75"></div><p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2205ecec-2bc2-11f1-bb61-005056a97e36/w:1024/p:16x9/CHINE-JAPON-DRAPEAUX.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em></p>
 
 Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou. AP - Eugene Hoshiko
 
@@ -490,7 +546,7 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 
 发表时间： 22/12/2026 - 10:38 更改时间： 22/12/2026 - 13:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0f51eb06-f489-11f1-b0ef-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2FAP26343706155592.jpg&q=75"></div><p align="center"><em>Держсекретар США вважає деякі висловлення Зеленського невдячними щодо США</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0f51eb06-f489-11f1-b0ef-f11af202405b/w:1024/p:16x9/AP26343706155592.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Держсекретар США вважає деякі висловлення Зеленського невдячними щодо США</em></p>
 
 Держсекретар США вважає деякі висловлення Зеленського невдячними щодо США © Rod Lamkey / AP
 
@@ -593,56 +649,6 @@ Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôtu
 分析认为，这项研究可能进一步推动美国和欧盟加强对中国涉嫌强制劳动问题的制裁。中国政府则一再否认存在强制劳动，强调相关措施属于职业培训、促进就业和扶贫政策。
 
 標籤：西藏、中国
-
-
----
-### 欧盟就中国乳制品关税向WTO提起申诉
-
-*2026-12-22 08:58｜更新：2026-12-22 08:59｜娜塔莎*
-
-据法新社报道，针对欧盟就中国对部分欧洲乳制品征收关税向世界贸易组织，也就是WTO提起争端解决程序，中国星期二表示，将坚决维护自身合法权益。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fde2f28fc-fde5-11f1-b57c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP24234405055522.jpg&q=75"></div><p align="center"><em>2024年8月21日星期三，一名戴着口罩的男子在北京一家超市里，从陈列着欧洲进口奶酪的货架旁走过。</em></p>
-
-2024年8月21日星期三，一名戴着口罩的男子在北京一家超市里，从陈列着欧洲进口奶酪的货架旁走过。 © Ng Han Guan, AP
-
-中国原先对部分欧盟乳制品征收较高关税，但今年2月已将税率下调至百分之七点四至十一点七，希望缓解双方贸易紧张关系。
-
-不过，欧盟农业事务专员汉森星期一表示，这些关税“毫无根据，具有报复性质，并且违反世贸组织规则”，因此欧盟决定向WTO提出挑战。
-
-中国商务部回应称，中方始终审慎、克制地运用贸易救济措施，以维护公平和自由贸易。商务部表示，中方将按照世贸组织争端解决程序处理后续事宜，并坚决维护自身合法权益。
-
-標籤：中国、欧洲联盟、经贸
-
-
----
-### 高龄黎智英 传由狱中转往医院照护
-
-*2026-12-22 07:33｜香港特约记者 麦燕庭*
-
-因《港区国安法》正在服刑的壹传媒创办人黎智英，网传已由监狱转往玛丽医院，据本台了解，黎智英身体有变化，须特别照顾，但并非如网传般病危。然而，究竟现年79岁的黎智英具体情况如何，外界未能知晓，亦不知是否与天气转冷有关。
-
-发表时间： 22/12/2026 - 08:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f9cd18-d992-11f0-a9a4-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F15-12-%25E9%25BB%258E%25E6%2599%25BA%25E8%258B%25B1-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%25AF%25B9%25E8%25A2%25AB%25E8%25A3%2581%25E5%25AE%259A%25E7%2585%25BD%25E5%258A%25A8%25E5%2592%258C%25E5%258B%25BE%25E5%25A4%2596%25E6%2589%2580%25E6%259C%2589%25E7%25BD%25AA%25E5%2590%258D%25E6%2588%2590%25E7%25AB%258B%25E8%25A1%25A8%25E7%258E%25B0%25E5%259D%25A6%25E7%2584%25B6-%25E4%25BD%2586%25E5%259C%25A8%25E6%25B3%2595%25E9%2599%25A2%25E7%25AD%2589%25E5%2580%2599%25E6%2597%2581%25E5%2590%25AC%25E7%259A%2584%25E5%25B8%2582%25E6%25B0%2591%25E5%2592%258C%25E5%259B%25BD%25E9%2599%2585%25E4%25BA%25BA%25E6%259D%2583%25E7%25BB%2584%25E7%25BB%2587%25E5%2588%2599%25E5%25A4%25A7%25E8%25A1%25A8%25E4%25B8%258D%25E6%25BB%25A1-%25E4%25BA%2588%25E4%25BB%25A5%25E8%25B0%25B4%25E8%25B4%25A3-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>黎智英(图左)对被裁定煽动和勾外所有罪名成立表现坦然，但在法院等候旁听的市民和国际人权组织则大表不满，予以谴责。</em></p>
-
-黎智英(图左)对被裁定煽动和勾外所有罪名成立表现坦然，但在法院等候旁听的市民和国际人权组织则大表不满，予以谴责。 © 麦燕庭提供
-
-本台曾向惩教署和医院管理局查问，未获回覆。而《明报》则引述港府发言人回覆称，凡有关个别在囚人士私隐的资料，惩教署均会依法保障，不予透露。发言人补充，派驻惩教院所内的医生，如认为有医疗需要，会转介个别在囚人士到公立医院作进一步检查及适当跟进。
-
-而在据传黎智英留医的玛丽医院外，警方布防明显加强，除警车增加外，还有战术巴士。
-
-香港近日天气有如过山车，气温可以骤降9度摄氏度，周一(21日)天文台总部录得最低气温摄氏 9.5 度，再度刷新入冬以来最低纪录。至於今天的冬至日，天文台预计，气温会介乎14至18度之间，新界地区普遍寒冷，圣诞节期间会再次转寒，呼吁市民注意健康。而在寒冷天气下，长者求助的次数均会上升，以长者安居协会数字显示，冬至前夕有 1411 人次按动「平安钟」，当中 103 人需要送院治疗，较之前一天上升 4.4%。
-
-现年79岁的黎智英，狱中健康情况一直备受关注，其子女亦一直在海外呼吁让他们的父亲可以尽早获得保外就医。不过，惩教署表明，香港法律没有「保外就医」的安排，在囚者除非按法律规定获得减刑或提早释放，否则必须服刑至刑期完结；港府则强调，黎智英在药物治疗和密切观察下健康状况稳定，其获得的医疗服务与其他在囚人士一视同仁，并无分别。
-
-黎智英因串谋勾结外国势力及串谋发布煽动刊物罪成，今年2月被判囚20年，预料 96岁才能出狱。美国总统特朗普与中国国家主席习近平会晤时，曾提出释放黎智英，但特朗普其後向传媒表示，成功争取的机会甚微，更指习对黎有怨气。
-
-標籤：香港、人权、司法、港台
 
 
 ---
@@ -848,6 +854,56 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 
 ---
+### 欧盟就中国乳制品关税向WTO提起申诉
+
+*2026-12-22 08:58｜更新：2026-12-22 08:59｜娜塔莎*
+
+据法新社报道，针对欧盟就中国对部分欧洲乳制品征收关税向世界贸易组织，也就是WTO提起争端解决程序，中国星期二表示，将坚决维护自身合法权益。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/de2f28fc-fde5-11f1-b57c-93f4f5b28d02/w:1024/p:16x9/AP24234405055522.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年8月21日星期三，一名戴着口罩的男子在北京一家超市里，从陈列着欧洲进口奶酪的货架旁走过。</em></p>
+
+2024年8月21日星期三，一名戴着口罩的男子在北京一家超市里，从陈列着欧洲进口奶酪的货架旁走过。 © Ng Han Guan, AP
+
+中国原先对部分欧盟乳制品征收较高关税，但今年2月已将税率下调至百分之七点四至十一点七，希望缓解双方贸易紧张关系。
+
+不过，欧盟农业事务专员汉森星期一表示，这些关税“毫无根据，具有报复性质，并且违反世贸组织规则”，因此欧盟决定向WTO提出挑战。
+
+中国商务部回应称，中方始终审慎、克制地运用贸易救济措施，以维护公平和自由贸易。商务部表示，中方将按照世贸组织争端解决程序处理后续事宜，并坚决维护自身合法权益。
+
+標籤：中国、欧洲联盟、经贸
+
+
+---
+### 高龄黎智英 传由狱中转往医院照护
+
+*2026-12-22 07:33｜香港特约记者 麦燕庭*
+
+因《港区国安法》正在服刑的壹传媒创办人黎智英，网传已由监狱转往玛丽医院，据本台了解，黎智英身体有变化，须特别照顾，但并非如网传般病危。然而，究竟现年79岁的黎智英具体情况如何，外界未能知晓，亦不知是否与天气转冷有关。
+
+发表时间： 22/12/2026 - 08:33
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76f9cd18-d992-11f0-a9a4-005056a90284/w:1024/p:16x9/15-12-%E9%BB%8E%E6%99%BA%E8%8B%B1-%E5%9B%BE%E5%B7%A6-%E5%AF%B9%E8%A2%AB%E8%A3%81%E5%AE%9A%E7%85%BD%E5%8A%A8%E5%92%8C%E5%8B%BE%E5%A4%96%E6%89%80%E6%9C%89%E7%BD%AA%E5%90%8D%E6%88%90%E7%AB%8B%E8%A1%A8%E7%8E%B0%E5%9D%A6%E7%84%B6-%E4%BD%86%E5%9C%A8%E6%B3%95%E9%99%A2%E7%AD%89%E5%80%99%E6%97%81%E5%90%AC%E7%9A%84%E5%B8%82%E6%B0%91%E5%92%8C%E5%9B%BD%E9%99%85%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E5%88%99%E5%A4%A7%E8%A1%A8%E4%B8%8D%E6%BB%A1-%E4%BA%88%E4%BB%A5%E8%B0%B4%E8%B4%A3-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英(图左)对被裁定煽动和勾外所有罪名成立表现坦然，但在法院等候旁听的市民和国际人权组织则大表不满，予以谴责。</em></p>
+
+黎智英(图左)对被裁定煽动和勾外所有罪名成立表现坦然，但在法院等候旁听的市民和国际人权组织则大表不满，予以谴责。 © 麦燕庭提供
+
+本台曾向惩教署和医院管理局查问，未获回覆。而《明报》则引述港府发言人回覆称，凡有关个别在囚人士私隐的资料，惩教署均会依法保障，不予透露。发言人补充，派驻惩教院所内的医生，如认为有医疗需要，会转介个别在囚人士到公立医院作进一步检查及适当跟进。
+
+而在据传黎智英留医的玛丽医院外，警方布防明显加强，除警车增加外，还有战术巴士。
+
+香港近日天气有如过山车，气温可以骤降9度摄氏度，周一(21日)天文台总部录得最低气温摄氏 9.5 度，再度刷新入冬以来最低纪录。至於今天的冬至日，天文台预计，气温会介乎14至18度之间，新界地区普遍寒冷，圣诞节期间会再次转寒，呼吁市民注意健康。而在寒冷天气下，长者求助的次数均会上升，以长者安居协会数字显示，冬至前夕有 1411 人次按动「平安钟」，当中 103 人需要送院治疗，较之前一天上升 4.4%。
+
+现年79岁的黎智英，狱中健康情况一直备受关注，其子女亦一直在海外呼吁让他们的父亲可以尽早获得保外就医。不过，惩教署表明，香港法律没有「保外就医」的安排，在囚者除非按法律规定获得减刑或提早释放，否则必须服刑至刑期完结；港府则强调，黎智英在药物治疗和密切观察下健康状况稳定，其获得的医疗服务与其他在囚人士一视同仁，并无分别。
+
+黎智英因串谋勾结外国势力及串谋发布煽动刊物罪成，今年2月被判囚20年，预料 96岁才能出狱。美国总统特朗普与中国国家主席习近平会晤时，曾提出释放黎智英，但特朗普其後向传媒表示，成功争取的机会甚微，更指习对黎有怨气。
+
+標籤：香港、人权、司法、港台
+
+
+---
 ### 香港新股集资至少4103亿港元 微趺一位至全球亚军
 
 *2026-12-22 07:30｜香港特约记者 麦燕庭*
@@ -856,7 +912,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 22/12/2026 - 08:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F54e03318-fdd9-11f1-91e3-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F22-12-%25E4%25BB%258A%25E5%25B9%25B4%25E8%2587%25B3%25E5%25B0%2591%25E6%259C%2589130%25E5%25AE%25B6%25E6%2596%25B0%25E5%2585%25AC%25E5%258F%25B8%25E5%259C%25A8%25E6%25B8%25AF%25E4%25B8%258A%25E5%25B8%2582-%25E9%259B%2586%25E8%25B5%2584523-8%25E4%25BA%25BF%25E7%25BE%258E%25E5%2585%2583-%25E4%25BB%25A4%25E9%25A6%2599%25E6%25B8%25AF%25E6%2588%2590%25E4%25B8%25BA%25E6%2596%25B0%25E8%2582%25A1%25E9%259B%2586%25E8%25B5%2584%25E9%25A2%259D%25E5%2585%25A8%25E7%2590%2583%25E7%25AC%25AC%25E4%25BA%258C%25E4%25BD%258D-%25E6%259C%2589%25E5%2585%25B3%25E6%2588%2590%25E7%25BB%25A9-%25E5%25B0%259A%25E6%259C%25AA%25E5%258C%2585%25E6%258B%25AC%25E6%259C%2580%25E6%2596%25B0%25E6%2596%25BC%25E6%259C%25AC%25E6%259C%258818%25E6%2597%25A5%25E5%259C%25A8%25E6%25B8%25AF%25E4%25B8%258A%25E5%25B8%2582%25E7%259A%2584%25E6%25B7%25B1%25E5%259C%25B3%25E5%25AD%2598%25E5%2582%25A8%25E8%258A%25AF%25E7%2589%2587%25E4%25BC%2581%25E4%25B8%259A-%25E6%2599%25B6%25E5%25AD%2598%25E7%25A7%2591%25E6%258A%2580-%25E4%25B8%25AD%25E4%25BC%25A6%25E5%25BE%258B%25E5%25B8%2588.jpg&q=75"></div><p align="center"><em>今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/54e03318-fdd9-11f1-91e3-216aed18483f/w:1024/p:16x9/22-12-%E4%BB%8A%E5%B9%B4%E8%87%B3%E5%B0%91%E6%9C%89130%E5%AE%B6%E6%96%B0%E5%85%AC%E5%8F%B8%E5%9C%A8%E6%B8%AF%E4%B8%8A%E5%B8%82-%E9%9B%86%E8%B5%84523-8%E4%BA%BF%E7%BE%8E%E5%85%83-%E4%BB%A4%E9%A6%99%E6%B8%AF%E6%88%90%E4%B8%BA%E6%96%B0%E8%82%A1%E9%9B%86%E8%B5%84%E9%A2%9D%E5%85%A8%E7%90%83%E7%AC%AC%E4%BA%8C%E4%BD%8D-%E6%9C%89%E5%85%B3%E6%88%90%E7%BB%A9-%E5%B0%9A%E6%9C%AA%E5%8C%85%E6%8B%AC%E6%9C%80%E6%96%B0%E6%96%BC%E6%9C%AC%E6%9C%8818%E6%97%A5%E5%9C%A8%E6%B8%AF%E4%B8%8A%E5%B8%82%E7%9A%84%E6%B7%B1%E5%9C%B3%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BC%81%E4%B8%9A-%E6%99%B6%E5%AD%98%E7%A7%91%E6%8A%80-%E4%B8%AD%E4%BC%A6%E5%BE%8B%E5%B8%88.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。</em></p>
 
 今年至少有130家新公司在港上市，集资523.8亿美元，令香港成为新股集资额全球第二位。有关成绩，尚未包括最新於本月18日在港上市的深圳存储芯片企业「晶存科技」。 © 麦燕庭提供
 
@@ -882,7 +938,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 21/12/2026 - 19:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg&q=75"></div><p align="center"><em>2026年12月18日美国参议院民主党领袖舒默Chuck Schumer</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/555a4e3e-fb2a-11f1-b3ac-93f4f5b28d02/w:1024/p:16x9/2026-12-18T183819Z-800615512-RC2HAPA05XCD-RTRMADP-3-USA-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日美国参议院民主党领袖舒默Chuck Schumer</em></p>
 
 2026年12月18日美国参议院民主党领袖舒默Chuck Schumer REUTERS - Evelyn Hockstein
 
@@ -933,56 +989,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 声明还称，在此次部署期间，外国军舰和军机曾接近并监视该编队。针对其所称的危险行动，“辽宁舰”出动舰载战斗机予以应对。
 
 標籤：中国、军备
-
-
----
-### 6名曾在马里遭绑架超过一年的中国公民获救
-
-*2026-12-21 19:56*
-
-中国 – 根据路透社消息，6名在马里遭“伊斯兰国”附属组织绑架超过一年的中国公民，已于2026年12月20日（周日）被阿尔及利亚军方成功接管并获救。阿尔及利亚国防部证实了上述消息。
-
-发表时间： 21/12/2026 - 20:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99faf73c-fd78-11f1-bad7-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Falgeria-chinese-hostages-mali.jpg&q=75"></div><p align="center"><em>Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2026</em></p>
-
-Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2026 © dailynewsegypt
-
-阿尔及利亚国防部在一份声明中称，这六人是在一次“情报行动”后被阿尔及利亚军队救出的。声明没有具体说明他们获释的情况或绑架者的身份，但表示他们身体状况良好。
-
-这六人乘坐专机从阿尔及利亚南部的博尔季·巴吉·穆赫塔尔（Bordj Badji Mokhtar ）飞往阿尔及尔附近的布法里克（Boufarik）空军基地，并在那里接受了医疗救治。
-
-国防部补充说，他们将被移交给中国驻阿尔及利亚大使馆。
-
-自2012年以来，马里一直面临着日益严重的安保危机，这场危机与圣战组织和图阿雷格分离主义分子的暴力活动有关。这个西非国家也经常发生与武装犯罪分子和各种族裔冲突有关的暴力事件。
-
-上周，马里军方宣布，其特种部队解救了18名中国公民，他们此前一周在该国南部矿区被绑架。
-
-標籤：中国、非洲
-
-
----
-### 美对4个加勒比海及中美洲国家实施赴美签证吊销/限制
-
-*2026-12-21 19:22*
-
-美国 – 2026年12月21日，美国政府宣布吊销伯利兹、牙买加、巴拿马、特立尼达和多巴哥这四个加勒比及中美洲国家共 9 名人士的赴美签证，美方给出的理由是这些人员“代表中方行事、损害美国国家安全利益”，并涉及腐败或有组织犯罪指控。
-
-发表时间： 21/12/2026 - 20:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc76c5d8c-fd73-11f1-94ca-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fimages-337.jpg&q=75"></div><p align="center"><em>amérique centrale et caraïbes</em></p>
-
-amérique centrale et caraïbes © wku
-
-美国国务卿马可·卢比奥（Marco Rubio）在一份声明中表示：“我们对伯利兹（Belize）、牙买加（Jamaïque）、巴拿马（Panama）和特立尼达和多巴哥共和国（Trinité-et-Tobago）——美国的坚定伙伴——国民采取的行动，重申了我们对北京企图胁迫和腐蚀我们地区伙伴的立场”。
-
-制裁措施包括对来自这四个国家的政界人士和商界人士实施签证限制和吊销签证，例如巴拿马前能源部长胡安·曼努埃尔·乌里奥拉·塔姆（Juan Manuel Urriola Tam）和特立尼达和多巴哥前国家安全部长菲茨杰拉德·埃塞尔伯特·欣兹（Fitzgerald Ethelbert Hinds）。
-
-另外，2026年12月21日，美国国务院宣布吊销牙买加商界高管陈子平（Ziping Chen）的美国签证，作为针对加勒比及中美洲多国人员实施签证限制行动的一部分。
-
-声明还指出，就牙买加而言，华盛顿已“吊销了陈子平的签证，陈子平是一名商人，他通过促成牙买加官员与中国实体之间的非法联系，损害了美国的利益”。马可·卢比奥继续说道，特朗普政府“将继续利用一切可用的手段——包括签证限制和撤销——来保护美国的国家安全，加强我们的伙伴关系，并捍卫我们美洲半球的稳定”。
-
-標籤：美国、美洲
 
 
 ---
@@ -1332,6 +1338,56 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 
 ---
+### 6名曾在马里遭绑架超过一年的中国公民获救
+
+*2026-12-21 19:56*
+
+中国 – 根据路透社消息，6名在马里遭“伊斯兰国”附属组织绑架超过一年的中国公民，已于2026年12月20日（周日）被阿尔及利亚军方成功接管并获救。阿尔及利亚国防部证实了上述消息。
+
+发表时间： 21/12/2026 - 20:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99faf73c-fd78-11f1-bad7-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Falgeria-chinese-hostages-mali.jpg&q=75"></div><p align="center"><em>Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2026</em></p>
+
+Algeria says six Chinese nationals freed after Mali kidnapping le 21 décembre 2026 © dailynewsegypt
+
+阿尔及利亚国防部在一份声明中称，这六人是在一次“情报行动”后被阿尔及利亚军队救出的。声明没有具体说明他们获释的情况或绑架者的身份，但表示他们身体状况良好。
+
+这六人乘坐专机从阿尔及利亚南部的博尔季·巴吉·穆赫塔尔（Bordj Badji Mokhtar ）飞往阿尔及尔附近的布法里克（Boufarik）空军基地，并在那里接受了医疗救治。
+
+国防部补充说，他们将被移交给中国驻阿尔及利亚大使馆。
+
+自2012年以来，马里一直面临着日益严重的安保危机，这场危机与圣战组织和图阿雷格分离主义分子的暴力活动有关。这个西非国家也经常发生与武装犯罪分子和各种族裔冲突有关的暴力事件。
+
+上周，马里军方宣布，其特种部队解救了18名中国公民，他们此前一周在该国南部矿区被绑架。
+
+標籤：中国、非洲
+
+
+---
+### 美对4个加勒比海及中美洲国家实施赴美签证吊销/限制
+
+*2026-12-21 19:22*
+
+美国 – 2026年12月21日，美国政府宣布吊销伯利兹、牙买加、巴拿马、特立尼达和多巴哥这四个加勒比及中美洲国家共 9 名人士的赴美签证，美方给出的理由是这些人员“代表中方行事、损害美国国家安全利益”，并涉及腐败或有组织犯罪指控。
+
+发表时间： 21/12/2026 - 20:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc76c5d8c-fd73-11f1-94ca-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fimages-337.jpg&q=75"></div><p align="center"><em>amérique centrale et caraïbes</em></p>
+
+amérique centrale et caraïbes © wku
+
+美国国务卿马可·卢比奥（Marco Rubio）在一份声明中表示：“我们对伯利兹（Belize）、牙买加（Jamaïque）、巴拿马（Panama）和特立尼达和多巴哥共和国（Trinité-et-Tobago）——美国的坚定伙伴——国民采取的行动，重申了我们对北京企图胁迫和腐蚀我们地区伙伴的立场”。
+
+制裁措施包括对来自这四个国家的政界人士和商界人士实施签证限制和吊销签证，例如巴拿马前能源部长胡安·曼努埃尔·乌里奥拉·塔姆（Juan Manuel Urriola Tam）和特立尼达和多巴哥前国家安全部长菲茨杰拉德·埃塞尔伯特·欣兹（Fitzgerald Ethelbert Hinds）。
+
+另外，2026年12月21日，美国国务院宣布吊销牙买加商界高管陈子平（Ziping Chen）的美国签证，作为针对加勒比及中美洲多国人员实施签证限制行动的一部分。
+
+声明还指出，就牙买加而言，华盛顿已“吊销了陈子平的签证，陈子平是一名商人，他通过促成牙买加官员与中国实体之间的非法联系，损害了美国的利益”。马可·卢比奥继续说道，特朗普政府“将继续利用一切可用的手段——包括签证限制和撤销——来保护美国的国家安全，加强我们的伙伴关系，并捍卫我们美洲半球的稳定”。
+
+標籤：美国、美洲
+
+
+---
 ### 伊拉克济加尔省发生汽车炸弹袭击 三名伊朗公民死亡
 
 *2026-12-21 20:49*
@@ -1410,7 +1466,7 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -1438,7 +1494,7 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 
 发表时间： 21/12/2026 - 22:11 更改时间： 21/12/2026 - 22:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c15f204-fd83-11f1-afb6-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-338.jpg&q=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0c15f204-fd83-11f1-afb6-216aed18483f/w:1024/p:16x9/images-338.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
 
 Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a © Facebook
 
@@ -1462,7 +1518,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 22:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e843ea2-fd82-11f1-a59d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F934564096-2374379770062154-2663062834267494251-n.jpg&q=75"></div><p align="center"><em>Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e843ea2-fd82-11f1-a59d-216aed18483f/w:1024/p:16x9/934564096-2374379770062154-2663062834267494251-n.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires.</em></p>
 
 Le ministre mauritanien des Affaires économiques et du Développement, Mohamedou Ould Mhaimid, et l’ambassadeur de Chine en Mauritanie, Tang Zhongdong, en sont les signataires. © facebook
 
@@ -1484,7 +1540,7 @@ Le ministre mauritanien des Affaires économiques et du Développement, Mohamedo
 
 发表时间： 21/12/2026 - 22:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef53cb7e-fd81-11f1-b0ef-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26308516738797.jpg&q=75"></div><p align="center"><em>Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef53cb7e-fd81-11f1-b0ef-c96e65c7c051/w:1024/p:16x9/AP26308516738797.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste.</em></p>
 
 Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 4 novembre 2026, alors que Huda Ammori, cofondatrice de Palestine Action, conteste la décision du ministre de l’Intérieur d’interdire le groupe en vertu de la législation antiterroriste. © Jordan Pettitt/PA via AP
 
@@ -1504,134 +1560,6 @@ Des policiers évacuent des manifestants devant la Cour suprême à Londres, le 
 
 
 ---
-### 电影《复仇者联盟5》中国内地总票房突破8亿
-
-*2026-12-21 20:59*
-
-国际 – 据淘票票专业版数据显示，《复仇者联盟5：毁灭之日》中国内地票房已突破8亿元，影片在内地上映仅五天便取得这一成绩。仅12月18日至20日这一个周末，艺恩传媒就将其票房收入定为4.428亿元人民币，约合6610万美元。该部电影在法国5天内售出200万张电影票。
-
-发表时间： 21/12/2026 - 21:59
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c8246c6-fd81-11f1-919b-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Favengers-doomsday-critique-de-la-fin-de-marvel-ou-presque.jpg&q=75"></div><p align="center"><em>Affiche Avengers: Doomsday</em></p>
-
-Affiche Avengers: Doomsday © DS
-
-中国因此成为该片最大的国际市场。然而，如此惊人的开局也留下了一些疑问：初步的观众评价以及下调后的票房预测表明，在评估其未来表现之前，仍需等待一段时间。《复仇者联盟5：毁灭之日》在中国票房遥遥领先。
-
-漫威影业公布的该片在中国首周末五天的票房略高于艺恩传媒的数据：1.209亿美元，而艺恩传媒的数据为1.196亿美元。尽管存在差异，但两种估算都认为首周末票房约为1.2亿美元。
-
-其他影片则远远落后。《悲惨世界》位列周末票房榜第二，仅收获190万美元。
-
-对于中国影院而言，此次首映无疑是艰难一年后的一线生机。在漫威电影上映之前，2026年国内票房收入约为325亿元人民币，较上年同期下降约34%。
-
-《复仇者联盟4：毁灭之日》的上映助力中国年度票房突破50亿美元大关。IMAX在首周末票房中扮演了重要角色。
-
-这些收入很大一部分来自高端放映。IMAX中国宣布，首映五天票房收入达2900万美元，观影人次达252万，据该公司称，这是继《复仇者联盟4：终局之战》之后，IMAX中国第二好的首映成绩。
-
-这种格式在中国的盛行令人颇感意外：据报道，中国大陆是《世界末日》唯一以IMAX格式上映的主要市场。在其他地区，由于独家放映协议的限制，该片在这些影院的放映场次有限。
-
-这些票房数据涵盖了上映五天，因此不应与首周末的票房数据直接比较。
-
-全球首周末票房公布为9.75亿美元，其中北美3.65亿美元，国际票房6.1亿美元。这一成绩将成为全球第二高的首周末票房，仅次于《复仇者联盟4：终局之战》的12.2亿美元。
-
-《毁灭之日》能否保持目前的票房势头还有待观察。截至12月20日，该片在豆瓣上的评分已经从6.3分（满分10分）降至5.7分（满分10分）。
-
-猫眼也下调了票房预期，将其在中国的最终票房预测从超过22亿元人民币下调至约12亿元人民币。这些预测仍需谨慎。
-
-即将上映的影片的档期也可能影响其票房走势。在我们撰写本文时，《沙丘3》在中国的宣传活动已被取消，这使其原定于12月31日的上映前景蒙上阴影。这两部影片可能会争夺黄金档期。
-
-標籤：文化、国际
-
-
----
-### 土耳其游说加入“欧洲制造”计划
-
-*2026-12-21 20:53*
-
-国际 – 土耳其正加大对欧盟的施压，以避免被排除在“欧洲制造”规则之外，因为这些规则可能会对土耳其汽车工业造成打击。安卡拉方面还愤怒地警告欧盟，如果谈判失败，土耳其准备寻求替代方案。
-
-发表时间： 21/12/2026 - 21:53
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa0e11e34-fd80-11f1-a18e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fturkey-lobbies-hard-join-made-europe-1797871993-6121.jpg&q=75"></div><p align="center"><em>Turkey lobbies hard to join 'Made in Europe'</em></p>
-
-Turkey lobbies hard to join 'Made in Europe' © AFP
-
-这些规则于今年3月提出，旨在提升欧洲在面对中国激烈竞争时的工业竞争力，尤其是在汽车和清洁能源领域。在汽车领域，这些规则仅适用于欧盟和少数其他国家，而不包括土耳其。土耳其拥有众多外国汽车制造商的工厂，其中包括雷诺和梅赛德斯-奔驰。
-
-上周，土耳其总统埃尔多安发表了强硬言论，敦促欧盟放弃其“错误路线”。但他同时也向布鲁塞尔的领导人发出警告：“如果他们执迷不悟，我们将制定自己的替代方案——就像我们在国防工业领域所做的那样——并以更加强劲的方式向前迈进。”
-
-埃尔多安周一再次重申立场，谴责新规是“一项政治决定”。
-
-他在内阁会议后表示：“当欧洲安全受到威胁时，那些前来敲我们大门的人却采取将土耳其排除在其欧洲经济安全政策之外的做法，这是不可接受的。”
-
-与此同时，土耳其外交部和贸易部官员一直在游说欧盟各国首都，以确保土耳其不会被排除在新规之外。一位土耳其外交消息人士告诉法新社：“这将是一个灾难性的错误。”该消息人士表示：“这种旨在保护土耳其汽车工业免受进一步损失的保护主义做法，将会产生更广泛的影响。”
-
-土耳其自1999年以来一直是欧盟候选国，并于2005年启动了入盟谈判，但该进程多年来一直处于停滞状态。土耳其与欧盟签署了关税同盟协议，自1995年生效以来，该协议已向土耳其制造的汽车开放了欧洲市场。
-
-尽管土耳其与欧盟在关税同盟框架下已“深度融合”三十余年，但安卡拉方面现在担心，欧盟内部一些机构试图将土耳其排除在公共支持和激励计划之外。
-
-“土耳其是欧洲工业不可分割的一部分。将土耳其排除在外有悖于欧洲的竞争力目标，”土耳其贸易部周五在安卡拉与欧盟大使会谈后表示。大使们在一份声明中“强调，土耳其仍然是欧盟重要的战略伙伴，双方拥有极其深厚的贸易联系和高度互利的供应链一体化”。
-
-据土耳其汽车工业出口商协会称，2025年欧盟与土耳其之间的汽车贸易总额约为540亿欧元（578亿美元），其中欧盟对土耳其的出口额为280亿欧元，土耳其对欧盟的出口额为260亿欧元。
-
-该协会表示，土耳其生产的汽车中，超过70%是由欧洲汽车制造商生产的。土耳其贸易部副部长穆斯塔法·图兹库表示：“就汽车生产中使用的零部件而言，几乎55%到60%来自欧盟。因此，一体化程度相当高。”
-
-总部位于伊斯坦布尔的汽车分销商和工程解决方案提供商GNC Makina的执行董事会主席戈坎·切廷卡亚警告说，土耳其被排除在欧盟之外可能会对欧盟不利。
-
-他表示，这“可能会给欧洲工业带来更高的生产成本和更弱的供应链风险”。
-
-今年前11个月，土耳其74%的汽车出口销往欧盟国家。“土耳其拥有欧洲在全球竞争中增强实力所需的生产能力、工程技术专长、供应灵活性和成本优势，”他说道。
-
-然而，如果土耳其能够保证在公共采购中给予欧洲汽车制造商与本地制造商同等的待遇，它未来也可能加入该计划。但土耳其制造商目前担忧，即使是暂时的排除也会带来严重后果。据土耳其贸易部估计，到2035年，土耳其对欧盟的汽车出口量可能下降68%。
-
-由于谈判仍在进行中，业内人士发出警告，称土耳其的汽车产业中心地带有可能沦为“鬼城”。
-
-標籤：土耳其、国际
-
-
----
-### 美国国会能否堵死中国获取尖端芯片之路
-
-*2026-12-20 22:27｜更新：2026-12-20 22:30｜安德烈*
-
-英伟达丑闻推动美国国会加速立法，参议院周日通过三项法案，旨在更严格地限制中国获取先进芯片及相关设备。法新社分析认为，此举一方面可能引发北京方面的反制，并重新点燃两国之间的贸易冲突；另一方面三项法案也引发华盛顿盟友的担忧，其中一些限制措施可能会限制到他们头上。
-
-发表时间： 20/12/2026 - 23:27 更改时间： 20/12/2026 - 23:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7e24d96a-fcc4-11f1-9f06-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg&q=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
-
-图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。 REUTERS - Dado Ruvic
-
-众议院预计将于周一以“快速通道”程序审议这些法案，该程序需要三分之二的多数票同意才能通过。鉴于本届国会会期将在圣诞节前结束，如果三项法案在此之前未能获得众议院通过，参议院将不得不在1月初新当选议员就职之后从头开始审议。
-
-三项措施的出台与行业巨头英伟达首席执行官黄仁勋的婚外情丑闻有密切关系，该丑闻先演变为一起疑似间谍案，随即在当前中美人工智能全面竞争的大背景下，引发了关于芯片可能被转运至中国的广泛争议。
-
-拟议中的措施将收紧对芯片出口的管控，势必会引发北京方面的强烈不满。这一由众多民主党和共和党议员共同推动的政策收紧举措，与美国总统特朗普的立场背道而驰。总统自诩为英伟达及其首席执行官黄仁勋的坚定支持者，而黄仁勋本人长期以来也一直主张向中国开放芯片出口。
-
-民主党参议员沃伦对三项法案的通过表示欢迎，称其是“确保美国先进技术不会落入中国或其他令人担忧的国家手中的关键一步”。共和党参议员班克斯在社交平台X上表示：“今天清晨，参议院通过了史上最严厉的一套出口管制措施，其中包括我提出的『人工智能监管法案』，这将阻止我们最先进的芯片流入中国。”
-
-其中一项法案——《芯片安全法案》——规定了对用于出口的芯片实施定位追踪机制。该法案还要求获准出口此类芯片的人员报告任何涉嫌挪用的情况。
-
-该法案起草人、共和党参议员汤姆·科顿周日在X平台上表示：“共产主义中国通过购买、挪用、窃取和复制我们的尖端技术所做的种种努力，对美国的国家安全以及我们的长期技术优势构成了直接威胁。”
-
-第二项法案『人工智能监管法案』，将授予美国国会对美国商务部有关芯片出口决策以更大的监管权。至于第三项法案『 半导体制造设备出口管制协调法案』，旨在要求美国的盟友对中国出口先进光刻机等先进设备、以及相关设备的维修服务实施限制。如果这些企业不遵守美国要求，那么它们在进口美国芯片时将面临管制。欧盟，尤其是荷兰，强烈反对该法案。
-
-在最近迈阿密G20峰会召开前夕，荷兰首相罗布·杰滕曾表示，他将敦促特朗普反对《半导体制造设备出口管制协调法案》。荷兰科技巨头阿斯麦是全球芯片生产领域的关键参与者，该法案一旦通过，将会受到严重影响。
-
-对于这个问题一直存在争议，英伟达总裁黄仁勋之前之所以一直试图说服美国政府放松管制，向中国出口更多先进芯片，在于他认为严控的后果反而激发中国加速研发先进芯片同时导致美国企业失去最大的市场。英伟达事件曝出后，随着美国国会两党议员对黄仁勋的质询，这一观点受到更多的质疑甚至摒弃。
-
-不过，美国大西洋月刊作者拉凯什.库马尔和查尔斯.库普坎的最新文章坚持这一观点，即：黄仁勋丑闻引发了美国两党要求通过出口管制阻止中国获得人工智能芯片的热潮，然而，这项政策不仅正在失效，甚至产生适得其反的效果。事实上，减少芯片供应既没有减缓中国的技术进步，也没有帮助美国保持人工智能领域的领先优势，相反，美国的限制措施正在迫使中国加快发展本土芯片产业。
-
-文章认为，美国还限制对中国出口包括深紫外光刻机和极紫外光刻机这些芯片所需的设备出口，但是中国已经开发出国产深紫外光刻设备，尽管可靠性还有差距，另外一个可能具有重大意义的进展是，深圳一家实验室已经制造出极紫外光刻设备的原型机，尽管距离商业化生产可能还有一段时间。
-
-作者还指出，中国还有一种更直接的方式缩小人工智能领域的差距：组织复杂的芯片走私活动。过去几年，通过秘密渠道进入中国的芯片，为其提供了大约三分之一的算力。
-
-作者还认为，出口管制的其他弊端在于，随着中国对西方芯片的依赖程度下降，美国失去了原本可以用来制约中国的一个关键技术关口，同时减少了美国企业在中国科技市场的参与程度，并且削弱了美国作为全球主要技术供应商的地位。因此，出口管制的代价远远超过收益，而且中国无论如何都在迅速追赶。
-
-標籤：中国、美国、芯片、特朗普、习近平
-
-
----
 ### 新加坡新调查：针对Megaspeed和另外三家公司
 
 *2026-12-21 21:06｜更新：2026-12-21 21:08｜肖曼*
@@ -1640,7 +1568,7 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 
 发表时间： 21/12/2026 - 22:06 更改时间： 21/12/2026 - 22:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F17c5c3e4-0fe8-11ea-b56b-005056a99247%2Fw%3A1024%2Fp%3A16x9%2FSingapore-MAE.JPG&q=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/17c5c3e4-0fe8-11ea-b56b-005056a99247/w:1024/p:16x9/Singapore-MAE.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
 
 新加坡内政部长 K. Shanmugam Reuters
 
@@ -1676,7 +1604,7 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 
 发表时间： 21/12/2026 - 15:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff695c08-fd4b-11f1-b926-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F21-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E5%2588%2586%25E5%2588%25AB%25E6%258E%25A5%25E8%25A7%2581%25E8%25B5%25B4%25E4%25BA%25AC%25E8%25BF%25B0%25E8%2581%258C%25E7%259A%2584%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%2592%258C%25E6%25BE%25B3%25E9%2597%25A8%25E7%2589%25B9%25E9%25A6%2596%25E5%25B2%2591%25E6%25B5%25A9%25E8%25BE%2589-%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E8%2584%25B8%25E4%25B9%25A6%25E5%259B%25BE%25E7%2589%2587%25E5%2592%258C%25E6%25BE%25B3%25E5%25B9%25BF%25E8%25A7%2586%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff695c08-fd4b-11f1-b926-dda51d11c6f2/w:1024/p:16x9/21-12-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%88%86%E5%88%AB%E6%8E%A5%E8%A7%81%E8%B5%B4%E4%BA%AC%E8%BF%B0%E8%81%8C%E7%9A%84%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%9B%BE%E5%B7%A6-%E5%92%8C%E6%BE%B3%E9%97%A8%E7%89%B9%E9%A6%96%E5%B2%91%E6%B5%A9%E8%BE%89-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%84%B8%E4%B9%A6%E5%9B%BE%E7%89%87%E5%92%8C%E6%BE%B3%E5%B9%BF%E8%A7%86%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
 
 中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。 © 李家超脸书图片和澳广视片段截图
 
@@ -1701,3 +1629,57 @@ Turkey lobbies hard to join 'Made in Europe' © AFP
 李家超和岑浩辉述职完毕後，将於明(22日)天回程，分别返回香港和澳门。
 
 標籤：香港、中国
+
+
+---
+### 法新社盘点习近平在2027年面临的挑战 :第四个任期、经济、 美国的敌意、与欧盟摊牌
+
+*2026-12-21 10:48｜艾米*
+
+法新社周一（12月21号）报道称 ，政权稳固的习近平将在2027年面临几大挑战：确保第四个任期、重振疲软的经济以及应对一个不如特朗普政府那样和解的美国国会等。
+
+发表时间： 21/12/2026 - 11:48
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+
+2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
+
+报道称，2026年，73岁的中国国家主席与美国总统举行了四次会晤，通过主办亚太经合组织（APEC）峰会提升了其国际地位，并避免了与华盛顿爆发贸易战的威胁。2027年面临的首要任务是在秋季召开的中共中央代表大会上确保第四个五年任期。这样可让他至少执政到2032年，届时他将年满79岁，其任期之长堪比毛泽东（1949-1976）。现阶段看，他的连任几乎已成定局，而且他尚未指定继任者。
+
+报道引述詹姆斯敦基金会的克里斯托弗·奈伊（Christopher Nye）称，晋升之争将加剧“内部权力斗争和相互指责腐败”，这“有可能瘫痪”整个体制。习近平还必须更新中共的领导机构，包括政治局及其权力强大的常务委员会。他发起的全面反腐运动已大幅减少了他能够信任的官员数量。奈伊表示：“纪律越严格，官员就越不敢主动行事，他们接收到的信息就越容易被扭曲，这使得中央决策的执行更加复杂。”
+
+习近平可能会打破不成文的退休规则，让某些忠于他的人继续掌权，这将进一步加剧其继任问题的复杂性。以反腐之名进行的这轮罢免行动，仅有中央军委七名成员中的两人幸免于难：张升民将军和……习近平本人。
+
+奈伊指出，“如今，权力斗争正在习近平本人一手建立的各个关系网之间展开，他必须确保自己的亲信不会权力过大。”
+
+据荣鼎集团的洛根·赖特（Logan Wright）称，出于政治谨慎，习近平预计在中共党代会召开前不会进行任何重大经济改革。
+
+他认为，习近平可能更倾向于等待经济形势恶化后再推出新的刺激方案。
+
+尽管出口飙升，但内需和投资依然疲软。曾经蓬勃发展的房地产行业如今深陷危机，青年失业率居高不下。然而，预计习近平将加倍努力推进产业现代化，发展人工智能、机器人、半导体等技术，并巩固中国在电动汽车和关键矿产领域的领先地位。
+
+特里维姆中国（Trivium China）的经济学家乔·佩塞尔（Joe Peissel）表示：“问题在于，我们如此优先发展供给，却忽视了内需疲软的问题……这是经济脆弱性的一个重要根源”。
+
+他警告说，依靠出口来推动增长“将使中国在2027年面临诸多外部风险”，例如与欧盟和美国的贸易紧张局势升级。
+
+习近平和唐纳德·特朗普通过多次会晤，在2026年结成了一个意想不到的联盟。双方达成的贸易休战协议大幅降低了相互关税，预计将在1月10日到期前延长。
+
+但从1月开始，共和党将不再掌控美国国会两院，这可能迫使唐纳德·特朗普对北京采取更强硬的立场。
+
+荣鼎集团的洛根·赖特洛根·赖特表示，“与美国的紧张关系只会加剧”，他特别指出，在英伟达丑闻之后，中国面临着进一步限制半导体出口的政治压力。
+
+美国众议院周四正式通过一项法案，该法案将禁止进口、制造和销售与中国有关联的车辆，禁令期限至少为15年。
+
+议员们还可能向特朗普施压，要求其批准向台湾出售价值140亿美元的武器——这令北京方面极为不满。
+
+另一个紧张局势的根源是欧盟对华贸易逆差，目前已达到每天10亿欧元，布鲁塞尔方面认为这种情况“不可持续”。
+
+面对制造业数千个工作岗位的流失，27个欧盟成员国指责北京存在不公平竞争，并在去年12月公布了新的进口限制措施。
+
+北京和布鲁塞尔在去年10月达成协议，将中国混合动力汽车对欧盟的进口量限制在每年35万辆。但从化学到电池，2027年还将出现其他争议点。
+
+据中国官媒周一报道，中国最高立法机关中国全国人大常委会将于12月28日至31日在北京召开会议，审议一系列法律和立法提案，包括金融法草案、银行监管法修订草案以及人工智能法草案的审议提案。
+
+新华社还报道称，全国人大常委会会议还将审议人事任命和免职提案。
+
+標籤：习近平、中国、政治、中美关系、中欧关系

@@ -1,3 +1,13 @@
+### Man found guilty of threatening former prince Andrew Mountbatten-Windsor
+
+*2026-12-22 17:03*
+
+Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to "ascertain something".
+
+標籤：Courts、Royalty
+
+
+---
 ### Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation
 
 *2026-12-22 16:17*
@@ -8,7 +18,7 @@ Rights groups have expressed "grave concern" over Lai's "rapidly worsening" cond
 
 
 ---
-### Diego Maradona's medical team convicted over footballing great's death
+### Maradona's doctor and medical team jailed over footballing great's death
 
 *2026-12-22 15:48*
 
@@ -235,13 +245,3 @@ Gadi Eisenkot will hold his first face-to-face meeting with US President Donald 
 Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they both attempt to prove their fitness for the Boxing Day Test.
 
 標籤：Cricket、Sport
-
-
----
-### 'Protecting Australians from threats': Shadow cabinet shake-up under Taylor
-
-*2026-12-22 03:14｜Courtney Gould*
-
-Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.
-
-標籤：Federal Government、Government and Politics、Federal Parliament

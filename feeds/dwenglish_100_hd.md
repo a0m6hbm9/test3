@@ -1,4 +1,14 @@
-### Maradona death probe: Doctor sentenced to 10 years prison
+### Hezbollah's protests grow as Lebanon, Israel push disarmament
+
+*2026-12-22 17:11*
+
+As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.
+
+標籤：World
+
+
+---
+### Maradona death trial: Doctor sentenced to 10 years prison
 
 *2026-12-22 16:46*
 
@@ -183,16 +193,6 @@ Australian officials say the surge in hacks that have hit the country in recent 
 *2026-12-21 21:39*
 
 Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.
-
-標籤：News
-
-
----
-### UN food agency scales up efforts to prevent famine in South Sudan
-
-*2026-12-21 20:46*
-
-UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.
 
 標籤：News
 

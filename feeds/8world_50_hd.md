@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/albert-stoynov-xmfajdvsziu-unsplash.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DQI8RqgpK&q=75"></div>
 
 百货公司服饰展售区。（示意图：Unsplash/Albert Stoynov）
 
@@ -48,15 +48,13 @@
 
 传统百货公司过去凭借在同一个屋檐下提供各类商品取得成功，未来能否继续生存，或将取决于能否为消费者提供在其他地方找不到的独特体验。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/ef502f7d-ff1a-482e-ade8-11ce0d24a998.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲188年老牌百货公司David Jones 将关闭全国19家门店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fef502f7d-ff1a-482e-ade8-11ce0d24a998.png%3Fitok%3DhOw9Po-m&q=75"></div><p align="center"><em>澳洲188年老牌百货公司David Jones 将关闭全国19家门店</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/11/screenshot_2025-12-11_at_3.38.00_pm.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>本地百货业分化加剧 学者揭高岛屋与诗家董突围三大关键</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F11%2Fscreenshot_2025-12-11_at_3.38.00_pm.png%3Fitok%3DZufSBcSj&q=75"></div><p align="center"><em>本地百货业分化加剧 学者揭高岛屋与诗家董突围三大关键</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/21/20260721_ls_metro_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>百货公司纷关闭 主力租户吸引力不再？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_metro_01.png%3Fitok%3DSuPG1aCv&q=75"></div><p align="center"><em>百货公司纷关闭 主力租户吸引力不再？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/28/slide1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fslide1.jpg%3Fitok%3DQ-09IO7h&q=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
 
 標籤：百货公司、department stores、网上购物、零售业销售额、购物体验
 
@@ -76,7 +74,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/hougang_accident.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fhougang_accident.png%3Fitok%3DTJTFyDf-&q=75"></div>
 
 40岁男子与他人分享Tribecar账户登录资料，对方租借的轿车后来在后港出车祸。（图：Facebook/SGRV ADMIN）
 
@@ -98,9 +96,7 @@
 
 若个人账户被用来协助进行犯罪活动，账户持有人也可能需要承担法律责任。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3Dh4PJ5OhY&q=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
 
 標籤：后港、危险驾驶、Tribecar、被控上法庭、impersonation
 
@@ -120,7 +116,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/28/istock-2151356729.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
 
@@ -144,7 +140,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/WhatsApp%20Image%202026-12-22%20at%2011.46.51%20PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2FWhatsApp%2520Image%25202026-12-22%2520at%252011.46.51%2520PM.jpeg%3Fitok%3DqEzPM6L_&q=75"></div>
 
 杨厝港路今天发生水泥车侧翻事故，司机受轻伤但拒绝送院，目前正在协助警方调查。（图：Telegram/SGRoad Blocks/Traffic News）
 
@@ -174,7 +170,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_iras_scam.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_iras_scam.jpg%3Fitok%3Dmrx1HiVv&q=75"></div>
 
 国内税务局提醒公众提高警惕，切勿点击可疑链接或下载任何附件。（图：Facebook/IRAS﻿）
 
@@ -224,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_230634.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_230634.png%3Fitok%3DeANrUAQv&q=75"></div>
 
 受厄尔尼诺现象引发的长期干旱影响，亚马孙河支流河床干涸。（图：路透社）
 
@@ -237,8 +233,6 @@
 厄尔尼诺现象对民众生计、公共卫生、粮食和水资源安全、经济活动及全球供应链造成的影响，预计也将持续到明年。
 
 厄尔尼诺现象通常每两到七年出现一次，持续约九到12个月。这种现象会导致赤道太平洋中部和东部的海水表面温度上升，进而影响全球气温和降雨模式，加剧气候变化带来的影响。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：世界气象组织、厄尔尼诺、El Niño、极端天气
 
@@ -290,7 +284,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/diamond.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fdiamond.png%3Fitok%3Dp6ZdtBHc&q=75"></div>
 
 被告提供的一段WhatsApp对话显示，有15个包裹内装有疑似宝石的物品，包裹上印有无法辨认的文字。（图：法庭文件/iStock）
 
@@ -338,8 +332,6 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 指南明确规定，诉讼方不得使用生成式人工智能工具生成拟作为呈堂证据的材料，包括利用生成式人工智能工具创造、捏造、修饰、强化或弱化证据。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：生成式人工智能、诉讼、照片、diamond、court
 
 
@@ -360,7 +352,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_9.16.03_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_9.16.03_pm.jpeg%3Fitok%3DWB0KPb1N&q=75"></div>
 
 义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）
 
@@ -392,7 +384,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/01/photo1719789172_0.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F01%2Fphoto1719789172_0.jpeg%3Fitok%3DMMKMNCQb&q=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
 
 美国军方证实，美军近期在加勒比地区，包括古巴及关塔那摩湾附近，进行一系列军事训练。
 
@@ -474,8 +466,6 @@ CNN此前援引多名美国官员报道称，美方高层正进行可能针对�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20210916_road_cyclist_cna_gaya_chandramohan.png%3Fitok%3D5ziAwV25&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：车祸、accident、lorry、cyclist、Guillemard Road、芽笼、geylang、基里玛路、罗厘、脚踏车
 
 
@@ -494,7 +484,7 @@ CNN此前援引多名美国官员报道称，美方高层正进行可能针对�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/18/4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F18%2F4.jpg%3Fitok%3DyCgFgSmd&q=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
 
 一名29岁的印度籍男子搭乘酷航班机从新加坡回印度时，在机上与坐在前方的乘客起争执，一言不合还动手，造成飞机折返新加坡。这名男子随后还对另外两人动粗，今天（22日）在国家法院被判处监禁两个月又五个星期。 据亚洲新闻台CNA报道，被告Amirtharaj David Inbaraj承认犯下蓄意伤人，以及蓄意伤害执勤公务员共两项罪行。 被告案发时是一名在美国工作的厨师，今年9月从西雅图准备回家乡度假及做体检。 他在9月20日抵达新加坡后，转搭飞往印度蒂鲁吉拉帕利（Tiruchirappalli）的酷航TR758班机。
 
@@ -572,7 +562,7 @@ CapitaStar应用程序及相关服务暂无法使用。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_154846.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_154846.png%3Fitok%3DvcRSJXzx&q=75"></div>
 
 我国近几个月接连发生多起数据外泄事件，专家指出，尽管机构一般没有法律义务向公众公布数据外泄事件，但太迟公布消息可能让受影响人士蒙受损失，也会损害公众对机构的信任。（图：路透社）
 
@@ -611,8 +601,6 @@ Lim Chong Kin表示，数据外泄事件发生后，机构需要时间控制事�
 专家建议，机构在掌握足够可靠的信息后发出初步通报，并随着调查进展适时提供最新消息。
 
 数码发展及新闻部高级政务部长陈杰豪也指出，随着人工智能技术的发展，网络攻击日益复杂，但这不能成为机构安全措施不足或缺乏问责的借口。机构必须尽力保护个人资料，并在事故发生后迅速采取行动。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：个人资料保护委员会、PDPC、个人资料保护法令、PDPA、数据外泄、data breach
 
@@ -658,8 +646,6 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
 
@@ -693,8 +679,6 @@ BN Withdraws Support For Unity Government
 俄罗斯招募越来越多来自非洲、亚洲和拉丁美洲的人员参战。目前已有数百名东南亚人证实在俄罗斯军队服役，不少人在不清楚具体工作内容的情况下被卷入战争。
 
 一些受招募者和家属早前告诉《法新社》，他们实际获得的报酬远低于当初承诺的金额。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：参战、高薪、俄乌战争、失联
 
@@ -767,8 +751,6 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：马国国阵退出团结政府、Fahmi Fadzil、法米、安华、Anwar
 
@@ -848,8 +830,6 @@ BN Withdraws Support For Unity Government
 
 家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：失联、missing person、马国女子
 
 
@@ -897,8 +877,6 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：马国国阵退出团结政府、陆兆福、Anthony Loke
 
@@ -994,8 +972,6 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
 
 
@@ -1060,8 +1036,6 @@ BN Withdraws Support For Unity Government
 
 在潘永强看来，国阵退出为安华打开了一扇 “ 机会之窗 ” ，让他有机会加速兑现尚未落实的改革承诺。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：马国国阵退出团结政府、巫统、UMNO、国阵、Barisan Nasional、安华、Anwar Ibrahim、卡立诺丁、Khaled Nordin
 
 
@@ -1093,8 +1067,6 @@ BN Withdraws Support For Unity Government
 苏尤迪呼吁旅游业者密切留意景点的游客人数，防止过度拥挤。
 
 当局也将在巴士总站、海港、火车站及机场，加强安保措施，并将根据现场情况采取交通管制措施、调整道路安排，以避免交通拥堵。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：安保人员、圣诞节、元旦、庆祝活动
 
@@ -1130,8 +1102,6 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 乌军上个月也动用多款无人机和导弹，摧毁连接克里米亚半岛和俄罗斯本土的刻赤海峡大桥的其中一段。行动中使用的武器大多由乌克兰自行生产，但不包括这款新型弹道导弹。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
@@ -1160,8 +1130,6 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 也门是阿拉伯最贫穷的国家，饱受十多年战乱摧残。根据不同估计，也门黑人占全国人口的2%到10%，他们长期以来只能从事低薪工作，艰难维持生计。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：也门胡塞武装组织、空袭、Houthis
 
 
@@ -1187,8 +1155,6 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 联合国安理会轮值主席布朗说：“安理会建议联合国大会委任凯瑟琳波拉德为联合国看守秘书长，任期从2027年1月1日到2月28日。”
 
 布朗也表示，波拉德将不被列为下任秘书长的人选。安理会今年7月开始遴选新任秘书长，但迟迟未能打破僵局。现任秘书长古特雷斯的任期将在本月31日结束。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：联合国安理会、秘书长、暂代职务
 
@@ -1221,8 +1187,6 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 他说，情报显示，在乍得湖地区（Lake Chad）活动的犯罪和武装组织正试图利用大批游牧民涌入的情况。尼日利亚因此加强边境管控，并成立特别安全工作组。
 
 尼日利亚和尼日尔共有长达1500公里的边界，横跨尼日利亚七个州。尼日利亚长期在北部地区打击回教主义武装叛乱活动，这次采取的措施也凸显当地的安全问题日益严峻。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 
 ---
@@ -1258,8 +1222,6 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 雷扎伊说，伊朗将为此展开报复，让敌军付出惨痛代价。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：伊朗遇袭、Attack on Iran、以色列、伊朗
 
 
@@ -1292,8 +1254,6 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 英特尔在发给《路透社》的电邮声明中，拒绝讨论尚未同意公开身份的客户，但强调公司致力于在严格遵守适用法律、法规的同时，为全球客户提供服务。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：英特尔、Intel、晶片
 
 
@@ -1325,8 +1285,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 此外，Anthropic也完成了一项为期14天的等待期机制测试，在允许最新人工智能模型参与开发更强大的系统之前，设置14天的等待期，让人类有更多时间评估安全风险。
 
 英国《金融时报》引述Anthropic内部评估报道，人工智能系统最快可能在明年夏季就在无需人类干预的情况下，自行开发和改进自身的能力方面取得实质性进展。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：Anthropic、安全措施、人工智能、人工智能聊天机器人
 
@@ -1382,8 +1340,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 这可能影响中芯国际、长鑫存储和长江存储等中国半导体制造商。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：H200晶片、美国、新法案、chip、China
 
 
@@ -1414,8 +1370,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -1443,8 +1397,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1489,8 +1441,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
@@ -1540,8 +1490,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -1565,8 +1513,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -1602,8 +1548,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：香港、Hong Kong、股票交易
 
 
@@ -1630,8 +1574,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：气温、香港天文台、寒冷天气
 
 
@@ -1657,8 +1599,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：出口管制、中国企业、中国外交部、US Senate
 
@@ -1687,8 +1627,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1756,8 +1694,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
 
@@ -1785,8 +1721,6 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：积雪、交通管制、强降雪、heavy snow
 
@@ -1866,8 +1800,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
-
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
@@ -1889,8 +1821,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
@@ -1919,7 +1849,5 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府

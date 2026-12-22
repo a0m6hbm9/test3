@@ -698,11 +698,43 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 
 
 ---
+### 泽连斯基与特朗普通话 称乌克兰将获得新弹药
+
+*2026-12-23 00:05｜联合早报*
+
+乌克兰总统泽连斯基与美国总统特朗普通话后说，乌克兰预计很快将收到新一批急需的防空弹药。
+
+泽连斯基与特朗普通话 称乌克兰将获得新弹药
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46977f95718d41bf9414657dcfaacaddb9116ca06a037183b7c7768fca462c3f?w=800&ssl=1&quality=75"></div>
+
+泽连斯基说，美国为乌克兰提供的新一批拦截导弹预计很快会抵达。 （法新社）
+
+乌克兰总统与美国总统通话后说，乌克兰预计很快将收到新一批急需的防空弹药。
+
+法新社报道，泽连斯基在即时通信平台Telegram发文说：“我对美方在防空问题上作出的决定表示感谢……拦截导弹的供应又有新进展，这批导弹应该很快就会运抵。”
+
+在谈到即将达成的暂时停火协议时，泽连斯基说：“确保停火非常重要。我感谢美国总统和所有美国人民坚定不移的支持。”
+
+他还说，乌克兰预计在即将与俄罗斯进行的新一轮战俘交换中，将有700名乌克兰战俘获释。
+
+在美国推动下，俄乌两国上周完成了以来规模最大的一次战俘交换。
+
+乌军公布菲律宾志愿兵受训照片 参军人数未明
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+
+標籤：泽连斯基、乌克兰、特朗普、俄乌战争、俄罗斯、俄乌冲突、美国
+
+
+---
 ### 西班牙极右翼呼声党支持费霍任首相
 
 *2026-12-22 22:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f1e6cd6d5054bc651f7128a72729dd6133fa2237a0b6f235d3062a1d66060c0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月17日，欧盟检察官和西班牙警方对极右翼政党“呼声党”在马德里的总部展开突击搜查。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f1e6cd6d5054bc651f7128a72729dd6133fa2237a0b6f235d3062a1d66060c0?w=800&ssl=1&quality=75"></div><p align="center"><em>12月17日，欧盟检察官和西班牙警方对极右翼政党“呼声党”在马德里的总部展开突击搜查。 （路透社）</em></p>
 
 西班牙 极右翼政党呼声党（Vox）星期二（12月22日）证实， 将投票支持保守派人民党党魁费霍出任下一任首相 ，但尚未决定是否加入联合政府。
 
@@ -714,9 +746,9 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 
 西班牙国王费利佩六世将在与各政党展开一轮磋商后，提名首相人选。被问及两党能否在磋商前敲定协议时，阿巴斯卡尔不愿作出预测。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bf0655ee99c0a335b230c80a7e1953b9ebabce8b2b3cc3182514c983628315d&q=75"></div><p align="center"><em>西班牙多个政府机构及企业遭网络袭击</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bf0655ee99c0a335b230c80a7e1953b9ebabce8b2b3cc3182514c983628315d?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙多个政府机构及企业遭网络袭击</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2&q=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
 
 他说：“我们正在努力……我们希望尽快完成谈判，但最重要的是把事情做好，确保达成一份稳固的协议。”
 
@@ -730,7 +762,7 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 
 *2026-12-22 22:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80e5d93d821f8e93ed6e6783df928f2b59caa68eb955d35210031a82145d6225%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>FP-7弹道导弹由乌克兰本土公司研发，射程为250公里。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80e5d93d821f8e93ed6e6783df928f2b59caa68eb955d35210031a82145d6225?w=800&ssl=1&quality=75"></div><p align="center"><em>FP-7弹道导弹由乌克兰本土公司研发，射程为250公里。 （路透社）</em></p>
 
 乌克兰 总统 泽连斯基 说，乌军首次使用国产新型FP-7弹道导弹，成功击中 俄罗斯 军事目标。
 
@@ -742,9 +774,9 @@ FP-7由乌克兰私营企业Fire Point制造。这家公司是乌克兰最大的
 
 Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大、射程更远的FP-9弹道导弹，届时将具备打击莫斯科的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1773d1b70fec942d317f14d470c8b39452adf7b52ac07d349af207e84f8a9364&q=75"></div><p align="center"><em>乌军称在东部再收复100平方公里领土</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1773d1b70fec942d317f14d470c8b39452adf7b52ac07d349af207e84f8a9364?w=800&ssl=1&quality=75"></div><p align="center"><em>乌军称在东部再收复100平方公里领土</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e&q=75"></div><p align="center"><em>乌军公布菲律宾志愿兵受训照片 参军人数未明</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e?w=800&ssl=1&quality=75"></div><p align="center"><em>乌军公布菲律宾志愿兵受训照片 参军人数未明</em></p>
 
 不过，乌克兰的弹道导弹作战能力始终无法与俄罗斯匹敌。俄罗斯的弹道导弹能以数倍音速从高空俯冲而下，在几分钟内击中数百公里外的目标。
 
@@ -758,7 +790,7 @@ Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大
 
 *2026-12-22 22:11｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e96ce6c11646e5a320c4c7fe903070881f0be6df0d2ab064cf70507b4e43fa6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>福冈县议会前议长藏内勇夫涉嫌金钱授受、以及高额海外考察报假账，正在接受第三方委员会调查。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e96ce6c11646e5a320c4c7fe903070881f0be6df0d2ab064cf70507b4e43fa6?w=800&ssl=1&quality=75"></div><p align="center"><em>福冈县议会前议长藏内勇夫涉嫌金钱授受、以及高额海外考察报假账，正在接受第三方委员会调查。 （互联网）</em></p>
 
 日本 福冈县政坛近日接连爆出公款私用 丑闻 。福冈县议会被指在海外出差期间公私不分，将打高尔夫球、按摩等私人娱乐开销悉数报销。与此同时，福冈县知事服部诚太郎也被揭发在四次海外出差中，绕过正规报销程序，要求旅行社将相关费用以“委托费”的名义蒙混报账。
 
@@ -770,9 +802,9 @@ Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大
 
 报道也揭露，藏内勇夫在海外出差期间入住的均是“套房”，所有私人餐饮和娱乐开销均由旅行社先行垫付，回国后再统一向议会报销。更令人瞠目的是，2025年5月赴卡塔尔参加“世界乒乓球锦标赛”申办活动时，有县议员因在房间内吸烟被罚款3.2万日元，这笔赔偿金竟也被计入考察经费中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e1e7afacccd40d69366e0a93f97cda716b90fddae22b49235d082dfdb05a7be&q=75"></div><p align="center"><em>富士山非登山季遇险 直升机救援每五分钟83新元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e1e7afacccd40d69366e0a93f97cda716b90fddae22b49235d082dfdb05a7be?w=800&ssl=1&quality=75"></div><p align="center"><em>富士山非登山季遇险 直升机救援每五分钟83新元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4fc1bc87a8b546417b12c38fd3c4fa41db62ef0cc2391000389c1ffcf3a86a7c&q=75"></div><p align="center"><em>应对地缘政治紧张 日本拟加快增建地下避难设施</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4fc1bc87a8b546417b12c38fd3c4fa41db62ef0cc2391000389c1ffcf3a86a7c?w=800&ssl=1&quality=75"></div><p align="center"><em>应对地缘政治紧张 日本拟加快增建地下避难设施</em></p>
 
 一段在日本网络疯传的视频显示，藏内勇夫与多名议员在泰国曼谷公费考察期间，竟在欢送宴的舞台上模仿电影《铁达尼号》的经典桥段嬉闹。此外，考察团在访问韩国期间，也被曝出用公款支付按摩费用，甚至有三名议员涉足赌场。
 
@@ -981,36 +1013,6 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 第二颗SDA卫星计划于2032财政年度或之后发射，届时将与首颗光学SDA卫星协同运作，进一步提升太空监视能力。
 
 標籤：日本、卫星
-
-
----
-### 富士山非登山季遇险 直升机救援每五分钟83新元
-
-*2026-12-22 19:45｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccbb5aee1587ff95e65afda274f0965262adc811f4c7570db1d10766b56b82c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>富士山是日本最高峰，也是一座活火山，一年中大部分时间都被积雪覆盖。 （法新社）</em></p>
-
-日本 山梨县政府星期二（12月22日）宣布，在非登山季攀登富士山遇险、须出动直升机救援的登山客，将按直升机飞行时间，每五分钟缴付1万零300日元（约83新元）的救援费。
-
-法新社报道，山梨县政府希望借此遏制贸然攀登富士山的行为。富士山是日本最高峰，也是一座活火山，一年中大部分时间都被积雪覆盖。
-
-富士山的登山步道每年7月初至9月初开放，期间大批登山客为观赏日出，连夜沿着陡峭崎岖的山坡登顶。然而，夏季以外的登山环境可能在短时间内变得极为险恶，当局向来劝阻民众在非登山季登山。
-
-山梨县知事长崎幸太郎星期二告诉记者：“我们已决定，凡在非登山季攀登富士山，最终须由直升机救离的登山客，都得缴付费用。”
-
-据当地媒体报道，直升机救援行动一般耗时约一小时。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4752d411dd7f4a8ef025c805cacf86b8dea3136d33592d3c4900e02c6e3781c8&q=75"></div><p align="center"><em>德国登山家四度独闯冬季珠峰西脊 冒极寒强风踏入“未知旅程”</em></p>
-
-长崎幸太郎说，收费旨在“更合理地分担救援费用，并保障登山客的安全”。
-
-他说，若在非登山季登山前按规定向当局报备，并采取充分安全措施的登山客，可获减收救援费。
-
-据警方和媒体当时报道，去年4月，一名中国大学生在富士山遇险，由直升机救下山。数天后，他为寻找遗失的手机再次登山，结果又受困，须再度接受救援。
-
-富士山横跨山梨县和静冈县。静冈县政府近日也宣布，将向在非登山季贸然登山的民众征收类似的直升机救援费，每五分钟收费1万1800日元。
-
-標籤：日本、火山、救援
 
 
 ---
@@ -1342,6 +1344,58 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 
 ---
+### 国阵正副部长去留未定 安华暂缓公布内阁阵容
+
+*2026-12-22 23:59｜萧郡瑜*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05a02e84ac525bb146ee1883f1ee1ac82a9de177ea0fb69463d89b262d2046fb?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚国家元首苏丹依布拉欣（中）星期二在国家王宫举行的部长宣誓就职仪式后，与首相安华（左四）、新任首相署部长阿米鲁丁（左二）和新任财政部长佐汉（右二）合影。左起为政府首席秘书山苏阿兹里、阿米鲁丁、交通部长陆兆福、安华、苏丹依布拉欣、联邦法院首席大法官旺阿末法立、国内贸易及生活费部长阿米占、佐汉，以及掌管内阁事务的首相署副秘书长法丽查阿末。 （马新社）</em></p>
+
+马来西亚 团结政府闹分裂后的第二天，局势仍不明朗。国民阵线及巫统宣布撤回对团结政府的支持后，正副部长去留未定， 首相安华也暂缓公布内阁新阵容 。分析人士认为，巫统内部或已出现分歧，政局走向仍存变数。
+
+安华 星期二（12月22日）在布城首相官邸召开记者会时说，他当天上午觐见国家元首苏丹依布拉欣，汇报部分国阵正副部长有意辞职一事，但获元首告知当中有人愿意留任。“陛下谕示，应等待他们正式提交辞职信，因为其中部分人士已向陛下表明，愿意继续留在政府内服务。”
+
+安华说，在进一步厘清情况前，决定暂缓作出任何决定，尤其是涉及领导团队人事安排的决策。
+
+当天较早时，安华到国家王宫见证新阁员宣誓就职，但受委出任副首相的巫统副主席及国防部长莫哈末卡立缺席，为内阁布局添变数。
+
+马国政局星期一（21日）生变。国阵及巫统主席阿末扎希突然宣布 撤回对团结政府的支持 ，并称国阵全体正副部长同意辞职。数小时后，安华宣布获得国家元首御准保留现有内阁阵容。阿末扎希当晚主持巫统最高理事会会议后重申，党最高领导层已一致议决拒绝任何内阁职位。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56359f48c98856a5124aafdbc87aa0cf4a9419a52bdd150963e0175da7187e10?w=800&ssl=1&quality=75"></div><p align="center"><em>马国防长未表态辞职 幕僚已着手收拾办公室</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87&q=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
+
+然而，截至星期二晚上8时，国阵13名正副部长中，仅三人获证实已辞职或公开辞呈，包括原任副首相兼乡村及区域发展部长阿末扎希、内政部副部长三苏安努亚及工程部副部长阿末马斯兰，其他人未明确表态。
+
+《每日新闻》则引述消息人士报道，所有巫统正副部长已在最高理事会会议后同意辞职，并已向安华提呈辞职信，辞呈已经生效。
+
+马国时事评论员蓝志锋接受《联合早报》访问时分析，局势快速变化，部分国阵内阁成员因此持观望态度。他认为，巫统内部可能已出现“留任派”与“辞职派”。“一些人对阿末扎希已失去信心，也不愿因辞职而在未来半年至一年失去政治资源。”
+
+巫统最高理事洛曼阿当星期二在脸书发布视频，警告选择留任的巫统领袖可能面临开除党籍处分，或须交由党纪律委员会处置。
+
+受访政治观察员普遍认为，安华与国阵及巫统之间仍有谈判空间。
+
+蓝志锋指出，安华接下来可能逐一与国阵部长谈判，“关键在于安华能开出什么条件，以及是否出现谈判契机”。
+
+马国时事评论员许国伟也认为双方可能重启谈判。他说，当前局势对双方都构成挑战。“若国阵正副部长集体辞职，安华短期内难以填补多个重要部门空缺；阿末扎希若坚持抵制入阁，也可能被视为带头违抗国家元首谕令，进而影响巫统形象。”
+
+网络媒体“自由今日大马”周二引述匿名消息报道，阿末扎希曾要求觐见元首，解释国阵撤回对团结政府支持的决定，但遭拒绝接见。不过，国家王宫及阿末扎希均未证实此事。
+
+安华在周二的记者会上也说，他已同希盟、砂拉越政党联盟及沙巴人民联盟等盟友商讨施政方向，并重申团结政府仍获218名国会议员中的126人支持，稳掌简单多数执政门槛。
+
+他认为，当前局势反而提供更大空间让政府加快改革，包括通过“2035年土著经济转型计划”保障马来人及土著权益，以及推动提升回教地位的议程。“这是一个契机，让我们更迅速、更强硬地打击贪腐、毒品走私与金融犯罪，并加快体制改革。”
+
+安华的任期只剩约一年，他周一宣布的内阁人事调动，旨在进一步集中权力与资源。他卸下财长职务，转掌内政部；原任内政部长赛夫丁调任乡村及区域发展部长；雪兰莪州务大臣阿米鲁丁受委为首相署部长；财政部秘书长佐汉出任财长。
+
+53岁的佐汉毕业于剑桥大学，是特许会计师，曾在公共领域及私人界任职，2018年重返财政部负责预算事务，2023年出任秘书长。他已于周二上午宣誓成为上议员。
+
+许国伟分析，安华现阶段重点在于巩固权力与集中资源，将财政部交由熟悉体系的技术官僚掌舵，主要为确保财政表现稳妥。内政部和乡村及区域发展部同样是关键部门，前者掌管警队、政治部及社团注册局等核心单位，后者掌握庞大资源，是向马来乡区、垦殖区及地方基层输送资源的重要部门。
+
+他说：“安华接掌内政部，将更有能力应对任何与他对抗的势力。他委派亲信赛夫丁接掌乡村发展部，等同直接切断巫统在乡区的经济命脉。”
+
+標籤：马国政局、安华、阿末扎希、巫统、马国政治
+
+
+---
 ### 国盟总秘书达基尤丁骑电单车发生意外 膝盖及手肘受轻伤
 
 *2026-12-22 22:29｜联合早报*
@@ -1350,7 +1404,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 国盟总秘书达基尤丁骑电单车发生意外 膝盖及手肘受轻伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e6b4325257108b7d6c6b69db500ff5549db0116b4e9bb3b32c89d3d4ec4dae7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e6b4325257108b7d6c6b69db500ff5549db0116b4e9bb3b32c89d3d4ec4dae7?w=800&ssl=1&quality=75"></div>
 
 国民联盟总秘书达基尤丁星期一（12月21日）骑电单车时发生意外，膝盖及手肘轻微受伤。 （档案照片）
 
@@ -1362,6 +1416,8 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 私人助理苏海米指出，达基尤丁当时膝盖及手肘蒙受轻伤，事后已到一家私人诊所接受治疗，目前正在休息。
 
+国阵正副部长去留未定 安华暂缓公布内阁阵容
+
 標籤：马来西亚、国民联盟、意外、电单车、马国政治
 
 
@@ -1370,7 +1426,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 *2026-12-22 22:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d7123fc48eec9f80a588e1ad3a0356dc3f24dbd07133aa05eb1f3feca1207e7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>国阵兼巫统主席阿末扎希（前排中）星期一（12月21日）晚上说，巫统最高理事会当晚召开紧急会议后一致决定，所有国阵与巫统的正副部长将与他共进退，坚守退出团结政府的立场，并拒绝任何内阁职位献议。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d7123fc48eec9f80a588e1ad3a0356dc3f24dbd07133aa05eb1f3feca1207e7?w=800&ssl=1&quality=75"></div><p align="center"><em>国阵兼巫统主席阿末扎希（前排中）星期一（12月21日）晚上说，巫统最高理事会当晚召开紧急会议后一致决定，所有国阵与巫统的正副部长将与他共进退，坚守退出团结政府的立场，并拒绝任何内阁职位献议。 （路透社）</em></p>
 
 消息指出，所有 巫统 部长及副部长已在该党最高理事会议上，同意辞去团结政府职务，并已向首相 安华 提呈辞职信。
 
@@ -1382,9 +1438,9 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 国阵兼巫统主席阿末扎希星期一晚上说，巫统最高理事会当晚召开紧急会议后一致决定，所有国阵与巫统的正副部长将与他共进退，坚守退出团结政府的立场，并拒绝任何内阁职位献议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87&q=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87?w=800&ssl=1&quality=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611&q=75"></div><p align="center"><em>巫统最高理事警告：任何巫统领袖留任内阁或遭开除党籍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统最高理事警告：任何巫统领袖留任内阁或遭开除党籍</em></p>
 
 安华星期二（22日）指出，他当天早上觐见国家元首苏丹依布拉欣时，已向对方禀报部分国阵部长及副部长有意辞职一事。
 
@@ -1398,7 +1454,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 *2026-12-22 21:54｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7b839f0a8329dfa358a4a24ae1499fdeac757f398bd73148fe9a767b9bd98c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>沙巴人民团结党主席拿督亚瑟古律的政治秘书发文告，否认退出团结政府。 （取自沙巴人民团结党脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7b839f0a8329dfa358a4a24ae1499fdeac757f398bd73148fe9a767b9bd98c9?w=800&ssl=1&quality=75"></div><p align="center"><em>沙巴人民团结党主席拿督亚瑟古律的政治秘书发文告，否认退出团结政府。 （取自沙巴人民团结党脸书）</em></p>
 
 外界传出 马来西亚 国民阵线成员党沙巴人民团结党同意退出团结政府，该党澄清说法不属实。
 
@@ -1410,9 +1466,9 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 亚瑟古律也是冰厢岸区国会议员兼天然资源及环境永续部长。亚瑟古律除了是人团党唯一的国会议员，也是沙巴国阵主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff12946ad7425b9fa104408f49367d0a86ceb260b1a8e5121d5db25503ae1689d&q=75"></div><p align="center"><em>安华改组内阁稳住政权 阿末扎希陷孤立 巫统进退两难</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f12946ad7425b9fa104408f49367d0a86ceb260b1a8e5121d5db25503ae1689d?w=800&ssl=1&quality=75"></div><p align="center"><em>安华改组内阁稳住政权 阿末扎希陷孤立 巫统进退两难</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
 巫统 主席兼国阵主席 阿末扎希 星期一早上宣布，国阵撤回对团结政府的支持。不过，沙巴国阵尚未正式表明立场。沙巴国阵成员党的沙巴巫统已表态全力支持阿末扎希的决定。
 
@@ -1428,7 +1484,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 马国防长未表态辞职 幕僚已着手收拾办公室
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeedbd1b06ccd50d5cc06f2559061023c77aa01cf77de8ce058960202f0d47ea%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beedbd1b06ccd50d5cc06f2559061023c77aa01cf77de8ce058960202f0d47ea?w=800&ssl=1&quality=75"></div>
 
 马来西亚原任国防部长里莫哈末卡立的政治秘书莫哈末凯里马力星期二（12月22日），巫统已作出议决，身为忠诚党员的他就会服从指示。 （取自莫哈末凯里马力脸书）
 
@@ -1450,7 +1506,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 马国新财长上任 承诺提高人民就业机会和收入
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11e472f5342be38ab2a14195e1cce10e97b0532f5bdf680b76eaccb2276306cb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11e472f5342be38ab2a14195e1cce10e97b0532f5bdf680b76eaccb2276306cb?w=800&ssl=1&quality=75"></div>
 
 安华则在当天下午宣布，国家元首已御准阿末扎希辞去副首相职务，并，同时谕令其他原有正副部长阵容维持不变。
 
@@ -1466,7 +1522,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 *2026-12-22 21:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33d2d2672001db6312fca885584ed1128e4cfabed78c3517d8c12f6e2903d752%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巫统最高理事洛曼称，他相信在巫统决定撤回对政府的支持后，不会有任何党领袖继续在首相安华领导的政府中担任官职。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33d2d2672001db6312fca885584ed1128e4cfabed78c3517d8c12f6e2903d752?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚巫统最高理事洛曼称，他相信在巫统决定撤回对政府的支持后，不会有任何党领袖继续在首相安华领导的政府中担任官职。 （彭博社）</em></p>
 
 马来西亚 巫统最高理事洛曼警告，任何仍想继续留在内阁的巫统领袖，都将面临开除党籍或被移交给党纪律委员会处理。
 
@@ -1494,7 +1550,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 *2026-12-22 21:14｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F130520b3bed91633455def30b4d304b8b0bafa6c997bba3dfb477b0e1e055cc2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚过去几年是东南亚表现最突出的市场之一，但国阵星期一（12月21日）宣布对首相安华失去信心并撤回支持，引发市场对可能提前举行大选的担忧，导致马国股市、债市及令吉汇率齐跌。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/130520b3bed91633455def30b4d304b8b0bafa6c997bba3dfb477b0e1e055cc2?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚过去几年是东南亚表现最突出的市场之一，但国阵星期一（12月21日）宣布对首相安华失去信心并撤回支持，引发市场对可能提前举行大选的担忧，导致马国股市、债市及令吉汇率齐跌。 （法新社）</em></p>
 
 （新加坡路透电）分析指出， 马来西亚 政局出现变化，加上美国贸易限制措施为当地市场及人工智能（AI）相关的经济增长前景蒙上阴影，马国作为投资者避险首选的地位正逐渐动摇。
 
@@ -1506,7 +1562,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 这起政治风波来得极不是时候。近几个月，投资者担忧AI热潮降温与贸易紧张局势升温，早已重创马国资产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F237c548c0dc33f7711822e558676fb95c0152d0043b7454896af4b9b12a48c77&q=75"></div><p align="center"><em>消息：马国国家元首拒绝会见国阵主席阿末扎希</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/237c548c0dc33f7711822e558676fb95c0152d0043b7454896af4b9b12a48c77?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：马国国家元首拒绝会见国阵主席阿末扎希</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
@@ -1530,7 +1586,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 *2026-12-22 21:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4a66767a58ebc2b397915c2b8b135f021373d45f0531940e73d246a8fceac9b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>国阵兼巫统主席阿末扎希星期一（21日）宣布撤回对团结政府的支持，并提醒安华勿以“获国家元首御准“为由混淆视听，以此委任新副首相。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4a66767a58ebc2b397915c2b8b135f021373d45f0531940e73d246a8fceac9b?w=800&ssl=1&quality=75"></div><p align="center"><em>国阵兼巫统主席阿末扎希星期一（21日）宣布撤回对团结政府的支持，并提醒安华勿以“获国家元首御准“为由混淆视听，以此委任新副首相。 （路透社）</em></p>
 
 消息人士透露， 马来西亚 国家元首苏丹依布拉欣拒绝国阵兼巫统主席 阿末扎希 的觐见请求。
 
@@ -1544,7 +1600,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe449f3e6d75ef27ec010ea68fa0785e488bf0369de7c3f209baeb37380dff5d6&q=75"></div><p align="center"><em>陆兆福表态力挺安华 支持昌明政府完成任期</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e449f3e6d75ef27ec010ea68fa0785e488bf0369de7c3f209baeb37380dff5d6?w=800&ssl=1&quality=75"></div><p align="center"><em>陆兆福表态力挺安华 支持昌明政府完成任期</em></p>
 
 安华也指出，苏丹依布拉欣重申维护政治稳定和政府连续性的必要，并将人民的利益和福祉放在首位。
 
@@ -1625,36 +1681,6 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 据法新社报道，联合国世界气象组织星期二（22日）说，预计当前这轮自1950年有记录以来的 最强厄尔尼诺现象 将于2027年1月达到“最大强度”后逐渐减弱，但未来三个月仍将维持“非常强劲”的态势，对全球气候的冲击恐延续至2027年。
 
 標籤：马来西亚、厄尔尼诺现象、电力、降雨量、水坝
-
-
----
-### 印尼雨季来袭 当局出动飞机人工播云防洪
-
-*2026-12-22 20:06｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef21b860aa1a08bed201d0b548f1341c3775f9950631b69237d4b57f56f1aa11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印尼西爪哇万隆县一个社区星期一（12月21日）遭洪水淹没，居民乘坐马车涉水而过。印尼当局为控制降雨趋势，在多地出动飞机人工播云，把降雨从陆地上空引导到海洋上空。 （法新社）</em></p>
-
-（雅加达综合电） 印度尼西亚 雨季来袭，多地洪灾已损毁数百栋房屋并造成至少三人死亡。当局在苏门答腊和爪哇岛上空 展开人工播云作业 ，试图引导雨水落入大海，以减轻陆地洪灾与土崩风险。
-
-印尼 刚经历持续数月、破坏力巨大的森林火灾 ，尚未喘息便迎来年度雨季。印尼气象、气候和地球物理局（BKMG）官员特里星期一（12月21日）说，当局正借助人工影响天气手段，“最大限度降低水文气象灾害的威胁”。
-
-当局已出动约25架军用与民用飞机，在亚齐特区、大雅加达地区及东爪哇上空执行人工播云任务。
-
-特里说，虽然播云作业可使陆地降雨量减少多达三分之一，但当局仍须配合改善排水和加固河堤等地面措施，以把洪涝风险降至最低。
-
-气象局指出，截至12月，印尼近半国土已进入雨季，预计本周苏拉威西岛、苏门答腊和爪哇岛将出现中度至极端强降雨，可能引发洪水和土崩，并造成巨浪、能见度下降和气流颠簸等问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F401a39ae554560e3f07c6980e82ba0ba682135e55a3365931984bfdd3f0a1096&q=75"></div><p align="center"><em>天然煤矿脱售印尼基础设施业务6.7%股权</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc160f5d71c9799ca1a62c6b80f04bf0edc72cf20e5b923898204e558c10084e4&q=75"></div><p align="center"><em>印尼水灾至少三人死亡 当局人工造雨减轻灾情</em></p>
-
-印尼国家灾害管理局说，西苏门答腊省上周因强降雨引发洪水，造成三人死亡、数百栋房屋受损。西爪哇省及爪哇岛其他地区也传出灾情。
-
-气象局提醒，多雨天气将持续至2027年1月，且2027年印尼大部分地区将比2026年更为潮湿，降雨量总体预计处于正常或偏高水平。
-
-与此同时，强厄尔尼诺现象预计在2027年上半年逐渐减弱至中性，下半年则可能出现带来多雨量的拉尼娜现象。
-
-標籤：印度尼西亚、雨季、洪水、降雨量、印尼、苏门答腊、森林大火
 
 
 ---
@@ -3082,11 +3108,41 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 
 ---
+### 富士山非登山季遇险 直升机救援每五分钟83新元
+
+*2026-12-22 19:45｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccbb5aee1587ff95e65afda274f0965262adc811f4c7570db1d10766b56b82c9?w=800&ssl=1&quality=75"></div><p align="center"><em>富士山是日本最高峰，也是一座活火山，一年中大部分时间都被积雪覆盖。 （法新社）</em></p>
+
+日本 山梨县政府星期二（12月22日）宣布，在非登山季攀登富士山遇险、须出动直升机救援的登山客，将按直升机飞行时间，每五分钟缴付1万零300日元（约83新元）的救援费。
+
+法新社报道，山梨县政府希望借此遏制贸然攀登富士山的行为。富士山是日本最高峰，也是一座活火山，一年中大部分时间都被积雪覆盖。
+
+富士山的登山步道每年7月初至9月初开放，期间大批登山客为观赏日出，连夜沿着陡峭崎岖的山坡登顶。然而，夏季以外的登山环境可能在短时间内变得极为险恶，当局向来劝阻民众在非登山季登山。
+
+山梨县知事长崎幸太郎星期二告诉记者：“我们已决定，凡在非登山季攀登富士山，最终须由直升机救离的登山客，都得缴付费用。”
+
+据当地媒体报道，直升机救援行动一般耗时约一小时。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4752d411dd7f4a8ef025c805cacf86b8dea3136d33592d3c4900e02c6e3781c8?w=800&ssl=1&quality=75"></div><p align="center"><em>德国登山家四度独闯冬季珠峰西脊 冒极寒强风踏入“未知旅程”</em></p>
+
+长崎幸太郎说，收费旨在“更合理地分担救援费用，并保障登山客的安全”。
+
+他说，若在非登山季登山前按规定向当局报备，并采取充分安全措施的登山客，可获减收救援费。
+
+据警方和媒体当时报道，去年4月，一名中国大学生在富士山遇险，由直升机救下山。数天后，他为寻找遗失的手机再次登山，结果又受困，须再度接受救援。
+
+富士山横跨山梨县和静冈县。静冈县政府近日也宣布，将向在非登山季贸然登山的民众征收类似的直升机救援费，每五分钟收费1万1800日元。
+
+標籤：日本、火山、救援
+
+
+---
 ### 澳洲政府：近期网络攻击黑手为犯罪集团 非国家行为体
 
 *2026-12-22 19:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fece69ccce8a4b82edcc0602aae402f7cf0ed1bdddb42f2605b91b7f0fa398052%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯（右）周二在悉尼召开会议，与联邦政府与各州官员开会探讨近期发生的连串网络攻击事件后，与澳洲信号局局长布莱德肖（左）召开记者会。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ece69ccce8a4b82edcc0602aae402f7cf0ed1bdddb42f2605b91b7f0fa398052?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯（右）周二在悉尼召开会议，与联邦政府与各州官员开会探讨近期发生的连串网络攻击事件后，与澳洲信号局局长布莱德肖（左）召开记者会。 （路透社）</em></p>
 
 （悉尼／法兰克福综合电） 澳大利亚 政府表明，近期针对当地企业和政府机构的一系列 网络攻击 ，是资源雄厚的海外犯罪集团干下的，并非国家行为体所为；总理阿尔巴尼斯承诺尽力保护消费者和企业，并确保供应链在年底佳节期间持续运转。
 
@@ -3098,9 +3154,9 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 她指这些犯罪分子都是“伺机而动”，有证据显示他们的动机是“获取可用于榨取财务收益的敏感信息”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb5d10d6afb60cd609cd1ffa0d3d2731b4e3dd271e40536311d51bf26fcad93d&q=75"></div><p align="center"><em>佳节交易与网袭均激增 暴露菲银行技术短板</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db5d10d6afb60cd609cd1ffa0d3d2731b4e3dd271e40536311d51bf26fcad93d?w=800&ssl=1&quality=75"></div><p align="center"><em>佳节交易与网袭均激增 暴露菲银行技术短板</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ae67e314a0d2cd75625e7f96dd04189f4e33331562180f7cc764ad6ae5a8c06&q=75"></div><p align="center"><em>马国今年逾6300起网络攻击 武装部队维持最高戒备</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ae67e314a0d2cd75625e7f96dd04189f4e33331562180f7cc764ad6ae5a8c06?w=800&ssl=1&quality=75"></div><p align="center"><em>马国今年逾6300起网络攻击 武装部队维持最高戒备</em></p>
 
 因此，阿尔巴尼斯星期二再次提醒澳洲民众预防黑客利用被窃取的信息发动新一波诈骗潮。他也敦促民众勿因一些超市缺货而恐慌抢购，政府正竭尽所能维持供应链在年关逼近期间稳定运作。
 
@@ -3120,7 +3176,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 美国华盛顿州最大城市西雅图星期天（12月20日）遭受突如其来的冬季风暴侵袭，导致交通陷入瘫痪，数百趟航班被迫取消。在圣诞节出游高峰期间，美国其他地区也可能出现类似情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faafa1d1a53a4f12405550da228e631e4c548c90de3d57fb7d61a73dc80e4766a%3Fo%3Dzbimg%26oloc%3Dse&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aafa1d1a53a4f12405550da228e631e4c548c90de3d57fb7d61a73dc80e4766a?w=800&ssl=1&quality=65"></div>
 
 华盛顿州最大城市西雅图星期天（12月20日）遭受突如其来的冬季风暴侵袭，导致交通陷入瘫痪，数百趟航班被迫取消。在圣诞节出游高峰期间，美国其他地区也可能出现类似情况。
 
@@ -3132,11 +3188,11 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 风暴袭墨美边境 蒂华纳洪涝严重逾200人疏散
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd68f6ac13c38fee809b6e9be1407bd48c26944df5b046cedc5b4e9a3cbdf2992&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d68f6ac13c38fee809b6e9be1407bd48c26944df5b046cedc5b4e9a3cbdf2992?w=800&ssl=1&quality=75"></div>
 
 美国感恩节客流激增 恶劣天气难阻逾8000万人出行
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10af1249d32ad3ed753982628b4b63518d3867dfdd8e0ed11057cf66d7a3fb84&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10af1249d32ad3ed753982628b4b63518d3867dfdd8e0ed11057cf66d7a3fb84?w=800&ssl=1&quality=75"></div>
 
 澳洲政府：近期网络攻击黑手为犯罪集团 非国家行为体
 
@@ -3148,7 +3204,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 *2026-12-22 19:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f68a2d421fb89ded94903ad0daf2f75e5c1a3c4c74128b78d245fa6a229fd9e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>过去几十年南极洲的科学研究地区一直被美国主导，但随着中国增建科考站、在南极洲与俄罗斯的合作日益密切，这局面或将被打破。图为今年11月拍摄的南极洲东部地区卫星图像。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f68a2d421fb89ded94903ad0daf2f75e5c1a3c4c74128b78d245fa6a229fd9e?w=800&ssl=1&quality=75"></div><p align="center"><em>过去几十年南极洲的科学研究地区一直被美国主导，但随着中国增建科考站、在南极洲与俄罗斯的合作日益密切，这局面或将被打破。图为今年11月拍摄的南极洲东部地区卫星图像。 （法新社）</em></p>
 
 （华盛顿综合电） 美国 与中国和 俄罗斯 在南极洲的竞争日益升温，将带来地缘政治风险。这或将改变几十年来，南极洲一直被视为宁静的科学研究净土，且长期由美国主导的局面。
 
@@ -3160,7 +3216,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 报道指出，美国在南极洲的设施和补给线都急须全面整修，破冰船和飞机也须更新。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb23c7e42d5a2e2aa269f7abc55d0ccf3afbc11d40c41f17c07e2850a4b4de858&q=75"></div><p align="center"><em>用南极寒冰观测“宇宙幽灵信使” 比利时科学家哈尔岑独得物理学诺奖</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b23c7e42d5a2e2aa269f7abc55d0ccf3afbc11d40c41f17c07e2850a4b4de858?w=800&ssl=1&quality=75"></div><p align="center"><em>用南极寒冰观测“宇宙幽灵信使” 比利时科学家哈尔岑独得物理学诺奖</em></p>
 
 南极洲受到1959年一项国际条约管制，规定南极洲仅能用于和平目的，禁止设军事基地和进行军事演习，并且不允许领土主权要求。此外，条约缔约国可以在南极洲建科学考察站，但这些考察站必须随时接受外部检查。
 
@@ -3216,7 +3272,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 德黑兰附近一个城镇星期天（20日）发生汽车爆炸事件，造成两人死亡。当地行政长官塔加维称，这是一起“涉及安全的事件”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c828a58b9200b9b88017b8629823b1e39133a926e1e3c8ff9208e07652c3a1d&q=75"></div><p align="center"><em>金价高涨 黄金成伊朗突破美以封锁经济命脉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c828a58b9200b9b88017b8629823b1e39133a926e1e3c8ff9208e07652c3a1d?w=800&ssl=1&quality=75"></div><p align="center"><em>金价高涨 黄金成伊朗突破美以封锁经济命脉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
 
@@ -3244,7 +3300,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 麦基翁说，电脑编程和咨询服务业仍是对经济增长贡献最大的行业，有迹象显示，从事人工智能（AI）或云计算业务的企业带动了这个行业的增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff6dda6ce23c39cae7988cccbc1b199079980335137a330eba9ff50b240c4bf7&q=75"></div><p align="center"><em>英国拟实施新税制 GIC等主权财富基金重审房地产投资</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff6dda6ce23c39cae7988cccbc1b199079980335137a330eba9ff50b240c4bf7?w=800&ssl=1&quality=75"></div><p align="center"><em>英国拟实施新税制 GIC等主权财富基金重审房地产投资</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70ba976a5474a1b91fa8b0f5186dea800346bb7e310d5326575ff53d912e618d&q=75"></div><p align="center"><em>英国探讨如何对AI征税 担忧机器取代人工冲击税收</em></p>
 
@@ -3280,7 +3336,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 这些国家经常就如何应对美国施加的经济压力交换信息，并采取行动阻挠联合国对违反制裁行为的监督工作。它们还利用彼此的金融体系进行商品贸易，从而降低对美元以及由美国控制的金融基础设施的依赖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c828a58b9200b9b88017b8629823b1e39133a926e1e3c8ff9208e07652c3a1d&q=75"></div><p align="center"><em>金价高涨 黄金成伊朗突破美以封锁经济命脉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c828a58b9200b9b88017b8629823b1e39133a926e1e3c8ff9208e07652c3a1d?w=800&ssl=1&quality=75"></div><p align="center"><em>金价高涨 黄金成伊朗突破美以封锁经济命脉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19dfff0c01ca19a10820bc19c945ea2d26aada30094cdbacaa8bc0fc4dba06e1&q=75"></div><p align="center"><em>伊朗能源危机持续 当局关闭学校及公共机构节能</em></p>
 
@@ -3410,7 +3466,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc24984e75000e92dbfeae753e915e1eab4fca9772fde0ec1740f3313795baf53&q=75"></div><p align="center"><em>美国批准对沙特120亿美元军售计划</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53&q=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53?w=800&ssl=1&quality=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
 
 不过，加拿大国防投资局说，黑鹰是唯一能满足加拿大特种作战部队司令部（CANSOFCOM）各项要求和交付时限的直升机。
 
@@ -3421,33 +3477,3 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 UH-60黑鹰是一款双引擎单旋翼直升机，可用于运送部队、输送物资、疏散伤兵和执行特种任务，可搭载12名全副武装的士兵，最大载货量为9000磅（约4082公斤）。
 
 標籤：美国、美国国务院、直升机、加拿大、军售
-
-
----
-### 韩国最高法院院长遭弹劾 多所高校学生会发起抗议
-
-*2026-12-22 14:33｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a09e3ebe46a8ffc63266a5385d005728d7dcab9e7b866afd33873bd0bf3c809%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月10日，韩国国会在共同民主党及四个进步派政党的主导下，通过最高法院院长曹喜大（图）弹劾案。 （法新社）</em></p>
-
-韩国国会通过最高法院院长曹喜大弹劾案引发的争议持续发酵，多所高校学生会相继通过决议谴责国会，并计划举行大规模联合抗议集会。韩国执政党共同民主党表明愿意与大学生展开对话。
-
-韩联社报道，韩国多所高校学生会定于星期三（12月23日）举行旨在维护民主宪政秩序的联合集会，抗议国会弹劾曹喜大并导致他停职。
-
-韩国执政党共同民主党党首金民锡星期二（22日）在国会说，民主党希望随时随地与大学生沟通，并已向集会主办方传达这一立场。
-
-金民锡强调，民主党经过长期忍耐和审慎考虑，最终决定弹劾曹喜大，但也会虚心接受外界有关加强与民众沟通、争取更广泛共识的批评。他承诺，民主党将不设限地与大学生讨论各种议题，认真倾听学生的声音。
-
-继高丽大学之后，韩国总统李在明的母校中央大学，以及延世大学和釜山大学的学生大会也连夜通过决议，谴责国会弹劾曹喜大。三所大学参与投票的学生中，分别有89.9%、97.6%及98.8%支持有关决议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b0d3fd08ebf1011b98f9b70e5eee1651dcddb1f8c1ec55d7a8c9823a687b1b7&q=75"></div><p align="center"><em>韩国大法院院长律师促宪法法院驳回弹劾案</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Febc811cdf60a3a752dd5175283c9c1d82c0e7d0aff3f43808efafcf9662dc662&q=75"></div><p align="center"><em>李在明支持率跌破三成关键门槛 执政一年半恐沦“跛脚鸭”</em></p>
-
-首尔大学、西江大学及梨花女子大学等多所高校也陆续安排召开学生大会，讨论弹劾案。
-
-韩国国会本月10日在共同民主党及四个进步派政党的主导下，通过曹喜大弹劾案。
-
-弹劾案列举六项理由，包括曹喜大在“12·3”紧急戒严事件中未履行捍卫司法权的职责、审理涉及在野党主要总统候选人违反《公职选举法》的案件时未遵循常规审判程序，以及内乱案庭审程序存在瑕疵等。
-
-標籤：韩国、最高法院、弹劾、大学生

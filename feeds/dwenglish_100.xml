@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T16:46:00+00:00</updated>
+  <updated>2026-12-22T17:11:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,12 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/maradona-death-probe-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf</id>
-    <title>Maradona death probe: Doctor sentenced to 10 years prison</title>
+    <id>https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf</id>
+    <title>Hezbollah's protests grow as Lebanon, Israel push disarmament</title>
+    <updated>2026-12-22T17:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.
+</p>]]></content>
+    <link href="https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf"/>
+    <summary>As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.</summary>
+    <category term="World"/>
+    <published>2026-12-22T17:11:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf</id>
+    <title>Maradona death trial: Doctor sentenced to 10 years prison</title>
     <updated>2026-12-22T16:46:00+00:00</updated>
     <content type="html"><![CDATA[<p>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
 </p>]]></content>
-    <link href="https://www.dw.com/en/maradona-death-probe-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf"/>
     <summary>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.</summary>
     <category term="News"/>
     <published>2026-12-22T16:46:00+00:00</published>
@@ -218,17 +229,6 @@
     <summary>Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.</summary>
     <category term="News"/>
     <published>2026-12-21T21:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf</id>
-    <title>UN food agency scales up efforts to prevent famine in South Sudan</title>
-    <updated>2026-12-21T20:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.
-</p>]]></content>
-    <link href="https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf"/>
-    <summary>UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.</summary>
-    <category term="News"/>
-    <published>2026-12-21T20:46:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>

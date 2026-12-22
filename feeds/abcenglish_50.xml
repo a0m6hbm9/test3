@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T16:17:01+00:00</updated>
+  <updated>2026-12-22T17:03:17+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308</id>
+    <title>Man found guilty of threatening former prince Andrew Mountbatten-Windsor</title>
+    <updated>2026-12-22T17:03:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to "ascertain something".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308"/>
+    <summary>Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to "ascertain something".</summary>
+    <category term="Courts"/>
+    <category term="Royalty"/>
+    <published>2026-12-22T17:03:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304</id>
     <title>Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation</title>
@@ -24,7 +36,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082</id>
-    <title>Diego Maradona's medical team convicted over footballing great's death</title>
+    <title>Maradona's doctor and medical team jailed over footballing great's death</title>
     <updated>2026-12-22T15:48:26+00:00</updated>
     <content type="html"><![CDATA[<p>Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
 </p>]]></content>
@@ -337,21 +349,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-22T03:43:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466</id>
-    <title>'Protecting Australians from threats': Shadow cabinet shake-up under Taylor</title>
-    <updated>2026-12-22T03:14:06+00:00</updated>
-    <author>
-      <name>Courtney Gould</name>
-    </author>
-    <content type="html"><![CDATA[<p>Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466"/>
-    <summary>Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-22T03:14:06+00:00</published>
   </entry>
 </feed>

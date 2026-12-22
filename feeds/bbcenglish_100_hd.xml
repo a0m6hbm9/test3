@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T16:48:48+00:00</updated>
+  <updated>2026-12-22T17:29:46+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
     <title>Burnham says men and boys need to call out abuse after Joanne Young case</title>
-    <updated>2026-12-22T15:40:31+00:00</updated>
+    <updated>2026-12-22T17:29:00+00:00</updated>
     <content type="html"><![CDATA[<p>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"/>
     <summary>Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".</summary>
-    <published>2026-12-22T15:40:31+00:00</published>
+    <published>2026-12-22T17:29:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
@@ -112,13 +112,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o</id>
-    <title>Major Xbox outage stops some gamers from logging in and playing games</title>
-    <updated>2026-12-22T15:01:38+00:00</updated>
+    <title>Major Xbox outage resolved after gamers were unable to log in and play games</title>
+    <updated>2026-12-22T17:21:29+00:00</updated>
     <content type="html"><![CDATA[<p>Xbox said it was investigating and "working to get things back to normal as soon as possible".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"/>
     <summary>Xbox said it was investigating and "working to get things back to normal as soon as possible".</summary>
-    <published>2026-12-22T15:01:38+00:00</published>
+    <published>2026-12-22T17:21:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo</id>
+    <title>Things we learned (and some we didn't) in The Legend of Zelda movie trailer</title>
+    <updated>2026-12-22T17:18:30+00:00</updated>
+    <content type="html"><![CDATA[<p>The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo"/>
+    <summary>The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.</summary>
+    <published>2026-12-22T17:18:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
@@ -149,16 +159,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
     <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
     <published>2026-12-22T06:00:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo</id>
-    <title>Man City appeal hearing concludes - this is what happens now</title>
-    <updated>2026-12-22T10:39:11+00:00</updated>
-    <content type="html"><![CDATA[<p>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo"/>
-    <summary>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?</summary>
-    <published>2026-12-22T10:39:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqm22nj0zl2no</id>
@@ -271,16 +271,6 @@
     <published>2026-12-22T14:07:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck0jjwgley8do</id>
-    <title>Jude Bellingham takes his nan to civic honour ceremony</title>
-    <updated>2026-12-22T15:38:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The England star receives the freedom of Dudley at the Black Country Living Museum.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck0jjwgley8do"/>
-    <summary>The England star receives the freedom of Dudley at the Black Country Living Museum.</summary>
-    <published>2026-12-22T15:38:48+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3g28epgo</id>
     <title>Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer</title>
     <updated>2026-12-22T14:47:42+00:00</updated>
@@ -299,6 +289,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
     <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
     <published>2026-12-22T00:08:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck0jjwgley8do</id>
+    <title>Jude Bellingham takes his nan to civic honour ceremony</title>
+    <updated>2026-12-22T17:29:46+00:00</updated>
+    <content type="html"><![CDATA[<p>The England star receives the freedom of Dudley at the Black Country Living Museum.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck0jjwgley8do"/>
+    <summary>The England star receives the freedom of Dudley at the Black Country Living Museum.</summary>
+    <published>2026-12-22T17:29:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -361,13 +361,13 @@
     <published>2026-12-22T12:38:44+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno</id>
-    <title>The UFC fighter who also works as a paramedic</title>
-    <updated>2026-12-22T08:13:35+00:00</updated>
-    <content type="html"><![CDATA[<p>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
+    <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
+    <title>Hood sees off Noppert again to reach third round</title>
+    <updated>2026-12-22T16:55:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno"/>
-    <summary>UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.</summary>
-    <published>2026-12-22T08:13:35+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
+    <summary>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.</summary>
+    <published>2026-12-22T16:55:30+00:00</published>
   </entry>
 </feed>

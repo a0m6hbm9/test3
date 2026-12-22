@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/albert-stoynov-xmfajdvsziu-unsplash.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DQI8RqgpK&q=75"></div>
 
 百货公司服饰展售区。（示意图：Unsplash/Albert Stoynov）
 
@@ -48,13 +48,13 @@
 
 传统百货公司过去凭借在同一个屋檐下提供各类商品取得成功，未来能否继续生存，或将取决于能否为消费者提供在其他地方找不到的独特体验。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/ef502f7d-ff1a-482e-ade8-11ce0d24a998.png?w=800&ssl=1&quality=75"></div><p align="center"><em>澳洲188年老牌百货公司David Jones 将关闭全国19家门店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fef502f7d-ff1a-482e-ade8-11ce0d24a998.png%3Fitok%3DhOw9Po-m&q=75"></div><p align="center"><em>澳洲188年老牌百货公司David Jones 将关闭全国19家门店</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/11/screenshot_2025-12-11_at_3.38.00_pm.png?w=800&ssl=1&quality=75"></div><p align="center"><em>本地百货业分化加剧 学者揭高岛屋与诗家董突围三大关键</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F11%2Fscreenshot_2025-12-11_at_3.38.00_pm.png%3Fitok%3DZufSBcSj&q=75"></div><p align="center"><em>本地百货业分化加剧 学者揭高岛屋与诗家董突围三大关键</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/21/20260721_ls_metro_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>百货公司纷关闭 主力租户吸引力不再？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ls_metro_01.png%3Fitok%3DSuPG1aCv&q=75"></div><p align="center"><em>百货公司纷关闭 主力租户吸引力不再？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/28/slide1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fslide1.jpg%3Fitok%3DQ-09IO7h&q=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
 
 標籤：百货公司、department stores、网上购物、零售业销售额、购物体验
 
@@ -74,7 +74,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/hougang_accident.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fhougang_accident.png%3Fitok%3DTJTFyDf-&q=75"></div>
 
 40岁男子与他人分享Tribecar账户登录资料，对方租借的轿车后来在后港出车祸。（图：Facebook/SGRV ADMIN）
 
@@ -96,7 +96,7 @@
 
 若个人账户被用来协助进行犯罪活动，账户持有人也可能需要承担法律责任。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=800&ssl=1&quality=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3Dh4PJ5OhY&q=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
 
 標籤：后港、危险驾驶、Tribecar、被控上法庭、impersonation
 
@@ -116,7 +116,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/28/istock-2151356729.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
 
@@ -140,7 +140,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/WhatsApp%20Image%202026-12-22%20at%2011.46.51%20PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2FWhatsApp%2520Image%25202026-12-22%2520at%252011.46.51%2520PM.jpeg%3Fitok%3DqEzPM6L_&q=75"></div>
 
 杨厝港路今天发生水泥车侧翻事故，司机受轻伤但拒绝送院，目前正在协助警方调查。（图：Telegram/SGRoad Blocks/Traffic News）
 
@@ -170,7 +170,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_iras_scam.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_iras_scam.jpg%3Fitok%3Dmrx1HiVv&q=75"></div>
 
 国内税务局提醒公众提高警惕，切勿点击可疑链接或下载任何附件。（图：Facebook/IRAS﻿）
 
@@ -220,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_230634.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_230634.png%3Fitok%3DeANrUAQv&q=75"></div>
 
 受厄尔尼诺现象引发的长期干旱影响，亚马孙河支流河床干涸。（图：路透社）
 
@@ -284,7 +284,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/diamond.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fdiamond.png%3Fitok%3Dp6ZdtBHc&q=75"></div>
 
 被告提供的一段WhatsApp对话显示，有15个包裹内装有疑似宝石的物品，包裹上印有无法辨认的文字。（图：法庭文件/iStock）
 
@@ -352,7 +352,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_9.16.03_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_9.16.03_pm.jpeg%3Fitok%3DWB0KPb1N&q=75"></div>
 
 义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）
 
@@ -384,7 +384,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/01/photo1719789172_0.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F01%2Fphoto1719789172_0.jpeg%3Fitok%3DMMKMNCQb&q=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
 
 美国军方证实，美军近期在加勒比地区，包括古巴及关塔那摩湾附近，进行一系列军事训练。
 
@@ -484,7 +484,7 @@ CNN此前援引多名美国官员报道称，美方高层正进行可能针对�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/18/4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F18%2F4.jpg%3Fitok%3DyCgFgSmd&q=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
 
 一名29岁的印度籍男子搭乘酷航班机从新加坡回印度时，在机上与坐在前方的乘客起争执，一言不合还动手，造成飞机折返新加坡。这名男子随后还对另外两人动粗，今天（22日）在国家法院被判处监禁两个月又五个星期。 据亚洲新闻台CNA报道，被告Amirtharaj David Inbaraj承认犯下蓄意伤人，以及蓄意伤害执勤公务员共两项罪行。 被告案发时是一名在美国工作的厨师，今年9月从西雅图准备回家乡度假及做体检。 他在9月20日抵达新加坡后，转搭飞往印度蒂鲁吉拉帕利（Tiruchirappalli）的酷航TR758班机。
 
@@ -562,7 +562,7 @@ CapitaStar应用程序及相关服务暂无法使用。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_154846.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_154846.png%3Fitok%3DvcRSJXzx&q=75"></div>
 
 我国近几个月接连发生多起数据外泄事件，专家指出，尽管机构一般没有法律义务向公众公布数据外泄事件，但太迟公布消息可能让受影响人士蒙受损失，也会损害公众对机构的信任。（图：路透社）
 
