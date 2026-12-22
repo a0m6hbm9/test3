@@ -3782,23 +3782,23 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 近期在 Threads 流傳蝦皮「滿千折 999」優惠，留言再把人導向 LINE，要求提供手機號碼及簡訊驗證碼。事實上這是在社群平台以優惠包裝、誘取驗證碼的詐騙陷阱，這樣的手法同時也冒用了多種品牌，相關優惠務必都需要到官方來核對真實性。即使對方聲稱與遊戲橘子合作，也不能因此交出驗證碼。簡訊驗證碼為確認門號本人身分的重要資訊，請勿以任何形式提供給他人。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI/s1600/shop.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI%2Fs1600%2Fshop.png&q=75"></div>
 
 超扯的耶⋯蝦皮瘋了看到趕緊領 輸入期限只到25日 蝦皮全站$1000-999券 折扣碼:XOCH999Z
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs/s1600/ss01.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs%2Fs1600%2Fss01.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ/s1600/ss02.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ%2Fs1600%2Fss02.png&q=75"></div>
 
 明確提醒，不要領取非官方發放的優惠券；。 想確認活動，務必自行開啟蝦皮 App，查看官方活動資訊，不能因為對方自稱是客服，就把任意將身分驗證交由對方代辦。 後續會收到簡訊標示「遊戲橘子」、內容為 gamapass 的驗證碼，並提醒領獎、優惠或合作活動索取此碼的詐騙風險。 事實上 是橘子集團的帳號服務。遊戲橘子在 ，曾有用戶誤信活動或陌生訊息，交出門號與驗證碼後，發現門號被冒用註冊 gamapass。官方強調，驗證碼主要用來確認門號本人身分，不應交給別人。這組簡訊涉及的是 gamapass 驗證，。歹徒取得門號及驗證碼後，很可能會綁定行動支付 App 進行盜刷或電信小額支付。 只有提供手機號碼：停止對話，不再提供驗證碼或其他資料。若已交出 gamapass 驗證碼，儘速聯繫遊戲橘子客服，查明門號是否遭冒用。列出的專線為（02）2192-6100，按 2。 保存貼文、帳號、對話及簡訊截圖，撥打 165 諮詢。若另有付款資料外洩或異常帳單，立即聯絡相應銀行、電信或支付業者確認。
 
 蝦皮不會以領券失敗、帳號未認證等理由，引導加入非官方 LINE。官方也要求用戶不要分享驗證碼，對象即使自稱蝦皮員工也一樣
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE/s1600/ss03-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE%2Fs1600%2Fss03-stamped.png&q=75"></div>
 
 二、簡訊寫的是 gamapass，但不是蝦皮優惠驗證
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow/s1600/messageImage_1792632457232_0-stamped.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow%2Fs1600%2FmessageImage_1792632457232_0-stamped.png&q=75"></div>
 
 回傳代碼可能協助他人完成與門號相關的帳號驗證
 
@@ -3930,7 +3930,7 @@ Trump Speaks at U.N.
 
 網傳「五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」的訊息與影片。經查證，後續已遭疾管署公開闢謠澄清，傳言出處為國際知名的疫苗陰謀論者，已遭國際查核組織、專家團體闢謠是「操弄數據」。疾管署呼籲民眾，符合流感及新冠疫苗公費接種資格的民眾儘早接種，增加保護力、還可獲得健康幣。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40/s1600/social-cover-1792546779779.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40%2Fs1600%2Fsocial-cover-1792546779779.png&q=75"></div>
 
 流感疫苗接種可能致死 已經多次提醒過了，中老年人士流感疫苗不能打，很多人打疫苗後很快就死亡的案例到處可見，但醫療界絕口否認與疫苗有關，都一口同聲把責任推到病人身上，讓病人和家屬自行處理後事。 目前美國軍方已於今年八月公開承認流感疫苗的危險性，會大幅提升死亡率。 美國五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗, 目前CDC 並未通過建議使用流感疫苗，FDA也沒有批准。 病毒學教 Nicolas Hulscher 等人提交給美國衛服部長 RKK Jr. 的同行評審的研究發現接種 mFLUSIVA 的人群面臨的不明原因死亡風險高出 155%, 導致致殘性反應的風險則高出 515%。 這些都沒有批准的疫苗，醫療界卻已經開始在各球注射接種，太可怕了！ 到時候可能又造成遍地傷殘及死亡，這些又會大幅增加醫療界的客源（目前全美國醫院已經因Covid 疫苗在大幅擴建！醫學越進步，怎麼醫院卻越多越大，其謀財害命可見一般）。 以下是醫療界的媒體＂假訊息＇報導，鼓吹民眾都施打疫苗： ＂莫德納（Moderna）首款以信使核糖核酸（mRNA）技術製成的流感疫苗「mFlusiva」已於2025/2026年間獲美國食品藥物管理局（FDA）批准上市，並在全美連鎖藥局（如 CVS、Walgreens 等）鋪貨開打。＂ 附美國戰爭卻2026年8月26日公佈文件，禁止美國海陸空三軍施打流感疫苗。 https://www.youtube.com/watch?v=7rfOwWGmtig
 
@@ -3982,15 +3982,15 @@ Trump Speaks at U.N.
 
 網傳「法國街頭抗議」的影片及訊息，內容聲稱法國於 2026 年 9 月底出現的學生抗議活動，近期升級成大規模暴動，社群平台流傳一段影片，顯示大批民眾闖入一棟金融大樓，揮舞旗幟並丟擲信號彈，聲稱是此次暴動的畫面。經查證，網傳影片原始拍攝者為法國自由記者 Luc Auffret，拍攝日期為 2023 年 4 月 20 日，當時法國發生反年改示威活動，大批民眾闖入泛歐交易所（Euronext）抗議，該片段與近期法國爆發的抗議活動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo/s1600/social-cover-1792478285234.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo%2Fs1600%2Fsocial-cover-1792478285234.png&q=75"></div>
 
 這幾天法國簡直教科書式的民主教學，難波萬可要好好學學嗎？這才叫抗議好嗎？你去街上站一個下午啥都不做，時間到了回家，那跟散步有什麼差別？誰鳥你啊？我大中華民國，難不成當初是靠散步把滿清給散倒的嗎？法國要不是當初把皇帝送上斷頭臺會有今天自由民主嗎？
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec/s1600/image.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 根據報導，這次法國學生抗議活動始於 2026 年 9 月中旬，並於 9 月底逐步擴大，到了 10 月 17 日，逾 80 萬人上街抗議，示威活動也升級成暴力衝突。MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 網站的影片，發布時間為 2 周前（以 2026 年 10 月 19 日起算），經檢視後確認與網傳畫面相同。The World Watch 上的影片有完整露出右下角的浮水印「@LucAuffret」，以此進行搜索，發現是一名法國的自由記者 Luc Auffret，他近期發布許多有關此次街頭暴動的影片，但檢視其 X 帳號 2 周前的貼文，並沒有找到網傳影片。以較清楚的影片版本進行反搜，可以找到 X 用戶「」於 2023 年 4 月 20 日發布的影片，內容提到這是（Euronext）被反年改抗議群眾佔領的畫面，以這個日期搜索「@LucAuffret」過去的貼文，即可找到網傳影片。以「Euronext、France protest」等關鍵字進行搜索，可以找到（Reuters）、法國（Le Monde）於 2023 年 4 月 21 日的報導，內容提到 4 月 20 日當天，一群抗議民眾闖入泛歐交易所辦公室，主張大公司必須支付退休金，有些人丟擲信號彈並揮舞鐵路工會旗幟，現場一片混亂。上述可知，網傳影片並非 2026 年 10 月法國暴動的畫面，而是 2023 年 4 月的反年改抗爭。以「Euronext、France protest」搜索近期的新聞，並沒有找到相關報導；檢視泛歐交易所，也沒有找到交易所遭闖入的訊息。總結來說，網傳影片是 2023 年 4 月反年改抗議的畫面，與 2026 年 10 月的暴動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0/s1600/image.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 法國生活成本與教育問題引爆抗爭 暴力衝突數十年罕見[影]
 
@@ -4104,7 +4104,7 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 偵測到源自 OpenAI 的 SynthID 浮水印，表示圖片經由特定 AI 工具生成或編輯
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.30.25.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.30.25.png&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.31.04.png?w=800&ssl=1&quality=1"></div>
 

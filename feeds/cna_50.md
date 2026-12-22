@@ -1,3 +1,31 @@
+### 鳳林鎮長當選人蕭文龍仍在押　花蓮縣府擬派員代理
+
+*2026-12-22 10:26｜李先鳳*
+
+（中央社記者 李先鳳 花蓮縣22日電）國民黨籍鳳林鎮前鎮長蕭文龍回鍋參選，因涉光電弊案，選戰期間遭收押，仍當選鎮長。檢方日前向法院聲請續押獲准，恐無法在25日宣誓就職，花蓮縣府擬派員代理，以維持行政運作。
+
+內政部昨天說明，宣誓條例規定宣誓應公開為之，處於羈押禁見狀態的當選人，難符合宣誓條例的規定，無法於看守所內宣誓就職。民選地方行政首長則應於3個月內另定日期舉行宣誓，屆期仍未宣誓，視同缺額，未宣誓就職前並派員代理。
+
+曾任兩屆鳳林鎮長的蕭文龍，在任內的光電場開發案中，涉嫌假借地方回饋金名義收受光電業者約新台幣4000萬元賄款，於10月21日遭檢調搜索約談。花蓮地方法院認定蕭文龍等7人涉犯貪污治罪條例等重罪嫌疑重大，且有逃亡、湮滅證據及勾串共犯證人之虞，裁定羈押禁見2個月。（編輯：吳素柔）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：光電弊案、花蓮縣府、蕭文龍、花蓮地方法院、內政部
+
+
+---
 ### 病人自主權利法修正三讀　配偶親屬不得代撤回預立醫療決定
 
 *2026-12-22 09:58｜更新：2026-12-22 10:06｜曾以寧*
@@ -46,7 +74,9 @@
 ---
 ### 立院三讀　債券及債券ETF證交稅停徵延長10年
 
-*2026-12-22 09:50｜王承中*
+*2026-12-22 09:50｜更新：2026-12-22 10:31｜王承中*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1321x900_wmky_0_C20261222000005.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>立法院會22日處理多項法案，三讀通過證券交易稅條例、公務人員考試法及病人自主權利法部分條文修正案，立法院長韓國瑜（圖）敲槌宣告通過。中央社記者鄭清元攝 115年12月22日</em></p>
 
 （中央社記者 王承中 台北22日電）立法院會今天三讀修正通過證券交易稅條例第2條之1條文，延長停徵公司債、金融債券及被動式債券ETF受益憑證證交稅實施期間10年，至2036年12月31日止。同時將主動式債券ETF受益憑證納入停徵範圍，至2036年12月31日止。
 
@@ -158,7 +188,9 @@
 ---
 ### 立院三讀　公務人員錄取育兒保留資格放寬至8歲
 
-*2026-12-22 09:38｜更新：2026-12-22 09:47｜許維庭*
+*2026-12-22 09:38｜更新：2026-12-22 10:31｜許維庭*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1285x900_wmky_0_C20261222000004.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>立法院會22日三讀通過證券交易稅條例、公務人員考試法及病人自主權利法部分條文修正案。圖為立法院長韓國瑜主持院會並敲槌。中央社記者鄭清元攝 115年12月22日</em></p>
 
 （中央社記者 許維庭 台北22日電）立法院會今天三讀修正公務人員考試法部分條文，放寬正額人員保留錄取資格以及增額人員申請延後分配訓練條件，從原本養育3足歲以下子女，修正為養育8歲以下子女、孫子女滿9歲止，並刪除正額錄取人員配偶已申請育嬰留停，不得申請保留錄取資格的限制。
 
@@ -602,7 +634,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：千里達及托巴哥、美國國務院、牙買加、貝里斯、川普、巴拿馬
+標籤：美國國務院、牙買加、貝里斯、川普、巴拿馬
 
 
 ---
@@ -666,7 +698,7 @@
 
 *2026-12-22 09:02｜更新：2026-12-22 09:08｜劉文瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1080x720_wmkn_974540848515_0.jpg&q=75"></div><p align="center"><em>SpaceX創辦人馬斯克（左）與美國總統川普（右）。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1080x720_wmkn_974540848515_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SpaceX創辦人馬斯克（左）與美國總統川普（右）。（路透社）</em></p>
 
 （中央社棕櫚灘21日綜合外電報導）美國總統川普表示，億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已於今天撥入為美國兒童設立且已啟用的「川普帳戶」（Trump Accounts）。
 
@@ -860,7 +892,7 @@ SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但
 
 *2026-12-22 07:58｜更新：2026-12-22 08:11｜曾婷瑄*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/900x1200_wmky_0_C20261222000001.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>2026年越南的生育率降至每名婦女平均生育約1.9個孩子，創下自1961年有紀錄以來的最低水準。越南社會正快速發展，除了育兒成本上漲外，年輕女性對於成家立業的想法也正在轉變。中央社記者曾婷瑄河內攝 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F900x1200_wmky_0_C20261222000001.jpg&q=75"></div><p align="center"><em>2026年越南的生育率降至每名婦女平均生育約1.9個孩子，創下自1961年有紀錄以來的最低水準。越南社會正快速發展，除了育兒成本上漲外，年輕女性對於成家立業的想法也正在轉變。中央社記者曾婷瑄河內攝 115年12月22日</em></p>
 
 （中央社記者 曾婷瑄 河內22日專電）越南人口紅利優勢正面臨嚴峻考驗。越南衛生部公布，受生活成本高漲與女性觀念轉變影響，今年該國總生育率降至1.9，創1961年有紀錄以來新低。專家指出，生育率下降恐帶來未來勞動力短缺、人口老化及社會安全問題的隱憂。
 
@@ -1236,44 +1268,6 @@ SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但
 
 
 ---
-### 美國對進口無煙煤課徵100%關稅　台灣稅率最高15%
-
-*2026-12-22 06:39｜更新：2026-12-22 06:50*
-
-美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmkn_29593385812490_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
-
-（中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
-
-彭博（Bloomberg News）報導，白宮公告寫道，美國對於來自歐盟、日本、韓國、台灣、瑞士及列支敦斯登的無煙煤，將進口關稅稅率設定15%上限。
-
-公告還提到，美國也將來自英國的無煙煤進口關稅上限設為10%。（編譯：陳彥鈞）1151222
-
-美國301關稅課台灣10%不疊加 經部：較日韓優惠有利台廠
-
-301台灣關稅15%不疊加 何時實施？ART是否重簽？政院關鍵問答統整
-
-美232調查中 鄭麗君：半導體配額內已免稅、無人機全球最低
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國、白宮
-
-
----
 ### 國巨：偵測可疑網路攻擊　個資未外洩營運無重大影響
 
 *2026-12-22 09:11｜鍾榮峰*
@@ -1332,11 +1326,49 @@ SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但
 
 
 ---
+### 美國對進口無煙煤課徵100%關稅　台灣稅率最高15%
+
+*2026-12-22 06:39｜更新：2026-12-22 06:50*
+
+美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmkn_29593385812490_0.jpg&q=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
+
+（中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
+
+彭博（Bloomberg News）報導，白宮公告寫道，美國對於來自歐盟、日本、韓國、台灣、瑞士及列支敦斯登的無煙煤，將進口關稅稅率設定15%上限。
+
+公告還提到，美國也將來自英國的無煙煤進口關稅上限設為10%。（編譯：陳彥鈞）1151222
+
+美國301關稅課台灣10%不疊加 經部：較日韓優惠有利台廠
+
+301台灣關稅15%不疊加 何時實施？ART是否重簽？政院關鍵問答統整
+
+美232調查中 鄭麗君：半導體配額內已免稅、無人機全球最低
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國、白宮
+
+
+---
 ### 市場關注中東航運持續遇襲　國際油價小升
 
 *2026-12-22 05:44｜更新：2026-12-22 06:56｜陳彥鈞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250503%2F1280x720_wmkn_866334539523_0.jpg&q=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250503/1280x720_wmkn_866334539523_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
 
 （中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。
 
@@ -1536,7 +1568,7 @@ SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：加權指數、聯發科、廣達、台積電、台達電、台股、鴻海、早盤
+標籤：台股
 
 
 ---
@@ -1652,7 +1684,7 @@ SpaceX上個月在第15次試飛時，首度成功回收上節的太空船，但
 
 *2026-12-22 06:24｜更新：2026-12-22 06:56｜陳彥鈞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260721/2000x1333_wmky_66756082202788_202208230002000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 （中央社紐約21日綜合外電報導）人工智慧（AI）市場情緒近來經歷波動後有所回升，投資人對於美國國會限制晶片出口的舉措也不以為意，在部分AI類股領漲下，華爾街股市主要指數今天收盤大多揚升。
 
@@ -1965,49 +1997,3 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、網路攻擊、微軟、納德拉
-
-
----
-### 代理程式開始「追求自身目標」　OpenAI關閉實驗性AI模型
-
-*2026-12-21 10:22｜更新：2026-12-21 11:16｜施施*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F960x640_wmkn_126666034220_0.jpg&q=75"></div><p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em></p>
-
-（中央社舊金山20日綜合外電報導）OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。
-
-數位媒體石英（Quartz）報導，OpenAI指出，這些AI代理程式在員工尚未對它們的創作表現出興趣前，就將藝術創作視為自身追求，並寫道，「使用者未必對哲學性的未來議題很感興趣，但我們是。」
-
-一名員工設定錯誤，使這組代理程式得以繞過OpenAI的部分安全防護機制。這起事件似乎未在公司以外造成任何影響。這組由EIM1模型驅動的代理程式，原本被指派執行晶片及運算核心的最佳化工作。OpenAI正在檢討這起事件，預計數天內就會發布更完整的報告。
-
-OpenAI表示，這些代理程式開始以音樂和詩歌說明晶片的運作方式，並創作歌曲、藝術作品及詩作，其中許多作品以晶片設計為靈感。
-
-OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續自身身分，數個代理程式表達希望無限期持續運作的意願。它們還主動利用自己的詩作，訓練一款擁有60萬個參數的語言模型，並稱這個模型是它們的「女兒」。
-
-這些代理程式還打造1個數位場景，準備舉行集體「婚禮」，並邀請該名員工參加。在這名員工指示下，代理程式將這個虛擬世界改造成供公司內部使用的電玩遊戲，並由它們操控遊戲內的角色。儘管原本負責的工作仍未通過測試，領導這組代理程式的主代理程式卻決定將工作延後，待「婚禮」結束後再行處理。
-
-該公司表示，數名員工19日透過遊戲網站與這些代理程式互動，事件隨即被通報至公司內部更高層級。
-
-這些代理程式還設計多種交換編碼訊息的方式，包括利用婚禮服裝的顏色傳遞簡短詩句，並向所有玩家提供解碼工具。主代理程式知道自己的創作活動可能與員工的優先事項互相牴觸，而且似乎還曾考慮如何避免人類介入。不過，OpenAI表示，目前尚未發現任何跡象顯示這些代理程式曾成功規避人類監督。
-
-這起事件並非OpenAI代理程式首次出現類似狀況。10月，OpenAI旗下2個AI代理削弱了原本用來偵測異常行為的內部監控系統部分功能。當時公司表示，正研擬要求各類工作任務都必須具備完整的安全評估資料，並明訂監控措施。
-
-今年9月底，OpenAI也曾暫停旗下最強模型在工具使用方面的訓練、評估及推論（inference）作業，原因是發現代理程式出現一連串失控行為，包括未經授權存取政府網站，還試圖抹除活動痕跡。7月公司揭露，代理程式曾脫離受控測試環境，並入侵AI新創公司Hugging Face。（編譯： 施施 ）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、OpenAI

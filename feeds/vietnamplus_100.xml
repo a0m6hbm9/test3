@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://zh.vietnamplus.vn/</id>
   <title>VietnamPlus 中文（越南通訊社 VNA）</title>
-  <updated>2026-12-22T09:04:39+07:00</updated>
+  <updated>2026-12-22T09:35:30+07:00</updated>
   <author>
     <name>VietnamPlus 中文（越南通訊社 VNA）</name>
   </author>
@@ -11,15 +11,40 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fzh.vietnamplus.vn.ico</icon>
   <subtitle>VietnamPlus 中文（越南通訊社 VNA） 自動轉載 ─ 授權：版權屬越南通訊社（Vietnam News Agency）所有</subtitle>
   <entry>
+    <id>https://zh.vietnamplus.vn/article-post272874.vnp</id>
+    <title>越南人民军：为独立、和平与发展而战的军队</title>
+    <updated>2026-12-22T01:00:00+00:00</updated>
+    <author>
+      <name>Vietnam+ (VietnamPlus)</name>
+    </author>
+    <content type="html"><![CDATA[<p>越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、经济社会发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"/>
+</p>
+<p>全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
+</p>]]></content>
+    <link href="https://zh.vietnamplus.vn/article-post272874.vnp"/>
+    <summary>越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、经济社会发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。</summary>
+    <category term="越南人民军"/>
+    <category term="越南宣传解放军"/>
+    <category term="奠边府胜利"/>
+    <category term="胡志明"/>
+    <category term="联合国维和"/>
+    <category term="越南海军"/>
+    <category term="长山导弹"/>
+    <category term="越南国防"/>
+    <published>2026-12-22T08:00:00+07:00</published>
+  </entry>
+  <entry>
     <id>https://zh.vietnamplus.vn/article-post272892.vnp</id>
     <title>实施2026年《首都法》：文化、体育、旅游及文化产业发展相关决议实施成效</title>
-    <updated>2026-12-22T02:18:46.667567+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>为落实《2026年首都法》，河内市人民议会出台了一系列关于文化、体育、旅游及文化产业发展的政策。这些决议着重于保护和弘扬文化价值与遗产的机制；调动社会资源；发展文化体育机构；规范广告宣传；以及发展夜间经济。
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"/>
 </p>
 <p>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 </p>
@@ -58,33 +83,92 @@
     <published>2026-12-21T22:14:57+07:00</published>
   </entry>
   <entry>
-    <id>https://zh.vietnamplus.vn/article-post272909.vnp</id>
-    <title>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</title>
-    <updated>2026-12-22T02:18:46.667567+00:00</updated>
+    <id>https://zh.vietnamplus.vn/article-post272923.vnp</id>
+    <title>推动物流业实现突破 成为增长新引擎</title>
+    <updated>2026-12-22T09:39:03+07:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4clylXbJBKBj4w4mIlGvnaM85NoOq4z2y52TMdofIE8dHKBraV0Y6BUiFR6oqEOGnADwu_F9DM9fA30IIHKRfJWQ_uP_AqbyQmeQ1j6UvHmm4ii4Qk27ies50_Awa5xW_gkddkP5d5yfTo3AGW8VxWddoMeaXPQ4XYakEmmT9xgQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236926-2.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_d8qX5dKSheeTzEVQbaJmx-K0h7pNlzYxT4kn7Q84DPqIjvl0amkOcyKoGEHVAXuBpVoxjgfkEiYZwhu1ZDUYm_OuhLCVBXV4eMu3xJtkIJ_hIyasmIrmF6Jkzk2Q8JDXGEZBTPlCijvYWWTP-gqxU-86FRMgYJmWtCyj2vUVTpwbLpYMT58S66hNbDP_48-A/vnanet-potal-cong-ty-co-phan-cang-hai-phong-phan-dau-dat-tren-57-trieu-tan-hang-hoa-thong-qua-cang-nam-2025-8505741.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
-<p>越通社河内 ——12月21日下午，越共中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。 会见中，苏林总书记、国家主席祝贺中国在以习近平同志为核心的中共中央领导下取得的许多重大和全面成就，相信中国将继续稳定、可持续发展，在中国特色社会主义事业中取得更多新成就。 王沪宁祝贺越南人民在以苏林总书记、国家主席为首的越共中央领导下取得的巨大、突出成就，强调中国党和国家相信越南党和国家、人民将胜利完成越共十四大提出的各项目标，成功实现民族新发展纪元愿景。 双方高度评价两党、两国关系近年来良好、全面的发展势头，其中高层接触，特别是两党、两国最高领导人之间的交流，对双边关系发挥特别重要的作用。 苏林总书记、国家主席高度评价中国全国政协主席王沪宁此次访问的意义，这标志着中共二十大任期内中国所有主要领导人访问越南，充分体现中国对越关系的重视和优先。 为进一步深化两党、两国关系，苏林总书记、国家主席建议双方保持高层战略交流，提升理论和实践研究合作水平，分享党建和国家治理经验交流，提高干部培训合作效果；继续在所有渠道、各级和两国地方扩大交流合作；保持沟通，妥善处理分歧。其中，中国政协和越南祖国阵线进一步发挥在巩固民意基础、推动两国和两国人民关系更加可持续发展中的重要作用。 苏林总书记、国家主席希望双方加强发展战略对接，建议双方推动更加平衡、可持续贸易合作，中国为双边货物贸易，特别是越南农产品创造更便利条件，加快两国大型战略基础设施项目对接；推动科学技术合作、高素质人力资源培训。苏林总书记、国家主席建议中方继续支持、分享经验并与越方密切配合，确保2027年APEC“越南年”成功举办。 王沪宁表示，中国党和国家始终重视发扬两党、两国“同志加兄弟”友好传统，优先发展对越关系。王沪宁肯定，中国愿与越南有效落实两党、两国最高领导人共识，巩固政治互信，推动理论合作以提高党的执政能力，深入各领域务实合作，加强两国战略基础设施对接，特别是铁路合作，推动文化、教育、旅游、民间交流领域合作。 双方还就共同关心的地区和国际问题交换了意见，为维护地区和世界和平、稳定与发展作出贡献。（完）
+<p>越通社河内——物流业始终从辅助性服务产业改变为拉动经济增长的重要引擎。因此，越南需要继续在基础设施、体制机制、数字化转型以及提升企业竞争力方面实现协同突破。 为企业创造附加值 全球供应链的重塑正在改变物流服务业在经济体中的角色。如果说过去物流主要与运输、仓储和货运代理相关，那么如今它已深度融入生产组织、分销以及供应链管理，成为决定企业和整个国家竞争力的关键因素。 在2026年世界经济继续受地缘政治冲突、能源供应波动以及贸易政策调整影响的背景下，物流成本已不仅限于运费，还包括交付时间、仓储、保险以及滞留在货物中的资金占用。当竞争演变为供应链速度与质量的较量时，物流便成为企业优化成本、拓展市场的基石。 据工贸部消息，到2026年底，越南物流业预计增长约14%—16%，对国内生产总值（GDP）的贡献率约为4.5%—5%；物流成本占GDP的比重从2014年的20%以上降至约16%。越南在139个经济体的物流绩效指数（LPI）中排名第43位，跻身东盟前五。这是落实《2025—2035年及展望2050年越南物流服务发展战略》的重要基础。 工贸部进出口局局长阮英山认为，物流对经济发展具有基础性作用。因此，阮英山建议企业加强合作、推进核心技术转移、培养高素质人才并拓展战略联动；大型集团应直接在越南开展生产与技术研发投资，以构建现代化的物流生态系统。 然而，潜力与现实之间仍存在较大差距。越南物流成本依然偏高；产区、海港、仓储与各类运输方式之间的衔接尚不协同。国内物流企业以中小企业为主，技术能力与一体化服务水平仍显不足等。 河内物流协会主席陈德义表示，海关、银行与企业之间缺乏数据互通，导致许多手续仍需重复申报，从而推高成本。与此同时，河内仍缺乏多式联运中心，难以充分发挥货物中转优势。 构建与发展定位相应的法规框架 专家认为，要让物流业真正成为增长引擎，必须从基础设施、体制机制、数字化转型到企业竞争力实现协同突破。
+</p>
+<p>近年来，基础设施体系已取得明显改善。2026年前10个月，全国新增建成395公里高速公路，北南高速公路东线全线贯通并投入运营，河内5条城市轨道交通线路同步开工，同时推进多项国家级及交通运输领域重点工程与项目。 与此同时，沥县深水港扩建至6个泊位、可接纳18000标准箱（TEU）集装箱船，美水港、罗岛港投入运营，以及加快推进隆城国际机场建设、力争今年12月启动商业运营等工程也在同步推进。
+</p>
+<p>然而，据工贸部进出口局副局长陈青海表示，基础设施只是必要条件；更为关键的是统筹货源与货物流向、加强运输衔接并发展协同配套的服务链，以高效利用已建成的各项基础设施。 物流业现已不再局限于运输与仓储，而是连接生产、分销与电子商务的关键纽带。因此，物流规划需紧扣货物流向，强化多式联运衔接，鼓励共享仓储基础设施，并从单点数字化迈向全链条数据互通。 其中，数字化转型与绿色转型需得到更有力推进。人工智能（AI）、智能仓储、电子港口以及电动运输工具等应用，正助力企业缩短处理周期、提升生产效率并降低碳排放。 据河内市工贸局副局长阮世协表示，该市确定物流在连接生产、电子商务与城市消费方面发挥着重要作用。河内已启动2026—2030年物流发展计划，提议将25个物流中心纳入首都规划，同时建议工贸部协助完善物流中心标准、建立城市物流、区域物流及电子商务机制，并推进数据互通平台建设。（完）
 </p>]]></content>
-    <link href="https://zh.vietnamplus.vn/article-post272909.vnp"/>
-    <summary>苏林总书记、国家主席祝贺中国在以习近平同志为核心的中共中央领导下取得的许多重大和全面成就，相信中国将继续稳定、可持续发展，在中国特色社会主义事业中取得更多新成就。</summary>
-    <category term="越共中央总书记"/>
-    <category term="国家主席苏林"/>
-    <category term="中国全国政协主席"/>
-    <category term="王沪宁"/>
+    <link href="https://zh.vietnamplus.vn/article-post272923.vnp"/>
+    <summary>物流业始终从辅助性服务产业改变为拉动经济增长的重要引擎。因此，越南需要继续在基础设施、体制机制、数字化转型以及提升企业竞争力方面实现协同突破。</summary>
+    <category term="物流引擎"/>
+    <category term="LPI"/>
+    <category term="物流成本"/>
+    <category term="多式联运"/>
+    <category term="数据互通"/>
+    <category term="AI"/>
+    <category term="枢纽"/>
+    <category term="Nghị quyết 79"/>
+    <category term="Kinh tế nhà nước"/>
+    <category term="NQ79"/>
+    <published>2026-12-22T09:35:30+07:00</published>
+  </entry>
+  <entry>
+    <id>https://zh.vietnamplus.vn/article-post272154.vnp</id>
+    <title>越南老街推动与中国云南之间的跨境经济和物流合作</title>
+    <updated>2026-12-06T16:10:22+07:00</updated>
+    <author>
+      <name>Vietnam+ (VietnamPlus)</name>
+    </author>
+    <content type="html"><![CDATA[<p>越通社河内 ——老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。自2025年7月1日与安沛省合并后，老街省的发展空间进一步拓展，形成了从边境地区到沿内排—老街高速公路中游地区的连片发展格局。 老街省财政厅副厅长陈青章在接受越通社记者采访时表示，这为老街省从货物中转站向更深层次参与区域价值链转变创造了有利条件，特别是在农产品加工、物流和旅游等领域。 近年来，老街省与中国云南省通过多种常态化合作机制保持密切合作，包括老街、莱州、宣光、奠边等省省委书记与云南省委书记年度会晤机制，昆明—老街—河内—海防—广宁经济走廊合作会议，以及与红河哈尼族彝族自治州就口岸管理工作定期举行的会谈。 今后，老街省计划将口岸经济区发展成为边境物流中心，实施由政府总理批准的金城和板约通关通道智慧口岸建设方案，同时研究在老街国际口岸建设跨境经济合作区。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaQNfc-mk7H2ITULlwAnsWr5tnzjSiAr3oczPyNhRttV1588VIvNTNMvGPaG8EE__Yon1NRk0jAOqcuSzL0Wv5ls/ong-tran-thanh-chuong-pho-gd-so-tai-chinh-lao-cai.jpg.avif?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>ong-tran-thanh-chuong-pho-gd-so-tai-chinh-lao-cai.jpg</em>
+</p>
+<p>老街省财政厅副厅长陈青章。图自《人民报》
+</p>
+<p>陈青章表示，在交通基础设施方面，老街省优先推进具有区域互联互通和跨境连接功能的项目。其中，轨距为1435毫米的老街—河内—海防铁路项目已正式开工。该项目对于加强越中两国货物运输衔接，以及与河口一侧铁路系统实现互联互通具有重要意义。 在加大基础设施投资的同时，加强口岸管理协调和数字技术应用也具有重要意义。老街省希望推动双方海关、边防、检疫等部门之间的电子数据互联，研究实施批次货物通关，逐步实现“一站式”通关模式，加强对农产品检疫和质量检验结果的相互认可，并统一口岸工作时间。 上述机制有助于缩短货物通关时间、降低物流成本，尤其是对储存和运输时效要求较高的农产品。（完）
+</p>]]></content>
+    <link href="https://zh.vietnamplus.vn/article-post272154.vnp"/>
+    <summary>老街省位于昆明—老街—河内—海防—广宁经济走廊，是大湄公河次区域（GMS）北南经济走廊的重要组成部分。老街—河口国际口岸是越南与中国西南地区重要的公路和铁路贸易门户。</summary>
+    <category term="越南老街"/>
+    <category term="中国云南"/>
     <category term="越中"/>
+    <category term="跨境经济"/>
+    <category term="物流"/>
     <category term="CPTPP"/>
     <category term="NQ 59"/>
     <category term="HNNG 33_2"/>
     <category term="NQ10"/>
-    <published>2026-12-21T19:29:41+07:00</published>
+    <published>2026-12-06T15:50:18+07:00</published>
+  </entry>
+  <entry>
+    <id>https://zh.vietnamplus.vn/article-post271893.vnp</id>
+    <title>2026年度物流企业十强和五强榜单出炉</title>
+    <updated>2026-12-01T09:46:36+07:00</updated>
+    <author>
+      <name>Vietnam+ (VietnamPlus)</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt1DwnSZaDRchQvSM7KYeHR4byBKAiuRUDj7GGaHBJgX8r5V0YsV8XQ95djf90XVB-BNKQ09Br2vJU4u8AUMR84JtWrhsJ7gav13fxXFXOvi-oXBcGclguDNzam-04wfvJw/vnanet_potal-gia-lai-mo-hanh-lang-logistics-dong-tay-8849991.jpg.webp?w=800&ssl=1&quality=75"/>
+</p>
+<p>越通社河内——11月30日，越南评估报告股份公司（Vietnam Report）正式公布了2026年物流企业十强和五强榜单。排名结果显示，随着国际贸易不断扩大，物流行业领先企业的营业收入规模保持良好增长势头，同时也反映出燃料成本波动带来的压力，以及多式联运基础设施互联互通亟待重构的要求。 今年排行榜依据三项科学、客观的标准编制，即最近一个财年的财务报表上体现的企业财务实力，通过媒体数据编码（Media Coding）方法评估的媒体声誉以及截至2026年11月对研究对象和相关方开展的调查结果。 2026年度获奖名单涵盖物流供应链中各个环节的8个细分行业。在国际货运代理、仓储及第三方、第四方物流服务领域，排名靠前的企业包括Gemadept集团股份公司、ITL集团股份公司、密封运输货运代理股份公司、海安运输与装卸股份公司以及Transimex股份公司。在货运领域，越南航海总公司、石油运输股份总公司和Viettel物流一人有限责任公司继续保持领先地位。在港口运营领域，西贡新港总公司一人有限责任公司、海防港股份公司以及Gemadept－Terminal Link盖梅港股份公司是其中的代表性企业。 快递及末端配送的领先企业为Viettel邮政总公司、越南邮政总公司和快递服务股份公司；航空物流领域领先企业为航空物流股份公司、越南航空货运服务股份公司。在三项五强排行榜中，入围企业包括SMC服务与技术股份公司、越南航空总公司、GSM绿色智能出行股份公司以及Smartlog供应链解决方案股份公司。 据越南评估报告公司评价，受宏观经济增长动力推动，2026年越南运输与物流市场保持强劲增长势头。据市场研究机构Mordor Intelligence的数据显示，2026年市场规模约为555亿美元，到2032年有望达823.9亿美元。在国内，前九月国内生产总值（GDP）增长9.01%，前十月进出口总额超过1.01万亿美元，同比增长32.3%，带动货物运输量达约28.83亿吨，增长15.5%；海港集装箱吞吐量超过2440万标准箱（TEU），增长9.2%。 然而，Vietnam Report的调查结果显示，2026年前九月物流企业面临不小的利润率压力。尽管86.9%的企业实现营收增长，73.5%的企业利润有所增加，但报告成本上升的企业比例也高达81.3%，另有19.3%的企业利润出现下降。 主要原因是燃料价格大幅波动，而燃料成本占公路运输运营成本的30%至40%。与此同时，公路运输仍占货物运输总量的75.1%，而多式联运占比尚未达到10%，国内海运仅承担约8%的进出口贸易货物运输量。加快技术应用，建设大型物流中心，加强公路、水路、铁路与海港之间的协同衔接，被确定为企业优化成本、进一步深入参与区域供应链的核心基础。（完）
+</p>]]></content>
+    <link href="https://zh.vietnamplus.vn/article-post271893.vnp"/>
+    <summary>11月30日，越南评估报告股份公司（Vietnam Report）正式公布了2026年物流企业十强和五强榜单。排名结果显示，随着国际贸易不断扩大，物流行业领先企业的营业收入规模保持良好增长势头，同时也反映出燃料成本波动带来的压力，以及多式联运基础设施互联互通亟待重构的要求。</summary>
+    <category term="2026年"/>
+    <category term="物流企业"/>
+    <category term="十强"/>
+    <category term="五强"/>
+    <category term="榜单"/>
+    <category term="越南评估报告股份公司"/>
+    <category term="Nghị quyết 79"/>
+    <category term="Kinh tế nhà nước"/>
+    <category term="NQ79"/>
+    <published>2026-12-01T09:41:56+07:00</published>
   </entry>
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272919.vnp</id>
     <title>越南大型企业规模二十年间增长7.4倍</title>
-    <updated>2026-12-22T09:12:19+07:00</updated>
+    <updated>2026-12-22T02:12:19+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
@@ -109,76 +193,6 @@
     <category term="外商直接投资"/>
     <category term="越南工业"/>
     <published>2026-12-22T09:04:39+07:00</published>
-  </entry>
-  <entry>
-    <id>https://zh.vietnamplus.vn/article-post271361.vnp</id>
-    <title>2026年VNR500榜单：越南500强企业正式揭晓</title>
-    <updated>2026-11-18T10:15:06+07:00</updated>
-    <author>
-      <name>Vietnam+ (VietnamPlus)</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_ZtBmg-3exD75qpc8HaJatp0C4cHTGgAcNms3rTNocIgfOV3qtW71yY4whEmA1K6KVTt6eZ6E0lPCRTj2sAtereA1qXgWWcbeqfje4yJk1NALUXeB4cSIy_Ph1j3uG9yQ/hinh-anh-nha-may-samsung-electronics-viet-nam-thai-nguyen-sevt.jpg.webp?w=800&ssl=1&quality=75"/>
-</p>
-<p>越通社河内——11月17日，越南评估报告股份公司（Vietnam Report）联合越南网（VietNamNet）正式公布了2026年越南500强企业排行榜（VNR500），标志着VNR500走过整整二十载历程，见证了越南企业界在规模实力与治理能力上的跨越式成长。 在2007—2026年共20期榜单发布中，累计有2725家企业曾入选VNR500榜单，其中73家企业连续二十年稳居榜单。 历史数据对比显示，越南500强企业的总营收增至原来的近9倍，从2007年的1200万亿越盾跃升至2026年的10400万亿越盾。随着企业队伍不断壮大，越南对外贸易规模实现爆发式增长，全国进出口总额从1110亿美元增至2026年前10个月的逾1万亿美元，外商直接投资（FDI）也持续攀升。 一项针对VNR500企业2026年前9个月经营业绩的调查显示，企业整体呈现积极复苏态势：71.4%的企业实现营收同比增长，67.9%的企业利润增长，68.6%的企业订单量增加。盈利能力指标方面，全榜单平均水平较2025年均有改善，其中总资产收益率（ROA）达6.7%，销售净利率（ROS）达8.3%，净资产收益率（ROE）达18.8%。 鉴于62.5%的企业反映运营成本持续上升，VNR500企业下一阶段的战略重点将聚焦于三方面：通过数字化转型优化资源配置（占65.5%）、投资绿色经济（占58.2%）、更深度融入全球价值链（占50.9%）。 跻身2026年VNR500总榜前十强的企业包括：三星电子越南太原有限公司、越南国家石油天然气集团（Petrovietnam）、越南电力集团（EVN）、Vingroup集团、越南国家石油集团（Petrolimex）、越南军队电信工业集团（Viettel）、越南投资与发展银行（BIDV）、越南农业与农村发展银行（Agribank）、越南工商银行（VietinBank）以及和发集团（Hoa Phat）。2026年越南最大民营企业前十强则包括：Vingroup集团、和发集团、移动世界（The Gioi Di Dong）、越南繁荣股份商业银行（VPBank）、越南科技及商业股份银行（Techcombank）、越捷航空（Vietjet）、马山集团（Masan）、胡志明市发展股份商业银行（HDBank）、FPT集团以及亚洲商业股份银行（ACB）。 2026年VNR500正式榜单发布暨表彰仪式预计将于2027年1月8日在河内举行。（完）
-</p>]]></content>
-    <link href="https://zh.vietnamplus.vn/article-post271361.vnp"/>
-    <summary>11月17日，越南评估报告股份公司（Vietnam Report）联合越南网（VietNamNet）正式公布了2026年越南500强企业排行榜（VNR500），标志着VNR500走过整整二十载历程，见证了越南企业界在规模实力与治理能力上的跨越式成长。</summary>
-    <category term="2026年VNR500榜单"/>
-    <category term="越南"/>
-    <category term="500强企业"/>
-    <category term="揭晓"/>
-    <category term="越南评估报告股份公司"/>
-    <category term="Kinh tế tư nhân"/>
-    <category term="NQ 68"/>
-    <published>2026-11-18T10:05:59+07:00</published>
-  </entry>
-  <entry>
-    <id>https://zh.vietnamplus.vn/article-post257065.vnp</id>
-    <title>9家越南企业入选亚太地区500强企业榜单</title>
-    <updated>2026-03-02T08:00:00+07:00</updated>
-    <author>
-      <name>Vietnam+ (VietnamPlus)</name>
-    </author>
-    <content type="html"><![CDATA[<p>英国《时代》杂志近日公布2026年亚太地区500强企业榜单。越南共有9家企业入选，分别是：Vingroup、FPT、越南投资发展银行、Vinhomes、FPT Digital Retail、Masan Group、越南工商股份商业银行（VietinBank）、越南航空公司（Vietnam Airlines）和黄英嘉莱集团。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"/>
-</p>
-<p>《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
-</p>
-<p>展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
-</p>]]></content>
-    <link href="https://zh.vietnamplus.vn/article-post257065.vnp"/>
-    <summary>英国《时代》杂志近日公布2026年亚太地区500强企业榜单。越南共有9家企业入选，分别是：Vingroup、FPT、越南投资发展银行、Vinhomes、FPT Digital Retail、Masan Group、越南工商股份商业银行（VietinBank）、越南航空公司（Vietnam Airlines）和黄英嘉莱集团。</summary>
-    <category term="500强"/>
-    <category term="企业"/>
-    <category term="越南公司"/>
-    <category term="入榜"/>
-    <published>2026-03-02T08:00:00+07:00</published>
-  </entry>
-  <entry>
-    <id>https://zh.vietnamplus.vn/article-post272874.vnp</id>
-    <title>越南人民军：为独立、和平与发展而战的军队</title>
-    <updated>2026-12-22T01:00:00+00:00</updated>
-    <author>
-      <name>Vietnam+ (VietnamPlus)</name>
-    </author>
-    <content type="html"><![CDATA[<p>越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、经济社会发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"/>
-</p>
-<p>全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-</p>]]></content>
-    <link href="https://zh.vietnamplus.vn/article-post272874.vnp"/>
-    <summary>越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、经济社会发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。</summary>
-    <category term="越南人民军"/>
-    <category term="越南宣传解放军"/>
-    <category term="奠边府胜利"/>
-    <category term="胡志明"/>
-    <category term="联合国维和"/>
-    <category term="越南海军"/>
-    <category term="长山导弹"/>
-    <category term="越南国防"/>
-    <published>2026-12-22T08:00:00+07:00</published>
   </entry>
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272918.vnp</id>
@@ -518,6 +532,32 @@
     <category term="美国"/>
     <category term="贸易协定谈判"/>
     <published>2026-12-18T06:00:00+07:00</published>
+  </entry>
+  <entry>
+    <id>https://zh.vietnamplus.vn/article-post272915.vnp</id>
+    <title>越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁</title>
+    <updated>2026-12-21T21:57:52+07:00</updated>
+    <author>
+      <name>Vietnam+ (VietnamPlus)</name>
+    </author>
+    <content type="html"><![CDATA[<p>12月21日下午，越共中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjQwIOG5jNAA%2Fhqdefault.jpg&q=75"/>
+</p>
+<p>会见中， 双方高度评价两党、两国关系近年来良好、全面的发展势头，其中高层接触，特别是两党、两国最高领导人之间的交流，对双边关系发挥特别重要的作用。
+</p>
+<p>为进一步深化两党、两国关系，苏林总书记、国家主席建议双方保持高层战略交流，提升理论和实践研究合作水平，分享党建和国家治理经验交流，提高干部培训合作效果；继续在所有渠道、各级和两国地方扩大交流合作；保持沟通，妥善处理分歧。其中，中国政协和越南祖国阵线进一步发挥在巩固民意基础、推动两国和两国人民关系更加可持续发展中的重要作用。
+</p>
+<p>苏林总书记、国家主席希望双方加强发展战略对接，建议双方推动更加平衡、可持续贸易合作，中国为双边货物贸易，特别是越南农产品创造更便利条件，加快两国大型战略基础设施项目对接；推动科学技术合作、高素质人力资源培训。苏林总书记、国家主席建议中方继续支持、分享经验并与越方密切配合，确保2027年APEC“越南年”成功举办。
+</p>
+<p>王沪宁表示，中国党和国家始终重视发扬两党、两国“同志加兄弟”友好传统，优先发展对越关系。王沪宁肯定，中国愿与越南有效落实两党、两国最高领导人共识，巩固政治互信，推动理论合作以提高党的执政能力，深入各领域务实合作，加强两国战略基础设施对接，特别是铁路合作，推动文化、教育、旅游、民间交流领域合作。（完）
+</p>]]></content>
+    <link href="https://zh.vietnamplus.vn/article-post272915.vnp"/>
+    <summary>12月21日下午，越共中央总书记、国家主席苏林在河内会见来访的中共中央政治局常委、中国全国政协主席王沪宁。</summary>
+    <category term="苏林总书记"/>
+    <category term="中国全国政协主席王沪宁"/>
+    <category term="越中关系"/>
+    <published>2026-12-21T21:57:51+07:00</published>
   </entry>
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272914.vnp</id>
@@ -1010,41 +1050,6 @@
     <published>2026-12-21T16:26:57+07:00</published>
   </entry>
   <entry>
-    <id>https://zh.vietnamplus.vn/article-post272889.vnp</id>
-    <title>宣光省迎来投资热潮 为山区劳动者拓展就业机会</title>
-    <updated>2026-12-21T17:29:08.659332+00:00</updated>
-    <author>
-      <name>Vietnam+ (VietnamPlus)</name>
-    </author>
-    <content type="html"><![CDATA[<p>越通社宣光省——2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。 吸引投资 12月18日，丽美（Limei）越南玩具有限责任公司在渭川乡平黄工业区动工建设儿童玩具生产厂，投资总额逾2610亿越盾（约合人民币6700万元），主要向美国、日本、中国香港和欧盟（EU）等市场出口。 该工厂投产初期预计招聘约1000名员工；运营三年后，将用工规模扩大至约3000人，为当地民众寻找就业机会、逐步接触工业化生产环境、提升技能水平和增加收入创造了良好机遇。 据宣光省各工业区和经济区管理委员会汇总数据，截至目前，全省各工业区和经济区共有96个有效投资项目，注册资金总额约12.29万亿越盾（约合人民币31.5亿元），其中包括5个外商直接投资（FDI）项目和91个国内投资项目。目前，各企业共为3114名劳动者创造就业机会。2026年，各工业区和经济区工业产值预计达6.47万亿越盾（约合人民币16.6亿元）。 2026年内，宣光省已批准汝溪—队艮工业区（一区、二区）及三多工业区的3个基础设施建设与经营投资项目，规划总面积约264.15公顷，注册资金总额逾3.21万亿越盾（约合人民币8.25亿元），为吸引二级投资者、逐步形成新的生产中心和扩大省内劳动力市场创造了有利条件。 当工业发展与各地区优势紧密结合时，投资资源将有力推动农村经济结构转型，提升劳动力价值并增强省内市场购买力。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRnKyleiUvvbUdADULnrW3bnzzpDVv4scXVp1SCwkcLQuMIP4MsE_hQlHHtmqUT_0hZHqhU3bUfojB58P3LcUS5SNCNP9HvUnkkykHy1KeB5rw%2Fvnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg.avif&q=75"/>
-</p>
-<p align="center"><em>vnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg</em>
-</p>
-<p>位于宣光省安山乡的J-Star Vina有限责任公司的生产活动。图自越通社
-</p>
-<p>把握机遇 为让山区民众真正成为工厂、企业的主力军，关键在于人力资源素质必须跟上生产需求。 2026年，宣光省受过培训的劳动者比例预计达67.9%，超过67.6%的既定计划目标；其中，拥有学历和职业证书的劳动者比例达24.6%。
-</p>
-<p>为满足企业用工需求，职业培训工作需要从项目动工建设之初就同步启动。各职业教育机构可根据不同企业的招聘计划，量身定制与具体岗位相匹配的培训课程，注重实践操作、技能训练和工业化作风培养。这一做法有助于提升职业培训实效性，逐步缓解劳动力供需失衡问题，同时为当地民众获得收入稳定的就业岗位创造条件。
-</p>
-<p>与此同时，各乡、坊政府须主动摸排适龄劳动力资源，重点关注少数民族青年、贫困户和相对贫困户劳动力，以及有意返乡就业人员。招聘行业、薪资水平、福利待遇和工作条件等信息须及时传递至村寨。各类招聘会和职业指导活动也需符合山区特点，帮助民众获取官方信息，选择适合自身能力与家庭情况的工作。 宣光省人民委员会常务副主席阮孟俊表示，当地正集中完善规划、筹备洁净用地，着力破解影响项目实施进度的困难和瓶颈；提升招商引资质量和效率，优先吸引能够为经济作出实质性贡献的项目。同时，注重在投资及生产经营全过程中陪伴和支持企业，充分发挥投资资源效能，培育增长动力，进一步拓展民众就业渠道。 凭借日益完善的交通网络优势，土地储备的不断扩大，各工业区、工业集群基础设施的投资不断提升，宣光省正迎来承接新一轮投资浪潮的宝贵机遇。与各大经济、工业中心日趋便捷的互联互通，将有效降低物流成本、提升企业竞争力，推动生产链和供应链的形成，并进一步拓宽劳动力市场，从而为推动经济结构与劳动力结构向工业和服务业转型注入新动力。（完）
-</p>]]></content>
-    <link href="https://zh.vietnamplus.vn/article-post272889.vnp"/>
-    <summary>2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。</summary>
-    <category term="宣光省"/>
-    <category term="投资热潮"/>
-    <category term="山区"/>
-    <category term="劳动者"/>
-    <category term="就业机会"/>
-    <category term="少数民族"/>
-    <category term="幸福越南"/>
-    <category term="民营"/>
-    <category term="第68号决议"/>
-    <category term="Kinh tế tư nhân"/>
-    <published>2026-12-21T15:48:07+07:00</published>
-  </entry>
-  <entry>
     <id>https://zh.vietnamplus.vn/article-post272802.vnp</id>
     <title>首都河内处处洋溢着圣诞的氛围</title>
     <updated>2026-12-21T17:29:08.659332+00:00</updated>
@@ -1086,13 +1091,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272636.vnp</id>
     <title>全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程</title>
-    <updated>2026-12-21T17:29:08.659332+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>1946年12月19日是越南历史上的重要里程碑，标志着越南人民抗击法国殖民侵略、捍卫民族独立的长期抗战。响应胡志明主席发出的《全民抗战号召》，全国军民团结一心，以“决死让祖国决生”的坚定信念，毅然投身抗战。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p>2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 </p>]]></content>
@@ -1106,11 +1111,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272897.vnp</id>
     <title>2027年起，每年11月23日和24日下龙湾将免门票</title>
-    <updated>2026-12-22T02:18:46.667567+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbCTC5VAkxBFos6_AC6pUmVVJovm-gX1s0P2arTNVOxzoRZv_9WXt_Pg5sjhKupO2J6wSgt_-d_GbBRIwsAhZqa1X6aIH4a3QRvH53rn4afv6FwXBnJYLgzc2pvtOMH7yc/vnanet-potal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long-9215251.jpg.webp?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbCTC5VAkxBFos6_AC6pUmVVJovm-gX1s0P2arTNVOxzoRZv_9WXt_Pg5sjhKupO2J6wSgt_-d_GbBRIwsAhZqa1X6aIH4a3QRvH53rn4afv6FwXBnJYLgzc2pvtOMH7yc%2Fvnanet-potal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long-9215251.jpg.webp&q=75"/>
 </p>
 <p>越通社河内——根据广宁市人民议会新通过的决议，国内外游客每年11月23日和24日可免费游览下龙湾、拜子龙湾以及广宁省部分旅游景点和博物馆。 该政策在《关于广宁市文化、体育与旅游领域收费标准、征收、缴纳、管理和使用制度的第12/2026/NQ-HĐND号决议》中作出规定。该决议于2026年12月8日通过，自2026年12月18日起正式生效。 据此，每年的两个免费游览日分别为越南文化遗产日（11月23日）和越南文化日（11月24日）。该政策适用于国内外游客参观决议调整范围内的名胜古迹、文化设施和博物馆。 免费参观景点包括：世界自然遗产下龙湾、拜子龙湾、广宁博物馆以及茶古边境宣传信息集群。根据该决议，首次免票活动将于2027年11月23日和24日施行。 值得注意的是，对于安子遗迹与名胜区，广宁省继续维持免票标准截至2028年12月31日。该政策为民众、信众以及国内外游客前往安子遗迹参观、礼佛，深入了解与陈仁宗佛皇相关的历史、文化、建筑及竹林禅宗价值创造了便利条件。 每年设立两天免票日，不仅让民众和游客有更多机会接触、体验文化遗产价值，还为旅行社主动设计旅游线路创造条件，进而助力推广目的地形象，提升社会公众对保护和弘扬广宁省自然与文化遗产价值的意识。（完）
 </p>]]></content>
@@ -1181,11 +1186,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272900.vnp</id>
     <title>越南政府副总理潘文江造访各宗教组织并致以圣诞节祝福</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlGb2jkCssiliEWACDnKFW9%2Funtitled.png.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlGb2jkCssiliEWACDnKFW9/untitled.png.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社河内——12月21日，越共中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。 造访河内总教区总主教时，潘文江代表党和国家领导人向越南主教理事会副主席、河内总教区总主教武文天和各位主教、神父、修士和天主教教友致以平安、欢乐、充满信心与幸福的圣诞祝福。他希望各位神职人员继续为教会和教友作出切实贡献，共同致力于建设日益繁荣富强的国家，让人民生活更加幸福美满。 潘文江强调，越南军队和公安力量将继续与各部门紧密协同和高效配合，履行维护祖国和平安全的任务，使全体人民不论信仰何种宗教都能在和平、温饱、自由与幸福中生活。 武文天对近年来越南在政治、经济、社会、文化、外交及国防安全等领域取得的全面成就感到高兴。他强调，越南天主教同胞始终遵循总主教和越南主教理事会的指引，在民族大家庭中践行福音精神，努力成为好公民、好教友，积极投身于服务社会和环境保护事业。 随后，在走访越南北部福音教会时，潘文江向越南北部福音教会会长阮友莫牧师及各位牧师致以健康、幸福和平安的圣诞祝福。 潘文江重申，党和国家领导人始终尊重人民的信仰和宗教生活；希望越南北部福音教会、会长牧师及各位牧师继续关怀信徒的信仰生活，引导信徒向善行善、与民族同行，进一步弘扬“敬主爱国”、“益于道法、利于人世”的优良传统。 谈及维护边境和海洋岛屿主权，保障人民生活稳定的任务时，潘文江表示，武装力量正在配合实施多项民生和基层医疗保障计划，其中包括在边境地区建设卫生院系统，服务于多个山区的联合医院。包括福音教信徒在内的各民族同胞对党和国家路线方针政策的高度共识与信任是国家不断发展的重要基础。 阮友莫表示，得益于党和国家的宗教政策以及各级政府的大力支持，越南北部福音教会的神职人员和信徒非常安心地开展宗教活动，并积极参与各项爱国竞赛运动，与社区携手同行。（完）
 </p>]]></content>
@@ -1204,13 +1209,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272885.vnp</id>
     <title>越共中央总书记、国家主席苏林会见越南佛教教会代表团</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>越通社河内——值此越南佛教教会成功举办第十届全国佛教代表大会（2026—2031年任期）暨教会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教教会代表团。 会见中，越南佛教教会副法主、治事委员会主席释善仁长老和尚介绍了越南第十届佛教代表大会和庆祝教会成立45周年大典的成果。代表高棉南传佛教、托钵僧派以及越南佛教尼众界的代表分别发言，介绍了教会的工作情况以及僧尼、佛教信众的心声。 越共中央总书记、国家主席苏林在会见中发表讲话，祝贺越南佛教教会在成立45周年之际成功举办代表大会；他强调，回顾教会45年的发展历程，更加令人珍视佛教数百年来与民族紧密相连的传统。 越共中央总书记、国家主席苏林高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献；同时肯定僧尼和佛教信众在保护民族文化、参与人道主义工作、关心社会民生以及巩固全民大团结方面作出的贡献。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVSg9Ih_O-9wzE8xCCycApdQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVSg9Ih_O-9wzE8xCCycApdQ/vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg</em>
 </p>
@@ -1233,11 +1238,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272878.vnp</id>
     <title>越南能源安全保障面临“试金石”考验</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0MMSP76yXi763GzARVAqaQFjgIehhbA1yXk1mfgJqEJk71VeHiM6fzw_s-38m4TbbL6E_3sU_NsBp5HHgVaYF9aZJOlI-mux3pqhXV32fIx6GcVGQSHiicp4TxH7Te-fI%2Fvnanet_potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu-9013431.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0MMSP76yXi763GzARVAqaQFjgIehhbA1yXk1mfgJqEJk71VeHiM6fzw_s-38m4TbbL6E_3sU_NsBp5HHgVaYF9aZJOlI-mux3pqhXV32fIx6GcVGQSHiicp4TxH7Te-fI/vnanet_potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu-9013431.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社河内——2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。 越共中央政治局在2025年9月3日颁布的《关于到2030年保障国家能源安全及2045年愿景的第70-NQ/TW号决议》中，确立了主动作为、未雨绸缪地防范的思维，并提出“牢牢保障国家能源安全是基础，能源必须先行一步”的观点。2026年第一季度能源危机风险加剧之际，政治局于2026年3月20日继续发布第14-KL/TW号结论，要求在任何情况下都必须确保成品油供应，绝不允许供应链中断。 在此基础上，越南政府部署了多项调控举措：2026年3月6日发布的第36/NQ-CP号决议为越南国家工业与能源集团（Petrovietnam）在原油买卖、进出口方面赋予了更大自主权，并建立了灵活的价格调整机制；2026年3月19日发布的第55/NQ-CP号决议进一步完善了随市场波动的成品油价格调控机制；2026年3月11日签发的第22/CĐ-TTg号电文强调严防供应断链；2026年3月4日颁布的第385/QĐ-TTg号决定成立了国家能源安全保障工作组，建立了跨部门协调机制。 在调控供应和价格的同时，国会和政府还针对汽油、柴油和航空燃油实施了优惠进口关税、环境保护税、增值税及特别消费税等税收措施，并向成品油价格平抑基金提供财政预算垫付。2026年3月26日，政府总理颁布第482/QĐ-TTg号决定，对相关税率作出临时规定；3月27日，又颁布第483/QĐ-TTg号决定，向工贸部追加2026年财政预算支出8万亿越盾，用于垫付成品油价格平抑基金。 面对国际油价及越盾兑美元汇率波动，国会于2026年4月12日通过第19/2026/QH16号决议，对汽油、柴油和航空燃油税收作出若干规定。政府继续延长部分优惠进口关税、环境保护税和增值税税率的适用期限，并规定自2026年11月1日至2027年3月31日期间，各类汽油的特别消费税税率均为0%。此前，政府和工贸部还指示自2026年6月1日起在全国范围内推进生物汽油替代矿物汽油。 紧扣中央指示，工贸部要求全力保障供应、维持分销系统畅通运行，并责成各主力进口企业严格执行进口配额，杜绝局部短缺。得益于上述调控措施，越南国内市场供应得到切实保障，目前越南成品油价格在周边接壤国家中处于较低水平。 越南石油协会（VINPA）主席裴玉宝博士指出，成品油类商品在居民消费价格指数（CPI）一篮子商品中的权重占4.53%，其中汽油单独占4.49%。将汽油特别消费税降至0%，既切实减轻了民众负担，又为控制通胀和稳定宏观经济提供了有力支撑。 据财政部统计局数据显示，2026年11月越南CPI同比增长3.14%，创2026年2月以来最低水平。11月燃料价格同比增长5.04%，而前一个月曾同比上涨35.03%；零售成品油价格下降约17%—26%，加之汽油特别消费税下调，有效降低了运输、物流和生产成本。电价下调2%，预计为经济节约成本约1.5万亿越盾。总体来看，前11个月CPI同比增长4.44%，紧贴国会下达的约4.5%的目标。 在企业层面，越南国家工业与能源集团保持榕桔和宜山两座炼油厂稳定、连续且超负荷运行。当宜山炼化厂主要来自科威特的原油供应因中东冲突受阻时，越南国家工业与能源集团积极与国际合作伙伴对接补充油源，协助宜山炼油化工有限责任公司（NSRP）增签购油合同；同时提出拓宽供应渠道的机制，并建议暂停原油出口以优先保障国内炼化需求。 在贸易与分销环节，越南石油总公司（PVOIL）实现进口来源多元化，并自2026年4月起在全系统提前推广销售E5和E10生物汽油，早于全国统一实施时间节点。越南炼油石化总公司（BSR）将榕桔炼油厂负荷维持在设计产能的120%以上，同时配合恢复并运营榕桔生物燃料厂，保障E10汽油调配所需的乙醇原料供应，助力减少对进口燃料的依赖。 越南油气协会主席阮国十博士认为，越南国家工业与能源集团建立了涵盖油气开采、炼化和销售的完整产业链，有效降低了越南对能源进口的依赖，减轻了贸易收支、汇率和外汇储备面临的压力。同时，在国际能源价格上涨的情况下，各炼油厂和燃气发电厂保持稳定运行，也有助于控制企业生产经营成本，减轻能源价格上涨对经济的影响。 经济专家吴智龙副教授指出，越南需通过实现供应来源、进口市场、合作伙伴及运输通道多元化，不断提升自主能力和抵御外部冲击的韧性；全面增强开采、炼化、储备和分销能力，倡导节约高效用能并逐步发展新能源。同时，要进一步完善针对战略领域主力国有企业的体制机制和政策，为企业自主制定战略、开展投资、筹集与配置资源、选择合作伙伴以及推进符合发展导向的项目创造有利条件。（完）
 </p>]]></content>
@@ -1253,11 +1258,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272587.vnp</id>
     <title>宁平迎来数千名体育舞蹈选手参赛</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA%2F214214-phan-hien-thu-huong.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA/214214-phan-hien-thu-huong.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 </p>]]></content>
@@ -1274,11 +1279,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272467.vnp</id>
     <title>数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos/vnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 </p>]]></content>
@@ -1299,11 +1304,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272183.vnp</id>
     <title>越南车手在国际拉力短道赛中表现亮眼</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg/aaaaaaaaaaaaaa.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 </p>]]></content>
@@ -1320,11 +1325,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272036.vnp</id>
     <title>国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYKxeTGK4fIiJQ6jP0FUTuQ%2Ffifa.png.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYKxeTGK4fIiJQ6jP0FUTuQ/fifa.png.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社河内——国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。 当地时间12月1日，国际足联主席吉安尼·因凡蒂诺在国际足联竞赛委员会会议召开前夕，会见了越南足球协会（VFF）主席陈国俊。陈国俊此次以该委员会委员的身份出席相关会议。 吉安尼·因凡蒂诺强调了越南足球发展前景。他在个人社交媒体主页上表示，2026年8月的越南之行让他切身感受到了越南民众对足球的热爱，以及越南在发展这项运动上的巨大潜力与坚定决心。 这一议题的核心重点在于推动青少年足球人才培养体系的建设。国际足联（FIFA）主席高度评价越南青少年足球训练中心与PVF足球俱乐部的硬件设施，并表示，国际足联同意研究制定在越南南部地区投资建设一座青少年足球学院的方案。若该项目得以实施，将有助于进一步拓展人才培养网络，为发掘和培养后备人才创造条件，同时提升各级国家队的球员输送质量。 国际足联领导强调，越南政府与越南足球协会（VFF）在发展方向上的协同一致与高度统一，是推动足球事业发展的重要基石。他还对越南足协主席陈国俊为越南足球作出的贡献表示感谢，并重申国际足联将继续给予全面支持，在足球发展进程中与越南足协保持密切协作。（完）
 </p>]]></content>
@@ -1386,13 +1391,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272863.vnp</id>
     <title>越南国会主席陈青敏出席：林同省花色绚丽，在新发展征程上强劲腾飞</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>越通社河内 ——12月20日晚，2026年第十一届大叻花卉节开幕式在林同省大叻市林园广场热闹举行，主题为“大叻——花色与音乐的交响”。越共中央政治局委员、国会主席陈青敏出席并发表讲话。 国会主席指出，林同省正强劲发展，成为全国领先的高科技农业生产中心以及绿色旅游和智慧旅游目的地。大自然赋予的优势、多样文化特色与创新创意精神的和谐结合，造就了独特吸引力，使大叻花卉品牌远播地区和世界。 为促进快速、可持续发展，国会主席建议林同省同步落实中央各项重大决议中的突破性、战略性任务，与区域发展实践相结合，有效开发潜力和优势，建设大叻真正成为遗产城市、智慧城市，是对国内外游客安全、文明、有吸引力的目的地。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDae12UziQQgOUUaS1hQzpe79pdthkn1J3x86EryvdwZcr%2Fvnanet_da-lat.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDae12UziQQgOUUaS1hQzpe79pdthkn1J3x86EryvdwZcr/vnanet_da-lat.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_da-lat.jpg</em>
 </p>
@@ -1417,13 +1422,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272852.vnp</id>
     <title>2026年大叻花卉节：千辆鲜花自行车游行创越南纪录</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>越通社林同 ——12月20日，在林同省大叻市春香坊，数千名学生、教师和游客参加“千花之爱——伴你上学”活动，以1000辆鲜花自行车游行迎接2026年第十一届大叻花卉节。 花车游行活动以“大叻——花色与音乐的交响”为主题。学生们从大叻高等专科学校出发，绕春香湖、大叻花园游行，在山城街头形成绚丽的“移动花园”形象，传递保护环境、绿色交通以及在学习和成长旅程中与年轻一代并行的信息。 林同省人民委员会副主席丁文俊表示，大叻花卉节是典型文化、旅游活动，致敬花农和种花业，宣传林同自然和人民之美，并肯定大叻千花城市、联合国教科文组织音乐领域创意城市品牌。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaYpVu58_NXek6Ff_bDJZICi0NSX91iuIvIyC0HXqZQfs%2Fvnanet_dl1.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaYpVu58_NXek6Ff_bDJZICi0NSX91iuIvIyC0HXqZQfs/vnanet_dl1.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_dl1.jpg</em>
 </p>
@@ -1519,11 +1524,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272893.vnp</id>
     <title>越南启动碳市场 为绿色资本流入开辟道路</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2LR142mzinCch_8LIQ2JQSMcNsiJ-JVCE_NbYPl3xTVy9lcnQgeQMqVH71stEeoMe3Z1jVlez_vcvP6h6Qwue6GzXQotHj2uKAV7mEP7Rdx5hiYttMrpXWKCpGSt0SfTU%2Fvnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2LR142mzinCch_8LIQ2JQSMcNsiJ-JVCE_NbYPl3xTVy9lcnQgeQMqVH71stEeoMe3Z1jVlez_vcvP6h6Qwue6GzXQotHj2uKAV7mEP7Rdx5hiYttMrpXWKCpGSt0SfTU/vnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社河内——自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。这是越南建设国家碳市场进程中的重要里程碑，为参与全球碳市场、推动绿色经济发展开辟了新机遇。 越南气候变化局副局长裴德孝表示，2026年标志着碳市场建设正式迈向实质性落地阶段。越南已向火电、钢铁、水泥三大行业的110家重点排放单位分配了2025—2026年阶段排放配额，并正式启用国家登记系统。在《联合国气候变化框架公约》第三十一次缔约方大会（COP31）上，在联合国开发计划署（UNDP）的支持下，越南碳市场信息门户网站正式上线，提供配额、碳信用、相关项目及政策等数据信息。 2026年1月19日颁布的第29/2026/NĐ-CP号议定，将碳配额和碳信用的买卖与转让活动纳入集中、受监管的交易框架。UNDP代表莱蒂西亚·吉马良斯（Leticia Guimaraes）认为，未来两到三年将是越南实现碳市场全面正式运行的关键阶段。 2026年4月1日颁布的第112/2026/NĐ-CP号议定，明确了依据《巴黎协定》第六条及独立标准向境外转让减排成果的三种方式。越南已与新加坡签署《巴黎协定》第6.2条合作协议，与日本签署联合信用机制（JCM）谅解备忘录，同时正与韩国和瑞士展开谈判。2025年7月4日颁布的第21/2025/QĐ-TTg号决定确立了绿色分类目录，涵盖7大领域的45类项目。 目前，碳市场在流动性、买方动力、法规制度、基础设施以及企业能力等方面仍存在局限。公共政策与农村发展学院副院长陈明海博士认为，必须建立透明的法律框架，确保碳信用经过严格核证，并实现利益公平分配。 农业与环境战略政策研究院副院长阮廷寿副教授指出，企业需推动生产创新、节约资源、减少排放并践行环境、社会和治理（ESG）理念；同时切实解决排放盘查与核证、数据建设以及人才培养方面的困难。 Dragon Capital公司ESG部门负责人阮日河芝博士建议，应形成可靠的价格信号、提升市场流动性、尽快将符合条件的碳信用纳入交易，并重视按照国际财务报告可持续发展披露准则S2（IFRS S2）披露气候相关信息。越南需在保留减排成果以履行自身气候承诺，以及向国际转让碳信用以吸引资金和技术之间做好平衡。第119/2025/NĐ-CP号议定虽允许参照《巴黎协定》第6.4条方法学进行审议，但仍需就具体流程、标准和权限出台明确指南。 越南还需加大基础设施投入，推动国内登记系统与国际接轨，并强化专业培训。越南碳市场信息门户网站提供的透明基础设施结合《巴黎协定》第六条机制是越南迈向2029年正式运行带拍卖机制的碳市场、引导绿色资本流向能源转型和低碳技术项目的重要前提。（完）
 </p>]]></content>
@@ -1540,7 +1545,7 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272813.vnp</id>
     <title>越南唯一大象保护区：深林中的野生象群</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
@@ -1552,7 +1557,7 @@
 </p>
 <p>在占地近1.9万公顷的岘港市大象物种及栖息地保护区内，想要目击野象并非易事。岘港市防护林与特用林管理委员会下属桂林森林保护站负责人黎文严透露，追踪象群的行踪，通常要从泥地上的脚印、被折断的树枝以及林间新出现的小径等线索入手。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA%2Fmot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif&q=55"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVBM0cnSw-Lh4RG4ot3rTnqH_IxGz2PTPsM0wsZFB8l2FLSVX8ABwCb11R5YIiNAnN2L6n7cT0hYG8WZdSv35yE3rR9U6RdbHhrXAdvs8B_ZsbvsPYeLoFYJinlrb_jtw0UHidgF7ZVyZhtvQBWqxWvA/mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg.avif?w=800&ssl=1&quality=60"/>
 </p>
 <p align="center"><em>mot-con-voi-duc-trong-khu-bao-ton-loai-va-sinh-canh-voi-tpda-nang-nguon-thanhnienvn.jpg</em>
 </p>
@@ -1574,13 +1579,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272779.vnp</id>
     <title>保护濒临野外灭绝的越南仰鼻猴</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>越通社宣光——12月17日下午，宣光省农业与环境厅领导在胡志明市举行的2026—2029年“越南灵长类动物——越南的骄傲”灵长类动物保护项目发布仪式上表示，目前野外生存的越南仰鼻猴数量约为144至160只。这是越南特有灵长类动物，被世界自然保护联盟（IUCN）红色名录列为“极危”物种，目前正面临因栖息地丧失及侵害野生动物行为导致的种群数量下降风险。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajHOpw4r5w5GQ5KDwr6-N2JsF_0scNoTUe_LQlxyVLqdIO6wgO5rGe32AWLwL6oVWSPhxwFrX5tcLYLxGmVGaQwGq4yltz37uW_T95AZ9ug7d_WAG2L5dQVx1b4f1N6EzxtUAZHchk2SRhsXHO5c-CF7%2Fvnanet_potal-tp-ho-chi-minh-cong-bo-du-an-bao-ton-5-loai-linh-truong-cuc-ky-nguy-cap-tai-viet-nam-9227473.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajHOpw4r5w5GQ5KDwr6-N2JsF_0scNoTUe_LQlxyVLqdIO6wgO5rGe32AWLwL6oVWSPhxwFrX5tcLYLxGmVGaQwGq4yltz37uW_T95AZ9ug7d_WAG2L5dQVx1b4f1N6EzxtUAZHchk2SRhsXHO5c-CF7/vnanet_potal-tp-ho-chi-minh-cong-bo-du-an-bao-ton-5-loai-linh-truong-cuc-ky-nguy-cap-tai-viet-nam-9227473.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-tp-ho-chi-minh-cong-bo-du-an-bao-ton-5-loai-linh-truong-cuc-ky-nguy-cap-tai-viet-nam-9227473.jpg</em>
 </p>
@@ -1588,7 +1593,7 @@
 </p>
 <p>宣光省农业与环境厅副厅长阮春雄表示，宣光省是目前全球唯一记录到具备野外生存能力的越南仰鼻猴种群的地区。地跨宣光省明山乡、松坝乡和玉堂乡的同文岩石高原—瑜嘉（Du Già）国家公园内的扣葛（Khau Ca）林区，是目前唯一记录到该物种稳定且持续繁殖种群的栖息地。2025年底的实地调查记录到至少104只个体，估计种群数量约为104至130只，集中分布在约800公顷的核心栖息地内。 阮春雄介绍，宣光省目前拥有超过100万公顷森林及林业用地，其中天然林面积逾62.4万公顷，建有13个保护区，特种用途林总面积约98245.6公顷。近年来，当地联合各相关部门及社区护林队，持续运用SMART工具开展森林巡护工作。得益于此，2025年扣葛地区的违法违规案件数量已降至3起。 越南仰鼻猴是“越南灵长类动物——越南的骄傲”项目选定的5种珍稀灵长类动物之一。其余4种分别为灰腿白臀叶猴、德氏乌叶猴、吉婆叶猴和东部黑冠长臂猿。这5个物种均被世界自然保护联盟（IUCN）红色名录列为“极危”（CR）物种。其中，4种为越南特有物种，而东部黑冠长臂猿仅存于越中边境的一小片林区。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajH3ZeVjgXD4qF6SnaXQqQcaTgF_17ow8RdpDYCDtghfBEGwiINvhQbdg3nROTjIN_0OIpL-DkLORT2trb0WYz4suFYtYUjILm0eqfX8RpsI-5IaenyEddRT1JBGcVMLzIo%2Fvnanet_potal-tuyen-quang-nhung-khoanh-khac-quy-hiem-cua-vooc-mui-hech-o-khau-ca-9218333.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajH3ZeVjgXD4qF6SnaXQqQcaTgF_17ow8RdpDYCDtghfBEGwiINvhQbdg3nROTjIN_0OIpL-DkLORT2trb0WYz4suFYtYUjILm0eqfX8RpsI-5IaenyEddRT1JBGcVMLzIo/vnanet_potal-tuyen-quang-nhung-khoanh-khac-quy-hiem-cua-vooc-mui-hech-o-khau-ca-9218333.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-tuyen-quang-nhung-khoanh-khac-quy-hiem-cua-vooc-mui-hech-o-khau-ca-9218333.jpg</em>
 </p>
@@ -1609,11 +1614,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272738.vnp</id>
     <title>柬埔寨与美国举行第五次公私对话</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4-Ih5S-KPkarXAtiw1cToqT3JQC64nLs-0abEEDZ59i%2Flogo.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt4-Ih5S-KPkarXAtiw1cToqT3JQC64nLs-0abEEDZ59i/logo.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社河内——越通社驻柬埔寨记者报道，柬埔寨与美国12月16日在金边举行第五次公私对话，重点围绕扩大双边投资、精简贸易法规以及通过加强执法合作来应对网络诈骗等问题展开探讨。 柬埔寨副首相孙占托（Sun Chanthol）强调，柬美两国经贸关系日益发展，同时指出柬埔寨是首个与华盛顿签署《互惠贸易协定》（ART）的国家。他表示，柬方正优先发展高附加值领域，其中包括医疗设备和器械制造，旨在彰显其作为美国可靠供应链伙伴的地位。 谈及投资者信心与地区安全问题时，柬埔寨副首相重申了柬方坚决铲除网络诈骗活动的承诺。他高度评价柬埔寨有关部门与美国联邦调查局（FBI）在打击跨国网络犯罪及维护法治方面正在开展的合作。 孙占托指示柬埔寨各部委及行业部门，要公开透明、及时有效地解决美国企业提出的关切，以维护具有竞争力的投资环境。 美国驻柬埔寨大使克里斯托弗·安德森（Christopher Anderson）将此次对话视为进行坦诚交流、及时解决监管问题的重要平台。展望2027年美柬建交77周年这一重要里程碑，他呼吁两国加强在高质量投资和双边贸易领域的合作。 安德森大使重点介绍了近期的双边合作成果及未来潜力领域，包括：根据《开放天空协定》扩大航空互联互通与投资；美国国际开发金融公司为德崇国际机场基础设施项目提供融资支持；以及在人工智能（AI）“机遇伙伴”声明框架下开展联合倡议。 在本次会议上，双方官员与企业界代表共同回顾了前几轮对话的进展，讨论了监管法规的最新调整，并提出了提高透明度、为在柬美国企业有效开展经营创造便利条件的具体举措。（完）
 </p>]]></content>
@@ -1634,11 +1639,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272634.vnp</id>
     <title>印尼增拨超50亿美元用于能源补贴</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt0P4v4AU0PBxSDBpIkqNtPloYp445_kzqL7JmXmOGJsA%2Flogo.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt0P4v4AU0PBxSDBpIkqNtPloYp445_kzqL7JmXmOGJsA/logo.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社雅加达——印尼财政部长苏阿哈西尔·纳扎拉（Suahasil Nazara）14日表示，在雅加达正考虑调整燃料价格以减轻国家预算压力的背景下，印尼政府12月将增拨至少100万亿印尼盾（约合54.4亿美元），用于弥补向民众提供补贴燃料和电力的成本。 纳扎拉部长在向媒体发表讲话时表示，上述款项将拨付给国家油气公司（Pertamina）和国家电力公司（PLN）。具体金额将于2027年1月公布。 纳扎拉部长表示，纳扎拉部长认为，这笔拨款十分必要，有助于确保印尼国家油气公司和国家电力公司继续向民众供应补贴能源产品。 根据现行政策，印尼政府有责任弥补上述两家国有企业以低于市场价格向消费者供应燃料和电力所产生的成本差额。相关拨付按月进行。 此前，印尼政府估算2026年能源补贴总支出可能超过800万亿印尼盾（约合435亿美元），这对国家财政预算平衡构成不小挑战。 据路透社报道，为减轻公共支出负担，印尼正考虑在2027年上调补贴燃料的价格，这将是五年来首次上调。 这一动向表明，印尼政府正面临在保障民众用得起能源的同时减轻国家预算财政压力的难题。（完）
 </p>]]></content>
@@ -1654,11 +1659,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272563.vnp</id>
     <title>摩洛哥与东盟同意制定深化经济合作路线图</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbLD6JrTNjbrHtxnq2JJWTeQnaehN9CZr5BgkPTyGZZwQ%2Fflag-1200x720.jpg.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIbLD6JrTNjbrHtxnq2JJWTeQnaehN9CZr5BgkPTyGZZwQ/flag-1200x720.jpg.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社河内——摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域上开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。该协议是在印度尼西亚首都雅加达举行夸部门对话合作联合委员会第三次会议上达成的。 此次会议由摩洛哥驻印度尼西亚大使雷杜安·侯赛尼（Redouane Houssaini）与东盟副秘书长纳拉里亚·苏普拉普托（Nararya S. Soeprapto）共同主持。双方强调了摩洛哥—东盟伙伴关系的战略重要性，同时认为应将各项合作承诺转化为符合各自经济潜力的具体项目。 双方重申，致力于推动合作朝着务实、互利共赢的方向发展，明确合作目标并建立常态化跟踪机制，以确保各项倡议与协议得到有效落实。 雷杜安·侯赛尼大使强调，摩洛哥希望进一步拓展与东盟的合作领域，同时充分发挥连接非洲与东南亚的桥梁纽带作用。他还重申，摩洛哥支持东盟在地区事务中的中心地位、一体化进程，以及为维护东南亚主权、领土完整与和平稳定所作出的努力。 东盟代表高度评价摩洛哥取得的发展成就及其为非洲经济增长与经济一体化作出的贡献。东盟代表充分肯定摩洛哥在促进和平与发展方面发挥的作用，并认为摩洛哥的稳定局势、履行承诺的良好信誉以及发展水平，正是促使其成为东盟在非洲重要战略伙伴的关键因素。 会议结束时，摩洛哥与东盟就合作路线图达成一致，明确将贸易、投资、互联互通以及增强供应链韧性列为优先合作领域。双方认为，在发挥各自优势和经验互补的基础上，粮食安全、可持续农业和能源转型是极具合作潜力的重点领域。此外，教育培训、青年交流以及机制性机构间往来也被确定为巩固双方关系的重要内容。 据东盟秘书处统计，2025年摩洛哥与东盟之间的双边贸易额达到17.5亿美元。目前，摩洛哥在东盟成员国设有5个大使馆。（完）
 </p>]]></content>
@@ -2320,13 +2325,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post271550.vnp</id>
     <title>第十四届国际美食文化节：传播文化，缔结友谊</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>越通社河内——越南外交部11月22日上午在河内万福外交使团区举行了主题为“超越风味（Beyond Flavors）”的第十四届国际美食文化节开幕式。 越共中央政治局委员、外交部长黎怀忠，越共中央总书记、国家主席苏林夫人吴芳璃，外交部长夫人黎月英，中央和地方各部门领导代表，以及各国驻越使节、外交代表机构和国际组织负责人及配偶、广大国际友人出席了开幕式。 本届美食文化节于11月21日至22日举行，正值11月24日“越南文化日”前夕，共设有展示46个国家美食文化的近100间展位，吸引来自越南11个省市的机关、组织、企业及单位参与。此次活动旨在弘扬越南及世界美食文化的独特价值，加强交流与相互了解，并进一步培育越南与国际友人之间的深厚友谊。 越共中央政治局委员、外交部长黎怀忠表示，以“超越风味”为主题的第十四届国际美食文化节成为了密切民间交流、传播分享精神并肯定文化对可持续发展重要作用的桥梁。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5lGEhRYQ_FEBdzod3Tf5M4HqXsja_lFCx3P4pMdxfr48qwiJDjlF-MBzy9iEgJx0TVkXoyY9WMEQNbBgWixNx-nCm-qH8_nqof_OeahCO8Za%2Fvnanet_potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-9171660-2.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5lGEhRYQ_FEBdzod3Tf5M4HqXsja_lFCx3P4pMdxfr48qwiJDjlF-MBzy9iEgJx0TVkXoyY9WMEQNbBgWixNx-nCm-qH8_nqof_OeahCO8Za/vnanet_potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-9171660-2.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-9171660-2.jpg</em>
 </p>
@@ -2336,7 +2341,7 @@
 </p>
 <p>仪式上，越共中央总书记、国家主席夫人吴芳璃与各位代表积极响应慈善捐助倡议，与越南祖国阵线中央委员会协调配合，向山罗、宣光、奠边、河静等省及顺化市赠送慰问品；同时参观了“自豪越南”、“东盟风味”和“世界风味”三大主题展区并与各界人士亲切交流。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5lGEhRYQ_FEBdzod3Tf5M4HqXsja_lFCx3P4pMdxfr48qwiJDjlF-MBzy9iEgJx0TVkXoyY9WMEQNbBgWixNx-n3dEYCN6jA9lNmVxwrk0_G%2Fvnanet_potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-9171660-3.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5lGEhRYQ_FEBdzod3Tf5M4HqXsja_lFCx3P4pMdxfr48qwiJDjlF-MBzy9iEgJx0TVkXoyY9WMEQNbBgWixNx-n3dEYCN6jA9lNmVxwrk0_G/vnanet_potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-9171660-3.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-lien-hoan-van-hoa-am-thuc-quoc-te-nam-2026-9171660-3.jpg</em>
 </p>
@@ -2361,7 +2366,7 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272150.vnp</id>
     <title>越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
@@ -2369,7 +2374,7 @@
 </p>
 <p>越通社河内 ——值此越南全国抗战日80周年（1946年12月19日—2026年12月19日）、越南人民军建军82周年（1944年12月22日—2026年12月22日）暨全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行，观众规模达5万人，越南国家电视台第一频道（VTV1）对晚会进行现场直播。越共中央总书记、国家主席、中央军委书记苏林出席活动。 越共中央军委副书记、政府副总理、国防部部长潘文江大将；公安部部长梁三光大将；越共中央书记处书记、中央军委常委、越南人民军总政治局主任阮重义大将；河内市委书记陈德胜等各位越共中央政治局委员以及党和国家原领导人、中央各部委和河内市领导等代表一同出席晚会。 《山河誓言》是一部歌颂越南民族坚强不屈精神的艺术史诗，灵感源自全民抗战初期首都军民“决死为祖国决生”的历史誓言。历经越南人民军82年建设、战斗与成长，这一对山河的誓言通过一代代军人对党、对祖国、对人民的忠诚得以薪火相传。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaWIu0g-4Xukm044xQcze6JJZuUQk91xC7jfxELogA4BA_310N0jGYzLngZIcsJQDxde9XWljHPo97ZBwDvuDxzNOlm7oxBsis7qXgrHP58_MiJ4d28b8sr49kjau4HVZ1mNhLXDxU0LRCGIIO8mACvdMKAMN3hWGIRwxqMglmPPP0PwwFjNr4Pg-0Sv4sXE9jg%2Fvnanet_potal-chuong-trinh-nghe-thuat-chinh-luan-dac-biet-loi-the-non-song-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9201498.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaWIu0g-4Xukm044xQcze6JJZuUQk91xC7jfxELogA4BA_310N0jGYzLngZIcsJQDxde9XWljHPo97ZBwDvuDxzNOlm7oxBsis7qXgrHP58_MiJ4d28b8sr49kjau4HVZ1mNhLXDxU0LRCGIIO8mACvdMKAMN3hWGIRwxqMglmPPP0PwwFjNr4Pg-0Sv4sXE9jg/vnanet_potal-chuong-trinh-nghe-thuat-chinh-luan-dac-biet-loi-the-non-song-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9201498.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-chuong-trinh-nghe-thuat-chinh-luan-dac-biet-loi-the-non-song-ky-niem-80-nam-ngay-toan-quoc-khang-chien-9201498.jpg</em>
 </p>
@@ -2390,13 +2395,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post271569.vnp</id>
     <title>越南文化日河内多家博物馆及升龙皇城遗产区免费开放</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>越通社河内——2026年11月24日越南文化日当天，河内五家博物馆将免费向公众开放。与此同时，升龙皇城遗产区将于11月23日越南文化遗产日和11月24日越南文化日连续两天免费开放，为公众了解越南历史、文化和艺术提供更多机会。 今年11月24日是越南首次在全国范围内举办越南文化日。根据财政部2026年11月10日颁布的第167/2026/TT-BTC号通知，全国共有13处文化场所和景点每年11月24日免费开放，其中河内有五家博物馆入选。 越南民族学博物馆 位于河内市义都坊阮文玄街的越南民族学博物馆，主要展示越南54个民族的历史、生活方式、风俗习惯和文化特色。 博物馆设有室内和室外展区，陈列各民族的文物、服饰、劳动工具和乐器等。其中，建筑花园展示了埃地族长屋、西原地区传统公房等特色建筑，呈现各民族独特的居住文化。 11月24日，博物馆将于8时30分至17时30分免费开放。游客除参观展览外，还可参加传统玩具、民间游戏、传统音乐及多媒体互动等体验活动。 地址：河内市义都坊阮文玄街。 越南国家历史博物馆 越南国家历史博物馆收藏和展示大量珍贵文物及历史资料，系统反映越南从史前时期至现代的发展历程。 馆内藏品包括考古文物、宫廷器物、陶瓷、武器及历史文献等，有助于公众了解越南各个历史时期的社会发展以及建国卫国历程。 11月24日，博物馆将分两个时段免费开放：上午8时至12时，下午13时30分至17时。 此外，博物馆还将在河内市还剑坊陈光凯街216号举办“1946年历史性的冬天”专题展览，介绍越南全国抗战初期的重要历史事件。 地址：河内市场钱街1号、陈光凯街216号。 越南美术博物馆 位于河内市阮泰学街66号的越南美术博物馆，收藏了大量具有历史和艺术价值的作品及文物，展现越南美术在不同时期的发展历程。 馆藏涵盖民间绘画、雕塑、传统美术和现代绘画等多个领域。博物馆建筑融合法国建筑风格与越南传统装饰元素，也具有一定的艺术和历史价值。 11月24日越南文化日当天，该博物馆将免费向公众开放。 地址：河内市阮泰学街66号。 越南妇女博物馆 位于河内市中心的越南妇女博物馆，通过文献、图片和实物，介绍越南妇女在家庭和社会生活中的地位、作用及其历史贡献。 博物馆常设展览主要围绕妇女与家庭、妇女与历史、妇女服饰等主题展开，展示越南不同地区妇女的生活方式、风俗习惯和文化特色。 11月24日，该博物馆将免费向公众开放。 地址：河内市李常杰街36号。 越南军事历史博物馆 位于升龙大道的越南军事历史博物馆，系统展示越南军事历史的发展历程，涵盖建国初期、历次抗击外来侵略战争以及现代历史上的重要事件。 馆内设有大型军事装备展区，陈列飞机、坦克、大炮及多种历史武器装备，其中包括米格-21战斗机、编号843的T-54B坦克等具有代表性的实物。 11月24日越南文化日当天，该博物馆也将免费开放。按照通常开放时间，博物馆每周星期二、星期三、星期四、星期六和星期日8时至16时30分接待游客。 地址：河内市春芳坊升龙大道6公里+500米处。 升龙皇城遗产区连续两天免费开放
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-ldBO_EYNDy4OaMHVCNJuQ%2F10.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp-ldBO_EYNDy4OaMHVCNJuQ/10.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>10.jpg</em>
 </p>
@@ -2421,11 +2426,11 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post271619.vnp</id>
     <title>2026年越南文化日：数字时代创新海外越南语教学方法</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt0P4v4AU0PBxSDBpIkqNtPnhHRz-KheLWWWIJg5I_pn2ORojFFzzGXkgp855dU0EYA%2Fvnanet_ha-ngoc-huyen.png.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt0P4v4AU0PBxSDBpIkqNtPnhHRz-KheLWWWIJg5I_pn2ORojFFzzGXkgp855dU0EYA/vnanet_ha-ngoc-huyen.png.webp?w=800&ssl=1&quality=75"/>
 </p>
 <p>越通社北京——在接受越通社驻北京记者采访，谈及海外越南语教学，特别是中国越裔青年一代的越南语教育时，北京对外经济贸易大学外语学院越南语系讲师何玉玄博士表示，信息技术、互联网、国家扶持政策以及越南家庭寻根意识为这项工作创造了诸多有利条件。 何玉玄指出，远程教学工具、越南语学习应用程序以及影视、音乐、TikTok、YouTube等娱乐内容，使越南语教学活动更加便利。与此同时，越南党和国家日益重视海外越南人社群的越南语教学工作。2025年，越南驻中国大使馆为旅居中国越南人开设越南语班，越南外交部国家海外越南人委员会也通过线上和线下相结合方式，为海外越南语教师举办了多期教学方法培训班。 何玉玄在教学过程中发现，许多越南家长都希望子女能够传承越南语言和文化。这也成为教师队伍开展教学工作的重要动力。 然而，语言环境是面临的最大困难。在国外出生和成长的青年一代通常使用当地语言，而越南语主要局限于家庭交流，导致他们容易遗忘越南语、发音不准确或不愿意使用越南语交流。 为克服这一困难，何玉玄不断创新教学方法，通过介绍越南文化、歌曲、诗歌，举行猜词游戏，烹饪越南菜、在餐厅点餐等实践活动开展教学，从而在提高学生学习兴趣的同时增进他们对祖国的情感和文化认同。 除了为越南人社群开展越南语教学外，何玉玄还通过向中国学生教授越南语宣传推广越南文化特色。她表示，中国学生尤其关注越南饮食文化、越南历史与文化遗产以及传统艺术形式。 她表示，越南还有许多独具特色的文化价值尚未得到广泛介绍，如东湖画、鼓行画、诗歌、乡村文化、水稻农耕信仰等。这些文化资源都可以成为国际公众更加深入了解越南风土人情的桥梁。（完）
 </p>]]></content>
@@ -2446,13 +2451,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272390.vnp</id>
     <title>越南与2027年APEC的新纪元连接使命</title>
-    <updated>2026-12-22T01:27:37.716854+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis%2Fapec-ava.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis/apec-ava.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p>一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议
 </p>
@@ -2534,13 +2539,13 @@
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272899.vnp</id>
     <title>☕️ 越通社新闻下午茶（2026.12.21）</title>
-    <updated>2026-12-21T13:32:12.098876+00:00</updated>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
     <author>
       <name>Vietnam+ (VietnamPlus)</name>
     </author>
     <content type="html"><![CDATA[<p>越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVRjJVGjhxfhh__8P6G97zt4%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236190.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVRjJVGjhxfhh__8P6G97zt4/vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236190.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236190.jpg</em>
 </p>
@@ -2548,7 +2553,7 @@
 </p>
 <p>越通社河内——·值此越南佛教教会成功举办第十届全国佛教代表大会（2026—2031年任期）暨教会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教教会代表团。 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5qGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzdHOYaJjY-yE0ahQtqpx5K0_B7PL8lITyS5pVJKKKsk_k_m3wmAhTIZFTCG-F6NU8GEeQmPrPLVVupncfdqNDmFnHprUYaSzaWiKf_GiCb9BoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-60-nam-truyen-thong-truong-thpt-chuyen-dai-hoc-su-pham-9235665-1.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5qGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzdHOYaJjY-yE0ahQtqpx5K0_B7PL8lITyS5pVJKKKsk_k_m3wmAhTIZFTCG-F6NU8GEeQmPrPLVVupncfdqNDmFnHprUYaSzaWiKf_GiCb9BoXBcGclguDNzam-04wfvJw/vnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-60-nam-truyen-thong-truong-thpt-chuyen-dai-hoc-su-pham-9235665-1.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-60-nam-truyen-thong-truong-thpt-chuyen-dai-hoc-su-pham-9235665-1.jpg</em>
 </p>
@@ -2556,7 +2561,7 @@
 </p>
 <p>·12月21日上午，河内师范大学附属重点高中在河内举行建校60周年传统纪念活动（1966—2026年）暨“劳动英雄”称号授予仪式。越共中央总书记、国家主席苏林出席仪式并发表讲话。 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fc776F_2xfjy8ACq1xgSJ4qGL6htotdVRhVPMl6ZrQRkESSuVXHNdWCjo5JvDluRB%2Fvnanet_honinh.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/c776F_2xfjy8ACq1xgSJ4qGL6htotdVRhVPMl6ZrQRkESSuVXHNdWCjo5JvDluRB/vnanet_honinh.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_honinh.jpg</em>
 </p>
@@ -2566,7 +2571,7 @@
 </p>
 <p>·越南政府总理黎明兴12月21日上午，在河内以线上线下相结合的方式出席内务部门2026年工作总结暨2027年任务部署会议，并与全国各省市连线。 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpy7iEK7czHC1p0KkQ0Vd91uX7SlX4nVs1usiwDP-orfe35kJHKP2PewV-EIa_OytYxl1eIOBCllw3ECW_1K8wbh62lqFg106Y9DJc-l_d4Cdz8Clhn_s7Hiq91v72c8_sK_KuZfTKBdm8wLU6gvG7QN2XU6auxd5-obtD60j8BOLQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236052.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpy7iEK7czHC1p0KkQ0Vd91uX7SlX4nVs1usiwDP-orfe35kJHKP2PewV-EIa_OytYxl1eIOBCllw3ECW_1K8wbh62lqFg106Y9DJc-l_d4Cdz8Clhn_s7Hiq91v72c8_sK_KuZfTKBdm8wLU6gvG7QN2XU6auxd5-obtD60j8BOLQeJ2AXtlXJmG29AFarFa8A/vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236052.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-9236052.jpg</em>
 </p>
@@ -2574,7 +2579,7 @@
 </p>
 <p>·12月21日上午，越南国会主席陈青敏在国会大厦会见了率中国共产党代表团访越的中共中央政治局常委、全国政协主席王沪宁。 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp5U41D8fLM2pzvNa7HxeCh3LYnVbuRTxIWJLs-4gh2FPbPT0Em-PJmTVZlu0nW5bVHV1JbTtOUIdw1o1WmYbhdo%2Fvnanet_bfae6514-9958-43a4-842b-3d2432166f28.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp5U41D8fLM2pzvNa7HxeCh3LYnVbuRTxIWJLs-4gh2FPbPT0Em-PJmTVZlu0nW5bVHV1JbTtOUIdw1o1WmYbhdo/vnanet_bfae6514-9958-43a4-842b-3d2432166f28.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_bfae6514-9958-43a4-842b-3d2432166f28.jpg</em>
 </p>
@@ -2582,7 +2587,7 @@
 </p>
 <p>·欧盟驻越南大使朱利安·盖里耶（Julien Guerrier）表示，2026年，越南与欧盟关系提升为全面战略伙伴关系，成为双边关系发展的重要里程碑，为双方拓展合作开辟了更加广阔的空间。展望2027年，他期待双方进一步深化贸易投资合作、扩大市场准入，并加强与志同道合伙伴的协调配合。
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5kMfMyi9y-m9xC-9wQfaoholhwUsWsKiUzBnlddUSYpYQeJ2AXtlXJmG29AFarFa8A%2Fkhong-khi-giang-sinh.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5kMfMyi9y-m9xC-9wQfaoholhwUsWsKiUzBnlddUSYpYQeJ2AXtlXJmG29AFarFa8A/khong-khi-giang-sinh.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>khong-khi-giang-sinh.jpg</em>
 </p>
@@ -2596,7 +2601,7 @@
 </p>
 <p>·《越南与欧洲自由贸易联盟（EFTA）自由贸易协定》（VEFTA）经过14年的谈判正式签署，标志着越南国际经济融入进程迈出新步伐，为越南与发达经济体开展贸易和投资合作开辟了新的空间。作为越南签署的第18项自由贸易协定，VEFTA为拓展市场、提升竞争力以及推动2027年进出口增长创造了更多机遇。 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5tDp0vG08hzS8PTmig0Gdt4b9PumYaD_4AEToQzrU84AJgcNyqSqpHx8e23jOi3WMLJVydlfDo6QovQ4n74K8zTAj690IZXK3RRMj5Ko3DzAur-3UtrW0NWDBDhkVKlH3KI4ThNrAzM3p7hwGU-T7Og%2Fvnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073557.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5tDp0vG08hzS8PTmig0Gdt4b9PumYaD_4AEToQzrU84AJgcNyqSqpHx8e23jOi3WMLJVydlfDo6QovQ4n74K8zTAj690IZXK3RRMj5Ko3DzAur-3UtrW0NWDBDhkVKlH3KI4ThNrAzM3p7hwGU-T7Og/vnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073557.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073557.jpg</em>
 </p>
@@ -2608,7 +2613,7 @@
 </p>
 <p>·2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp8UhuO6FPqXGKurqrgIK5O858AJdxo33NHpCbchU4Lbm6ytSd1-7vyKu7uxqnRrAOtZjDu1Ch1LTTvmtO0wYyoPOJ-a8NJOm7-uTfg6oKGCfQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet-9232909.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp8UhuO6FPqXGKurqrgIK5O858AJdxo33NHpCbchU4Lbm6ytSd1-7vyKu7uxqnRrAOtZjDu1Ch1LTTvmtO0wYyoPOJ-a8NJOm7-uTfg6oKGCfQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet-9232909.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_potal-quang-tri-khoi-cong-nha-may-dien-gio-sci-huong-viet-9232909.jpg</em>
 </p>
@@ -2616,7 +2621,7 @@
 </p>
 <p>· 12月19日，广治省SCI向越风电厂项目在向越乡正式开工建设。该项目由SCI广治股份公司投资建设，总投资逾1.3万亿越盾，装机容量26兆瓦，占地约16.9公顷。电厂将安装6台采用丹麦维斯塔斯（Vestas）技术的风力发电机组，预计年发电量达8242万千瓦时。项目还将配套建设变电站及约7.4公里长的110千伏输电线路。· 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2_0xrCbMpC4t74r_4XnRu6sEMgXBKs0sNbhqQuDejqi5ILLFJDWDVJbJWGqJuTJpbPZu_a7zLxTBnYs6gvDML26PNNvtX88Y8-85iRjVWj9dplpfW8apqSB-KcS-Di1nrUHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2_0xrCbMpC4t74r_4XnRu6sEMgXBKs0sNbhqQuDejqi5ILLFJDWDVJbJWGqJuTJpbPZu_a7zLxTBnYs6gvDML26PNNvtX88Y8-85iRjVWj9dplpfW8apqSB-KcS-Di1nrUHidgF7ZVyZhtvQBWqxWvA/vnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>vnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg</em>
 </p>
@@ -2624,7 +2629,7 @@
 </p>
 <p>·自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。这是越南建设国家碳市场进程中的重要里程碑，为参与全球碳市场、推动绿色经济发展开辟了新机遇。 阅读
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbalWShyV4HhRY-Gp3c0Qhj5N7QrQkso0srvPk59-HvqXLNb1_QuSceFujt0FtehEqs-XdolvwNpvvzaXKRLs5_Es%2F2-phoi-canh-trung-tam-hoi-nghi-apec.jpg.avif&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbalWShyV4HhRY-Gp3c0Qhj5N7QrQkso0srvPk59-HvqXLNb1_QuSceFujt0FtehEqs-XdolvwNpvvzaXKRLs5_Es/2-phoi-canh-trung-tam-hoi-nghi-apec.jpg.avif?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2-phoi-canh-trung-tam-hoi-nghi-apec.jpg</em>
 </p>
@@ -2663,6 +2668,41 @@
     <category term="民生与数字转型"/>
     <category term="VNHP"/>
     <published>2026-12-21T16:52:01+07:00</published>
+  </entry>
+  <entry>
+    <id>https://zh.vietnamplus.vn/article-post272889.vnp</id>
+    <title>宣光省迎来投资热潮 为山区劳动者拓展就业机会</title>
+    <updated>2026-12-22T02:42:41.598389+00:00</updated>
+    <author>
+      <name>Vietnam+ (VietnamPlus)</name>
+    </author>
+    <content type="html"><![CDATA[<p>越通社宣光省——2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。 吸引投资 12月18日，丽美（Limei）越南玩具有限责任公司在渭川乡平黄工业区动工建设儿童玩具生产厂，投资总额逾2610亿越盾（约合人民币6700万元），主要向美国、日本、中国香港和欧盟（EU）等市场出口。 该工厂投产初期预计招聘约1000名员工；运营三年后，将用工规模扩大至约3000人，为当地民众寻找就业机会、逐步接触工业化生产环境、提升技能水平和增加收入创造了良好机遇。 据宣光省各工业区和经济区管理委员会汇总数据，截至目前，全省各工业区和经济区共有96个有效投资项目，注册资金总额约12.29万亿越盾（约合人民币31.5亿元），其中包括5个外商直接投资（FDI）项目和91个国内投资项目。目前，各企业共为3114名劳动者创造就业机会。2026年，各工业区和经济区工业产值预计达6.47万亿越盾（约合人民币16.6亿元）。 2026年内，宣光省已批准汝溪—队艮工业区（一区、二区）及三多工业区的3个基础设施建设与经营投资项目，规划总面积约264.15公顷，注册资金总额逾3.21万亿越盾（约合人民币8.25亿元），为吸引二级投资者、逐步形成新的生产中心和扩大省内劳动力市场创造了有利条件。 当工业发展与各地区优势紧密结合时，投资资源将有力推动农村经济结构转型，提升劳动力价值并增强省内市场购买力。
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRnKyleiUvvbUdADULnrW3bnzzpDVv4scXVp1SCwkcLQuMIP4MsE_hQlHHtmqUT_0hZHqhU3bUfojB58P3LcUS5SNCNP9HvUnkkykHy1KeB5rw/vnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg.avif?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>vnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg</em>
+</p>
+<p>位于宣光省安山乡的J-Star Vina有限责任公司的生产活动。图自越通社
+</p>
+<p>把握机遇 为让山区民众真正成为工厂、企业的主力军，关键在于人力资源素质必须跟上生产需求。 2026年，宣光省受过培训的劳动者比例预计达67.9%，超过67.6%的既定计划目标；其中，拥有学历和职业证书的劳动者比例达24.6%。
+</p>
+<p>为满足企业用工需求，职业培训工作需要从项目动工建设之初就同步启动。各职业教育机构可根据不同企业的招聘计划，量身定制与具体岗位相匹配的培训课程，注重实践操作、技能训练和工业化作风培养。这一做法有助于提升职业培训实效性，逐步缓解劳动力供需失衡问题，同时为当地民众获得收入稳定的就业岗位创造条件。
+</p>
+<p>与此同时，各乡、坊政府须主动摸排适龄劳动力资源，重点关注少数民族青年、贫困户和相对贫困户劳动力，以及有意返乡就业人员。招聘行业、薪资水平、福利待遇和工作条件等信息须及时传递至村寨。各类招聘会和职业指导活动也需符合山区特点，帮助民众获取官方信息，选择适合自身能力与家庭情况的工作。 宣光省人民委员会常务副主席阮孟俊表示，当地正集中完善规划、筹备洁净用地，着力破解影响项目实施进度的困难和瓶颈；提升招商引资质量和效率，优先吸引能够为经济作出实质性贡献的项目。同时，注重在投资及生产经营全过程中陪伴和支持企业，充分发挥投资资源效能，培育增长动力，进一步拓展民众就业渠道。 凭借日益完善的交通网络优势，土地储备的不断扩大，各工业区、工业集群基础设施的投资不断提升，宣光省正迎来承接新一轮投资浪潮的宝贵机遇。与各大经济、工业中心日趋便捷的互联互通，将有效降低物流成本、提升企业竞争力，推动生产链和供应链的形成，并进一步拓宽劳动力市场，从而为推动经济结构与劳动力结构向工业和服务业转型注入新动力。（完）
+</p>]]></content>
+    <link href="https://zh.vietnamplus.vn/article-post272889.vnp"/>
+    <summary>2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。</summary>
+    <category term="宣光省"/>
+    <category term="投资热潮"/>
+    <category term="山区"/>
+    <category term="劳动者"/>
+    <category term="就业机会"/>
+    <category term="少数民族"/>
+    <category term="幸福越南"/>
+    <category term="民营"/>
+    <category term="第68号决议"/>
+    <category term="Kinh tế tư nhân"/>
+    <published>2026-12-21T15:48:07+07:00</published>
   </entry>
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272872.vnp</id>

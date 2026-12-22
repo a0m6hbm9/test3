@@ -12,6 +12,24 @@
 
 
 ---
+### 無線平安通及家居防火設備下週起安裝試行
+
+*2026-12-22 10:25｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c965718cab5b50acd8265b55c4c7f282.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b04a7a747350f4e78ae073509ae8d4fb.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78068b0bbead45b25dff2d9c1814a7b2.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 平安通呼援服務中心將於下週一 (28日)起，分階段推展“家居無線平安通”及“家居防火設備”試行計劃，收集用家回饋，持續完善支援機制。
+
+中心經理潘嘉倫稱，家居無線平安通首階段會率先為 10戶長者安裝，如運作順利，明年 (2027年) 1月及 2月各增加 20戶安裝，合共約 50戶長者參與，目標試行期約為 3個月。他稱，首階段將優先於新城 A區、社屋及部分新落成樓宇試行，其後再視乎成效逐步擴展至全澳平安通使用者。
+
+在家居防火方面，潘嘉倫稱，中心首階段會物色 5戶居於“三無大廈”或唐樓的長者住戶試行，主要於單位大廳裝設煙霧探測器，並贈送防煙頭套。他指出，舊式樓宇的防火設施普遍較不完善，一旦發生火警或濃煙，煙霧探測器會發出聲響提醒長者及早應變；長者可按需要聯絡平安通求助或撤離。中心亦會了解家庭上香、拜神及煮食等日常習慣對煙霧探測器的影響，會否出現誤鳴等情況，作為優化服務及研判後續措施的參考。(郭錦冰 黃翠婷)
+
+
+---
 ### 《澳門講場特派員》2026年12月21日
 
 *2026-12-21 15:46｜澳廣視 TDM（澳門廣播電視）*
@@ -25,6 +43,22 @@
 請點擊連結收看： https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all
 
 《澳門講場特派員》是由澳廣視中文電台新聞及資訊節目科製作的網上短視頻或圖文的節目。我們的特派員會跟進了解《澳門講場》聽眾反映的問題，採訪真情實況。歡迎大家透過澳廣視網站電台節目《澳門講場》網上重溫、澳廣視 Facebook專頁、TDM 微信公眾號，以及訂閱 TDM YouTube頻道收看短視頻節目。
+
+
+---
+### 俄情報局指英法準備邁向對俄戰爭
+
+*2026-12-22 10:24｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1f08ee6988b97c472553e5865c916e5.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 俄羅斯對外情報局局長納雷什金稱，英國和法國正準備邁向對俄戰爭。
+
+納雷什金週一 (21日) 向俄新社表示，情報局獲得的信息，印證了早前網傳英法領導人通話記錄的相關內容，指英法試圖把所有盟友捲入對俄戰爭，歐洲政客的輕率言行已將世界置於災難邊緣。
+
+網傳的通話記錄涉及法國總統馬克龍與英國首相貝安德。俄羅斯外長拉夫羅夫早前轉述，兩人在通話中提出，烏克蘭衝突應至少持續至 2029年，並應拖延談判進程，外交部已就事件召見英法駐俄大使。英法均否認有關通話記錄的真實性。
+
+另外，納雷什金在獨立國家聯合體安全機構負責人會議後表示，西方把烏克蘭及摩爾多瓦變成“反俄先鋒”，並稱摩爾多瓦正向羅馬尼亞讓出主權。摩爾多瓦政府發言人表示，納雷什金的言論是恐嚇手段，指摩爾多瓦越接近歐盟，俄羅斯的恫嚇與挑釁就越多。 (歐婉姍 鄭婉英)
 
 
 ---
@@ -126,7 +160,7 @@
 
 *2026-12-22 07:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9d3df3841add514924227be483256aa3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9d3df3841add514924227be483256aa3.jpg&q=75"></div>
 
 (澳門電台消息) 格陵蘭自治政府總理尼爾森表示，曾憂慮有意接管格陵蘭的美國，會以綁架委內瑞拉時任總統馬杜羅的方式對付自己，政府一度制定應對預案。
 
@@ -154,7 +188,7 @@
 
 *2026-12-22 07:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2a726d9bf278486efbb517051eda664.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2a726d9bf278486efbb517051eda664.jpg&q=75"></div>
 
 (澳門電台消息) 國務院副總理何立峰會見訪華的日本關西經濟界代表團。他表示，加強經貿合作符合中日兩國共同利益，但需良好政治基礎，希望日本關西經濟界繼續發揚以民促官、以經促政傳統，推動日方遵守正確立場，為中日經貿合作創造良好條件。
 
@@ -168,11 +202,11 @@
 
 *2026-12-22 06:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/00f42b9e7c4a34cb996456d47bddb02d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00f42b9e7c4a34cb996456d47bddb02d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bff5fd80d16d683406407a71883004c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bff5fd80d16d683406407a71883004c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6b8183c2553476d94f9269998df4b33d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6b8183c2553476d94f9269998df4b33d.jpg&q=75"></div>
 
 (澳門電台消息) 10人涉嫌不法販運在關閘口岸被截，海關檢獲共 354件舊電子產品，市值約 23萬元。
 
@@ -262,7 +296,7 @@
 
 *2026-12-21 23:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d141da1423d2b49942c262c4837b7d06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd141da1423d2b49942c262c4837b7d06.jpg&q=75"></div>
 
 (澳門電台消息) 衛生局接獲內地通報 1例曾訪澳的登革熱確診病例，近日將在路氹新濠天地附近一帶風險區域採取滅蚊措施，風險區域 100米半徑範圍列為滅蚊工作區域，提醒居民注意有關安排。 (譚偉浩 梁婉琦)
 
@@ -322,7 +356,7 @@
 
 *2026-12-21 23:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38a6e69548d6544d1aff3c3651020182.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38a6e69548d6544d1aff3c3651020182.jpg&q=75"></div>
 
 (澳門電台消息) 運輸工務司司長辦公室表示，國家主席習近平在北京會見行政長官岑浩輝時強調，特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，並深入推進橫琴粵澳深度合作區建設，為中國式現代化全面推進中華民族偉大復興作出新的貢獻。
 
@@ -340,7 +374,7 @@
 
 *2026-12-21 23:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e993a1b64bcfc1c919f5776ae988f812.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe993a1b64bcfc1c919f5776ae988f812.jpg&q=75"></div>
 
 (澳門電台消息) 社會文化司司長辦公室表示，習近平主席對行政長官和特區政府的工作表示充分肯定，並對澳門特區的發展作出重要指示，令社文範疇全體同事備受鼓舞、倍感振奮。習主席的重要指示內涵豐富、高屋建瓴，具有極強的戰略性、指導性和實踐性，爲做好下一階段的各項工作指明了方向。社文範疇將始終以習主席的指示精神爲行動指南，在行政長官的堅強領導下，堅持“愛國者治澳”原則，以“三五”規劃為引領，更好統籌發展和安全，聚焦提升居民幸福感與獲得感，持續深化各領域改革創新，進一步釋放澳琴融合發展紅利，做實做細各項施政工作，保持澳門長期繁榮穩定。
 
@@ -358,7 +392,7 @@
 
 *2026-12-21 23:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/465e92a6925349915c2be208f8d03303.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F465e92a6925349915c2be208f8d03303.jpg&q=75"></div>
 
 (澳門電台消息) 保安司司長辦公室表示，行政長官岑浩輝今（21）日在北京向國家主席習近平述職。保安司司長陳子勁表示，習主席充分肯定行政長官和特區政府過去一年的工作，並就堅持“愛國者治澳”原則及澳門未來發展作出重要指示、寄予殷切期望，彰顯中央對澳門的高度信任與深切關懷，令保安範疇全體人員深受鼓舞。保安範疇必定把講話精神轉化為履職動力，持續護航“一國兩制”實踐行穩致遠。
 
@@ -376,7 +410,7 @@
 
 *2026-12-21 23:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/21e0c6ba9106fa6ec617dfd244d54f8f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F21e0c6ba9106fa6ec617dfd244d54f8f.jpg&q=75"></div>
 
 (澳門電台消息) 經濟財政司司長辦公室表示，國家主席習近平今（21）日在北京聽取澳門特區行政長官岑浩輝述職報告，充分肯定行政長官和特區政府的工作，並對澳門未來發展作出重要指示。經濟財政司司長吳惠嫻表示，習主席的重要講話充分體現中央對澳門特區的高度重視和殷切期望，經財團隊深受鼓舞，將認真學習、堅決貫徹落實習主席重要指示精神，在行政長官領導下，以更強的責任擔當和務實舉措，推動各項施政工作取得實效。
 
@@ -396,7 +430,7 @@
 
 *2026-12-21 23:00｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/20f80bc7ffa61715d7fd5cf8ef3d69ce.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F20f80bc7ffa61715d7fd5cf8ef3d69ce.jpg&q=75"></div>
 
 (澳門電台消息) 行政法務司司長辦公室表示，國家主席習近平12月21日聽取了澳門特區行政長官岑浩輝對於澳門當前形勢和特區政府工作情況的述職匯報，充分肯定了行政長官和特區政府的工作，並指示要堅持“愛國者治澳”原則，更好統籌發展和安全，深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新的貢獻。
 
@@ -416,7 +450,7 @@
 
 *2026-12-21 22:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd390a278c1d57a1e52313941e0dc5d0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd390a278c1d57a1e52313941e0dc5d0.jpg&q=75"></div>
 
 (澳門電台消息) 終審法院院長辦公室表示，12月21日下午，國家主席習近平在中南海會見了赴京述職的澳門特別行政區行政長官岑浩輝，聽取澳門當前形勢和特區政府工作情況的匯報，並發表重要講話。
 
@@ -436,7 +470,7 @@
 
 *2026-12-21 22:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c0046fb46dfc84e5732f51ae2148444.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c0046fb46dfc84e5732f51ae2148444.jpg&q=75"></div>
 
 (澳門電台消息) 立法會表示，國家主席習近平今日會見赴京述職的行政長官岑浩輝，對行政長官和特區政府的工作給予充分肯定，指示特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，為中國式現代化全面推進中華民族偉大復興做出新的貢獻。
 
@@ -520,7 +554,7 @@
 
 *2026-12-21 20:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F71e13a46623d39267b81f4de3ef1aadd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/71e13a46623d39267b81f4de3ef1aadd.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家財政部和應急管理部下達 36.6億元人民幣中央冬春臨時生活困難救助資金，重點向受災嚴重、高寒寒冷等地區傾斜，受惠人數達 2,152萬，切實解決基本生活困難，保障受災群眾安全溫暖過冬。
 
@@ -534,7 +568,7 @@
 
 *2026-12-21 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9bbd0afb46c5426de820e33980c25d9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9bbd0afb46c5426de820e33980c25d9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 國家教育部強化今年(2026年)全國碩士研究生考試的防作弊措施。央視報道，內地數間主要電商平台公然出售標榜“逃避考試安檢”的手機遮罩袋。報道引述專家稱，這類行為或涉及刑責，而電商審核則存在漏洞，考場亦應升級安檢。請點擊收聽鄭婉英報道。
 
@@ -762,9 +796,9 @@
 
 *2026-12-21 17:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb3a8d0d07ea23150b057a5233d39b06a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b3a8d0d07ea23150b057a5233d39b06a.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34e4dc589d8d9250ddfb87c0a909dec4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34e4dc589d8d9250ddfb87c0a909dec4.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平下午在北京中南海，聽取香港行政長官李家超述職。
 
@@ -783,25 +817,3 @@
 國家主席習近平：“一年來，你認真履行職責，帶領特別行政區政府，全面準確貫徹‘一國兩制’方針，堅定維護國家的主權、安全、發展利益，堅持和完善行政主導，穩步推進公共行政改革，制定實施澳門新一個五年發展規劃，著力促進經濟適度多元化，橫琴粵澳深度合作區建設取得新進展，各項事業持續進步。澳門還承辦了亞太經合組織旅遊部長會議。中央對你和特別行政區政府的工作是充分肯定的。你和特別行政區政府要堅持‘愛國者治澳’原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大的成效，深入推進橫琴粵澳深度合作區建設，為中國式現代化、全面推進中華民族偉大復興做出新的貢獻。”
 
 行政長官岑浩輝：“尊敬的習主席，衷心感謝您在百忙中抽出寶貴的時間，謝謝。今年，特區政府團結帶領社會各界，深入貫徹落實習主席系列重要講話和指示的精神，全面準確、堅定不移貫徹‘一國兩制’方針，堅定維護國家主權、安全和發展利益，切實維護中央全面管治權，全面落實‘愛國者治澳’原則，堅持和完善行政主導，主動對接國家‘十五五’規劃，編製實施澳門特區‘三五’規劃，讓特區社會大局保持和諧穩定。2027年，我們將以全面落實澳門特區新五年規劃為主線，統籌發展和安全，紮實推進經濟適度多元的發展，加快橫琴合作區第二階段的建設，深入推進公共行政改革，加快推進都市更新，有效改善民生福祉，更好融入和服務國家發展大局，推動澳門特區各項事業再上新的台階。”
-
-
----
-### 至下午5時入境旅客7.4萬人次
-
-*2026-12-21 17:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F198b59f7c2621fa37461784aa67a4175.jpg&q=75"></div>
-
-(澳門電台消息) 治安警公布，今日 (21日)截至下午 5時，各口岸共錄得 37.8萬人次出入境，當中入境有約 20.6萬人次，出境約 17.2萬人次。
-
-至下午 5時，入境旅客 7.4萬多人次，主要經關閘及港珠澳大橋口岸通關；出境旅客則有 5.1萬多人次。(蔡鎮涵 李芬艷)
-
-
----
-### 美參院通過AI晶片出口管制 中方: 將採堅決措施
-
-*2026-12-21 17:31｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0d783c2a306f5a723cc55c29d9ebf947.jpg&q=75"></div>
-
-(澳門電台消息) 美國參議院通過新的有關先進人工智能裝置出口限制措施的立法。在北京，外交部發言人郭嘉昆回應時表示，中方在美國輸華晶片問題上的立場是一貫明確，中方已就有關法案闡明嚴正立場，堅決反對美方泛化國家安全，濫用出口管制，濫行非法制裁，並敦促美方停止將經貿問題政治化、武器化。中方將採取堅決措施，堅定維護自身主權、安全、發展利益，保護中國企業正當權益。 另外，被問及美國將多家和古巴開展貿易的實體與個人列入制裁名單，包含涉中國相關企業。郭嘉昆稱，中方一貫堅決反對任何違反聯合國憲章宗旨和原則，侵犯別國主權的行為，美方應立即停止以武力威脅古巴，停止對古巴非法單邊制裁封鎖，停止濫施“長臂管轄”，干擾破壞中古正常合作。 (梁婉琦 潘幸暉)

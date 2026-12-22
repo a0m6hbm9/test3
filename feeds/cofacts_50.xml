@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T02:09:39.522000+00:00</updated>
+  <updated>2026-12-22T02:35:32.232000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3mmblh82cqx1l</id>
+    <title>https://youtu.be/f5x0s0dWcKg?si=jTXRWgZZhoaku-9l</title>
+    <updated>2026-12-22T02:35:32.232000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtu.be/f5x0s0dWcKg?si=jTXRWgZZhoaku-9l
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3mmblh82cqx1l"/>
+    <summary>https://youtu.be/f5x0s0dWcKg?si=jTXRWgZZhoaku-9l</summary>
+    <published>2026-12-22T02:35:32.232000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/9uz6v239dn8u</id>
+    <title>12/31止，只剩不到10天，Line沒有綁手機號碼者，帳號將被清除喔！</title>
+    <updated>2026-12-22T02:28:34.857000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>12/31止，只剩不到10天，Line沒有綁手機號碼者，帳號將被清除喔！
+</p>
+<p>如果你只是用Facebook等第三方帳號登入LINE，一直沒綁定電話號碼的話，趕快檢查、更正！
+</p>]]></content>
+    <link href="https://cofacts.tw/article/9uz6v239dn8u"/>
+    <summary>12/31止，只剩不到10天，Line沒有綁手機號碼者，帳號將被清除喔！</summary>
+    <published>2026-12-22T02:28:34.857000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/28upterwxpxc5</id>
     <title>LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.googl…</title>
@@ -1382,61 +1410,5 @@
     <link href="https://cofacts.tw/article/2v8aq5i3g3oye"/>
     <summary>https://youtube.com/shorts/0dxAeIZc3Tw?si=U8oGL2vBpmy0fC3z</summary>
     <published>2026-12-21T09:31:40.840000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/6znsl6IBEY7yIwhp-OuA</id>
-    <title>恍如隔世還能回來!</title>
-    <updated>2026-12-21T09:26:59.431000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>恍如隔世還能回來!
-</p>
-<p>人間煉獄不堪回首!
-</p>
-<p>這二張照片兩兩對照,戰爭
-</p>
-<p>摧殘人生,生離死別在眼前,
-</p>
-<p>很震撼...
-</p>
-<p>台灣絕對不能戰爭呀!
-</p>
-<p>烏克蘭戰爭的悲歌
-</p>
-<p>被俘虜3年回來的男友
-</p>]]></content>
-    <link href="https://cofacts.tw/article/6znsl6IBEY7yIwhp-OuA"/>
-    <summary>恍如隔世還能回來!</summary>
-    <published>2026-12-21T09:26:59.431000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/4znsl6IBEY7yIwhpketE</id>
-    <title>中共在台灣代表</title>
-    <updated>2026-12-21T09:26:33.024000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>中共在台灣代表
-</p>
-<p>訪問美國
-</p>
-<p>宣傳中共理念
-</p>
-<p>深化中美交流 傳遞真實中國聲音
-</p>
-<p>中共在台灣代表
-</p>
-<p>★ 促進理解
-</p>
-<p>★ 增進合作
-</p>
-<p>★ 和平發展
-</p>
-<p>★ 共同繁榮
-</p>]]></content>
-    <link href="https://cofacts.tw/article/4znsl6IBEY7yIwhpketE"/>
-    <summary>中共在台灣代表</summary>
-    <published>2026-12-21T09:26:33.024000+00:00</published>
   </entry>
 </feed>

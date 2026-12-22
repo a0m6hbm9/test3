@@ -118,31 +118,13 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 
 ---
-### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
+### Robot Challenge Screen
 
-*2026-12-20 17:47*
+*2026-12-20 09:47*
 
-寒冷天氣警告下，今早（20日）天文台錄得 10.3 度，是今年入冬以來最低温。早上十時，得氣溫 12 度，天氣晴朗。今日日間陽光普照，有太陽的時候，頗為和暖，有時甚至感到有點熱，但當太陽被雲遮蓋，或日落後，就明顯感到寒冷，不少假日帶寵物外出的市民，也為寵物做好保暖措施。下午五時，天文台錄得氣溫 13 度天文台表示，今明兩日，市區最低氣溫九度左右，新界部分地區嚴寒，高地氣溫會接近冰點。天文台又指，因天朗氣清，晚間輻射冷卻頗為顯著，新界內陸地區及高地，有機會出現結霜現象。
+Checking the site connection security
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6648-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6668-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6670-1024x684.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6665-1024x684.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6666-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6669-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6672-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6658-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
 
 
 ---
@@ -202,7 +184,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -314,7 +296,7 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---

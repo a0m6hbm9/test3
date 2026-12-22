@@ -1,3 +1,63 @@
+### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
+
+*2026-12-22 02:27｜常思穎*
+
+美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+
+中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
+
+中國外交部發言人郭嘉昆週一表示，中方「堅決反對美方泛化國家安全，濫用出口管制，濫行非法制裁」，並稱中國將採取「堅決措施，維護自身主權、安全及發展利益。」
+
+而就在幾天前（18日），美國商務部將47個實體列入出口管制「實體清單」，涉及包括中國在內的12個國家和地區，被認為是華府加強監管第三國企業在半導體供應鏈中的角色。
+
+分析指出，華府正從立法及行政執法兩方面擴大對華科技限制，管制範圍不再局限於直接出口中國的先進晶片，而是延伸至半導體製造設備、第三國貿易及轉運渠道，以及境外雲端服務商提供的運算能力。
+
+美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
+
+國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
+
+美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
+
+《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
+
+《匹配法案》（MATCH Act）將管制範圍延伸至半導體製造設備，包括荷蘭艾司摩爾（ASML）及日本東京威力科創（Tokyo Electron）等企業的相關產品，還要求美國盟友在晶片製造設備限制方面與美國政策保持一致。
+
+第三項《晶片安全法案》（Chip Security Act）要求建立一套機制，在出口至中國等受關注國家的晶片上設置追蹤機制，以便識別晶片的流向及使用情況。
+
+整體而言，這套法案反映，美國的半導體出口管制正從單一產品延伸至生產及供應鏈各個環節，包括晶片本身、製造設備、維修服務，以及產品出口後的流向監控。
+
+共和黨參議員吉姆·班克斯（Jim Banks）在社交媒體X形容，這些法案是「史上最強出口管制措施」，將阻止美國最先進的晶片流向中國。
+
+這套法案在輝達行政總裁黃仁勳近期出席美國參議院聽證會後取得進展。聽證會聚焦先進晶片可能透過非法渠道流入中國的問題，令美國如何執行現有出口管制再次受到國會關注。
+
+孫太一教授認為，「此輪立法的加速推進在相當程度上是美國國會對黃仁勳及英偉達相關事件作出的政治回應，未必意味著美國對華科技政策發生了根本性轉向。」
+
+他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+
+如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
+
+中國過去曾透過限制關鍵礦產出口、對美國企業展開反壟斷調查，以及限制美國企業進入中國龐大的國內市場，來回應美國的科技限制措施。
+
+曾在拜登（Joe Biden）政府出任美國商務部負責出口管理的助理部長西婭・肯德勒（Thea Kendler）向BBC新聞網表示，中國「完全有可能」對新法案作出報復。
+
+肯德勒目前是美國律師事務所Mayer Brown的合夥人。她指出，「我們不應只關注中國可能對美國作出的報復，也要考慮中國會否向美國的盟友及合作夥伴採取報復行動，因為部分措施需要這些國家配合美國的管制政策才能落實。」
+
+孫太一教授認為，在法案最終成為法律、具體實施細則明確之前，中方可能會保持謹慎觀察。「在保留反制選項的同時，避免主動升級經貿摩擦，破壞兩國元首多次會晤所建立的戰略穩定局面。」
+
+過去一年中，美中元首四次會晤，在一些關鍵問題上仍存在分歧，但對緊張的雙邊關係有所降溫。2025年10月，元首在南韓釜山會晤時，同意暫緩部分貿易及科技限制措施，達成為期約一年的貿易休戰安排。
+
+中國商務部近日表示，正與美方商討延長即將於2027年1月10日到期的貿易休戰安排。這是北京考慮是否立即反制時，需要權衡的因素。
+
+標籤：中美關係、美國、中國、技術新知、輝達（英偉達、Nvidia）、黃仁勳
+
+
+---
 ### 中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站
 
 *2026-12-21 09:53*
@@ -12,7 +72,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/425c/live/8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
 圖像加註文字， 國際學術資源訪問專用通道頁面
 
@@ -32,7 +92,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4764/live/fed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
 圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
@@ -42,7 +102,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ddb8/live/33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
 香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
@@ -58,7 +118,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ddf/live/aa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
 
 山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
 
@@ -78,7 +138,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 *2026-12-21 10:45｜更新：2026-12-21 10:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8523/live/a9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
 
 圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
 
@@ -112,7 +172,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p08f5961.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
 
 從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
 
@@ -126,7 +186,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c29/live/e2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
 
@@ -160,7 +220,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9a7/live/30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -218,7 +278,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/07d6/live/3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -230,7 +290,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5769/live/13608300-fd27-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 
@@ -249,72 +309,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 我們使用了人工智慧協助翻譯這篇文章，它的原文是英文。在發佈之前，BBC記者檢查了翻譯的內容。
 
 標籤：金正恩、Kim Jong-il、朝鮮、東亞、亞洲
-
-
----
-### 英國威廉王子一家發放拖曳聖誕樹應節照片
-
-*2026-12-21 13:35｜丹妮拉·雷爾夫（Daniela Relph）*
-
-這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd52b%2Flive%2F7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
-
-圖像來源， Kensington Palace
-
-威爾士親王夫婦（Prince and Princess of Wales）在聖誕假期來臨前發布了六張充滿節日氣氛的照片，其中一張拍到威廉王子（Prince William）拖着一棵聖誕樹，家人在他身後開懷大笑。
-
-照片顯示，威廉王子拖着聖誕樹穿過溫莎大公園（Windsor Great Park），凱瑟琳王妃（Catherine）、喬治王子（Prince George）、夏洛特公主（Princess Charlotte）和路易王子（Prince Louis）則跟在他身後。
-
-這是星期日（12月20日）發布的六張照片之一。另一張照片中，一家人穿着雨靴、步行鞋和冬季外套，與兩隻愛犬奧拉（Orla）和奧托（Otto）一起坐在一棵倒下的樹幹上。這張照片將用於他們的聖誕賀卡。
-
-這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2abb%2Flive%2F8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f75%2Flive%2F982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F83f7%2Flive%2F15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb5a%2Flive%2F34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
-
-圖像來源， Kensington Palace
-
-紐納姆在社交媒體上表示：「一張我永遠不會忘記的聖誕賀卡。這是多麼大的榮幸。」
-
-這名攝影師曾花了數年時間管理一座私人鄉村莊園，如今專門拍攝鄉村生活和英格蘭鄉郊景色，作品涵蓋人像、商業和紀實攝影。
-
-另一張照片顯示，八歲的路易王子試圖獨自搬起家人選中的聖誕樹；還有一張照片拍到11歲的夏洛特公主與母親手牽手散步。
-
-這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
-
-她已成為積極倡導大自然有助改善身心健康的人士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
-
-圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
-
-圖像來源， Kensington Palace
-
-在上個月於BBC播出的紀錄片《療癒》（Heal）中，凱瑟琳王妃談到大自然在她接受癌症治療後康復期間的重要性。
-
-她在節目中表示：「大自然確實成為了我的庇護所和避風港。」這部紀錄片記錄了她攀登英國三座最高山峰的旅程，目的是協助籌集資金，在倫敦皇家馬斯登醫院（Royal Marsden Hospital）興建一座全人健康與康復中心（Centre for Holistic Wellbeing and Recovery）。
-
-威爾士親王一家將在位於諾福克郡的住所安默莊園（Anmer Hall, Norfolk）渡過聖誕假期的大部分時間。
-
-預計他們將於聖誕節當天前往桑德靈厄姆（Sandringham），與英王查爾斯三世（King Charles III；查理斯國王）、卡米拉王后（Queen Camilla）及其他王室成員團聚。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：威爾士親王（威爾斯親王）威廉王子、威爾士王妃凱薩琳（威爾斯王妃凱特）、英國王室、Christmas、家庭、英國
 
 
 ---
@@ -600,6 +594,72 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 
 ---
+### 英國威廉王子一家發放拖曳聖誕樹應節照片
+
+*2026-12-21 13:35｜丹妮拉·雷爾夫（Daniela Relph）*
+
+這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd52b%2Flive%2F7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
+
+圖像來源， Kensington Palace
+
+威爾士親王夫婦（Prince and Princess of Wales）在聖誕假期來臨前發布了六張充滿節日氣氛的照片，其中一張拍到威廉王子（Prince William）拖着一棵聖誕樹，家人在他身後開懷大笑。
+
+照片顯示，威廉王子拖着聖誕樹穿過溫莎大公園（Windsor Great Park），凱瑟琳王妃（Catherine）、喬治王子（Prince George）、夏洛特公主（Princess Charlotte）和路易王子（Prince Louis）則跟在他身後。
+
+這是星期日（12月20日）發布的六張照片之一。另一張照片中，一家人穿着雨靴、步行鞋和冬季外套，與兩隻愛犬奧拉（Orla）和奧托（Otto）一起坐在一棵倒下的樹幹上。這張照片將用於他們的聖誕賀卡。
+
+這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2abb%2Flive%2F8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
+
+圖像來源， Kensington Palace
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f75%2Flive%2F982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
+
+圖像來源， Kensington Palace
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F83f7%2Flive%2F15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
+
+圖像來源， Kensington Palace
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb5a%2Flive%2F34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
+
+圖像來源， Kensington Palace
+
+紐納姆在社交媒體上表示：「一張我永遠不會忘記的聖誕賀卡。這是多麼大的榮幸。」
+
+這名攝影師曾花了數年時間管理一座私人鄉村莊園，如今專門拍攝鄉村生活和英格蘭鄉郊景色，作品涵蓋人像、商業和紀實攝影。
+
+另一張照片顯示，八歲的路易王子試圖獨自搬起家人選中的聖誕樹；還有一張照片拍到11歲的夏洛特公主與母親手牽手散步。
+
+這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+
+她已成為積極倡導大自然有助改善身心健康的人士。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
+
+圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
+
+圖像來源， Kensington Palace
+
+在上個月於BBC播出的紀錄片《療癒》（Heal）中，凱瑟琳王妃談到大自然在她接受癌症治療後康復期間的重要性。
+
+她在節目中表示：「大自然確實成為了我的庇護所和避風港。」這部紀錄片記錄了她攀登英國三座最高山峰的旅程，目的是協助籌集資金，在倫敦皇家馬斯登醫院（Royal Marsden Hospital）興建一座全人健康與康復中心（Centre for Holistic Wellbeing and Recovery）。
+
+威爾士親王一家將在位於諾福克郡的住所安默莊園（Anmer Hall, Norfolk）渡過聖誕假期的大部分時間。
+
+預計他們將於聖誕節當天前往桑德靈厄姆（Sandringham），與英王查爾斯三世（King Charles III；查理斯國王）、卡米拉王后（Queen Camilla）及其他王室成員團聚。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：威爾士親王（威爾斯親王）威廉王子、威爾士王妃凱薩琳（威爾斯王妃凱特）、英國王室、Christmas、家庭、英國
+
+
+---
 ### 美國擴大出口管制清單 台灣實體罕見入列
 
 *2026-12-20 08:14｜李雨夢*
@@ -626,7 +686,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 美國商務部長霍華德·盧特尼克（Howard Lutnick）早前出席美國參議院聽證會，表示Megaspeed將英偉達先進晶片走私到中國，又預料前高層黃樂及其關聯人士康偉（Kang Wei）會很快被司法部起訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4c4d%2Flive%2Fc073b890-fc3d-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>美國商務部長霍華德·盧特尼克發言。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4c4d/live/c073b890-fc3d-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國商務部長霍華德·盧特尼克發言。</em></p>
 
 圖像加註文字， 2026年12月17日，美國商務部長霍華德·盧特尼克在華盛頓特區國會山莊，出席參議院聽證會並作證。
 
@@ -644,7 +704,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 與上述實體的指控類別不同，阿普洛科技、瑞仕通科技（Redstone Auto Electrics）則被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧，構成不可接受的風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd8da%2Flive%2Fa589c470-fc3d-11f1-9e7d-d52866906717.jpg.webp&q=75"></div><p align="center"><em>觀眾參觀英偉達展位，前方是配備英偉達晶片的筆記型電腦。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d8da/live/a589c470-fc3d-11f1-9e7d-d52866906717.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>觀眾參觀英偉達展位，前方是配備英偉達晶片的筆記型電腦。</em></p>
 
 圖像加註文字， 2025年7月17日，在北京舉行的第三屆中國國際供應鏈促進博覽會上，觀眾參觀了英偉達展位，並觀看了配備英偉達晶片的筆記型電腦。
 
@@ -726,7 +786,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F005e%2Flive%2F55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp&q=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中國，一名戴帽子的男子從電影《沙丘3》的海報前走過。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -744,7 +804,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 該片導演丹尼斯·維倫紐瓦（Denis Villeneuve）原定飛往中國出席首映禮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb63f%2Flive%2F755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b63f/live/755d4390-fb83-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘3》的劇照。安雅·泰勒-喬伊（Anya Taylor-Joy）飾演的厄莉婭戴着白色頭巾，提摩西·查拉梅飾演的保羅·厄崔迪則身穿棕色上衣和長褲。</em></p>
 
 圖像來源， Press Association
 
@@ -784,7 +844,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv6rtp.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：示威者走上特拉維夫街頭，抗議新政府（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv6rtp.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：示威者走上特拉維夫街頭，抗議新政府（英文影片）</em></p>
 
 數以千計右翼示威者周六（12月19日）走上特拉維夫（Tel Aviv）街頭，投擲石塊、縱火及燃放煙花，抗議以色列新任總理加迪·艾森科特（Gadi Eisenkot）。
 
@@ -804,7 +864,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 他在集會上表示：「一個由左派人士和恐怖主義支持者組成的政府已在以色列掌權，他們正試圖摧毀以色列。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f49%2Flive%2F02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp&q=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名手持以色列國旗的男子，在街上一堆大型營火前形成剪影。</em></p>
 
 圖像加註文字， 示威者在特拉維夫一條遭封鎖的道路上圍着營火聚集，抗議右翼活動人士反對以色列新組成的政府。
 
@@ -828,7 +888,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 他又補充，示威是民主制度下的「基本權利」，而他支持這項權利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd48c%2Flive%2F25856a10-fc36-11f1-80d4-1358368ddddf.jpg.webp&q=75"></div><p align="center"><em>示威人群高舉標語牌和以色列國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d48c/live/25856a10-fc36-11f1-80d4-1358368ddddf.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威人群高舉標語牌和以色列國旗。</em></p>
 
 圖像加註文字， 以色列反對派領袖本雅明·內塔尼亞胡的支持者聚集在以色列特拉維夫的卡普蘭街。
 
@@ -850,7 +910,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv24vt.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 紐約市長馬姆達尼：「Jacky本應得到更好的對待」（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv24vt.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 紐約市長馬姆達尼：「Jacky本應得到更好的對待」（英文影片）</em></p>
 
 在週五（12月18日），數百人出席追悼會，悼念上月在紐約地鐵遭暴力襲擊身亡的中國廚師梁傑財（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官員、其他移民，以及許多素未謀面的民眾。
 
@@ -858,7 +918,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 11月25日，梁傑財下班乘搭地鐵回家途中，在列車上與人發生衝突，其後據稱在地鐵月台遭兩名少年襲擊。他於12月4日傷重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F81f2%2Flive%2F8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>追悼會上擺放的梁傑財照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>追悼會上擺放的梁傑財照片。</em></p>
 
 圖像加註文字， 追悼會上擺放的梁傑財照片。
 
@@ -872,7 +932,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 「但願他曾知道自己為這座城市帶來了多大的影響。但願我們曾讓他知道，我們有多愛他。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pv4q78.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pv4q78.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 梁傑財喪禮舉行 紐約市長州長出席</em></p>
 
 梁傑財的部分家人，包括他11歲的兒子，從中國趕赴美國，出席週五的追悼會。
 
@@ -886,7 +946,7 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 
 紐約州總檢察長詹樂霞（Letitia James）和康涅狄格州總檢察長湯偉麟（William Tong）也在追悼會上發言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 兩名分別為17歲和13歲的少年因梁傑財之死被控謀殺罪，其中13歲的少年在案發時年僅12歲。
 
@@ -901,76 +961,6 @@ BBC已聯絡傳奇娛樂（Legendary Entertainment），其旗下子公司負責
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：紐約、美國、中國、華人社區、犯罪、法律
-
-
----
-### 愛潑斯坦案否決被推翻、盧特尼克質詢 特朗普將面臨的嚴峻挑戰
-
-*2026-12-18 03:31｜更新：2026-12-18 08:45*
-
-美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptv5qw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 共和、民主兩黨國會議員發言抨擊特朗普否決愛潑斯坦案。 （英文影片）</em></p>
-
-美國國會罕有發生跨黨派譴責總統場面：參眾兩院推翻了唐納德·特朗普（Donald Trump；川普）對一項法案的否決，該法案要求公開更多與已故性犯罪者傑里·愛潑斯坦（Jeffrey Epstein）相關的檔案。
-
-這次否決權推翻——特朗普第二任期以來的首次——由共和黨主導的眾議院與參議院完成，法案隨即生效成為法律。週四（12月17日）的決議距離特朗普在簽署法案生效期限的最後時刻行使否決權不到一天。
-
-特朗普主張，這項法案會危及愛潑斯坦受害者的隱私，並可能讓美國官員面臨法律「攻擊」。他將這次推翻否決形容為「不令人意外」，而他的司法部長托德·布蘭奇（Todd Blanche）則暗示，可能會提出法律挑戰以阻止法案實施。
-
-推翻總統否決需要參眾兩院皆達三分之二多數支持。不過，這次國會打破了以往投票膠著、爭議激烈的常態，幾乎一致同意決議：眾議院以415票對5票推翻總統否決；參議院以98票對1票推翻否決。
-
-以下是來自BBC北美記者安東尼‧澤克爾（Anthony Zurcher）的分析。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
-
-此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
-
-唐納德·特朗普剛剛體會到，當國會對他採取對抗態度時是什麼感覺。
-
-近兩年來，參眾兩院的共和黨人一直努力推進這位美國總統的政策議程——減稅、大幅增加移民執法經費，以及批准他的政府官員與司法任命。
-
-與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
-
-在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
-
-路易斯安那州共和黨參議員約翰·肯尼迪（John Kennedy）對盧特尼克說：「部長先生，我認為你正在真正傷害美國總統，也正在傷害你的國家。」
-
-當商務部長聲稱特朗普政府其他官員才是負責制定晶片出口政策的人時，委員會最高共和黨人、南卡羅來納州參議員蒂姆·斯科特（Tim Scott）表示，他將傳喚那些官員一併作證。
-
-幾乎在盧特尼克與參議院質詢者交鋒的同時，共和民主兩黨歷史性團結起來，推翻特朗普深夜對一項法案的否決。該法案強制官員公開更多與已故性犯罪者愛潑斯坦相關的政府檔案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptws92.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「沒什麼好隱瞞的」：特朗普在國會推翻對愛潑斯坦法案的否決後首次發表評論（英文影片）</em></p>
-
-乍看之下，很難從政治角度理解，特朗普為何讓自己陷入如此戲劇性的譴責。這似乎註定會引發對總統動機的質疑，尤其因為他的決定是在最後一刻才做出。
-
-民主黨參議員馬克·沃納（Mark Warner）接受BBC採訪時，被問及他認為特朗普為何否決該法案，他說：「他為什麼要否決？除非他真的害怕那些檔案裡藏著什麼。」
-
-特朗普第二任期還剩兩年，且在11月期中選舉慘敗之後，這本已是他政治權威必然削弱的時刻。他對愛潑斯坦法案的否決，以及國會的反應，可能讓華盛頓權力平衡的轉變變得更加鮮明。
-
-公眾——包括許多特朗普支持者——一直支持進一步公開愛潑斯坦相關檔案，並在民調中表示，他們認為這位名譽掃地的金融家的性犯罪，以及他在聯邦拘留期間自殺的完整故事，尚未浮出水面。
-
-事實上，總統的否決只是短暫拖延了不可避免的結果，同時讓特朗普站在公眾意見的錯誤一邊，疏遠了自己黨內的成員，也讓民主黨在明年1月掌權後，更有動力深入挖掘這場爭議。
-
-週三（16日）晚間於眾議院宣讀的特朗普聲明中，以及週四早上多則 Truth Social 貼文中，他主張新立法侵犯了受害者、聯邦官員以及配合執法調查的證人的憲法權利。
-
-他還說這是浪費政府資源，政治人物應該把注意力轉向更重要的事務，又聲稱愛潑斯坦——其與權貴的關係已廣為人知——是民主黨人，而他自己沒有什麼可隱藏的。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0myjxdq.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國愛潑斯坦性侵案：今年2月最新文件涉及英國王室前成員安德魯與富商馬斯克</em></p>
-
-美國總統在 Truth Social 寫道：「這項法案按目前寫法是一場違憲災難，我無法批准它，因為『維護、保護並捍衛美國憲法』是我的莊嚴職責。」
-
-此外，總統與司法部長布蘭奇已承諾將在法庭上對抗該法的任何應用，這可能引發漫長的法律戰。
-
-不過，週四並非特朗普首次遭遇國會反對。他曾試圖阻止2025年的愛潑斯坦檔案公開法案，最終仍簽署成為法律。而本月稍早，AI晶片製造商 Nvidia（輝達／英偉達）負責人黃仁勳儘管獲得特朗普全力支持，仍在參議院遭遇兩黨嚴厲質詢。
-
-然而，這次感覺更像是一場「越獄」。隨著民主黨將在明年1月掌控國會，這可能只是未來情況的一個預告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptpx09.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 眾議院宣讀特朗普解釋其深夜否決決定的信件（英文影片）</em></p>
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：唐納德·川普（唐納德·特朗普）、美國、Jeffrey Epstein、US Congress、法律、共和黨、犯罪、性暴力、女人、年輕人
 
 
 ---
@@ -1348,7 +1338,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
 此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 

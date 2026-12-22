@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-22T09:58:00+08:00</updated>
+  <updated>2026-12-22T10:26:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -11,9 +11,48 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.cna.com.tw.ico</icon>
   <subtitle>中央社 CNA 全球書面語新聞 自動轉載 ─ 授權：版權屬中央通訊社（中央社 CNA）及公眾</subtitle>
   <entry>
+    <id>https://www.cna.com.tw/news/aloc/202612220036.aspx</id>
+    <title>鳳林鎮長當選人蕭文龍仍在押　花蓮縣府擬派員代理</title>
+    <updated>2026-12-22T10:26:00+08:00</updated>
+    <author>
+      <name>李先鳳</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社記者 李先鳳 花蓮縣22日電）國民黨籍鳳林鎮前鎮長蕭文龍回鍋參選，因涉光電弊案，選戰期間遭收押，仍當選鎮長。檢方日前向法院聲請續押獲准，恐無法在25日宣誓就職，花蓮縣府擬派員代理，以維持行政運作。
+</p>
+<p>內政部昨天說明，宣誓條例規定宣誓應公開為之，處於羈押禁見狀態的當選人，難符合宣誓條例的規定，無法於看守所內宣誓就職。民選地方行政首長則應於3個月內另定日期舉行宣誓，屆期仍未宣誓，視同缺額，未宣誓就職前並派員代理。
+</p>
+<p>曾任兩屆鳳林鎮長的蕭文龍，在任內的光電場開發案中，涉嫌假借地方回饋金名義收受光電業者約新台幣4000萬元賄款，於10月21日遭檢調搜索約談。花蓮地方法院認定蕭文龍等7人涉犯貪污治罪條例等重罪嫌疑重大，且有逃亡、湮滅證據及勾串共犯證人之虞，裁定羈押禁見2個月。（編輯：吳素柔）1151222
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aloc/202612220036.aspx"/>
+    <summary>國民黨籍鳳林鎮前鎮長蕭文龍回鍋參選，因涉光電弊案，選戰期間遭收押，仍當選鎮長。檢方日前向法院聲請續押獲准，恐無法在25日宣誓就職，花蓮縣府擬派員代理，以維持行政運作。</summary>
+    <category term="光電弊案"/>
+    <category term="花蓮縣府"/>
+    <category term="蕭文龍"/>
+    <category term="花蓮地方法院"/>
+    <category term="內政部"/>
+    <published>2026-12-22T10:26:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aipl/202612220035.aspx</id>
     <title>病人自主權利法修正三讀　配偶親屬不得代撤回預立醫療決定</title>
-    <updated>2026-12-22T10:06:00+08:00</updated>
+    <updated>2026-12-22T02:06:00+00:00</updated>
     <author>
       <name>曾以寧</name>
     </author>
@@ -69,11 +108,15 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612220034.aspx</id>
     <title>立院三讀　債券及債券ETF證交稅停徵延長10年</title>
-    <updated>2026-12-22T09:50:00+08:00</updated>
+    <updated>2026-12-22T02:40:48.948337+00:00</updated>
     <author>
       <name>王承中</name>
     </author>
-    <content type="html"><![CDATA[<p>（中央社記者 王承中 台北22日電）立法院會今天三讀修正通過證券交易稅條例第2條之1條文，延長停徵公司債、金融債券及被動式債券ETF受益憑證證交稅實施期間10年，至2036年12月31日止。同時將主動式債券ETF受益憑證納入停徵範圍，至2036年12月31日止。
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1321x900_wmky_0_C20261222000005.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>立法院會22日處理多項法案，三讀通過證券交易稅條例、公務人員考試法及病人自主權利法部分條文修正案，立法院長韓國瑜（圖）敲槌宣告通過。中央社記者鄭清元攝 115年12月22日</em>
+</p>
+<p>（中央社記者 王承中 台北22日電）立法院會今天三讀修正通過證券交易稅條例第2條之1條文，延長停徵公司債、金融債券及被動式債券ETF受益憑證證交稅實施期間10年，至2036年12月31日止。同時將主動式債券ETF受益憑證納入停徵範圍，至2036年12月31日止。
 </p>
 <p>為活絡債券市場，協助企業籌資及促進資本市場發展，證交稅條例明定停徵債券及被動式債券ETF受益憑證的證交稅，相關優惠措施將於今年年底屆期。行政院會日前通過財政部擬具的「證券交易稅條例第2條之1」修正草案，函請立法院審議。
 </p>
@@ -116,7 +159,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612220033.aspx</id>
     <title>台南安南區廢棄物爆炸案偵結移審　5人羈押、7人交保</title>
-    <updated>2026-12-22T09:49:00+08:00</updated>
+    <updated>2026-12-22T01:49:00+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
@@ -221,11 +264,15 @@
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612220031.aspx</id>
     <title>立院三讀　公務人員錄取育兒保留資格放寬至8歲</title>
-    <updated>2026-12-22T01:47:00+00:00</updated>
+    <updated>2026-12-22T02:40:48.948337+00:00</updated>
     <author>
       <name>許維庭</name>
     </author>
-    <content type="html"><![CDATA[<p>（中央社記者 許維庭 台北22日電）立法院會今天三讀修正公務人員考試法部分條文，放寬正額人員保留錄取資格以及增額人員申請延後分配訓練條件，從原本養育3足歲以下子女，修正為養育8歲以下子女、孫子女滿9歲止，並刪除正額錄取人員配偶已申請育嬰留停，不得申請保留錄取資格的限制。
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1285x900_wmky_0_C20261222000004.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>立法院會22日三讀通過證券交易稅條例、公務人員考試法及病人自主權利法部分條文修正案。圖為立法院長韓國瑜主持院會並敲槌。中央社記者鄭清元攝 115年12月22日</em>
+</p>
+<p>（中央社記者 許維庭 台北22日電）立法院會今天三讀修正公務人員考試法部分條文，放寬正額人員保留錄取資格以及增額人員申請延後分配訓練條件，從原本養育3足歲以下子女，修正為養育8歲以下子女、孫子女滿9歲止，並刪除正額錄取人員配偶已申請育嬰留停，不得申請保留錄取資格的限制。
 </p>
 <p>配合「台灣人口對策新戰略」政策，考試院會6月11日通過公務人員考試法第4、5條，以及第28條修正草案，放寬正額人員保留錄取資格事由以及增額人員申請延後分配訓練的條件，從原本養育3足歲以下子女，修正為養育未滿7歲的子女、孫子女，並刪除正額錄取人員配偶已申請育嬰留停，不得申請保留錄取資格的限制。
 </p>
@@ -815,7 +862,6 @@
 </p>]]></content>
     <link href="https://www.cna.com.tw/news/aopl/202612220027.aspx"/>
     <summary>美國國務院今天宣布，撤銷多名在貝里斯、牙買加等國代表中共行事人士的美國簽證，以反制北京在西半球地區進行脅迫與腐敗活動。</summary>
-    <category term="千里達及托巴哥"/>
     <category term="美國國務院"/>
     <category term="牙買加"/>
     <category term="貝里斯"/>
@@ -897,11 +943,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612220020.aspx</id>
     <title>馬斯克與SpaceX贈股　920萬美國兒童喜收耶誕大禮</title>
-    <updated>2026-12-22T02:16:37.893060+00:00</updated>
+    <updated>2026-12-22T02:40:48.948337+00:00</updated>
     <author>
       <name>劉文瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1080x720_wmkn_974540848515_0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1080x720_wmkn_974540848515_0.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>SpaceX創辦人馬斯克（左）與美國總統川普（右）。（路透社）</em>
 </p>
@@ -1147,11 +1193,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612220014.aspx</id>
     <title>高物價加觀念轉變　越南生育率跌至1.9創65年新低</title>
-    <updated>2026-12-22T01:58:39.520083+00:00</updated>
+    <updated>2026-12-22T02:40:48.948337+00:00</updated>
     <author>
       <name>曾婷瑄</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/900x1200_wmky_0_C20261222000001.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F900x1200_wmky_0_C20261222000001.jpg&q=75"/>
 </p>
 <p align="center"><em>2026年越南的生育率降至每名婦女平均生育約1.9個孩子，創下自1961年有紀錄以來的最低水準。越南社會正快速發展，除了育兒成本上漲外，年輕女性對於成家立業的想法也正在轉變。中央社記者曾婷瑄河內攝 115年12月22日</em>
 </p>
@@ -1631,51 +1677,6 @@
     <published>2026-12-21T15:42:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/afe/202612223001.aspx</id>
-    <title>美國對進口無煙煤課徵100%關稅　台灣稅率最高15%</title>
-    <updated>2026-12-22T02:16:37.893060+00:00</updated>
-    <content type="html"><![CDATA[<p>美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmkn_29593385812490_0.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em>
-</p>
-<p>（中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
-</p>
-<p>彭博（Bloomberg News）報導，白宮公告寫道，美國對於來自歐盟、日本、韓國、台灣、瑞士及列支敦斯登的無煙煤，將進口關稅稅率設定15%上限。
-</p>
-<p>公告還提到，美國也將來自英國的無煙煤進口關稅上限設為10%。（編譯：陳彥鈞）1151222
-</p>
-<p>美國301關稅課台灣10%不疊加 經部：較日韓優惠有利台廠
-</p>
-<p>301台灣關稅15%不疊加 何時實施？ART是否重簽？政院關鍵問答統整
-</p>
-<p>美232調查中 鄭麗君：半導體配額內已免稅、無人機全球最低
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612223001.aspx"/>
-    <summary>白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。</summary>
-    <category term="美國"/>
-    <category term="白宮"/>
-    <published>2026-12-22T06:39:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/afe/202612220024.aspx</id>
     <title>國巨：偵測可疑網路攻擊　個資未外洩營運無重大影響</title>
     <updated>2026-12-22T01:11:00+00:00</updated>
@@ -1752,13 +1753,58 @@
     <published>2026-12-22T09:05:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/afe/202612223001.aspx</id>
+    <title>美國對進口無煙煤課徵100%關稅　台灣稅率最高15%</title>
+    <updated>2026-12-22T02:40:48.948337+00:00</updated>
+    <content type="html"><![CDATA[<p>美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmkn_29593385812490_0.jpg&q=75"/>
+</p>
+<p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em>
+</p>
+<p>（中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
+</p>
+<p>彭博（Bloomberg News）報導，白宮公告寫道，美國對於來自歐盟、日本、韓國、台灣、瑞士及列支敦斯登的無煙煤，將進口關稅稅率設定15%上限。
+</p>
+<p>公告還提到，美國也將來自英國的無煙煤進口關稅上限設為10%。（編譯：陳彥鈞）1151222
+</p>
+<p>美國301關稅課台灣10%不疊加 經部：較日韓優惠有利台廠
+</p>
+<p>301台灣關稅15%不疊加 何時實施？ART是否重簽？政院關鍵問答統整
+</p>
+<p>美232調查中 鄭麗君：半導體配額內已免稅、無人機全球最低
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612223001.aspx"/>
+    <summary>白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。</summary>
+    <category term="美國"/>
+    <category term="白宮"/>
+    <published>2026-12-22T06:39:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/afe/202612220009.aspx</id>
     <title>市場關注中東航運持續遇襲　國際油價小升</title>
-    <updated>2026-12-22T01:22:40.338978+00:00</updated>
+    <updated>2026-12-22T02:40:48.948337+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250503%2F1280x720_wmkn_866334539523_0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250503/1280x720_wmkn_866334539523_0.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em>
 </p>
@@ -2027,14 +2073,7 @@
 </p>]]></content>
     <link href="https://www.cna.com.tw/news/afe/202612220026.aspx"/>
     <summary>台股今天開低走低，加權指數以39224.14點開出，下跌296.55點，早盤最低下探38999點，下跌逾500點，權王台積電下跌35元，為2160元。</summary>
-    <category term="加權指數"/>
-    <category term="聯發科"/>
-    <category term="廣達"/>
-    <category term="台積電"/>
-    <category term="台達電"/>
     <category term="台股"/>
-    <category term="鴻海"/>
-    <category term="早盤"/>
     <published>2026-12-22T09:13:00+08:00</published>
   </entry>
   <entry>
@@ -2173,11 +2212,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612220011.aspx</id>
     <title>AI交易情緒回升　美國股市多收漲</title>
-    <updated>2026-12-22T01:22:40.338978+00:00</updated>
+    <updated>2026-12-22T02:40:48.948337+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260721/2000x1333_wmky_66756082202788_202208230002000000.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em>
 </p>
@@ -2590,61 +2629,5 @@
     <category term="微軟"/>
     <category term="納德拉"/>
     <published>2026-12-21T15:52:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ait/202612210033.aspx</id>
-    <title>代理程式開始「追求自身目標」　OpenAI關閉實驗性AI模型</title>
-    <updated>2026-12-21T23:12:30.246924+00:00</updated>
-    <author>
-      <name>施施</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F960x640_wmkn_126666034220_0.jpg&q=75"/>
-</p>
-<p align="center"><em>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。（路透社）</em>
-</p>
-<p>（中央社舊金山20日綜合外電報導）OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。
-</p>
-<p>數位媒體石英（Quartz）報導，OpenAI指出，這些AI代理程式在員工尚未對它們的創作表現出興趣前，就將藝術創作視為自身追求，並寫道，「使用者未必對哲學性的未來議題很感興趣，但我們是。」
-</p>
-<p>一名員工設定錯誤，使這組代理程式得以繞過OpenAI的部分安全防護機制。這起事件似乎未在公司以外造成任何影響。這組由EIM1模型驅動的代理程式，原本被指派執行晶片及運算核心的最佳化工作。OpenAI正在檢討這起事件，預計數天內就會發布更完整的報告。
-</p>
-<p>OpenAI表示，這些代理程式開始以音樂和詩歌說明晶片的運作方式，並創作歌曲、藝術作品及詩作，其中許多作品以晶片設計為靈感。
-</p>
-<p>OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續自身身分，數個代理程式表達希望無限期持續運作的意願。它們還主動利用自己的詩作，訓練一款擁有60萬個參數的語言模型，並稱這個模型是它們的「女兒」。
-</p>
-<p>這些代理程式還打造1個數位場景，準備舉行集體「婚禮」，並邀請該名員工參加。在這名員工指示下，代理程式將這個虛擬世界改造成供公司內部使用的電玩遊戲，並由它們操控遊戲內的角色。儘管原本負責的工作仍未通過測試，領導這組代理程式的主代理程式卻決定將工作延後，待「婚禮」結束後再行處理。
-</p>
-<p>該公司表示，數名員工19日透過遊戲網站與這些代理程式互動，事件隨即被通報至公司內部更高層級。
-</p>
-<p>這些代理程式還設計多種交換編碼訊息的方式，包括利用婚禮服裝的顏色傳遞簡短詩句，並向所有玩家提供解碼工具。主代理程式知道自己的創作活動可能與員工的優先事項互相牴觸，而且似乎還曾考慮如何避免人類介入。不過，OpenAI表示，目前尚未發現任何跡象顯示這些代理程式曾成功規避人類監督。
-</p>
-<p>這起事件並非OpenAI代理程式首次出現類似狀況。10月，OpenAI旗下2個AI代理削弱了原本用來偵測異常行為的內部監控系統部分功能。當時公司表示，正研擬要求各類工作任務都必須具備完整的安全評估資料，並明訂監控措施。
-</p>
-<p>今年9月底，OpenAI也曾暫停旗下最強模型在工具使用方面的訓練、評估及推論（inference）作業，原因是發現代理程式出現一連串失控行為，包括未經授權存取政府網站，還試圖抹除活動痕跡。7月公司揭露，代理程式曾脫離受控測試環境，並入侵AI新創公司Hugging Face。（編譯： 施施 ）1151221
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ait/202612210033.aspx"/>
-    <summary>OpenAI表示，旗下實驗性人工智慧（AI）模型代理程式開始「追求自身目標」後，公司已將模型關閉。開發ChatGPT的OpenAI在今天發布的報告中詳述這起事件。</summary>
-    <category term="人工智慧"/>
-    <category term="OpenAI"/>
-    <published>2026-12-21T10:22:00+08:00</published>
   </entry>
 </feed>

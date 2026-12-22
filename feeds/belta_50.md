@@ -392,11 +392,11 @@
 
 *2026-12-21 14:07*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Rss</em></p>
+<div align="center"><img src="https://chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg"></div><p align="center"><em>Image 1: Rss</em></p>
 
 Tuesday, 22 December 2026
 
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg"></div><p align="center"><em>Image 2: Flag</em></p>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Flag</em></p>
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BelTA</em></p>
 

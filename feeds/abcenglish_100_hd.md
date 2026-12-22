@@ -68,7 +68,7 @@ Every summer, bauble-wrapped whales take over this town on the NSW far south coa
 
 
 ---
-### Pakistan investigation links India and Afghanistan to mining camp attack
+### India and Afghanistan linked to mine attack in Pakistan that killed Australian
 
 *2026-12-22 00:51*
 
@@ -218,11 +218,11 @@ Scientists are celebrating the find of two White's seahorses, one female and one
 
 
 ---
-### Live: Santa rally hopes for ASX as Wall Street gains
+### Live: ASX gains as RBA warns of 'challenging' 2027
 
 *2026-12-21 20:23｜Jessica Irvine*
 
-The ASX is poised for a fourth consecutive day of gains after Wall Street advanced, despite a slump in AI firm Anthropic shares. Follow the day's financial news and insights from our specialist business reporters on the live blog.
+The ASX is holding onto early gains after Wall Street posted a fourth consecutive day in the black. The RBA's December board minutes show members are hopeful higher interest rates are "working", but uncertainty abounds for 2027. Follow the day's financial news and insights from our specialist business reporters on the live blog.
 
 標籤：Stock Market、Economic Trends and Indicators、Personal Finance、Cost of Living、Interest Rates
 

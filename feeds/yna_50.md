@@ -1,3 +1,23 @@
+### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
+
+*2026-12-22 11:38｜朴慧润*
+
+韩联社首尔12月22日电 韩国执政党共同民主党党首金民锡22日就多所高校总学生会将联合举行集会谴责国会通过大法院（最高法院）院长曹喜大弹劾案一事表示，民主党希望随时随地与大学生开展沟通。
+
+据悉，多所高校明日将举行“旨在维护民主宪政秩序的全国高校总学生会联合行动”大规模集会，谴责国会通过大法院院长曹喜大弹劾案并致其停职。金民锡当天在国会表示，已向联合行动主办方传达上述立场。
+
+金民锡还强调，民主党经长期忍耐和审慎考虑，最终决定弹劾曹喜大，但也将虚心接受外界关于在此过程中应加强与民众沟通，争取更广泛共识的批评。民主党今后将与大学生对各种主题不设限地进行讨论，倾听学生们的声音，以认真的态度参加对话和讨论。
+
+在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。之后，各大高校学生会纷纷召开学生大会，就谴责曹喜大遭弹劾的决议案进行讨论。继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会当天连夜通过决议，谴责国会通过曹喜大弹劾案。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+
+12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
+
+
+---
 ### 韩国高粱酒进口额创26年新高 价格走高成主因
 
 *2026-12-22 10:47｜刘羽安*
@@ -10,9 +30,9 @@
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 韩国高粱酒进口额创26年新高 价格走高成主因
 
@@ -38,7 +58,7 @@
 
 资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -68,7 +88,7 @@
 
 12月22日下午，延世大学学生会召开学生大会，就是否表决通过“关于谴责国会弹劾大法院院长的决议案”进行讨论。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -96,7 +116,7 @@
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -106,9 +126,9 @@
 
 KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 
 ---
@@ -150,9 +170,9 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 2026年12月16日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 2026年12月22日韩国主要报纸头条新闻
 
@@ -206,7 +226,7 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 2019年 韩国棋手李世乭退役赛1胜2负不敌人工智能韩豆，结束了他24年零5个月的职业生涯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -224,9 +244,9 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 
 ---
@@ -274,9 +294,9 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 韩执政党最高委员崔民熙被中止党员权利两年
 
@@ -296,7 +316,7 @@ lizhengyun@yna.co.kr
 
 当天稍早前， 曹喜大的代理人团向宪院提交答辩状 ，主张弹劾违宪、无效，且国会滥权发起弹劾，并请求宪院驳回弹劾申诉。代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力，并主张有必要中止曹喜大停职效力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -320,7 +340,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -348,7 +368,7 @@ lizhengyun@yna.co.kr
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -372,7 +392,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024240001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -396,9 +416,9 @@ lizhengyun@yna.co.kr
 
 韩多所高校学生会拟开会讨论最高院长遭弹劾事态
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 韩最高院长提交答辩状请求宪院驳回弹劾申诉
 
@@ -420,7 +440,7 @@ lizhengyun@yna.co.kr
 
 资料图片：外籍劳动者 韩联社/京畿道骊州市政府供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div><p align="center"><em>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩又有多所高校学生会通过决议谴责最高院长被弹劾</em></p>
 
 
 ---
@@ -430,9 +450,9 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/22/MYH20261222004800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
 
 ---
@@ -448,20 +468,6 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 
 ---
-### 15：30外汇汇率:1美元=1332.4韩元
-
-*2026-12-21 15:31｜中文新闻组*
-
-韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222003600038_P1.jpg&q=75"></div>
-
-朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量
-
-15：30外汇汇率:1美元=1332.4韩元
-
-
----
 ### 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
 *2026-12-21 15:16｜全寅庆*
@@ -474,7 +480,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -494,7 +500,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -504,7 +510,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
 
 ---
@@ -522,7 +528,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
@@ -542,7 +548,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 此外，李在明还需要寻找扭转支持率下滑趋势的办法。有观点担忧，若支持率持续下滑，李在明政府执政第三年的施政动力恐受到影响。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001300881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
@@ -556,7 +562,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡当天在国会与媒体记者座谈时作如上表述。他说，党方面正了解学生们发表的声明内容，总结他们反映的问题及原因。弹劾大法院长立足于大韩民国宪法秩序与三权分立。若民主党有考虑不周的地方，希望民众尽管指出来，我们会倾听有关意见和建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001000881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001000881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月20日，在国会，金民锡与媒体记者座谈。 韩联社
 
@@ -578,7 +584,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 16日，李在明前往秘鲁进行正式访问，并与秘鲁总统藤森庆子举行会谈，商讨军工、造船合作方案。17日，李在明应美国总统特朗普的邀请再次访问迈阿密，在海湖庄园与其举行会谈，双方就安全、造船合作等多项议题深入交换意见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002430001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002430001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
@@ -594,7 +600,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 此前，由于国会未能在两人的人事听证期限15日前通过人事听证报告，李在明16日再次要求国会于18日前提交人事听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告，若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F19%2F01%2FPCM20261219000001990_P4.jpg&q=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -612,7 +618,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fap%2F2026%2F12%2F19%2FPAP20261219062101009_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月18日，在美国佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）和美国总统特朗普举行会谈。 韩联社
 
@@ -632,7 +638,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902200001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -642,7 +648,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社华盛顿、棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈，双方就重要安全问题之一的战时作战指挥权（战权）及驻韩美军问题交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fetc%2Faf%2F2026%2F12%2F19%2FPAF20261219077001009_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/etc/af/2026/12/19/PAF20261219077001009_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -652,7 +658,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902220001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902220001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 被问及“如何才能更加巩固韩美同盟关系”时，特朗普表示，长期以来，韩方免费享受美方提供的军事援助，却给美方带来巨大的贸易逆差。虽然美韩维持良好关系，但美方始终是输的一方。美国对韩贸易逆差达到900亿美元，甚至军队也由美方来照看。他说，“我们必须解决该问题，否则美方不能（与韩方）做交易。我们不傻，所以不能与造成贸易逆差且军队也要由我们来照顾的国家做生意。”
 
@@ -660,7 +666,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 驻韩美军兵力规模为2.85万人，特朗普在进行发言时多次说错，将兵力规模夸大为“4.5万人”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902190001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 双方还谈及韩朝对话和朝美对话问题。特朗普表示，我与朝鲜相处得非常好，我想我和朝鲜领导人金正恩明年会安排会面。
 
@@ -684,7 +690,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121901320001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121901320001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -702,7 +708,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月18日电 韩国总统府青瓦台18日表示，韩美元首暂无计划借双边会谈之机一起打高尔夫球。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间9月22日，在纽约一家酒店，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -730,7 +736,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月18日电 韩国总统李在明18日结束对秘鲁的正式访问后，再次飞抵美国佛罗里达州迈阿密，并将同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817290001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817290001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，李在明（左）飞抵后走出“空军一号”总统专机。 韩联社
 
@@ -740,7 +746,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 预计，此次两国领导人有望就韩方建造核动力潜艇、获得铀浓缩及乏燃料后处理权限等问题，以及韩方收回战时作战指挥权问题等交换意见。韩国对美投资、参与阿拉斯加液化天然气（LNG）项目等也可能成为会谈议题。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817190001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，康京和（左一）和任雄淳（左二）为李在明接机。 韩联社
 
@@ -760,7 +766,7 @@ zhanglili456@yna.co.kr
 
 外交部随即以发言人名义发表评论就此表示强烈抗议，并敦促日方立即撤回相关不当主张。外交部重申，无论从历史、地理还是国际法角度来看，独岛属于韩国固有领土，这一点毋庸置疑。日本政府提出的不当主张不会给韩国对独岛的主权造成任何影响，外交部将坚决应对针对独岛的任何挑衅。外交部当天召见日本驻韩大使馆总括公使中条一夫表示抗议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816820001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
 
@@ -774,7 +780,7 @@ zhanglili456@yna.co.kr
 
 国防部国际政策官代办柳润相（音）当天在国防部大楼召见驻韩防卫驻在官（航空自卫队自卫官）永吉健志，就日本在《国家安全保障战略》中将韩国固有领土独岛称为“两国之间的争端地区”一事表示抗议。国防部阐明，独岛在历史、地理和国际法上均为韩国固有领土，国防部今后也将坚决应对任何有损独岛主权的企图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816990050400_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816990050400_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
@@ -784,7 +790,7 @@ zhanglili456@yna.co.kr
 
 另外，新版文件还正式表明将讨论引进核动力潜艇，并决定将至2031年财年，把国防预算扩至国内生产总值（GDP）的3%，大力扩军备武。国防部就此表示，日本的防卫安全政策应坚持和平宪法精神，朝着有利于地区和平与稳定的方向推进。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816970050400_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816970050400_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
@@ -798,7 +804,7 @@ zhanglili456@yna.co.kr
 
 韩联社利马12月17日电 韩国总统李在明17日结束为期两天的对秘鲁正式访问行程后再次飞赴美国，将同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121810080001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121810080001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁卡亚俄第二空军基地，李在明（右）和夫人金惠景在搭乘总统专机空军一号赴美之前，向前来送行的人士致意。 韩联社
 
@@ -806,7 +812,7 @@ zhanglili456@yna.co.kr
 
 李在明当天启程赴美，将于18日下午4时（韩国时间19日上午6时）起在佛罗里达州海湖庄园同特朗普举行会谈。这将是李在明自就任以来第四次与特朗普举行双边会谈。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在2026年APEC第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
@@ -824,7 +830,7 @@ zhanglili456@yna.co.kr
 
 经贸方面，韩方计划重点讨论涵盖军舰和商船建造的造船合作。双方还可能就扩大半导体领域投资、参与阿拉斯加液化天然气（LNG）项目等交换意见。也不排除特朗普敦促韩方加快落实对美投资承诺，并就电商平台酷澎（Coupang）及数字监管问题向韩方施压的可能性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -838,7 +844,7 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月17日电 正在秘鲁进行正式访问的韩国总统李在明17日在秘鲁总统藤森庆子的陪同下访问卡亚俄海军基地，表示将全力支持两国联合建造潜艇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802790001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802790001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月17日，在卡亚俄海军基地，韩国总统李在明发表讲话。 韩联社
 
@@ -846,7 +852,7 @@ lizhengyun@yna.co.kr
 
 藤森庆子表示，韩国是秘鲁的重要合作伙伴，舰艇交付仅是开端，双方今后还将推进潜艇联合建造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802760001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802760001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月17日，在秘鲁卡亚俄，韩国总统李在明（居中）在秘鲁总统藤森庆子的陪同下参观秘鲁海军基地。卡亚俄海军基地是秘鲁海军的主要基地，地处首都利马以西沿海地带。 韩联社
 
@@ -854,45 +860,11 @@ lizhengyun@yna.co.kr
 
 目前，两家公司正联合建造一艘远洋巡逻舰和一艘护卫舰，计划分别于2028年和2030年交付。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121802410001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802410001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 当地时间12月17日，在卡亚俄海军基地，在两国领导人见证下，韩国和秘鲁签署3份防务与造船领域谅解备忘录。 韩联社
 
 lizhengyun@yna.co.kr
-
-
----
-### 韩秘领导人举行会谈 商定深化经贸与军工合作
-
-*2026-12-18 09:17｜尹洪京*
-
-韩联社利马12月17日电 正在秘鲁访问的韩国总统李在明17日同秘鲁总统藤森庆子举行会谈。他在会后发表联合新闻公报时表示，双方商定在过去15年的双边自贸协定（FTA）成果基础上，进一步深化贸易、产业、基础设施、关键矿产等领域的经济合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801290001300_P4.jpg&q=75"></div>
-
-当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子举行会谈。图为两位领导人发表联合新闻公报后合影。 韩联社
-
-李在明表示，双方签署了关于促进贸易合作的谅解备忘录（MOU），并将以此为契机重启高级别对话机制，进一步扩大双边贸易和投资。根据谅解备忘录，双方明年上半年举行FTA联合委员会会议，探讨FTA现代化转型。他还表示，韩方请求秘方为韩企积极参与当地主要建设项目予以关注和支持。关键矿产方面，双方将基于2024年签署的合作谅解备忘录，持续发掘后续合作措施，助力韩企顺利开展经营活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121801110001300_P4.jpg&q=75"></div>
-
-当地时间12月17日，在秘鲁总统府，李在明（左）和藤森庆子在会谈后发表联合新闻公报。 韩联社
-
-军工领域，李在明表示，双方商定将涵盖陆海空三军的军工合作成功经验进一步拓展至造船等战略产业。两国已就涵盖造船及海洋工程领域技术和经验共享、造船业人才培养、民用商船相关合作等内容的综合性政企合作MOU及项目计划达成一致。他还请求藤森总统支持潜艇共同建造项目取得实质性成果，并表示希望两国在秘军引进坦克和装甲车、轻型战斗机方面持续开展合作。
-
-李在明还介绍，双方商定基于人工智能（AI）等尖端技术在保护公民安全、民生领域深化合作。韩方根据关于气象气候合作的MOU，与秘方分享气象预测技术和经验。双方还商定加强AI合作、共同应对跨境犯罪，并为加强智慧农业和粮食安全奠定基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800760001300_P4.jpg&q=75"></div>
-
-当地时间12月17日，在秘鲁总统府，李在明（左一）和藤森庆子（右一）举行大范围会谈。 韩联社
-
-李在明还表示，双方将携手推动韩半岛乃至国际社会实现和平稳定与繁荣，藤森庆子总统对韩方的韩半岛和平共处政策表示坚定支持。
-
-另外，两国领导人在会谈结束后共同发表了涵盖会谈主要成果的《韩秘联合声明》。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121800840001300_P4.jpg&q=75"></div>
-
-当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）
 
 
 ---
@@ -971,6 +943,16 @@ lizhengyun@yna.co.kr
 资料图片：韩国土地住宅公社（LH）总部大楼 韩联社
 
 同期，公共部门债务（含政府一般政府债务和非金融公共企业债务）为1912.3万亿韩元，较前一年增加173.7万亿韩元，占GDP的71.4%，较前一年上升3.6个百分点，规模与占比均创历史新高。（完）
+
+
+---
+### 15：30外汇汇率:1美元=1332.4韩元
+
+*2026-12-21 15:31｜中文新闻组*
+
+韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
+
+15：30外汇汇率:1美元=1332.4韩元
 
 
 ---

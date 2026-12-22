@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.rfi.fr/cn/</id>
   <title>法廣 RFI 華語（France Médias Monde）</title>
-  <updated>2026-12-21T23:08:14+00:00</updated>
+  <updated>2026-12-22T01:02:01+00:00</updated>
   <author>
     <name>法廣 RFI 華語（France Médias Monde）</name>
   </author>
@@ -289,6 +289,41 @@
     <published>2026-12-21T21:21:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261222-%E6%BE%B3%E6%B4%B2%E9%AA%87%E5%AE%A2%E7%AA%83%E8%B5%84%E6%81%90%E6%8E%80%E6%96%B0%E6%94%BB%E5%8A%BF-%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E5%90%81%E9%98%B2ai%E8%AF%AD%E9%9F%B3%E8%AF%88%E9%AA%97</id>
+    <title>澳洲骇客窃资恐掀新攻势　内政部长吁防AI语音诈骗</title>
+    <updated>2026-12-22T01:02:01+00:00</updated>
+    <author>
+      <name>RFI - 法国国际广播电台</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
+</p>
+<p>（法新社雪梨22日电）    澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。
+</p>
+<p>发表时间： 22/12/2026 - 02:02
+</p>
+<p>网路犯罪分子近来的攻击行动，造成银行服务中断、机密资料遭窃，政府机关遭入侵。
+</p>
+<p>澳洲最大连锁超市伍尔沃斯（Woolworths）也遭遇一场影响数百万名顾客的重大网路攻击，线上服务不得不关闭，迄今已造成超过1亿美元损失。
+</p>
+<p>柏克主管的内政部也曾于20日表示，正在调查一起「网路事件」，但这起事件造成的服务中断情况有限。
+</p>
+<p>总理艾班尼斯（Anthony Albanese）今天将主持紧急会议，与澳洲各州及领地首长讨论这波网路犯罪攻势。
+</p>
+<p>柏克在会前告诉澳洲广播公司（ABC）：「犯罪集团目前在世界各地窃取资料，随之而来的后果之一，就是他们可能利用这些资料行骗。」
+</p>
+<p>他说：「过去发动下一阶段网路攻击时，通常需要真人出面，如今则可利用几可乱真的人工智慧（AI）语音。」
+</p>
+<p>他说：「他们会在（澳洲）夏季期间假冒技术支援人员，在几周内陆续打几通电话，建立信任，接着传送某些内容，让对方以为必须立即上传。最严重的资料外泄，就在那一刻发生。」
+</p>
+<p>他警告，澳洲民众可能会接到电话，以为正在与真人交谈，实际上对方却是由企图发动新一波网路攻击的犯罪集团操控的AI机器人。
+</p>
+<p>根据澳洲网路安全公司IronSights汇整的名单，12月已有超过90个澳洲组织遭遇网路事件。1151222
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261222-%E6%BE%B3%E6%B4%B2%E9%AA%87%E5%AE%A2%E7%AA%83%E8%B5%84%E6%81%90%E6%8E%80%E6%96%B0%E6%94%BB%E5%8A%BF-%E5%86%85%E6%94%BF%E9%83%A8%E9%95%BF%E5%90%81%E9%98%B2ai%E8%AF%AD%E9%9F%B3%E8%AF%88%E9%AA%97"/>
+    <summary>（法新社雪梨22日电）    澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。</summary>
+    <published>2026-12-22T01:02:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261221-ai%E5%B8%82%E5%9C%BA%E6%83%85%E7%BB%AA%E6%B3%A2%E5%8A%A8%E5%90%8E%E5%9B%9E%E5%8D%87-%E7%BE%8E%E5%9B%BD%E8%82%A1%E5%B8%82%E5%A4%9A%E6%94%B6%E6%B6%A8</id>
     <title>AI市场情绪波动后回升　美国股市多收涨</title>
     <updated>2026-12-21T23:01:58+00:00</updated>
@@ -413,35 +448,6 @@
     <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261221-%E5%86%B0%E5%B2%9B%E5%86%9C%E5%9C%BA%E9%99%84%E8%BF%91%E5%8F%91%E7%8E%B0%E5%8C%97%E6%9E%81%E7%86%8A-%E5%BD%93%E5%B1%80%E4%BB%A5%E5%AE%89%E5%85%A8%E4%B8%BA%E7%94%B1%E4%B8%8B%E4%BB%A4%E5%B0%84%E6%9D%80"/>
     <summary>（法新社雷克雅维克21日电）    冰岛媒体报导，当局出动直升机、无人机及热成像摄影机搜捕2头北极熊后，下令将它们射杀。这2头北极熊可能是一对母子。</summary>
     <published>2026-12-21T14:34:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261221-%E6%B1%BD%E8%BD%A6%E6%8E%92%E6%94%BE%E6%A0%87%E5%87%86%E4%B8%8E-%E6%AC%A7%E6%B4%B2%E5%88%B6%E9%80%A0-%E8%A7%84%E5%88%99-%E6%AC%A7%E7%9B%9F%E5%90%84%E5%9B%BD%E6%9C%AA%E8%BE%BE%E5%85%B1%E8%AF%86</id>
-    <title>汽车排放标准与「欧洲制造」规则　欧盟各国未达共识</title>
-    <updated>2026-12-21T14:01:56+00:00</updated>
-    <author>
-      <name>RFI - 法国国际广播电台</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
-</p>
-<p>（法新社布鲁塞尔21日电）    一名官员表示，欧盟各国今天未能就检讨欧洲汽车制造商的气候目标，以及订定车商取得公共补助所须符合条件的相关规则达成协议，相关磋商将延至明年继续进行。
-</p>
-<p>发表时间： 21/12/2026 - 15:01
-</p>
-<p>这两项议题被视为欧盟当局提振欧洲低迷汽车产业的重要措施。由于欧盟各国大使在布鲁塞尔会议中未能在耶诞节前达成协议，相关谈判将延至明年继续进行。
-</p>
-<p>欧盟理事会（European Council）轮值主席国爱尔兰的发言人表示：「经过6个月与成员国进行详细磋商，我们一度非常接近达成协议。然而，最终仍无法找到折衷方案。」
-</p>
-<p>欧盟各国对汽车产业的未来发展方向意见分歧；该产业占欧盟整体国内生产毛额（GDP）7%，目前正面临来自中国的激烈竞争。
-</p>
-<p>目前摆在谈判桌上的有两项方案：欧盟执行委员会（European Commission）提议，以要求新车削减9成排气排放量，取代原定2035年起禁止贩售燃油新车的规定；另一项则是对公共采购计画制定「欧洲制造」比例规范。
-</p>
-<p>各国政府对后一项规则应涵盖哪些国家意见不一。法国主张采取较严格定义，仅纳入欧盟、英国和瑞士；其他国家则希望包含韩国、日本等重要贸易伙伴。
-</p>
-<p>至于排气排放量规定，义大利带头推动，应将完全使用某些生质燃料运行的汽车视为零排放车辆，此举也使相关检讨更难达成协议；环保团体则强烈反对这项主张。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261221-%E6%B1%BD%E8%BD%A6%E6%8E%92%E6%94%BE%E6%A0%87%E5%87%86%E4%B8%8E-%E6%AC%A7%E6%B4%B2%E5%88%B6%E9%80%A0-%E8%A7%84%E5%88%99-%E6%AC%A7%E7%9B%9F%E5%90%84%E5%9B%BD%E6%9C%AA%E8%BE%BE%E5%85%B1%E8%AF%86"/>
-    <summary>（法新社布鲁塞尔21日电）    一名官员表示，欧盟各国今天未能就检讨欧洲汽车制造商的气候目标，以及订定车商取得公共补助所须符合条件的相关规则达成协议，相关磋商将延至明年继续进行。</summary>
-    <published>2026-12-21T14:01:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261221-%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%96%E5%8D%AB%E9%80%9A%E6%8A%A5%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81%E7%97%85%E4%BE%8B</id>
