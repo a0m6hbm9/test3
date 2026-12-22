@@ -1,3 +1,53 @@
+### Remote NT support group helps locals 'learn to become better men'
+
+*2026-12-22 20:39｜Courtney Barrett Peters*
+
+A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.
+
+標籤：Rural and Remote Communities、Men's Health、Men、Rehabilitation、Support Services、Community Organisations、Domestic Violence、Substance Abuse Treatment、Indigenous Australians
+
+
+---
+### Live: Wall Street retreats on Nvidia credit downgrade
+
+*2026-12-22 20:36｜Stephen Letts*
+
+Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+
+標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
+
+
+---
+### UNESCO recognises maps with 'personality' that saved Blue Mountains
+
+*2026-12-22 20:31｜Lani Oataway*
+
+The wilderness area was under threat from logging and grazing until an architect put pen to paper.
+
+標籤：National Parks、History
+
+
+---
+### SpaceX lands first fully reusable rocket in Texas
+
+*2026-12-22 20:29*
+
+The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.
+
+標籤：Space、Science and Technology
+
+
+---
+### Former junior Aussie tennis hopeful cops seven-year doping ban
+
+*2026-12-22 20:25*
+
+Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport's prosecutors for doping offences.
+
+標籤：Tennis、Sport
+
+
+---
 ### Historic 112-room governors' residence set for royal refurbishment
 
 *2026-12-22 20:01｜Justin Huntsdale and Brooke Chandler*
@@ -84,6 +134,8 @@ A report following a year-long inquiry concluded that the tightening of bail law
 
 Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.
 
+標籤：Crime
+
 
 ---
 ### One dead another missing in drowning incident in Victoria
@@ -116,16 +168,6 @@ The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the
 
 
 ---
-### Chanel Contos on starting a national movement about consent
-
-*2026-12-22 18:30｜Adelaide Miller*
-
-The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
-
-標籤：Education Policy、Political Campaigns
-
-
----
 ### All aboard for this week's travel quiz
 
 *2026-12-22 18:30*
@@ -143,6 +185,16 @@ Which country has the largest population of wild tigers? And what do the flags o
 A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".
 
 標籤：Christmas
+
+
+---
+### Chanel Contos on starting a national movement about consent
+
+*2026-12-22 18:30｜Adelaide Miller*
+
+The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
+
+標籤：Education Policy、Political Campaigns
 
 
 ---
@@ -176,16 +228,6 @@ Property prices are declining from record highs. Why is that a disaster?
 
 
 ---
-### As rogue AI agents plan a wedding, world leaders plan for further disruption
-
-*2026-12-22 18:00｜Cam Wilson*
-
-As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.
-
-標籤：Cyber Security、Cyber Crime、AI、AI Ethics
-
-
----
 ### Children are quitting sport earlier as families feel cost pinch
 
 *2026-12-22 18:00｜Marnie Vinall*
@@ -203,43 +245,3 @@ Australian children are dropping out of community sport before they even reach t
 "Daniel Walker" convinced Australians to invest in a scam, then became a witness in an Australian court case.
 
 標籤：Scams and Fraud、Internet、International Law
-
-
----
-### Every federal MP to receive duress alarm and home security
-
-*2026-12-22 18:00｜Clare Armstrong*
-
-Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
-
-標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Man found guilty of threatening former prince Andrew Mountbatten-Windsor
-
-*2026-12-22 17:03*
-
-Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to "ascertain something".
-
-標籤：Courts、Royalty
-
-
----
-### Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation
-
-*2026-12-22 16:17*
-
-Rights groups have expressed "grave concern" over Lai's "rapidly worsening" condition and "serious fears for his life".
-
-標籤：Crime、Media Industry
-
-
----
-### Maradona's doctor and medical team jailed over footballing great's death
-
-*2026-12-22 15:48*
-
-Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
-
-標籤：Courts

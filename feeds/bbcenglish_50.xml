@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T20:04:03+00:00</updated>
+  <updated>2026-12-22T20:27:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,6 +21,16 @@
     <published>2026-12-22T19:01:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
+    <title>What we know about Ukraine's new ballistic missile</title>
+    <updated>2026-12-22T20:04:03+00:00</updated>
+    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
+    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
+    <published>2026-12-22T20:04:03+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cre33wvjq8qno</id>
     <title>Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</title>
     <updated>2026-12-22T15:18:27+00:00</updated>
@@ -31,14 +41,14 @@
     <published>2026-12-22T15:18:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
-    <title>What we know about Ukraine's new ballistic missile</title>
-    <updated>2026-12-22T20:04:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine's President Zelensky claims their homemade ballistic missile hit a Russian target successfully for the first time.
+    <id>https://www.bbc.co.uk/news/videos/cq988yn96773o</id>
+    <title>SpaceX makes historic double catch of Starship rocket</title>
+    <updated>2026-12-22T20:13:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
-    <summary>Ukraine's President Zelensky claims their homemade ballistic missile hit a Russian target successfully for the first time.</summary>
-    <published>2026-12-22T20:04:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cq988yn96773o"/>
+    <summary>The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.</summary>
+    <published>2026-12-22T20:13:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
@@ -51,24 +61,14 @@
     <published>2026-12-22T17:58:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
-    <title>Man convicted of threatening Andrew Mountbatten-Windsor</title>
-    <updated>2026-12-22T16:02:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
+    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
+    <updated>2026-12-22T20:27:10+00:00</updated>
+    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw200mzxd5y2o"/>
-    <summary>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.</summary>
-    <published>2026-12-22T16:02:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o</id>
-    <title>Pair jailed for stealing cars worth £2.6m to ship to UAE</title>
-    <updated>2026-12-22T17:41:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o"/>
-    <summary>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.</summary>
-    <published>2026-12-22T17:41:51+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
+    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
+    <published>2026-12-22T20:27:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo</id>
@@ -81,14 +81,24 @@
     <published>2026-12-22T15:02:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwy7780gjj2do</id>
-    <title>Avengers: Doomsday post-credits scene added to all screenings after outcry</title>
-    <updated>2026-12-22T12:51:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
+    <id>https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o</id>
+    <title>Pair jailed for stealing cars worth £2.6m to ship to UAE</title>
+    <updated>2026-12-22T17:41:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwy7780gjj2do"/>
-    <summary>Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.</summary>
-    <published>2026-12-22T12:51:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o"/>
+    <summary>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.</summary>
+    <published>2026-12-22T17:41:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
+    <title>Man convicted of threatening Andrew Mountbatten-Windsor</title>
+    <updated>2026-12-22T16:02:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw200mzxd5y2o"/>
+    <summary>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.</summary>
+    <published>2026-12-22T16:02:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
@@ -101,14 +111,14 @@
     <published>2026-12-22T19:51:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
-    <title>HMRC denies 'covering up' hack stealing 8.5 million people's data</title>
-    <updated>2026-12-22T10:12:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
+    <id>https://www.bbc.co.uk/news/articles/cwy7780gjj2do</id>
+    <title>Avengers: Doomsday post-credits scene added to all screenings after outcry</title>
+    <updated>2026-12-22T12:51:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"/>
-    <summary>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.</summary>
-    <published>2026-12-22T10:12:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwy7780gjj2do"/>
+    <summary>Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.</summary>
+    <published>2026-12-22T12:51:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo</id>
@@ -241,6 +251,16 @@
     <published>2026-12-22T14:07:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
+    <title>HMRC denies 'covering up' hack stealing 8.5 million people's data</title>
+    <updated>2026-12-22T10:12:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"/>
+    <summary>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.</summary>
+    <published>2026-12-22T10:12:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2006njw6vjo</id>
     <title>Deported foosball champ back in UK for Christmas</title>
     <updated>2026-12-22T17:59:58+00:00</updated>
@@ -269,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"/>
     <summary>No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.</summary>
     <published>2026-12-22T18:28:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8755641ylxeo</id>
-    <title>At least 23 killed in second deadly mudslide in Peru</title>
-    <updated>2026-12-22T18:26:43+00:00</updated>
-    <content type="html"><![CDATA[<p>It comes just five days after at least 25 people were killed in another landslide in the country.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8755641ylxeo"/>
-    <summary>It comes just five days after at least 25 people were killed in another landslide in the country.</summary>
-    <published>2026-12-22T18:26:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o</id>
@@ -311,16 +321,6 @@
     <published>2026-12-22T15:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
-    <title>Kerr to rejoin Chelsea - just six months after leaving</title>
-    <updated>2026-12-22T19:28:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"/>
-    <summary>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.</summary>
-    <published>2026-12-22T19:28:20+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno</id>
     <title>Brook to come out of retirement to face Eubank in Manchester</title>
     <updated>2026-12-22T18:46:10+00:00</updated>
@@ -341,6 +341,16 @@
     <published>2026-12-22T19:46:42+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo</id>
+    <title>Ipswich close to appointing England assistant Barry</title>
+    <updated>2026-12-22T20:19:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo"/>
+    <summary>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.</summary>
+    <published>2026-12-22T20:19:51+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
     <title>Catchin' Sachin - predicting when Root might break run-scoring record</title>
     <updated>2026-12-22T07:53:04+00:00</updated>
@@ -351,13 +361,23 @@
     <published>2026-12-22T07:53:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o</id>
-    <title>Ruiz leaves Brighton after only four months</title>
-    <updated>2026-12-22T18:54:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.
+    <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
+    <title>Hood sees off Noppert again to reach third round</title>
+    <updated>2026-12-22T20:11:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o"/>
-    <summary>Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.</summary>
-    <published>2026-12-22T18:54:36+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
+    <summary>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.</summary>
+    <published>2026-12-22T20:11:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
+    <title>Kerr to rejoin Chelsea - just six months after leaving</title>
+    <updated>2026-12-22T19:28:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"/>
+    <summary>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.</summary>
+    <published>2026-12-22T19:28:20+00:00</published>
   </entry>
 </feed>

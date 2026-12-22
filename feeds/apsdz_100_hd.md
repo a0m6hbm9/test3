@@ -98,7 +98,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2f8b1f0f931d5bbcd1ee41ca1f6ac95b.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2f8b1f0f931d5bbcd1ee41ca1f6ac95b.webp&q=75"></div>
 
 2026年十二月22日 周二 19:44
 
@@ -110,7 +110,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b45491ab46aa95ba7b6df56defa62ee7.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb45491ab46aa95ba7b6df56defa62ee7.webp&q=75"></div>
 
 2026年十二月22日 周二 17:31
 
@@ -136,7 +136,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b293b4707b6e20f573e6f73b3628bfbc.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
 
 阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
 
@@ -152,7 +152,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/98dceb0548c05106cd38c39d75ce8776.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F98dceb0548c05106cd38c39d75ce8776.webp&q=75"></div>
 
 共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
 
@@ -166,7 +166,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/69001336389044420e098b1fdba24f44.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F69001336389044420e098b1fdba24f44.webp&q=75"></div>
 
 共和国总统下令消除所有可能阻碍联合项目实施的困难
 
@@ -180,7 +180,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/52dd245a26b54ebd1d09483aeff18ece.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F52dd245a26b54ebd1d09483aeff18ece.webp&q=75"></div>
 
 共和国总统下令自周一开始开通抗癌药物进口绿色通道
 
@@ -194,7 +194,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/8fe747c100cb71423c759fef954d47cc.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8fe747c100cb71423c759fef954d47cc.webp&q=75"></div>
 
 共和国总统对预算执行结算法的通过时间安排表示满意
 
@@ -208,7 +208,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/bfe4a26a524d332967c620d27a56a2f3.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbfe4a26a524d332967c620d27a56a2f3.webp&q=75"></div>
 
 共和国总统赞扬财政部门所作出的努力，并对该国通货膨胀率得到有效控制表示满意
 
@@ -222,7 +222,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d2ff66c9af3394b58926f5c4bb54c886.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd2ff66c9af3394b58926f5c4bb54c886.webp&q=75"></div>
 
 2026年十二月21日 周一 09:28
 
@@ -234,7 +234,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ecf3b1f6a896c95af01b95955e5a6f73.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fecf3b1f6a896c95af01b95955e5a6f73.webp&q=75"></div>
 
 共和国总统下令于2027年完成剩余工资上调，以兑现对公民的承诺
 
@@ -248,7 +248,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2075442e2ceed6a9d4c09808cc2b1a1e.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2075442e2ceed6a9d4c09808cc2b1a1e.webp&q=75"></div>
 
 2026年十二月20日 周日 16:26
 
@@ -259,6 +259,8 @@
 ### 布费德什会见美国驻阿尔及利亚大使馆临时代办
 
 *2026-12-22*
+
+<div align="center"><img src="https://www.aps.dz/cn/assets/article/f3d07303e80d6b2d9ab9341adc44ad99.webp"></div>
 
 布费德什会见美国驻阿尔及利亚大使馆临时代办
 
@@ -298,7 +300,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de4ef76a8e33fd3a7c922145eefe47e7.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde4ef76a8e33fd3a7c922145eefe47e7.webp&q=75"></div>
 
 国民议会：阿尔及利亚－埃及议会友好小组成立
 
@@ -368,6 +370,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=75"></div>
+
 2026年十二月22日 周二 20:02
 
 布维拉——过去两天，朱尔朱拉山脉高地及蒂克日达（Tikjda，位于布维拉东北部）一带降下大雪。周二一早，这里便吸引了大批游客，其中包括来自周边省份、前来欣赏大自然在冬季奉上的美景的家庭。
@@ -390,6 +394,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/6a76d97c11e6d7e6afbaf2abd2ffd72c.webp?w=1200&ssl=1&quality=75"></div>
+
 布泽格扎强调采取综合视角以强化水安全并应对气候挑战的重要性
 
 2026年十二月22日 周二 19:08
@@ -401,6 +407,8 @@
 ### 库伊德里主持药用胶囊生产工业单位落成典礼
 
 *2026-12-22*
+
+<div align="center"><img src="https://www.aps.dz/cn/assets/article/77228a50c1e35e9d6c337f031de84794.webp"></div>
 
 库伊德里主持药用胶囊生产工业单位落成典礼
 
@@ -414,6 +422,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://www.aps.dz/cn/assets/article/02135365b891578a114b5c1b88302a9c.webp"></div>
+
 发布2026年度工作总结并签署多项行业协议
 
 2026年十二月22日 周二 18:42
@@ -425,6 +435,8 @@
 ### 专家与协会高度评价共和国总统保护国民经济的决心
 
 *2026-12-22*
+
+<div align="center"><img src="https://www.aps.dz/cn/assets/article/ed16466030f50e5bdbeadaa7f980e41c.webp"></div>
 
 专家与协会高度评价共和国总统保护国民经济的决心
 
@@ -438,7 +450,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -462,7 +474,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -486,7 +498,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -510,7 +522,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -534,7 +546,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -554,7 +566,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

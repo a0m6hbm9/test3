@@ -1,3 +1,33 @@
+### Gaza's Board of Peace ceasefire process stalls amid political deadlock
+
+*2026-12-22 20:41*
+
+Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.
+
+標籤：World
+
+
+---
+### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
+
+*2026-12-22 20:38*
+
+A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
+
+標籤：World
+
+
+---
+### Christmas comes early for Spain's El Gordo lottery winners
+
+*2026-12-22 20:34*
+
+Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.
+
+標籤：News
+
+
+---
 ### Ukraine claims first successful use of its own ballistic missile
 
 *2026-12-22 19:58*
@@ -98,16 +128,6 @@ Tehran is preparing for a prolonged confrontation with the Trump administration 
 
 
 ---
-### Gaza's Board of Peace ceasefire process stalls amid political deadlock
-
-*2026-12-22 13:58*
-
-Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.
-
-標籤：World
-
-
----
 ### Germany: Two arrested over plot to attack weapons factory
 
 *2026-12-22 10:55*
@@ -185,16 +205,6 @@ Chancellor Merz has ruled out federal involvement in a working group to examine 
 Warming waters could make it harder to keep farmed salmon healthy. What does that mean for the fish on your plate?
 
 標籤：Environment
-
-
----
-### India news: New orders bar foreigners from joining protests
-
-*2026-12-22 07:08*
-
-New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations.
-
-標籤：News
 
 
 ---
@@ -985,13 +995,3 @@ A century after the death of the "Father of Impressionism," Monet's work still h
 Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.
 
 標籤：News
-
-
----
-### Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82
-
-*2026-12-03 13:15*
-
-A leading interpreter of the German-Jewish experience, Zimmermann was also a vocal critic of Israel's government.
-
-標籤：Culture

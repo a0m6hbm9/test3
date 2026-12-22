@@ -376,7 +376,7 @@
 
 沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/24/15/43/eiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
 
@@ -388,7 +388,7 @@
 
 1月23日，总统沙夫卡特·米尔济约耶夫主持会议，讨论2024年抵押贷款计划框架内工作成果以及2025年的计划。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/01/23/16/47/tE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F16%2F47%2FtE3jxddv1RkGX7x8kPx2oJXag7iiXGW8_low.jpg&q=75"></div>
 
 今年，预算中将拨出 15.5 万亿苏姆资源用于资助住房计划
 
@@ -400,17 +400,7 @@
 
 中国西北部发生5.8级地震，造成至少62人死亡，147名公民受伤。数千座房屋被毁或严重受损。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/14/e4460340dd583b05c99d740d416cd992_low.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国地震造成至少61人死亡</em></p>
-
-
----
-### 哈萨克斯坦和美国研究美国小型模块化反应堆
-
-*2026-12-16 23:00｜Sherzod Isayev*
-
-哈萨克斯坦原子能机构主席阿尔马萨达姆·萨特卡利耶夫与美国副国务卿克里斯托弗·兰道签署了关于小型模块化反应堆（SMR）技术的谅解备忘录。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/07/01/10/43/Rop1GcCsu2P6wi1W4GGJNSEphKAIme34_low.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和塔吉克斯坦在重要矿产领域开展合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2Fe4460340dd583b05c99d740d416cd992_low.webp&q=75"></div><p align="center"><em>中国地震造成至少61人死亡</em></p>
 
 
 ---
@@ -430,7 +420,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -440,7 +430,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -452,7 +442,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -462,7 +452,7 @@
 
 第五届国际环境大会以“青年——未来的创造者！”为主题，在卡什卡达里亚州沙赫里萨布兹区洛钦儿童健康营举行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/13/08/32/Aa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F13%2F08%2F32%2FAa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg&q=75"></div>
 
 迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议
 
@@ -474,7 +464,7 @@
 
 最高会议参议院主席坦齐拉·纳尔巴耶娃会见了塔吉克斯坦最高会议代表院副主席马夫苏玛·穆伊尼，后者访问我国是为了参加区域会议以及中亚国家和阿塞拜疆女性领导人对话会议。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/02/20/14/25/ywNGABgRVdwiaWkE3avDQyNY1kRk9VKL_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F20%2F14%2F25%2FywNGABgRVdwiaWkE3avDQyNY1kRk9VKL_low.jpg&q=75"></div>
 
 塔吉克斯坦大使：“乌兹别克斯坦的理性政策有助于加强地区稳定”
 
@@ -486,7 +476,7 @@
 
 最高会议参议院主席坦齐拉·纳尔巴耶娃会见了欧盟中亚事务特别代表爱德华·斯蒂普赖斯。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/01/23/19/17/v0mKUqgWTB8OYkg695Bsf7WpYBRKrCqW_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F19%2F17%2Fv0mKUqgWTB8OYkg695Bsf7WpYBRKrCqW_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统与欧洲委员会主席讨论了进一步扩大多边合作的问题
 
@@ -510,7 +500,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在访问迈阿密市期间，接见了“Honeywell”公司董事会主席兼首席执行官维马尔·卡普尔。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/30/01/51/ZqrGTjTDX4ifQ17WlJWEdISaGi8zw1gT_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F30%2F01%2F51%2FZqrGTjTDX4ifQ17WlJWEdISaGi8zw1gT_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统会见了阿纳多卢集团控股公司负责人
 
@@ -522,7 +512,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在迈阿密进行工作访问期间，与阿塞拜疆共和国总统伊利哈姆·阿利耶夫举行了会晤。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/14/21/18/zmjVMqZb5h1YacNScrIzDDJw9jK6Tbbw_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F14%2F21%2F18%2FzmjVMqZb5h1YacNScrIzDDJw9jK6Tbbw_low.jpg&q=75"></div>
 
 乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况
 
@@ -534,7 +524,7 @@
 
 值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/29/17/16/ZwmlhARWkH3vMSsQFyhFBBBzEG33Q3yi_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F29%2F17%2F16%2FZwmlhARWkH3vMSsQFyhFBBBzEG33Q3yi_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统和土库曼斯坦民族领袖强调了双边伙伴关系的强劲势头
 
@@ -546,7 +536,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/02/18/09/51/jRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
 
 
 ---
@@ -556,7 +546,7 @@
 
 值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，阿塞拜疆共和国总统伊利哈姆·阿利耶夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/11/5762e87009e1be167a440e168a017d02_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2F5762e87009e1be167a440e168a017d02_low.jpg&q=75"></div>
 
 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
 
@@ -568,7 +558,7 @@
 
 吉尔吉斯共和国总统萨德尔·扎帕罗夫就我国同胞贾沃希尔·辛达罗夫在国际象棋世界冠军争夺战中的历史性胜利向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/06/10/19/26/I2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F06%2F10%2F19%2F26%2FI2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性
 
@@ -580,7 +570,7 @@
 
 在乌兹别克斯坦共和国旅游委员会与我国驻巴基斯坦大使馆合作下，为在国外广泛宣传乌兹别克斯坦旅游潜力，正在组织巴基斯坦纳格什班迪教团领袖和大型学者对我国进行考察访问。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/01/23/15/32/VBwo6gjEvlV1BXyPuda5sw5bdS5YNpB5_low.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F23%2F15%2F32%2FVBwo6gjEvlV1BXyPuda5sw5bdS5YNpB5_low.png&q=75"></div>
 
 2025年乌兹别克斯坦和巴基斯坦之间的旅游互访量将大幅增长
 
@@ -592,7 +582,7 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/04/08/14/34/B72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
 
 
 ---
@@ -614,7 +604,7 @@
 
 在瑞士日内瓦举行的世界棋王争霸赛第6轮中，贾沃希尔·辛多罗夫执黑对阵现任世界冠军古克什·多马拉朱，展现了稳健的棋局。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/17/a236e09fe79a6ea1ddc43d7f5b5bcb53_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F17%2Fa236e09fe79a6ea1ddc43d7f5b5bcb53_low.jpg&q=75"></div>
 
 辛达罗夫击败美国选手，阿卜杜萨托罗夫今天将与德国棋手交锋
 
@@ -626,7 +616,7 @@
 
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/03/30/16/18/jdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 
 ---
@@ -636,7 +626,7 @@
 
 在塔什干中亚国际研究所举行了约旦国王阿卜杜拉二世著作《我们最后的最佳机会：危险时期对和平的追求》的推介会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/24/17/23/8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F24%2F17%2F23%2F8SxFIngLChZEk4OlqHm0V7qq7HxWgg35_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统与约旦国王举行小范围会晤，并获授最高国家奖章
 
@@ -648,7 +638,7 @@
 
 第三届乌兹别克斯坦—俄罗斯媒体论坛正在塔什干举行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/09/11/24/074jQmX1DmDGlhmOExtM977OAc3eTowJ_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F09%2F11%2F24%2F074jQmX1DmDGlhmOExtM977OAc3eTowJ_low.jpg&q=75"></div>
 
 安德烈·孔德拉绍夫：可信信息和共同历史是媒体合作的基础
 
@@ -708,7 +698,7 @@
 
 2026年11月3日，阿塞拜疆国民议会批准阿塞拜疆共和国与乌兹别克斯坦共和国之间的《永恒友谊条约》，这在两个兄弟国家的关系中具有历史意义。本质上，该文件体现了两国人民数百年来形成的友谊和兄弟情谊纽带正在国家间层面不断巩固。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/12/30/FqysyI7kQmRVxSNMDucSNESb3thUoCAj_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F12%2F30%2FFqysyI7kQmRVxSNMDucSNESb3thUoCAj_low.jpg&q=75"></div>
 
 伊利哈姆·阿利耶夫总统：“每次访问兄弟般的乌兹别克斯坦，我都很高兴看到该国在各个领域，特别是近年来取得的快速发展”
 
@@ -720,7 +710,7 @@
 
 在奥地利维也纳，联合国秘书处正在举行《反腐败公约》框架下加强国际合作的专家组第十五次会议以及资产追回问题政府间工作组第二十届会议。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/11/09/49/dGKNbq8BkhLC69zHgsyrfxxq6XAPWRa6_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F11%2F09%2F49%2FdGKNbq8BkhLC69zHgsyrfxxq6XAPWRa6_low.jpg&q=75"></div>
 
 联合国全球反腐败论坛将首次在中亚国家乌兹别克斯坦举行
 
@@ -732,7 +722,7 @@
 
 北京举行了乌兹别克斯坦总统沙夫卡特·米尔济约耶夫所著《乌兹别克斯坦走在稳定发展与繁荣之路上》一书中文版推介会。中国政府机关、科研与专家界、商界、媒体以及外交使团代表出席了活动。据“Dunyo”通讯社报道。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/02/19/44/zK0nzny2AyT8vQR5UaHpTvDP3lRVAFEV_normal.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F02%2F19%2F44%2FzK0nzny2AyT8vQR5UaHpTvDP3lRVAFEV_normal.jpg&q=75"></div>
 
 乌兹别克斯坦民族新闻社（UzA）在中国主要出版物中报道
 
@@ -744,7 +734,7 @@
 
 2026年10月30日，第十​​三届突厥国家组织峰会在安卡拉举行，主题为“突厥世纪：语言、思想和行动的统一”。会议讨论了区域和国际议程上的紧迫问题，以及扩大贸易和经济联系、有效利用运输和物流机遇、投资合作和发展文化和人道主义联系等优先领域。可持续发展中心主任贾洪吉尔·伊萨耶夫在会上谈到了此次峰会的重要性：
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/30/16/01/KOqwlyfejLEErA5iteZha7bJqekcTYc8_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F30%2F16%2F01%2FKOqwlyfejLEErA5iteZha7bJqekcTYc8_low.jpg&q=75"></div>
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在突厥国家组织峰会上的讲话
 
@@ -756,7 +746,7 @@
 
 在我国，前往土耳其的旅游机会正在不断增加。乌兹别克斯坦机场已与土耳其飞马航空公司达成协议，将开通伊斯坦布尔至布哈拉、安集延和帖尔梅兹的定期航班。此外，开通至卡尔希和努库斯的航线也在讨论之中。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/07/13/16/55/AbZVNgTGhYIGkZNmlvvO5PYlRAvr0p7v_low.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F13%2F16%2F55%2FAbZVNgTGhYIGkZNmlvvO5PYlRAvr0p7v_low.png&q=75"></div>
 
 FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
@@ -768,7 +758,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 乌兹别克斯坦加强言论自由、确保记者安全和发展现代媒体环境的改革正在成为国际对话的重要话题。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/06/02/15/57/WfSbnJDtx5MknszaLEnrVHS6FLNpSmRD_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F02%2F15%2F57%2FWfSbnJDtx5MknszaLEnrVHS6FLNpSmRD_low.jpg&q=75"></div>
 
 欧安组织民主制度和人权办公室主任对乌兹别克斯坦正在进行的改革给予积极评价
 
@@ -780,7 +770,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 巴基斯坦国家通讯社 APP（巴基斯坦联合通讯社）发表了一篇关于在撒马尔罕举行的“投资儿童福祉：迈向子孙后代的可持续和公平发展”世界峰会成果的文章。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/22/15/41/HjAqQOijTq0PaoFFxHazRUzB5r3ycEz6_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F22%2F15%2F41%2FHjAqQOijTq0PaoFFxHazRUzB5r3ycEz6_low.jpg&q=75"></div>
 
 《撒马尔罕宣言》在世界首脑会议上获得通过
 
@@ -792,7 +782,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 乌兹别克斯坦伊斯兰文明中心在日内瓦联合国办事处展示了中亚的科学和精神遗产，以及旨在研究、保护和广泛推广这些遗产的现代项目。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/14/12/42/EBYadIdVXfCLbtW5nogoBqcGvL3zi3d1_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F14%2F12%2F42%2FEBYadIdVXfCLbtW5nogoBqcGvL3zi3d1_low.jpg&q=75"></div>
 
 外国议员们对伊斯兰文明中心赞赏有加，该中心完美地融合了历史与现代
 
@@ -804,7 +794,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 在撒马尔罕举行的“投资儿童福祉：迈向子孙后代的可持续和公平发展”全球峰会暨第二届国际儿科肿瘤学大会的最后一次全体会议上，讨论了《撒马尔罕关于投资儿童福祉的宣言》。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/11/03/15/12/GwM8cgCrAk3RPg6Aa7XSytoYe2aDUn2Y_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F11%2F03%2F15%2F12%2FGwM8cgCrAk3RPg6Aa7XSytoYe2aDUn2Y_low.jpg&q=75"></div>
 
 撒马尔罕成为推进新的全球政治和文化倡议的平台
 
@@ -814,7 +804,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 *2026-09-22 09:44｜Sherzod Isayev*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/07/30/20/24/Xdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F30%2F20%2F24%2FXdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg&q=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
 
 
 ---
@@ -824,7 +814,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 10月12至14日，第三届乌兹别克斯坦服装纺织品采购展将在塔什干展览中心举办。展会自2024年创办，已成功举办两届，本届依托乌兹别克斯坦纺织品系列展览会（以下称“系列展会”）同场举办，该展会由德国法兰克福展览公司授权并支持，为乌兹别克斯坦及中亚地区引入优质纺织服装原辅材料与制成品，助力提升区域产业全球竞争力。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/13/30/zLnf1jPVJQFE9dSlNFmGnD2WjOxmUur1_normal.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F13%2F30%2FzLnf1jPVJQFE9dSlNFmGnD2WjOxmUur1_normal.jpg&q=75"></div>
 
 乌兹别克斯坦是世界棉花与纺织市场上的积极参与者
 
@@ -836,7 +826,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 在第一副总检察长B.瓦利耶夫的带领下，共和国跨部门协调指挥部及其工作组成员对卡拉卡尔帕克斯坦共和国进行了考察调研。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/01/27/16/56/WrAl2MBYUneZ2nmwOKr1DNlt7iQ512hY_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F27%2F16%2F56%2FWrAl2MBYUneZ2nmwOKr1DNlt7iQ512hY_low.jpg&q=75"></div>
 
 对执法机构的活动进行了审查，并制定了确保公共安全的新目标
 
@@ -848,7 +838,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 在撒马尔罕市举办的联合国中亚区域青年气候会议——“RCOY Central Asia 2026”——进入第二天，活动期间组织了一场青年与贵宾间的对话会，主题为“区域青年在气候与水资源管理中的作用”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/25/12/31/g8BgsiqKvt0XF5E4CW638BBxEAmYRKiJ_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F12%2F31%2Fg8BgsiqKvt0XF5E4CW638BBxEAmYRKiJ_low.jpg&q=75"></div>
 
 埃尔多尔·阿里波夫在纽约提出了发展国际气候合作的建议
 
@@ -1149,3 +1139,15 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F23%2F10%2F28%2FHVeY0ZWYATW0QNDLOyIFgtXyCJ6IMwbH_low.jpg&q=75"></div>
 
 绿地：其有效性并非取决于种植的幼苗数量，而是取决于其后续状况
+
+
+---
+### 乌兹别克斯坦和中国扩大在人工智能和数字经济领域的专家合作
+
+*2026-10-20 18:44｜Sherzod Isayev*
+
+乌兹别克斯坦-中国专家委员会第二次会议在塔什干举行，会议主题为“数字伙伴关系：人工智能与新一代信息经济”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F13%2F09%2F08%2FYvWNvjPXTYv1y1OJOwc0qUEpnAaVk6OC_low.jpg&q=75"></div>
+
+乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大

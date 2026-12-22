@@ -1600,6 +1600,62 @@ Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AF
 
 
 ---
+### 中商务部：对欧盟乳制品征反补贴税符合世贸规则
+
+*2026-12-22 20:57*
+
+中国 – 12月22日，在布鲁塞尔就中国对部分欧洲乳制品加征关税一事向世界贸易组织（WTO）提起申诉后，北京誓言将“捍卫自身合法权益”。中国最初对欧盟乳制品加征了较高的关税，但在今年2月，随着双方寻求缓和紧张关系，中国将关税降至7.4%至11.7%之间。
+
+发表时间： 22/12/2026 - 21:57
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4c5ec332-fe4a-11f1-829d-c96e65c7c051/w:1024/p:16x9/0e66237bee23144a6e0fcf0d0878b252968c238c518cba659ab15d6aae7c6996.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures.</em></p>
+
+Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures. © REUTERS
+
+欧盟农业专员克里斯托夫·汉森（Christophe Hansen）周一表示，这些关税“毫无根据，具有报复性质，违反了世贸组织规则”。
+
+北京商务部表示，“中国在运用贸易救济措施维护公平自由贸易方面一贯保持谨慎克制”。一位商务部官员在一份声明中表示，“中国将按照世贸组织争端解决程序处理后续事宜，并将坚决捍卫自身合法权益。”
+
+在与布鲁塞尔爆发贸易争端后，北京方面对一系列商品（从酒类到电动汽车）采取了针锋相对的措施。
+
+此次关税下调涉及多种商品，包括新鲜和加工奶酪、凝乳、蓝纹奶酪以及部分牛奶和奶油。北京方面表示，此次关税下调是基于一项调查，该调查发现欧盟“补贴”产品对中国乳制品行业造成了“实质性损害”。北京方面还表示，此次关税下调是基于一项调查，该调查发现欧盟“补贴”产品对中国乳制品行业造成了“实质性损害”。
+
+欧盟驳斥了这一调查结果，并已向世贸组织提起诉讼，要求进行磋商。布鲁塞尔和北京现在有两个月的时间来寻求双方都能接受的解决方案，否则该问题将提交专家组进行裁决。
+
+此前，双方在10月份达成了一项协议，限制中国混合动力汽车进口到欧盟，但此后双方的贸易关系一直处于脆弱状态。由27个成员国组成的欧盟日益担忧来自中国的进口增长。去年，欧盟与世界第二大经济体中国的贸易逆差扩大到每天约10亿欧元。
+
+周二，北京最高外交官王毅在与欧盟外交事务负责人卡娅·卡拉斯（Kaja Kallas）的通话中表示，“中国是欧洲的伙伴，而不是竞争对手”。
+
+王毅办公室发表声明称，中方希望欧盟“继续把中国当作伙伴，并将互利合作置于中欧关系的核心”。
+
+標籤：欧洲、中国
+
+
+---
+### 欧盟与印度签署谈了快20年的自贸协定，减少对中美双方依赖
+
+*2026-12-16 15:33｜呢喃*
+
+12月16日，欧盟与印度正式签署自由贸易协定，涉及近20亿人口的市场。这一自贸协定的谈判耗时近20年，本次达成合作的一个重要背景，是双方都希望减少对中美两国的依赖，进一步拓展贸易伙伴和经济合作空间。
+
+发表时间： 16/12/2026 - 16:33
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e71d931a-f965-11f1-a0e9-216aed18483f/w:1024/p:16x9/2026-12-16T151857Z-357328980-RC239PA50C7P-RTRMADP-3-EU-INDIA-TRADE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。</em></p>
+
+印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。 © REUTERS - Stephanie Lecocq摄影
+
+根据这一协议，印度与欧盟27个成员国之间的货物和服务贸易将进一步开放。印度商务部数据显示，印度与欧盟合计，占全球国内生产总值的五分之一以上、全球贸易总额的三分之一以上。目前，欧、印每年的货物和服务贸易额已超过1800亿欧元。欧委会预计，到2037年，欧盟对印度的出口额将增长54%。
+
+印方预计，该协定的批准程序需要三至四个月，实施还需要另外一个月。这意味着该协定将在2027年年中前生效。
+
+本次签署自贸协定的同时，印度与欧盟还就支持印度碳减排工作达成了安排。印度商务秘书拉杰什·阿格拉瓦尔表示，欧盟承诺，前两年提供5亿欧元资金，支持印度工业和供应链的碳减排工作。协议还专门设置了与欧盟碳边境调节机制相关的独立附件。阿格拉瓦尔表示，欧盟此前或今后给予其他国家的任何类似优惠，也将同样适用于印度。
+
+欧盟与印度签署自贸协定，达成碳减排工作支持共识，其促成原因包括全球经济不确定性上升、美国对贸易伙伴加征关税。目前，印度与欧盟还在就一项单独的双边投资条约进行谈判。阿格拉瓦尔表示，相关磋商已进入成熟期。不过双方尚未就投资条约的关键条款达成一致。
+
+標籤：印度、欧洲、国际
+
+
+---
 ### 中国向世卫通报中东呼吸综合征病例
 
 *2026-12-21 21:15*
@@ -1608,7 +1664,7 @@ Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AF
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -1636,7 +1692,7 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 
 发表时间： 21/12/2026 - 22:11 更改时间： 21/12/2026 - 22:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0c15f204-fd83-11f1-afb6-216aed18483f/w:1024/p:16x9/images-338.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c15f204-fd83-11f1-afb6-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fimages-338.jpg&q=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
 
 Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a © Facebook
 
@@ -1660,7 +1716,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 22:06 更改时间： 21/12/2026 - 22:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F17c5c3e4-0fe8-11ea-b56b-005056a99247%2Fw%3A1024%2Fp%3A16x9%2FSingapore-MAE.JPG&q=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/17c5c3e4-0fe8-11ea-b56b-005056a99247/w:1024/p:16x9/Singapore-MAE.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
 
 新加坡内政部长 K. Shanmugam Reuters
 
@@ -1696,7 +1752,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 15:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff695c08-fd4b-11f1-b926-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F21-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E5%2588%2586%25E5%2588%25AB%25E6%258E%25A5%25E8%25A7%2581%25E8%25B5%25B4%25E4%25BA%25AC%25E8%25BF%25B0%25E8%2581%258C%25E7%259A%2584%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%2592%258C%25E6%25BE%25B3%25E9%2597%25A8%25E7%2589%25B9%25E9%25A6%2596%25E5%25B2%2591%25E6%25B5%25A9%25E8%25BE%2589-%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E8%2584%25B8%25E4%25B9%25A6%25E5%259B%25BE%25E7%2589%2587%25E5%2592%258C%25E6%25BE%25B3%25E5%25B9%25BF%25E8%25A7%2586%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff695c08-fd4b-11f1-b926-dda51d11c6f2/w:1024/p:16x9/21-12-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%88%86%E5%88%AB%E6%8E%A5%E8%A7%81%E8%B5%B4%E4%BA%AC%E8%BF%B0%E8%81%8C%E7%9A%84%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%9B%BE%E5%B7%A6-%E5%92%8C%E6%BE%B3%E9%97%A8%E7%89%B9%E9%A6%96%E5%B2%91%E6%B5%A9%E8%BE%89-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%84%B8%E4%B9%A6%E5%9B%BE%E7%89%87%E5%92%8C%E6%BE%B3%E5%B9%BF%E8%A7%86%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
 
 中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。 © 李家超脸书图片和澳广视片段截图
 
@@ -1786,7 +1842,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/50c9182a-fd1c-11f1-8ed9-c96e65c7c051/w:1024/p:16x9/AP25036347886932.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
 
 2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
 
@@ -1810,7 +1866,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 09:35
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70c3e63a-fd19-11f1-8b24-216aed18483f/w:1024/p:16x9/2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70c3e63a-fd19-11f1-8b24-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
 
 2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。 © Tingshu Wang, Reuters
 
@@ -2010,7 +2066,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a3fd256e-fc80-11f1-84ec-b345180e84f4/w:1024/p:16x9/2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa3fd256e-fc80-11f1-84ec-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T180433Z-1801676764-RC2XAPA3NP8U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-CRIMEA.jpg&q=75"></div><p align="center"><em>2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。</em></p>
 
 2026年12月19日，一张卫星图像显示，连接俄罗斯与克里米亚的刻赤大桥此前遭乌军袭击后正在进行维修。2026年12月20日，乌克兰再次袭击该大桥，导致交通完全中断。 via REUTERS - VANTOR
 
@@ -2044,7 +2100,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 21:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/624bdf16-fcb7-11f1-8a9f-93f4f5b28d02/w:1024/p:16x9/2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F624bdf16-fcb7-11f1-8a9f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T083052Z-1241300993-RC2W0PA08A0F-RTRMADP-3-BUSINESS-AI.jpg&q=75"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI人工智能国际峰会”上，一台由中国公司Unitree制造、印有Innov8 Robotics标志的人形机器人出现在展台上。 REUTERS - Benoit Tessier
 
@@ -2186,7 +2242,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 23:38 更改时间： 19/12/2026 - 23:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b32d64ec-fbfc-11f1-b536-dda51d11c6f2/w:1024/p:16x9/2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb32d64ec-fbfc-11f1-b536-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111841Z-1874920929-RC2YAPAN6PCY-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。</em></p>
 
 2026年12月19日，在中国北京一家电影院外，行人从电影《沙丘：第三部》的海报旁走过。 REUTERS - Tingshu Wang
 
@@ -2224,7 +2280,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a9a66ffc-fbf4-11f1-a09e-dda51d11c6f2/w:1024/p:16x9/2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa9a66ffc-fbf4-11f1-a09e-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-11-24T092343Z-312851567-RC2E2LATBLUL-RTRMADP-3-EU-TRADE-CHINA-HYBRID.jpg&q=75"></div><p align="center"><em>中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。</em></p>
 
 中国电动车正在大举进攻西方市场，图为2026年5月4日，在加拿大安大略省多伦多市，两辆中国制造的奇瑞杰科J5 EV和奥莫达9插电式混合动力车停放在停车场内。加拿大总理卡尼于1月与中国达成协议，允许每年向加拿大进口最多49,000辆中国制造的电动汽车（EV）。 REUTERS - Carlos Osorio
 
@@ -2254,7 +2310,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 22:34
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7860050e-0cd9-11f0-934e-005056a97e36/w:1024/p:16x9/FMM%20RFI%20archive%20-%20US%20-Citizenship%20and%20Immigration%20Services%20-%20%20-%20archive%20RFI.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7860050e-0cd9-11f0-934e-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FFMM%2520RFI%2520archive%2520-%2520US%2520-Citizenship%2520and%2520Immigration%2520Services%2520-%2520%2520-%2520archive%2520RFI.JPG&q=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
 
 存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services. © archive RFI
 
@@ -2310,7 +2366,7 @@ Chine © 网络
 
 大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1a54c1a4-fb9b-11f1-9df1-c96e65c7c051/w:1024/p:16x9/DUNE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1a54c1a4-fb9b-11f1-9df1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FDUNE.jpg&q=75"></div><p align="center"><em>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</em></p>
 
 服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性 © 图片截自华语青年挺藏会 Lhasa Spring X
 
@@ -2352,7 +2408,7 @@ Chine © 网络
 
 发表时间： 19/12/2026 - 09:04 更改时间： 19/12/2026 - 13:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/904b7bce-6f89-11ee-b37a-005056a90321/w:1024/p:16x9/ccdfc64_1688459905732-semi-conducteur.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F904b7bce-6f89-11ee-b37a-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fccdfc64_1688459905732-semi-conducteur.png&q=75"></div><p align="center"><em>Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023</em></p>
 
 Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l’est de la Chine, le 28 février 2023 © STR / AFP
 
@@ -2373,40 +2429,6 @@ Dans une usine de fabrication de semi-conducteurs, à Suqian (Jiangsu), dans l�
 AI芯片大厂英伟达（NVIDIA）芯片遭走私到中国成为华盛顿近期焦点。美国国会正审议法案，拟进一步限制中国取得先进半导体与芯片制造设备。
 
 標籤：半导体、中国
-
-
----
-### 日本如何面对前所未有的最大挑战---中国
-
-*2026-12-18 22:53｜更新：2026-12-18 23:40｜安德烈*
-
-日本政府周三通过新版“安保三文件”，包括『国家安全战略』、『国家防卫战略』以及『防卫力整备计划』，大幅增加军费，将未来5年防卫预算增加54%，达致相当于38200亿欧元，到2031年，防卫相关经费将占GDP的3%。
-
-发表时间： 18/12/2026 - 23:53 更改时间： 19/12/2026 - 00:40
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cefec8f4-fb35-11f1-9821-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105818Z-1509803840-RC2AAPAIQD6M-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。</em></p>
-
-2026年12月18日，日本政府批准『安保三文件』，随后，日本首相高市早苗在东京首相官邸向记者发表讲话。 via REUTERS - RIE KIKUCHI
-
-自从二战战败以来，日本一直维持和平与反核武的国家战略。不过，被视为对华强硬派的日本首相高市早苗，鉴于“周边安全环境越来越复杂和困难”，把修订“安保三文件”提前了一年。每隔五年重新修订一次的“安保三文件”，周四日本政府正式通过。
-
-日本政府在一份声明中解释，“ 出于强烈的危机感，该战略进行了修订：在快速变化的世界中，2022年的战略已无法继续维护日本的国家利益。” 新版安全战略旨在增强日本在长期冲突中的作战能力，发展中远程进攻性武器、加强持续作战能力、寻求强化“延伸威慑”等，背景与日本与该地区国家中国、朝鲜和俄罗斯之间的紧张局势日益加剧有重大关联。
-
-如同2022年版，新版“安保三文件”认定中国“仍然是前所未有的最大战略挑战”。据『每日新闻』先前报道，日本执政党在讨论修订安保三文件时，一度出现将中国定位为“威胁”的主张，但政府最终仍维持现行战略的基本认知，将中国“是前所未有的最大战略挑战”微调为“仍然是前所未有的最大战略挑战。”新版战略文件指出：“中国正在以极快的速度、在广泛的领域内增强其军事能力，其现代化海空力量远超日本自卫队以及驻扎在日本周边的美军。”
-
-北京方面周五对此作出回应，称“日本政府修订‘安保三文件’，将防卫费增幅提到战后最高，强化进攻性军事力量，以‘安保’为幌子扩军备武，严重背离日方承诺的‘专守防卫’原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。” 对于将中国定位为“最大战略挑战”表示“强烈不满”、“坚决反对”，已向日方提出“严正交涉”。中方还称国际社会必须高度警惕，“坚决遏止日本‘再军事化’图谋”。
-
-在修订“安保三文件”期间，日本政府一度讨论给“非核三原则”设下例外，一旦发生紧急事态，拟例外允许引进核武。但经过激烈讨论后，“非核三原则”保持不变，新版文件没有明列打破“不允许核武进入日本”的例外情况，只记载“作为政策上的方针予以坚持”。“非核三原则”是日本的基本核武政策，即“不拥有、不生产、不引进”核武。不过，日方的核武政策仍有新的动向，新版文件明确写道：“将研议引进以核能作为动力的潜舰，并以2027年度内得出结论为目标。” 中国外交部发言人周五下午称，“日本作为“不扩散核武器条约”无核武器签约国，不接受、不制造、不拥有、不扩散核武器是日本不容辩驳、不可推卸的国际法义务，国际社会将密切关注日方后续行动。“
-
-就新版“安保三文件”，日本同志社大学专攻外交学的教授三牧清子周四对法新社表示，“在装备优先级、成本效益以及可持续的资金来源方面，尚未得到充分说明”。“最让我担忧的是，当局以安全环境恶化为由强行增加国防开支，却未通过外交途径恢复与中国的关系”。
-
-关于台湾议题，新版仍然强调台海和平与稳定是国际社会安全与繁荣不可或缺的因素，但没有纳入日本首相高市早苗去年11月在国会答辩时，提及台湾有事可能构成日本“存亡危机事态”的论述。这一论述是一年来日中关系急剧恶化的重要因素。
-
-新版三文件还继续沿用了对朝鲜及俄罗斯的基本定位，但强化了中俄朝合作及核威胁的表述。朝鲜的军事动向被定位为“更加重大且迫切的威胁”，与上一版相同；俄罗斯在印太地区的军事活动，加上与中国的战略合作及与朝鲜的军事合作，俄罗斯仍然是“安全保障上的强烈疑虑”，同样沿用了上一版的表述方式。但新版文件增加了中国、俄罗斯及朝鲜相互合作的内容，指出随着三国持续发展、扩充核战力并推动现代化、日本周边情势变得更加严峻且复杂。
-
-新版三文件新增计划利用人工智能和无人机系统，以适应俄罗斯入侵乌克兰后出现的新型战争形态。
-
-標籤：中国、日本、习近平
 
 
 ---
@@ -2510,7 +2532,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2554,7 +2576,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2590,7 +2612,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2622,7 +2644,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -2654,7 +2676,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -2700,7 +2722,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2730,7 +2752,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -3360,10 +3382,6 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3384,10 +3402,6 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 哥伦比亚一天两起攻击事件 至少13死2伤
 
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 
 两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
@@ -3397,21 +3411,3 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 在安迪奥奎亚，有5名咖啡农和另外3人在农场被杀害，疑似与走私毒品有关。
 
 在考卡，同一人先后在撞球厅、酒吧和舞厅杀害5人、伤及2人。
-
-
----
-### 黄之锋等人认罪还押 法官12/2宣判 – 法国国际广播电台 - RFI
-
-*2020-11-23 07:05｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-（法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
-
-黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
-
-综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。

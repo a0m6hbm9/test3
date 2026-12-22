@@ -1600,6 +1600,62 @@ Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AF
 
 
 ---
+### 中商务部：对欧盟乳制品征反补贴税符合世贸规则
+
+*2026-12-22 20:57*
+
+中国 – 12月22日，在布鲁塞尔就中国对部分欧洲乳制品加征关税一事向世界贸易组织（WTO）提起申诉后，北京誓言将“捍卫自身合法权益”。中国最初对欧盟乳制品加征了较高的关税，但在今年2月，随着双方寻求缓和紧张关系，中国将关税降至7.4%至11.7%之间。
+
+发表时间： 22/12/2026 - 21:57
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4c5ec332-fe4a-11f1-829d-c96e65c7c051/w:1024/p:16x9/0e66237bee23144a6e0fcf0d0878b252968c238c518cba659ab15d6aae7c6996.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures.</em></p>
+
+Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures. © REUTERS
+
+欧盟农业专员克里斯托夫·汉森（Christophe Hansen）周一表示，这些关税“毫无根据，具有报复性质，违反了世贸组织规则”。
+
+北京商务部表示，“中国在运用贸易救济措施维护公平自由贸易方面一贯保持谨慎克制”。一位商务部官员在一份声明中表示，“中国将按照世贸组织争端解决程序处理后续事宜，并将坚决捍卫自身合法权益。”
+
+在与布鲁塞尔爆发贸易争端后，北京方面对一系列商品（从酒类到电动汽车）采取了针锋相对的措施。
+
+此次关税下调涉及多种商品，包括新鲜和加工奶酪、凝乳、蓝纹奶酪以及部分牛奶和奶油。北京方面表示，此次关税下调是基于一项调查，该调查发现欧盟“补贴”产品对中国乳制品行业造成了“实质性损害”。北京方面还表示，此次关税下调是基于一项调查，该调查发现欧盟“补贴”产品对中国乳制品行业造成了“实质性损害”。
+
+欧盟驳斥了这一调查结果，并已向世贸组织提起诉讼，要求进行磋商。布鲁塞尔和北京现在有两个月的时间来寻求双方都能接受的解决方案，否则该问题将提交专家组进行裁决。
+
+此前，双方在10月份达成了一项协议，限制中国混合动力汽车进口到欧盟，但此后双方的贸易关系一直处于脆弱状态。由27个成员国组成的欧盟日益担忧来自中国的进口增长。去年，欧盟与世界第二大经济体中国的贸易逆差扩大到每天约10亿欧元。
+
+周二，北京最高外交官王毅在与欧盟外交事务负责人卡娅·卡拉斯（Kaja Kallas）的通话中表示，“中国是欧洲的伙伴，而不是竞争对手”。
+
+王毅办公室发表声明称，中方希望欧盟“继续把中国当作伙伴，并将互利合作置于中欧关系的核心”。
+
+標籤：欧洲、中国
+
+
+---
+### 欧盟与印度签署谈了快20年的自贸协定，减少对中美双方依赖
+
+*2026-12-16 15:33｜呢喃*
+
+12月16日，欧盟与印度正式签署自由贸易协定，涉及近20亿人口的市场。这一自贸协定的谈判耗时近20年，本次达成合作的一个重要背景，是双方都希望减少对中美两国的依赖，进一步拓展贸易伙伴和经济合作空间。
+
+发表时间： 16/12/2026 - 16:33
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e71d931a-f965-11f1-a0e9-216aed18483f/w:1024/p:16x9/2026-12-16T151857Z-357328980-RC239PA50C7P-RTRMADP-3-EU-INDIA-TRADE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。</em></p>
+
+印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。 © REUTERS - Stephanie Lecocq摄影
+
+根据这一协议，印度与欧盟27个成员国之间的货物和服务贸易将进一步开放。印度商务部数据显示，印度与欧盟合计，占全球国内生产总值的五分之一以上、全球贸易总额的三分之一以上。目前，欧、印每年的货物和服务贸易额已超过1800亿欧元。欧委会预计，到2037年，欧盟对印度的出口额将增长54%。
+
+印方预计，该协定的批准程序需要三至四个月，实施还需要另外一个月。这意味着该协定将在2027年年中前生效。
+
+本次签署自贸协定的同时，印度与欧盟还就支持印度碳减排工作达成了安排。印度商务秘书拉杰什·阿格拉瓦尔表示，欧盟承诺，前两年提供5亿欧元资金，支持印度工业和供应链的碳减排工作。协议还专门设置了与欧盟碳边境调节机制相关的独立附件。阿格拉瓦尔表示，欧盟此前或今后给予其他国家的任何类似优惠，也将同样适用于印度。
+
+欧盟与印度签署自贸协定，达成碳减排工作支持共识，其促成原因包括全球经济不确定性上升、美国对贸易伙伴加征关税。目前，印度与欧盟还在就一项单独的双边投资条约进行谈判。阿格拉瓦尔表示，相关磋商已进入成熟期。不过双方尚未就投资条约的关键条款达成一致。
+
+標籤：印度、欧洲、国际
+
+
+---
 ### 中国向世卫通报中东呼吸综合征病例
 
 *2026-12-21 21:15*
@@ -1608,7 +1664,7 @@ Irak: Un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe © AF
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -1625,63 +1681,3 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 2012年至2015年间，中东呼吸综合征冠状病毒（MERS-CoV）疫情在全球造成数百人死亡，主要集中在沙特阿拉伯。2012年至2026年12月20日期间，世界卫生组织（WHO）累计收到全球2649例MERS-CoV感染病例和967例死亡病例的报告。在2026年1月29日发布的最新全球MERS-CoV风险评估报告中，世卫组织将MERS-CoV的风险等级定为“中等”。
 
 標籤：医疗卫生、中国
-
-
----
-### C919新开上海至澳门航线
-
-*2026-12-21 21:11｜更新：2026-12-21 21:11*
-
-中国 – 中国东航已于2026年12月19日正式开通国产大飞机C919“上海浦东—澳门”每日定期商业航线，首航MU2007航班由全球首架空地互联版C919执飞并落地澳门国际机场接受“水门仪式”，寓意是接风洗尘。
-
-发表时间： 21/12/2026 - 22:11 更改时间： 21/12/2026 - 22:11
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0c15f204-fd83-11f1-afb6-216aed18483f/w:1024/p:16x9/images-338.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a</em></p>
-
-Le C919, avion de fabrication chinoise, effectue son premier service passager régulier vers Macao China Eastern Airlines a © Facebook
-
-中国东方航空是全球首家运营中国商飞（COMAC）制造的C919宽体客机的航空公司。首航机型为B-65CS，该机于12月11日加入东方航空机队。这架C919也是首架配备由中国东方航空、中国商飞、中国电子科技集团公司（CETC）和中国卫星通信公司联合研发的导波天线卫星通信系统的C919。
-
-该航线每日运营：下午12:50从上海浦东机场起飞，下午3:30抵达澳门；下午4:30返回上海，下午6:55抵达。该飞机抵达澳门时，受到了“水门礼”的欢迎，这是航空界最高的平民礼遇。
-
-执飞首航的注册号为B-65CS（12月11日入列东航），搭载国产“相控阵机载卫星通信系统”，旅客可在空中免费使用Wi-Fi。
-
-随着此次航线的开通，中国东方航空目前运营着36条C919航线，通达17个城市19个机场，其中包括自2025年1月1日起开通的香港航线。自2023年5月28日首航以来，其20架C919飞机已累计完成超过35,000个商业航班，运送旅客超过500万人次。据中国商飞（COMAC）称，C919飞机于2026年12月10日达到1000万旅客运输量里程碑。
-
-標籤：经济、中国
-
-
----
-### 新加坡新调查：针对Megaspeed和另外三家公司
-
-*2026-12-21 21:06｜更新：2026-12-21 21:08｜肖曼*
-
-有新加坡公司被指控涉嫌将芯片非法转移到中国，引发美国的关注。新加坡内政部长尚穆根（K. Shanmugam）表示，该国已准备好“在必要时修改法律”，以加强对美国芯片的管控。
-
-发表时间： 21/12/2026 - 22:06 更改时间： 21/12/2026 - 22:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F17c5c3e4-0fe8-11ea-b56b-005056a99247%2Fw%3A1024%2Fp%3A16x9%2FSingapore-MAE.JPG&q=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
-
-新加坡内政部长 K. Shanmugam Reuters
-
-在周日（12月20日）播出的CBS《60分钟》（60 Minutes）节目采访中，新加坡内政部长尚穆根表示，新加坡非常重视打击走私活动，并将研究“在新加坡还能采取哪些措施，以确保这里不会成为……不当行为的避风港。我们将采取必要措施——在必要时修改法律——以确保这种保障得到落实。”
-
-新加坡正对 Megaspeed 公司展开新调查
-
-尚穆根还透露，新加坡正对Megaspeed公司展开一项新的调查。他说：“我们决定任命一名调查员，授予其充分权力，进入公司查阅记录、与所有相关人员交谈，全面了解该公司的营运情况。这是一项新举措。新加坡准备采取进一步行动，以满足美方要求。”
-
-新加坡当局于2025年2月首次对Megaspeed展开调查。此后，官员们禁止该公司前高管黄乐（Alice Huang）入境新加坡，理由是她向当局提供的有关其在公司任职情况的信息不属实。
-
-近几周，外界对Megaspeed的审视进一步加强。科技新闻媒体The Information上个月报导说，黄乐的人脉网络曾协助将约24万枚受禁芯片转移至中国。
-
-除 Megaspeed 外 再有三家公司被调查
-
-据路透社报导，新加坡周一（12月21日）表示，当局已找到对Megaspeed采取进一步行动的法律依据，将针对Megaspeed公司的调查范围扩大至另外三家企业，分别是Monster Investment、Aurica和Luxuriate Your Life。
-
-此举旨在深入调查是否存在虚假申报行为，这些行为被指与经由新加坡非法转运先进芯片的活动有关。
-
-新加坡财政部则发表声明指出，“政府不容许企业在国际商业活动中利用其与新加坡的关联，规避或违反其它国家的法律，包括出口管制规定。”
-
-声明指出，云计算公司Megaspeed向新加坡会计监管部门申报的营收和资产大幅增加，“引发了对该公司及其关联实体业务活动范围和规模的疑问”。
-
-標籤：美国、人工智能、司法、中国

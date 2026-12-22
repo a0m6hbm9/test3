@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T19:58:00+00:00</updated>
+  <updated>2026-12-22T20:41:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf</id>
+    <title>Gaza's Board of Peace ceasefire process stalls amid political deadlock</title>
+    <updated>2026-12-22T20:41:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.
+</p>]]></content>
+    <link href="https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.</summary>
+    <category term="World"/>
+    <published>2026-12-22T20:41:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf</id>
+    <title>Could Russia-Ukraine Christmas truce lead to a longer ceasefire?</title>
+    <updated>2026-12-22T20:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
+</p>]]></content>
+    <link href="https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.</summary>
+    <category term="World"/>
+    <published>2026-12-22T20:38:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf</id>
+    <title>Christmas comes early for Spain's El Gordo lottery winners</title>
+    <updated>2026-12-22T20:34:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.
+</p>]]></content>
+    <link href="https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.</summary>
+    <category term="News"/>
+    <published>2026-12-22T20:34:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine claims first successful use of its own ballistic missile</title>
@@ -121,17 +154,6 @@
     <published>2026-12-22T14:39:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf</id>
-    <title>Gaza's Board of Peace ceasefire process stalls amid political deadlock</title>
-    <updated>2026-12-22T13:58:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.
-</p>]]></content>
-    <link href="https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.</summary>
-    <category term="World"/>
-    <published>2026-12-22T13:58:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany: Two arrested over plot to attack weapons factory</title>
     <updated>2026-12-22T10:55:00+00:00</updated>
@@ -218,17 +240,6 @@
     <summary>Warming waters could make it harder to keep farmed salmon healthy. What does that mean for the fish on your plate?</summary>
     <category term="Environment"/>
     <published>2026-12-22T08:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: New orders bar foreigners from joining protests</title>
-    <updated>2026-12-22T07:08:00+00:00</updated>
-    <content type="html"><![CDATA[<p>New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf"/>
-    <summary>New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations.</summary>
-    <category term="News"/>
-    <published>2026-12-22T07:08:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
@@ -1098,16 +1109,5 @@
     <summary>Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.</summary>
     <category term="News"/>
     <published>2026-12-03T13:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf</id>
-    <title>Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82</title>
-    <updated>2026-12-03T13:15:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A leading interpreter of the German-Jewish experience, Zimmermann was also a vocal critic of Israel's government.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A leading interpreter of the German-Jewish experience, Zimmermann was also a vocal critic of Israel's government.</summary>
-    <category term="Culture"/>
-    <published>2026-12-03T13:15:00+00:00</published>
   </entry>
 </feed>

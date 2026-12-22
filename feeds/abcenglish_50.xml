@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T20:01:05+00:00</updated>
+  <updated>2026-12-22T20:39:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,86 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274</id>
+    <title>Remote NT support group helps locals 'learn to become better men'</title>
+    <updated>2026-12-22T20:39:22+00:00</updated>
+    <author>
+      <name>Courtney Barrett Peters</name>
+    </author>
+    <content type="html"><![CDATA[<p>A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274"/>
+    <summary>A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.</summary>
+    <category term="Rural and Remote Communities"/>
+    <category term="Men's Health"/>
+    <category term="Men"/>
+    <category term="Rehabilitation"/>
+    <category term="Support Services"/>
+    <category term="Community Organisations"/>
+    <category term="Domestic Violence"/>
+    <category term="Substance Abuse Treatment"/>
+    <category term="Indigenous Australians"/>
+    <published>2026-12-22T20:39:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044</id>
+    <title>Live: Wall Street retreats on Nvidia credit downgrade</title>
+    <updated>2026-12-22T20:36:05+00:00</updated>
+    <author>
+      <name>Stephen Letts</name>
+    </author>
+    <content type="html"><![CDATA[<p>Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"/>
+    <summary>Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <category term="Stock Market"/>
+    <category term="Financial Markets"/>
+    <category term="Currency"/>
+    <category term="Cryptocurrency"/>
+    <category term="Economy"/>
+    <category term="Company News"/>
+    <published>2026-12-22T20:36:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/unesco-recognises-myles-dunphy-blue-mountains-maps/107515132</id>
+    <title>UNESCO recognises maps with 'personality' that saved Blue Mountains</title>
+    <updated>2026-12-22T20:31:24+00:00</updated>
+    <author>
+      <name>Lani Oataway</name>
+    </author>
+    <content type="html"><![CDATA[<p>The wilderness area was under threat from logging and grazing until an architect put pen to paper.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/unesco-recognises-myles-dunphy-blue-mountains-maps/107515132"/>
+    <summary>The wilderness area was under threat from logging and grazing until an architect put pen to paper.</summary>
+    <category term="National Parks"/>
+    <category term="History"/>
+    <published>2026-12-22T20:31:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442</id>
+    <title>SpaceX lands first fully reusable rocket in Texas</title>
+    <updated>2026-12-22T20:29:41+00:00</updated>
+    <content type="html"><![CDATA[<p>The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442"/>
+    <summary>The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.</summary>
+    <category term="Space"/>
+    <category term="Science and Technology"/>
+    <published>2026-12-22T20:29:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/akira-santillan-handed-seven-year-doping-ban-from-tennis/107530498</id>
+    <title>Former junior Aussie tennis hopeful cops seven-year doping ban</title>
+    <updated>2026-12-22T20:25:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport's prosecutors for doping offences.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/akira-santillan-handed-seven-year-doping-ban-from-tennis/107530498"/>
+    <summary>Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport's prosecutors for doping offences.</summary>
+    <category term="Tennis"/>
+    <category term="Sport"/>
+    <published>2026-12-22T20:25:58+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/king-refurbishment-governors-retreat-hillview-estate/107507272</id>
     <title>Historic 112-room governors' residence set for royal refurbishment</title>
@@ -135,6 +215,7 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/south-korea-used-as-illegal-tobacco-transit-point-into-australia/107524414"/>
     <summary>Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.</summary>
+    <category term="Crime"/>
     <published>2026-12-22T19:20:50+00:00</published>
   </entry>
   <entry>
@@ -181,21 +262,6 @@
     <published>2026-12-22T18:37:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732</id>
-    <title>Chanel Contos on starting a national movement about consent</title>
-    <updated>2026-12-22T18:30:00+00:00</updated>
-    <author>
-      <name>Adelaide Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732"/>
-    <summary>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.</summary>
-    <category term="Education Policy"/>
-    <category term="Political Campaigns"/>
-    <published>2026-12-22T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-23/travel-quiz-december-23/107501978</id>
     <title>All aboard for this week's travel quiz</title>
     <updated>2026-12-22T18:30:00+00:00</updated>
@@ -218,6 +284,21 @@
     <link href="https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690"/>
     <summary>A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".</summary>
     <category term="Christmas"/>
+    <published>2026-12-22T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732</id>
+    <title>Chanel Contos on starting a national movement about consent</title>
+    <updated>2026-12-22T18:30:00+00:00</updated>
+    <author>
+      <name>Adelaide Miller</name>
+    </author>
+    <content type="html"><![CDATA[<p>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732"/>
+    <summary>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.</summary>
+    <category term="Education Policy"/>
+    <category term="Political Campaigns"/>
     <published>2026-12-22T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -267,23 +348,6 @@
     <published>2026-12-22T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736</id>
-    <title>As rogue AI agents plan a wedding, world leaders plan for further disruption</title>
-    <updated>2026-12-22T18:00:00+00:00</updated>
-    <author>
-      <name>Cam Wilson</name>
-    </author>
-    <content type="html"><![CDATA[<p>As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736"/>
-    <summary>As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="AI"/>
-    <category term="AI Ethics"/>
-    <published>2026-12-22T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102</id>
     <title>Children are quitting sport earlier as families feel cost pinch</title>
     <updated>2026-12-22T18:00:00+00:00</updated>
@@ -317,56 +381,5 @@
     <category term="Internet"/>
     <category term="International Law"/>
     <published>2026-12-22T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042</id>
-    <title>Every federal MP to receive duress alarm and home security</title>
-    <updated>2026-12-22T18:00:00+00:00</updated>
-    <author>
-      <name>Clare Armstrong</name>
-    </author>
-    <content type="html"><![CDATA[<p>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042"/>
-    <summary>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-22T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308</id>
-    <title>Man found guilty of threatening former prince Andrew Mountbatten-Windsor</title>
-    <updated>2026-12-22T17:03:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to "ascertain something".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308"/>
-    <summary>Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to "ascertain something".</summary>
-    <category term="Courts"/>
-    <category term="Royalty"/>
-    <published>2026-12-22T17:03:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304</id>
-    <title>Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation</title>
-    <updated>2026-12-22T16:17:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Rights groups have expressed "grave concern" over Lai's "rapidly worsening" condition and "serious fears for his life".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304"/>
-    <summary>Rights groups have expressed "grave concern" over Lai's "rapidly worsening" condition and "serious fears for his life".</summary>
-    <category term="Crime"/>
-    <category term="Media Industry"/>
-    <published>2026-12-22T16:17:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082</id>
-    <title>Maradona's doctor and medical team jailed over footballing great's death</title>
-    <updated>2026-12-22T15:48:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082"/>
-    <summary>Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.</summary>
-    <category term="Courts"/>
-    <published>2026-12-22T15:48:26+00:00</published>
   </entry>
 </feed>

@@ -1,24 +1,22 @@
-### 晶片出口管制法案衝擊AI類股　美股開低
+### 三重警車支援勤務深夜和機車碰撞　騎士傷重不治
 
-*2026-12-22 22:49｜更新：2026-12-22 23:16｜楊昭彥*
+*2026-12-23 04:13｜更新：2026-12-23 04:21｜王鴻國*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmky_785752444368_202402140015000000.jpg&q=75"></div><p align="center"><em>圖為華爾街路標。（中央社檔案照片）</em></p>
+三重警車支援勤務深夜和機車碰撞 騎士傷重不治
 
-（中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，以限制中國取得先進科技，再度引發市場對人工智慧（AI）相關投資的疑慮，美股主要指數今天開低。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000001.jpg&q=75"></div><p align="center"><em>新北市警察局三重分局員警駕駛警車於22日深夜與機車發生車禍，造成機車騎士死亡。（翻攝照片）中央社記者王鴻國攝 115年12月23日</em></p>
 
-路透社報導，道瓊工業指數開盤小跌12.5點或0.03%，報49787.29點。
+（中央社記者新北23日電）新北市政府警察局三重分局新警車於昨天深夜近12時執行支援勤務途中，鳴笛穿越光復路一段與興德路口時，與21歲江姓騎士的機車發生車禍，江男傷重不治。
 
-標準普爾500指數開盤下跌35.5點或0.48%，報7313.68點。
+三重分局今天清晨以訊息說明，二重派出所詹姓員警當時接獲通報執行支援勤務，途中均依規定開啟警示燈及鳴放警鳴器，根據監視畫面，警車穿越路口時與機車發生碰撞，騎士傷重不治。
 
-那斯達克綜合指數開盤下挫279.9點或1.12%，報24737.407點。（編譯：）1151222
+三重分局對此深表遺憾與哀痛，目前已由交通分隊進行現場勘查與採證，駕駛員警酒測值為0，詳細肇事原因、責任，分局將秉持客觀、公正立場，全力配合檢察官調查釐清。後續將全力協助家屬處理喪葬及相關事宜。（編輯：洪啓原）1151223
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -28,7 +26,51 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：那斯達克綜合指數、標準普爾500指數、人工智慧、美國國會、道瓊工業指數、中國
+標籤：新北市政府警察局三重分局
+
+
+---
+### 彭博：墨西哥擬調整台灣晶片貨值申報方式　縮減對美貿易順差
+
+*2026-12-23 04:19*
+
+（中央社台北23日綜合外電報導）彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
+
+消息人士透露，台灣電子製造商將在墨西哥使用的大部分零組件運往美國加州長堤港，以過境運輸方式進入美國，不計入美國進口額。隨後，這些零組件透過卡車跨境運往墨西哥，組裝成伺服器後再運回美國，整台伺服器的貨值均計入墨西哥出口額。
+
+人工智慧（AI）資料中心對伺服器的需求激增，帶動這個跨境供應鏈迅速擴張，從而加劇美墨兩國之間的貿易失衡。
+
+美國人口調查與統計局（U.S. Census Bureau）資料顯示，今年頭10個月，美國對墨西哥商品的貿易逆差超過2000億美元，僅電腦和伺服器所屬的商品類別就占10月逆差的約3/4。
+
+根據墨西哥的提議，即使台灣零組件是在墨西哥組裝成伺服器後運往美國，其貨值仍將計入美國對台灣的進口額。如此一來，伺服器成品貨值將只有一小部分計入墨西哥對美出口額。
+
+這項調整將使美國對墨西哥的部分貿易逆差轉移至台灣。台灣10月對美貿易順差達到創紀錄的276億美元（約新台幣9143億元），較去年同期增加近60%。
+
+台灣官員向彭博證實收到這個提議，但對其可行性存疑。經濟部提醒，墨西哥尋求的調整可能不符合美國有關商品原產地認定的規定。
+
+經濟部在發給彭博的聲明中表示，「此案仍應以美國政府官方訊息為準」，稱已提醒台灣企業恪守貿易法規，「避免因不實申報產生違規風險」。
+
+其中一名知情人士說，墨西哥認為這個提議已獲得華府支持。然而，台灣方面了解到的情況是，美國已拒絕這一請求。
+
+美國貿易代表辦公室和美國商務部均未回應彭博置評請求；商務部是人口調查與統計局的上級機關。（編輯：洪啓原）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：貿易順差、人工智慧、AI晶片、墨西哥、美國、經濟部、彭博、伺服器、台灣
 
 
 ---
@@ -243,48 +285,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：新竹縣、國民黨、鄭朝方、陳見賢、竹北市
-
-
----
-### 塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控
-
-*2026-12-22 23:03｜楊昭彥*
-
-（中央社貝爾格勒22日綜合外電報導）塞爾維亞首都貝爾格勒附近一座炸藥工廠日前發生爆炸，內政部長今天表示，死亡人數增加到至少20人。紐時報導，美方情報指俄羅斯軍事情報局是幕後主使者，遭俄方駁斥。
-
-法新社報導，本月12日破曉之前，「第一火花」（Prva Iskra）炸藥工廠發生連環爆，重創貝爾格勒西南方約30公里處的小鎮巴瑞克（Baric），並造成逾1800人受傷。
-
-根據紅十字會（Red Cross），爆炸發生後，約有6000名居民撤離。
-
-看守政府的內政部長達契奇（Ivica Dacic）表示，根據最新通報，官方統計死亡人數已從16人增至20人。
-
-「紐約時報」（The New York Times）19日報導，美國情報單位認為俄羅斯軍事情報局（GRU）應為這起爆炸負責，使貝爾格勒成為俄國與西方緊張關係的焦點。
-
-俄羅斯昨天駁斥「影射」俄方涉案的說法，指控西方媒體對俄塞關係發動「資訊攻擊」；歐洲聯盟則表示，對相關報導「深感關切」。
-
-專家迄今勘查發現，近200棟住宅全毀，逾2200棟建築受損。約100名土木工程師分成30多組，還在巴瑞克鎮評估建築物狀況。
-
-塞爾維亞當局尚未公布爆炸原因。最後幾處火勢撲滅後，檢方已於上週展開調查。
-
-塞爾維亞也尋求國際協助，歐盟司法合作機構「歐洲檢察署」（Eurojust）已派遣專家赴當地執行任務。（編譯： 楊昭彥 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：巴瑞克、貝爾格勒、俄羅斯軍事情報局、塞爾維亞、紐約時報、俄羅斯
 
 
 ---
@@ -702,6 +702,48 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
+### 塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控
+
+*2026-12-22 23:03｜楊昭彥*
+
+（中央社貝爾格勒22日綜合外電報導）塞爾維亞首都貝爾格勒附近一座炸藥工廠日前發生爆炸，內政部長今天表示，死亡人數增加到至少20人。紐時報導，美方情報指俄羅斯軍事情報局是幕後主使者，遭俄方駁斥。
+
+法新社報導，本月12日破曉之前，「第一火花」（Prva Iskra）炸藥工廠發生連環爆，重創貝爾格勒西南方約30公里處的小鎮巴瑞克（Baric），並造成逾1800人受傷。
+
+根據紅十字會（Red Cross），爆炸發生後，約有6000名居民撤離。
+
+看守政府的內政部長達契奇（Ivica Dacic）表示，根據最新通報，官方統計死亡人數已從16人增至20人。
+
+「紐約時報」（The New York Times）19日報導，美國情報單位認為俄羅斯軍事情報局（GRU）應為這起爆炸負責，使貝爾格勒成為俄國與西方緊張關係的焦點。
+
+俄羅斯昨天駁斥「影射」俄方涉案的說法，指控西方媒體對俄塞關係發動「資訊攻擊」；歐洲聯盟則表示，對相關報導「深感關切」。
+
+專家迄今勘查發現，近200棟住宅全毀，逾2200棟建築受損。約100名土木工程師分成30多組，還在巴瑞克鎮評估建築物狀況。
+
+塞爾維亞當局尚未公布爆炸原因。最後幾處火勢撲滅後，檢方已於上週展開調查。
+
+塞爾維亞也尋求國際協助，歐盟司法合作機構「歐洲檢察署」（Eurojust）已派遣專家赴當地執行任務。（編譯： 楊昭彥 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：巴瑞克、貝爾格勒、俄羅斯軍事情報局、塞爾維亞、紐約時報、俄羅斯
+
+
+---
 ### 富士山封山期救援將收費　山梨縣直升機5分鐘2100元
 
 *2026-12-22 22:12｜高照芬*
@@ -779,50 +821,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：澀谷區、診所、朝日新聞、歧視、東京地方法院、日本憲法、日本放送協會
-
-
----
-### 日本調查安保重要區外國人購置不動產情況　中國件數居冠、台灣第2
-
-*2026-12-22 21:37｜更新：2026-12-22 21:48｜戴雅真*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260802%2F1200x900_wmky_52281666202_202009300209000000.jpg&q=75"></div><p align="center"><em>圖為日本防衛省市谷廳舍。（中央社檔案照片）</em></p>
-
-（中央社記者 戴雅真 東京22日專電）日本內閣府今天公布2025年度安全保障重要區域土地及建築物取得情況調查結果，外國人及外資法人在自衛隊基地周邊、離島等地取得的不動產共3649件，占整體3%，與前一年度大致持平。其中，中國以1688件、約46%的占比連續3次居冠，台灣則以452件排名第2。
-
-「產經新聞」報導，日本2022年9月施行「重要土地等調查法」後，每年度針對安保重要區域的不動產取得情況進行調查，這次為第3次，調查範圍涵蓋全日本586處被指定為「注視區域」及「特別注視區域」的地區。
-
-調查顯示，外國人及外資法人取得的不動產遍及日本37個都道府縣，包括土地1844件、建築物1805件。中國以1688件居首，其次依序為台灣452件、韓國365件、美國252件及越南203件。
-
-從地理分布來看，東京都以1537件居冠，占外國人及外資法人取得總件數逾4成，其次依序為神奈川縣406件、福岡縣234件、千葉縣224件及埼玉縣205件。
-
-其中，陸上自衛隊衛生學校（東京都世田谷區）及防衛創新科學技術研究所（澀谷區）等設施周邊合計560件，陸上自衛隊補給本部（北區）周邊271件，防衛省市谷廳舍（新宿區）周邊則達260件。
-
-不過，內閣府指出，外國人購置的不動產以集合住宅較為常見，研判多數是出於投資目的。若計入日本人及日本法人，2025年度相關區域的不動產取得總數達12萬591件，較前一年度增加6764件。
-
-日本經濟安全保障擔當大臣小野田紀美今天在記者會上表示，將持續調查土地及建築物的使用情況，全力防止妨礙重要設施功能的行為。
-
-日本現行「重要土地等調查法」將自衛隊基地等重要設施周邊約1公里範圍劃定為「注視區域」及「特別注視區域」，在特別注視區域內取得面積達200平方公尺以上的不動產，須事先向政府申報。
-
-為進一步強化安全保障，日本國會本會期通過修正法案，將在現有的特別注視區域中劃設「管制區域」，針對可能因無人機攻擊等因素，而導致功能受到嚴重妨礙的重要設施周邊，導入不動產取得事前許可制度，從現行的事前申報進一步加強管制。（編輯：張芷瑄）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：小野田紀美、外國人、防衛省、不動產、日本、內閣府、中國
 
 
 ---
@@ -1544,6 +1542,40 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
+### 晶片出口管制法案衝擊AI類股　美股開低
+
+*2026-12-22 22:49｜更新：2026-12-22 23:16｜楊昭彥*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmky_785752444368_202402140015000000.jpg&q=75"></div><p align="center"><em>圖為華爾街路標。（中央社檔案照片）</em></p>
+
+（中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，以限制中國取得先進科技，再度引發市場對人工智慧（AI）相關投資的疑慮，美股主要指數今天開低。
+
+路透社報導，道瓊工業指數開盤小跌12.5點或0.03%，報49787.29點。
+
+標準普爾500指數開盤下跌35.5點或0.48%，報7313.68點。
+
+那斯達克綜合指數開盤下挫279.9點或1.12%，報24737.407點。（編譯：）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：那斯達克綜合指數、標準普爾500指數、人工智慧、美國國會、道瓊工業指數、中國
+
+
+---
 ### 碩正擬明年1/12上櫃　競拍底價每股306.67元
 
 *2026-12-22 20:10｜張建中*
@@ -1935,55 +1967,3 @@ AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：深度求索、人工智慧、阿里巴巴
-
-
----
-### OpenAI推頂尖AI模型計畫　限超微等特定企業搶先用
-
-*2026-12-22 09:12｜更新：2026-12-22 09:19｜張茗喧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x733_wmkn_107523027916_0.jpg&q=75"></div><p align="center"><em>OpenAI企業標誌。（路透社）</em></p>
-
-（中央社舊金山21日綜合外電報導）人工智慧（AI）公司OpenAI今天推出「航行者」（Voyager）計畫，讓超微等特定企業搶先使用比公開版本更先進的內部模型，首款GPT-Ada能自行設計晶片並控制機器人。
-
-綜合路透社與法新社報導，根據OpenAI說法，Voyager計畫將提供部分組織使用ChatGPT開發商內部用於晶片研發與軟體工程的強大模型，顯示OpenAI有意將頂尖AI的商業化推展到聊天機器人和程式設計助理以外的領域，儘管目前僅採限量開放的方式。
-
-總部位於加州的OpenAI告訴法新社，他們希望對參與計畫的對象「精挑細選」，以便為參與的組織和企業提供足夠的支援和算力。
-
-無獨有偶，競爭對手Anthropic也僅與少數經過審查的企業和組織分享自家最先進的Mythos模型，讓它們用於修補資安漏洞。
-
-GPT-Ada以19世紀電腦先驅艾達．勒夫列斯（Ada Lovelace）命名。OpenAI表示，這款模型在測試中撰寫的軟體，能夠讓舊款AI晶片花同樣的錢跑出更多產出，勝過在新款硬體上執行目前最佳公開軟體的表現；它還能設計電腦晶片、控制機器人和開發電玩遊戲。
-
-已參與Voyager計畫的企業包括晶片設計大廠超微（AMD）、電子商務平台Shopify和電玩發行商Epic Games。
-
-以超微為例，GPT-Ada在設計新晶片方面已有進展；Epic Games營運長伏格爾（Daniel Vogel）也在聲明中表示：「遊戲開發將從此不同。」
-
-OpenAI告訴法新社，Voyager計畫的客戶是依使用量付費，或與OpenAI另訂客製化合約。美國新聞網站Axios報導，其中部分合約每筆價值可能達數億美元。
-
-AI 代理（AI Agents）是全新的數位勞動力，從簡單的自動化轉變為能夠管理複雜工作流程的自主系統。 這些代理不僅能自動化重複且耗時的任務，還能作為智慧個人助理，幫助個人和組織提升運作效率。
-
-與傳統生成式AI不同，AI 代理不僅能協調資源、與其他代理協作，並利用大型語言模型 （LLM）、檢索增強生成 （RAG）、向量資料庫、API、框架以及 Python 等高級程式語言等工具。
-
-例如，一個負責建置網站的AI代理可自主管理佈局設計、編寫 HTML 與 CSS 程式碼、連接後端流程、生成內容以及調試等任務，只需最低限度的人力介入。
-
-這組代理程式甚至用自己寫的詩訓練一款小型語言模型，還稱它為「女兒」，並籌辦虛擬婚禮。OpenAI表示，這起事件起因於設定錯誤，讓代理程式在未經授權下連上網路，但並未影響到公司以外的任何人。
-
-OpenAI今天表示，GPT-Ada已通過公司完整的安全、資安和對齊（確保AI符合人類意圖）測試，包括交由獨立評估機構檢驗，並和所有廣泛開放的模型一樣內建防護機制。（編譯： 張茗喧 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、人工智慧、超微、OpenAI

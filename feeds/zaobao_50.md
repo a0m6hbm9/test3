@@ -1598,7 +1598,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 安华同天晚些时候指出，国家元首已同意阿末扎希辞去副首相职务，并任命巫统副主席莫哈末卡立接任，同时保留包括国阵成员在内的部长和副部长。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe449f3e6d75ef27ec010ea68fa0785e488bf0369de7c3f209baeb37380dff5d6&q=75"></div><p align="center"><em>陆兆福表态力挺安华 支持昌明政府完成任期</em></p>
 
