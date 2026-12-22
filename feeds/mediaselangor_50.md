@@ -1,3 +1,255 @@
+### 指国阵希盟协议阐明做满5年 安华矢反贪反毒打击金融罪案
+
+*2026-12-22 08:38｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/29c9450404a26d2367b4bbe73d4b3308.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>指国阵希盟协议阐明做满5年 安华矢反贪反毒打击金融罪案</em></p>
+
+（吉隆坡22日讯）首相拿督斯里安华指出，昌明政府将采取更迅速和严厉的行动，以打击贪污、毒品走私及金融犯罪活动，并将加速体制改革。
+
+他表示，政府目前依然致力于加强国家经济，以提升整体幸福，及为人民谋福祉。
+
+他今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播中发表上述谈话。
+
+另外，安华在直播宣布后也提到，国阵与希盟签署的协议，已清除阐明政府必须做满5年任期。
+
+“在2022年11月22日，国阵与希盟初期同意政治合作，以组织团结政府，我不想长篇大论，但是，如果有挑起这个问题的话（可供作参考）。”
+
+他说，当中的条文阐明，双方同意国会的执政期，在届满前不会解散，而政府将会维持满5年的任期。
+
+政府誓保护打贪防税漏者 安华促公仆共担廉正责任
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/982cd80f138f782c1fa2ac58f2ddf868.png?w=800&ssl=1&quality=75"></div>
+
+安华伉俪祝华社冬至快乐 盼汤圆传统弘扬团结和谐
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad7e79d5ac566953cb1fcdde2fa45c76.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+
+PHB亏损逐年收窄至910万 安华：预计明年恢复盈利
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div>
+
+標籤：首相、安华、反贪、金融犯罪
+
+
+---
+### 气象局发雷雨预告 雪州沙白安南等4州受影响
+
+*2026-12-22 08:28｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>气象局发雷雨预告 雪州沙白安南等4州受影响</em></p>
+
+（莎阿南22日讯）雷雨来袭！全国4个州属包括雪兰莪，预计将迎来雷雨天气，直至今日晚上8时。
+
+马来西亚气象局官方脸书于今午4时05分更新天气预告时表示，雪州受影响的地区为沙白安南，而吉打、槟城和霹雳，则是局部地区预计将迎来雷雨天气。
+
+当雷暴迹象及降雨量超过每小时20毫米（mm/小时），或预计超过一小时，当局就会发出警告。
+
+气象局提醒民众，可浏览、关注社交媒体，或下载myCuaca应用程式，以获取最新及准确的天气资讯。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0ec391ce5b1c82ac56415ec6977f3365.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
+
+雪州8县料雷雨至7pm 民众受促做好防范
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75"></div>
+
+雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75"></div>
+
+標籤：雷雨、天气预报、气象局
+
+
+---
+### 单亲妈妈冒充医生看诊注射 判罚8000令吉或监禁12个月
+
+*2026-12-22 08:18｜马新社*
+
+单亲妈妈努再雅妮冒充医生并伪造执照到诊所应征，为数名病人看诊注射，认罪后被判罚款8000令吉，若无法缴付则以监禁12个月代替。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8f55ca86f427f9a8c7917f27f842ebe4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>单亲妈妈冒充医生看诊注射 判罚8000令吉或监禁12个月</em></p>
+
+（吉隆坡22日讯）一名单亲妈妈冒充医生，凭伪造的医生执照到私人诊所应征，并为病人看诊及注射。她今日在推事庭认罪，被判罚款8000令吉；若无法缴付罚款，则须以监禁12个月代替。
+
+30岁的被告努再雅妮在推事法拉阿祖拉面前认罪。推事宣判时指出，被告已承认控状。
+
+根据控状，被告冒充名为依琳尤斯塔斯的医生，并发送伪造医生执照，误导23岁的诺阿兹米拉，让对方相信她具备注册医生资格。
+
+案件于12月1日发生在沙登柏兰岭花园第4区SP 4/1路一间私人诊所。被告行为抵触《刑事法典》第419条文，一旦罪成，可被判监禁最高7年、罚款，或两者兼施。
+
+案情显示，该诊所早前通过Telegram及WhatsApp刊登临时医生招聘广告。被告随后表示有意应征，并提交伪造的医生执照。
+
+被告于12月3日及5日到诊所值班，期间曾为数名病人看诊及注射。她的薪酬合计663令吉，款项汇入一名男子的银行户头。
+
+事件直到12月18日在社交媒体Threads曝光后才被揭发，被告当天也发讯息取消原定值班。
+
+副检察司艾努阿蒂拉要求法庭判处适当刑罚，以警惕被告，并强调她曾为病人注射，涉及公众安全。
+
+被告求情时请求法庭判处最低罚款，不要判她坐牢，理由是她离婚后需独自抚养一名孩子。
+
+她也向法庭透露，自己有精神健康问题，并持有残疾人士（OKU）卡。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉冒用他人身份假扮医生 女子应征诊所职位被捕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/e94b33c93f394973cb45c505248dccb8.png?w=800&ssl=1&quality=75"></div><p align="center"><em>反复胃痛别轻视 医生警告“自我诊断”或延误肠癌治疗</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/6b465a60bfa8e4f8f3c768a6d3a086c9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>祖基菲里：卫生部推动六大改革 重建医疗体系信心</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/f69274bb71050005723845db34f43f3c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>嘉玛丽雅向白衣天使致敬 感谢无私奉献守护健康</em></p>
+
+標籤：医生、诊所
+
+
+---
+### 空军资产运毒集团首脑仍在逃 警搜斗湖民宅扣两辆四轮驱动
+
+*2026-12-22 08:09｜马新社*
+
+警方突击斗湖民宅扣押两辆四驱车，调查空军资产走私毒品集团，29人扣留助查，追缉首脑洪裕轩等多人，起获毒品值5688万令吉。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/d062b1da2ba3e9cbc5b84ef693f818cf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>空军资产运毒集团首脑仍在逃 警搜斗湖民宅扣两辆四轮驱动</em></p>
+
+（吉隆坡22日讯）警方于12月17日突击搜查沙巴斗湖一间民宅，相信是警方正在通缉的一名利用空军资产走私毒品集团关键人物的名下资产。
+
+武吉阿曼全国警察毒品罪案调查局总监拿督胡申指出，警方也在突击搜查行动中扣押两辆四轮驱动车，分别是丰田普拉多（Toyota Prado）和福特游骑侠（Ford Ranger）。
+
+他接受马新社询问时说，调查仍在进行中，警方怀疑嫌犯利用这些车辆走私和分销毒品。
+
+他也不排除将展开数轮后续突击搜查行动，以鉴定该集团通过分销毒品活动收益所获的资产。
+
+目前，警方积极追踪数人，包括一名绰号为“迈克”的男子，即47岁的洪裕轩（Ang Yue Suien），相信是整个集团的首脑，以及4名嫌犯分别是38岁的哈里依拉旺，又称“阿耶”（Aye）或“阿吉”（Aji）、34岁的邓顺泉（Thomas Then Soon Chuan），以及34岁的夫妻档纳兹里法费沙和努鲁莱达。
+
+另一名主嫌大卫乌丁日前在北加里曼丹省打拉根落网后，已于本月17日被引渡回国。
+
+目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
+
+此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/098653c4e606e9ee9a0ea64816086825.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉滥用空军资产运毒案 大卫乌丁为集团首脑左右手</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/76317bc7cbca5160e32e608ba1a92ddc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方援引有组织犯罪条文 调查运毒集团主谋大卫乌丁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/84d2e1fa31517bf59f290d2d84978146.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>空军基地运毒案：主嫌大卫乌丁再延扣6天助查</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/18442fdf630aadaafb35722d4c77065a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>涉军机走私毒品案首脑 料明日从印尼押返大马</em></p>
+
+標籤：空军基地、运毒、胡申奥马
+
+
+---
+### 度假村倾倒垃圾散发恶臭 土地矿务局勒令3月内清空
+
+*2026-12-22 07:57｜Suhaila Shahrul Annuar*
+
+巴生加埔柏勒巴农业度假村因倾倒垃圾造成恶臭污染，遭雪州土地及矿务局勒令3个月内清空垃圾并修复土地，业者承诺承担全部责任。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/41d4ae1049d69b7c8730fdf9197e118f.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>度假村倾倒垃圾散发恶臭 土地矿务局勒令3月内清空</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2e1378b2b6f604dbb0fbbc88e75537f4.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/06f48c0983a565c0ac92be23a29127d6.jpg?w=800&ssl=1&quality=70"></div>
+
+（巴生22日讯）位于巴生加埔柏勒巴（Perepat）的农业度假村，因在农业及休闲用地倾倒垃圾，造成严重的恶臭污染，遭雪兰莪州土地及矿务局（PTGS）勒令在3个月内清空垃圾，并对受污染的土地展开修复工作。
+
+雪州土地及矿务局接获有关地区非法倾倒垃圾、散发恶臭，并影响周边居民生活的投诉后，向有关公司发出上述指示。
+
+PTGS合规与执法组首席助理主任诺妮亚妮指出，当局于本月17日展开联合调查时发现，有关土地堆满住家与湿垃圾，散发的恶臭甚飘至约400米以外。
+
+她表示，调查也发现，该地段原有的池塘已被垃圾填埋，随后再覆盖一层红泥土以垫高地面。
+
+她说，当局要求有关公司严正予以承诺，皆因这已影响周边居民的生活，业者不能只顾着赚钱，现场的臭味非常浓烈，尤其在下雨后更为严重。
+
+她今日巡视有关地点后说，有关业者已承认犯错，因此当局要求对方给予充分合作，确保从明年1月4日起展开清理工作，并于同年4月5日前完工。
+
+诺妮亚妮提及，当局将继续展开后续检查，以评估及确认业者是否遵守清理及修复土地的指示。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e741106f8ff415bd01380a9b16d61cbd.jpg?w=800&ssl=1&quality=75"></div>
+
+她补充，当局也获悉，巴生县土地局已向相关单位发出通知，而巴生皇城市政厅（MBDK）也已根据各自的法律权限，采取执法行动。
+
+另一方面，巴生柏兰岭花园（Taman Klang Perdana）睦邻计划（KRT）主席阿都阿兹沙哈指出，居民早在今年8月至9月，便开始投诉当地的异味污染问题，包括患有哮喘的居民。
+
+他说，相关投诉随后被转交乡村发展与治安委员会，而居民也在10月受促致函雪州土地及矿务局反映问题。
+
+然而，随着恶臭问题日益严重，居民最终发起联署请愿，并于上周五向雪州土地及矿务局提交抗议请愿书。
+
+他说，居民没有其他问题，唯一困扰他们的就是恶臭污染，希望问题能获妥善解决，也希望清理工作能在规定期限内完成，尤其是在斋戒月及开斋节来临之际。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/875774c526656271cf8980b0891a9ef0.jpg?w=800&ssl=1&quality=75"></div>
+
+与此同时，有关地段的经营者拿督阿末慕拉承诺，将全面承担清理垃圾及修复土地的责任。
+
+他解释，有关土地原本计划发展为生态旅游度假村，惟却面临污水流入地段的问题。
+
+他说，公司接受当局的劝告，并将采取后续行动，解决周边居民所面对的问题。
+
+他强调，对于这起事件，他将彻底负起全部责任，附近的邻居也是他的朋友，他不会放任问题不管。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/359c80160a333f774c10d64775e5afac.jpg?w=800&ssl=1&quality=75"></div>
+
+较早前，有关地段散发恶臭、影响周边居民生活的问题在社交媒体广泛流传，引起关注。
+
+雪州土地及矿务局此前发文告指出，有关地段属于巴生加埔区第43205号地段（Lot 43205）的一部分，并于2005年7月7日根据国家土地法典（828法令）第62条文，宪报颁布为农业及休闲公园用途。
+
+该地段的部分土地随后于2022年，根据同一法令第63条文，批准租赁予某私人公司并为期5年，租约将于2027年1月2日届满。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>7岁女童度假村泳池溺水 送院抢救后不治</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/aae397a5a588aebc3a2b01e8d056ffc5.png?w=800&ssl=1&quality=75"></div><p align="center"><em>这次轮到茅草山！诈骗集团租荒废度假村当大本营</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/a51445555faab532ff7f23da844ff940.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>林明废弃度假村沦诈骗基地 警再捕12外籍嫌犯</em></p>
+
+標籤：度假村、土地及矿物局、污染
+
+
+---
+### 部分国阵阁员愿续留政府 安华：元首谕令等候辞呈
+
+*2026-12-22 07:50｜马新社*
+
+首相安华指出部分国阵正副部长已向国家元首表明同意继续服务，他宣布展延内阁领导层决定，并强调团结政府协议支持政府满5年执政期。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3de1f84842a42aef12b485bf1703577f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>部分国阵阁员愿续留政府 安华：元首谕令等候辞呈</em></p>
+
+（吉隆坡22日讯）相拿督斯里安华指出，国阵的部分正副部长已向国家元首苏丹依布拉欣陛下表明，同意继续为政府服务。
+
+他说，他今早面圣时，已向陛下禀报数名国阵正副部长的辞职意愿，因此，陛下谕令等候他们的辞呈。
+
+鉴于一些正副部长表明愿意继续服务，因此，他宣布展延一切决定，特别是关于内阁领导层的职务，以便先获取这方面的说明。
+
+安华强调，与国阵签署的协议以组织团结政府，是支持当今政府满5年的执政期。
+
+他说，他看到有很大的空间，以便更快速地启动改革议程，这包括透过2035年土著经济转型计划（PuTERA35），强化土著及马来社会，不被如之前养成的政治精英群体所独占。
+
+他也说，政府也致力于继续强化巩固伊斯兰的议程。
+
+此外，安华指出，政府将继续致力于加强国家经济，确保经济发展能转化为提升人民福祉。
+
+他说，政府的重点始终是加强国家经济、提升人民福祉，以及维护人民利益。
+
+【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=800&ssl=1&quality=75"></div>
+
+国阵30议员撤回支持 安华仍握126席简单多数
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/02/b5bfa5381d95eb2bb9887605029f8ef4.jpg?w=800&ssl=1&quality=75"></div>
+
+巫统国阵撤回对安华支持 国阵部长副部长一致辞职
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/828a2bad84f198ac00d3abd9ae445a1a.jpg?w=800&ssl=1&quality=75"></div>
+
+安华伉俪祝华社冬至快乐 盼汤圆传统弘扬团结和谐
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad7e79d5ac566953cb1fcdde2fa45c76.jpg?w=800&ssl=1&quality=75"></div>
+
+標籤：安华、元首、国阵
+
+
+---
 ### 新山致命撞后逃事故 47岁巴士司机落网延扣4天
 
 *2026-12-22 07:36｜雪兰莪媒体团队*
@@ -58,13 +310,19 @@
 
 此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
 
+较后，反洗黑钱罪案调查组主任拿督法兹利指出，该名金店创办人已遭延扣6天，以协助调查连锁金店的洗黑钱案件。
+
+他今日发文告说，目前调查工作还在进行，警方将根据所掌握的事实、证据及调查结果，并依据现行法律规定，采取进一步行动。
+
+“民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
+
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e5c4eb994a41b7826a841c6844ab3631.png?w=800&ssl=1&quality=75"></div><p align="center"><em>抢劫加影金店两男子认罪 判监9年及鞭笞3下</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>经营模式令人起疑 警方证实昨查涉案金店</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
 
 標籤：金店、AMLA、录口供
 
@@ -130,7 +388,7 @@
 
 槟城霹雳路商店前斗殴 警起获铁棒椅子头盔捕3人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75"></div>
 
 推槟城港口私人5G试点计划 张念群冀扩大工业领域应用
 
@@ -394,7 +652,7 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 
 佐哈里：尚未阅读文告 婉拒评论国阵撤回支持
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2b4b3cdbcf2b6101db474444ab33ab6e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b4b3cdbcf2b6101db474444ab33ab6e.jpg&q=75"></div>
 
 巫统最高理事会拍板 维持退出团结政府拒认内阁改组
 
@@ -406,7 +664,7 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 
 赛夫丁促巫统退出雪州政府 辞去所有政治委任官职
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div>
 
 標籤：巫统、旺罗斯迪、国阵总辞
 
@@ -476,19 +734,19 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 
 部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e995137b931e5deb79d82875c672e1ea.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe995137b931e5deb79d82875c672e1ea.jpg&q=75"></div>
 
 工业区垃圾新制影响执照更新 游佳豪促MPAJ暂缓寻双赢方案
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3f3347f33bc1a361a104fe69691148a7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3f3347f33bc1a361a104fe69691148a7.jpg&q=75"></div>
 
 商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div>
 
 方便学生步行上下学 MPAJ耗43万令吉建人行道
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed98a675507372e6fbac8036ded83cfe.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed98a675507372e6fbac8036ded83cfe.png&q=75"></div>
 
 標籤：MPAJ、班登、匹克球
 
@@ -552,7 +810,7 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 
 熊猫“辰星”“晓月”抵马展开隔离检疫 范长锡：先适应环境暂不亮相
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/00195dcaa6842cb10cd415c787fdb91f.png?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/00195dcaa6842cb10cd415c787fdb91f.png?w=800&ssl=1&quality=70"></div>
 
 印尼首只本土熊猫宝宝亮相 “里奥”超萌登场！
 
@@ -624,55 +882,13 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>每人收RM300载非法移民 本地男遭警方逮捕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>峇都巴辖惊现男浮尸 主谋与另一嫌犯落网</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>峇都巴辖惊现男浮尸 主谋与另一嫌犯落网</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f63811ffbfe07bfdf485f12e343508d9.png?w=800&ssl=1&quality=75"></div><p align="center"><em>邦咯岛海域惊现男浮尸 身份仍待确认</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e35b6557544f6ed36d2b21f75544f4ec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州犯罪率降23% 分析员：警民共享情报是关键</em></p>
 
 標籤：警方、话望生、浮尸
-
-
----
-### 学者建议引入有轨电车 完善住宅区与车站连接
-
-*2026-12-22 04:08｜Nurdini Rosliza*
-
-博特拉商学院学者阿末拉兹曼建议引入有轨电车，连接住宅区与主要车站，解决首末一里路接驳难题，并缓解雪州交通拥堵。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90154cf5736d38f79b00fbb26c552b69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>学者建议引入有轨电车 完善住宅区与车站连接</em></p>
-
-（莎阿南22日讯）有学者建议引入有轨电车，完善公共交通接驳服务，为居民日常出行提供便利，并缓解城市交通拥堵。
-
-博特拉商学院工商管理硕士课程主任阿末拉兹曼指出，有轨电车可补充现有铁道网络，连接住宅区与主要车站，解决居民从住家前往车站，以及从车站抵达最终目的地的首末一里路接驳难题。
-
-他接受《当今雪州》访问时表示，提供有轨电车服务，不仅能让居民更便捷地出行，也有助于缓解当前严重的交通拥堵问题。
-
-他强调，完善住宅区与车站之间的交通连接，是提升公共交通实用性的关键，也能减少民众对私家车的依赖。
-
-阿末拉兹曼补充，日常通勤人流是造成交通拥堵的主要因素，尤其是往返吉隆坡及布城工作或办事的民众。
-
-他指出，居民每天在雪兰莪、吉隆坡和布城之间流动，为道路带来庞大交通压力。未来若能进一步发展铁道及有轨电车服务，将有助于缓解这一问题。
-
-他认为，在更完善的铁道网络基础上发展有轨电车系统，不仅能让出行更轻松，也能提升雪州作为宜居州属的吸引力。
-
-谈及提升公共交通网络效率，阿末拉兹曼提出三大优先事项：衔接现有与新建铁道网络、连接战略地区及经济活动中心，以及确保社会各阶层都能享有公共交通服务。
-
-他指出，现有与新建铁道网络之间的无缝衔接至关重要，可让乘客顺畅换乘，完成行程。
-
-同时，公共交通网络也应覆盖战略地区及经济活动中心，方便居民前往工作地点、商业区及其他主要目的地。
-
-他强调，公共交通服务必须兼顾所有人的需求，包括居住在远离车站地区的居民，以及具有不同出行需求的人士。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/aa1426d1432ab25649c92004445ebd4e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州今年接获2145宗露天焚烧案 嘉玛丽雅：近八成属小规模活动</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/e4f1cd9018a82857caf31bdb989c80d5.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>住家无牌养动物 MBDK查获40鸡20鸭10狗</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/21918597f11cc2206e80c99f7b5c0061.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MARRIS拨款350万 USJ多区道路将重铺</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/08943cc8fa5a71acc0056fef793c7428.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥打白沙罗议员促增设AED 提升应对心脏骤停紧急情况</em></p>
-
-標籤：有轨电车、住宅区、接驳系统
 
 
 ---
@@ -705,44 +921,6 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e8e4e0bd788ebfe3492c2679587479a4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>实达城购物中心发生小火灾 店员及时扑灭无人伤亡</em></p>
 
 標籤：火灾、巴生港口、雪州消拯局
-
-
----
-### MBSJ共385员工获200令吉援助 助减子女开学经济负担
-
-*2026-12-22 03:56｜Adam Azman*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/95727798ad5cb23969db37050d7d39ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBSJ共385员工获200令吉援助 助减子女开学经济负担</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b11c29807301aae7ad068c1b69c52ee2.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南22日讯）为协助公务员减轻子女开学的经济负担，梳邦再也市政厅（MBSJ）日前透过“2027年重返校园计划”，向385名员工派发200令吉的购物券和学习用品。
-
-市政厅指出，此举旨在支持员工子女的教育需求，同时在机构内部营造更强大的关爱和福祉文化。
-
-市政厅补充，该计划由MBSJ体育福利俱乐部和马来西亚公务员夫人及女公务员协会（PUSPANITA）联合举办，战略合作伙伴为Canggih Sutera有限公司。
-
-MBSJ昨日（21日）透过脸书发文称：“该计划体现了市政厅致力于提升员工福利的承诺，特别是减轻家长为子女开学而作准备的经济负担。”
-
-这些援助计划于昨日在市政厅的肯纳加礼堂和肯纳加广场，举行移交仪式，并由梳邦再也市长拿督鲁迈兹主持。
-
-环保住家可获门牌税回扣 梳邦再也市厅最高回扣250令吉
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5bdf2a3e8d7d700aa58d45f3c1ca9184.jpg?w=800&ssl=1&quality=75"></div>
-
-蒲种城市7路发生路陷？ 市议员澄清是施工现场
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/310945428f23548503bf877fa5f5e6e7.jpg?w=800&ssl=1&quality=75"></div>
-
-无牌营业2年无视通知 沙登按摩院被取缔查封
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2d37f3ec861e21ec45d6187206d09b7d.jpg?w=800&ssl=1&quality=75"></div>
-
-MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/f1271ab2b2f4e8df30b3dc033f60867a.webp?w=800&ssl=1&quality=75"></div>
-
-標籤：MBSJ、重返校园
 
 
 ---
@@ -780,7 +958,7 @@ MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛夫丁促巫统退出雪州政府 辞去所有政治委任官职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div><p align="center"><em>赛夫丁促巫统退出雪州政府 辞去所有政治委任官职</em></p>
 
 標籤：阿米鲁丁、宣誓、佐汉马末
 
@@ -856,11 +1034,11 @@ MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅
 
 冬至是华人传统节日，标志着冬季的开始，这天是全年白昼最短、黑夜最长的一天。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e4c1d3fa730c6b7452b96d4e78d2eff0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
 PHB亏损逐年收窄至910万 安华：预计明年恢复盈利
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=800&ssl=1&quality=75"></div>
 
 F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻
 
@@ -874,233 +1052,83 @@ F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻
 
 
 ---
-### 劳勿工程局工程师收贿27万 罪名成立判监8个月
+### 学者建议引入有轨电车 完善住宅区与车站连接
 
-*2026-12-22 02:44｜雪兰莪媒体团队*
+*2026-12-22 04:08｜Nurdini Rosliza*
 
-劳勿公共工程局高级助理工程师莫哈末法里沙48项收贿罪名成立，涉及款项27万零400令吉，被判监禁8个月，获准暂缓执行待上诉。
+博特拉商学院学者阿末拉兹曼建议引入有轨电车，连接住宅区与主要车站，解决首末一里路接驳难题，并缓解雪州交通拥堵。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/8b8fff99490a92dbd28478ea3766c427.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>劳勿工程局工程师收贿27万 罪名成立判监8个月</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90154cf5736d38f79b00fbb26c552b69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>学者建议引入有轨电车 完善住宅区与车站连接</em></p>
 
-（莎阿南22日讯）一名高级助理工程师因48项收贿罪名成立，涉及款项总额达27万零400令吉，今日在关丹地庭被判监禁8个月。
+（莎阿南22日讯）有学者建议引入有轨电车，完善公共交通接驳服务，为居民日常出行提供便利，并缓解城市交通拥堵。
 
-据《大都会日报》报道，法官莎兹琳娜宣判时指出，控方已在毫无合理疑点的情况下，证明47岁被告莫哈末法里沙的罪名成立。
+博特拉商学院工商管理硕士课程主任阿末拉兹曼指出，有轨电车可补充现有铁道网络，连接住宅区与主要车站，解决居民从住家前往车站，以及从车站抵达最终目的地的首末一里路接驳难题。
 
-法庭裁定，被告每项罪名各判监禁8个月，所有刑期同期执行，因此实际服刑期为8个月。
+他接受《当今雪州》访问时表示，提供有轨电车服务，不仅能让居民更便捷地出行，也有助于缓解当前严重的交通拥堵问题。
 
-辩护律师阿末扎哈里及诺阿兹迪安娜随后申请暂缓执行刑罚，获法庭批准，以待上诉结果。法庭同时将被告的保释金提高至3万令吉，并要求由一名担保人担保。
+他强调，完善住宅区与车站之间的交通连接，是提升公共交通实用性的关键，也能减少民众对私家车的依赖。
 
-案情显示，莫哈末法里沙在劳勿公共工程局担任高级助理工程师，被控在未提供任何回报的情况下，通过48笔交易收受款项。每笔金额介于1000令吉至9万5000令吉，总额为27万零400令吉。
+阿末拉兹曼补充，日常通勤人流是造成交通拥堵的主要因素，尤其是往返吉隆坡及布城工作或办事的民众。
 
-有关款项由一名与被告公务有关联的男子，通过银行户口以线上转账方式汇入。
+他指出，居民每天在雪兰莪、吉隆坡和布城之间流动，为道路带来庞大交通压力。未来若能进一步发展铁道及有轨电车服务，将有助于缓解这一问题。
 
-上述罪行发生于2019年10月至2022年12月期间，地点为劳勿一家银行。
+他认为，在更完善的铁道网络基础上发展有轨电车系统，不仅能让出行更轻松，也能提升雪州作为宜居州属的吸引力。
 
-被告在刑事法典第165条文下被控。根据该条文，一旦罪成，可被判最高2年监禁、罚款，或两者兼施。
+谈及提升公共交通网络效率，阿末拉兹曼提出三大优先事项：衔接现有与新建铁道网络、连接战略地区及经济活动中心，以及确保社会各阶层都能享有公共交通服务。
 
-此案由马来西亚反贪污委员会副检察司依祖安法哈娜负责主控。
+他指出，现有与新建铁道网络之间的无缝衔接至关重要，可让乘客顺畅换乘，完成行程。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/e0d708d62fc3fad9b965710cc74b0cff.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【沙拉瓦南庭案】地庭择定3月开审</em></p>
+同时，公共交通网络也应覆盖战略地区及经济活动中心，方便居民前往工作地点、商业区及其他主要目的地。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/91be2a19aa2eb5497ab68771339765b3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>收贿3000万助企业减税1.4亿 反贪会逮捕公仆延扣6天助查</em></p>
+他强调，公共交通服务必须兼顾所有人的需求，包括居住在远离车站地区的居民，以及具有不同出行需求的人士。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d1c016278c0442d50c5e1c2779bddfd7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【沙拉瓦南庭案】安华表明不介入 交相关机构处理</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/aa1426d1432ab25649c92004445ebd4e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州今年接获2145宗露天焚烧案 嘉玛丽雅：近八成属小规模活动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/307119fe5cb0d32f1f436142b3055bde.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>反贪会起获150万现金捕13人 包括某政府机构局长及前局长</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/e4f1cd9018a82857caf31bdb989c80d5.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>住家无牌养动物 MBDK查获40鸡20鸭10狗</em></p>
 
-標籤：收贿、工程局、工程师
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/21918597f11cc2206e80c99f7b5c0061.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MARRIS拨款350万 USJ多区道路将重铺</em></p>
 
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/08943cc8fa5a71acc0056fef793c7428.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥打白沙罗议员促增设AED 提升应对心脏骤停紧急情况</em></p>
 
----
-### 佐汉马末宣誓就任上议员 正式出任新任财政部长
-
-*2026-12-22 02:38｜马新社*
-
-新任财政部长丹斯里佐汉马末今早在国会上议院宣誓就任上议员，任期从12月21日至2029年12月20日，为期3年。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/917d79192bcaa10ed67121204dc2d5cc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>佐汉马末宣誓就任上议员 正式出任新任财政部长</em></p>
-
-（吉隆坡22日讯）新任财政部长丹斯里佐汉马末今早在国会上议院宣誓就任上议员，与另外两名新任上议员一同在国家元首苏丹依布拉欣的委任下履新。
-
-上议院主席拿督斯里阿旺比米在致词时欢迎3名新任上议员，并指出佐汉马末是获国家元首苏丹依布拉欣委任，任期从12月21日至2029年12月20日，为期3年。
-
-他相信，佐汉马末的经验将有助于加强上议院的服务，尤其是在财政管理、经济政策及人力资本发展方面。
-
-首相拿督斯里安华昨日宣布卸下财长职，改兼任内政部长，至于财政部秘书长佐汉马末则获元首御准出任新任财长。
-
-现年54岁的佐汉于2023年2月受委为财政部秘书长，他毕业于剑桥大学，拥有一等荣誉学位，同时具备英格兰及威尔士特许会计师公会（ICAEW）的特许会计师资格。
-
-他也曾担任财政部国家预算主任，以及马来西亚人才机构总执行长。
-
-另外，苏丹依德理斯教育大学（UPSI）讲师柏翠西亚加宁博士，以及诗巫乡区议会（MDLBS）主席森普莱彼得斯恩莱，也宣誓就任上议员。
-
-阿旺比米指出，两人也由元首委任，任期为3年，从12月22日起至2029年12月21日。
-
-他说，柏翠西亚曾担任教师及苏丹依德理斯教育大学语言讲师，其经验将丰富有关教育的辩论，以及提升伊班族的语言与文化地位。
-
-阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f093ec19ab8ce109d5187a8a023ee78.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华内阁小改组 阿米鲁丁佐汉马末今早宣誓入阁</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c61bcfe2a668b43dd69bc5a2f2a74065.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>三人宣誓就任上议员 祖基菲里哈山进入第2届任期</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/7068cf7db6579372239284d6563b5574.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>聂阿都宣誓续任上议员</em></p>
-
-標籤：佐汉马末、财政部长、上议员、宣誓
+標籤：有轨电车、住宅区、接驳系统
 
 
 ---
-### 峇株巴辖西南方海域3.2级地震 气象局：不构成海啸威胁
+### MBSJ共385员工获200令吉援助 助减子女开学经济负担
 
-*2026-12-22 01:41｜雪兰莪媒体团队*
+*2026-12-22 03:56｜Adam Azman*
 
-峇株巴辖西南方海域今早7时10分发生3.2级浅层地震，震源深度约10公里，气象局确认属轻微地震，不会引发海啸。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/95727798ad5cb23969db37050d7d39ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBSJ共385员工获200令吉援助 助减子女开学经济负担</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/dbaa0a66030bd8292f30b221812a645b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>峇株巴辖西南方海域3.2级地震 气象局：不构成海啸威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b11c29807301aae7ad068c1b69c52ee2.jpg?w=800&ssl=1&quality=75"></div>
 
-（莎阿南22日讯）柔佛峇株巴辖西南方海域今早发生3.2级浅层地震，震源深度约10公里，大马气象局确认此次地震不会对马来西亚构成海啸威胁。
+（莎阿南22日讯）为协助公务员减轻子女开学的经济负担，梳邦再也市政厅（MBSJ）日前透过“2027年重返校园计划”，向385名员工派发200令吉的购物券和学习用品。
 
-根据气象局发布的消息，地震于今早7时10分发生，震中位于峇株巴辖西南方约24公里处，距离印尼丹绒巴莱西北方约105公里。
+市政厅指出，此举旨在支持员工子女的教育需求，同时在机构内部营造更强大的关爱和福祉文化。
 
-气象局指出，此次地震属于轻微地震，不会引发海啸，民众无需过度担忧。
+市政厅补充，该计划由MBSJ体育福利俱乐部和马来西亚公务员夫人及女公务员协会（PUSPANITA）联合举办，战略合作伙伴为Canggih Sutera有限公司。
 
-峇株巴辖海域发生4.4级地震 当地及周边地区有震感
+MBSJ昨日（21日）透过脸书发文称：“该计划体现了市政厅致力于提升员工福利的承诺，特别是减轻家长为子女开学而作准备的经济负担。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/63b2e2b67c7f46aa37af54d3c4b06d84.jpg?w=800&ssl=1&quality=75"></div>
+这些援助计划于昨日在市政厅的肯纳加礼堂和肯纳加广场，举行移交仪式，并由梳邦再也市长拿督鲁迈兹主持。
 
-印尼马鲁古群岛强震 7.2级地震未引发海啸
+环保住家可获门牌税回扣 梳邦再也市厅最高回扣250令吉
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/171bc573bc2c3621ab2f7773e024980e.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5bdf2a3e8d7d700aa58d45f3c1ca9184.jpg?w=800&ssl=1&quality=75"></div>
 
-北苏门答腊发生5.2级地震 大马气象局：无海啸威胁
+蒲种城市7路发生路陷？ 市议员澄清是施工现场
 
-標籤：地震、峇株巴辖、大马气象局、海啸
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/310945428f23548503bf877fa5f5e6e7.jpg?w=800&ssl=1&quality=75"></div>
 
+无牌营业2年无视通知 沙登按摩院被取缔查封
 
----
-### 巫统最高理事会拍板 维持退出团结政府拒认内阁改组
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2d37f3ec861e21ec45d6187206d09b7d.jpg?w=800&ssl=1&quality=75"></div>
 
-*2026-12-22 01:01｜雪兰莪媒体团队*
+MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅
 
-巫统最高理事会宣布维持退出团结政府立场，拒绝承认内阁改组，阿末扎希称巫统与国阵部长已集体辞职。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/f1271ab2b2f4e8df30b3dc033f60867a.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/334b8e55d248d9100b8515410692daeb.png?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统最高理事会拍板 维持退出团结政府拒认内阁改组</em></p>
-
-（莎阿南22日讯）巫统最高理事会正式表态，维持退出团结政府的决定，并拒绝承认21日下午公布的内阁改组安排。
-
-巫统主席阿末扎希昨晚在最高理事会会议结束后召开记者会，公布上述决议。
-
-阿末扎希表示，最高理事会重申了他此前以巫统主席兼国阵主席身份发表的文告内容，一致决定巫统与国阵不再与希盟合作，也不再支持首相安华。
-
-他指出，根据他以巫统主席及国阵主席身份所获的授权，所有来自巫统和国阵的部长及副部长已于21日上午 集体辞职 。
-
-因此，他强调，21日下午公布的任何内阁改组安排，均已不再相关，也与巫统及国阵无关。
-
-多名党内高层出席了当晚的最高理事会会议，包括巫统署理主席莫哈末哈山、副主席旺罗斯迪、佐哈里阿都干尼及卡立诺丁，以及其他最高理事会成员。
-
-首相安华于21日下午在获得国家元首御准后宣布内阁改组，委任 卡立诺丁 出任副首相，并保留来自国阵及巫统的部长与副部长。
-
-安华同时披露，国家元首已接纳阿末扎希当天提呈的副首相辞呈。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/828a2bad84f198ac00d3abd9ae445a1a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统国阵撤回对安华支持 国阵部长副部长一致辞职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2b4b3cdbcf2b6101db474444ab33ab6e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>佐哈里：尚未阅读文告 婉拒评论国阵撤回支持</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/e53f6983dfc7fc9315e6f7f4b981cc29.png?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统留守团结政府 阿末扎希否认策反</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/4001fe3d22103ac8d06f336750de172a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安华驳斥传言·否认政府不稳定 续专注施政不急改组内阁</em></p>
-
-標籤：安华、巫统、阿末扎希、内阁改组
-
-
----
-### 《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身
-
-*2026-12-21 11:59｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F04%2Ff28e4027a713ed5ca65fb022f2254a44.jpg&q=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2F6ccf9b1ac27d4512e695f6601fc88854.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F10%2F7a1d9be15772a1239806ee2d11684244.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fcbdec8e5f9cf2607906a9f9e18dfd4ed.png&q=75"></div>
-
-（吉隆坡21日讯）性骚扰并非女性独有的遭遇，男性同样可能成为受害者，包括面对不受欢迎的性暗示、身体触碰、尾随，甚至在职场上遭受令人难堪的对待。
-
-现年40岁、来自吉打的健身教练扎夫里尔透露，他曾多次遭男性提出带有性意味的要求，甚至有人未经同意触碰他的身体，让他感到不安。
-
-他说，部分人士不仅对他提出不受欢迎的性邀约，还试图强迫他满足对方的性需求。
-
-“我曾经被一名男子一路尾随到家，也有人试图逼我满足他们的性要求。”
-
-“还有人竟然未经我的同意，就随意触碰我的身体，仿佛认为这种行为根本没有错。”
-
-扎夫里尔接受马新社访问时坦言，这些经历让他感到非常困扰，也对自身安全产生担忧。
-
-扎夫里尔表示，骚扰他的人不仅包括单身男性，也有已经结婚或拥有伴侣的人士。
-
-他认为，自己外形俊朗、身材健硕，因此经常成为他人关注的对象，也更容易遇到不受欢迎的骚扰行为。
-
-由于健身教练的工作性质需要接触不同人士，他如今在与陌生人见面时，都会格外小心。
-
-他说，过去的经历已让他对某些表现出不当意图的人产生戒心。
-
-不过，当被问及是否曾对骚扰者采取法律行动时，他坦言没有这个打算。
-
-他解释，法律程序可能繁琐且耗时，因此宁愿采取较直接的方式，例如封锁骚扰者的联系方式，以避免继续受到骚扰。
-
-尽管如此，他承认，相关经历仍影响自己与他人接触时的安全感。
-
-扎夫里尔强调，任何未经同意、带有性意味的行为，都不应该被视为玩笑或无关紧要的小事。
-
-“必须强调，任何未经同意的性行为或带有性意味的举动，都不能被当成玩笑或小事，而是侵犯个人权利和尊严的行为。”
-
-他说，自己的经历证明，性骚扰不分性别、外貌或社会地位，任何人都可能成为受害者。
-
-“每个人都应该受到尊重，也应该获得保护，免受类似行为侵犯。”
-
-他认为，社会不应因为受害者是男性，就轻视他们所面对的骚扰或心理压力。
-
-另一方面，一名化名迈克尔的32岁男性公务员，也因两年前遭一名女性上司审视身体及穿着，而感到羞辱。
-
-迈克尔声称，该名女上司曾质疑他的穿着偏向女性化。
-
-他忆述，2024年7月30日，他与该名女上司会面时，对方仔细打量他的身体，还要求他掀起裤脚，随后又将目光转向他的上衣，并质疑他所佩戴的腰带及鞋子等配件。
-
-“虽然整个过程没有涉及身体接触，但对我而言，这是一件非常羞辱的事情。”
-
-他说，尤其对方是掌握工作职权的上司，这种针对他身体及外表的审视，更让他感到难堪。
-
-迈克尔认为，事件不仅涉及个人穿着问题，也关系到职场尊严、个人界限，以及员工不应因外貌或穿着而受到羞辱的基本权利。
-
-迈克尔表示，事发后，他开始上网搜寻可以采取的法律行动，并因此得知反性骚扰仲裁庭（TAGS）的存在。
-
-除了报警，他也决定向仲裁庭提出申诉，希望当局根据相关证据，评估女上司的行为是否符合2022年反性骚扰法令所规定的性骚扰定义。
-
-他说，反性骚扰仲裁庭为受害者提供专门的正式申诉渠道，让他们能够通过法律机制寻求公道。
-
-“对我而言，除了报警，向反性骚扰仲裁庭投诉同样重要，因为这个机构为面对性骚扰的人提供了正式的申诉平台。”
-
-他强调，每个人都应该受到尊重，不论外貌、穿着或职位高低，都不应该成为遭受羞辱的理由。
-
-“每个人都有权获得尊重，无论外表或社会地位如何，个人尊严都必须受到维护，包括在工作场所。”
-
-迈克尔透露，他向反性骚扰仲裁庭提出的案件目前仍在审理中。
-
-根据2022年反性骚扰法令，反性骚扰仲裁庭负责处理相关申诉，并根据证据判断被投诉行为是否构成性骚扰。
-
-上述案例也反映，男性同样可能遭遇性骚扰，但部分受害者因为担心程序繁琐、耗费时间，或不清楚现有申诉机制，而选择不采取进一步行动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc72fc90da55dff9099597b17dded2252.png&q=75"></div><p align="center"><em>《沉默的伤痕1》前夫网上散播私人照 女子蒙羞4年难走出阴影</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F1076b5b9fd67b0cfbf3c34ad53a50190.jpg&q=75"></div><p align="center"><em>反性骚仲裁庭60天审80案 多地闭门进行保护受害人</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F818973823f2fdfd29228de804a103431.jpg&q=75"></div><p align="center"><em>槟教育局：涉猥亵男学生教师 结束延扣后将调职</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
-
-標籤：性骚扰、性暗示、法律行动、羞辱、TAGS、反性骚扰仲裁庭
+標籤：MBSJ、重返校园
 
 
 ---
@@ -1218,11 +1246,11 @@ F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f093ec19ab8ce109d5187a8a023ee78.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e4c1d3fa730c6b7452b96d4e78d2eff0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
 赛夫丁促巫统退出雪州政府 辞去所有政治委任官职
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div>
 
 明年续拨220万加强疾病预防 阿米鲁丁促民善用免费筛查服务
 
@@ -1270,7 +1298,7 @@ F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f2178e62e6b7fede349e4eae0001df1f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>BINGKAS 3.0弱势群体类别 明年1月4日开放申请</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/03/178ca6ea057e9a8451ad873cddb34265.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Mama Kerja受惠者缺席活动 不影响领取援助金资格</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F03%2F178ca6ea057e9a8451ad873cddb34265.webp&q=75"></div><p align="center"><em>Mama Kerja受惠者缺席活动 不影响领取援助金资格</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/747ec3f9a53993678ee7d0f02c297fac.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>士拉央热水湖料明年3月竣工 430万提升工程迎重开</em></p>
 
@@ -1406,7 +1434,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/5263420ba597ed056e87608003fc7c91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>郑州—吉隆坡航线货运量激增 陆兆福：大马水果出口中国提速</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
 
 標籤：铁路交通、货运、雪州铁路
 
@@ -1418,11 +1446,11 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 二维码支付日益普及，但万挠民众走访显示不同年龄层仍保留现金支付习惯，有人不熟悉二维码操作，有人随身带现金应急。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/21c6398492477d4f1dc616d70707acb3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>二维码支付渐普及 民众仍习惯随身带现金</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F21c6398492477d4f1dc616d70707acb3.jpg&q=75"></div><p align="center"><em>二维码支付渐普及 民众仍习惯随身带现金</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/c8b3ac5767671e4ce0a5e179cc284712.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Fc8b3ac5767671e4ce0a5e179cc284712.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4375e33fddc71472322c1e47034ca753.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4375e33fddc71472322c1e47034ca753.jpg&q=75"></div>
 
 (莎阿南22日讯）二维码（QR）支付在大马日益普及，正逐步改变人们的消费习惯。然而，对部分不熟悉数字交易的民众而言，现金依然是不可或缺的支付选择。
 
@@ -1432,7 +1460,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 她表示，自己每天都使用现金，即使到购物中心消费，也会选择付现；只有与丈夫一起出门时，才会使用二维码付款。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/15c6dcd3facadef0239ee8a7db2735b9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F15c6dcd3facadef0239ee8a7db2735b9.jpg&q=75"></div>
 
 她也提到，虽然万挠一带越来越多商家采用二维码收款，但大多数店铺仍接受现金支付。
 
@@ -1444,7 +1472,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 他指出，乡区仍有不少人习惯使用现金，尤其是在杂货店消费时。他通常会准备100至200令吉现金作为日常开销，其余的钱则存放在电子钱包或银行账户中。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3dcf94099cd162d4b422a0d68b12e5be.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3dcf94099cd162d4b422a0d68b12e5be.jpg&q=75"></div>
 
 数字支付的蓬勃发展，也反映在马来西亚的电子支付交易数据上。
 
@@ -1454,13 +1482,13 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 此外，保留现金支付选项，也有助于确保乡区居民及没有银行账户的群体能够继续参与经济活动。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3c5252fa7a847be220167d22c5032c72.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>二维码助学生举报霸凌威胁 专家：防患未然胜于事后追责</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F3c5252fa7a847be220167d22c5032c72.webp&q=75"></div><p align="center"><em>二维码助学生举报霸凌威胁 专家：防患未然胜于事后追责</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/01/21feab0849252e69c1c85cd4f9cb3678.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>二维码支付将征服务费？ 财政部：假信息</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F01%2F21feab0849252e69c1c85cd4f9cb3678.jpg&q=75"></div><p align="center"><em>二维码支付将征服务费？ 财政部：假信息</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/73bf59c4c5d5c7d1fa06d8d02032a021.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大马迈向无现金支付社会 学者：不能让长者及低收入群体掉队</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F73bf59c4c5d5c7d1fa06d8d02032a021.jpg&q=75"></div><p align="center"><em>大马迈向无现金支付社会 学者：不能让长者及低收入群体掉队</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/168e572032798093b8574c2ea9c1726b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>政府研究SARA二维码支付 若可行2027财案公布</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F168e572032798093b8574c2ea9c1726b.png&q=75"></div><p align="center"><em>政府研究SARA二维码支付 若可行2027财案公布</em></p>
 
 標籤：二维码、现金、数字化
 
@@ -1470,7 +1498,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 *2026-12-22 00:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>益山慈悯市集今早来到摩立、淡江、乌鲁安南及甘榜东姑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75"></div><p align="center"><em>益山慈悯市集今早来到摩立、淡江、乌鲁安南及甘榜东姑</em></p>
 
 （莎阿南22日讯）益山慈悯市集今日将在雪兰莪州4个地点开卖，居民记得带环保袋来选购各类新鲜食材。
 
@@ -1478,7 +1506,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 今日设摊的州选区包括摩立、淡江、乌鲁安南及甘榜东姑。
 
-<div align="center"><img src="https://scontent.fkul6-3.fna.fbcdn.net/v/t39.99422-6/942334126_1177879681883872_5738532491195558614_n.png?stp=dst-jpg_tt6&cstp=mx880x1088&ctp=s880x1088&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGKJm4tiXlazHOwmwyYMhSF4ZoF3yCe0SvhmgXfIJ7RK6y6ep6ps_IP1mS3u2deoow&_nc_ohc=SAjMF2awWVYQ7kNvwEhXw0n&_nc_oc=AdqdV8YD0jxdiTOomb9YiC05JXEXWDuO9unG7tK1Ijf_sSU45hd78kSNyMRDhAThwHiq6xOjOYQUIe4BSTxm1WSQ&_nc_zt=14&_nc_ht=scontent.fkul6-3.fna&_nc_gid=6yVpEVdK7wmblSFYlUillw&_nc_ss=7b3a8&oh=00_AQW2RlZ8DrY2HtPH5P0S9eIsuEkZtq1_F_FFUUxoQQZnCw&oe=6B2E9401"></div><p align="center"><em>可能是包含下列内容的图片：懒猴和文字</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul6-3.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F942334126_1177879681883872_5738532491195558614_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx880x1088%26ctp%3Ds880x1088%26_nc_cat%3D107%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_eui2%3DAeGKJm4tiXlazHOwmwyYMhSF4ZoF3yCe0SvhmgXfIJ7RK6y6ep6ps_IP1mS3u2deoow%26_nc_ohc%3DSAjMF2awWVYQ7kNvwEhXw0n%26_nc_oc%3DAdqdV8YD0jxdiTOomb9YiC05JXEXWDuO9unG7tK1Ijf_sSU45hd78kSNyMRDhAThwHiq6xOjOYQUIe4BSTxm1WSQ%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul6-3.fna%26_nc_gid%3D6yVpEVdK7wmblSFYlUillw%26_nc_ss%3D7b3a8%26oh%3D00_AQW2RlZ8DrY2HtPH5P0S9eIsuEkZtq1_F_FFUUxoQQZnCw%26oe%3D6B2E9401&q=75"></div><p align="center"><em>可能是包含下列内容的图片：懒猴和文字</em></p>
 
 由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
 
@@ -1488,19 +1516,19 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 益山慈悯市集明4地促销 一包白米12令吉
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/9a27d909ec133c45a63d1ce1fdf040c2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F9a27d909ec133c45a63d1ce1fdf040c2.jpg&q=75"></div>
 
 益山慈悯市集今4地开卖 一只肉鸡10令吉
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/167c6fdb012858797cac65a33df4fd0e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F167c6fdb012858797cac65a33df4fd0e.jpg&q=75"></div>
 
 益山慈悯市集明来到史里肯邦安、柏马登、摩立及双溪侨华
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/f4c6a9ad952a3e7e066662cf6326370b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2Ff4c6a9ad952a3e7e066662cf6326370b.jpg&q=75"></div>
 
 益山慈悯市集今移师4地点 附近居民切勿错过
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75"></div>
 
 標籤：益山慈悯市集
 
@@ -1510,11 +1538,11 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 *2026-12-22 00:00｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/A18.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>关东村明年打造全新地标 艺术设计展现村庄特色</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2FA18.jpg&q=75"></div><p align="center"><em>关东村明年打造全新地标 艺术设计展现村庄特色</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d95ed42adc0dea57452266bd9e7647fb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd95ed42adc0dea57452266bd9e7647fb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-20-at-14.03.02.jpeg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FWhatsApp-Image-2025-07-20-at-14.03.02.jpeg&q=75"></div>
 
 （加影22日讯）关东村计划明年打造全新地标，通过独特的艺术设计展现村庄特色，进一步提升知名度，吸引更多人前来打卡及认识关东村。
 
@@ -1524,7 +1552,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 “最特别的是，灯光投射至地面后，会映出‘关东’两个字，希望这项设计能在明年落实。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/19c123ef2887bdae6ccb4a7e1f498b7e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F19c123ef2887bdae6ccb4a7e1f498b7e.jpg&q=75"></div>
 
 邱金明指出，相较于其他具有鲜明特色的地方，关东村目前缺乏具代表性的地标，因此希望通过艺术设计展现村庄独有的一面，让更多人认识关东村。
 
@@ -1534,13 +1562,13 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 尽管村庄以住宅区为主，缺乏显著的商业活动及特色，但凭借优越的地理位置，不少业者利用村屋设厂，逐渐带动当地工业发展。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a6d20d295376c36539959e5d6ef125ea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>关东村今年重铺10条小巷 明年重点提升老旧暗沟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa6d20d295376c36539959e5d6ef125ea.jpg&q=75"></div><p align="center"><em>关东村今年重铺10条小巷 明年重点提升老旧暗沟</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/0a76e0f2d6fae9d6df4c4eef5e92d5f9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>关东村“村民卡”亮相 持卡可享专属消费折扣！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F0a76e0f2d6fae9d6df4c4eef5e92d5f9.jpg&q=75"></div><p align="center"><em>关东村“村民卡”亮相 持卡可享专属消费折扣！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/65b956d1f5831492e72e201a2d94d620.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>关东国际文化美食吸引约300人 促进人与人及社区交流</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F65b956d1f5831492e72e201a2d94d620.jpg&q=75"></div><p align="center"><em>关东国际文化美食吸引约300人 促进人与人及社区交流</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/aba244bee58943606d37aadee918ac21.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州皇家清真寺全年迎客破10万人次 加强伊斯兰旅游地标地位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Faba244bee58943606d37aadee918ac21.jpg&q=75"></div><p align="center"><em>雪州皇家清真寺全年迎客破10万人次 加强伊斯兰旅游地标地位</em></p>
 
 標籤：关东村、地标、邱金明
 
@@ -1550,7 +1578,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 *2026-12-21 09:33｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/9a27d909ec133c45a63d1ce1fdf040c2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>益山慈悯市集明4地促销 一包白米12令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F9a27d909ec133c45a63d1ce1fdf040c2.jpg&q=75"></div><p align="center"><em>益山慈悯市集明4地促销 一包白米12令吉</em></p>
 
 （莎阿南21日讯）益山慈悯市集明日（22日）将在雪兰莪州4个地点开卖，居民记得带环保袋来选购各类新鲜食材。
 
@@ -1558,7 +1586,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 明日设摊的州选区包括摩立、淡江、乌鲁安南及甘榜东姑。
 
-<div align="center"><img src="https://scontent.fkul6-3.fna.fbcdn.net/v/t39.99422-6/942334126_1177879681883872_5738532491195558614_n.png?stp=dst-jpg_tt6&cstp=mx880x1088&ctp=s880x1088&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGKJm4tiXlazHOwmwyYMhSF4ZoF3yCe0SvhmgXfIJ7RK6y6ep6ps_IP1mS3u2deoow&_nc_ohc=SAjMF2awWVYQ7kNvwEhXw0n&_nc_oc=AdqdV8YD0jxdiTOomb9YiC05JXEXWDuO9unG7tK1Ijf_sSU45hd78kSNyMRDhAThwHiq6xOjOYQUIe4BSTxm1WSQ&_nc_zt=14&_nc_ht=scontent.fkul6-3.fna&_nc_gid=6yVpEVdK7wmblSFYlUillw&_nc_ss=7b3a8&oh=00_AQW2RlZ8DrY2HtPH5P0S9eIsuEkZtq1_F_FFUUxoQQZnCw&oe=6B2E9401"></div><p align="center"><em>可能是包含下列内容的图片：懒猴和文字</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul6-3.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F942334126_1177879681883872_5738532491195558614_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx880x1088%26ctp%3Ds880x1088%26_nc_cat%3D107%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_eui2%3DAeGKJm4tiXlazHOwmwyYMhSF4ZoF3yCe0SvhmgXfIJ7RK6y6ep6ps_IP1mS3u2deoow%26_nc_ohc%3DSAjMF2awWVYQ7kNvwEhXw0n%26_nc_oc%3DAdqdV8YD0jxdiTOomb9YiC05JXEXWDuO9unG7tK1Ijf_sSU45hd78kSNyMRDhAThwHiq6xOjOYQUIe4BSTxm1WSQ%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul6-3.fna%26_nc_gid%3D6yVpEVdK7wmblSFYlUillw%26_nc_ss%3D7b3a8%26oh%3D00_AQW2RlZ8DrY2HtPH5P0S9eIsuEkZtq1_F_FFUUxoQQZnCw%26oe%3D6B2E9401&q=75"></div><p align="center"><em>可能是包含下列内容的图片：懒猴和文字</em></p>
 
 由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
 
@@ -1568,69 +1596,21 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 益山慈悯市集今早来到摩立、淡江、乌鲁安南及甘榜东姑
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75"></div>
 
 益山慈悯市集今4地开卖 一只肉鸡10令吉
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/167c6fdb012858797cac65a33df4fd0e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F167c6fdb012858797cac65a33df4fd0e.jpg&q=75"></div>
 
 益山慈悯市集明来到史里肯邦安、柏马登、摩立及双溪侨华
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/02/f4c6a9ad952a3e7e066662cf6326370b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F02%2Ff4c6a9ad952a3e7e066662cf6326370b.jpg&q=75"></div>
 
 益山慈悯市集今移师4地点 附近居民切勿错过
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75"></div>
 
 標籤：益山慈悯市集
-
-
----
-### 雪州铁路计划优先考量货运衔接 黄思汉：南部路线或率先启动
-
-*2026-12-21 09:01｜Yasmin Ramlan*
-
-雪兰莪州政府在制定“我们的雪州铁路计划”（Kita Selangor Rail）的发展优先次序时，将考量货运需求及通往巴生港的交通衔接，其中南部路线可能率先启动。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/68c3a3a835f7e99369fb57951c6b57c0.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>雪州铁路计划优先考量货运衔接 黄思汉：南部路线或率先启动</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/6f24a287f01d6b72de244a1046571409.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/wp-content/uploads/2021/12/ktm.jpg?w=800&ssl=1&quality=75"></div>
-
-掌管投资、贸易及交通事务的雪州行政议员黄思汉指出，州政府与多个机构、私人承包商及金融机构展开多轮讨论后，认为南部路线更具可行性，适合作为计划的首阶段发展方向。
-
-他说，初步建议是将铁路连接至芙蓉或拉务的马来亚铁道公司（KTM）车站，再延伸至吉隆坡国际机场（KLIA），并探讨进一步通往巴生港西港（Westports）的可能性。
-
-“这项路线的可行性较高，因为目前也有相当大的货运需求，需要将货物运送至巴生港西港。”
-
-黄思汉于11月24日接受《雪兰莪媒体》访问时，这么指出。
-
-“我们的雪州铁路计划”是一项拟议中的200公里铁路网络，旨在连接雪州南北部地区，并衔接巴生港等重要地点。
-
-计划也将 连接多项主要交通 基础设施，包括吉隆坡国际机场、苏丹阿都阿兹沙机场、东海岸铁路计划（ECRL），以及轻快铁、捷运和KTM铁路网络。
-
-黄思汉指出，州政府目前正探讨这项计划的融资方式及商业模式，目标是改善交通衔接，并促进城乡更均衡发展。
-
-“我们的雪州铁路计划”由雪州大臣拿督斯里阿米鲁丁于2023年7月31日宣布，作为 希盟竞选宣言 的一部分。
-
-阿米鲁丁随后在提呈2024年雪州财政预算案时，宣布拨出首笔300万令吉，作为该铁路计划的可行性研究经费。
-
-黄思汉于今年8月27日表示，铁路路线的初步研究已经完成，计划目前进入可行性研究阶段，同时着手制定融资及商业模式。
-
-他当时指出，这项计划将支持未来经济增长，并为国际企业参与铁路整合、技术及制造领域创造机会。
-
-此外，他在今年8月提呈《第二雪兰莪计划》（RS-2）时也透露，州政府可能将“我们的雪州铁路计划” 与快速巴士系统（BRT）结合 ，以降低基础设施建设成本。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/79d494769d8c0ae4506697497cbcb2d7.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>串联雪南北区与巴生港口 雪州铁路计划创区域经济跳板</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/613d1e521b33a5af3321243662bf67d5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】黄思汉：州政府正完善铁路计划 发展及融资模式</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/72d98cc80d22953fc4eb44e3b69935ed.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“我们的雪州铁路计划”路线未定案 将征收建议作调整</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/4462ac515dff0511faa4f7199e96fed5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州政府携手UTHM 为STDC毕业生拓展升学与就业通道</em></p>
-
-標籤：我们的雪州铁路计划、黄思汉、巴生港口、南部通勤列车
 
 
 ---
@@ -1920,7 +1900,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 “老人有权获得适当的医疗照护，也需要被尊重其意愿。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
 
 陪诊员陈运光分享，自己曾陪同一名40多岁的单身女子到医院看诊，却因对方手臂出现瘀青，被医生误以为遭受家暴，自己一度被当成施暴者。
 
@@ -1972,7 +1952,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 
@@ -2018,7 +1998,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 下一篇，我们将进一步走进陪诊员鲜少被看见的一面，了解他们如何在误会与生死之间，承担生命关口的多重角色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc9fbd76162535b9cbf6dfe53c027be43.png&q=75"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c9fbd76162535b9cbf6dfe53c027be43.png?w=800&ssl=1&quality=75"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fae6579f8ba84fab84579139e7c3d116d.jpg&q=75"></div><p align="center"><em>【医路相伴系列4/4】陪诊员不止陪医更陪心 化解病患与家人沟通隔阂</em></p>
 
@@ -2302,7 +2282,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 “废车拖走只是第一步，更大的问题在后面：很多车主根本不来认领，导致车库愈堆愈满，管理成本不断增加，这对地方政府是一大负担。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=70"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 

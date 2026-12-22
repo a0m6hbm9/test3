@@ -38,6 +38,10 @@
 
 現年 79 歲的壹傳媒創辦人黎智英，早前被裁定串謀勾結外國勢力、煽動 3 罪成，今年 2 月被判囚 20 年。多間傳媒引述消息報道，黎智英疑因肝臟問題日前被送往瑪麗醫院接受治療。 《法庭線》向懲教署查詢黎智英是否留院及病況，政府發言人回覆指，凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。發言人又指。懲教署一直嚴格按照法律規定，確保羈押環境安全、人道、合適和健康。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0362_04_content_01-copy-1.jpg&q=75"></div><p align="center"><em>瑪麗醫院 囚車 警車</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0362_04_content_01-copy-3.jpg&q=75"></div>
+
 網上周一起流傳黎智英正留醫瑪麗醫院，《明報》引述消息確認，黎智英日前入院，並拍攝到醫院外有大批警員駐守。《星島》引述消息指，「近日有在囚人士因懷疑肝臟發炎，送往外間醫院接受診治，情況穩定」。《集誌社》則報道指，據悉黎因肝臟問題被送往瑪麗醫院，現時情況穩定。
 
 政府發言人周二（22 日）回覆《法庭線》查詢指，凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。

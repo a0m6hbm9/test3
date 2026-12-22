@@ -1,3 +1,39 @@
+### 反對黨宣布改組影子內閣 三人協助網絡安全
+
+*2026-12-22 18:32｜Jack Revell*
+
+兩黨聯盟的前排議員進行聖誕節改組，提拔關鍵人物，以關注人工智能和網絡安全。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d2/c2/4b52c90144f6b5b035fc2ec4e8d0/f0fba955-1f68-4770-a5ef-f03b0bffc27d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Angus Taylor, standing in a hallway and speaking.</em></p>
+
+Angus Taylor promoted Victorian MP Aaron Violi and formally handed Andrew Hastie the home affairs and cybersecurity portfolios. Source: AAP / Mick Tsikas
+
+Published 22 December 2026 6:32 pm
+
+反對黨領袖泰勒周二 (12 月 22 日) 宣布改組影子內閣並公布人員名單，表示他們將更加專注於「對澳洲人真正重要的」領域，並體現了「團隊的深厚人才和經驗」。
+
+參議員杜尼安 (Jonathon Duniam) 在 10 月辭職後，代理其內政及移民事務的黑斯廷 (Andrew Hastie) 正式接手，同時兼任網絡安全事務。
+
+科學、技術和數碼經濟事務發言人維奧利 (Aaron Violi) 接替黑斯廷的工業事務，並新增人工智能事務，同時擔任網絡安全事務助理發言人。
+
+多人獲得提拔。來自昆州的眾議員派克 (Henry Pike) 負責國家殘障保險計劃 (NDIS) 和福利方面的改革，參議員哥連斯 (Jess Collins) 則任國防基建、國際發展和印太事務助理發言人。
+
+泰勒藉此批評聯邦政府對網絡攻擊浪潮的處理方式，形容政府“反應遲鈍”。他指，本次改組後，有三人負責網絡事務，是因為他們擁有國防、工業和諮詢方面的經驗，而「團隊的力量」能夠靈活行動。
+
+泰勒要求總理與美國達成協議，保證澳洲儘早獲得先進人工智能工具，並向北京施壓，確保中國開源模型的安全保障。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 一文睇清聖誕新年假期商舖營業時間
 
 *2026-12-22 13:18*
@@ -10,7 +46,7 @@
 
 Published 22 December 2026 1:18 pm
 
-Updated 1 hr ago, 5:03 pm
+Updated 2 hrs ago, 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 
@@ -632,7 +668,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
 
 31 December 2024 11:23 am
 
@@ -656,7 +692,7 @@ Share this with family and friends
 
 新州多個公共機構接連遭網絡攻擊，涉及新州警方一間相關服務供應商，以及一個法律援助機構。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F47%2Fec%2Fa08fbf53409f9692abef9de3e5c4%2F20150904001173338224-original.jpg&q=75"></div><p align="center"><em>A close up of a NSW Police uniform with the badge.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/47/ec/a08fbf53409f9692abef9de3e5c4/20150904001173338224-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A close up of a NSW Police uniform with the badge.</em></p>
 
 再有多個公共機構遭網絡攻擊，最新受影響機構涉及新州警方。 Source: AAP / AAPIMAGE
 
@@ -708,7 +744,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 日本知名藝術家、文化勳章得主草間彌生 (Kusama Yayoi)，於 8 月 14 日因多重器官衰竭，在東京都一間醫院離世，享年 97 歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2Fdd%2Ffe5602ef476c845ab9fe80b42f5c%2F20260827120498373952-original.jpg&q=75"></div><p align="center"><em>Japanese artist Yayoi Kusama dies at 97</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/19/dd/fe5602ef476c845ab9fe80b42f5c/20260827120498373952-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Japanese artist Yayoi Kusama dies at 97</em></p>
 
 有「波點女王」之稱的草間彌生逝世，享年 97 歲。 Source: AAP / FRANCK ROBICHON/EPA
 
@@ -728,7 +764,7 @@ Updated 27 August 2026 1:47 pm
 
 繪畫及雕塑外，草間彌生亦涉獵裝置藝術、行為藝術、小說及詩歌創作。她與法國奢侈品牌路易威登 (Louis Vuitton) 合作推出的藝術作品及產品，提高她在大眾文化中的知名度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7e%2F71%2F9e6f554548bc93a78fa2ed8fa9d6%2F20241213138867515427-original.jpg&q=75"></div><p align="center"><em>YAYOI KUSAMA MEDIA PREVIEW</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/7e/71/9e6f554548bc93a78fa2ed8fa9d6/20241213138867515427-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>YAYOI KUSAMA MEDIA PREVIEW</em></p>
 
 墨爾本國家美術館 (NGV) 曾於 2024-2025 年舉行草間彌生大型回顧展。 Source: AAP / CON CHRONIS/AAPIMAGE
 
@@ -758,7 +794,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲各界向逝世的原住民長老羅伯茨 (Rhoda Roberts) 致敬，追憶她作為文化推動者的貢獻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fa1%2Ff854d5774ddcb97eed425b85a2c3%2Frhoda-roberts-ao-2.jpg&q=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/69/a1/f854d5774ddcb97eed425b85a2c3/rhoda-roberts-ao-2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
 
 原住民事務部長麥嘉菲 (Malarndirri McCarthy) 感謝羅伯茨 (Rhoda Roberts) 及其家人「一直支持我們整個族群」。 Source: SBS
 
@@ -820,7 +856,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 SBS 常駐長老羅伯茨 (Rhoda Roberts) AO (澳洲官佐勳章) 是一位開創先河的記者、製作人、廣播員、演員及藝術總監，她為媒體、表演及創意藝術界帶來轉變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F21%2F4b%2Fcfae08764d5e8f249524d78a1c00%2Frhoda-roberts.JPG&q=75"></div><p align="center"><em>A woman wearing blue glasses and a denim jacket is sitting in a studio.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/21/4b/cfae08764d5e8f249524d78a1c00/rhoda-roberts.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman wearing blue glasses and a denim jacket is sitting in a studio.</em></p>
 
 Published 22 March 2026 9:28 am
 
@@ -840,7 +876,7 @@ Image: 羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章�
 
 從擔任 2000 年雪梨奧運開幕禮原住民環節《Awakening》的創意總監，到參與 2003 年欖球世界盃、繽紛雪梨燈光音樂節 (Vivid Sydney) 、伽瑪文化藝術節 (Garma Festival) 、2023 年國際足協女子世界盃開幕禮，以及愛麗絲泉 (Alice Springs) Parrtjima Festival 等項目，她的願景為多個重要文化時刻帶來轉變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnitv%2Fpublic%2Frhoda.jpeg&q=75"></div><p align="center"><em>A woman standing in front of three panels of murals outside.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/nitv/public/rhoda.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman standing in front of three panels of murals outside.</em></p>
 
 羅伯茨曾為 SBS 製作及主持多個節目及紀錄片，包括《Vox Populi》。 Source: Supplied
 
@@ -852,7 +888,7 @@ Image: 羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章�
 
 2020 年，她獲委任為非牟利機構 Screenworks 董事會成員，該機構致力支援及推動澳洲地區影視創作人才。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb2%2F47%2Fa7c7069f46d68a834869ea86580f%2Frhoda-dad.jpg&q=75"></div><p align="center"><em>A photograph of a father and his daughter, posing and smiling.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b2/47/a7c7069f46d68a834869ea86580f/rhoda-dad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A photograph of a father and his daughter, posing and smiling.</em></p>
 
 年輕時的羅伯茨與父親 Frank Roberts 牧師。 Source: Supplied
 
@@ -870,7 +906,7 @@ SBS 署理董事總經理 Jane Palfreyman 表示，羅伯茨在分享原住民�
 
 「在 SBS，她的影響深遠，最近更以首任常駐長老身份，將文化融入機構核心。她毫不保留地分享其知識、智慧與精神，將繼續引導我們的工作、領導及敘事方式。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7e%2F1f%2Fa46e435543788a615ab0efd54c3b%2Fredhanded-0461.jpg&q=75"></div><p align="center"><em>A woman speaking while standing on a stage. She is standing in front of a screen that says: RHODA ROBERTS.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/7e/1f/a46e435543788a615ab0efd54c3b/redhanded-0461.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman speaking while standing on a stage. She is standing in front of a screen that says: RHODA ROBERTS.</em></p>
 
 SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章。 Source: Supplied
 
@@ -896,7 +932,7 @@ SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳�
 
 她亦製作每周一期的全國節目《Deadly Voices from the House》(2016)，並推動 2016 年 Songlines 計畫，該計畫用原住民藝術作品點亮了歌劇院的帆形結構，以 Badu Gili 投影。該計畫於 2018 年全國原住民及島民周 (NAIDOC) 前夕啟動，每天以原住民藝術作品點亮歌劇院東側的貝內隆帆形結構。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa6%2Ffd%2F343f50be4ca8aa377243e3ef0d64%2Ffirst-in-line-presenters.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a6/fd/343f50be4ca8aa377243e3ef0d64/first-in-line-presenters.jpg?w=800&ssl=1&quality=75"></div>
 
 A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There's an Indigenous logo with "First in Line" written at the bottom, behind them.
 
@@ -926,7 +962,7 @@ A female news anchor in an orange-and-black blazer sits next to a male anchor in
 
 2012 年 12 月，羅伯茨與 Stan Grant 一同於烏魯魯主持歷史性的全國直播節目，協助 NITV 免費電視頻道正式啟播。她始終是一位講故事的人，近年亦以顧問發展總監身份參與 NITV 委製紀錄片《 The Colleano Heart 》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fcd%2F38%2F8175b2044cad825f7e76663a4a1a%2Frhoda-solo4.jpg&q=75"></div><p align="center"><em>A woman smiling while sitting in the trunk of a tree as she poses for a photo.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/cd/38/8175b2044cad825f7e76663a4a1a/rhoda-solo4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman smiling while sitting in the trunk of a tree as she poses for a photo.</em></p>
 
 羅伯茨是無數藝術家、演員、音樂人、製作人、記者及文化工作者的導師與朋友。 Source: Supplied
 
@@ -948,7 +984,7 @@ SBS 原住民事務總監、Guugu Yimithirr 及 Birri Gubba 女性 Tanya Denning
 
 羅伯茨經常提及 Lois，既回憶兩人深厚的情誼，亦述說失去她所帶來的長久傷痛。她在近期一次訪問中表示：「自她離開那天起，每晚睡前我都會想起她；每天醒來第一件事亦是想起她。所以，她將永遠保持年輕。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F50%2F80%2Fecc87aca4845b050754cd803e853%2Frhoda-lois.jpg&q=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/50/80/ecc87aca4845b050754cd803e853/rhoda-lois.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
 
 羅伯茨和她的雙胞胎姊妹 Lois (右)。 Source: Supplied
 
@@ -986,7 +1022,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲華人公益金 (Australian Chinese Charity Foundation Inc.) 主席鄧小穎在星期六 (2 月 28 日) 在新春晚宴宣布，今年慶祝成立 36 周年，為澳洲華人公益金的商標完成註冊手續， 進一步彰顯組織持續服務社區的堅定承諾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F08%2F1f960ae94a8d8729b9230d008905%2Fannie-tang2.jpg&q=75"></div><p align="center"><em>Annie Tang2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6e/08/1f960ae94a8d8729b9230d008905/annie-tang2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Annie Tang2.jpg</em></p>
 
 澳洲華人公益金主席鄧小穎宣布，為澳洲華人公益金的商標正式完成註冊手續。
 
@@ -998,7 +1034,7 @@ Updated 3 March 2026 11:45 am
 
 負責籌辦新春活動主席鄧佩宜亦指出：「這項年度盛會匯聚社區領袖、家庭及朋友，在團結與喜悅的氛圍中共慶新春。這是一個極具意義的機會，讓我們在弘揚世代相傳傳統文化，同時進一步加強社區之間的聯繫與合作。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F52%2Fd0%2F12a898db4c41b92f23735878c96e%2Flion-dotted-eyes2.jpg&q=75"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/52/d0/12a898db4c41b92f23735878c96e/lion-dotted-eyes2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
 
 澳洲華人公益金主席鄧小穎 (右二)、前聯邦移民及多元文化事務部長盧迪 (Philip Ruddock，左二) 及嘉賓為醒獅點睛。
 
@@ -1022,7 +1058,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 當農曆新年遇上齋戒月，墨爾本一個華人穆斯林家庭，在傳統與信仰之間尋找平衡。對他們而言，送舊迎新與心靈淨化並無衝突，最重要是尊重和包容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F38%2F0215df0e4e6e92b5e9cc08aebcbb%2Fsot-for-ramadan-meets-lny-1.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/40/38/0215df0e4e6e92b5e9cc08aebcbb/sot-for-ramadan-meets-lny-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-1.jpg</em></p>
 
 團圓與齋戒之間。
 
@@ -1034,7 +1070,7 @@ By Molina Liu , Kat Siu
 
 凌晨四時，當大多數人仍在睡夢中，墨爾本 Point Cook 這一家早已忙過不停，在廚房準備各種食材。SBS 普通話訪問當天，正值農曆新年大年初三，同時是齋戒月首日。兩個分別屬於不同文化傳統的重要節日，罕有地重疊，為這個家庭帶來更大意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7d%2Fcc%2F93e50cee453187134f9bdf98bebf%2Fsot-for-ramadan-meets-lny-2.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/7d/cc/93e50cee453187134f9bdf98bebf/sot-for-ramadan-meets-lny-2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-2.jpg</em></p>
 
 清晨已經在廚房準備。 Credit: Molina Liu
 
@@ -1042,13 +1078,13 @@ By Molina Liu , Kat Siu
 
 「今天是第一天，可以吃到早上 5 時 06 分，之後不能進食。晚上 8 時 20 分日落後才可以開齋。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fff%2F01%2Feb21b79c4d74991c2d18aa82fb5c%2Fsot-for-ramadan-meets-lny-3.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/ff/01/eb21b79c4d74991c2d18aa82fb5c/sot-for-ramadan-meets-lny-3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-3.jpg</em></p>
 
 齋戒開始前的早餐特別豐富。 Credit: Molina Liu
 
 他們家中雪櫃上，貼有一份根據日出日落時間編排的齋戒月作息表，提醒家人按時用餐。對華人而言，農曆新年是家人與親友團聚的重要節日，楊紅賢一家亦不例外。今年有不少親友專程回到澳洲共聚，迎接新歲 —— 迎接一個穆斯林家庭的農曆新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa0%2F81%2F804639774a518ce1b8e5fa00dfc2%2Fsot-for-ramadan-meets-lny-4.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a0/81/804639774a518ce1b8e5fa00dfc2/sot-for-ramadan-meets-lny-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-4.jpg</em></p>
 
 雪櫃貼有齋戒月作息表。 Credit: Molina Liu
 
@@ -1060,7 +1096,7 @@ By Molina Liu , Kat Siu
 
 「齋戒的意義在於淨化身心，是穆斯林對真主的順服與敬畏，也讓人體會貧困者的不易。適度的飢餓對身體影響不大，齋戒前可多吃水果、多補充水份。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F86%2F5f%2F867377ff401dac94b0774ff05a56%2Fimage-2.JPG&q=75"></div><p align="center"><em>image 2.JPG</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/86/5f/867377ff401dac94b0774ff05a56/image-2.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>image 2.JPG</em></p>
 
 農曆新年遇上齋戒月。 Credit: Molina Liu
 
@@ -1072,7 +1108,7 @@ By Molina Liu , Kat Siu
 
 「農曆新年期間，家人會聚在一起吃團年飯。齋戒月期間，穆斯林家庭也會在日落後相聚吃開齋飯，同樣共享天倫之樂。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F51%2F1e%2Fdd6401da49e8a2bce8c2c7699be0%2Fimage-1.jpg&q=75"></div><p align="center"><em>image 1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/51/1e/dd6401da49e8a2bce8c2c7699be0/image-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>image 1.jpg</em></p>
 
 楊紅賢 (左)、李可可 (中)、白琦 (右)。 Credit: Molina Liu
 
@@ -1102,7 +1138,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 *2026-03-22 10:00｜Niv Sadrolodabaee*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fa1%2Ff854d5774ddcb97eed425b85a2c3%2Frhoda-roberts-ao-2.jpg&q=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/69/a1/f854d5774ddcb97eed425b85a2c3/rhoda-roberts-ao-2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
 
 Federal Minister for Indigenous Australians, Malandirri McCarthy thanked Roberts and her family for "being there for all us mob". Source: SBS
 
@@ -1166,7 +1202,7 @@ Share this with family and friends
 
 澳洲板球球星 Travis Head 在連續 5 場 Test 比賽中，取得過百分，成為球壇焦點。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/c4/43/bca3a82d4113a76ec2c722e5b18a/20261219130121066268-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fc4%2F43%2Fbca3a82d4113a76ec2c722e5b18a%2F20261219130121066268-original.jpg&q=75"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
 
 澳洲板球球員 Travis Head 星期六 (12 月 19 日) 在阿德雷德舉行，澳洲對新西蘭男子第二場 Test 賽事第三天比賽中，取得過百分後慶祝。 Source: AAP / Matt Turner/AAPIMAGE
 
@@ -1180,7 +1216,7 @@ Presented by Aaron Wan
 
 這名 32 歲球員，成為近 150 年板球歷史上，第二位能夠在同一球場連續 5 場 Test 賽事中，取得過百分的擊球手。另一位締造同樣紀錄的，是新西蘭名將 Kane Williamson。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/2b/7e/2b7b2fc24382b5e992478c424558/20251029150898542694-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20251029150898542694-original.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2b%2F7e%2F2b7b2fc24382b5e992478c424558%2F20251029150898542694-original.jpg&q=75"></div><p align="center"><em>20251029150898542694-original.jpg</em></p>
 
 Kane Williamson 是新西蘭近代最出色的板球擊球手之一。曾在新西蘭 Hamilton 球場締造與 Travis Head 相同紀錄。兩人是板球歷史上僅有達成這項成就的擊球手。 Source: AAP / Andrew Cornaga
 
@@ -1189,46 +1225,6 @@ Travis Head 表示，這個球場的場地條件適合他的打法。他亦深�
 南澳州長馬馬思諾 (Peter Malinauskas) 提出，可考慮將阿德雷德橢圓球場 Riverbank 看台，以 Travis Head 名字重新命名，表揚他的傑出成就。
 
 馬思諾接受 Fox Cricket 訪問時表示，Riverbank 看台是重新命名的理想選擇。他認為 Travis Head 能夠在連續 5 場 Test 賽事，取得過百分，這項非凡成就，足以令他成為看台命名的人選。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 網絡攻擊風波蔓延 內政部及再有超市零售商相繼受襲
-
-*2026-12-20 13:32*
-
-澳洲網絡攻擊浪潮持續擴大，政府部門及大型零售企業接連成為目標。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/08/63/35cff9f34a71a47e57973a17f6b1/20250408118558981904-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20250408118558981904-original.jpg</em></p>
-
-再有數家大型超市及百貨公司，相繼宣布受到網絡攻擊。其中 Aldi 成為最新一家。 Source: AAP / LUKAS COCH
-
-Published 20 December 2026 1:32 pm
-
-Updated 1 day ago, 9:27 am
-
-Presented by Aaron Wan
-
-據報，過去數星期已有超過 60 間澳洲政府部門、企業及機構受到網絡攻擊，包括聯邦律政部、新州警方及 TAFE NSW。
-
-澳洲內政部今天 (星期日) 證實，部份非核心網上服務遭到一次網絡事故影響，已暫停部份網上表格及服務平台，一切以小心為上。又表示已盡可能安排替代措施，讓民眾繼續使用受影響服務。
-
-Aldi 超市表示，部份內部應用程式及供應商系統受網絡安全事故影響，目前正努力恢復服務，強調供應鏈沒有受干擾，顧客資料沒有外洩。
-
-零售商 Kmart 星期五通知顧客，第三方顧客評價及會員服務平台 Yotpo 曾遭黑客入侵，部份顧客資料被未經授權人士取得，包括姓名、電郵地址、訂單編號及購買產品。事件波及 David Jones、Bonds、Kathmandu 及 Rip Curl 等 10 多間零售商。
-
-此外，Woolworths 早前遭受重大網絡攻擊，網上購物服務一度暫停，部份地區至今仍出現貨品供應短缺，是眾多網絡攻擊中，損失最慘重的企業。
-
-內政部長博克 (Tony Burke) 警告，未來數月網絡攻擊將大幅增加。澳洲訊號局 (Australian Signals Directorate) 提醒，由於聖誕假期期間企業人手及監察工作可能減少，因此提高遭受網絡攻擊的風險，呼籲機構及個人及早加強網絡保安。
 
 ---
 

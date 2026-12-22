@@ -1,3 +1,27 @@
+### 六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山
+
+*2026-12-22 15:25｜更新：2026-12-22 15:26｜吳仲安*
+
+一名參與攀登中央尖山隊伍的約65歲趙姓男子，20日在木杆鞍部附近疑因淋雨失溫，無法自行前往山屋避難。中市消防局雖於隔日凌晨派員前往救援，但趙男仍於救難人員抵達前罹難，遺體今（22）日以直升機吊掛下山。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>消防署出動直升機搬運罹難者（圖／消防署特搜隊）</em></p>
+
+一支原定於17日至21日攀登中央尖山的14人登山隊伍，隊上一名年約65歲的趙姓男子，20日回程時於南湖溪木屋與木杆鞍部之間失溫，有躁動、胡言亂語情形，且無法自行前往山屋避難，隊伍因此向外求援。
+
+台中市消防局今日表示，20日晚間9時許獲報後，隨即於21日零時派遣梨山分隊前往現場救援，並出動太管處巡查員及協作支援。不過21日午間該登山隊領隊回報，趙男已呈OHCA。
+
+救難隊員抵達後確認趙男已經罹難，在將遺體安置後，消防署特搜隊22日上午出動直升機，將趙男遺體吊掛至東勢河濱公園，後續交由員警及家屬處理。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305648/conversions/01MAEAAJN2HAB51AET36GPZ189-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>罹難者遺體已載運下山（圖／台中市消防局）</em></p>
+
+根據太管處了解，趙男參與的登山隊伍應為自組團，申請入園時以約4團分開申請，但實際上為14人一起行進的隊伍。失事當天由於全隊腳程不一拉長隊伍，加上當時天候狀況不佳、該路段訊號也不好，導致並非所有成員都能互相掌握情況。20日下午5時該團即有人通報隊員失聯，但報案人在晚間抵達山屋，並未在趙男身邊。
+
+太管處指出，趙男因淋雨全身溼透導致失溫，雖有部分山友留在趙男身邊協助，但趙男失溫後可能因為體能耗盡而狀況不佳，導致健康狀況急轉直下。
+
+根據「 333原則 」，登山時若失溫超過3小時即會有生命危險，因此要優先防止失溫現象。 消防署 也呼籲，山區氣候變化迅速，尤其冬季高山環境溫差大、濕冷明顯，極易造成失溫風險；登山前也務必詳實規劃路線與備案，評估自身體能與技術能力，並建議攜帶衛星通訊設備（如inReach），以利碰上緊急狀況時爭取救援時間。
+
+
+---
 ### 美國會通過晶片出口管制法案 中國批濫用揚言反制
 
 *2026-12-22 13:18｜更新：2026-12-22 14:10｜靳元慶*
@@ -13,6 +37,54 @@
 此外，法案也要求歐、日等盟友採取同步管制標準，連舊款半導體設備的維修與銷售都要受限。
 
 外界分析，法案之所以能火速過關，與輝達（NVIDIA）執行長黃仁勳坦承與疑似涉及中國情報工作的女商人有婚外情有關。北京痛批美方濫用管制，揚言將採取反制措施，美中科技戰再度升溫。
+
+
+---
+### 美國擬加強晶片出口管制 台廠將面臨客戶審查更嚴等挑戰
+
+*2026-12-22 14:26｜更新：2026-12-22 14:28｜郭俊麟*
+
+美國出口管制的矛頭雖然指向中國，但身為全球AI供應鏈關鍵一環的台灣，又會受到什麼影響？專家分析，台廠未來可能面臨客戶審查更嚴格、出貨時間變長、合規成本增加等挑戰。不過業界認為，短期供應鏈雖然面臨調整，但AI產業長期發展趨勢不變。
+
+美國參議院通過3項出口管制法案，被外界視為「最嚴格的晶片管制」，全力防堵先進晶片流向中國。
+
+美國共和黨籍聯邦眾議員布萊恩・馬斯特（Brian Mast）表示，「必須阻止中國接觸美國及其盟友的運算能力，只要中國無法購買我們的晶片、透過網路租用我們的晶片、走私我們的晶片、竊取我們的模型，也無法利用我們的工具來製造他們自己的晶片，我們就能維持在超級智慧領域的領先地位。」
+
+對於美國加強防堵晶片流向中國，中國外交部發言人郭嘉昆回應，將採取堅決措施，保護中國企業正當權益。
+
+外界猜測，中國接下來可能以稀土管制當作反制美國晶片禁令的籌碼。
+
+專家分析，面對美中管制措施，台灣因是全球晶片和伺服器的重要製造基地，未來可能面臨客戶審查更嚴格、出貨時間變長、產品設計可能得加上加密技術，以及全球產能重新配置等考驗。
+
+知識力科技公司執行長曲建仲指出，「合規的成本一定會增加，因為你要讓這些晶片確保它的終端用途，代表供應商要去調查，這一定會增加成本。對產業來說就是增加一些額外成本，那可能同時會減少一些需求量。」
+
+專家指出，美中科技管制措施短期內難免對台廠造成衝擊，但全球AI應用需求依舊強勁，預估對台灣供應鏈的整體影響相對有限。
+
+美中科技角力升溫，AI產業前景備受關注。週二台股盤中跌破3萬9000點，下挫超過500點，韓股一度跌逾2%，日股也一度下跌超過300點。
+
+
+---
+### 員工遭同事以性影像威脅 工會批長榮航勤處置不當
+
+*2026-12-22 15:00｜詹淑雲*
+
+一名長榮航勤女性員工指控，長期遭到同部門男同事以性影像威脅、辱罵，公司今（2026）年8月雖決議成立性騷擾，卻未告知懲處結果，被害人最後被迫離職並罹患重度憂鬱症，今（22）日長榮航空企業工會偕同當事人出面痛批資方失責；勞動局則表示，若認定懲戒不適當將命限期改善，屆期未改可依《性別平等工作法》開罰2萬至100萬元。長榮航勤則回應，全案調查後，已依規定向主管機關通報，後續申訴人以電子郵件詢問具體懲處內容，也已回覆，未來將持續強化職場性騷擾防治。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305635/conversions/JMu7s6LjKnugydNN26fhw2lYRBLDiakG1av538PQ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+戴著帽子和口罩，長榮航勤一名女性員工指控，遭到同部門男同事長期以性影像威脅、辱罵，不滿公司今年8月決議「成立持續性職場性騷擾」，卻沒有告知任何懲處內容。加害人照常上班、持續騷擾，被害人最後被迫離職、身心重創。
+
+當事人說：「不從，影片就要被散布出去。那段時間我每天上班都很害怕。」
+
+長榮航空企業工會顧問周聖凱指出，「受害者在性騷擾調查成立之後，一直都不知道結果是什麼，而中間還不斷地繼續受到加害人的報復。」
+
+桃園市議員黃瓊慧表示，「離開了這個公司、失去了收入，甚至於還產生重度的憂鬱症，我相信這絕對不會是企業的個案。」
+
+工會和議員質疑公司處置不當，前晚才得知公司僅對加害人「記過一支」，強調全案以偷拍私密性影像威脅散布並要脅發生性關係，已嚴重觸及法律與道德底線，依法情節重大可予解僱，質疑公司在性騷擾成立後，卻沒有保護受害者，也未制止後續報復。
+
+桃園市勞動局勞動條件科長羅浩芸說明，「關於雇主針對事件的調查後，雖然性騷擾事件是成立的，但是對於懲戒結果，當事人表示是不服。所以我們針對事件進行了調查，介入了解事情的始末。」
+
+長榮航勤書面回應，全案調查後已依規定向主管機關通報，後續申訴人以電子郵件詢問具體懲處內容也已正式回覆，未來將持續強化職場性騷擾防治機制。勞動局則表示，若認定懲戒不適當將命限期改善，屆期未改可依《性別平等工作法》開罰2萬至100萬元。
 
 
 ---
@@ -42,17 +114,15 @@
 ---
 ### 陳其邁主持最後一次市政會議 稱卸任首要挑戰攀南橫三星
 
-*2026-12-22 13:29｜更新：2026-12-22 14:31｜徐靖壹*
+*2026-12-22 13:29｜更新：2026-12-22 15:53｜徐靖壹*
 
 九合一選後，各地縣市政府即將迎來新政局。台北市長蔣萬安下一任期的小內閣布局，延攬跨黨派、跨縣市人才，被視為劍指未來大選的「戰鬥小內閣」，但他強調，「戰鬥」就是為所有台北市民的福祉。而在高雄，市長陳其邁今（22）日主持任內最後一次市政會議，除了叮嚀未來留任的首長謙卑執政、不忘初衷，也透露昨晚徹夜難眠，還夢到市政。
 
 高雄市長陳其邁說：「昨日晚上在睡覺的時候，還夢到跟市政有關的夢，突然就醒來。」
 
-任內最後一次市政會議，即將卸任的陳其邁除了期勉十幾位留任的局處首長要保持初衷，把民眾的小事當作自己的事來解決，也不忘透露，25日之後的首要任務就是挑戰3座百岳「南橫三星」，但被問到會不會邀請前總統蔡英文一起？他笑著回應。
+任內最後一次市政會議，即將卸任的高雄市長陳其邁除了期勉十幾位留任的局處首長要保持初衷，把民眾的小事當作自己的事來解決，也不忘透露，25日之後的首要任務就是挑戰3座百岳「南橫三星」，但被問到會不會邀請前總統蔡英文一起？他笑著回應。
 
 陳其邁說：「小英是爬郊山，這個程度跟我還有一段距離啦，她郊山可以啦，我去台北的話，有空就跟她一起去爬郊山。」
-
-台中市長盧秀燕表示，「我的政見是『市長換人、空氣換新』。」
 
 同樣是任內最後一次市政會議，完成8年任期的盧秀燕細數任內建設，對於選前攻防的大里山區累積超過47萬噸垃圾議題，她更在臉書發文強調，大里掩埋場是中央核定、合法的衛生掩埋場，並不是非法垃圾山，並且提前完成零裸露的覆土作業。
 
@@ -118,7 +188,7 @@
 ---
 ### 俄軍自殺無人機襲哈爾科夫 烏克蘭控專挑平民下手
 
-*2026-12-22 13:42｜更新：2026-12-22 14:08｜沈祿珮*
+*2026-12-22 13:42｜更新：2026-12-22 15:56｜沈祿珮*
 
 烏克蘭第2大城哈爾科夫最近淪為俄軍小型無人機的街頭狩獵場，光是11月就發生高達70起FPV「第一人稱視角無人機」的襲擊事件，這種能抗干擾的光纖無人機專挑平民與行駛車輛下手，讓當地民眾連日常通勤都得隨時奔逃保命。而東南部大城扎波羅熱21日有大學宿舍被炸，造成多人受傷。
 
@@ -126,7 +196,7 @@
 
 哈爾科夫商店老闆奧西波娃表示，「早上8時一輛無軌電車遭到攻擊，下午1時半一輛公車被擊中，20分鐘後離開商店準備躲避的女子也遭到攻擊。」
 
-為了防範無人機襲擊，當地連超市都架起了防護網。哈爾科夫市長指出，全市11月共遭到俄軍攻擊150次，其中70次出動了FPV「第一人稱視角無人機」，由於具備高機動性、成本低廉且能精準鑽入狹小空間的特性，在烏俄戰爭中常被綁上炸藥作為一次性使用的自殺式無人機來執行精準打擊。
+為了防範無人機襲擊，當地連超市都架起了防護網。哈爾科夫市長指出，全市11月共遭到俄軍攻擊150次，其中70次出動了FPV「第一人稱視角無人機」，而這類無人機約有1成是透過光纖操控，由於具備高機動性、成本低廉且能精準鑽入狹小空間的特性，在烏俄戰爭中常被綁上炸藥作為一次性使用的自殺式無人機來執行精準打擊。
 
 哈爾科夫距離俄羅斯邊境僅約25到30公里，這批襲擊哈爾科夫的FPV無人機中約90%為無線電遙控，但已有10%採用光纖控制，能直接避開烏軍的電子戰干擾與無人機偵測器，甚至能在路旁潛伏長達數小時再發動攻擊，但俄方始終否認蓄意鎖定平民。
 
@@ -139,6 +209,26 @@
 澤倫斯基指出，「能源部必須確保增加電力進口以滿足民眾需求，很遺憾目前這方面做得還不夠。」
 
 目前烏克蘭西部的特諾皮爾州和東北部的蘇米州仍在搶修遭俄軍攻擊的基礎設施，對此澤倫斯基也要求加快提升國內輸電能力，讓更多電力能送往供應吃緊的中部和東部地區。
+
+
+---
+### 基隆正副議長將選舉 2藍議員退黨、綠將自推人選
+
+*2026-12-22 14:57｜更新：2026-12-22 15:05｜許家瑞*
+
+基隆市議會新任正、副議長選舉將在25日登場。國民黨敲定由連恩典、呂美玲參選，昨（21）日卻有兩名資深議員退黨，讓藍營席次由13席變為11席，與民進團黨11席一樣，讓選情出現變數。
+
+國民黨基隆市黨部22日舉行記者會，要求基隆市議會議長選前退黨的2名議員蔡旺璉和藍敏煌，要向支持國民黨的選民說清楚、講明白，為什麼在黨團需要的時候卻退黨。
+
+國民黨立委吳宗憲指出，「送給我們蔡議員一句話。一個人是可以卸下議長的職務，也可以脫下政黨的背心，但是他不能連同別人曾經給過他的信任，也一併的脫下來。」
+
+國民黨立委黃建賓則說：「應該要向那些因為國民黨提名、因為認同國民黨，而投下選票的基隆市民，交代自己的政治責任。」
+
+基隆市議會新任正、副議長選舉將在25日登場，國民黨敲定由連恩典、呂美玲參選。兩名資深議員卻宣布退黨，讓藍營席次由13席變為11席，與民進團黨11席一樣。無黨籍變為7席，成為左右選情的關鍵。記者致電兩人都未接電話。
+
+民進黨基隆市議會黨團總召張之豪指出，「我們確定是我們會推自己的人選。那至於人選是誰 我們還沒有確定好，只能跟你說我們確定會推自己的人選，這是確定的。各方的議員我們都盡量的都去接觸。」
+
+面對藍營變化，民進黨基隆市議會黨團討論後，確定將推出人員參選，強調再1、2天就會確定人選，也不放棄尋求跨黨派合作的可能性。
 
 
 ---
@@ -163,6 +253,26 @@
 本案是《礦業法》修法後大型礦場補辦環評的首案，環團認為具指標意義，必須提出完整監測計劃與環評承諾。
 
 而針對礦場爆破飛石事件，亞泥表示已檢討修正強化安全管理與防護，徹底落實爆破警戒與做好應變。
+
+
+---
+### 工會喊話加薪穩定人力 台鐵：公司化後已三度調薪
+
+*2026-12-22 14:58｜更新：2026-12-22 15:04｜謝其文*
+
+台鐵公司化即將屆滿3年，員工薪資待遇及勞動環境有沒有改善呢？台鐵產業工會創會理事長王傑因考取高考即將離職，他向高層喊話，希望改善勞動條件、穩定基層人力。台鐵則強調，公司化以來已三度調薪，近2年離職率均低於2%，未來將持續改善職場環境。
+
+交接會旗，象徵傳承。台鐵產業工會創會理事長王傑，因考取高考即將離開台鐵。回顧台鐵公司化近3年，王傑認為，基層勞動環境仍有不少改善空間，尤其薪資待遇攸關人力穩定，希望工會未來能持續為員工爭取權益。
+
+台鐵產業工會創會理事長王傑指出，「我覺得現在最重要就是，我們的事故率不斷攀升，然後員工的人數一直在減少。董事長自己都說缺額1300多。我們就這一兩年看到，不斷的台鐵員工離職，這就是一個非常大的問題。所以你要留住人，人才能夠去維護設備跟火車的安全。」
+
+台鐵產業工會秘書長朱智宇也表示，「國營事業的中油跟台電，都已經針對專業的證照做出差別的待遇，做出不同、尊重專業的選擇跟方案。但是台鐵目前為止，就算你拿了多少的證照，你的薪資永遠都是停留在原地。在這個情況底下，我們如何創造誘因？我們如何激勵員工？」
+
+工會也向台鐵高層喊話，希望正視相關問題。不過台鐵對此回應表示，公司化之後已經三度調薪，就是希望提高福利待遇、降低離職率。
+
+台鐵公司發言人劉雙火則說明，「我們2024年調整薪資4%、2025年3%，然後2026年每個員工又增加2000元，相較於2024年，幾乎每個員工都至少每個月增加7000元左右。」
+
+台鐵強調，去（2025）年離職率1.66%，今年到目前為止離職率是1.57%，都低於原本預期的3%。台鐵公司化即將邁入第4年，如何提升鐵路運輸安全、兼顧營運發展以及員工權益，仍是重要課題。
 
 
 ---
@@ -207,6 +317,68 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 非本案律師劉旻翰認為，「非常大的可能是因為他符合另外一個加重的條件，那個叫作兇器，我們當然在法律上實務上兇器不限於刀槍喔，也就是客觀上可能會讓人造成危險的都叫兇器。」
 
 律師分析，法律上的兇器不只限於刀械、槍枝，只要客觀上具有危害他人生命、身體安全的可能性，就可能構成加重竊盜的要件。2名犯嫌竊車犯下連環竊盜案，最終仍難逃法網，遭到羈押。
+
+
+---
+### 內政部重啟公地放領政策 宜蘭大南澳台拓地成示範點
+
+*2026-12-22 14:34｜更新：2026-12-22 15:04｜林敬倫*
+
+內政部重啟「公地放領」政策，預計釋出近2000公頃國有耕地與養殖用地，初步盤點共有4445位農民符合申請資格。其中宜蘭大南澳的台拓地被中央視為示範點，首批請領人今（2026）年2月領到土地權狀。不過地主領到土地後就可以申請農舍、農業設施，也讓環團憂心當地好不容易建立的里山農業地景及生態，未來會被農地炒作破壞。
+
+地主開心的領土地權狀，宜蘭大南澳的台拓地被中央視為重啟「公地放領」政策的示範點，今年2月首批請領人領到土地權狀。
+
+根據縣政府統計，大南澳台拓地預計放領326筆農地，目前已有263名地主提出申請，申請率達85%，有195筆土地已完成移轉，完成移轉率達75%。
+
+不過農地回歸私有，農民就可以申請農舍、農業設施，勢必增加開發壓力。有環保團體就憂心，南澳好不容易建立的里山農業地景及生態，未來會被農地炒作破壞。
+
+宜蘭惜溪聯盟召集人康芳銘表示，「那個時候我就在懷疑說，公地放領是不是就是配合交通建設（蘇花改）在做土地炒作。」
+
+根據現行農舍申請相關規定，地主於2000年前取得土地，也就是俗稱的老農申請興建農舍，不受5年內土地不得移轉、變更的限制，2000年後取得土地才會被限制；至於申請第2間農舍，不管老農或新農都會受到5年限制。
+
+宜蘭縣地政處長李先智說明，「落實取得所有權後5年內禁止移轉、變更用途等相關的規定。」
+
+縣政府22日縣務會議針對公地放領政策進行專案報告，地政處表示，地主領到土地雖可申請農舍、農業設施，但依據《公地放領辦法》，在領到土地權狀的那一刻算起，不管老農或新農，5年內土地都不得移轉、變更土地，規定較其他地區農地嚴格，就是為了落實農地農用、避免投資行為導致大南澳土地價格波動。
+
+
+---
+### 聯合國秘書長接班人選無共識 副秘書長波拉德暫代2個月
+
+*2026-12-22 14:36｜更新：2026-12-22 15:03｜黃韻玲*
+
+聯合國新任秘書長人選遲遲無法敲定，聯合國安全理事會21日一致通過決議，推薦來自蓋亞那、主管聯合國管理事務的副秘書長波拉德（Catherine Pollard）出任看守秘書長，任期2個月。這項安排仍須經聯合國大會批准，一旦通過，波拉德不僅將成為聯合國創立81年來首位女性領導人，也是聯合國自1961年以來，首度在繼任人選難產的情況下啟動臨時過渡機制。
+
+安理會21日閉門開會後以一致同意方式通過決議，推薦現任管理聯合國事務的副秘書長波拉德，從2027年元旦起暫代秘書長職務到2月28日；決議也明定，擔任看守秘書長期間波拉德不得參選下一任正式秘書長。
+
+聯合國發言人杜雅里克（Stéphane Dujarric）說明，「無論最後由誰接替古提瑞斯（Antonio Guterres）擔任秘書長，古提瑞斯都會與對方會面、分享他願意提供的建議與經驗。」
+
+一旦獲得聯合國大會批准，波拉德不僅將成為聯合國創立81年來首位女性領導人，也是聯合國自1961年時任秘書長哈瑪紹（Dag Hammarskjold）墜機身亡，美蘇冷戰對立導致一時選不出正式接班人，由緬甸的吳丹出任代理秘書長後，首度在繼任人選難產的情況下啟動臨時過渡機制。
+
+蓋亞那籍的波拉德1989年加入聯合國，曾負責大會及會議管理事務，2019年起擔任管理策略、政策與法規遵循事務副秘書長，是聯合國資深行政官員。
+
+現任秘書長、葡萄牙籍的古提瑞斯他已連任2屆，長達10年的任期將在12月31日屆滿。由於安理會在創紀錄的11輪投票中始終無法對接任人選達成共識，加上5個常任理事國英國、中國、法國、俄羅斯和美國任何一國都擁有否決權，導致遴選陷入僵局。
+
+
+---
+### 運動部公布揮汗有禮中獎名單 逾5萬人抽中500元運動幣
+
+*2026-12-22 14:44｜更新：2026-12-22 15:04｜沈志明*
+
+運動部9月1日推出「揮汗有禮」活動，因響應熱烈，9月底延續活動。今（22）日從56萬多名金級證書的民眾，抽出5萬1147名可以獲得500元運動幣，中籤率9%。
+
+律師點交00到99共100個號碼球，由2屆奧運羽球男雙金牌王齊麟負責抽籤，56萬7549名獲得揮汗有禮延續活動「金級證書」的民眾，誰能獲得2027年500元運動幣呢？
+
+身分證末碼07、80、75、55、47、09、13、41、29，5萬1147名民眾幸運中籤，中籤率僅9%，2027年1月18日起可到動滋網領取。
+
+而明（2027）年揮汗有禮方案，將全面整合運動幣機制，以四季為期程。一般門檻和延續活動相同，鼓勵65歲以上高齡參與，調降門檻為單日6000步以上、單次健走或跑步3公里以上或單次騎單車10公里以上。
+
+運動部長李洋說：「自己的爸爸媽媽或者是各位的爸爸媽媽，可以走出家門參與運動。」
+
+每週完成指定任務並通過審查者可領取50元運動幣，每季限量200萬份，發完為止，而分級數位榮譽證書也分一週上傳一次的一般組，與每週至少上傳3次的專業組。
+
+李洋還說：「其實在一次的情況下，我們如果有誰想要自我實現的，我們也希望說他可以推動他持續往前邁進，所以我們才分為一般組跟專業組。」
+
+而2026年運動幣自3月1日開放抵用，截至12月21日，已有40萬8033人完成領取、31萬946人實際抵用，累計抵用金額約1億1216萬元。提醒未使用的民眾，必須在今年12月31日前使用完畢。
 
 
 ---
@@ -947,193 +1119,3 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 การประท้วงเริ่มต้นจากกลุ่มนักเรียนมัธยมที่เรียกร้องให้ปรับปรุงสภาพแวดล้อมทางการศึกษา ก่อนขยายวงเป็นการประท้วงต่อต้านค่าครองชีพที่พุ่งสูงขึ้น แม้การปะทะครั้งนี้จะไม่รุนแรงเท่าช่วงกลางเดือนตุลาคม แต่ภาคธุรกิจยังได้รับผลกระทบ กลุ่มธุรกิจประเมินว่า สุดสัปดาห์สุดท้ายก่อนคริสต์มาส จำนวนผู้จับจ่ายในย่านใจกลางเมืองลดลงราว 50% ขณะที่รายได้ของร้านกาแฟ โรงแรม และร้านอาหารในใจกลางเมืองใหญ่ลดลง 40–80%
 
 สหภาพแรงงานฝรั่งเศสเรียกร้องให้รัฐบาลนำงบประมาณไปพัฒนาบริการสาธารณะ สร้างงาน และปรับขึ้นค่าจ้าง ส่วนกลุ่มนักเรียนที่ประท้วงค่าครองชีพที่สูงขึ้น ก็เรียกร้องให้ปฏิรูประบบคัดเลือกเข้ามหาวิทยาลัย ขณะที่กลุ่มเสื้อกั๊กเหลืองและแกนนำผู้ประท้วงเตรียมประกาศวันเคลื่อนไหวระลอกใหม่ในเร็วๆ นี้ ทั้งนี้ การนัดหยุดงานของภาคขนส่งและบริการสาธารณะบางส่วนจะยืดเยื้อไปจนถึงต้นปี 2027
-
-
----
-### PMA gelar unjuk rasa guna menuntut kenaikan gaji dan hak cuti
-
-*2026-12-21 18:15｜Jonathan*
-
-Serikat majikan dan ormas pekerja migran mengadakan aksi unjuk rasa terpisah di luar Stasiun Taipei kemarin pagi. Ormas PMA menyerukan pembentukan mekanisme penyesuaian upah secara berkala dan dimasukkannya perawat migran ke dalam cakupan UU Standar Ketenagakerjaan. Sementara itu, serikat majikan meminta agar biaya yang timbul akibat kenaikan upah PMA jangan dilimpahkan kepada keluarga yang membutuhkan layanan perawatan. Pemerintah juga diimbau untuk memastikan terlebih dahulu ketersediaan tenaga pengganti guna memfasilitasi rotasi pekerja.
-
-Para PMA berkumpul di luar Stasiun Taipei sejak pagi hari dan menyerukan slogan untuk menuntut kenaikan upah dan memastikan agar PMA memiliki hak cuti sesuai hukum. Tanggal 20, Serikat Buruh Industri Perawatan Taiwan (SBIPT) menyoroti bahwa gaji bulanan para perawat migran rumah tangga terakhir kali dinaikkan menjadi NT$20.000 pada 2022, setelah itu angka ini stagnan dan tidak mengalami perubahan. Hal ini menciptakan kesenjangan yang kian melebar dibandingkan dengan upah minimum di Taiwan yang terus mengalami kenaikan hampir setiap tahunnya. Pemerintah diimbau untuk membentuk wadah negosiasi penyesuaian upah agar para perawat migran dapat berunding dengan Kementerian Ketenagakerjaan dan majikan dengan mempertimbangkan biaya kehidupan seiring dengan pertumbuhan ekonomi guna memastikan adanya kenaikan upah secara berkala. Kelak, mereka berharap dapat tercakup dalam ketentuan standar upah minimum Taiwan.
-
-Serikat pekerja juga menyerukan perubahan legislatif guna menjamin agar PMA sektor perawatan mendapatkan jumlah hari libur yang memadai setiap bulannya. Selain itu, periode istirahat per hari harus mencakup durasi 24 jam penuh secara berkelanjutan, dan cuti yang diatur oleh undang-undang tidak dapat digantikan dengan upah lembur.
-
-Di sisi lain, ormas majikan juga berkumpul di luar Stasiun Taipei guna menyampaikan keluhan dan tuntutan mereka yang berfokus pada ketersediaan tenaga perawat pengganti harus dipastikan terlebih dahulu agar layanan perawatan tidak terputus. Selain itu, mereka juga mendesak agar beban biaya tambahan terkait kenaikan upah PMA tidak dibebankan kepada keluarga yang membutuhkan layanan perawatan.
-
-Ormas majikan mendesak pemerintah untuk segera membentuk mekanisme tenaga pengganti dan memfasilitasi dialog antara PMA dan majikan. Mereka juga menyerahkan surat keluhan kepada Yuan Eksekutif. Menanggapi tuntutan terpolarisasi antara kedua kubu, Kementerian Ketenagakerjaan (MOL) akan meninjau kembali kebijakan terkait pekerja migran dan berencana melakukan amandemen kebijakan terkait paling lambat pada pertengahan Januari tahun depan, salah satunya mencakup eliminsi ketentuan masa jeda selama 30 hari bagi majikan sektor perawatan rumah tangga untuk meringankan beban perawatan yang ditanggung keluarga selama periode tersebut.
-
-
----
-### Massa udara dingin turunkan salju di Gunung Yushan+Hehuanshan+Danau Jiaming
-
-*2026-12-21 18:15｜Shantina*
-
-Massa udara dingin menurunkan salju di Gunung Hehuanshan kemarin sore. Hingga pagi ini pun, pengunjung terus berdatangan untuk berburu salju. Menjelang malam, Stasiun Pengamat Cuaca Gunung Yushan melaporkan adanya presipitasi beku, sementara salju pertama tahun ini juga turun di Danau Jiaming Taitung.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305542%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Tanggal 20 malam, Pondok Danau Jiaming, Taitung diguyur salju pertama yang mencapai ketebalan satu sentimeter dalam setengah jam. Meski matahari bersinar tanggal 21 pagi, salju tetap belum mencair.
-
-Stasiun Pengamat Cuaca Gunung Yushan turut mencatat presipitasi beku sejak tanggal 20 malam. Pegunungan masih tertutup salju pada keesokan paginya, dan petugas sibuk membersihkan salju dari panel surya.
-
-Hujan yang disertai graupel turun di Pondok Songxue Gunung Hehuanshan tanggal 20 sore, kemudian disusul dengan turunnya salju. Pengunjung pun berteduh dengan payung sambil menikmati panorama salju yang mulai menutupi kaca depan kendaraan. Akumulasi salju menjelang malam mencapai ketebalan tiga cm.
-
-
----
-### Sidang banding kasus pembunuhan satgas Tainan, Lin dipenjara seumur hidup
-
-*2026-12-21 18:14｜Shantina*
-
-Empat tahun silam, dua aparat kepolisian mati dibunuh narapidana bernama Lin Hsin-wu yang kabur dari rumah tahanan di Tainan. Dalam sidang tingkat pertama, Lin dijatuhi hukuman mati. Namun, dalam sidang banding Jumat lalu, Pengadilan Tinggi Cabang Tainan mengubah vonis tersangka menjadi hukuman penjara seumur hidup atas pertimbangan bahwa ia mengalami gangguan penggunaan alkohol parah dan kemungkinan rehabilitasi sosial di masa mendatang. Hal ini pun memicu amarah publik.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305541%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-==Tu Yi-ting // Kakak kedua almarhum polisi== Jangan lagi biarkan nyawa polisi yang bertugas di garis depan Menjadi korban untuk menutupi kelemahan dan kelalaian hukum
-
-Keluarga korban menolak putusan banding yang membebaskan Lin Xin-wu, pembunuh dua polisi, dari hukuman mati. Pada 2022, Lin kabur dari penjara terbuka dan menyergap dua polisi Tainan, Tu Ming-cheng dan Cao Rui-jie yang saat itu sedang menyelidiki kasus motor curian, menyebabkan korban tewas akibat 55 luka tusukan, ia lalu merampas pistol mereka. Meski sempat divonis mati, pengadilan banding tanggal 18 mengubah vonis menjadi penjara seumur hidup serta pencabutan hak sipil permanen dengan pertimbangan gejala AUD (gangguan penggunaan alkohol) berat dan peluang pembinaan.
-
-Keluarga korban mendatangi Yuan Legislatif pada hari ini untuk mengecam putusan tersebut. Legislator kubu berkuasa dan oposisi turut mempertanyakan dasar diagnosis hakim terkait gejala AUD dari sisi medis maupun KUHP.
-
-==Lin Chun-hsien // Legislator Partai DPP== Keputusan hakim tentang gangguan penggunaan alkohol berat Terdapat perbedaan dengan kriteria yang digunakan kalangan medis Maupun ketentuan KUHP
-
-Fraksi Partai KMT mengajak warga untuk meluncurkan protes dan prosesi tirakatan tanggal 23 malam sebagai wujud penghormatan terhadap mendiang. Sedangkan DPP mendesak evaluasi sistem hukum. Di sisi lain, Kejaksaan Tinggi Distrik Tainan resmi mengajukan kasasi pagi ini karena menilai putusan ini tidak sesuai fakta maupun penerapan hukum.
-
-
----
-### Pekan terakhir jelang Natal, demonstran kembali padati jalanan Kota Paris
-
-*2026-12-21 18:14｜Shantina*
-
-Demonstran kembali memadati jalanan di Prancis menjelang Natal. Mereka mengeluhkan tekanan biaya kehidupan yang semakin berat. Walau dihadang polisi, aksi unjuk rasa ini tetap dihadiri lebih dari 70.000 peserta. Hal ini membuat kawasan yang seharusnya memasuki musim belanja tersibuk sepanjang tahun justru diwarnai suasana tegang.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305540%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Gas air mata ditembakkan untuk membubarkan massa yang mengikuti demonstrasi yang berakhir menjadi bentrokan dan perusakan di sejumlah kawasan Paris. Data Kementerian Dalam Negeri Prancis tanggal 19 sore menyebut sekitar 73.000 orang berunjuk rasa di seluruh negeri, termasuk 5.500 di Paris. Sekitar 7.000 personel polisi dan gendarmeri (pasukan bersenjata berstatus militer yang bertugas menjalankan fungsi kepolisian) dikerahkan, dan lebih dari 600 orang ditangkap.
-
-==Mahasiswa Kedokteran== Padahal sebentar lagi Natal Sama sekali tak terasa suasana perayaan
-
-Bermula dari tuntutan siswa SMA atas lingkungan pendidikan, protes ini merambah ke aspek biaya hidup. Meski skala bentrokan kali ini lebih ringan dibanding pertengahan Oktober, pelaku usaha tetap terdampak. Perkiraan awal menyebut pengunjung mal pada Sabtu terakhir jelang Natal turun sekitar 50%, sementara pendapatan kafe, hotel serta restoran di kota besar merosot 40%-80%.
-
-Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menciptakan lapangan kerja, serta menaikkan upah pekerja. Di sisi lain, demonstran mahasiswa menuntut reformasi penerimaan kampus terkait biaya hidup tinggi, sedangkan gerakan “Rompi Kuning” berencana mengumumkan jadwal aksi berikutnya. Mogok kerja di sektor transportasi dan layanan publik diprediksi berlanjut hingga awal 2027.
-
-
----
-### 林信吾殺警案二審改判無期 事件始末與判決理由一次看
-
-*2026-12-21 16:42｜更新：2026-12-22 10:41｜吳仲安*
-
-2022年逃犯林信吾殺害警員凃明誠、曹瑞傑，致兩人殉職，2023年一審判處死刑，日前二審則改判無期徒刑，台南高分檢今（21）日提起第三審上訴。此案一、二審對被告是否「可教化」做出不同判斷，且「重度酒精使用障礙症」是否能作為免死的依據，引發爭論。全案始末與判決理由究竟為何？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp&q=75"></div>
-
-2022年8月，外役監逃犯林信吾持彈簧刀砍殺查緝贓車的員警凃明誠、曹瑞傑，兩人皆傷重不治殉職。該案於2023年 一審判決林信吾死刑 ，時隔逾2年， 二審於18日撤銷原判決 ，並改判無期徒刑，引發社會譁然；21日台南高分檢聲明，認為原判決事實認定與法律適用有違背法令之處，上訴三審。
-
-殉職員警凃明誠的二姊涂怡婷指出，家屬無法接受二審結果，並表示兩公約從來沒有禁止死刑，而是情節最重大之罪可以判死，認為二審法官也承認重大程度達標，卻做出前後矛盾的判決。
-
-根據一審 判決書 ，林信吾因曾犯強盜等罪，遭判決有期徒刑確定，並於2021年遴選至明德外役監獄。2022年8月14日晚間，林信吾未依規返回外役監，並於22日竊得一台機車。
-
-警員曹瑞傑、凃明誠獲報失竊後前往尋車，不料林信吾被查獲後持刀砍殺，導致凃明誠在頭、頸部等受有17處銳器傷；曹瑞傑趕抵現場後，亦被林信吾砍殺頭、頸部共38處傷，兩人皆在當天不治身亡。
-
-林信吾隨即展開逃亡，經警方圍捕，隔日清晨4時多在新竹落網，逃亡17個小時。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305535%2Fconversions%2F01MABWH9MVMZFWJ8M92853ST1X-webp.webp&q=75"></div><p align="center"><em>林信吾落網（圖／資料照）</em></p>
-
-法院認為，雖林信吾有酒精使用障礙症，但犯案時辨識能力及意志行為控制與一般人無異，逃亡時也未有酒醉的現象，並無刑法減刑的適用。法院也認為，林信吾自購買刀時即預設要與他人一決生死，且依其犯案情節，均可認定被告殺害手段實屬「情節最重大之罪」。
-
-被告僅消極認錯坦承犯行，未盡力彌平家屬傷痛。參考量刑鑑定報告書，法院認為林信吾仍存有高度再犯可能性，且難以期待有再社會化的可能。法院認為，若僅科處無期徒刑，不足以評罪責，因此判處死刑。
-
-二審法院亦認為其所犯為情節最嚴重的犯罪，並援引113年憲判字第8號判決，認為責任刑已達死刑之程度。不過法院認為，最嚴重之罪僅是處死刑必要條件，而非充分條件。
-
-法院引聯合國人權委員會決議、人權事務委員會意見等，認為不得對精神障礙者判處死刑，且對於因精神障礙而影響有效辯護能力，或道德可非難性有限的被告，應避免科處死刑。
-
-法院指出，林信吾經鑑定罹患酒精使用障礙症重度，屬《精神衛生法》規定範疇，且於案發前大量飲酒，對衝動控制能力具影響，因此審酌疾病與本案有高度關聯性，縱然犯最嚴重情節犯罪，仍不得對其處死。另依鑑定報告等資料，法院指林信吾並非全無更生改善及再社會化之可能性。
-
-二審結果出爐後，內政部長劉世芳表示，強烈支持檢方上訴，盼此案能獲得更公平的審判；民主進步黨秘書長 徐國勇 則表示，對判決理由深感遺憾、不滿及疑慮，且認為判決不為社會多數民意所認同；總統府秘書長潘孟安也說，對判決結果無法接受，並公開承諾將建議總統執行死刑。
-
-國民黨 則質疑，法院認定犯罪情節達最嚴重、不符合減輕要件，為何撤銷死刑？國民黨也指出，面對社會對「實質廢死」的質疑，政府應明確說明死刑政策；民眾黨主席 黃國昌 則認為，二審改判完全悖離一般人民的認知，並指台南高分院有責任交代清楚。黃國昌表示，將同步推動「無期徒刑不得假釋」的刑法修正草案。
-
-法務部21日表示，執行死刑為法務部權責，將依法審慎辦理。依113年憲判字第8號判決意旨，符合法定要件者，仍得依法判處及執行死刑；在此憲法判決後，法院已有多件判處死刑判決。
-
-法務部指出，目前34名死刑定讞受刑人中，有4人已由檢察總長提起非常上訴，其餘30人由最高檢察署依《憲法》判決意旨逐案審核中，法務部於確認個案符合法定執行要件後，將依法執行，以兼顧人權保障、被害人家屬權益及社會正義。
-
-
----
-### 冷氣團來襲玉山降冰珠 週末再有新一波冷空氣
-
-*2026-12-21 14:09｜更新：2026-12-21 20:29｜張君豪*
-
-受冷氣團影響，雪霸國家公園內海拔3275公尺的桃山山屋，以及台東嘉明湖昨日都降下瑞雪，玉山也降下冰珠，而中部的合歡山，天氣轉晴後積雪未退，吸引遊客陸續上山。今（21）日中部以北局部地區，低溫只有10到12℃，雖然明天會明顯回暖，不過星期五又有冷空氣報到，強度可能來到強烈大陸冷氣團等級。
-
-暗夜中透明冰珠落下，玉山氣象站工作人員20日晚間起觀測到明顯固態降水，一直到21日上午，山區仍呈現雪白景色，工作人員忙著清除太陽能板上的結冰。
-
-台東嘉明湖山屋20日晚間也降下入冬初雪，半小時積雪就累積到1公分，21日上午山區陽光露臉，不過積雪仍未消融。
-
-海拔3275公尺的桃山山屋，20日也飄下起皚皚白雪，放眼望去，山頭一片銀白，而中部的合歡山，天氣轉晴後，積雪未退，吸引遊客陸續上山。
-
-遊客表示，「上面是有結冰，所以車子上去沒有裝雪鏈一定會打滑。」
-
-怪手進駐持續搶修，新竹縣尖石鄉司馬庫斯聯外道路，週五夜間因雨導致大規模坍方，兩度搶通後，20日又再度坍方，因天色已晚約380名旅客留宿過夜。21日上午搶通單線。
-
-新竹縣尖石鄉公所秘書雲健培指出，「21日早上8時40分左右就已經搶通了。後山司馬庫斯地區的民眾大概也在8時40分陸續下山。」
-
-冷氣團發威，21日清晨中部以北局部地區低溫僅有10到12℃、離島馬祖南竿僅有6.7℃、金門金城8.1℃，南投名間以及嘉義局部地區都不到10℃。
-
-氣象署指出，雖然這波冷氣團最低溫時間已過，但週二白天起才會明顯回溫，週五起冷空氣再報到，強度有機會來到「強烈大陸冷氣團」等級。
-
-中央氣象署預報員趙竤說：「跟這波相比的話可能會稍微的強一點，溫度上的話，在北部的低溫可能在26日晚上、27日清晨，有機會會來到接近10到12℃左右。」
-
-氣象署提醒，週末報到的下一波冷空氣，將持續影響三天，先濕後乾，氣溫變化快速，請民眾多加注意。
-
-
----
-### 大陸冷氣團來襲 雲林農畜業者啟動防寒措施
-
-*2026-12-21 13:07｜更新：2026-12-21 14:28｜王威雄*
-
-受到今（2026）年入冬第1波大陸冷氣團影響，各地氣溫明顯下滑，因此雲林有雞舍為了照顧剛出生的小雞，啟動全自動化控溫系統，也有豬農用燈照控制溫度，照顧小豬。農民則用網子、塑膠帆布阻擋北風，避免蔬果被強風吹損。
-
-剛出生10天小雞忙著進食，但因為羽毛還沒完全長齊，若碰上冷氣團氣溫下降恐怕無法禦寒。雲林有雞舍以全自動化控溫系統，若室外溫度低於19℃時，加溫系統就會啟動，讓雞舍室內溫度維持在26℃。
-
-雲林雞農覺毓篆表示，「小雞進來的溫度大概是35度，然後逐日去遞減，在十多日齡的時候，溫度會設定在26度左右，讓小雞不容易冷到。」
-
-雞農說，如果溫度太低，小雞跟人一樣會感冒，恐怕就會損失慘重。也有豬農擔心出生1個月內的小豬受寒，以保溫燈照射控制溫度在25℃，豬舍周圍也降下帆布幫小豬保溫。
-
-雲林豬農周小姐說：「如果比較冷的話，就看小豬睡覺，牠們就會疊在一起，這樣我們就會知道保溫燈位置可能要再放低一點，或是裡面溫度要想辦法把它調高。」
-
-另外有農民為避免蔬果被強勁北風吹襲，則在田區北側迎風面設置網子、防風棚。
-
-雲林農民表示，「如果沒有擋，葉子就會被風吹毀損，品相不好。」
-
-受到這波冷氣團來襲影響，農業大縣雲林的家禽畜牧業者、農民、漁民，許多都提前做好防寒因應措施。雖然氣象署資料顯示22日將漸漸回溫，但許多空曠地區夜間至清晨受輻射冷卻影響，仍有明顯寒意，農漁民不敢大意，以免造成損失。
-
-
----
-### 殺警案兇手林信吾改判無期 台南高分檢提三審上訴
-
-*2026-12-21 13:10｜更新：2026-12-21 20:30｜李晨宇*
-
-台南雙警命案的嫌犯林信吾二審從死刑改判無期徒刑，讓各界嘩然，不只朝野立委同聲譴責，總統府秘書長潘孟安也表態，對判決無法接受；殉職員警家屬痛批二審判決是對犯罪變相縱容，警政署長張榮興也與家屬會面，承諾將全力協助爭取司法救濟和上訴。台南高分檢表示，判決事實認定與法律適用有違背之處，今（21）日已提起第三審上訴。台南高分院則回應，對檢方上訴樂觀其成，判決可受公評，就交由上級法院作定論。
-
-受害者家屬凃怡婷表示，「兩公約從來沒有禁止死刑，這兩位殉職員警的命，不在兩公約的保護範圍裡嗎？」
-
-受害員警的家屬凃二姊21日現身立法院，當場聲淚俱下。2022年台南林信吾殺警案，日前二審法官認為被告罹患「重度酒精使用障礙症」，從死刑改判無期徒刑，不僅家屬批評法官曲解兩公約，潘孟安更喊話「不能接受」判決。
-
-台南高分檢則指出，第二審撤銷第一審兩個死刑、改判無期徒刑，已背離多數民意，使正義天秤遭受質疑，堅持應判處死刑，並在21日上午提起第三審上訴。警政署也喊話將全力協助家屬伸張正義。
-
-警政署署長張榮興表示，「震驚、遺憾，也痛心，我們沒辦法接受，全面的支持我們同仁的強力執法，那我也協助家屬對於案件的上訴。」
-
-台南高分院院長李文賢則回應，「依法來上訴，這本來在法律體制裡面是樂見這樣的效果，接下來應該是要由最高法院來接續他們的審判工作，我作為二審法院的院長，我有責任來維護法官依法審判、不受任何干擾，也不樂見有任何的非理性攻擊、嘲諷或謾罵。」
-
-劉世芳強調，事件發生後，2022年10月《警械使用條例》已修正，讓員警在高風險執勤時，為了自身安全可以進行射擊。並規劃於2027、2028年推動「精進員警執勤安全方案3.0」，爭取投入約12.4億，充實應勤裝備，呼籲國會支持。朝野立委則對於讓嫌犯減免刑責的「重度酒癮」判定，認為有瑕疵。
-
-民進黨立委林俊憲指出，「法官認定的重度酒精的障礙，其實跟醫學上的認定、跟《刑法》上的認定會存有落差，我們不曉得法官怎樣去認定這個部分。」
-
-國民黨立委吳宗憲認為，「這個被告他都非常清楚知道，要躲警察、要持槍射擊，要持刀刺向兩位警察的要害。」
-
-國民黨立法院黨團號召民眾，23日晚間在法務部與司法院附近集結守夜，除了向警察致敬、也要捍衛司法正義；民進黨團表示尊重，認為制度要重新檢討，讓精神鑑定與法院量刑取得平衡，期盼朝野立委回到國會好好研議修法。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg&q=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>

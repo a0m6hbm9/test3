@@ -1,6 +1,6 @@
 ### 古晋大白猫换上圣诞新装 展现砂多元共融精神
 
-*2026-12-22 07:25｜Siaw Yan*
+*2026-12-22 07:25｜更新：2026-12-22 08:17｜Kah Joo*
 
 <div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/928262569_1713943496754542_7734901824729444177_n.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -32,7 +32,7 @@
 
 *2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T201557.083.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
 
 （古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
 

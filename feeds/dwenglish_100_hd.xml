@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T07:08:00+00:00</updated>
+  <updated>2026-12-22T08:12:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Merz rejects joint working group on AfD ban</title>
+    <updated>2026-12-22T08:12:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Chancellor Merz has ruled out federal involvement in a working group to examine a possible ban of the far-right AfD. Police have arrested 27 people near a notorious Berlin squat. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Chancellor Merz has ruled out federal involvement in a working group to examine a possible ban of the far-right AfD. Police have arrested 27 people near a notorious Berlin squat. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-22T08:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019?maca=en-rss-en-all-1573-rdf</id>
+    <title>Buying salmon? Here's what the label doesn't tell you</title>
+    <updated>2026-12-22T08:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Warming waters could make it harder to keep farmed salmon healthy. What does that mean for the fish on your plate?
+</p>]]></content>
+    <link href="https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Warming waters could make it harder to keep farmed salmon healthy. What does that mean for the fish on your plate?</summary>
+    <category term="Environment"/>
+    <published>2026-12-22T08:11:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf</id>
     <title>India news: New orders bar foreigners from joining protests</title>
@@ -22,13 +44,13 @@
     <published>2026-12-22T07:08:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf</id>
-    <title>US Congress approves restrictions on chip exports</title>
+    <id>https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf</id>
+    <title>US Congress approves restrictions on AI chip exports</title>
     <updated>2026-12-22T06:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
+    <content type="html"><![CDATA[<p>The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
 </p>]]></content>
-    <link href="https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.</summary>
+    <link href="https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.</summary>
     <category term="News"/>
     <published>2026-12-22T06:45:00+00:00</published>
   </entry>
@@ -207,28 +229,6 @@
     <summary>Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.</summary>
     <category term="News"/>
     <published>2026-12-21T09:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Opposition demands debate on SIR in Parliament</title>
-    <updated>2026-12-21T07:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.</summary>
-    <category term="News"/>
-    <published>2026-12-21T07:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf</id>
-    <title>Frankie Valli, lead singer of the Four Seasons, dies at 92</title>
-    <updated>2026-12-21T06:02:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.
-</p>]]></content>
-    <link href="https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.</summary>
-    <category term="News"/>
-    <published>2026-12-21T06:02:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</id>

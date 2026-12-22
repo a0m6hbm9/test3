@@ -1,3 +1,23 @@
+### Germany news: Merz rejects joint working group on AfD ban
+
+*2026-12-22 08:12*
+
+Chancellor Merz has ruled out federal involvement in a working group to examine a possible ban of the far-right AfD. Police have arrested 27 people near a notorious Berlin squat. DW has more.
+
+標籤：News
+
+
+---
+### Buying salmon? Here's what the label doesn't tell you
+
+*2026-12-22 08:11*
+
+Warming waters could make it harder to keep farmed salmon healthy. What does that mean for the fish on your plate?
+
+標籤：Environment
+
+
+---
 ### India news: New orders bar foreigners from joining protests
 
 *2026-12-22 07:08*
@@ -8,11 +28,11 @@ New immigration rules prohibit foreigners and OCI cardholders from participating
 
 
 ---
-### US Congress approves restrictions on chip exports
+### US Congress approves restrictions on AI chip exports
 
 *2026-12-22 06:45*
 
-The move aims to prevent China from accessing chips vital to the artificial intelligence industry. China called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
+The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
 
 標籤：News
 
@@ -173,26 +193,6 @@ Christmas is fast approaching, which means roughly 90% of people in Germany will
 *2026-12-21 09:00*
 
 Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.
-
-標籤：News
-
-
----
-### India news: Opposition demands debate on SIR in Parliament
-
-*2026-12-21 07:38*
-
-The winter session is scheduled to have just seven sittings, making it among the shortest parliamentary sessions in recent years. The opposition has criticized the short duration.
-
-標籤：News
-
-
----
-### Frankie Valli, lead singer of the Four Seasons, dies at 92
-
-*2026-12-21 06:02*
-
-Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.
 
 標籤：News
 

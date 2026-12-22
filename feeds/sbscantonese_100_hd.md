@@ -1,4 +1,12 @@
-### 村上隆史上最大型展覽登陸雪梨 帶你看懂花花世界背後深意
+### SBS 晚間新聞 (2026 年 12 月 22 日)
+
+*2026-12-22 18:29*
+
+首先祝大家冬至愉快平安，請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 村上隆最大型展覽登陸雪梨 帶你看懂花花世界背後深意
 
 *2026-12-22 16:49*
 
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 18:35*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 新一輪熱浪將至 新州火災風險上升
-
-*2026-12-10 18:12*
-
-新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。 #sbsaudiopodcast #sbscantonese #cantonese

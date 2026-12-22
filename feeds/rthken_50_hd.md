@@ -1,3 +1,97 @@
+### New snub for Anwar as deputy PM move fails to pay of
+
+*2026-12-22 15:51*
+
+Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a f...
+
+added by RTHK
+
+New snub for Anwar as deputy PM move fails to pay of
+
+2026-12-22 HKT 15:51
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882454_1_20261222135650.jpg?w=1200&ssl=1&quality=75"></div>
+
+Anwar Ibrahim leaves the National Palace in Kuala Lumpur after the swearing-in. Photo: Reuters
+
+Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to the embattled leader a day after a key political coalition withdrew its support for his government. Mohamed Khaled Nordin did not attend the ceremony televised live from the Istana national palace, after his party, the United Malays National Organisation (UMNO), decided to reject any government appointments following its withdrawal of support. UMNO and the broader Barisan Nasional coalition it leads said on Monday they had lost confidence in Anwar, 79, accusing him of violating an agreement that led to the formation of the unity government that brought him to power in 2022 following a hung parliament. They said all members holding cabinet posts – including Khaled as defence minister – were deemed to have resigned and urged Anwar to dissolve parliament and call for early elections. Anwar, however, said he still commanded a "comfortable majority" in parliament. He announced a cabinet reshuffle, including naming Khaled as deputy premier to replace Ahmad Zahid Hamidi, the UMNO president and Barisan Nasional chairman who led the withdrawal. But after a meeting late into Monday night, UMNO decided to reject any offer for cabinet posts. Khaled is an UMNO vice president, and the party said Anwar's move to pick him as his deputy "was merely a ploy to divide the party's top leadership and undermine... internal unity". "The reality is that the term 'Unity Government' is no longer relevant," UMNO said in a statement late Monday. Khaled's skipping the swearing-in ceremony suggests that Anwar may have underestimated Zahid's influence over UMNO, said Asrul Sani, associate vice-president at strategic advisory firm The Asia Group. "Anwar's attempt to retain UMNO's representation in government while moving beyond Zahid has not worked as intended," Asrul said. "At this point, the king may be the only figure capable of bringing UMNO back to the negotiating table with Anwar." Anwar's government now controls a diminished majority of around 126 seats – down from 156 – in the 222-seat parliament. Beyond finishing its term, "the bigger question is whether Anwar's coalition can remain electorally competitive" ahead of the next general elections which must be called by February 2028, Asrul said. Anwar's coalition failed to secure enough seats to form a government in Malaysia's 2022 general elections, prompting him to form an alliance with former political rivals Barisan Nasional with the king's blessing. (AFP)
+
+
+---
+### Chinese express deliveries pass 200b a year in a first
+
+*2026-12-22 15:47｜Robert Yeap*
+
+The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the St...
+
+added by RTHK
+
+Chinese express deliveries pass 200b a year in a first
+
+2026-12-22 HKT 15:47
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882452_1_20261222132708.jpg?w=1200&ssl=1&quality=75"></div>
+
+The expansion of delivery services reflects the dawn of a growth driver for the economy. File photo: Reuters
+
+The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the State Post Bureau showed on Tuesday. The country's 200 billionth parcel of the year, a shipment of computing servers handled by SF Express, was dispatched on Monday from Hangzhou, Zhejiang, to Ulanqab in the northern Inner Mongolia Autonomous Region. This milestone comes just five years after China's annual express delivery volume first surpassed 100 billion parcels. The continued expansion and steady improvements in the quality of China's postal and express delivery services reflect sustained economic growth, emerging growth drivers and an increasingly optimised economic structure, analysts said. The shipment highlights the growing role of the nation's courier industry in supporting the real economy. In recent years, Chinese courier companies have become increasingly embedded in advanced manufacturing supply chains, expanding beyond parcel delivery to provide integrated logistics and supply chain services. In Fujian, courier companies have developed tailored logistics solutions for battery giant CATL, integrating warehousing and distribution services into its production bases by sharing transport capacity and maximising vehicle loads on both outbound and return trips. In neighbouring Anhui province, logistics services for automaker Chery cover the entire process, from inbound logistics and finished vehicle distribution to after-sales services. Behind the increasingly efficient movement of parcels across regions is a denser and more geographically balanced delivery network. In the first 11 months of 2026, central and western China accounted for 20.9 percent and 10.5 percent of the country's total express delivery volume, respectively, up 1.1 percentage points and one percentage point from 2025, according to the bureau. (Xinhua)
+
+
+---
+### China vows countermoves if US chip curbs take effect
+
+*2026-12-22 15:45｜Robert Yeap*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+China vows countermoves if US chip curbs take effect
+
+2026-12-22 HKT 15:45
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882460_1_20261222144824.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Commerce Ministry says the US bill places domestic law above international rules and undermines the sovereignty of other countries. File photo: Xinhua
+
+Edited by Altis Wong
+
+
+---
+### 'New privacy law penalties will be fairly levied'
+
+*2026-12-22 15:37*
+
+added by RTHK
+
+'New privacy law penalties will be fairly levied'
+
+2026-12-22 HKT 15:37
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882446_1_20261222125906.jpg?w=1200&ssl=1&quality=75"></div>
+
+Ada Chung says the fines will depend on the scale of the data breach, the number of people affected, how much data was leaked and its nature. Photo: RTHK
+
+Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a proposed overhaul of Hong Kong's privacy law would not be applied across the board, but would instead be decided by weighing a basket of factors. According to the amendment bill, institutions that violate the mandatory reporting mechanism may be fined up to HK$8 million or, for institutions whose local annual turnover in the previous fiscal year was higher than HK$80 million, up to 10 percent of that turnover. "In setting an administrative fine, we will consider a basket of factors, including the scale of the data breach, the number of people affected, how much data was leaked and its nature," Chung said on an RTHK programme. "We will also consider the size of the organisation – whether it is a large enterprise or an SME – and the measures it had taken previously." Chung stressed that a data breach does not automatically amount to a violation or mean a fine will be levied. The ordinance requires organisations to take practicable measures, and "if everyone has done their best to safeguard their information security, this may not constitute a breach of the Privacy Ordinance" even if hackers still got in, she said. But where genuine negligence is found and the responsibility is heavy, that will be reflected in the fine, Chung stressed. Asked why there is only a maximum penalty and no minimum, she said the commissioner will judge each case on its merits – in some cases there may be no breach at all, while in others "a fine of a few thousand dollars" may be imposed, as happens in some other places. Chung stressed the process will be fair: the commission will first issue a notice of intended administrative fine, giving the organisation a chance to make representations, before a final notice confirming the penalty is issued. The proposed amendments also cover a 48-hour mandatory breach notification period. "The idea behind 48 hours is to protect the data subject as soon as possible and reduce their losses," Chung said, adding that it also lets the privacy watchdog know quickly so it can help the organisation cut its losses and stop the scope of the leak from expanding further. She said the proposal was necessary as Hong Kong has already seen cases of "targeted fraud". "Victims who have just shopped online basically receive scam calls the same day, or the next day they get a call saying their flight has been cancelled," she pointed out. Chung said the clock starts when an organisation becomes aware of a breach or has a reasonable suspicion of one. If a company's customer or staff databases are suspected to have been hacked, or records have been accessed, she stressed, that should trigger reporting. The commission, Chung said, will issue comprehensive guidelines and provide support including seminars, a hotline and a dedicated website to help small and medium enterprises comply with the proposed requirements.
+
+
+---
+### Party calls for all-out effort in quake-hit Gansu
+
+*2026-12-22 15:32｜Robert Yeap*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+Party calls for all-out effort in quake-hit Gansu
+
+2026-12-22 HKT 15:32
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882463_1_20261222150450.jpg?w=1200&ssl=1&quality=75"></div>
+
+Xi Jinping chaired the Politburo meeting on quake relief for Gansu. File photo: Xinhua
+
+Edited by Altis Wong
+
+
+---
 ### Winter solstice warms up business at wet market
 
 *2026-12-22 15:01*
@@ -8,7 +102,7 @@ Winter solstice warms up business at wet market
 
 2026-12-22 HKT 15:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882449_1_20261222130819.jpg?w=1200&ssl=1&quality=75"></div>
 
 Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
 
@@ -26,7 +120,7 @@ Moonshot AI chips in with home run as US curbs deepen
 
 2026-12-22 HKT 12:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882441_1_20261222122633.jpg?w=1200&ssl=1&quality=75"></div>
 
 Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
 
@@ -44,7 +138,7 @@ Chill 'brings hot-pot boon in solstice feasts'
 
 2026-12-22 HKT 12:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882437_1_20261222110130.jpg?w=1200&ssl=1&quality=75"></div>
 
 Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
 
@@ -64,7 +158,7 @@ Major transport push to meet Christmas festive rush
 
 2026-12-22 HKT 11:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=1200&ssl=1&quality=75"></div>
 
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
@@ -84,7 +178,7 @@ Woman dies, four injured in Lantau traffic accident
 
 2026-12-22 HKT 11:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=1200&ssl=1&quality=75"></div>
 
 A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
 
@@ -104,7 +198,7 @@ HK stocks open down as US chip controls bite region
 
 2026-12-22 HKT 10:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882432_1_20261222103710.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882432_1_20261222103710.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
 
@@ -124,7 +218,7 @@ Neymar renews Santos contract through 2027
 
 2026-12-22 HKT 10:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882427_1_20261222095536.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=1200&ssl=1&quality=75"></div>
 
 Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
 
@@ -901,109 +995,5 @@ Ipswich sack manager Gary O'Neil
 Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters
 
 Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second bottom of the Premier League. Former Wolves and Strasbourg boss O'Neil paid the price for a 10-game winless run, including four defeats in his final four matches in charge. "The club can confirm that it has parted company with manager Gary O'Neil with immediate effect," Ipswich said in a statement. O'Neil was appointed as boss at Portman Road in June after Kieran McKenna's surprise decision to step down after leading the club to a third promotion in four seasons. Ipswich started the season brightly with three wins in their opening six league games. But they have slipped into relegation trouble since with a solitary point from their last seven games. In doing so Ipswich set an unwanted Premier League record by making it 35 matches in a row in the top flight without a clean sheet. The Ipswich support turned on O'Neil during last weekend's 3-0 home defeat to Newcastle, in which all the goals came in the opening nine minutes. There were further chants of "you're getting sacked in the morning" by the frustrated visiting fans at the Amex Stadium as Brighton ran riot on Sunday. The club's hierarchy did not even wait until Monday with Ipswich sitting above only Manchester United in the table after the final round of matches before Christmas. However, they are only one point adrift of safety and have three of their next four matches at home over the busy festive period of Premier League games. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Man Utd hit rock bottom as Arsenal maintain lead
-
-*2026-12-21 07:23*
-
-added by RTHK
-
-Man Utd hit rock bottom as Arsenal maintain lead
-
-2026-12-21 HKT 07:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882268_1_20261221072312.jpg&q=75"></div>
-
-Manchester United manager Mauricio Pochettino looks dejected after the side's 3-2 defeat to Arsenal. Photo: Reuters
-
-Arsenal left Manchester United bottom of the Premier League table for Christmas and tightened their grip on the title race with a 3-2 win on Sunday. Goals from Christos Tzolis, Piero Hincapie and Kai Havertz restored the defending champions' six-point lead at the top over Manchester City. Bruno Fernandes struck twice either side of half-time to give United hope and set up a nervy finale for the Gunners. But a fifth defeat in six league games since Mauricio Pochettino took charge leaves United at risk of being relegated from the top flight for the first time since 1974. Only four sides in the Premier League era have beaten the drop when bottom at Christmas. "It won't happen to Manchester United. It happened to other teams but it won't happen to us," said United captain Fernandes. "We won't be there any more. I'm sure of it. I believe in my team." Pochettino is the first United manager to lose five of his first six league games in charge. But the Argentine saw signs of hope in what could have been yet another dispiriting defeat. Despite trailing 2-0 and 3-1 at the Emirates Stadium, United refused to throw in the towel against the Premier League leaders. After Bruno Fernandes's second goal of the afternoon reduced the deficit, United laid siege to the Arsenal penalty area in the closing stages. Only David Raya's saves and some profligate finishing stopped United rescuing a most unexpected point. Asked if United would stay up, Pochettino said: "Of course. You see me sad or negative or pessimistic? "After four weeks we're seeing positive things. We are going to be better. "The performance was very good. Second half we dominated Arsenal, the Premier League winner." Arsenal manager Mikel Arteta, whose side are six points clear at the top, is close to Pochettino and believes his friend will eventually save United. "I was impressed with them. I think Mauricio will do an amazing job," Arteta said. "When I look at that level yes. They are very unlucky not to have got many more points. I'm sure Mauricio will add that personality and that conviction and they will be good." Earlier, Crystal Palace climbed off the foot of the table but were left with more regrets after blowing a late lead in a 2-2 draw at Sunderland. Dario Osorio scored twice and had a red card rescinded in an eventful first 45 minutes before the Chilean was replaced by Thomas Frank at half-time. But for the third time in four league games, Palace let a lead slip to remain in the bottom three. Nordi Mukiele pulled a goal back early in the second period and Kevin Danso's 94th-minute header salvaged a point that keeps Sunderland just above the drop zone. "Unfortunately, we're getting used to it. Of course this is tough to take," said Frank. "That would've been a massive win." Ipswich sink to second bottom after they were thrashed 4-0 by Brighton. Diego Gomez struck twice, while Pascal Gross and Yankuba Minteh were also on target as the Seagulls soared above Liverpool and back up to third in the table. Nottingham Forest eased their fears of being dragged into a relegation battle with a 2-1 win over Everton. Dan Ndoye and Liam Delap were on target for Forest as they climbed above Everton on goal difference into 13th. Harrison Armstrong pulled a goal back for the Toffees with 15 minutes remaining, but Everton are now winless in seven league games. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Nepalese FM visits UN base after deadly Israeli strike
-
-*2026-12-21 07:13*
-
-Nepal's foreign minister on Sunday visited a UN peacekeeping base in Syria where seven Nepalese troops were receivi...
-
-added by RTHK
-
-Nepalese FM visits UN base after deadly Israeli strike
-
-2026-12-21 HKT 07:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882265_1_20261221071326.jpg&q=75"></div>
-
-Four Nepalese peacekeepers were killed and seven injured by what Israel says was a stray artillery shell last Wednesday. Photo: Reuters
-
-Nepal's foreign minister on Sunday visited a UN peacekeeping base in Syria where seven Nepalese troops were receiving treatment following an Israeli strike on their position in a buffer zone in the Golan Heights that killed four others. An AFP correspondent saw the Nepalese delegation's convoy enter the base in Quneitra province, accompanied by the province's governor and security chief, under security escort. A source within the UN force and another government source told AFP that seven wounded Nepalese peacekeepers were being treated inside the Nabaa al-Fawwar headquarters, located several kilometres from the peacekeepers' position hit by the Israeli strike on Wednesday, in the buffer zone in the Golan Heights. Israel seized most of the Golan Heights during the 1967 Arab-Israeli war and later annexed the territory it held in a move not recognised by most of the world. Following the ousting of Syrian ruler Bashar al-Assad in December 2024, Israel invaded the UN-patrolled buffer zone that separated Israeli and Syrian forces on the Golan Heights for 50 years. Family members of Syrians detained by Israel gathered outside the base during the visit on Sunday, demanding the release of their loved ones. Speaking in Damascus on Saturday, Nepalese Foreign Minister Shisir Khanal had called for accountability over the deaths of the Nepalese peacekeepers. "To the international community, to the United Nations, to Israel, we demand full accountability," Khanal said. "In that, we have requested (the) government of Syria to stand by us in calling for (an) impartial United Nations-led... independent investigation." The Israeli military said on Wednesday that its forces fired an artillery shell that "deviated from its intended target" and "inadvertently" hit a UN post. New Prime Minister Gadi Eisenkot expressed "deep regret" over the deaths and ordered an investigation into the incident. Syrian Foreign Minister Asaad al-Shaibani on Sunday said: "We hope that international pressure will help bring about Israel's withdrawal from the Syrian territories that its forces entered after December 8, 2024." (AFP)
-
-Edited by Cecil Wong
-
-
----
-### SpaceX postpones Starship test flight
-
-*2026-12-21 07:06*
-
-added by RTHK
-
-SpaceX postpones Starship test flight
-
-2026-12-21 HKT 07:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882263_1_20261221070626.jpg&q=75"></div>
-
-SpaceX said it decided to delay the launch of its 16th Starship flight test due to launchpad glitches and other issues such as questionable weather. Photo: Reuters
-
-SpaceX on Sunday postponed the test flight of its next-generation Starship rocket, delaying the company's attempt to catch both stages of the spacecraft just minutes before the scheduled launch window. "During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation," the company said in a post on X. Elon Musk's company had previously said backup launch dates for Flight 16 were available on Monday, Tuesday and January 4. The company said it expects to make repairs quickly and was aiming for Monday afternoon for its next attempt, when it also expects weather to be significantly improved. SpaceX made history last month with the first-ever "catch" of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas. SpaceX has caught the other piece, the lower-stage booster, a handful of times since first doing so in late 2024. But last month, the booster aborted the attempt on its descent and splashed down in the Gulf of Mexico instead. Pairing the two accomplishments would mark a milestone in the space industry's decades-long pursuit of a fully reusable rocket system that would cut costs and allow for more frequent launches. "If successful, this will mark the first full recovery of an orbital launch system," SpaceX said in a statement. Standing 124 metres tall, Starship is the world's biggest and most powerful rocket system. It is key to Musk's long-term vision of colonising Mars, with one version set to act as a Moon lander during upcoming Nasa Artemis missions. Other versions are intended to deploy Starlink internet satellites – as Starship has successfully done in prior tests – and, more ambitiously, orbital data centres. Sunday's orbital flight was set to last about 22.5 hours, capped by another spaceship catch. The booster catch attempt was to take place about six minutes into the mission. SpaceX said it had identified "low fuel mass" in the booster as the reason for scratching last month's attempt to catch it, and had implemented fixes. SpaceX plans to deploy 24 Starlink satellites, three equipped with cameras to watch the spaceship's all-important heat shield, which allows it to safely re-enter Earth's atmosphere, and gather data on its performance. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### One killed after major anti-government rally in Beirut
-
-*2026-12-21 06:57*
-
-added by RTHK
-
-One killed after major anti-government rally in Beirut
-
-2026-12-21 HKT 06:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882262_1_20261221065701.jpg&q=75"></div>
-
-A woman holds burning sheets of paper depicting Lebanese President Joseph Aoun and Prime Minister Nawaf Salam during a rally by Hezbollah supporters in Beirut. Photo: Reuters
-
-Jamie Clarke reports
-
-One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by armed group Hezbollah began breaking up, health ministry officials said. The deadly incident has driven home fears of an outbreak of sectarian violence, as Hezbollah stages near-daily protests across the capital in an attempt to force the government to reverse decisions outlawing the Shi'ite Muslim group's military activities. Those decisions have in recent weeks brought to a head a long-simmering standoff over the group's arsenal. On Sunday, streams of Hezbollah supporters carrying the group's yellow flags and portraits of militants killed fighting Israel filled the main squares near the Lebanese cabinet's headquarters in the group's largest anti-government rally yet. After people started leaving Sunday's rally, shooting broke out near a group of protesters passing by a Sunni-majority district in Beirut, the two security officials told Reuters. The health ministry said one man was killed. It was not immediately clear what sparked the shooting or whether the victims were among the protesters. Lebanese Prime Minister Nawaf Salam ordered a judge to conduct a swift investigation to determine the identity of the shooter, saying anyone proved to have been involved would face "the harshest punishment," according to a statement from his office. The Lebanese army later said it had deployed to the area to secure it and that it had arrested the shooter. Hezbollah, founded by Iran's Revolutionary Guards in 1982, has cast the government's decisions as an existential threat to the entire Shi'ite Muslim community from which it draws its support, a narrative that has ratcheted up sectarian tensions in the country. Opponents of Hezbollah accuse the group of dragging Lebanon into wars in which it should not be involved and of undermining the state, whereas Hezbollah says its arsenal is vital to standing up against Israel. After weeks of rallies that have dampened the holiday mood in Lebanon, Hezbollah called on its supporters to gather on Sunday near the government's headquarters, known as the Serail. Several protesters climbed atop Beirut's famous Martyrs' Monument, sticking yellow Hezbollah flags in the statue's raised fist. In a speech broadcast on a large screen in front of protesters, Hezbollah chief Naim Qassem defended the group's protests and said they would continue. "There are no limits and no ceiling to our action until the objectives are achieved and this aggressive political course is halted, and this destructive and divisive course for Lebanon is stopped," Qassem said. Qassem also criticised the government for what he said were "politicised" decisions under US and Saudi pressure, calling on Beirut to expel the US ambassador to Lebanon, Michel Issa, whose public statements have reflected Washington's tough anti-Hezbollah policy. Lebanon's government has denied that it acted against Hezbollah under external pressure. Reuters reported earlier this month that Riyadh and Washington had intensified long-standing efforts to drive a wedge between Hezbollah and its main Shi'ite ally, Lebanese Speaker of Parliament Nabih Berri. Berri and his Amal Movement, notably, have not called on their supporters to join Hezbollah's protests, including the mass rally on Sunday. Kareem Awada said he had come to the Beirut rally from the southern port city of Tyre, which has been hit in Israeli strikes during two Hezbollah-Israel wars in as many years. "We came today to show these authorities that what they're doing is targeting a big part of the Lebanese people... We are here to get the authorities to walk back their decisions," Awada told Reuters. Several protesters said they saw the attempts by Salam, the Sunni Muslim prime minister, and Christian President Joseph Aoun to see Hezbollah disarmed as a move against the Shi'ite community as a whole. "Oh Nawaf, relax, relax! We won't hand over our weapons!" demonstrators chanted in Arabic. Salam and Aoun have denied that they are targeting Lebanon's Shi'ite constituency. Still, there are growing fears of a return to the deadly sectarian strife that ravaged the country during its 1975-1990 civil war. Hezbollah has said it does not seek to clash with other Lebanese, nor with the Lebanese army, widely considered the guarantor of civil peace since 1990. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Frost warning as temperatures plunge again
-
-*2026-12-21 06:48*
-
-added by RTHK
-
-Frost warning as temperatures plunge again
-
-2026-12-21 HKT 06:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882261_1_20261221064859.jpg&q=75"></div>
-
-The mercury fell below 3 degrees in Tate's Cairn and Ngong Ping overnight. Graphic courtesy of the Hong Kong Observatory
-
-Temperatures plunged again overnight across Hong Kong, with the mercury falling to 2.3 degrees Celsius at Tate's Cairn and 2.5 degrees at Ngong Ping. The Hong Kong Observatory warned the intense winter monsoon could even bring frost over inland areas of the New Territories, as well as icy conditions on high ground. Clear skies over Hong Kong also meant more efficient cooling, it added, with temperatures falling to 7 degrees or below over parts of the New Territories. At the Observatory, the mercury fell to 9.5 degrees early on Monday morning – the lowest so far this winter. It urged members of the public to keep warm and take care of the elderly and people with chronic medical conditions. The weather will remain cool in the morning for the Winter Solstice on Tuesday, though temperatures are forecast to rise during the day on Wednesday and Christmas Eve, before falling again on Christmas Day.
 
 Edited by Cecil Wong

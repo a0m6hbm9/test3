@@ -1,3 +1,97 @@
+### New snub for Anwar as deputy PM move fails to pay of
+
+*2026-12-22 15:51*
+
+Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a f...
+
+added by RTHK
+
+New snub for Anwar as deputy PM move fails to pay of
+
+2026-12-22 HKT 15:51
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882454_1_20261222135650.jpg?w=1200&ssl=1&quality=75"></div>
+
+Anwar Ibrahim leaves the National Palace in Kuala Lumpur after the swearing-in. Photo: Reuters
+
+Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to the embattled leader a day after a key political coalition withdrew its support for his government. Mohamed Khaled Nordin did not attend the ceremony televised live from the Istana national palace, after his party, the United Malays National Organisation (UMNO), decided to reject any government appointments following its withdrawal of support. UMNO and the broader Barisan Nasional coalition it leads said on Monday they had lost confidence in Anwar, 79, accusing him of violating an agreement that led to the formation of the unity government that brought him to power in 2022 following a hung parliament. They said all members holding cabinet posts – including Khaled as defence minister – were deemed to have resigned and urged Anwar to dissolve parliament and call for early elections. Anwar, however, said he still commanded a "comfortable majority" in parliament. He announced a cabinet reshuffle, including naming Khaled as deputy premier to replace Ahmad Zahid Hamidi, the UMNO president and Barisan Nasional chairman who led the withdrawal. But after a meeting late into Monday night, UMNO decided to reject any offer for cabinet posts. Khaled is an UMNO vice president, and the party said Anwar's move to pick him as his deputy "was merely a ploy to divide the party's top leadership and undermine... internal unity". "The reality is that the term 'Unity Government' is no longer relevant," UMNO said in a statement late Monday. Khaled's skipping the swearing-in ceremony suggests that Anwar may have underestimated Zahid's influence over UMNO, said Asrul Sani, associate vice-president at strategic advisory firm The Asia Group. "Anwar's attempt to retain UMNO's representation in government while moving beyond Zahid has not worked as intended," Asrul said. "At this point, the king may be the only figure capable of bringing UMNO back to the negotiating table with Anwar." Anwar's government now controls a diminished majority of around 126 seats – down from 156 – in the 222-seat parliament. Beyond finishing its term, "the bigger question is whether Anwar's coalition can remain electorally competitive" ahead of the next general elections which must be called by February 2028, Asrul said. Anwar's coalition failed to secure enough seats to form a government in Malaysia's 2022 general elections, prompting him to form an alliance with former political rivals Barisan Nasional with the king's blessing. (AFP)
+
+
+---
+### Chinese express deliveries pass 200b a year in a first
+
+*2026-12-22 15:47｜Robert Yeap*
+
+The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the St...
+
+added by RTHK
+
+Chinese express deliveries pass 200b a year in a first
+
+2026-12-22 HKT 15:47
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882452_1_20261222132708.jpg?w=1200&ssl=1&quality=75"></div>
+
+The expansion of delivery services reflects the dawn of a growth driver for the economy. File photo: Reuters
+
+The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the State Post Bureau showed on Tuesday. The country's 200 billionth parcel of the year, a shipment of computing servers handled by SF Express, was dispatched on Monday from Hangzhou, Zhejiang, to Ulanqab in the northern Inner Mongolia Autonomous Region. This milestone comes just five years after China's annual express delivery volume first surpassed 100 billion parcels. The continued expansion and steady improvements in the quality of China's postal and express delivery services reflect sustained economic growth, emerging growth drivers and an increasingly optimised economic structure, analysts said. The shipment highlights the growing role of the nation's courier industry in supporting the real economy. In recent years, Chinese courier companies have become increasingly embedded in advanced manufacturing supply chains, expanding beyond parcel delivery to provide integrated logistics and supply chain services. In Fujian, courier companies have developed tailored logistics solutions for battery giant CATL, integrating warehousing and distribution services into its production bases by sharing transport capacity and maximising vehicle loads on both outbound and return trips. In neighbouring Anhui province, logistics services for automaker Chery cover the entire process, from inbound logistics and finished vehicle distribution to after-sales services. Behind the increasingly efficient movement of parcels across regions is a denser and more geographically balanced delivery network. In the first 11 months of 2026, central and western China accounted for 20.9 percent and 10.5 percent of the country's total express delivery volume, respectively, up 1.1 percentage points and one percentage point from 2025, according to the bureau. (Xinhua)
+
+
+---
+### China vows countermoves if US chip curbs take effect
+
+*2026-12-22 15:45｜Robert Yeap*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+China vows countermoves if US chip curbs take effect
+
+2026-12-22 HKT 15:45
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882460_1_20261222144824.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Commerce Ministry says the US bill places domestic law above international rules and undermines the sovereignty of other countries. File photo: Xinhua
+
+Edited by Altis Wong
+
+
+---
+### 'New privacy law penalties will be fairly levied'
+
+*2026-12-22 15:37*
+
+added by RTHK
+
+'New privacy law penalties will be fairly levied'
+
+2026-12-22 HKT 15:37
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882446_1_20261222125906.jpg?w=1200&ssl=1&quality=75"></div>
+
+Ada Chung says the fines will depend on the scale of the data breach, the number of people affected, how much data was leaked and its nature. Photo: RTHK
+
+Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a proposed overhaul of Hong Kong's privacy law would not be applied across the board, but would instead be decided by weighing a basket of factors. According to the amendment bill, institutions that violate the mandatory reporting mechanism may be fined up to HK$8 million or, for institutions whose local annual turnover in the previous fiscal year was higher than HK$80 million, up to 10 percent of that turnover. "In setting an administrative fine, we will consider a basket of factors, including the scale of the data breach, the number of people affected, how much data was leaked and its nature," Chung said on an RTHK programme. "We will also consider the size of the organisation – whether it is a large enterprise or an SME – and the measures it had taken previously." Chung stressed that a data breach does not automatically amount to a violation or mean a fine will be levied. The ordinance requires organisations to take practicable measures, and "if everyone has done their best to safeguard their information security, this may not constitute a breach of the Privacy Ordinance" even if hackers still got in, she said. But where genuine negligence is found and the responsibility is heavy, that will be reflected in the fine, Chung stressed. Asked why there is only a maximum penalty and no minimum, she said the commissioner will judge each case on its merits – in some cases there may be no breach at all, while in others "a fine of a few thousand dollars" may be imposed, as happens in some other places. Chung stressed the process will be fair: the commission will first issue a notice of intended administrative fine, giving the organisation a chance to make representations, before a final notice confirming the penalty is issued. The proposed amendments also cover a 48-hour mandatory breach notification period. "The idea behind 48 hours is to protect the data subject as soon as possible and reduce their losses," Chung said, adding that it also lets the privacy watchdog know quickly so it can help the organisation cut its losses and stop the scope of the leak from expanding further. She said the proposal was necessary as Hong Kong has already seen cases of "targeted fraud". "Victims who have just shopped online basically receive scam calls the same day, or the next day they get a call saying their flight has been cancelled," she pointed out. Chung said the clock starts when an organisation becomes aware of a breach or has a reasonable suspicion of one. If a company's customer or staff databases are suspected to have been hacked, or records have been accessed, she stressed, that should trigger reporting. The commission, Chung said, will issue comprehensive guidelines and provide support including seminars, a hotline and a dedicated website to help small and medium enterprises comply with the proposed requirements.
+
+
+---
+### Party calls for all-out effort in quake-hit Gansu
+
+*2026-12-22 15:32｜Robert Yeap*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+Party calls for all-out effort in quake-hit Gansu
+
+2026-12-22 HKT 15:32
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882463_1_20261222150450.jpg?w=1200&ssl=1&quality=75"></div>
+
+Xi Jinping chaired the Politburo meeting on quake relief for Gansu. File photo: Xinhua
+
+Edited by Altis Wong
+
+
+---
 ### Winter solstice warms up business at wet market
 
 *2026-12-22 15:01*
@@ -8,7 +102,7 @@ Winter solstice warms up business at wet market
 
 2026-12-22 HKT 15:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882449_1_20261222130819.jpg?w=1200&ssl=1&quality=75"></div>
 
 Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
 
@@ -26,7 +120,7 @@ Moonshot AI chips in with home run as US curbs deepen
 
 2026-12-22 HKT 12:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882441_1_20261222122633.jpg?w=1200&ssl=1&quality=75"></div>
 
 Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
 
@@ -44,7 +138,7 @@ Chill 'brings hot-pot boon in solstice feasts'
 
 2026-12-22 HKT 12:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882437_1_20261222110130.jpg?w=1200&ssl=1&quality=75"></div>
 
 Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
 
@@ -64,7 +158,7 @@ Major transport push to meet Christmas festive rush
 
 2026-12-22 HKT 11:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=1200&ssl=1&quality=75"></div>
 
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
@@ -84,7 +178,7 @@ Woman dies, four injured in Lantau traffic accident
 
 2026-12-22 HKT 11:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=1200&ssl=1&quality=75"></div>
 
 A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
 
@@ -104,7 +198,7 @@ HK stocks open down as US chip controls bite region
 
 2026-12-22 HKT 10:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882432_1_20261222103710.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882432_1_20261222103710.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
 
@@ -124,7 +218,7 @@ Neymar renews Santos contract through 2027
 
 2026-12-22 HKT 10:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882427_1_20261222095536.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=1200&ssl=1&quality=75"></div>
 
 Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
 
@@ -1885,105 +1979,5 @@ Hong Kong Productivity Council executive director Edmond Lai, left, urges local 
 Edmond Lai speaks to Marcus Lum
 
 Results of a recently conducted survey found that while nearly two-thirds of Hong Kong enterprises use at least two types of third-party IT and cloud services, only 20 percent meet basic security governance standards. The study, carried out by the Hong Kong Productivity Council and released on Friday, polled 574 local companies during the second half of the year. The council's executive director, Edmond Lai, said only a fifth of the surveyed firms reached a passing level, urging businesses to bolster their defences immediately. “We have seen recent cases that because one service provider are being used by many different clients of the same industry,” he said. “When they are being impacted, we see that multiple organisations in Hong Kong are facing the issue of their services being affected, or more importantly, or urgently, the privacy data being breached.” He noted that slow response times from service providers often leave clients unaware that their systems have been compromised. Lai urged businesses to collect only necessary personal data and delete it once used, warning that retaining redundant information adds both operational burdens and costs. He also welcomed the recent overhaul of the Personal Data (Privacy) Ordinance as a major step forward that would improve the city's overall cybersecurity landscape. “It can help the companies to really think about what kind of data they really need to collect, and how long do they really need to keep it,” he said, citing examples of companies keeping the information of people who had already deceased. “Hopefully with this enhancement of laws, it can force a lot of the organisations to really improve in this aspect,” he added. The ordinance amendments include mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. Lai stressed that companies must adopt a new mindset and bear full responsibility for safeguarding the personal data entrusted to them by clients.
-
-Edited by Tony Sabine
-
-
----
-### Banks take association, clearing websites offline
-
-*2026-12-18 15:50*
-
-added by RTHK
-
-Banks take association, clearing websites offline
-
-2026-12-18 HKT 15:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882042_1_20261218150135.jpg&q=75"></div>
-
-The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK
-
-The Hong Kong Association of Banks on Friday said it had detected abnormal activity on its website and immediately suspended the site's service and is taking additional security measures so it can resume operations as soon as possible. The association apologised for the inconvenience caused, and said the public could check the Hong Kong interbank offered rates on the website of the Treasury Markets Association. Separately, Hong Kong Interbank Clearing Limited said its public website had resumed normal operations and that other services, including its interbank clearing and settlement systems, were not affected. The company said it had temporarily suspended its public website's services as a precautionary arrangement because of cybersecurity considerations.
-
-Edited by Tony Sabine
-
-
----
-### Court fight looms as Trump races for project approvals
-
-*2026-12-18 15:29*
-
-added by RTHK
-
-Court fight looms as Trump races for project approvals
-
-2026-12-18 HKT 15:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882032_2_20261218143620.jpg&q=75"></div>
-
-Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters
-
-Washington DC officials are seeking to block a planning board from approving three of US President Donald Trump’s construction projects in the nation's capital, saying the process is being fast-tracked before Democrats take control of Congress next month. In a lawsuit filed in federal court in Washington on Thursday, local officials asked a judge to halt a December 31 meeting in which the Trump-aligned planning board is expected to approve his construction of a professional-level golf course at East Potomac Park, as well as his overhaul of the Tidal Basin reservoir and the Lincoln Memorial promenade. The lawsuit is one of several legal challenges to Trump's multi-billion-dollar effort to redesign and construct new landmarks across Washington, a campaign that has drawn fierce opposition from local officials and congressional Democrats. The lawsuit alleged that none of the three projects have undergone statutorily mandated review processes or have been explained in sufficient detail for the public to understand them. "Nonetheless, the commission has barrelled ahead to schedule a final vote on each one – all for the transparent purpose of securing approval of these significant projects before a new Congress is sworn in and the commission’s membership turns over in the new year," the lawsuit alleged. The lawsuit was brought by Brian Schwalb, an elected Democrat authorised to file lawsuits on behalf of Washington's residents. The lawsuit was joined by District of Columbia council chairman Phil Mendelson, who holds a seat on the planning commission. Schwalb and Mendelson say the public would be harmed by the destruction of cherry trees, the loss of recreation spaces and "detours stacked on detours" caused by road closures. The 12-strong commission has considerable influence over what gets built in the nation's capital. Under a 1952 federal law, its members represent a mix of presidential appointees, federal agency heads, congressional leadership and local officials. Trump has appointed allies to the planning board and it currently has an eight-to-four majority aligned with him. That balance is expected to shift on January 3 when Democrats take over two seats reserved for congressional leaders, potentially creating a even split that would deadlock on approving projects. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Seven more new drugs approved under '1+' mechanism
-
-*2026-12-18 15:20*
-
-added by RTHK
-
-Seven more new drugs approved under '1+' mechanism
-
-2026-12-18 HKT 15:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882035_1_20261218142559.jpg&q=75"></div>
-
-The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept
-
-Seven more new drugs have been approved for registration under the "1+" drug approval mechanism, bringing the total approved under it to 30, the government announced on Friday. The seven drugs include two in different dosages for treating symptomatic obstructive hypertrophic cardiomyopathy, one for treating advanced or metastatic non-small cell lung cancer, and four in different dosages for treating schizophrenia, offering patients more treatment options. A spokesman said the government would continue to accelerate the introduction of innovative drugs and medical devices so that patients can gain early access to advanced diagnosis and treatment, while developing Hong Kong into an international health and medical innovation hub. The "1+" mechanism has been in force since November 1, 2023, to facilitate the registration of new drugs used to treat serious or rare diseases. Of the 30 drugs approved under the mechanism, eight have been listed in the Hospital Authority Drug Formulary, six of them under the "Special Drug" category. If prescribed under specified clinical applications, patients pay only the standard fee of HK$20 every four weeks, significantly easing their financial burden and realising the concept of "good drugs for use in Hong Kong," the government said in a statement.
-
-Edited by Tony Sabine
-
-
----
-### JPMorgan racing for AI quantum of solace by July
-
-*2026-12-18 13:57*
-
-added by RTHK
-
-JPMorgan racing for AI quantum of solace by July
-
-2026-12-18 HKT 13:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882028_1_20261218131456.jpg&q=75"></div>
-
-Jamie Dimon has told CEOs of other banks that JPMorgan Chase is racing to approach post-quantum encryption by July 1. File photo: Reuters
-
-Jamie Dimon told bank chief executives recently that JPMorgan Chase is pushing hard to be quantum-computing-prepared by the middle of next year as AI amplifies threats to the encryption protecting consumers, according to two people familiar with the matter. Banks are under increased pressure to replace the often decades-old encryption that protects online banking, messaging apps and software updates after urgent warnings from the US National Security Agency and a coalition of American tech companies in December. While quantum computing is still in its infancy, advances in AI models are accelerating its development and raising fears it would speed the breaking of classical encryption methods that traditional computers have so far not been able to unravel. In a private meeting with other bank chiefs, Dimon, JPMorgan's CEO, said the company is racing to approach post-quantum encryption by July 1, the two people said. The meeting happened this month, one of the sources said. One of the sources said the bank does not expect all work to be finished by the deadline, but certain areas will be adopting new encryption by then. Moving to post-quantum encryption is a massive undertaking for banks, according to analysts. Banks are under pressure to ensure their own systems as well as those of vendors that provide or run services are all ready. That requires them to identify where existing cryptography is used, coordinate with technology providers and test any potential changes before implementing new encryption. During the bank CEOs' meeting, Dimon said that JPMorgan is working with its vendors so they can be ready, one of the sources said. This person added that Dimon's comments have galvanised the industry to aim for a similar deadline. In a note published this week, Bank of America Securities analysts wrote that the National Security Agency warning had accelerated the banking industry's transition toward post-quantum cryptography, with banks reassessing timelines that had generally extended toward 2030 or beyond. "For banks, the challenge involves replacing or upgrading the encryption used to protect information stored within their systems and transmitted between banks, customers and third-party providers," the BofA analysts wrote. That's both a software and hardware undertaking, with encryption embedded throughout banking infrastructure, including servers, customer devices and employee laptops, they added. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Inquiry finds police outgunned in Bondi Beach attack
-
-*2026-12-18 13:47*
-
-added by RTHK
-
-Inquiry finds police outgunned in Bondi Beach attack
-
-2026-12-18 HKT 13:47
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882025_1_20261218125838.jpg?w=1200&ssl=1&quality=75"></div>
-
-Police officers patrol Bondi Beach with significantly more firepower in the wake of the mass shooting. File photo: Reuters
-
-An Australian inquiry into the Bondi Beach mass shooting has found "no reasonable basis" to conclude intelligence agencies or more police could have prevented it, but identified flaws in the process that allowed one of the gunmen to obtain a firearms licence. In a 1,000-page report released on Friday, the Royal Commission found that while deploying only four police officers to the Jewish Hanukkah celebration where the attack occurred was inadequate, additional officers might not have changed the outcome as their pistols were no match for the gunmen's rifles. "I am satisfied that there is no reasonable basis for finding that the Bondi attack might have been prevented but for some intelligence failure," commissioner Virginia Bell said. "Within 29 seconds of the first round being fired 11 people were shot, 10 of them fatally... if more than four officers had been tasked it is by no means clear that the attack would have unfolded differently." The December 14, 2025, attack killed 16 people and injured 57 in Australia's deadliest mass shooting in three decades, shocking a nation known for its strict gun laws and intensifying calls for stronger measures to combat antisemitism. The government established the Royal Commission, Australia's highest-level public inquiry, in January to investigate the shooting. Authorities said the alleged attackers, a father and son, were inspired by the Islamic State militant group. The inquiry, which cost more than A$100 million, received more than 20,000 submissions and heard from nearly 350 witnesses, also found flaws in the process that led to one gunman's firearms licence being issued. It said police had not acted as effectively as they could have in deciding to grant the licence. The commission made 74 recommendations, including calls for all Australian police forces to establish and maintain armed rapid-response units and for priority funding to develop advanced analytics and AI tools for the National Criminal Intelligence System. It recommended adequate resources to protect Jewish places of worship, schools, cultural facilities and public events, while strengthening community reassurance efforts. Changes were also advised across schools, universities, the public sector and healthcare system to address antisemitism, which it said had spiked since the Gaza war. Australian Prime Minister Anthony Albanese said his government supported all the recommendations in principle and would consult the Jewish community on a broader response. (Reuters)
 
 Edited by Tony Sabine

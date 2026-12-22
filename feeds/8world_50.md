@@ -1,3 +1,149 @@
+### 拖格罗厘横锁整条车道 26岁男司机涉无照驾驶被捕
+
+*2026-12-22 16:05｜8world*
+
+摘要：一辆重型拖车今天（22日）清晨在义顺2道疑似打滑，车头和车身几乎呈折叠状，横卡在马路中央，导致至少四条车道受阻。
+
+一名26岁男司机因涉嫌无照驾驶及驾驶未投保车辆被捕，事故没有造成人员受伤，警方仍在调查。
+
+事故影响早上尖峰时段的交通，807和811号巴士服务也出现延误。拖车在早上8点半左右已被移走，交通恢复正常。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_4.03.06_pm.jpeg?w=800&ssl=1&quality=75"></div>
+
+一辆重型拖车清晨在义顺2道发生事故，导致整辆罗厘卡在路中央，挡住了一整条马路，一名26岁男司机因涉嫌在没有合格驾驶执照的情况下驾驶，以及驾驶没有投保的车辆而被捕。 网民向《8视界新闻网》发送的视频显示，这辆载满建材的拖格罗厘卡在义顺2道的马路上。 由于拖车车身较长，车头和车身几乎呈折叠状，横卡在马路中央，至少四条车道被堵住，导致早晨交通高峰时段的车流受阻。 即时通讯软件Telegram的交通资讯频道早上8点20分左右发布讯息，指由于发生交通意外，途经义顺环路（Yishun Ring Road）的807和811号巴士服务受到延误。 警方答复《8视界新闻网》询问时证实，当局今天清晨5点10分接获通报，指这辆拖车在义顺2道朝伦多道方向行驶时，疑似自行打滑发生事故。 “一名26岁男司机印涉嫌在没有合格驾驶执照的情况下驾驶，以及驾驶没有投保的车辆而被捕。” 警方也说，这起事故没有造成人员受伤，警方调查仍在进行中。 《8视界新闻网》记者早上8点半左右经过受影响路段时，拖车已被移走，交通恢复正常。
+
+標籤：交通事故、义顺
+
+
+---
+### 安华称获126名国会议员支持 暂缓调整内阁人事
+
+*2026-12-22 15:54｜8world*
+
+摘要：马来西亚首相安华称，已获218名国会议员中126人保证支持，足以维持政权稳定。
+
+安华已向国家元首苏丹依布拉欣禀报，数名国阵部长和副部长有意辞职。
+
+因部分人表示愿留任，安华将等正式辞职信和局势明朗后，再决定内阁安排。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/966321001_2206472066924420_4764094045062113245_n.jpg?w=800&ssl=1&quality=75"></div>
+
+马来西亚首相安华（图：Facebook/Sultan Ibrahim Sultan Iskandar﻿）
+
+马来西亚首相安华宣布，他已获得218名国会议员中的126人保证支持，足以维持政权稳固。
+
+《星洲网》报道，安华也透露，他早上觐见国家元首苏丹依布拉欣时，已向陛下禀报数名来自国民阵线的部长和副部长有意辞职的消息。
+
+他说，陛下逾令等待正式提呈辞职信，因为其中部分人已向陛下表达愿意继续留在政府内服务。
+
+有鉴于此，安华表示，在有关课题进一步明朗化之前，他将暂缓作出任何决定，尤其是涉及内阁领导阵容的安排。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
+標籤：马来西亚、Malaysia、安华、马国国阵退出团结政府
+
+
+---
+### 香港壹传媒创办人黎智英据报因病入院 情况稳定
+
+*2026-12-22 15:44｜8world*
+
+摘要：据报道，在港服刑的壹传媒创办人黎智英因病入院治疗，情况稳定。
+
+《星岛头条》引述消息称，79岁的黎智英因急性肝衰竭被送入玛丽医院抢救。
+
+黎智英今年2月因串谋勾结外国势力、串谋发布煽动刊物罪成，被判监20年。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/14/2026-02-14_17h51_38.png?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英。（图：路透社）</em></p>
+
+据报道，在监狱服刑的社运分子——香港壹传媒创办人黎智英，因病入院接受治疗，情况稳定。
+
+《明报》引述的消息人士确认，黎智英入院治疗。
+
+《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
+
+现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
+
+標籤：香港、Hong Kong、黎智英、Jimmy Lai
+
+
+---
+### 伊朗称为报复美国侵犯领空 袭击科威特美军基地
+
+*2026-12-22 15:38｜8world*
+
+摘要：伊朗声称袭击科威特阿里萨利姆空军基地的美国爱国者导弹防御系统。
+
+科威特称遭导弹和无人机袭击，防空部队正应对威胁。
+
+伊朗革命卫队称，袭击是回应美国侵犯伊朗领空及试图攻击伊朗南部贾斯克多地。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-22t021923z_1734325668_rc2qcpaud6or_rtrmadp_3_iran-crisis-kuwait.jpg?w=800&ssl=1&quality=75"></div>
+
+伊朗声称对科威特阿里萨利姆空军基地的美国爱国者导弹防御系统发动攻击，科威特方面则指受到导弹和无人机袭击。（图：路透社）
+
+伊朗声称对科威特阿里萨利姆空军基地的美国爱国者导弹防御系统发动攻击，科威特方面则指受到导弹和无人机袭击。
+
+科威特军方在X社交平台发文说，防空部队正在应对威胁。
+
+伊朗革命卫队则发声明说，这次袭击是为回应美国侵犯伊朗领空，以及美军试图攻击伊朗南部贾斯克（Jask）地区多个地点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
+標籤：伊朗、Iran、Kuwait、科威特
+
+
+---
+### 美国监管机构起诉Roblox 指平台安全承诺涉嫌误导家长
+
+*2026-12-22 15:16｜8world*
+
+摘要：美国联邦贸易委员会起诉Roblox及其首席执行官，指平台在安全性方面误导家长。
+
+诉状称，Roblox文字和语音聊天功能让儿童和青少年面临风险，包括未经家长同意分享个人资料。
+
+Roblox否认指控，称仍持相关认证；公司在美国因儿童安全问题面临逾200起诉讼。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/19/000_724j6cq.jpg?w=800&ssl=1&quality=75"></div>
+
+全球知名游戏平台Roblox。（图：法新社）
+
+美国联邦贸易委员会起诉线上电玩游戏平台Roblox和公司的首席执行官，指控他们涉嫌在平台安全性方面误导家长。
+
+委员会在向犹他州联邦法院提交的诉状中，指尽管公司保证平台安全，但旗下文字和语音聊天功能仍使儿童及青少年面临风险。
+
+这包括：允许儿童在未经家长同意的情况下分享个人资料。这同公司声称会过滤所有文字聊天内容，以阻止用户发送这类信息的保证不符。
+
+委员会指Roblox虽然参与旗下证明企业遵守《儿童在线隐私保护法》的认证计划，但公司却没有遵循这项计划的指导方针。
+
+不过，公司发言人不认同委员会的指控，强调公司仍持相关认证资格，而且是业内最早要求用户在聊天前接受真实年龄验证的公司之一。
+
+近年来，美国多个州已分别就儿童安全问题，起诉Roblox。公司目前在美国面临超过200起诉讼。
+
+標籤：Roblox、美国联邦贸易委员会、美国、United States
+
+
+---
 ### 明年起叉车操作员须每三年接受复训 人力部执法行动发现逾千起违规行为
 
 *2026-12-22 14:44｜8world*
@@ -12,7 +158,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_2.51.13_pm.jpeg%3Fitok%3Dx-iUW0S4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_2.51.13_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 人力部为加强雇主对相关安全规定的认识，在今年9月至11月展开580多次执法行动，在检查过程中发现，叉车操作方面有待改善的主要问题。（图：Facebook/人力部）
 
@@ -34,7 +180,9 @@
 
 雇主和委托方也应制定有效的工作场所交通管理计划，明确划分车辆行驶路线、行人走道和过路处，并实施适当的车速管制措施，确保叉车、其他车辆和行人的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F06%2Fistock-1886894287.jpg%3Fitok%3D0R52xkva&q=75"></div><p align="center"><em>2027年起本地叉车操作员 须参加升级版叉车操作员复训课程</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/06/istock-1886894287.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年起本地叉车操作员 须参加升级版叉车操作员复训课程</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：叉车、叉车操作员、forklift、人力部、Ministry of Manpower、复训
 
@@ -62,6 +210,8 @@
 
 充电设施扩建也推动电动车销量增长。法国截至今年10月，已有20万个电动车充电点，同比增加13%，数量在欧洲仅次于荷兰和德国。有分析认为政府提供的购车优惠，是刺激电动车买气的重要因素，但这股热潮未来在没有补助的情况下能否持续仍是未知数。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
 標籤：法国、France、电动车、electric car
 
 
@@ -80,7 +230,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=800&ssl=1&quality=75"></div>
 
 评论员认为，卡立诺丁拒任副首相有助巩固党内地位，但恐面对违抗“王命”的指责。（图：星报）
 
@@ -102,7 +252,7 @@
 
 不过，他指出，即使巫统的做法具有法理依据，在政治层面上仍难免面对不尊重元首或违抗 “ 王命 ” 的指责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fmalay.jpg%3Fitok%3Dl5xlvVPM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/malay.jpg?w=800&ssl=1&quality=75"></div>
 
 巫统副主席卡立诺丁（左）出席巫统最高理事会会议后的记者会。
 
@@ -125,10 +275,6 @@
 莫哈末陶菲克认为，卡立诺丁拒绝出任副首相，将给安华带来政治难题，但未必引发宪政危机，尤其是国阵是否继续留在团结政府，目前仍未明朗。
 
 他强调，副首相职位悬空并不会影响政府的宪法合法性，只要安华仍获得国会下议院多数议员支持，就能继续执政。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797851752-image.jpg%3Fitok%3DRGDpO-IX&q=75"></div><p align="center"><em>卡立诺丁接替阿末扎希 出任马国副首相</em></p>
 
 標籤：马来西亚、巫统、马国国阵退出团结政府、评论
 
@@ -160,6 +306,8 @@
 
 另外四名男子因性侵受害者的罪名成立，被判坐牢9年到14年不等。还有第五名男子星期二接受判刑。这起案件同法国的另一起案件相似。两名受害女子曾在这个月见面，警告其他女性也可能面临类似风险。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
 標籤：英国、United Kingdom、sex crime
 
 
@@ -178,7 +326,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3DqKOk-gnL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_umno.jpg?w=800&ssl=1&quality=75"></div>
 
 随着马来西亚巫统和国民阵线宣布退出团结政府，政治重心将转向全面备战第16届全国大选。（图：《中国报》）
 
@@ -195,6 +343,8 @@
 另一方面，巫统副主席卡立诺丁的政治动向备受关注。
 
 消息人士指出，党内对这名资深领袖仍有一定信任，相信他会审时度势，以党的整体利益为重，作出对巫统最有利的决定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、巫统、UMNO
 
@@ -250,7 +400,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fgotolgvguzjb7hj4avtx7gumya.jpg%3Fitok%3DDv3fHzLY&q=75"></div><p align="center"><em>加拿大元。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/gotolgvguzjb7hj4avtx7gumya.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大元。（图：路透社）</em></p>
 
 如果银行户头突然无法使用，甚至提款机和电子支付系统暂时中断，手头有现金可能成为应急关键。加拿大政府近日呼吁民众在家中储备适量现金，以应对网络攻击等突发情况。
 
@@ -278,6 +428,8 @@
 
 他给民众最重要的建议是：“做好准备，不要恐慌。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797905119-image.jpg%3Fitok%3DS7o919jC&q=75"></div><p align="center"><em>taxicrashedintohdb</em></p>
+
 標籤：加拿大、现金、网络安全、网络攻击、银行、Canada
 
 
@@ -296,7 +448,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F27%2Fme_childcare.png%3Fitok%3DHhmE1PH9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/27/me_childcare.png?w=800&ssl=1&quality=75"></div>
 
 我国明年将调高学前教育津贴的收入顶限，超过6万户家庭将从中受惠。在这同时时，公立医院病患等候入住病房的时间也有所缩短。
 
@@ -344,7 +496,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2Fndr2026_housing_1.jpg%3Fitok%3DWcVeKi1Y&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/18/ndr2026_housing_1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 我国去年有九成首次购屋家庭能够利用公积金缴款偿还建屋局住房贷款，而无需或只需支付少量现金。新预购组屋的等候时间中位数则为3.9年，与冠病疫情前的水平相近。
 
@@ -382,7 +534,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fpump_and_dump_scam.jpg%3Fitok%3D5Flhg1YS&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/05/pump_and_dump_scam.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 我国在盖洛普2025年全球安全报告（Global Safety Report）中获评为全球最安全的国家，公众对内政团队的信任，以及对新加坡武装部队的信心，仍维持在高水平。本地2025年的诈骗案件也比前年减少近三成。
 
@@ -434,7 +586,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F08%2F1715166942-image.jpg%3Fitok%3DdCyPe4i_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/08/1715166942-image.jpg?w=800&ssl=1&quality=75"></div>
 
 陆路交通管理局提醒计划在明年起开车入境新加坡的外国注册车辆驾驶者，我国将在1月1日启用新一代公路电子收费系统（ERP 2.0），车辆的入境准证（VEP）费用及公路电子收费将有所调整。 陆路交通管理局今天(22日)在社交媒体Facebook发文提醒，没有安装智能行车器（On-Board Unit,OBU）的外国注册车辆，将在公路电子收费系统运作的日子缴付每日固定费用。 摩托车每天必须缴付3元，其他车辆则须缴付10元。驾驶人士可以在关卡通过自动通行卡（Autopass）来支付。 另外，外国注册汽车和摩托车的入境准证费也将从2027年1月1日开始调高。 其中，汽车的每日入境准证费将从35元调高到50元，摩托车则从4元调高到7元。汽车每次入境仍须缴付6.40元的对等公路收费（Reciprocal Road Charge，RRC）。 当局也说，周末和我国公共假日仍免缴车辆入境准证费。 至于亚细安注册车辆方面，外国货车通行准证则需缴付每月70元。巴士的公共服务车辆准证（PSVP）费用维持在每月5元，马来西亚注册德士的准证费则从每月2元调整为每趟行程15元。
 
@@ -456,7 +608,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F09%2Fscreenshot_2025-10-09_at_4.03.28_pm.png%3Fitok%3DXmb4KOLK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/09/screenshot_2025-10-09_at_4.03.28_pm.png?w=800&ssl=1&quality=75"></div>
 
 国家法院。（图：CNA/Koh Wan Ting）
 
@@ -506,7 +658,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2Fwhatsapp_image_2024-10-01_at_7.53.16_pm_1.jpeg%3Fitok%3DEpImkXUn&q=75"></div><p align="center"><em>总理黄循财。（视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/01/whatsapp_image_2024-10-01_at_7.53.16_pm_1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>总理黄循财。（视频截图）</em></p>
 
 泰国前首相差瓦立（Chavalit Yongchaiyudh）昨天（21日）逝世。我国总理黄循财致函泰国首相兼内政部长阿努廷，代表新加坡政府向泰国人民表达深切哀悼。我国外交部今天（22日）发表文告说，黄总理在信函中表示，差瓦立在卓越的军事和政治生涯中，毕生致力于服务泰国。他为促进区域和平与稳定所作出的贡献，将永远被铭记。黄总理说，差瓦立是新加坡多年来珍视的老朋友，我国将铭记他在加强双边关系方面展现的远见和坚定承诺。为了表彰差瓦立在加强两国国防合作方面的贡献，新加坡在1998年曾向他颁发卓越功绩勋章（军事）。他也是首位获颁这项勋章的泰国人。差瓦立也曾同我国时任总理吴作栋建立新加坡与泰国强化伙伴关系，为两国关系开启新篇章。两人也共同启动公务员交流计划，至今仍是两国政府机构和民间密切联系的重要基石。黄总理说，差瓦立为泰国、新泰双边关系以及区域所作出的卓越贡献，将为人们所铭记。
 
@@ -516,7 +668,7 @@
 
 *2026-12-22 11:00｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fpm_dongzhi_wishes.jpg%3Fitok%3D3uXEsTMS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/pm_dongzhi_wishes.jpg?w=800&ssl=1&quality=75"></div>
 
 黄总理送上冬至祝福。（图：Facebook/黄循财）
 
@@ -546,7 +698,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fm1.jpg%3Fitok%3DWbjLyPiP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/m1.jpg?w=800&ssl=1&quality=75"></div>
 
 本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。（图：Facebook/第一通)
 
@@ -555,50 +707,6 @@
 然而第一通回复《8视界新闻网》查询时则表示，公司今早的移动通信网络服务没有出现中断。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题，同第一通的维修工作是否有关。 《8视界新闻网》已向Circles.Life发出询问，以了解更多。
 
 標籤：本地电信公司第一通、Circles.Life、网络故障
-
-
----
-### 东陵坊购物中心飘雪30年 节庆人潮能否带动商家生意？
-
-*2026-12-22 10:39｜8world*
-
-摘要：东陵坊自1996年起举办飘雪活动，这项活动今年迎来30周年，每年吸引不少家庭前来体验白色圣诞节。
-
-虽然节庆活动能吸引人潮，但未必带动销售额。部分商家圣诞期间销售额增加超过五成，但也有商家表示生意没有明显变化。
-
-专家指出，商场的长期品牌效益比短期收入更重要。节庆活动有助商场建立特色、培养顾客忠诚度，并可能在长远推动租赁需求和租金收入。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F938575707_1182064554297770_3214310951445837637_n%2520%281%29.jpg%3Fitok%3Dl4CnWBCU&q=75"></div>
-
-东陵坊购物中心（Tanglin Mall）的招牌飘雪活动迎来30周年。（图：CNA/Syamil Sapari）
-
-东陵坊购物中心（Tanglin Mall）的招牌飘雪活动迎来30周年，每年吸引不少家庭前来体验白色圣诞节。不过，节庆活动虽然能为购物中心带来人潮，却不一定能直接带动商家生意。受访专家指出，这类活动的价值不只是短期收入，也包括建立品牌特色和培养顾客忠诚度。 新传媒亚洲新闻台CNA报道，东陵坊购物中心自1996年起举办飘雪活动，是本地首家推出这类体验的商场，如今已发展成包括圣诞老人见面会、讲故事活动、嘉年华游戏和圣诞市集等一系列庆祝活动。 75岁的安检人员Joseph Paul过去五年来，每年都会带着孙女前来观赏这个商场的泡沫和人造雪表演。 他说：“这个地方真的很有圣诞气氛。” 36岁的Bernard Johnson三年前首次带妻儿观赏飘雪表演，之后便每年回来。他认为，活动让人感到快乐，也带来怀旧的感觉。
-
-新加坡国立大学商学院助理教授李中琳指出，在网上购物盛行的时代，圣诞活动为消费者提供了前往实体商场的理由，也可能让他们逗留更长时间，顺道用餐或购物。 东陵坊购物中心内的连锁餐饮店星巴克分店值班主管Rahim Rahman表示，圣诞期间是最繁忙的时段，不少顾客会在飘雪表演结束后前来消费。 他估计，晚间会增加约10到20笔交易，每天销售额增加约300元到500元。 泳装精品店Sandbar的店员Nisa A也估计，圣诞期间的销售额比其他时间增加超过五成。 不过，时装精品店Paris Chic表示，顾客人数没有明显增加，生意主要仍来自熟客。 Tanamera Coffee and Roastery咖啡馆主管Asher Ahamat也发现，虽然节庆期间有更多家庭到访商场，但咖啡馆的销售额没有变化。 东陵坊购物中心表示，飘雪活动期间确实吸引更多访客，不少人也会在表演结束后留下来用餐，但商场没有提供具体人流数据。 专家指出，即使访客只是为了参加免费活动而来，也可能因为这次体验而更加熟悉商场，进而影响日后的购物决定。
-
-举办大型节庆活动需要投入设计、制作、物流、安装和人力等成本，采用知名品牌或卡通人物主题，也可能涉及授权费。 今年，本地多家购物中心同知名品牌合作推出圣诞活动。 例如爱雍·乌节（ION Orchard）同奢侈品牌迪奥合作打造圣诞装置，威士玛广场（Wisma Atria）则推出哈利波特主题装饰和灯光秀。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F980766440_1162177833367541_8987626452717498341_n.jpg%3Fitok%3DI-ILdlgp&q=75"></div><p align="center"><em>图：CNA/Syamil Sapari</em></p>
-
-新达城的节庆活动以《飞天小女警》和《熊熊遇见你》为主题，凯德投资也同星巴克合作，在旗下16家购物中心展开圣诞活动。 李中琳教授指出，这类商业合作可以帮助商场营运商分担部分开支，规模较大的营运商也可以把设计和营销成本分摊到旗下多个物业，从而受惠于规模经济效益。 部分商场也设法延长装饰的使用时间，以提高成本效益。 例如，裕廊坊和宏茂桥坊的卡通圣诞装饰，将保留至农历新年。 东陵坊购物中心则表示，飘雪机器由商场拥有，并交由内部团队操作和维修，以控制营运成本。
-
-虽然节庆活动能吸引消费者，但要衡量实际投资回报并不容易。 威士玛广场表示，自今年圣诞装饰安装以来，商场客流量比去年同期增加接近9%。 根据乌节路商联会的数据，乌节路在年终节庆期间通常吸引约500万到600万人次。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F980766483_2351010335747627_2031764913366151043_n.jpg%3Fitok%3Dan1pGrIz&q=75"></div><p align="center"><em>CNA/Syamil Sapari</em></p>
-
-商联会的官方信用卡合作伙伴万事达卡，去年圣诞活动期间在13家参与商场记录超过190万笔交易，比2024年增加40%，消费额也上升约26%。 不过，商联会强调，这些数字只反映特定活动的表现，不能代表节庆活动对乌节路整体零售销售额的影响。 专家指出，商场除了关注人流和销售额，也会衡量访客逗留时间、社交媒体互动，以及顾客是否再次到访等指标。 从长远来看，成功的节庆活动也可能帮助商场吸引租户、提高出租率，并增加租金收入。
-
-专家认为，对东陵坊这类长期举办招牌节庆活动的购物中心而言，活动的价值不一定能单凭短期销售额衡量。 李中琳教授指出，一项持续数十年的活动可以成为商场品牌的一部分，并与顾客建立情感联系，而这种联系并不容易被竞争对手复制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F980665795_918708904632013_4464794981350720553_n.jpg%3Fitok%3DC9gO3OeO&q=55"></div>
-
-东陵坊购物中心表示，飘雪活动有助于加强商场同顾客和社区之间的联系，也鼓励访客年年回来。 随着新加坡越来越多商场推出飘雪体验，东陵坊如今面对的挑战，是如何让这项已有30年历史的传统继续保持吸引力。
-
-標籤：东陵坊购物中心、飘雪活动、乌节路圣诞
 
 
 ---
@@ -714,6 +822,14 @@
 
 马来西亚团结政府多名新内阁成员早上（22日）将在国家元首苏丹依布拉欣的见证下，宣誓就职。《新海峡时报》报道，宣誓仪式定早上10点在国家王宫举行。国民阵线昨天（21日）宣布撤回对首相安华的支持，并表明不会接受包括副首相在内的任何政府官职，使这场宣誓仪式备受关注。根据安华早前宣布的内阁改组安排，安华将接替赛夫丁，兼任内政部长；赛夫丁将接替已辞职的巫统主席阿末扎希，出任乡村及区域发展部长。安华也委任来自巫统的国防部长卡立诺丁出任副首相。随着国阵宣布退出团结政府，卡立诺丁是否会出席宣誓仪式，成为外界关注的焦点。
 
+安华称获126名国会议员支持 暂缓调整内阁人事
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/966321001_2206472066924420_4764094045062113245_n.jpg?w=800&ssl=1&quality=75"></div>
+
+卡立诺丁拒任副首相 评论员：巫统坚持党意仍须顾及王室
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=800&ssl=1&quality=75"></div>
+
 国阵退出团结政府 消息人士：巫统将全面备战大选
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3Dl2VZ3CPX&q=75"></div>
@@ -721,10 +837,6 @@
 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
-
-巫统拒绝安华内阁改组 不接受副首相及其他官职
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
 
 標籤：马来西亚、Malaysia
 
@@ -782,9 +894,21 @@
 
 BN Withdraws Support For Unity Government
 
+安华称获126名国会议员支持 暂缓调整内阁人事
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/966321001_2206472066924420_4764094045062113245_n.jpg?w=800&ssl=1&quality=75"></div>
+
+卡立诺丁拒任副首相 评论员：巫统坚持党意仍须顾及王室
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=800&ssl=1&quality=75"></div>
+
 国阵退出团结政府 消息人士：巫统将全面备战大选
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_umno.jpg%3Fitok%3Dl2VZ3CPX&q=75"></div>
+
+马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
@@ -928,52 +1052,6 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### SPM考卷外泄案三名男教师获准保释 各以3万令吉保外候审
-
-*2026-12-21 21:19｜8world*
-
-摘要：SPM考卷外泄案3名男教师获怡保高庭批准，各以3万令吉保外候审。
-
-3人须遵守9项条件，包括交出旅行证件、每两周报到、不得接触证人，并在相关科目重考前禁止进入学校和考试相关场所。
-
-泄题涉及6科8份试卷，导致全国逾42万名考生明年1月重考；3名教师各面对8项控状，均不认罪。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
-
-涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
-
-《东方日报》报道，法官在庭上谕令三名被告必须遵守九项附加条件，包括交出护照和其他旅行证件，且在案件审结前不得申请新的旅行证件；他们也必须每两个星期前往邻近警局报到一次。
-
-此外，三人受禁联系、恐吓或干扰任何控方证人、相关证人或投报者；在2027年1月马来西亚教育文凭相关科目重考结束之前，他们也不得进入任何学校范围、考试中心或考试局相关建筑物。
-
-马国上个月底举行的教育文凭考试发生泄题事件，多份试卷在社交媒体上流传。考试局调查后发现，试卷是从霹雳州怡保一所学校的试卷保管库泄露的。事件涉及数学、历史、生物、商业、科学和物理六个科目的八份试卷，导致全国超过42万名考生须在明年1月重考。
-
-三名教师这个月7日在怡保地庭面控，各面对八项控状，三人均不认罪。
-
-邀举报SPM泄题女考生上节目惹议 马国网红再道歉
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
-
-【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
-
-马国SPM试卷外泄案 涉案教师面控后放声痛哭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
-
-马国SPM试卷外泄案 三教师不认罪不获保释
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
-
-標籤：考卷、外泄、SPM、保释
-
-
----
 ### 美国批准120亿美元对沙特军售案 涉及导弹预警系统
 
 *2026-12-22 12:00｜8world*
@@ -988,7 +1066,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F2026-12-09t031821z_2_lynxmpemb804v_rtroptp_4_iran-crisis-saudi-yemen-attack.jpg%3Fitok%3DVTXdxLOn&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/2026-12-09t031821z_2_lynxmpemb804v_rtroptp_4_iran-crisis-saudi-yemen-attack.jpg?w=800&ssl=1&quality=75"></div>
 
 沙特阿拉伯的地标建筑王国中心大厦。（图：路透社）
 
@@ -1016,7 +1094,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F04%2F2025-11-03t183645z_1_lynxmpela20x4_rtroptp_4_aid-un.jpg%3Fitok%3Dp7zbw_hU&q=75"></div><p align="center"><em>联合国安全理事会。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/04/2025-11-03t183645z_1_lynxmpela20x4_rtroptp_4_aid-un.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国安全理事会。（图：路透社）</em></p>
 
 联合国安全理事会通过决议，建议任命代理秘书长暂时领导联合国两个月。有关任命有待联合国大会表决。获安理会推荐的代理秘书长人选是目前主管联合国的管理战略、政策和合规事务的副秘书长波拉德（Ctherine Pollard）。此举是确保联合国不会在现任秘书长古特雷斯月底卸任后，陷入群龙无首的局面。目前没有迹象显示，联合国大会会否决这项任命。波拉德的任期将从明年1月1日持续到2月28日。，新任秘书长的遴选工作陷入僵局，目前没有任何候选人能够获得安理会五个常任理事国的一致支持。
 
@@ -1042,7 +1120,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t234238z_2_lynxmpembk1v5_rtroptp_4_usa-cyber-post-office.jpg%3Fitok%3D5uVtIQ6u&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t234238z_2_lynxmpembk1v5_rtroptp_4_usa-cyber-post-office.jpg?w=800&ssl=1&quality=75"></div>
 
 2023年11月30日，美国加利福尼亚州洛杉矶的美国邮政署（USPS）最大邮件处理设施内，员工忙着为一年中最繁忙的年终寄送旺季做准备。（图：路透社）
 
@@ -1076,7 +1154,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimg_5994.jpeg%3Fitok%3D82ipR5yA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/img_5994.jpeg?w=800&ssl=1&quality=75"></div>
 
 2026年12月2日，美国总统特朗普参观位于华盛顿的“人民之家：白宫体验”博物馆。（图：路透社）
 
@@ -1146,62 +1224,6 @@ United Nations Security Council
 
 
 ---
-### 特朗普将会晤以色列新总理艾森科特 商讨伊朗局势
-
-*2026-12-22 07:24｜8world*
-
-摘要：特朗普将于22日在海湖庄园会见以色列总理艾森科特，讨论对伊朗战争下一步和区域稳定。
-
-议题包括防止伊朗取得核武、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势。
-
-美国也有意设立试点区域，推动以色列从黎巴嫩南部撤军；这是艾森科特上任后首次访美。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fgadi.jpg%3Fitok%3DBtSiqIoq&q=75"></div>
-
-现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
-
-美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。
-
-《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。
-
-双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。
-
-随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。
-
-艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
-
-標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
-
-
----
-### 以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡
-
-*2026-12-22 07:16｜8world*
-
-摘要：以色列炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成3人死亡。
-
-卡萨民防部门说，死者包括1名男子、1名女子和1名孩童。
-
-以军称袭击目标是两名武装分子；联合国近东巴勒斯坦难民救济和工程处另指，卡萨城一处已停运设施遭两枚炮弹击中，无人伤亡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t112348z_1_lynxmpembk0vh_rtroptp_4_israel-palestinians-gaza.jpg%3Fitok%3DmEUVeyNG&q=75"></div>
-
-2026年12月21日，加沙市一栋收容流离失所巴勒斯坦人的联合国近东救济工程处建筑，据当地民防部门称遭以色列空袭。（图：路透社）
-
-以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
-
-標籤：以色列、Israel、Gaza、卡萨地带
-
-
----
 ### “智”字当选中国年度汉字 AI成年度焦点
 
 *2026-12-22 11:56｜8world*
@@ -1216,7 +1238,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fdownload_3.jpeg%3Fitok%3Dr31RK5gY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/download_3.jpeg?w=800&ssl=1&quality=75"></div>
 
 中国2026年度汉字和词语评选结果出炉。（图：《北京日报》）
 
@@ -1260,7 +1282,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fchina1.jpg%3Fitok%3DprNH2VOv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/china1.jpg?w=800&ssl=1&quality=75"></div>
 
 中国贵州两名女子爬山时，意外发现五年前病逝的儿时好友墓地。（图：红星新闻）
 
@@ -1308,7 +1330,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F15%2Flijiachao.png%3Fitok%3DI_NzhdYP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/15/lijiachao.png?w=800&ssl=1&quality=75"></div>
 
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
@@ -1332,7 +1354,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 香港多家证券行发生未经客户授权的股票交易事件，涉及金额超过3500万港元。香港证券及期货事务监察委员会正联同警方展开调查。
 
@@ -1418,7 +1440,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F972154984_30419854514282657_4308459626107543424_n.jpg%3Fitok%3DxRVxH9La&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/972154984_30419854514282657_4308459626107543424_n.jpg?w=800&ssl=1&quality=75"></div>
 
 澳门特区行政区政府上午在金莲花广场举行升旗仪式。（图：China Daily）
 
@@ -1446,7 +1468,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_163225_0.png%3Fitok%3D85wQXaG5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/screenshot_2026-12-20_163225_0.png?w=800&ssl=1&quality=75"></div>
 
 中国贵州一名30岁女子在短短三年多内结婚八次，三名男子向她追讨合计约41万3000元人民币（约8万零200新元）的彩礼。（图：极目新闻）
 
@@ -1476,7 +1498,7 @@ United Nations Security Council
 
 另一名来自安徽的严姓男子则于前年与陈姓女子相亲，并支付约12万元人民币（约2万3300新元）的彩礼。两人最终并未登记结婚，男方也通过法律途径追讨款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_67.png%3Fitok%3DJAR3Lb7f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_67.png?w=800&ssl=1&quality=75"></div>
 
 张姓男子和陈姓女子在银行门口外（左）；陈姓女子收取张先生的部分彩礼（右）。（图：极目新闻）
 
@@ -1540,7 +1562,7 @@ United Nations Security Council
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva%20%2865%29.png?w=800&ssl=1&quality=75"></div>
 
 Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
 
@@ -1620,7 +1642,7 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fimage-61c8f369.jpg%3Fitok%3DSTUZuplz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/image-61c8f369.jpg?w=800&ssl=1&quality=75"></div>
 
 中国外交部长王毅在上海出席组织理事会全体会议。（图：彭博社）
 
@@ -1633,34 +1655,6 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 王毅指出，当前人工智能发展突飞猛进，但全球治理碎片化问题仍较突出。各国应当以团结合作姿态，拥抱人工智能带来的重大机遇，应对人工智能伴生的各种风险。
 
 標籤：人工智能、中国、世界人工智能合作组织
-
-
----
-### 世界人工智能合作组织上海正式运作 中国吁缩小全球AI发展差距
-
-*2026-12-19 22:48｜8world*
-
-摘要：世界人工智能合作组织正式在上海实体化运行，目前有38个成员国。
-
-中国提出多项合作倡议，旨在缩小全球人工智能发展差距，推动更包容的全球AI治理。
-
-中国外长王毅说，倡议将帮助成员提升技术能力、应对AI安全风险，并加强国际交流合作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-世界人工智能合作组织，正式在中国上海投入实体化运行。中国提出多项合作倡议，希望能缩小全球人工智能的发展差距，推动建立更具包容性的全球人工智能治理体系。
-
-世界人工智能合作组织，理事会全体会议在上海举行。中国外交部长王毅在致词时，提出多项举措，希望帮助成员发展自身技术能力的同时，也协助应对人工智能带来的安全风险，并提供支持。
-
-中国外交部长王毅说：“我们首倡人工智能加国际合作，呼吁各国加强交流合作，分享最佳实践，共同推动人工智能与经济社会发展深度融合，赋能千行百业，惠及千家百户。”
-
-在今年7月成立的世界人工智能合作组织，目前有38个成员国。
-
-artificial intelligence
-
-標籤：世界人工智能合作组织、中国上海、王毅、artificial intelligence
 
 
 ---
@@ -1709,9 +1703,5 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797854112-image.jpg%3Fitok%3DwSlzL9ZE&q=75"></div><p align="center"><em>20261221_Anwar names Khaled Nordin as new deputy PM_vod1</em></p>
 
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府

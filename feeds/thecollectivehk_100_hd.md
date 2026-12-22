@@ -1,3 +1,65 @@
+### 47人案｜11 被告申終極上訴許可　終院 12.24 頒決定
+
+*2026-12-22 15:46*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-12-22 * 3:46 pm * 集誌社記者
+
+分享：
+
+47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，司法機構資料顯示，終審法院將於本周四 12 月 24 日平安夜當天早上 10 時宣布決定，預計需時 5 分鐘。當日除法官霍兆剛外，其餘兩名法官李義及林文瀚均正在休假。
+
+_11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-1024x538.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+11 名提上訴被告為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。 案件本月初聆訊 ，法官李義當天表示，就五項上訴庭批出證明書的法律議題，傾向就其中四項法律議題批出上訴許可。另有 8 名被告爭議案件涉實質及嚴重不公。
+
+該四項法律議題為：（一）按《國安法》第22條之正確詮釋，何謂「其他非法手段」，是否只限於「使用武力或威脅使用武力」及刑事行為；（二）涉案「謀劃」是否構成「非法手段」；（三）涉案「連串行為」是否構成「被禁行為」；及（五）若被告意圖觸發《基本法》第 50 至 52 條所訂機制及帶來的後果，是否懷有特定顛覆意圖。
+
+至於第四項議題，即不干預原則在本案是否適用，李義指要聽取陳詞後再決定。另除何啟明、梁國雄及余慧明外，其餘 8 人皆就案件涉實質及嚴重不公提上訴，包括指法律不明確、以政黨立場推論有罪、以傳聞證供裁有罪、無證據下斷言政府必不會接受五大訴求、未考慮被告真誠誤信不違法及相信「35+」不可能等。
+
+相關報道： 47人案｜11 名被告申終極上訴許可 法庭押後頒決定 官：傾向就四法律議題批出許可
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 12</em></p>
+
+Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
+
+
+---
 ### 黎智英入院｜傳肝臟發炎入院　警流動指揮車泊瑪麗醫院　政府：保障私隱不予透露
 
 *2026-12-22 12:33*
@@ -38,7 +100,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 6</em></p>
 
 
 ---
@@ -78,7 +140,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
 
 
 ---
@@ -158,7 +220,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9592-1024x722.jpeg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
 
 
 ---
@@ -186,7 +248,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -228,15 +290,15 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/02/LLALALLA-e1738759361239-500x263.jpg?v=1738759369"></div><p align="center"><em>Image 16: 黎智英</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 19</em></p>
 
 Prev Previous 友邦嘉年華｜周二如期開幕 機動遊戲牌照未能同日批出 主辦方：適時公布遊戲開放安排
 
@@ -314,7 +376,7 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -344,13 +406,13 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A5270-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221-YIK_9581-1-e1797815796903-500x263.jpeg?v=1797815801"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1-e1797848072945-500x263.jpeg?v=1797848080"></div><p align="center"><em>Image 16</em></p>
 
 Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責人：結業後不會影響派飯
 
@@ -358,62 +420,4 @@ Prev Previous 膳心辦館｜最後營業日 貓店長「臨別喵喵」 負責�
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
-
-
----
-### 膳心辦館｜最後營業日　貓店長「臨別喵喵」　負責人：結業後不會影響派飯
-
-*2026-12-17 17:08*
-
-社企「膳心小館」旗下位於將軍澳雍明苑的「膳心辦館」，因房屋署收回舖位，今（17 日）結業。負責人認為被收舖對他們不公道，亦因沒其他賣日用品的小店而令街坊受害。房署早前回覆查詢，指考慮到屋苑具潛力發展更多元化的店舖組合等原因，決定不再續租。
-
-記者下午所見，貨架上只剩下少許汽水、飲品、紙巾，店員之後亦將貨品整理入箱，仍有零星客人前來購物和取貨。店外有人送貨經過，望到店內的「貓店長」，亦不禁駐足細看。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9035-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-即將「被失業」、不願透露姓名的女店員說，工作三年多，不捨「貓店長」和「好嘅人」，「呢度基本上啲客都有人情味嘅」，例如不少客人知道店舖即將結業，前來買走朱古力、薯片等零食「清貨」。
-
-寄賣被家暴者手作收房署警告信
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9079-1024x736.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-負責人林先生對於「被結業」感到不公道。他們曾因為寄賣曾受家暴的單親媽媽的手作公仔收到房署警告信，指違反租約規定售賣貨品種類。但他發現有鄰近麵包店疑違反租約規定，售賣其他食物如雪糕，但就沒有被收舖，他投訴亦無人理會。該麵包店亦疑有預先包裝食物沒有貼上標籤，亦未見食環巡查，林先生說：「你巡查呢度嗰時，點解唔巡查埋隔離嗰啲呢？隔離嗰啲犯法你又唔理嘅？」
-
-房屋署早前回覆《集誌社》查詢，表示考慮到將軍澳雍明苑的商舖鄰近海濱，具潛力發展更多元化的店舖組合，以提升整體社區生活氛圍與居民的購物體驗，房委會經審視後決定有關商舖的租約於今日屆滿後，不再續租。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9048-1024x751.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-附近沒有類近小店
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9089-1024x732.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-林先生強調，收舖最大傷害並不是他們。一方面，收鋪會影響曾受家暴的單親媽媽在店舖寄賣手作品，外間有店舖很難只收取數元、用於支付運輸成本的上架費。另一方面，附近亦沒有其他售賣日常用品的小店，「你係咪保證到其他舖賣嘅嘢係多過我、平過我先？最終受害嘅係街坊㗎咋嘛其實。」
-
-結業後不會影響派飯
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9107-1024x689.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-林先生指，店舖賺到錢不多，結業後不會影響派飯、派物資等，但會影響物資收集，例如最近正為長者收集月曆。店內「貓店長」暫時將安置到他們的貓舍，他坦言貓面對新環境必然會不適應。
-
-林先生又指，街坊不捨小店的「貓店長」，考慮會設一個「貓樂無窮」的頻道。他們正物色新店址，希望月內能開設新店，一方面可讓街坊探望「貓店長」，另一方面可繼續聘用員工。新店目前打算主要售賣寵物有關的貨品，正研究循寵物食品或寵物殯儀指的紙扎用品。他打趣道：「至於嗰啲陰間嘅貓狗（食品）有冇營養標籤，我同閰王傾緊㗎啦！」
-
-林先生亦提及房屋署的清拆費用過高，他們難以負擔，「9000 幾蚊影印費你點畀呀？講唔通啦！」房署早前回覆查詢則表示，根據租約條款，清拆及還原舖位和清理店舖內雜物，均屬承租人的責任，承租人可選擇自行安排，或委託署方代辦，署方及管理公司早前已向承租人發出報價，供其自由選擇。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9169-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-近年多番受食環關注
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9112-1024x727.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-翻查資料，「膳心小館」石硤尾店址去年七月在房署「先暫緩、後終止」續約後結業。「膳心小館」近年亦多番受到食環署關注。「膳心小館」月餅前年被食環署指來歷不明被檢走，母公司及持牌公司被控「無牌食物製造廠」、「預先包裝食物未有適當地加上標籤」等四罪。
-
-去年「膳心辦館」門市及廠房亦有食環職員到場巡查，被要求提供月餅客戶資料、原材料單據等。同年被票控未有在月餅上的營養標籤加上雙語對照、未在「黑糖馬仔」附上食物配料標籤。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9069-1024x686.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-今年「膳心辦館」門市再被食環放蛇取走兩盒「贈品」月餅，指盒上標籤缺供應商資料，又指「贈品」的說法，不影響署方按實際情況、整體交易安排及所掌握證據作出的執法判斷。宣布結業後，他們月初在社交媒體提及，再有食環署人員到店巡查。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261217-YIK_9071-1024x728.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619

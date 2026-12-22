@@ -1,6 +1,6 @@
 ### 古晋大白猫换上圣诞新装 展现砂多元共融精神
 
-*2026-12-22 07:25｜Siaw Yan*
+*2026-12-22 07:25｜更新：2026-12-22 08:17｜Kah Joo*
 
 <div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/928262569_1713943496754542_7734901824729444177_n.jpg?w=1200&ssl=1&quality=75"></div>
 

@@ -6,11 +6,27 @@ China and the European Commission criticised the bill, with Beijing's Commerce M
 
 
 ---
-### Ex-husband jailed for life for Joanne Young rape and abuse
+### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
+
+*2026-12-22 06:15*
+
+The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
+
+
+---
+### 'Silence isn't an option': Joanne Young urges men to speak up after ex-husband jailed for life
 
 *2026-12-21 19:25*
 
 Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.
+
+
+---
+### HMRC denies 'covering up' hack stealing 8.5 million people's data
+
+*2026-12-22 07:54*
+
+Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
 
 
 ---
@@ -22,14 +38,6 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 
 
 ---
-### Mahmood's immigration rules threaten future of science in UK, academics warn
-
-*2026-12-22 05:06*
-
-More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
-
-
----
 ### Inside the benefits hotspot where young people are fighting to escape joblessness
 
 *2026-12-22 06:00*
@@ -38,11 +46,19 @@ As the government considers benefit reforms, we meet young people trying to over
 
 
 ---
-### 'They want to traumatise a generation': Iranians tell of escalating torture and executions
+### Iranians tell of escalating torture and executions
 
 *2026-12-22 06:00*
 
 Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
+
+
+---
+### Mahmood's immigration rules threaten future of science in UK, academics warn
+
+*2026-12-22 05:06*
+
+More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
 
 
 ---
@@ -54,35 +70,19 @@ The launch comes a day after it was called off on Sunday due to propellant leaks
 
 
 ---
+### Government borrows less than expected in November
+
+*2026-12-22 08:12*
+
+Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
+
+
+---
 ### Hundreds of thousands lose power in US as winter storm threatens Christmas travel
 
 *2026-12-22 03:36*
 
 More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
-
-
----
-### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
-
-*2026-12-22 06:15*
-
-The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
-
-
----
-### Large mosaic unearthed at school where Aristotle taught Alexander the Great
-
-*2026-12-21 17:59*
-
-Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
-
-
----
-### Man City appeal hearing concludes with outcome expected in January
-
-*2026-12-21 21:09*
-
-Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
 
 
 ---
@@ -96,7 +96,7 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 ---
 ### 'I even got into his van': How I spotted the signs of a scam before handing over any cash
 
-*2026-12-22 00:41*
+*2026-12-22 07:28*
 
 BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
 
@@ -174,6 +174,22 @@ For families experiencing grief, Christmas can be a poignant reminder of those t
 
 
 ---
+### Large mosaic unearthed at school where Aristotle taught Alexander the Great
+
+*2026-12-21 17:59*
+
+Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
+
+
+---
+### Man City appeal hearing concludes with outcome expected in January
+
+*2026-12-21 21:09*
+
+Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+
+
+---
 ### Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'
 
 *2026-12-22 01:42*
@@ -187,22 +203,6 @@ Military action, which some believe may happen soon, could lead to a costly occu
 *2026-12-21 22:44*
 
 Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.
-
-
----
-### Greenland's PM says plan made in case he was seized by US
-
-*2026-12-21 16:47*
-
-Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
-
-
----
-### Two rides shut down by inspectors day before Glasgow carnival accident
-
-*2026-12-21 17:15*
-
-The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
 
 
 ---
@@ -246,11 +246,35 @@ They had one red card overturned - but were Aston Villa still unlucky to finish 
 
 
 ---
+### Catchin' Sachin - predicting when Root might break run-scoring record
+
+*2026-12-22 07:53*
+
+With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
+
+
+---
 ### Self, 17, wins thriller but Aspinall out of Worlds
 
 *2026-12-21 23:15*
 
 Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.
+
+
+---
+### The teenager capped by three countries and tipped to replace Kane
+
+*2026-12-22 07:31*
+
+Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.
+
+
+---
+### Rooney to star in new BBC football quiz show
+
+*2026-12-22 08:00*
+
+Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?
 
 
 ---
@@ -267,19 +291,3 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 *2026-12-21 22:52*
 
 Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.
-
-
----
-### 'She's world class' - Greaves' stock continues to rise
-
-*2026-12-21 15:59*
-
-Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-
-
----
-### 'People expected us to get smashed' - Atkinson on 'huge' win
-
-*2026-12-21 12:00*
-
-Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.

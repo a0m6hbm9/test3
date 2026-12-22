@@ -1,4 +1,14 @@
-### Three capital cities peak near 40C but heat expected to ease by Christmas
+### Man charged with murder over Melbourne shopping strip stabbing
+
+*2026-12-22 07:26*
+
+A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.
+
+標籤：Crime
+
+
+---
+### Three capital cities peak near 40C but rain could dampen Christmas in parts of Australia
 
 *2026-12-22 06:31*
 
@@ -50,9 +60,9 @@ Four teenagers have been given community corrections orders for their roles in t
 ---
 ### Driver has brush with bushfire, cool change arrives in SA
 
-*2026-12-22 05:04｜Matthew Ward Agius*
+*2026-12-22 05:04*
 
-Firefighters are battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
+Firefighters are still battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
 
 標籤：Bushfires、Extreme Weather Events、Heatwaves、Emergency Services
 
@@ -235,13 +245,3 @@ Matthew John Harkins appears in court charged with two counts of attempted murde
 Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.
 
 標籤：Workplace Accidents and Incidents、Police、Ambulance Service
-
-
----
-### Four arrested after police chase through Canberra's north ends in flames
-
-*2026-12-22 01:15*
-
-Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
-
-標籤：Police

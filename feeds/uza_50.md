@@ -490,7 +490,7 @@
 
 在对美国进行工作访问的商业日程框架内，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫接见了“Aspect Holdings”公司创始人兼董事长亚历克斯·克兰伯格。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/14/20346279fd5499da90afafdde567d6eb_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
 

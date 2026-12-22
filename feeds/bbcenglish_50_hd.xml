@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T06:54:51+00:00</updated>
+  <updated>2026-12-22T08:12:50+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,34 @@
     <published>2026-12-22T06:54:51+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo</id>
+    <title>Bodycam shows parents pleading with boy, 14, to talk about murdering teenager</title>
+    <updated>2026-12-22T06:15:16+00:00</updated>
+    <content type="html"><![CDATA[<p>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo"/>
+    <summary>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.</summary>
+    <published>2026-12-22T06:15:16+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yypl4ydgro</id>
-    <title>Ex-husband jailed for life for Joanne Young rape and abuse</title>
+    <title>'Silence isn't an option': Joanne Young urges men to speak up after ex-husband jailed for life</title>
     <updated>2026-12-21T19:25:27+00:00</updated>
     <content type="html"><![CDATA[<p>Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck5yypl4ydgro"/>
     <summary>Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.</summary>
     <published>2026-12-21T19:25:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
+    <title>HMRC denies 'covering up' hack stealing 8.5 million people's data</title>
+    <updated>2026-12-22T07:54:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"/>
+    <summary>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.</summary>
+    <published>2026-12-22T07:54:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
@@ -39,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
     <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
     <published>2026-12-22T00:08:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5y44dn09g93o</id>
-    <title>Mahmood's immigration rules threaten future of science in UK, academics warn</title>
-    <updated>2026-12-22T05:06:48+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o"/>
-    <summary>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.</summary>
-    <published>2026-12-22T05:06:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
@@ -62,13 +72,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
-    <title>'They want to traumatise a generation': Iranians tell of escalating torture and executions</title>
+    <title>Iranians tell of escalating torture and executions</title>
     <updated>2026-12-22T06:00:17+00:00</updated>
     <content type="html"><![CDATA[<p>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo"/>
     <summary>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.</summary>
     <published>2026-12-22T06:00:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5y44dn09g93o</id>
+    <title>Mahmood's immigration rules threaten future of science in UK, academics warn</title>
+    <updated>2026-12-22T05:06:48+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o"/>
+    <summary>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.</summary>
+    <published>2026-12-22T05:06:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
@@ -81,6 +101,16 @@
     <published>2026-12-21T22:13:31+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckg558lj0m70o</id>
+    <title>Government borrows less than expected in November</title>
+    <updated>2026-12-22T08:12:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckg558lj0m70o"/>
+    <summary>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.</summary>
+    <published>2026-12-22T08:12:50+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq6228l377mdo</id>
     <title>Hundreds of thousands lose power in US as winter storm threatens Christmas travel</title>
     <updated>2026-12-22T03:36:05+00:00</updated>
@@ -89,36 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq6228l377mdo"/>
     <summary>More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.</summary>
     <published>2026-12-22T03:36:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo</id>
-    <title>Bodycam shows parents pleading with boy, 14, to talk about murdering teenager</title>
-    <updated>2026-12-22T06:15:16+00:00</updated>
-    <content type="html"><![CDATA[<p>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo"/>
-    <summary>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.</summary>
-    <published>2026-12-22T06:15:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
-    <title>Large mosaic unearthed at school where Aristotle taught Alexander the Great</title>
-    <updated>2026-12-21T17:59:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9j3356xl2rno"/>
-    <summary>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.</summary>
-    <published>2026-12-21T17:59:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo</id>
-    <title>Man City appeal hearing concludes with outcome expected in January</title>
-    <updated>2026-12-21T21:09:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"/>
-    <summary>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.</summary>
-    <published>2026-12-21T21:09:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
@@ -133,12 +133,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
     <title>'I even got into his van': How I spotted the signs of a scam before handing over any cash</title>
-    <updated>2026-12-22T00:41:08+00:00</updated>
+    <updated>2026-12-22T07:28:17+00:00</updated>
     <content type="html"><![CDATA[<p>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c8n500k4694wo"/>
     <summary>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.</summary>
-    <published>2026-12-22T00:41:08+00:00</published>
+    <published>2026-12-22T07:28:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o</id>
@@ -231,6 +231,26 @@
     <published>2026-12-22T06:03:07+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9j3356xl2rno</id>
+    <title>Large mosaic unearthed at school where Aristotle taught Alexander the Great</title>
+    <updated>2026-12-21T17:59:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9j3356xl2rno"/>
+    <summary>Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.</summary>
+    <published>2026-12-21T17:59:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo</id>
+    <title>Man City appeal hearing concludes with outcome expected in January</title>
+    <updated>2026-12-21T21:09:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"/>
+    <summary>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.</summary>
+    <published>2026-12-21T21:09:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckddd7d41nljo</id>
     <title>Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'</title>
     <updated>2026-12-22T01:42:32+00:00</updated>
@@ -249,26 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"/>
     <summary>Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.</summary>
     <published>2026-12-21T22:44:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6reed4zxn88o</id>
-    <title>Greenland's PM says plan made in case he was seized by US</title>
-    <updated>2026-12-21T16:47:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6reed4zxn88o"/>
-    <summary>Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.</summary>
-    <published>2026-12-21T16:47:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crjee28d0pn8o</id>
-    <title>Two rides shut down by inspectors day before Glasgow carnival accident</title>
-    <updated>2026-12-21T17:15:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crjee28d0pn8o"/>
-    <summary>The Health and Safety Executive took enforcement action after "concerns were identified" with the Lifting Cyclone Twist and XS Miami rides.</summary>
-    <published>2026-12-21T17:15:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6y88941pj2vo</id>
@@ -321,6 +321,16 @@
     <published>2026-12-22T00:06:14+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
+    <title>Catchin' Sachin - predicting when Root might break run-scoring record</title>
+    <updated>2026-12-22T07:53:04+00:00</updated>
+    <content type="html"><![CDATA[<p>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o"/>
+    <summary>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.</summary>
+    <published>2026-12-22T07:53:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o</id>
     <title>Self, 17, wins thriller but Aspinall out of Worlds</title>
     <updated>2026-12-21T23:15:30+00:00</updated>
@@ -329,6 +339,26 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o"/>
     <summary>Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.</summary>
     <published>2026-12-21T23:15:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o</id>
+    <title>The teenager capped by three countries and tipped to replace Kane</title>
+    <updated>2026-12-22T07:31:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o"/>
+    <summary>Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.</summary>
+    <published>2026-12-22T07:31:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko</id>
+    <title>Rooney to star in new BBC football quiz show</title>
+    <updated>2026-12-22T08:00:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko"/>
+    <summary>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?</summary>
+    <published>2026-12-22T08:00:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o</id>
@@ -349,25 +379,5 @@
     <link href="https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o"/>
     <summary>Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.</summary>
     <published>2026-12-21T22:52:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
-    <title>'She's world class' - Greaves' stock continues to rise</title>
-    <updated>2026-12-21T15:59:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
-    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
-    <published>2026-12-21T15:59:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo</id>
-    <title>'People expected us to get smashed' - Atkinson on 'huge' win</title>
-    <updated>2026-12-21T12:00:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo"/>
-    <summary>Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.</summary>
-    <published>2026-12-21T12:00:06+00:00</published>
   </entry>
 </feed>

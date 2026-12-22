@@ -1,4 +1,12 @@
-### 村上隆史上最大型展覽登陸雪梨 帶你看懂花花世界背後深意
+### SBS 晚間新聞 (2026 年 12 月 22 日)
+
+*2026-12-22 18:29*
+
+首先祝大家冬至愉快平安，請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 村上隆最大型展覽登陸雪梨 帶你看懂花花世界背後深意
 
 *2026-12-22 16:49*
 
@@ -387,11 +395,3 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 *2026-12-16 15:45*
 
 聖誕節普天同慶，但對家中寵物而言，背後可能暗藏危機。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【物業全攻略】預製樓能否成為解決澳洲住房問題的新方向？
-
-*2026-12-16 14:06*
-
-房屋供應不足，一直被視為推高澳洲房價的重要因素之一。澳洲近年逐漸出現更多「預製房屋」(Prefab Homes)，即是將大部份建築工序移至室內受控環境進行，再運往施工現場組裝。這種建屋方式能否加快供應，紓緩住房短缺及高房價問題？ #sbsaudiopodcast #sbscantonese #cantonese

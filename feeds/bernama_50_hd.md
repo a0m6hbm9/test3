@@ -1,6 +1,48 @@
+### 部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
+
+*2026-12-22 15:57｜BERNAMA*
+
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）首相拿督斯里安华指出，国阵的部分正副部长，已向国家元首苏丹依布拉欣陛下表明，同意继续为政府服务。
+
+他说，他今早面圣时，已向陛下禀报数名国阵的正副部长的辞职意愿，因此，陛下谕令等候他们的辞呈。
+
+鉴于一些正副部长表明愿意继续服务，因此，他宣布展延一切决定，特别是关于内阁领导层的职务，以便先获取这方面的说明。
+
+另外，安华强调，与国阵签署的协议以组织团结政府，是支持当今政府满5年的执政期。
+
+“因此，我看到有很大的空间，以便更快速的启动改革议程，这包括透过2035年土著经济转型计划（PuTERA35），强化土著及马来社会，不被如之前养成的政治精英群体所独占。
+
+“我们也致力于继续强化巩固伊斯兰的议程。”
+
+此外，安华指出，政府将继续致力于加强国家经济，确保经济发展能转化为提升人民福祉。
+
+“我们的重点始终是加强国家经济、提升人民福祉，以及维护人民利益。”
+
+RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+
+標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈、news malaysia
+
+
+---
 ### 连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-*2026-12-22 15:16｜BERNAMA*
+*2026-12-22 16:22｜BERNAMA*
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980?w=1200&ssl=1&quality=75"></div>
 
@@ -20,11 +62,17 @@
 
 此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+较后，反洗黑钱罪案调查组主任拿督法兹利指出，该名金店创办人已遭延扣6天，以协助调查连锁金店的洗黑钱案件。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+他今日发文告说，目前调查工作还在进行，警方将根据所掌握的事实、证据及调查结果，并依据现行法律规定，采取进一步行动。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360-medium?w=1200&ssl=1&quality=75"></div>
+“民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
 
@@ -56,11 +104,11 @@
 
 昨天早上，扎希以国阵主席身份宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接、news malaysia
 
@@ -92,61 +140,89 @@
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-彭公正党表明续留州政府 · 行动党议员照常履职应变
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】、news malaysia
 
 
 ---
-### 副首相职务涉及政府协调与稳定 · 安华政秘：评估以国家利益为先
+### 指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-*2026-12-21 15:59｜BERNAMA*
+*2026-12-22 16:26｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c2811a7c28ab5f76937615c28b2355396b28dc454dbe2?w=1200&ssl=1&quality=75"></div>
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-（吉隆坡21日马新社讯）国阵抛出震撼弹退出团结政府引发政局动荡，人民公正党主席办公室秘书处高级政治秘书拿督隆利依沙强调，内阁职务的评估应以国家利益和稳定为先，不应让政党或个人利益凌驾其上。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034?w=1200&ssl=1&quality=75"></div>
 
-他今日发文告说，政府必须继续专注于确保国家行政稳定、高效运作，并能够满足人民的期望。
+（吉隆坡22日马新社讯）首相拿督斯里安华说，昌明政府将采取更迅速和严厉的行动打击贪污、毒品走私及金融犯罪活动。
 
-他说，首相拿督斯里安华有责任确保内阁作为一个稳固、守纪律、廉正的团队运作，并对国家发展方向抱持共同承诺。
+他说，政府目前依然致力于加强国家经济，以提升整体幸福，及为人民谋福祉。
 
-他指出，首相在议会民主制度不仅是政治联盟的领袖，更是对国家整体行政负有责任的政府首脑。
+他今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播中这么说。
 
-“任何有关内阁改组的评估或建议，包括副首相职务在内，都有必要从领导责任、行政效率和国家利益的框架加以审视。”
+另外，安华在直播宣布后也提到，国阵与希盟签署的协议，已清除阐明政府必须做满5年任期。
 
-隆利指出，联邦宪法第43条款阐明首相的地位和内阁成员的委任程序，包括首相就部长委任事宜向国家元首提供劝告的职责。
+“在2022年11月22日，国阵与希盟初期同意政治合作，以组织团结政府，我不想长篇大论，但是，如果有挑起这个问题的话（可供作参考）。”
 
-有鉴于此，评估内阁成员的效率和适任与否，是政府领导层职责之一。
+他说，当中的条文阐明，双方同意国会的执政期，在届满前不会解散，而政府将会维持满5年的任期。
 
-他也强调，副首相职务肩负维护政府行政稳定和协调政府运作的重大责任，任何有关该职务的评估，都须考量行政需求和国家利益。
+RelatedNews Recommended
 
-他说，团结政府需要各盟党的共识、政治成熟度和共同承诺，而任何意见分歧都应通过协商渠道，以及共同认可的机制加以解决。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-另外，公正党副总秘书黄毅敏在一篇文告说，国阵部长若选择辞职，未必是一种损失。
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-他认为，相反的，这或许能让政府卸下包袱，并为昌明政府进一步强化改革议程、良好治理，以及毫不妥协地打击贪污的斗争创造空间。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-他说，巫统不应成为与个人政治命运捆绑的政党，而在重视斗争原则，而非保住官职的领导层带领下，巫统有潜力成为更完善、廉洁且具公信力的政党。
-
-他指出，若这次退出政府是源于官职问题，则反映出重权力、重地位的旧有政治文化，仍未从该党领导层中根除。
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
 
-標籤：副首相职务涉及政府协调与稳定 · 安华政秘：评估以国家利益为先、news malaysia
+
+---
+### 空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+
+*2026-12-22 15:52｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）警方于12月17日突击搜查沙巴斗湖一间民宅，相信是警方正在通缉一名利用空军资产走私毒品集团的关键人物的名下资产。
+
+武吉阿曼全国警察毒品罪案调查局总监拿督胡申说，警方也在突击搜查行动中扣押两辆四轮驱动车，分别是丰田普拉多（Toyota Prado）和福特游骑侠（Ford Ranger）。
+
+他接受马新社询问时说：“调查仍在进行中，我们怀疑嫌犯利用这些车辆走私和分销毒品。”
+
+他也不排除将展开数轮后续突击搜查行动，以鉴定该集团通过分销毒品活动收益所获的资产。
+
+目前，警方积极追踪数人，包括一名绰号为“迈克”的男子，即47岁的洪裕轩（Ang Yue Suien）相信是整个集团的首脑，以及4名嫌犯分别是38岁的哈里依拉旺，又称“阿耶”（Aye）或“阿吉”（Aji）、34岁的邓顺泉（Thomas Then Soon Chuan），以及34岁的夫妻档纳兹里法费沙和努鲁莱达。
+
+另一名主嫌大卫乌丁日前在北加里曼丹省打拉根落网后，已于本月17日被引渡回国。
+
+目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
+
+此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动、news malaysia
 
 
 ---
@@ -176,11 +252,11 @@ RelatedNews Recommended
 
 2022年彭亨州选举中，国阵与国盟各赢得17席，希盟获8席。国阵随后与希盟组成州团结政府，由旺罗斯迪续任州务大臣。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：彭公正党表明续留州政府 · 行动党议员照常履职应变、news malaysia
 
@@ -212,11 +288,11 @@ RelatedNews Recommended
 
 他也曾担任财政部国家预算主任，以及马来西亚人才机构总执行长。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入、news malaysia
 
@@ -244,11 +320,11 @@ RelatedNews Recommended
 
 此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭充公。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：主嫌大卫乌丁再延扣6天助查、news malaysia
 
@@ -294,85 +370,13 @@ RelatedNews Recommended
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
-
-
----
-### 马希迪曼俊：沙盟挺团结政府至任期届满
-
-*2026-12-21 18:19｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5dca8de085e992332ea200947260b7546b28fd21d19c4?w=1200&ssl=1&quality=75"></div>
-
-（亚庇21日马新社讯）沙巴人民联盟（GRS）继续支持团结政府施政直到本届任期届满，以确保政治稳定及国家行政持续运作。
-
-沙盟署理主席拿督斯里马希迪曼俊说，当今政府应获得履行职责的空间，以完成人民赋予的委托。
-
-他接受马新社询问时说，沙盟的立场符合党以确保政治稳定为最主要考量的原则，尤其是在应对当前政局之际。
-
-沙盟由6个成员党组成，也是支持首相拿督斯里安华领导团结政府的政治联盟之一。
-
-副首相拿督斯里阿末扎希今早毫无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
-
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
-
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
-
-彭公正党表明续留州政府 · 行动党议员照常履职应变
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
-
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
-
-標籤：马希迪曼俊：沙盟挺团结政府至任期届满、news malaysia
-
-
----
-### 国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定
-
-*2026-12-21 18:21｜BERNAMA*
-
-国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e520ca8407f3f9fd2d93a9203276d7006b28fda59003f?w=1200&ssl=1&quality=75"></div>
-
-（布城21日马新社讯）首相拿督斯里安华指出，尽管国阵宣布撤回对团结政府的支持，但联邦政府仍掌握简单多数议席。
-
-他说，这个多数优势源自大马半岛、沙巴和砂拉越国会议员的力挺，为政府继续施政直至本届国会任期届满奠定坚实基础。
-
-“随着国阵主席宣布撤回对团结政府的支持，我要强调，联邦政府依然掌握简单多数议席，包括获得大马半岛、沙巴和砂拉越国会议员的支持和拥护。”
-
-安华说，国家元首苏丹依布拉欣陛下再次谕令，务必继续维护政治稳定和国家行政的连贯，并时刻将人民利益与福祉置于首位。
-
-副首相兼国阵主席拿督斯里阿末扎希博士今早无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
-
-他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
-
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
-
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
-
-彭公正党表明续留州政府 · 行动党议员照常履职应变
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
-
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
-
-標籤：国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定、news malaysia
 
 
 ---
@@ -396,17 +400,17 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-彭公正党表明续留州政府 · 行动党议员照常履职应变
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -430,17 +434,17 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-彭公正党表明续留州政府 · 行动党议员照常履职应变
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 標籤：安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐、news malaysia
 
@@ -474,11 +478,11 @@ RelatedNews Recommended
 
 阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：新财长佐汉马末宣誓就任上议员、news malaysia
 
@@ -510,11 +514,11 @@ RelatedNews Recommended
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -556,11 +560,11 @@ RelatedNews Recommended
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -610,11 +614,11 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -670,11 +674,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
@@ -682,51 +686,85 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
-*2026-12-21 12:53｜BERNAMA*
+*2026-12-21 12:53*
 
-石油收入占比降至15% · 财政逐步摆脱
+|
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-（吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
-他说，国家石油相关收入自2022年的820亿令吉逐年下降，至2023年的750亿令吉、2024年的620亿令吉，以及2025年的580亿令吉。
 
-不过，随着政府致力于巩固国家收入基础，联邦政府对石油收入的依赖程度，已从2022年占总收入的28%，减至2026年的约15%。
+---
+### 马希迪曼俊：沙盟挺团结政府至任期届满
 
-“政府已成功控制对石油收入的依赖程度，接下来，我们将尽可能把占比维持在15%的水平，以避免国家财政状况过度受到油价波动的影响。”
+*2026-12-21 18:19｜BERNAMA*
 
-他今日在国会上议院会议，回答聂莫哈末上议员的附加提问，即一旦我国石油收入持续大幅下降，政府将采取何种财政应急方案。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5dca8de085e992332ea200947260b7546b28fd21d19c4?w=1200&ssl=1&quality=75"></div>
 
-刘镇东指出，政府将继续采取措施巩固收入基础，以降低国际油价波动对国家财政状况的影响。
+（亚庇21日马新社讯）沙巴人民联盟（GRS）继续支持团结政府施政直到本届任期届满，以确保政治稳定及国家行政持续运作。
 
-针对采矿与采石业萎缩对国家非税收入和马来西亚国际信用评级造成的财务影响的提问，他说，最新统计资料显示，该领域未出现持续萎缩的情况。
+沙盟署理主席拿督斯里马希迪曼俊说，当今政府应获得履行职责的空间，以完成人民赋予的委托。
 
-他说，反之，在天然气产量强劲增长的带动下，该领域于2026年上半年取得3.2%的增长。
+他接受马新社询问时说，沙盟的立场符合党以确保政治稳定为最主要考量的原则，尤其是在应对当前政局之际。
 
-今年全年，采矿与采石业预计增长2.6%，高于2025年的0.6%，并预计于2027年取得1.2%的增长。
+沙盟由6个成员党组成，也是支持首相拿督斯里安华领导团结政府的政治联盟之一。
 
-无论如何，他说，该领域的增长前景仍取决于石油与天然气产量的复苏情况，以及营运中断的风险。
+副首相拿督斯里阿末扎希今早毫无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
 
-此外，刘镇东指出，穆迪评级（Moody's Ratings）和标普全球评级（S&P Global Ratings）分别维持大马主权信用评级在A3和A-，评级展望均为稳定。
+RelatedNews Recommended
 
-他说，惠誉评级（Fitch Ratings）已于今年12月1日，将大马主权信用评级展望从“稳定”上调至“正面”，并维持我国BBB+的信用评级。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-“这些信用评级有助于增强投资者对大马稳健信用前景的信心，而我国2026年发行总值15亿美元的全球伊斯兰债券，也印证了这一点。
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-“本次伊斯兰债券发行创下史上最低利差，获得4.7倍超额认购，并获得全球优质机构投资者超过95亿美元的认购需求，创下历史新高。”
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+標籤：马希迪曼俊：沙盟挺团结政府至任期届满、news malaysia
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
 
-標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
+---
+### 国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定
+
+*2026-12-21 18:21｜BERNAMA*
+
+国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e520ca8407f3f9fd2d93a9203276d7006b28fda59003f?w=1200&ssl=1&quality=75"></div>
+
+（布城21日马新社讯）首相拿督斯里安华指出，尽管国阵宣布撤回对团结政府的支持，但联邦政府仍掌握简单多数议席。
+
+他说，这个多数优势源自大马半岛、沙巴和砂拉越国会议员的力挺，为政府继续施政直至本届国会任期届满奠定坚实基础。
+
+“随着国阵主席宣布撤回对团结政府的支持，我要强调，联邦政府依然掌握简单多数议席，包括获得大马半岛、沙巴和砂拉越国会议员的支持和拥护。”
+
+安华说，国家元首苏丹依布拉欣陛下再次谕令，务必继续维护政治稳定和国家行政的连贯，并时刻将人民利益与福祉置于首位。
+
+副首相兼国阵主席拿督斯里阿末扎希博士今早无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
+
+他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
+
+RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
+
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
+
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
+
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
+
+標籤：国阵撤挺团结政府仍掌多数席 · 安华：元首谕令维护政治稳定、news malaysia
 
 
 ---
@@ -756,17 +794,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-彭公正党表明续留州政府 · 行动党议员照常履职应变
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 標籤：尊重国阵撤挺未致失多数支持 · 砂盟：安华应续掌政直至届满【视频】、news malaysia
 
@@ -774,9 +812,7 @@ RelatedNews Recommended
 ---
 ### 强化中小微企业生态系统·企合部扩大融资市场准入
 
-*2026-12-20 14:00｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=1200&ssl=1&quality=75"></div>
+*2026-12-20 14:00*
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -820,14 +856,6 @@ RelatedNews Recommended
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
-
 
 ---
 ### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
@@ -860,11 +888,11 @@ RelatedNews Recommended
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
@@ -896,11 +924,11 @@ RelatedNews Recommended
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
@@ -946,11 +974,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
@@ -958,39 +986,13 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
-*2026-12-15 18:17｜BERNAMA*
+*2026-12-15 18:17*
 
-税收局：停用纸本CP55表格·明年7月起M
+|
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
-
-内陆税收局今日发文告说，这项服务已开放使用，纳税人如今可同时委任最多两名来自同一家或不同事务所的税务代理，以处理不同的税务事务。
-
-税收局指出，配合1967年所得税法令、1976年产业盈利税法令、1967年石油（所得税）法令及1990年纳闽商业活动税法令4项法令的修订，新规定将于2027年1月1日生效，但纳税人及税务代理将获6个月过渡期。
-
-“在过渡期间，仍允许使用纸本CP55表格委任税务代理、授予及撤销其权限，直至2027年7月1日才停用。”
-
-它说，这项服务也允许纳税人使用所委任税务代理的事务所地址，作为正式通讯地址，而所授予的权限及许可也适用于该事务所的员工。
-
-“税务代理也可代表纳税人亲临税收局柜台或办事处处理事务，以及与税收局官员讨论及商谈税务事宜。”
-
-另一方面，税收局指出，此前通过纸本表格委任税务代理，并符合既定条件的纳税人，将自动获得委任税务代理的选项。
-
-该局说，这项安排适用于在截至2026年9月30日的12个月内，曾由税务代理代为提交电子表格的纳税人。
-
-“纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
-
-它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
 
 ---
@@ -1024,11 +1026,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
@@ -1054,17 +1056,17 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-彭公正党表明续留州政府 · 行动党议员照常履职应变
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -1086,17 +1088,17 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-彭公正党表明续留州政府 · 行动党议员照常履职应变
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1104,13 +1106,25 @@ RelatedNews Recommended
 ---
 ### 拉赫蒙结束访问离马
 
-*2026-12-12 12:13｜BERNAMA*
+*2026-12-12 12:13*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+12/12/2026 12:13 PM
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
 拉赫蒙及代表团于早上11时登机，并由作为侍从部长的卫生部长拿督斯里祖基菲里阿末博士送行。
+
+塔吉克驻马大使阿尔达舍尔亦到场送行。
 
 拉赫蒙此行旨在加强双边关系，并放眼扩大两国在贸易、投资和再生能源等重点领域的合作。
 
@@ -1128,13 +1142,7 @@ RelatedNews Recommended
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：拉赫蒙结束访问离马、news malaysia
+KEYWORDS
 
 
 ---
@@ -1174,11 +1182,11 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
@@ -1206,11 +1214,11 @@ RelatedNews Recommended
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1248,11 +1256,11 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1260,15 +1268,13 @@ RelatedNews Recommended
 ---
 ### Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
-*2026-12-18 18:24｜BERNAMA*
+*2026-12-18 18:24*
 
-Parabilis Medicines 启动 Zolucatetide 治疗硬
+_Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物_
 
-Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物
+_PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布_
 
-PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布
-
-Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来 —— 三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物
+_Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来_ _——_ _三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物_
 
 马萨诸塞州剑桥市, Dec 18 (Bernama) -- Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克素来无成药性的靶点，为重疾患者开发卓越药物。该公司今日宣布启动 PEDESTAL 试验，这是其首个全球 3 期注册临床试验，旨在评估 zolucatetide 对硬纤维瘤患者的疗效。Zolucatetide 是该公司的核心在研 Helicon® 药物，也是首个且唯一直接抑制 β-catenin:TCF 相互作用（这一相互作用此前极难靶向）的药物。
 
@@ -1286,7 +1292,11 @@ Zolucatetide 还表现出良好的安全性和耐受性特征，治疗相关不�
 
 Zolucatetide 已获得 FDA 授予的用于治疗硬纤维瘤的快速通道资格和罕用药资格。1/2 期试验目前仍在进行中，研究人员正持续对硬纤维瘤患者进行随访，并评估 zolucatetide 在其他由 Wnt/β-catenin 信号通路异常驱动的疾病中的疗效，这些疾病包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及多种其他类型的肿瘤。
 
+关于硬纤维瘤
+
 硬纤维瘤是起源于结缔组织的局部浸润性软组织肿瘤，具有侵袭性且易复发，常导致慢性疼痛、活动受限、身体畸形和器官功能障碍。据估计，仅在美国就有约 30,000 名硬纤维瘤患者，其中约 11,000 人正在接受积极治疗；放眼全球，巨大的治疗需求亟待满足。硬纤维瘤通常发生于年轻人，以女性为主，许多患者需要长期或间歇性治疗。Wnt/β-catenin 通路激活突变是硬纤维瘤的致病驱动因子，但目前尚无获批疗法能够直接靶向该疾病的潜在生物学机制。
+
+关于 Zolucatetide
 
 Zolucatetide 是一款处于研究阶段的同类首创药物，也是目前唯一能够直接抑制 β-catenin 与 T 细胞因子 (TCF) 家族转录因子之间相互作用的药物。这种相互作用已被基因研究证实是多种癌症及其他严重疾病的驱动因子，但长期以来一直被认为是无成药性的靶点。Zolucatetide 依托 Parabilis 公司的 Helicon® 肽平台开发，旨在通过直接靶向 Wnt/β-catenin 通路中的关键下游节点——β-catenin，阻止致病基因的激活。该方法有望解决 Wnt/β-catenin 信号通路异常问题，而不受导致通路激活的上游 APC 或 β-catenin 突变的影响，从而有可能克服针对该通路更上游环节的治疗方法所存在的一项关键局限。
 
@@ -1296,6 +1306,8 @@ Zolucatetide 的疗效目前正在接受一项 1/2 期临床试验 ( NCT05919264
 
 Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克长期被认为无成药性且具有重要生物学意义的靶点，为重疾患者开发卓越药物。该公司开创了一类新型 α-螺旋肽——Helicons®，能够调节传统药物历来无法触及的细胞内蛋白。该公司的核心在研药物 zolucatetide 是首个且唯一直接抑制 β-catenin:TCF 相互作用的药物。这种相互作用是 Wnt/β-catenin 通路的核心节点，数十年来一直令药物研发人员束手无策。目前对 zolucatetide 疗效开展评估的研究项目包括一项针对硬纤维瘤的 3 期临床试验，以及一项针对多种其他 Wnt/β-catenin 驱动型疾病（包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及其他罕见和常见实体瘤适应症）的 1/2 期临床试验。除 zolucatetide 外，Parabilis 还在推进后续的 β-catenin 降解剂项目，并继续开发基于 Helicon 平台、针对其他难以攻克靶点的项目，包括前列腺癌中的 ERG 和变构 ARON。公司相信，这些药物有望为患者的生活带来重大改变。如需了解更多信息，请浏览 www.parabilismed.com 或在 LinkedIn 上关注我们。
 
+前瞻性陈述
+
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的“前瞻性陈述”。除历史事实外，所有陈述均为前瞻性陈述。这些陈述包括但不限于关于以下内容的明示或暗示陈述：zolucatetide 治疗硬纤维瘤的 PEDESTAL 3 期临床试验的设计、受试者招募、开展情况及时间安排（包括预计于 2029 年公布的主要试验结果）；我们与美国 Food and Drug Administration (FDA) 就注册临床开发的剂量和给药方案、试验设计和主要终点进行的沟通；zolucatetide 正在进行的 1/2 期试验，包括对受试者的持续随访；zolucatetide 的潜在治疗获益、安全性、耐受性和差异化优势，以及其扩大潜在获益患者群体的潜力；快速通道资格和罕用药资格的潜在益处；zolucatetide 在其他适应症（包括 FAP、ACP、HCC 和其他 Wnt 驱动型肿瘤）中的开发；我们的战略、计划和目标。
 
 “预期”、“相信”、“继续”、“可能”、“估计”、“期望”、“打算”、“或许”、“计划”、“潜在”、“预测”、“预计”、“应该”、“目标”、“将”、“会”等词和类似的表达方式旨在识别前瞻性陈述，尽管并非所有前瞻性陈述都包含这些识别词。
@@ -1304,19 +1316,15 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 如需进一步了解这些风险及其他相关风险，请参阅我们截至 2026 年 9 月 30 日的季度报告（10-Q 表格）中的“Risk Factors”章节，以及我们随后向美国证券交易委员会提交的文件。本新闻稿中包含的任何前瞻性陈述仅代表截至本新闻稿发布之日的情况。除非法律要求，无论是由于新信息、未来事件或其他原因，我们均不承担更新或修改任何前瞻性陈述的义务。
 
+联系人
+
 媒体联系人 Jessica Freifeld media@parabilismed.com
 
 投资者联系人 Kristen Kelleher investors@parabilismed.com
 
 SOURCE: Parabilis Medicines, Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：news malaysia
+--BERNAMA
 
 
 ---
@@ -1338,11 +1346,11 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1364,17 +1372,17 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-彭公正党表明续留州政府 · 行动党议员照常履职应变
+空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
-佐汉掌财政部放眼经济惠民 · 承诺增就业与提高人民收入
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
@@ -1416,11 +1424,11 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：表彰年度成就、news malaysia
 
@@ -1428,25 +1436,43 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 ---
 ### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
 
-*2026-12-17 19:16｜BERNAMA*
-
-AWING 深耕越南十年后战略焕新，推出
+*2026-12-17 19:16*
 
 越南河内, Dec 17 (Bernama) -- 在进入越南市场十年之际，Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 正式发布全新品牌定位：“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），并同步推出由四大商业解决方案与两大技术平台构成的六大解决方案生态体系。这套生态体系旨在增强消费者互动、优化营销活动，同时推动业务增长。
+
+从位置定向广告，到真实世界智能
 
 如今，企业越来越希望根据消费者的实际行为触达他们，因此，把数字化数据与真实世界触点打通，已成为一项关键竞争优势。品牌既要触达合适的受众，也要读懂消费者所处的具体情境，并把每一次互动转化为可衡量的业务成果。
 
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
+六大解决方案，助力品牌实现业务增长
+
 AWING 的生态体系由四大商业解决方案构成：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+* AWING Location-Based Intelligence（位置定向智能）： 通过场景化广告和广泛的场所网络，帮助各品牌根据消费者的位置和真实世界情境触达目标人群。 * AWING Retail Media & Activation（零售媒体与激活）： 借助产品试用、优惠券、促销等零售激活手段，将营销传播与店内购物行为打通。 * AWING Measurement（效果衡量）： 通过到店访问、品牌提升、转化情况及对销售的影响，衡量营销活动效果。 * AWING Insights（洞察）： 提供有关消费者行为、市场趋势和地理位置的深度数据与分析，为品牌制定战略提供支持。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+支撑上述解决方案的是两大技术平台： * AWING Network（网络）： 连接并规范线下场所网络、基础设施及现实场景中的广告资源。 * AWING Ads Manager（广告管理平台）： 为大规模位置定向广告活动提供智能规划、管理、监测和优化服务。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+六大解决方案共同构成一个综合生态体系，涵盖消费者研究、触点选择、媒体执行、店内激活和效果衡量。两大技术平台则提供基础设施，支撑资源连接、运营标准化和规模化部署。
 
-標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
+通过战略合作，构建长期价值
+
+AWING 将合作视为增长战略的关键驱动力。公司旨在整合在线下场所、基础设施、技术和执行方面各具优势的合作伙伴，拓展自身网络，并为多个利益相关方创造价值。
+
+谈及这一方向， AWING 首席执行官 Vu Thanh Cong 先生表示 ：“每个合作伙伴都拥有自己的优势、经验和目标。但只要我们找到共同利益，就能创造出远超任何一方单独行动所能实现的价值和机遇。”
+
+AWING 的全新定位和六大解决方案生态体系，标志着公司在越南发展十年后进入下一阶段。在位置定向广告业务的基础上，AWING 正不断拓展自身在数据、技术和合作伙伴关系方面的能力，致力于连接实体世界与业务增长，让营销活动更加贴合消费者行为，并带来可衡量的业务成果。
+
+关于 AWING
+
+Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 是越南移动位置定向广告领域的先行企业。以“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长）为定位，AWING 整合数据、技术、线下场所网络及合作伙伴资源，帮助企业触达消费者、增强互动并提升业务表现。
+
+官网： https://awing.vcn/en
+
+媒体联系信息 Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 电子邮箱： contact@awing.vn
+
+SOURCE: Viet Nam AWING Technologies and Media Joint Stock Company --BERNAMA
 
 
 ---
@@ -1478,11 +1504,11 @@ sarah.nicklin@henleyglobal.com
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
@@ -1684,11 +1710,11 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
@@ -1722,11 +1748,11 @@ YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://w
 
 SOURCE: YYForce Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1734,15 +1760,15 @@ SOURCE: YYForce Inc.
 ---
 ### NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-*2026-12-15 15:48｜BERNAMA*
-
-NetBox Labs 获得 8,500 万美元 C 轮融资，
+*2026-12-15 15:48*
 
 随着 AI 对网络和数据中心的需求日益增加，新一轮战略投资将进一步推动基础设施智能化与自动化发展
 
 纽约, Dec 15 (Bernama) -- 用于建模和管理网络及数据中心的开源平台 NetBox 的开发公司 NetBox Labs 今日宣布，已完成超过 8,500 万美元的 C 轮融资，本轮融资由 Lead Edge Capital 领投。 新加入的战略投资方包括 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures 及 Cisco Investments。 现有投资方 IBM Ventures、Notable Capital 和 Sorenson Capital 也参与了本轮融资，使公司的累计融资总额达到 1.4 亿美元。
 
 此次融资正值 AI 对支撑全球经济运行的基础设施带来前所未有的压力之际。 随着网络规模不断扩大、互联程度日益加深，任何一处配置错误都可能产生连锁反应，进而影响企业和消费者日常依赖的各类服务。 与此同时，企业和云服务提供商正在高速扩建数据中心、增加网络连接，其团队却难以实时跟进。 然而，目前大多数基础设施仍依赖电子表格和各种彼此割裂的工具进行管理，许多变更仍需人工完成。 NetBox Labs 为运维人员提供统一、准确的技术环境记录，全面呈现每一台设备、每一条连接及其依赖关系；同时提供基于这些数据构建的自动化工具和 AI 智能体，使其能够直接依据这些记录执行操作，并通过必要的变更治理机制，确保自动化和 AI 技术能够帮助企业在安全状态下扩大规模。
+
+IT 支出与现代化升级成为全球优先事项
 
 此次融资恰逢 Gartner® 预测全球 IT 支出到 2030 年将超过 8.9 万亿美元之际*。
 
@@ -1755,6 +1781,8 @@ NetBox Labs 在企业市场与 AI 基础设施领域的快速增长
 NetBox Labs 曾帮助 Arm 将数据中心接入所需时间缩短 92%；其客户还包括 CoreWeave、JPMorgan Chase 及 Kaiser Permanente。 目前全球 90% 的领先新型云服务提供商都在使用 NetBox，预计到 2030 年，NetBox Labs 平台将为新增的 100 吉瓦数据中心容量提供支持。
 
 公司将利用本轮融资进一步拓展其基础设施智能平台、扩大商业业务规模、加大对 NetBox 开源社区的投入，并拓展全球合作伙伴网络
+
+获得基础设施生态系统各方战略投资者支持
 
 本轮战略投资方包括开源智能体可观测性领域的领先企业 Grafana Labs、由能源技术领导者 Schneider Electric 支持的 SE Ventures、在 AI 领域积极布局的基础设施企业 Cisco 的旗下投资机构 Cisco Investments、企业技术与 AI 巨头 IBM、全球媒体与科技公司 Comcast 旗下的风险投资机构 Comcast Ventures，以及全球系统集成商 Wipro，充分体现了 NetBox Labs 在整个技术基础设施行业中的广泛影响力。
 
@@ -1772,16 +1800,14 @@ Lead Edge Capital 创始人兼管理合伙人 Mitchell Green 表示：“从企�
 
 Gartner 是 Gartner, Inc. 和/或其附属公司的商标。
 
+关于 NetBox Labs
+
 NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施生命周期的管理方式。 作为 NetBox 的商业化运营方，NetBox Labs 依托这一十余年来深受全球逾 10,000 家组织信赖的开源基础设施记录系统，为人类团队和 AI 智能体简化基础设施的采购、建模、部署与管理流程。Arm、CoreWeave、JPMorgan Chase、及 Kaiser Permanente 等头部企业均依托 NetBox Labs 管理对其业务至关重要的网络与基础设施。
 
 NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980-medium?w=1200&ssl=1&quality=75"></div>
+SOURCE: NetBox Labs
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4a7000f543712ec2cdb989492da976146b2a1d8b35008-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
+--BERNAMA

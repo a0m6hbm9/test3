@@ -60,89 +60,13 @@
 
 
 ---
-### 中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站
-
-*2026-12-21 09:53*
-
-中國正在向數以百萬計的大學學生和老師開放「國際學術資源訪問通道」，允許其透過校園網絡訪問谷歌（Google）、維基百科（Wikipedia）等長期在中國大陸遭屏蔽的網站。
-
-包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。
-
-BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Google郵箱服務Gmail、Google翻譯和維基百科等網站。資源列表一欄則包括YouTube。
-
-根據多所大學發佈的通知，該服務由中國教育部管理的「中國教育和科研計算機網」（CERNET）推出。
-
-學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
-
-圖像加註文字， 國際學術資源訪問專用通道頁面
-
-圖像來源， scholar.edu.cn
-
-該消息最早由《聯合早報》報道。BBC中文檢索發現，最早從今年3月起，從中國的頂尖名校到各地的職業技術學院，都紛紛發佈了類似的通知。
-
-服務提供者的數據顯示，國際學術資源訪問通道已覆蓋近千所高校，單周會話數已超過1.3億次，資源範圍覆蓋846個域名、92項導航資源。
-
-不過，這並不意味著師生可以自由訪問國際互聯網。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
-
-江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
-
-這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
-
-與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
-
-圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
-
-中國警察網今年11月在一篇文章中稱，「部分教職工出於查閱外文資料、學術交流、獵奇等目的」而「翻牆」訪問境外網站，其行為已「觸碰法律與紀律紅線，極易造成嚴重後果，給個人事業、學校聲譽乃至國家安全帶來不可挽回的損害」。
-
-今年9月，哈爾濱工程大學對20名使用VPN訪問境外網絡的學生予以警告處分，該校屬「國防七子」高校之一。在一份聲明中，校方指他們的行為「被網絡安全監測系統記錄留存」。
-
-此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
-
-香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
-
-據中國官方媒體報道，早在2016年的一次院士會議上，就有多名院士公開呼籲解禁部分國際學術網站。
-
-報道引述一名未具名院士的發言稱：「嚴格的網絡監管，對我們搞科研的人來講，損失是非常大的。」另一名院士則指出：「在沒有比較和認識的情況下，我們想走在世界科技發展的前面，想世界領先，我覺得是非常困難的。」
-
-丁學良說，早在多年前，中國一些頂尖大學和研究機構就已有限度地開放國際互聯網訪問，但通常只限於指定地點，並非所有辦公室、圖書館和學生宿舍都能使用。
-
-長期以來，谷歌和維基百科等網站在中國大陸遭到屏蔽。谷歌在中國大陸的訪問限制始於2002年，此後經歷多次封鎖和解禁。
-
-2010年，谷歌因不滿中國政府的網絡審查政策，停止在中國大陸提供過濾搜索服務，其搜索引擎及Gmail等服務隨後陸續遭到屏蔽。
-
-維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
-
-山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
-
-丁學良認為，實際上，通過翻牆訪問境外網站的學生並不少見。他回憶，自己曾在中國大陸高校任教，討論到一些中國媒體尚未公開報道的話題時，有時會看到學生露出「會心一笑」的表情。
-
-對於這一政策趨勢的前景，丁學良持謹慎態度。「現在的網絡控制技術已經非常成熟，也非常靈活。如果在當局看來這在政治上仍然不可靠，政策也可能往回走。」
-
-目前，中國官方媒體和社交平台尚無對該消息的大規模報道和討論，不過，在海外社交平台上，有一些網民擔憂，官方推出新的學術訪問通道，是否意味著當局將進一步收緊對私人VPN的管控。
-
-還有網民諷刺道：「這就像給你關上了門之後，留了一個狗洞。」
-
-標籤：中國、教育概況、Google、技術新知、審查、科學天地
-
-
----
 ### AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗
 
 *2026-12-22 04:23｜更新：2026-12-22 04:23｜卡切拉·史密斯（Cachella Smith）*
 
 這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
 
@@ -195,6 +119,52 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 該公司表示，首個透過這項計劃開放使用的模型 GPT-Ada「已經在 OpenAI 內部帶來變革」，目前正被用於晶片開發及軟件工程工作。
 
 標籤：OpenAI、人工智慧、技術新知
+
+
+---
+### 日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁
+
+*2026-12-22 07:36｜郭悠（Koh Ewe）*
+
+該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f6b/live/ccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一隻棕色倉鼠在綠色草地上雙爪合攏</em></p>
+
+圖像加註文字， 岩手縣瀧澤市人木村元紀向法庭承認虐殺55隻倉鼠。
+
+提示：本報導內容或會引起讀者不安，敬請斟酌閱讀。
+
+日本一所法院判處一名男子監禁18個月，其罪名是殺死55隻倉鼠。
+
+36歲的木村元紀（Motoki Kimura）被裁定於今年較早時曾先後與兩名女子串謀，在岩手縣瀧澤市的酒店內殺死倉鼠，包括讓女子踩踏這些囓齒類動物，並由他拍攝過程。
+
+法庭獲悉，木村元紀多年來一直製作「粉碎影片」（crush videos），這類影片展示小動物遭受殘酷虐待和殺害的血腥畫面。過去五年，他透過出售這些影片賺取約1000萬日圓（6.2萬美元；41.5萬元人民幣；205萬元新台幣）。
+
+盛岡地方裁判所星期一（12月21日）裁決時，形容木村元紀的行為是「漠視動物生命的殘忍犯罪」。
+
+木村元紀在岩手縣一所水產高中任職，法院亦判處他罰款29萬日圓。
+
+日本放送協會（NHK）報導，法院指出，雖然木村元紀最初製作「粉碎影片」是為了「滿足自己的慾望」，但影片帶來的利潤令他逐漸養成「習慣性行為」。
+
+檢察官指稱，木村元紀約10年來一直透過社交媒體招募女子拍攝虐待動物的「粉碎影片」，並出售了數十段這類影片。
+
+法庭獲悉，今年2月，他支付4萬日圓給一名女子，讓她踩踏倉鼠，兩人最終在一間酒店內殺死25隻倉鼠。
+
+美國等國家制定了專門法律，禁止製作虐待動物的「粉碎影片」，但日本等其他國家則透過涵蓋範圍更廣的反虐待動物法律，打擊這類影片。
+
+木村元紀被控違反日本《動物愛護法》，並在審訊期間認罪。
+
+世界各地的動物權益組織近年來記錄了社交媒體上虐待動物內容增加的情況。
+
+根據社群媒體虐待動物聯盟（Social Media Animal Cruelty Coalition）的數據，2024年，公眾舉報了超過8萬則涉嫌虐待動物的帖文。
+
+BBC去年一項調查發現 ，一個跨國網絡在網上分享貓和幼貓遭受虐待的影片。雖然這些群組有不少最初在中國成立，但如今其成員遍布世界各地，包括英國。
+
+補充報導：小野真由子（Mayuko Ono）
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：日本、動物福利、亞洲、動物、動物權利、法律、犯罪、社交媒體、網紅
 
 
 ---
@@ -339,6 +309,82 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：電子商務、Christmas、Shopping、金融財經
+
+
+---
+### 中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站
+
+*2026-12-21 09:53*
+
+中國正在向數以百萬計的大學學生和老師開放「國際學術資源訪問通道」，允許其透過校園網絡訪問谷歌（Google）、維基百科（Wikipedia）等長期在中國大陸遭屏蔽的網站。
+
+包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。
+
+BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Google郵箱服務Gmail、Google翻譯和維基百科等網站。資源列表一欄則包括YouTube。
+
+根據多所大學發佈的通知，該服務由中國教育部管理的「中國教育和科研計算機網」（CERNET）推出。
+
+學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+
+圖像加註文字， 國際學術資源訪問專用通道頁面
+
+圖像來源， scholar.edu.cn
+
+該消息最早由《聯合早報》報道。BBC中文檢索發現，最早從今年3月起，從中國的頂尖名校到各地的職業技術學院，都紛紛發佈了類似的通知。
+
+服務提供者的數據顯示，國際學術資源訪問通道已覆蓋近千所高校，單周會話數已超過1.3億次，資源範圍覆蓋846個域名、92項導航資源。
+
+不過，這並不意味著師生可以自由訪問國際互聯網。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+
+江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
+
+這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
+
+與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+
+圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
+
+中國警察網今年11月在一篇文章中稱，「部分教職工出於查閱外文資料、學術交流、獵奇等目的」而「翻牆」訪問境外網站，其行為已「觸碰法律與紀律紅線，極易造成嚴重後果，給個人事業、學校聲譽乃至國家安全帶來不可挽回的損害」。
+
+今年9月，哈爾濱工程大學對20名使用VPN訪問境外網絡的學生予以警告處分，該校屬「國防七子」高校之一。在一份聲明中，校方指他們的行為「被網絡安全監測系統記錄留存」。
+
+此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+
+香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
+
+據中國官方媒體報道，早在2016年的一次院士會議上，就有多名院士公開呼籲解禁部分國際學術網站。
+
+報道引述一名未具名院士的發言稱：「嚴格的網絡監管，對我們搞科研的人來講，損失是非常大的。」另一名院士則指出：「在沒有比較和認識的情況下，我們想走在世界科技發展的前面，想世界領先，我覺得是非常困難的。」
+
+丁學良說，早在多年前，中國一些頂尖大學和研究機構就已有限度地開放國際互聯網訪問，但通常只限於指定地點，並非所有辦公室、圖書館和學生宿舍都能使用。
+
+長期以來，谷歌和維基百科等網站在中國大陸遭到屏蔽。谷歌在中國大陸的訪問限制始於2002年，此後經歷多次封鎖和解禁。
+
+2010年，谷歌因不滿中國政府的網絡審查政策，停止在中國大陸提供過濾搜索服務，其搜索引擎及Gmail等服務隨後陸續遭到屏蔽。
+
+維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+
+山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
+
+丁學良認為，實際上，通過翻牆訪問境外網站的學生並不少見。他回憶，自己曾在中國大陸高校任教，討論到一些中國媒體尚未公開報道的話題時，有時會看到學生露出「會心一笑」的表情。
+
+對於這一政策趨勢的前景，丁學良持謹慎態度。「現在的網絡控制技術已經非常成熟，也非常靈活。如果在當局看來這在政治上仍然不可靠，政策也可能往回走。」
+
+目前，中國官方媒體和社交平台尚無對該消息的大規模報道和討論，不過，在海外社交平台上，有一些網民擔憂，官方推出新的學術訪問通道，是否意味著當局將進一步收緊對私人VPN的管控。
+
+還有網民諷刺道：「這就像給你關上了門之後，留了一個狗洞。」
+
+標籤：中國、教育概況、Google、技術新知、審查、科學天地
 
 
 ---
@@ -680,7 +726,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd52b%2Flive%2F7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d52b/live/7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
 
 圖像來源， Kensington Palace
 
@@ -692,19 +738,19 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2abb%2Flive%2F8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2abb/live/8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f75%2Flive%2F982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f75/live/982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F83f7%2Flive%2F15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/83f7/live/15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
 
 圖像來源， Kensington Palace
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb5a%2Flive%2F34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db5a/live/34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
 
 圖像來源， Kensington Palace
 
@@ -720,7 +766,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6095/live/9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
 
 圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
 
@@ -744,7 +790,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 *2026-12-21 10:45｜更新：2026-12-21 10:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8523/live/a9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
 
 圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
 
@@ -778,7 +824,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p08f5961.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
 
 從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
 
@@ -792,7 +838,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c29/live/e2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
 
@@ -811,70 +857,6 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 作為預防，世衛組織建議民眾在接觸動物及其產品之前和之後洗手，並避免接觸生病的動物。駝肉和駝奶在經煮熟後可以食用，但患重症風險較大的人應避免與駱駝接觸、處理或飲用生駝奶或接觸駝尿，或食用未正確熟製的駝肉。
 
 標籤：中國、世界衛生組織（WHO)、新疆、健康衛生、中東
-
-
----
-### 美國擴大出口管制清單 台灣實體罕見入列
-
-*2026-12-20 08:14｜李雨夢*
-
-美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F046a%2Flive%2F2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg.webp&q=75"></div><p align="center"><em>2026年9月2日，在台北南港展覽館舉行的「2026年國際半導體展」上，一名參觀者正在檢視展位中展示的半導體測試負載板。</em></p>
-
-圖像來源， Cheng Chia Huang/Getty Images
-
-美國商務部週五（12月18日）宣佈，在「實體清單」上新增 47個企業及個人 ，分佈於12個國家及地區。當中包括三間在香港設址的中國企業、Megaspeed在印尼的子公司，以及12個來自台灣的實體。
-
-實體清單被認為是美國出口管制的「黑名單」，被列入的實體需要獲得商務部頒發的許可證，才能購買美國技術。
-
-上月，英偉達（Nvidia；輝達）行政總裁黃仁勳被揭與新加坡人工智能（AI；人工智慧）公司Megaspeed前高層黃樂（Alice Huang）發展婚外情關係。
-
-該段關係引發美國國家安全疑慮。商務部已於11月將Megaspeed及其分布在馬來西亞及泰國的子公司 列入實體清單 。
-
-在美國新增的實體清單中，有三間企業列在中國一欄，分別為阿普洛科技（Alprotek Technology Limited）、芯通科技（Global Chip Limited）及Wild Bidder Limited。他們都有在香港設址。
-
-這些實體被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧（Superintelligence，SI），構成不可接受的風險。
-
-另外，美國商務部亦將Megaspeed的印尼子公司「Megaspeed International Indonesia 」列入實體清單。上月，Megaspeed位於新加坡、馬來西亞、泰國的相關公司已被列入名單中，這次把印尼子公司納入管制，進一步把範圍擴大。
-
-美國商務部長霍華德·盧特尼克（Howard Lutnick）早前出席美國參議院聽證會，表示Megaspeed將英偉達先進晶片走私到中國，又預料前高層黃樂及其關聯人士康偉（Kang Wei）會很快被司法部起訴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4c4d%2Flive%2Fc073b890-fc3d-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>美國商務部長霍華德·盧特尼克發言。</em></p>
-
-圖像加註文字， 2026年12月17日，美國商務部長霍華德·盧特尼克在華盛頓特區國會山莊，出席參議院聽證會並作證。
-
-圖像來源， Andrew Harnik/Getty Images
-
-此外，罕有多個台灣實體被列入名單，包括10間企業和2名個人。
-
-其中，8間台灣企業和2名個人被指控將先進半導體和服務器轉移給未經授權的終端用戶。
-
-包括台灣天虎國際物流（Air Tiger Express Logistics）、飛虎科技（Flying Tiger Technology）、華運國際物流（Fortune Global Logistics ）、長頴國際貿易（Long Wins）、商富（Shang Fu）、德晉科技（Skardin Industrial）、塞席爾商速朋科技（Super Pendl Technology）、優必達台灣（Ubitus Taiwan）。
-
-優必達網站顯示 ，其為英偉達投資支持的雲端與AI公司，而在日本的總部同樣被列入今次的實體清單。
-
-據台灣媒體 《三立新聞》報導 ，2名被列入名單的個人為彭志龍（Peng Zhilong）和王凱平（Wang Kai-Ping），分別是速朋科技台灣分公司經理和長頴國際貿易業者。
-
-與上述實體的指控類別不同，阿普洛科技、瑞仕通科技（Redstone Auto Electrics）則被指涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧，構成不可接受的風險。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd8da%2Flive%2Fa589c470-fc3d-11f1-9e7d-d52866906717.jpg.webp&q=75"></div><p align="center"><em>觀眾參觀英偉達展位，前方是配備英偉達晶片的筆記型電腦。</em></p>
-
-圖像加註文字， 2025年7月17日，在北京舉行的第三屆中國國際供應鏈促進博覽會上，觀眾參觀了英偉達展位，並觀看了配備英偉達晶片的筆記型電腦。
-
-圖像來源， CFOTO/Future Publishing via Getty Images
-
-根據BBC美國合作夥伴哥倫比亞廣播公司新聞部（CBS News）早前報導，美國在台協會（American Institute in Taiwan）官員於今年6月 曾發出警示 ，表示台灣及周邊地區已成為走私先進晶片至中國的核心據點，估計涉及數十億美元。
-
-週六（12月19日）， CBS進一步報導 ，在該份官員的備忘錄中，點名其中一間名單中的長頴國際貿易，指控其為目前已發現的規模最大網絡的核心，估計涉及超過2億美元的產品轉移，其中包括英偉達的Blackwell Ultra。
-
-台灣媒體《鏡週刊》 今年7月報導 ，基隆地檢署查出，台灣有走私集團與中國方面配合，將英偉達高階晶片走私到中國境內，報導指出，海巡署基隆查緝隊最初是接獲毒品有關的情報才展開跟蹤監視及蒐證。
-
-《自由時報》 8月報導 ，基隆地檢署以涉犯背信、偽造文書等罪嫌，起訴包括長頴國際貿易負責人王凱平在內的9人，當中亦包括是次被列入名單的飛虎科技。
-
-台灣經濟部回應，部分列名對象已遭起訴，後續會持續和美方合作打擊違規轉運。
-
-標籤：美國、中國、台灣、中美關係、經濟、貿易
 
 
 ---

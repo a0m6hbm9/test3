@@ -1,3 +1,191 @@
+### 传美要韩国撤换公平交易委员会主席换美韩峰会　首尔驳斥
+
+*2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581940.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔22日电） 韩国总统府今天驳斥有报导称美国要求韩国撤换公平交易委员会（Korea Fair Trade Commission，FTC）主席，作为在上周二十国集团（G20）峰会后举行双边会谈的条件。
+
+韩美这两个安全盟友关系近期变得紧张，原因是韩国当局对在美国上市的电商巨擘酷澎（Coupang）祭出重罚。
+
+今年4月，约50名美国共和党籍国会议员共同致函，指控韩国官员对酷澎采取「歧视性监管措施」，并表示首尔当局「持续让美国企业处于不利地位」。
+
+韩国公平交易委员会以酷澎滥用其在餐饮外送市场的主导地位为由，对这家电商巨头处以3009亿韩元（约2亿2059万美元）罚款。
+
+在此之前，韩国当局也因酷澎发生大规模个资外泄和其他侵犯隐私事件，对其处以创纪录的4.68亿美元罚款。
+
+韩国总统府在法新社取得的声明中表示，将双边峰会与韩国政府官员去留挂钩的报导完全不实，政府始终维持一贯立场，依照相关法律以无歧视原则执行相关企业措施。
+
+这项声明是对「韩国日报」（Hankook Ilbo）的报导做出回应。报导指出，美国在迈阿密G20峰会结束后，曾向首尔传达讯息，要求解决与酷澎有关的争议，其中包括可能撤换公平交易委员会主席朱炳起（Biung-Ghi Ju），否则双方恐难展开实质会谈。
+
+美国国会议员先前在信函中指控韩国歧视酷澎，引发近百名韩国议员发声，谴责美国政界人士施加「不当压力」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 澳洲连遭骇客攻击 情报官员称境外犯罪分子犯案
+
+*2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581982.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社雪梨22日电） 澳洲情报官员今天向政府高层简报后表示，近来袭击澳洲企业与机构的一连串网路攻击，幕后黑手是境外犯罪分子，而非国家级行为者。
+
+澳洲总理艾班尼斯（Anthony Albanese）召开联邦与各州及领地领袖会议后警告，随着人工智慧（AI）「每周、每小时」不断演进，网路攻击手法也变得日益复杂。
+
+澳洲通讯局（Australian Signals Directorate）局长布莱德夏（Abigail Bradshaw）在雪梨告诉记者，这些网路攻击是「资源充裕且能力强大、散布在海外各地的网路犯罪分子」所为。
+
+她说：「我们不认为攻击增加是针对澳洲的蓄意战略…网路犯罪分子只是见机行事。」
+
+澳洲最大连锁超市伍尔沃斯（Woolworths）受创最重，自动化配送系统严重瘫痪，连带波及农民与其他供应商，导致耶诞节前夕货架空荡荡。
+
+伍尔沃斯已表示，线上购物服务要到明年某个时间才会恢复。
+
+布莱德夏表示，欧洲超市冷藏设备遭骇被归咎于国家级行为者，但澳洲的情况并非如此。
+
+她说：「我们掌握的资讯证实，澳洲这波大规模攻击的幕后黑手，动机是窃取可用来牟利的敏感资讯；而且有资讯显示，他们与犯罪集团有关，而非国家级行为者。」
+
+站在她身旁的艾班尼斯表示，网路安全事件激增是全球共通的现象。他说：「这类事件并不新奇，但发生速度、复杂程度与持续时间都在增加。」
+
+根据澳洲资安公司IronSights汇整的名单，12月已有超过90家澳洲机构遭遇资安事件。
+
+澳洲资安机构并未像欧洲及纽西兰政府一样，建议民众囤积粮食或开立第二个银行帐户。
+
+随着伍尔沃斯超市持续面临营运中断，当局目前正与各大超市合作确保杂货与生鲜食品供应，同时呼吁澳洲民众克制恐慌性抢购的冲动。
+
+布莱德夏说：「银行并未被骇。」她并补充，先前导致澳洲国民银行（National Australia Bank）网路服务停摆数小时的阻断服务攻击，并未造成资料外泄。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 马斯克送耶诞礼 920万美国儿童收到2股SpaceX股票
+
+*2026-12-22 07:05｜更新：2026-12-22 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581926.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社棕榈滩21日电） 美国总统川普表示，亿万富豪马斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已于今天拨入为美国儿童设立且已启用的「川普帐户」（Trump Accounts）。
+
+自该计画于今年稍早启动以来，所有已启用的政府支持型投资帐户都收到2股SpaceX股票。
+
+SpaceX 11月宣布，将捐赠1股股票给每个帐户，全球首富马斯克也加码捐赠相同数量的股票，也就是每个帐户再获赠1股。
+
+川普在佛罗里达州棕榈滩（Palm Beach）海湖俱乐部（Mar-a-Lago）出席活动时说：「我们鼓励每位家长今天就为孩子申领川普帐户，动作要快。」
+
+川普还说，他想「感谢一位非常了不起的人，在我看来，马斯克是一位伟大人物，感谢他和SpaceX向所有已启用的川普帐户各捐出2股公司股票，这可是数十亿美元。」
+
+SpaceX股价今天收在每股151.77美元。
+
+川普帐户是为未满18岁者设立的税务优惠投资帐户，目的在于协助儿童累积储蓄，约有7000万名美国孩童符合资格。
+
+报导指出，假如所有符合资格帐户均获认领，这项计画总规模上看逾200亿美元（约新台币6600亿元）。白宫和SpaceX目前尚未正式公布确切金额。
+
+白宫数据显示，这项计画启动数月以来，超过7000万个帐户大多尚未启用。有些家长不清楚这项计画，有些则担心因此失去政府福利，或无意认领以川普命名的帐户。
+
+科技巨头戴尔（Michael Dell）夫妇先前承诺捐出数十亿美元，响应川普帐户计画，让全美2500万名儿童每人获得250美元（约新台币8260元）。戴尔上月底表示，他们资助的帐户中，有超过90%尚未被认领。
+
+马斯克表示，随着更多家长为子女启用帐户，SpaceX与他个人每月将持续分批发放股票。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 英男下药妻子邀网友性侵 判刑至少24年
+
+*2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581954.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社英国温彻斯特21日电） 英国男子杨恩（Philip Young）趁妻子失去意识时性侵她，并邀请在网路上结识的陌生人性侵妻子，这名50岁男子今天遭判处至少服刑24年。
+
+曾任保守党地方议员的杨恩承认曾在10多年期间对当时的妻子乔安（Joanne Young）下药性侵，还在网路刊登广告邀请陌生男子性侵妻子。
+
+乔安现年49岁，育有3名子女。她在法庭陈述中表示，杨恩的行为彻底摧毁了她，让她至今深陷焦虑，在自己家中也感到恐惧，无法信任他人，但她仍努力为孩子保持坚强。
+
+乔安曾因杨恩的行为怀孕，后来流产。检方表示，杨恩对外塑造完美丈夫、父亲及商人的形象，实际上却过着双重生活。
+
+警方2024年发现与杨恩有关的网路帐号发布兽交影像，才循线揭发此案。警方搜索他的装置后，发现乔安遭捆绑、蒙眼的私密照片及影片，确认她是在不知情且未同意的情况下遭其他男子性侵。
+
+除杨恩外，另有5名男子因涉及性侵或性虐待乔安遭定罪，其中4人判处9年至14年徒刑，另1人预定明天接受宣判。
+
+这起案件与法国毕立可案相似。法国女子吉赛尔．毕立可（Gisele Pelicot）的丈夫多明尼克．毕立可（Dominique Pelicot）也是下药后邀请其他男子性侵她，相关被告后来遭判有罪。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 格陵兰总理一度忧遭美军逮捕 曾拟应变计画保政府运作
+
+*2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581968.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哥本哈根21日电） 美国先前扬言要接管北极岛屿格陵兰，格陵兰总理尼尔森（Jens-Frederik Nielsen）今天在丹麦媒体刊出的专访中表示，领导阶层当时曾拟定应变计画，以防他遭到美方逮捕。
+
+尼尔森接受丹麦公共广播公司（DR）访问时说，当时确实做好准备，以防自己被美方抓走。
+
+美国总统川普重返白宫后，一再强调华府基于战略考量需要这座丹麦自治领地，不仅引发与北大西洋公约组织（NATO）盟友丹麦长达数月的紧张关系，也引发欧洲各国忧虑。
+
+在危机最严峻时，川普一度不排除动用武力夺取这座人口仅5万7000人的岛屿。
+
+美军今年1月逮捕委内瑞拉前总统马杜洛（Nicolas Maduro）后，外界开始担忧类似行动可能锁定尼尔森。
+
+尼尔森告诉DR，由于委内瑞拉的行动显示美方已准备付诸实行、不再只是口头说说，因此他们「当然」要针对这种可能性预作规划。
+
+他补充说，被迫陷入这些讨论让他感到「极度不寒而栗」。
+
+尼尔森表示：「有时我会想，如果他们真的打算做些什么、采取激烈手段走到最后一步，那他们直接来抓我，放过其他所有人就好。」
+
+川普1月21日收回威胁，宣布已就格陵兰达成「架构」协议。
+
+在美国、丹麦与格陵兰展开会谈后，三方于9月宣布并签署协议。
+
+根据协议，美国获准在格陵兰兴建两座军事基地，同时禁止欧盟与北约以外的国家涉足当地战略领域，藉此阻止中国或俄罗斯透过投资在格陵兰建立经济据点。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 北韩劳动党年终会议落幕 金正恩矢言强化核武力量
+
+*2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581996.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔22日电） 北韩「中央通信社」（KCNA）今天报导，为期4天的执政劳动党第九届中央委员会第三次扩大会议昨天在平壤落幕，领导人金正恩在会中表示，北韩将强化其核武库。
+
+金正恩通常会在这场年终重要会议为这个拥核国家制定政策方向。
+
+金正恩在会中强调：「我们的党和政府将维护并彻底落实无条件加强核武力量的发展路线。」
+
+金正恩说：「我们绝不容许敌对势力单方面采取行动，试图改变朝鲜民主主义人民共和国（DPRK）的宪法和战略地位，并将彻底予以遏制。」
+
+金正恩在会中表示，对北韩核武应对准备状态感到非常满意，同时宣布劳动党「已采取额外果断措施，强化国家核武态势」，但未多做说明。
+
+首尔庆南大学（Kyungnam University）教授林乙哲（Lim Eul-chul）指出，这番言论显示平壤不仅不打算放弃核武，也无意停止扩充核武库。
+
+他表示，金正恩提及「宪法与战略地位」，等于宣告拥有及发展核武力量已不再只是政策选择或谈判筹码，而是国家认同不可或缺的一部分。
+
+林乙哲说，这显示平壤不仅会拒绝外界要求无核化，也会拒绝冻结核武发展。
+
+自2019年与美国总统川普在河内的谈判破局后，金正恩加速扩充北韩核武库；2023年，平壤将核武国家地位纳入宪法。
+
+金正恩还说，北韩「武装部队编制已有所调整」，军方也「已准备好凭藉新型武器系统来应对最新威胁」，但未透露具体细节。
+
+川普多次表达有意与金正恩再次会面，但相关核谈判仍陷入停滞。
+
+经济方面，金正恩呼吁尽可能提高产量并降低成本。北韩因发展核武及弹道飞弹计画，多年来一直受到国际制裁。
+
+金正恩胞妹金与正本月初驳斥美国和南韩再次提出的「无核化」主张，称其「不切实际且片面」，并坚称北韩拥核国地位是永久的。
+
+国际原子能总署（IAEA）署长葛罗西（Rafael Grossi）本月表示，北韩核弹头数量估计已接近100枚。平壤先前曾对此提出异议，称这项评估并不准确，但未透露其核武库的实际规模。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 伊朗异议人士 斯德哥尔摩郊区遇枪击未受伤
 
 *2026-12-22 06:50｜更新：2026-12-22 07:05｜SWI swissinfo.ch*
@@ -102,7 +290,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 00:50｜更新：2026-12-22 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581331.jpg%3Fver%3D4abde78a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581331.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨22日电） 澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。
 
@@ -134,7 +322,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 秘书长人选出炉 波拉德有望暂时带领联合国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581208.jpg%3Fver%3D71a63a2e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581208.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社联合国总部21日电） 在联合国秘书长即将卸任之际，联合国安全理事会今天票选出盖亚那籍联合国高阶官员波拉德（Catherine Pollard）出任代理秘书长。
 
@@ -152,7 +340,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 22:20｜更新：2026-12-21 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581194.jpg%3Fver%3Dccfe9d9a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581194.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷21日电） 以色列新任总理艾森科特即将造访美国并首度以总理之姿会见美国总统川普（Donald Trump）。他今天就此预告，伊朗将是主要议题。
 
@@ -170,7 +358,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:20｜更新：2026-12-21 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579075.jpg%3Fver%3Dffb2b9a8&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579075.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦21日电） 英国一名男子邀请在网路上找到的陌生人，性侵失去意识的妻子，将面临长期徒刑。检察官今天表示，这名男子表面是「完美」的顾家好男人，私底下却过着不堪的双面生活。
 
@@ -204,7 +392,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:05｜更新：2026-12-21 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579089.jpg%3Fver%3D2be4d04b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579089.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雷克雅维克21日电） 冰岛媒体报导，当局出动直升机、无人机及热成像摄影机搜捕2头北极熊后，下令将它们射杀。这2头北极熊可能是一对母子。
 
@@ -232,7 +420,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 13:20｜更新：2026-12-21 13:45｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92578827.jpg%3Fver%3D3cf72122&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92578827.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社以色列克瑞沙洛21日电） 法国外交部长巴霍今天表示，他稍早短暂进入加萨走廊（Gaza Strip）来递送援助物资，并称这是以色列和哈玛斯爆发战争以来，首度有外国外交首长到访当地。
 
@@ -1029,33 +1217,5 @@ Arctic Wolf表示，这些工具目前主要用于加快资深骇客的工作流
 俄罗斯总统普丁（Vladimir Putin）当时谴责这起针对他所谓「纯民用」基础设施的攻击，矢言展开报复令敌方「更加痛苦」的打击。
 
 俄乌过去2个月彼此持续升高远程打击行动，莫斯科持续锁定乌克兰能源网络，基辅则袭击俄国炼油厂与工厂。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 印尼耶诞市集展现欢乐气氛　宗教自由仍面临挑战
-
-*2026-12-20 08:05｜更新：2026-12-20 08:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92573653.jpg%3Fver%3Dc207a0d0&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社雅加达20日电） 印尼雅加达的一处市集里，戴着头巾的妇女贩售耶诞饰品和耶诞老人帽，展现宗教包容的精神，但批评人士指出，这番和谐景象掩盖了令人痛心的现实。
-
-法新社报导，在全球穆斯林人口最多的国家印尼，数百个少数宗教及原住民族信仰的信徒抱怨遭到边缘化，甚至成为攻击目标。人权观察组织（Human Rights Watch）指出，目前至少有15人因亵渎宗教罪名成立，正在监狱服刑。
-
-现年45岁、曾公开自称无神论者并因此入狱服刑2年的阿安（Alexander Aan）表示，现在「仍有许多事件显示，宗教自由并未落实」。他告诉法新社，在印尼，不信神的人就会被视为疯子，或被大家认为他们的想法是错的。
-
-印尼约有2亿8700万人口，其中近9成是穆斯林。宪法还承认另外5种官方宗教，包括天主教、基督教、印度教、佛教及儒教。基督徒则是印尼最大的宗教少数群体，约有3000万人。
-
-2017年，政府新增第7种宗教类别「信奉全能神」（belief in God Almighty），作为其他信仰的登记类别，但严格来说，这个类别并未涵盖多神信仰、泛灵信仰或祖先崇拜。
-
-每名印尼公民都必须在身分证上登记宗教信仰，而求职及办理各项行政事务都需要使用身分证。阿安指出，由于无神论并非可选项目，这代表「不信神的人，就会被视为违反宪法」。
-
-印尼塞塔拉民主和平研究所（Setara Institutefor Democracy and Peace）3月发布报告指出，带有歧视性的规定不仅「限制少数群体实践宗教教义及举行宗教仪式的空间」，并「成为不宽容团体合理化歧视行为的工具」，包括攻击宗教场所。
-
-批评人士指出，有妇女与女孩在公立学校或政府机关被迫戴上头巾，也有部分服务业公司禁止员工在职场穿着伊斯兰服饰。
-
-报告还指出，亵渎宗教法被当作控制社会、压制偏离主流观点的工具。在印尼，亵渎宗教罪最高可判处5年徒刑。印尼主要伊斯兰教士组织「印尼伊斯兰学者理事会」（Indonesian Ulema Council，MUI）对政府也有相当大的影响力。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

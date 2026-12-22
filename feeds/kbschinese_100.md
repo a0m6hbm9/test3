@@ -203,19 +203,3 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>
-
-
----
-### 美国会通过对华“出口管制强化法案” 韩企出口或受影响
-
-*2026-12-22 10:59*
-
-韩国国际广播电台报道：美国国会一致通过一项管制对华出口先进AI芯片及设备的法案。由于其中条款要求盟友实施同等水平的管制，韩国企业可能受到的影响引发担忧。继参议院前一天通过后，众议院也一致通过了这一法案。该法案是在有关英伟达人工智能芯片涉嫌走私至中国的质疑出现后起草的，内容包括限制 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>

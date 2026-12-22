@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T06:31:20+00:00</updated>
+  <updated>2026-12-22T07:26:30+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,19 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760</id>
+    <title>Man charged with murder over Melbourne shopping strip stabbing</title>
+    <updated>2026-12-22T07:26:30+00:00</updated>
+    <content type="html"><![CDATA[<p>A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760"/>
+    <summary>A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.</summary>
+    <category term="Crime"/>
+    <published>2026-12-22T07:26:30+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772</id>
-    <title>Three capital cities peak near 40C but heat expected to ease by Christmas</title>
+    <title>Three capital cities peak near 40C but rain could dampen Christmas in parts of Australia</title>
     <updated>2026-12-22T06:31:20+00:00</updated>
     <content type="html"><![CDATA[<p>An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.
 </p>]]></content>
@@ -82,13 +93,10 @@
     <id>https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038</id>
     <title>Driver has brush with bushfire, cool change arrives in SA</title>
     <updated>2026-12-22T05:04:43+00:00</updated>
-    <author>
-      <name>Matthew Ward Agius</name>
-    </author>
-    <content type="html"><![CDATA[<p>Firefighters are battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
+    <content type="html"><![CDATA[<p>Firefighters are still battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038"/>
-    <summary>Firefighters are battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.</summary>
+    <summary>Firefighters are still battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.</summary>
     <category term="Bushfires"/>
     <category term="Extreme Weather Events"/>
     <category term="Heatwaves"/>
@@ -369,16 +377,5 @@
     <category term="Police"/>
     <category term="Ambulance Service"/>
     <published>2026-12-22T01:18:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890</id>
-    <title>Four arrested after police chase through Canberra's north ends in flames</title>
-    <updated>2026-12-22T01:15:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890"/>
-    <summary>Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.</summary>
-    <category term="Police"/>
-    <published>2026-12-22T01:15:35+00:00</published>
   </entry>
 </feed>
