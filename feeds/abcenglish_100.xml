@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T03:00:37+00:00</updated>
+  <updated>2026-12-22T03:14:06+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,66 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466</id>
+    <title>Breaking: Angus Taylor unveils shadow cabinet shake-up with new AI portfolio</title>
+    <updated>2026-12-22T03:14:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466"/>
+    <summary>Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <published>2026-12-22T03:14:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478</id>
+    <title>Greens leader defends 'malicious and wrong' social media post</title>
+    <updated>2026-12-22T03:13:16+00:00</updated>
+    <author>
+      <name>Joshua Boscaini</name>
+    </author>
+    <content type="html"><![CDATA[<p>David Shoebridge defends a social media post he wrote this year about Jewish community security funding after it was singled out in the antisemitism royal commission's final report.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478"/>
+    <summary>David Shoebridge defends a social media post he wrote this year about Jewish community security funding after it was singled out in the antisemitism royal commission's final report.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Government and Politics"/>
+    <category term="Parliament"/>
+    <category term="The Greens"/>
+    <published>2026-12-22T03:13:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298</id>
+    <title>Inside a battle to protect bushland from bulldozers amid housing crisis</title>
+    <updated>2026-12-22T03:12:22+00:00</updated>
+    <author>
+      <name>Pip Waller</name>
+    </author>
+    <content type="html"><![CDATA[<p>Western Australia's Environmental Protection Authority recommends the approval of a residential development in Hamersley in Perth's north-west despite opposition from the local community.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298"/>
+    <summary>Western Australia's Environmental Protection Authority recommends the approval of a residential development in Hamersley in Perth's north-west despite opposition from the local community.</summary>
+    <category term="Urban Development and Planning"/>
+    <category term="Housing Construction Industry"/>
+    <category term="Construction and Real Estate Industry"/>
+    <category term="Environmental Impacts"/>
+    <category term="Housing Policy"/>
+    <published>2026-12-22T03:12:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124</id>
+    <title>Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave now'</title>
+    <updated>2026-12-22T03:10:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Residents in some areas of Flinders Island are told to evacuate because of a bushfire authorities say "could put lives in danger and threaten homes".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124"/>
+    <summary>Residents in some areas of Flinders Island are told to evacuate because of a bushfire authorities say "could put lives in danger and threaten homes".</summary>
+    <category term="Bushfires"/>
+    <category term="Heatwaves"/>
+    <published>2026-12-22T03:10:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310</id>
     <title>Breaking: Communities urged to leave immediately as fires near Ballarat close in</title>
@@ -22,6 +82,7 @@
     <link href="https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"/>
     <summary>Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.</summary>
     <category term="Bushfires"/>
+    <category term="Heatwaves"/>
     <published>2026-12-22T03:00:37+00:00</published>
   </entry>
   <entry>
@@ -102,12 +163,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232</id>
-    <title>Emergency services attend workplace incident in Adelaide parklands</title>
+    <title>Woman dies in workplace incident in Adelaide parklands</title>
     <updated>2026-12-22T01:18:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Acting Police Commissioner Linda Williams says a "very tragic incident" has occurred but she has yet to be briefed because the the incident is still unfolding.
+    <content type="html"><![CDATA[<p>Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232"/>
-    <summary>Acting Police Commissioner Linda Williams says a "very tragic incident" has occurred but she has yet to be briefed because the the incident is still unfolding.</summary>
+    <summary>Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.</summary>
     <category term="Workplace Accidents and Incidents"/>
     <category term="Police"/>
     <category term="Ambulance Service"/>
@@ -312,69 +373,5 @@
     <category term="Liberals"/>
     <category term="Political Leadership"/>
     <published>2026-12-21T20:49:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412</id>
-    <title>Yemen's war is crippling its economy. Now its people are paying the price</title>
-    <updated>2026-12-21T20:36:51+00:00</updated>
-    <author>
-      <name>Matthew Doran and Sami Sockol</name>
-    </author>
-    <content type="html"><![CDATA[<p>In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412"/>
-    <summary>In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <category term="Economy"/>
-    <category term="Civil War"/>
-    <published>2026-12-21T20:36:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/train-carriage-home-after-black-summer-bushfires/107446868</id>
-    <title>Railway carriage becomes refuge after couple loses home to bushfires</title>
-    <updated>2026-12-21T20:33:13+00:00</updated>
-    <author>
-      <name>Jack Colantuono</name>
-    </author>
-    <content type="html"><![CDATA[<p>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/train-carriage-home-after-black-summer-bushfires/107446868"/>
-    <summary>A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.</summary>
-    <category term="Bushfires"/>
-    <category term="Property Prices"/>
-    <published>2026-12-21T20:33:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876</id>
-    <title>Woman's $7,000 energy debt slashed after move into energy-efficient rental</title>
-    <updated>2026-12-21T20:30:44+00:00</updated>
-    <author>
-      <name>James Wakelin</name>
-    </author>
-    <content type="html"><![CDATA[<p>An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876"/>
-    <summary>An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.</summary>
-    <category term="Utilities"/>
-    <category term="Cost of Living"/>
-    <category term="Energy Markets"/>
-    <published>2026-12-21T20:30:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430</id>
-    <title>Endangered seahorses find new home beneath Sydney Harbour's boats</title>
-    <updated>2026-12-21T20:30:34+00:00</updated>
-    <author>
-      <name>Gavin Coote</name>
-    </author>
-    <content type="html"><![CDATA[<p>Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430"/>
-    <summary>Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.</summary>
-    <category term="Marine Biology"/>
-    <category term="Science"/>
-    <category term="Conservation"/>
-    <published>2026-12-21T20:30:34+00:00</published>
   </entry>
 </feed>

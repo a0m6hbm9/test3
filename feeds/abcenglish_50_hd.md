@@ -1,10 +1,50 @@
+### Breaking: Angus Taylor unveils shadow cabinet shake-up with new AI portfolio
+
+*2026-12-22 03:14*
+
+Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
+
+
+---
+### Greens leader defends 'malicious and wrong' social media post
+
+*2026-12-22 03:13｜Joshua Boscaini*
+
+David Shoebridge defends a social media post he wrote this year about Jewish community security funding after it was singled out in the antisemitism royal commission's final report.
+
+標籤：Royal Commissions、Government and Politics、Parliament、The Greens
+
+
+---
+### Inside a battle to protect bushland from bulldozers amid housing crisis
+
+*2026-12-22 03:12｜Pip Waller*
+
+Western Australia's Environmental Protection Authority recommends the approval of a residential development in Hamersley in Perth's north-west despite opposition from the local community.
+
+標籤：Urban Development and Planning、Housing Construction Industry、Construction and Real Estate Industry、Environmental Impacts、Housing Policy
+
+
+---
+### Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave now'
+
+*2026-12-22 03:10*
+
+Residents in some areas of Flinders Island are told to evacuate because of a bushfire authorities say "could put lives in danger and threaten homes".
+
+標籤：Bushfires、Heatwaves
+
+
+---
 ### Breaking: Communities urged to leave immediately as fires near Ballarat close in
 
 *2026-12-22 03:00｜Anna McGuinness*
 
 Authorities say Dereel, 30km south of Ballarat, could be impacted anytime and leaving immediately towards Geelong is the safest option.
 
-標籤：Bushfires
+標籤：Bushfires、Heatwaves
 
 
 ---
@@ -58,11 +98,11 @@ Matthew John Harkins appears in court charged with two counts of attempted murde
 
 
 ---
-### Emergency services attend workplace incident in Adelaide parklands
+### Woman dies in workplace incident in Adelaide parklands
 
 *2026-12-22 01:18*
 
-Acting Police Commissioner Linda Williams says a "very tragic incident" has occurred but she has yet to be briefed because the the incident is still unfolding.
+Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.
 
 標籤：Workplace Accidents and Incidents、Police、Ambulance Service
 
@@ -205,43 +245,3 @@ The versatile character actor known for playing the android Bishop in the Alien 
 A majority conservative government with a mandate to fix crime, and a Labor party reduced to rubble — the NT got there before Victoria, and the Country Liberal Party's past two years in power could offer a blueprint for Jess Wilson's new Coalition government.
 
 標籤：NT CLP、Liberals、Political Leadership
-
-
----
-### Yemen's war is crippling its economy. Now its people are paying the price
-
-*2026-12-21 20:36｜Matthew Doran and Sami Sockol*
-
-In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.
-
-標籤：Unrest, Conflict and War、World Politics、Economy、Civil War
-
-
----
-### Railway carriage becomes refuge after couple loses home to bushfires
-
-*2026-12-21 20:33｜Jack Colantuono*
-
-A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.
-
-標籤：Bushfires、Property Prices
-
-
----
-### Woman's $7,000 energy debt slashed after move into energy-efficient rental
-
-*2026-12-21 20:30｜James Wakelin*
-
-An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.
-
-標籤：Utilities、Cost of Living、Energy Markets
-
-
----
-### Endangered seahorses find new home beneath Sydney Harbour's boats
-
-*2026-12-21 20:30｜Gavin Coote*
-
-Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.
-
-標籤：Marine Biology、Science、Conservation

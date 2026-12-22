@@ -64,6 +64,18 @@
 
 
 ---
+### 冬至日至上午11時15.2萬人次出入境
+
+*2026-12-22 11:21｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5d6db84cd5ce37b9a5f148ee885befd.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 今日 (22日) 冬至，治安警公布，截至上午11時，各口岸錄得 15.2萬人次出入境，當中入境 9.7萬人次，出境近 5.5萬人次。
+
+至上午 11時有 2萬多人次旅客入境，主要經關閘口岸，其次是港珠澳大橋；出境旅客則有 1.1萬人次。(郭錦冰 李芬艷)
+
+
+---
 ### 俄情報局指英法準備邁向對俄戰爭
 
 *2026-12-22 10:24｜澳廣視 TDM（澳門廣播電視）*
@@ -236,7 +248,7 @@
 
 *2026-12-22 00:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac93e6ba9f202be5280c4c7108f138aa.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac93e6ba9f202be5280c4c7108f138aa.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，澳門特區成立紀念日的補假 (21日) 全日，本澳各口岸共錄得逾 60.8萬人次出入境，當中 30.5萬人次入境，30.2萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
 
@@ -248,7 +260,7 @@
 
 *2026-12-21 23:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bd85adf2ab14efff86ddd9eca4d6f70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bd85adf2ab14efff86ddd9eca4d6f70.jpg&q=75"></div>
 
 (澳門電台消息) 馬場東大馬路灣景園第一座有簷篷起火，消防已開喉將火救熄，沒有人受傷及疏散。
 
@@ -488,7 +500,7 @@
 
 *2026-12-21 22:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c0046fb46dfc84e5732f51ae2148444.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c0046fb46dfc84e5732f51ae2148444.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 立法會表示，國家主席習近平今日會見赴京述職的行政長官岑浩輝，對行政長官和特區政府的工作給予充分肯定，指示特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，為中國式現代化全面推進中華民族偉大復興做出新的貢獻。
 
@@ -504,7 +516,7 @@
 
 *2026-12-21 22:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6c22dfeb1ce137c1cd3039b9112f17cb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6c22dfeb1ce137c1cd3039b9112f17cb.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝週一 (21日) 晚上在駐京辦會見傳媒時表示，這次到北京述職，向習近平主席匯報澳門特區政治、經濟和社會發展的整體情況、重點領域工作成效，以及2027年施政工作的重點。習主席對澳門特區政府的工作給予了充分肯定，並發表了重要講話，對澳門特區做好各項工作作出了重要指示、提出了新的要求。特區政府將以習主席的重要講話和指示精神為指引，部署下一步重點工作。
 
@@ -548,7 +560,7 @@
 
 *2026-12-21 21:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F857dec64b85eb8544a9c4b8f93e72df8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/857dec64b85eb8544a9c4b8f93e72df8.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 塞爾維亞前總理、前進黨副主席武切維奇等 9人因涉嫌濫用職權、以權謀私、洗錢及逃稅等被捕。
 
@@ -560,7 +572,7 @@
 
 *2026-12-21 21:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd10cff5d5d143559494f06d56c81ed9c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d10cff5d5d143559494f06d56c81ed9c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日 (21日) 是澳門特區成立紀念日的補假，治安警公布，截至晚上 9時，各口岸共錄得 54.1萬人次出入境，當中入境有逾 27萬人次。
 
@@ -748,7 +760,7 @@
 
 *2026-12-21 19:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3f0ea7c0e7a1ba0998751c6e8e9fb32.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3f0ea7c0e7a1ba0998751c6e8e9fb32.jpg&q=75"></div>
 
 (澳門電台消息) 拱北海關表示，澳門回歸祖國 27年來，內地對澳門進出口總值累計 5,295.3億元人民幣，年度貿易規模由 1999年的 60.8億元人民幣增長至2025年的 290億元人民幣，年均增速 6.2%。
 
@@ -796,9 +808,9 @@
 
 *2026-12-21 17:56｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0e19cfcf6e68a6d86c30a0f1a629835.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0e19cfcf6e68a6d86c30a0f1a629835.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F16247363468d94e22f86fadc386fe61e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/16247363468d94e22f86fadc386fe61e.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平週一 (21日) 下午在中南海瀛台，會見到北京述職的行政長官岑浩輝，聽取他對澳門當前形勢和特區政府工作情況的匯報。
 
@@ -1276,7 +1288,7 @@
 
 *2026-12-21 11:54｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e89371e2a3413659c51d11066c54114.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e89371e2a3413659c51d11066c54114.jpg&q=75"></div>
 
 (澳門電台消息) 山西省人大常委會原黨組成員、副主任岳普煜涉嫌受賄，最高人民檢察院作出逮捕決定，檢察機關已提起公訴。
 
@@ -1302,7 +1314,7 @@
 
 *2026-12-21 11:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b91f9ab31edc6af18cc991bf1d41c1fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb91f9ab31edc6af18cc991bf1d41c1fb.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，今日 (21日)截至上午 11時，本澳各口岸共錄得 16.2萬人次出入境，當中入境有逾 9.5萬人次，出境近 6.7萬人次，主要經關閘、青茂及港珠澳大橋口岸通關。
 
@@ -1354,7 +1366,7 @@
 
 *2026-12-21 11:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04849d2370f9bbb0da0c276fca1fdab2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04849d2370f9bbb0da0c276fca1fdab2.jpg&q=75"></div>
 
 (澳門電台消息) 美國傳媒 Axios報道，以色列總理艾森科特將於週二 (22日) 前往美國海湖莊園，與美國總統特朗普舉行首次會晤，期間將尋求制定共同應對伊朗的戰略，並計劃數週後再次訪美繼續磋商相關問題。
 
@@ -1378,7 +1390,7 @@
 
 *2026-12-21 11:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ec531e79cb2c2f20a44de7850dc1a83c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fec531e79cb2c2f20a44de7850dc1a83c.jpg&q=75"></div>
 
 (澳門電台消息) 烏克蘭總統澤連斯基宣布，加拿大將提供 29.5億歐元，折合約 31.5億美元，支持烏克蘭 2027年的國家財政預算。
 
@@ -1392,7 +1404,7 @@
 
 *2026-12-21 11:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1de8f5e47606ffc65c81633846aee692.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1de8f5e47606ffc65c81633846aee692.jpg&q=75"></div>
 
 (澳門電台消息) 內地發布藍色低溫預警，中央氣象台監測顯示，南方大部分地區氣溫下降，江蘇、上海、福建等地今早 (21日) 較昨日降溫 4℃以上。預測廣西、廣東、福建等地局部地區今日最低溫較歷史同期偏低 7℃以上。
 
@@ -1404,9 +1416,9 @@
 
 *2026-12-21 11:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e9d16744e1a92d4393516c4664cf6023.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe9d16744e1a92d4393516c4664cf6023.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/99634e6fb108bb55956e04d95756626f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99634e6fb108bb55956e04d95756626f.jpg&q=75"></div>
 
 (澳門電台消息) 司警揭發不法匯兌案，拘捕 1名 28歲內地男子，另外有 3人懷疑涉案，一同移交檢察院偵辦，案中扣押 30萬港元。
 
@@ -1418,13 +1430,13 @@
 
 *2026-12-21 10:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/81d57e762badaf69f698b8272cee26e1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F81d57e762badaf69f698b8272cee26e1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/776779b486bfbc10e391e666f13c9d2a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F776779b486bfbc10e391e666f13c9d2a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6dfe536bc716fd43c8d3a4467638296b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6dfe536bc716fd43c8d3a4467638296b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/97d07c1899078860a091992145ead217.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F97d07c1899078860a091992145ead217.jpg&q=75"></div>
 
 (澳門電台消息) 本澳 2020年至今先後於多區發現古炮，文化體育局表示，由於古炮長時間埋藏地下受到鏽蝕，正按照詳細檢測結果，為古炮制訂合適修復方案，預計修復工作需時，目前仍未具條件以實物形式展出。 文體局回覆立法會副主席何潤生書面質詢稱，現時透過“古炮雲上展”網頁，展示古炮的三維模型、修復工作及相關資料；至於今年( 2026年) 10月於青洲新發現的古炮，當局正詳細檢測及做好保護工作，按修復工作進度適時更新網頁。
 
@@ -1474,9 +1486,9 @@
 
 *2026-12-21 10:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9264fa3c2a51cd162506182776edfc5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9264fa3c2a51cd162506182776edfc5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/80cb4723d823f958a3ccc52cbcca344b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F80cb4723d823f958a3ccc52cbcca344b.jpg&q=75"></div>
 
 (澳門電台消息) 世衛組織總幹事譚德塞到訪剛果民主共和國東部北基伍省，指出當地武裝衝突阻礙遏制伊波拉疫情，再次呼籲各方休戰，強調和平是良藥。
 
@@ -1490,7 +1502,7 @@
 
 *2026-12-21 10:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/096a5279d8b05d943889ee1006fd304a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F096a5279d8b05d943889ee1006fd304a.jpg&q=75"></div>
 
 (澳門電台消息) 連接英國與歐洲多地的高速鐵路“歐洲之星”表示，公司一個供應商的應用程式發生網絡安全事故，部分客戶資料外洩，但不涉及護照、密碼或付款資料。
 
@@ -1504,9 +1516,9 @@
 
 *2026-12-21 08:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6ee1f84eb8ff09f50a611ebc4282aab5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ee1f84eb8ff09f50a611ebc4282aab5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/070e541c58e6aadb01fd5139b01824dc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F070e541c58e6aadb01fd5139b01824dc.jpg&q=75"></div>
 
 (澳門電台消息) 黎巴嫩真主黨約 20萬支持者響應號召，到首都貝魯特市中心參與反政府示威。散場後多地發生零星衝突並傳出槍聲，至今造成 1死 19人受傷，軍方介入維持秩序，槍手被捕，身份及動機未明。
 
@@ -1520,7 +1532,7 @@
 
 *2026-12-21 08:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a027a88807828c99324d02faf2426d2e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa027a88807828c99324d02faf2426d2e.jpg&q=75"></div>
 
 (澳門電台消息) 伊朗宣布，全國政府機構將於週二 (22日) 暫停辦公 1天，以節約能源。
 
@@ -1544,9 +1556,9 @@
 
 *2026-12-21 07:56｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7ddf41246c771e9a036bedd7cdad9a76.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7ddf41246c771e9a036bedd7cdad9a76.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ec42b9702ac777fe8dd61b96fa250cfe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fec42b9702ac777fe8dd61b96fa250cfe.jpg&q=75"></div>
 
 (澳門電台消息) 受強烈冬季季風影響，本澳天氣嚴寒，橙色低溫提示仍然生效。氣象局表示，截至早上 7時，大潭山氣象站錄得最低溫 7℃，是今年 (2026年) 入冬以來新低。
 
@@ -1583,17 +1595,3 @@
 黑衫的馬德里體育會，過去三輪聯賽先後不敵巴塞羅那與貝迪斯，以及賽和華倫西亞，失了不少分數，作客下游球隊切爾達，力爭重回勝軌，初段有破門良機，但奧迪斯臨門一腳處理不佳。切爾達今季戰績大幅下滑，十六輪過後僅得兩勝，稍後柏保路杜蘭的射門過不了奧比歷。雙方互有攻守下，率先打開紀錄的是馬德里體育會，完半場前馬高斯羅蘭迪在禁區頂右腳一抽，皮球彈地入網，協助客隊半場領先1比0，這位西班牙國腳賽後被官方評選為今場最佳球員。
 
 落後的切爾達換邊後29分鐘有位置不錯的罰球，曾效力車路士的馬高斯阿朗素操刀，奧比歷作出精彩撲救，柏保路杜蘭補射被巴里奧斯封到。主隊未能扳平比數，反而完場前6分鐘再失守，一次角球攻勢，無人看管的漢高一射入網，結果馬德里體育會作客贏2比0，終止三輪不勝，積38分，繼續排積分榜第三，落後榜首巴塞羅那13分，切爾達則排倒數第四。
-
-
----
-### 以防長警告哈馬斯3個月內解除武裝
-
-*2026-12-21 07:10｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12cd84519e619132f1c80b31c235d7de.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 以色列防長利伯曼表示，若巴勒斯坦武裝組織哈馬斯未能在 3個月內解除武裝，以色列將自行採取行動。
-
-利伯曼當地週日 (20日) 在耶路撒冷與美國主導的“和平委員會”加沙高級代表姆拉德諾夫會面。利伯曼指出，若委員會無法在期限內令哈馬斯解除武裝，以色列將動用一切手段實現目標。他並稱，以方支持美國提出的結束加沙衝突 20點計劃，會全力配合實施，但哈馬斯必須先解除武裝，加沙重建才可取得進展。
-
-另外，據報利伯曼及以色列總理艾森科特將推動國際維穩部隊、巴勒斯坦警察部隊和加沙國家行政委員會，從哈馬斯手中接管加沙各項權力。 (歐婉姍 何嘉敏)

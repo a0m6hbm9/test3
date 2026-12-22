@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T03:02:26.711000+00:00</updated>
+  <updated>2026-12-22T03:38:25.175000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/tf6c0t3rt9fy</id>
+    <title>金主自營,債務整合</title>
+    <updated>2026-12-22T03:38:25.175000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>金主自營,債務整合
+</p>
+<p>50萬內月繳本利攤還6888
+</p>
+<p>不照會聯徵 當日撥款
+</p>
+<p>撥打 0919893405丁以軒
+</p>
+<p>可加電話線上客服諮詢
+</p>]]></content>
+    <link href="https://cofacts.tw/article/tf6c0t3rt9fy"/>
+    <summary>金主自營,債務整合</summary>
+    <published>2026-12-22T03:38:25.175000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/7a7qjv3msz66</id>
+    <title>https://www.instagram.com/reel/DhNqbOKAueQ/?knvt=MW9sM3NjMTR4dHR1OQ==</title>
+    <updated>2026-12-22T03:36:06.748000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.instagram.com/reel/DhNqbOKAueQ/?knvt=MW9sM3NjMTR4dHR1OQ==
+</p>]]></content>
+    <link href="https://cofacts.tw/article/7a7qjv3msz66"/>
+    <summary>https://www.instagram.com/reel/DhNqbOKAueQ/?knvt=MW9sM3NjMTR4dHR1OQ==</summary>
+    <published>2026-12-22T03:36:06.748000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1dulzhdz0zj43</id>
     <title>OpenAI實驗驚傳失控，AI自行舉辦婚禮、創造女兒，試圖延續自身身分。</title>
@@ -2980,31 +3014,5 @@
     <link href="https://cofacts.tw/article/45xinn0etujb"/>
     <summary>https://www.facebook.com/share/r/1F8BnS6jbf/?mibextid=wwXIfr</summary>
     <published>2026-12-20T13:49:01.324000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/21xrrxt7ux5ms</id>
-    <title>我剛剛為 No.282 Sandy 投下一票！一起來幫寶貝加油吧 ✨</title>
-    <updated>2026-12-20T13:44:58.247000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>我剛剛為 No.282 Sandy 投下一票！一起來幫寶貝加油吧 ✨
-</p>]]></content>
-    <link href="https://cofacts.tw/article/21xrrxt7ux5ms"/>
-    <summary>我剛剛為 No.282 Sandy 投下一票！一起來幫寶貝加油吧 ✨</summary>
-    <published>2026-12-20T13:44:58.247000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/363apv2hbqrir</id>
-    <title>https://youtube.com/shorts/OlT2krqmSMM?si=TuawZroW0kvFolTA</title>
-    <updated>2026-12-20T13:39:34.733000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/OlT2krqmSMM?si=TuawZroW0kvFolTA
-</p>]]></content>
-    <link href="https://cofacts.tw/article/363apv2hbqrir"/>
-    <summary>https://youtube.com/shorts/OlT2krqmSMM?si=TuawZroW0kvFolTA</summary>
-    <published>2026-12-20T13:39:34.733000+00:00</published>
   </entry>
 </feed>

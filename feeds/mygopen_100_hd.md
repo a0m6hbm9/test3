@@ -3782,23 +3782,23 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 近期在 Threads 流傳蝦皮「滿千折 999」優惠，留言再把人導向 LINE，要求提供手機號碼及簡訊驗證碼。事實上這是在社群平台以優惠包裝、誘取驗證碼的詐騙陷阱，這樣的手法同時也冒用了多種品牌，相關優惠務必都需要到官方來核對真實性。即使對方聲稱與遊戲橘子合作，也不能因此交出驗證碼。簡訊驗證碼為確認門號本人身分的重要資訊，請勿以任何形式提供給他人。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI/s1600/shop.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI%2Fs1600%2Fshop.png&q=75"></div>
 
 超扯的耶⋯蝦皮瘋了看到趕緊領 輸入期限只到25日 蝦皮全站$1000-999券 折扣碼:XOCH999Z
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs/s1600/ss01.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs%2Fs1600%2Fss01.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ/s1600/ss02.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ%2Fs1600%2Fss02.png&q=75"></div>
 
 明確提醒，不要領取非官方發放的優惠券；。 想確認活動，務必自行開啟蝦皮 App，查看官方活動資訊，不能因為對方自稱是客服，就把任意將身分驗證交由對方代辦。 後續會收到簡訊標示「遊戲橘子」、內容為 gamapass 的驗證碼，並提醒領獎、優惠或合作活動索取此碼的詐騙風險。 事實上 是橘子集團的帳號服務。遊戲橘子在 ，曾有用戶誤信活動或陌生訊息，交出門號與驗證碼後，發現門號被冒用註冊 gamapass。官方強調，驗證碼主要用來確認門號本人身分，不應交給別人。這組簡訊涉及的是 gamapass 驗證，。歹徒取得門號及驗證碼後，很可能會綁定行動支付 App 進行盜刷或電信小額支付。 只有提供手機號碼：停止對話，不再提供驗證碼或其他資料。若已交出 gamapass 驗證碼，儘速聯繫遊戲橘子客服，查明門號是否遭冒用。列出的專線為（02）2192-6100，按 2。 保存貼文、帳號、對話及簡訊截圖，撥打 165 諮詢。若另有付款資料外洩或異常帳單，立即聯絡相應銀行、電信或支付業者確認。
 
 蝦皮不會以領券失敗、帳號未認證等理由，引導加入非官方 LINE。官方也要求用戶不要分享驗證碼，對象即使自稱蝦皮員工也一樣
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE/s1600/ss03-stamped.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE%2Fs1600%2Fss03-stamped.png&q=75"></div>
 
 二、簡訊寫的是 gamapass，但不是蝦皮優惠驗證
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow/s1600/messageImage_1792632457232_0-stamped.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow%2Fs1600%2FmessageImage_1792632457232_0-stamped.png&q=75"></div>
 
 回傳代碼可能協助他人完成與門號相關的帳號驗證
 
@@ -3820,29 +3820,29 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 網傳一段巴黎艾菲爾鐵塔懸掛大型旗幟的影片，搭配「巴勒斯坦首都～巴黎」及追究引進移民者責任的文字。經查，可追溯的 Instagram 來源已註明是 AI 非真實內容，並非法國巴黎的現況，網傳影片描述為不實內容，藉由生成畫面誤導移民身分或政策造成的狀況。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnNOSPLKpGNtJZMP6luNm7cwo6z-xhLG9YnXjnhG3j90B2RPrq8AkSeb3aQ-NwJyrxYbqhc_yUHnJtwbnH4KzgBB1ivBL2DA0lp7Nl4wxC4-Ewvbc71jepPq8X1SiLrKg1cV1Y37e7Rzq86LPaDFSK3IjMRTis-oNDKAB3IW4ctW3qYzfO9ATpbdgm-48/s1600/social-cover-1792637882133.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjnNOSPLKpGNtJZMP6luNm7cwo6z-xhLG9YnXjnhG3j90B2RPrq8AkSeb3aQ-NwJyrxYbqhc_yUHnJtwbnH4KzgBB1ivBL2DA0lp7Nl4wxC4-Ewvbc71jepPq8X1SiLrKg1cV1Y37e7Rzq86LPaDFSK3IjMRTis-oNDKAB3IW4ctW3qYzfO9ATpbdgm-48%2Fs1600%2Fsocial-cover-1792637882133.png&q=75"></div>
 
 巴黎艾菲爾鐵塔頂端掛上巴勒斯坦旗的影片？
 
 巴勒斯坦首都 ～巴黎 網：那些毫無選擇地引進移民的人是不是應該被追責？ #中共國 #輸出難民 #輸出災難 #輸出革命 #綏靖主義
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyswcCnavbqK4i0Mee0voDbP0lhou2VqhVm4O2OW-nHNb8IC5bqzBGRhmky0GrhzzGtPRuBe5nGHBzcDS8efiTSvDpImJ7RxjrHdkanhlzK96ec4AA0n1wdpumWaKDByAuwuBE95XMPchE88E3L4De4jQvOp8KqD2KSVBDxlbRwFrafZyuOEcq94Oseas/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.35.04-stamped.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiyswcCnavbqK4i0Mee0voDbP0lhou2VqhVm4O2OW-nHNb8IC5bqzBGRhmky0GrhzzGtPRuBe5nGHBzcDS8efiTSvDpImJ7RxjrHdkanhlzK96ec4AA0n1wdpumWaKDByAuwuBE95XMPchE88E3L4De4jQvOp8KqD2KSVBDxlbRwFrafZyuOEcq94Oseas%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.35.04-stamped.png&q=75"></div>
 
 中文轉傳版本另外加上傳言字幕的影片，並非全球首發的貼文。經查證，發布於 2026 年 10 月 18 日，目前說明顯示「已編輯」，寫著「Bandera palestina en la Torre Eiffel (Contenido no real - IA)」，意思是「艾菲爾鐵塔上的巴勒斯坦旗（非真實內容－AI）」，。根據英國查核組織 指出，；另發現塔身構造與真實照片不符、金屬框架變形等問題。MyGoPen 實際透過 Meta 的 AI 檢測工具，確實出現 AI 生成訊號的結果（Created using Generative AI）。 經查證，顯示，在 2026 年 5 月 15 日確實有活動人士在巴黎艾菲爾鐵塔展開巴勒斯坦旗。但是根據 記錄，這是鐵塔較低層位置的抗議，並非網傳影片中塔尖與高處平台同時出現兩面大型旗幟的場景。網傳影片為社群 AI 創作，並非目前法國巴黎的現況，網傳貼文刻意將這段畫面連結誤導到移民政策與責任追究，為不實貼文資訊。
 
 這段影片並非真實狀況，為 AI 生成畫面
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXAptHCbU_LRromzt0g3b_rDNHV2h9jsLnCSB4FkS64wKdwrXSz5cY5qPgyeSr0GLnP6cfLn4yZRYETrvcG0kLP30Jn_nMg5SCSlLu4sHSedQ2H3yzI5-S4zaiCcKXy0LZt1FCUG3f16hAtHCh4gnmOhh8chu6h2vVaZcH1QJTCWTZ3jSmoWOxnO3H2eE/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.39.19.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhXAptHCbU_LRromzt0g3b_rDNHV2h9jsLnCSB4FkS64wKdwrXSz5cY5qPgyeSr0GLnP6cfLn4yZRYETrvcG0kLP30Jn_nMg5SCSlLu4sHSedQ2H3yzI5-S4zaiCcKXy0LZt1FCUG3f16hAtHCh4gnmOhh8chu6h2vVaZcH1QJTCWTZ3jSmoWOxnO3H2eE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.39.19.png&q=75"></div>
 
 Full Fact 於 2026 年 10 月 20 日的報告
 
 將這段影片交由 Meta 的檢查後，得到含有 AI 生成訊號的結果
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz1DfnmSoYkSWWAh7K56vFOOi3XbUBKneSd6MVIsrWXrhLV9vCuKKQ1ldTGOQjQUqr5wL_l9lUBYqtDTJihfu0tgWnau6j01OEXDmERKAczA0z_yiTg-pDM1dY4hC2kvPCfzNEiCwPWqm8PPpwiFUfr4eFUsDB920k297veezr_Zk5OYZrw1nTV9vjuy8/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.43.31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiz1DfnmSoYkSWWAh7K56vFOOi3XbUBKneSd6MVIsrWXrhLV9vCuKKQ1ldTGOQjQUqr5wL_l9lUBYqtDTJihfu0tgWnau6j01OEXDmERKAczA0z_yiTg-pDM1dY4hC2kvPCfzNEiCwPWqm8PPpwiFUfr4eFUsDB920k297veezr_Zk5OYZrw1nTV9vjuy8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.43.31.png&q=75"></div>
 
 AFP／The Straits Times 報導
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.51.15-side.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.51.15-side.png&q=75"></div>
 
 Bandera palestina en la Torre Eiffel (Contenido no real - IA)
 
@@ -3930,13 +3930,13 @@ Trump Speaks at U.N.
 
 網傳「五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」的訊息與影片。經查證，後續已遭疾管署公開闢謠澄清，傳言出處為國際知名的疫苗陰謀論者，已遭國際查核組織、專家團體闢謠是「操弄數據」。疾管署呼籲民眾，符合流感及新冠疫苗公費接種資格的民眾儘早接種，增加保護力、還可獲得健康幣。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40/s1600/social-cover-1792546779779.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40%2Fs1600%2Fsocial-cover-1792546779779.png&q=75"></div>
 
 流感疫苗接種可能致死 已經多次提醒過了，中老年人士流感疫苗不能打，很多人打疫苗後很快就死亡的案例到處可見，但醫療界絕口否認與疫苗有關，都一口同聲把責任推到病人身上，讓病人和家屬自行處理後事。 目前美國軍方已於今年八月公開承認流感疫苗的危險性，會大幅提升死亡率。 美國五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗, 目前CDC 並未通過建議使用流感疫苗，FDA也沒有批准。 病毒學教 Nicolas Hulscher 等人提交給美國衛服部長 RKK Jr. 的同行評審的研究發現接種 mFLUSIVA 的人群面臨的不明原因死亡風險高出 155%, 導致致殘性反應的風險則高出 515%。 這些都沒有批准的疫苗，醫療界卻已經開始在各球注射接種，太可怕了！ 到時候可能又造成遍地傷殘及死亡，這些又會大幅增加醫療界的客源（目前全美國醫院已經因Covid 疫苗在大幅擴建！醫學越進步，怎麼醫院卻越多越大，其謀財害命可見一般）。 以下是醫療界的媒體＂假訊息＇報導，鼓吹民眾都施打疫苗： ＂莫德納（Moderna）首款以信使核糖核酸（mRNA）技術製成的流感疫苗「mFlusiva」已於2025/2026年間獲美國食品藥物管理局（FDA）批准上市，並在全美連鎖藥局（如 CVS、Walgreens 等）鋪貨開打。＂ 附美國戰爭卻2026年8月26日公佈文件，禁止美國海陸空三軍施打流感疫苗。 https://www.youtube.com/watch?v=7rfOwWGmtig
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY/s1600/%E6%88%AA%E5%9C%96%202026-10-21%20%E4%B8%8A%E5%8D%888.37.23-stamped%20%281%29.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.37.23-stamped%2520%25281%2529.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM/s1600/%E6%88%AA%E5%9C%96%202026-10-21%20%E4%B8%8A%E5%8D%888.42.29-stamped.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.42.29-stamped.png&q=75"></div>
 
 傳言提到「十月十四日突發消息：五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」，該傳言源自社群平台「NFSCMultiTranslation」，影片中由一位專家說明上述內容。疾管署署長，他在貼文中指出，經過疾管署查證，這個訊息內容錯誤引導，他說明的重點包括：（1）：今年美國軍方 8 月 26 日已發布過一則相關的訊息，並非「10月14日突發消息」。（2）：今年 8 月 26 日美國軍方發布的內容是：雖然莫德納 mRNA 流感疫苗已於 2026 年 8 月 5 日被美國食藥署（FDA）核可使用於 50 歲以上成人，但軍方基於美國疾管中心（CDC）尚未將此疫苗納入建議，因此軍方醫療體系今年依規定不會納入，要等美國 CDC 正式納入疫苗建議，才能使用國防計畫基金來採購此疫苗。因此事情並非「禁止採購和接種莫德納流感疫苗」，而是尚待美國 CDC 納入建議才能依規定採購。（3）：美國 CDC 今年遲至 9 月 1 日才公布 2026 - 2027 流感疫苗「暫行建議」，聲明因疫苗諮詢委員會（ACIP）仍有適法疑慮（今年初ACIP遭聯邦法院判決違法組成）、無法開會做建議，2026 - 2027暫行建議只好沿用前一年度的疫苗建議，無任何更新。（4）羅一鈞補充解釋，因為前一年度還沒有莫德納流感疫苗，因此沿用前一年度的暫行建議，當然也不會有莫德納流感疫苗；。（5）羅一鈞在上述的貼文中已補充表示，國際核可的使用現況是「莫德納 mRNA 流感疫苗」正在歐盟、加拿大、澳洲藥品管理單位審查；臺灣尚未引進這個疫苗，莫德納預計明年向臺灣申請藥證。但莫德納同樣用到 mRNA 技術的「流感 / 新冠二合一疫苗」在今年 4 月已取得歐盟 EMA 核可和建議，今年秋冬已在歐洲使用。疾管署也於 」補充表示：依據美國軍方醫療保險（TRICARE）官方網站有關「流感疫苗給付重要資訊」說明，TRICARE 僅給付美國 CDC 所建議、且符合年齡規範之疫苗劑次，並載明「TRICARE 未給付 mFLUSIVA mRNA 流感疫苗」，惟「若未來美國 CDC 建議使用此疫苗，TRICARE 會更新其給付政策」。由上述說明可知，。傳言提到「與接種傳統流感疫苗的人群相比接種 mFLUSIVA 的人群面臨的『不明原因死亡』風險高出 155%」。上述影片中的內容來自於 ，但醫學界、科學界知名的專業平台「客觀科學」（Unbiased Science）已針對傳言內容：（1）病例數據來自臨床試驗，雖然正確、但「數據被操縱」。（2）在近 7 萬 2 千名參與者的總數據中，mRNA 組有102 人死亡，傳統疫苗對照組有 97 人死亡，兩組死亡人數基本持平。（3）但陰謀論者只選取了一個範圍較窄的類別，在「死因不明」的病例，mRNA 疫苗組有 23 例，傳統疫苗對照組有 9 例，並且把兩者之間的差距視為疫苗導致的死亡。（4）但如果從總死亡人數中減去這些「死因不明」的病例，就會發現 mRNA 組有明確死因的死亡人數實際上比傳統疫苗組少。從上述的專業說明可知，傳言宣稱的 155%，就是拿 23 除以 9、得到 2.55 倍，所以風險增加155%，傳言數據就是這樣算出來的，可見。螢幕上字卡顯示講話的人是「Nicolas Hulscher」，MyGoPen 在 2026 年 10 月 14 日，與包括美國心臟科醫師「彼得·麥卡洛」（Peter McCullough）、英國癌症醫師「安格斯·達格利」（Angus Dalgleish）等多位專家在國際上鼓吹 mRNA 新冠疫苗有害，多年來被各國的事實查核組織、專家團體不斷闢謠澄清。傳言提到「莫德納 Moderna 的 mRNA 流感疫苗」，由於自從新冠疫苗採用 mRNA 技術以後，一直是疫苗陰謀論者的抨擊重點，最主要的連結是指涉 mRNA 與癌症有關。疾管署也曾於 時指出：mRNA 疫苗的作用原理，是將含有一段可轉譯成某種病毒棘蛋白的 mRNA 注射至人體內，接種後會在人體細胞質內製造出這種病毒的棘蛋白、作為疫苗抗原，進而誘發人體產生免疫反應，以對抗這種病毒，。而有關 mRNA 疫苗與癌症是否有關聯的查核報告，提到：信使 RNA（messenger RNA）是一種單鏈分子，與基因的一條 DNA 鏈互補，在蛋白質合成中發揮著至關重要的作用，而蛋白質是維持身體正常運作的必要條件。例如某種類型的白血病中，因為 DNA 轉錄出不準確的 mRNA，使得抑癌蛋白可能無法正確合成，進而導致白血病的形成。也就是說，癌細胞的問題在於源頭的抑癌基因轉錄錯誤。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，他表示上述資料說明了 DNA 轉錄（Transcription）出不準確的 mRNA，進而使得抑癌蛋白轉譯（Translation）失敗而無法抑制癌細胞，但疫苗打進去的是特定病毒的、準確的 mRNA，並沒有不準確 mRNA 的問題，也與後面一連串發生錯誤而無法抑癌的機轉無關；。MyGoPen 也曾於 2026 年 10 月 5 日發布查核報告，報告中也引用了「客觀科學」（Unbiased Science）於 2026 年 7 月發表的文章，提到：疫苗的 mRNA 在細胞質中發揮作用、半衰期很短，會被細胞本身的正常機制清除，它不會寫入人體的 DNA。有人提出疫苗會「耗盡」免疫系統，導致癌症發展，但這些機制只是假設，而非研究結果。疫苗問世才幾年，沒人能斷言這場持久戰已經完全結束，而一種潛伏期長達數十年的癌症，目前還不會出現在任何數據中。總結而言，傳言來自國際知名的疫苗陰謀論者，但「五角大廈禁止施打」的說法已遭臺灣疾管署闢謠，而風險多 155% 的說法，也被專業團體解釋「只是擷取片段數據比較」。傳言為「國際疫苗陰謀論者永動機」的中文版，為不實說法內容。
 
@@ -3982,15 +3982,15 @@ Trump Speaks at U.N.
 
 網傳「法國街頭抗議」的影片及訊息，內容聲稱法國於 2026 年 9 月底出現的學生抗議活動，近期升級成大規模暴動，社群平台流傳一段影片，顯示大批民眾闖入一棟金融大樓，揮舞旗幟並丟擲信號彈，聲稱是此次暴動的畫面。經查證，網傳影片原始拍攝者為法國自由記者 Luc Auffret，拍攝日期為 2023 年 4 月 20 日，當時法國發生反年改示威活動，大批民眾闖入泛歐交易所（Euronext）抗議，該片段與近期法國爆發的抗議活動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo/s1600/social-cover-1792478285234.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo%2Fs1600%2Fsocial-cover-1792478285234.png&q=75"></div>
 
 這幾天法國簡直教科書式的民主教學，難波萬可要好好學學嗎？這才叫抗議好嗎？你去街上站一個下午啥都不做，時間到了回家，那跟散步有什麼差別？誰鳥你啊？我大中華民國，難不成當初是靠散步把滿清給散倒的嗎？法國要不是當初把皇帝送上斷頭臺會有今天自由民主嗎？
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 根據報導，這次法國學生抗議活動始於 2026 年 9 月中旬，並於 9 月底逐步擴大，到了 10 月 17 日，逾 80 萬人上街抗議，示威活動也升級成暴力衝突。MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 網站的影片，發布時間為 2 周前（以 2026 年 10 月 19 日起算），經檢視後確認與網傳畫面相同。The World Watch 上的影片有完整露出右下角的浮水印「@LucAuffret」，以此進行搜索，發現是一名法國的自由記者 Luc Auffret，他近期發布許多有關此次街頭暴動的影片，但檢視其 X 帳號 2 周前的貼文，並沒有找到網傳影片。以較清楚的影片版本進行反搜，可以找到 X 用戶「」於 2023 年 4 月 20 日發布的影片，內容提到這是（Euronext）被反年改抗議群眾佔領的畫面，以這個日期搜索「@LucAuffret」過去的貼文，即可找到網傳影片。以「Euronext、France protest」等關鍵字進行搜索，可以找到（Reuters）、法國（Le Monde）於 2023 年 4 月 21 日的報導，內容提到 4 月 20 日當天，一群抗議民眾闖入泛歐交易所辦公室，主張大公司必須支付退休金，有些人丟擲信號彈並揮舞鐵路工會旗幟，現場一片混亂。上述可知，網傳影片並非 2026 年 10 月法國暴動的畫面，而是 2023 年 4 月的反年改抗爭。以「Euronext、France protest」搜索近期的新聞，並沒有找到相關報導；檢視泛歐交易所，也沒有找到交易所遭闖入的訊息。總結來說，網傳影片是 2023 年 4 月反年改抗議的畫面，與 2026 年 10 月的暴動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 法國生活成本與教育問題引爆抗爭 暴力衝突數十年罕見[影]
 
@@ -4090,13 +4090,13 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 網傳休旅車卡在台灣道路指示牌上的照片。經查證，並無相關事故新聞畫面，近期也沒有相關報導。網傳圖片經過 AI 檢測工具分析，畫面具有 OpenAI 生成或編輯的來源訊號，並非真實事故的照片。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A/s1600/social-cover-1792312497285.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A%2Fs1600%2Fsocial-cover-1792312497285.png&q=75"></div>
 
 休旅車卡在台灣道路指示牌上的照片，是 AI 製作的嗎？
 
 看什麼飛天車，特斯拉太慢了。台灣有現成的。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%884.29.39.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25884.29.39.png&q=75"></div>
 
 檢視上述 Facebook 貼文，照片呈現一輛深色休旅車卡在道路上方的綠色指示牌與支架之間，牌面可見「內湖」、「市區交流道」、「板橋 前方出口」等文字。貼文以「台灣有現成的」飛天車作為描述。經查證，該貼文未提供事故日期、確切路段或通報紀錄等核對資訊。實際透過 以及 的結果，都顯示「使用 OpenAI 工具來進行生成」，實際展開詳細資料後，主要。 經查證，台灣近期並無此類事故的新聞報導或通報紀錄，且網傳照片經檢測確定含有 AI 生成或編輯的來源訊號，並非真實事故現場。提醒民眾，隨意編造或散播涉及公共安全的假事故訊息與造假照片，恐觸犯《社會秩序維護法》，收到未經證實的畫面或訊息時請勿隨意轉傳，以免觸法。
 
@@ -4104,9 +4104,9 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 偵測到源自 OpenAI 的 SynthID 浮水印，表示圖片經由特定 AI 工具生成或編輯
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.30.25.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.30.25.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.31.04.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.31.04.png&q=75"></div>
 
 【錯誤】網傳「洋流」造勢畫面登上《時代雜誌》封面？經AI後製的真實現場照片
 

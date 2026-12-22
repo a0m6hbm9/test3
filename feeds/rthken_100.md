@@ -1,3 +1,43 @@
+### Major transport push to meet Christmas festive rush
+
+*2026-12-22 11:26*
+
+added by RTHK
+
+Major transport push to meet Christmas festive rush
+
+2026-12-22 HKT 11:26
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=800&ssl=1&quality=75"></div>
+
+Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
+
+MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the interdepartmental working group on festival arrangements announcing extra capacity across land transport links ahead of the holiday. The working group, led by Chief Secretary Eric Chan, said the Transport Department has been steering local and cross-boundary public transport operators to step up services before and after the Christmas holiday. That includes extra East Rail line trips between Admiralty and Lo Wu/Lok Ma Chau stations at different times based on passenger demand, and additional daily short-haul trips on the Guangzhou-Shenzhen-Hong Kong Express Rail Link between West Kowloon and Futian stations. Other cross-boundary links are also being boosted, it said. The frequency of the Hong Kong-Zhuhai-Macao Bridge shuttle bus, known as the Gold Bus, will be increased to an average of about one minute during peak hours. Cross-boundary coach services will be strengthened, and the frequency of local franchised bus B routes connecting land boundary control points will be raised beyond the normal weekend level. Operators will arrange additional vehicles and manpower to meet demand, the government said. Authorities said passenger and vehicle traffic at land control points will rise significantly before and after the holiday, especially with an inbound peak expected on Sunday afternoon and evening, when waiting times for public transport will be longer. Travellers are urged to plan their trips early, allow sufficient travelling time, avoid peak hours as far as possible, and choose suitable control points according to their needs. Motorists were also warned that the temporary link bridge connecting the HZMB Zhuhai Port and Qinglu South Road has been closed to all traffic while traffic at the Zhuhai crossing and nearby roads has become very busy during holiday peaks, so they should use public transport where possible. Special traffic arrangements may be implemented at Shenzhen Bay Port and Huanggang Port subject to actual conditions, and cross-boundary cars may face longer waits, authorities said.
+
+Edited by Nazvi Careem
+
+
+---
+### Woman dies, four injured in Lantau traffic accident
+
+*2026-12-22 11:03*
+
+added by RTHK
+
+Woman dies, four injured in Lantau traffic accident
+
+2026-12-22 HKT 11:03
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=800&ssl=1&quality=75"></div>
+
+A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
+
+A woman died and four others were injured after two vehicles collided near Pak Kung Au on Tung Chung Road on Tuesday morning. The crash happened at around 8am, with photos showing one of the vehicles, a car, had crashed into a hillside while the other, a light goods vehicle, had overturned and was severely damaged. Police said a female passenger in the light goods vehicle died after being taken to North Lantau Hospital. Another passenger and the driver of the light goods vehicle – along with the driver and a passenger in the private car – were also injured.
+
+Edited by Nazvi Careem
+
+
+---
 ### HK stocks open down as US chip controls bite region
 
 *2026-12-22 10:52*
@@ -38,23 +78,25 @@ Edited by Nazvi Careem
 
 
 ---
-### Driver killed as car overturns on Mid-levels
+### Driver killed, minibus 'almost crushed' in Mid-levels
 
 *2026-12-22 09:22*
 
 added by RTHK
 
-Driver killed as car overturns on Mid-levels
+Driver killed, minibus 'almost crushed' in Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882420_2_20261222095354.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
 
-Police say a private car had reportedly overturned on the junction of Robinson Road and Old Peak Road and caught fire. Photo: RTHK
+Reports indicate the private vehicle crashed through the exterior wall of a housing estate and nearly fell onto a minibus before bursting into flames. Photo: RTHK
 
-A driver was confirmed dead at the scene after the private car overturned and caught fire in a fatal traffic accident on Mid-Levels. The incident happened at around 7.45 on Tuesday morning Police said it was reported that a private car had overturned and caught fire, with the driver trapped inside at the junction of Robinson Road and Old Peak Road. Police and rescue personnel rushed to the scene, and the driver was confirmed dead after the fire was put out. Part of the road at the scene had to be temporarily closed. Reports say the car crashed through an exterior wall at a nearby housing estate.
+A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver. The minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle “falling out of the sky” at the intersection with Old Peak Road Dashcam footage from the minibus showed the private vehicle landed on the road around a second before the larger vehicle bumped into it despite braking hard. “If I had been about half a second faster, that car would have landed right on my seat,” the driver said. "All of a sudden there was a loud bang, and the car was already overturned before it hit the ground. "When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker.” The driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail. The driver was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire. Part of the road was temporarily closed to traffic after the accident. _____________________________
 
-Edited by Nazvi Careem
+Last updated: 2026-12-22 HKT 11:23
+
+Edited by Cecil Wong
 
 
 ---
@@ -68,11 +110,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -92,7 +134,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -114,7 +156,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -136,7 +178,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -156,7 +198,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -176,7 +218,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -196,7 +238,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -216,7 +258,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -238,7 +280,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -258,7 +300,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -278,7 +320,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -298,7 +340,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -318,7 +360,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -1945,45 +1987,5 @@ Bank of Japan hikes rates to 31-year high
 Bank of Japan governor Kazuo Ueda is likely to signal that more rate hikes are to come next year. File photo: Reuters
 
 The Bank of Japan raised interest rates to a 31-year high on Friday and stressed its resolve to continue pushing up borrowing costs, as the yen's renewed slide puts it under pressure to keep pace with its US counterpart's hawkish shift. The move aligns the BoJ with other major central banks tightening monetary policy to combat inflationary pressure from the Middle East conflict and robust AI demand. In a widely expected move, the bank raised its short-term policy rate by 25 basis points to 1.5 percent, taking rates to levels unseen since 1995. The decision was made in a 7-2 vote that saw doveish board members Toichiro Asada and Ayano Sato dissenting to the hike. "Underlying inflation has been at a level that is generally consistent with our two percent target, and is expected to remain at around that level as we adjust the degree of monetary accommodation," the bank said in a statement. The BoJ maintained its view that financial conditions remain loose, signalling scope for more hikes next year. Markets are focusing on governor Kazuo Ueda's post-meeting news briefing for clues on the pace and timing of rate hikes in 2027. Ueda is likely to signal that more rate hikes are to come next year with labour shortages, rising energy costs from the Iran war and a weak yen keeping policymakers focused on minimising inflation risks, analysts say. In a sign of mounting price pressures, Japan's annual core consumer inflation hit 2.6 percent in November, well above the BoJ's target and the fastest pace in a year, data showed on Friday. The latest rate increase followed hikes in June and September, a shorter interval than the roughly twice-a-year hikes seen in 2024 and 2025, reinforcing market bets of another hike around March or April next year. Still, the BoJ's policy rate remains well below the Federal Reserve's four percent to 4.25 percent, leaving the yen vulnerable to selling. Dollar gains driven by prospects of further Fed hikes have pushed down the yen well below the 160 level seen as heightening the chance of yen-buying intervention. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Eisenkot, Zelensky agree to meet 'soon' in phone call
-
-*2026-12-18 11:42*
-
-added by RTHK
-
-Eisenkot, Zelensky agree to meet 'soon' in phone call
-
-2026-12-18 HKT 11:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881966_1_20261218044122.jpg&q=75"></div>
-
-Gadi Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, amid signs of a diplomatic opening up following Benjamin Netanyahu's divisive tenure. Photo: Reuters
-
-Israeli Prime Minister Gadi Eisenkot held a phone call on Thursday with Ukraine's President Volodymyr Zelensky during which they agreed they would meet soon, the prime minister's office said. Eisenkot "noted that he looks forward to the continued development of relations between Israel and Ukraine and the advancement of cooperation between the countries. The two leaders agreed to meet soon," the statement said of the phone call. Following the start of the conflict between Russia and Ukraine in 2022, Israel remained neutral, refusing to sanction Moscow in a break with other Western countries. But tensions later surged over Russia's alliance with Iran, which reportedly supplied Moscow with attack drones, as well as the war in Gaza, which Russia condemned. Eisenkot also held calls with the leaders of Italy, Greece and Cyprus, in the latest signal of a diplomatic opening following his predecessor's divisive tenure. During his call with Italy's Prime Minister Giorgia Meloni, Eisenkot expressed appreciation for Rome's "support for strengthening the Lebanese Armed Forces" as part of a ceasefire deal in southern Lebanon. "The succession of diplomatic calls and congratulations from world leaders reflects the strengthening of ties between Israel and its friends and partners in the international community," the statement said. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Netflix wins US$4bn rights to 2030, 2034 World Cups
-
-*2026-12-18 11:19*
-
-added by RTHK
-
-Netflix wins US$4bn rights to 2030, 2034 World Cups
-
-2026-12-18 HKT 11:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881982_1_20261218073523.jpg&q=75"></div>
-
-Fifa President Gianni Infantino hailed Netflix's deal for exclusive rights to the 2030 and 2034 men's World Cups a "landmark agreement". Photo: Reuters
-
-Netflix confirmed on Thursday it had won the US broadcasting rights for the next two Fifa World Cup tournaments in a deal reportedly worth up to US$4 billion. The streaming giant said the deal covered English and Spanish-language US rights to both the 2030 and 2034 World Cups, with all 104 matches from each tournament broadcast live. News of the agreement first emerged last Friday, with US reports saying Netflix was paying between US$3.5 to US$4 billion for the rights. It followed a bidding war with US broadcaster Fox, who held the rights for both the 2022 and 2026 World Cups. Fox has expressed dismay at losing out to Netflix, saying the deal would result in the World Cup being hidden "behind an exclusive paywall." Netflix, which already has the US rights to the next two editions of the Fifa Women's World Cup, said Thursday it plans to make the tournament broadcasts freely available for watch parties in "tens of thousands of bars, restaurants, and other local venues across the United States." "These initiatives will give fans even more ways to watch matches together, cheer on their favourite teams and share in the excitement," the company said in a statement. Matches would be available across all of the platform's different subscription tiers, the company added. The 2030 World Cup will be co-hosted by Morocco, Portugal, and Spain, with three special matches celebrating the tournament's 100th anniversary in Argentina, Paraguay, and Uruguay. Saudi Arabia will host the 2034 tournament. Confirmation of the deal comes amid surging interest in soccer in the United States, where viewership of the 2026 World Cup on Fox jumped 116 percent compared with 2022. Nearly 40 million viewers, a record, watched this year's final between Spain and Argentina in July. Like other streaming platforms, Netflix is increasingly involved in live sports broadcasting, striking deals with the National Football League (NFL) and the leading professional wrestling company WWE. (AFP)
 
 Edited by Tony Sabine

@@ -1,3 +1,39 @@
+### 美国邮政署遭网络攻击 黑客声称窃取多个数据库资料
+
+*2026-12-22 10:34｜8world*
+
+美国邮政署遭到网络攻击，有网络勒索组织声称窃取了邮政署多个数据库的资料。《路透社》报道，名为The Cabal的组织上星期六((19日))在网站发文，声称窃取了美国邮政署的PostalOne商业服务计划、客户企业地点识别码、员工名录、企业地点资料、邮资交易记录、支票付款记录，以及用户登录凭证，其中包括至少5千700个以明文形式储存的密码。邮政署发言人通过电邮表示，已知悉这起事件，并已立即展开调查和采取相关行动。发言人说，根据目前的调查，没有迹象显示邮政署受到大规模攻击，旗下系统仍可正常使用及运作。当局已做好准备，在年底假期期间继续为民众提供服务。不过，发言人没有回应是否有资料遭窃取。较早前，《路透社》报道，黑客利用微软互联网信息服务软件（IIS）近期被揭露的安全漏洞，对美国至少80个政府机构发动网络攻击。目前不清楚邮政署的网袭事件是否同微软安全漏洞有关。
+
+摘要：美国邮政署遭网络攻击；勒索组织The Cabal声称窃取多个数据库资料。
+
+该组织称被盗资料包括商业服务、客户和员工资料、邮资及支票付款记录，以及含至少5700个明文密码的登录凭证。
+
+邮政署已展开调查，称暂无大规模攻击迹象，系统正常运作；未回应是否有资料遭窃。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t234238z_2_lynxmpembk1v5_rtroptp_4_usa-cyber-post-office.jpg?w=800&ssl=1&quality=75"></div>
+
+2023年11月30日，美国加利福尼亚州洛杉矶的美国邮政署（USPS）最大邮件处理设施内，员工忙着为一年中最繁忙的年终寄送旺季做准备。（图：路透社）
+
+美国邮政署遭到网络攻击，有网络勒索组织声称窃取了邮政署多个数据库的资料。
+
+《路透社》报道，名为The Cabal的组织上星期六((19日))在网站发文，声称窃取了美国邮政署的PostalOne商业服务计划、客户企业地点识别码、员工名录、企业地点资料、邮资交易记录、支票付款记录，以及用户登录凭证，其中包括至少5千700个以明文形式储存的密码。
+
+邮政署发言人通过电邮表示，已知悉这起事件，并已立即展开调查和采取相关行动。
+
+发言人说，根据目前的调查，没有迹象显示邮政署受到大规模攻击，旗下系统仍可正常使用及运作。当局已做好准备，在年底假期期间继续为民众提供服务。
+
+较早前， 《路透社》报道 ，黑客利用微软互联网信息服务软件（IIS）近期被揭露的安全漏洞，对美国至少80个政府机构发动网络攻击。
+
+目前不清楚邮政署的网袭事件是否同微软安全漏洞有关。
+
+標籤：美国、United States、cyberattack、US Postal Service
+
+
+---
 ### 特朗普宣布对进口无烟煤征收100%关税 明年1月生效
 
 *2026-12-22 11:04｜8world*
@@ -64,8 +100,6 @@
 
 本地电信公司第一通（M1）和租用第一通网络的移动虚拟网络运营商Circles.Life，疑似出现网络故障。 根据数据追踪网站Downdetector，今早9点16分的24小时里，一度有127起关于第一通网络出现问题的报告。 第一通网站的移动网络维修保养通知则提到，今天有网联宽频信托(NetLink Trust)的维修保养工作，时间从凌晨1点到清晨6点，受影响地区为武吉巴督西5道，用户的所有互联网和网络电话（VoIP）服务都将受到影响。 而故障追踪网站DownRightNow今早约10点的数据也显示，租用第一通网络的Circles.Life新加坡在过去24小时有403人报告网络有问题，其中162人是在过去一小时作出相关报告。 当中，有376人报告完全没有网络。 Circles.Life的Facebook页面，也有不少网民申诉已经多个小时没有网络，但也有人说网络服务已经恢复。 目前仍不清楚Circles.Life的网络问题是否同第一通的维修工作有关。《8视界新闻网》已向第一通和Circles.Life发出询问，以了解更多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
-
 標籤：本地电信公司第一通、Circles.Life、网络故障
 
 
@@ -84,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/xmas_mall.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/938575707_1182064554297770_3214310951445837637_n%20%281%29.jpg?w=800&ssl=1&quality=75"></div>
 
 东陵坊购物中心（Tanglin Mall）的招牌飘雪活动迎来30周年。（图：CNA/Syamil Sapari）
 
@@ -92,13 +126,23 @@
 
 新加坡国立大学商学院助理教授李中琳指出，在网上购物盛行的时代，圣诞活动为消费者提供了前往实体商场的理由，也可能让他们逗留更长时间，顺道用餐或购物。 东陵坊购物中心内的连锁餐饮店星巴克分店值班主管Rahim Rahman表示，圣诞期间是最繁忙的时段，不少顾客会在飘雪表演结束后前来消费。 他估计，晚间会增加约10到20笔交易，每天销售额增加约300元到500元。 泳装精品店Sandbar的店员Nisa A也估计，圣诞期间的销售额比其他时间增加超过五成。 不过，时装精品店Paris Chic表示，顾客人数没有明显增加，生意主要仍来自熟客。 Tanamera Coffee and Roastery咖啡馆主管Asher Ahamat也发现，虽然节庆期间有更多家庭到访商场，但咖啡馆的销售额没有变化。 东陵坊购物中心表示，飘雪活动期间确实吸引更多访客，不少人也会在表演结束后留下来用餐，但商场没有提供具体人流数据。 专家指出，即使访客只是为了参加免费活动而来，也可能因为这次体验而更加熟悉商场，进而影响日后的购物决定。
 
-举办大型节庆活动需要投入设计、制作、物流、安装和人力等成本，采用知名品牌或卡通人物主题，也可能涉及授权费。 今年，本地多家购物中心同知名品牌合作推出圣诞活动。 例如爱雍·乌节（ION Orchard）同奢侈品牌迪奥合作打造圣诞装置，威士玛广场（Wisma Atria）则推出哈利波特主题装饰和灯光秀。 新达城的节庆活动以《飞天小女警》和《熊熊遇见你》为主题，凯德投资也同星巴克合作，在旗下16家购物中心展开圣诞活动。 李中琳教授指出，这类商业合作可以帮助商场营运商分担部分开支，规模较大的营运商也可以把设计和营销成本分摊到旗下多个物业，从而受惠于规模经济效益。 部分商场也设法延长装饰的使用时间，以提高成本效益。 例如，裕廊坊和宏茂桥坊的卡通圣诞装饰，将保留至农历新年。 东陵坊购物中心则表示，飘雪机器由商场拥有，并交由内部团队操作和维修，以控制营运成本。
+举办大型节庆活动需要投入设计、制作、物流、安装和人力等成本，采用知名品牌或卡通人物主题，也可能涉及授权费。 今年，本地多家购物中心同知名品牌合作推出圣诞活动。 例如爱雍·乌节（ION Orchard）同奢侈品牌迪奥合作打造圣诞装置，威士玛广场（Wisma Atria）则推出哈利波特主题装饰和灯光秀。
 
-虽然节庆活动能吸引消费者，但要衡量实际投资回报并不容易。 威士玛广场表示，自今年圣诞装饰安装以来，商场客流量比去年同期增加接近9%。 根据乌节路商联会的数据，乌节路在年终节庆期间通常吸引约500万到600万人次。 商联会的官方信用卡合作伙伴万事达卡，去年圣诞活动期间在13家参与商场记录超过190万笔交易，比2024年增加40%，消费额也上升约26%。 不过，商联会强调，这些数字只反映特定活动的表现，不能代表节庆活动对乌节路整体零售销售额的影响。 专家指出，商场除了关注人流和销售额，也会衡量访客逗留时间、社交媒体互动，以及顾客是否再次到访等指标。 从长远来看，成功的节庆活动也可能帮助商场吸引租户、提高出租率，并增加租金收入。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/980766440_1162177833367541_8987626452717498341_n.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图：CNA/Syamil Sapari</em></p>
 
-专家认为，对东陵坊这类长期举办招牌节庆活动的购物中心而言，活动的价值不一定能单凭短期销售额衡量。 李中琳教授指出，一项持续数十年的活动可以成为商场品牌的一部分，并与顾客建立情感联系，而这种联系并不容易被竞争对手复制。 东陵坊购物中心表示，飘雪活动有助于加强商场同顾客和社区之间的联系，也鼓励访客年年回来。 随着新加坡越来越多商场推出飘雪体验，东陵坊如今面对的挑战，是如何让这项已有30年历史的传统继续保持吸引力。
+新达城的节庆活动以《飞天小女警》和《熊熊遇见你》为主题，凯德投资也同星巴克合作，在旗下16家购物中心展开圣诞活动。 李中琳教授指出，这类商业合作可以帮助商场营运商分担部分开支，规模较大的营运商也可以把设计和营销成本分摊到旗下多个物业，从而受惠于规模经济效益。 部分商场也设法延长装饰的使用时间，以提高成本效益。 例如，裕廊坊和宏茂桥坊的卡通圣诞装饰，将保留至农历新年。 东陵坊购物中心则表示，飘雪机器由商场拥有，并交由内部团队操作和维修，以控制营运成本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+虽然节庆活动能吸引消费者，但要衡量实际投资回报并不容易。 威士玛广场表示，自今年圣诞装饰安装以来，商场客流量比去年同期增加接近9%。 根据乌节路商联会的数据，乌节路在年终节庆期间通常吸引约500万到600万人次。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/980766483_2351010335747627_2031764913366151043_n.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CNA/Syamil Sapari</em></p>
+
+商联会的官方信用卡合作伙伴万事达卡，去年圣诞活动期间在13家参与商场记录超过190万笔交易，比2024年增加40%，消费额也上升约26%。 不过，商联会强调，这些数字只反映特定活动的表现，不能代表节庆活动对乌节路整体零售销售额的影响。 专家指出，商场除了关注人流和销售额，也会衡量访客逗留时间、社交媒体互动，以及顾客是否再次到访等指标。 从长远来看，成功的节庆活动也可能帮助商场吸引租户、提高出租率，并增加租金收入。
+
+专家认为，对东陵坊这类长期举办招牌节庆活动的购物中心而言，活动的价值不一定能单凭短期销售额衡量。 李中琳教授指出，一项持续数十年的活动可以成为商场品牌的一部分，并与顾客建立情感联系，而这种联系并不容易被竞争对手复制。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/980665795_918708904632013_4464794981350720553_n.jpg?w=800&ssl=1&quality=65"></div>
+
+东陵坊购物中心表示，飘雪活动有助于加强商场同顾客和社区之间的联系，也鼓励访客年年回来。 随着新加坡越来越多商场推出飘雪体验，东陵坊如今面对的挑战，是如何让这项已有30年历史的传统继续保持吸引力。
 
 標籤：东陵坊购物中心、飘雪活动、乌节路圣诞
 
@@ -147,6 +191,8 @@
 当地村民也证实，当地确实有只有男性才能上山送葬的习俗，三人也确实是从小一起长大的同学。
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：china 中国、好友、爬山、坟墓、女子
 
@@ -205,8 +251,6 @@
 网民在小红书发布的照片显示，事发地点是一间咖啡店，警方封锁了部分户外用餐区，封锁范围内搭起了一个蓝色帐篷。
 
 现场还有数名公众，以及救护车和消防车辆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：马西岭、Marsiling、咖啡店、coffeeshop
 
@@ -304,15 +348,13 @@
 
 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
 
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：马来西亚、Malaysia
 
@@ -349,30 +391,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：新加坡保健服务集团、SingHealth Polyclinics、国立健保集团、NHG Polyclinics、圣诞、Christmas、元旦
-
-
----
-### 李家超赴北京述职 习近平肯定港府过去一年表现
-
-*2026-12-22 09:15｜8world*
-
-摘要：香港特首李家超21日在北京向中国国家主席习近平述职，工作表现获肯定。
-
-习近平赞扬港府落实“一国两制”、维护国家利益，并依法举行选举委员会选举。
-
-习近平也肯定香港发表经济民生蓝图、出席亚太经合组织会议及举办财长会议的表现。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/15/lijiachao.png?w=800&ssl=1&quality=75"></div>
-
-香港行政长官李家超回应黎智英裁決。（图：星岛网）
-
-香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-標籤：香港、Hong Kong、Xi Jinping、习近平
 
 
 ---
@@ -518,8 +536,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 他也赞扬移民与关卡局和内政科技局（HTX）的表现，指两个机构让内政团队引以为傲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
-
 標籤：新通关概念、New Clearance Concept、移民与关卡局、Immigrations and Checkpoint Authority、内政科技局、HTX、Gartner创新奖、Gartner Eye on Innovation Awards
 
 
@@ -632,8 +648,6 @@ SMRT也鼓励乘客提供反馈，帮助SARA不断“升级”。
 
 偷窥罪一旦罪成，被告可被判最高两年监禁、罚款、鞭刑，或上述刑罚的任何组合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
-
 標籤：火锅店、侍应生、偷拍、Voyeurism、bugis、hotpot restaurant、侵犯隐私、马来西亚人
 
 
@@ -732,7 +746,7 @@ BN Withdraws Support For Unity Government
 
 马国新内阁成员宣誓就职 受委副首相卡立诺丁缺席
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/11/24/istock-1194637902_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新内阁今宣誓 国阵撤回支持添变数</em></p>
 
@@ -783,6 +797,12 @@ BN Withdraws Support For Unity Government
 2023年12月12日，他在内阁改组中转任国防部长。2025年马来西亚担任亚细安轮值主席国期间，他也负责主持亚细安国防部长会议。
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/11/24/istock-1194637902_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新内阁今宣誓 国阵撤回支持添变数</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div><p align="center"><em>巫统拒绝安华内阁改组 不接受副首相及其他官职</em></p>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、Mohamed Khaled Nordin、卡立诺丁
 
@@ -1106,8 +1126,6 @@ BN Withdraws Support For Unity Government
 
 以色列的炮弹击中卡萨地带一个收容流离失所者的联合国援助中心仓库，造成三人死亡。卡萨民防部门说，死者包括一名男子、一名女子和一名孩童。以色列军方说，这次的袭击目标是两名武装分子。至于早前在卡萨城展开的空袭，目标是一名武装分子。联合国近东巴勒斯坦难民救济和工程处（UNRWA）说，位于卡萨城的一处设施，遭以军的两枚炮弹击中，所幸这个设施已停止运作，遇袭时，没有工作人员在场，袭击没有造成人员伤亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
-
 標籤：以色列、Israel、Gaza、卡萨地带
 
 
@@ -1129,8 +1147,6 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
 
 標籤：US Visa、签证、中国共产党、美国
 
@@ -1204,8 +1220,6 @@ BN Withdraws Support For Unity Government
 
 北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
-
 標籤：Seattle、西雅图、大雪、heavy snow
 
 
@@ -1236,39 +1250,29 @@ BN Withdraws Support For Unity Government
 
 中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
-
 
 ---
-### 韩国白菜丰收价格暴跌 数千农民上街抗议促政府稳定菜价
+### 李家超赴北京述职 习近平肯定港府过去一年表现
 
-*2026-12-21 22:34｜林妍叔*
+*2026-12-22 09:15｜8world*
 
-摘要：韩国白菜丰收遇需求下滑，11月初批发价同比跌逾四成，数千名农民上街抗议。
+摘要：香港特首李家超21日在北京向中国国家主席习近平述职，工作表现获肯定。
 
-农民指进口泡菜涌入进一步挤压本土市场；有农民以拖拉机碾碎白菜或在首尔堆放白菜表达不满。
+习近平赞扬港府落实“一国两制”、维护国家利益，并依法举行选举委员会选举。
 
-韩国政府正收购1万吨秋季白菜并补贴减少3万吨供应，若腌制季后价格仍低迷，将考虑增购冬季白菜。
+习近平也肯定香港发表经济民生蓝图、出席亚太经合组织会议及举办财长会议的表现。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-韩国正值泡菜腌制季节，然而今年白菜大丰收，种植户陷入供过于求的困境，加上进口泡菜冲击本土市场，导致白菜价格暴跌。数以千计的农民因此上街抗议，要求政府采取措施稳定菜价。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F15%2Flijiachao.png%3Fitok%3DI_NzhdYP&q=75"></div>
 
-韩国中部的农民出动拖拉机，将田里的白菜碾碎，再翻埋进泥土里。也有农民将大批白菜堆放在首尔全国农业合作社总部外，宣泄对菜价暴跌的不满。
+香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
-在韩国最大的冬季白菜产区海南郡，良好的天气条件带来丰收。秋季白菜产量估计增加近两成，家庭腌制泡菜的需求却减少了近一成。韩国农业部门的数据显示，白菜批发价11月初同比下跌超过四成。
+香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
 
-这名种植白菜已有30年的农民说，去年每330平方米土地的收成能卖到120万韩元，今年收入却几乎减半。
-
-韩国白菜种植户协会指出，农民面对的困境不只是产量过剩的问题。
-
-协会会长坦言，国内消费需求下滑，加上大量进口泡菜涌入，进一步挤压本土市场。为缓解供过于求的困境，韩国政府正收购1万吨秋季白菜作储备，同时通过补贴农户减少3万吨白菜流入市场。农业部门表示，如果泡菜腌制季节结束后，菜价依然低迷，将考虑增加冬季白菜的收购量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1797849353-image.jpg%3Fitok%3Dnh1YLJqx&q=75"></div><p align="center"><em>20261221_HS_TOTT_Gathering</em></p>
-
-標籤：泡菜、Kimchi、农民、白菜、价格暴跌
+標籤：香港、Hong Kong、Xi Jinping、习近平
 
 
 ---

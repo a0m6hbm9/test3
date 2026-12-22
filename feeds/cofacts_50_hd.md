@@ -1,3 +1,27 @@
+### 金主自營,債務整合
+
+*2026-12-22 03:38｜Cofacts 真的假的（社群查核資料）*
+
+金主自營,債務整合
+
+50萬內月繳本利攤還6888
+
+不照會聯徵 當日撥款
+
+撥打 0919893405丁以軒
+
+可加電話線上客服諮詢
+
+
+---
+### https://www.instagram.com/reel/DhNqbOKAueQ/?knvt=MW9sM3NjMTR4dHR1OQ==
+
+*2026-12-22 03:36｜Cofacts 真的假的（社群查核資料）*
+
+https://www.instagram.com/reel/DhNqbOKAueQ/?knvt=MW9sM3NjMTR4dHR1OQ==
+
+
+---
 ### OpenAI實驗驚傳失控，AI自行舉辦婚禮、創造女兒，試圖延續自身身分。
 
 *2026-12-22 03:02｜Cofacts 真的假的（社群查核資料）*
@@ -1137,19 +1161,3 @@ Apple 支援中心客服。
 *2026-12-21 10:24｜Cofacts 真的假的（社群查核資料）*
 
 LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.google/JULcX7FytNwZw6nPB
-
-
----
-### https://jettriuw.com/detail/CRNcXJO5Q3G8GCBNZjA8?from=google&utm_content=2463432…
-
-*2026-12-21 09:43｜Cofacts 真的假的（社群查核資料）*
-
-https://jettriuw.com/detail/CRNcXJO5Q3G8GCBNZjA8?from=google&utm_content=24634324515&adset_id=201617244943&ad_id=834969323518&opt_id=635407&aatid=1270998515&gad_source=2&gad_campaignid=24634324515&gcl
-
-
----
-### https://youtube.com/shorts/3FatdwDCBRg?si=LWxXwoy5Lqix_T0h
-
-*2026-12-21 09:38｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/3FatdwDCBRg?si=LWxXwoy5Lqix_T0h

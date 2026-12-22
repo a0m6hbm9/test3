@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T03:04:51+00:00</updated>
+  <updated>2026-12-22T03:30:59+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
+    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
+    <updated>2026-12-22T01:35:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
+    <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
+    <published>2026-12-22T01:35:15+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yypl4ydgro</id>
     <title>Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life</title>
@@ -39,16 +49,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o"/>
     <summary>Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.</summary>
     <published>2026-12-22T00:08:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o</id>
-    <title>US Congress passes AI chip export restrictions in wake of Nvidia scandal</title>
-    <updated>2026-12-22T01:35:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"/>
-    <summary>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</summary>
-    <published>2026-12-22T01:35:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo</id>
@@ -281,6 +281,26 @@
     <published>2026-12-21T17:55:02+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crlyy43184q7o</id>
+    <title>Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids</title>
+    <updated>2026-12-22T03:30:59+00:00</updated>
+    <content type="html"><![CDATA[<p>With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crlyy43184q7o"/>
+    <summary>With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.</summary>
+    <published>2026-12-22T03:30:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo</id>
+    <title>Man sentenced to jail in Japan after killing hamsters for 'crush videos'</title>
+    <updated>2026-12-22T02:57:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo"/>
+    <summary>The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.</summary>
+    <published>2026-12-22T02:57:03+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn002vzxyg9o</id>
     <title>Hormuz ship attacks reach new weekly record</title>
     <updated>2026-12-21T14:02:10+00:00</updated>
@@ -309,26 +329,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo"/>
     <summary>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.</summary>
     <published>2026-12-21T16:30:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5evvjwm0l7no</id>
-    <title>Two polar bears killed in Iceland after rare sighting in country</title>
-    <updated>2026-12-21T18:58:37+00:00</updated>
-    <content type="html"><![CDATA[<p>The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"/>
-    <summary>The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.</summary>
-    <published>2026-12-21T18:58:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64ggqk4122wo</id>
-    <title>Banksy artwork covered by wooden box with portable toilet next to it</title>
-    <updated>2026-12-21T19:33:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The wooden box with a rectangular window has received mixed reaction from locals in Newport.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64ggqk4122wo"/>
-    <summary>The wooden box with a rectangular window has received mixed reaction from locals in Newport.</summary>
-    <published>2026-12-21T19:33:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

@@ -1,3 +1,21 @@
+### 私家車由屋苑墮至羅便臣道後著火　小巴收掣不及開安全門疏散乘客
+
+*2026-12-22 11:25*
+
+added by RTHK
+
+私家車由屋苑墮至羅便臣道後著火 小巴收掣不及開安全門疏散乘客
+
+2026-12-22 HKT 11:25
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882438_1_20261222113746.jpg?w=800&ssl=1&quality=70"></div>
+
+山坡上方屋苑的停車場圍欄被撞毀。（廖漢榮攝）
+
+港島半山發生致命交通意外，一架私家車懷疑由屋苑山坡墮下，四輪朝天起火，司機現場證實死亡。 目擊事發經過的小巴司機歐先生說，事發時小巴駛至羅便臣道附近，突然有一架黑色私家車「從天而降」，跌在小巴前方，他立刻煞車，但收掣不及，碰到私家車。他感到十分驚恐錯愕，整個人呆了，如果當時駛快半秒，私家車就會壓中小巴司機座位。 歐生說，當時小巴上有大約10名乘客，大家都很驚慌，他打開車尾安全門讓乘客落車，大約一分鐘見到涉事的私家車冒煙起火，於是將小巴慢慢向後退到較遠位置。他有嘗試用小巴上的滅火筒救火，但無補於事，私家車跌落地時車身壓扁。 事發早上約7時46分，涉事的私家車墜落在羅便臣道與舊山頂道交界位置，警方及消防到場撲火，救出被困司機，但現場證實死亡，車身有焚燒痕跡，車門和零件飛脫；可見山坡上方屋苑的停車場圍欄被撞毀。 編輯：黃佩珊
+
+
+---
 ### 人力資源顧問調查指23%受訪僱主未來三個月計劃增聘人手
 
 *2026-12-22 10:55*
@@ -7,6 +25,10 @@ added by RTHK
 人力資源顧問調查指23%受訪僱主未來三個月計劃增聘人手
 
 2026-12-22 HKT 10:55
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882436_1_20261222113706.jpg?w=800&ssl=1&quality=75"></div>
+
+萬寶盛華發表2027年首季就業展望調查。（郭志強攝）
 
 有人力資源顧問表示，本港僱主對未來3個月的招聘意向維持正面，但部分行業招聘信心按季有所回落。 萬寶盛華發表2027年首季就業展望調查，受訪約500名僱主當中，23%計劃未來3個月增聘人手，18%預計縮減員工規模，淨就業展望指數為正5%，按季跌9個百分點。 在多個行業的就業展望指數當中，以服務業最為理想，為正25%。金融與保險業以及製造業均達雙位數，分別為正17%及正16%。 至於醫療業及社會服務，以及建築與房地產的就業展望指數，就分別為負18%及負9%。 萬寶盛華表示，明年首季本港招聘市場基調正面，企業人力資源投放重點集中在業務拓展、科技應用、跨境貿易及專業服務範疇，部分受經營開支壓力或市場情緒影響的行業，招聘意願相對保守。 編輯：黃佩珊
 
@@ -298,10 +320,6 @@ added by RTHK
 
 2026-12-22 HKT 08:39
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882413_2_20261222101139.jpg?w=800&ssl=1&quality=75"></div>
-
-現場是羅便臣道與舊山頂道交界，事發早上約7時46分，警方表示，據報有一架私家車翻側起火，司機被困。（廖漢榮攝）
-
 港島半山發生交通意外，一架私家車翻側後起火，司機現場證實死亡。 現場是羅便臣道與舊山頂道交界，事發早上約7時46分，警方表示，據報有一架私家車翻側起火，司機被困。警方及救援人員趕赴現場，火警救熄後，證實司機死亡。 現場部分路段需暫時封閉。 編輯：黃佩珊
 
 
@@ -386,7 +404,7 @@ added by RTHK
 
 2026-12-22 HKT 06:55
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882403_1_20261222070633.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882403_1_20261222070633.jpg&q=75"></div>
 
 今早新界氣溫普遍下降至12度以下。（天文台網頁截圖）
 
@@ -402,7 +420,7 @@ added by RTHK
 
 2026-12-22 HKT 06:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882401_1_20261222062612.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882401_1_20261222062612.jpg&q=75"></div>
 
 布蘭特期油2月合約最多升約1.1%，迫近每桶91美元，創約兩星期新高。（法新社資料圖片）
 
@@ -420,7 +438,7 @@ added by RTHK
 
 2026-12-22 HKT 06:20
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882400_1_20261222062214.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882400_1_20261222062214.jpg&q=75"></div>
 
 設於中環海濱的友邦嘉年華場地。（友邦嘉年華網站截圖）
 
@@ -436,7 +454,7 @@ added by RTHK
 
 2026-12-22 HKT 06:16
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882398_1_20261222060556.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882398_1_20261222060556.jpg&q=75"></div>
 
 現貨金一度跌至每盎司3612美元以下，跌逾1.2%，創近3星期新低。（法新社資料圖片）
 
@@ -454,7 +472,7 @@ added by RTHK
 
 2026-12-22 HKT 06:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882397_1_20261222060020.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882397_1_20261222060020.jpg&q=75"></div>
 
 港股ADR個別發展，阿里巴巴、京東集團ADR比昨日港股收市價跌近2%。（港台圖片）
 
@@ -470,7 +488,7 @@ added by RTHK
 
 2026-12-22 HKT 06:13
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882395_1_20261222055440.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882395_1_20261222055440.jpg&q=75"></div>
 
 歐洲股市造好，德國DAX指數收報25786點，升幅約1.3%，創約兩星期新高。（法新社資料圖片）
 
@@ -488,7 +506,7 @@ added by RTHK
 
 2026-12-22 HKT 05:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882394_1_20261222054740.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882394_1_20261222054740.jpg&q=75"></div>
 
 美股連升4日，納斯達克指數重上25000點並企穩收市，是逾5星期以來首次。（法新社資料圖片）
 
@@ -506,7 +524,7 @@ OpenAI發現AI代理有預期以外行為 叫停實驗檢視控制措施
 
 2026-12-22 HKT 04:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882393_1_20261222041646.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882393_1_20261222041646.jpg&q=75"></div>
 
 OpenAI說正檢視導致今次事件的各項因素。（路透社資料圖片）
 
@@ -524,7 +542,7 @@ added by RTHK
 
 2026-12-22 HKT 02:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882392_1_20261222025732.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882392_1_20261222025732.jpg&q=75"></div>
 
 機場在星期日一度關閉全部三條跑道，取消大量航班。（路透社）
 
@@ -542,7 +560,7 @@ added by RTHK
 
 2026-12-22 HKT 02:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882390_1_20261222025531.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882390_1_20261222025531.jpg&q=75"></div>
 
 貝安德說已向王室保證，有關政府人士的說話不代表他本人觀點。（路透社資料圖片）
 
@@ -560,7 +578,7 @@ added by RTHK
 
 2026-12-22 HKT 01:37
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882388_1_20261222015755.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882388_1_20261222015755.jpg&q=75"></div>
 
 當年的貝魯特港口倉庫大爆炸，導致200多人死亡。（法新社資料圖片）
 
@@ -578,7 +596,7 @@ added by RTHK
 
 2026-12-22 HKT 01:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882386_1_20261222015312.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882386_1_20261222015312.jpg&q=75"></div>
 
 艾森科特說以色列與埃及在多面具有共同利益。（路透社資料圖片）
 
@@ -596,7 +614,7 @@ added by RTHK
 
 2026-12-22 HKT 00:58
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882385_1_20261222014926.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882385_1_20261222014926.jpg&q=75"></div>
 
 納雷什金表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息。（法新社資料圖片）
 
@@ -614,7 +632,7 @@ added by RTHK
 
 2026-12-22 HKT 00:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882384_1_20261222014635.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882384_1_20261222014635.jpg&q=75"></div>
 
 巴加埃未有說明哪些國家向伊朗提供協助。（法新社資料圖片）
 
@@ -632,7 +650,7 @@ added by RTHK
 
 2026-12-22 HKT 00:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882383_1_20261222014340.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882383_1_20261222014340.jpg&q=75"></div>
 
 安華公布新內閣成員任命安排。（路透社資料圖片）
 
@@ -650,7 +668,7 @@ added by RTHK
 
 2026-12-22 HKT 00:42
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882382_1_20261222014142.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882382_1_20261222014142.jpg&q=75"></div>
 
 王毅說要以「中國-中亞精神」為引領，攜手開創中國-中亞命運共同體更加美好的明天。（路透社資料圖片）
 
@@ -668,7 +686,7 @@ added by RTHK
 
 2026-12-21 HKT 23:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882381_1_20261221234649.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882381_1_20261221234649.jpg&q=75"></div>
 
 院方說有關病房已進行徹底清潔消毒。（港台圖片）
 
@@ -686,7 +704,7 @@ added by RTHK
 
 2026-12-21 HKT 23:41
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882379_1_20261221234541.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882379_1_20261221234541.jpg&q=75"></div>
 
 警方將案暫列在公眾地方作出擾亂秩序的行為。（港台圖片）
 
@@ -702,7 +720,7 @@ added by RTHK
 
 2026-12-21 HKT 22:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882377_1_20261221224831.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882377_1_20261221224831.jpg&q=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
 
 紐約股市開市後靠穩。 道瓊斯指數較早時報49719點，升144點，升幅0.29%。 納斯達克指數報25006點，升118點，升幅0.48%。 標準普爾500指數報7334點，升33點，升幅0.46%。 編輯：宋家樑
 
@@ -718,7 +736,7 @@ added by RTHK
 
 2026-12-21 HKT 22:41
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882376_1_20261221224146.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882376_1_20261221224146.jpg&q=75"></div>
 
 陳國基表示，會按行政長官指示，統籌好各項慶祝活動；陳茂波表示，特區政府會全力落實首份五年規劃。（港台圖片）
 
@@ -1657,17 +1675,3 @@ added by RTHK
 學校廚房須全面推送智能化「明廚亮灶」，閉路電視畫面會實時傳送至教委及市場監管部門。（黃維波攝）
 
 為保障校園食品安全並提升膳食質素，北京市規定中小學明年九月起，全面取消外送餐，改由學校自行營運飯堂並統一採購食材，並大力推進「智慧食堂」及智能化「明廚亮灶」建設。 有學校透過智能餐飲管理系統，運用人臉識別及大數據技術，讓學生及家長清楚掌握每餐的熱量與營養攝取，廚房亦能精準備餐，減少浪費。 編輯：黃佩珊
-
-
----
-### 甯漢豪：渠務署全數接納審計署建議　致力提升排水設施能力
-
-*2026-12-21 12:37*
-
-added by RTHK
-
-甯漢豪：渠務署全數接納審計署建議 致力提升排水設施能力
-
-2026-12-21 HKT 12:37
-
-發展局局長甯漢豪出席立法會政府帳目委員會公開聆訊渠務署活化和改善河道及明渠的工作，表示審計署長報告書提出各項建議，渠務署全數接納。 甯漢豪表示，近年渠務署致力提升排水設施防洪能力，啟德河的排洪能力已由大約兩年一遇，大幅提升至現時200年一遇的水浸情況也能處理得到，亦獲定位為全港首條「市區綠化河道走廊」，沿河道的6個水質監測點全部達到「良好」或「普通」評級。至於翠屏河，不單提升易行九龍東的連接性，亦為社區提供新特色景點。自2024年底啓用以來，已有超過30項公眾活動於翠屏河舉辦。 這兩項工程的最後結算開支，均低於立法會審批的核准預算。至於是否如期完工，如果以政府當年提交立法會爭取撥款的文件來看，當中翠屏河項目如期完工及投入服務；啟德河項目的工程延遲大約31個月，雖然主體工程稍遲約一年，主要因為工程期間，正如審計報告有記錄，受到天雨影響，以及為提升工程期間的臨時防洪能力進行額外工程，以致需要額外時間。 審計署署長就這兩個河道活化及改善的衡工量值式審計，更微觀地審視渠務署的項目管理、成本控制、前期勘測、設施成效及後續保養，以及工地安全和地區溝通方面等工作。審計署報告提出的意見，可以讓渠務署更好地做好工作，而部分提議對其他工務部門都有很好的提醒作用。渠務署會總結這兩項工程項目的經驗，為現時正在設計和施工階段的同類工程項目提升表現，並向發展局匯報。 編輯：譚佩貞

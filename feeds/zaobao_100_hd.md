@@ -1,3 +1,27 @@
+### 本地骨痛热症病例连升三周 上周通报123起
+
+*2026-12-22 11:18｜谢慧平*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec0e247cd9430f92ccb1d02677971765ae1064e6a5ad718d563d3a51f53e38cb?w=1200&ssl=1&quality=75"></div><p align="center"><em>国家环境局网站显示，骨痛热症新增病例在12月13日至19日达123起，较12月6日至12日的112起有所增加。 （档案照片）</em></p>
+
+本地 骨痛热症 病例连续三个星期上升。上周通报123起骨痛热症病例，比前一周多11起。
+
+国家环境局 网站显示，骨痛热症新增病例在12月13日至19日达123起，较12月6日至12日的112起有所增加。在此之前的两周，即11月29日至12月5日以及11月22日至28日，分别通报90起和78起病例。
+
+不过，这仍比6月28日至7月4日通报的 131起每周新高 来得低。今年截至上周，本地共通报3460起病例。
+
+截至星期一（12月21日），全岛有17个骨痛热症活跃区，当中包括五个累计出现至少10起病例的黑区。其中，宏茂桥4道和5道一带累计病例达28起；宏茂桥2道和西利那德径（Serenade Walk）一带以及高德礼道（Cowdray Avenue）和亨士利道（Hemsley Avenue）一带，分别累计24起和17起病例。
+
+另外两个黑区则位于山景道（Hillview Avenue）和山景弯（Hillview Crescent）一带以及兀兰工业区一带，各累计15起和10起病例。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9619b2521e61ed494f0ee415b24b8b6783c08d46f5eeaf2aeb9cb15dcb3617d?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88f59a6f4309a2a34bbdf971b1a487d2b7ecca725081044ba73d51a07629707f?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊蚊绝育计划扩大至宏茂桥 覆盖全国半数家庭</em></p>
+
+標籤：骨痛热症、国家环境局、蚊子
+
+
+---
 ### 德士疑打滑冲上淡滨尼组屋楼下 59岁司机清醒送院
 
 *2026-12-22 11:02｜何家炜*
@@ -102,11 +126,11 @@
 
 位于来福士城的英国零售品牌马莎（Marks & Spencer）店面是不少本地人的成长记忆；不过在此处运营40年后，这间店面将于本月底关闭。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0aeb0868122bd78c370bccc6dbbc19b7feec3ab402d881dc332b136660bcf7c7?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国零售品牌马莎来福士城店面将于本月底关闭，圣诞节前顾客人数比往年同期多出一成以上。 （张俊摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0aeb0868122bd78c370bccc6dbbc19b7feec3ab402d881dc332b136660bcf7c7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国零售品牌马莎来福士城店面将于本月底关闭，圣诞节前顾客人数比往年同期多出一成以上。 （张俊摄）</em></p>
 
 《联合早报》记者星期一（12月21日）晚上8时许到访这间店面， 看到收银台旁的墙上贴着告示：“本店将于12月31日关闭，顾客可到狮城大厦（Plaza Singapura）等店面，或通过手机应用和网站继续购物。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/719ee62e9e35062ae7c6216f772de27a01fee53a291135a043e7e65a4ebcaeb1?w=1200&ssl=1&quality=75"></div><p align="center"><em>来福士城地下一层的马莎店面收银台旁，贴着它将于12月31日关闭的告示。（张俊摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F719ee62e9e35062ae7c6216f772de27a01fee53a291135a043e7e65a4ebcaeb1&q=75"></div><p align="center"><em>来福士城地下一层的马莎店面收银台旁，贴着它将于12月31日关闭的告示。（张俊摄）</em></p>
 
 据报道，位于来福士城的马莎店面于1986年首次开张，是本地马莎门店中历史最悠久的一家。马莎发言人星期一答复媒体询问时证实，来福士城店面将于12月31日关闭，但未透露关闭原因。
 
@@ -114,9 +138,9 @@
 
 “圣诞前期一般人比较多，今年更多一些……买的最多的一定是食品，尤其是一些圣诞节的食品。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bce08ab36f02c83262814ea6352d54e064b3f03cdaf0e227aeac8071d6b66873?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年新开零售公司比停业多四成 谁在掀新加坡开店潮？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbce08ab36f02c83262814ea6352d54e064b3f03cdaf0e227aeac8071d6b66873&q=75"></div><p align="center"><em>今年新开零售公司比停业多四成 谁在掀新加坡开店潮？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/896b1d66b8d9a1b24d412dfb9c40beab3405be61e54ad72959fb16dcd8e57a11?w=1200&ssl=1&quality=75"></div><p align="center"><em>租约到期不获续租 草根书室2027年8月底停业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F896b1d66b8d9a1b24d412dfb9c40beab3405be61e54ad72959fb16dcd8e57a11&q=75"></div><p align="center"><em>租约到期不获续租 草根书室2027年8月底停业</em></p>
 
 34岁的黄信展（金融分析师） 一家当天特地赶来购物，他说：“我十多年前就开始来这家店，因为以前去伦敦旅行的时候看到过，能勾起以往回忆。”
 
@@ -134,7 +158,7 @@
 
 *2026-12-21 22:40｜林伟杰*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdd45135e6491ad97d3651c86d898bedeb545c497046a9c3615aa68c47d2a55b?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡提呈给联合国的《两年期透明度报告》指出，全球气候行动面对阻力，会对新加坡这类替代能源劣势国家造成影响。 （林明顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdd45135e6491ad97d3651c86d898bedeb545c497046a9c3615aa68c47d2a55b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡提呈给联合国的《两年期透明度报告》指出，全球气候行动面对阻力，会对新加坡这类替代能源劣势国家造成影响。 （林明顺摄）</em></p>
 
 由于气候行动面临全球性阻力，新加坡料无法达成让温室气体排放在2028年达到顶峰的目标，时间线将往后挪动至2035年，且排放峰值预料比之前多大约750万公吨。
 
@@ -146,9 +170,9 @@
 
 我国2024年的温室气体排放总量为5594万公吨，2025年预计减少1.1%至5527万公吨。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/502b3c65f28939186a42d9673e556ba81f60c565a742df504e9195e0364ae6ac?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球气候行动步伐放缓 我国将重新审视脱碳计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F502b3c65f28939186a42d9673e556ba81f60c565a742df504e9195e0364ae6ac&q=75"></div><p align="center"><em>全球气候行动步伐放缓 我国将重新审视脱碳计划</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/311b2a97d5f5c36aa8d1d499c720edb4f7a974c47b4a052a01df35ca62372f3a?w=1200&ssl=1&quality=75"></div><p align="center"><em>傅海燕：新加坡支持联合国电气化目标</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F311b2a97d5f5c36aa8d1d499c720edb4f7a974c47b4a052a01df35ca62372f3a&q=75"></div><p align="center"><em>傅海燕：新加坡支持联合国电气化目标</em></p>
 
 从个别领域来看，2025年本地排放量最高的两个领域仍会是能源（4583万公吨），以及工业过程与产品使用（905万公吨）。
 
@@ -172,7 +196,7 @@
 
 *2026-12-21 21:26｜郭培贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b?w=1200&ssl=1&quality=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
 
 在本地提供跨境汇款和amaze卡服务的Instarem，将在明年1月31日停办个人业务。公司也证实， 本月初的服务中断源于一起网络安全事故 ，但称事件没有造成客户资金损失或个人资料外泄。
 
@@ -184,7 +208,7 @@ Instarem母公司Nium首席执行官纳努（Prajit Nanu）上星期五（12月1
 
 Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有近3万名用户收到款项，未完成的汇款也已启动退款。公司表明，余额会全额退还，不收取费用；如果需要额外资料，公司会发电邮联系有关用户。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4?w=1200&ssl=1&quality=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
 
 用户目前可把手机应用更新至最新版本，登录查看过去12个月的交易记录、余额和账单，但无法进行交易。用户账号若有未使用的积分，将在明年1月31日前兑换成现金退还，详情会通过电邮通知。
 
@@ -204,7 +228,7 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 *2026-12-21 21:20｜李嘉敏*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511?w=1200&ssl=1&quality=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
 
 “我迷路了” “我坐过站了” “我需要座位”，这些看似简单的话语，对有沟通障碍的人而言，未必能轻易说出口。 易塔通 新推出的“沟通板”试行计划，让这些乘客只须指向板上的图像，就能向巴士车长和转换站职员传达需求。
 
@@ -216,9 +240,9 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 易塔通总裁卓文生受访时说，过去遇到有沟通障碍的乘客，职员有时会借助纸笔沟通，但在行驶的巴士上要这么做并不容易，而且对那些有读写困难的乘客也起不了作用。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6?w=1200&ssl=1&quality=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6&q=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa&q=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
 
 他说：“沟通板能让我们不必再靠猜测来理解乘客的需求，从而更好地为他们提供帮助。”
 
@@ -248,7 +272,7 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 新加坡卷入美国晶片管制风波 四个问题剖析我国处境 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363&q=75"></div>
 
 新加坡卷入美国晶片管制风波 四个问题剖析我国处境
 
@@ -268,13 +292,13 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 *2026-12-21 20:28｜郑智浩*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c574a8c86aeb91a8eca44d7f47078687c681aab8ca564a0a68b417b3bbd8e4a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>人力部调查显示，采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。 （何家俊摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc574a8c86aeb91a8eca44d7f47078687c681aab8ca564a0a68b417b3bbd8e4a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人力部调查显示，采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。 （何家俊摄）</em></p>
 
 新加坡企业对 人工智能 的应用持续扩大并深化，在这同时，有意减少招聘或缩减人手的雇主显著增加。
 
 人力部 星期一（12月21日）公布 今年第三季《劳动市场报告》 ，并披露企业采纳人工智能（AI）的季度调查结果。采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e7ea94f2900b541755c9c84292baa14c19b77c7e59003f65f2364bd983efcc5?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e7ea94f2900b541755c9c84292baa14c19b77c7e59003f65f2364bd983efcc5&q=75"></div>
 
 其中，在日常业务运作中深度应用AI的企业占比从3.8%增至10.2%；尚未采用但计划引入AI的企业占比，也从7.4%升至12.9%，反映业界对AI的应用持续扩大。
 
@@ -282,9 +306,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 另有56.6%采纳AI的企业透露，AI应用已对入门级员工产生影响，显示AI正在重塑入门级职能和流程。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521?w=1200&ssl=1&quality=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521&q=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e?w=1200&ssl=1&quality=75"></div><p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e&q=75"></div><p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em></p>
 
 人力部指出，当前采纳AI的企业比率仍不高，但有意减少招聘和缩减人手的企业占比上升，这值得关注。我国劳动力需求或随AI应用日益普及而变化，企业可能增设新职位、重新设计现有工作，或以更少人手维持运营。
 
@@ -310,49 +334,89 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
-### 我国委任第二批专家团 为明年接受国际原子能机构核能评估做准备
+### 中国体育反腐行动持续 篮协两中层领导被查
 
-*2026-12-21 20:05｜谢慧平*
+*2026-12-22 11:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/795acd4522989ac3cc96b9d8fbdeb5c4e6c2387e0c982ef0a205eb174bf17faf?w=1200&ssl=1&quality=75"></div><p align="center"><em>永续发展与环境部长傅海燕星期一在脸书贴文说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。” （取自傅海燕脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef177d76c97c9b83064614e329ac8753ea993b9dd64f13c1381f767107c98d9f?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国体育反腐行动持续，官方公告，篮球协会两名中层管理人员纪泓序（左）和张密（右）被查。 （互联网）</em></p>
 
-我国委任第二批由13名独立专家和五家企业组成的专家团，协助新加坡在核能领域建立能力，为明年接受国际原子能机构的评估做准备。
+中国体育反腐行动持续，官方公告，篮球协会两名中层管理人员被查。
 
-根据政府电子商务网站GeBIZ日前发布的消息，新委任的专家团包括联合国 国际原子能机构 （IAEA）的前职员，例如废料与环境安全科前部门主管奥雷尔（Stanley Andrew Orrell），以及来自核能先进国家的专家，包括曾任职于法国原子能委员会的核能咨询公司Nuclear 21高级专家菲奥里尼（Gian Luigi Fiorini）。
+中国国家体育总局星期一（12月21日）在官网公告，中国篮球协会技术部副部长张密涉嫌严重违纪违法，中国篮球协会规划与法务部高级专员纪泓序涉嫌严重违法，两人目前正接受中央纪委国家监委驻国家体育总局纪检监察组纪律审查和浙江省衢州市衢江区监委监察调查。
 
-根据GeBIZ的招标信息，这批专家团的委任期将到2031年11月。
+公开信息显示，张密至少在2018年已参与中国篮协工作，先后涉及运动员注册、教练员培训、经纪人管理，以及运动员技术与体能测试等领域。2023年5月，张密以中国篮协注册部常务副部长身份，与时任中国篮协主席姚明等人一同出席中国篮协经纪人注册培训班开班仪式。2025年2月，张密已担任中国篮协技术与标准部副部长，并出席在杭州举行的WCBA联赛工作会议。
 
-新加坡尚未决定是否部署核能， 能源市场管理局 发言人答复媒体询问时指出，当局先后委任了两个专家团，以支持新加坡更好地了解核能，并在这一领域建立能力。
+据中国青年报客户端和篮球媒体人消息，张密失联的消息在篮球圈已流传数日，有消息指她12月16日上午被带走调查。纪泓序之前很少与外界接触，有消息称他在10月被带走调查。
 
-第一批专家团 在今年10月公布，由咨询公司组成，负责开展详细的研究与分析；第二批专家团则汇聚了经验丰富的核能专家，为政府的评估工作提供专业建议和独立视角。
+此前，中国体育反腐行动已持续开展，中国足球协会原主席陈戌源、中国男足前主帅李铁等涉贪分别被判无期徒刑和20年监禁，并终身禁足。中国国家体育总局公告，中国羽毛球协会前副主席夏煊泽和原副主席王伟均涉嫌严重违法被查。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b06410684b19d69cb329ba429154afc529fbbb8a7df462f8e0b30768bbe9d104?w=1200&ssl=1&quality=75"></div><p align="center"><em>初步研究：若建地下核废料封存库 新加坡没有地质障碍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8fec26e43ca5dbd00ff660cd601368b70b507ed27e31f5056d502687650d830?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国足球系列腐败案一审宣判 足协原主席陈戌源被判无期徒刑</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70448ffc1306a8dd2b1cfa20b1dfc2c53d20a58f1932bda8cefb93b2a5838d93?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府委聘顾问团 为我国考虑发展核能做准备</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e04baeb21e2dafa2882a31418e69c33bc6efa1adedc01a3c8261be6542a0659?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国羽协副主席夏煊泽、原副主席王伟同日被查</em></p>
 
-能源局说，这两个专家团发挥互补作用，都将支持新加坡明年接受国际原子能机构“综合核基础设施评估”（Integrated Nuclear Infrastructure Review，简称INIR）第一阶段评估的准备工作。
+標籤：中国反腐、篮球
 
-发言人强调，新加坡尚未就是否部署核能做出决定，这些举措将有助于新加坡在充分了解情况的基础上，评估核能是否可能是未来的一种可行选择。由于新加坡在核能领域的能力建设工作将在评估工作结束后继续推进，两个专家团在2027年后仍将继续为政府提供服务和专业知识。
 
-综合核基础设施评估的项目涵盖核安全、法律框架、环境保护、人力资源发展，以及放射性废料管理等19个领域，用于判断一个国家是否具备能力，从而决定要不要采纳核能。
+---
+### 中国官媒：病猪事件追责升级 更要查透责任链
 
-据报道，我国已着手准备自评报告，汇报在这些领域的进展。原子能机构预计在明年派专家来新实地考察一周，给予初步评估，并在明年或后年发布最终报告，提出改进建议。能源局会在最终报告出炉后对外公布。到时，我国可根据评估结果，判断自身的准备情况，从而决定是否采纳核能。
+*2026-12-22 11:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ab1ae22c86376e7cf1204a2091dc3c89d8a737b232bef5ac64b1e77eb91d2a0?w=1200&ssl=1&quality=75"></div><p align="center"><em>永续发展与环境部长傅海燕（右二）不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。（取自傅海燕脸书）</em></p>
+中国哈尔滨宰销濒死病猪事件持续发酵，多人被采取刑事强制措施后，中国官媒《人民日报》发文敦促病猪事件追责升级，更要查透责任链。
 
-永续发展与环境部长 傅海燕 星期一（12月21日）在社交媒体发文时透露，她不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。
+人民日报客户端星期二（12月22日）发表评论文章称，严惩涉案人员只是第一步，更要穿透案件表象，顺着整条责任链条查深查透。
 
-其中包括芬兰最新的奥尔基洛托3号（Olkiluoto 3）核反应堆，其发电量约占芬兰总发电量的14%。“能够亲眼目睹它先进的技术、多层级的安全系统，以及由全面的内部培训计划、高等教育机构和产业生态系统所支持的一支能力出众的多学科人才队伍，真令人大开眼界。”
+文章指此案最令人警醒之处，是“合法流程”对不法行为的一路绿灯。本该筑牢安全闸门的定点屠宰场，沦为黑色产业链的关键节点；本应层层把关的检疫核验，简化成走形式的盖章放行。
 
-她也到翁卡洛（Onkalo），走访深入地下超过400米的全球首座乏核燃料深层地下处置库。傅海燕说，这个已获得营运执照的新设施，显示长期废物管理可以安全且可持续地进行，从而为子孙后代提供保障。
+文章认为，企业主体责任、部门监管责任、属地管理责任层层失守，不仅要追责，更要追问：病猪收购、流转环节谁在放任？入场查验为何形同虚设？驻场检疫为何失守？合格证为何随意出具？跨区域流通的监管盲区如何形成？
 
-傅海燕也参观了芬兰辐射与核安全局的应急响应中心。她说，此行让她更深刻地认识到，无论新加坡最终是否决定部署核能，为本区域可能发生的核与辐射紧急情况做好准备都至关重要。
+文章续称：“哪些是利欲熏心的主动勾结，哪些是履职不力的消极懈怠，哪些是制度执行层面的机制短板，都需要一一厘清，不能大而化之、模糊带过。”
 
-傅海燕说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。”
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba3da32506028b1ff4ef92985a89ec8ad30382743683a0b5c22f9f69fe94ee25?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑龙江提级调查病猪案 60人被采取强制措施 15人被批捕</em></p>
 
-隶属新加坡国立大学的新加坡核研究与安全院（Singapore Nuclear Research and Safety Institute，简称SNRSI）和芬兰国家技术研究中心（VTT）不久前签署了五年合作谅解备忘录，加深核安全合作，并加强我国对新兴核技术的评估能力。
+文章强调，案件处置，追责很重要，溯源更关键。公众最深的不安，来自问题猪肉究竟流向何处，会不会已经端上餐桌。“要把涉事批次排查清楚，该封存的封存、该召回的召回，流向逐批向社会公开，用实打实的行动消解群众的食品安全焦虑；更要以公开、准确的信息划清涉事主体与合规企业的边界，不让守规经营的肉制品企业无端受牵连，避免行业遭受无差别伤害。”
 
-標籤：傅海燕、核能、国际原子能机构、能源市场管理局
+文章也说，追责升级不是终点，查透责任链条、补齐监管漏洞、强化日常监督和制度执行，把教训转化为长久的治理成效，把每一道关口真正守牢，才能守住千家万户的餐桌安全。
+
+黑龙江省对宰销濒死病猪事件提级调查，已有60名涉案人员被警方采取刑事强制措施，检方已批准逮捕15人。黑龙江省纪委监委对事件立案审查调查，已对五人采取留置措施。
+
+黑龙江广播电视台星期天（12月20日）报道，黑龙江省将以“零容忍”态度深挖彻查，严惩犯罪，严肃追责，“无论涉及什么单位、什么人都将一查到底，让危害食品安全的犯罪分子和相关责任人受到应有惩罚，绝不姑息”。
+
+標籤：黑龙江、哈尔滨
+
+
+---
+### 港媒：壹传媒创办人黎智英近日入院 病况不明
+
+*2026-12-22 11:33｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f0d5e4206961aa81cb91fde7ead5eb616818f55c37c7c7cd2598d785aaa1f1c8?w=1200&ssl=1&quality=75"></div><p align="center"><em>因串谋勾结外国势力等罪名被判监20年的香港壹传媒创办人黎智英据报近日入院。图为黎智英（右）2021年2月1日在香港终审法院外被惩教人员押上囚车。 （法新社档案照片）</em></p>
+
+因串谋勾结外国势力等罪名被判监20年的香港壹传媒创办人黎智英据报近日入院。香港政府以保障在囚人士隐私为由，未透露黎智英是否仍在留医及其病况。
+
+综合香港《明报》《星岛日报》和法新社报道，香港星期一（12月21日）网上流传消息称，现年79岁的黎智英因急性肝衰竭被送往玛丽医院抢救，但有关说法尚未获得证实。
+
+《明报》星期二（22日）报道，该报从两个独立消息渠道获悉，黎智英日前已入院，但未透露其病况及入住哪家医院。
+
+《星岛日报》则引述消息人士报道，近日有在囚人士因疑似肝脏发炎，被送往监狱外的医院接受诊治，目前情况稳定。报道未明确指出这名在囚人士是否为黎智英。
+
+针对黎智英是否仍在留医及其病况，香港政府发言人回应媒体询问时说，凡涉及个别在囚人士隐私的资料，惩教署均会依法保障，不予透露。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eabd94ff368acd634b487cc96042a6c2be75318e244f093b6f6f3deec52b8f61?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英放弃上诉 或寻求政治解决</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9720913a66d3c7546f7268941982b9ed2138015b396e44785432508a9e59bbab?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英监20年被指“如同终身监禁” 美英欧日表关切但学者料难扭转</em></p>
+
+发言人说，所有惩教院所均设有医院或诊疗室，由卫生署派驻的医生和具备护理资格的惩教人员提供24小时医疗服务。若医生认为有医疗需要，会转介在囚人士到公立医院接受进一步检查及跟进治疗。
+
+据《明报》报道，黎智英入院的消息传出后，大批记者星期一下午到玛丽医院守候。医院急诊室旁停泊着至少三辆警车，包括一辆警察机动部队的战术巴士。
+
+随后另有两辆战术巴士驶抵医院，约八名警员先后下车，部分警员戴着防弹头盔、身穿防弹衣，从急诊室旁的通道进入医院。警员阻止记者靠近拍摄，另有便衣警员检查记者的证件，逐一拍照存档。
+
+黎智英的辩护律师今年初在庭上求情时透露，黎智英患有高血压、糖尿病及眼疾。控方则称，黎智英曾在狱中反映有牙痛、心悸及听力问题，经诊治后未再反映有牙痛和心悸症状，听力也未恶化。
+
+已停刊的香港《苹果日报》创办人黎智英去年12月15日被裁定两项串谋勾结外国势力罪及一项串谋发布煽动刊物罪成立，今年2月9日被判监20年，成为《香港国安法》实施以来被判刑期最长的被告。
+
+標籤：黎智英、香港、香港国安法
 
 
 ---
@@ -598,97 +662,73 @@ Hewa调查团队今年夏季获悉此事后，假扮美国情报机构的吹哨�
 
 
 ---
-### 欧盟就中国对乳制品征收反补贴税向世贸组织申诉
+### 金正恩称已采取进一步措施强化朝鲜核武力量
 
-*2026-12-22 08:23｜联合早报*
+*2026-12-22 11:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19f677bd277557bd7e8edb2b8115d5616f42304864e5d86153818560c967cd25?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉。图为11月10日，西班牙南部安达卢西亚地区一名奶羊养殖户在自家牧场与羊群合影。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87012eb95242d9865e6434ce9e9e42358bc13958c2a9bb91a95a6d1ef0b683e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩说，朝鲜党和政府将坚持并彻底贯彻无条件发展和加强核武力量的路线。 （路透社）</em></p>
 
-欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉，指中方措施缺乏依据，带有报复性质，且违反国际贸易规则。
+朝鲜领导人金正恩说，朝鲜已采取进一步措施强化核武力量，并重申朝鲜的核地位不可逆转。
 
-综合法新社报道和欧盟委员会官网消息，欧委会星期一（12月21日）宣布，已就中国今年2月实施的乳制品反补贴措施，向世贸组织提出磋商请求，启动争端解决程序。
+朝中社星期二（12月22日）报道，朝鲜劳动党第九届中央委员会第三次扩大全体会议星期一在平壤闭幕。为期四天的会议是朝鲜每年年底确定国家政策方向的重要会议。
 
-欧委会在声明中说，欧盟坚信中方征收的反补贴税违反世贸组织规则，尤其是《补贴与反补贴措施协定》。
+金正恩在会上说，朝鲜党和政府将坚持并彻底贯彻无条件发展和加强核武力量的路线。
 
-欧盟农业委员汉森（Christophe Hansen）说：“我们今天采取行动，是要重申国际社会共同商定的规则至关重要，不能被单方面无视或滥用。”
+他说：“我们绝不会容忍敌对势力单方面企图改变朝鲜的宪法和战略地位，并将坚决遏制这些企图。”
 
-他说，中国的措施“毫无依据，带有报复性质，且违反世贸组织规则”。
+金正恩透露，朝鲜已采取进一步的果断措施强化国家核武态势，但未说明具体内容。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fb71c608bb311381086e18665290fa2602a18f3767e97cca40c975384444fd7?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国大幅调降对欧洲乳制品反补贴税率</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/de4338a850fc72656527ea6b3cbab1692b9a021b5a57b64a59cb7e4a33e25be9?w=1200&ssl=1&quality=75"></div><p align="center"><em>伍国：朝鲜如何“玩转”大国</em></p>
 
-根据世贸组织争端解决机制，中欧双方接下来有60天时间通过磋商寻求双方都能接受的解决方案。若磋商未果，欧盟可要求世贸组织成立专家组审理此案。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd3dbdbe23cf39c37f3554e34e1a5ee9a66a0804374c913114d36755301b319e?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩：朝鲜核武能力已成现实 应扩大多平台发射能力</em></p>
 
-中国商务部今年2月12日公布反补贴调查终裁结果，认定原产于欧盟的相关进口乳制品存在补贴，中国国内相关乳制品产业受到实质损害，且补贴与实质损害之间存在因果关系。
+韩国庆南大学远东问题研究所教授林乙出告诉法新社，金正恩提及宪法和战略地位，意味着拥有和发展核武力量对朝鲜而言，已不再仅仅是一项政策选择或谈判筹码，而是国家身份认同不可分割的一部分。
 
-中国自2月13日起，对上述产品征收7.4%至11.7%的反补贴税，为期五年。最终税率显著低于去年12月初裁时确定的21.9%至42.7%的临时反补贴税保证金比率。
+他说：“这意味着平壤不仅会拒绝外界提出的无核化要求，也会拒绝冻结核武计划。”
 
-受影响的产品包括鲜乳酪、加工乳酪、蓝纹乳酪，以及脂肪含量超过10%的部分乳及稀奶油等。
+韩国统一研究院高级研究员洪珉则认为，朝鲜采取的新措施可能涉及军事力量结构、打击目标、任务、指挥安排及制度框架的调整，包括增加在韩国和日本的打击目标。
 
-中欧近年来围绕电动车补贴问题爆发贸易摩擦，双方相继对电动车、白兰地、猪肉和乳制品等商品采取贸易救济措施。
+金正恩也对朝鲜核威慑力量的运作及核反应态势表示满意，并称朝鲜武装力量的编成已有所改变，军方已做好准备，利用新型武器系统应对最新威胁。
 
-在欧盟对中国电动车加征临时反补贴税后，中国商务部于2024年8月宣布，对原产于欧盟的部分进口乳制品展开反补贴调查。
-
-欧盟同年9月已就中方启动调查的决定向世贸组织提出磋商请求。这次申诉则涵盖中方最终实施的反补贴措施，以及包括立案在内的多个调查环节。
-
-欧盟此次提起申诉之际，中欧之间的贸易休战仍相当脆弱。双方今年10月经磋商，就限制中国混合动力汽车输欧数量达成协议，暂时缓解了外界对中欧爆发全面贸易冲突的担忧。
-
-不过，随着来自中国的进口商品持续增加，欧盟的担忧也与日俱增。欧盟统计局数据显示，去年欧盟对华货物贸易逆差达3598亿欧元（5008亿新元），平均每天近10亿欧元。
-
-欧洲不少政商界人士指责中国采取不公平贸易手段，包括低价倾销、操纵汇率，以及向企业提供巨额补贴。
-
-標籤：中国、欧盟、关税、中欧关系、世界贸易组织
+標籤：朝鲜、核武器、金正恩
 
 
 ---
-### 河北前副省长姜德果被判无期徒刑
+### 美国起诉Roblox 指误导家长及违儿童隐私法
 
-*2026-12-22 07:53｜联合早报*
+*2026-12-22 11:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/271861400303d554af29d51070ad2672febc29349f3a91245260f4f710c841d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国河北前副省长姜德果涉嫌受贿，以及利用影响力受贿，星期一（12月21日）被法院判处无期徒刑。图为姜德果出庭聆听判决。 （取自央视新闻客户端）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d11276e33198dd62c650eb4b00ee7001c5d6fdf0917bbb07672fea229d9fbaef?w=1200&ssl=1&quality=75"></div><p align="center"><em>Roblox今年较早时为年幼用户推出按年龄划分的账户，并限制他们可玩的游戏。 （路透社档案照片）</em></p>
 
-中国河北前副省长姜德果涉嫌受贿，以及利用影响力受贿，星期一（12月21日）被法院判处无期徒刑。
+美国联邦贸易委员会起诉网络游戏公司Roblox及其首席执行长，指他们在游戏平台的安全方面误导家长，公司也涉嫌违反儿童隐私保护法。
 
-据新华社报道，山东省滨州市中级人民法院当天一审公开宣判姜德果受贿、利用影响力受贿案，对被告姜德果以受贿罪判处无期徒刑，剥夺政治权利终身，并处没收个人全部财产，以利用影响力受贿罪判处有期徒刑五年，并处罚金人民币30万元（5万8000新元），决定执行无期徒刑，剥夺政治权利终身，并处没收个人全部财产；对姜德果犯罪所得及孳息依法予以追缴，上缴国库。
+综合路透社和彭博社报道，美国联邦贸易委员会（FTC）与犹他州和宾夕法尼亚州总检察长星期一（12月21日）在犹他州联邦法院入禀起诉Roblox及公司联合创办人兼首席执行长巴祖基（David Baszucki）。
 
-姜德果被指从2004年至2025年利用担任中共河北省邢台市委副书记、代市长、市长、市委书记，石家庄市委副书记、市长，河北省政府党组成员、副省长、唐山市委书记，河北省政府党组成员、副省长，河北省政协党组成员、副主席，河北省政协党组成员等职务上的便利，为他人在解决企业用地、协调案件处理、职务提拔调整等方面提供帮助，非法收受财物共计折合人民币1.62亿余元。
+委员会在长达122页的起诉书中说：“Roblox邀请数百万名儿童和青少年在平台上设计和玩游戏，并宣称设有层层防护措施。这些都是空头承诺。”
 
-姜德果退休后，也被指从2020年至2025年利用原担任河北省政府党组成员、副省长，河北省政协党组成员、副主席职权或者地位形成的便利条件，通过其他国家工作人员职务上的行为，为他人在引进投资、案件处理、承揽工程等方面谋取不正当利益，非法收受财物共计人民币235万余元。
+委员会指巴祖基明知有关安全保障的承诺不实，却仍作出这些承诺。
 
-法院认为，姜德果的行为构成受贿罪、利用影响力受贿罪。姜德果受贿数额特别巨大，并使国家和人民利益遭受特别重大损失；利用影响力受贿数额巨大，均应依法惩处。鉴于姜德果受贿犯罪有未遂情节，到案后如实供述罪行，主动交代办案机关尚未掌握的部分受贿和利用影响力受贿事实，认罪悔罪，积极退赃，犯罪所得及孳息已全部追缴，具有法定、酌定从宽处罚情节，依法可对姜德果从轻处罚。法庭遂作出上述判决。
+委员会也指出，尽管Roblox声称会过滤所有文字聊天内容，阻止用户分享个人资料，但儿童仍可通过语音聊天等功能，在未经家长同意的情况下分享个人资料。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f7514cbad6c5e65ddba2ede8d293bc1fb76e3a2fca028953ebf120d68f00249?w=1200&ssl=1&quality=75"></div><p align="center"><em>留存有严重政治问题资料 姜德果被提起公诉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d959b1850a0a134b2424e20b67cf6d9d6a9509dc550c38d74c317ccea4f40521?w=1200&ssl=1&quality=75"></div><p align="center"><em>百余名儿童试玩AI玩具 多数不买账更青睐传统玩具</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d913c8a0f7aedb9db8cb4633314d0cc2abdbee4ad4b1ed0660747411ed00f6d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国河北省政协原副主席姜德果被查 成今年第44虎</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7bb860df1b30cf5e360f2707116c0c20407e1411d613997cdc27eaccfb18604e?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲监管机构：热门游戏平台儿童保护存在明显缺口</em></p>
 
-公开资料显示，今年68岁的姜德果来自河北阜城，曾在家乡河北任职多年，是2012年中共十八大后首任唐山市委书记，后官至河北副省长。他2017年初退居二线转岗河北省政协副主席，一年后退休。
+委员会说，Roblox的儿童和青少年用户遭受种种骇人伤害，包括性邀约、性剥削、勒索、诱骗、绑架和强奸。
 
-姜德果去年9月官宣被查。中国官方今年3月通报，姜德果严重违纪违法被开除党籍，并指他私自收听、留存有严重政治问题的音频资料，对抗组织审查。
+委员会和两州政府依据《儿童网络隐私保护法》和州消费者保护法索赔，并要求审计Roblox从虚拟货币赚取的利润，以及向消费者作出赔偿。
 
-滨州市中级人民法院于2026年9月17日公开开庭审理了此案，姜德果当庭表示认罪悔罪。
+Roblox发言人说：“我们不同意这些有失偏颇的指控。”
 
-標籤：中共反腐
+发言人说，公司仍持有联邦贸易委员会儿童隐私保护计划的认证，也是业内最早要求用户在聊天前核实年龄的公司之一，今后将继续加强对年幼用户的保护。
 
+Roblox此前说，美国用户须完成年龄验证才能与其他玩家聊天，未成年人也只能与年龄相近的用户聊天。公司今年较早时还为年幼用户推出按年龄划分的账户，并限制他们可玩的游戏。
 
----
-### 庄慧良：台湾近半世纪最热经济增长为何多数人无感？
+Roblox是全球最大的游戏平台之一，允许用户自行设计游戏和与其他用户一起玩游戏。自发生成年性侵犯者通过平台接触儿童的事件后，Roblox在全球各地受到严格审视。
 
-*2026-12-22 05:00｜庄慧良*
+Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台让成年性侵犯者有机会锁定和接触儿童。美国近12个州也分别提起诉讼，Roblox今年4月支付3600万美元（约4683万新元），与其中三个州达成和解。
 
-庄慧良：台湾近半世纪最热经济增长为何多数人无感？
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43?w=1200&ssl=1&quality=75"></div>
-
-受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北一处巷弄，背后是地标建筑台北101，摄于12月7日。 （法新社）
-
-岁末年终，各大经济机构照例进行年终检讨，并预测明年经济前景。由于今年经济情势跌宕起伏太大，一位学者上周在一场座谈会上提到，台湾今年GDP（生产总值）预计成长13.28%，是1979年以来最高，他们的经济成长预测上修三次，“上修到自己都不好意思”。
-
-另一位投顾业业者自嘲说，台股曾经长达30年未能突破1万2682点，但受惠于AI（人工智能），台股10月6日来到4万9968点，差32点就到5万点，当时业界都乐观认为5万点是低标，很可能会到6万点；现在讨论的却是会不会跌到3万以下，“我在证券业操盘37年，没见过这种行情。现在要存活非常困难，但肯定很有韧性”。
-
-受惠于AI出口畅旺，主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点，中央银行12月17日进一步上修至13.5%。10月出口967亿6000万美元（下同，1259亿新元）也攀上新高峰，官方预测明年会超过一万亿美元。
-
-何立峰：中日加强经贸合作符合双方利益 但需良好政治基础
-
-標籤：台湾、经济、新台币、中国早点、台湾经济
+標籤：美国、网络游戏、网络安全、儿童、游戏
 
 
 ---
@@ -842,7 +882,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 他说：“在我的整个政治生涯中，我从未收受任何贿赂。”他也要求鲁比奥及其他美国官员公开说明他涉嫌哪些不当行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=1200&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cb48357ae7646d0aae3464758fa470c41dd83e35fdd805b04cc54fcc3be368e?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴领导人回应特朗普威胁 若遭袭击将奉上“人间地狱”</em></p>
 
@@ -866,7 +906,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 *2026-12-22 09:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳洲最大连锁超市伍尔沃斯因黑客攻击估计损失超过1亿美元（约1.3亿新元），网上购物服务要到明年才能恢复。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲最大连锁超市伍尔沃斯因黑客攻击估计损失超过1亿美元（约1.3亿新元），网上购物服务要到明年才能恢复。 （路透社）</em></p>
 
 澳大利亚内政部长伯克警告，犯罪团伙可能利用近期网络攻击中窃取的资料发动第二波攻击，并借助人工智能（AI）骗取民众信任，呼吁民众提高警惕。
 
@@ -974,83 +1014,43 @@ Opus 5.6每输入100万个词元收费4美元，每输出100万个词元收费20
 
 Anthropic也推出Claude 3D Builds功能，可根据用户的描述生成三维模型，并将模型传送至3D打印机打印。
 
-Anthropic星期一较早时也修订了《Claude宪章》，以防范自主性日益增强的AI代理（agent）遭到滥用。
+路透社另报道，Anthropic星期一较早时也公布修订后的《Claude宪章》，以防止AI模型擅自采取行动，确保能力日益强大的AI系统仍受人类控制。
+
+根据新版宪章，Claude须标记可疑指令，通报自身或其他AI系统未经授权的行为，并在采取可能造成破坏的行动前，先获得人类确认。
+
+Anthropic说，若无法安全完成任务，Claude应停止工作，不能为了达到预期目标而绕过限制。
+
+Anthropic也完成一项为期14天的等待期试验，即在允许使用最新AI模型开发更强大的系统前，先等候14天，让人类有更多时间评估安全风险。公司说，试验达到主要目标，目前正考虑对未来的模型实施更严格的规定，或延长等待期。
 
 標籤：Anthropic、人工智能、AI
 
 
 ---
-### 以色列新总理将首晤特朗普 伊朗问题成首要议题
+### IREIT全球子公司败诉 须赔偿前德国租户1170万元
 
-*2026-12-22 08:21｜联合早报*
+*2026-12-22 11:12｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184eaad700c5b893912f2f8c1aedc5558981be47fa35146b94e72b3a9ee6c2d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b749db2769382d3775d947958c0a7ca3d676112959082f4d5b1d33864b84def9?w=1200&ssl=1&quality=75"></div><p align="center"><em>IREIT全球早前拒绝德国退休保险联盟的付还要求。图为信托的德国柏林办公房地产Berlin Campus。 （IREIT全球提供）</em></p>
 
-以色列新任总理艾森科特星期二将首次与美国总统特朗普举行会谈，伊朗问题将是首要议题。艾森科特希望借此行展现与前任总理内坦亚胡不同的执政风格，表明自己是美国值得信赖且愿意合作的盟友。
+IREIT全球（IREIT Global）子公司败诉，须向德国柏林办公房地产Berlin Campus的前主要租户德国退休保险联盟（Deutsche Rentenversicherung Bund）支付750万欧元和诉讼费用，总额估计840万欧元（约1170万新元）。
 
-综合法新社和彭博社报道，艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。
+信托管理公司星期一（12月21日）闭市后透露，柏林第二地区法院裁定子公司须承担连带责任，向德国退休保险联盟支付约750万欧元，外加德国央行基准利率5个百分点以上计算的利息，同时得承担84%的诉讼费用。
 
-一名白宫官员星期一告诉法新社，特朗普期待听取艾森科特亲自阐述如何加强以色列安全、促进区域稳定，以及进一步巩固美以两国的伙伴关系。
+管理公司透露，包括截至今年底累计的利息和预估诉讼费用，估计须付840万欧元。相关利息将继续累积，直到案件审结为止。公司目前正与法律顾问商讨下一步行动。
 
-这名官员透露，两国领导人预计将讨论如何阻止伊朗取得核武器、推进特朗普提出的加沙20点和平计划、维护约旦河西岸稳定，以及拓展以色列与周边国家实现和平的机会。
+德国退休保险联盟是在2024年向信托支付1550万欧元，作为将Berlin Campus恢复到原状的损坏费用补偿。
 
-美国也希望推动以军从黎巴嫩南部重新部署。目前，黎巴嫩军方在接管真主党控制地区方面取得进展。
+后来，信托子公司 收到德国退休保险联盟的法律信件 ，后者要求付还840万欧元和有关法律费用，认为延长租约协议中有关支付损坏费用补偿的要求没理由，有关条款无效。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10fd407ac169cefcc9ec679220a1ada7a528d69a1ba3d336678c67bebef63feb?w=1200&ssl=1&quality=75"></div><p align="center"><em>IREIT全球第三季承诺租用率维持94.4%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+鉴于子公司在诉讼中败诉，管理公司将在信托截至今年12月31日的财年财务报表中计提相关拨备。
 
-曾任以军总参谋长的艾森科特本月10日取代内坦亚胡出任总理，承诺结束前任政府造成的政治分裂。尽管特朗普与内坦亚胡关系密切，但他对艾森科特上台表示欢迎，并相信艾森科特将是美国应对伊朗问题的可靠伙伴。
+根据模拟测算，假设相关款项在今年6月底完成支付，信托2026财年的每单位派息将从0.74欧分降至0.12欧分，每单位净有形资产也会从0.315欧元降至0.309欧元。
 
-美以约10个月前对伊朗发动战争。艾森科特与内坦亚胡对于如何处理伊朗战事，包括是否恢复军事打击，存在分歧。
+IREIT全球在新加坡交易所同时以新元和欧元报价交易。截至星期二（22日）上午10时50分，信托股价上涨0.63%至0.16元；以欧元计价的股价持平于0.128欧元。
 
-面对内坦亚胡的抨击，艾森科特已明确表明，将继续在加沙展开军事行动，直至瓦解哈马斯，但同时也会推进特朗普去年10月提出的加沙和平计划。
-
-艾森科特星期一与特朗普主导成立的和平委员会举行会谈。委员会随后发表声明说，哈马斯拥有一个真正但有时限的机会放下武器。
-
-艾森科特警告，若哈马斯拒绝解除武装，以色列将动用武力来实现这一目标。
-
-尽管内坦亚胡政府去年10月接受加沙停火协议，促成剩余人质获释，但以军仍持续在加沙展开军事行动。加沙当局称，以军星期一的袭击造成八名巴勒斯坦人死亡。
-
-標籤：美国、以色列、艾森科特、特朗普
-
-
----
-### 白宫助阿联酋企业争金矿 鲁比奥喊停
-
-*2026-12-22 07:58｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d27d7aa3185a21e3046ffc401e52bc089885f8b3dbb68563a7a28ca991ddd82d?w=1200&ssl=1&quality=75"></div><p align="center"><em>鲁比奥在美国中期选举前夕告诫幕僚，避免参与可能引起利益冲突质疑的交易。 （路透社档案照片）</em></p>
-
-白宫曾出面协助一家与美国总统特朗普家族有商业联系的阿联酋企业，争取委内瑞拉一个大型金矿项目的多数股权。美国国务卿鲁比奥担心此举引发利益冲突的质疑，要求政府停止介入，交易随后陷入停顿。
-
-路透社星期一（12月21日）独家引述六名知情人士报道，白宫今年夏天要求时任白宫幕僚长怀尔斯的办公室出面，推动总部设在美国的金矿公司Gold Reserve接受一项协议，让阿联酋国际资源控股公司（IRH）取得Siembra Minera金矿项目的多数股权。
-
-这是委内瑞拉规模最大的未开发采矿项目之一。
-
-两名知情人士说，负责美国对委内瑞拉政策的鲁比奥9月17日在白宫一场闭门会议上指出，政府应停止干预这个项目，因为此举可能让人觉得政府有意让一家与特朗普家族有联系的企业获益。
-
-Gold Reserve本月在美国得克萨斯州一家法院起诉IRH等公司，指IRH非法取得金矿项目权益，白宫也不当介入，为IRH提供协助。Gold Reserve要求赔偿至少12亿美元（约15.6亿新元）。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/701621d7d03415f51b670f69a3c97920a6c90d3f3818b600212a2f58c7c84c98?w=1200&ssl=1&quality=75"></div><p align="center"><em>与万斯为党内初选暗流涌动 鲁比奥：共和党2028年恐难保白宫</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47dc7f014cf8b58fc29de582c26e381248944dd33ebb52c4656c5c65e9c9779a?w=1200&ssl=1&quality=75"></div><p align="center"><em>加密货币价格暴跌 特朗普家族数天蒸发近8.4亿新元</em></p>
-
-Gold Reserve也指IRH要求它支付12亿美元，换取项目20%的股权。
-
-IRH否认诉讼中的指控，并在给路透社的声明中说，公司已就金矿项目达成协议，正等待美国财政部发放许可证，但没有说明与哪一方达成协议。
-
-知情人士说，若没有鲁比奥首肯，美国财政部外国资产控制办公室不太可能发放许可证。
-
-鲁比奥关注的另一个问题是，Gold Reserve曾寻求特朗普的女婿布洛斯（Michael Boulos）协助，游说美国政府帮助公司取回2022年被委内瑞拉前总统马杜罗撤销的45%项目股权。
-
-IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安全顾问。《华尔街日报》早前报道，塔赫农支持的一家投资机构去年斥资5亿美元，购入特朗普父子创办的加密货币公司世界自由金融49%的股权。
-
-彭博社和《纽约时报》也曾报道，塔赫农支持的企业投资了特朗普另一名女婿库什纳创办的投资公司。路透社未能独立核实这些报道。
-
-美军今年1月抓获马杜罗后，特朗普政府实际上掌控了委内瑞拉。美国官员从3月起协助Gold Reserve与委内瑞拉政府接洽，争取取回项目权益。
-
-標籤：委内瑞拉、白宫、鲁比奥、特朗普政府
+標籤：房地产投资信托、德国、法律
 
 
 ---
@@ -1070,7 +1070,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 地段靠近裕廊区域线第二阶段的卓源（Toh Guan）地铁站，预计在2028年中通车。
 
-裕廊东1道的这幅EC地段招标截止日期是2027年4月6日，中午12时。
+裕廊东1道的这幅EC地段招标截止日期是2027年4月6日中午12时。
 
 海军部径EC地段投标遇冷 森联集团出震撼性低尺价428元
 
@@ -1079,6 +1079,8 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 荷兰坪和柏拉雅弄私宅地段推出 共可建约1305个单位
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ebe5878522f65567707c085d91971e7ea80fe478063972aa74fec15efeafd445?w=1200&ssl=1&quality=75"></div>
+
+IREIT全球子公司败诉 须赔偿前德国租户1170万元
 
 標籤：建屋发展局、执行共管公寓、裕廊东、招标、房地产、房产
 
@@ -1138,7 +1140,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div>
 
 天然煤矿脱售印尼基础设施业务6.7%股权
 
@@ -1152,7 +1154,7 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 
 *2026-12-22 09:04｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41f4f5f0a0053d94632c3d24a15aa82d5fe25d596d84b0350f53fd9a45e2d60a?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然煤矿早前宣布，将旗下位于印度尼西亚南苏门答腊的综合运输道路及码头基础设施出租给第三方使用。 （天然煤矿提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41f4f5f0a0053d94632c3d24a15aa82d5fe25d596d84b0350f53fd9a45e2d60a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>天然煤矿早前宣布，将旗下位于印度尼西亚南苏门答腊的综合运输道路及码头基础设施出租给第三方使用。 （天然煤矿提供）</em></p>
 
 天然煤矿集团（Geo Energy）子公司与瑞士私人大宗商品投资公司Resource Invest AG（简称ResInvest）签署协议，后者以1亿零50万美元（约1亿3074万新元）收购集团旗下印尼PT Marga Bara Jaya（简称MBJ）6.7%的股权。
 
@@ -1164,9 +1166,9 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 在满负荷运营状态下，MBJ预计每年可带来约5亿美元的额外收入，并为集团贡献超过2亿5000万美元的年度息税折摊前盈利（EBITDA）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/77652bd083b26426951f0ef89c8c98f4601ffddf011f029f7ba6c60ad258242e?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然煤矿等三股月底纳入iEdge Singapore Next 50</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77652bd083b26426951f0ef89c8c98f4601ffddf011f029f7ba6c60ad258242e&q=75"></div><p align="center"><em>天然煤矿等三股月底纳入iEdge Singapore Next 50</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/401a39ae554560e3f07c6980e82ba0ba682135e55a3365931984bfdd3f0a1096?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然煤矿集团签第三方基建使用协议 预计可创收约4亿2700万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F401a39ae554560e3f07c6980e82ba0ba682135e55a3365931984bfdd3f0a1096&q=75"></div><p align="center"><em>天然煤矿集团签第三方基建使用协议 预计可创收约4亿2700万元</em></p>
 
 天然煤矿指出，ResInvest收购将加快公司转型为多元化、垂直整合的能源与基础设施集团，进一步拓展稳定的经常性收入来源及长期增长潜力。
 
@@ -1180,7 +1182,7 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 *2026-12-22 08:47｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4afe848bb03bd4c705566dbd5cf70f53fc3f55519e2c1b46908fea5ba16320a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4afe848bb03bd4c705566dbd5cf70f53fc3f55519e2c1b46908fea5ba16320a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 圣诞佳节临近，市场交投静淡，美国大型科技股上涨带动三大股指在星期一（12月21日）集体走高。
 
@@ -1192,7 +1194,7 @@ Meta和亚马逊（Amazon）分别上涨约1.4%和2%，苹果则上涨约1%。�
 
 美光科技（Micron Technology）下跌0.8%，超微半导体（AMD）股价下滑1.5%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=1200&ssl=1&quality=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
 
 Anthropic股价下跌4.2%，写下自12月7日以来最大单日跌幅。Anthropic首次纳入纳斯达克100指数交易，但随着“被动买入”效应逐渐消退，股价回落。上星期五（18日），公司股价飙升13%，市值一度突破2万亿美元。
 
@@ -1240,6 +1242,8 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 消息：获GIC支持的印度班丹金融服务探讨2027年上市 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1275d31a9443594324fcda1f5e96348ce74419bce1edc3823f85776d4a64a6a0?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据伦敦证券交易所集团（LSEG）的数据，截至12月17日，印度今年的IPO集资额约为201亿4000万美元，共有约290家公司上市，在全球排名第三，仅次于美国和中国。图为印度国家证券交易所（NSE）。 （路透社档案照片）</em></p>
+
 三名知情银行家星期一（12月21日）透露，获得 新加坡政府投资公司 （GIC）支持的印度班丹金融服务（Bandhan Financial Services），已开始与投资银行进行初步洽谈，探讨在2027年首次公开售股（IPO）的可能性。此前，公司已搁置出售战略性股权的计划。
 
 路透社星期一发自孟买的报道引述其中一名银行家指出，这可能成为印度明年规模最大的金融服务业上市项目之一。
@@ -1252,7 +1256,7 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71675e0a1208368fce0cb026c3afe6efaa0138dcca1ce9bf3fc3d5e46fb985c6&q=75"></div><p align="center"><em>主权基金占全球百大资产所有者总额41.2%创新高 GIC“亚洲五强”中排第四</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff6dda6ce23c39cae7988cccbc1b199079980335137a330eba9ff50b240c4bf7?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国拟实施新税制 GIC等主权财富基金重审房地产投资</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff6dda6ce23c39cae7988cccbc1b199079980335137a330eba9ff50b240c4bf7&q=75"></div><p align="center"><em>英国拟实施新税制 GIC等主权财富基金重审房地产投资</em></p>
 
 班丹金融服务是印度储备银行注册的核心投资公司（Core Investment Company，简称CIC），也是班丹集团的发起人及投资控股实体，旗下包括班丹金融控股和班丹银行。
 
@@ -1266,7 +1270,7 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 班丹金融控股、高盛、杰富瑞和Axis Capital均未回复电邮询问。
 
-標籤：印度、新加坡政府投资公司、首次公开售股
+標籤：印度、新加坡政府投资公司、首次公开售股、IPO
 
 
 ---
@@ -1274,7 +1278,7 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 *2026-12-21 22:31｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e92974cc266764ccb4677f6702c13dcb91b28a4f11b80db42347aa4cbee70ddf?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据BMI今年7月的报告，新加坡拥有66座在运营的数据中心，总容量超1.46吉瓦（等于1460兆瓦），马来西亚和印度尼西亚两国合计也不及这个容量。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe92974cc266764ccb4677f6702c13dcb91b28a4f11b80db42347aa4cbee70ddf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>根据BMI今年7月的报告，新加坡拥有66座在运营的数据中心，总容量超1.46吉瓦（等于1460兆瓦），马来西亚和印度尼西亚两国合计也不及这个容量。 （档案照片）</em></p>
 
 尽管 美国在11月中宣布 针对新加坡等五国更严格的先进半导体出口管制，亚马逊云科技（AWS）和冬海集团（Sea）仍在 12月分别宣布在新加坡推进100兆瓦 和40兆瓦的数据中心项目。新管制是否影响新加坡数据中心领域接下来的发展，备受关注。
 
@@ -1286,11 +1290,11 @@ MBJ在今年7月开始营运，综合基础设施包括位于印度尼西亚南�
 
 BMI答复《联合早报》询问时指出，新管制对新加坡零售型托管（retail colocation）数据中心的影响有限，因为这个市场的客户通常自行采购伺服机，且它们的高性能图形处理器（GPU）采购规模较小，主要用于本土需求用途。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0&q=75"></div><p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0?w=1200&ssl=1&quality=75"></div><p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa6eb3d908947de91fd84846eeec9c2646c49896d0f7a746f4623286affbc501?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨莉明：新加坡尽力获取先进晶片 也致力于AI能力建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa6eb3d908947de91fd84846eeec9c2646c49896d0f7a746f4623286affbc501&q=75"></div><p align="center"><em>杨莉明：新加坡尽力获取先进晶片 也致力于AI能力建设</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ef2abe246b328514881f4c7904f3832765db59838a12e30401588006e6049b4?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ef2abe246b328514881f4c7904f3832765db59838a12e30401588006e6049b4&q=75"></div>
 
 不过，BMI也指出，新管制针对向中国人工智能（AI）公司出租GPU算力的超大规模云服务商及新兴云服务商（neoclouds），因此下行风险主要会集中在拥有大型中国客户群的批发型托管（wholesale colocation）数据中心运营商身上。
 
@@ -1350,7 +1354,7 @@ BMI分析师认为，新加坡应能保持东南亚优质数据中心枢纽的�
 
 双方也同意在12月21日下午4时前撤回各自发起的诉讼。不过，卓越自动系统提醒，截至文告发布时，相关法律程序尚未正式撤销。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/349d212a2821c9759b95cae0d7c63b4f2c30eac4ef4d47e3b17047013e769fbc?w=1200&ssl=1&quality=75"></div><p align="center"><em>遭前保荐机构申请清盘 卓越自动系统陷财务与除牌危机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F349d212a2821c9759b95cae0d7c63b4f2c30eac4ef4d47e3b17047013e769fbc&q=75"></div><p align="center"><em>遭前保荐机构申请清盘 卓越自动系统陷财务与除牌危机</em></p>
 
 这起纠纷源于ZICO Capital向卓越自动系统追讨拖欠的服务费。今年7月，ZICO Capital向公司发出涉及约64万3500元款项（包括利息）的法定追债信。卓越自动系统对有关索偿提出异议，并入禀法庭，向ZICO Capital索偿约679万元及利息。
 
@@ -1380,7 +1384,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 每股1.5分的献议价，比公司股票上星期四（17日）的最后成交价1.4分高出7.14%，较过去一个月的成交量加权平均股价高出15.38%，与过去三个月和六个月的平均股价持平，但比过去12个月的平均股价低11.76%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=1200&ssl=1&quality=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75"></div><p align="center"><em>美科技股提振 亚股提前迎来“圣诞老人行情”海指涨逾1%</em></p>
 
 这项收购献议的生效条件是，截至献议截止时，黄德华与一致行动方的合计持股须超过公司总投票权的50%。
 
@@ -1395,42 +1399,6 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 一合环保控股星期一闭市报0.017元，无起落。
 
 標籤：股市、股票
-
-
----
-### 胜科工业总裁黄锦贤获54万股奖励股票 价值约345万元
-
-*2026-12-21 21:03｜李娅宁*
-
-胜科工业（Sembcorp Industries）集团总裁兼首席执行官黄锦贤获得54万股奖励股票，直接持股比率从0.46%增至0.49%。
-
-胜科工业总裁黄锦贤获54万股奖励股票 价值约345万元
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dbecd3c9197af71e168a47915cfea1ca91f12b67245bf1b6b24b9f3da7153a9e?w=1200&ssl=1&quality=75"></div>
-
-胜科工业股价星期一闭市涨0.47%，报6.38元。以当日股价计算，集团总裁兼首席执行官黄锦贤（图）这次获得的奖励股价值约345万元。 （档案照片）
-
-（Sembcorp Industries）集团总裁兼首席执行官黄锦贤获得54万股奖励股票，直接持股比率从0.46%增至0.49%。
-
-根据胜科工业星期一（12月21日）披露的股权变动文件，黄锦贤此前获授予的54万股奖励股票当天正式归属，使他直接持有的公司股票由821万2497股增至875万2497股。
-
-截至12月21日，胜科工业的已发行股票总数约为17亿8164万股，不包括库存股。
-
-胜科工业股价星期一闭市涨0.47%，报6.38元。以当日股价计算，黄锦贤这次获得的奖励股价值约345万元。
-
-胜科对美光合约供电容量增至1300兆瓦 联营圣诺哥能源斥资25亿元扩建发电站
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe6db00351364e58deb1e61d8f8b8aa6fd3d668933b5832f7021413b720e430e?w=1200&ssl=1&quality=75"></div>
-
-胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae440022a3668ce20e2c2ce5b7ba8a23066025887d8b355386c57bae4c3edb53?w=1200&ssl=1&quality=75"></div>
-
-布米达马农业已应环境局要求提交文件及资料
-
-一合环保控股执行主席以每股1.5分提出强制收购献议 拟保留上市地位
-
-標籤：胜科工业、股票
 
 
 ---
@@ -2132,6 +2100,52 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 
 ---
+### 我国委任第二批专家团 为明年接受国际原子能机构核能评估做准备
+
+*2026-12-21 20:05｜谢慧平*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F795acd4522989ac3cc96b9d8fbdeb5c4e6c2387e0c982ef0a205eb174bf17faf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>永续发展与环境部长傅海燕星期一在脸书贴文说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。” （取自傅海燕脸书）</em></p>
+
+我国委任第二批由13名独立专家和五家企业组成的专家团，协助新加坡在核能领域建立能力，为明年接受国际原子能机构的评估做准备。
+
+根据政府电子商务网站GeBIZ日前发布的消息，新委任的专家团包括联合国 国际原子能机构 （IAEA）的前职员，例如废料与环境安全科前部门主管奥雷尔（Stanley Andrew Orrell），以及来自核能先进国家的专家，包括曾任职于法国原子能委员会的核能咨询公司Nuclear 21高级专家菲奥里尼（Gian Luigi Fiorini）。
+
+根据GeBIZ的招标信息，这批专家团的委任期将到2031年11月。
+
+新加坡尚未决定是否部署核能， 能源市场管理局 发言人答复媒体询问时指出，当局先后委任了两个专家团，以支持新加坡更好地了解核能，并在这一领域建立能力。
+
+第一批专家团 在今年10月公布，由咨询公司组成，负责开展详细的研究与分析；第二批专家团则汇聚了经验丰富的核能专家，为政府的评估工作提供专业建议和独立视角。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb06410684b19d69cb329ba429154afc529fbbb8a7df462f8e0b30768bbe9d104&q=75"></div><p align="center"><em>初步研究：若建地下核废料封存库 新加坡没有地质障碍</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70448ffc1306a8dd2b1cfa20b1dfc2c53d20a58f1932bda8cefb93b2a5838d93&q=75"></div><p align="center"><em>政府委聘顾问团 为我国考虑发展核能做准备</em></p>
+
+能源局说，这两个专家团发挥互补作用，都将支持新加坡明年接受国际原子能机构“综合核基础设施评估”（Integrated Nuclear Infrastructure Review，简称INIR）第一阶段评估的准备工作。
+
+发言人强调，新加坡尚未就是否部署核能做出决定，这些举措将有助于新加坡在充分了解情况的基础上，评估核能是否可能是未来的一种可行选择。由于新加坡在核能领域的能力建设工作将在评估工作结束后继续推进，两个专家团在2027年后仍将继续为政府提供服务和专业知识。
+
+综合核基础设施评估的项目涵盖核安全、法律框架、环境保护、人力资源发展，以及放射性废料管理等19个领域，用于判断一个国家是否具备能力，从而决定要不要采纳核能。
+
+据报道，我国已着手准备自评报告，汇报在这些领域的进展。原子能机构预计在明年派专家来新实地考察一周，给予初步评估，并在明年或后年发布最终报告，提出改进建议。能源局会在最终报告出炉后对外公布。到时，我国可根据评估结果，判断自身的准备情况，从而决定是否采纳核能。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ab1ae22c86376e7cf1204a2091dc3c89d8a737b232bef5ac64b1e77eb91d2a0&q=75"></div><p align="center"><em>永续发展与环境部长傅海燕（右二）不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。（取自傅海燕脸书）</em></p>
+
+永续发展与环境部长 傅海燕 星期一（12月21日）在社交媒体发文时透露，她不久前走访了芬兰的核能设施，了解当地如何安全和负责任地使用核能。
+
+其中包括芬兰最新的奥尔基洛托3号（Olkiluoto 3）核反应堆，其发电量约占芬兰总发电量的14%。“能够亲眼目睹它先进的技术、多层级的安全系统，以及由全面的内部培训计划、高等教育机构和产业生态系统所支持的一支能力出众的多学科人才队伍，真令人大开眼界。”
+
+她也到翁卡洛（Onkalo），走访深入地下超过400米的全球首座乏核燃料深层地下处置库。傅海燕说，这个已获得营运执照的新设施，显示长期废物管理可以安全且可持续地进行，从而为子孙后代提供保障。
+
+傅海燕也参观了芬兰辐射与核安全局的应急响应中心。她说，此行让她更深刻地认识到，无论新加坡最终是否决定部署核能，为本区域可能发生的核与辐射紧急情况做好准备都至关重要。
+
+傅海燕说：“随着新加坡认真探讨部署核能的潜力，我们继续深化核安全方面的专业知识，并加强应急准备能力。这包括借鉴国际同行的经验，以增进我们的知识。”
+
+隶属新加坡国立大学的新加坡核研究与安全院（Singapore Nuclear Research and Safety Institute，简称SNRSI）和芬兰国家技术研究中心（VTT）不久前签署了五年合作谅解备忘录，加深核安全合作，并加强我国对新兴核技术的评估能力。
+
+標籤：傅海燕、核能、国际原子能机构、能源市场管理局
+
+
+---
 ### 受委调查官陈运琼 拥有丰富专业知识
 
 *2026-12-21 19:53｜林伟杰*
@@ -2148,9 +2162,9 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 他创办并担任总裁的 nTan Corporate Advisory 是一家精品企业咨询公司，专门提供企业财务与重组咨询，也提供财务调查及争议与诉讼相关的咨询服务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece&q=75"></div><p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27fc5bae7e3d196590ae8303643abbcf501df9a0f6fbda8403d807400a584e26?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡只是超速国际记账中心 尚穆根：参与业务环节完全合法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27fc5bae7e3d196590ae8303643abbcf501df9a0f6fbda8403d807400a584e26&q=75"></div><p align="center"><em>新加坡只是超速国际记账中心 尚穆根：参与业务环节完全合法</em></p>
 
 律政部于2025年4月委任他为新加坡知识产权局（IPOS）主席。他是在2019年4月加入知识产权局董事部，并在2020年担任副主席。
 
@@ -2166,7 +2180,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 19:23｜郭培贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04f12bb9cc9d8e64a9b5a9612adb991337af908ecffef670c853ae17dc1973f5?w=1200&ssl=1&quality=75"></div><p align="center"><em>资深外交官柏罕加福（Burhan Gafoor）受委出任我国下一任驻美国大使。他1988年加入外交部，曾任新加坡常驻纽约联合国代表长达10年。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04f12bb9cc9d8e64a9b5a9612adb991337af908ecffef670c853ae17dc1973f5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>资深外交官柏罕加福（Burhan Gafoor）受委出任我国下一任驻美国大使。他1988年加入外交部，曾任新加坡常驻纽约联合国代表长达10年。 （数码发展及新闻部提供）</em></p>
 
 拥有近40年外交经验、曾任我国常驻联合国代表长达10年的资深外交官柏罕加福，将出任新加坡下一任驻 美国 大使。
 
@@ -2178,9 +2192,9 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 他也曾于2007年至2010年担任新加坡驻法国和葡萄牙大使，2004年至2007年出任我国常驻日内瓦联合国代表，兼任驻土耳其大使。2002年至2004年，他是时任总理 吴作栋 的新闻秘书。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0847aa968de4db1131777d0333424d0616dfcb9070650782704c571289316a32?w=1200&ssl=1&quality=75"></div><p align="center"><em>尚穆根：回应美国晶片关注同时 坦诚透明处理对华关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0847aa968de4db1131777d0333424d0616dfcb9070650782704c571289316a32&q=75"></div><p align="center"><em>尚穆根：回应美国晶片关注同时 坦诚透明处理对华关系</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0&q=75"></div><p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/52d1f478b166e77da65e40604552cdafb4e6931096133056c374a0e5970f8ab0?w=1200&ssl=1&quality=75"></div><p align="center"><em>卷入美国收紧先进晶片出口管制风波 七大重点看新加坡如何应对</em></p>
 
 柏罕加福也曾在联合国担任多个要职，包括在2019年至2020年及2023年至2024年两度出任联合国大会副主席，以及在2021年至2025年担任联合国网络安全开放式工作组主席。
 
@@ -2200,7 +2214,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 19:09｜谢慧平*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37c3ff62b369881cb66849e4f286eae9cacd963593fc7380e333cc6a1e85ed9e?w=1200&ssl=1&quality=75"></div><p align="center"><em>有关研究将在新中两地的九家医疗中心招募约5000名参与者，测试以人工智能（AI）工具通过常规心脏超声波扫描，来识别心脏淀粉样变性的可靠性。 （示意图／iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37c3ff62b369881cb66849e4f286eae9cacd963593fc7380e333cc6a1e85ed9e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>有关研究将在新中两地的九家医疗中心招募约5000名参与者，测试以人工智能（AI）工具通过常规心脏超声波扫描，来识别心脏淀粉样变性的可靠性。 （示意图／iStock）</em></p>
 
 心脏淀粉样变性这类心脏疾病现在已有有效疗法，越早治疗，疗效越好，可是这种疾病往往在发展到晚期才被确诊。为此，新加坡国家心脏中心和新加坡国立大学心脏中心等机构，将与中国心脏病专家携手，联合研究是否可借助 人工智能 更早检测出这个疾病。
 
@@ -2212,9 +2226,9 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 数据显示，全球约10%的心力衰竭者有罹患此病的潜在风险；在60岁以上的老年心衰患者中，患病率估计达13%。尸检研究也发现，85岁以上逝者中多达25%有患上此病迹象。本地至今未有这方面的可靠数据。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04a74c68394f9a4ed180f1290635b12498c3c673ce9af51a2f67786c76393a71?w=1200&ssl=1&quality=75"></div><p align="center"><em>本地研发AI平台 60秒内评估心肌损伤助及早诊治</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04a74c68394f9a4ed180f1290635b12498c3c673ce9af51a2f67786c76393a71&q=75"></div><p align="center"><em>本地研发AI平台 60秒内评估心肌损伤助及早诊治</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b54b4858d679ac58a8436037854ddf616950671e202ff75e49ec0e975055dc8?w=1200&ssl=1&quality=75"></div><p align="center"><em>本地开发新技术 助“无病因”心脏病患获诊治</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b54b4858d679ac58a8436037854ddf616950671e202ff75e49ec0e975055dc8&q=75"></div><p align="center"><em>本地开发新技术 助“无病因”心脏病患获诊治</em></p>
 
 由于常规心脏超声波检测无法可靠标记出这个异常情况，必须由受过专业训练、能够识别细微特征的专科医生来判读。然而，并非所有医院都具备同等的专业能力，因此临床漏诊情况普遍，等到患者最终确诊时，往往已错失治疗良机。
 
@@ -2234,7 +2248,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 18:28｜陆佳丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcc495ea4154797019ff37b1cefe4610435c932ec15d80301609a297842e6996?w=1200&ssl=1&quality=75"></div><p align="center"><em>“牛车水广州腊味”摊主叶伟强再次标得年货市场的两个“旺摊”。他透露，标价比2024年少了超过一半。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcc495ea4154797019ff37b1cefe4610435c932ec15d80301609a297842e6996%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>“牛车水广州腊味”摊主叶伟强再次标得年货市场的两个“旺摊”。他透露，标价比2024年少了超过一半。 （档案照片）</em></p>
 
 距离 农历新年 还有一个多月， 牛车水年货市场 摊位竞标结果已出炉。腊味摊主以6000元标得“旺摊”，业者新加坡夜市则标得10多个摊位。面对网购平台、超市及邻里市集的多重竞争，受访摊主估计生意将受一定影响，但仍有信心凭熟客和特色年货守住营业额。
 
@@ -2246,9 +2260,9 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 为了让自己投标时压力没那么大，他早在本月就租下距离“旺摊”约8米的五个摊位，售卖腊味，月租2000元，为期两个月。去年没标到摊位的他，也在年货市场附近租下摊位售卖腊味，但去年的生意并不好。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff759f8aa363ffd844cde056e0099ddcb5c9ea1dabab69f54cd07de23ba36a62f&q=75"></div><p align="center"><em>新加坡金条需求逐年增 大华：今年迄今销量已增两倍</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92339389f4779ad82e344e94aead7744d177d2a853b289242b15f49ea90ef475?w=1200&ssl=1&quality=75"></div><p align="center"><em>新邮政推出羊年生肖邮票 12月8日起可上网预购</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92339389f4779ad82e344e94aead7744d177d2a853b289242b15f49ea90ef475&q=75"></div><p align="center"><em>新邮政推出羊年生肖邮票 12月8日起可上网预购</em></p>
 
 王裕铨（64岁）每逢农历新年就会到朋友的年饼摊位帮忙，至今已有10年。据他观察，本地超市售卖的年饼不仅种类繁多，价格也便宜，加上邻里的新年市集也来分一杯羹，导致牛车水年货市场的年饼生意下滑，竞争更加激烈。
 
@@ -2272,25 +2286,25 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 17:55｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c40126a29da895ff9f3c21d17ea2288fcfc7a8529ef55b74ff35bb3d82345d5d?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨伟德（左起）、杨金英、杨爱娥和杨伟发在母亲陈亚礼的房间缅怀她。 （陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc40126a29da895ff9f3c21d17ea2288fcfc7a8529ef55b74ff35bb3d82345d5d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>杨伟德（左起）、杨金英、杨爱娥和杨伟发在母亲陈亚礼的房间缅怀她。 （陈斌勤摄）</em></p>
 
 读报遇到生字就圈起来问，拍照前口红不能少——本地107岁 人瑞 陈亚礼一生好学、爱美、不认老。她自幼丧母，经历日据时期，一生前后带大三代约20名孩子，却始终没有忘记学习，也没有放弃打扮自己。
 
 陈亚礼12月3日因病离世，享嵩寿107岁。她育有九名子女，另有24名孙辈、33名曾孙辈及13名玄孙辈。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5e32d82a3aed0a5968059ebb57c7965db58a38d964af258efdf030df8ad5fca?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈亚礼育有九名子女，另有24名孙辈、33名曾孙辈及13名玄孙辈。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5e32d82a3aed0a5968059ebb57c7965db58a38d964af258efdf030df8ad5fca&q=75"></div><p align="center"><em>陈亚礼育有九名子女，另有24名孙辈、33名曾孙辈及13名玄孙辈。（受访者提供）</em></p>
 
 家属在巴西立71街第770A座组屋楼下为她设灵五天。前国务资政 张志贤 和巴西立—樟宜集选区议员 英兰妮 也到场吊唁。两人与陈亚礼并无私交；张志贤在她100岁时曾以时任选区议员身份登门探访。陈亚礼生前的住家，如今位于英兰妮负责的选区内。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5b3d8d1b4b4ebee1609d7d2c4ad50f0852c06897e4811a1864913138ccfb7a5?w=1200&ssl=1&quality=75"></div><p align="center"><em>前国务资政张志贤和巴西立—樟宜集选区议员英兰妮也到场吊唁。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5b3d8d1b4b4ebee1609d7d2c4ad50f0852c06897e4811a1864913138ccfb7a5&q=75"></div><p align="center"><em>前国务资政张志贤和巴西立—樟宜集选区议员英兰妮也到场吊唁。（受访者提供）</em></p>
 
 陈亚礼的子女日前接受《联合早报》访问，讲述母亲的百年人生。
 
 陈亚礼1919年出生，父母原籍中国福建。她自幼丧母，跟随父亲另外两名妻子生活，小小年纪便承担大量家务，还要照顾年幼亲戚。后来父亲到新加坡经商，她随之前来，就此在本地扎根。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec1d5efebeff83f867b0bba8146254cd8cd403d94ab6378ac070b999ebf110d7?w=1200&ssl=1&quality=75"></div><p align="center"><em>日据时期为领米虚报八岁 99岁阿嫲“将错就错”一生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec1d5efebeff83f867b0bba8146254cd8cd403d94ab6378ac070b999ebf110d7&q=75"></div><p align="center"><em>日据时期为领米虚报八岁 99岁阿嫲“将错就错”一生</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7340973ecb15fe4ddcbda7f0fc62c5d3d0f01a3242224aaa1209468ce84265de?w=1200&ssl=1&quality=75"></div><p align="center"><em>退休仍务农15年 102岁人瑞安详逝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7340973ecb15fe4ddcbda7f0fc62c5d3d0f01a3242224aaa1209468ce84265de&q=75"></div><p align="center"><em>退休仍务农15年 102岁人瑞安详逝</em></p>
 
 排行第六的女儿杨金英（74岁，茶馆老板）说：“她小时候就好像一个免费工人，很辛苦。”
 
@@ -2302,15 +2316,15 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 杨金英说，母亲那个年代的女性鲜少有机会读书，因此格外重视子女教育。她常挂在嘴边的福建话是“路在口边”，鼓励孩子不懂就开口问，不要害怕发问。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d580671cee24b58d0ce5144be988bbc0cad85f8195674ef0bbf1cf595824c641?w=1200&ssl=1&quality=75"></div><p align="center"><em>虽然陈亚礼将人生大部分时间都用来照顾子女和打理家庭，但她还是抽出时间主动学习写字。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd580671cee24b58d0ce5144be988bbc0cad85f8195674ef0bbf1cf595824c641&q=75"></div><p align="center"><em>虽然陈亚礼将人生大部分时间都用来照顾子女和打理家庭，但她还是抽出时间主动学习写字。（陈斌勤摄）</em></p>
 
 陈亚礼也十分爱美。家中保留着一面据子女估计陪伴她约80年的镜子。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d710f6bdb5de5b36495f38e0744393223261f0ab5502074c6c9d1c83fa30988?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈亚礼生前几乎每天出门前都会在房间的镜子前打扮自己，还会让帮手和子女为她涂口红和指甲油。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d710f6bdb5de5b36495f38e0744393223261f0ab5502074c6c9d1c83fa30988&q=75"></div><p align="center"><em>陈亚礼生前几乎每天出门前都会在房间的镜子前打扮自己，还会让帮手和子女为她涂口红和指甲油。（陈斌勤摄）</em></p>
 
 每逢出门，她都会搭配衣服、鞋袜和手提包，拍照前少不了口红。杨伟发每隔几周为她理发，家人也曾带她美容、涂指甲油。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/474d961e9612dac17a09d043052fe9a91f9352db1a1e2c2452b2eede54ab7529?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈亚礼与子女们聚会时总会精心打扮自己，不但会请女儿们为她洗澡更衣和涂口红指甲，还会让杨伟发帮她打理发型。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F474d961e9612dac17a09d043052fe9a91f9352db1a1e2c2452b2eede54ab7529&q=75"></div><p align="center"><em>陈亚礼与子女们聚会时总会精心打扮自己，不但会请女儿们为她洗澡更衣和涂口红指甲，还会让杨伟发帮她打理发型。（受访者提供）</em></p>
 
 看到子女穿破洞裤，她还会打趣说：“你没钱买，我给钱你去买。”
 
@@ -2340,7 +2354,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 16:34｜黄佩玲*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d4d3f4e046ec215c8593ddd533b8b8b5e5ba2f12a514b9d551f89a0e77cbd6a?w=1200&ssl=1&quality=75"></div><p align="center"><em>被告布万共面对13项欺骗控状，其中12项涉及出租宿舍骗局。他早前在国家法院认罪后，被判坐牢四年又一个月。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d4d3f4e046ec215c8593ddd533b8b8b5e5ba2f12a514b9d551f89a0e77cbd6a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告布万共面对13项欺骗控状，其中12项涉及出租宿舍骗局。他早前在国家法院认罪后，被判坐牢四年又一个月。 （示意图）</em></p>
 
 一名男子设下出租 客工宿舍 骗局，在网上刊登虚假出租广告，还向宿舍业者索取相关文件，诱导10家公司误信租约是真实的，短短七个月内骗走超过40万元。
 
@@ -2352,9 +2366,9 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 事实上，被告无意支付宿舍业者租金，也不打算履行与受害人所签订的租约。短短七个月内，共有10家公司上当。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/840ece39ca5eef2685ebe10f15f59d77ea1192ae7d73213205a0c9ccc492f627?w=1200&ssl=1&quality=75"></div><p align="center"><em>假租房拍摄 四男涉串谋抵押他人房子骗逾600万元贷款</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F840ece39ca5eef2685ebe10f15f59d77ea1192ae7d73213205a0c9ccc492f627&q=75"></div><p align="center"><em>假租房拍摄 四男涉串谋抵押他人房子骗逾600万元贷款</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a69debd858472118411ae1c670017ea4d6ae4e9b698645a721e1214f5ca6f1a?w=1200&ssl=1&quality=75"></div><p align="center"><em>少妇看房还签协议 被“中介”骗1.5万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a69debd858472118411ae1c670017ea4d6ae4e9b698645a721e1214f5ca6f1a&q=75"></div><p align="center"><em>少妇看房还签协议 被“中介”骗1.5万元</em></p>
 
 其中一家受害公司HYS Enterprises原本计划安排57名客工入住宿舍，并以每名客工650元的月租计算，向被告预付了11万1150元款项。然而，被告实际上只与宿舍业者接洽以取得发票，双方根本没有签订租约。公司随后发现客工无法入住宿舍，被告谎称是因为原有租户不肯搬走，建议公司安排客工入住另一家宿舍，结果客工同样无法搬进宿舍，公司也未能取回款项。
 
@@ -2370,7 +2384,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 16:21｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d04d92043f67876047b302b268626cac60a7fff6dacab36111e152e5f54dc8b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>人工智能会否导致更多人“无工可做”，是打工族关切的课题。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd04d92043f67876047b302b268626cac60a7fff6dacab36111e152e5f54dc8b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人工智能会否导致更多人“无工可做”，是打工族关切的课题。 （档案照片）</em></p>
 
 “不必工作”与“没得工作”，看似意思相近，实则是云泥之别。
 
@@ -2382,9 +2396,9 @@ AI乐观论者宣称，AI技术成熟以后，能取代人们绝大部分的经�
 
 与此同时，从工作中解放，不再需要为工资劳动的人类，亦会有更多时间探索工作以外的精神追求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521?w=1200&ssl=1&quality=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521&q=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/763a27f5154033bbb4e7032625add04630f2e692a3941fa0f68f352a731ba607?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI能取代总理吗？黄循财总理：AI无法取代人情味 人类始终比机器珍贵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F763a27f5154033bbb4e7032625add04630f2e692a3941fa0f68f352a731ba607&q=75"></div><p align="center"><em>AI能取代总理吗？黄循财总理：AI无法取代人情味 人类始终比机器珍贵</em></p>
 
 但悲观论者则担忧，一旦AI大幅取代人们的工作，失去工作收入的人将陷入贫困。而AI所创造的财富，只会集中在少数科技巨擘及精英手中，造成贫富差距扩大，最终引发社会动乱。
 
@@ -2404,7 +2418,7 @@ AI创造的财富将集中于少数地区和个人，AI既得利益者“有钱�
 
 其中，白领职位空缺连续两个季度减少，且采用AI的本地企业比例持续上升，同时有越来越多引入AI的企业计划减少招聘或缩减人手。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/acafbb2d35544bb99e6a730d6e8ae8d0d2948c27a66da763ecc2289b6e3b00f0?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡裁员人数已连续五个季度上升。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Facafbb2d35544bb99e6a730d6e8ae8d0d2948c27a66da763ecc2289b6e3b00f0&q=75"></div><p align="center"><em>新加坡裁员人数已连续五个季度上升。（档案照片）</em></p>
 
 科技乐观论者往往以历史上工业革命、互联网革命等重大科技变革的成功先例，主张人们应张开双臂，全面拥抱AI这项新科技。
 
@@ -2440,7 +2454,7 @@ AI创造的财富将集中于少数地区和个人，AI既得利益者“有钱�
 
 *2026-12-21 15:52｜陈秋静*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d24809649197f63fb5fd4ad96ff3e03d2fc7b7763d3de8aebe3f92b62001cdf7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd24809649197f63fb5fd4ad96ff3e03d2fc7b7763d3de8aebe3f92b62001cdf7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 六旬阿叔在咖啡店内身亡。 （取自小红书）
 
@@ -2456,11 +2470,11 @@ AI创造的财富将集中于少数地区和个人，AI既得利益者“有钱�
 
 宏茂桥咖啡店持刀伤人案 嫌犯被捕警方起获疑似受管制药物
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a0135dc53bc355d0e506dccd7085678d897bf0152297e46ab5139401f73626e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a0135dc53bc355d0e506dccd7085678d897bf0152297e46ab5139401f73626e&q=75"></div>
 
 虎穴寺下山途中不适送院 狮城女游不丹猝逝
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/bffeb271c690782d193fdbb4c79a5b0e166fb8c3b683c3bd8f2a0e2564018b3a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fbffeb271c690782d193fdbb4c79a5b0e166fb8c3b683c3bd8f2a0e2564018b3a&q=75"></div>
 
 根据初步调查，案件没有涉及刑事成分，调查工作进行中。
 
@@ -2476,7 +2490,7 @@ AI创造的财富将集中于少数地区和个人，AI既得利益者“有钱�
 
 *2026-12-21 15:51｜王丝绮*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ada51500e89e2ba5db4573b958a5ca37f76173fcc64a579813ac7eeb90eea8c9?w=1200&ssl=1&quality=75"></div><p align="center"><em>一辆972号巴士与一辆罗厘发生碰撞，所幸巴士上的20多名乘客和车长，以及罗厘司机都安然无恙。 （读者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fada51500e89e2ba5db4573b958a5ca37f76173fcc64a579813ac7eeb90eea8c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一辆972号巴士与一辆罗厘发生碰撞，所幸巴士上的20多名乘客和车长，以及罗厘司机都安然无恙。 （读者提供）</em></p>
 
 公共巴士与罗厘相撞，20多名乘客被迫转乘另一辆巴士。
 
@@ -2490,7 +2504,7 @@ AI创造的财富将集中于少数地区和个人，AI既得利益者“有钱�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F193c4c55b47ccc48d9919cada4d97ca37b296f831513b97ba0ca5ca1662289a6&q=75"></div><p align="center"><em>武吉士惊险一幕：双层巴士撞顶棚 碎片砸中候车女子</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ae58ad1875782a9ff7887174f7333934e855f8c98e4c6b6053d5d5f9f7a263d?w=1200&ssl=1&quality=75"></div><p align="center"><em>疑打滑撞分界堤 巴士车头损毁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ae58ad1875782a9ff7887174f7333934e855f8c98e4c6b6053d5d5f9f7a263d&q=75"></div><p align="center"><em>疑打滑撞分界堤 巴士车头损毁</em></p>
 
 事发后，罗厘停在第二条车道，而巴士车身斜跨在第一和第二条车道。
 
@@ -2508,7 +2522,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 15:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf100e27e2ffea51fd9f9a79b0b91a43556022053ee78d4ee123a99cc3bc211e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《联合早报》记者假扮消费者进店调查，一名店员和“老板”轮番游说，一人负责提出更优惠的价格，另一人则在旁附和，不断强调产品的效果及优惠难得。 （早报摄影组摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf100e27e2ffea51fd9f9a79b0b91a43556022053ee78d4ee123a99cc3bc211e?w=1200&ssl=1&quality=75"></div><p align="center"><em>《联合早报》记者假扮消费者进店调查，一名店员和“老板”轮番游说，一人负责提出更优惠的价格，另一人则在旁附和，不断强调产品的效果及优惠难得。 （早报摄影组摄）</em></p>
 
 七旬老伯疑遭护肤品店员强卖1200元产品，路人上前解围，反被店员指“影响生意”。《联合早报》记者假扮顾客暗访发现，店员与一名自称“老板”的男子轮番推销，从五折优惠到加送赠品，不断加码试图促成交易。
 
@@ -2516,19 +2530,19 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 贾发力上前以“你的太太在等你”为由尝试带老伯离开，却遭店员阻止，反指他“影响我们的销售！”店员还找来同事阻止他干预，贾发力于是威胁报警，并坚持带走老伯。老伯过后说，两名店员一直坚持要他购买护肤品，甚至不让他离开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa9306147403092b61d182eb530d81f721c405c928b34be99cb6dbfa10b28afca&q=75"></div><p align="center"><em>根据网友分享的照片，一名头发花白的乐龄男子坐在BonAge店外的试用台旁，两名女店员则坐在他对面，向他展示一瓶护肤品。（取自脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a9306147403092b61d182eb530d81f721c405c928b34be99cb6dbfa10b28afca?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据网友分享的照片，一名头发花白的乐龄男子坐在BonAge店外的试用台旁，两名女店员则坐在他对面，向他展示一瓶护肤品。（取自脸书）</em></p>
 
 记者上星期一（12月14日）走访这间店时，店内没有顾客，约有四五名职员，其中两人手持样品站在店门口。店内有一道门隔开前厅与后方，但看不到门后情况。
 
 观察近一小时后记者发现，店员会主动向路人递上护肤品小样；有人接过，便邀请对方坐下试用并介绍产品。不过，试用者均未购买，有人出于礼貌谈约10分钟便离开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff48cb045dd3d61e27ad8e6d73522e20de574d1347c0cd3d73c77f6c410d86af2&q=75"></div><p align="center"><em>应征清洁工变买龛位 不识字失业妇花近3万元 儿质疑强迫消费</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f48cb045dd3d61e27ad8e6d73522e20de574d1347c0cd3d73c77f6c410d86af2?w=1200&ssl=1&quality=75"></div><p align="center"><em>应征清洁工变买龛位 不识字失业妇花近3万元 儿质疑强迫消费</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a06fffed2592cec6090cd833e712ded90401bf619aa91fe2862640275753e99&q=75"></div><p align="center"><em>因员工强迫客人消费 美容公司承诺拿出100万元供退款</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a06fffed2592cec6090cd833e712ded90401bf619aa91fe2862640275753e99?w=1200&ssl=1&quality=75"></div><p align="center"><em>因员工强迫客人消费 美容公司承诺拿出100万元供退款</em></p>
 
 记者一小时内看到店员招揽三名路人，年龄从40多岁到70多岁不等。店员派发样品时明显以乐龄人士为目标，鲜少向年轻路人递出。记者上前询问强卖贴文时，店员只是摇头，没有回应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F773fda08d043a44e5b0a4603fe9e82c2a2b3a10b14358bc7fc7475c161fe76aa&q=75"></div><p align="center"><em>派发样品的店员大多以乐龄人士为目标，鲜少向年轻路人递出样品。（早报摄影组摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/773fda08d043a44e5b0a4603fe9e82c2a2b3a10b14358bc7fc7475c161fe76aa?w=1200&ssl=1&quality=75"></div><p align="center"><em>派发样品的店员大多以乐龄人士为目标，鲜少向年轻路人递出样品。（早报摄影组摄）</em></p>
 
 摄影记者随后到隔着一条马路的百汇广场（Parkway Parade）BonAge门店假扮顾客，接过店员递来的样品，并进店了解产品。一名店员向记者推荐并试用眼霜，声称每星期只需使用一次，就能达到“终身护理”的效果。
 
@@ -2552,7 +2566,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 新加坡警察部队星期一（12月21日）在脸书贴文公布，为配合在乌节路举行的平安夜圣诞派对（The Great Christmas Eve Street Party 2026），乌节路部分道路将于星期四（24日）傍晚6时至星期五（25日）凌晨2时封闭，禁止车辆通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21fd8716fcf0382502ff109dbea590e53148ace39c7bddc2fd7f2cf99e153b8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21fd8716fcf0382502ff109dbea590e53148ace39c7bddc2fd7f2cf99e153b8e?w=1200&ssl=1&quality=75"></div>
 
 乌节路在2025年圣诞前夕派对当晚涌现人潮。 （档案照片）
 
@@ -2560,7 +2574,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 伊丽莎白山通往乌节路方向的车行道（纳麦路与乌节路之间）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06074d6a0d4a303c8979d8cf27ca4637a3f6a46a96592c445ac837a2fccb8b9d&q=75"></div><p align="center"><em>新加坡警察部队在脸书贴文公布当晚受影响的路段。（取自新加坡警察部队脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06074d6a0d4a303c8979d8cf27ca4637a3f6a46a96592c445ac837a2fccb8b9d?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡警察部队在脸书贴文公布当晚受影响的路段。（取自新加坡警察部队脸书）</em></p>
 
 道路封闭期间，仅授权车辆、警车及紧急车辆可获准通行。辅警将部署在受影响道路沿线，协助并引导驾车人士。
 
@@ -2570,11 +2584,11 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 圣诞前最后周末现购物潮 商家生意增两三成
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e70acae4c5feb6a9217152f1050fa78d9cb346da38b7c5716056074db268781&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e70acae4c5feb6a9217152f1050fa78d9cb346da38b7c5716056074db268781?w=1200&ssl=1&quality=75"></div>
 
 圣诞新年加上学校假期 移民局料关卡将持续严重拥堵
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7689dee6acaea220921812e3e3bb07d86ca8dd76664469f37796cada844e27de&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7689dee6acaea220921812e3e3bb07d86ca8dd76664469f37796cada844e27de?w=1200&ssl=1&quality=75"></div>
 
 偷摊位数千元还阿窿 马国头手逃出境后自首认罪
 
@@ -2588,7 +2602,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 14:47｜李高乐*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F04bcbcdda8d8ab1925201a5998d65388631901e1a677f482d1879cff693becb4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>左图：被告陈志飞偷走摊位的4300元后逃离新加坡，他在上个月自首，星期一（12月21日）被判监禁10周。右图：老板托尼事发报警，指头手欠钱不还，还监守自盗。 （受访者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/04bcbcdda8d8ab1925201a5998d65388631901e1a677f482d1879cff693becb4?w=1200&ssl=1&quality=75"></div><p align="center"><em>左图：被告陈志飞偷走摊位的4300元后逃离新加坡，他在上个月自首，星期一（12月21日）被判监禁10周。右图：老板托尼事发报警，指头手欠钱不还，还监守自盗。 （受访者提供）</em></p>
 
 马国厨师拖欠老板逾7万元，还趁咖啡店打烊后偷走摊位数千元营业款，随后悄然离境。如今他主动向我国警方自首，星期一（12月21日）早上承认罪行，被判监禁10周。
 
@@ -2600,9 +2614,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 今年8月25日凌晨近3时30分，被告监守自盗，拿了钱柜钥匙后，偷走放在收银机的4300元，以用来偿还向非法高利贷所欠下的债务，他的干案过程被摊位内的闭路电视拍下。老板事后报警。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8401382f79fd496ca1dfcfba780f29c2491a5daca0954c577e35187df6b476f2&q=75"></div><p align="center"><em>两女午夜逛超市 偷108商品</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8401382f79fd496ca1dfcfba780f29c2491a5daca0954c577e35187df6b476f2?w=1200&ssl=1&quality=75"></div><p align="center"><em>两女午夜逛超市 偷108商品</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F31de39ccf0cba653a14c6541e15b12e5c5c20d8896cc6c43fee48a5efdc184f1&q=75"></div><p align="center"><em>潜餐馆撬保险箱不果 男子偷相机摄像机</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/31de39ccf0cba653a14c6541e15b12e5c5c20d8896cc6c43fee48a5efdc184f1?w=1200&ssl=1&quality=75"></div><p align="center"><em>潜餐馆撬保险箱不果 男子偷相机摄像机</em></p>
 
 被告至今并未做出任何赔偿。他是在11月30日被捕后还押至今。
 
@@ -2624,7 +2638,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 14:41｜王丝绮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F6afe7f9627a066444cdc724faeeb76ad1992a19a3570a5f4dc5f846ec626146f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>两姐妹情深，相隔六小时辞世。 （庄耿闻摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/6afe7f9627a066444cdc724faeeb76ad1992a19a3570a5f4dc5f846ec626146f?w=1200&ssl=1&quality=75"></div><p align="center"><em>两姐妹情深，相隔六小时辞世。 （庄耿闻摄）</em></p>
 
 妹妹患癌，姐姐跌倒，两人入院后，还曾通过视讯互相鼓励，姐妹情深的两人，日前相隔六小时辞世。
 
@@ -2636,9 +2650,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 王鈺涵随后住院治疗。“我们觉得医院有更好的专科护理和器材，所以就让她住院。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fa1f08aac8f12c43750539314006a9c25cf40a13932218ac120fd52fc12afb1&q=75"></div><p align="center"><em>众弘福利协会为遇祸孝女陈美珍家属送暖 哥哥规划未来撑起11口之家</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fa1f08aac8f12c43750539314006a9c25cf40a13932218ac120fd52fc12afb1?w=1200&ssl=1&quality=75"></div><p align="center"><em>众弘福利协会为遇祸孝女陈美珍家属送暖 哥哥规划未来撑起11口之家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F40b05331d3b36ea57a3b94fdee8ad831dd17ca3c0f6631a56c3e48617514438d&q=75"></div><p align="center"><em>妇女术后脑损亡家属质疑院方照护 院方：非医疗疏失</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/40b05331d3b36ea57a3b94fdee8ad831dd17ca3c0f6631a56c3e48617514438d?w=1200&ssl=1&quality=75"></div><p align="center"><em>妇女术后脑损亡家属质疑院方照护 院方：非医疗疏失</em></p>
 
 符女士说，“七姐”王鈺涵当时仍可以与他们互动，意识清醒。不过，由于长期身体不适，免疫系统也不佳，因此王鈺涵多数吃较浓稠的流质食物。
 
@@ -2670,41 +2684,97 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 
 ---
-### 狮城男争抚养权指前妻抑郁又虐孩 法官指证词不可信
+### 欧盟就中国对乳制品征收反补贴税向世贸组织申诉
 
-*2026-12-21 14:13｜杨量而*
+*2026-12-22 08:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F4abc23cc81f6663a32e05bf680f715fdb6f3de9b22daa33e3a79f761e6b510b2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>父母离婚并争夺孩子抚养权。 （示意图／iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19f677bd277557bd7e8edb2b8115d5616f42304864e5d86153818560c967cd25%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉。图为11月10日，西班牙南部安达卢西亚地区一名奶羊养殖户在自家牧场与羊群合影。 （法新社）</em></p>
 
-狮城父亲与马来西亚籍前妻为争夺三名子女的抚养权，在新马两地法院对簿公堂；父亲不顾马国临时庭令，硬将孩子留在新加坡，并入禀我国法庭指控前妻有抑郁症及虐儿，却被法官指证词不可信，最终将抚养权与照顾权判给前妻。
+欧盟就中国对部分欧盟乳制品征收最高11.7%的反补贴税，向世界贸易组织提起申诉，指中方措施缺乏依据，带有报复性质，且违反国际贸易规则。
 
-根据判词，两人育有三名3岁至6岁的子女，孩子是新马双籍。夫妇在2019年结婚生子后，于2023年4月（幼女出生后）搬到新山居住。
+综合法新社报道和欧盟委员会官网消息，欧委会星期一（12月21日）宣布，已就中国今年2月实施的乳制品反补贴措施，向世贸组织提出磋商请求，启动争端解决程序。
 
-后来两人于2024年2月在新山办理离婚。一年后，马国法院发出临时庭令，裁定孩子暂由女方照顾，男方在特定条件下享有探视权。
+欧委会在声明中说，欧盟坚信中方征收的反补贴税违反世贸组织规则，尤其是《补贴与反补贴措施协定》。
 
-男方最初在宣誓书中自相矛盾，先称2025年2月临时庭令发出后，前妻突然通知他把孩子接到狮城同住，随后又改称是自己在3月左右征得前妻同意带走孩子。
+欧盟农业委员汉森（Christophe Hansen）说：“我们今天采取行动，是要重申国际社会共同商定的规则至关重要，不能被单方面无视或滥用。”
 
-前妻则在宣誓中称，前夫在2025年5月以更新大女儿护照为由，把三名孩子全带回狮城，原本说好同月20日送回，最后却食言。男方后来也改口承认前妻说法属实。
+他说，中国的措施“毫无依据，带有报复性质，且违反世贸组织规则”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F313e1a588d686038d01a9a65ba77a8273f2fe5004aa16b251c02097d4fd1cebb&q=75"></div><p align="center"><em>早前因虐儿判监 男子与妻离婚后为逾1472万元资产对簿公堂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fb71c608bb311381086e18665290fa2602a18f3767e97cca40c975384444fd7&q=75"></div><p align="center"><em>中国大幅调降对欧洲乳制品反补贴税率</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fa4028fbc0f69467cc7e2fbeb95487b32e5c77daa041cb9a70ea0b02f58507bd6&q=75"></div><p align="center"><em>中国男输抚养权官司 擅自带儿来新</em></p>
+根据世贸组织争端解决机制，中欧双方接下来有60天时间通过磋商寻求双方都能接受的解决方案。若磋商未果，欧盟可要求世贸组织成立专家组审理此案。
 
-男方过后在新加坡家事庭申请获得孩子的抚养与照顾权，并限制前妻只能在新加坡探视，不准将孩子带离狮城；前妻则提出反申请，要求前夫立即交还孩子、将抚养权与照顾权判给她并允许她带孩子返回马国生活。
+中国商务部今年2月12日公布反补贴调查终裁结果，认定原产于欧盟的相关进口乳制品存在补贴，中国国内相关乳制品产业受到实质损害，且补贴与实质损害之间存在因果关系。
 
-法官指出，男方的证词存在多处问题，且针对前妻的严重指控遗漏了关键细节，如事发的具体时间和背景情况等。
+中国自2月13日起，对上述产品征收7.4%至11.7%的反补贴税，为期五年。最终税率显著低于去年12月初裁时确定的21.9%至42.7%的临时反补贴税保证金比率。
 
-这包括他还在2025年5月31日报警指控前妻企图拐带孩子，还称前妻自称手里有庭令，但他从未收过。实际上，他早就知道并同意了马国法院发出的临时抚养权的庭令。
+受影响的产品包括鲜乳酪、加工乳酪、蓝纹乳酪，以及脂肪含量超过10%的部分乳及稀奶油等。
 
-男方还以前妻患有抑郁症和双相情感障碍为由，反对她抚养孩子，但前妻提交的两份医疗报告证实自己情绪稳定并好转。
+中欧近年来围绕电动车补贴问题爆发贸易摩擦，双方相继对电动车、白兰地、猪肉和乳制品等商品采取贸易救济措施。
 
-另外，男方也指控前妻虐待孩子并提交照片和录音文字稿为证；但照片没有拍摄时间，伤痕看起来也像跌倒、蚊虫叮咬或抓伤所致，录音文字稿更像是一个成年人在引导孩子说话。
+在欧盟对中国电动车加征临时反补贴税后，中国商务部于2024年8月宣布，对原产于欧盟的部分进口乳制品展开反补贴调查。
 
-法官认为，男方未能证实前妻对孩子进行身体、言语或情感虐待，相关指控不成立。
+欧盟同年9月已就中方启动调查的决定向世贸组织提出磋商请求。这次申诉则涵盖中方最终实施的反补贴措施，以及包括立案在内的多个调查环节。
 
-完整报道，请翻阅2026年12月21日的《新明日报》。
+欧盟此次提起申诉之际，中欧之间的贸易休战仍相当脆弱。双方今年10月经磋商，就限制中国混合动力汽车输欧数量达成协议，暂时缓解了外界对中欧爆发全面贸易冲突的担忧。
 
-標籤：民生民声、法庭、离婚
+不过，随着来自中国的进口商品持续增加，欧盟的担忧也与日俱增。欧盟统计局数据显示，去年欧盟对华货物贸易逆差达3598亿欧元（5008亿新元），平均每天近10亿欧元。
+
+欧洲不少政商界人士指责中国采取不公平贸易手段，包括低价倾销、操纵汇率，以及向企业提供巨额补贴。
+
+標籤：中国、欧盟、关税、中欧关系、世界贸易组织
+
+
+---
+### 河北前副省长姜德果被判无期徒刑
+
+*2026-12-22 07:53｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F271861400303d554af29d51070ad2672febc29349f3a91245260f4f710c841d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国河北前副省长姜德果涉嫌受贿，以及利用影响力受贿，星期一（12月21日）被法院判处无期徒刑。图为姜德果出庭聆听判决。 （取自央视新闻客户端）</em></p>
+
+中国河北前副省长姜德果涉嫌受贿，以及利用影响力受贿，星期一（12月21日）被法院判处无期徒刑。
+
+据新华社报道，山东省滨州市中级人民法院当天一审公开宣判姜德果受贿、利用影响力受贿案，对被告姜德果以受贿罪判处无期徒刑，剥夺政治权利终身，并处没收个人全部财产，以利用影响力受贿罪判处有期徒刑五年，并处罚金人民币30万元（5万8000新元），决定执行无期徒刑，剥夺政治权利终身，并处没收个人全部财产；对姜德果犯罪所得及孳息依法予以追缴，上缴国库。
+
+姜德果被指从2004年至2025年利用担任中共河北省邢台市委副书记、代市长、市长、市委书记，石家庄市委副书记、市长，河北省政府党组成员、副省长、唐山市委书记，河北省政府党组成员、副省长，河北省政协党组成员、副主席，河北省政协党组成员等职务上的便利，为他人在解决企业用地、协调案件处理、职务提拔调整等方面提供帮助，非法收受财物共计折合人民币1.62亿余元。
+
+姜德果退休后，也被指从2020年至2025年利用原担任河北省政府党组成员、副省长，河北省政协党组成员、副主席职权或者地位形成的便利条件，通过其他国家工作人员职务上的行为，为他人在引进投资、案件处理、承揽工程等方面谋取不正当利益，非法收受财物共计人民币235万余元。
+
+法院认为，姜德果的行为构成受贿罪、利用影响力受贿罪。姜德果受贿数额特别巨大，并使国家和人民利益遭受特别重大损失；利用影响力受贿数额巨大，均应依法惩处。鉴于姜德果受贿犯罪有未遂情节，到案后如实供述罪行，主动交代办案机关尚未掌握的部分受贿和利用影响力受贿事实，认罪悔罪，积极退赃，犯罪所得及孳息已全部追缴，具有法定、酌定从宽处罚情节，依法可对姜德果从轻处罚。法庭遂作出上述判决。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f7514cbad6c5e65ddba2ede8d293bc1fb76e3a2fca028953ebf120d68f00249&q=75"></div><p align="center"><em>留存有严重政治问题资料 姜德果被提起公诉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d913c8a0f7aedb9db8cb4633314d0cc2abdbee4ad4b1ed0660747411ed00f6d&q=75"></div><p align="center"><em>中国河北省政协原副主席姜德果被查 成今年第44虎</em></p>
+
+公开资料显示，今年68岁的姜德果来自河北阜城，曾在家乡河北任职多年，是2012年中共十八大后首任唐山市委书记，后官至河北副省长。他2017年初退居二线转岗河北省政协副主席，一年后退休。
+
+姜德果去年9月官宣被查。中国官方今年3月通报，姜德果严重违纪违法被开除党籍，并指他私自收听、留存有严重政治问题的音频资料，对抗组织审查。
+
+滨州市中级人民法院于2026年9月17日公开开庭审理了此案，姜德果当庭表示认罪悔罪。
+
+標籤：中共反腐
+
+
+---
+### 庄慧良：台湾近半世纪最热经济增长为何多数人无感？
+
+*2026-12-22 05:00｜庄慧良*
+
+庄慧良：台湾近半世纪最热经济增长为何多数人无感？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf56e6f2e0b9668793200143ea5a270a60e2470e4e45ee5182e045942aefab43%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+受惠于人工智能出口畅旺，台湾主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点。图为台北一处巷弄，背后是地标建筑台北101，摄于12月7日。 （法新社）
+
+岁末年终，各大经济机构照例进行年终检讨，并预测明年经济前景。由于今年经济情势跌宕起伏太大，一位学者上周在一场座谈会上提到，台湾今年GDP（生产总值）预计成长13.28%，是1979年以来最高，他们的经济成长预测上修三次，“上修到自己都不好意思”。
+
+另一位投顾业业者自嘲说，台股曾经长达30年未能突破1万2682点，但受惠于AI（人工智能），台股10月6日来到4万9968点，差32点就到5万点，当时业界都乐观认为5万点是低标，很可能会到6万点；现在讨论的却是会不会跌到3万以下，“我在证券业操盘37年，没见过这种行情。现在要存活非常困难，但肯定很有韧性”。
+
+受惠于AI出口畅旺，主计总处11月底上修2026年经济成长率至13.28%，创近半世纪高点，中央银行12月17日进一步上修至13.5%。10月出口967亿6000万美元（下同，1259亿新元）也攀上新高峰，官方预测明年会超过一万亿美元。
+
+何立峰：中日加强经贸合作符合双方利益 但需良好政治基础
+
+標籤：台湾、经济、新台币、中国早点、台湾经济
 
 
 ---
@@ -3022,117 +3092,77 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 
 ---
-### 中日韩环境部长会议 将就应对海洋塑料垃圾强化合作
+### 以色列新总理将首晤特朗普 伊朗问题成首要议题
 
-*2026-12-21 16:46｜联合早报*
+*2026-12-22 08:21｜联合早报*
 
-虽然中国只派出司级官员与会，为期两天的中日韩环境部长会议仍发布联合声明，将就应对海洋塑料垃圾等领域强化合作。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184eaad700c5b893912f2f8c1aedc5558981be47fa35146b94e72b3a9ee6c2d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。 （路透社）</em></p>
 
-中日韩环境部长会议上星期六至星期天（12月19日至20日）在日本横滨举行，中国12年来首度未派部长级官员与会，降格由司长级官员参会。
+以色列新任总理艾森科特星期二将首次与美国总统特朗普举行会谈，伊朗问题将是首要议题。艾森科特希望借此行展现与前任总理内坦亚胡不同的执政风格，表明自己是美国值得信赖且愿意合作的盟友。
 
-日本环境部长笹川博义上星期五（12月18日）透露，中国不派部长级官员出席这次会议，但未说明理由。
+综合法新社和彭博社报道，艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。
 
-据日本共同社报道，笹川博义在会议闭幕后对记者说，中国未派出部长级官员与会，对这次会议“完全没有影响，我们通过联合声明的形式确认了三国的合作方向”。
+一名白宫官员星期一告诉法新社，特朗普期待听取艾森科特亲自阐述如何加强以色列安全、促进区域稳定，以及进一步巩固美以两国的伙伴关系。
 
-这是2014年以来中国首次不派部长级官员出席中日韩环境部长会议，或许与日本首相高市早苗去年11月在国会答辩时发表的涉台言论导致中日关系恶化有关。
+这名官员透露，两国领导人预计将讨论如何阻止伊朗取得核武器、推进特朗普提出的加沙20点和平计划、维护约旦河西岸稳定，以及拓展以色列与周边国家实现和平的机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86439eb1780db66f236e94b57aeba6685bd23e5d42962a28d88cb5c72fedc3ae&q=75"></div><p align="center"><em>中国12年来首次不派部长级官员参加中日韩环境部长会议</em></p>
+美国也希望推动以军从黎巴嫩南部重新部署。目前，黎巴嫩军方在接管真主党控制地区方面取得进展。
 
-代表中国与会的是生态环境部国际合作司司长李永红，他在参会期间与笹川博义和韩国气候能源环境部长金星焕保持良好互动。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
-报道称，中日韩三国在会议上发布联合声明，将就应对海洋塑料垃圾、气候变化等领域强化合作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c&q=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
-声明指出，三国将围绕海洋污染问题举行工作会议，并探索与亚细安等组织的合作。各方还一致同意致力于制定防止塑料垃圾污染的条约，力争在明年3月的国际会议上达成共识。
+曾任以军总参谋长的艾森科特本月10日取代内坦亚胡出任总理，承诺结束前任政府造成的政治分裂。尽管特朗普与内坦亚胡关系密切，但他对艾森科特上台表示欢迎，并相信艾森科特将是美国应对伊朗问题的可靠伙伴。
 
-声明中还提出，将推进减轻全球变暖危害的应对措施。
+美以约10个月前对伊朗发动战争。艾森科特与内坦亚胡对于如何处理伊朗战事，包括是否恢复军事打击，存在分歧。
 
-笹川博义在会议上提及今夏酷暑时说，“日中韩三国都已到了亟需采取措施的阶段”。金星焕介绍了韩国应对日益严重的暴雨和干旱的举措。李永红指出，有必要加强在去碳化等领域的技术合作。
+面对内坦亚胡的抨击，艾森科特已明确表明，将继续在加沙展开军事行动，直至瓦解哈马斯，但同时也会推进特朗普去年10月提出的加沙和平计划。
 
-中日韩环境部长会议开始于1999年，由中日韩三国轮流主办，是三国环境领域最高级别的对话平台，除2020年受冠病疫情影响暂停外，每年都会举行。
+艾森科特星期一与特朗普主导成立的和平委员会举行会谈。委员会随后发表声明说，哈马斯拥有一个真正但有时限的机会放下武器。
 
-去年这项会议于9月在中国山东烟台举行，中国生态环境部长黄润秋、日本时任环境部长浅尾庆一郎和金星焕分别率团出席会议。
+艾森科特警告，若哈马斯拒绝解除武装，以色列将动用武力来实现这一目标。
 
-標籤：中日关系、环境、日韩关系、中韩关系
+尽管内坦亚胡政府去年10月接受加沙停火协议，促成剩余人质获释，但以军仍持续在加沙展开军事行动。加沙当局称，以军星期一的袭击造成八名巴勒斯坦人死亡。
 
-
----
-### 赖清德期望与欧伙伴在海底电缆安全领域加强交流
-
-*2026-12-21 16:42｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-台湾总统赖清德星期一（12月21日）在总统府与欧洲民主党（EDP）欧洲议会议员团会面时说，希望与欧洲伙伴在海底电缆安全及资安防护等领域加强交流，共同提升应变能力。
-
-台湾总统府官网公布，赖清德致词时说，台欧民主伙伴关系不断深化，这两年来台欧交流也有许多进展，并称“当前面对国际情势快速变化，以及威权主义不断扩张，台湾除了将持续强化自我防卫力量、提升全社会防卫韧性，也希望与欧洲伙伴，在海底电缆安全及资安防护等领域加强交流，共同提升面对各种威胁的应变能力。”
-
-赖清德也说，期待台湾能参与欧洲再工业化的进程。尤其台湾在半导体、资通讯产业具有全球竞争优势，欧洲则在精密制造、工业技术以及研发创新领域实力深厚，透过密切合作，发挥双方优势，将有效提升彼此的产业竞争力，也让产业的供应链更加安全稳固。
-
-议员团团长埃罗卢（Engin Eroglu）在社交平台X（前称推特）转发赖清德的贴文，并用英文写道，双方进行了富有成效的交流，“在我2025年7月上次访问之后，很高兴看到两地关系在各个层面获得提升”。
-
-標籤：赖清德、台欧关系
+標籤：美国、以色列、艾森科特、特朗普
 
 
 ---
-### 中国大陆原对台广播主持徐曼去世 中央领导表示哀悼
+### 白宫助阿联酋企业争金矿 鲁比奥喊停
 
-*2026-12-21 16:41｜联合早报*
+*2026-12-22 07:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45b44dfa3176eff7c4df2e45c6a1323840666d647bbfa3d9f2d232226c5190b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾从事中国大陆对台湾广播的主持人徐曼逝世，享年86岁，她是中国首名广播节目主持人。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d27d7aa3185a21e3046ffc401e52bc089885f8b3dbb68563a7a28ca991ddd82d?w=1200&ssl=1&quality=75"></div><p align="center"><em>鲁比奥在美国中期选举前夕告诫幕僚，避免参与可能引起利益冲突质疑的交易。 （路透社档案照片）</em></p>
 
-曾从事中国大陆对台湾广播的主持人徐曼逝世，享年86岁，她是中国首名广播节目主持人。官方称，徐曼病重期间和逝世后，中央领导前往医院看望或通过各种形式对她逝世表示沉痛哀悼。
+白宫曾出面协助一家与美国总统特朗普家族有商业联系的阿联酋企业，争取委内瑞拉一个大型金矿项目的多数股权。美国国务卿鲁比奥担心此举引发利益冲突的质疑，要求政府停止介入，交易随后陷入停顿。
 
-中国中央广播电视总台官方微信公众号“总台老干部之家”星期一（12月21日）公布，中国中央广播电视总台退休干部，原中央人民广播电台记者、中国著名主持人，中国共产党党员，中国共产党第十四次全国代表大会代表徐曼（本名徐乃文），因病医治无效，上星期四（12月17日）晚7时06分在北京逝世，享年86岁。
+路透社星期一（12月21日）独家引述六名知情人士报道，白宫今年夏天要求时任白宫幕僚长怀尔斯的办公室出面，推动总部设在美国的金矿公司Gold Reserve接受一项协议，让阿联酋国际资源控股公司（IRH）取得Siembra Minera金矿项目的多数股权。
 
-官方以“同志”称呼徐曼：“徐曼同志病重期间和逝世后，中央领导同志、总台负责同志前往医院看望或通过各种形式对徐曼同志逝世表示沉痛哀悼并向其亲属表示深切慰问。”
+这是委内瑞拉规模最大的未开发采矿项目之一。
 
-据介绍，徐曼出生于1940年5月，是山东莱州人。1961年毕业分配到中央人民广播电台工作，1981年担任对台湾广播《空中之友》节目主持人，成为中国第一个广播节目主持人。
+两名知情人士说，负责美国对委内瑞拉政策的鲁比奥9月17日在白宫一场闭门会议上指出，政府应停止干预这个项目，因为此举可能让人觉得政府有意让一家与特朗普家族有联系的企业获益。
 
-官方形容，徐曼“以平实语调、谈话方式做节目，注重为台胞服务，深受听众喜爱，被誉为‘和平的使者’、‘知心的大姐’”。
+Gold Reserve本月在美国得克萨斯州一家法院起诉IRH等公司，指IRH非法取得金矿项目权益，白宫也不当介入，为IRH提供协助。Gold Reserve要求赔偿至少12亿美元（约15.6亿新元）。
 
-上海《新民晚报》报道，在《空中之友》之前，中国大陆的对台广播大多居高临下、语气生硬，然而随着《空中之友》的开播，这一切随之改变。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/701621d7d03415f51b670f69a3c97920a6c90d3f3818b600212a2f58c7c84c98?w=1200&ssl=1&quality=75"></div><p align="center"><em>与万斯为党内初选暗流涌动 鲁比奥：共和党2028年恐难保白宫</em></p>
 
-公开信息显示，徐曼曾任中国全国新闻工作者协会常务理事，中国和平统一促进会理事，中国广播电视学会播音学研究会副会长，中国广播电视学会主持人研究会副会长，获中直机关先进工作者、中国全国三八红旗手、全国优秀新闻工作者、中国广播电视事业特殊贡献奖等称号。1992年起享受中国国务院政府特殊津贴。1997年2月退休。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47dc7f014cf8b58fc29de582c26e381248944dd33ebb52c4656c5c65e9c9779a?w=1200&ssl=1&quality=75"></div><p align="center"><em>加密货币价格暴跌 特朗普家族数天蒸发近8.4亿新元</em></p>
 
-標籤：中国、两岸关系、台湾
+Gold Reserve也指IRH要求它支付12亿美元，换取项目20%的股权。
 
+IRH否认诉讼中的指控，并在给路透社的声明中说，公司已就金矿项目达成协议，正等待美国财政部发放许可证，但没有说明与哪一方达成协议。
 
----
-### 美国起诉Roblox 指误导家长及违儿童隐私法
+知情人士说，若没有鲁比奥首肯，美国财政部外国资产控制办公室不太可能发放许可证。
 
-*2026-12-22 11:10｜联合早报*
+鲁比奥关注的另一个问题是，Gold Reserve曾寻求特朗普的女婿布洛斯（Michael Boulos）协助，游说美国政府帮助公司取回2022年被委内瑞拉前总统马杜罗撤销的45%项目股权。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d11276e33198dd62c650eb4b00ee7001c5d6fdf0917bbb07672fea229d9fbaef?w=1200&ssl=1&quality=75"></div><p align="center"><em>Roblox今年较早时为年幼用户推出按年龄划分的账户，并限制他们可玩的游戏。 （路透社档案照片）</em></p>
+IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安全顾问。《华尔街日报》早前报道，塔赫农支持的一家投资机构去年斥资5亿美元，购入特朗普父子创办的加密货币公司世界自由金融49%的股权。
 
-美国联邦贸易委员会起诉网络游戏公司Roblox及其首席执行长，指他们在游戏平台的安全方面误导家长，公司也涉嫌违反儿童隐私保护法。
+彭博社和《纽约时报》也曾报道，塔赫农支持的企业投资了特朗普另一名女婿库什纳创办的投资公司。路透社未能独立核实这些报道。
 
-综合路透社和彭博社报道，美国联邦贸易委员会（FTC）与犹他州和宾夕法尼亚州总检察长星期一（12月21日）在犹他州联邦法院入禀起诉Roblox及公司联合创办人兼首席执行长巴祖基（David Baszucki）。
+美军今年1月抓获马杜罗后，特朗普政府实际上掌控了委内瑞拉。美国官员从3月起协助Gold Reserve与委内瑞拉政府接洽，争取取回项目权益。
 
-委员会在长达122页的起诉书中说：“Roblox邀请数百万名儿童和青少年在平台上设计和玩游戏，并宣称设有层层防护措施。这些都是空头承诺。”
-
-委员会指巴祖基明知有关安全保障的承诺不实，却仍作出这些承诺。
-
-委员会也指出，尽管Roblox声称会过滤所有文字聊天内容，阻止用户分享个人资料，但儿童仍可通过语音聊天等功能，在未经家长同意的情况下分享个人资料。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d959b1850a0a134b2424e20b67cf6d9d6a9509dc550c38d74c317ccea4f40521?w=1200&ssl=1&quality=75"></div><p align="center"><em>百余名儿童试玩AI玩具 多数不买账更青睐传统玩具</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7bb860df1b30cf5e360f2707116c0c20407e1411d613997cdc27eaccfb18604e?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲监管机构：热门游戏平台儿童保护存在明显缺口</em></p>
-
-委员会说，Roblox的儿童和青少年用户遭受种种骇人伤害，包括性邀约、性剥削、勒索、诱骗、绑架和强奸。
-
-委员会和两州政府依据《儿童网络隐私保护法》和州消费者保护法索赔，并要求审计Roblox从虚拟货币赚取的利润，以及向消费者作出赔偿。
-
-Roblox发言人说：“我们不同意这些有失偏颇的指控。”
-
-发言人说，公司仍持有联邦贸易委员会儿童隐私保护计划的认证，也是业内最早要求用户在聊天前核实年龄的公司之一，今后将继续加强对年幼用户的保护。
-
-Roblox此前说，美国用户须完成年龄验证才能与其他玩家聊天，未成年人也只能与年龄相近的用户聊天。公司今年较早时还为年幼用户推出按年龄划分的账户，并限制他们可玩的游戏。
-
-Roblox是全球最大的游戏平台之一，允许用户自行设计游戏和与其他用户一起玩游戏。自发生成年性侵犯者通过平台接触儿童的事件后，Roblox在全球各地受到严格审视。
-
-Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台让成年性侵犯者有机会锁定和接触儿童。美国近12个州也分别提起诉讼，Roblox今年4月支付3600万美元（约4683万新元），与其中三个州达成和解。
-
-標籤：美国、网络游戏、网络安全、儿童、游戏
+標籤：委内瑞拉、白宫、鲁比奥、特朗普政府
 
 
 ---
@@ -3140,7 +3170,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-22 07:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e0e61bac65d74cf55b70aa83152b16be8661407671c60f6aad448843816c1ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>全球首富马斯克及旗下SpaceX星期一（12月21日）开始向920万名美国儿童的投资账户发放总值约28亿美元的股票。SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e0e61bac65d74cf55b70aa83152b16be8661407671c60f6aad448843816c1ae?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球首富马斯克及旗下SpaceX星期一（12月21日）开始向920万名美国儿童的投资账户发放总值约28亿美元的股票。SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。 （路透社）</em></p>
 
 全球首富马斯克及旗下太空探索技术公司（SpaceX）星期一开始向920万名美国儿童的投资账户发放总值约28亿美元的股票，兑现一项总值可能超过200亿美元的捐赠承诺。
 
@@ -3170,7 +3200,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-22 07:22｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb542b269df93b4741da3aa6e5bd0033ee077ce824386265ff6ad970bbd2d34f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黄仁勋在年终信中说，英伟达正加强对自身技术的保护，包括引入新的董事会监督机制。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db542b269df93b4741da3aa6e5bd0033ee077ce824386265ff6ad970bbd2d34f?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄仁勋在年终信中说，英伟达正加强对自身技术的保护，包括引入新的董事会监督机制。 （法新社）</em></p>
 
 美国晶片巨头英伟达首席执行长黄仁勋就公司过去几周接连陷入风波向员工道歉，承诺将竭尽全力重新赢得员工的信任，并提振员工士气。
 
@@ -3182,9 +3212,9 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 黄仁勋也透露，英伟达正加强对自身技术的保护，包括引入新的董事会监督机制，并由新的主管负责合规、安全和情报工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13d4341e617dd9f8fe52e846db7a8456f53e224acd1477771ea41904bc4161af&q=75"></div><p align="center"><em>黄仁勋260次称不知或不记得 法律顾问却赞他记忆力惊人</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/13d4341e617dd9f8fe52e846db7a8456f53e224acd1477771ea41904bc4161af?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄仁勋260次称不知或不记得 法律顾问却赞他记忆力惊人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7734c57315984e7292fcdd799dfee8d0118749f789d50bc3f6a6034d99696e1d&q=75"></div><p align="center"><em>父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7734c57315984e7292fcdd799dfee8d0118749f789d50bc3f6a6034d99696e1d?w=1200&ssl=1&quality=75"></div><p align="center"><em>父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势</em></p>
 
 黄仁勋在信中回顾英伟达今年取得的成果，包括推出人工智能（AI）个人电脑、新款AI晶片Vera Rubin，以及用于机器人和自动驾驶汽车的AI模型。
 
@@ -3202,7 +3232,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-22 07:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4031f7168e611f75b1194896aaf32278f203ea0f16a4ccc6a5de68c91944015e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国会星期一（12月21日）一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4031f7168e611f75b1194896aaf32278f203ea0f16a4ccc6a5de68c91944015e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会星期一（12月21日）一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。 （路透社）</em></p>
 
 美国国会一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。中国誓言采取坚决措施，维护国家利益及中国企业的合法权益。
 
@@ -3216,7 +3246,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e&q=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a&q=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a?w=1200&ssl=1&quality=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
 
 第一项法案赋予国会更大的权力，监督商务部有关先进晶片出口的决定；第二项要求建立晶片位置验证机制，以打击走私活动，并规定获准出口晶片的企业须通报疑似违规转运事件。
 
@@ -3244,7 +3274,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-21 23:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70420953e4585de2858a316737673ffd271f76d7a20e0ff12e15c503bc8b0836%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>格陵兰自治政府总理尼尔森透露，委内瑞拉时任总统马杜罗后被美军抓走后，他一度担心自己也会遭遇同样的命运。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70420953e4585de2858a316737673ffd271f76d7a20e0ff12e15c503bc8b0836?w=1200&ssl=1&quality=75"></div><p align="center"><em>格陵兰自治政府总理尼尔森透露，委内瑞拉时任总统马杜罗后被美军抓走后，他一度担心自己也会遭遇同样的命运。 （路透社）</em></p>
 
 格陵兰自治政府总理尼尔森透露，今年初美国总统 特朗普 下令对 委内瑞拉 采取军事行动、抓捕时任总统马杜罗后，他一度担心自己也会遭遇同样的命运。
 
@@ -3256,9 +3286,9 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 自2019年以来，特朗普一直以国家安全为由，主张美国应购买或取得地理位置具有战略意义、矿产资源丰富的格陵兰岛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86010578517da7dd6475f9fd418daca5518165220646cdd5162b351e99a1be35&q=75"></div><p align="center"><em>委内瑞拉代总统罗德里格斯特赦1200人 包括反对派人士</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86010578517da7dd6475f9fd418daca5518165220646cdd5162b351e99a1be35?w=1200&ssl=1&quality=75"></div><p align="center"><em>委内瑞拉代总统罗德里格斯特赦1200人 包括反对派人士</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=1200&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
 马杜罗被捕数天后，特朗普告诉记者：“无论格陵兰人愿不愿意，我们都会采取行动。因为如果我们不这么做，俄罗斯或中国就会接管格陵兰，而我们不会让俄罗斯或中国成为我们的邻居。”
 
@@ -3280,7 +3310,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-21 23:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92e5ada96f6cf596b92e626d71795bdc1a6cdfb9291ec55b7ef9638bf422fda2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>德国央行的一份报告指出，中国汽车制造商尤其在电动车研发方面取得显著进展，德国车企却在向电动车转型的过程中面临重重困难。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92e5ada96f6cf596b92e626d71795bdc1a6cdfb9291ec55b7ef9638bf422fda2?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国央行的一份报告指出，中国汽车制造商尤其在电动车研发方面取得显著进展，德国车企却在向电动车转型的过程中面临重重困难。 （路透社）</em></p>
 
 德国 央行星期一（12月21日）指出， 中国 在全球市场的竞争已成为制约德国经济增长的因素，凸显德国传统出口导向型工业面临的困境。
 
@@ -3292,9 +3322,9 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 中国竞争对德国工业的影响不仅限于销售增长放缓，也使德国企业更可能放弃部分现有市场，或不再尝试开拓新市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b6baaaf8a5e9bcc83a1b8e5213361532b46ec7da5cb09843f74ebd6d68ae511&q=75"></div><p align="center"><em>小米汽车明年进军欧洲市场 暗示未来或布局英国</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b6baaaf8a5e9bcc83a1b8e5213361532b46ec7da5cb09843f74ebd6d68ae511?w=1200&ssl=1&quality=75"></div><p align="center"><em>小米汽车明年进军欧洲市场 暗示未来或布局英国</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618&q=75"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
 
 报告指出，上述因素占德国因中国竞争而蒙受的出口损失一半以上。
 
@@ -3322,7 +3352,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-21 23:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb54485c726851f30712078fdc1078e0300a0e4aca3f3b897b0333e014f3f1ac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月21日，以色列前总理内坦亚胡在耶路撒冷向以色列议会讲话。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb54485c726851f30712078fdc1078e0300a0e4aca3f3b897b0333e014f3f1ac?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月21日，以色列前总理内坦亚胡在耶路撒冷向以色列议会讲话。 （法新社）</em></p>
 
 以色列 前总理 内坦亚胡 星期一（12月21日）声称，他曾下令对伊朗发动大规模袭击，但计划被继任者 艾森科特 取消。艾森科特领导的政党随即驳斥这一说法，指内坦亚胡撒谎。
 
@@ -3334,9 +3364,9 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 他说：“但从作出决定到原定发动袭击之间，政府换届了。”他指责艾森科特和与他长期不和的新任国防部长利伯曼行事仓促。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c&q=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
 艾森科特领导的正直党迅速否认内坦亚胡的说法，并称：“反对党领袖撒谎和散布虚假信息，就像呼吸一样自然。”
 
@@ -3358,7 +3388,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-21 23:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f902de54f46abd0708b2041e4e0e2241bbefa6414a8f7d2e7968cb873b6e93d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月21日，加沙城一处收容流离失所巴勒斯坦人的联合国近东救济工程处建筑遭以色列袭击。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f902de54f46abd0708b2041e4e0e2241bbefa6414a8f7d2e7968cb873b6e93d?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月21日，加沙城一处收容流离失所巴勒斯坦人的联合国近东救济工程处建筑遭以色列袭击。 （路透社）</em></p>
 
 加沙 当局星期一（12月21日）说， 以色列 军队炮击加沙一处收容流离失所者的联合国援助中心，造成包括一名儿童在内的三人死亡，另有三名男子在另一起空袭中丧命。
 
@@ -3370,7 +3400,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 近东救济工程处发言人说：“这处设施目前已停止运作，没有工作人员驻守。我们没有接到工程处工作人员在这起事件中伤亡的报告。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53&q=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53?w=1200&ssl=1&quality=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
 
@@ -3388,7 +3418,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-21 22:08｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad6c5f23b268927c2af60e62e6c5c56eda3ac2744e07d5151008585eae112e92%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本政府将为民企提供政和技术支援，以推动它们建设防空壕。图为可供个人在盖房子时订做的地下防护设施。 （互联网照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad6c5f23b268927c2af60e62e6c5c56eda3ac2744e07d5151008585eae112e92?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本政府将为民企提供政和技术支援，以推动它们建设防空壕。图为可供个人在盖房子时订做的地下防护设施。 （互联网照片）</em></p>
 
 日本 地缘政治局势日趋紧张，政府拟加快增建地下避难设施。自民党提出应扩大利用地铁站和地下商业设施等空间，作为紧急避难场所，并通过税务优惠、财政补贴等措施，动员民间企业参与。
 
@@ -3400,9 +3430,9 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 此外，草案也提出为地下避难设施赋予“双重用途”，既可应对武力攻击，也能在发生大规模灾害时充当疏散场所。当局还计划制作线上地图，让民众在紧急情况也能迅速查找附近可供避难的设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cb86cafb2783956ade3aa3467af7365e6a8c31f5d4f40de443db5ca746b7d6b&q=75"></div><p align="center"><em>日媒：日本请求美国安排高市早苗G20峰会座位靠近习近平</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cb86cafb2783956ade3aa3467af7365e6a8c31f5d4f40de443db5ca746b7d6b?w=1200&ssl=1&quality=75"></div><p align="center"><em>日媒：日本请求美国安排高市早苗G20峰会座位靠近习近平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
 
 为了推动民间企业建设防空壕，草案提出为民企提供政和技术支援，包括减免土地房屋税，并对可用作避难设施的新建筑放宽容积率限制。此外，政府也将推动企业研发有效利用地下空间的相关技术和标准模型。
 
@@ -3412,7 +3442,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 东京的地下商店街密布，被认为有潜力改造为避难场所。自民党的报告指出，在政府部门集中的东京都千代田区和港区，避难设施对当地人口的覆盖率仅约三至四成。如果白天市中心发生紧急事态，可能出现避难设施不足的情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faacd4f522633d2ef48c0ebefc28b197005d2db6a6409d500e1c539e100146bae&q=75"></div><p align="center"><em>日本青森八户市一家企业研制的核避难所设备，墙壁用的是铅板，并装有摄像头。（互联网照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aacd4f522633d2ef48c0ebefc28b197005d2db6a6409d500e1c539e100146bae?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本青森八户市一家企业研制的核避难所设备，墙壁用的是铅板，并装有摄像头。（互联网照片）</em></p>
 
 东京目前也在响应政府号召，全面加快建设可应对弹道导弹袭击的地下避难设施。
 
@@ -3426,7 +3456,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-21 21:26｜李秈霓*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
 
 （迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题， 伊朗 全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。
 
@@ -3438,9 +3468,9 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0&q=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
 
 彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数， 也可能使全球通胀压力持续 。
 
@@ -3474,7 +3504,7 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 *2026-12-21 21:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
 
 冰岛 警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。
 
@@ -3486,9 +3516,9 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 
 他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612&q=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e&q=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e?w=1200&ssl=1&quality=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
 
 体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
 
@@ -3503,45 +3533,3 @@ Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台�
 两头北极熊的遗体将被送往首都雷克雅未克的海洋与淡水研究所进行分析。
 
 標籤：冰岛、动物
-
-
----
-### 美媒：英伟达疑借合规变通 向涉华算力客户供货
-
-*2026-12-21 20:05｜海珂娴*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
-
-（新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批 英伟达 客户 疑涉及晶片转运活动 ，或向华企提供计算能力。
-
-《华尔街日报》星期一（12月21日）引述法庭文件和知情人士消息报道上述情况。这些客户公司无需仰赖与英伟达首席执行官 黄仁勋 的私交达到目的，只需看准英伟达监管疏失、合规捷径及幕后操作行事。
-
-报道称， 英伟达的大部分利润都源于在东南亚市场 的探索扩张战略。公司最初的目标，是向寻求构建自身人工智能（AI）基础设施的国家出售晶片。
-
-后来，英伟达意识到，东南亚本土需求不足以支撑公司在当地建设的大型数据中心，于是开始利用中国市场扩大收益，对一些为中国提供远程计算能力的客户出售更多晶片，过程中获利颇丰。当时的美国监管规则允许这种做法，总部设在新加坡的云计算公司超速国际也是在这个过程中扩张业务。
-
-《华尔街日报》发现，这些客户包括一些业务历史不长、涉华关系不明或未公开的公司。自10月底《纽约时报》爆出黄仁勋与超速国际新加坡高管黄乐婚外情，以及由此引发的国家安全争议，英伟达11月起将超速国际等多家公司从官网上的合作伙伴名单中移除。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89&q=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314&q=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
-
-超速国际因涉嫌向中国走私英伟达晶片，自两年前就受到美国商务部与司法部调查。
-
-黄仁勋在12月初的美国参议院听证会上 首度承认有英伟达晶片流入中国 ，但强调自己对公司的供应链所知甚少。
-
-英伟达拒绝对上述报道置评。它此前曾表明，公司行为符合美国法律。
-
-英伟达在最近提交的监管文件中说：“我们已就晶片转移意图调查向有关部门提供协助，也会继续这么做，但对售后产品，我们并没有实质控制，须依赖客户和合作伙伴的合规计划。”
-
-知情人士告诉《华尔街日报》，英伟达前全球销售主管普里曾多次告诉他的团队，英伟达就像枪械制造商，无需对产品的使用方式与流向负责。
-
-黄仁勋在听证会上承诺，英伟达今后会对自家晶片的使用和最终流向承担更大责任，包括实施更严格的海外销售标准，并聘请公司首位首席合规官。这些举措将彻底改变英伟达企业文化。
-
-知情人士还说，美国有关当局审查力度加大后，公司自去年起促东南亚客户除去中国籍高管，与中国投资者脱钩。即使某些涉华企业开展的业务看起来合法，英伟达也要求对方保持低调。
-
-随着美国政府收紧晶片出口管制，已有 多家曾与英伟达合作的公司进入美贸易部黑名单 ，不获当局许可证与这些公司有业务往来，即属违法。
-
-除了得面对法律挑战， 英伟达切断晶片客户来源 ，也会危及亚洲业务。据悉，亚洲业务占英伟达销售额的三分之一。
-
-標籤：英伟达、晶片、走私、贸易、中国、美国、人工智能、东南亚市场

@@ -1,8 +1,46 @@
+### 砂盟支持昌明政府续执政至国会解散
+
+*2026-12-22 03:31｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-22-113056.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋22日讯） 砂政党联盟（GPS）认为，昌明政府应继续执政，直至国会解散，以维护国家政治与经济稳定。
+
+砂盟秘书长拿督斯里亚历山大南达林奇指出，考虑到国家目前面对的经济挑战，维持政治稳定至关重要，以确保国家能够应对各种经济压力。
+
+他表示，砂盟对国家元首苏丹依布拉欣在化解政治僵局方面所发挥的作用，表达诚挚谢意。
+
+亚历山大也是工程部长。他指出，砂盟尊重国阵（BN）撤回对昌明政府支持的决定，但认为政府应继续履行执政职责，直至国会解散。
+
+此前，国阵宣布，即日起撤回对由首相拿督斯里安华领导的团结政府的支持，并声称已对安华的领导失去信心。
+
+国阵主席拿督斯里阿末扎希哈米迪表示，有关决定是根据巫统最高理事会所赋予的授权，以及国阵成员党领袖达成的共识而作出。
+
+不过，安华强调，联邦政府目前仍获得来自半岛、沙巴及砂拉越国会议员的支持，在国会掌握稳固多数议席，因此能够继续执政，直至本届任期届满。
+
+
+---
+### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
+
+*2026-12-22 03:18｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T103141.990.png?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡22日讯）雪兰莪州务大臣拿督斯里阿米鲁丁及财政部秘书长丹斯里佐汉，今早10时在国家王宫面向国家元首苏丹依布拉欣宣誓就任部长。
+
+阿米鲁丁受委为首相署部长，佐汉则出任财政部长。宣誓仪式也有多名内阁部长出席，包括首相拿督斯里安华。
+
+另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
+
+在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
+
+
+---
 ### “望仆号”国际书船抵古晋 沈桂贤：助推广阅读与英语文化交流
 
 *2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T143425.279.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T143425.279.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
 
@@ -34,7 +72,7 @@
 
 *2026-12-21 10:53｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
 
@@ -68,7 +106,7 @@
 
 *2026-12-21 10:49｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1573913_PTJ09_21122026_SIDANGMEDIA-ppr-e1797846526296.jpg?w=1200&ssl=1&quality=75"></div>
 
 （布城21日讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣御准国防部长拿督斯里莫哈末卡立诺丁出任新任副首相，接替今日辞职的拿督斯里阿末扎希。
 
@@ -85,50 +123,6 @@
 此外，雪兰莪州务大臣拿督斯里阿米鲁丁沙里受委为首相署部长，有关委任将在雪兰莪新任州务大臣获委任后正式生效。
 
 安华也向阿末扎希表达谢意，感谢对方过去4年来在团结政府担任副首相兼乡村及区域发展部长期间所作出的贡献与服务。
-
-
----
-### 花蒂玛：砂盟续挺团结政府 以国家政局稳定为先
-
-*2026-12-21 10:40｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T164216.378.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋21日讯）针对国阵决定退出团结政府，砂盟妇女组主席拿督斯里花蒂玛阿都拉强调，政治稳定必须继续成为各方的共同优先事项。
-
-她指出，当前最重要的是确保政府施政延续、国家发展不受影响，以及人民福祉获得保障。
-
-花蒂玛阿都拉表示，国阵的决定虽然是国内政治局势的一项重大变化，但政府能否维持稳定，最终仍取决于是否获得国会大多数议员的信任与支持。
-
-她重申，砂盟将继续支持联邦团结政府，直至本届国会任期届满，以确保马来西亚维持政治稳定、和平与进步。
-
-她也强调，砂盟尊重国阵及希盟的内部事务与政治考量，不过砂盟无意干预其他政党的内部事务，因为各政党都有本身的决策程序与考量。
-
-花蒂玛阿都拉指出，砂盟的首要任务始终是捍卫砂拉越的利益，同时以建设性的方式，为国家政治稳定与发展作出贡献。
-
-她也表示，人民期待政治领袖展现负责任的领导，确保政治稳定及良好施政，不应让政治分歧影响各方服务人民、推动国家前进的共同责任。
-
-
----
-### 瓜拉峇南发展迅速 消拯服务须同步提升
-
-*2026-12-21 10:36｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_5638.jpeg&q=75"></div>
-
-（美里21日讯）砂交通部长拿督斯里李景胜表示，瓜拉峇南未来5至10年将迎来快速发展，当地消拯服务也须同步提升，包括改善消拯局设施及增加消拯人员，以确保居民及工业区的安全获得保障。
-
-他指出，随着周边住宅及各项建设逐步发展，瓜拉峇南有必要提前做好整体规划，以配合未来发展需求。
-
-李景胜是周日出席罗东消拯局举办《与消拯员同欢》联欢活动上致词时，如是表示。
-
-除了推动地区发展，李景胜也关注当地居民的消防安全，尤其随着住宅区逐渐扩大，社区必须具备基本的火灾应对能力。
-
-他建议加强与当地居民的合作，鼓励居民接受消防培训，成为志愿消防员，在消拯队抵达之前，协助控制初期火势。
-
-他也提醒居民注意厨房用火、电器使用及儿童玩火等风险，并建议通过社区讲座及培训，提高居民的防火意识。
-
-此外，李景胜也表示，消防局设施的提升及扩建需要政府支持，他将继续协助争取资源，以进一步加强当地消防服务及社区安全。
 
 
 ---
@@ -186,11 +180,55 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 
 ---
+### 花蒂玛：砂盟续挺团结政府 以国家政局稳定为先
+
+*2026-12-21 10:40｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
+
+（古晋21日讯）针对国阵决定退出团结政府，砂盟妇女组主席拿督斯里花蒂玛阿都拉强调，政治稳定必须继续成为各方的共同优先事项。
+
+她指出，当前最重要的是确保政府施政延续、国家发展不受影响，以及人民福祉获得保障。
+
+花蒂玛阿都拉表示，国阵的决定虽然是国内政治局势的一项重大变化，但政府能否维持稳定，最终仍取决于是否获得国会大多数议员的信任与支持。
+
+她重申，砂盟将继续支持联邦团结政府，直至本届国会任期届满，以确保马来西亚维持政治稳定、和平与进步。
+
+她也强调，砂盟尊重国阵及希盟的内部事务与政治考量，不过砂盟无意干预其他政党的内部事务，因为各政党都有本身的决策程序与考量。
+
+花蒂玛阿都拉指出，砂盟的首要任务始终是捍卫砂拉越的利益，同时以建设性的方式，为国家政治稳定与发展作出贡献。
+
+她也表示，人民期待政治领袖展现负责任的领导，确保政治稳定及良好施政，不应让政治分歧影响各方服务人民、推动国家前进的共同责任。
+
+
+---
+### 瓜拉峇南发展迅速 消拯服务须同步提升
+
+*2026-12-21 10:36｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_5638.jpeg&q=75"></div>
+
+（美里21日讯）砂交通部长拿督斯里李景胜表示，瓜拉峇南未来5至10年将迎来快速发展，当地消拯服务也须同步提升，包括改善消拯局设施及增加消拯人员，以确保居民及工业区的安全获得保障。
+
+他指出，随着周边住宅及各项建设逐步发展，瓜拉峇南有必要提前做好整体规划，以配合未来发展需求。
+
+李景胜是周日出席罗东消拯局举办《与消拯员同欢》联欢活动上致词时，如是表示。
+
+除了推动地区发展，李景胜也关注当地居民的消防安全，尤其随着住宅区逐渐扩大，社区必须具备基本的火灾应对能力。
+
+他建议加强与当地居民的合作，鼓励居民接受消防培训，成为志愿消防员，在消拯队抵达之前，协助控制初期火势。
+
+他也提醒居民注意厨房用火、电器使用及儿童玩火等风险，并建议通过社区讲座及培训，提高居民的防火意识。
+
+此外，李景胜也表示，消防局设施的提升及扩建需要政府支持，他将继续协助争取资源，以进一步加强当地消防服务及社区安全。
+
+
+---
 ### 古晋济兴善社持续施医赠药 中医义诊惠及社区
 
 *2026-12-21 10:29｜更新：2026-12-21 10:30｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.04-PM.jpeg&q=75"></div>
 
 （古晋21日讯）古晋德教会济兴善社秉持德教精神，长期将中医义诊及施医赠药列为慈善服务之一，为社区有需要的民众提供医疗援助，传递关怀与温暖。
 
@@ -208,7 +246,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 10:22｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-5.08.03-PM.jpeg&q=75"></div>
 
 （古晋21日讯）砂同心善堂在古晋成立59年来，始终秉持主神宋大峰祖师“慈悲济世、扶危济困、诸善奉行”的精神，不分种族与背景，持续关怀及援助弱势群体。
 
@@ -244,7 +282,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 叶耀星也感谢古晋南市市政局官员的配合与协调，并表示将继续与相关政府部门及机构紧密合作，确保获批的发展项目真正惠及圣淘沙区居民。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-4.03.18-PM.jpeg&q=75"></div><p align="center"><em>众人进行甘榜Lubok Buan五人制足球场工程的中标通知书及工程地段移交仪式。</em></p>
 
 
 ---
@@ -252,7 +290,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 08:48｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_20261220_210507.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261220_210507.jpg.jpeg&q=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤表示，新一届砂内阁的职务分配由砂总理拿督巴丁宜丹斯里阿邦佐哈里全权决定，他尊重有关安排，并感谢砂总理给予信任，让他继续留在砂内阁服务。
 
@@ -272,7 +310,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 08:45｜更新：2026-12-21 08:50｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0188.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0188.jpg.jpeg&q=75"></div>
 
 （古晋21日讯）砂副总理拿督阿玛沈桂贤披露，耗资24亿令吉的砂拉越河分洪道计划预计于2027年动工，以降低石角及古晋市区周边的水灾风险。
 
@@ -296,7 +334,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 08:37｜更新：2026-12-21 08:51｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG-20261220-WA0190.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG-20261220-WA0190.jpg.jpeg&q=75"></div>
 
 （古晋21日讯）砂拉越希望联邦政府下放部分医疗服务管理权限，让砂政府能够自行聘请医生及护士，同时加快医疗基础设施建设项目的落实。
 
@@ -324,7 +362,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 04:44｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-21-at-11.46.16-AM.jpeg&q=75"></div>
 
 （美里21日讯）美里地区致命车祸案件持续增加，2026年1月至11月共发生55宗致命车祸，较去年同期的40宗增加37.5%。
 
@@ -358,7 +396,7 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 
 *2026-12-21 04:36｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
 
 （吉隆坡21日讯）婆罗洲航空证实，古晋—吉隆坡航线的经济舱机票价格维持在374令吉88仙，即使在佳节期间也没有涨价。
 
@@ -377,49 +415,3 @@ Menurut Fatimah, GPS menghormati urusan dalaman serta pertimbangan politik BN da
 不过，截至12月20日，部分日期的航班仍有经济舱座位可供预订：
 
 婆航呼吁民众通过官方网站或手机应用程式，查询最新机票价格及座位供应情况。
-
-
----
-### 【国阵撤回支持团结政府】 佐哈里与阿末马斯兰拒绝置评
-
-*2026-12-21 04:31｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-21T111300.967.png?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
-
-巫统副主席兼投资、贸易及工业部长佐哈利阿都甘尼在国会大厦接受媒体询问时表示，自己尚未掌握有关最新进展。
-
-他说：“我还没看，也不知道是什么时候发生的，让我先看一看。”
-
-他在结束国会上议院问答环节后，随即离开国会大厦。
-
-另一方面，工程部副部长阿末马斯兰也拒绝回应国阵撤回支持的决定，并表示将在今晚举行的巫统最高理事会会议上再作讨论。
-
-他简短回应说：“我不予置评，我们今晚最高理事会会议上见。”
-
-较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
-
-他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
-
-
----
-### 国阵撤支持不影响多数 团结政府仍掌126席
-
-*2026-12-21 04:01｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261219-LANGKAWI-BERNAMA-ANWARIBRAHIM-01-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡21日讯）尽管国阵宣布撤回对团结政府的支持，但首相拿督斯里安华领导的团结政府，仍拥有稳固及合法的执政授权。
-
-社区通讯局（J-KOM）总监莫哈末希沙慕丁指出，目前团结政府仍获得国会下议院126名国会议员支持，超过组成联邦政府所需的112席简单多数门槛。
-
-他说，现有支持包括希望联盟75席、砂政党联盟23席，以及沙巴人民联盟7席。
-
-其余支持则来自8名独立议员、6名通过信任与供应协议（CSA）支持政府的土团党议员、3名沙巴民兴党议员、2名睦达党（MUDA）议员（其中1人通过CSA支持），以及沙巴社会民主和谐党（KDM）、沙巴立新党（STAR）和大马全民党（PBM）各1席。
-
-较早前，国阵主席拿督斯里阿末扎希宣布，根据巫统最高理事会授权及国阵成员党领袖达成的共识，国阵决定撤回对团结政府的支持及对首相的信任。
-
-随着有关决定，国阵旗下8名部长及5名副部长也同意即刻辞去内阁职务。
-
-针对当前政治局势，莫哈末希沙慕丁呼吁民众不要受到政治不稳定的揣测影响，并强调政府行政体系仍照常运作，继续推动国家经济增长及保障人民福祉。

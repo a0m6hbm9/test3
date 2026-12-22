@@ -1,3 +1,43 @@
+### Major transport push to meet Christmas festive rush
+
+*2026-12-22 11:26*
+
+added by RTHK
+
+Major transport push to meet Christmas festive rush
+
+2026-12-22 HKT 11:26
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882435_1_20261222111711.jpg?w=1200&ssl=1&quality=75"></div>
+
+Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
+
+MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the interdepartmental working group on festival arrangements announcing extra capacity across land transport links ahead of the holiday. The working group, led by Chief Secretary Eric Chan, said the Transport Department has been steering local and cross-boundary public transport operators to step up services before and after the Christmas holiday. That includes extra East Rail line trips between Admiralty and Lo Wu/Lok Ma Chau stations at different times based on passenger demand, and additional daily short-haul trips on the Guangzhou-Shenzhen-Hong Kong Express Rail Link between West Kowloon and Futian stations. Other cross-boundary links are also being boosted, it said. The frequency of the Hong Kong-Zhuhai-Macao Bridge shuttle bus, known as the Gold Bus, will be increased to an average of about one minute during peak hours. Cross-boundary coach services will be strengthened, and the frequency of local franchised bus B routes connecting land boundary control points will be raised beyond the normal weekend level. Operators will arrange additional vehicles and manpower to meet demand, the government said. Authorities said passenger and vehicle traffic at land control points will rise significantly before and after the holiday, especially with an inbound peak expected on Sunday afternoon and evening, when waiting times for public transport will be longer. Travellers are urged to plan their trips early, allow sufficient travelling time, avoid peak hours as far as possible, and choose suitable control points according to their needs. Motorists were also warned that the temporary link bridge connecting the HZMB Zhuhai Port and Qinglu South Road has been closed to all traffic while traffic at the Zhuhai crossing and nearby roads has become very busy during holiday peaks, so they should use public transport where possible. Special traffic arrangements may be implemented at Shenzhen Bay Port and Huanggang Port subject to actual conditions, and cross-boundary cars may face longer waits, authorities said.
+
+Edited by Nazvi Careem
+
+
+---
+### Woman dies, four injured in Lantau traffic accident
+
+*2026-12-22 11:03*
+
+added by RTHK
+
+Woman dies, four injured in Lantau traffic accident
+
+2026-12-22 HKT 11:03
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882434_3_20261222113109.jpg?w=1200&ssl=1&quality=75"></div>
+
+A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
+
+A woman died and four others were injured after two vehicles collided near Pak Kung Au on Tung Chung Road on Tuesday morning. The crash happened at around 8am, with photos showing one of the vehicles, a car, had crashed into a hillside while the other, a light goods vehicle, had overturned and was severely damaged. Police said a female passenger in the light goods vehicle died after being taken to North Lantau Hospital. Another passenger and the driver of the light goods vehicle – along with the driver and a passenger in the private car – were also injured.
+
+Edited by Nazvi Careem
+
+
+---
 ### HK stocks open down as US chip controls bite region
 
 *2026-12-22 10:52*
@@ -38,23 +78,25 @@ Edited by Nazvi Careem
 
 
 ---
-### Driver killed as car overturns on Mid-levels
+### Driver killed, minibus 'almost crushed' in Mid-levels
 
 *2026-12-22 09:22*
 
 added by RTHK
 
-Driver killed as car overturns on Mid-levels
+Driver killed, minibus 'almost crushed' in Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882420_2_20261222095354.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
 
-Police say a private car had reportedly overturned on the junction of Robinson Road and Old Peak Road and caught fire. Photo: RTHK
+Reports indicate the private vehicle crashed through the exterior wall of a housing estate and nearly fell onto a minibus before bursting into flames. Photo: RTHK
 
-A driver was confirmed dead at the scene after the private car overturned and caught fire in a fatal traffic accident on Mid-Levels. The incident happened at around 7.45 on Tuesday morning Police said it was reported that a private car had overturned and caught fire, with the driver trapped inside at the junction of Robinson Road and Old Peak Road. Police and rescue personnel rushed to the scene, and the driver was confirmed dead after the fire was put out. Part of the road at the scene had to be temporarily closed. Reports say the car crashed through an exterior wall at a nearby housing estate.
+A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver. The minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle “falling out of the sky” at the intersection with Old Peak Road Dashcam footage from the minibus showed the private vehicle landed on the road around a second before the larger vehicle bumped into it despite braking hard. “If I had been about half a second faster, that car would have landed right on my seat,” the driver said. "All of a sudden there was a loud bang, and the car was already overturned before it hit the ground. "When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker.” The driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail. The driver was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire. Part of the road was temporarily closed to traffic after the accident. _____________________________
 
-Edited by Nazvi Careem
+Last updated: 2026-12-22 HKT 11:23
+
+Edited by Cecil Wong
 
 
 ---
@@ -68,11 +110,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -92,7 +134,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -114,7 +156,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -136,7 +178,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -156,7 +198,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -176,7 +218,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -196,7 +238,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -216,7 +258,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -238,7 +280,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -258,7 +300,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -278,7 +320,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -298,7 +340,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -318,7 +360,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -967,39 +1009,3 @@ Evening News on TV32 - Dec 20
 - Hong Kong records its lowest temperature this winter. - Experts warn there could be a surge in cyberattacks over the upcoming holiday period. - Officials say work is underway to further inject vibrancy into the city's harbourfront.
 
 Top stories for Sunday, Dec 20, 2026
-
-
----
-### Israel PM vows no surrender after violent protests
-
-*2026-12-20 18:36*
-
-added by RTHK
-
-Israel PM vows no surrender after violent protests
-
-2026-12-20 HKT 18:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882229_1_20261220183624.jpg&q=75"></div>
-
-A person is hurried away in a stretcher as Israeli right-wing supporters protest against the new government led by Gadi Eisenkot. Photo: Reuters
-
-Israeli Prime Minister Gadi Eisenkot on Sunday condemned violence the previous night during mass right-wing protests against him and his government, vowing not to give in. "We will not surrender to violence," Eisenkot said at a cabinet meeting. He also called on the opposition to "act responsibly". "I'm asking the opposition, the leaders of the opposition, the people who oppose us, to act responsibly. Words have meaning, and we saw it yesterday through the number of injured in the protests," Eisenkot said. Israeli authorities said on Sunday morning they had detained 45 people during right-wing protests in Tel Aviv, where dozens of police officers were injured. According to the police, 43 of their officers were hurt in the violence, including 13 who were taken to hospital. Magen David Adom, Israel's Red Cross equivalent, said its staff evacuated 34 injured, including nine police. Among those injured, according to MDA, were "a 25-year-old man suffering head trauma and two teenagers aged 17" who were all now in a moderate condition. The remaining 31 were only lightly injured. Earlier, Security Minister Yair Golan directly blamed opposition leader and former prime minister Benjamin Netanyahu, who had drummed up the protest, for the violence. "Netanyahu incites hatred against Israeli police officers and puts their lives in danger," Golan posted on X. "The police are not the enemies of the people: they are the people," he added, saying Netanyahu "should be ashamed". "I hold him responsible for the consequences of his inciting hatred." (AFP)
-
-
----
-### SpaceX aims again for Starship rocket double catch
-
-*2026-12-20 17:56*
-
-added by RTHK
-
-SpaceX aims again for Starship rocket double catch
-
-2026-12-20 HKT 17:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882226_1_20261220175624.jpg&q=75"></div>
-
-Sunday's orbital flight is set to last about 22.5 hours. File photo: Reuters
-
-SpaceX is gearing up for its next test flight on Sunday, when it will try once more to catch both stages of its next-generation Starship rocket. Elon Musk's company made history last month with the first-ever "catch" of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas. SpaceX has caught the other piece, the lower-stage booster, a handful of times since first doing so in late 2024. But last month, the booster aborted the attempt on its descent and splashed down in the Gulf of Mexico instead. Pairing the two accomplishments would mark a milestone in the space industry's decades-long pursuit of a fully reusable rocket system that would cut costs and allow for more frequent launches. "If successful, this will mark the first full recovery of an orbital launch system," SpaceX said in a statement. Standing 124 metres tall, Starship is the world's biggest and most powerful rocket system. It is key to Musk's long-term vision of colonising Mars, with one version set to act as a Moon lander during upcoming Nasa Artemis missions. Other versions are intended to deploy Starlink internet satellites – as Starship has successfully done in prior tests – and, more ambitiously, orbital data centres. Sunday's orbital flight is set to last about 22.5 hours, capped by another spaceship catch. The booster catch attempt was to take place about six minutes into the mission. SpaceX said it had identified "low fuel mass" in the booster as the reason for scratching last month's attempt to catch it, and had implemented fixes. SpaceX will deploy 24 Starlink satellites, three equipped with cameras to watch the spaceship's all-important heat shield, which allows it to safely re-enter Earth's atmosphere, and gather data on its performance. There is still work to be done for the project that is significantly delayed. SpaceX said it was incorporating lessons from past flights to improve the heat shield, such as a curved design for the tiles that reduces heating in the gaps between them. A highly robust heat shield is key to quickly turning around spaceships for re-use. A forthcoming challenge is the unresolved problem of transferring fuel to the spaceship in orbit, a requirement for journeys beyond low-Earth orbit to the Moon or Mars. The idea is to place one Starship in orbit then have it refueled via multiple "tankers". But because the fuel is super-cooled, heat from the Sun will cause some to evaporate, with the rate of that loss key to whether the platform is viable. SpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency. (AFP)

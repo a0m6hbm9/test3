@@ -1,3 +1,27 @@
+### 金主自營,債務整合
+
+*2026-12-22 03:38｜Cofacts 真的假的（社群查核資料）*
+
+金主自營,債務整合
+
+50萬內月繳本利攤還6888
+
+不照會聯徵 當日撥款
+
+撥打 0919893405丁以軒
+
+可加電話線上客服諮詢
+
+
+---
+### https://www.instagram.com/reel/DhNqbOKAueQ/?knvt=MW9sM3NjMTR4dHR1OQ==
+
+*2026-12-22 03:36｜Cofacts 真的假的（社群查核資料）*
+
+https://www.instagram.com/reel/DhNqbOKAueQ/?knvt=MW9sM3NjMTR4dHR1OQ==
+
+
+---
 ### OpenAI實驗驚傳失控，AI自行舉辦婚禮、創造女兒，試圖延續自身身分。
 
 *2026-12-22 03:02｜Cofacts 真的假的（社群查核資料）*
@@ -2493,19 +2517,3 @@ iMessage
 *2026-12-20 13:49｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1F8BnS6jbf/?mibextid=wwXIfr
-
-
----
-### 我剛剛為 No.282 Sandy 投下一票！一起來幫寶貝加油吧 ✨
-
-*2026-12-20 13:44｜Cofacts 真的假的（社群查核資料）*
-
-我剛剛為 No.282 Sandy 投下一票！一起來幫寶貝加油吧 ✨
-
-
----
-### https://youtube.com/shorts/OlT2krqmSMM?si=TuawZroW0kvFolTA
-
-*2026-12-20 13:39｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/OlT2krqmSMM?si=TuawZroW0kvFolTA

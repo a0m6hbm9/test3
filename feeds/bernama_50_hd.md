@@ -1,10 +1,44 @@
+### 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
+*2026-12-22 11:26｜BERNAMA*
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）雪州大臣兼鹅唛区国会议员拿督斯里阿米鲁丁与丹斯里佐汉马末上议员，今早在国家王宫宣誓入阁。
+
+首相拿督斯里安华昨午宣布内阁小改组，阿米鲁丁受委为首相署部长，财政部原任秘书长佐汉则受委为财政部长。
+
+两人是在国家元首苏丹依布拉欣陛下面前，宣誓就职。
+
+阿米鲁丁较后在一篇文告说，他视首相的这项新委任为一项重任，确保国家经济持续运行，以及保护民众免受生活成本带来的冲击。
+
+他说，他理解了首相的用意，同时也密切关注我国政坛的最新动态，并将竭尽所能完成他在雪州的职责。
+
+他说，一旦新大臣的任命获得雪兰莪苏丹沙拉夫丁殿下的御准，他将确保顺利完成权力交接工作。
+
+RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
+
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
+
+標籤：偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接、news malaysia
+
+
+---
 ### 安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
 
 *2026-12-22 09:05｜BERNAMA*
 
 安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9f5dd087350a9219e6fc8c47a83aba3c6b28fc6eabaf7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9f5dd087350a9219e6fc8c47a83aba3c6b28fc6eabaf7?w=1200&ssl=1&quality=75"></div>
 
 （布城21日马新社讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣陛下御准副首相拿督斯里阿末扎希辞职，并谕令团结政府的现有正副部长留任，包括国阵的正副部长。
 
@@ -24,6 +58,10 @@
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
@@ -38,7 +76,7 @@ RelatedNews Recommended
 
 *2026-12-21 15:59｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc2811a7c28ab5f76937615c28b2355396b28dc454dbe2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c2811a7c28ab5f76937615c28b2355396b28dc454dbe2?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国阵抛出震撼弹退出团结政府引发政局动荡，人民公正党主席办公室秘书处高级政治秘书拿督隆利依沙强调，内阁职务的评估应以国家利益和稳定为先，不应让政党或个人利益凌驾其上。
 
@@ -66,6 +104,8 @@ RelatedNews Recommended
 
 他指出，若这次退出政府是源于官职问题，则反映出重权力、重地位的旧有政治文化，仍未从该党领导层中根除。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -78,7 +118,7 @@ RelatedNews Recommended
 
 *2026-12-21 13:10｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fed618e5ce740fa792b7f6b70afa03aa56451e8a3c0d9c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ed618e5ce740fa792b7f6b70afa03aa56451e8a3c0d9c?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）受厄尔尼诺现象带来的炎热和干燥气候影响，我国数个州属在2027年2月的降雨量预计将比平均水平减少四至六成。
 
@@ -106,47 +146,13 @@ RelatedNews Recommended
 
 他说，政府也聚焦国家适应计划（MyNAP），提升我国应对气候变化的韧性，并与已进入最终敲定阶段的国家气候变化法案，进一步巩固相关法律基础。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：厄尔尼诺恐引发热浪烟霾水荒 · 多州明年2月降雨量料减六成、news malaysia
-
-
----
-### 不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
-
-*2026-12-21 10:40｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F30aa67fa6cc5b70ca07a5d847da1063a6a60914a89d8f&q=75"></div>
-
-（吉隆坡21日马新社讯）副首相拿督斯里阿末扎希宣布国阵总辞，撤回对团结政府的支持与对首相拿督斯里安华的信任。
-
-扎希今日以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
-
-扎希说，巫统一名最高理事告诉他，将受委为副首相以取代这名党主席兼国阵主席在内阁的官职。
-
-“其中一名巫统最高理事已接获首相拿督斯里安华的电话告知，他将行使其特权，建议国家元首委任该名领袖取代巫统主席兼国阵主席，出任副首相。”
-
-他说，这名领袖也被告知，会在明天即本月22日（周二）宣誓就任。
-
-“首相的这种做法非常不负责任，且显然已违反希盟与国阵在2022年11月21日签署的团结政府联盟共识协议中的第5及第9项条款，即关于内阁部长的委任必须获得各别政党最高领导层的同意。”
-
-他说，首相的这种做法被视为一种分裂政党高层领导，以及巫统内部团结的手段，毕竟巫统已在柔佛、森美兰及马六甲州选获得人民的重大委托。
-
-“这清楚显示，人民本身选择了巫统、国阵及其他战略伙伴，继而拒绝希盟与拿督斯里安华的领导。”
-
-他说，首相大肆宣扬的“掀屋顶”指控，显然是一种旨在转移人民视线的恶意叙事，掩盖巫统始终坚持要求尽速解散国会、还政于民的立场。
-
-“有鉴于此，在与最高理事会达成一致，以及国阵成员党领导层的同意，巫统及国阵宣布不再支持团结政府，并对首相失去信任。
-
-“与此同时，国阵的所有部长及副部长也决定并同意，与巫统兼国阵主席一同辞职。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持、news malaysia
 
 
 ---
@@ -190,6 +196,8 @@ RelatedNews Recommended
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -215,6 +223,10 @@ RelatedNews Recommended
 副首相拿督斯里阿末扎希今早毫无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -247,6 +259,10 @@ RelatedNews Recommended
 他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -283,6 +299,10 @@ RelatedNews Recommended
 扎希以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -321,6 +341,8 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 此外，国安理事会指出，NCII实体的防范准备工作，必须以四大方面为基础，即科技、人力、流程及管理层支持。
 
 “各实体的最高管理层也必须确保资源充足，以及技术团队和应急响应团队做好准备，尤其是在年终假期期间。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -362,6 +384,8 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 “作为巫统领导的一员，我时刻保持忠诚，并一直遵循党所作出的任何决定。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -388,11 +412,13 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
-
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
 
 標籤：安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐、news malaysia
 
@@ -426,9 +452,11 @@ RelatedNews Recommended
 
 阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
 
 標籤：新财长佐汉马末宣誓就任上议员、news malaysia
 
@@ -457,6 +485,10 @@ RelatedNews Recommended
 截至中午12时30分，未见任何内阁成员现身，仅见政府首席秘书丹斯里山苏阿兹里的车辆驶入该行政大楼
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -493,6 +525,8 @@ RelatedNews Recommended
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -537,6 +571,8 @@ RelatedNews Recommended
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -589,6 +625,8 @@ RelatedNews Recommended
 调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -648,11 +686,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
@@ -697,6 +735,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -754,6 +794,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -792,6 +834,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -825,6 +869,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -874,6 +920,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -909,6 +957,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 “纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -948,6 +998,8 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -976,6 +1028,10 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
@@ -1001,6 +1057,10 @@ RelatedNews Recommended
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1037,6 +1097,8 @@ RelatedNews Recommended
 安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1082,6 +1144,8 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -1111,6 +1175,8 @@ RelatedNews Recommended
 他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1151,6 +1217,8 @@ RelatedNews Recommended
 另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1212,6 +1280,8 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -1238,6 +1308,8 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -1261,6 +1333,10 @@ Multiverse Computing
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
 RelatedNews Recommended
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1308,6 +1384,8 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -1329,6 +1407,8 @@ AWING 深耕越南十年后战略焕新，推出
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
 AWING 的生态体系由四大商业解决方案构成：
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1365,6 +1445,8 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 sarah.nicklin@henleyglobal.com
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1570,6 +1652,8 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
@@ -1605,6 +1689,8 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 
@@ -1659,6 +1745,8 @@ NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施�
 NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e8545f1a8a2a1c3f4a2c0b5a15c660636b29e8726945d-medium?w=1200&ssl=1&quality=75"></div>
 

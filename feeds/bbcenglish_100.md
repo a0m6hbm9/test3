@@ -1,3 +1,11 @@
+### US Congress passes AI chip export restrictions in wake of Nvidia scandal
+
+*2026-12-22 01:35*
+
+Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+
+
+---
 ### Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
 
 *2026-12-21 19:25*
@@ -19,14 +27,6 @@ Joanne Young speaks outside court after her husband and four other men were sent
 *2026-12-22 00:08*
 
 Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-
-
----
-### US Congress passes AI chip export restrictions in wake of Nvidia scandal
-
-*2026-12-22 01:35*
-
-Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
 
 
 ---
@@ -214,6 +214,22 @@ A 999 call from the Andrew Mountbatten-Windsor's security captures the moment th
 
 
 ---
+### Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids
+
+*2026-12-22 03:30*
+
+With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.
+
+
+---
+### Man sentenced to jail in Japan after killing hamsters for 'crush videos'
+
+*2026-12-22 02:57*
+
+The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.
+
+
+---
 ### Hormuz ship attacks reach new weekly record
 
 *2026-12-21 14:02*
@@ -235,22 +251,6 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 *2026-12-21 16:30*
 
 Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
-
-
----
-### Two polar bears killed in Iceland after rare sighting in country
-
-*2026-12-21 18:58*
-
-The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.
-
-
----
-### Banksy artwork covered by wooden box with portable toilet next to it
-
-*2026-12-21 19:33*
-
-The wooden box with a rectangular window has received mixed reaction from locals in Newport.
 
 
 ---

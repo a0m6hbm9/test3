@@ -64,6 +64,18 @@
 
 
 ---
+### 冬至日至上午11時15.2萬人次出入境
+
+*2026-12-22 11:21｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5d6db84cd5ce37b9a5f148ee885befd.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 今日 (22日) 冬至，治安警公布，截至上午11時，各口岸錄得 15.2萬人次出入境，當中入境 9.7萬人次，出境近 5.5萬人次。
+
+至上午 11時有 2萬多人次旅客入境，主要經關閘口岸，其次是港珠澳大橋；出境旅客則有 1.1萬人次。(郭錦冰 李芬艷)
+
+
+---
 ### 俄情報局指英法準備邁向對俄戰爭
 
 *2026-12-22 10:24｜澳廣視 TDM（澳門廣播電視）*
@@ -236,7 +248,7 @@
 
 *2026-12-22 00:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac93e6ba9f202be5280c4c7108f138aa.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac93e6ba9f202be5280c4c7108f138aa.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，澳門特區成立紀念日的補假 (21日) 全日，本澳各口岸共錄得逾 60.8萬人次出入境，當中 30.5萬人次入境，30.2萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
 
@@ -248,7 +260,7 @@
 
 *2026-12-21 23:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bd85adf2ab14efff86ddd9eca4d6f70.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bd85adf2ab14efff86ddd9eca4d6f70.jpg&q=75"></div>
 
 (澳門電台消息) 馬場東大馬路灣景園第一座有簷篷起火，消防已開喉將火救熄，沒有人受傷及疏散。
 
@@ -488,7 +500,7 @@
 
 *2026-12-21 22:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c0046fb46dfc84e5732f51ae2148444.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c0046fb46dfc84e5732f51ae2148444.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 立法會表示，國家主席習近平今日會見赴京述職的行政長官岑浩輝，對行政長官和特區政府的工作給予充分肯定，指示特區政府要堅持“愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，為中國式現代化全面推進中華民族偉大復興做出新的貢獻。
 
@@ -504,7 +516,7 @@
 
 *2026-12-21 22:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6c22dfeb1ce137c1cd3039b9112f17cb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6c22dfeb1ce137c1cd3039b9112f17cb.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝週一 (21日) 晚上在駐京辦會見傳媒時表示，這次到北京述職，向習近平主席匯報澳門特區政治、經濟和社會發展的整體情況、重點領域工作成效，以及2027年施政工作的重點。習主席對澳門特區政府的工作給予了充分肯定，並發表了重要講話，對澳門特區做好各項工作作出了重要指示、提出了新的要求。特區政府將以習主席的重要講話和指示精神為指引，部署下一步重點工作。
 
@@ -548,7 +560,7 @@
 
 *2026-12-21 21:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F857dec64b85eb8544a9c4b8f93e72df8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/857dec64b85eb8544a9c4b8f93e72df8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 塞爾維亞前總理、前進黨副主席武切維奇等 9人因涉嫌濫用職權、以權謀私、洗錢及逃稅等被捕。
 
@@ -560,7 +572,7 @@
 
 *2026-12-21 21:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd10cff5d5d143559494f06d56c81ed9c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d10cff5d5d143559494f06d56c81ed9c.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日 (21日) 是澳門特區成立紀念日的補假，治安警公布，截至晚上 9時，各口岸共錄得 54.1萬人次出入境，當中入境有逾 27萬人次。
 
@@ -748,7 +760,7 @@
 
 *2026-12-21 19:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d3f0ea7c0e7a1ba0998751c6e8e9fb32.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd3f0ea7c0e7a1ba0998751c6e8e9fb32.jpg&q=75"></div>
 
 (澳門電台消息) 拱北海關表示，澳門回歸祖國 27年來，內地對澳門進出口總值累計 5,295.3億元人民幣，年度貿易規模由 1999年的 60.8億元人民幣增長至2025年的 290億元人民幣，年均增速 6.2%。
 
@@ -796,9 +808,9 @@
 
 *2026-12-21 17:56｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0e19cfcf6e68a6d86c30a0f1a629835.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0e19cfcf6e68a6d86c30a0f1a629835.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F16247363468d94e22f86fadc386fe61e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/16247363468d94e22f86fadc386fe61e.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平週一 (21日) 下午在中南海瀛台，會見到北京述職的行政長官岑浩輝，聽取他對澳門當前形勢和特區政府工作情況的匯報。
 
@@ -807,19 +819,3 @@
 習近平強調，岑浩輝和特區政府要堅持 “愛國者治澳”原則，更好統籌發展和安全，保持澳門長期繁榮穩定，推動經濟適度多元發展取得更大成效，並深入推進橫琴粵澳深度合作區建設，為以中國式現代化全面推進中華民族偉大復興作出新的貢獻。
 
 岑浩輝匯報時表示，今年 (2026年) 特區政府主動對接國家“十五五”規劃，編製實施澳門特區“三五”規劃，社會大局保持和諧穩定。明年 (2027年) 將以全面落實“三五”規劃為主線，統籌發展和安全，紮實推進經濟適度多元發展、加快橫琴深合區第二階段建設、深入推進公共行政改革及加快都市更新，加快推進都市更新，有效改善民生福祉，更好融入和服務國家發展大局，推動澳門特區各項事業再上新的台階。 (特派記者何霆軒於北京報道)
-
-
----
-### 習近平: 中央充分肯定李家超和港府工作
-
-*2026-12-21 17:52｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb3a8d0d07ea23150b057a5233d39b06a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34e4dc589d8d9250ddfb87c0a909dec4.jpg&q=75"></div>
-
-(澳門電台消息) 國家主席習近平下午在北京中南海，聽取香港行政長官李家超述職。
-
-習近平稱，一年來，李家超帶領香港特區政府，全面準確貫徹“一國兩制”方針，堅定維護國家主權、安全和發展利益，堅持和完善行政主導，提升依法治理效能，編制發布香港首個五年發展規劃，著力破解經濟民生難題，不斷增強香港國際競爭力，香港由治及興的良好局面進一步鞏固，中央充分肯定李家超和香港特區政府的工作。習近平表示，2027年香港將迎來回歸祖國 30周年，香港特區政府要堅持“愛國者治港”原則，更好統籌發展和安全，保持香港大局穩定，落實好五年發展規劃，鞏固提升傳統優勢，增強發展新動能，為以中國式現代化全面推進中華民族偉大復興作出新貢獻。
-
-李家超表示，香港特區政府今年 (2026年) 制定並公布首個五年發展規劃，主動對接國家“十五五”規劃，更好融入和服務國家發展大局，將發展機遇轉化為具體部署，確保一張藍圖繪到底。 (潘幸暉 梁婉琦)

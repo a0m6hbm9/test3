@@ -1,10 +1,40 @@
+### 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
+*2026-12-22 11:26｜BERNAMA*
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d74a3063db038fc9e63132ed740a52386b29edfe3a029?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）雪州大臣兼鹅唛区国会议员拿督斯里阿米鲁丁与丹斯里佐汉马末上议员，今早在国家王宫宣誓入阁。
+
+首相拿督斯里安华昨午宣布内阁小改组，阿米鲁丁受委为首相署部长，财政部原任秘书长佐汉则受委为财政部长。
+
+两人是在国家元首苏丹依布拉欣陛下面前，宣誓就职。
+
+阿米鲁丁较后在一篇文告说，他视首相的这项新委任为一项重任，确保国家经济持续运行，以及保护民众免受生活成本带来的冲击。
+
+他说，他理解了首相的用意，同时也密切关注我国政坛的最新动态，并将竭尽所能完成他在雪州的职责。
+
+他说，一旦新大臣的任命获得雪兰莪苏丹沙拉夫丁殿下的御准，他将确保顺利完成权力交接工作。
+
+RelatedNews Recommended
+
+安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
+
+標籤：偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接、news malaysia
+
+
+---
 ### 安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
 
 *2026-12-22 09:05｜BERNAMA*
 
 安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9f5dd087350a9219e6fc8c47a83aba3c6b28fc6eabaf7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9f5dd087350a9219e6fc8c47a83aba3c6b28fc6eabaf7?w=800&ssl=1&quality=75"></div>
 
 （布城21日马新社讯）首相拿督斯里安华宣布，国家元首苏丹依布拉欣陛下御准副首相拿督斯里阿末扎希辞职，并谕令团结政府的现有正副部长留任，包括国阵的正副部长。
 
@@ -24,6 +54,8 @@
 
 RelatedNews Recommended
 
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：安华卸任财长职改掌内政部 · 元首御准扎希辞职卡立接替【视频】、news malaysia
@@ -34,7 +66,7 @@ RelatedNews Recommended
 
 *2026-12-21 15:59｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc2811a7c28ab5f76937615c28b2355396b28dc454dbe2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c2811a7c28ab5f76937615c28b2355396b28dc454dbe2?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国阵抛出震撼弹退出团结政府引发政局动荡，人民公正党主席办公室秘书处高级政治秘书拿督隆利依沙强调，内阁职务的评估应以国家利益和稳定为先，不应让政党或个人利益凌驾其上。
 
@@ -70,7 +102,7 @@ RelatedNews Recommended
 
 *2026-12-21 13:10｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fed618e5ce740fa792b7f6b70afa03aa56451e8a3c0d9c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ed618e5ce740fa792b7f6b70afa03aa56451e8a3c0d9c?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）受厄尔尼诺现象带来的炎热和干燥气候影响，我国数个州属在2027年2月的降雨量预计将比平均水平减少四至六成。
 
@@ -99,38 +131,6 @@ RelatedNews Recommended
 他说，政府也聚焦国家适应计划（MyNAP），提升我国应对气候变化的韧性，并与已进入最终敲定阶段的国家气候变化法案，进一步巩固相关法律基础。
 
 標籤：厄尔尼诺恐引发热浪烟霾水荒 · 多州明年2月降雨量料减六成、news malaysia
-
-
----
-### 不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持
-
-*2026-12-21 10:40｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F30aa67fa6cc5b70ca07a5d847da1063a6a60914a89d8f&q=75"></div>
-
-（吉隆坡21日马新社讯）副首相拿督斯里阿末扎希宣布国阵总辞，撤回对团结政府的支持与对首相拿督斯里安华的信任。
-
-扎希今日以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
-
-扎希说，巫统一名最高理事告诉他，将受委为副首相以取代这名党主席兼国阵主席在内阁的官职。
-
-“其中一名巫统最高理事已接获首相拿督斯里安华的电话告知，他将行使其特权，建议国家元首委任该名领袖取代巫统主席兼国阵主席，出任副首相。”
-
-他说，这名领袖也被告知，会在明天即本月22日（周二）宣誓就任。
-
-“首相的这种做法非常不负责任，且显然已违反希盟与国阵在2022年11月21日签署的团结政府联盟共识协议中的第5及第9项条款，即关于内阁部长的委任必须获得各别政党最高领导层的同意。”
-
-他说，首相的这种做法被视为一种分裂政党高层领导，以及巫统内部团结的手段，毕竟巫统已在柔佛、森美兰及马六甲州选获得人民的重大委托。
-
-“这清楚显示，人民本身选择了巫统、国阵及其他战略伙伴，继而拒绝希盟与拿督斯里安华的领导。”
-
-他说，首相大肆宣扬的“掀屋顶”指控，显然是一种旨在转移人民视线的恶意叙事，掩盖巫统始终坚持要求尽速解散国会、还政于民的立场。
-
-“有鉴于此，在与最高理事会达成一致，以及国阵成员党领导层的同意，巫统及国阵宣布不再支持团结政府，并对首相失去信任。
-
-“与此同时，国阵的所有部长及副部长也决定并同意，与巫统兼国阵主席一同辞职。”
-
-標籤：不满安华擅自委任副揆人选 · 扎希宣布国阵总辞撤回支持、news malaysia
 
 
 ---
@@ -196,6 +196,8 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：马希迪曼俊：沙盟挺团结政府至任期届满、news malaysia
@@ -223,6 +225,8 @@ RelatedNews Recommended
 他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
 
 RelatedNews Recommended
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
@@ -255,6 +259,8 @@ RelatedNews Recommended
 扎希以党主席的身份在一篇文告说，国阵的所有正副部长已决定，并同意与党主席兼国阵主席一同辞官。
 
 RelatedNews Recommended
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
@@ -348,9 +354,9 @@ NACSA也提到，广泛使用的系统及应用程式中，关键漏洞遭利用
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
-逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
 
 標籤：安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐、news malaysia
 
@@ -384,7 +390,7 @@ RelatedNews Recommended
 
 阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
 
 標籤：新财长佐汉马末宣誓就任上议员、news malaysia
 
@@ -413,6 +419,8 @@ RelatedNews Recommended
 截至中午12时30分，未见任何内阁成员现身，仅见政府首席秘书丹斯里山苏阿兹里的车辆驶入该行政大楼
 
 RelatedNews Recommended
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
@@ -587,8 +595,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 她说，该公司计划于2027年上半年在大马半岛开设20家零售店，并在东马开设5家；下半年也放眼相同的扩展目标。
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
@@ -884,6 +890,8 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
@@ -905,6 +913,8 @@ RelatedNews Recommended
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
 RelatedNews Recommended
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
@@ -1137,6 +1147,8 @@ Multiverse Computing
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
 RelatedNews Recommended
+
+偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
 
 安华伉俪祝华社冬至快乐 · 盼汤圆传统弘扬团结和谐
 
