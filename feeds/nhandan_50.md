@@ -132,11 +132,11 @@
 
 值此越南人民军建军82周年暨全民国防日37周年之际，12月22日下午，越共中央总书记、国家主席、中央军委书记苏林在河内会见了2026年军队优秀青年代表。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNctMmZPxrmZB5BH0l4FPxP/a2-bnd.jpg.avif"></div><p align="center"><em>越共中央总书记、国家主席苏林出席活动。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNctMmZPxrmZB5BH0l4FPxP/a2-bnd.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席活动。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCNRq5pEuq9XdVU7kAE1_Y8J-EiPuD2kk4_qeYTS7rkw/a3-bnd-9118.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOS1nOT0mGOXd7TvR2WnvUp8J-EiPuD2kk4_qeYTS7rkw/a4-bnd-4033.jpg.avif"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表出席活动。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOS1nOT0mGOXd7TvR2WnvUp8J-EiPuD2kk4_qeYTS7rkw/a4-bnd-4033.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表出席活动。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNjcRPrYtst90w7ykB2AqMb8J-EiPuD2kk4_qeYTS7rkw%2Fa5-bnd-7249.jpg.avif&q=75"></div>
 

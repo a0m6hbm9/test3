@@ -1,8 +1,18 @@
+### US: Trump meets new Israeli PM Eisenkot for first time
+
+*2026-12-22 22:22*
+
+The two leaders meet for the first time since Eisenkot took over as Israel's leader.
+
+標籤：News
+
+
+---
 ### Russia strikes Kyiv ahead of Christmas ceasefire — mayor
 
 *2026-12-22 21:59*
 
-Kyiv's mayor Klitschko said that the Ukrainian capital had been hit with Russian ballistic missiles.
+Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.
 
 標籤：News
 
@@ -755,16 +765,6 @@ Former Catalan leader Carles Puigdemont has returned to Spain after nearly a dec
 The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.
 
 標籤：Sports
-
-
----
-### New AfD state premier shakes Berlin's political establishment
-
-*2026-12-11 15:56*
-
-The election of Ulrich Siegmund of the far-right AfD to head the state government in Saxony-Anhalt has put the federal government in Berlin under pressure, widening cracks in the governing coalition.
-
-標籤：Germany
 
 
 ---

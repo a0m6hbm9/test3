@@ -46,7 +46,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 22 December 2026 1:18 pm
 
-Updated 16 hrs ago, 5:03 pm
+Updated 17 hrs ago, 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 
@@ -321,58 +321,6 @@ Updated 2 days ago, 5:27 pm
 受保障機構，包括在澳洲註冊銀行、信用合作社 (Credit Unions) 及房屋互助社。一旦財務索賠計劃啟動，目標是在七日內向存戶退還存款。
 
 單純發生網絡攻擊或銀行服務暫時中斷，不會觸發計劃啟動。這項計劃目的，是在金融機構倒閉時保障用戶。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 「蜘蛛俠」男童失蹤12年 死因調查相信已死亡
-
-*2026-12-21 15:57｜Josie Harvey*
-
-失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fnews%2Fpublic%2Fwilliam_tyrrell.jpg&q=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
-
-此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
-
-Published 21 December 2026 3:57 pm
-
-事發 2014 年 9 月 12 日，當時 3 歲男童身穿蜘蛛俠服裝，在新州中北岸 Kendall 祖母住所失蹤。新州警方多年來就事件展開大規模調查，涉及數百名曾被列為調查對象，但至今無人被刑事起訴。
-
-死因研訊自 2019 年 3 月起進行，因新冠疫情延誤。調查結果原定於 2021 年公布，由於警方調查一種新的說法，即男童是在家中意外從陽台墮下身亡，而寄養母親將遺體匿藏。這位法律規定不得公開身份的寄養母親，一直否認，未有被起訴。
-
-失蹤案發生 12 年多後，主持調查的新州副死因官格雷厄姆 (Harriet Grahame) 今日 (12 月 21 日) 發表報告，相信男童已死亡。
-
-她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Fimages%2F1%2F7%2F17Apr_WilliamTyrrell_800x600.jpg&q=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
-
-沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
-
-格雷厄姆表示，調查主要集中在三個問題：「他失蹤情況是怎樣？失蹤能否由最親近人士或其他任何已知人士解釋？目前發現哪些證據可以解釋他的遭遇？」
-
-她說她作出「開放式調查結果」，意味著沒有足夠證據確定威廉的死因。但根據「可能性權衡」認定他的失蹤與人為因素有關。「換言之，我不接受他只是走失的說法。」
-
-她感謝男童親生家庭和寄養家庭，參與這場「艱難」的調查程序。「12 年過去，我知道兩個家庭都會感到失望，因漫長調查無法提供他們想要的答案。」
-
-她承認此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。「他的失蹤至今仍是一個謎。許多從未見過他的人對此感到不安和震驚。」
-
-儘管進行廣泛的調查，當局仍無法確定男童的死亡地點、死因或死亡情況，也無法把失蹤與數名相關人士聯繫起來。
-
-男童姐姐 Lindsay (化名) 是最後一個見過他的人，她事發時只有 4 歲。事發當天下午和之後正式落口供時，她告訴警方，弟弟失蹤前，他們一直在屋外門廊畫畫，期間弟弟突然大叫要找爸爸回家，於是兩人一起開始找爸爸。
-
-她在 2022 年 11 歲時，再向死因官作供，內容基本一致。
-
-男童失蹤後及在 2018 年，當局進行兩次大規模搜索，但都無功而還。
 
 ---
 
@@ -666,13 +614,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 2026年，澳大利亚政坛经历多重挑战与变化。从邦迪恐怖袭击的政治余波、联邦自由党党魁更迭，到一国党支持率持续攀升，生活成本、住房危机和移民政策成为全年政治辩论的焦点。与此同时，联邦政府推动天然气供应、网络安全及残障保障等多项改革。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F6c%2F8b77220d449b9d9bdbf0d99c585e%2Fmajor-moments-2026-lead-img.png&q=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6b/6c/8b77220d449b9d9bdbf0d99c585e/major-moments-2026-lead-img.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
 
 SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 Source: Getty, AAP
 
 Published 23 December 2026 9:06 am
 
-Updated 3 min ago, 9:13 am
+Updated 37 min ago, 9:13 am
 
 2026年，澳大利亚联邦政坛经历了悲剧冲击、一国党（One Nation）崛起，以及围绕移民、生活成本和住房问题展开的熟悉争论。
 
@@ -835,6 +783,58 @@ Updated 3 min ago, 9:13 am
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
+
+
+---
+### 「蜘蛛俠」男童失蹤12年 死因調查相信已死亡
+
+*2026-12-21 15:57｜Josie Harvey*
+
+失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fnews%2Fpublic%2Fwilliam_tyrrell.jpg&q=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
+
+此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
+
+Published 21 December 2026 3:57 pm
+
+事發 2014 年 9 月 12 日，當時 3 歲男童身穿蜘蛛俠服裝，在新州中北岸 Kendall 祖母住所失蹤。新州警方多年來就事件展開大規模調查，涉及數百名曾被列為調查對象，但至今無人被刑事起訴。
+
+死因研訊自 2019 年 3 月起進行，因新冠疫情延誤。調查結果原定於 2021 年公布，由於警方調查一種新的說法，即男童是在家中意外從陽台墮下身亡，而寄養母親將遺體匿藏。這位法律規定不得公開身份的寄養母親，一直否認，未有被起訴。
+
+失蹤案發生 12 年多後，主持調查的新州副死因官格雷厄姆 (Harriet Grahame) 今日 (12 月 21 日) 發表報告，相信男童已死亡。
+
+她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Fimages%2F1%2F7%2F17Apr_WilliamTyrrell_800x600.jpg&q=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
+
+沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
+
+格雷厄姆表示，調查主要集中在三個問題：「他失蹤情況是怎樣？失蹤能否由最親近人士或其他任何已知人士解釋？目前發現哪些證據可以解釋他的遭遇？」
+
+她說她作出「開放式調查結果」，意味著沒有足夠證據確定威廉的死因。但根據「可能性權衡」認定他的失蹤與人為因素有關。「換言之，我不接受他只是走失的說法。」
+
+她感謝男童親生家庭和寄養家庭，參與這場「艱難」的調查程序。「12 年過去，我知道兩個家庭都會感到失望，因漫長調查無法提供他們想要的答案。」
+
+她承認此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。「他的失蹤至今仍是一個謎。許多從未見過他的人對此感到不安和震驚。」
+
+儘管進行廣泛的調查，當局仍無法確定男童的死亡地點、死因或死亡情況，也無法把失蹤與數名相關人士聯繫起來。
+
+男童姐姐 Lindsay (化名) 是最後一個見過他的人，她事發時只有 4 歲。事發當天下午和之後正式落口供時，她告訴警方，弟弟失蹤前，他們一直在屋外門廊畫畫，期間弟弟突然大叫要找爸爸回家，於是兩人一起開始找爸爸。
+
+她在 2022 年 11 歲時，再向死因官作供，內容基本一致。
+
+男童失蹤後及在 2018 年，當局進行兩次大規模搜索，但都無功而還。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---

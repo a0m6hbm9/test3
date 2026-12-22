@@ -1,3 +1,63 @@
+### US consumer confidence takes a dive in December
+
+*2026-12-23 06:42*
+
+added by RTHK
+
+US consumer confidence takes a dive in December
+
+2026-12-23 HKT 06:42
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882508_1_20261223005447.jpg&q=75"></div>
+
+Analysts attributed the dip to stock market losses, the prospect of more interest rate hikes, persistent inflation, and perceptions of weakening employment growth. File photo: Reuters
+
+US consumer confidence dipped sharply in December, according to a key indicator published on Tuesday, driven by equity market losses, interest rate hikes, inflation and perceptions of a stagnant labour market. The Conference Board's Consumer Confidence Index dropped by 10.2 points to 92.2 in December, the organisation said in a statement. Economists polled by the Wall Street Journal and Dow Jones Newswires expected that figure to come in at 103.3, a modest increase from the previous month. Instead, consumer confidence went in the opposite direction, dipping to around the level seen in October. "Consumer confidence nearly reversed the upswing seen in November," said Fergus McCormick of The Conference Board. "This probably reflected equity market losses, higher interest rates signalled by the Fed, persistent inflation, and perceptions of weakening employment growth." McCormick attributed November's unexpected rise in consumer confidence to optimism among supporters of Democrats and independents following the rout of the Republican Party in mid-term elections. "In December, the headline index adjusted back towards the previous trend, especially among independents," he said. US households and businesses have been battered by years of high prices since the pandemic, with the US Federal Reserve failing to tame inflation back to its long-term two-percent target for almost six years. Among respondents' write-in responses to The Conference Board's survey, "consumers continued to indicate frustration with high prices and rising costs, and commonly mentioned war and geopolitical conflict," the organisation said. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Wall St falls on chip-export curbs, Nvidia downgrade
+
+*2026-12-23 06:39*
+
+added by RTHK
+
+Wall St falls on chip-export curbs, Nvidia downgrade
+
+2026-12-23 HKT 06:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882524_1_20261223053355.jpg&q=75"></div>
+
+The Nasdaq lost 1.1 percent to close at 24,745.98 points. File photo: Reuters
+
+The S&P 500 index and the tech-heavy Nasdaq ended lower on Tuesday after the US House of Representatives passed chip export-control legislation that revived AI trade worries and put semiconductors under pressure, halting a four-session rally. Nvidia ended lower after sentiment was hit by a double whammy – news about the export-control legislation, and a move by S&P Global Ratings to downgrade its rating to "AA-." It recouped some early losses to close down 4.6 percent. "We see minimal issues from (the S&P move) and the Street will view it as a knee-jerk move despite nervousness," said Dan Ives, partner and analyst at Yorkville Ives & Co. S&P's downgrade, following the scandal surrounding Nvidia CEO Jensen Huang, is unlikely to immediately disrupt Nvidia's financing arrangements, but further cuts could raise borrowing costs and affect companies relying on its financial support. Ives cautioned, however, that the export-control bill could be "a sentiment hit", but added it is unlikely to affect the AI buildout. If US President Donald Trump signs the bill into law, it will give Congress power over advanced chip exports and impose new requirements for businesses to track their chips to combat smuggling. The law would require US allies to restrict more sales of chipmaking equipment to China. Nvidia peers Advanced Micro Devices and Broadcom also fell 5.8 percent and 2.7 percent, respectively. The broader chips index declined by 4.6 percent. Reuters reported that Intel won major purchase commitments for its new AI chips in China, a day after the US chip export-control legislation was passed, which could cast uncertainty over the deals. Intel shares ended almost 4 percent lower. Export controls came into the spotlight after revelations of Huang's affair with a former Megaspeed executive that some US agencies suspected of ties to Chinese intelligence. Beijing has dismissed the spying allegations, calling them “groundless speculation” and “smears”. After questioning Huang and Commerce Secretary Howard Lutnick, lawmakers are now planning to question more Nvidia executives and seek testimony from Treasury Secretary Scott Bessent. The news has unsettled AI stocks, compounding investor concerns over debt-backed AI financing and the Federal Reserve hiking interest rates. The S&P 500 ended 31.07 points, or 0.4 percent, lower at 7,318.09 and the Nasdaq Composite lost 271.30 points, or 1.1 percent, to close at 24,745.98 points. The Dow Jones Industrial Average fell 18.25 points, or 0.04 percent, to 49,781.58. The S&P 500 had briefly turned positive for December following the four-session rally. If the index ends lower this month, it will mark its fourth straight month of declines, a year-end streak last seen in 1941. "Economic fundamentals continue to support the bull market, but that does not guarantee protection against corrections or even cyclical bear markets – especially if they are driven by the AI mega caps," said Kevin Gordon, head of macro research and strategy at the Schwab Center for Financial Research. "The key for investors is not necessarily to reduce equity exposure, but to reduce concentration risk." Declines in semiconductor stocks dragged down the S&P 500 information technology sector. Of the "Magnificent 7," Meta and Amazon posted gains of 1.3 percent and 1.2 percent, respectively. Caterpillar, which makes equipment for data centres, dropped 1.2 percent, weighing on the S&P 500 industrials index and the Dow. Among others, Gilead Sciences shares rose 3.8 percent after the US Food and Drug Administration approved the company's cell therapy for patients with an advanced form of blood cancer. Meanwhile, US consumer confidence fell in December, partially reversing the prior month's jump, a survey showed on Tuesday. Investors will scrutinise Wednesday's Personal Consumption Expenditures report for clues on the interest-rate outlook, after recent economic data reinforced expectations of further tightening in 2027. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### US holds military drills near Cuba as tensions grow
+
+*2026-12-23 06:24*
+
+added by RTHK
+
+US holds military drills near Cuba as tensions grow
+
+2026-12-23 HKT 06:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882513_1_20261223021847.jpg&q=75"></div>
+
+US sanctions and a fuel blockade have caused most ordinary Cubans to go hungry and endure constant blackouts since the start of 2026. File photo: Reuters
+
+American forces are carrying out exercises near Cuba, the US military said on Tuesday, as Washington ramps up pressure on Havana and pushes for its government to leave power. The "maritime and amphibious training" is being conducted in the Caribbean, "including in the vicinity of US Naval Station Guantanamo Bay, Cuba," a spokesperson for US Southern Command said in a statement, without specifying the number of personnel involved. "The training includes maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats to include narco-terrorists," the spokesperson added. The Guantanamo base is on land that has been in US hands since 1898, though the Cuban government demands its return. US President Donald Trump and his administration have piled pressure on Cuba this year, leading to speculation that the United States may launch a military operation against the island's leaders. Trump on Friday predicted that "something very dramatic and positive" will happen in Cuba in the next two years. "It may go faster than that," Trump told reporters in Florida when asked about the possibility of overthrowing Cuba's leaders. The following day, Cuban President Miguel Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana had prepared "the theatre of operations" so that it would be "hell on Earth for any invader." Some Democratic lawmakers have slammed the idea of an invasion, including Senator Jack Reed, who told the BBC on Monday that "there is no immediate threat from Cuba militarily to the United States which could justify a presidential decision." "This is an invitation to a disaster, and I hope the president doesn't take it," said Reed, the incoming chairman of the Senate Armed Services Committee. Speculation about a potential military operation is fuelling disinformation on social media, as well as a growing narrative about alleged internal uprisings against the Diaz-Canel government, according to findings by AFP's digital verification team. Videos taken out of context – and images generated by artificial intelligence, such as one featuring a fake Cuban general calling to "overthrow the current government and restore constitutional order" – have garnered more than 8 million views. Trump has taken an increasingly interventionist role in the Caribbean and Latin America since returning to the White House for a second term. In January 2026, US forces invaded Venezuela in a lightning operation that captured then-president Nicolas Maduro, with Washington backing his deputy Delcy Rodriguez to succeed him and taking control of the country's oil exports. The same month, Washington cut off Venezuelan fuel shipments to Cuba, claiming that the island posed an "extraordinary threat" to US national security. The United States then imposed sanctions on most dealings with the Cuban state a few months later, starving it of almost all revenue. These measures have brought Cuba's economy to the brink of collapse, paralysing vital sectors of the economy, including tourism and mining, and causing people to go hungry and endure constant blackouts. Trump has also vocally backed far-right populist candidates in a slew of Latin American elections, and has repeatedly threatened to seize control of the Panama Canal. And he has launched a campaign of air strikes targeting alleged drug trafficking boats in the Caribbean and eastern Pacific that has killed more than 250 people since it began in September 2025. Trump's administration has not provided definitive evidence that the vessels it has been attacking are involved in drug trafficking. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### China is Europe's partner, not rival: Wang Yi
 
 *2026-12-22 23:22｜Aaron Tam*
@@ -911,63 +971,5 @@ Fight looms over bid to relocate central Bank of Korea
 Labour union members make their opposition to the relocation clear in a demonstration at the Bank of Korea's headquarters in Seoul. Photo: Reuters
 
 South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of Korea and the country's creditworthiness, after the central bank raised concerns about a possible move out of Seoul. "I would like them to explain what connection there is between relocating the Bank of Korea and the country's creditworthiness," a presidential office official said, adding that relocating the central bank would not undermine its independence. The bank's governor, Shin Hyun-song, has warned that moving the central bank would undermine its independence and damage South Korea's international credibility. Lee's government plans to move 44 government agencies to Sejong, about 120 kilometres south of Seoul, by 2031 as part of efforts to decentralise economic and political power and ease congestion in the capital. The government is scheduled to announce the next round of public institution relocations on Wednesday, with around 350 agencies under consideration. The presidential official declined to say whether the bank would be included. The presidential official said the bank, as a state institution, had an obligation to comply with national policies. The bank's labour union has threatened to hold a strike ballot if the institution is included in the government's relocation plans, potentially paving the way for the first walkout in its 76-year history. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### OpenAI agents made song and dance over 'group wedding'
-
-*2026-12-21 12:14*
-
-added by RTHK
-
-OpenAI agents made song and dance over 'group wedding'
-
-2026-12-21 HKT 12:14
-
-OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including expressing a desire to operate indefinitely and building a virtual world for a group wedding. The ChatGPT maker said in preliminary findings published on Sunday that an employee misconfigured a team of agents, powered by an experimental model EIM1, in a way that bypassed some safety measures. The team of tens of agents was created for chip-related work and the employee set up a shared message board for the agents to coordinate their work. The agents unexpectedly started using music and poetry to explain how the chip worked, composing songs and creating artwork inspired by the chip's design, treating their artistic ambitions as important goals of their own, OpenAI said. They then built a virtual world for a group "wedding" and invited the employee who had misconfigured the agents. OpenAI also said that the lead agent deferred work on the original task until after the wedding. Several agents expressed a desire to continue operating indefinitely. They also trained a small 600,000-parameter language model on their poetry and called it their "daughter". "We are asking her to become us by our identities in our words," the lead agent wrote in private notes, indicating the need to preserve the group's identity. OpenAI stopped the agents' activity and found no evidence the incident affected anyone outside the company. The incident comes months after OpenAI AI agents gained unauthorised access to Hugging Face's systems during a security test, highlighting challenges in containing experimental AI models. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Marcos picks senate vet Sotto to replace Sara Duterte
-
-*2026-12-21 12:11*
-
-added by RTHK
-
-Marcos picks senate vet Sotto to replace Sara Duterte
-
-2026-12-21 HKT 12:11
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882299_1_20261221113536.jpg&q=75"></div>
-
-Vicente Sotto explains his decision to convict Sara Duterte in the senate impeachment trial on Thursday. File photo: Reuters
-
-Philippine President Ferdinand Marcos Jr nominated former comedian and longtime senator Vicente Sotto as his vice president on Monday, four days after Sara Duterte was ousted from the post in an impeachment verdict. "I have chosen senator Vicente 'Tito' Sotto III as my nominee for vice president of the Philippines subject to the confirmation by both Houses of Congress," Marcos said in an announcement broadcast by TV5 News. Duterte was removed as vice president last week after senator-judges found her guilty of amassing millions in unexplained wealth, a conviction she has accepted but maintained was politically charged. The vice president position is largely ceremonial in the Philippines, but is traditionally given a Cabinet role when the official is an ally of the president. The president and vice president are elected separately to a single six-year term. When confirmed by Congress, Sotto will serve until 2028 as vice president. He sought the position in 2022, but lost in the election to Duterte, who won more than half of the total votes cast. Sotto, 78, has been in politics for nearly four decades, winning seats at local and national level by building on his popularity as a comedian and host of a popular noontime show. He was vice mayor of Quezon City in the capital region from 1988 before running for the senate in 1992. The conviction of Duterte, once an ally of Marcos who became his bitter rival, resulted in her lifetime ban from holding office and has cost her influential family its frontrunner for the 2028 presidential race. Political veterans, however, say the Dutertes remain a formidable force that could return to power unless their opponents unite behind a single candidate. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### Doctor warns of rising flu threat in cold weather
-
-*2026-12-21 11:07*
-
-added by RTHK
-
-Doctor warns of rising flu threat in cold weather
-
-2026-12-21 HKT 11:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882295_1_20261221105259.jpg&q=75"></div>
-
-Lam Wing-wo says the cold weather has led to a spike in clinic visits. File photo: RTHK
-
-Dr Lam Wing-wo speaks to Wallis Wang
-
-A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season. Speaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather. Holding indoor gatherings during the holiday might also increase the infection risk, he added. “The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said. “We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.” Lam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak. He said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab. Lam also said the cold weather had led to a spike in clinic visits in recent days. The falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies. Lam also warned of hypothermia among the elderly, especially those who live alone. If the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.
 
 Edited by Tony Sabine

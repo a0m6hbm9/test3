@@ -570,10 +570,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
-
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
-
 
 ---
 ### 美國以色列與伊朗戰爭
@@ -885,10 +881,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
-
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
 
 
 ---
@@ -5364,10 +5356,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
-
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
-
 
 ---
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
@@ -5874,7 +5862,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2006年6月22日，星島日報報道總理哈珀正式就人頭稅向華裔社區道歉。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060623-world-news.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>0623 world news</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060623-world-news.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>0623 world news</em></p>
 
 2006年6月23日，《世界日報》報道溫哥華800華裔人士聚集，觀看總理哈珀正式道歉直播，“淚中帶笑”。
 

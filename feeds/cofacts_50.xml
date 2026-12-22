@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T22:04:33.592000+00:00</updated>
+  <updated>2026-12-22T22:40:06.912000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3522uk1qq31cm</id>
+    <title>https://www.ey.gov.tw/Page/9277F759E41CCD91/cfd7eebe-758c-414a-a412-84dec2262cd6</title>
+    <updated>2026-12-22T22:40:06.912000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.ey.gov.tw/Page/9277F759E41CCD91/cfd7eebe-758c-414a-a412-84dec2262cd6
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3522uk1qq31cm"/>
+    <summary>https://www.ey.gov.tw/Page/9277F759E41CCD91/cfd7eebe-758c-414a-a412-84dec2262cd6</summary>
+    <published>2026-12-22T22:40:06.912000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/lznIn6IBEY7yIwhp5_m8</id>
     <title>06:02</title>
@@ -1495,18 +1508,5 @@
     <link href="https://cofacts.tw/article/33oibt0u3h2vp"/>
     <summary>https://www.facebook.com/share/v/1CvGDbix3b/</summary>
     <published>2026-12-22T06:08:15.001000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1wf5omej84390</id>
-    <title>https://www.facebook.com/share/r/1FoS9D9xDE/</title>
-    <updated>2026-12-22T05:48:48.105000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1FoS9D9xDE/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1wf5omej84390"/>
-    <summary>https://www.facebook.com/share/r/1FoS9D9xDE/</summary>
-    <published>2026-12-22T05:48:48.105000+00:00</published>
   </entry>
 </feed>

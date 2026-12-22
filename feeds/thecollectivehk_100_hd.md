@@ -46,7 +46,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222053507im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222053507im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png?w=1200&quality=75"></div>
 
 標籤：黎智英
 

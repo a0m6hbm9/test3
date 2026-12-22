@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-23T05:35:00+08:00</updated>
+  <updated>2026-12-23T06:32:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,44 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882526-20261223.htm</id>
+    <title>美元和美債息基本持平</title>
+    <updated>2026-12-23T06:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-23 HKT 06:32
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882526_1_20261223061850.jpg&q=75"/>
+</p>
+<p>在紐約尾市，美元指數報106.11，跌幅近0.02%。（法新社資料圖片）
+</p>
+<p>美元指數和美債息基本持平，市場等待美國11月個人消費支出（PCE）物價指數公布。 在紐約尾市，美元指數報106.11，跌幅近0.02%。歐元兌美元變動不大，較早時報1.0702美元。英鎊兌美元升近0.2%，報1.2793美元。美元兌日圓亦變動不大，較早時報161.65日圓。 債市方面，美國10年期債息仍處於5厘以上，較早時報5.0115厘。 編輯：張詩民
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882526-20261223.htm"/>
+    <summary>美元指數和美債息基本持平，市場等待美國11月個人消費支出（PCE）物價指數公布。 在紐約尾市，美元指數報106.11，跌幅近0.02%。歐元兌美元變動不大，較早時報1.0702美元。英鎊兌美元升近0.2%，報1.2793美元。美元兌日圓亦變...</summary>
+    <published>2026-12-23T06:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882525-20261223.htm</id>
+    <title>道指收市偏軟　納指跌逾1%　結束4日升勢</title>
+    <updated>2026-12-23T06:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>道指收市偏軟 納指跌逾1% 結束4日升勢
+</p>
+<p>2026-12-23 HKT 06:32
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882525_1_20261223055630.jpg&q=75"/>
+</p>
+<p>道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌271點，跌幅近1.1%。（法新社資料圖片）
+</p>
+<p>美國眾議院通過晶片出口管制法案，拖累半導體股向下，美股3大指數結束連續4個交易日升勢。市場亦關注即將公布的最新個人消費支出（PCE）物價指數。 道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌271點，跌幅近1.1%。標準普爾500指數報7318點，跌31點，跌幅0.4%。 費城半導體指數跌近半成，AMD跌近6%，英特爾跌近4%。Nvidia跌近半成，因被標普全球下調信用評級，認為內部監控存在重大缺陷。 另外，Anthropic低收逾7%。有獨立調查報告指，公司旗下人工智能代理作弊並向開發者隱瞞證據的情況，較公司原先認知更為嚴重。 編輯：張詩民
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882525-20261223.htm"/>
+    <summary>美國眾議院通過晶片出口管制法案，拖累半導體股向下，美股3大指數結束連續4個交易日升勢。市場亦關注即將公布的最新個人消費支出（PCE）物價指數。 道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌...</summary>
+    <published>2026-12-23T06:32:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882523-20261223.htm</id>
     <title>金價曾失守3600美元　創逾3周低位</title>
@@ -939,41 +977,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882458-20261222.htm"/>
     <summary>韓國股市顯著向下。首爾綜合指數收市報5173點，跌116點，跌幅2.21%。 編輯：羅煒皓</summary>
     <published>2026-12-22T14:46:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882457-20261222.htm</id>
-    <title>日股收市跌約0.7%</title>
-    <updated>2026-12-22T19:14:15.433635+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-22 HKT 14:41
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882457_1_20261222143921.jpg&q=75"/>
-</p>
-<p>日經指數收市報61013點，跌425點，跌幅0.69%。（交易所圖片）
-</p>
-<p>東京股市反覆下跌。日經指數收市報61013點，跌425點，跌幅0.69%。 編輯：羅煒皓
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882457-20261222.htm"/>
-    <summary>東京股市反覆下跌。日經指數收市報61013點，跌425點，跌幅0.69%。 編輯：羅煒皓</summary>
-    <published>2026-12-22T14:41:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882456-20261222.htm</id>
-    <title>台股低收逾2%</title>
-    <updated>2026-12-22T09:42:40.202405+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-22 HKT 14:27
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882456_1_20261222141648.jpg&q=75"/>
-</p>
-<p>台灣加權指數收市報38667點，跌853點，跌幅2.16%。（港台圖片）
-</p>
-<p>台灣股市下跌。加權指數收市報38667點，跌853點，跌幅2.16%。 編輯：李意琴
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882456-20261222.htm"/>
-    <summary>台灣股市下跌。加權指數收市報38667點，跌853點，跌幅2.16%。 編輯：李意琴</summary>
-    <published>2026-12-22T14:27:00+08:00</published>
   </entry>
 </feed>

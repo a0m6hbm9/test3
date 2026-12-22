@@ -718,49 +718,117 @@ MIA „Rossiya Segodnya“
 ---
 ### “北溪”管道遭恐怖袭击
 
-*2025-09-26 23:31｜更新：2025-09-27 00:28｜俄罗斯卫星通讯社*
+*2025-09-26 23:31*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=1200&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_e38c75aa42dc51ef4f55182424e361ef.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: “北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=1200&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+* 每条管道均由两条输气线组成，单条年输气能力为550亿立方米。两条管道的总设计年输气能力高达1100亿立方米。 * 项目总投资额约为74亿欧元。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=1200&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75"></div><p align="center"><em>Image 2: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=1200&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75"></div><p align="center"><em>Image 3: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
+
+管道建设历程
+
+* “北溪-1”：建设始于2010年，于2012年投入商业运营。十余年间为欧洲提供了稳定的天然气供应。2022年8月底，因“俄气”发现故障，输气中止。德国西门子公司虽愿意维修，但因西方制裁而无法进行。 * “北溪-2”：于2021年9月建成并完成注气，但因德国暂停认证程序而未能投入运营。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_831c6fe613a15e9b51255688636b9280.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4: “北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+
+“北溪-2”天然气管道
+
+© Nord Stream 2 / Paul Langrock
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_08324ddd7d8d8cac62bf56b768934725.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 5: 铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+
+铺管船“福尔图娜”号离开维斯马港
+
+© Sputnik / Dmitry Lelchuk
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_227bb1627c55cf903d405d7c4bdf3539.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=1200&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+© Sputnik / Ilya Pitalev
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=1200&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+1.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=1200&quality=75"></div>
+2.
+
+3.
+
+西方对“北溪”项目的反对立场
+
+* 2018年，美国前国务卿雷克斯·蒂勒森就曾反对“北溪-2”项目。他解释称，华盛顿认为该管道的启动将损害欧洲能源安全。这位国务卿认为，莫斯科可能“将能源工具政治化”。蒂勒森表示，美国将通过提供本国液化天然气，帮助欧洲（特别是波兰）实现能源供应来源多样化。 * 早在2022年管道爆炸发生前，乔·拜登就已宣称：“我向你们保证，我们能够做到”（意指若俄罗斯入侵乌克兰，将阻止管道运营）。美国记者西摩·赫什曾撰文称，拜登“将管道视为弗拉基米尔·普京将天然气武器化的工具”。 * 唐纳德·特朗普不仅在2019年对“北溪”项目实施制裁，还指责拜登“批准了俄罗斯通往欧洲的管道”。在2024年接受美国记者塔克·卡尔森采访时，特朗普重申正是他实际上“摧毁了”该管道。 * 与美国不同，安格拉·默克尔领导的德国政府曾支持该项目。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_f494dca0b53f4145b96317dde05c0244.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+
+北溪-2天然气管道施工现场一名工人的安全帽
+
+破坏行动：2022年事件回顾
+
+* 2022年9月26日，“北溪”和“北溪-2”四条管线中的三条在波罗的海80米深处发生爆炸，共发现四处燃气泄漏点。 * 紧急事件发生在丹麦专属经济区内。瑞典地震学家监测到管道沿线发生两次爆炸。 * 丹麦、瑞典和德国当局均不排除人为破坏的可能性。此次爆炸对基础设施造成前所未有的破坏，德国及其他西欧国家依赖该设施数十年获取廉价的俄罗斯天然气。 * 9月28日，俄罗斯联邦总检察院以国际恐怖主义行为立案。 * 9月30日，弗拉基米尔·普京表示，此次爆炸旨在“摧毁整个欧洲的能源基础设施”。 * 袭击的幕后主使至今仍未查明。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_f5834f2d079fc1d2ba9052cf2860d5b0.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_07bf10e6a36f6610cb0b8f9f2b3e81d0.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 9: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+
+调查进展：官方声明与西方媒体版本
+
+* 德国、丹麦和瑞典于2022年10月启动国家调查，并拒绝俄罗斯参与。瑞典安全部门在现场发现爆炸物痕迹，确认系人为破坏。 * 俄方多次要求参与国际调查并获取材料。俄罗斯外交部称此情况为“操纵”和“骗局”。
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
-若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
+Video 5 Video Player is loading.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=1200&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+/
+
+Progress: 0%
+
+“北溪”管道受损后的首批图像曝光
+
+* 10月31日，俄罗斯总统普京表示，“俄气”已获准勘察“北溪”爆炸现场。据其称，现场形成两个弹坑，一段40米长的管道被炸飞并弯曲90度。总统推测其碎片损坏了邻近的“北溪-2”管线。 * 2022年10月，俄罗斯国防部称，驻扎在乌克兰尼古拉耶夫州奥恰科夫市的英国海军代表参与了管道爆炸的策划与实施。 * 知名德芬企业家、Megaupload创始人金·达康透露，英国前首相利兹·特拉斯在爆炸后立即向美国前国务卿安东尼·布林肯发送“任务完成”短信。 * 俄联邦安全会议秘书尼古拉·帕特鲁舍夫称该通信“证实英国海军参与爆炸”。 * 俄对外情报局局长谢尔盖·纳雷什金亦表示，俄有间接依据认为特拉斯短信与“北溪”爆炸有关。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_f6acd2a27bb205fb96c64fb97756c496.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 10: &amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=1200&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+© Danish Defence
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_ab619d76c59ad2bdc239b628052aa67e.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 11: 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=1200&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+© 照片 : Swedish Coast Guard
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d50ac104579fbe887a2de861386df95a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 12: 瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
+© Swedish Coast Guard
+
+* 美国记者西摩·赫什在2023年的调查中指控，此次破坏是美国海军在挪威支持下、经乔·拜登亲自授权的行动，中央情报局在前局长威廉·伯恩斯指导下制定了方案。据赫什称，潜水员借“波罗的海行动”军演掩护实施了破坏。美挪官方均称此说法“纯属虚构”。 * 自2023年3月起，西方媒体开始大量渲染破坏行动的“乌克兰痕迹”论调。据《华尔街日报》《纽约时报》《明镜周刊》《德国公共广播联盟》《时代周报》等调查称，行动由一群乌克兰军官策划，疑使用“安德罗梅达”号游艇执行，乌武装部队总司令瓦列里·扎卢日内“开绿灯”，泽连斯基总统据称未获知。 * 2024年2月，瑞典和丹麦在未公布公开结果的情况下终止调查。 * 2025年8月，意大利逮捕前乌克兰武装部队军官谢尔盖·库兹涅佐夫，德国检察院认定其为安放爆炸装置小组的协调员。 * 2025年9月16日，意大利博洛尼亚法院裁定将库兹涅佐夫引渡至德国。9月25日，其律师向意大利最高上诉法院提出引渡上诉。 * 2026年11月20日，上诉被驳回。 * 俄罗斯认为仅归因于乌克兰的版本站不住脚，并直接指控美国及其盟友（包括英国）应对爆炸负责。 * 德国调查仍在进行中。2026年7月，德国联邦检察院称，被告“是受乌克兰国家机关指派行事”。 * 对库兹涅佐夫的审判于2026年10月14日在汉堡开始。德国联邦检察院指控他参与战争罪，特别是参与袭击民用设施。庭审计划安排40多场，持续至2027年6月中旬。 * 2026年8月19日，乌克兰公民弗拉基米尔·茹拉夫列夫在克罗地亚被拘留，正等待引渡至德国。他是一名经验丰富的潜水员，据推测曾参与一个参与炸毁“北溪”管道的团伙。一年前，波兰曾应柏林请求拒绝引渡他：法院认为茹拉夫列夫的行为不违反波兰法律。 * 俄罗斯外交部表示，俄方不打算停止在国际平台上查明并惩处组织炸毁“北溪”管道真正责任人的工作。俄外交部发言人玛丽亚·扎哈罗娃指出，因天然气管道被炸而遭受损失的欧洲国家迅速阻挠并中止了本国调查，只有德国的执法和司法机关仍在继续处理此案，而且方式“相当独特”。据扎哈罗娃说，德方只关心被告是如何在物理上实施犯罪的，而德国联邦检察院此前认定该被告是按照乌克兰国家机构的指令行事，这一事实至今仍未进入德国司法机关的视野。
+
+普京谈袭击幕后黑手
+
 弗拉基米尔·普京在2024年2月接受塔克·卡尔森采访时，就谁炸毁了“北溪”管道作出了解释。
+
+塔克：“是谁炸毁了北溪管道？”
+
+普京：“肯定是你们[哈哈哈]。”
 
 塔克：“那天我很忙，我没有炸毁北溪管道。”
 
 普京：“你个人可能有不在场证明，但中情局没有不在场证明。”
 
-標籤：北溪、北溪-2、новый лонгрид для белой редактуры、国际、俄罗斯、Новый лонгрид для белой редактуры
+Video 6 Video Player is loading.
+
+是谁炸毁了北溪管道？
+
+© tuckercarlson.com
+
+23:31 26.09.2025 (更新: 2026年11月11日, 22:17)
 
 
 ---
@@ -778,7 +846,7 @@ MIA „Rossiya Segodnya“
 
 博尔津科强调，普列奥布拉任斯基大桥早在苏联时期修建时就采用了所称的三倍安全系数，而第聂伯河至今仍是乌克兰境内的重要分界线。他认为，如果早在2022年就摧毁第聂伯河上所有关键的过河通道，解放顿涅茨克人民共和国和卢甘斯克人民共和国的行动本可以更加顺利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -804,7 +872,7 @@ MIA „Rossiya Segodnya“
 
 战报指出，俄军“第聂伯”军队集团部队继续消灭在扎波罗热州基洛沃居民点被包围的敌军，挫败了乌军在扎波罗热州奥达罗夫卡居民点的突围企图。过去一昼夜，乌军在该方向损失达20名军人、4辆汽车和2座电子战站。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -1462,6 +1530,28 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 俄外交部发言人表示拉夫罗夫正关注围绕在法国俄罗斯记者的情况
+
+*2026-12-23 06:36｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月23日电 俄外交部发言人扎哈罗娃12月22日表示，俄罗斯外交部长拉夫罗夫密切关注围绕在法国的俄罗斯记者的情况以及莫斯科的回应措施。
+
+扎哈罗娃说：“谢尔盖·拉夫罗夫关注所采取的回应措施。”
+
+据扎哈罗娃所说，拉夫罗夫对所发生的事件感到担忧，并力求维护记者的权利。
+
+2025年2月，法国外交部称，巴黎将重新审视俄罗斯记者的认证条件。此前，俄罗斯外交部发言人曾评论称，作为对巴黎未向俄罗斯记者发放签证的回应，一家媒体驻俄记者的认证未获延期。
+
+近年来，西方与俄罗斯媒体的关系日益复杂。早在2016年11月，欧洲议会就通过一项决议，呼吁对俄罗斯媒体采取行动，并将卫星通讯社（Sputnik）和“今日俄罗斯”（RT）列为主要威胁。一些西方政界人士，包括美国参议员和众议员，以及法国总统，指责卫星通讯社和“今日俄罗斯”涉嫌干预美国和法国的选举，但并未提供任何证据。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102845/26/1028452645_0:18:2281:930_1920x0_80_0_0_70d4a8d3e3b4f62a33ec5b39a0baebb4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总统候选人梅朗雄 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+法国总统候选人梅朗雄：马克龙滥用职权致使法国已不再是民主国家
+
+標籤：国际、法国、俄罗斯、记者
+
+
+---
 ### 索比亚宁：5架飞往莫斯科的无人机被国防部防空系统击落
 
 *2026-12-23 05:05｜俄罗斯卫星通讯社*
@@ -1516,7 +1606,7 @@ MIA „Rossiya Segodnya“
 
 此外，俄军过去一昼夜还对乌军使用的能源设施、交通设施、无人机生产车间及存放地，以及乌军部队和外国雇佣军在144个地区的临时部署点实施打击。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/15/1053541615_0:146:1900:906_1920x0_80_0_0_7f113a5673cb97d5cf7cd77921c48798.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/15/1053541615_0:146:1900:906_1920x0_80_0_0_3005133231a0b4be8b9a70022ae5d8e4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯国防部：防空部队一日内击落四架乌克兰无人机
 
@@ -1576,7 +1666,7 @@ MIA „Rossiya Segodnya“
 
 为减轻系统负荷，专家暂时关闭了“和谐”号（Harmony）、“哥伦布”号（Columbus）和“希望”号（Kibo）实验舱内的非核心设备。空间站乘组人员切换了跨接管路，将负荷重新分配至正常运行的回路上。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0b/1034258691_0:284:2001:1084_1920x0_80_0_0_930ec50008b5bc36f6a428152031d024.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国航天局将在月球测试用于月夜条件下月球站运行的技术 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0b/1034258691_0:284:2001:1084_1920x0_80_0_0_d8cd0a667080087424fa9d00dec83aac.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国航天局将在月球测试用于月夜条件下月球站运行的技术 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 美国航天局将在月球测试用于月夜条件下月球站运行的技术
 
@@ -1622,7 +1712,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexander Kryazhev
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F1c%2F1039616981_0%3A1%3A3310%3A1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg&q=75"></div><p align="center"><em>克宫：基辅政权在谈判过程中没有表现出多大的灵活性 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/1c/1039616981_0:1:3310:1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：基辅政权在谈判过程中没有表现出多大的灵活性 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统新闻秘书佩斯科夫表示，基辅政权在乌克兰调解谈判进程中没有表现出多大的灵活性。
 
@@ -1630,7 +1720,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫就进程进展对媒体说：“至于后续，我们拭目以待。目前大家可以看到，基辅政权没有表现出多大的灵活性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A126%3A1025%3A536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:126:1025:536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄罗斯希望新年后继续进行乌问题三方谈判
 
@@ -1660,7 +1750,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A0%3A3074%3A1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg&q=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:0:3074:1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 卫星通讯社莫斯科12月22日电 俄罗斯总统普京12月22日表示，世界上越来越多国家表示愿意与欧亚经济联盟合作。
 
@@ -1668,7 +1758,7 @@ MIA „Rossiya Segodnya“
 
 普京总统在大范围会议上说：“尊敬的各位同事，正如已经多次强调的那样，和我们的一体化行动正在受到海外的关注，越来越多的国家表示愿意与我们欧亚经济联盟建立互利关系，希望建立业务和商业联系。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F07%2F1072682877_0%3A310%3A3001%3A1510_1920x0_80_0_0_66191b0e9e9aa5fa1368455a6f628a35.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/07/1072682877_0:310:3001:1510_1920x0_80_0_0_66191b0e9e9aa5fa1368455a6f628a35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长
 
@@ -1700,7 +1790,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vladyslav Vodnev
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F07%2F1072682877_0%3A66%3A3001%3A1754_1920x0_80_0_0_d56e3f690564211e05e25d4cf2f0be17.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/07/1072682877_0:66:3001:1754_1920x0_80_0_0_d56e3f690564211e05e25d4cf2f0be17.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 卫星通讯社圣彼得堡12月22日电 俄罗斯总统普京表示，欧亚经济联盟有效运转，并在不断促进成员国的经济增长。
 
@@ -1732,7 +1822,7 @@ MIA „Rossiya Segodnya“
 
 兰特拉托娃补充说，有记录显示，基辅政权代表对俄罗斯战俘施以电击酷刑，并在他们身上烙上三叉戟印记。她说：“你知道，就像纳粹分子在苏联时期战争期间给俄罗斯士兵打烙印一样，现在同样的法西斯行径正在重演。他们用特制的烙铁在这些士兵身上印上三叉戟标记。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F0a%2F1058298793_0%3A410%3A3072%3A1639_1920x0_80_0_0_224af3135cca665eac0877e51331b730.jpg&q=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/0a/1058298793_0:410:3072:1639_1920x0_80_0_0_3c6c66c075cf518491adda02c31314f7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验
 
@@ -1766,7 +1856,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“所有这些都为我们每个国家带来实际回报，积极影响关键的宏观经济指标，并有助于确保我们经济的稳定与韧性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074758954_0%3A326%3A3075%3A1556_1920x0_80_0_0_391def2b92ad09d92428019fd30fa5cc.jpg&q=75"></div><p align="center"><em>独联体国家领导人的非正式峰会于周一在圣彼得堡拉开帷幕 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758954_0:326:3075:1556_1920x0_80_0_0_391def2b92ad09d92428019fd30fa5cc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>独联体国家领导人的非正式峰会于周一在圣彼得堡拉开帷幕 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：必须支持非洲国家对与欧亚建立联络的意向
 
@@ -1836,7 +1926,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“所有这些都为我们每个国家带来实际回报，积极影响关键的宏观经济指标，并有助于确保我们经济的稳定与韧性。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069763206_0:410:3072:1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_a091ac524e42adf230c110168d3e6e9a.jpg&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟
 
@@ -1874,31 +1964,11 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫在回答记者关于莫斯科是否期望柏林在收到有关乌克兰的资料后会改变立场的问题时说：“一切都将取决于柏林希望对这些资料进行多深入的了解。至少，我方已经确保德国领导人能够获取这些资料。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102198/62/1021986281_0:150:1001:550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102198%2F62%2F1021986281_0%3A150%3A1001%3A550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄外交部：德国试图通过支持基辅来掩盖乌克兰新纳粹主义的问题
 
 標籤：俄罗斯、德国、国际、乌克兰、纳粹主义
-
-
----
-### 克宫：俄方在克里米亚大桥遭袭背景下未改变在乌克兰停火上的立场
-
-*2026-12-22 17:51｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月22日电 俄罗斯总统新闻秘书佩斯科夫表示，俄方在克里米亚大桥遭到乌军袭击的背景下也没有改变关于在乌克兰停火的立场，停火已经确定。
-
-记者提问佩斯科夫，乌军周末对克里米亚大桥的袭击是否会影响到停火。佩斯科夫回答说：“各位知道，特别军事行动仍在继续，停火已经确认，各位已经清楚国防部的相关声明。这一立场没有任何改变。”
-
-12月20日，俄罗斯克里米亚共和国行政长官阿克肖诺夫表示，乌军攻击了，发动了超过200次无人机及导弹袭击。大桥通行一度暂停。俄罗斯南部郊区客运公司12月21日早些时候表示，克里米亚大桥的郊区列车通行恢复。俄罗斯克里米亚共和国行政长官阿克肖诺夫表示，往返克里米亚的长途火车乘客需搭乘渡轮转运。
-
-据俄罗斯国防部信息，新年和圣诞节期间，在特别军事行动区将实施停火。自莫斯科时间12月24日零时1分至12月26日零时1分天主教圣诞节期间、12月31日零时1分至2027年1月2日零时1分新年期间、2027年1月6日零时1分至1月8日零时1分东正教圣诞节期间，在整条前线上实施停火。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/07/1065355168_0:390:3174:1660_1920x0_80_0_0_3602b1d3834becb91dbe81df30ce8943.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克里米亚大桥 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
-
-等待克里米亚大桥恢复列车通行的人员正获得一切必要保障
-
-標籤：俄罗斯、乌克兰、乌克兰冲突、国际、克里米亚大桥
 
 
 ---
@@ -1968,7 +2038,7 @@ MIA „Rossiya Segodnya“
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2040,7 +2110,7 @@ MIA „Rossiya Segodnya“
 
 11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2468,7 +2538,7 @@ MIA „Rossiya Segodnya“
 
 正如欧盟委员会主席乌尔苏拉·冯德莱恩此前宣布的那样，欧盟将于周二向乌克兰转移近 100 亿欧元，这是此前商定的 900 亿欧元贷款的一部分，这将使自 2022 年以来欧洲对基辅的支持总额达到 2660 亿欧元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102198/62/1021986281_0:150:1001:550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102198%2F62%2F1021986281_0%3A150%3A1001%3A550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄外交部：德国试图通过支持基辅来掩盖乌克兰新纳粹主义的问题
 

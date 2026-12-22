@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-23T09:00:00+11:00</updated>
+  <updated>2026-12-23T09:44:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-23122026/jni39op4d</id>
+    <title>SBS九點半新聞 (2026 年 12 月 23 日)</title>
+    <updated>2026-12-23T09:44:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 23 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-23122026/jni39op4d"/>
+    <summary><![CDATA[2026 年 12 月 23 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-23T09:44:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-23122026/snp8vb4tw</id>
     <title>【澳元低位橫行幾耐？】五度加息仍難撐匯價 樓市轉弱再添壓力？</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-potential-cyber-security-price-of-australias-offshoring-boom/dmnu9mjh9"/>
     <summary><![CDATA[有專家警告，澳洲企業將資訊科技及工程業務外判至海外，很有可能衍生出新的網絡和資訊安全風險。又認為外判承包商可能令本地資料防護網出現漏洞。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-11T10:08:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/couple-seek-to-ban-last-christmas/3v1x5ytes</id>
-    <title>【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響</title>
-    <updated>2026-12-11T10:00:00+11:00</updated>
-    <content type="html"><![CDATA[<p>一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/couple-seek-to-ban-last-christmas/3v1x5ytes"/>
-    <summary><![CDATA[一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-11T10:00:00+11:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T22:05:16+00:00</updated>
+  <updated>2026-12-22T22:31:07+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,13 +11,54 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992</id>
+    <title>Tensions rise over nursing change in isolated community</title>
+    <updated>2026-12-22T22:31:07+00:00</updated>
+    <author>
+      <name>Jack Colantuono and Mim Hook</name>
+    </author>
+    <content type="html"><![CDATA[<p>Residents of a rural town in Victoria are calling for the return of a dedicated community nurse after a long-standing local service was replaced with a district nursing model.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992"/>
+    <summary>Residents of a rural town in Victoria are calling for the return of a dedicated community nurse after a long-standing local service was replaced with a district nursing model.</summary>
+    <category term="Nurses"/>
+    <category term="Doctors and Medical Professionals"/>
+    <published>2026-12-22T22:31:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626</id>
+    <title>South Gippsland boy excited to finally feel earthquake after months of tremors</title>
+    <updated>2026-12-22T22:29:56+00:00</updated>
+    <author>
+      <name>Bec Symons</name>
+    </author>
+    <content type="html"><![CDATA[<p>While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626"/>
+    <summary>While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.</summary>
+    <category term="Earthquakes"/>
+    <published>2026-12-22T22:29:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716</id>
+    <title>Durant 'heartbroken' after Nike split, reports LeBron James could be next</title>
+    <updated>2026-12-22T22:24:16+00:00</updated>
+    <content type="html"><![CDATA[<p>Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716"/>
+    <summary>Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.</summary>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-22T22:24:16+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636</id>
     <title>Trump library foundation to buy Red Cross HQ for White House expansion</title>
     <updated>2026-12-22T22:05:16+00:00</updated>
-    <content type="html"><![CDATA[<p>President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
+    <content type="html"><![CDATA[<p>US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636"/>
-    <summary>President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.</summary>
+    <summary>US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.</summary>
     <category term="World Politics"/>
     <published>2026-12-22T22:05:16+00:00</published>
   </entry>
@@ -40,6 +81,9 @@
     <id>https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484</id>
     <title>Launceston historic mill damaged in overnight bushfire emergency</title>
     <updated>2026-12-22T21:38:58+00:00</updated>
+    <author>
+      <name>Emily Smith</name>
+    </author>
     <content type="html"><![CDATA[<p>Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484"/>
@@ -135,7 +179,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274</id>
-    <title>Remote NT support group helps locals 'learn to become better men'</title>
+    <title>Remote NT's limited access to drug, alcohol treatment labelled 'bizarre'</title>
     <updated>2026-12-22T20:39:22+00:00</updated>
     <author>
       <name>Courtney Barrett Peters</name>
@@ -327,46 +371,5 @@
     <summary>A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.</summary>
     <category term="Youth Crime"/>
     <published>2026-12-22T19:23:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/south-korea-used-as-illegal-tobacco-transit-point-into-australia/107524414</id>
-    <title>South Korean tip-off leads to seizure of 63 million black market cigarettes</title>
-    <updated>2026-12-22T19:20:50+00:00</updated>
-    <author>
-      <name>Danny Tran</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/south-korea-used-as-illegal-tobacco-transit-point-into-australia/107524414"/>
-    <summary>Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.</summary>
-    <category term="Crime"/>
-    <published>2026-12-22T19:20:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370</id>
-    <title>One dead another missing in drowning incident in Victoria</title>
-    <updated>2026-12-22T18:57:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370"/>
-    <summary>Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night.</summary>
-    <category term="Drownings"/>
-    <published>2026-12-22T18:57:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/ndis-external-legal-fees-hit-record-high/107517808</id>
-    <title>NDIS agency spends record $70m on external lawyers to fight participants</title>
-    <updated>2026-12-22T18:42:28+00:00</updated>
-    <author>
-      <name>Nas Campanella and Evan Young</name>
-    </author>
-    <content type="html"><![CDATA[<p>The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/ndis-external-legal-fees-hit-record-high/107517808"/>
-    <summary>The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.</summary>
-    <category term="People With Disability"/>
-    <category term="Government"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-22T18:42:28+00:00</published>
   </entry>
 </feed>

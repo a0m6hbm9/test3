@@ -636,6 +636,8 @@ BN Withdraws Support For Unity Government
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_223937.png?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
@@ -734,7 +736,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3D6QRnF5Cl&q=75"></div><p align="center"><em>马来西亚通讯部长法米。（图：东方日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/14/screenshot_2025-09-14_220931.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚通讯部长法米。（图：东方日报）</em></p>
 
 马来西亚通讯部长兼团结政府发言人法米抨击巫统主席阿末扎希及党内领袖，在国家元首苏丹依布拉欣已御准副首相人事更替后，仍对有关任命提出质疑，认为此举形同不尊重君王的决定。《中国报》报道，法米今天（22日）出席雪兰莪媒体公司主办的论坛后受访，针对巫统及副主席莫哈末卡立诺丁拒绝接受副首相任命一事作出回应。他还以阿末扎希“吃了太多辣椒“揶揄对方反应过于激烈，并强调，既然国家元首已经御准有关安排，就不应继续质疑。针对外界指内阁改组是为了分化巫统，法米反问，既然人事调整已获得国家元首批准，巫统究竟想传达什么讯息。他指出，其中一项重要调整，就是由莫哈末卡立诺丁取代阿末扎希出任副首相。另一方面，法米透露，首相安华已指示现任部长继续履行职责，包括转任乡村及区域发展部长的赛夫丁。安华目前也兼任内政部长，并已针对内政部负责的事务，包括刑事罪案问题，作出多项指示。法米也说，安华已向国家元首汇报，在218名国会议员中获得126人支持，有关情况也已获得御准。阿末扎希日前宣布，国阵决定撤回对团结政府的支持，并表示对安华失去信心，同时要求所有国阵部长及副部长辞职。尽管国阵撤回旗下30名国会议员的支持，团结政府目前仍掌握126个国会议席，比取得简单多数所需的112席多出14席。
 
@@ -747,6 +749,8 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
 
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
@@ -960,7 +964,7 @@ BN Withdraws Support For Unity Government
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_223937.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
@@ -1804,6 +1808,32 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 
 ---
+### 美股结束四连涨 华尔街三大股指全面下滑
+
+*2026-12-23 06:44｜8world*
+
+美国华尔街股市在连涨四天后下滑。道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+摘要：美国华尔街股市连涨4天后回落。
+
+道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
+
+交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
+
+交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国
+
+
+---
 ### 美股连续四个交易日上涨 大型科技股领涨
 
 *2026-12-22 06:47｜8world*
@@ -1823,31 +1853,3 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
-
-
----
-### 马国国阵退出团结政府 令吉兑美元跌至逾一年新低
-
-*2026-12-21 11:02｜8world*
-
-摘要：马来西亚国阵宣布对首相安华失去信任，将退出团结政府。
-
-令吉21日上午跌至1美元兑4.194令吉，为2025年11月以来最低。
-
-国阵退出后，安华在国会仅握微弱多数；他曾称不排除提前大选。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2Fistock-1218420840.jpg%3Fitok%3DS78nMDjv&q=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
-
-马来西亚国民阵线表示对首相安华失去信任，宣布将退出团结政府，令吉兑美元汇率应声下跌，触及一年多来的最低水平。
-
-路透社报道，受近几周美元走强影响，令吉持续承压。随着团结政府出现裂痕，令吉今天（21日）上午进一步走软，跌至1美元兑4.194令吉，为2025年11月以来的最低水平。
-
-国阵一旦退出政府，安华在国会将仅掌握微弱的多数优势。
-
-马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
-
-標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府

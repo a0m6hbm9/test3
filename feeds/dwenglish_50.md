@@ -1,8 +1,18 @@
+### US: Trump meets new Israeli PM Eisenkot for first time
+
+*2026-12-22 22:22*
+
+The two leaders meet for the first time since Eisenkot took over as Israel's leader.
+
+標籤：News
+
+
+---
 ### Russia strikes Kyiv ahead of Christmas ceasefire — mayor
 
 *2026-12-22 21:59*
 
-Kyiv's mayor Klitschko said that the Ukrainian capital had been hit with Russian ballistic missiles.
+Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.
 
 標籤：News
 
@@ -485,13 +495,3 @@ Since its inception, the Indian Premier League (IPL) has been the preferred dest
 Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?
 
 標籤：Business
-
-
----
-### Cocaine consumption on the rise in Europe, US, Australia
-
-*2026-12-16 07:08*
-
-Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.
-
-標籤：World

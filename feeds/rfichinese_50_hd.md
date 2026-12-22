@@ -310,7 +310,7 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 *2026-12-22 14:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社瓜达拉哈拉21日电） 墨西哥去年9月发生一起谋杀案，犯嫌不久后即遭逮捕，但案件于本月出现意想不到的转折，检方今天指控作家罗德里格斯的吸血鬼题材小说启发犯罪，他已遭到逮捕。
 

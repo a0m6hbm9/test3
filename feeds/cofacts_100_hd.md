@@ -1,3 +1,11 @@
+### https://www.ey.gov.tw/Page/9277F759E41CCD91/cfd7eebe-758c-414a-a412-84dec2262cd6
+
+*2026-12-22 22:40｜Cofacts 真的假的（社群查核資料）*
+
+https://www.ey.gov.tw/Page/9277F759E41CCD91/cfd7eebe-758c-414a-a412-84dec2262cd6
+
+
+---
 ### 06:02
 
 *2026-12-22 22:04｜Cofacts 真的假的（社群查核資料）*
@@ -2269,11 +2277,3 @@ Express
 *2026-12-21 11:57｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/_PrM0aaY3ZI?si=6F_SIgu07xZ_Oxuq
-
-
----
-### https://www.facebook.com/share/1Fe6w3XxYb/?mibextid=wwXIfr
-
-*2026-12-21 11:49｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/1Fe6w3XxYb/?mibextid=wwXIfr

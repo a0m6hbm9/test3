@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 23 日)
+
+*2026-12-23 09:44*
+
+2026 年 12 月 23 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【澳元低位橫行幾耐？】五度加息仍難撐匯價 樓市轉弱再添壓力？
 
 *2026-12-23 09:00*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 10:08*
 
 有專家警告，澳洲企業將資訊科技及工程業務外判至海外，很有可能衍生出新的網絡和資訊安全風險。又認為外判承包商可能令本地資料防護網出現漏洞。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【瀛寰搜奇】名曲Last Christmas太煩厭？有人發起眾籌冀令此曲成絕響
-
-*2026-12-11 10:00*
-
-一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。 #sbsaudiopodcast #sbscantonese #cantonese

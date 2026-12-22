@@ -570,9 +570,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
-
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
 
 
 ---
@@ -886,9 +884,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
-
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
 
 
 ---
@@ -4752,7 +4748,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
 
 英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
 
@@ -5390,9 +5386,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
-
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/immigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
 
 
 ---

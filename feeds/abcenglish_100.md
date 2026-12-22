@@ -1,8 +1,38 @@
+### Tensions rise over nursing change in isolated community
+
+*2026-12-22 22:31｜Jack Colantuono and Mim Hook*
+
+Residents of a rural town in Victoria are calling for the return of a dedicated community nurse after a long-standing local service was replaced with a district nursing model.
+
+標籤：Nurses、Doctors and Medical Professionals
+
+
+---
+### South Gippsland boy excited to finally feel earthquake after months of tremors
+
+*2026-12-22 22:29｜Bec Symons*
+
+While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.
+
+標籤：Earthquakes
+
+
+---
+### Durant 'heartbroken' after Nike split, reports LeBron James could be next
+
+*2026-12-22 22:24*
+
+Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.
+
+標籤：Basketball、Sport
+
+
+---
 ### Trump library foundation to buy Red Cross HQ for White House expansion
 
 *2026-12-22 22:05*
 
-President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
+US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
 
 標籤：World Politics
 
@@ -20,7 +50,7 @@ Locals are weighing jobs and investment with potential environmental damage afte
 ---
 ### Launceston historic mill damaged in overnight bushfire emergency
 
-*2026-12-22 21:38*
+*2026-12-22 21:38｜Emily Smith*
 
 Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.
 
@@ -88,7 +118,7 @@ A cold front will bring severe storms with large hail to southern parts of Queen
 
 
 ---
-### Remote NT support group helps locals 'learn to become better men'
+### Remote NT's limited access to drug, alcohol treatment labelled 'bizarre'
 
 *2026-12-22 20:39｜Courtney Barrett Peters*
 
@@ -215,33 +245,3 @@ With December 25 just days away, shoppers are turning to independent traders to 
 A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.
 
 標籤：Youth Crime
-
-
----
-### South Korean tip-off leads to seizure of 63 million black market cigarettes
-
-*2026-12-22 19:20｜Danny Tran*
-
-Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.
-
-標籤：Crime
-
-
----
-### One dead another missing in drowning incident in Victoria
-
-*2026-12-22 18:57*
-
-Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night.
-
-標籤：Drownings
-
-
----
-### NDIS agency spends record $70m on external lawyers to fight participants
-
-*2026-12-22 18:42｜Nas Campanella and Evan Young*
-
-The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.
-
-標籤：People With Disability、Government、Government and Politics

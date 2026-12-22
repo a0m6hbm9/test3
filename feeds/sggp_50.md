@@ -494,15 +494,15 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 ---
 ### 12月22日天气预报：北部地区天气严寒 高山区须慎防冰冻
 
-*2026-12-22 08:45｜更新：2026-12-22 14:28｜黎富*
+*2026-12-22 08:45｜黎富*
 
 12月22日，尽管冷空气呈减弱趋势，但北部地区和中部北面地区仍维持严寒天气，有的地方天气极为严寒。至于高山区须注意提防冰冻和霜冻。海上东北风持续强劲，多片海域海浪高可达5米，海上波涛汹涌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fbac-bo-va-bac-trung-bo-duy-tri-tinh-trang-ret-dam-co-noi-ret-hai-1847-5118.jpg&q=75"></div><p align="center"><em>北部和中部北面地区继续维持严寒天气，有的地方天气极为严寒。</em></p>
 
 据国家气象水文预报中心消息，目前冷空气处于稳定阶段，随后将逐渐减弱，但仍继续主导北部各省及中部北面地区的天气形势。
 
 12月22日白天，北部地区以及从清化至广治省一带局部出现降雨，午后转晴。北部和中部北面天气严寒，有的地方天气极为严寒。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fbac-bo-va-bac-trung-bo-duy-tri-tinh-trang-ret-dam-co-noi-ret-hai-1847-5118.jpg&q=75"></div><p align="center"><em>北部和中部北面地区继续维持严寒天气，有的地方天气极为严寒。</em></p>
 
 在海上方面，李山特区东北风达5至6级，阵风7级；富贵特区出现8级阵风；玄珍气象站录得6级东北风，阵风8级。
 

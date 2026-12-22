@@ -310,7 +310,7 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 *2026-12-22 14:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社瓜达拉哈拉21日电） 墨西哥去年9月发生一起谋杀案，犯嫌不久后即遭逮捕，但案件于本月出现意想不到的转折，检方今天指控作家罗德里格斯的吸血鬼题材小说启发犯罪，他已遭到逮捕。
 
@@ -2700,6 +2700,44 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 
 ---
+### 法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？
+
+*2026-12-22 21:39｜林兰*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 22/12/2026 - 22:39
+
+“我们正在经历人类发动的最后一场战争”，周二《世界报》国际版报道重点是对乌克兰前国防部长米哈伊洛·费多罗夫（Mykhaïlo Fedorov）的专访，费多罗夫表示，乌克兰战争是人类历史上技术含量最高的一场战争，无人机、人工智能和自动化武器正在改变传统作战模式，未来战争机器人或将取代人类士兵。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8f41c3b6-8d94-11f0-829f-005056bfb2b6/w:1024/p:16x9/000-73VA4G3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>La start-up française Mistral AI réussi à lever 1,7 milliard d'euros.</em></p>
+
+La start-up française Mistral AI réussi à lever 1,7 milliard d'euros. © LIONEL BONAVENTURE / AFP
+
+35岁的费多罗夫曾担任乌克兰数字化转型部长4年，后转任国防部长六个月，在今年7月他被总统泽连斯基免职时曾引发全国抗议。离开政府后的费多罗夫刚刚在基辅创立了一家国防科技公司，其主要投资者是一家美国科技公司Palantir，计划整合无人机、导弹、软件和机器人技术，费多罗夫在专访中呼吁欧洲加入这一技术合作，提出建立一种由私人企业参与的“技术版北约”，共同应对俄罗斯威胁，保障欧洲安全。报纸同一版面专题报道乌克兰军队如何利用技术创新和“土法”，改造装甲车为被称为的“刺猬”，应对俄军充斥前线的无人机攻击。
+
+人工智能：在美国和中国的主导地位下，欧洲如何争取一席之地？
+
+《世界报》今天推出“法国的依赖”（La France sous dépendances）系列报道的第六篇，聚焦人工智能领域的欧洲技术主权问题，报道说，面向大众市场的AI模型之战已被美国企业赢得，而自2025年起，欧洲还面临着中国企业的竞争。但欧洲仍希望能够维持像Mistral AI这样本土人工智能企业的长期发展
+
+报道开辟就引用了美国科技界人士对欧洲的尖锐批评。美国AI及防务初创公司Anduril联合创始人特雷·斯蒂芬斯 斯蒂芬斯Trae Stephen在政治新闻媒体 POLITICO主办的全球AI对话会上说，“法国在科技领域没有什么任何有意义的进展。”另一美国公司Palantir首席执行官阿里克斯·卡普Alex Karp甚至指责欧洲在技术上“由半吊子和懦夫领导”。报道说，尽管他们都是特朗普的支持者，卡普公司此前因被法国政府派出在对内安全总局公共采购项目之外而 不满，但此类言论恰恰凸显了这样一个事实：在ChatGPT问世四年后，欧洲和法国在人工智能领域立足所面临的巨大挑战。
+
+法国总统马克龙近日在战争学院成立150周年纪念活动上警告，欧洲正进入一个关乎生存的关键时期，人工智能带来的变化如此迅速、如此令人目眩，不仅将改变战争模式，更预示我们将迎来一场“人类层面的变革”。
+
+报道写到，自今年夏季以来，一系列网络安全事件更加深我们意识到这项技术影响所有领域，包括国家安全，强化了我们在该领域维护主权的紧迫感，尽管如此，欧洲依赖的状况依然严峻，目前，在面向大众的AI助手市场基本由美国企业主导，OpenAI、Google、Anthropic和Meta，欧洲尚无任何企业拥有相当的市场份额。与此同时，中国企业迅速崛起。根据OpenRouter的数据，截至11月初，中国AI模型在全球AI模型使用量中的占比达到71%，美国企业为24%，其他国家和地区仅占5%。但从支出看，全球71%的资金仍由openAI谷歌等美国大型AI实验室获得。
+
+Mistral：欧洲不能依赖中国开源模型
+
+与搜索引擎、智能手机或社交媒体不同，欧洲仍希望在AI领域培育出具有技术实力的本土企业。Mistral AI成为欧洲AI自主战略的重要代表。文章介绍，该公司年中曾因被指落后于竞争对手而受到批评。11月和12月Mistral AI发布了三款模型，缩小了性能差距。马克龙将Mistral 称为欧洲的“公共产品”，呼吁各国团结一致，保障其资金和市场。文章还介绍了OVHcloud等其他尝试开发物理AI、语音、机器人和图像技术的欧洲初创企业，同时欧盟也启动Eifa，一项针对下一代开发的公私合作研究计划。Mistral和OVHcloud负责人都警告，欧洲不能依赖中国开源模型（尽管这些模型可以自由下载和修改），因为它们可能不会永远可用。
+
+为扶持本土企业，欧盟已开始在《云计算与人工智能发展法案》（CADA）中引入公共采购领域的“欧洲优先”原则，但法国认为法规约束力仍然不足，据多位欧洲业内人士指出，目前仍在讨论中的标准，实际上为美国云计算和人工智能巨头留下了通过当地实体维持市场主导地位的余地。报道也提到，欧盟正在探索的所谓 “第三条道路“，即面对美中，欧洲、加拿大、印度等“中等强国”加强合作。
+
+文章最后写到，欧洲领导人承认，实现完全的技术独立并不现实。因此主张采取更加务实的态度，马克龙本月初接受采访时就说，我们建数据中心、部署某些先进AI能力，离不开英伟达。他认为，关键是多元化供应商，同时增加与外国企业的合作。
+
+標籤：欧洲、人工智能、法国世界报
+
+
+---
 ### 法国人口出生率的下降速度开始放缓
 
 *2026-12-15 19:58｜更新：2026-12-15 23:43｜阿曼亭*
@@ -2708,7 +2746,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2738,7 +2776,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -3338,7 +3376,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 
@@ -3366,7 +3404,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 *2020-11-23 07:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 将 RFI 添加到 Google 收藏夹中
 
@@ -3381,27 +3419,3 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 朱利安尼和鲍尔等川普律师在19日记者会大谈选举阴谋论，广受嘲讽。
 
 鲍尔宣称投票系统出现舞弊问题，还说「共产主义国家资金」可能与投票系统遇骇有关，这些资金来自古巴、委内瑞拉，可能还包括中国。
-
-
----
-### 哥伦比亚一天两起攻击事件 至少13死2伤 – 法国国际广播电台 - RFI
-
-*2020-11-23 07:05｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
-
-哥伦比亚一天两起攻击事件 至少13死2伤
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-（法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
-
-两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
-
-自今年1月以来，哥伦比亚看到数十起屠杀事件，也就是至少3人丧生的攻击事件。这使得2020年成为政府2016年与前游击组织哥伦比亚革命军（FARC）签订和平协议以来，最惨重的一年。
-
-在安迪奥奎亚，有5名咖啡农和另外3人在农场被杀害，疑似与走私毒品有关。
-
-在考卡，同一人先后在撞球厅、酒吧和舞厅杀害5人、伤及2人。

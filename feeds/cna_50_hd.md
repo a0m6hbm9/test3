@@ -1,48 +1,10 @@
-### 星艦上節太空船順利著陸　SpaceX首次完整回收火箭
-
-*2026-12-23 05:35｜更新：2026-12-23 06:16｜洪啓原*
-
-（中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）繼昨天在德州發射塔回收「星艦」（Starship）火箭下節助推器後，今天成功回收上節太空船，朝完全可重複使用的軌道火箭邁進一大步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmkn_60083326941353_0.jpg&q=75"></div><p align="center"><em>星艦火箭穩穩停靠在發射塔的機械臂中。（圖取自x.com/SpaceX）</em></p>
-
-法新社報導，SpaceX直播畫面顯示，這艘龐大的星艦火箭緩緩下降，穩穩停靠在發射塔的機械臂中。就在不到一天前，火箭下節助推器已順利返回發射塔。
-
-億萬富豪馬斯克（Elon Musk）今天在社群媒體X平台發文，祝賀旗下SpaceX的員工在單次任務中讓星艦上節太空船與下節助推器雙雙順利著陸，稱這是邁向殖民火星的關鍵一步。
-
-他指出，要讓人們在多個星球生活，「可重複使用性」是一大突破，「就實際層面而言，靠一次性火箭無法辦到。」
-
-路透社報導，星艦火箭結束長達22小時的軌道航程後衝入地球大氣層，飛越德州南部墨西哥灣沿岸，在半空中翻轉成直立姿態，藉由引擎推力緩緩下降，垂直懸停於發射台上方，並落入發射塔機械臂中。
-
-這項創舉進一步推進馬斯克的目標，即利用專為完全可重複使用設計的火箭，大幅降低衛星發射成本，從而鞏固SpaceX在發射產業的主導地位。
-
-多年以來，使用一次性及部分重複使用的火箭是這個產業的常態。（編譯： 洪啓原 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：星艦、墨西哥灣、德州、馬斯克、太空探索科技公司、SpaceX
-
-
----
 ### 市場憂美中重啟晶片戰　美股收黑費半重挫逾4%
 
-*2026-12-23 06:04｜洪啓原*
+*2026-12-23 06:04｜更新：2026-12-23 06:24｜洪啓原*
 
 市場憂美中重啟晶片戰 美股收黑費半重挫逾4%
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_23963446706331_202308080001000000.jpg&q=75"></div><p align="center"><em>圖為紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 （中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，限制中國取得晶片與高階算力後，北京揚言採取報復行動，引發外界擔心美中重啟晶片戰，科技股應聲下跌。美股今天多收低，其中費半重摔超過4%。
 
@@ -54,13 +16,15 @@
 
 費城半導體指數大跌462.98點或4.57%，收9662.64點。（編譯：）1151223
 
+美祭出口管制重燃晶片戰疑慮 歐股收高不受影響
+
+美國會通過最嚴晶片管制法案 後續發展及影響重點一次看
+
+輝達風波後美國會通過晶片出口管制法案 川普擬否決
+
+美擴大對中晶片設備禁令恐重創ASML 荷蘭表態抵制
+
 Anthropic納入那指100首日 早盤股價大跌11%
-
-Anthropic納入那指100成分股 首日交易股價面臨考驗
-
-美光財測未滿足市場期待 早盤重挫逾10%
-
-美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
 
 ---
 
@@ -109,6 +73,46 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：倫敦北海布倫特原油、油輪、荷莫茲海峽、西德州中級原油、伊朗、國際油價、紐約商品交易所
+
+
+---
+### 星艦上節太空船順利著陸　SpaceX首次完整回收火箭
+
+*2026-12-23 05:35｜更新：2026-12-23 06:16｜洪啓原*
+
+（中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）繼昨天在德州發射塔回收「星艦」（Starship）火箭下節助推器後，今天成功回收上節太空船，朝完全可重複使用的軌道火箭邁進一大步。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmkn_60083326941353_0.jpg&q=75"></div><p align="center"><em>星艦火箭穩穩停靠在發射塔的機械臂中。（圖取自x.com/SpaceX）</em></p>
+
+法新社報導，SpaceX直播畫面顯示，這艘龐大的星艦火箭緩緩下降，穩穩停靠在發射塔的機械臂中。就在不到一天前，火箭下節助推器已順利返回發射塔。
+
+億萬富豪馬斯克（Elon Musk）今天在社群媒體X平台發文，祝賀旗下SpaceX的員工在單次任務中讓星艦上節太空船與下節助推器雙雙順利著陸，稱這是邁向殖民火星的關鍵一步。
+
+他指出，要讓人們在多個星球生活，「可重複使用性」是一大突破，「就實際層面而言，靠一次性火箭無法辦到。」
+
+路透社報導，星艦火箭結束長達22小時的軌道航程後衝入地球大氣層，飛越德州南部墨西哥灣沿岸，在半空中翻轉成直立姿態，藉由引擎推力緩緩下降，垂直懸停於發射台上方，並落入發射塔機械臂中。
+
+這項創舉進一步推進馬斯克的目標，即利用專為完全可重複使用設計的火箭，大幅降低衛星發射成本，從而鞏固SpaceX在發射產業的主導地位。
+
+多年以來，使用一次性及部分重複使用的火箭是這個產業的常態。（編譯： 洪啓原 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：星艦、墨西哥灣、德州、馬斯克、太空探索科技公司、SpaceX
 
 
 ---
@@ -194,7 +198,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 ---
 ### 三重警車支援勤務深夜和機車碰撞　騎士傷重不治
 
-*2026-12-23 04:13｜更新：2026-12-23 04:21｜王鴻國*
+*2026-12-23 04:13｜更新：2026-12-23 06:19｜王鴻國*
 
 三重警車支援勤務深夜和機車碰撞 騎士傷重不治
 
@@ -205,6 +209,12 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 三重分局今天清晨以訊息說明，二重派出所詹姓員警當時接獲通報執行支援勤務，途中均依規定開啟警示燈及鳴放警鳴器，根據監視畫面，警車穿越路口時與機車發生碰撞，騎士傷重不治。
 
 三重分局對此深表遺憾與哀痛，目前已由交通分隊進行現場勘查與採證，駕駛員警酒測值為0，詳細肇事原因、責任，分局將秉持客觀、公正立場，全力配合檢察官調查釐清。後續將全力協助家屬處理喪葬及相關事宜。（編輯：洪啓原）1151223
+
+被控收賄羈押324天 前北市警所長無罪確定請求補償162萬
+
+男涉新北檢停車場內襲警搶偵防車 2警合力制伏送辦
+
+前國健局副局長趙坤郁登山失溫亡 遺體吊掛下山
 
 ---
 
@@ -710,7 +720,9 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 ---
 ### 以色列新總理訪美　尋求與川普交好並挽回支持度
 
-*2026-12-22 23:44｜楊昭彥*
+*2026-12-22 23:44｜更新：2026-12-23 06:46｜楊昭彥*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1024x682_wmkn_439120000986_0.jpg&q=75"></div><p align="center"><em>以色列新任總理艾森科特（左）22日訪美，在美國總統川普（左2）的海湖俱樂部莊園與川普會面。（美聯社）</em></p>
 
 （中央社佛州棕櫚灘22日綜合外電報導）以色列新任總理艾森科特今天展開短暫訪美行程，希望挽回日益下滑的支持度，並與美國總統川普建立友誼。川普與備受爭議的以色列前總理尼坦雅胡關係密切。
 
@@ -1508,40 +1520,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
-### 晶片出口管制法案衝擊AI類股　美股開低
-
-*2026-12-22 22:49｜更新：2026-12-22 23:16｜楊昭彥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmky_785752444368_202402140015000000.jpg&q=75"></div><p align="center"><em>圖為華爾街路標。（中央社檔案照片）</em></p>
-
-（中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，以限制中國取得先進科技，再度引發市場對人工智慧（AI）相關投資的疑慮，美股主要指數今天開低。
-
-路透社報導，道瓊工業指數開盤小跌12.5點或0.03%，報49787.29點。
-
-標準普爾500指數開盤下跌35.5點或0.48%，報7313.68點。
-
-那斯達克綜合指數開盤下挫279.9點或1.12%，報24737.407點。（編譯：）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：那斯達克綜合指數、標準普爾500指數、人工智慧、美國國會、道瓊工業指數、中國
-
-
----
 ### 美祭出口管制重燃晶片戰疑慮　歐股收高不受影響
 
 *2026-12-23 01:50｜洪啓原*
@@ -1573,6 +1551,40 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國會、中國、DAX
+
+
+---
+### 晶片出口管制法案衝擊AI類股　美股開低
+
+*2026-12-22 22:49｜更新：2026-12-22 23:16｜楊昭彥*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmky_785752444368_202402140015000000.jpg&q=75"></div><p align="center"><em>圖為華爾街路標。（中央社檔案照片）</em></p>
+
+（中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，以限制中國取得先進科技，再度引發市場對人工智慧（AI）相關投資的疑慮，美股主要指數今天開低。
+
+路透社報導，道瓊工業指數開盤小跌12.5點或0.03%，報49787.29點。
+
+標準普爾500指數開盤下跌35.5點或0.48%，報7313.68點。
+
+那斯達克綜合指數開盤下挫279.9點或1.12%，報24737.407點。（編譯：）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：那斯達克綜合指數、標準普爾500指數、人工智慧、美國國會、道瓊工業指數、中國
 
 
 ---

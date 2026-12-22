@@ -300,32 +300,6 @@ Dalam pada itu, beliau menasihatkan orang ramai yang merancang pulang bercuti su
 
 
 ---
-### Isu perparitan Kampung Bintawa diberi perhatian
-
-*2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
-
-KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
-
-Sehubungan itu, Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, Dewan Bandaraya Kuching Utara dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi mengadakan tinjauan lapangan bersama Jabatan Pengairan dan Saliran (DID), pagi tadi.
-
-Tinjauan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan itu selain meneliti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada pihak berkaitan.
-
-Dr Abdul Rahman yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, tinjauan turun padang itu penting bagi memastikan isu dibangkitkan penduduk dapat dikenal pasti dan diberi perhatian sewajarnya.
-
-Menurutnya, kerjasama dengan DID amat penting dalam meneliti keadaan infrastruktur saliran sedia ada dan mengenal pasti langkah bersesuaian bagi menangani sebarang kekangan dihadapi.
-
-“Melalui tinjauan ini, kita berharap sebarang permasalahan berkaitan sistem perparitan di Kampung Bintawa dapat dikenal pasti dan seterusnya diambil tindakan oleh pihak berkaitan,” katanya.
-
-Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama semua pihak bagi memastikan penyelesaian yang bersesuaian dapat dilaksanakan.
-
-“Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
-
-Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
-
-
----
 ### 砂盟支持昌明政府续执政至国会解散
 
 *2026-12-22 03:31｜更新：2026-12-22 03:54｜Siaw Yan*

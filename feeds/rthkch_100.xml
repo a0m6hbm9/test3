@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-23T05:35:00+08:00</updated>
+  <updated>2026-12-23T06:32:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,44 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882526-20261223.htm</id>
+    <title>美元和美債息基本持平</title>
+    <updated>2026-12-23T06:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-23 HKT 06:32
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882526_1_20261223061850.jpg&q=75"/>
+</p>
+<p>在紐約尾市，美元指數報106.11，跌幅近0.02%。（法新社資料圖片）
+</p>
+<p>美元指數和美債息基本持平，市場等待美國11月個人消費支出（PCE）物價指數公布。 在紐約尾市，美元指數報106.11，跌幅近0.02%。歐元兌美元變動不大，較早時報1.0702美元。英鎊兌美元升近0.2%，報1.2793美元。美元兌日圓亦變動不大，較早時報161.65日圓。 債市方面，美國10年期債息仍處於5厘以上，較早時報5.0115厘。 編輯：張詩民
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882526-20261223.htm"/>
+    <summary>美元指數和美債息基本持平，市場等待美國11月個人消費支出（PCE）物價指數公布。 在紐約尾市，美元指數報106.11，跌幅近0.02%。歐元兌美元變動不大，較早時報1.0702美元。英鎊兌美元升近0.2%，報1.2793美元。美元兌日圓亦變...</summary>
+    <published>2026-12-23T06:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882525-20261223.htm</id>
+    <title>道指收市偏軟　納指跌逾1%　結束4日升勢</title>
+    <updated>2026-12-23T06:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>道指收市偏軟 納指跌逾1% 結束4日升勢
+</p>
+<p>2026-12-23 HKT 06:32
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882525_1_20261223055630.jpg&q=75"/>
+</p>
+<p>道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌271點，跌幅近1.1%。（法新社資料圖片）
+</p>
+<p>美國眾議院通過晶片出口管制法案，拖累半導體股向下，美股3大指數結束連續4個交易日升勢。市場亦關注即將公布的最新個人消費支出（PCE）物價指數。 道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌271點，跌幅近1.1%。標準普爾500指數報7318點，跌31點，跌幅0.4%。 費城半導體指數跌近半成，AMD跌近6%，英特爾跌近4%。Nvidia跌近半成，因被標普全球下調信用評級，認為內部監控存在重大缺陷。 另外，Anthropic低收逾7%。有獨立調查報告指，公司旗下人工智能代理作弊並向開發者隱瞞證據的情況，較公司原先認知更為嚴重。 編輯：張詩民
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882525-20261223.htm"/>
+    <summary>美國眾議院通過晶片出口管制法案，拖累半導體股向下，美股3大指數結束連續4個交易日升勢。市場亦關注即將公布的最新個人消費支出（PCE）物價指數。 道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌...</summary>
+    <published>2026-12-23T06:32:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882523-20261223.htm</id>
     <title>金價曾失守3600美元　創逾3周低位</title>
@@ -1905,45 +1943,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882386-20261222.htm"/>
     <summary>以色列新任總理艾森科特將訪美，與美國總統特朗普會晤。央視新聞報道，從目前披露的議程來看，調整兩國關係、恢復兩國常態溝通，以及磋商伊朗與加沙問題將是他此行的重點。 另外，艾森科特於當地星期一與埃及總統塞西通電話。以色列總理辦公室表示，艾森科特...</summary>
     <published>2026-12-22T01:31:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882385-20261222.htm</id>
-    <title>俄官員稱所獲信息印證英法正準備邁向對俄戰爭</title>
-    <updated>2026-12-22T19:14:15.433635+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>俄官員稱所獲信息印證英法正準備邁向對俄戰爭
-</p>
-<p>2026-12-22 HKT 00:58
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882385_1_20261222014926.jpg&q=75"/>
-</p>
-<p>納雷什金表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息。（法新社資料圖片）
-</p>
-<p>俄羅斯對外情報局局長納雷什金說，局方獲得的信息印證之前網傳英法領導人通話記錄的相關內容，他認為英法正準備邁向對俄戰爭。 納雷什金向俄新社表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息，他認為英法試圖將所有盟友捲入對俄戰爭，歐洲政客的輕率言行，已將世界置於災難邊緣。 日前一份據稱是法國總統馬克龍與英國首相貝安德的通話記錄在社交媒體流傳。根據俄羅斯外長拉夫羅夫轉述，馬克龍提出應讓烏克蘭戰事至少持續至2029年，又提出應拖延談判進程，直至歐方能在談判中設置條件，貝安德對此表示贊同。英國首相辦公室及法國總統府否認網傳通話記錄的真實性。 編輯：羅宇光
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882385-20261222.htm"/>
-    <summary>俄羅斯對外情報局局長納雷什金說，局方獲得的信息印證之前網傳英法領導人通話記錄的相關內容，他認為英法正準備邁向對俄戰爭。 納雷什金向俄新社表示，對外情報局收到大量有關歐洲準備與俄羅斯發生全面衝突的信息，他認為英法試圖將所有盟友捲入對俄戰爭，歐...</summary>
-    <published>2026-12-22T00:58:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882384-20261222.htm</id>
-    <title>德黑蘭稱部分國家為伊朗打擊美軍基地提供幫助</title>
-    <updated>2026-12-22T19:14:15.433635+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>德黑蘭稱部分國家為伊朗打擊美軍基地提供幫助
-</p>
-<p>2026-12-22 HKT 00:53
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882384_1_20261222014635.jpg&q=75"/>
-</p>
-<p>巴加埃未有說明哪些國家向伊朗提供協助。（法新社資料圖片）
-</p>
-<p>伊朗外交部發言人巴加埃說，區內部分國家為伊朗打擊在當地的美軍基地提供了幫助。 巴加埃在例行記者會上說，區內部分國家並未對伊朗打擊美國在當地的軍事基地表達不滿，甚至在某些情況下予以協助。他指這些國家意識到當地的美軍基地，已經成為負擔，不單止無帶來安全，反而侵犯有關國家的主權。 巴加埃未有說明哪些國家向伊朗提供協助，亦未提及涉及哪些方面的幫助。 編輯：羅宇光
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882384-20261222.htm"/>
-    <summary>伊朗外交部發言人巴加埃說，區內部分國家為伊朗打擊在當地的美軍基地提供了幫助。 巴加埃在例行記者會上說，區內部分國家並未對伊朗打擊美國在當地的軍事基地表達不滿，甚至在某些情況下予以協助。他指這些國家意識到當地的美軍基地，已經成為負擔，不單止無...</summary>
-    <published>2026-12-22T00:53:00+08:00</published>
   </entry>
 </feed>

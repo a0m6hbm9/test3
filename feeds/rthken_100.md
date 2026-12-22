@@ -1,3 +1,63 @@
+### US consumer confidence takes a dive in December
+
+*2026-12-23 06:42*
+
+added by RTHK
+
+US consumer confidence takes a dive in December
+
+2026-12-23 HKT 06:42
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882508_1_20261223005447.jpg&q=75"></div>
+
+Analysts attributed the dip to stock market losses, the prospect of more interest rate hikes, persistent inflation, and perceptions of weakening employment growth. File photo: Reuters
+
+US consumer confidence dipped sharply in December, according to a key indicator published on Tuesday, driven by equity market losses, interest rate hikes, inflation and perceptions of a stagnant labour market. The Conference Board's Consumer Confidence Index dropped by 10.2 points to 92.2 in December, the organisation said in a statement. Economists polled by the Wall Street Journal and Dow Jones Newswires expected that figure to come in at 103.3, a modest increase from the previous month. Instead, consumer confidence went in the opposite direction, dipping to around the level seen in October. "Consumer confidence nearly reversed the upswing seen in November," said Fergus McCormick of The Conference Board. "This probably reflected equity market losses, higher interest rates signalled by the Fed, persistent inflation, and perceptions of weakening employment growth." McCormick attributed November's unexpected rise in consumer confidence to optimism among supporters of Democrats and independents following the rout of the Republican Party in mid-term elections. "In December, the headline index adjusted back towards the previous trend, especially among independents," he said. US households and businesses have been battered by years of high prices since the pandemic, with the US Federal Reserve failing to tame inflation back to its long-term two-percent target for almost six years. Among respondents' write-in responses to The Conference Board's survey, "consumers continued to indicate frustration with high prices and rising costs, and commonly mentioned war and geopolitical conflict," the organisation said. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Wall St falls on chip-export curbs, Nvidia downgrade
+
+*2026-12-23 06:39*
+
+added by RTHK
+
+Wall St falls on chip-export curbs, Nvidia downgrade
+
+2026-12-23 HKT 06:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882524_1_20261223053355.jpg&q=75"></div>
+
+The Nasdaq lost 1.1 percent to close at 24,745.98 points. File photo: Reuters
+
+The S&P 500 index and the tech-heavy Nasdaq ended lower on Tuesday after the US House of Representatives passed chip export-control legislation that revived AI trade worries and put semiconductors under pressure, halting a four-session rally. Nvidia ended lower after sentiment was hit by a double whammy – news about the export-control legislation, and a move by S&P Global Ratings to downgrade its rating to "AA-." It recouped some early losses to close down 4.6 percent. "We see minimal issues from (the S&P move) and the Street will view it as a knee-jerk move despite nervousness," said Dan Ives, partner and analyst at Yorkville Ives & Co. S&P's downgrade, following the scandal surrounding Nvidia CEO Jensen Huang, is unlikely to immediately disrupt Nvidia's financing arrangements, but further cuts could raise borrowing costs and affect companies relying on its financial support. Ives cautioned, however, that the export-control bill could be "a sentiment hit", but added it is unlikely to affect the AI buildout. If US President Donald Trump signs the bill into law, it will give Congress power over advanced chip exports and impose new requirements for businesses to track their chips to combat smuggling. The law would require US allies to restrict more sales of chipmaking equipment to China. Nvidia peers Advanced Micro Devices and Broadcom also fell 5.8 percent and 2.7 percent, respectively. The broader chips index declined by 4.6 percent. Reuters reported that Intel won major purchase commitments for its new AI chips in China, a day after the US chip export-control legislation was passed, which could cast uncertainty over the deals. Intel shares ended almost 4 percent lower. Export controls came into the spotlight after revelations of Huang's affair with a former Megaspeed executive that some US agencies suspected of ties to Chinese intelligence. Beijing has dismissed the spying allegations, calling them “groundless speculation” and “smears”. After questioning Huang and Commerce Secretary Howard Lutnick, lawmakers are now planning to question more Nvidia executives and seek testimony from Treasury Secretary Scott Bessent. The news has unsettled AI stocks, compounding investor concerns over debt-backed AI financing and the Federal Reserve hiking interest rates. The S&P 500 ended 31.07 points, or 0.4 percent, lower at 7,318.09 and the Nasdaq Composite lost 271.30 points, or 1.1 percent, to close at 24,745.98 points. The Dow Jones Industrial Average fell 18.25 points, or 0.04 percent, to 49,781.58. The S&P 500 had briefly turned positive for December following the four-session rally. If the index ends lower this month, it will mark its fourth straight month of declines, a year-end streak last seen in 1941. "Economic fundamentals continue to support the bull market, but that does not guarantee protection against corrections or even cyclical bear markets – especially if they are driven by the AI mega caps," said Kevin Gordon, head of macro research and strategy at the Schwab Center for Financial Research. "The key for investors is not necessarily to reduce equity exposure, but to reduce concentration risk." Declines in semiconductor stocks dragged down the S&P 500 information technology sector. Of the "Magnificent 7," Meta and Amazon posted gains of 1.3 percent and 1.2 percent, respectively. Caterpillar, which makes equipment for data centres, dropped 1.2 percent, weighing on the S&P 500 industrials index and the Dow. Among others, Gilead Sciences shares rose 3.8 percent after the US Food and Drug Administration approved the company's cell therapy for patients with an advanced form of blood cancer. Meanwhile, US consumer confidence fell in December, partially reversing the prior month's jump, a survey showed on Tuesday. Investors will scrutinise Wednesday's Personal Consumption Expenditures report for clues on the interest-rate outlook, after recent economic data reinforced expectations of further tightening in 2027. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### US holds military drills near Cuba as tensions grow
+
+*2026-12-23 06:24*
+
+added by RTHK
+
+US holds military drills near Cuba as tensions grow
+
+2026-12-23 HKT 06:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882513_1_20261223021847.jpg&q=75"></div>
+
+US sanctions and a fuel blockade have caused most ordinary Cubans to go hungry and endure constant blackouts since the start of 2026. File photo: Reuters
+
+American forces are carrying out exercises near Cuba, the US military said on Tuesday, as Washington ramps up pressure on Havana and pushes for its government to leave power. The "maritime and amphibious training" is being conducted in the Caribbean, "including in the vicinity of US Naval Station Guantanamo Bay, Cuba," a spokesperson for US Southern Command said in a statement, without specifying the number of personnel involved. "The training includes maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats to include narco-terrorists," the spokesperson added. The Guantanamo base is on land that has been in US hands since 1898, though the Cuban government demands its return. US President Donald Trump and his administration have piled pressure on Cuba this year, leading to speculation that the United States may launch a military operation against the island's leaders. Trump on Friday predicted that "something very dramatic and positive" will happen in Cuba in the next two years. "It may go faster than that," Trump told reporters in Florida when asked about the possibility of overthrowing Cuba's leaders. The following day, Cuban President Miguel Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana had prepared "the theatre of operations" so that it would be "hell on Earth for any invader." Some Democratic lawmakers have slammed the idea of an invasion, including Senator Jack Reed, who told the BBC on Monday that "there is no immediate threat from Cuba militarily to the United States which could justify a presidential decision." "This is an invitation to a disaster, and I hope the president doesn't take it," said Reed, the incoming chairman of the Senate Armed Services Committee. Speculation about a potential military operation is fuelling disinformation on social media, as well as a growing narrative about alleged internal uprisings against the Diaz-Canel government, according to findings by AFP's digital verification team. Videos taken out of context – and images generated by artificial intelligence, such as one featuring a fake Cuban general calling to "overthrow the current government and restore constitutional order" – have garnered more than 8 million views. Trump has taken an increasingly interventionist role in the Caribbean and Latin America since returning to the White House for a second term. In January 2026, US forces invaded Venezuela in a lightning operation that captured then-president Nicolas Maduro, with Washington backing his deputy Delcy Rodriguez to succeed him and taking control of the country's oil exports. The same month, Washington cut off Venezuelan fuel shipments to Cuba, claiming that the island posed an "extraordinary threat" to US national security. The United States then imposed sanctions on most dealings with the Cuban state a few months later, starving it of almost all revenue. These measures have brought Cuba's economy to the brink of collapse, paralysing vital sectors of the economy, including tourism and mining, and causing people to go hungry and endure constant blackouts. Trump has also vocally backed far-right populist candidates in a slew of Latin American elections, and has repeatedly threatened to seize control of the Panama Canal. And he has launched a campaign of air strikes targeting alleged drug trafficking boats in the Caribbean and eastern Pacific that has killed more than 250 people since it began in September 2025. Trump's administration has not provided definitive evidence that the vessels it has been attacking are involved in drug trafficking. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### China is Europe's partner, not rival: Wang Yi
 
 *2026-12-22 23:22｜Aaron Tam*
@@ -1903,61 +1963,3 @@ A laptop computer and a television screen in Tokyo display maps and breaking new
 A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said. The Japan Meteorological Agency said the quake on Friday night struck off the eastern coast of Hokkaido at a depth of 40 kilometres (25 miles). There was no danger of a tsunami. There were no immediate reports of damage or injuries from the quake. No abnormality was reported at a nuclear power plant in Aomori prefecture, just south of Hokkaido, the Nuclear Regulation Authority said. Japan is one of the world's most earthquake-prone countries. (AP)
 
 Edited by Edmond Fong
-
-
----
-### 'No go for amusement rides at carnival, for now'
-
-*2026-12-18 22:20*
-
-added by RTHK
-
-'No go for amusement rides at carnival, for now'
-
-2026-12-18 HKT 22:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882089_1_20261218222159.jpg&q=75"></div>
-
-Preparation is under way for the carnival's opening on December 22. Photo: RTHK
-
-The government said amusement rides at the AIA Carnival at the Central harbourfront will not be open for public use when it opens on Tuesday. In responding to media enquiries, a government spokesperson said it is believed that some components only arrived at the venue on Thursday. It said the Electrical and Mechanical Services Department has already made it clear to the organisers that it is technically not feasible to complete the approval work for the rides before Tuesday. Authorities said public safety is their main concern. Rides are only allowed upon the department's approval. The department was notified by the organisers early this month that the components would arrive later than scheduled due to shipping delays, and officials will carry out inspections after the organisers finish assembling and testing the rides. The department has also told the organisers that they should inform visitors and relevant stakeholders about the rides’ status as soon as possible and make appropriate ticketing arrangements.
-
-Edited by Edmond Fong
-
-
----
-### Extended hours at 2 checkpoints for New Year rush
-
-*2026-12-18 21:55*
-
-added by RTHK
-
-Extended hours at 2 checkpoints for New Year rush
-
-2026-12-18 HKT 21:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882071_1_20261218185743.jpg&q=75"></div>
-
-The Shenzhen Bay port will operate round-the-clock heading into January 1. File photo: RTHK
-
-The government has announced that two boundary control points will stay open longer in anticipation of a surge in mainland visitors celebrating the arrival of 2027. Chief Secretary Eric Chan on Friday chaired a meeting of an interdepartmental working group on arrangements for the long weekend holiday from December 31 to January 3. Authorities expect about 725,000 mainland visitors will be in the SAR for various celebratory and countdown activities during that period, with daily average arrivals up by more than 10 percent year-on-year. The government said the Lo Wu control point – which usually opens till midnight – will operate till 3am on January 1. The final MTR East Rail train to Lo Wu will depart from Admiralty at 1.56am. The Shenzhen Bay port, meanwhile, will operate round-the-clock, instead of closing at midnight. The Hong Kong port of the Hong Kong-Zhuhai-Macao Bridge and the Huanggang port will open 24 hours as usual. The interdepartmental working group also said the Transport Department has contacted various public transport operators to step up capacity, and reserve sufficient vehicles and manpower for passengers during peak periods.
-
-Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 18
-
-*2026-12-18 20:50*
-
-Top stories for Friday, Dec 18, 2026 &l...
-
-added by RTHK
-
-Evening News on TV32 - Dec 18
-
-2026-12-18 HKT 20:50
-
-- The Hong Kong Association of Banks pauses online services after detecting abnormal activity. - YouTube sensation IShowSpeed greets fans during a whirlwind tour of Hong Kong. - US Congress overrides Donald Trump's veto of a bill to release more Epstein files.
-
-Top stories for Friday, Dec 18, 2026
