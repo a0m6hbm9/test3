@@ -32,9 +32,9 @@ The boy will be sentenced next year after being found guilty of Lilly Jones' mur
 ---
 ### Six members of Maradona's medical team guilty of contributing to his death
 
-*2026-12-22 15:51*
+*2026-12-22 16:48*
 
-The court has found six members of Maradona's medical team criminally responsible for his death in 2020.
+Maradona died while recovering at home from brain surgery to remove a blood clot.
 
 
 ---
@@ -126,19 +126,19 @@ Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tac
 
 
 ---
+### Iranians tell of escalating torture and executions
+
+*2026-12-22 06:00*
+
+Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
+
+
+---
 ### Why I'm choosing to spend Christmas alone
 
 *2026-12-22 00:50*
 
 From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.
-
-
----
-### 'They could end up being your boss': The risks and rewards of workplace romances
-
-*2026-12-22 00:01*
-
-Many relationships start at work, despite there being a host of emotional and professional risks.
 
 
 ---
@@ -182,11 +182,11 @@ There was drumming and chanting at Stonehenge after the UK had its shortest day 
 
 
 ---
-### Jude Bellingham takes his nan to civic honour ceremony
+### Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss
 
-*2026-12-22 15:38*
+*2026-12-22 16:41*
 
-The England star receives the freedom of Dudley at the Black Country Living Museum.
+Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.
 
 
 ---
@@ -206,19 +206,19 @@ Israel's new prime minister flies to Florida on a trip which will set the tone o
 
 
 ---
+### Jude Bellingham takes his nan to civic honour ceremony
+
+*2026-12-22 15:38*
+
+The England star receives the freedom of Dudley at the Black Country Living Museum.
+
+
+---
 ### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
 
 *2026-12-22 14:47*
 
 Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
-
-
----
-### Iranians tell of escalating torture and executions
-
-*2026-12-22 06:00*
-
-Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
 
 
 ---
@@ -246,6 +246,22 @@ The 2022 World Cup was different to those that went before - but what can we exp
 
 
 ---
+### Kerr to rejoin Chelsea - just six months after leaving
+
+*2026-12-22 16:30*
+
+Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
+
+
+---
+### Brook to come out of retirement to face Eubank in Manchester
+
+*2026-12-22 16:37*
+
+Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.
+
+
+---
 ### Catchin' Sachin - predicting when Root might break run-scoring record
 
 *2026-12-22 07:53*
@@ -259,14 +275,6 @@ With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, B
 *2026-12-22 12:38*
 
 Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.
-
-
----
-### The teenager capped by three countries and tipped to replace Kane
-
-*2026-12-22 07:31*
-
-Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.
 
 
 ---

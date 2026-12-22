@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T16:16:00+00:00</updated>
+  <updated>2026-12-22T16:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/maradona-death-probe-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf</id>
+    <title>Maradona death probe: Doctor sentenced to 10 years prison</title>
+    <updated>2026-12-22T16:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
+</p>]]></content>
+    <link href="https://www.dw.com/en/maradona-death-probe-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.</summary>
+    <category term="News"/>
+    <published>2026-12-22T16:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?</title>
+    <updated>2026-12-22T16:42:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.</summary>
+    <category term="World"/>
+    <published>2026-12-22T16:42:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf</id>
     <title>UN appoints first interim secretary-general in 65 years</title>
@@ -880,17 +902,6 @@
     <published>2026-12-10T10:25:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Far-right state premier makes Berlin debut</title>
-    <updated>2026-12-10T08:37:00+00:00</updated>
-    <content type="html"><![CDATA[<p>State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf"/>
-    <summary>State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.</summary>
-    <category term="News"/>
-    <published>2026-12-10T08:37:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf</id>
     <title>Bayern Munich reeling as problems pile up</title>
     <updated>2026-12-09T14:34:00+00:00</updated>
@@ -1098,16 +1109,5 @@
     <summary>A leading interpreter of the German-Jewish experience, Zimmermann was also a vocal critic of Israel's government.</summary>
     <category term="Culture"/>
     <published>2026-12-03T13:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf</id>
-    <title>Gündogan, Götze and Özil lead push for player voice at FIFA</title>
-    <updated>2026-12-03T11:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A group of current and former players including Ilkay Gündogan, Mario Götze and Mesut Özil are calling for a permanent Players' Council with a real vote inside FIFA — just months before the FIFA presidential election.
-</p>]]></content>
-    <link href="https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A group of current and former players including Ilkay Gündogan, Mario Götze and Mesut Özil are calling for a permanent Players' Council with a real vote inside FIFA — just months before the FIFA presidential election.</summary>
-    <category term="Sports"/>
-    <published>2026-12-03T11:54:00+00:00</published>
   </entry>
 </feed>

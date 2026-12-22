@@ -14,9 +14,9 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
@@ -70,7 +70,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
@@ -226,9 +226,9 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
@@ -292,9 +292,9 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -456,11 +456,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -508,9 +508,9 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -664,11 +664,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -718,9 +718,9 @@ ShareThis BEGIN ShareThis END
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -886,11 +886,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -952,11 +952,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1004,11 +1004,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1068,11 +1068,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1134,11 +1134,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1184,11 +1184,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1236,11 +1236,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1288,11 +1288,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1352,11 +1352,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1400,11 +1400,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1448,11 +1448,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1496,11 +1496,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1544,11 +1544,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1592,11 +1592,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1640,11 +1640,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1688,11 +1688,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1736,11 +1736,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1784,11 +1784,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1832,11 +1832,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1880,11 +1880,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1928,11 +1928,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -1976,11 +1976,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2024,11 +2024,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2072,11 +2072,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2120,11 +2120,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2168,11 +2168,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2216,11 +2216,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2264,11 +2264,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2312,11 +2312,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2360,11 +2360,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2408,11 +2408,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2456,11 +2456,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2504,11 +2504,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 
@@ -2552,11 +2552,11 @@ ShareThis BEGIN ShareThis END
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20261201101421_23.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>捷斯文-2027跨年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616081417_44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>縣長臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠×</em></p>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/ad/20260616143903_64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬祖酒廠×</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
 

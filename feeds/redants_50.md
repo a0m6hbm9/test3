@@ -870,11 +870,7 @@ _“她死于一群人的决定——她不该再活着。”_
 
 *2026-03-24 14:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 新闻 区域领袖忙煲电话粥？ 谁叫中东局势让大家开火煮饭都可能成问题
 
@@ -3586,7 +3582,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 *2026-02-03 16:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -3754,7 +3750,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 *2026-02-02 11:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 

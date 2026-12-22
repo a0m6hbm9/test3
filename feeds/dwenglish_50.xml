@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T16:16:00+00:00</updated>
+  <updated>2026-12-22T16:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/maradona-death-probe-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf</id>
+    <title>Maradona death probe: Doctor sentenced to 10 years prison</title>
+    <updated>2026-12-22T16:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
+</p>]]></content>
+    <link href="https://www.dw.com/en/maradona-death-probe-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.</summary>
+    <category term="News"/>
+    <published>2026-12-22T16:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?</title>
+    <updated>2026-12-22T16:42:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.</summary>
+    <category term="World"/>
+    <published>2026-12-22T16:42:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf</id>
     <title>UN appoints first interim secretary-general in 65 years</title>
@@ -537,27 +559,5 @@
     <summary>The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.</summary>
     <category term="News"/>
     <published>2026-12-15T17:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-rdf</id>
-    <title>Will tougher EU trade rules change Southeast Asia?</title>
-    <updated>2026-12-15T14:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.
-</p>]]></content>
-    <link href="https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.</summary>
-    <category term="World"/>
-    <published>2026-12-15T14:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-all-1573-rdf</id>
-    <title>Serbia deals with aftermath of Baric disaster in a power vacuum</title>
-    <updated>2026-12-15T13:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
-</p>]]></content>
-    <link href="https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.</summary>
-    <category term="World"/>
-    <published>2026-12-15T13:59:00+00:00</published>
   </entry>
 </feed>

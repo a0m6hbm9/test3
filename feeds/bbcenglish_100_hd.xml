@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T16:02:27+00:00</updated>
+  <updated>2026-12-22T16:48:48+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
     <title>Six members of Maradona's medical team guilty of contributing to his death</title>
-    <updated>2026-12-22T15:51:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The court has found six members of Maradona's medical team criminally responsible for his death in 2020.
+    <updated>2026-12-22T16:48:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Maradona died while recovering at home from brain surgery to remove a blood clot.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o"/>
-    <summary>The court has found six members of Maradona's medical team criminally responsible for his death in 2020.</summary>
-    <published>2026-12-22T15:51:34+00:00</published>
+    <summary>Maradona died while recovering at home from brain surgery to remove a blood clot.</summary>
+    <published>2026-12-22T16:48:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cre33wvjq8qno</id>
@@ -171,6 +171,16 @@
     <published>2026-12-22T07:35:32+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
+    <title>Iranians tell of escalating torture and executions</title>
+    <updated>2026-12-22T06:00:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo"/>
+    <summary>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.</summary>
+    <published>2026-12-22T06:00:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo</id>
     <title>Why I'm choosing to spend Christmas alone</title>
     <updated>2026-12-22T00:50:11+00:00</updated>
@@ -179,16 +189,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo"/>
     <summary>From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.</summary>
     <published>2026-12-22T00:50:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
-    <title>'They could end up being your boss': The risks and rewards of workplace romances</title>
-    <updated>2026-12-22T00:01:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Many relationships start at work, despite there being a host of emotional and professional risks.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
-    <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
-    <published>2026-12-22T00:01:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro</id>
@@ -241,14 +241,14 @@
     <published>2026-12-22T10:03:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck0jjwgley8do</id>
-    <title>Jude Bellingham takes his nan to civic honour ceremony</title>
-    <updated>2026-12-22T15:38:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The England star receives the freedom of Dudley at the Black Country Living Museum.
+    <id>https://www.bbc.co.uk/news/articles/ck799nqplw8eo</id>
+    <title>Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss</title>
+    <updated>2026-12-22T16:41:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck0jjwgley8do"/>
-    <summary>The England star receives the freedom of Dudley at the Black Country Living Museum.</summary>
-    <published>2026-12-22T15:38:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck799nqplw8eo"/>
+    <summary>Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.</summary>
+    <published>2026-12-22T16:41:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yy961lk41o</id>
@@ -271,6 +271,16 @@
     <published>2026-12-22T14:07:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck0jjwgley8do</id>
+    <title>Jude Bellingham takes his nan to civic honour ceremony</title>
+    <updated>2026-12-22T15:38:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The England star receives the freedom of Dudley at the Black Country Living Museum.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck0jjwgley8do"/>
+    <summary>The England star receives the freedom of Dudley at the Black Country Living Museum.</summary>
+    <published>2026-12-22T15:38:48+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3g28epgo</id>
     <title>Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer</title>
     <updated>2026-12-22T14:47:42+00:00</updated>
@@ -279,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ck5yy3g28epgo"/>
     <summary>Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.</summary>
     <published>2026-12-22T14:47:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
-    <title>Iranians tell of escalating torture and executions</title>
-    <updated>2026-12-22T06:00:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo"/>
-    <summary>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.</summary>
-    <published>2026-12-22T06:00:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
@@ -321,6 +321,26 @@
     <published>2026-12-22T15:33:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
+    <title>Kerr to rejoin Chelsea - just six months after leaving</title>
+    <updated>2026-12-22T16:30:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"/>
+    <summary>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.</summary>
+    <published>2026-12-22T16:30:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno</id>
+    <title>Brook to come out of retirement to face Eubank in Manchester</title>
+    <updated>2026-12-22T16:37:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno"/>
+    <summary>Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.</summary>
+    <published>2026-12-22T16:37:29+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
     <title>Catchin' Sachin - predicting when Root might break run-scoring record</title>
     <updated>2026-12-22T07:53:04+00:00</updated>
@@ -339,16 +359,6 @@
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o"/>
     <summary>Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.</summary>
     <published>2026-12-22T12:38:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o</id>
-    <title>The teenager capped by three countries and tipped to replace Kane</title>
-    <updated>2026-12-22T07:31:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o"/>
-    <summary>Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.</summary>
-    <published>2026-12-22T07:31:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno</id>

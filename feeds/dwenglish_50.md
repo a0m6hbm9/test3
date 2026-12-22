@@ -1,3 +1,23 @@
+### Maradona death probe: Doctor sentenced to 10 years prison
+
+*2026-12-22 16:46*
+
+Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
+
+標籤：News
+
+
+---
+### Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?
+
+*2026-12-22 16:42*
+
+Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.
+
+標籤：World
+
+
+---
 ### UN appoints first interim secretary-general in 65 years
 
 *2026-12-22 16:16*
@@ -475,23 +495,3 @@ Each year, tens of thousands of young people in Germany participate in voluntary
 The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.
 
 標籤：News
-
-
----
-### Will tougher EU trade rules change Southeast Asia?
-
-*2026-12-15 14:35*
-
-Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.
-
-標籤：World
-
-
----
-### Serbia deals with aftermath of Baric disaster in a power vacuum
-
-*2026-12-15 13:59*
-
-Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
-
-標籤：World

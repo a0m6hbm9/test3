@@ -870,11 +870,7 @@ _“她死于一群人的决定——她不该再活着。”_
 
 *2026-03-24 14:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 新闻 区域领袖忙煲电话粥？ 谁叫中东局势让大家开火煮饭都可能成问题
 
@@ -3586,7 +3582,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 *2026-02-03 16:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -3754,7 +3750,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 *2026-02-02 11:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -4176,7 +4172,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 *2026-01-21 11:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -4366,7 +4362,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 *2026-01-19 15:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -4596,7 +4592,7 @@ _“如果规划做得好，受益的不是几个人，而是几十万、几百�
 
 *2026-01-16 14:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -4676,7 +4672,7 @@ _“如果规划做得好，受益的不是几个人，而是几十万、几百�
 
 *2026-01-16 11:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -4766,7 +4762,7 @@ _“如果规划做得好，受益的不是几个人，而是几十万、几百�
 
 *2026-01-16 02:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -5324,7 +5320,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-08 11:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -5574,7 +5570,7 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 *2026-01-07 11:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -5826,7 +5822,7 @@ _看来，要华中生给差评，可得先让他们匿名发言？_
 
 *2026-01-06 05:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
 
@@ -6127,6 +6123,62 @@ _（希望这类人力需求补足后，地铁的故障频率能变少一些？�
 无论如何，就目前而言，无疑仍是轻松入手猫山王大快朵颐的最佳时机，老饕们及时行乐就要趁现在！
 
 榴梿 猫山王 价格 新加坡 马来西亚
+
+
+---
+### 研究：两岁前过度使用屏幕的青少年决策力减弱，还变得更焦虑
+
+*2025-12-31 09:53*
+
+从校园到政府，各方都在加紧出手，遏制孩童过度使用手机与社交媒体的趋势。
+
+新加坡教育部早前宣布，自明年1月起，中学生在校期间将一律不得使用智能手机和智能手表，包括上课时间、课间休息，还是课后进行的课程辅助活动。学生须将相关电子设备存放在储物柜或书包等指定空间，只有在确有需要时，方可使用。
+
+与此同时，教育部也调整了中学生个人学习电子配备的系统设置，将自动关闭时间从原本的晚上11时提前至10时30分，旨在鼓励学生尽量早睡、养成良好作息。
+
+放眼海外，澳大利亚更是开创全球先例，自12月10日起强制社交媒体公司移除16岁以下青少年的账号，以保障他们拥有一个更健康、更完整的童年。邻国马来西亚也表明，计划从明年起推出类似限制措施。
+
+孩童过度使用手机，其影响究竟有多深远？
+
+学生使用手机。（海峡时报）
+
+新加坡科学家首次从科学角度，将婴儿期接触屏幕，与大脑的长期变化及青少年阶段的心理健康状况联系起来。
+
+这项研究由新加坡科技研究局人类发展与潜能研究院，以及新加坡国立大学杨潞龄医学院合作完成。研究论文2025年12月30日刊登于英国权威学术刊物出版集团《柳叶刀》旗下的电子刊物eBioMedicine。
+
+这项研究不仅是新加坡规模最大的出生世代研究，也是首项在屏幕使用研究中纳入长达10年以上追踪数据的研究，从而凸显了婴儿期屏幕接触可能带来的深远影响。
+
+研究追踪了来自“新加坡健康成长追踪研究”（GUSTO）的168名儿童，对孩童在4岁半、6岁、7岁半三个年龄节点进行大脑核磁共振（MRI）扫描检查，勾勒出从婴儿期屏幕接触到青少年心理健康之间可能存在的反应路径。
+
+研究发现：
+
+* 孩子如果在2岁前接触屏幕时间较长，受到屏幕带来的感官刺激可能较强烈，大脑中负责视觉处理和认知控制的神经网络，会表现出“加速成熟”的迹象。当孩子到了8岁半时，“加速成熟”会导致大脑神经网络得花更多时间做判断，认知效率和灵活性也会随之下降，以致他们到13岁时，会变得更焦躁
+
+* 但情况并非无可挽回，若父母从孩子三岁起经常为他们阅读，婴儿期屏幕使用与大脑发育改变之间的关联会明显减弱
+
+研究聚焦婴儿期，也就是大脑发育最快、最容易受到环境影响的关键窗口。在这一阶段，孩子接触屏幕的时长与类型，很大程度上取决于父母与照护者的认知，以及他们的育儿方式和日常实践。
+
+项目负责人、新科研人类发展与潜能研究院首席科学家陈爱萍博士接受媒体采访时进一步解释说：
+
+陈爱萍博士也指出，
+
+大人手机不离手，孩子也难免跟着用？（海峡时报）
+
+GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育和发展进行追踪研究，探讨影响儿童健康成长的各种因素。研究项目所追踪的儿童，如今都已迈入十五六岁的青少年期。
+
+数码发展及新闻部2025年9月12日公布的首个数码时代育儿调查显示， 两岁至六岁儿童中，有58%在平日使用数码设备的时间超过卫生部建议的一小时，而这一比率在周末飙升加到81%。
+
+无论是餐厅里边吃边玩的孩子，还是坐在推车里的宝宝，智能手机和平板电脑已成为许多幼童手中的常见玩伴。就算孩子没有手机，他们也知道家长付账都用PayWave，一遇到不懂的问题，就让我问谷歌和ChatGPT。
+
+阿尔法世代（2009年后出生）自幼就生活数码世界里，叫车、点餐、出行、做功课、查资料，全靠手机一键解决。
+
+要完全避开数码世界无法办到，只能靠家长在实际生活中如何管理孩子的屏幕使用。
+
+该论文第一撰写人高级科学家黄沛博士说：
+
+当局建议，3岁至6岁孩童每天在校外使用电脑和手机等数码设备的屏幕时间不应超过一小时，7岁至12岁每天使用时长不超过两小时，除非与学习课业有关。
+
+孩童 手机 屏幕时间
 
 
 ---
@@ -6646,11 +6698,9 @@ YouGov的这项调查于今年10月20日至11月11日进行，一共有1006名�
 
 *2025-12-11 00:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
 
 新闻 “我自己做”真的更好？ 又一家咖啡店被摊主接手后咸鱼翻身
 
@@ -6870,11 +6920,7 @@ Daniel Tan没有对此表态，但刘温川表示，只要业主不涨租金，�
 
 *2025-12-05 15:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 新闻 香港宏福苑大火后续：民众欲言又止自嘲“不好多讲”
 
@@ -7100,11 +7146,7 @@ _ “哈哈，几个月前我飞到羽田机场的时候，光是入境通关手
 
 *2025-12-03 13:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fredants-moving-mobile-lbpIroaA.png&q=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-D-QnhB39.svg&q=75"></div><p align="center"><em>Image 7: logo</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.redants.sg%2Fassets%2Fheader-logo-m-quQ_zUfJ.svg&q=75"></div><p align="center"><em>Image 8: logo</em></p>
+<div align="center"><img src="https://i0.wp.com/www.redants.sg/assets/redants-moving-mobile-lbpIroaA.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 红蚂蚁搬家了！红蚂蚁网站2026年4月1日起停止更新，请到我们的新蚁窝浏览红蚂蚁新内容。感谢支持！</em></p>
 
 新闻 说好的加强沟通呢？ 地铁延误SMRT却“一声不吭”遭炮轰
 

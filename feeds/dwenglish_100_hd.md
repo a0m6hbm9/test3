@@ -1,3 +1,23 @@
+### Maradona death probe: Doctor sentenced to 10 years prison
+
+*2026-12-22 16:46*
+
+Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
+
+標籤：News
+
+
+---
+### Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?
+
+*2026-12-22 16:42*
+
+Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.
+
+標籤：World
+
+
+---
 ### UN appoints first interim secretary-general in 65 years
 
 *2026-12-22 16:16*
@@ -788,16 +808,6 @@ The shockwaves from China joining the World Trade Organization are still reshapi
 
 
 ---
-### Germany news: Far-right state premier makes Berlin debut
-
-*2026-12-10 08:37*
-
-State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
-
-標籤：News
-
-
----
 ### Bayern Munich reeling as problems pile up
 
 *2026-12-09 14:34*
@@ -985,13 +995,3 @@ Investors rushed to offload cryptocurrency holdings as trading ramped up on Thur
 A leading interpreter of the German-Jewish experience, Zimmermann was also a vocal critic of Israel's government.
 
 標籤：Culture
-
-
----
-### Gündogan, Götze and Özil lead push for player voice at FIFA
-
-*2026-12-03 11:54*
-
-A group of current and former players including Ilkay Gündogan, Mario Götze and Mesut Özil are calling for a permanent Players' Council with a real vote inside FIFA — just months before the FIFA presidential election.
-
-標籤：Sports

@@ -1,3 +1,111 @@
+### 当百货公司难以吸引顾客 该何去何从？
+
+*2026-12-22 23:54｜8world*
+
+摘要：本地多家百货公司相继关闭分店，今年10月整体零售销售额同比增长1.5%，百货公司销售额却下跌8.6%。
+
+网购削弱传统百货公司的便利性优势，品牌独立经营及商场业主调整租户组合，也加剧商场内部竞争。
+
+专家认为百货公司须改变经营定位，从销售商品转向提供生活体验，并加强与其他品牌的合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/albert-stoynov-xmfajdvsziu-unsplash.jpg?w=1200&ssl=1&quality=75"></div>
+
+百货公司服饰展售区。（示意图：Unsplash/Albert Stoynov）
+
+从化妆品、服饰到厨具和寝具，将琳琅满目商品集于一处的百货公司，曾是吸引消费者到购物商场的主要原因之一。然而，随着本地多家百货公司相继关闭分店，传统百货公司的经营模式也面临挑战。
+
+娱乐新闻网站vibes by 8world早前报道 ，英国零售品牌Marks & Spencer（M&S）将在今年12月31日关闭营业长达40年的莱佛士城购物中心（Raffles City）分店。
+
+《8视界新闻网》早前也报道， 伊势丹（Isetan） 在过去两年先后 关闭了两家分店 ， 百货公司美罗 （Metro）也将在租约届满后，关闭最后两家本地门市。
+
+新传媒亚洲新闻台CNA报道，网络购物削弱了传统百货公司最大的卖点——便利性。消费者如今无须走遍百货公司的多个楼层，只需通过手机，就能浏览数以百计的品牌。
+
+我国今年10月的整体零售销售额同比增长了1.5%，但百货公司的销售额却下跌8.6%。
+
+不过，网购销售额仅占整体零售销售额约六分之一，显示消费者并未放弃实体购物。
+
+随着越来越多品牌直接向消费者销售商品，商场业主也可将以往百货公司占据的大面积店面分租给多个零售商，有望获得更高的租金收入。
+
+百货公司BHG在2021年关闭裕廊坊（Jurong Point）分店，去年也关闭碧山第八站（Junction 8）分店。后者原有的店面如今已有优衣库（Uniqlo）和Nitori等零售商进驻。
+
+这意味着，传统百货公司面对的竞争已不再局限于网络购物，也来自商场内部。
+
+南洋理工大学南洋商学院（NBS）兼职讲师Lynda Wee博士指出，百货公司需要改变经营模式。
+
+“百货公司不应再仅仅是汇集品牌并向消费者销售的地方，而应转向提供教育、引导探索，并专注于打造各类体验的空间。”
+
+她认为，随着百货公司从销售商品转向提供生活方式体验，与其他品牌合作、为顾客提供更好的服务，也变得格外重要。
+
+放眼国外，有知名百货公司尝试减少用于销售商品的空间，着重营造更舒适的购物体验。
+
+位于韩国首都的百货公司“现代首尔”（The Hyundai Seoul），将约一半的零售空间用于绿化和设置休憩区，营造绿意盎然的环境。
+
+在这里，购物退居次要地位，自成一格的逛商场体验反而是重点。
+
+传统百货公司过去凭借在同一个屋檐下提供各类商品取得成功，未来能否继续生存，或将取决于能否为消费者提供在其他地方找不到的独特体验。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/ef502f7d-ff1a-482e-ade8-11ce0d24a998.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲188年老牌百货公司David Jones 将关闭全国19家门店</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/11/screenshot_2025-12-11_at_3.38.00_pm.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>本地百货业分化加剧 学者揭高岛屋与诗家董突围三大关键</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/21/20260721_ls_metro_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>百货公司纷关闭 主力租户吸引力不再？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/28/slide1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
+標籤：百货公司、department stores、网上购物、零售业销售额、购物体验
+
+
+---
+### 涉借出账户让他人冒名租车 40岁男子将被控
+
+*2026-12-22 23:31｜8world*
+
+摘要：一名40岁男子涉嫌将共享汽车平台账户的登录资料与另一名男子分享，让对方冒用他的身份租车。
+
+26岁男子利用这个账户租用轿车，并于本月16日在后港出车祸。经进一步调查，警方确认了40岁男子的身份并将他逮捕。
+
+40岁男子因涉嫌教唆他人冒充行骗，将于星期三（23日）被控上法庭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/hougang_accident.png?w=1200&ssl=1&quality=75"></div>
+
+40岁男子与他人分享Tribecar账户登录资料，对方租借的轿车后来在后港出车祸。（图：Facebook/SGRV ADMIN）
+
+一名40岁男子涉嫌将共享汽车平台账户的登录资料与另一名男子分享，让对方冒用他的身份租车，酿成交通事故。警方已逮捕这名40岁男子，他将在星期三（23日）被控上法庭。
+
+警察部队星期二（22日）发布文告表示，初步调查显示，40岁男子在共享汽车平台Tribecar注册账户后，涉嫌将账户登录资料交给一名26岁男子使用。
+
+26岁男子随后利用这个账户租用一辆轿车。轿车于本月16日在后港出车祸。26岁男子当场被警方逮捕，并已于本月18日被控上法庭。
+
+《8视界新闻网》早前报道，涉事的26岁男子不但涉嫌危险驾驶导致他人受伤，以及触犯毒品相关的罪行。
+
+勿洛警署的警员进一步调查后，确认了40岁男子的身份，并在星期二将他逮捕。
+
+这名40岁男子将于星期三（23日）在《1871年刑事法典》第419条文与第109条文下，被控教唆他人冒充行骗的罪名。一旦罪成，可被判监禁最长五年、罚款，或两者兼施。
+
+警方强调，将严肃看待这类罪行，并会对协助他人进行欺诈活动的人士采取严厉行动。
+
+警方也提醒公众妥善保管个人账户登录资料，包括Singpass、银行账户及其他数码账户的登录资料，切勿和其他人分享。
+
+若个人账户被用来协助进行犯罪活动，账户持有人也可能需要承担法律责任。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
+標籤：后港、危险驾驶、Tribecar、被控上法庭、impersonation
+
+
+---
 ### 吉隆坡两警员涉贩运一公斤冰毒落网 每次酬劳约600新元
 
 *2026-12-22 22:48｜8world*
@@ -12,7 +120,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/28/istock-2151356729.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
 
@@ -36,7 +144,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2FWhatsApp%2520Image%25202026-12-22%2520at%252011.46.51%2520PM.jpeg%3Fitok%3DqEzPM6L_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/WhatsApp%20Image%202026-12-22%20at%2011.46.51%20PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 杨厝港路今天发生水泥车侧翻事故，司机受轻伤但拒绝送院，目前正在协助警方调查。（图：Telegram/SGRoad Blocks/Traffic News）
 
@@ -66,7 +174,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_iras_scam.jpg%3Fitok%3Dmrx1HiVv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_iras_scam.jpg?w=1200&ssl=1&quality=75"></div>
 
 国内税务局提醒公众提高警惕，切勿点击可疑链接或下载任何附件。（图：Facebook/IRAS﻿）
 
@@ -116,7 +224,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_230634.png%3Fitok%3DeANrUAQv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_230634.png?w=1200&ssl=1&quality=75"></div>
 
 受厄尔尼诺现象引发的长期干旱影响，亚马孙河支流河床干涸。（图：路透社）
 
@@ -129,6 +237,8 @@
 厄尔尼诺现象对民众生计、公共卫生、粮食和水资源安全、经济活动及全球供应链造成的影响，预计也将持续到明年。
 
 厄尔尼诺现象通常每两到七年出现一次，持续约九到12个月。这种现象会导致赤道太平洋中部和东部的海水表面温度上升，进而影响全球气温和降雨模式，加剧气候变化带来的影响。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：世界气象组织、厄尔尼诺、El Niño、极端天气
 
@@ -180,7 +290,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fdiamond.png%3Fitok%3Dp6ZdtBHc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/diamond.png?w=1200&ssl=1&quality=75"></div>
 
 被告提供的一段WhatsApp对话显示，有15个包裹内装有疑似宝石的物品，包裹上印有无法辨认的文字。（图：法庭文件/iStock）
 
@@ -228,6 +338,8 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 指南明确规定，诉讼方不得使用生成式人工智能工具生成拟作为呈堂证据的材料，包括利用生成式人工智能工具创造、捏造、修饰、强化或弱化证据。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：生成式人工智能、诉讼、照片、diamond、court
 
 
@@ -248,7 +360,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_9.16.03_pm.jpeg%3Fitok%3DWB0KPb1N&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_9.16.03_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）
 
@@ -280,7 +392,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F01%2Fphoto1719789172_0.jpeg%3Fitok%3DMMKMNCQb&q=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/01/photo1719789172_0.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
 
 美国军方证实，美军近期在加勒比地区，包括古巴及关塔那摩湾附近，进行一系列军事训练。
 
@@ -362,51 +474,9 @@ CNN此前援引多名美国官员报道称，美方高层正进行可能针对�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20210916_road_cyclist_cna_gaya_chandramohan.png%3Fitok%3D5ziAwV25&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：车祸、accident、lorry、cyclist、Guillemard Road、芽笼、geylang、基里玛路、罗厘、脚踏车
-
-
----
-### 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
-
-*2026-12-22 22:39｜8world*
-
-摘要：消息人士称，所有巫统正副部长已同意辞去团结政府职务，并向首相安华呈交辞职信。
-
-辞职信据称已于21日生效，符合国阵兼巫统主席阿末扎希早前宣布。
-
-安华此前称部分国阵正副部长愿留任；消息人士不排除有关表态是在巫统最高理事会会议前作出。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3DD1jHNAXP&q=75"></div>
-
-巫统的正副部长召开最高理事会议后召开记者会。（图：CNA/Salim Hanafiah）
-
-消息人士透露，所有巫统的正副部长已经在最高理事会议上，表明同意辞去他们在团结政府的职务，并已向首相安华提呈辞职信。
-
-《东方日报》报道，该消息人士还出示他们呈交给首相安华的辞职信，且已于昨天（21日）生效，这与国阵兼巫统主席阿末扎希作出的宣布一致。
-
-安华之前曾表示，部分国阵正副部长已向国家元首苏丹依布拉欣表明愿意继续留在政府服务。消息人士不排除这些正副部长是在巫统最高理事会会议召开前作出上述表态。
-
-“如果他们是在最高理事会议召开之前作出的表态，那我就不清楚了。”
-
-BN Withdraws Support For Unity Government
-
-消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
-
-巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
-
-標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
 
 ---
@@ -424,7 +494,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F18%2F4.jpg%3Fitok%3DyCgFgSmd&q=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/18/4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
 
 一名29岁的印度籍男子搭乘酷航班机从新加坡回印度时，在机上与坐在前方的乘客起争执，一言不合还动手，造成飞机折返新加坡。这名男子随后还对另外两人动粗，今天（22日）在国家法院被判处监禁两个月又五个星期。 据亚洲新闻台CNA报道，被告Amirtharaj David Inbaraj承认犯下蓄意伤人，以及蓄意伤害执勤公务员共两项罪行。 被告案发时是一名在美国工作的厨师，今年9月从西雅图准备回家乡度假及做体检。 他在9月20日抵达新加坡后，转搭飞往印度蒂鲁吉拉帕利（Tiruchirappalli）的酷航TR758班机。
 
@@ -502,7 +572,7 @@ CapitaStar应用程序及相关服务暂无法使用。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_154846.png%3Fitok%3DvcRSJXzx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_154846.png?w=1200&ssl=1&quality=75"></div>
 
 我国近几个月接连发生多起数据外泄事件，专家指出，尽管机构一般没有法律义务向公众公布数据外泄事件，但太迟公布消息可能让受影响人士蒙受损失，也会损害公众对机构的信任。（图：路透社）
 
@@ -542,69 +612,55 @@ Lim Chong Kin表示，数据外泄事件发生后，机构需要时间控制事�
 
 数码发展及新闻部高级政务部长陈杰豪也指出，随着人工智能技术的发展，网络攻击日益复杂，但这不能成为机构安全措施不足或缺乏问责的借口。机构必须尽力保护个人资料，并在事故发生后迅速采取行动。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：个人资料保护委员会、PDPC、个人资料保护法令、PDPA、数据外泄、data breach
 
 
 ---
-### 闯红灯撞死人判监十个多月 新乌敏海鲜创办人上诉被驳
+### 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
-*2026-12-22 19:00｜8world*
+*2026-12-22 22:39｜8world*
 
-摘要：新乌敏海鲜集团联合创办人因开车时没戴眼镜，结果闯红灯撞死了一名脚踏车骑士，被判坐牢十个月又两个星期。他不满刑罚过重提出上诉，但遭高等法院驳回。
+摘要：消息人士称，所有巫统正副部长已同意辞去团结政府职务，并向首相安华呈交辞职信。
 
-高庭法官表示，被告明知自己视力有问题，却没有采取合理的预防措施，加重了他的罪责。
+辞职信据称已于21日生效，符合国阵兼巫统主席阿末扎希早前宣布。
 
-高庭虽然批准被告提交额外的医疗证据，但在审阅相关报告和新加坡监狱署首席医务官提交的宣誓书后，认为被告在狱中能够获得适当的医疗照顾，因此没有理由减刑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_7.02.15_pm.jpeg%3Fitok%3DbM3O8Zdj&q=75"></div>
-
-Pang Seng Meng。（图：CNA/Wallace Woon）
-
-患有眼疾的新乌敏海鲜集团联合创办人，开车时没戴眼镜，闯红灯撞死了一名脚踏车骑士，被判坐牢十个月又两个星期。他不满刑罚过重提出上诉，但遭高等法庭驳回。 高庭今天（22日）发布的判决摘要显示，高庭三司认为原审法官判处的刑罚并未明显过重，被告的健康状况也不足以构成减刑理由。 《8视界新闻网》早前 报道 ，被告Pang Seng Meng在去年11月20日承认一项疏忽驾驶导致他人死亡的罪名，今年4月17日被判坐牢十个月又两个星期，以及出狱后吊销各级驾照八年。 他随后针对监禁刑罚提出上诉，但没有针对禁驾令提出上诉。 案件发生在2022年3月2日早上。案发时66岁的被告开车经过武吉巴督东2道与武吉巴督东5道交界处时闯红灯，撞上一名41岁的缅甸籍脚踏车骑士，导致对方伤重不治。 被告明知自己患有青光眼、近视和散光三种视力问题，却在案发时没有佩戴眼镜。 高庭三司认为，案件涉及三项加重刑罚的因素，包括被告闯红灯、对其他道路使用者构成严重的潜在危险，以及被告明知道自己有多种视力问题，却没有采取合理的预防措施。 法官指出，尽管医疗证据不足以证明被告是因为视力受损而闯红灯。不过，被告没有定期接受眼科检查，也没在评估自己是否适合驾驶的体检中申报患有青光眼，加上他选择不戴眼镜开车，显示他有冒险倾向。 他明知自己视力有问题，却没有采取合理的预防措施，加重了他的罪责。 被告在上诉聆讯前也申请提交三份额外的医疗报告，说明自己的健康状况，以及入狱可能对他造成的影响。 高庭三司根据新制定的判刑框架，考虑被告的罪行、交通违例记录、悔意及认罪等因素后，得出的刑期为12.8个月，比原判更长。 由于原审判处的十个月又两个星期监禁刑罚并未明显过重，而控方也没有提出上诉，高庭因此驳回被告的上诉，维持原判。
-
-標籤：新乌敏海鲜、疏忽驾驶、疏忽驾驶导致他人死亡、闯红灯
-
-
----
-### Grab明年起调高平台与合作伙伴费 召车及配送服务均上涨
-
-*2026-12-22 18:32｜8world*
-
-摘要：召车及配送平台Grab将从下个星期五起调高平台与合作伙伴费，其中召车服务的费用将增加0.20元，配送服务则增加0.10元。
-
-Grab召车服务的平台与合作伙伴费将从1.20元增至1.40元，配送服务则从0.60元增至0.70元。
-
-Grab也透露，帮助司机合作伙伴抵消燃油成本的燃油附加费将延长至明年2月28日。目前每趟交通行程的燃油附加费是0.90元。
+安华此前称部分国阵正副部长愿留任；消息人士不排除有关表态是在巫统最高理事会会议前作出。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Funtitled_design_1.jpg%3Fitok%3DOUnBCtyY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3DD1jHNAXP&q=75"></div>
 
-Grab将从下个星期五（1月1日）起调高平台与合作伙伴费。（图：Facebook/Grab）
+巫统的正副部长召开最高理事会议后召开记者会。（图：CNA/Salim Hanafiah）
 
-召车及配送平台Grab将从下个星期五（1月1日）起调高平台与合作伙伴费（Platform and Partner Fee），其中召车服务的费用将增加0.20元，配送服务则增加0.10元。
+消息人士透露，所有巫统的正副部长已经在最高理事会议上，表明同意辞去他们在团结政府的职务，并已向首相安华提呈辞职信。
 
-Grab今天（22日）在发给用户的电邮中表示，费用调整后，Grab召车服务的平台与合作伙伴费将从1.20元增至1.40元，配送服务则从0.60元增至0.70元。
+《东方日报》报道，该消息人士还出示他们呈交给首相安华的辞职信，且已于昨天（21日）生效，这与国阵兼巫统主席阿末扎希作出的宣布一致。
 
-平台与合作伙伴费是用于支持司机及配送员的各项福利，包括强制性公积金缴交款项、工伤赔偿保险及身心健康福利。同时，费用也用于平台的日常维护及服务提升。
+安华之前曾表示，部分国阵正副部长已向国家元首苏丹依布拉欣表明愿意继续留在政府服务。消息人士不排除这些正副部长是在巫统最高理事会会议召开前作出上述表态。
 
-Grab表示，此次调高费用是为了应付我国《平台人员法令》下逐步调高的公积金缴交款项，同时改善司机及配送员的福利，以及持续优化平台服务。
+“如果他们是在最高理事会议召开之前作出的表态，那我就不清楚了。”
 
-针对平台与合作伙伴费用是否会每年都调涨，Grab指出，公司会定期检讨，而非按照固定的年度时间表调整费用。
+BN Withdraws Support For Unity Government
 
-公司表示，根据《平台人员法令》，强制性公积金缴交率将逐步调高，直至2029年。平台会根据届时的法定要求、合作伙伴福利及平台营运成本，以及调整对消费者和合作伙伴的影响，慎重考虑任何后续收费调整。
+消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
-另外，Grab也透露，帮助司机合作伙伴抵消燃油成本的燃油附加费将延长至明年2月28日。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
-目前每趟交通行程的燃油附加费是0.90元。Grab强调，这笔钱全数归司机。除了标准德士（Standard Taxi）服务之外，Grab的其他载客服务都会征收。
+元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
-標籤：grab、平台与合作伙伴费用、涨价、platform fee、price increase
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
+
+巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
+標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
 
 ---
@@ -637,6 +693,8 @@ Grab表示，此次调高费用是为了应付我国《平台人员法令》下�
 俄罗斯招募越来越多来自非洲、亚洲和拉丁美洲的人员参战。目前已有数百名东南亚人证实在俄罗斯军队服役，不少人在不清楚具体工作内容的情况下被卷入战争。
 
 一些受招募者和家属早前告诉《法新社》，他们实际获得的报酬远低于当初承诺的金额。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：参战、高薪、俄乌战争、失联
 
@@ -709,6 +767,8 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：马国国阵退出团结政府、Fahmi Fadzil、法米、安华、Anwar
 
@@ -788,6 +848,8 @@ BN Withdraws Support For Unity Government
 
 家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：失联、missing person、马国女子
 
 
@@ -835,6 +897,8 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：马国国阵退出团结政府、陆兆福、Anthony Loke
 
@@ -930,6 +994,8 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
 
 
@@ -994,6 +1060,8 @@ BN Withdraws Support For Unity Government
 
 在潘永强看来，国阵退出为安华打开了一扇 “ 机会之窗 ” ，让他有机会加速兑现尚未落实的改革承诺。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：马国国阵退出团结政府、巫统、UMNO、国阵、Barisan Nasional、安华、Anwar Ibrahim、卡立诺丁、Khaled Nordin
 
 
@@ -1025,6 +1093,8 @@ BN Withdraws Support For Unity Government
 苏尤迪呼吁旅游业者密切留意景点的游客人数，防止过度拥挤。
 
 当局也将在巴士总站、海港、火车站及机场，加强安保措施，并将根据现场情况采取交通管制措施、调整道路安排，以避免交通拥堵。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：安保人员、圣诞节、元旦、庆祝活动
 
@@ -1060,6 +1130,8 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 乌军上个月也动用多款无人机和导弹，摧毁连接克里米亚半岛和俄罗斯本土的刻赤海峡大桥的其中一段。行动中使用的武器大多由乌克兰自行生产，但不包括这款新型弹道导弹。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
@@ -1088,6 +1160,8 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 也门是阿拉伯最贫穷的国家，饱受十多年战乱摧残。根据不同估计，也门黑人占全国人口的2%到10%，他们长期以来只能从事低薪工作，艰难维持生计。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：也门胡塞武装组织、空袭、Houthis
 
 
@@ -1113,6 +1187,8 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 联合国安理会轮值主席布朗说：“安理会建议联合国大会委任凯瑟琳波拉德为联合国看守秘书长，任期从2027年1月1日到2月28日。”
 
 布朗也表示，波拉德将不被列为下任秘书长的人选。安理会今年7月开始遴选新任秘书长，但迟迟未能打破僵局。现任秘书长古特雷斯的任期将在本月31日结束。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：联合国安理会、秘书长、暂代职务
 
@@ -1145,6 +1221,8 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 他说，情报显示，在乍得湖地区（Lake Chad）活动的犯罪和武装组织正试图利用大批游牧民涌入的情况。尼日利亚因此加强边境管控，并成立特别安全工作组。
 
 尼日利亚和尼日尔共有长达1500公里的边界，横跨尼日利亚七个州。尼日利亚长期在北部地区打击回教主义武装叛乱活动，这次采取的措施也凸显当地的安全问题日益严峻。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 
 ---
@@ -1180,6 +1258,8 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 雷扎伊说，伊朗将为此展开报复，让敌军付出惨痛代价。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：伊朗遇袭、Attack on Iran、以色列、伊朗
 
 
@@ -1212,6 +1292,8 @@ FP-7射程250公里，由乌克兰私人企业研发生产；乌克兰正加强�
 
 英特尔在发给《路透社》的电邮声明中，拒绝讨论尚未同意公开身份的客户，但强调公司致力于在严格遵守适用法律、法规的同时，为全球客户提供服务。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：英特尔、Intel、晶片
 
 
@@ -1243,6 +1325,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 此外，Anthropic也完成了一项为期14天的等待期机制测试，在允许最新人工智能模型参与开发更强大的系统之前，设置14天的等待期，让人类有更多时间评估安全风险。
 
 英国《金融时报》引述Anthropic内部评估报道，人工智能系统最快可能在明年夏季就在无需人类干预的情况下，自行开发和改进自身的能力方面取得实质性进展。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：Anthropic、安全措施、人工智能、人工智能聊天机器人
 
@@ -1298,6 +1382,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 这可能影响中芯国际、长鑫存储和长江存储等中国半导体制造商。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：H200晶片、美国、新法案、chip、China
 
 
@@ -1328,6 +1414,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -1355,6 +1443,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1399,6 +1489,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
@@ -1448,6 +1540,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -1471,6 +1565,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -1506,6 +1602,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：香港、Hong Kong、股票交易
 
 
@@ -1532,6 +1630,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：气温、香港天文台、寒冷天气
 
 
@@ -1557,6 +1657,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：出口管制、中国企业、中国外交部、US Senate
 
@@ -1585,6 +1687,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1652,6 +1756,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
 
@@ -1679,6 +1785,8 @@ Anthropic测试14天等待机制；内部评估称AI最快明年夏季或在自�
 湖北省咸宁和荆州也遭遇强降雪，部分高速公路和跨江桥梁出现结冰情况。
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：积雪、交通管制、强降雪、heavy snow
 
@@ -1758,6 +1866,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
@@ -1779,6 +1889,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
@@ -1808,6 +1920,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府
 
 
@@ -1835,6 +1949,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：华尔街股市
 
@@ -1880,6 +1996,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
 
 
@@ -1914,6 +2032,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 丹戎巴葛和达士敦山一带目前汇集餐饮业者、精品酒店、创意工作室和专业服务公司等。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：丹戎巴葛、tanjong pagar、受保留店屋、conservation shophouses、达士敦、duxton
 
 
@@ -1937,6 +2057,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
 中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。 新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。 货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。 泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：泰铢、Thai Baht、currency、下跌、旅游业、美元
 
@@ -1966,6 +2088,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 日本央行行长植田和男（Kazuo Ueda）预计将召开记者会，说明这次加息的决定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：raise interest、加息、日本央行、japan central bank
 
 
@@ -1992,6 +2116,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：华尔街股市、Wall Street stock、stock market、美国
 
 
@@ -2013,6 +2139,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
@@ -2050,6 +2178,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 international oil price
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -2086,6 +2216,8 @@ international oil price
 
 分析认为，这可能拖慢美国这一季的经济增长。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：美国商业活动、business activity、放缓、美国
 
 
@@ -2110,6 +2242,8 @@ international oil price
 
 交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：股票、stock market、科技股、华尔街股市
 
 
@@ -2127,6 +2261,8 @@ international oil price
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：西班牙甲组足球联赛、La Liga
 
@@ -2148,6 +2284,8 @@ international oil price
 
 英格兰超级足球联赛消息：切尔西以0比2，输给十人作战的埃斯顿维拉。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：英格兰超级足球联赛、EPL
 
 
@@ -2161,6 +2299,8 @@ international oil price
 巴列卡诺以3比2，击退马拉加。（图：Facebook/巴列卡诺）
 
 西班牙甲组足球联赛消息：巴列卡诺以3比2，击退马拉加。塞尔塔以0比2，不敌马德里竞技队。赫塔费以1比0，战胜莱万特。阿拉维斯以2比0，击败埃尔切。拉科鲁尼亚以0比3，惨败给皇家马德里队。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：西班牙甲组足球联赛、巴列卡诺、马拉加、La Liga
 
@@ -2176,6 +2316,8 @@ international oil price
 
 意大利甲组足球联赛消息：菲奥伦蒂那以1比3，输给博洛尼亚。都灵以1比0，击退卡利亚里。威尼斯以1比2，不敌蒙扎。热那亚以0比2，败给乌迪内。亚特兰大以2比2，踢和那波利。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：意大利甲组足球联赛、菲奥伦蒂那、Italy Serie A、博洛尼亚、Fiorentina、Bologna
 
 
@@ -2189,6 +2331,8 @@ international oil price
 柏林联盟以1比5，惨败给霍芬海姆。（图：路透社）
 
 德国甲组足球联赛消息：柏林联盟以1比5，惨败给霍芬海姆。弗赖堡以2比1，小胜斯图加特。沙尔克以2比1，险胜门兴格拉德巴赫。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：德国甲组足球联赛、Bundesliga、柏林联盟、霍芬海姆、Union Berlin、Hoffenheim
 
@@ -2205,6 +2349,8 @@ international oil price
 英格兰超级足球联赛消息：阿申纳以3比2，击退曼彻斯特联队，继续高居积分榜榜首，曼联继续忝陪末席。诺丁汉森林以2比1，击败埃弗顿。桑德兰以2比2，踢和水晶宫。布莱顿以4比0，轻取伊普斯维奇。
 
 English Premier League
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：英格兰超级足球联赛、English Premier League、阿申纳、曼彻斯特联队、Arsenal、Manchester United
 
@@ -2236,6 +2382,8 @@ English Premier League
 
 无论目标大小，我国新一代选手都已蓄势待发，朝着更快、更高、更强的目标迈进。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：珊蒂、Shanti Pereira、黄颉歆、Maxine Wong、黄喆𪥰、Ng Zhe Nin、运动员
 
 
@@ -2249,6 +2397,8 @@ English Premier League
 曼彻斯特市队以2比1，击败赫尔市。（图：法新社）
 
 英格兰超级足球联赛消息:曼彻斯特市队以2比1，击败赫尔市后，累计31分，在积分榜上暂列第二，落后少赛一场的领头羊阿申纳3分。利物浦以2比1，打败托特纳姆。利兹联队以3比0，轻取富勒姆。布伦特福德以1比4，不敌纽卡斯尔。伯恩茅斯以1比1，踢和考文垂。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：英格兰超级足球联赛
 
@@ -2290,6 +2440,8 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F28%2F2026-10-27t134401z_1_lop348627102026rp1_rtrmadp_baseimage-960x540_soccer-china-mbappe.jpg%3Fitok%3DPqg6afh4&q=75"></div><p align="center"><em>西甲联盟就姆巴佩涉华言论向中国球迷致歉</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：姆巴佩、皇家马德里队、西甲、中国、停播
 
 
@@ -2308,6 +2460,8 @@ English Premier League
 
 利物浦以4比2，击退伯恩茅斯，晋升四强。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：English League Cup、英格兰足球联赛杯、Crystal Palace、Sunderland A.F.C.
 
 
@@ -2322,6 +2476,8 @@ English Premier League
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
+
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
 
@@ -2335,6 +2491,8 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75"></div>
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797935449-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>261222_yishun trailer accident</em></p>
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 

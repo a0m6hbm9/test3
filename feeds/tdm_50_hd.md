@@ -1,16 +1,24 @@
+### 岑浩輝勉北京澳生珍惜學習機會回澳貢獻所長
+
+*2026-12-23 00:18｜澳廣視 TDM（澳門廣播電視）*
+
+行政長官岑浩輝在北京與就讀高等院校的澳門學子親切交流，瞭解他們的學習與生活情況。目前在北京求學的澳門學生大約有1,300人。岑浩輝鼓勵青年學子珍惜學習機會，未來回澳貢獻所長。
+
+
+---
 ### 岑浩輝在京與澳生交流 鼓勵未來回澳貢獻所長
 
 *2026-12-23 00:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5478e19078faaf9f655ede56fac6c41.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5478e19078faaf9f655ede56fac6c41.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdfe42cf7cf99477c1d37c6e1e266fac.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cdfe42cf7cf99477c1d37c6e1e266fac.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4278265d507271a37db5c4c7a9f7b9a4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4278265d507271a37db5c4c7a9f7b9a4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b8fe2268f3ca2b32054dbea0f4e1f61.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b8fe2268f3ca2b32054dbea0f4e1f61.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ca7eb0d723c9255b7b3f6fe1b03b10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d9ca7eb0d723c9255b7b3f6fe1b03b10.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政長官岑浩輝在北京與 20名在京升學的澳門學生社團代表交流，瞭解他們的學習與生活情況，鼓勵青年學子珍惜學習機會，不斷裝備自己，未來回澳貢獻所長。目前在北京求學的澳門學生約有 1,300人。
 
@@ -128,6 +136,18 @@
 
 
 ---
+### 冬至逾58.7萬人次出入境
+
+*2026-12-23 00:26｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fcfec2c6b017102a879cff094fb10677.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 治安警公布，冬至 (22日) 全日，本澳各口岸共錄得逾 58.7萬人次出入境，當中 30.1萬人次入境，28.5萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
+
+期內入境旅客 8.8萬人次，出境旅客 8.5萬人次。 (潘幸暉 梁婉琦)
+
+
+---
 ### 塞爾維亞前總理涉貪被捕
 
 *2026-12-23 00:08｜澳廣視 TDM（澳門廣播電視）*
@@ -170,7 +190,7 @@
 
 *2026-12-22 23:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb000c76d27b5c09728738b207ef26f23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b000c76d27b5c09728738b207ef26f23.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家發改委等 8部門聯合印發關於完善民營企業參與國家重大項目建設長效機制的實施方案，鼓勵民企參與國家重大項目建設。
 
@@ -354,7 +374,7 @@
 
 *2026-12-22 18:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a8aacc1a6f521b7dd2e00854c939183.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a8aacc1a6f521b7dd2e00854c939183.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平聽取行政長官岑浩輝的述職報告，對澳門特區做好各項工作作出重要指示和新的要求。
 
@@ -741,59 +761,3 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 平安通呼援服務中心經理潘嘉倫：“家居無線平安鐘主要是優先希望一些自有光纖、電話線接入一些大廈去進行開展的工作，所以其實我們首階段主要是集中在新城A區望信樓，甚至一些新落成樓宇去進行推廣工作。這個裝置其實都是新的，可能在服務的流程上和設備的穩定性上，我們都要時間去研判穩定性和服務推進。”
 
 至於煙感裝置，會先挑選5個唐樓和“三無大廈”的住戶試用，測試內容除了服務流程及裝置的穩定性，亦會考慮到用戶煮食、祭祀等生活習慣。
-
-
----
-### 冬至旅客遊澳打卡感受節日氣氛
-
-*2026-12-22 12:35｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57933f391d4d9762043e8ab2c64cb4fe.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e7b0aab4bb2841969c7cf93eaf7314f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d0b0fed33b675e3282c8ebbd79f8854.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F266dc31509f511b79eb869a608a24bd1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6de9ab016b9ebffa0d1bd5ba39636d84.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ca726b1e392216c997490710c1cfa2b.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F744a31e7e2e5789eee0ae0e3e45e8052.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F61e2ee131cc73247fe9154352525a05a.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10aac6dc82f1b2f2273167926a8c201a.jpg&q=75"></div>
-
-(澳門電台消息) 臨近聖誕，本澳市面節日氣氛濃厚，不少旅客趁冬至來澳，感受聖誕氣氛。
-
-早上在關閘口岸，通關人流絡繹不絕。東莞旅客林小姐趁冬至帶家中長輩到澳門一日遊，主要是想打卡聖誕裝飾，以及到大三巴一帶遊覽，她指出，難得帶長輩旅遊，今次抱著“喜歡就買、想吃就吃”的心態，希望帶家人品嚐葡撻等澳門特色小食。首次來澳的廣州王同學與朋友展開港澳畢業之旅，已事先參考網上攻略，打算選擇一條“不走回頭路”的路線遊覽，她又認為來澳時通關順暢無需排隊，相當方便。
-
-而在大三巴一帶亦有不少旅客打卡遊覽，禮品店店員何小姐表示，適逢聖誕假期，韓國、馬來西亞及新加坡旅客明顯增加，銷情較平日微升 1至 2成，其中印有葡式花磚等特色商品最受歡迎。手信店負責人李先生稱，目前旅客以即日來回為主，消費力明顯減弱，期望政府能推出更多措施吸引過夜旅客，帶動區內生意。(蔡宛凌 黃翠婷)
-
-
----
-### 冬至市民買餸應節 酒樓整體訂座平穩
-
-*2026-12-22 12:23｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38c3d4fc66837df52bc92165339aad40.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa933ad471f823ec06860142279402c3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2dd4314beb78bc99ea797ee9994543fd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a3b79f2cbd5f14f14386c5f4411e841.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F59d7fa63294690a8454cc65b805335b4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa3bb03972444fe7992dd397f2ae18220.jpg&q=75"></div>
-
-(澳門電台消息) 今日 (22日)是冬至，早上在紅街市，不少市民選購食材準備做冬。
-
-市民鄧女士買了蝦、魚、雞應節，她稱比平日買了更多餸拜神和“笮年”，又認為食材價格沒有上漲；市民趙女士則選購脆肉鯇、蠔、腐竹等準備打邊爐，亦會吃湯圓應節；市民蘇女士反映，今晚家人較少，打算在家中簡單蒸魚及煲雞湯過節，若多人吃飯則會外出用膳。
-
-海鮮檔陳女士表示，天氣轉冷帶動打邊爐生意，蝦、蠔及帶子等食材較受歡迎。雞檔甘先生稱，今年銷情較往年好，不少顧客提早買雞拜神。
-
-至於食肆市道，北區酒樓營業部經理杜小姐稱，冬至正日訂座率按年減少約 1成，上週末已有不少食客提前做冬，整體與去年相若，8人、12人套餐較受歡迎。新口岸區酒樓經理周小姐稱，冬至正日晚市訂座率約 9成，比往年少，相信是由於較多市民外遊；而上週末晚市則比平日多約1、2成。她又稱，儘管食材來貨價有所增加，酒樓仍因應市況推出優惠菜單吸引顧客。(陳彩新 李芬艷)

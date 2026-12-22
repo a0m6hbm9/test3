@@ -1206,7 +1206,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1234,7 +1234,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1784,7 +1784,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1882,7 +1882,7 @@ Photo credit: Yuz.uz
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2026,6 +2026,38 @@ Photo credit: Yuz.uz
 
 
 ---
+### 哈萨克斯坦何时开通直飞美国航班？交通部回应
+
+*2026-12-22 15:44*
+
+中文
+
+* 分析
+
+15:44, 22 12月 2026
+
+（哈萨克国际通讯社讯）交通部副部长塔勒哈特·拉斯塔耶夫公布了哈萨克斯坦可能开通直飞美国航班的时间表。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/1a3c6c59-604d-41b3-975f-8c5ea6773157.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: 哈萨克斯坦何时开通直飞美国航班？交通部回应</em></p>
+
+Фото: Kazinform
+
+> “国家元首已下达指示，要求开通直飞美国的航线，这是一个非常重要的方向。目前相关工作正在推进中，涉及多个环节。就安全、监管与监督问题而言，美国是少数要求外国航企通过专门认证并获得一类（CAT-1）安全评定许可后，方能执飞其领土的国家之一。CAT-1评级允许航空公司飞往美国，而CAT-2评级则会受到一定限制。”拉斯塔耶夫说。
+
+据他介绍，今年9月，美国联邦航空管理局（FAA）审计小组曾到访哈萨克斯坦并开展审查工作，目前最终报告的编制工作仍在继续。
+
+> “我们与美方保持着密切沟通。12月初，我们与FAA的一位副局长以及美国交通部代表举行了会晤。对方表示，由于涉及多个国家的工作量较大，且FAA目前正处于改革阶段，最终会议及审计结果的公布计划安排在明年2月初。这都是围绕监管问题所开展的工作。”副部长表示。
+
+在航线筹备方面，阿斯塔纳航空（Air Astana）已获得纽约机场的相关起降时刻（slot），并达成了协议。
+
+> “至于波音787‘梦想客机’（Boeing 787 Dreamliner）的交付时间，原计划于今年9月和12月交付。但波音公司面临生产和物流方面的难题，目前供应链仍存在一定困难。根据我们从波音公司获得的最新信息，首架飞机的交付时间现已调整至明年第一季度末。综合考虑上述所有因素，我们计划在2027年底前开通直飞美国的航班。”塔勒哈特·拉斯塔耶夫补充道。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 麻籽出口增92%！哈萨克斯坦外贸额破1300亿美元
 
 *2026-12-22 12:31*
@@ -2065,6 +2097,50 @@ Photo credit: Yuz.uz
 在贸易伙伴方面，中国、俄罗斯和意大利继续位居哈萨克斯坦主要贸易伙伴前列。报告期内，哈萨克斯坦与中国的贸易额为306亿美元，与俄罗斯为235亿美元，与意大利为142亿美元。上述三国合计占哈萨克斯坦对外贸易总额的52.2%。
 
 此外，土耳其、法国、荷兰和乌兹别克斯坦也是哈萨克斯坦的重要贸易伙伴。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 哈萨克斯坦在欧亚经济联盟学校建设排名中位居第一
+
+*2026-12-22 11:33*
+
+中文
+
+* 分析
+
+11:33, 22 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦教育部新闻处消息，哈萨克斯坦在欧亚经济联盟（EAEU）成员国中学校基础设施建设领域位居首位。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-17/7b127b39-cd64-468e-a655-b8df216e899b.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: мектеп, балабақша, колледж</em></p>
+
+Фото: Kazinform / ЖИ
+
+根据国家元首哈斯穆-卓玛尔特·托卡耶夫的指示，哈萨克斯坦正系统性地推进大规模教育改革，着力推进教育基础设施现代化、解决学位短缺问题，并为城乡儿童创造平等的受教育机会。
+
+> “据欧亚经济委员会数据显示，在普通中小学新增投入使用的学位数量方面，哈萨克斯坦位居欧亚经济联盟各成员国之首。去年，全国共新增221,556个学位，这一数字较上年增长了5.2倍。整个欧亚经济联盟范围内新增的学位中，哈萨克斯坦占比高达51.5%。” 教育部称。
+
+欧亚经济联盟各成员国新增学位具体数据如下：
+
+* 哈萨克斯坦： 22.16万个；
+
+* 俄罗斯： 18.34万个；
+
+* 吉尔吉斯斯坦： 1.52万个；
+
+* 白俄罗斯： 5,300个；
+
+* 亚美尼亚： 4,800个。
+
+这一成绩的取得，很大程度上得益于在总统托卡耶夫指示下实施的“未来学校”国家项目。在该项目框架下，全国共建成217所现代化学校，可容纳46万名学生就读。
+
+新建学校不仅有效缓解了学位紧张问题，更打造了符合国际标准的现代化教育空间，配备了先进的功能教室、实验室、STEM中心、图书馆和体育馆。同时，校园内还为有特殊教育需求的儿童建设了无障碍环境。
+
+总体来看，2019年至2026年间，哈萨克斯坦累计建成1,342所学校，新增学位110万个。这是教育基础设施现代化进程中的重大突破与切实成果。这些新学校的落成，在彻底解决“三班倒”教学与危房校舍问题、缩小地区间基础设施差距以及保障每个孩子享有平等优质教育条件方面，正发挥着至关重要的作用。
 
 达娜 努尔巴克提 编译
 
@@ -2219,6 +2295,8 @@ Photo credit: Yuz.uz
 据此前报道，受持续高温天气影响，罗马尼亚已在全国范围内发布最高级别的红色高温预警。
 
 木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3062,11 +3140,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 国家元首向比利时国王菲利普致国庆贺电
 
-*2026-07-21 10:45｜达娜 努尔巴克提*
+*2026-07-21 10:45*
+
+中文
+
+* 分析
+
+10:45, 21 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月21日就比利时国庆日向比利时国王菲利普致贺电。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010023638im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp?w=1200&quality=75"></div><p align="center"><em>Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3076,4 +3160,6 @@ Legacy multi-author rendering via news.Authors removed
 
 托卡耶夫祝愿菲利普国王各项事业取得成功，并祝友好的比利时人民繁荣昌盛、幸福安康。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

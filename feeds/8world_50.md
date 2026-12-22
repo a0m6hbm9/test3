@@ -1,3 +1,107 @@
+### 当百货公司难以吸引顾客 该何去何从？
+
+*2026-12-22 23:54｜8world*
+
+摘要：本地多家百货公司相继关闭分店，今年10月整体零售销售额同比增长1.5%，百货公司销售额却下跌8.6%。
+
+网购削弱传统百货公司的便利性优势，品牌独立经营及商场业主调整租户组合，也加剧商场内部竞争。
+
+专家认为百货公司须改变经营定位，从销售商品转向提供生活体验，并加强与其他品牌的合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/albert-stoynov-xmfajdvsziu-unsplash.jpg?w=800&ssl=1&quality=75"></div>
+
+百货公司服饰展售区。（示意图：Unsplash/Albert Stoynov）
+
+从化妆品、服饰到厨具和寝具，将琳琅满目商品集于一处的百货公司，曾是吸引消费者到购物商场的主要原因之一。然而，随着本地多家百货公司相继关闭分店，传统百货公司的经营模式也面临挑战。
+
+娱乐新闻网站vibes by 8world早前报道 ，英国零售品牌Marks & Spencer（M&S）将在今年12月31日关闭营业长达40年的莱佛士城购物中心（Raffles City）分店。
+
+《8视界新闻网》早前也报道， 伊势丹（Isetan） 在过去两年先后 关闭了两家分店 ， 百货公司美罗 （Metro）也将在租约届满后，关闭最后两家本地门市。
+
+新传媒亚洲新闻台CNA报道，网络购物削弱了传统百货公司最大的卖点——便利性。消费者如今无须走遍百货公司的多个楼层，只需通过手机，就能浏览数以百计的品牌。
+
+我国今年10月的整体零售销售额同比增长了1.5%，但百货公司的销售额却下跌8.6%。
+
+不过，网购销售额仅占整体零售销售额约六分之一，显示消费者并未放弃实体购物。
+
+随着越来越多品牌直接向消费者销售商品，商场业主也可将以往百货公司占据的大面积店面分租给多个零售商，有望获得更高的租金收入。
+
+百货公司BHG在2021年关闭裕廊坊（Jurong Point）分店，去年也关闭碧山第八站（Junction 8）分店。后者原有的店面如今已有优衣库（Uniqlo）和Nitori等零售商进驻。
+
+这意味着，传统百货公司面对的竞争已不再局限于网络购物，也来自商场内部。
+
+南洋理工大学南洋商学院（NBS）兼职讲师Lynda Wee博士指出，百货公司需要改变经营模式。
+
+“百货公司不应再仅仅是汇集品牌并向消费者销售的地方，而应转向提供教育、引导探索，并专注于打造各类体验的空间。”
+
+她认为，随着百货公司从销售商品转向提供生活方式体验，与其他品牌合作、为顾客提供更好的服务，也变得格外重要。
+
+放眼国外，有知名百货公司尝试减少用于销售商品的空间，着重营造更舒适的购物体验。
+
+位于韩国首都的百货公司“现代首尔”（The Hyundai Seoul），将约一半的零售空间用于绿化和设置休憩区，营造绿意盎然的环境。
+
+在这里，购物退居次要地位，自成一格的逛商场体验反而是重点。
+
+传统百货公司过去凭借在同一个屋檐下提供各类商品取得成功，未来能否继续生存，或将取决于能否为消费者提供在其他地方找不到的独特体验。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/11/ef502f7d-ff1a-482e-ade8-11ce0d24a998.png?w=800&ssl=1&quality=75"></div><p align="center"><em>澳洲188年老牌百货公司David Jones 将关闭全国19家门店</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/11/screenshot_2025-12-11_at_3.38.00_pm.png?w=800&ssl=1&quality=75"></div><p align="center"><em>本地百货业分化加剧 学者揭高岛屋与诗家董突围三大关键</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/21/20260721_ls_metro_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>百货公司纷关闭 主力租户吸引力不再？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/28/slide1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
+
+標籤：百货公司、department stores、网上购物、零售业销售额、购物体验
+
+
+---
+### 涉借出账户让他人冒名租车 40岁男子将被控
+
+*2026-12-22 23:31｜8world*
+
+摘要：一名40岁男子涉嫌将共享汽车平台账户的登录资料与另一名男子分享，让对方冒用他的身份租车。
+
+26岁男子利用这个账户租用轿车，并于本月16日在后港出车祸。经进一步调查，警方确认了40岁男子的身份并将他逮捕。
+
+40岁男子因涉嫌教唆他人冒充行骗，将于星期三（23日）被控上法庭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/hougang_accident.png?w=800&ssl=1&quality=75"></div>
+
+40岁男子与他人分享Tribecar账户登录资料，对方租借的轿车后来在后港出车祸。（图：Facebook/SGRV ADMIN）
+
+一名40岁男子涉嫌将共享汽车平台账户的登录资料与另一名男子分享，让对方冒用他的身份租车，酿成交通事故。警方已逮捕这名40岁男子，他将在星期三（23日）被控上法庭。
+
+警察部队星期二（22日）发布文告表示，初步调查显示，40岁男子在共享汽车平台Tribecar注册账户后，涉嫌将账户登录资料交给一名26岁男子使用。
+
+26岁男子随后利用这个账户租用一辆轿车。轿车于本月16日在后港出车祸。26岁男子当场被警方逮捕，并已于本月18日被控上法庭。
+
+《8视界新闻网》早前报道，涉事的26岁男子不但涉嫌危险驾驶导致他人受伤，以及触犯毒品相关的罪行。
+
+勿洛警署的警员进一步调查后，确认了40岁男子的身份，并在星期二将他逮捕。
+
+这名40岁男子将于星期三（23日）在《1871年刑事法典》第419条文与第109条文下，被控教唆他人冒充行骗的罪名。一旦罪成，可被判监禁最长五年、罚款，或两者兼施。
+
+警方强调，将严肃看待这类罪行，并会对协助他人进行欺诈活动的人士采取严厉行动。
+
+警方也提醒公众妥善保管个人账户登录资料，包括Singpass、银行账户及其他数码账户的登录资料，切勿和其他人分享。
+
+若个人账户被用来协助进行犯罪活动，账户持有人也可能需要承担法律责任。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=800&ssl=1&quality=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
+
+標籤：后港、危险驾驶、Tribecar、被控上法庭、impersonation
+
+
+---
 ### 吉隆坡两警员涉贩运一公斤冰毒落网 每次酬劳约600新元
 
 *2026-12-22 22:48｜8world*
@@ -12,7 +116,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/28/istock-2151356729.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
 
@@ -36,7 +140,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2FWhatsApp%2520Image%25202026-12-22%2520at%252011.46.51%2520PM.jpeg%3Fitok%3DqEzPM6L_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/WhatsApp%20Image%202026-12-22%20at%2011.46.51%20PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 杨厝港路今天发生水泥车侧翻事故，司机受轻伤但拒绝送院，目前正在协助警方调查。（图：Telegram/SGRoad Blocks/Traffic News）
 
@@ -66,7 +170,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_iras_scam.jpg%3Fitok%3Dmrx1HiVv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_iras_scam.jpg?w=800&ssl=1&quality=75"></div>
 
 国内税务局提醒公众提高警惕，切勿点击可疑链接或下载任何附件。（图：Facebook/IRAS﻿）
 
@@ -116,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_230634.png%3Fitok%3DeANrUAQv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_230634.png?w=800&ssl=1&quality=75"></div>
 
 受厄尔尼诺现象引发的长期干旱影响，亚马孙河支流河床干涸。（图：路透社）
 
@@ -180,7 +284,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fdiamond.png%3Fitok%3Dp6ZdtBHc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/diamond.png?w=800&ssl=1&quality=75"></div>
 
 被告提供的一段WhatsApp对话显示，有15个包裹内装有疑似宝石的物品，包裹上印有无法辨认的文字。（图：法庭文件/iStock）
 
@@ -248,7 +352,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_9.16.03_pm.jpeg%3Fitok%3DWB0KPb1N&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_9.16.03_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）
 
@@ -280,7 +384,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F01%2Fphoto1719789172_0.jpeg%3Fitok%3DMMKMNCQb&q=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/01/photo1719789172_0.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
 
 美国军方证实，美军近期在加勒比地区，包括古巴及关塔那摩湾附近，进行一系列军事训练。
 
@@ -366,50 +470,6 @@ CNN此前援引多名美国官员报道称，美方高层正进行可能针对�
 
 
 ---
-### 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
-
-*2026-12-22 22:39｜8world*
-
-摘要：消息人士称，所有巫统正副部长已同意辞去团结政府职务，并向首相安华呈交辞职信。
-
-辞职信据称已于21日生效，符合国阵兼巫统主席阿末扎希早前宣布。
-
-安华此前称部分国阵正副部长愿留任；消息人士不排除有关表态是在巫统最高理事会会议前作出。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3DD1jHNAXP&q=75"></div>
-
-巫统的正副部长召开最高理事会议后召开记者会。（图：CNA/Salim Hanafiah）
-
-消息人士透露，所有巫统的正副部长已经在最高理事会议上，表明同意辞去他们在团结政府的职务，并已向首相安华提呈辞职信。
-
-《东方日报》报道，该消息人士还出示他们呈交给首相安华的辞职信，且已于昨天（21日）生效，这与国阵兼巫统主席阿末扎希作出的宣布一致。
-
-安华之前曾表示，部分国阵正副部长已向国家元首苏丹依布拉欣表明愿意继续留在政府服务。消息人士不排除这些正副部长是在巫统最高理事会会议召开前作出上述表态。
-
-“如果他们是在最高理事会议召开之前作出的表态，那我就不清楚了。”
-
-BN Withdraws Support For Unity Government
-
-消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
-
-巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
-
-標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
-
-
----
 ### 班机上因座椅放倒揍乘客 男子被判监
 
 *2026-12-22 21:15｜8world*
@@ -424,7 +484,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F18%2F4.jpg%3Fitok%3DyCgFgSmd&q=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/18/4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>酷航飞机。（图：路透社）</em></p>
 
 一名29岁的印度籍男子搭乘酷航班机从新加坡回印度时，在机上与坐在前方的乘客起争执，一言不合还动手，造成飞机折返新加坡。这名男子随后还对另外两人动粗，今天（22日）在国家法院被判处监禁两个月又五个星期。 据亚洲新闻台CNA报道，被告Amirtharaj David Inbaraj承认犯下蓄意伤人，以及蓄意伤害执勤公务员共两项罪行。 被告案发时是一名在美国工作的厨师，今年9月从西雅图准备回家乡度假及做体检。 他在9月20日抵达新加坡后，转搭飞往印度蒂鲁吉拉帕利（Tiruchirappalli）的酷航TR758班机。
 
@@ -502,7 +562,7 @@ CapitaStar应用程序及相关服务暂无法使用。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_154846.png%3Fitok%3DvcRSJXzx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/screenshot_2026-12-10_154846.png?w=800&ssl=1&quality=75"></div>
 
 我国近几个月接连发生多起数据外泄事件，专家指出，尽管机构一般没有法律义务向公众公布数据外泄事件，但太迟公布消息可能让受影响人士蒙受损失，也会损害公众对机构的信任。（图：路透社）
 
@@ -546,65 +606,47 @@ Lim Chong Kin表示，数据外泄事件发生后，机构需要时间控制事�
 
 
 ---
-### 闯红灯撞死人判监十个多月 新乌敏海鲜创办人上诉被驳
+### 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
-*2026-12-22 19:00｜8world*
+*2026-12-22 22:39｜8world*
 
-摘要：新乌敏海鲜集团联合创办人因开车时没戴眼镜，结果闯红灯撞死了一名脚踏车骑士，被判坐牢十个月又两个星期。他不满刑罚过重提出上诉，但遭高等法院驳回。
+摘要：消息人士称，所有巫统正副部长已同意辞去团结政府职务，并向首相安华呈交辞职信。
 
-高庭法官表示，被告明知自己视力有问题，却没有采取合理的预防措施，加重了他的罪责。
+辞职信据称已于21日生效，符合国阵兼巫统主席阿末扎希早前宣布。
 
-高庭虽然批准被告提交额外的医疗证据，但在审阅相关报告和新加坡监狱署首席医务官提交的宣誓书后，认为被告在狱中能够获得适当的医疗照顾，因此没有理由减刑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_7.02.15_pm.jpeg%3Fitok%3DbM3O8Zdj&q=75"></div>
-
-Pang Seng Meng。（图：CNA/Wallace Woon）
-
-患有眼疾的新乌敏海鲜集团联合创办人，开车时没戴眼镜，闯红灯撞死了一名脚踏车骑士，被判坐牢十个月又两个星期。他不满刑罚过重提出上诉，但遭高等法庭驳回。 高庭今天（22日）发布的判决摘要显示，高庭三司认为原审法官判处的刑罚并未明显过重，被告的健康状况也不足以构成减刑理由。 《8视界新闻网》早前 报道 ，被告Pang Seng Meng在去年11月20日承认一项疏忽驾驶导致他人死亡的罪名，今年4月17日被判坐牢十个月又两个星期，以及出狱后吊销各级驾照八年。 他随后针对监禁刑罚提出上诉，但没有针对禁驾令提出上诉。 案件发生在2022年3月2日早上。案发时66岁的被告开车经过武吉巴督东2道与武吉巴督东5道交界处时闯红灯，撞上一名41岁的缅甸籍脚踏车骑士，导致对方伤重不治。 被告明知自己患有青光眼、近视和散光三种视力问题，却在案发时没有佩戴眼镜。 高庭三司认为，案件涉及三项加重刑罚的因素，包括被告闯红灯、对其他道路使用者构成严重的潜在危险，以及被告明知道自己有多种视力问题，却没有采取合理的预防措施。 法官指出，尽管医疗证据不足以证明被告是因为视力受损而闯红灯。不过，被告没有定期接受眼科检查，也没在评估自己是否适合驾驶的体检中申报患有青光眼，加上他选择不戴眼镜开车，显示他有冒险倾向。 他明知自己视力有问题，却没有采取合理的预防措施，加重了他的罪责。 被告在上诉聆讯前也申请提交三份额外的医疗报告，说明自己的健康状况，以及入狱可能对他造成的影响。 高庭三司根据新制定的判刑框架，考虑被告的罪行、交通违例记录、悔意及认罪等因素后，得出的刑期为12.8个月，比原判更长。 由于原审判处的十个月又两个星期监禁刑罚并未明显过重，而控方也没有提出上诉，高庭因此驳回被告的上诉，维持原判。
-
-標籤：新乌敏海鲜、疏忽驾驶、疏忽驾驶导致他人死亡、闯红灯
-
-
----
-### Grab明年起调高平台与合作伙伴费 召车及配送服务均上涨
-
-*2026-12-22 18:32｜8world*
-
-摘要：召车及配送平台Grab将从下个星期五起调高平台与合作伙伴费，其中召车服务的费用将增加0.20元，配送服务则增加0.10元。
-
-Grab召车服务的平台与合作伙伴费将从1.20元增至1.40元，配送服务则从0.60元增至0.70元。
-
-Grab也透露，帮助司机合作伙伴抵消燃油成本的燃油附加费将延长至明年2月28日。目前每趟交通行程的燃油附加费是0.90元。
+安华此前称部分国阵正副部长愿留任；消息人士不排除有关表态是在巫统最高理事会会议前作出。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Funtitled_design_1.jpg%3Fitok%3DOUnBCtyY&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3DD1jHNAXP&q=75"></div>
 
-Grab将从下个星期五（1月1日）起调高平台与合作伙伴费。（图：Facebook/Grab）
+巫统的正副部长召开最高理事会议后召开记者会。（图：CNA/Salim Hanafiah）
 
-召车及配送平台Grab将从下个星期五（1月1日）起调高平台与合作伙伴费（Platform and Partner Fee），其中召车服务的费用将增加0.20元，配送服务则增加0.10元。
+消息人士透露，所有巫统的正副部长已经在最高理事会议上，表明同意辞去他们在团结政府的职务，并已向首相安华提呈辞职信。
 
-Grab今天（22日）在发给用户的电邮中表示，费用调整后，Grab召车服务的平台与合作伙伴费将从1.20元增至1.40元，配送服务则从0.60元增至0.70元。
+《东方日报》报道，该消息人士还出示他们呈交给首相安华的辞职信，且已于昨天（21日）生效，这与国阵兼巫统主席阿末扎希作出的宣布一致。
 
-平台与合作伙伴费是用于支持司机及配送员的各项福利，包括强制性公积金缴交款项、工伤赔偿保险及身心健康福利。同时，费用也用于平台的日常维护及服务提升。
+安华之前曾表示，部分国阵正副部长已向国家元首苏丹依布拉欣表明愿意继续留在政府服务。消息人士不排除这些正副部长是在巫统最高理事会会议召开前作出上述表态。
 
-Grab表示，此次调高费用是为了应付我国《平台人员法令》下逐步调高的公积金缴交款项，同时改善司机及配送员的福利，以及持续优化平台服务。
+“如果他们是在最高理事会议召开之前作出的表态，那我就不清楚了。”
 
-针对平台与合作伙伴费用是否会每年都调涨，Grab指出，公司会定期检讨，而非按照固定的年度时间表调整费用。
+BN Withdraws Support For Unity Government
 
-公司表示，根据《平台人员法令》，强制性公积金缴交率将逐步调高，直至2029年。平台会根据届时的法定要求、合作伙伴福利及平台营运成本，以及调整对消费者和合作伙伴的影响，慎重考虑任何后续收费调整。
+消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
-另外，Grab也透露，帮助司机合作伙伴抵消燃油成本的燃油附加费将延长至明年2月28日。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
-目前每趟交通行程的燃油附加费是0.90元。Grab强调，这笔钱全数归司机。除了标准德士（Standard Taxi）服务之外，Grab的其他载客服务都会征收。
+元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
-標籤：grab、平台与合作伙伴费用、涨价、platform fee、price increase
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
+
+巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
+
+標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
 
 ---
