@@ -8,9 +8,17 @@ Mohammed Hassan was one of the men who attacked Joanne Young after she was drugg
 ---
 ### Burnham says men and boys need to call out abuse after Joanne Young case
 
-*2026-12-22 13:31*
+*2026-12-22 15:40*
 
 Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
+
+
+---
+### Man convicted of threatening Andrew Mountbatten-Windsor
+
+*2026-12-22 15:11*
+
+Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
 
 
 ---
@@ -19,14 +27,6 @@ Rape Crisis warns that cases where women are drugged and abused are "significant
 *2026-12-22 06:15*
 
 The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
-
-
----
-### HMRC denies 'covering up' hack stealing 8.5 million people's data
-
-*2026-12-22 10:12*
-
-Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
 
 
 ---
@@ -46,43 +46,43 @@ Many viewers were angered that the scene was only shown on screens branded as Di
 
 
 ---
-### Serbia blast death toll rises to 20 as Russia continues to deny involvement
+### Festive 1p supermarket veg sale causes farmer fury
 
-*2026-12-22 12:57*
+*2026-12-22 15:02*
 
-Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
+Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.
 
 
 ---
-### Iranians tell of escalating torture and executions
+### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
 
-*2026-12-22 06:00*
+*2026-12-22 15:18*
 
-Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
+The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+
+
+---
+### HMRC denies 'covering up' hack stealing 8.5 million people's data
+
+*2026-12-22 10:12*
+
+Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
+
+
+---
+### Judges to deliver verdict in trial over Maradona's death
+
+*2026-12-22 15:23*
+
+The court will rule whether six members of Maradona's medical team were criminally responsible for his death.
 
 
 ---
 ### Major Xbox outage stops some gamers from logging in and playing games
 
-*2026-12-22 14:22*
+*2026-12-22 15:01*
 
 Xbox said it was investigating and "working to get things back to normal as soon as possible".
-
-
----
-### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
-
-*2026-12-22 14:07*
-
-Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-
-
----
-### Watch: Winter solstice sunrise celebrations at Stonehenge
-
-*2026-12-22 10:03*
-
-There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
 
 
 ---
@@ -94,22 +94,6 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 
 
 ---
-### Inside the benefits hotspot where young people are fighting to escape joblessness
-
-*2026-12-22 06:00*
-
-As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
-
-
----
-### On the front line of the fight to stop Ebola spreading in DR Congo
-
-*2026-12-22 07:35*
-
-Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
-
-
----
 ### 'I even got into his van': How I spotted the signs of a scam before handing over any cash
 
 *2026-12-22 07:28*
@@ -118,11 +102,27 @@ BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard
 
 
 ---
+### Inside the benefits hotspot where young people are fighting to escape joblessness
+
+*2026-12-22 06:00*
+
+As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+
+
+---
 ### Man City appeal hearing concludes - this is what happens now
 
 *2026-12-22 10:39*
 
 It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
+
+
+---
+### On the front line of the fight to stop Ebola spreading in DR Congo
+
+*2026-12-22 07:35*
+
+Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
 
 
 ---
@@ -176,17 +176,49 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 ---
 ### Jude Bellingham takes his nan to civic honour ceremony
 
-*2026-12-22 14:33*
+*2026-12-22 15:38*
 
 The England star receives the freedom of Dudley at the Black Country Living Museum.
 
 
 ---
-### US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims
+### Watch: Winter solstice sunrise celebrations at Stonehenge
 
-*2026-12-22 11:56*
+*2026-12-22 10:03*
 
-The US federal agency is accusing the gaming platform of prioritising revenue over child safety.
+There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
+
+
+---
+### Serbia blast death toll rises to 20 as Russia continues to deny involvement
+
+*2026-12-22 12:57*
+
+Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
+
+
+---
+### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
+
+*2026-12-22 14:07*
+
+Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+
+
+---
+### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
+
+*2026-12-22 14:47*
+
+Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
+
+
+---
+### Iranians tell of escalating torture and executions
+
+*2026-12-22 06:00*
+
+Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
 
 
 ---
@@ -195,38 +227,6 @@ The US federal agency is accusing the gaming platform of prioritising revenue ov
 *2026-12-22 00:08*
 
 Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-
-
----
-### The UFC fighter who also works as a paramedic
-
-*2026-12-22 08:13*
-
-UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.
-
-
----
-### Paedophile ex-MP Donaldson is 'skilled manipulator', review finds
-
-*2026-12-22 13:59*
-
-The report into his time in the UUP was commissioned after his conviction for child sex offences.
-
-
----
-### UK government borrows less than expected in November
-
-*2026-12-22 10:32*
-
-Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
-
-
----
-### China and EU criticise US move to restrict AI chip exports
-
-*2026-12-22 14:38*
-
-Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.
 
 
 ---
@@ -246,19 +246,19 @@ Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the
 
 
 ---
-### With Smith set to return, what are England's options?
-
-*2026-12-22 10:52*
-
-With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.
-
-
----
 ### Catchin' Sachin - predicting when Root might break run-scoring record
 
 *2026-12-22 07:53*
 
 With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
+
+
+---
+### Newcastle centre Hutchison retires aged 28
+
+*2026-12-22 12:38*
+
+Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.
 
 
 ---
@@ -270,8 +270,8 @@ Thomas Tuchel must find a long-term replacement for England striker Harry Kane. 
 
 
 ---
-### Southampton fined £80K over 'inflammatory' behaviour in Boro match
+### The UFC fighter who also works as a paramedic
 
-*2026-12-22 14:26*
+*2026-12-22 08:13*
 
-Southampton's behaviour in last month's win over Middlesbrough is described as "inflammatory", with Saints fined £80,000 by the FA.
+UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.

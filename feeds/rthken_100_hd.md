@@ -1,3 +1,21 @@
+### China is Europe's partner, not rival: Wang Yi
+
+*2026-12-22 23:22｜Aaron Tam*
+
+added by RTHK
+
+China is Europe's partner, not rival: Wang Yi
+
+2026-12-22 HKT 23:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882504_1_20261222232301.jpg&q=75"></div>
+
+Wang Yi has expressed the hope that the EU will view China objectively and rationally. File photo: Reuters
+
+Foreign Minister Wang Yi on Tuesday spoke on the phone with the European Union's High Representative for Foreign Affairs and Security Policy Kaja Kallas, to discuss bilateral ties and exchange views on the situation in the Black Sea region, the Ukraine crisis and other issues. Wang expressed the hope that the EU will view China objectively and rationally, continue to see it as a partner and keep mutually beneficial cooperation at the heart of bilateral relations. He also stressed that China is a partner of Europe, not a rival. Wang noted that China has always viewed Europe as an important pole in a multipolar world and supported the EU in achieving strategic autonomy. (Xinhua)
+
+
+---
 ### Serbia factory blast death toll rises to 20
 
 *2026-12-22 22:42*
@@ -1943,23 +1961,3 @@ Evening News on TV32 - Dec 18
 - The Hong Kong Association of Banks pauses online services after detecting abnormal activity. - YouTube sensation IShowSpeed greets fans during a whirlwind tour of Hong Kong. - US Congress overrides Donald Trump's veto of a bill to release more Epstein files.
 
 Top stories for Friday, Dec 18, 2026
-
-
----
-### China speaks out against new Japan military strategy
-
-*2026-12-18 19:35｜Edmond Fong*
-
-added by RTHK
-
-China speaks out against new Japan military strategy
-
-2026-12-18 HKT 19:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882075_1_20261218193506.jpg&q=75"></div>
-
-The Foreign Ministry says the international community will closely monitor Japan's actions. File photo: RTHK
-
-The Foreign Ministry has reminded Japan of its obligations under the nuclear non-proliferation treaty after Tokyo unveiled a new national security strategy and a surge in defence spending over the next five years. "China has reiterated many times that Japan, as a non-nuclear-weapon state party to the Treaty on the Non-Proliferation of Nuclear Weapons, has an indisputable and inescapable obligation under international law not to receive, manufacture, possess or proliferate nuclear weapons," Foreign Ministry spokesman Guo Jiakun told a regular briefing on Friday. "The international community will closely monitor Japan's subsequent actions." Guo's comments came after Prime Minister Sanae Takaichi's government announced the country's biggest military buildup since the Second World War, in a further retreat from postwar pacifism. Tokyo outlined measures to switch civilian production lines to military use in wartime, stockpile munitions and mass-produce drones. It also earmarked a record US$410 billion in military budget to fund the new initiatives in the next five years. Japan said ensuring national security is a task for the entire nation. (Agencies)
-
-Edited by Edmond Fong

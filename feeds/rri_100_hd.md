@@ -4,8 +4,6 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg"></div><p align="center"><em>罗首都工商会推介中国提供的商机</em></p>
-
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -39,8 +37,6 @@ România Internațional
 *2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div><p align="center"><em>春节快乐！</em></p>
 
 România Internațional
 
@@ -102,8 +98,6 @@ Su Yan (苏燕) , 20.12.2019, 13:44
 
 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
-
 Su Yan (苏燕) , 28.11.2019, 10:59
 
 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
@@ -125,8 +119,6 @@ Su Yan (苏燕) , 28.11.2019, 10:59
 *2019-11-14 10:42｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>2019年11月14日：罗中关系，历史一瞥（第十部）</em></p>
 
 Serban Toader (谢芦宾) , 14.11.2019, 12:42
 
@@ -176,8 +168,6 @@ Milescu在离开了中国以后写了3本书：《西伯利亚路线》、《国
 
 各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su.jpg"></div><p align="center"><em>《汉字之美》来到罗马尼亚</em></p>
-
 Su Yan (苏燕) , 09.11.2019, 11:22
 
 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜、著名汉学家萨安娜女士，布加勒斯特大学孔子学院中外方院长李立、白罗米，北京师范大学文化创新与传播研究院院长、“汉字之美发起人于丹教授，北京师范大学、中国书法院与罗马尼亚文化界、汉语学生及媒体代表100多人出席活动。
@@ -208,8 +198,6 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 
 同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/zhang-yang-2019.jpg"></div><p align="center"><em>中国导演张杨</em></p>
-
 在电影节期间共有46部纪录片参加了4个竞赛项目，其中一个叫做《中东欧纪录片竞赛》。今年，来自中国的导演张杨也参加了锡比乌电影节评审团。在本届电影节举行授奖仪式后我们采访了这位来自北京的导演。下面让我们听一听访谈内容。
 
 
@@ -219,8 +207,6 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 *2019-10-18 11:16｜Serban Toader (谢芦宾)*
 
 星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/confucian-dream-2.jpeg"></div><p align="center"><em>《阿斯特拉》国际纪录片电影节（AFF）的第五天</em></p>
 
 Serban Toader (谢芦宾) , 18.10.2019, 14:16
 
@@ -240,8 +226,6 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 
 很高兴有机会于10月9日在罗马尼亚中部的布拉索夫市《特兰西瓦尼亚》大学聆听中东欧研究中心主任丁超教授的讲演。感谢丁超老师为促进罗马尼亚和中国两国人民的友谊作出的贡献！
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ding-chao.jpg"></div>
-
 
 ---
 ### 中国艺术家参加《艺术漫游》
@@ -249,8 +233,6 @@ ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为�
 *2019-09-28 10:31｜Serban Toader (谢芦宾)*
 
 27日星期五晚间题为《艺术漫游》的年度艺术展览会在罗马尼亚首都布加勒斯特拉开了帷幕。来自中国的包括近30名艺术家的代表团以当代艺术作品参加此次展览会，其标题为《中国制造》。中华人民共和国驻罗马尼亚大使姜瑜、《艺术漫游》创始人兼经理Ioana Ciocan以及罗马尼亚文化部、《布加勒斯特中国文化中心》、《罗马尼亚文化中心》的代表出席了开幕式。
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/art-safari-2019.png"></div><p align="center"><em>中国艺术家参加《艺术漫游》</em></p>
 
 Serban Toader (谢芦宾) , 28.09.2019, 13:31
 
@@ -261,8 +243,6 @@ Serban Toader (谢芦宾) , 28.09.2019, 13:31
 *2019-09-21 08:00｜Su Yan (苏燕)*
 
 各位听众朋友，初秋的布加勒斯特绚丽多采，炎热已过，天高气爽，在这美好的季节，旅罗华侨华人社团9月14日在布加勒斯特少年宫联合举办了庆祝新中国成立暨中罗建交70周年的文艺晚会。中华人民共和国驻罗大使姜瑜，公使衔参赞屠江，罗营商环境、贸易和创业部、青年和体育部等政府部门领导、罗中之家等友华组织以及华侨华人、中资机构、留学生代表、新闻机构代表等800余人到场观看演出。
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su-70.jpg"></div><p align="center"><em>特别节目</em></p>
 
 Su Yan (苏燕) , 21.09.2019, 11:00
 
@@ -290,8 +270,6 @@ Su Yan (苏燕) , 21.09.2019, 11:00
 
 今年 10月份罗马尼亚与中国庆祝建交 70周年。罗马尼亚国际广播电台的汉语编辑部也庆贺成立 20周年，我们是 1999年10月1日成立的。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>罗中关系</em></p>
-
 Serban Toader (谢芦宾) , 19.09.2019, 13:19
 
 罗马尼亚华侨华人社团为庆祝新中国成立及中-罗建交70周年发表了以罗马尼亚古老建筑跟风光为主题的一套明信片，共包括10张。
@@ -307,8 +285,6 @@ Serban Toader (谢芦宾) , 19.09.2019, 13:19
 *2019-09-16 08:40｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>罗中关系，历史一瞥（第二部)</em></p>
 
 Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
@@ -346,9 +322,25 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 《欧洲时报》驻罗马尼亚办事处9月7日（周六）于罗首都布加勒斯特成立。中华人民共和国驻我国大使姜瑜女士出席了揭牌仪式活动及座谈会。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>最新新闻：</em></p>
-
 参加揭牌仪式人士还包括《欧洲时报》文化媒体集团张晓贝总裁、《欧洲时报》中东欧分社王敢总经理、《欧洲时报》驻罗马尼亚办事处代表曾旭东先生以及旅罗华侨华人社团负责人、中资华企、布大孔院中方院长李立教授、罗马尼亚华文媒体等。（谢芦宾报道）
+
+
+---
+### 2026年12月22日：新闻
+
+*2026-12-22 15:09｜Roxana Ribu (洛河)*
+
+布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控 […]
+
+罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。
+
+Roxana Ribu (洛河) , 22.12.2026, 17:09
+
+罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津贴提高7.3%，增加假期补贴，以及冻结公共部门雇员的工资和服务养老金。财政部长亚历山德鲁·纳扎雷表示，恢复经济增长、支持投资、恢复购买力，同时削减赤字，这也是预算草案的基石。他还指出，预计到2027年底，通货膨胀率将降至国内生产总值的3.7%，实际平均工资也将恢复增长。2027年国家预算预计将在议会接受政府承担责任后获得通过。反对党罗马尼亚人统一联盟批评政府的这一意图，并正在准备不信任动议。该党参议员领袖佩特里索尔·佩尤表示，年终法令中提出的拨款和财政措施将继续维持对雇员和弱势群体的紧缩政策，以及对企业的特别税收。目前，罗马尼亚人统一联盟尚未获得提交该动议所需的足够签名，但正在与两个未提及的政党进行谈判。
+
+在罗马尼亚，民族主义反对党——罗马尼亚人统一联盟在议会选举的投票意向中位居榜首，支持率达33%，其次是执政党社会民主党，支持率为25%，反对党自由党则为16%。城市与区域社会学中心发布的最新调查显示，反对党拯救罗马尼亚联盟的支持率为9%，而匈牙利族民主联盟的支持率为5%。另一方面，民众对国家发展的看法普遍消极，68%的受访者认为罗马尼亚正朝着错误的方向发展。关于行政改革，十分之七的罗马尼亚人赞成重组小型地方政府，十分之四的人认为此举可以减少公务员人数或节省预算。该调查于12月5日至17日进行，样本量为1200人，误差幅度为正负2.8%。
+
+欧盟刑事司法合作机构已向塞尔维亚派遣一个工作组，协助调查12月12日在塞尔维亚一家炸药厂发生的爆炸事件。该爆炸事件造成16人死亡，1700多人受伤。据塞尔维亚媒体报道，该工作组包括三名检察官和两名来自欧洲司法组织快速反应系统的专家。此次援助是应塞尔维亚的请求而提出的。此前，《纽约时报》报道称，美国将炸药厂爆炸事件归咎于俄罗斯军事情报总局的破坏活动，但莫斯科否认了这一指控。爆炸发生后，罗马尼亚总统尼库绍尔·丹和总理卢卡·尼库列斯库向邻国塞尔维亚表示声援，并表示愿意接收和治疗部分伤者。罗马尼亚还向塞尔维亚派遣了一个由42名专家组成的团队，来评估化学污染的风险。
 
 
 ---
@@ -598,7 +590,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FSf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg&q=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
@@ -616,7 +608,7 @@ Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 布加勒斯特 据罗马尼亚国家统计局公布的数据显示，罗马尼亚零售业已连续15个月下滑。下滑始于去年8月，当时政府为 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Gaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>facebook.com/radioromania.gaudeamus</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FGaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg&q=75"></div><p align="center"><em>facebook.com/radioromania.gaudeamus</em></p>
 
 Xuebin Burican (学斌) , 05.12.2026, 14:52
 
@@ -684,7 +676,7 @@ Irina Ivașcu （逸雪） , 02.12.2026, 10:21
 
 为庆祝12月1日罗马尼亚国庆日，传统的阅兵式在布加勒斯特举行。据罗国防部报道，超过2000名罗马尼亚士兵展示了130件装备，其中包括45架飞机。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/avioane-parada-1-dec-agerpres-01dec2026.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: Agerpres</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Favioane-parada-1-dec-agerpres-01dec2026.jpg&q=75"></div><p align="center"><em>Foto: Agerpres</em></p>
 
 Roxana Ribu (洛河) , 01.12.2026, 14:07
 
@@ -822,7 +814,7 @@ Roxana Ribu (洛河) , 24.11.2026, 13:50
 
 XXX 第31届联合国气候变化大会（COP31）以失败告终，最终协议草案因未提及化石燃料而被否决。此次大会共有 […]
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/Mihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FMihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg&q=75"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
 
 Xuebin Burican (学斌) , 23.11.2026, 18:18
 
@@ -928,7 +920,7 @@ Roxana Ribu (洛河) , 17.11.2026, 17:29
 
 罗马尼亚总统尼库肖尔·丹周日在柬埔寨金边出席第20届法语国家峰会时表示，法语国家国际组织应通过促进商业联系来以进一步加强成员国之间的经济合作，重点在于推动可持续农业、粮食安全和可再生能源的发展。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/Nicusor-Dan-si-Dacian-Ciolos-facebookAdministratiaPrezidentialaRO.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FNicusor-Dan-si-Dacian-Ciolos-facebookAdministratiaPrezidentialaRO.jpg&q=75"></div><p align="center"><em>2026年11月16日</em></p>
 
 Nora Zainea（小玉） , 16.11.2026, 16:16
 
@@ -966,21 +958,19 @@ Nora Zainea（小玉） , 15.11.2026, 15:17
 
 
 ---
-### 2026年11月14日
+### 2026年12月22日：纪念罗马尼亚反共革命37周年
 
-*2026-11-14 12:06｜Nora Zainea（小玉）*
+*2026-12-22 15:19｜Leyla Cheamil, Roxana Ribu (洛河)*
 
-XXX 据罗马尼亚文化部公布的消息，我导演克里斯蒂安·蒙吉将率领罗马尼亚代表团参加2026年美国电影市场。这是 […]
+罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。
 
-据罗马尼亚文化部公布的消息，我导演克里斯蒂安·蒙吉将率领罗马尼亚代表团参加2026年美国电影市场。
+Leyla Cheamil 和 Roxana Ribu (洛河) , 22.12.2026, 17:19
 
-Nora Zainea（小玉） , 14.11.2026, 14:06
+罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地方。 声援示威活动规模扩大，最初的抗议演变为反对共产政权和尼古拉·齐奥塞斯库的口号。蒂米什瓦拉的示威活动与首都首都莫斯科的示威活动汇合。1989年12月21日，共产党政府在莫斯科组织了一场集会，谴责西部城市的示威活动，但官方讲话被嘘声打断。当晚，人群聚集在大学广场并设置路障。夜幕降临后，示威者遭到枪击，数百人丧生、受伤或被捕。
 
-据罗马尼亚文化部公布的消息，我导演克里斯蒂安 · 蒙吉将率领罗马尼亚代表团参加 2026 年美国电影市场。这是罗马尼亚代表团在该活动历史上首次被指定为 “ 焦点国家 ” 。克里斯蒂安 · 蒙吉将执导的最新作品《峡湾》（ Fjord ）在此次活动中放映。该长片已被罗马尼亚提名参加明年奥斯卡奖 “ 最佳国际影片 ” 竞赛。 2007 年导演执导的影片《 4 个月、 3 周、 2 天》和今年执导的《峡湾》两度荣获了戛纳电影节的“金棕榈”奖。据罗马尼亚文化部称， “ 焦点国家 ” 的身份将使罗马尼亚电影在电影行业最重要的国际盛会之一中占据中心地位。
+12月22日，革命达到高潮，独裁者尼古拉·齐奥塞斯库和埃琳娜·齐奥塞斯库夫妇被迫下台。三天后，两人在军事法庭的草率审判后被处决。这场发生在东欧唯一一个政权更迭过程充满暴力的国家——罗马尼亚的冲突中，超过1000人丧生，约3000人受伤。为了悼念遇难者，人们在革命英雄公墓、大学广场纪念碑、罗马尼亚广场纪念碑、达勒斯大厅十字架以及科尔特亚医院举行了纪念仪式。
 
-罗马尼亚国家统计局公布的数据显示，我国 10 月份通胀率从 9 月份的 6.6% 升至 6.9% ，这是通胀率连续第二个月上升。年度涨幅最大的仍是服务业，涨幅超过 11% ；房租比一年前上涨了近 38.5% ；供水、排水和环卫服务价格上涨了近 14% 。在通胀加速和经济不确定性加剧的背景下，罗马尼亚国家银行周四决定将基准利率维持在年化 6.5% 。罗马尼亚国家银行预计，到今年年底通胀率将小幅上升，随后逐渐回落，但预计要到 2028 年第一季度才能达到低于 3.5% 的目标。
-
-罗马尼亚国家统计局公布的初步数据显示，罗马尼亚第三季度经济比上一季度增长 2.1% ，但今年头九个月的经济比 2025 年同期下降 0.3% 。相比之下， 2026 年第二季度与第一季度相比的经济走势保持不变，表明经济处于停滞状态。 10 月底，国家战略与预测委员会预计， 2026 年经济将萎缩 0.4% ，而此前预测为增长 0.1% ，这意味着预测值下调了 0.5 个百分点。
+蒂米什瓦拉和克卢日-纳波卡也举行了纪念活动，缅怀这些英雄。罗马尼亚总统尼库索尔·丹发来贺电，强调革命英雄的牺牲将永远提醒我们，来之不易的自由必须继续捍卫。罗总统指出，必须铭记共产主义的历史，年轻一代必须了解独裁统治和公民权利被践踏的后果，尤其是在我们日益看到对共产主义的怀旧情绪以及对一个意味着镇压、恐惧和剥夺的政权进行理想化尝试的背景下。尼库索尔·丹还表示，12月事件后建立的民主制度并不完美，罗马尼亚需要可信且高效的机构来捍卫它。此外，议会缅怀了1989年12月的英雄，参议员们默哀片刻。各政党代表在参议院全体会议上回顾了1989年的英雄时刻，当时罗马尼亚人民展现了勇气和团结，体现了人民的力量和认同感。
 
 
 ---
@@ -1100,7 +1090,7 @@ Nora Zainea（小玉） , 11.12.2026, 17:02
 
 罗马尼亚外交部长丹·内库勒耶斯库表示，罗马尼亚与美国的战略伙伴关系至关重要，“稳固的跨大西洋关系比以往任何时候都更加重要”。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/dan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>(Dan Neculăescu</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fdan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg&q=75"></div><p align="center"><em>(Dan Neculăescu</em></p>
 
 Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
@@ -1152,7 +1142,7 @@ Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
 星期三的开幕式上，罗马尼亚总理卢卡 · 尼库列斯库和文化部长伊娅娜 · 乔坎出席了活动。这是罗马尼亚历史最悠久的图书博览会，由罗马尼亚广播公司主办。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/fjord-afis_16x9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Ffjord-afis_16x9.jpg&q=75"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
 
 由罗马尼亚导演克里斯蒂安·蒙久执导的电影《峡湾》，近日又获得了多个美国电影奖项的提名，包括2027年独立精神奖、阿斯特拉电影奖，以及2026年堪萨斯城影评人协会奖。
 
@@ -1168,7 +1158,7 @@ Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
 Serban Toader (谢芦宾) , 04.12.2026, 16:57
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/04/pod-giurgiu-ruse-foto-politia-de-frontiera.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Podul Prieteniei Giurgiu – Ruse</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F04%2Fpod-giurgiu-ruse-foto-politia-de-frontiera.jpg&q=75"></div><p align="center"><em>Podul Prieteniei Giurgiu – Ruse</em></p>
 
 罗马尼亚和保加利亚决定加强在黑海地区的合作。
 
@@ -1232,7 +1222,7 @@ Radio România Internațional , 03.12.2026, 12:11
 
 布加勒斯特将设立国防、安全与韧性银行南翼区域办事处。这家新成立的国际金融机构将支持战略领域的投资。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/alexandru-nazare-foto-gov-ro_16x9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Alexandru Nazare</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2Falexandru-nazare-foto-gov-ro_16x9.jpg&q=75"></div><p align="center"><em>Alexandru Nazare</em></p>
 
 Daniela Budu 和 Irina Ivașcu （逸雪） , 02.12.2026, 10:18
 
@@ -1266,39 +1256,13 @@ Irina Ivașcu （逸雪） , 26.11.2026, 11:59
 
 
 ---
-### 2026年11月25日：罗马尼亚与亚美尼亚建立战略伙伴关系
-
-*2026-11-25 09:59｜Corina Cristea, Irina Ivașcu （逸雪）*
-
-罗马尼亚与亚美尼亚周二在布加勒斯特签署有关建立战略伙伴关系的联合声明，标志着两国关系迈入新阶段。
-
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/Nicusor-Dan-si-Nikol-Pashinyan-foto-presidency.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro.</em></p>
-
-Corina Cristea 和 Irina Ivașcu （逸雪） , 25.11.2026, 11:59
-
-在数十年合作的基础上，罗马尼亚与亚美尼亚决定将双边关系提升为战略伙伴关系，推动两国在更广泛的领域开展合作。罗总统尼库绍尔·达恩（Nicușor Dan）与亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）周二在首都布加勒斯特签署了这份联合声明。今年恰逢两国建交35周年，别具象征性意义。
-
-扩大贸易和投资是两国伙伴关系的主要目标之一。目前，两国贸易额约为1亿欧元，仍有较大增长空间。罗马尼亚在黑海拥有港口，在欧洲交通运输网络中也占有一定优势，有望成为亚美尼亚拓展出口市场、加强同欧盟经济联系的重要伙伴。
-
-双方还确定了可开展联合项目的多个领域，包括可再生能源、信息技术、制药、食品加工和旅游。信息技术和先进技术领域的合作可为两国企业创造新的机遇，能源项目则有助于推动能源来源多元化，保障地区能源安全。
-
-防务与网络安全也是双方合作的重要内容。当前，地区安全面临挑战，地缘政治格局也在发生变化。在这一背景下，双方交流专业经验、建立合作机制，具有重要的战略意义。罗马尼亚同时重申支持亚美尼亚加强同欧盟的联系，并支持其推进签证自由化进程、开展制度改革、增强韧性以及深化安全合作。
-
-尼库绍尔·达恩说：“我们欢迎亚美尼亚致力于维护南高加索地区的稳定与安全，同时推动地区互联互通。”他表示，从安全角度来看，高加索地区保持稳定符合罗马尼亚的利益。从经济角度来看，高加索地区与黑海西部地区保持良好关系也符合罗马尼亚的利益，因为这将大力促进双方的经济合作，造福两地民众。
-
-罗总理卢卡·尼库莱斯库（Luca Niculescu）也与帕希尼扬举行了会谈。卢卡·尼库莱斯库说：“战略伙伴关系将促进两国经贸合作和民众往来，也有助于双方更好地开展合作，支持亚美尼亚加强同欧盟的联系。”
-
-注意：本文版权仅属罗马尼亚国际广播电台所有，并受国家版权法保护。任何复制，引用及转载需得本电台同意，并不得超过500字，且须在文后注明文本出处及链接网页。
-
-
----
 ### 2026年12月19日：一周要闻回顾
 
 *2026-12-19 21:01｜Bogdan Matei, Roxana Ribu (洛河)*
 
 罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
@@ -1320,7 +1284,7 @@ Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
 罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/02/Eveniment-Top-colaj-nou-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F02%2FEveniment-Top-colaj-nou-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 21.11.2026, 13:20
 
@@ -1334,13 +1298,37 @@ Roxana Ribu (洛河) , 21.11.2026, 13:20
 
 
 ---
+### 2026年11月14日
+
+*2026-11-14 11:58｜Nora Zainea（小玉）*
+
+欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+
+Nora Zainea（小玉） , 14.11.2026, 13:58
+
+欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），以及欧盟新多年期财政框架的谈判。随后，乌尔苏拉·冯德莱恩将与总理卢卡·尼库莱斯库举行了会晤。据欧盟委员会称，此次布加勒斯特之行是黑海地区更广泛访问行程的一部分，背景是近期俄罗斯无人机对罗马尼亚和保加利亚近海商船发动的袭击。周二，在结束布加勒斯特之行后，乌尔苏拉·冯·德莱恩将在瓦尔纳会见保加利亚总理鲁门·拉德夫。此次访问预计将于周三在土耳其结束，届时她将出席联合国关于气候变化的第 31 届缔约方大会（ COP 31 ）。
+
+罗马尼亚国防部长斯特凡 – 拉杜·奥普雷亚在布加勒斯特与欧盟委员会执行副主席罗马尼亚人罗克萨娜·明扎图就加强欧洲防务能力以及罗马尼亚在制定和推进欧洲安全项目中所应发挥的作用进行了讨论。其中一个重要议题是推动海上安全枢纽的投入运营。在布加勒斯特访问期间，欧盟委员会执行副主席还与总理卢卡·尼库莱斯库举行了会晤，双方讨论了政府在教育、青年、技能发展、就业和社会政策领域的优先事项，以及在这些领域获取欧盟资金的机会。
+
+罗能源部长杜米特鲁·奇萨利察预计本周将提交一份详细报告，内容涉及如何更好地利用罗马尼亚的能源结构——该结构被视为一项区域性战略优势。鉴于今年国内能源产量下降以及该领域价格上涨，总理卢卡·尼库莱斯库要求提交该文件。新届政府计划将推动采取相关措施，优先保障能源储存设施的资金投入，并加快战略项目的推进。另一方面，在切尔纳沃达核电站 1 号反应堆于上周末重启之后，核电站 2 号机组周日也已重新启动。
+
+欧盟成员国正在增加军费预算，但仍继续单独采购武器。这一情况是欧洲各国财长周一在布鲁塞尔举行的会议上讨论。北约秘书长马克 · 吕特也出席了会议，财政部长亚历山德鲁 · 纳扎雷代表罗马尼亚参加了。在经济形势严峻的情况下，欧盟被迫加大国防投入，这一双重挑战促使欧盟委员会强调，必须更明智地使用国防资金。欧洲防务局的数据显示，去年仅有 24% 的装备采购是由欧洲国家联合完成的，而目标是至少达到 40% 。欧元集团主席和欧盟委员会表示，欧盟成员国如果选择进行单独采购，可能会面临支付高于联合采购价格的风险，也可能面临分别购买功能相同的装备，或者最终使用不兼容的军事系统的风险。会议期间，亚历山德鲁 · 纳扎雷与欧盟气候、零排放和可持续经济增长事务专员举行了双边会晤。双方讨论的内容包括罗马尼亚在巩固公共财政和可持续经济发展方面的优先事项。
+
+罗马尼亚驻上海总领事馆发布新闻稿称，罗马尼亚首次携 xié 国家馆和农产品与食品馆两个展馆亮相于 11 月 5 日至 10 日在上海举行的第九届中国国际进口博览会。这两个展馆汇聚了 5 家罗马尼亚企业。中国国际进口博览会是全球规模最大的旨在促进中国市场进口的年度盛会。新闻稿指出，国家馆展出了葡萄酒、化妆品、化工和服装设计等行业的企业，而农产品与食品馆则展出了肉类、乳制品、果蔬罐头和糕点等行业的企业。
+
+罗马尼亚总理卢卡 · 尼古列斯库本周初在布加勒斯特表示，必须通过各机构间更紧密的合作以及全社会的参与来预防和打击针对儿童的暴力行为。他还指出，儿童和青少年暴力事件往往只有在悲剧发生后才会引起公众关注。罗总理援引的一项研究显示，去年罗马尼亚约有 60 万儿童遭受过某种形式的暴力。这些讲话是在应对针对儿童的暴力项目闭幕式上发表的，该项目由罗马尼亚联合国儿童基金会、欧盟委员会和波兰的合作伙伴共同开展。
+
+
+---
 ### 2026年11月7日
 
 *2026-11-07 13:34｜Xuebin Burican (学斌)*
 
 罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，周四中午，奥托佩尼机场也曾接到关于一架从米兰降落的威兹航空（WizzAir）飞机遭到炸弹威胁的警报，随后该机场设立了危机应对小组。机上182名乘客和7名机组人员全部下机，罗马尼亚情报局的烟火技术人员对飞机进行了检查，以确定是否存在任何威胁。该威胁未得到证实，因此机场得以继续正常运营。另一起针对塞尔维亚航空一架从贝尔格莱德起飞的航班的警报也未经证实。布加勒斯特也受到了一系列虚假炸弹威胁的影响，至少有20个航班受到影响，奥地利、比利时、保加利亚、捷克、丹麦、法国、意大利和波兰等国的机场也受到影响。早在周二，多起警报就已导致大规模安全装置启动。法新社指出，这些虚假炸弹威胁是欧洲混合袭击加剧背景下的一部分，俄罗斯被怀疑是幕后黑手，但在某些情况下，伊朗也可能参与其中。值得注意的是，发往索非亚和罗马机场的威胁信息署名为“男性国家战士”。俄罗斯存在一个同名的极右翼组织，但法新社无法证实该组织是否与这一系列针对航空旅行的炸弹警报有关。俄罗斯极端分子使用纳粹标志，并通过宣传支持乌克兰战争。法新社援引一位专家的话称，在2021年10月入侵乌克兰之前，该运动已被俄罗斯司法部门认定为极端主义组织，但目前其与俄罗斯政府的合作程度尚不清楚。在此背景下，欧洲航空安全局宣布将继续监测事态发展，并评估此类威胁可能对航空安全造成的影响。欧盟执法机构欧洲刑警组织的副发言人表示，该机构随时准备应各国当局的请求，在威胁与严重有组织犯罪或恐怖主义有关的情况下提供支持。这种支持包括促进信息交流和识别不同国家之间可能存在的联系。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/aeroportul-otopeni-foo-fb-aeroport.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Foto: facebook.com/HenriCoandaAirport</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2Faeroportul-otopeni-foo-fb-aeroport.jpg&q=75"></div><p align="center"><em>Foto: facebook.com/HenriCoandaAirport</em></p>
 
 Xuebin Burican (学斌) , 07.11.2026, 15:34
 
@@ -1354,7 +1342,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Roxana Ribu (洛河) , 31.10.2026, 12:09
 
@@ -1376,7 +1364,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以过渡政府形式运作了一个多月。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
@@ -1404,7 +1392,7 @@ Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
 罗马尼亚总统尼库索尔·丹正在布鲁塞尔参加欧洲领导人峰会，峰会的主要议题是欧盟2028-2034年预算。由于27个成员国之间存在分歧——一些成员国希望削减预算，而另一些成员国则希望增加预算——讨论气氛紧张。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 17.10.2026, 14:54
 
@@ -1430,7 +1418,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 自由派欧洲议会议员西格弗里德·穆雷尚未能说服罗参众两院233名议员中的多数，使其相信自己的执政纲领和拟任内阁部长值得他们投票支持。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Irina Ivașcu （逸雪） , 03.10.2026, 12:10
 
@@ -1454,7 +1442,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 罗总理候任人、自由党籍欧洲议会议员齐格弗里德·穆雷尚向议会提交了政府纲领和内阁部长名单。获得自由党、“拯救罗马尼亚联盟”党和匈牙民联支持的穆雷尚指出，下周初将在议会举行听证会并进行全体会议表决。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 26.09.2026, 13:01
 
@@ -1474,7 +1462,7 @@ Nora Zainea（小玉） , 26.09.2026, 13:01
 
 在与布加勒斯特各政党进行新一轮磋商后，罗总统尼库索尔·丹本周四任命欧洲议会议员西格弗里德·穆雷善组建新政府，接替因不信任动议而被解职并自5月5日起担任临时总理的伊利耶·博洛冉。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 19.09.2026, 12:44
 
@@ -1492,7 +1480,7 @@ Roxana Ribu (洛河) , 19.09.2026, 12:44
 
 本周，罗马尼亚年度外交会议在布加勒斯特举行，与会者包括驻外使团和领事机构负责人、外国驻罗大使及国家高级官员。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
@@ -1508,7 +1496,7 @@ Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
 8月24日，恰逢乌克兰宣布独立35周年，基辅成为所谓“志愿者联盟”新一轮会议的举办地。该联盟由支持乌克兰的30多个国家组成的。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 29.08.2026, 13:18
 
@@ -1524,7 +1512,7 @@ Nora Zainea（小玉） , 29.08.2026, 13:18
 
 由于干旱导致河流流量大幅减少，罗马尼亚八月都处于能源警戒状态，电力产量也因此大幅下降。就在切尔纳沃德核电站1号反应堆因多瑙河水位过低而关闭几天后，当局警告称，2号反应堆也可能因同样的原因而无法运行。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Roxana Ribu (洛河) , 08.08.2026, 15:21
 

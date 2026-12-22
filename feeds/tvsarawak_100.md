@@ -170,58 +170,6 @@ Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada
 
 
 ---
-### SPM bocor: Mahkamah Tinggi benar tiga guru masing-masing diikat jamin RM30,000
-
-*2026-12-21 14:13｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-IPOH-TVS-KERTASSPM-GURU.jpg&q=75"></div>
-
-IPOH, 21 Dis: Mahkamah Tinggi di sini hari ini membenarkan permohonan ikat jamin difailkan tiga guru lelaki yang berdepan pertuduhan berkaitan kes kebocoran soalan peperiksaan Sijil Pelajaran Malaysia 2026 sementara menunggu perbicaraan.
-
-Hakim Datuk Raja Ahmad Mohzanuddin Shah Raja Mohzan membenarkan K. Arivalagan, 60, A. Anbananthan, 48, dan Mohamad Azhar Ariffin, 47, masing-masing diikat jamin sebanyak RM30,000 dengan dua penjamin beserta sembilan syarat tambahan.
-
-Beliau berkata pada peringkat ini, prinsip undang-undang menetapkan bahawa ketiga-tiga tertuduh dianggap tidak bersalah sehingga kesalahannya dibuktikan di mahkamah.
-
-“Saya tahu ada pihak yang akan sukar menerima keputusan ini… kepada para pelajar, ibu bapa dan guru yang terjejas, saya ingin menegaskan bahawa keputusan untuk memberikan jaminan kepada tertuduh bukan bermakna mereka didapati tidak bersalah.
-
-“Ia juga bukan bermakna tiada sebarang kesalahan telah berlaku, atau segala usaha keras anda tidak dihargai atau perasaan anda dipandang sepi,” katanya.
-
-Raja Ahmad Mohzanuddin Shah juga berkata keputusan itu hanya bermaksud tertuduh dibenarkan menunggu hari perbicaraan di rumah dengan mematuhi syarat-syarat yang ketat berbanding berada di penjara selaras dengan prinsip undang-undang yang menganggap setiap tertuduh tidak bersalah sehingga dibuktikan sebaliknya.
-
-Beliau berkata dalam hal ini, pertuduhan terhadap mereka kekal dan prosiding perbicaraan akan diteruskan.
-
-Hakim itu berkata jika pendakwaan berjaya membuktikan kesnya, kesemua tertuduh akan disabitkan dan dijatuhi hukuman mengikut peruntukan undang-undang namun sekiranya pendakwaan gagal berbuat demikian, mereka akan dibebaskan.
-
-“Dalam apa jua keadaan, kebenaran akan ditentukan di mahkamah berdasarkan bukti dan bukannya spekulasi… itulah perlindungan sama yang diberikan oleh undang-undang kepada setiap individu.
-
-“Perlu juga difahami kelewatan hanya akan memanjangkan penderitaan semua pihak yang terlibat… justeru itu, saya memohon agar Mahkamah Sesyen menimbangkan untuk menetapkan tarikh perbicaraan lebih awal supaya kes ini dapat diputuskan secepat mungkin mengikut lunas keadilan, dan buat pelajar yang bakal menduduki semula peperiksaan pada Januari 2027, saya mendoakan agar anda beroleh kejayaan,” katanya.
-
-Berkaitan jaminan, beliau mengarahkan kesemua tertuduh agar menyerahkan pasport dan dokumen perjalanan lain kepada Mahkamah Sesyen, melaporkan diri secara bersemuka di balai polis berhampiran tempat tinggal masing-masing setiap dua minggu serta tidak membuat sebarang hantaran, menerbitkan atau memberikan sebarang komen berhubung fakta kes itu di media sosial atau kepada pihak media.
-
-“Mereka tidak boleh, sama ada secara langsung atau tidak, menghubungi, mengugut atau mengganggu mana-mana saksi pendakwaan, saksi lain atau pengadu yang terlibat dalam siasatan berkaitan; tidak boleh berkomunikasi dengan mana-mana tertuduh berhubung fakta kes kecuali melalui atau dengan kehadiran peguam.
-
-“Mereka juga tidak dibenarkan memasuki mana-mana kawasan sekolah, pusat peperiksaan atau premis pihak berkuasa peperiksaan sehingga peperiksaan ulangan kertas SPM pada Januari 2027 selesai; mereka juga hendaklah menetap di alamat seperti yang dinyatakan dalam afidavit masing-masing dan memaklumkan secara bertulis kepada pegawai penyiasat sekiranya berlaku sebarang perubahan alamat,” katanya.
-
-Raja Ahmad Mohzanuddin Shah juga berkata ketiga-tiga pemohon dilarang mengganggu, mengubah atau memusnahkan sebarang bukti berkaitan pertuduhan terhadap mereka, selain tidak dibenarkan meninggalkan Malaysia tanpa kebenaran mahkamah dan diwajibkan hadir ke Mahkamah Sesyen atau mana-mana prosiding berkaitan pada setiap tarikh yang ditetapkan tanpa gagal.
-
-Pendakwaan dikendalikan Timbalan Pendakwa Raya Datuk Badius Zaman Ahmad yang dibantu oleh Muhammad Zaki Abdul Kudos, Nor Azizah Aling, Nadia Mohd Izhar, Nasrul Hadi Abdul Ghani dan Yassinnisa Begam Seeni Mohaideen.
-
-Arivalagan diwakili peguam R. Babu Raj, Surinder Singh, Logaprieyan Arichandran serta Ashwini Sree Subramaniam, peguam Jeremiah Lawrence mewakili Anbananthan manakala Mohamad Azhar diwakili peguam Siti Salwa Jaafar.
-
-Terdahulu, pembelaan berhujah bahawa kesemua tertuduh wajar diberikan jaminan atas alasan mereka tidak mempunyai rekod jenayah, memberikan kerjasama sepanjang siasatan dan tiada risiko melarikan diri atau mengganggu saksi, selain membangkitkan faktor kesihatan dua pemohon yang memerlukan rawatan susulan.
-
-Bagaimanapun, Nasrul Hadi membantah permohonan jaminan atas alasan kes itu adalah serius kerana membabitkan kebocoran lapan kertas peperiksaan yang menjejaskan lebih 400,000 calon dan siasatan lanjut masih dijalankan.
-
-Beliau juga berhujah kemudahan rawatan di penjara adalah mencukupi bagi memenuhi keperluan kesihatan pemohon dan jika jaminan dibenarkan, pendakwaan mencadangkan jumlah melebihi RM50,000 bagi setiap pertuduhan serta beberapa syarat tambahan.
-
-Ketiga-tiga guru, yang masing-masing berdepan lapan pertuduhan dan dihadapkan ke Mahkamah Sesyen pada 7 Dis lepas, mengaku tidak bersalah melakukan perbuatan itu di bilik kebal Sekolah Menengah Kebangsaan Pinji, Jalan Pasir Puteh di sini antara 16 hingga 30 Nov lepas mengikut Seksyen 8(1)(d)(iii) Akta Rahsia Rasmi 1972.
-
-Jika sabit kesalahan, mereka berdepan hukuman penjara minimum setahun dan maksimum tujuh tahun.
-
-Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyifatkan fakta dalam kes itu sebagai luar biasa dan menjadi topik perbincangan seluruh negara. – TVS
-
-
----
 ### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
 
 *2026-12-22 03:18｜Bong Yi Sien*
@@ -235,30 +183,6 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
 
 在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
-
-
----
-### 沈桂贤：国选或提前举行 砂须做好准备
-
-*2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
-
-（古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
-
-他表示，根据法律规定，一旦全国大选举行，砂也必须参与，并不能获得豁免。
-
-“国会本届5年任期预计将在明年这个时候届满。因此，无论如何，明年这个时候都有可能举行全国大选。”
-
-他指出，全国大选究竟会提前举行，还是稍后举行，仍取决于政局的发展，但砂拉越必须做好充分准备。
-
-沈桂贤昨晚出席古晋浮罗岸大白猫雕像圣诞及元旦新装推介仪式后，接受媒体访问时，如是表示。
-
-另一方面，沈桂贤认为，联邦政局的变化未必会立即影响砂争取卫生自主权的进程。
-
-他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
-
-他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
 
 
 ---
@@ -351,6 +275,30 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 他也澄清，过去更换节庆服装时若出现轻微延误，并不代表市政局不尊重其他节庆，而是制作及调整过程需要时间。
 
 黄鸿圣补充，每逢不同节庆更换大白猫雕像服装，都需要发挥创意，让每套设计各具特色，同时呈现砂丰富多元的节庆文化。
+
+
+---
+### 沈桂贤：国选或提前举行 砂须做好准备
+
+*2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
+
+（古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
+
+他表示，根据法律规定，一旦全国大选举行，砂也必须参与，并不能获得豁免。
+
+“国会本届5年任期预计将在明年这个时候届满。因此，无论如何，明年这个时候都有可能举行全国大选。”
+
+他指出，全国大选究竟会提前举行，还是稍后举行，仍取决于政局的发展，但砂拉越必须做好充分准备。
+
+沈桂贤昨晚出席古晋浮罗岸大白猫雕像圣诞及元旦新装推介仪式后，接受媒体访问时，如是表示。
+
+另一方面，沈桂贤认为，联邦政局的变化未必会立即影响砂争取卫生自主权的进程。
+
+他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
+
+他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
 
 
 ---

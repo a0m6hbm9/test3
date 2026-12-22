@@ -3380,7 +3380,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 

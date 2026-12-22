@@ -1,3 +1,13 @@
+### Syrian mother, daughter stuck at Munich Airport amid asylum dispute
+
+*2026-12-22 15:24*
+
+The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.
+
+標籤：News
+
+
+---
 ### Can West fend off North Korea's cryptocurrency hackers?
 
 *2026-12-22 14:39*
@@ -112,7 +122,7 @@ Warming waters could make it harder to keep farmed salmon healthy. What does tha
 
 *2026-12-22 07:08*
 
-New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations. DW has more.
+New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations.
 
 標籤：News
 
@@ -185,16 +195,6 @@ Icelandic authorities have killed two polar bears, believed to be a mother and h
 Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges. These involved drugging and raping his ex-wife in a case that had similarities to the abuse endured by Gisele Pelicot.
 
 標籤：News
-
-
----
-### Why Asia continues to struggle with deadly mining accidents
-
-*2026-12-21 13:44*
-
-From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.
-
-標籤：World
 
 
 ---

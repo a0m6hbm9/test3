@@ -28,11 +28,11 @@ US intelligence believes Russia was involved in the explosions that caused exten
 
 
 ---
-### Shelter indoors bushfire warning for Launceston suburb
+### Bushfire threat to Launceston suburbs on Tasmania's hottest day since 2020
 
 *2026-12-22 12:31*
 
-A warning for people to take shelter indoors has been issued to people in a suburban area Launceston due to a bushfire threat.
+Some residents living less than 5 kilometres from Launceston's CBD were told a bushfire threat was imminent and it was too late to leave overnight.
 
 標籤：Bushfires
 

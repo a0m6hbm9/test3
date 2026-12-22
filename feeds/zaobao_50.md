@@ -56,11 +56,11 @@ SMRT星期二（12月22日）向媒体介绍了新厂使用的全新车轮镟修
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29f83a4ba5e333fe6d101098f6713c69badb4cf73052a6e42816730468ec3a4d&q=75"></div><p align="center"><em>汤东线与市区线三新站 12月26日中午12时开始载客</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa753954539bf847ee6a658eb532171545b1fc2884a893a7bc0fbb37dfefedf36&q=75"></div><p align="center"><em>有了车轮磨损预测模型，图中的SMRT汤东线列车工程维修副经理戴安娜从电脑屏幕便可看到哪些车轮需要维修，无须逐一检查每个轮子的状态。（李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa753954539bf847ee6a658eb532171545b1fc2884a893a7bc0fbb37dfefedf36&q=75"></div><p align="center"><em>有了车轮磨损预测模型，图中的SMRT汤东线列车工程维修副经理蒂雅娜从电脑屏幕便可看到哪些车轮需要维修，无须逐一检查每个轮子的状态。（李冠卫摄）</em></p>
 
 此前，维修工程师每三个星期须对列车轮子进行例行检修。汤东线共有91列列车，每列有四个车厢、共32个轮子。据介绍，预测模型让每列列车的轮子维修时间减少约两小时。
 
-SMRT汤东线列车工程维修副经理戴安娜（25岁）说，SMRT团队在中国广州地铁集团的帮助下，开发出这套车轮磨损预测模型。“借助全新的车轮磨损预测模型，我们可以精准掌握轮子的状态，不仅能及早发现磨损迹象，还能预判何时需要进行维修，不必只依赖固定的维修周期。”
+SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在中国广州地铁集团的帮助下，开发出这套车轮磨损预测模型。“借助全新的车轮磨损预测模型，我们可以精准掌握轮子的状态，不仅能及早发现磨损迹象，还能预判何时需要进行维修，不必只依赖固定的维修周期。”
 
 市区线方面， 新捷运 工程团队面临的主要挑战是如何将锡林站、双溪勿洛站和新车厂安全地接入现有的无线通信系统网络。
 
@@ -1014,6 +1014,36 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 
 ---
+### 翡翠精致餐饮公司违反税务规定被罚款1250元
+
+*2026-12-22 22:59｜王阳发*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe10baef3affca41b2c7545262a6adc0a49fa85edfffa1a693c1fd3713ca14ab0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>翡翠餐饮集团旗下的其他子公司也陷入困境。图为裕廊坊（Jurong Point）分店，自今年9月18日起停止营业。 （档案照片）</em></p>
+
+翡翠餐饮集团 （Crystal Jade）旗下子公司翡翠精致餐饮（Crystal Jade Fine Dining）因未提交2025估税年度的完整 所得税 申报表，于星期二（12月22日）被 罚款 1250元。
+
+《海峡时报》星期二报道说，公司律师请求将案件延期四周，以便公司能与税务代理人完成税务申报的整理工作，但法官驳回这一请求。
+
+法官在法院指出：“这个案件自5月起便已在系统中（进入司法程序）。此前，我已经准予过一次最终延期，让公司去完成税务申报事宜。”
+
+如果公司未能缴纳罚款，当局有权扣押并出售公司的财产以收回未付金额。
+
+翡翠精致餐饮公司首席执行官苏伊凡（译音，Ivan Swa）于10月27日出庭，代表公司面对税务指控。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8980ebb3bf077b615a6e281fb439bb12190ccbbfff04af01884226038460b4c1&q=75"></div><p align="center"><em>翡翠餐饮被接管等于关店吗？一文看懂接管是什么</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35c6f559c2361c11cb5bec7fc52fd20efc8744e0cf91dcdb59dcb1b1ecfa4ed4&q=75"></div><p align="center"><em>翡翠餐饮集团重组关闭四家分店 120个工作岗位受影响</em></p>
+
+这家翡翠餐饮集团的子公司于5月首次在《所得税法》下，被指控未能在2025年11月30日之前提交完整的2025估税年所得税申报表。
+
+翡翠餐饮集团旗下的其他子公司也陷入困境。
+
+自10月起，人力部一直在调查这家中餐集团的集团中央厨房运营方翡翠食品制造公司（Crystal Jade Food Manufacturing），原因涉及可能违反《雇佣法令》中有关薪资的规定。这个中央厨房已于10月5日关闭。
+
+標籤：翡翠餐饮集团、罚款、所得税、国家法院
+
+
+---
 ### 大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明
 
 *2026-12-22 22:39｜李蕙心*
@@ -1309,40 +1339,6 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 忧通胀利率与经济放缓 房地产业者看淡下来半年市场
 
 標籤：豪宅、房地产、回顾与展望、优质洋房、私宅、人工智能、楼市
-
-
----
-### 评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景
-
-*2026-12-22 18:28｜李蕙心*
-
-评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F541100f2edd3aafa5ec813fa34ebf2ca467f68d621d9af444cc6ea26a7b6acf8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-评股论经：恒荣集团（Ever Glory United Holdings）
-
-恒荣集团在12月1日宣布赢得1亿1000万元的订单，把今年来累计的新增订单总额推高至5亿1000万元。我们因此将集团2026财年的新增订单预测，上调6%至6亿9000万元。
-
-我们持续看好集团的盈利前景，因为集团截至11月26日的订单额达到11亿3000万元，创下历史新高。这将能支撑集团盈利直至2028财年。
-
-虽然集团在香港第二上市，可能导致每股盈利被稀释，但我们认为，即使如此，集团依然能在2025财年至2028财年的核心每股盈利取得26%的复合年增长率（CAGR）。
-
-我们重申“增持”评级和1.10元的目标价。（中国银河证券国际）
-
-评股论经：星展研究推荐买入冬海并提高目标价
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F155d7b13b5851de98bb5761decd5a70bb627d43589d1eb1ce4d87c599983060d&q=75"></div>
-
-评股论经：兴业对城市发展维持买入评级 但下调目标价14%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c3653957efb898def3e87f47c65dd042ddd65d01239b1a64bd43af72f9fa66&q=75"></div>
-
-美拟收紧晶片管制拖累亚股 海指尾盘回升收涨0.2%
-
-AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
-
-標籤：评股论经
 
 
 ---

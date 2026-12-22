@@ -54,19 +54,37 @@ Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪�
 ---
 ### 黎智英入院｜傳肝臟發炎入院　警流動指揮車泊瑪麗醫院　政府：保障私隱不予透露
 
-*2026-12-22 12:33｜更新：2026-12-22 12:33｜集誌社記者*
+*2026-12-22 12:33*
 
 據了解，被判囚 20 年、79 歲的前壹傳媒創辦人黎智英，因肝臟問題而被送往瑪麗醫院接受治療，情況穩定。政府發言人回覆傳媒查詢指，個別在囚人士私隱，懲教署會依法保障不予透露。
 
+據了解數日前入院 非網傳「危急」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0367-1024x701.jpeg"></div><p align="center"><em>Image 1</em></p>
+
 據了解，黎智英近日身體情況有變，要特別照顧，已入院數日，情況不是網上所傳的「危急」。瑪麗醫院羈留病房所在的樓層，有警員駐守，有人員身穿防彈背心。記者今早（22日）於瑪麗醫院觀察，K 座大樓外停車場停泊了衝鋒車、警方流動指揮車，大樓外亦有便衣警員戒備。
+
+《星島》引述消息指肝發炎情況穩定
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0378-1024x695.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 黎智英患病送院消息，最早於昨日在網上流傳，指其情況「危急」。《明報》昨日下午拍攝到瑪麗醫院，有大批警員駐守戒備，阻止記者拍攝外，亦登記在場記者資料。《星島日報》引述消息指，「近日有在囚人士因懷疑肝臟發炎，送往外間醫院接受診治，情況穩定」。
 
+政府發言人：在囚人私隱不予透露
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0383-1024x649.jpeg"></div><p align="center"><em>Image 3</em></p>
+
 政府發言人回覆該傳媒查詢指，凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。發言人又指，懲教署一直嚴格按照法律規定，確保羈押環境安全、人道、合適和健康，包括合適和適時的醫療支援等。
+
+如有需要會轉介公立醫院跟進
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0385-1024x672.jpeg"></div><p align="center"><em>Image 4</em></p>
 
 發言人續稱，所有懲教院所都設有醫院或診療室，由衞生署派駐的醫生和擁有護理資格的懲教人員提供 24小時醫療服務。如醫生認為有醫療需要，會轉介個別在囚人士到公立醫院作進一步檢查及適當跟進。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222053507im_/https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg?w=800&quality=75"></div>
+有眼疾、血壓高、脾臟腫大等
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg"></div><p align="center"><em>Image 5</em></p>
 
 現年 79 歲的黎智英因「串謀勾結外國勢力」罪成，今年二月被判囚 20 年。法官在判詞曾透露其健康狀況，包括患有右眼眼疾、血壓高、體重下降、心悸、脾臟腫大等，亦曾表示牙痛、背痛、腰痛。黎在自 2025 年 9 月起，再出現聽力減退、甲溝炎和甲床剝離等情況。法官在量刑時亦表明，已考慮黎特健康因素，以及預料黎在獄中死亡的預期（prospect of dying in prison)。
 
@@ -74,9 +92,7 @@ Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222053507im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：黎智英
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 6</em></p>
 
 
 ---
@@ -142,30 +158,6 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 
 ---
-### 寒冷天氣｜大帽山晚上錄得-0.5度　運輸署因寒冷閉大帽山道
-
-*2026-12-21 08:28｜更新：2026-12-21 08:55｜集誌社記者*
-
-寒流下，天文台今（21日）早錄得九度，連續第二日創入冬以來新低，大帽山昨（20日）晚一度錄得-0.5 度，運輸署今凌晨指，因寒冷天氣，全線封閉大帽山道。警員在山腳設路障，不准車輛及步行行山的市民進入。
-
-寒冷天氣警告由周六（19日）生效至今，昨（20日）晚上九至十時許，大帽山錄得最低氣温 -0.5 度，是 2024 年 1 月 24 日以來，首次再降至冰點。
-
-運輸署今日凌晨零時 52 分宣布，因寒冷天氣，大帽山道來回方向，近荃錦公路的全線封閉。已上山的車輛，警方呼籲離開。除了要在大帽山上班的人車之外，其餘的都不准進入。有行山市民也不能進入。記者清晨在山腳以温度計錄得，氣温約 2 度。早上七時許，天文台錄得大帽上約 3.2 度；大老山約 3.5 度；昂坪約 3 度。
-
-十年前的一月，寒流下大帽山結霜，當時不少市民到大帽山、飛鵝山體驗結霜，結果因地面冰凍濕滑，逾 200 人被困，消防上山救援時，也因地面跣腳，拯救困難。
-
-天氣再凍，習慣了晨泳的市民，仍然無懼冷鋒，破曉時分，一躍入海，與寒流共舞。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261221010321im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：天氣
-
-
----
 ### 寒冷天氣警告｜早上 10.3 度　入冬以來最低温　寵物也保暖
 
 *2026-12-20 17:47｜更新：2026-12-20 17:50｜集誌社記者*
@@ -176,7 +168,7 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220101011im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220101011im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：圖輯
 
@@ -184,17 +176,41 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 ---
 ### 圖輯｜又到聖誕
 
-*2026-12-19 17:13｜更新：2026-12-19 18:35｜集誌社記者*
+*2026-12-19 17:13*
 
 又到聖誕，又到聖誕⋯⋯普天同慶的聖誕節，聖誕老人偷偷爬入學校、鹿車「闖進」文化中心、外星人「佔領」了聖誕樹、街舖的聖誕裝飾熱賣，冬日的街頭，可有感受到聖誕氣氛？
 
----
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1024x654.jpeg"></div><p align="center"><em>Image 1</em></p>
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9502-20261218yik-YIK_9456_2-1024x684.jpeg"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261220192348im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9504-20261215yik-YIK_8808_2-1024x666.jpeg"></div><p align="center"><em>Image 3</em></p>
 
-標籤：圖輯、聖誕節
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9505-20261214yik-YIK_8348_2-1024x695.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9503-20261215yik-YIK_8640_2-1024x684.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9506-20261214yik-YIK_8035_2-1024x695.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9507-20261214yik-YIK_8057_2-1024x714.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9508-20261214yik-YIK_8381_2-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9509-20261214yik-YIK_8410_2-1024x708.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9510-20261215yik-YIK_8672_2-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9511-20261215yik-YIK_8749_2-1024x681.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9512-20261215yik-YIK_8820_2-1024x701.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9513-20261218yik-YIK_9240_2-1024x687.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9514-20261218yik-YIK_9331_2-1024x695.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>
 
 
 ---

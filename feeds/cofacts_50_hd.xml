@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T14:08:19.773000+00:00</updated>
+  <updated>2026-12-22T15:44:57.155000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/10o2vgtxbjoyq</id>
+    <title>《法淨水》</title>
+    <updated>2026-12-22T15:44:57.155000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>《法淨水》
+</p>
+<p>去農藥蔬果潔淨乳
+</p>
+<p>(可以喝的清潔液)
+</p>
+<p>家庭主婦、小吃店、餐廳老闆的最愛。
+</p>
+<p>產品特色：
+</p>
+<p>(1) 能有效去除蔬果、米、肉類與海鮮上的農藥、細菌、蟲卵、添加劑及異味，讓食材潔淨保鮮、風味提升，吃得更安心健康。
+</p>
+<p>(2) 洗過蔬果的水，可以留下來擦地板，及澆灑蔬菜，果樹，可以防止蟲害及潔淨土壤，而且環保無毒，讓蔬菜生長更茂盛漂亮。
+</p>
+<p>商品詳情及訂購連結
+</p>]]></content>
+    <link href="https://cofacts.tw/article/10o2vgtxbjoyq"/>
+    <summary>《法淨水》</summary>
+    <published>2026-12-22T15:44:57.155000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2z0tqyx1omefy</id>
     <title>https://line.me/ti/g2/hqA0kJ_RWMis5Kf41kndMQ5xLdLBL9FGilRRHg?utm_source=invitati…</title>
@@ -1302,18 +1329,5 @@
     <link href="https://cofacts.tw/article/1fktk29rmzh8f"/>
     <summary>https://www.facebook.com/share/v/1FJ817hByc/</summary>
     <published>2026-12-22T05:03:41.527000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/tm8jhajch8jv</id>
-    <title>https://www.facebook.com/share/v/1D6bPJQdy3/</title>
-    <updated>2026-12-22T04:48:44.064000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1D6bPJQdy3/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/tm8jhajch8jv"/>
-    <summary>https://www.facebook.com/share/v/1D6bPJQdy3/</summary>
-    <published>2026-12-22T04:48:44.064000+00:00</published>
   </entry>
 </feed>

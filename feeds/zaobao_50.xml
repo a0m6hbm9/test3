@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-22T22:39:36+08:00</updated>
+  <updated>2026-12-22T22:59:23+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261222-10188558</id>
     <title>聚餐与节庆带动客流增约两成 餐饮业者：料将旺至元旦</title>
-    <updated>2026-12-22T21:56:06+08:00</updated>
+    <updated>2026-12-22T13:56:06+00:00</updated>
     <author>
       <name>陆佳丽</name>
     </author>
@@ -65,7 +65,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261222-10192516</id>
     <title>东海岸车厂周六全面运作 用电脑监测及早维修磨损地铁车轮</title>
-    <updated>2026-12-22T13:45:16+00:00</updated>
+    <updated>2026-12-22T15:50:42.805537+00:00</updated>
     <author>
       <name>吴佳芸</name>
     </author>
@@ -93,11 +93,11 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa753954539bf847ee6a658eb532171545b1fc2884a893a7bc0fbb37dfefedf36&q=75"/>
 </p>
-<p align="center"><em>有了车轮磨损预测模型，图中的SMRT汤东线列车工程维修副经理戴安娜从电脑屏幕便可看到哪些车轮需要维修，无须逐一检查每个轮子的状态。（李冠卫摄）</em>
+<p align="center"><em>有了车轮磨损预测模型，图中的SMRT汤东线列车工程维修副经理蒂雅娜从电脑屏幕便可看到哪些车轮需要维修，无须逐一检查每个轮子的状态。（李冠卫摄）</em>
 </p>
 <p>此前，维修工程师每三个星期须对列车轮子进行例行检修。汤东线共有91列列车，每列有四个车厢、共32个轮子。据介绍，预测模型让每列列车的轮子维修时间减少约两小时。
 </p>
-<p>SMRT汤东线列车工程维修副经理戴安娜（25岁）说，SMRT团队在中国广州地铁集团的帮助下，开发出这套车轮磨损预测模型。“借助全新的车轮磨损预测模型，我们可以精准掌握轮子的状态，不仅能及早发现磨损迹象，还能预判何时需要进行维修，不必只依赖固定的维修周期。”
+<p>SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在中国广州地铁集团的帮助下，开发出这套车轮磨损预测模型。“借助全新的车轮磨损预测模型，我们可以精准掌握轮子的状态，不仅能及早发现磨损迹象，还能预判何时需要进行维修，不必只依赖固定的维修周期。”
 </p>
 <p>市区线方面， 新捷运 工程团队面临的主要挑战是如何将锡林站、双溪勿洛站和新车厂安全地接入现有的无线通信系统网络。
 </p>
@@ -566,7 +566,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261222-10193322</id>
     <title>王毅：中国是欧洲的伙伴而不是对手</title>
-    <updated>2026-12-22T22:16:15+08:00</updated>
+    <updated>2026-12-22T14:16:15+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -601,7 +601,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261222-10192178</id>
     <title>美通过新法收紧对华晶片出口 中国商务部警告必将反制</title>
-    <updated>2026-12-22T22:02:19+08:00</updated>
+    <updated>2026-12-22T14:02:19+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -965,7 +965,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261222-10193314</id>
     <title>西班牙极右翼呼声党支持费霍任首相</title>
-    <updated>2026-12-22T22:27:58+08:00</updated>
+    <updated>2026-12-22T14:27:58+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1003,7 +1003,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261222-10193244</id>
     <title>泽连斯基：国产FP-7弹道导弹首次击中俄军事目标</title>
-    <updated>2026-12-22T22:17:04+08:00</updated>
+    <updated>2026-12-22T14:17:04+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1045,7 +1045,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261222-10193134</id>
     <title>日本福冈政坛爆公款私用丑闻 知事议会涉虚报</title>
-    <updated>2026-12-22T22:11:52+08:00</updated>
+    <updated>2026-12-22T14:11:52+00:00</updated>
     <author>
       <name>符祝慧</name>
     </author>
@@ -1400,9 +1400,52 @@
     <published>2026-12-22T19:45:41+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193365</id>
+    <title>翡翠精致餐饮公司违反税务规定被罚款1250元</title>
+    <updated>2026-12-22T22:59:23+08:00</updated>
+    <author>
+      <name>王阳发</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe10baef3affca41b2c7545262a6adc0a49fa85edfffa1a693c1fd3713ca14ab0%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>翡翠餐饮集团旗下的其他子公司也陷入困境。图为裕廊坊（Jurong Point）分店，自今年9月18日起停止营业。 （档案照片）</em>
+</p>
+<p>翡翠餐饮集团 （Crystal Jade）旗下子公司翡翠精致餐饮（Crystal Jade Fine Dining）因未提交2025估税年度的完整 所得税 申报表，于星期二（12月22日）被 罚款 1250元。
+</p>
+<p>《海峡时报》星期二报道说，公司律师请求将案件延期四周，以便公司能与税务代理人完成税务申报的整理工作，但法官驳回这一请求。
+</p>
+<p>法官在法院指出：“这个案件自5月起便已在系统中（进入司法程序）。此前，我已经准予过一次最终延期，让公司去完成税务申报事宜。”
+</p>
+<p>如果公司未能缴纳罚款，当局有权扣押并出售公司的财产以收回未付金额。
+</p>
+<p>翡翠精致餐饮公司首席执行官苏伊凡（译音，Ivan Swa）于10月27日出庭，代表公司面对税务指控。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8980ebb3bf077b615a6e281fb439bb12190ccbbfff04af01884226038460b4c1&q=75"/>
+</p>
+<p align="center"><em>翡翠餐饮被接管等于关店吗？一文看懂接管是什么</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35c6f559c2361c11cb5bec7fc52fd20efc8744e0cf91dcdb59dcb1b1ecfa4ed4&q=75"/>
+</p>
+<p align="center"><em>翡翠餐饮集团重组关闭四家分店 120个工作岗位受影响</em>
+</p>
+<p>这家翡翠餐饮集团的子公司于5月首次在《所得税法》下，被指控未能在2025年11月30日之前提交完整的2025估税年所得税申报表。
+</p>
+<p>翡翠餐饮集团旗下的其他子公司也陷入困境。
+</p>
+<p>自10月起，人力部一直在调查这家中餐集团的集团中央厨房运营方翡翠食品制造公司（Crystal Jade Food Manufacturing），原因涉及可能违反《雇佣法令》中有关薪资的规定。这个中央厨房已于10月5日关闭。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261222-10193365"/>
+    <summary>翡翠餐饮集团（Crystal Jade）旗下子公司翡翠精致餐饮（Crystal Jade Fine Dining）因未提交2025估税年度的完整所得税申报表，于星期二（12月22日）被罚款1250元。</summary>
+    <category term="翡翠餐饮集团"/>
+    <category term="罚款"/>
+    <category term="所得税"/>
+    <category term="国家法院"/>
+    <published>2026-12-22T22:59:23+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193345</id>
     <title>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</title>
-    <updated>2026-12-22T22:39:36+08:00</updated>
+    <updated>2026-12-22T14:39:36+00:00</updated>
     <author>
       <name>李蕙心</name>
     </author>
@@ -1453,7 +1496,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193201</id>
     <title>泰国“咖啡王”陈保焜家族向雀巢公司索赔千亿泰铢案败诉</title>
-    <updated>2026-12-22T22:04:45+08:00</updated>
+    <updated>2026-12-22T14:04:45+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1489,7 +1532,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-9897540</id>
     <title>美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高</title>
-    <updated>2026-12-22T22:02:16+08:00</updated>
+    <updated>2026-12-22T14:02:16+00:00</updated>
     <author>
       <name>王阳发</name>
     </author>
@@ -1524,7 +1567,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193030</id>
     <title>战争与贸易政策交织 2026年农产品市场市场现五大变局</title>
-    <updated>2026-12-22T22:02:11+08:00</updated>
+    <updated>2026-12-22T14:02:11+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1810,47 +1853,9 @@
     <published>2026-12-22T19:16:13+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10190451</id>
-    <title>评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景</title>
-    <updated>2026-12-22T12:48:31.314442+00:00</updated>
-    <author>
-      <name>李蕙心</name>
-    </author>
-    <content type="html"><![CDATA[<p>评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F541100f2edd3aafa5ec813fa34ebf2ca467f68d621d9af444cc6ea26a7b6acf8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p>评股论经：恒荣集团（Ever Glory United Holdings）
-</p>
-<p>恒荣集团在12月1日宣布赢得1亿1000万元的订单，把今年来累计的新增订单总额推高至5亿1000万元。我们因此将集团2026财年的新增订单预测，上调6%至6亿9000万元。
-</p>
-<p>我们持续看好集团的盈利前景，因为集团截至11月26日的订单额达到11亿3000万元，创下历史新高。这将能支撑集团盈利直至2028财年。
-</p>
-<p>虽然集团在香港第二上市，可能导致每股盈利被稀释，但我们认为，即使如此，集团依然能在2025财年至2028财年的核心每股盈利取得26%的复合年增长率（CAGR）。
-</p>
-<p>我们重申“增持”评级和1.10元的目标价。（中国银河证券国际）
-</p>
-<p>评股论经：星展研究推荐买入冬海并提高目标价
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F155d7b13b5851de98bb5761decd5a70bb627d43589d1eb1ce4d87c599983060d&q=75"/>
-</p>
-<p>评股论经：兴业对城市发展维持买入评级 但下调目标价14%
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c3653957efb898def3e87f47c65dd042ddd65d01239b1a64bd43af72f9fa66&q=75"/>
-</p>
-<p>美拟收紧晶片管制拖累亚股 海指尾盘回升收涨0.2%
-</p>
-<p>AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/singapore/story20261222-10190451"/>
-    <summary>评股论经：恒荣集团（Ever Glory United Holdings）</summary>
-    <category term="评股论经"/>
-    <published>2026-12-22T18:28:41+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193349</id>
     <title>国盟总秘书达基尤丁骑电单车发生意外 膝盖及手肘受轻伤</title>
-    <updated>2026-12-22T22:29:23+08:00</updated>
+    <updated>2026-12-22T14:29:23+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1882,7 +1887,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193300</id>
     <title>消息：所有巫统正副部长已提呈辞职信</title>
-    <updated>2026-12-22T22:20:17+08:00</updated>
+    <updated>2026-12-22T14:20:17+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1923,7 +1928,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193226</id>
     <title>国阵成员沙巴人团党否认退出团结政府</title>
-    <updated>2026-12-22T21:54:23+08:00</updated>
+    <updated>2026-12-22T13:54:23+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1962,7 +1967,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193185</id>
     <title>马国防长未表态辞职 幕僚已着手收拾办公室</title>
-    <updated>2026-12-22T21:46:04+08:00</updated>
+    <updated>2026-12-22T13:46:04+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>

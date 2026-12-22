@@ -1,3 +1,25 @@
+### 《法淨水》
+
+*2026-12-22 15:44｜Cofacts 真的假的（社群查核資料）*
+
+《法淨水》
+
+去農藥蔬果潔淨乳
+
+(可以喝的清潔液)
+
+家庭主婦、小吃店、餐廳老闆的最愛。
+
+產品特色：
+
+(1) 能有效去除蔬果、米、肉類與海鮮上的農藥、細菌、蟲卵、添加劑及異味，讓食材潔淨保鮮、風味提升，吃得更安心健康。
+
+(2) 洗過蔬果的水，可以留下來擦地板，及澆灑蔬菜，果樹，可以防止蟲害及潔淨土壤，而且環保無毒，讓蔬菜生長更茂盛漂亮。
+
+商品詳情及訂購連結
+
+
+---
 ### https://line.me/ti/g2/hqA0kJ_RWMis5Kf41kndMQ5xLdLBL9FGilRRHg?utm_source=invitati…
 
 *2026-12-22 14:08｜Cofacts 真的假的（社群查核資料）*
@@ -1041,11 +1063,3 @@ https://youtu.be/ZZbCyV_gbZo?si=8CLIaWl1a-sK0W4k
 *2026-12-22 05:03｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1FJ817hByc/
-
-
----
-### https://www.facebook.com/share/v/1D6bPJQdy3/
-
-*2026-12-22 04:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1D6bPJQdy3/

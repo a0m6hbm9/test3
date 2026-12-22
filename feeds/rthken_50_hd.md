@@ -1,3 +1,21 @@
+### China is Europe's partner, not rival: Wang Yi
+
+*2026-12-22 23:22｜Aaron Tam*
+
+added by RTHK
+
+China is Europe's partner, not rival: Wang Yi
+
+2026-12-22 HKT 23:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882504_1_20261222232301.jpg&q=75"></div>
+
+Wang Yi has expressed the hope that the EU will view China objectively and rationally. File photo: Reuters
+
+Foreign Minister Wang Yi on Tuesday spoke on the phone with the European Union's High Representative for Foreign Affairs and Security Policy Kaja Kallas, to discuss bilateral ties and exchange views on the situation in the Black Sea region, the Ukraine crisis and other issues. Wang expressed the hope that the EU will view China objectively and rationally, continue to see it as a partner and keep mutually beneficial cooperation at the heart of bilateral relations. He also stressed that China is a partner of Europe, not a rival. Wang noted that China has always viewed Europe as an important pole in a multipolar world and supported the EU in achieving strategic autonomy. (Xinhua)
+
+
+---
 ### Serbia factory blast death toll rises to 20
 
 *2026-12-22 22:42*
@@ -951,25 +969,5 @@ Lam Wing-wo says the cold weather has led to a spike in clinic visits. File phot
 Dr Lam Wing-wo speaks to Wallis Wang
 
 A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season. Speaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather. Holding indoor gatherings during the holiday might also increase the infection risk, he added. “The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said. “We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.” Lam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak. He said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab. Lam also said the cold weather had led to a spike in clinic visits in recent days. The falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies. Lam also warned of hypothermia among the elderly, especially those who live alone. If the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.
-
-Edited by Tony Sabine
-
-
----
-### HK stocks rise amid wait for US inflation direction
-
-*2026-12-21 10:59*
-
-added by RTHK
-
-HK stocks rise amid wait for US inflation direction
-
-2026-12-21 HKT 10:59
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882287_1_20261221105946.jpg&q=75"></div>
-
-The Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 in Hong Kong on Monday. File photo: RTHK
-
-Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. In Hong Kong, the benchmark Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 and moved on up to be 152 points up at one stage in early trading. The tech index was 17 points, or 0.49 percent, higher at 3,570 while the China enterprises index edged 10 points, or 0.14 percent, higher to 7,525. Up north, the Shanghai Composite Index opened down six points, or 0.17 percent, at 3,613. The Shenzhen Component Index opened up 17 points, or 0.16 percent, at 10,740 while the ChiNext Index opened up five points, or 0.24 percent, at 2,343. In Tokyo, the Nikkei opened 573 points, or 0.95 percent, higher at 61,055 and was 637 points up at one stage before lunch. In Seoul, the Kospi opened 62 points, or 1.21 percent, up at 5,212 before losing a bit of ground to be 42 points higher at one stage before noon. The tentative gains come as concerns over the AI boom are also unlikely to go away as the US House of Representatives is set to consider new export-control legislation aimed at cracking down on access to sensitive American technology. Lawmakers are still trying to call US Treasury Secretary Scott Bessent to testify on the Nvidia saga, though it is not clear if that will happen this week. "The [semiconductor] trade has come under the most pressure as the AI playbook faces intense scrutiny," wrote analysts at Citi in a note. "A hawkish Fed has added to the angst. "Interestingly, the combination of forces has resulted in a broadening bias away from tech and comm services but with a defensive leaning." Citi recommends being overweight communications, consumer discretionary and healthcare, while underweight energy, financials, consumer staples, materials and industrials. For bond markets, yields on 10-year US Treasuries held at 4.987 percent, having climbed almost 10 basis points last week as equities rallied. Two-year yields stood at 4.826 percent, after rising six basis points last week as the yield curve steepened and Federal Reserve officials kept up a hawkish drumbeat on inflation. Markets imply an 83 percent chance the Fed will hike rates again when it next meets on January 27, and are fully priced for a further 25 basis points by June. Those odds could change depending on what the Fed's favoured inflation measures show on Wednesday, with analysts expecting the core personal consumption index to rise 0.2 percent in November. That would nudge the annual rate up to 3.4 percent and further away from the Fed's target of two percent. "Inflation still above target with robust activity makes the bar high for the Fed to not hike in January," analysts at TD Securities said. They also said it would take a lot more than a pullback in Wall Street stocks to stop the central bank from acting. "The Fed is hyper-focused on inflation, and tighter financial conditions are necessary to quell price pressures," they added. "A declining stock market is a feature, not a bug." (Agencies)
 
 Edited by Tony Sabine

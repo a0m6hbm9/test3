@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-22T22:39:36+08:00</updated>
+  <updated>2026-12-22T23:29:51+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261222-10188558</id>
     <title>聚餐与节庆带动客流增约两成 餐饮业者：料将旺至元旦</title>
-    <updated>2026-12-22T21:56:06+08:00</updated>
+    <updated>2026-12-22T13:56:06+00:00</updated>
     <author>
       <name>陆佳丽</name>
     </author>
@@ -65,7 +65,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261222-10192516</id>
     <title>东海岸车厂周六全面运作 用电脑监测及早维修磨损地铁车轮</title>
-    <updated>2026-12-22T13:45:16+00:00</updated>
+    <updated>2026-12-22T15:50:42.805537+00:00</updated>
     <author>
       <name>吴佳芸</name>
     </author>
@@ -93,11 +93,11 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa753954539bf847ee6a658eb532171545b1fc2884a893a7bc0fbb37dfefedf36&q=75"/>
 </p>
-<p align="center"><em>有了车轮磨损预测模型，图中的SMRT汤东线列车工程维修副经理戴安娜从电脑屏幕便可看到哪些车轮需要维修，无须逐一检查每个轮子的状态。（李冠卫摄）</em>
+<p align="center"><em>有了车轮磨损预测模型，图中的SMRT汤东线列车工程维修副经理蒂雅娜从电脑屏幕便可看到哪些车轮需要维修，无须逐一检查每个轮子的状态。（李冠卫摄）</em>
 </p>
 <p>此前，维修工程师每三个星期须对列车轮子进行例行检修。汤东线共有91列列车，每列有四个车厢、共32个轮子。据介绍，预测模型让每列列车的轮子维修时间减少约两小时。
 </p>
-<p>SMRT汤东线列车工程维修副经理戴安娜（25岁）说，SMRT团队在中国广州地铁集团的帮助下，开发出这套车轮磨损预测模型。“借助全新的车轮磨损预测模型，我们可以精准掌握轮子的状态，不仅能及早发现磨损迹象，还能预判何时需要进行维修，不必只依赖固定的维修周期。”
+<p>SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在中国广州地铁集团的帮助下，开发出这套车轮磨损预测模型。“借助全新的车轮磨损预测模型，我们可以精准掌握轮子的状态，不仅能及早发现磨损迹象，还能预判何时需要进行维修，不必只依赖固定的维修周期。”
 </p>
 <p>市区线方面， 新捷运 工程团队面临的主要挑战是如何将锡林站、双溪勿洛站和新车厂安全地接入现有的无线通信系统网络。
 </p>
@@ -566,7 +566,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261222-10193322</id>
     <title>王毅：中国是欧洲的伙伴而不是对手</title>
-    <updated>2026-12-22T22:16:15+08:00</updated>
+    <updated>2026-12-22T14:16:15+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -601,7 +601,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261222-10192178</id>
     <title>美通过新法收紧对华晶片出口 中国商务部警告必将反制</title>
-    <updated>2026-12-22T22:02:19+08:00</updated>
+    <updated>2026-12-22T14:02:19+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -965,7 +965,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261222-10193314</id>
     <title>西班牙极右翼呼声党支持费霍任首相</title>
-    <updated>2026-12-22T22:27:58+08:00</updated>
+    <updated>2026-12-22T14:27:58+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1003,7 +1003,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261222-10193244</id>
     <title>泽连斯基：国产FP-7弹道导弹首次击中俄军事目标</title>
-    <updated>2026-12-22T22:17:04+08:00</updated>
+    <updated>2026-12-22T14:17:04+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1045,7 +1045,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261222-10193134</id>
     <title>日本福冈政坛爆公款私用丑闻 知事议会涉虚报</title>
-    <updated>2026-12-22T22:11:52+08:00</updated>
+    <updated>2026-12-22T14:11:52+00:00</updated>
     <author>
       <name>符祝慧</name>
     </author>
@@ -1400,9 +1400,52 @@
     <published>2026-12-22T19:45:41+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193365</id>
+    <title>翡翠精致餐饮公司违反税务规定被罚款1250元</title>
+    <updated>2026-12-22T22:59:23+08:00</updated>
+    <author>
+      <name>王阳发</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe10baef3affca41b2c7545262a6adc0a49fa85edfffa1a693c1fd3713ca14ab0%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>翡翠餐饮集团旗下的其他子公司也陷入困境。图为裕廊坊（Jurong Point）分店，自今年9月18日起停止营业。 （档案照片）</em>
+</p>
+<p>翡翠餐饮集团 （Crystal Jade）旗下子公司翡翠精致餐饮（Crystal Jade Fine Dining）因未提交2025估税年度的完整 所得税 申报表，于星期二（12月22日）被 罚款 1250元。
+</p>
+<p>《海峡时报》星期二报道说，公司律师请求将案件延期四周，以便公司能与税务代理人完成税务申报的整理工作，但法官驳回这一请求。
+</p>
+<p>法官在法院指出：“这个案件自5月起便已在系统中（进入司法程序）。此前，我已经准予过一次最终延期，让公司去完成税务申报事宜。”
+</p>
+<p>如果公司未能缴纳罚款，当局有权扣押并出售公司的财产以收回未付金额。
+</p>
+<p>翡翠精致餐饮公司首席执行官苏伊凡（译音，Ivan Swa）于10月27日出庭，代表公司面对税务指控。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8980ebb3bf077b615a6e281fb439bb12190ccbbfff04af01884226038460b4c1&q=75"/>
+</p>
+<p align="center"><em>翡翠餐饮被接管等于关店吗？一文看懂接管是什么</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35c6f559c2361c11cb5bec7fc52fd20efc8744e0cf91dcdb59dcb1b1ecfa4ed4&q=75"/>
+</p>
+<p align="center"><em>翡翠餐饮集团重组关闭四家分店 120个工作岗位受影响</em>
+</p>
+<p>这家翡翠餐饮集团的子公司于5月首次在《所得税法》下，被指控未能在2025年11月30日之前提交完整的2025估税年所得税申报表。
+</p>
+<p>翡翠餐饮集团旗下的其他子公司也陷入困境。
+</p>
+<p>自10月起，人力部一直在调查这家中餐集团的集团中央厨房运营方翡翠食品制造公司（Crystal Jade Food Manufacturing），原因涉及可能违反《雇佣法令》中有关薪资的规定。这个中央厨房已于10月5日关闭。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261222-10193365"/>
+    <summary>翡翠餐饮集团（Crystal Jade）旗下子公司翡翠精致餐饮（Crystal Jade Fine Dining）因未提交2025估税年度的完整所得税申报表，于星期二（12月22日）被罚款1250元。</summary>
+    <category term="翡翠餐饮集团"/>
+    <category term="罚款"/>
+    <category term="所得税"/>
+    <category term="国家法院"/>
+    <published>2026-12-22T22:59:23+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193345</id>
     <title>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</title>
-    <updated>2026-12-22T22:39:36+08:00</updated>
+    <updated>2026-12-22T14:39:36+00:00</updated>
     <author>
       <name>李蕙心</name>
     </author>
@@ -1453,7 +1496,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193201</id>
     <title>泰国“咖啡王”陈保焜家族向雀巢公司索赔千亿泰铢案败诉</title>
-    <updated>2026-12-22T22:04:45+08:00</updated>
+    <updated>2026-12-22T14:04:45+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1489,7 +1532,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-9897540</id>
     <title>美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高</title>
-    <updated>2026-12-22T22:02:16+08:00</updated>
+    <updated>2026-12-22T14:02:16+00:00</updated>
     <author>
       <name>王阳发</name>
     </author>
@@ -1524,7 +1567,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10193030</id>
     <title>战争与贸易政策交织 2026年农产品市场市场现五大变局</title>
-    <updated>2026-12-22T22:02:11+08:00</updated>
+    <updated>2026-12-22T14:02:11+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1810,47 +1853,9 @@
     <published>2026-12-22T19:16:13+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/finance/singapore/story20261222-10190451</id>
-    <title>评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景</title>
-    <updated>2026-12-22T12:48:31.314442+00:00</updated>
-    <author>
-      <name>李蕙心</name>
-    </author>
-    <content type="html"><![CDATA[<p>评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F541100f2edd3aafa5ec813fa34ebf2ca467f68d621d9af444cc6ea26a7b6acf8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p>评股论经：恒荣集团（Ever Glory United Holdings）
-</p>
-<p>恒荣集团在12月1日宣布赢得1亿1000万元的订单，把今年来累计的新增订单总额推高至5亿1000万元。我们因此将集团2026财年的新增订单预测，上调6%至6亿9000万元。
-</p>
-<p>我们持续看好集团的盈利前景，因为集团截至11月26日的订单额达到11亿3000万元，创下历史新高。这将能支撑集团盈利直至2028财年。
-</p>
-<p>虽然集团在香港第二上市，可能导致每股盈利被稀释，但我们认为，即使如此，集团依然能在2025财年至2028财年的核心每股盈利取得26%的复合年增长率（CAGR）。
-</p>
-<p>我们重申“增持”评级和1.10元的目标价。（中国银河证券国际）
-</p>
-<p>评股论经：星展研究推荐买入冬海并提高目标价
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F155d7b13b5851de98bb5761decd5a70bb627d43589d1eb1ce4d87c599983060d&q=75"/>
-</p>
-<p>评股论经：兴业对城市发展维持买入评级 但下调目标价14%
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2c3653957efb898def3e87f47c65dd042ddd65d01239b1a64bd43af72f9fa66&q=75"/>
-</p>
-<p>美拟收紧晶片管制拖累亚股 海指尾盘回升收涨0.2%
-</p>
-<p>AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/singapore/story20261222-10190451"/>
-    <summary>评股论经：恒荣集团（Ever Glory United Holdings）</summary>
-    <category term="评股论经"/>
-    <published>2026-12-22T18:28:41+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193349</id>
     <title>国盟总秘书达基尤丁骑电单车发生意外 膝盖及手肘受轻伤</title>
-    <updated>2026-12-22T22:29:23+08:00</updated>
+    <updated>2026-12-22T14:29:23+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1882,7 +1887,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193300</id>
     <title>消息：所有巫统正副部长已提呈辞职信</title>
-    <updated>2026-12-22T22:20:17+08:00</updated>
+    <updated>2026-12-22T14:20:17+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1923,7 +1928,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193226</id>
     <title>国阵成员沙巴人团党否认退出团结政府</title>
-    <updated>2026-12-22T21:54:23+08:00</updated>
+    <updated>2026-12-22T13:54:23+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1962,7 +1967,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261222-10193185</id>
     <title>马国防长未表态辞职 幕僚已着手收拾办公室</title>
-    <updated>2026-12-22T21:46:04+08:00</updated>
+    <updated>2026-12-22T13:46:04+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -2287,9 +2292,114 @@
     <published>2026-12-22T20:06:07+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/sports/story20261222-10192587</id>
+    <title>亚洲赛场屡创佳绩 新加坡帆船队岁末迎丰收</title>
+    <updated>2026-12-22T23:29:51+08:00</updated>
+    <author>
+      <name>陈芷馨</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0c52fc84e42be154d9f2376edca961a039157b441ca342db2e553c4bfa00d43%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>曾在2025年泰国东南亚运动会赢得男子乐观者型金牌的谢汉伟在男子ILCA 4级取得两项第一，为公开组第一名和亚洲排名第一。 （Sail Moments／ILCA Asia提供）</em>
+</p>
+<p>2026年即将步入尾声，新加坡帆船队仍在亚洲赛场乘风破浪。我国选手近期出战ILCA亚洲和公开锦标赛、风翼水翼亚洲杯和亚洲及大洋洲乐观者型型帆船锦标赛 ，并在多个组别取得亮眼成绩，展现我国帆船运动在不同项目及年龄层的竞争力。
+</p>
+<p>在12月16日至20日举行的第六届芭堤雅ILCA亚洲和公开锦标赛中，我国派出24名选手角逐，在公开组、亚洲排名及各年龄组别中合共斩获23枚奖牌。其中，曾在2025年泰国东南亚运动会赢得男子乐观者型金牌的谢汉伟在男子ILCA 4级取得公开组第一和亚洲排名第一。
+</p>
+<p>本届锦标赛共吸引来自19个国家的142名选手参赛，其中127人来自11个亚洲国家和地区。
+</p>
+<p>不仅是ILCA选手有好成绩，我国也派出10名风翼水翼（wingfoil）选手参加12月18日至20日在泰国中天海滩举行的首届X-15风翼水翼亚洲杯。其中，我国三位男将Ryo En Hua Bateman、马洛·皮舒瓦（Malo Pichoir）和Cyrus Chiam包揽了男子17岁以下（U17）组别的前三名。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270cbc75e6b266d3a00dcc55e80a0bd1ecc3a065f91075e82f1ef4279e8fa119&q=75"/>
+</p>
+<p align="center"><em>14岁的周佳惠在U17女子组斩获冠军，在公开组则获得亚军。（黄淇芳提供）</em>
+</p>
+<p>14岁的周佳惠则在U17女子组斩获冠军，在公开组则拿下亚军；在U17组男女总排名中则位居第二。
+</p>
+<p>对于自己取得的成绩，周佳惠说：“这次比赛的经历非常不真实，甚至有些梦幻。我对自己的成绩感到非常开心，也有些惊讶。
+</p>
+<p>“竞争异常激烈，赛场条件也是我过去较少遇到的。我几乎没有犯错的余地，每一个动作和决定都至关重要。我对自己的表现相当满意，也很感恩能与许多实力出众的选手同场竞技，让我从中学到不少新东西。”
+</p>
+<p>周佳惠在比赛中与来自中国的公开组冠军、U19世界冠军李雅娜竞争，能在第三回合战胜后者让她信心倍增。
+</p>
+<p>对于自己的未来目标，在美以美女子学校就读中二的她说：“我的下一个目标是在明年3月举行的香港世界杯中跻身前十，并在明年的世界锦标赛中取得前15名。我也希望能与队友们一起加深对风翼水翼的热爱，并激励更多人参与这项精彩的运动。”
+</p>
+<p>除此之外，在12月11日至19日举行的斯里兰卡亚洲及大洋洲团体对抗赛中，我国乐观者型帆船（optimist）队连续第三年夺冠。
+</p>
+<p>新加坡队一路击败斯里兰卡、印度和泰国队闯入决赛。面对与香港队的冠军争夺战，我国五名选手表现出色，最终以2比0胜出，成功卫冕。
+</p>
+<p>在一般竞赛（Fleet Racing）方面，在21个国家的131名选手中，三名新加坡女将Ashlyn Tham、陈安雅和Alyssa Wong还包揽女子组领奖台，这三人在总排名上也均跻身前十。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sports/story20261222-10192587"/>
+    <summary>2026年即将步入尾声，新加坡帆船队仍在亚洲赛场乘风破浪。我国选手近期出战ILCA亚洲和公开锦标赛、风翼水翼亚洲杯和亚洲及大洋洲乐观者型型帆船锦标赛 ，并在多个组别取得亮眼成绩，展现我国帆船运动在不同项目及年龄层的竞争力。</summary>
+    <category term="新加坡团队"/>
+    <category term="帆船"/>
+    <published>2026-12-22T23:29:51+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/sports/story20261222-10193119</id>
+    <title>欧盟成员国限制俄白运动员参赛 多项击剑赛事易地举办</title>
+    <updated>2026-12-22T23:01:24+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87c9e80c8b16c28bb56b0db5f1551559abd909b7c3d617290b163b2aab5224fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p align="center"><em>由于欧洲政府实施的限制措施，国际击剑联合会最终取消多国明年举办击剑比赛的资格。 （路透社）</em>
+</p>
+<p>（巴黎综合电）国际击剑联合会（FIE）星期二（12月22日）称，由于欧洲国家赛事主办方未能提供所要求的保证，已取消欧盟成员国2027年举办国际 击剑 赛事的资格，并宣布易地办赛。
+</p>
+<p>为回应俄罗斯对乌克兰发动的军事行动，欧盟近期对俄罗斯实施第22轮制裁。相关制裁包括禁止俄罗斯和盟友白罗斯的运动员在欧盟境内以国家名义参赛。
+</p>
+<p>在2028年洛杉矶 奥运会 临近之际，这也为俄白运动员能否参加欧盟境内的各项赛事增添变数。
+</p>
+<p>目前，法国、德国、意大利、匈牙利和保加利亚已失去原定于2027年1月至3月举行的成人世界杯及大奖赛，以及青少年世界杯赛事的主办权。保加利亚也被取消举办欧洲青年击剑锦标赛的资格。
+</p>
+<p>The International Fencing Federation (FIE) has moved quickly to secure new hosts for upcoming competitions, while maintaining their dates, so that all athletes can continue their season as planned. The new host locations were confirmed on 19 December by the FIE Executive… pic.twitter.com/0xNtCfRdxu
+</p>
+<p>国际击剑联合会指出，执委会已于12月19日批准赛事易地举行的安排。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2d53b9bcfeb3b016d7af54f4a9b17c56032827f38d884e394ea8a88c9280a09&q=75"/>
+</p>
+<p align="center"><em>国际滑冰总会：若禁俄中立运动员入境 相关国家或失主办权</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68c798e6d2174083788d31b4b5842f14a5ffe3efd3d95d030d0b5fc1faae1e2d&q=75"/>
+</p>
+<p align="center"><em>欧盟对俄运动员实施制裁 加剧国际体育界危机</em>
+</p>
+<p>临时主席侯赛尼（Abdelmoneim El Husseiny）说：“我们感谢接手主办权的新东道主击剑协会，在如此短的时间内作出安排，确保这些赛事能够如期举行，并让所有符合参赛资格的击剑运动员都能参与。”
+</p>
+<p>格鲁吉亚首都第比利斯将接手原定在巴黎和帕多瓦举行的男子花剑世界杯及男女佩剑世界杯，以及原定在保加利亚普罗夫迪夫举行的欧洲青年击剑锦标赛。
+</p>
+<p>其他赛事则分别改在巴西、埃及、中国、秘鲁和瑞士举行。至于原定在匈牙利布达佩斯举行的重剑大奖赛，目前尚未公布新的比赛地点。这些赛事的成绩将计入世界排名，而2028年洛杉矶奥运会的资格赛周期将于2027年4月1日正式展开。
+</p>
+<p>法国击剑联合会星期二证实，由于法国政府实施的限制措施，法国击剑联合会无法让俄罗斯和白罗斯运动员入境参赛。
+</p>
+<p>法国击剑联合会在声明上说道：“这项决定是基于国际击剑联合会对俄罗斯和白罗斯运动员参赛所提出的要求。法国击剑联合会此前已表明，无法满足这些要求。
+</p>
+<p>“在这种情况下，让俄罗斯和白罗斯运动员参赛，不仅与法国政府的立场（与欧盟立场一致）相抵触，也不符合他们入境法国的条件。”
+</p>
+<p>国际击剑联合会是首个恢复俄白运动员参赛资格的奥运项目国际体育组织，该会在2023年3月解除禁令。
+</p>
+<p>欧盟严格的制裁也曾直接影响其他在欧洲举办的击剑比赛。波兰曾取消原定于2023年4月在波兹南举行的女子花剑世界杯，而意大利则在2023年米兰世界击剑锦标赛期间，试图对来自俄罗斯和白罗斯的选手实施参赛限制。
+</p>
+<p>最初共有39名俄罗斯和白罗斯籍击剑运动员注册参加该赛事，但最终只有11人获意大利方面允许参赛。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sports/story20261222-10193119"/>
+    <summary>（巴黎综合电）国际击剑联合会（FIE）星期二（12月22日）称，由于欧洲国家赛事主办方未能提供所要求的保证，已取消欧盟成员国2027年举办国际击剑赛事的资格，并宣布易地办赛。</summary>
+    <category term="击剑"/>
+    <category term="俄乌关系"/>
+    <category term="俄乌战争"/>
+    <category term="欧盟"/>
+    <category term="俄罗斯"/>
+    <category term="白罗斯"/>
+    <category term="奥运会"/>
+    <published>2026-12-22T23:01:24+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/sports/story20261222-10193295</id>
     <title>西足总前会长强吻案 最高法院维持性侵罪成立裁决</title>
-    <updated>2026-12-22T22:16:26+08:00</updated>
+    <updated>2026-12-22T14:16:26+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -2323,7 +2433,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/sports/story20261222-10193104</id>
     <title>曼联两转会目标否认加盟可能 名宿鲁尼：难吸引新球员</title>
-    <updated>2026-12-22T21:59:34+08:00</updated>
+    <updated>2026-12-22T13:59:34+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -2781,118 +2891,6 @@
     <published>2026-12-22T10:24:36+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/sports/story20261222-10188897</id>
-    <title>粉碎转投美职联传言 内马尔与桑托斯续约至2027年底</title>
-    <updated>2026-12-22T12:48:31.314442+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8aa4c7fc25aeea262538a594b913d45170cdba0ad90c391a487c6e7a52da2e67%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>巴西球星内马尔与儿时效力的母队桑托斯续约至2027年底。 （法新社档案照）</em>
-</p>
-<p>（圣保罗法新电）桑托斯（Santos）星期一（12月21日）宣布，巴西球星 内马尔 （Neymar）已经将和球队的合同延长至2027年底。
-</p>
-<p>这位34岁的前锋去年重新加盟了他的儿时效力的母队桑托斯，并经历了一个表现强劲但同时饱受伤病困扰的2026赛季。
-</p>
-<p>内马尔此前曾传闻可能转会到美国职业足球大联盟（MLS），但他现在铁定留守桑托斯，随队自2021年以来首次征战南美解放者杯。
-</p>
-<p>这家巴西豪门发声明说：“这位桑托斯10号将继续用他在球场上的魔法愉悦全世界的球迷。新合同持续至2027年12月31日。”
-</p>
-<p>内马尔是巴西队历史最佳射脚，总共攻入80球；巴黎圣日耳曼（Paris Saint-Germain）在2017年从巴塞罗那（Barcelona）签下他所支付的2.22亿欧元（约3.09亿新元）至今仍是历史上最高的转会费。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fecda028fe34f7414b850875acde038c1891bbca95e0efaf462aa1664c957fb63&q=75"/>
-</p>
-<p align="center"><em>巴西球星内马尔：与姆巴佩失和被迫离开大巴黎</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33a1c198f5470191a6e8f0cc8399067b10664b3127aaaed72a7f72edb1b7324f&q=75"/>
-</p>
-<p align="center"><em>生涯进球破500大关 内马尔：绝非易事</em>
-</p>
-<p>桑托斯曾三度赢得南美解放者杯冠军这项南美洲顶级俱乐部赛事。
-</p>
-<p>其中两次胜利是在20世纪60年代初由球王比利率领下斩获的，而年轻的内马尔则在2011年率领球队夺得了第三座洲际冠军奖杯，随后于两年后前往欧洲。
-</p>
-<p>桑托斯在社交媒体上发布了一张内马尔坐在解放者杯奖杯旁的照片，并配文：“第四个冠军的梦想！我们出发吧。”
-</p>
-<p>内马尔在2026年联赛赛季中为桑托斯贡献了10个进球和4次助攻，但与此同时也受到了伤病的打击。
-</p>
-<p>桑托斯最终在国内联赛积分榜上排名第七，赢得了参加南美解放者杯初赛的席位。
-</p>
-<p>他们的洲际征程将于2月对阵智利的埃弗顿（Everton）时拉开帷幕。
-</p>
-<p>在今夏巴西队令人失望的世界杯征程以16强负于挪威告终后，内马尔已从国际足球赛事中退役。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sports/story20261222-10188897"/>
-    <summary>（圣保罗法新电）桑托斯（Santos）星期一（12月21日）宣布，巴西球星内马尔（Neymar）已经将和球队的合同延长至2027年底。</summary>
-    <category term="内马尔"/>
-    <category term="足球"/>
-    <category term="巴西"/>
-    <published>2026-12-22T10:11:10+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sports/story20261222-10188583</id>
-    <title>阿利松双响送圣诞大礼 10人维拉客挫切尔西迎英超12场不败</title>
-    <updated>2026-12-22T12:48:31.314442+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57d3223ae6fc6874df293c4b73a17d5f78bd4aa3a347cb5666634ae8ec346145%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>巴西前锋阿利松（中后白衣）包揽全场所有进球，包括一记精彩的抽射，助维拉惊险取胜。 （法新社）</em>
-</p>
-<p>（伦敦综合电）凭借20岁巴西边锋阿利松（Alysson）的梅开二度，下半场大部分时间以10人作战的阿斯顿维拉（Aston Villa）星期二（12月22日）在英超联赛的一场混战中，客场以2比0完胜切尔西（Chelsea），提前为主帅埃梅里（Emery）送上圣诞大礼。
-</p>
-<p>全取三分后，维拉将英超目前最长的连续不败纪录扩大至12场（其中六场为平局），积分达到25分，升至第七位，仅落后排名第四的利物浦（Liverpool）四分，并以两分优势反超排在第10位的切尔西。
-</p>
-<p>两周前在欧冠赛场逼平卫冕冠军巴黎圣日耳曼（PSG）、目前暂居欧冠第10位的维拉，展现出极强的韧性。埃梅里在赛后采访中说：“这就是我的圣诞礼物，也是我享受圣诞节的一天。当然，我的圣诞节也包括星期六对阵利兹（Leeds）的比赛。”
-</p>
-<p>他补充说：“今天我们踢了一场非常棒的比赛，这就是我们如何竞争、比赛，以及适应要求的典范。我对球员们的反应感到非常高兴，尤其是在红卡之后。”
-</p>
-<p>队长麦金（McGinn）也赞扬了球队的斗志：“比赛有点疯狂，但肯定非常精彩。中场休息时主教练就说下半场必须做好防守，我们咬紧牙关死守，我为小伙子们感到骄傲。”
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa03ebcf17c5b8768fbcca31b91d89cadb4e5055b21b23dccbc596ca6f53cd8ef&q=75"/>
-</p>
-<p align="center"><em>曼市财务违规案上诉听证会落幕 裁决料明年1月出炉</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc118bd231b1017cfc9fb4eb0066fffcbac259191d754e83866fd6ea656ab676e&q=75"/>
-</p>
-<p align="center"><em>客场0比4惨败布赖顿 伊普斯维奇解雇主帅奥尼尔</em>
-</p>
-<p>反观本赛季无缘欧洲赛场的“蓝军”切尔西，进攻火力虽猛，但防守不稳再次成为致命伤，本赛季至今已在联赛丢了29球。切尔西主帅阿隆索（Alonso）赛后坦言：“在第一个失球的情况上，我们原本可以处理得更好，做好防守并踢得更强硬是非常基本的事情。”
-</p>
-<p>阿隆索补充说，若其中一个被吹掉的进球有效，就可以极大提振球队士气。“今天注定不属于我们，我们必须向前看。前面的路还很长，今天只是前进道路上的一个小波折，我们需要继续努力。”
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5074fb0d6f9bcbf3a67b98b780da28e8416f73041578395098c675d17d40009&q=75"/>
-</p>
-<p align="center"><em>上半场攻入两球的取胜功臣阿利松（中右），在下半场逃过一场红卡，避免球队缺少两人作战。（路透社）</em>
-</p>
-<p>赛中，造访的维拉开场第九分钟便打破僵局。前切尔西前锋杰克逊（Jackson）在禁区边缘分球给麦金，后者随即妙传给左路的21岁瑞士中场曼赞比（Manzambi）。曼赞比传中至后门柱，阿利松力压佩普查瓦里亚（Chavarria）头球破门，攻破门将马丁内斯（Martinez）的十指关。
-</p>
-<p>尽管主队掌控大部分球权，但维拉的反击极具威胁，并在第37分钟扩大领先优势。
-</p>
-<p>曼赞比在左路突破埃斯特旺（Estevao）后送出本场第二次助攻，阿利松一脚劲射破门，攻入近两场比赛的第四球。
-</p>
-<p>易边后场上戏剧性与争议性十足。上半场表现沉寂的切尔西老将韦尔贝克（Welbeck）下半场初段曾将球送入网窝，但经视频助理裁判（VAR）核查后因越位在先被判无效。
-</p>
-<p>第55分钟，比赛局势发生转折。维拉中场若昂戈麦斯（Gomes）因鲁莽铲倒凯塞多（Caicedo），领到第二张黄卡被罚下场。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60f268494f9c33deaaf8e853cc2a6b2b3ed666c57a3006025d4410a1324af2be&q=75"/>
-</p>
-<p align="center"><em>梅开二度的阿利松（右下）因放倒查瓦里亚（左）一度领红卡，差点从英雄变成罪人。（路透社）</em>
-</p>
-<p>阿隆索随即换上帕尔默（Palmer）和伤缺两个月后复出的佩德罗（Pedro）加强攻势。不久后场上再起波澜，阿利松因放倒查瓦里亚一度被直接出示红卡，令维拉险些只剩九人应战。不过，主裁判约翰布鲁克斯（Brooks）经VAR提醒到场边观看回放后，认定这并非严重犯规，最终将红卡降级为黄卡。
-</p>
-<p>10分钟后，佩德罗近距离推射破门，看似为切尔西燃起追分希望，但VAR再次介入，因越位而判进球无效。切尔西全场轰出19次射门（维拉仅有八次）并获得八个角球（维拉为零），却始终未能攻破维拉的顽强防线，客队最终成功顶住长达10分钟的伤停补时，保住胜果。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sports/story20261222-10188583"/>
-    <summary>（伦敦综合电）凭借20岁巴西边锋阿利松（Alysson）的梅开二度，下半场大部分时间以10人作战的阿斯顿维拉（Aston Villa）星期二（12月22日）在英超联赛的一场混战中，客场以2比0完胜切尔西（Chelsea），提前为主帅埃梅里（Emery）送上圣诞大礼。</summary>
-    <category term="英超"/>
-    <category term="切尔西"/>
-    <category term="足球"/>
-    <published>2026-12-22T09:35:11+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261222-10188049</id>
     <title>活出无悔精彩人生 野生动物保育集团前总裁赖威敏离世</title>
     <updated>2026-12-22T12:48:31.314442+00:00</updated>
@@ -3116,24 +3114,24 @@
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261222-10190851</id>
-    <title>新柔地铁单程车资从新加坡出发新币9元 从新山出发9令吉</title>
-    <updated>2026-12-22T12:48:31.314442+00:00</updated>
+    <title>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</title>
+    <updated>2026-12-22T15:50:42.805537+00:00</updated>
     <author>
       <name>李庚洧</name>
     </author>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f8e5f32dbee0cfb445677005ff7ae51b3f53177541da8aaca466475588bc1d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><em>运营新柔地铁的新马联营公司RTS Operations星期二（12月22日）发文告，宣布新柔地铁单程票价。 （档案照片）</em>
+<p align="center"><em>运营新柔地铁的新马联营公司RTS Operations星期二宣布了新柔地铁的单程票价。 （档案照片）</em>
 </p>
-<p>即将在明年2月开通的 新柔地铁 ，单程车资从新加坡出发为新币9元，从新山出发为9令吉。
+<p>即将在明年2月开通的 新柔地铁 ，单程车资从新加坡出发为9新元，从新山出发为9令吉。
 </p>
-<p>运营新柔地铁（Rapid Transit System，简称RTS）的新马联营公司RTS Operations（简称RTSO）星期二（12月22日）发文告，宣布新柔地铁单程票价。
+<p>运营新柔地铁（Rapid Transit System，简称RTS）的新马联营公司RTS Operations（简称RTSO）星期二（12月22日）发文告，宣布新柔地铁的单程票价。
 </p>
-<p>文告指出，标准单程票价是在客流研究和财务模型分析的基础上，综合考虑预计乘客需求后制定的。
+<p>文告说，标准单程票价是在客流研究和财务模型分析的基础上，综合考虑了预计乘客需求后定下。文告没有说明是否会推出套票或优惠票。
 </p>
-<p>根据新柔地铁运营公司（RTSO）网站，新柔地铁的运营时间为每天清晨6时至午夜12时，列车在高峰时段约每四分钟一趟，非高峰时段则约每六分钟一趟。
+<p>乘客无需提前购票或预订座位，可在自动闸门直接感应付款，也可通过新柔地铁手机应用或网站购买电子车票，或是在现场自动售票机购买实体车票。
 </p>
-<p>新柔地铁原定今年底通车，但RTSO早前宣布，因需更多时间完成系统测试和试运行，以及取得独立安全认证和新马两国有关当局批准，预计明年2月才载客。
+<p>为方便乘客，兀兰北站的自动售票机接受新元纸币和硬币，新山武吉查卡站（Bukit Chagar）的自动售票机则接受令吉纸币和硬币。
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2&q=75"/>
 </p>
@@ -3143,12 +3141,30 @@
 </p>
 <p align="center"><em>新柔地铁通车后 从新山站出发须接受类似机场通关安检</em>
 </p>
-<p>RTSO由我国公共交通业者SMRT和马来西亚国家基础建设公司（Prasarana）合资成立。
+<p>根据RTSO网站，新柔地铁的运营时间为每天清晨6时至午夜12时；在高峰时段，列车约每四分钟一趟，非高峰时段则约每六分钟一趟。
 </p>
-<p>全长约四公里的新柔地铁，连接我国兀兰北站和马国武吉查卡站（Bukit Chagar），横跨柔佛海峡，车程仅约五分钟，每小时单向可承载1万人。
+<p>新柔地铁原定今年底通车，RTSO后来宣布，需更多时间来完成系统测试和试运行，以及取得独立安全认证和新马两国有关当局的批准，因此预计明年2月才开始载客。
+</p>
+<p>RTSO由我国公共交通业者 SMRT 和马来西亚国家基础建设公司（Prasarana）合资成立。
+</p>
+<p>新柔地铁全长约四公里，连接兀兰北站和新山武吉查卡站，横跨柔佛海峡，车程仅约五分钟，每小时单向可承载1万人。
+</p>
+<p>在新加坡工作已八年的马来西亚籍软件工程师张正男（32岁），每天早上从新山搭巴士过堤上班，车费加起来约2.3新元，下班回家时搭马来亚铁道公司运营的地不佬接驳火车（Shuttle Tebrau），因是马国人，车票是5令吉（约1.5新元）。
+</p>
+<p>新柔地铁的车资宣布后，他直呼单程票价9新元贵了些，比之前预期的高许多。马国交通部长陆兆福今年2月曾说，新柔地铁的单程票价预计介于5新元至7新元，比开车前往新加坡划算。
+</p>
+<p>张正男目前的打算是继续搭巴士。“我希望新柔地铁通车后，搭巴士的人会少一些。”
+</p>
+<p>本地公务员黄嘉敏（29岁）每月至少到新山游玩一次，通常搭乘地不佬接驳火车。她说，星期六早上从新加坡出发、星期天下午返新的车票特别抢手，每每开售几分钟就售罄，因此她每次得准备好第一时间抢票。
+</p>
+<p>从新加坡搭乘地不佬接驳火车前往新山，单程票价约16令吉（约5新元）；从新山返回新加坡为5令吉（约1.5新元）。知道新柔地铁从新加坡出发的票价，黄嘉敏的第一反应是：“比火车票贵了近一倍！”
+</p>
+<p>不过，她说，如果新柔地铁更快、更方便，也不用特地抢票，她不介意多付一些。
+</p>
+<p>在新加坡工作了20年的程序员曾金峰（50岁）认为，新柔地铁的票价合理，但像他这样住得离关卡较远的通勤者，估计仍会选择骑电单车或开车往返。
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/singapore/story20261222-10190851"/>
-    <summary>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为新币9元，从新山出发为9令吉。</summary>
+    <summary>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为9新元，从新山出发为9令吉。</summary>
     <category term="新柔地铁"/>
     <category term="SMRT"/>
     <category term="车资"/>
