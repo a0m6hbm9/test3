@@ -92,7 +92,7 @@
 
 *2026-12-21 10:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T164216.378.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T164216.378.png?w=800&ssl=1&quality=75"></div>
 
 （古晋21日讯）针对国阵决定退出团结政府，砂盟妇女组主席拿督斯里花蒂玛阿都拉强调，政治稳定必须继续成为各方的共同优先事项。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T01:31:06+00:00</updated>
+  <updated>2026-12-22T02:06:13+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/perspective-on-embracing-my-body-this-summer/107343006</id>
+    <title>This is what recovering from an eating disorder in summer looks like</title>
+    <updated>2026-12-22T02:06:13+00:00</updated>
+    <author>
+      <name>Skye Cusack</name>
+    </author>
+    <content type="html"><![CDATA[<p>At no point in my life have I been what society would consider thin. And in summer, I couldn't think of anything worse than wearing shorts or bathers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/perspective-on-embracing-my-body-this-summer/107343006"/>
+    <summary>At no point in my life have I been what society would consider thin. And in summer, I couldn't think of anything worse than wearing shorts or bathers.</summary>
+    <category term="Body Image"/>
+    <category term="Eating Disorders"/>
+    <published>2026-12-22T02:06:13+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094</id>
     <title>Queensland's stormy skies expected to clear for Christmas</title>
@@ -359,17 +374,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Churches"/>
     <category term="Rural and Remote Communities"/>
     <published>2026-12-21T20:01:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/lauren-jackson-to-be-inducted-in-fiba-hall-of-fame/107526434</id>
-    <title>Lauren Jackson to be inducted into FIBA Hall of Fame</title>
-    <updated>2026-12-21T19:52:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/lauren-jackson-to-be-inducted-in-fiba-hall-of-fame/107526434"/>
-    <summary>Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-21T19:52:01+00:00</published>
   </entry>
 </feed>

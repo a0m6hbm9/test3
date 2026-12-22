@@ -1,3 +1,11 @@
+### LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.googl…
+
+*2026-12-22 02:09｜Cofacts 真的假的（社群查核資料）*
+
+LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.google/xEl70S1qr3HgzkUWC
+
+
+---
 ### https://www.facebook.com/share/v/1GuW1L4nUt/
 
 *2026-12-22 01:47｜Cofacts 真的假的（社群查核資料）*
@@ -2561,11 +2569,3 @@ taragriffin12@icloud.... >
 iMessage保護帳
 
 號安王~
-
-
----
-### https://youtube.com/shorts/j999Vvh7wWc?si=r6nEr5CWK9C3RWfm
-
-*2026-12-20 13:23｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/j999Vvh7wWc?si=r6nEr5CWK9C3RWfm

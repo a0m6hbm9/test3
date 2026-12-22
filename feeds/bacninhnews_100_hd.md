@@ -34,6 +34,116 @@
 
 
 ---
+### 越南老街—中国红河国际自行车赛：深化双方友谊与合作
+
+*2026-12-22*
+
+越南老街—中国红河国际自行车赛：深化双方友谊与合作
+
+(北宁报网）12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/tt.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
+
+老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
+
+本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
+
+本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
+
+闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/ct.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：越南老街—中国红河国际自行车赛：深化双方友谊与合作
+
+
+---
+### APEC 2027两大建筑地标从设计图纸蜕变为现实
+
+*2026-12-22*
+
+APEC 2027两大建筑地标从设计图纸蜕变为现实
+
+（北宁报网）经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
+
+经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。
+
+如果说APEC会展中心以如海浪般起伏的层叠屋顶给人留下深刻印象，那么多功能演艺中心则以圆形建筑体量和环绕四周的高耸柱体引人注目。该项目由太阳集团（Sun Group）投资建设，总投资额为21.86万亿越盾。截至12月初，两座建筑的施工量已完成近80%。
+
+在APEC会展中心施工现场，随着一组组大型钢构件陆续吊装，整个钢结构和屋面金属板铺设工程现已完成。
+
+截至12月初，APEC会展中心外立面及前方喷泉已基本完工。各承包商继续完善建筑细节，同时推进周边基础设施和景观工程建设。
+
+该建筑总建筑面积为15.3多万平方米，内部交通系统正与各功能空间同步完善。大厅区域的自动扶梯此前已安装并进行试运行。地面、墙面、天花板、机电和照明等收尾工作继续推进，逐步形成连接各会议楼层的系统。
+
+APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会厅，其结构跨度达到81米，而无需设置中间支柱。
+
+从结构设计到音响、灯光、空调和室内装饰系统的整合，太阳集团正与设计咨询机构SOM及各承包商一道，逐步将这一世界上规模特别大的无柱式宴会空间之一变为现实。
+
+除面积超过1公顷的大型宴会厅外，中心还设有会议室系统及服务于各类会议活动的专用空间。三楼设有一处面积约3000平方米的空间，专门用于正式会议，并可根据活动需求转换功能。
+
+毗邻APEC会展中心的多功能演艺中心，其标志性的圆形建筑体量正逐步完善，与会展中心的方形建筑体量形成呼应，让人联想到东方文化中“天圆地方”的观念。
+
+该建筑总建筑面积为54680平方米，包括地上六层、地下一层以及一个拥有4030个座位的观众厅。它不仅服务于2027年APEC框架内的各项活动，还旨在成为举办国际规模艺术演出的场所。
+
+多功能演艺中心的建筑亮点是50根呈竹林造型的立柱，象征着跟随父亲貉龙君下海的50个儿子。结合屋顶上宛如龙鳞的图案设计，该建筑以当代建筑语言再现了“龙子仙孙”的传说。目前，立柱的造型已清晰呈现，装饰面板铺设和幕墙玻璃安装工程正在推进，逐步完善这座富国海滨建筑的整体面貌。
+
+演艺中心内继续以柔和的曲线讲述海洋岛屿的故事，其设计灵感源自珍珠的形象和富国的日落色彩。一楼的迎宾大厅和贵宾接待区采用香槟金色金属元素作为设计亮点。
+
+多功能演艺中心内部可容纳4030名观众的艺术空间正逐渐呈现完整面貌。观众厅结构、观众席和中央舞台区域已基本完工。根据设计，室内装饰采用波尔多红色调，搭配香槟金色线条，营造出优雅华贵的演出空间。
+
+通过同时组织多个施工点开展作业，投资方太阳集团和各承包商正朝着2027年6月30日前完成整个项目群的目标推进。建筑设计图纸与现实工程之间的距离正一天天缩小。2027年APEC会议结束后，这两座建筑将继续为会展旅游、文化和艺术活动开辟新的空间，为塑造富国未来数十年的城市面貌作出贡献。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/ct.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt2.jpg&q=75"></div>
+
+標籤：APEC 2027两大建筑地标从设计图纸蜕变为现实
+
+
+---
+### 题为“山水同鸣”的越中友好音乐会在河内举行
+
+*2026-12-22*
+
+题为“山水同鸣”的越中友好音乐会在河内举行
+
+(北宁报网）12月21日晚，越南剑湖剧院与越南国家音乐学院、中国国家大剧院在剑湖剧院联合举办题为“山水同鸣”的越中友好音乐会。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/ct1.jpg?w=1200&ssl=1&quality=75"></div>
+
+越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
+
+本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+
+来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
+
+传统乐器与交响乐团的结合已营造出艺术交融的空间，两国各自音乐特色通过富有表现力的表演语言得以展现。艺术家独奏、交响乐团演奏和两国艺术家合唱之间的配合演出，是本次音乐会在规模和专业水平方面的亮点，体现了越南和中国艺术团之间的对接。
+
+通过音乐这一共同语言，题为“山水同鸣”的越中友好音乐会传递两国人民之间友谊、团结和相互理解的寄语，为深化越中友好关系和加强越双边文化交流作出应有贡献。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/ct.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fd-ng-th-nha-may-2.jpg&q=75"></div>
+
+標籤：题为“山水同鸣”的越中友好音乐会在河内举行
+
+
+---
 ### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
 *2026-12-22*
@@ -144,68 +254,6 @@
 
 
 ---
-### 2026年越南进出口总额逼近1.25万亿美元大关
-
-*2026-12-21*
-
-2026年越南进出口总额逼近1.25万亿美元大关
-
-(北宁报网）据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
-
-据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
-
-在出口结构方面，加工工业品约达5510亿美元，同比增长36.2%，占出口总额的88.3%；农林水产品约达465亿美元，同比增长4.2%，占比7.4%。其中，计算机、电子产品及零部件预计达2044亿美元，同比增长89.7%；机械设备、工具及附件达788亿美元，同比增长33.5%；电话及零部件达672亿美元，同比增长18.5%。纺织品服装约达400亿美元，同比增长1%；鞋类达245亿美元，同比增长1.2%。上述数据显示，出口增长主要集中在高科技产品和外商直接投资（FDI）企业领域。
-
-在拓展出口市场方面，工贸部着力巩固与扩大主力市场，推进市场多元化，提升各项自由贸易协定（FTA）的利用效率；主动跟踪和应对新的关税措施及贸易壁垒。全年出口结构也凸显了提升越南商品达标能力、可追溯性及附加值的紧迫要求。
-
-2026年全年进口额预计达6310亿美元，同比增长38.7%，比预期情景（17.8%）高出20.9个百分点，比出口增速高出7.4个百分点。其中，国内经济部门预计进口额1600亿美元，FDI企业达4710亿美元。需进口商品组达5740亿美元，占比91%；需管控进口商品组达299亿美元，占比4.7%。计算机、电子产品及零部件进口额预计达2704亿美元，同比增长79.4%；机械设备、工具及附件达742亿美元，同比增长21.6%。
-
-2026年全年贸易逆差约达70亿美元。需进口商品组占进口总额的91%，计算机、电子产品及零部件进口大幅攀升。服务于人工智能发展和数据中心建设的需求增加是拉动该类商品进口增长的主要原因之一。
-
-工贸部已主动向政府和政府总理建言献策，指导实施促进生产、扩大出口和控制贸易逆差的各项举措；与从事电子、半导体等领域的大型进出口企业举行工作会谈，分析进出口差额原因，协调解决困难，推动市场与供应源多元化，助力将全年贸易逆差控制在100亿美元以下。
-
-为提升进出口增长质量和可持续性，主动防范贸易风险，工贸部牵头并配合各部委为政府2026年11月21日颁布了关于《2026–2030年阶段贸易顺差治理及防范国际贸易活动风险总体计划》的第403/NQ-CP号决议提供参谋意见，旨在创新贸易治理方式，统筹治理双边关系中的贸易顺差，将扩大出口与服务生产的进口相结合，提升国内附加值，推进市场和供应源多元化，防范产能过剩、原产地欺诈、非法转运及其他国际贸易风险。
-
-2027年，工贸部设定出口额同比增长15%，达7176亿美元；进口额同比增长12%，达7067亿美元；进出口总额预计达1.42万亿美元，力争实现贸易顺差约109亿美元，继续扩大贸易规模，全面提升增长质量等目标。更深度地参与供应链、提高国内附加值、发展辅助工业以及主动治理风险将成为决定越南外贸下一阶段实现可持续发展的关键因素。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fgd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
-
-標籤：2026年越南进出口总额逼近1.25万亿美元大关
-
-
----
-### 北宁市：水果销售顺畅
-
-*2026-12-21*
-
-（北宁报网）据种植与植物保护分局报告，截至2026年12月20日，全市已采收橙子约7500吨，完成计划的26%；柚子采收量约1.58万吨，完成计划的32.65%。目前，各果园正集中开展采摘、分级，并将产品投放市场，以满足年底及农历新年期间的消费需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
-
-各类水果售价总体保持稳定，与去年基本持平。具体而言，青皮柚售价为每公斤3万至5万越盾，其他品种柚子每个1万至1.5万越盾；黄心橙每公斤1.8万至3万越盾，甜橙每公斤4.5万至6万越盾。销售顺畅有助于果农保持生产效益，安心开展采收工作。
-
-除橙子和柚子外，反季节番荔枝、青枣等其他水果也陆续进入采收期。其中，番荔枝和青枣的售价为每公斤3.5万至5.5万越盾；青枣价格较去年同期上涨约5000越盾/公斤。
-
-值得关注的是，2026年12月初举办的北宁水果节为当地农产品推广和产销对接创造了更多机会。通过产品展示推介、对接商户以及开发果园体验旅游等活动，当地水果进一步拓宽了面向消费者的渠道。活动期间，仅花果山区每天就吸引游客逾1000人次，橙子、柚子日销量达数吨，有力带动了果园现场交易。
-
-今后，各地方将继续指导群众按技术采收水果，主动对接商户、收购企业和各类销售渠道，推动农产品顺畅销售，提高生产者收入。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fgd.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
-
-標籤：北宁市：水果销售顺畅
-
-
----
 ### 越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
 *2026-12-20*
@@ -238,9 +286,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F19%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/19/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
@@ -252,7 +300,7 @@
 
 (北宁报网）值此越南全国抗战日80周年（1946年12月19日—2026年12月19日）和越南人民军建军82周年（1944年12月22日—2026年12月22日）之际，12月20日下午，越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心的伤病残军人并送上慰问品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心的伤病残军人并送上慰问品。
 
@@ -268,7 +316,7 @@
 
 值此机会，越共中央总书记、国家主席苏林及工作代表团向该中心伤病残军人送上了慰问品，同时向部分伤病残军人赠送了由河内理工大学及下属单位负责设计与样机制造的BkeGO三轮电动轮椅。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct2.jpg&q=75"></div>
 
@@ -286,7 +334,7 @@
 
 （北宁报网）北宁市委常委、市人民委员会副主席陶清长12月18日上午礼节性会见以《中国日报》文教部主任李文莎为团长的中华全国新闻工作者协会代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fquang-canh-buoi-tiep-don.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/quang-canh-buoi-tiep-don.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南新闻工作者协会代表、北宁市新闻工作者协会代表以及若干有关机构和单位的代表参加会见。
 
@@ -300,7 +348,7 @@
 
 本市发展成果取决于中资企业的积极贡献。目前，中国对北宁的投资项目数为1689个，高居首位，注册投资总额近126.3亿美元，在对北宁市投资的47个国家和地区中排名第三，仅次于韩国和新加坡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fba-ly-van-sa-tang-qua-dong-chi-dao-thanh-truong.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ba-ly-van-sa-tang-qua-dong-chi-dao-thanh-truong.jpg?w=1200&ssl=1&quality=75"></div>
 
 李文莎女士向北宁市人民委员会副主席陶清长赠送纪念品。
 
@@ -310,7 +358,7 @@
 
 北宁市希望今后两国新闻媒体机构和新闻工作者协会继续加强业务交流、共享有关数字化转型、人工智能应用、多媒体新闻发展的经验，同时加大各自国家和地方风土人情、经济潜力及合作机遇宣传与推介力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fcac-dai-bieu-chup-anh-luu-niem.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/cac-dai-bieu-chup-anh-luu-niem.jpg?w=1200&ssl=1&quality=75"></div>
 
 中华全国新闻工作者协会与陶清长同志及与会代表合影留念。
 
@@ -320,11 +368,11 @@
 
 值此之际，北宁市领导人与中华全国新闻工作者协会代表团互赠礼品并合影留念。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市人民委员会副主席陶清长会见中华全国新闻工作者协会代表团
 
@@ -338,7 +386,7 @@
 
 （北宁报网）在对北宁市进行工作访问期间，以中国《求是》杂志副总编辑绍文辉为团长的《求是》杂志代表团11月4日下午前来访问和了解北宁报社和广播电视台的运作情况。以阮玉河副总编辑为团长的《共产主义》杂志代表团一同参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F516%2F2026%2F11%2F04%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/516/2026/11/04/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市委常委会委员、北宁报社和广播电视台台长阮忠贤在工作会议发表讲话。
 
@@ -346,7 +394,7 @@
 
 代表团参观了合并后的多媒体新闻机构的设施，并了解了其运作情况。北宁报社和广播电视台的领导介绍了本台的组织架构和新闻成就，重点介绍了数字化转型、生产方式创新和网报的发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F04%2Fct2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/04/ct2.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁报社和广播电视台于2025年7月1日正式运营，由北宁和北江两省的四家媒体机构合并而成。合并后，该台减少了23个专业部门，目前拥有8个部门和240多名员工。在既要健全组织架构、又要确保宣传工作连续性，该机构正逐步革新生产流程，充分发挥纸质报纸、报网、广播、电视和数字平台的优势。
 
@@ -356,7 +404,7 @@
 
 值得一提的是，《北宁报网》目前提供越南语、英语和中文三种语言版本。除了革新内容和形势以外，该报还致力于开发图表新闻、互动媒体、电子杂志、视频和播客等现代新闻产品，并结合在社交媒体平台上传播。《北宁报网》在当地党报中保持着较高的访问量，数月访问量可达1500万至1700万次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F04%2Fct4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/04/ct4.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁报社和广播电视台领导向中国《求是》杂志代表团赠送本地纪念品。
 
@@ -364,7 +412,7 @@
 
 《北宁报网》中文版的内容主要介绍北宁市的政策、潜力、优势、投资环境以及经济、贸易和旅游合作机遇；同时宣传北宁市的文化历史价值和风土人情。该报尤其注重贸易促进、市场对接以及荔枝和其他当地特色农产品的消费信息，旨在帮助企业寻找与中国合作伙伴的合作机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F04%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/04/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁报社和广播电视台领导向《共产主义》杂志代表团赠送本地纪念品。
 
@@ -376,13 +424,13 @@
 
 参观结束后，代表团继续前往北宁市委总部，与北宁市委领导举行工作会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F03%2Fxh1-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/03/xh1-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F03%2Fxh1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/03/xh1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F03%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/03/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F03%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/03/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国《求是》杂志代表团对北宁报社和广播电视台进行工作访问
 
@@ -394,7 +442,7 @@
 
 (北宁报网）12月17日下午，越南国会主席陈青敏在国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使亚当·穆拉瓦尔曼·图吉奥。
 
@@ -434,7 +482,7 @@
 
 从投资主张获得批准起，安山Taseco就最大限度调动了资金、人员和技术方面的资源来实施该项目。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/khu-cong-nghiep-yen-son.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkhu-cong-nghiep-yen-son.jpg&q=75"></div>
 
 安山Taseco就最大限度调动了资金、人员和技术方面的资源来实施该项目。
 
@@ -476,9 +524,45 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fvh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct2.jpg&q=75"></div>
 
 標籤：北宁市出资16.376万亿越盾修建连接嘉平机场至河内的公路
+
+
+---
+### 2026年越南进出口总额逼近1.25万亿美元大关
+
+*2026-12-21*
+
+2026年越南进出口总额逼近1.25万亿美元大关
+
+(北宁报网）据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
+
+据越南工贸部报告，尽管国际贸易形势波动，进出口活动仍实现了突破性增长。2026年进出口总额创下新高，约达1.25万亿美元，较2025年增长34.9%。其中，出口额约为6230亿至6250亿美元，进口额约为6300亿至6320亿美元。全年出口总额预计达6230亿至6250亿美元，较2025年增长31.3%，远超15%至16%的增长目标。
+
+在出口结构方面，加工工业品约达5510亿美元，同比增长36.2%，占出口总额的88.3%；农林水产品约达465亿美元，同比增长4.2%，占比7.4%。其中，计算机、电子产品及零部件预计达2044亿美元，同比增长89.7%；机械设备、工具及附件达788亿美元，同比增长33.5%；电话及零部件达672亿美元，同比增长18.5%。纺织品服装约达400亿美元，同比增长1%；鞋类达245亿美元，同比增长1.2%。上述数据显示，出口增长主要集中在高科技产品和外商直接投资（FDI）企业领域。
+
+在拓展出口市场方面，工贸部着力巩固与扩大主力市场，推进市场多元化，提升各项自由贸易协定（FTA）的利用效率；主动跟踪和应对新的关税措施及贸易壁垒。全年出口结构也凸显了提升越南商品达标能力、可追溯性及附加值的紧迫要求。
+
+2026年全年进口额预计达6310亿美元，同比增长38.7%，比预期情景（17.8%）高出20.9个百分点，比出口增速高出7.4个百分点。其中，国内经济部门预计进口额1600亿美元，FDI企业达4710亿美元。需进口商品组达5740亿美元，占比91%；需管控进口商品组达299亿美元，占比4.7%。计算机、电子产品及零部件进口额预计达2704亿美元，同比增长79.4%；机械设备、工具及附件达742亿美元，同比增长21.6%。
+
+2026年全年贸易逆差约达70亿美元。需进口商品组占进口总额的91%，计算机、电子产品及零部件进口大幅攀升。服务于人工智能发展和数据中心建设的需求增加是拉动该类商品进口增长的主要原因之一。
+
+工贸部已主动向政府和政府总理建言献策，指导实施促进生产、扩大出口和控制贸易逆差的各项举措；与从事电子、半导体等领域的大型进出口企业举行工作会谈，分析进出口差额原因，协调解决困难，推动市场与供应源多元化，助力将全年贸易逆差控制在100亿美元以下。
+
+为提升进出口增长质量和可持续性，主动防范贸易风险，工贸部牵头并配合各部委为政府2026年11月21日颁布了关于《2026–2030年阶段贸易顺差治理及防范国际贸易活动风险总体计划》的第403/NQ-CP号决议提供参谋意见，旨在创新贸易治理方式，统筹治理双边关系中的贸易顺差，将扩大出口与服务生产的进口相结合，提升国内附加值，推进市场和供应源多元化，防范产能过剩、原产地欺诈、非法转运及其他国际贸易风险。
+
+2027年，工贸部设定出口额同比增长15%，达7176亿美元；进口额同比增长12%，达7067亿美元；进出口总额预计达1.42万亿美元，力争实现贸易顺差约109亿美元，继续扩大贸易规模，全面提升增长质量等目标。更深度地参与供应链、提高国内附加值、发展辅助工业以及主动治理风险将成为决定越南外贸下一阶段实现可持续发展的关键因素。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fgd.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+
+標籤：2026年越南进出口总额逼近1.25万亿美元大关
 
 
 ---
@@ -488,7 +572,7 @@
 
 （北宁报网）在革新事业不断向前推进的时代浪潮中，北宁市各族人民、党部和政府共同谱写了属于新时代的发展篇章。从一个传统农业省份起步，北宁正加快实现跨越式发展，朝着半导体产业“据点”和越南领先的创新中心迈进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F19%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/19/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 京北地区正进一步巩固其作为高科技工业中心的地位。
 
@@ -552,13 +636,39 @@
 
 尽管整体前景积极，市场仍面临三大主要风险：能源价格波动、关税政策，以及受人工智能相关预期影响而出现的股市调整可能性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl2.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
 
 標籤：越南工业地产迎来新一轮增长浪潮
+
+
+---
+### 北宁市：水果销售顺畅
+
+*2026-12-21*
+
+（北宁报网）据种植与植物保护分局报告，截至2026年12月20日，全市已采收橙子约7500吨，完成计划的26%；柚子采收量约1.58万吨，完成计划的32.65%。目前，各果园正集中开展采摘、分级，并将产品投放市场，以满足年底及农历新年期间的消费需求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
+
+各类水果售价总体保持稳定，与去年基本持平。具体而言，青皮柚售价为每公斤3万至5万越盾，其他品种柚子每个1万至1.5万越盾；黄心橙每公斤1.8万至3万越盾，甜橙每公斤4.5万至6万越盾。销售顺畅有助于果农保持生产效益，安心开展采收工作。
+
+除橙子和柚子外，反季节番荔枝、青枣等其他水果也陆续进入采收期。其中，番荔枝和青枣的售价为每公斤3.5万至5.5万越盾；青枣价格较去年同期上涨约5000越盾/公斤。
+
+值得关注的是，2026年12月初举办的北宁水果节为当地农产品推广和产销对接创造了更多机会。通过产品展示推介、对接商户以及开发果园体验旅游等活动，当地水果进一步拓宽了面向消费者的渠道。活动期间，仅花果山区每天就吸引游客逾1000人次，橙子、柚子日销量达数吨，有力带动了果园现场交易。
+
+今后，各地方将继续指导群众按技术采收水果，主动对接商户、收购企业和各类销售渠道，推动农产品顺畅销售，提高生产者收入。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fgd.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
+
+標籤：北宁市：水果销售顺畅
 
 
 ---
@@ -592,9 +702,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
 標籤：内生动力创造越南农林水产品出口新纪录
 
@@ -716,7 +826,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fvh.jpg&q=75"></div>
 
 標籤：北宁3名学生获授劳动勋章
 
@@ -730,7 +840,7 @@
 
 (北宁报网）起飞15年，越捷（Vietjet）在两周内迎来14架新一代飞机，其中包括空客A330neo——世界上最现代化的宽体飞机之一，在国际航空舞台上留下令人瞩目的印记。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fvh.jpg&q=75"></div>
 
 起飞15年，越捷（Vietjet）在两周内迎来14架新一代飞机，其中包括空客A330neo——世界上最现代化的宽体飞机之一，在国际航空舞台上留下令人瞩目的印记。
 
@@ -768,11 +878,11 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 越捷是国际航空运输协会（IATA）正式成员，拥有IOSA运行安全认证。越南最大私营航空公司被权威机构AirlineRatings评为7星——世界最高航空安全评级，入选AirFinance Journal全球运营和财务健康最佳50家航空公司，并连续获得Skytrax、CAPA、AirlineRatings等权威机构颁发的最佳低成本航空公司奖。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越捷14天接收14架新飞机、首架空客A330neo投入机队
 
@@ -786,7 +896,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 （北宁报网）国家公共服务门户网站公布的数据显示，截至12月16日晚，北宁市在支持民众、企业办理行政手续、提供公共服务的指标中获得93.31分（满分为100分），跃居全国首位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市行政服务中心干部指导民众在线提交档案。
 
@@ -812,7 +922,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）越共中央政治局委员、中央书记处常务书记陈锦秀近日签署第21-CT/TW号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F19%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/19/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
 越共中央政治局委员、中央书记处常务书记陈锦秀近日签署第21-CT/TW号指示，就做好2027年丁未春节期间各项工作作出部署，要求各级党委、党组织、政府、越南祖国阵线及各政治社会组织密切配合，切实保障人民群众欢度一个欢乐、健康、安全、节俭的春节。
 
@@ -838,45 +948,13 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 指示明确了政府党委、中央军事委员会、中央公安党委、外交部党委以及各级地方党委等单位的具体职责，要求加强协作，做好春节各项保障工作，并及时检查、督促和汇报指示落实情况。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fcac-dai-bieu-trao-chu.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/cac-dai-bieu-trao-chu.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct7.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越共中央部署2027年丁未春节工作
-
-
----
-### 北宁省举行出征仪式，欢送各学生队参加全国优秀高中生选拔赛
-
-*2026-12-19*
-
-（北宁报网）12月17日，北宁省教育与培训局在胡志明主席祠和北宁文庙举行出征仪式，欢送各学生队参加2026—2027学年全国高中优秀学生选拔赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fcac-dai-bieu-trao-chu.jpg&q=75"></div>
-
-北宁省举行出征仪式，欢送各学生队参加全国优秀高中生选拔赛。
-
-北宁市委常委、北宁市人民委员会常务副主席梅山同志出席仪式并向各学生队表示鼓励。北宁市部分厅局、武强坊领导，承担学生队培训任务的干部、教师，以及来自13支全国优秀学生选拔赛代表队的248名学生共同出席。
-
-2026—2027学年全国高中优秀学生选拔赛将于2026年12月30日至31日举行。
-
-北宁市共有248名学生参加此次选拔赛，较上一学年增加11人，分属13支学生队，全部来自北江重点高中和北宁重点高中。其中，高中三年级学生125人，二年级学生121人，一年级学生2人。
-
-各学生队人数如下：数学20人、物理22人、化学20人、生物22人、信息学20人、语文20人、历史20人、地理20人、英语20人、中文20人、法语12人、日语12人、韩语20人。
-
-物理和生物代表队人数均增至最多22人，这是因为在2025—2026学年，北宁市学生在国际奥林匹克竞赛中获得金牌和银牌。法语和日语代表队各有12名学生，因为这两门课程仅在北江重点高中开设。
-
-本次选拔赛由越南教育与培训部组织，共设14个科目。这也是韩语首次被纳入全国优秀学生选拔赛的考试科目。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
-
-標籤：北宁省举行出征仪式、欢送各学生队参加全国优秀高中生选拔赛
 
 
 ---
@@ -886,7 +964,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）凭借每晚平均房价仅为129万越南盾，大叻在圣诞节和元旦假期亚洲最具性价比旅游目的地榜单中位列第四。这座“万花之城”不仅以凉爽宜人的气候、姹紫嫣红的花园吸引游客，还拥有众多承载岁月印记的法国建筑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl2.jpg?w=1200&ssl=1&quality=75"></div>
 
 大叻跻身圣诞节和元旦假期亚洲最具性价比旅游目的地榜单
 
@@ -912,11 +990,11 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 每晚仅需118.6万越南盾，游客便可前往印度城市普里，该城市在榜单中位列第三。普里位于孟加拉湾沿岸，拥有绵长的海岸线和众多著名景点，其中最具代表性的是贾甘纳特神庙。冬季气候凉爽宜人，生活节奏悠闲，使普里成为众多游客年末海滨度假的理想选择。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：大叻跻身圣诞节和元旦假期亚洲最具性价比旅游目的地榜单
 
@@ -928,7 +1006,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月15日，在线旅游平台安可达公布了面向计划于2027年春季度蜜月的新婚夫妇的六大理想目的地榜单。越南共有会安、大叻和富国三个代表入选，与日本京都、印度尼西亚巴厘岛和泰国清迈并列。
 
@@ -940,9 +1018,9 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 越南的另外两个入选目的地也各具优势。林同省大叻以凉爽的天气、松林环绕的山丘、追云体验以及亲近自然的度假方式吸引游客。安江省富国从11月至次年4月进入旱季，非常适合海滨度假、乘游艇观赏日落以及享用海边晚餐等活动。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct2.jpg&q=75"></div>
 
@@ -958,7 +1036,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）越南牛肉河粉、南部牛肉米线、河内烤肉米线等五道特色美食入选Taste Atlas评选的2027年全球百大美食榜单，凭借丰富的食材搭配和独特的风味，再次展现越南饮食文化的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月16日，国际美食网站Taste Atlas正式公布2026—2027年度美食奖（Taste Atlas Awards 26/27）评选结果。在2027年全球百大美食榜单中，越南共有五道美食上榜，分别是牛肉河粉、河内烤肉米线、烤肉米粉、南部牛肉干拌粉和烤猪肉法棍。
 
@@ -982,65 +1060,13 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 五道入选榜单的越南美食各具特色，既有牛肉河粉汤底的鲜香醇厚，也有河内烤肉米线的炭火浓香；南部牛肉干拌粉以清爽酸甜的滋味令人回味，烤猪肉法棍则凭借酥脆的外皮和丰富的馅料赢得食客青睐。这些美食充分展现了越南各地丰富多样的饮食风格，以及食材搭配与风味调和的独到之处。此次五道越南美食入选全球百大榜单，进一步提升了越南饮食文化的国际知名度和影响力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越南五道美食入选2027年全球百大美食榜单
-
-
----
-### 太原省旅游业发展的新动力
-
-*2025-12-10*
-
-（北宁报网）实施省级行政区划调整一年后，原太原省与原北件省合并组建新的太原省，为多个经济社会领域开辟了更广阔的发展空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fdl.jpg&q=75"></div>
-
-太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。
-
-实施省级行政区划调整一年后，原太原省与原北件省合并组建新的太原省，为多个经济社会领域开辟了更广阔的发展空间。其中，随着自然、文化和历史资源得到整合，旅游业被认为是最有望实现突破性发展的领域之一，并将为经济增长注入新的动力。
-
-此前，太原省以定化安全区（ATK）历史遗迹、谷山湖以及新疆、罗朋等茶叶产区而闻名；北件省则凭借三海湖、三海国家公园以及富有岱依族、瑶族、赫蒙族文化特色的村落吸引游客。然而，两地此前主要以单一旅游景点为单位开展旅游开发，游客停留时间较短，消费水平不高。
-
-新太原省的成立为当地重新规划旅游空间、整合旅游产品创造了条件，推动生态旅游、休闲度假、文化旅游、历史旅游和社区旅游等优势资源协同开发。
-
-根据太原省于2025年12月10日颁布的《2026至2030年太原省旅游业发展方案》（第17-ĐA/TU号方案），该省确定了“两大重点、一个动力轴、一个基础”的发展模式，其中谷山湖和三海湖被确定为两大重点发展区域，旨在打造具有国家级和国际竞争力的旅游目的地。
-
-谷山湖拥有优美的自然景观、休闲度假资源以及娱乐服务设施；三海湖则以原生态自然环境和少数民族独特的文化价值而著称。两大区域的联动发展有利于打造多样化旅游线路，满足游客日益多元化的需求。
-
-2026年旅游季，太原省以“山中湖泊，云间茶香”为主题，突出当地两大特色资源。据此，该省着力打造串联茶区体验、湖泊和山林探索、当地文化体验以及社区住宿等活动的旅游产品。这种组织方式有助于延长游客停留时间，提高消费水平，增加旅游活动的经济价值。
-
-太原省旅游开发与促进中心代理副主任朱氏杜表示，今年旅游季的总体方向是从单一发展转向联动发展，打造特色鲜明的旅游体验线路，以更加有效地挖掘当地发展潜力。
-
-太原省文化、体育与旅游厅副厅长阮珠秋表示，该省正指导各地方制定具体发展战略，同时要求各厅局研究提出吸引投资、支持社区旅游发展的机制和政策。
-
-在各旅游目的地之间的竞争日益激烈的背景下，自然景观已不再是唯一优势。打造具有差异化特色、蕴含深厚本土文化内涵的旅游体验，正成为吸引和留住游客的重要因素。
-
-Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026年旅游主题体现了当地旅游产品开发理念的转变。该省不再主要依靠历史遗迹一日游，而是逐步转向开发融合休闲度假、生态旅游、社区体验和本土文化探索的旅游产品，这符合当前旅游市场的发展趋势。
-
-与此同时，该省还实施《2026-2030年弘扬文化价值和人的力量方案》（第18-ĐA/TU号方案），将保护和弘扬文化遗产与旅游业发展相结合，确定为一项重要任务。
-
-在三海湖地区，许多居民家庭已投资发展社区旅游，将住宿服务与传统文化体验活动相结合。三海Farmstay民宿经营者邓文雄表示，天曲演唱、弹奏天琴、了解岱依族人的生活以及品尝当地美食等活动受到游客的欢迎。
-
-今年4月30日至5月1日假期期间，该民宿的客房入住率达到100%，高于往年60%-70%的水平。邓文雄认为，游客了解和体验本土文化的需求日益增长，正成为三海旅游业的一大优势。
-
-社区旅游也为当地居民创造了更多就业和增收机会，同时鼓励他们参与文化价值的保护与弘扬。三海乡岱依族居民、天曲和天琴文艺队成员阮青平表示，看到传统民歌受到游客欢迎，她感到十分高兴。通过这种方式，当地居民不仅能够从旅游业发展中受益，还能直接参与保护地方文化特色。
-
-尽管合并后拥有诸多优势，太原省旅游业仍需继续提升人力资源质量，改善服务水平，丰富旅游产品，并加大旅游区和景点之间的基础设施互联互通投入。这些都是将潜力转化为实际竞争力的重要因素。
-
-2026年，太原省计划接待游客800万人次，高于2025年的730多万人次；到2030年，力争接待游客1200万人次，逐步将旅游业发展成为支柱产业，推动旅游业朝着可持续、创新的方向发展。合并后旅游空间的整合以及本土文化价值的弘扬，有望为太原省进一步有效挖掘现有潜力和优势注入新的动力。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fxh.jpg&q=75"></div>
-
-標籤：太原省旅游业发展的新动力
 
 
 ---
@@ -1066,19 +1092,19 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fvh.jpg&q=75"></div>
 
 越捷14天接收14架新飞机，首架空客A330neo投入机队
 
 (北宁报网）起飞15年，越捷（Vietjet）在两周内迎来14架新一代飞机，其中包括空客A330neo——世界上最现代化的宽体飞机之一，在国际航空舞台上留下令人瞩目的印记。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct2.jpg&q=75"></div>
 
 推动文化产业和旅游业发展的数字平台和创新举措
 
 （北宁报网）文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心
 
@@ -1098,7 +1124,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt2.jpg?w=1200&ssl=1&quality=75"></div>
 
 经过三天激烈角逐，第35届世界脑力锦标赛（World Memory Championships - WMC 2026）于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
@@ -1150,39 +1176,9 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市体育代表团在第十届全运会上迎来金牌大丰收
-
-
----
-### 2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
-
-*2026-12-14*
-
-2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
-
-(北宁报网）2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
-
-运动员在2026年芽庄午夜马拉松赛中率先冲线。
-
-庆和报与广播电视台经理、赛事组委会主任黎黄朝在致开幕辞时强调，本次赛事在芽庄坊和北芽庄坊沿海路线举行，设有5公里、10公里和21公里三个赛程。
-
-今年赛事吸引5200名职业、业余运动员、跑步爱好者以及国内外游客参赛。其中有来自18个国家的128名外国运动员和55名10岁运动员。
-
-赛事组委会称，比赛起点、终点和颁奖地点设在芽庄坊4月2日广场。运动员在滨海城市夜景的沿海路线上比赛，这有利于宣传庆和省美景、风土人情和旅游潜力，也有助于丰富夜间旅游产品并促进地方经济社会发展。
-
-除了助力当地跑步运动以外，本次赛事是2026年底推介芽庄海滩美景的一项有意义的体育旅游活动。本次赛事有助于丰富地方旅游产品，又有利于刺激旅游需求，并向各阶层民众和游客传播热爱海岛的寄语。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Ftt.jpg&q=75"></div>
-
-標籤：2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
 
 
 ---
@@ -1410,7 +1406,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 （北宁报网）河内、广宁、岘港、庆和、嘉莱、胡志明市和安江富国等2027年APEC会议主办省市基本情况介绍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 位于富国经济特区APEC会议举办中心的效果图。
 
@@ -1564,7 +1560,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/xh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct8.jpg&q=75"></div>
 
@@ -1580,7 +1576,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 （北宁报网）越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
 
@@ -1604,9 +1600,9 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
 標籤：进出口总额突破1万亿美元大关 越南巩固贸易地位
 
@@ -1638,7 +1634,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct2.jpg&q=75"></div>
 
@@ -1656,7 +1652,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 (北宁报网）越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
 
@@ -1672,11 +1668,11 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 报告同时指出，富寿、广宁、海防和岘港跻身省级竞争力指数（PCI）2.0经济治理质量最佳前五名。为实现2026-2030年阶段两位数增长目标，各地方需缩短从投资承诺到实际投产的周期，疏通行政审批、能源、基础设施和人力资源瓶颈，并推动大型企业与本土供应商建立深度联结。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
 
@@ -1910,7 +1906,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/03/kt3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt3.jpg&q=75"></div>
 
 標籤：北宁：农业生产总值约达67万亿越盾
 
@@ -1958,6 +1954,38 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 
 ---
+### 北宁省举行出征仪式，欢送各学生队参加全国优秀高中生选拔赛
+
+*2026-12-19*
+
+（北宁报网）12月17日，北宁省教育与培训局在胡志明主席祠和北宁文庙举行出征仪式，欢送各学生队参加2026—2027学年全国高中优秀学生选拔赛。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/cac-dai-bieu-trao-chu.jpg?w=1200&ssl=1&quality=75"></div>
+
+北宁省举行出征仪式，欢送各学生队参加全国优秀高中生选拔赛。
+
+北宁市委常委、北宁市人民委员会常务副主席梅山同志出席仪式并向各学生队表示鼓励。北宁市部分厅局、武强坊领导，承担学生队培训任务的干部、教师，以及来自13支全国优秀学生选拔赛代表队的248名学生共同出席。
+
+2026—2027学年全国高中优秀学生选拔赛将于2026年12月30日至31日举行。
+
+北宁市共有248名学生参加此次选拔赛，较上一学年增加11人，分属13支学生队，全部来自北江重点高中和北宁重点高中。其中，高中三年级学生125人，二年级学生121人，一年级学生2人。
+
+各学生队人数如下：数学20人、物理22人、化学20人、生物22人、信息学20人、语文20人、历史20人、地理20人、英语20人、中文20人、法语12人、日语12人、韩语20人。
+
+物理和生物代表队人数均增至最多22人，这是因为在2025—2026学年，北宁市学生在国际奥林匹克竞赛中获得金牌和银牌。法语和日语代表队各有12名学生，因为这两门课程仅在北江重点高中开设。
+
+本次选拔赛由越南教育与培训部组织，共设14个科目。这也是韩语首次被纳入全国优秀学生选拔赛的考试科目。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
+
+標籤：北宁省举行出征仪式、欢送各学生队参加全国优秀高中生选拔赛
+
+
+---
 ### 中华全国新闻工作者协会代表团访问北宁报社和广播电视台
 
 *2026-12-18*
@@ -1994,7 +2022,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 北宁报社和广播电视台通过其中文版网络报，致力于促进贸易活动、实现市场对接、宣传和销售荔枝等当地特色农产品；同时逐步发挥信息桥梁，服务于北宁市与中国合作伙伴之间的投资合作、文化交流和旅游发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct7.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁报社和广播电视台领导向中华全国新闻工作者协会代表团赠送本地纪念品
 
@@ -2040,11 +2068,11 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 《至2050年北宁市城市总体规划：至2075年愿景》也已明确朝着多极、多中心方向发展，同时与绿色廊道体系、绿色环带、河流、湖泊和农业空间相结合。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市致力于绿色、可持续发展
 
@@ -2070,11 +2098,11 @@ Ecolife 安忠项目正在加快施工进度。
 
 竞赛结束后，市人民委员会将审议表彰、奖励在竞赛中表现突出、成绩优异的集体、个人和模范家庭。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁发起社会保障性住房项目征地拆迁90昼夜高潮竞赛
 
@@ -2088,7 +2116,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 (北宁报网）越南卫生部食品安全局近日制定了2027年越南APEC年各场会议、活动和事件的食品安全保障计划，集中于APEC领导人非正式会议周以及有高层领导、国际代表和国内嘉宾参加的各项活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
 根据食品安全局制定的计划，食品安全保障工作须主动、协同、全面开展，并贯穿2027年APEC各项活动前、中、后各个阶段。计划要求重点对服务于APEC各项会议和活动的食品原料供应、食品生产、加工、经营及餐饮服务单位实施严格监管；主动开展监测，及早发现并及时处置食品安全风险和突发事件；充分配备人员、交通工具和设备，并制定食品中毒事件应急处置预案。
 
@@ -2116,9 +2144,9 @@ Ecolife 安忠项目正在加快施工进度。
 
 该计划还要求各相关单位加强宣传工作，普及食品安全保障规定、食物中毒预防措施以及2027年APEC活动期间可能出现的食品安全风险。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -2150,7 +2178,7 @@ Ecolife 安忠项目正在加快施工进度。
 
 在婚礼现场，在组委会成员、双方父母及亲友的见证下，七对新人在庄重而温馨的氛围中共同举行婚礼仪式。特别是，每对新人均获颁结婚证书，标志着他们在人生旅途中迈出了共建幸福家庭的重要一步。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/tang-qua.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Ftang-qua.jpg&q=75"></div>
 
 组委会向各对新人赠送礼物，祝贺他们新婚幸福。
 
@@ -2198,7 +2226,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt2.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
 
@@ -2207,6 +2235,58 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 北宁市职业院校与企业就培训计划及毕业生招聘支持达成一致-postid460280.bbg
 
 標籤：北宁市职业院校与企业就培训计划及毕业生招聘支持达成一致
+
+
+---
+### 太原省旅游业发展的新动力
+
+*2025-12-10*
+
+（北宁报网）实施省级行政区划调整一年后，原太原省与原北件省合并组建新的太原省，为多个经济社会领域开辟了更广阔的发展空间。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/dl.jpg?w=1200&ssl=1&quality=75"></div>
+
+太原省三海湖是越南北部山区最具吸引力的旅游目的地之一。
+
+实施省级行政区划调整一年后，原太原省与原北件省合并组建新的太原省，为多个经济社会领域开辟了更广阔的发展空间。其中，随着自然、文化和历史资源得到整合，旅游业被认为是最有望实现突破性发展的领域之一，并将为经济增长注入新的动力。
+
+此前，太原省以定化安全区（ATK）历史遗迹、谷山湖以及新疆、罗朋等茶叶产区而闻名；北件省则凭借三海湖、三海国家公园以及富有岱依族、瑶族、赫蒙族文化特色的村落吸引游客。然而，两地此前主要以单一旅游景点为单位开展旅游开发，游客停留时间较短，消费水平不高。
+
+新太原省的成立为当地重新规划旅游空间、整合旅游产品创造了条件，推动生态旅游、休闲度假、文化旅游、历史旅游和社区旅游等优势资源协同开发。
+
+根据太原省于2025年12月10日颁布的《2026至2030年太原省旅游业发展方案》（第17-ĐA/TU号方案），该省确定了“两大重点、一个动力轴、一个基础”的发展模式，其中谷山湖和三海湖被确定为两大重点发展区域，旨在打造具有国家级和国际竞争力的旅游目的地。
+
+谷山湖拥有优美的自然景观、休闲度假资源以及娱乐服务设施；三海湖则以原生态自然环境和少数民族独特的文化价值而著称。两大区域的联动发展有利于打造多样化旅游线路，满足游客日益多元化的需求。
+
+2026年旅游季，太原省以“山中湖泊，云间茶香”为主题，突出当地两大特色资源。据此，该省着力打造串联茶区体验、湖泊和山林探索、当地文化体验以及社区住宿等活动的旅游产品。这种组织方式有助于延长游客停留时间，提高消费水平，增加旅游活动的经济价值。
+
+太原省旅游开发与促进中心代理副主任朱氏杜表示，今年旅游季的总体方向是从单一发展转向联动发展，打造特色鲜明的旅游体验线路，以更加有效地挖掘当地发展潜力。
+
+太原省文化、体育与旅游厅副厅长阮珠秋表示，该省正指导各地方制定具体发展战略，同时要求各厅局研究提出吸引投资、支持社区旅游发展的机制和政策。
+
+在各旅游目的地之间的竞争日益激烈的背景下，自然景观已不再是唯一优势。打造具有差异化特色、蕴含深厚本土文化内涵的旅游体验，正成为吸引和留住游客的重要因素。
+
+Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026年旅游主题体现了当地旅游产品开发理念的转变。该省不再主要依靠历史遗迹一日游，而是逐步转向开发融合休闲度假、生态旅游、社区体验和本土文化探索的旅游产品，这符合当前旅游市场的发展趋势。
+
+与此同时，该省还实施《2026-2030年弘扬文化价值和人的力量方案》（第18-ĐA/TU号方案），将保护和弘扬文化遗产与旅游业发展相结合，确定为一项重要任务。
+
+在三海湖地区，许多居民家庭已投资发展社区旅游，将住宿服务与传统文化体验活动相结合。三海Farmstay民宿经营者邓文雄表示，天曲演唱、弹奏天琴、了解岱依族人的生活以及品尝当地美食等活动受到游客的欢迎。
+
+今年4月30日至5月1日假期期间，该民宿的客房入住率达到100%，高于往年60%-70%的水平。邓文雄认为，游客了解和体验本土文化的需求日益增长，正成为三海旅游业的一大优势。
+
+社区旅游也为当地居民创造了更多就业和增收机会，同时鼓励他们参与文化价值的保护与弘扬。三海乡岱依族居民、天曲和天琴文艺队成员阮青平表示，看到传统民歌受到游客欢迎，她感到十分高兴。通过这种方式，当地居民不仅能够从旅游业发展中受益，还能直接参与保护地方文化特色。
+
+尽管合并后拥有诸多优势，太原省旅游业仍需继续提升人力资源质量，改善服务水平，丰富旅游产品，并加大旅游区和景点之间的基础设施互联互通投入。这些都是将潜力转化为实际竞争力的重要因素。
+
+2026年，太原省计划接待游客800万人次，高于2025年的730多万人次；到2030年，力争接待游客1200万人次，逐步将旅游业发展成为支柱产业，推动旅游业朝着可持续、创新的方向发展。合并后旅游空间的整合以及本土文化价值的弘扬，有望为太原省进一步有效挖掘现有潜力和优势注入新的动力。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct1.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/xh.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：太原省旅游业发展的新动力
 
 
 ---
@@ -2242,11 +2322,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 随着“全球越侨文化产业创新网络”的组建，进一步完善对接机制与政策措施，将有助于最大限度凝聚侨界力量，传播民族文化价值，并在新时代提升国家地位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：发挥侨胞作用、传播国家软实力
 
@@ -2258,7 +2338,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 （北宁报网）东胡民间画手工业已被联合国教科文组织列入亟需保护的非物质文化遗产名录，这使得遗产保护、修复和传承变得尤为迫切。列入名录一年后，北宁市正多措并举，例如发展工艺村旅游、扶持艺人、教授工艺业、文档化和数字化，以履行联合国教科文组织的承诺和建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 东胡画村艺人阮友道在河内推广和介绍东胡民间画。
 
@@ -2298,7 +2378,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
@@ -2332,11 +2412,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 按照计划，12月12日18时30分将举行点火仪式，随后选手将在观众见证下通宵熬制高汤。决赛将于12月13日上午举行，并评选出各奖项优胜者。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/12/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -2348,7 +2428,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）在全球国际旅游业预计增长1%至2%的背景下，越南旅游业仍保持积极增长势头，2026年前11月接待国际游客达2160万人次。在此基础上，越南旅游业力争2027年实现新突破，着力提升旅游产品质量、行业竞争力和国际地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 古街区独具特色的美食、交流和休闲娱乐空间，不仅丰富了游客的体验，也进一步增强了河内对国际客源市场的吸引力。
 
@@ -2370,11 +2450,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 另一方面，优先打造多元化旅游产品，包括演艺与遗产、电影与旅游目的地、音乐与节庆活动相结合的产品，以及美食旅游、夜间旅游和会奖旅游（MICE）产品。旅游推广和宣传活动也将朝着专业化、重点化方向推进，加强市场研究和数据应用，为需求预测和政策制定提供依据等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/gd.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越南旅游业力争在2027年实现新突破
 
@@ -2388,7 +2468,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）12月9日上午，嘉莱省在瑶池站举行欢迎仪式，迎接乘坐越南南北包租旅游专列抵达的240名中国游客，并向游客献花、赠送礼品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/dl1.jpg?w=1200&ssl=1&quality=75"></div>
 
 乘坐越南南北包租旅游专列抵达嘉莱省的中国游客。
 
@@ -2412,41 +2492,33 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 
 ---
-### 从国际游客接待量创新高到保持市场发展势头
+### 2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
 
-*2026-12-10*
+*2026-12-14*
 
-从国际游客接待量创新高到保持市场发展势头
+2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
 
-(北宁报网）今年前11个月，越南国际游客接待量创下历史新高，彰显了越南旅游业的吸引力和强劲的突破性增长能力。当前面临的课题是如何充分利用年底旅游旺季，实现增长目标，保持市场发展势头，为下一阶段发展注入可持续动力。
+(北宁报网）2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
 
-据越南财政部统计局公布的数据，2026年11月，越南接待国际游客约202万人次，环比增长8.9%。2026年前11个月，越南累计接待国际游客近2160万人次，较2025年同期增长12.6%。这一成绩成为越南旅游发展史上的又一个里程碑，即在2026年尚未结束之际，国际游客接待量已超过2025年全年水平（2120万人次）。
+运动员在2026年芽庄午夜马拉松赛中率先冲线。
 
-亚洲旅游发展研究院院长范海琼强调，比数字更有价值的是客源结构的“质变”，即越南对近程客源市场的依赖程度有所降低，吸引了更多停留时间较长、消费水平较高的国际游客。
+庆和报与广播电视台经理、赛事组委会主任黎黄朝在致开幕辞时强调，本次赛事在芽庄坊和北芽庄坊沿海路线举行，设有5公里、10公里和21公里三个赛程。
 
-这一突破得益于多重因素：更加宽松的签证政策将临时停留期限延长至45天，消除了偏爱长时间度假的西方游客的心理障碍；国际航线网络不断拓展，使各客源市场与越南之间的交通往来更加便捷、经济。此外，旅游宣传推广力度不断加大，越南涵盖绿色旅游、本土文化旅游和高端度假旅游等的旅游产品体系精准契合了这些游客的偏好。
+今年赛事吸引5200名职业、业余运动员、跑步爱好者以及国内外游客参赛。其中有来自18个国家的128名外国运动员和55名10岁运动员。
 
-尽管创下新纪录，但越南旅游业目前仅完成年初制定的接待2500万人次国际游客目标的86%以上。要完成全年目标，12月还需接待约340万人次国际游客。这无疑是一项压力巨大的任务。
+赛事组委会称，比赛起点、终点和颁奖地点设在芽庄坊4月2日广场。运动员在滨海城市夜景的沿海路线上比赛，这有利于宣传庆和省美景、风土人情和旅游潜力，也有助于丰富夜间旅游产品并促进地方经济社会发展。
 
-国际游客接待旺季将持续至2027年4月底。因此，当前既是年底冲刺阶段，也是为明年增长积蓄动力的关键时期。在努力实现加速增长的同时，更为重要的是保持市场发展势头，为长期可持续发展注入动力。
+除了助力当地跑步运动以外，本次赛事是2026年底推介芽庄海滩美景的一项有意义的体育旅游活动。本次赛事有助于丰富地方旅游产品，又有利于刺激旅游需求，并向各阶层民众和游客传播热爱海岛的寄语。（完）
 
-专注于国际客源市场开发的LuxGroup集团创始董事长兼总经理范河博士认为，接待2500万人次国际游客是一个雄心勃勃的目标，但更为重要的衡量标准在于客源质量及其为旅游目的地带来的价值。如果一味追求游客数量，而未能提高游客消费水平、延长游客停留时间和提升接待服务能力，就容易给基础设施和环境带来压力，并影响游客的体验质量。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
-范海琼院长认为，保持高质量的旅游体验和良好的旅游收入水平，才是为2027年发展积蓄动力的关键。要实现全年增长目标，同时为下一阶段发展注入可持续动力，需要各方协同发力。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
 
-首先，在各国际机场口岸，有关职能部门应通过简化入境手续、缩短办理时间，为游客提供便利，让游客在踏上越南国土的第一刻便留下良好印象。地方政府应策划富有吸引力的年末系列活动和具有鲜明民族文化特色的春节庆祝活动，尽早确定固定的活动日程，以便旅行社主动整合旅游产品并开展销售。企业方面，航空公司和酒店应加强合作，为国际旅行社合作伙伴提供稳定的价格，避免旅游旺季机票和住宿服务价格暴涨，影响旅游目的地的竞争力。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Ftt.jpg&q=75"></div>
 
-对于来自东北亚这一核心客源市场、以往青睐赴越旅游的游客而言，传统旅游线路和景点以及熟悉的旅游产品可能已失去新鲜感。越南旅游业必须推陈出新：不能仅仅“销售”自然美景，而应转向提供与康养旅游、高端美食、夜间经济以及高尔夫球赛事、音乐活动等相结合的深度旅游体验。与此同时，应优化二维码跨境支付、电子钱包等数字化便民服务，满足年轻自由行游客的需求；进一步增加连接该客源市场二、三线城市与越南新兴旅游目的地的直飞包机航班。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fxh.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct-copy-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
-
-標籤：从国际游客接待量创新高到保持市场发展势头
+標籤：2026年芽庄午夜马拉松赛在庆和省芽庄坊举行
 
 
 ---
@@ -2470,11 +2542,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -2530,11 +2602,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 由285名运动员和56名教练员组成的北宁市体育代表团在29个比赛项目参加角逐。北宁市体育代表团所制定的目标是夺得90多枚奖牌，其中起码摘下30枚金牌，跻身本届全运会奖牌榜上前十位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市体育代表团12月8日夺得三枚全运会金牌
 
@@ -2556,9 +2628,9 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F03%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F02%2Fvh-copy-2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/02/vh-copy-2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F02%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/02/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：阮氏莺选手包揽三枚全运动金牌
 
@@ -2572,7 +2644,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）2026年VnExpress河内午夜马拉松赛于11月27日上午在河内正式开幕，吸引1.2万名跑者参赛，其中包括近1000名国际跑者和2500名儿童。本届赛事创办以来规模最大，再次彰显了首都河内体育赛事的吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F29%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/29/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 赛事组委会副主任黎云英在开幕式上致辞时表示，经过六届赛事的举办，VnExpress河内午夜马拉松赛已成为国内外跑步爱好者熟悉的聚会平台。尤其值得珍视的是跑步爱好者群体对赛事的深厚感情，这也是赛事能够持续保持吸引力并不断发展的重要动力。此外，国际跑者的参与不仅有助于提升赛事的竞技水平，也为跑步爱好者提供了交流和互动的平台。
 
@@ -2580,11 +2652,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 根据赛程安排，2026年VnExpress河内午夜马拉松赛将于11月29日凌晨举行，设42公里全程马拉松、21公里半程马拉松、10公里跑和5公里跑四个组别。跑者将从零时15分起至凌晨2时陆续出发。值得注意的是，42公里全程马拉松的关门时间（COT）为6小时15分钟，而整个赛道预计于6时30分关闭。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F29%2Fthu-tuong.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/29/thu-tuong.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F27%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/27/dl1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F27%2Fkt8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/27/kt8.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：2026年VnExpress河内午夜马拉松赛吸引1.2万名跑者参赛
 
@@ -2598,7 +2670,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）11月26日晚，在卡塔尔多哈举行的2026年U17男足世界杯G组末轮比赛中，越南U17男足队迎战马里U17男足队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F27%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/27/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 开场后，马里队利用体型、体力和拼抢能力的优势场面上占据主动，前场施压并频频打出有威胁的进攻。越南队采用防守反击，队形保持得十分紧密。上半场结束，两队均无建树。
 
@@ -2614,11 +2686,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利时队晋级淘汰赛。越南队和新西兰均以三战一平两负出局。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Fquang-canh-buoi-lam-viec.gif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/quang-canh-buoi-lam-viec.gif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Fxh-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/xh-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：2026年U17男足世界杯：越南队止步于小组赛
 
@@ -2632,7 +2704,7 @@ G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利�
 
 (北宁报网）东道主柬埔寨已完成各项筹备工作，并派出由54名运动员组成的强大阵容，参加即将在首都金边奥林匹克国家综合体育场举行的2026年第六届亚洲越武道锦标赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F26%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/26/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南越武道队全力备战2026年第六届亚洲越武道（Vovinam）锦标赛。
 
@@ -2642,17 +2714,17 @@ G组小组赛结束，以三战皆胜的马里队和三战两胜一负的比利�
 
 柬埔寨希望通过举办这一洲际体育盛会，进一步确立国内越武道运动的地位与发展潜力，同时向国际友人宣传其和平的国家形象、独特的文化魅力以及丰富的旅游资源。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/vh1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （北宁报网）值此越南文化日之际，北宁市武强坊与韩国庆尚北道龟尾市文化中心11月24日晚联合举办以“特色交融——奋起融入”为主题的艺术晚会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fxh1-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/xh1-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南约1150万个就业岗位可能受到生成式人工智能影响
 
 （北宁报网）据国际劳工组织（ILO）估算，越南约有1150万个就业岗位可能受到生成式人工智能（AI）的影响，占就业岗位总数的20.8%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F11%2F25%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/11/25/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 第12届CLMV合作峰会和第11届ACMECS峰会即将在越南举行
 

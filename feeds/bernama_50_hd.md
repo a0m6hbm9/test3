@@ -1214,27 +1214,13 @@ RelatedNews Recommended
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14*
+*2026-12-18 11:14｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-商讯
-
-18/12/2026 11:14 AM
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
-年度回 顾
-
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
-
-全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1246,37 +1232,25 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
-全球舞台
-
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
-
-庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
-关于 GTCFX
-
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
-风险提 示
-
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
-
-媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
-本公告所附照片可通过以下链接获取：
-
 SOURCE: GTC Global Trade Capital Co. Limited
 
-_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
+DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
---BERNAMA
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/272aab0f7bf630c663b2edfa3c193ab16b29d55de831d-medium?w=1200&ssl=1&quality=75"></div>
 
-KEYWORDS
+標籤：表彰年度成就、news malaysia
 
 
 ---

@@ -178,6 +178,46 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【詐騙】收到蝦皮、台灣Pay異常消費通知？當心假客服LINE騙你「取消扣款」！看懂官方公告與真偽辨識
+
+*2026-12-22*
+
+原始謠傳版本： 或這個版本 會收到這樣的簡訊 查證解釋： 資料來源：台灣 Pay 官方公告：蝦皮購物官方防詐騙說明： 延伸閱讀：
+
+（1）假冒「台灣 Pay」、「蝦皮購物」名義，要求加 LINE 取消扣款或止付的異常消費簡訊，全都是詐騙！（2）這類訊息多來自境外門號，常捏造高額消費製造恐慌，甚至在假帳號簡介偽造「已認證」或「百萬追蹤」誤導民眾。千萬別點擊或加入，以免被騙。（3）官方不會要求加外部 LINE 處理帳務。有疑問請直接開官方 App 查證、問發卡銀行，或撥打 165 反詐騙專線；沒在用 iMessage 的人，建議到 iPhone「設定」關閉，減少收到釣魚簡訊。
+
+近期民眾回報收到假冒「台灣 Pay」、「蝦皮購物」名義的異常消費簡訊，多半來自境外門號或不明 Email，內容聲稱帳戶遭盜刷、購買高額點數卡，誘導加入假 LINE 辦理「取消扣款」。詐騙集團甚至會在個人簡介偽造「已認證官方帳戶」或百萬追蹤人數來混淆視聽。台灣 Pay 與蝦皮官方均已澄清，絕不會透過簡訊要求加外部 LINE 處理帳務，提醒民眾切勿輕信、點擊連結，更不可提供個資、密碼或驗證碼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgS6ToemsPz3Y9rKdzn0NejdhSRSRulCSmyUOae0ezGhqbh5cfUAgSRcc5vnXmoH7ITnsFDJwkWrA__TZ1HhqXB5aa-qOzvK_dmdmly4SWNJSIeAKPEgEvxrYgAVuCXtbNcnUPV5RYiWSrTtejBfN23jBMNitgsNtg1FAo_M_ML443KJbBBoOtqZ9RU_so%2Fs1600%2Ffnet.jpg&q=75"></div>
+
+收到台灣 Pay 或蝦皮異常消費通知？還要加入不明 LINE 處理？通通是詐騙！
+
+（發訊門號：+63 927 944 5103，iMessage）【台灣 pay 通知】 您的行動支付帳號剛剛在「Coupang 酷澎」購買 Nintendo eShop Card / 任天堂預付卡 NT$ 7000 共 5 筆（合計 NT$35,000），系統將於今晚 23:59 進行批次請款。若非您本人購買，您的支付碼可能已外洩，請立即聯繫支付專員凍結點數序號並取消扣款： 支付客服專線 (Line)：@*****
+
+（發訊門號：+234 808 620 4380，iMessage）【蝦皮購物 支援中心】重要通知：您的帳號出現異常訂單，請立即確認親愛的用戶您好：我們偵測到您的蝦皮帳號出現異常活動：一筆訂單透過陌生裝置登入送出，與您平時的登入地點及消費模式明顯不符。為保障您的權益，請立即核對以下交易。訂單日期：2026/12/17購買內容：蝦皮購物卡 NT90,000目前狀態：已授權，待出貨風險提示：此筆交易涉及高額數位商品，且來源設備未經認證。若您未在指定時間內提出異議，系統將依程序完成綁定卡片之扣款作業，並可能啟動帳戶安全凍結機制。請於 2026/12/17 23:59 前確認交易狀態。如有疑問或需止付協助，請儘速聯繫蝦皮線上客服。Shopee TW 支援客服 LINE：@*****
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhUrYunqBDnQBEZTJlcbOleW8SbTlrRLYzuU1vx_0YxzyruqlBg3q0WVnEKK0cmLDeQ1GjlHFNXk5lLL3to6GFeQYo93zngeTzrT1PESDmfpxbBYbPW-8apbzlTSqKqtDSmM49EjcdbLvqBxXDIGwIToy6HeNDU0rCzTbQvnotdPjvH3HVH24yN49Uh3ec%2Fs1999%2Fimage5-stamped.png&q=75"></div><p align="center"><em>冒用台灣 Pay 和蝦皮購物的扣款簡訊截圖</em></p>
+
+據民眾回報給 MyGoPen 的截圖資訊，異常消費的通知多透過簡訊（SMS）或 iMessage 發送，發訊者多為 +63（菲律賓）、+234（奈及利亞）等境外門號或不明 Email，內容聲稱帳戶遭盜刷、購買高額點數卡或購物卡，製造時間壓力與恐慌，並誘導用戶加入指定的 LINE 帳號辦理「取消扣款」或「止付」。 根據，針對近期不法人士假冒「台灣 Pay」名義發送異常消費簡訊一事，台灣 Pay 官方已發布公告明確指出： （1）：此類誘導用戶加入指定 LINE 帳號辦理取消扣款的訊息，並非由「臺灣行動支付」APP 發送。（2）：請切勿輕信、不要點擊任何不明連結，也不要加入簡訊內的 LINE 帳號，更不可提供個人資料、會員帳號、登入密碼或簡訊驗證碼。（3）：若收到訊息覺得不放心，請自行開啟官方 App 或聯繫原發卡銀行查證；如已不慎提供資料，請立即撥打 165 反詐騙專線通報求助。 （1）官方指定對外客服信箱：（2）官方客服專線：(02) 2630-8181（服務時間：週一至週五 09:00 ~ 18:00） 另外根據，蝦皮官方明確指出，這類要求加入外部 LINE 處理訂單或帳戶異常的訊息為詐騙： （1）：蝦皮購物真正的官方客服 LINE ID 為 @shopee（帳號名稱旁有綠色認證盾牌），絕非詐騙訊息中提供的不明帳號。（2）：蝦皮官方客服絕對不會主動以「帳戶異常」、「即將凍結」或「訂單問題」等理由聯絡用戶，更不會要求用戶加入外部 LINE 帳號處理止付。（3）：若收到異常交易的通知，請不要依照指示操作，切勿點擊任何連結或提供個資與驗證碼。若已不慎提供資料，請立即撥打 165 反詐騙專線通報。 （1）如有任何疑問，建議透過蝦皮 App 右下角 【我的】➜【聯繫蝦皮客服】，使用智慧客服「蝦事通」即時查詢常見問題或取得協助。（2）💬 即時交談客服（文字）：週一至週日 09:00 ~ 18:00（3）📞 網路電話客服（語音）：週一至週五 09:00 ~ 18:00 真正的 LINE 官方帳號：（1）認證盾牌會顯示在聊天室名稱旁、官方帳號主頁。（2）好友人數也僅會顯示在官方帳號主頁的帳號名稱下方。 這些不明 LINE 帳號的個人簡介中，自行打上「已認證官方帳戶 」或「追蹤人數 」等文字誤導民眾。 假借品牌名義的釣魚詐騙，破綻包含：（1）：使用 +63、+966 等境外門號發送 iMessage / 簡訊。（2）：謊稱「購買高額項目」、「今晚 23:59 批次請款」或「帳號可能已被盜用」。（3）：要求加入非官方認證的 LINE ID。民眾務必記住「不點擊、不加好友、不給驗證碼」三原則，有疑慮請直接透過官方客服，原發卡銀行進行查證或撥打 165。平時沒用 iMessage 建議直接關閉：若無使用需求，請前往 iPhone「設定」＞「App」＞「訊息」（舊版 iOS 為「設定」＞「訊息」），。仍需使用時的防護設定：若仍需開啟，建議在「訊息」設定中開啟「過濾未知的寄件人」，並於「傳送與接收」取消勾選電子郵件地址；收到可疑訊息時，直接點擊下方的「回報垃圾訊息」並刪除，避免誤點連結。 假冒「台灣 Pay」與「蝦皮購物」名義、要求加 LINE 取消扣款的異常消費簡訊全都是詐騙！這類訊息多來自 +63、+234 等境外門號，常捏造高額消費製造恐慌，假帳號甚至會在簡介自己打上「已認證」或「百萬追蹤」騙人。官方不會要求加外部 LINE 處理帳務，遇到請記住「不點擊、不加好友、不給驗證碼」，有疑問直接開官方 App、問發卡銀行或打 165 查證；沒在用 iMessage 的人，建議到 iPhone「設定」關閉，減少收到釣魚簡訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjWdCS03y4kYXZ7g3xJzfp7i4ZTgRw3yfcTsR3puMTg0_AZvq65CnIKKKdEtFf96Me0WPoOD2ZTr6aFXXhku4ADkAUd33yRS_xuVZ5otMNJrmrs5rDZMEoj8ZLhdL-z8vNYELKv8afDV8wslNL-2vmwcCPwwvjtXVb6z0em5F1-O0SBYeKY6NQ3-sAYTQs%2Fs1600%2Fshop-aligned.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgwx32z1E7rv8Gzptr4hwVkPGQmbShjFf3l4j-rjQdSb4zD1xlzd1Qsw4_TSGnB4LMUMyv7FP3rD5UbQDEwFc4Q3qUfzJXfIPycvvVdJ9xy3AwXiCwwXkc4SaysUbSfAVH20_DC9spkXArn5Q07lOAz98SJBD4stdif_X9j41Ilj5fCJnXFjlxL6P_vPWU%2Fs1999%2Fimage3.png&q=75"></div><p align="center"><em>台灣 Pay 和蝦皮購物的 LINE 官方帳號與認證標示</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjX8Kj2zYsQru0Qk2wHZKNT99WtbU7_Qa0xIgXTQz6pvP5wMN3867cYGXF66jLMRFTwQ91bj-4jYePLoncWBfNthQCNjgYjEyTQvOZUAUoRoW4lwC_zfCIjAIhG1WcKPQLlzjp9N8Dx2RgIIx3RR7b0Czi71j6P7em6-gWxmK6Zj3sdq8EBvTGOuieGOik%2Fs895%2Fimage4.png&q=75"></div><p align="center"><em>假冒客服的 LINE 帳號把認證字樣或追蹤人數寫在簡介</em></p>
+
+關閉「iMessage」功能（不影響一般簡訊與驗證碼），可減少經由 iMessage 收到的釣魚訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgjJn3H_jKNn94iJMjUeK8FtnhlQ_bQXOZBfLbJU7S9xf9OPeh1T6dxE6zYc1rh243o26P9t9XSSwKpcOpRVeUxcladePh2UH9tkHg5Y_OTs1jXHQMnVs5mRwF5DAfOHBI3vknwjiMa8U5y5d4vE49Oezg2Ny4376FUAh6-MjKV71k7tesJ76cXi-9rUCc%2Fs1999%2Fimage2.jpg&q=75"></div><p align="center"><em>台灣 Pay 與蝦皮假客服詐騙防範圖卡</em></p>
+
+近期不法人士假冒「台灣 Pay」名義發送異常消費簡訊提醒
+
+【詐騙】收到Apple、和欣客運、國泰航空iMessage異常扣款通知？當心偽冒LINE客服！教你設定保護自己
+
+【詐騙】電商平台通知雲端發票中獎的Email？當心釣魚郵件！會盜刷信用卡
+
+
+---
 ### 【易誤解】網傳兩千移工2027年取得永久居留權？門檻過低？簡化脈絡！須符合多項條件才能申請
 
 *2026-12-21*
@@ -3572,13 +3612,13 @@ MyGoPen 將與查核及媒體夥伴持續合作，協助民眾辨識可疑資訊
 
 網傳「外籍臨時工時薪 250 元」的圖卡及訊息，內容聲稱外籍臨時工時薪達 250 元，台灣勞工只有 200 元，政府把台灣人當成外勞看待。經查證，台灣勞工與產業類外籍移工皆適用《勞基法》，最低月薪與時薪皆相同；居服員與外籍看護時薪看似相近，但兩者完全不同體系，無法直接進行比較；若是台籍臨時看護與外籍臨時看護相比，無論是月薪還是時薪，皆高於外籍看護，不可能出現外籍 250 元、台籍 200 元的情況，網傳訊息沒有事實依據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhx4KdQd1FGh7fm3r31rEJXHfE2oKqF2TbIOsgiyVAcRRVN47xppR4ACTgwB0OgPjXNQz6dEC6i7hkRO9gL4xeX0JTGiFjtHmfSpR4SQJmP4FIhf7VJ1MN1xWnTv3qMbYAT8R0fL-Xh4H1E1cGUDB6fOFNJBqM3-0OZJTqE4D65AZtLOdq_GoUdp9Su-qQ%2Fs1600%2Fsocial-cover-1793187154964.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx4KdQd1FGh7fm3r31rEJXHfE2oKqF2TbIOsgiyVAcRRVN47xppR4ACTgwB0OgPjXNQz6dEC6i7hkRO9gL4xeX0JTGiFjtHmfSpR4SQJmP4FIhf7VJ1MN1xWnTv3qMbYAT8R0fL-Xh4H1E1cGUDB6fOFNJBqM3-0OZJTqE4D65AZtLOdq_GoUdp9Su-qQ/s1600/social-cover-1793187154964.png?w=1200&ssl=1&quality=75"></div>
 
 外勞臨時工時薪 250 元比本國勞工時薪 200 元還高？
 
 外勞臨時工每小時250 台灣臨時工每小時200 謝謝民進黨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhU8Pl5X3BSP8wC7FgvdH7_fH2eGVdqRXShF2fB5pGjx2LU5s6pDmrJ72s3J7FdWgtj-g4tAqQZwDrHjEzv__BbcXeiHwmZyQpxGCdCup6YsRpDI43kD2k01Ftg2KGvm6JknCZNL8d1H6bJl7UbEMB3q-9XwE_jyqcs0rPrLCuSWQmrK2cjvHrmPw4HeDA%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhU8Pl5X3BSP8wC7FgvdH7_fH2eGVdqRXShF2fB5pGjx2LU5s6pDmrJ72s3J7FdWgtj-g4tAqQZwDrHjEzv__BbcXeiHwmZyQpxGCdCup6YsRpDI43kD2k01Ftg2KGvm6JknCZNL8d1H6bJl7UbEMB3q-9XwE_jyqcs0rPrLCuSWQmrK2cjvHrmPw4HeDA/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖卡於 Threads、Facebook、TikTok 等社群平台均有流傳，內容聲稱外籍移工時薪 250 元，台灣只有 200 元。以「外籍移工、時薪 250 元」等關鍵字進行搜索，並沒有找到近期或是過去有類似標題的報導。根據，現行每月最低工資為 29,500 元，時薪 196 元，2027 年 1 月 1 日起將調漲為 30,900 元與 205 元，除了家事類外籍移工不適用以外，本國勞工與產業類外籍移工皆適用，現行規定的最低薪資為 20,000 元。上述可知，，傳言聲稱「外籍移工時薪 250 元，本國勞工時薪 200 元」的說法，並沒有足夠證據佐證。由於找不到任何支持這項說法的報導或官方聲明，記者進一步檢視長照類工作者的薪資待遇，發現 2018 年發布的新聞稿，採月薪制的全時居家照顧服務員，每月最低薪資至少 32,000 元；採時薪制的居家照顧服務員，每小時薪資至少 200 元。補充：。於 2025 年 4 月 7 日曾發布文章，提到「鐘點移工」多元陪伴試辦計畫正式上路，該計畫是勞動部推出的，主要解決民眾臨時、短期、急性等照護服務需求。根據官網，這項服務須由依法設立滿 5 年之財團法人或非營利社團法人，並通過公益性、專業度與合理收費等評選標準後成為試辦單位，聘僱及培訓本國籍及外國籍多元陪伴照顧服務工作者到申請服務家庭，每次至少 4 小時以上，且須由民眾全額自費。 目前全台有 13 家試辦單位提供多元陪伴照顧服務，官網上有每個單位的。舉例來說，北區為 4 小時 1,250 元，最高一天 24 小時 3,500 元；中區依照時數與時間有所不同，4 小時收費 1,000 至 1,200 元，5 小時以上時薪 250 至 300 元；南區台灣為 4 小時 1,000 元，最高一天 24 小時 3,000 元。上述可知，以 4 小時 1,000 元來算，時薪為 250 元，與傳言提到的數字大致相符，但多元陪伴照顧服務並不只侷限於「移工」，「本國籍工作者」在接受訓練後，一樣適用這項計畫。根據報導，有關「移工薪水高過國人」此一說法，勞動部澄清「鐘點移工」的收費標準，是由試辦單位依營運成本，包括移工管理、食宿、教育訓練等訂定，擔任陪伴照顧工作者的移工，適用「勞基法」領取月薪，相關的收費並非直接進入移工的口袋。會發現，使用多元陪伴照顧服務，大多會媒合到外籍看護，根據的新聞稿，多元陪伴計畫與民眾自己請看護都需要自費，多元陪伴計畫的試辦單位，每小時收費在 250 元至 312 元間，而本國自費看護每小時收費在 280 元至 500 元間，顯示多元陪伴計畫價格較低，等於讓民眾有多一項選擇，不過因為多數為外籍服務員，語言與溝通將是一大挑戰。總結來說，單純以本國勞工及產業類外籍移工的分類來看，兩者最低工資與時薪皆相同，根本沒有時薪 200 元或 250 元的區別；若是以長照領域來看，居服員與家事類移工體系不同，無法比較，台籍看護的薪資遠比外籍看護的薪資多，並非出現外籍移工時薪高於本國勞工的情況，網傳訊息提供錯誤資訊，容易造成民眾誤解。
 
@@ -3590,7 +3630,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 
 「外籍臨時工時薪 250 元」的論述從何而來？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjzBrzWNvsqiAYTtfbJr6TeTOy1dhdIdZpmvp3LZ0rt_kXvhfuBb_m_O3zeCmVTEnfQHvpOx9YnUfIs7er8hnRd9XxLHlm0W12ROP3YZjqpll3EVu9cuyQMIr0Me1YelU-wqJK_jl3-fi5aZMzeOIeWzHP7yPZsRLQ-lS0zpOGBsN5jI1NCUpn4GH9N4f4%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzBrzWNvsqiAYTtfbJr6TeTOy1dhdIdZpmvp3LZ0rt_kXvhfuBb_m_O3zeCmVTEnfQHvpOx9YnUfIs7er8hnRd9XxLHlm0W12ROP3YZjqpll3EVu9cuyQMIr0Me1YelU-wqJK_jl3-fi5aZMzeOIeWzHP7yPZsRLQ-lS0zpOGBsN5jI1NCUpn4GH9N4f4/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
 
 最低工資連11漲!審議會決定自116年1月1日起，每月最低工資調升至30,900元，每小時最低工資調升至205元。
 
@@ -3618,13 +3658,13 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 
 網傳「外籍孕婦、學生福利」的圖卡及訊息，內容聲稱外籍勞工如果懷孕，一次可以領 60 天的薪資，還能放產檢假或是 8 周全薪休假，外籍學生也有一堆津貼，台灣人都沒有。經查證，有關外籍孕婦福利的論述，除了最後一項錯誤外，其餘大致正確，但這些都是「台灣人有的權利」，明確規範於《勞基法》與《勞工保險條例》中，並非外籍孕婦特權；外籍學生獎學金有嚴格申請限制，與外籍孕婦的權益實無直接關聯，圖卡將兩者放在一起討論，讓讀者誤以為每個外籍移工，無論是孕婦還是在讀書的學生，都有比台灣人更好的權利，與實際情況不符。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhTS7yrt9W3lkYI0JKz5eNzAwaEQHctAwvHHKDwi-xEuc44Uh8fU3SEjTkeHaxkEVw-TUOVIqlmSQj8tjdTGT4PNId3srAZaZ2J72VU1hyphenhyphen8y57Xy8q5GJjRvXRYpTV6ILLS09QE4a-k_Q897NKBWqdmAVGlT4DtNcGdBSAy7mv6zUnnmmtyRtH7MFHkvGY%2Fs1600%2Fsocial-cover-1792748632640.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTS7yrt9W3lkYI0JKz5eNzAwaEQHctAwvHHKDwi-xEuc44Uh8fU3SEjTkeHaxkEVw-TUOVIqlmSQj8tjdTGT4PNId3srAZaZ2J72VU1hyphenhyphen8y57Xy8q5GJjRvXRYpTV6ILLS09QE4a-k_Q897NKBWqdmAVGlT4DtNcGdBSAy7mv6zUnnmmtyRtH7MFHkvGY/s1600/social-cover-1792748632640.png?w=1200&ssl=1&quality=75"></div>
 
 賴總統說過啦： 「台灣是世界的台灣」 但是不是台灣人的台灣就不知道了
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgtHEBcsH6vq4mUlljFm5sBgiQTB_1auZlx_Gt0RhjCX1QoXMI_uKyxAXRGvz1c9Cn9YXWuOhRSawGfNO4_nzwttdgfp4hR-5w2olGaklq29R1Srdu0hzXhMdswkEbNCC2dZCuk6Mw2c2O9cGcI-2N2g7-mxuVNtMSv5UDFu0ruEYHVck-8pul9BtrnSb8%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtHEBcsH6vq4mUlljFm5sBgiQTB_1auZlx_Gt0RhjCX1QoXMI_uKyxAXRGvz1c9Cn9YXWuOhRSawGfNO4_nzwttdgfp4hR-5w2olGaklq29R1Srdu0hzXhMdswkEbNCC2dZCuk6Mw2c2O9cGcI-2N2g7-mxuVNtMSv5UDFu0ruEYHVck-8pul9BtrnSb8/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjXuT94zj6QLyzK0KQXQRLLk05zR3TBwQp9_PWA3Y3eCRZHeHmsUOMBfvujPGYk36WpfMulRgmCpOdMj_QHH8qK4K-So-txGdl7KYx_R0_IavKdUW0eDfy_sJxp7PTOzktdM61-ZzpgIomOXRLga1paYWKDuU7Z4JLwh6V0rdbz162u_wKnkPky-H4rWrM%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXuT94zj6QLyzK0KQXQRLLk05zR3TBwQp9_PWA3Y3eCRZHeHmsUOMBfvujPGYk36WpfMulRgmCpOdMj_QHH8qK4K-So-txGdl7KYx_R0_IavKdUW0eDfy_sJxp7PTOzktdM61-ZzpgIomOXRLga1paYWKDuU7Z4JLwh6V0rdbz162u_wKnkPky-H4rWrM/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
 
 MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖片主要在 Threads 上流傳，內容提到外籍孕婦與外籍學生的福利，批評台灣人的福利都沒這麼好。先說結論，傳言提到的「可以一次領 60 天平均薪水」與「產檢假 7 天帶薪，8 周全薪或半薪休假」，是本國勞工與外籍移工依《勞工保險條例》享有的法定權利，並非外籍移工才有的特權。規範於第 32 條第 1 項：「生育給付標準，依下列各款辦理：一、被保險人或其配偶分娩或早產者，按被保險人平均月投保薪資一次給與分娩費 30 日，流產者減半給付。三、分娩或早產為雙生以上者，分娩費及生育補助費比例增給。」除了上述提到的「勞保生育給付」，自 2026 年 1 月 1 日起加發「」，跟原本的「勞保生育給付」相加，共計 10 萬元；若是雙胞胎發放 20 萬元，三胞胎則發 30 萬元。這項福利並非只有勞保享有，國保、農保也一樣。根據規定，。此外，中央也有「育兒津貼」，衛福部設有「」；教育部則有「」，而各縣市政府推出的「」，也都需要有戶籍才能申請，這些外籍移工皆不具領取資格，只有本國人可以申請。規範於第 50 條：「；妊娠 3 個月以上流產者，應停止工作，給予產假 4 星期。前項女工；未滿 6 個月者減半發給。」以及第 15 條第 1 項與第 4 項：「；妊娠 3個月以上流產者，應使其停止工作，給予產假 4 星期；妊娠 2 個月以上未滿 3 個月流產者，應使其停止工作，給予產假一星期；妊娠未滿 2 個月流產者，應使其停止工作，給予產假 5 日。。」上述可知，。補充：台灣現行法規，僅規定產業移工須保勞保，家事移工只有保「健保」與「職災保」，勞保並沒有強制納保，因此，沒有勞保的情況下，生小孩「沒有」相關補助。基本上，生下小孩不願意養育，會觸犯《刑法》第 294 條的，《兒童及少年福利與權益保障法》規定兒童遭遺棄，直轄市、縣（市）主管機關應予保護、安置或為其他處置；規定「因受寄養家庭或安置機構提供兒童及少年必要服務所需之。」上述可知，外籍移工若是生下小孩後棄養，台灣政府依規定須代為安置，但原生父母並非毫無責任，這種行為已觸犯刑法，且政府可依法向生父母追償全額扶養的代墊費用。一樣先說結論，網傳圖卡出現的外交部、教育部、國合會（財團法人國際合作發展基金會）教育補助，MyGoPen 於 2026 年 5 月 19 日發布的，已澄清過相關謠言，這些獎學金須經嚴格審核，且有名額限制，雖與外籍孕婦權益放在同一張圖表，但兩者並無直接關聯。臺灣獎學金部分，必須是具高級中等以上學校畢業學歷，學業成績優良，品行端正之外國籍人士；臺灣獎學金，則須是臺灣邦交國，或與臺灣具有被外交部承認之友好關係的國家；的國際高等人力培訓外籍生獎學金，也有類似的規定。 上述圖表可以得知，教育部臺灣獎學金，每個月應為 15,000 元至 20,000 元，華語文獎學金才有到 28,000 元，傳言提到的「教育部獎學金每個月 28,000 元 - 33,000 元」不正確。總結來說，網傳圖卡有部分數據錯誤，且有關勞工孕婦權益的論述，忽略了「台灣人具有相同權益」此一事實，以去脈絡化方式，讓人誤以為是外籍孕婦的特權；至於外籍生獎學金部分，是國家為了吸引國外優秀學生祭出的優惠方案，須經過過嚴格審核且資格有限，與外籍孕婦權利放在同一張圖卡，兩者之間無任何關聯，網傳訊息容易造成民眾誤解。
 
@@ -3646,7 +3686,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳圖�
 
 生活費、衛生保健費、學雜費、代收代辦費及其他與安置有關之費用，得向扶養義務人收取
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgBzDDaUUBPUSHK7Sijco3k8Qu8iW0c4knwO2JLh1FCeBIau0F3KrxHjnjs_OBy-Lvnt_R7QhZJ4zKU3tzA0FFKA5MF9yq14lb6os9CopZwq4M1pB4uZmK6vfelTtJOU9liNtPymrMhmJ32reB6W5fLaFnMFclCp3Nkjafwp5TvAXD9Wji8K3AE5i5vT1w%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBzDDaUUBPUSHK7Sijco3k8Qu8iW0c4knwO2JLh1FCeBIau0F3KrxHjnjs_OBy-Lvnt_R7QhZJ4zKU3tzA0FFKA5MF9yq14lb6os9CopZwq4M1pB4uZmK6vfelTtJOU9liNtPymrMhmJ32reB6W5fLaFnMFclCp3Nkjafwp5TvAXD9Wji8K3AE5i5vT1w/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
 
 【教育部-國教署】二歲以上未滿五歲幼兒育兒津貼
 
@@ -3742,23 +3782,23 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 近期在 Threads 流傳蝦皮「滿千折 999」優惠，留言再把人導向 LINE，要求提供手機號碼及簡訊驗證碼。事實上這是在社群平台以優惠包裝、誘取驗證碼的詐騙陷阱，這樣的手法同時也冒用了多種品牌，相關優惠務必都需要到官方來核對真實性。即使對方聲稱與遊戲橘子合作，也不能因此交出驗證碼。簡訊驗證碼為確認門號本人身分的重要資訊，請勿以任何形式提供給他人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI%2Fs1600%2Fshop.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNStsjQoWHqnHSr-iNCa1Iidam7RYsYMaha0g_Bkl0Jq4WWqysTdvu5igybMZZX1jMBNPsdarsFZBb6r2HyxCvkrNiP-77RQnIKcnt9FEPkIH9qayHhoUjMLjiwZZsc-2TVjAlud1_KQr05FxXrQFvne0yVTksvORT0Z4RFuNDYAKcReDWgvWC1fnmntI/s1600/shop.png?w=1200&ssl=1&quality=75"></div>
 
 超扯的耶⋯蝦皮瘋了看到趕緊領 輸入期限只到25日 蝦皮全站$1000-999券 折扣碼:XOCH999Z
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs%2Fs1600%2Fss01.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_TVvRoHVKuP7yo-eYz6JJS5miQ3ckk5rFHnt_yTlI2DDWylu1kwegNj9MGVoXp7YwhcDqmx2qPV1aiYBdK54ZrgXP3JYiTVWxmmHm4yexYykLOG2sEZ-Ly8WsIIfjrdb6K1erd7ZeEg8_RU543LQ6kCEzKCudKbebnOx_A14dKF6FULripkmSws8PjTs/s1600/ss01.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ%2Fs1600%2Fss02.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl9aIE6YFYwwBUPAlGW4KheeHpM_MZ_VUszv-P4752XihgXIbNzbFEyL3ZHKDNS-jA92iD3AeKiU7Z1mz09aiKYK6n9yzpOjHbzdodZAu3F0Z08MQPNGReoeQL6SPLADeIGbn6bysjNEiZXZ5UT7HMs6JMabJCZhI6MWPF8SMdNN_ABIsoDWxKonfb9nQ/s1600/ss02.png?w=1200&ssl=1&quality=75"></div>
 
 明確提醒，不要領取非官方發放的優惠券；。 想確認活動，務必自行開啟蝦皮 App，查看官方活動資訊，不能因為對方自稱是客服，就把任意將身分驗證交由對方代辦。 後續會收到簡訊標示「遊戲橘子」、內容為 gamapass 的驗證碼，並提醒領獎、優惠或合作活動索取此碼的詐騙風險。 事實上 是橘子集團的帳號服務。遊戲橘子在 ，曾有用戶誤信活動或陌生訊息，交出門號與驗證碼後，發現門號被冒用註冊 gamapass。官方強調，驗證碼主要用來確認門號本人身分，不應交給別人。這組簡訊涉及的是 gamapass 驗證，。歹徒取得門號及驗證碼後，很可能會綁定行動支付 App 進行盜刷或電信小額支付。 只有提供手機號碼：停止對話，不再提供驗證碼或其他資料。若已交出 gamapass 驗證碼，儘速聯繫遊戲橘子客服，查明門號是否遭冒用。列出的專線為（02）2192-6100，按 2。 保存貼文、帳號、對話及簡訊截圖，撥打 165 諮詢。若另有付款資料外洩或異常帳單，立即聯絡相應銀行、電信或支付業者確認。
 
 蝦皮不會以領券失敗、帳號未認證等理由，引導加入非官方 LINE。官方也要求用戶不要分享驗證碼，對象即使自稱蝦皮員工也一樣
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE%2Fs1600%2Fss03-stamped.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0e8n8ARcH2jQISKNb9oLdWeQsLG50VwAiA10BMPiMY5ewbTP50vCwsDz61rsPQS6xC34cuW2GrDZm4-rmfqegZ2laNi4yubfI5YmRvttmJl2BsWiTV98bMyYHos75bbJo90yQPZQ7CNFLHIOLxXdpp1nXRA5CjEHGBx5MzqNqUrcriZ8ZbG2OWcfE2EE/s1600/ss03-stamped.png?w=1200&ssl=1&quality=75"></div>
 
 二、簡訊寫的是 gamapass，但不是蝦皮優惠驗證
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow%2Fs1600%2FmessageImage_1792632457232_0-stamped.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZVPN1imegQSdYdp4Y-I4dVc1hq8XQOu7YbcfZs26gYQH8vr8PGo-vcF3RNm1A3PCy-o3nneU415_Ty-QlIv9oeGfEk6GyAGpNjYTn8Qs3bXFCQryHqAiwY249X_kQWA_OyXPQd3ny-41JVnog1r7gXNYWp_fL-bHjjJ3OJvvnDcHAeH-g1CSRUAXQpow/s1600/messageImage_1792632457232_0-stamped.png?w=1200&ssl=1&quality=75"></div>
 
 回傳代碼可能協助他人完成與門號相關的帳號驗證
 
@@ -3780,29 +3820,29 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 Fac
 
 網傳一段巴黎艾菲爾鐵塔懸掛大型旗幟的影片，搭配「巴勒斯坦首都～巴黎」及追究引進移民者責任的文字。經查，可追溯的 Instagram 來源已註明是 AI 非真實內容，並非法國巴黎的現況，網傳影片描述為不實內容，藉由生成畫面誤導移民身分或政策造成的狀況。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjnNOSPLKpGNtJZMP6luNm7cwo6z-xhLG9YnXjnhG3j90B2RPrq8AkSeb3aQ-NwJyrxYbqhc_yUHnJtwbnH4KzgBB1ivBL2DA0lp7Nl4wxC4-Ewvbc71jepPq8X1SiLrKg1cV1Y37e7Rzq86LPaDFSK3IjMRTis-oNDKAB3IW4ctW3qYzfO9ATpbdgm-48%2Fs1600%2Fsocial-cover-1792637882133.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnNOSPLKpGNtJZMP6luNm7cwo6z-xhLG9YnXjnhG3j90B2RPrq8AkSeb3aQ-NwJyrxYbqhc_yUHnJtwbnH4KzgBB1ivBL2DA0lp7Nl4wxC4-Ewvbc71jepPq8X1SiLrKg1cV1Y37e7Rzq86LPaDFSK3IjMRTis-oNDKAB3IW4ctW3qYzfO9ATpbdgm-48/s1600/social-cover-1792637882133.png?w=1200&ssl=1&quality=75"></div>
 
 巴黎艾菲爾鐵塔頂端掛上巴勒斯坦旗的影片？
 
 巴勒斯坦首都 ～巴黎 網：那些毫無選擇地引進移民的人是不是應該被追責？ #中共國 #輸出難民 #輸出災難 #輸出革命 #綏靖主義
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiyswcCnavbqK4i0Mee0voDbP0lhou2VqhVm4O2OW-nHNb8IC5bqzBGRhmky0GrhzzGtPRuBe5nGHBzcDS8efiTSvDpImJ7RxjrHdkanhlzK96ec4AA0n1wdpumWaKDByAuwuBE95XMPchE88E3L4De4jQvOp8KqD2KSVBDxlbRwFrafZyuOEcq94Oseas%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.35.04-stamped.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyswcCnavbqK4i0Mee0voDbP0lhou2VqhVm4O2OW-nHNb8IC5bqzBGRhmky0GrhzzGtPRuBe5nGHBzcDS8efiTSvDpImJ7RxjrHdkanhlzK96ec4AA0n1wdpumWaKDByAuwuBE95XMPchE88E3L4De4jQvOp8KqD2KSVBDxlbRwFrafZyuOEcq94Oseas/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.35.04-stamped.png?w=1200&ssl=1&quality=75"></div>
 
 中文轉傳版本另外加上傳言字幕的影片，並非全球首發的貼文。經查證，發布於 2026 年 10 月 18 日，目前說明顯示「已編輯」，寫著「Bandera palestina en la Torre Eiffel (Contenido no real - IA)」，意思是「艾菲爾鐵塔上的巴勒斯坦旗（非真實內容－AI）」，。根據英國查核組織 指出，；另發現塔身構造與真實照片不符、金屬框架變形等問題。MyGoPen 實際透過 Meta 的 AI 檢測工具，確實出現 AI 生成訊號的結果（Created using Generative AI）。 經查證，顯示，在 2026 年 5 月 15 日確實有活動人士在巴黎艾菲爾鐵塔展開巴勒斯坦旗。但是根據 記錄，這是鐵塔較低層位置的抗議，並非網傳影片中塔尖與高處平台同時出現兩面大型旗幟的場景。網傳影片為社群 AI 創作，並非目前法國巴黎的現況，網傳貼文刻意將這段畫面連結誤導到移民政策與責任追究，為不實貼文資訊。
 
 這段影片並非真實狀況，為 AI 生成畫面
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhXAptHCbU_LRromzt0g3b_rDNHV2h9jsLnCSB4FkS64wKdwrXSz5cY5qPgyeSr0GLnP6cfLn4yZRYETrvcG0kLP30Jn_nMg5SCSlLu4sHSedQ2H3yzI5-S4zaiCcKXy0LZt1FCUG3f16hAtHCh4gnmOhh8chu6h2vVaZcH1QJTCWTZ3jSmoWOxnO3H2eE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.39.19.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXAptHCbU_LRromzt0g3b_rDNHV2h9jsLnCSB4FkS64wKdwrXSz5cY5qPgyeSr0GLnP6cfLn4yZRYETrvcG0kLP30Jn_nMg5SCSlLu4sHSedQ2H3yzI5-S4zaiCcKXy0LZt1FCUG3f16hAtHCh4gnmOhh8chu6h2vVaZcH1QJTCWTZ3jSmoWOxnO3H2eE/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.39.19.png?w=1200&ssl=1&quality=75"></div>
 
 Full Fact 於 2026 年 10 月 20 日的報告
 
 將這段影片交由 Meta 的檢查後，得到含有 AI 生成訊號的結果
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiz1DfnmSoYkSWWAh7K56vFOOi3XbUBKneSd6MVIsrWXrhLV9vCuKKQ1ldTGOQjQUqr5wL_l9lUBYqtDTJihfu0tgWnau6j01OEXDmERKAczA0z_yiTg-pDM1dY4hC2kvPCfzNEiCwPWqm8PPpwiFUfr4eFUsDB920k297veezr_Zk5OYZrw1nTV9vjuy8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.43.31.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz1DfnmSoYkSWWAh7K56vFOOi3XbUBKneSd6MVIsrWXrhLV9vCuKKQ1ldTGOQjQUqr5wL_l9lUBYqtDTJihfu0tgWnau6j01OEXDmERKAczA0z_yiTg-pDM1dY4hC2kvPCfzNEiCwPWqm8PPpwiFUfr4eFUsDB920k297veezr_Zk5OYZrw1nTV9vjuy8/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.43.31.png?w=1200&ssl=1&quality=75"></div>
 
 AFP／The Straits Times 報導
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-22%2520%25E4%25B8%258A%25E5%258D%258810.51.15-side.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBprNH7G5ag6IImv4fXeRjjP3R04ro8DfT7bHzrmr_5trimUoOF7fyXigzdfLNot7eYW4F5NqEj-qgKiAi4eukoV1_kSmPtvoYsJbtnig8Qviph3SB7h38N-_ZveYYU-ffedDvU3qWQnzwNrbyHjva5xQPILmpoydp-ttH1I_Jdv7RYZ_7nXMeh4PAc1k/s1600/%E6%88%AA%E5%9C%96%202026-10-22%20%E4%B8%8A%E5%8D%8810.51.15-side.png?w=1200&ssl=1&quality=75"></div>
 
 Bandera palestina en la Torre Eiffel (Contenido no real - IA)
 
@@ -3890,13 +3930,13 @@ Trump Speaks at U.N.
 
 網傳「五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」的訊息與影片。經查證，後續已遭疾管署公開闢謠澄清，傳言出處為國際知名的疫苗陰謀論者，已遭國際查核組織、專家團體闢謠是「操弄數據」。疾管署呼籲民眾，符合流感及新冠疫苗公費接種資格的民眾儘早接種，增加保護力、還可獲得健康幣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40%2Fs1600%2Fsocial-cover-1792546779779.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0fNb_Z5xW2a9GN1SeII1krtrlryFuYSaB-LG1RgjloQnd7JJryoVX-xyzl5BJ-GdLhGh8avMQMdoq4JVcW4L5QhO_kHCvWcCXXaGa1mgiK4FTA0PebGrrIK3Jqgig5Z32UOOYdNa8AS6QO6D_TQPb0YwDKGaWHuQ5YvKbduPHaMwg6zDJyY-pDBZny40/s1600/social-cover-1792546779779.png?w=1200&ssl=1&quality=75"></div>
 
 流感疫苗接種可能致死 已經多次提醒過了，中老年人士流感疫苗不能打，很多人打疫苗後很快就死亡的案例到處可見，但醫療界絕口否認與疫苗有關，都一口同聲把責任推到病人身上，讓病人和家屬自行處理後事。 目前美國軍方已於今年八月公開承認流感疫苗的危險性，會大幅提升死亡率。 美國五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗, 目前CDC 並未通過建議使用流感疫苗，FDA也沒有批准。 病毒學教 Nicolas Hulscher 等人提交給美國衛服部長 RKK Jr. 的同行評審的研究發現接種 mFLUSIVA 的人群面臨的不明原因死亡風險高出 155%, 導致致殘性反應的風險則高出 515%。 這些都沒有批准的疫苗，醫療界卻已經開始在各球注射接種，太可怕了！ 到時候可能又造成遍地傷殘及死亡，這些又會大幅增加醫療界的客源（目前全美國醫院已經因Covid 疫苗在大幅擴建！醫學越進步，怎麼醫院卻越多越大，其謀財害命可見一般）。 以下是醫療界的媒體＂假訊息＇報導，鼓吹民眾都施打疫苗： ＂莫德納（Moderna）首款以信使核糖核酸（mRNA）技術製成的流感疫苗「mFlusiva」已於2025/2026年間獲美國食品藥物管理局（FDA）批准上市，並在全美連鎖藥局（如 CVS、Walgreens 等）鋪貨開打。＂ 附美國戰爭卻2026年8月26日公佈文件，禁止美國海陸空三軍施打流感疫苗。 https://www.youtube.com/watch?v=7rfOwWGmtig
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.37.23-stamped%2520%25281%2529.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8Dasn8cQ9Pvv8zQ614Jq9bNVtqLwyWA4z1Bww6okIF88z7fe8RRwCxON6IQUvMqH0a6TsGZJN1NmNEMbHNavLjW4767qD44cayWQdYoDJ1NZgUk3ejoLmLach9tyRIzO03K_5EFwDs2jP0kRvBZQdQ7JGly8NNdWz0kYjEQn27Iky0sL-DcwgczYBDdY/s1600/%E6%88%AA%E5%9C%96%202026-10-21%20%E4%B8%8A%E5%8D%888.37.23-stamped%20%281%29.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-21%2520%25E4%25B8%258A%25E5%258D%25888.42.29-stamped.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbMR3hgf8UTRVK4OwzCq_94Ew14Cyektax57sw7QFQqp_OIcl30hsFpwZxixC1TWS7OKBndAzOCfuzUNFYSCxNCnw6oNdFhPu07aqA2fAAobizKKEHgGHQsLsTsDNeioB8MYQs7EUfBhSq6izYbHrRS2Nhe8Uc4Mui1e6usUN5rUqo04EmpB5ncbngeLM/s1600/%E6%88%AA%E5%9C%96%202026-10-21%20%E4%B8%8A%E5%8D%888.42.29-stamped.png?w=1200&ssl=1&quality=75"></div>
 
 傳言提到「十月十四日突發消息：五角大廈已在全美軍範圍內禁止採購和接種莫德納 Moderna 的 mRNA 流感疫苗」，該傳言源自社群平台「NFSCMultiTranslation」，影片中由一位專家說明上述內容。疾管署署長，他在貼文中指出，經過疾管署查證，這個訊息內容錯誤引導，他說明的重點包括：（1）：今年美國軍方 8 月 26 日已發布過一則相關的訊息，並非「10月14日突發消息」。（2）：今年 8 月 26 日美國軍方發布的內容是：雖然莫德納 mRNA 流感疫苗已於 2026 年 8 月 5 日被美國食藥署（FDA）核可使用於 50 歲以上成人，但軍方基於美國疾管中心（CDC）尚未將此疫苗納入建議，因此軍方醫療體系今年依規定不會納入，要等美國 CDC 正式納入疫苗建議，才能使用國防計畫基金來採購此疫苗。因此事情並非「禁止採購和接種莫德納流感疫苗」，而是尚待美國 CDC 納入建議才能依規定採購。（3）：美國 CDC 今年遲至 9 月 1 日才公布 2026 - 2027 流感疫苗「暫行建議」，聲明因疫苗諮詢委員會（ACIP）仍有適法疑慮（今年初ACIP遭聯邦法院判決違法組成）、無法開會做建議，2026 - 2027暫行建議只好沿用前一年度的疫苗建議，無任何更新。（4）羅一鈞補充解釋，因為前一年度還沒有莫德納流感疫苗，因此沿用前一年度的暫行建議，當然也不會有莫德納流感疫苗；。（5）羅一鈞在上述的貼文中已補充表示，國際核可的使用現況是「莫德納 mRNA 流感疫苗」正在歐盟、加拿大、澳洲藥品管理單位審查；臺灣尚未引進這個疫苗，莫德納預計明年向臺灣申請藥證。但莫德納同樣用到 mRNA 技術的「流感 / 新冠二合一疫苗」在今年 4 月已取得歐盟 EMA 核可和建議，今年秋冬已在歐洲使用。疾管署也於 」補充表示：依據美國軍方醫療保險（TRICARE）官方網站有關「流感疫苗給付重要資訊」說明，TRICARE 僅給付美國 CDC 所建議、且符合年齡規範之疫苗劑次，並載明「TRICARE 未給付 mFLUSIVA mRNA 流感疫苗」，惟「若未來美國 CDC 建議使用此疫苗，TRICARE 會更新其給付政策」。由上述說明可知，。傳言提到「與接種傳統流感疫苗的人群相比接種 mFLUSIVA 的人群面臨的『不明原因死亡』風險高出 155%」。上述影片中的內容來自於 ，但醫學界、科學界知名的專業平台「客觀科學」（Unbiased Science）已針對傳言內容：（1）病例數據來自臨床試驗，雖然正確、但「數據被操縱」。（2）在近 7 萬 2 千名參與者的總數據中，mRNA 組有102 人死亡，傳統疫苗對照組有 97 人死亡，兩組死亡人數基本持平。（3）但陰謀論者只選取了一個範圍較窄的類別，在「死因不明」的病例，mRNA 疫苗組有 23 例，傳統疫苗對照組有 9 例，並且把兩者之間的差距視為疫苗導致的死亡。（4）但如果從總死亡人數中減去這些「死因不明」的病例，就會發現 mRNA 組有明確死因的死亡人數實際上比傳統疫苗組少。從上述的專業說明可知，傳言宣稱的 155%，就是拿 23 除以 9、得到 2.55 倍，所以風險增加155%，傳言數據就是這樣算出來的，可見。螢幕上字卡顯示講話的人是「Nicolas Hulscher」，MyGoPen 在 2026 年 10 月 14 日，與包括美國心臟科醫師「彼得·麥卡洛」（Peter McCullough）、英國癌症醫師「安格斯·達格利」（Angus Dalgleish）等多位專家在國際上鼓吹 mRNA 新冠疫苗有害，多年來被各國的事實查核組織、專家團體不斷闢謠澄清。傳言提到「莫德納 Moderna 的 mRNA 流感疫苗」，由於自從新冠疫苗採用 mRNA 技術以後，一直是疫苗陰謀論者的抨擊重點，最主要的連結是指涉 mRNA 與癌症有關。疾管署也曾於 時指出：mRNA 疫苗的作用原理，是將含有一段可轉譯成某種病毒棘蛋白的 mRNA 注射至人體內，接種後會在人體細胞質內製造出這種病毒的棘蛋白、作為疫苗抗原，進而誘發人體產生免疫反應，以對抗這種病毒，。而有關 mRNA 疫苗與癌症是否有關聯的查核報告，提到：信使 RNA（messenger RNA）是一種單鏈分子，與基因的一條 DNA 鏈互補，在蛋白質合成中發揮著至關重要的作用，而蛋白質是維持身體正常運作的必要條件。例如某種類型的白血病中，因為 DNA 轉錄出不準確的 mRNA，使得抑癌蛋白可能無法正確合成，進而導致白血病的形成。也就是說，癌細胞的問題在於源頭的抑癌基因轉錄錯誤。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，他表示上述資料說明了 DNA 轉錄（Transcription）出不準確的 mRNA，進而使得抑癌蛋白轉譯（Translation）失敗而無法抑制癌細胞，但疫苗打進去的是特定病毒的、準確的 mRNA，並沒有不準確 mRNA 的問題，也與後面一連串發生錯誤而無法抑癌的機轉無關；。MyGoPen 也曾於 2026 年 10 月 5 日發布查核報告，報告中也引用了「客觀科學」（Unbiased Science）於 2026 年 7 月發表的文章，提到：疫苗的 mRNA 在細胞質中發揮作用、半衰期很短，會被細胞本身的正常機制清除，它不會寫入人體的 DNA。有人提出疫苗會「耗盡」免疫系統，導致癌症發展，但這些機制只是假設，而非研究結果。疫苗問世才幾年，沒人能斷言這場持久戰已經完全結束，而一種潛伏期長達數十年的癌症，目前還不會出現在任何數據中。總結而言，傳言來自國際知名的疫苗陰謀論者，但「五角大廈禁止施打」的說法已遭臺灣疾管署闢謠，而風險多 155% 的說法，也被專業團體解釋「只是擷取片段數據比較」。傳言為「國際疫苗陰謀論者永動機」的中文版，為不實說法內容。
 
@@ -3942,15 +3982,15 @@ Trump Speaks at U.N.
 
 網傳「法國街頭抗議」的影片及訊息，內容聲稱法國於 2026 年 9 月底出現的學生抗議活動，近期升級成大規模暴動，社群平台流傳一段影片，顯示大批民眾闖入一棟金融大樓，揮舞旗幟並丟擲信號彈，聲稱是此次暴動的畫面。經查證，網傳影片原始拍攝者為法國自由記者 Luc Auffret，拍攝日期為 2023 年 4 月 20 日，當時法國發生反年改示威活動，大批民眾闖入泛歐交易所（Euronext）抗議，該片段與近期法國爆發的抗議活動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo%2Fs1600%2Fsocial-cover-1792478285234.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwRYju5RqL3fxHWPptF8SD0qkSM3ybgMfZKJYLfMyiWIZIyqNEsap_P5MlOP9OcFOB0wIep16-bZT3haPIjwydAu4EHxLjjdtiAeW1RpqWt9VkTfZ-acUqUK3JpNvquHYQOdKeJTwhWY3HQjP-xEOW2_UbgaWYLOs-VAk3DnJo8ChS1wzOjHvwxcG0Oeo/s1600/social-cover-1792478285234.png?w=1200&ssl=1&quality=75"></div>
 
 這幾天法國簡直教科書式的民主教學，難波萬可要好好學學嗎？這才叫抗議好嗎？你去街上站一個下午啥都不做，時間到了回家，那跟散步有什麼差別？誰鳥你啊？我大中華民國，難不成當初是靠散步把滿清給散倒的嗎？法國要不是當初把皇帝送上斷頭臺會有今天自由民主嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSVlXcLqa7trOn0-bouXAr5M9SBtwNU3j0o8AD_q2XVwlMnZ9l4UAH9LqcqTMKJhp8pWdlZ3AbVrcTIBA8TMerF0rlc9T_O_J7AVaRt9n57bqoCeL4CQ80Pi2FHzVsjhOcEjy5_v4eR3aRLmIP9T_cKNtBrsVSPXYkxXpdpkTosz90jwiHqrMaAMCDNec/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
 
 根據報導，這次法國學生抗議活動始於 2026 年 9 月中旬，並於 9 月底逐步擴大，到了 10 月 17 日，逾 80 萬人上街抗議，示威活動也升級成暴力衝突。MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 網站的影片，發布時間為 2 周前（以 2026 年 10 月 19 日起算），經檢視後確認與網傳畫面相同。The World Watch 上的影片有完整露出右下角的浮水印「@LucAuffret」，以此進行搜索，發現是一名法國的自由記者 Luc Auffret，他近期發布許多有關此次街頭暴動的影片，但檢視其 X 帳號 2 周前的貼文，並沒有找到網傳影片。以較清楚的影片版本進行反搜，可以找到 X 用戶「」於 2023 年 4 月 20 日發布的影片，內容提到這是（Euronext）被反年改抗議群眾佔領的畫面，以這個日期搜索「@LucAuffret」過去的貼文，即可找到網傳影片。以「Euronext、France protest」等關鍵字進行搜索，可以找到（Reuters）、法國（Le Monde）於 2023 年 4 月 21 日的報導，內容提到 4 月 20 日當天，一群抗議民眾闖入泛歐交易所辦公室，主張大公司必須支付退休金，有些人丟擲信號彈並揮舞鐵路工會旗幟，現場一片混亂。上述可知，網傳影片並非 2026 年 10 月法國暴動的畫面，而是 2023 年 4 月的反年改抗爭。以「Euronext、France protest」搜索近期的新聞，並沒有找到相關報導；檢視泛歐交易所，也沒有找到交易所遭闖入的訊息。總結來說，網傳影片是 2023 年 4 月反年改抗議的畫面，與 2026 年 10 月的暴動無關，網傳訊息容易造成民眾誤解。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0p2MmLABv0XSZ8PQOM2_uH-jrmoG-r6rydKBP-TMoNFBk6WcsbM7sp2bJ9028sexB88bI4neNQQPKehHISqAuIHFfzrco58oqTTmjznOdUGxgPRSAtYOLTKnb_7o3RXUp-TSyGRWXzoQcbmQWq7yg4-xdQx7GjU9bY9hF8haO8I7NAXuFOgoCCABvyX0/s1600/image.jpeg?w=1200&ssl=1&quality=75"></div>
 
 法國生活成本與教育問題引爆抗爭 暴力衝突數十年罕見[影]
 
@@ -4050,13 +4090,13 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 網傳休旅車卡在台灣道路指示牌上的照片。經查證，並無相關事故新聞畫面，近期也沒有相關報導。網傳圖片經過 AI 檢測工具分析，畫面具有 OpenAI 生成或編輯的來源訊號，並非真實事故的照片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A%2Fs1600%2Fsocial-cover-1792312497285.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg44oNOHk1zLGrMJW6l7JU6uW7-l_bHN9k62s19CQ9-6Ib60uXGaCd6dZP5sCtWjV9C5y99sTt_89_u96c6zF_uzGp-Dg68fzurT8kxKo9RTWV9aUw6TFoQPtwxoEzFZRi1wl5E53vp6F9Q2FefZR7mPdy1q-zW4O0pNOhJ72-jNfmREkLCQ4st9WRzo5A/s1600/social-cover-1792312497285.png?w=1200&ssl=1&quality=75"></div>
 
 休旅車卡在台灣道路指示牌上的照片，是 AI 製作的嗎？
 
 看什麼飛天車，特斯拉太慢了。台灣有現成的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25884.29.39.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLO7RpxnSfKWFBfvm17AY_ULyO2213cY0dm6KJC1-gyibyu04TcxQPRiyrZlir9YXBhyQ6agFP49bDa8SSCHqeulersW6-KrNeldilqK2Pf6foC9TW7vmK86uDRgHKKWzVScKqVwQ4BWgL8fYvwNJ7QsIoBZRpv93mYSJPu1ZVCE5Nb6hOX9P6tnUt70Y/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%884.29.39.png?w=1200&ssl=1&quality=75"></div>
 
 檢視上述 Facebook 貼文，照片呈現一輛深色休旅車卡在道路上方的綠色指示牌與支架之間，牌面可見「內湖」、「市區交流道」、「板橋 前方出口」等文字。貼文以「台灣有現成的」飛天車作為描述。經查證，該貼文未提供事故日期、確切路段或通報紀錄等核對資訊。實際透過 以及 的結果，都顯示「使用 OpenAI 工具來進行生成」，實際展開詳細資料後，主要。 經查證，台灣近期並無此類事故的新聞報導或通報紀錄，且網傳照片經檢測確定含有 AI 生成或編輯的來源訊號，並非真實事故現場。提醒民眾，隨意編造或散播涉及公共安全的假事故訊息與造假照片，恐觸犯《社會秩序維護法》，收到未經證實的畫面或訊息時請勿隨意轉傳，以免觸法。
 
@@ -4064,56 +4104,10 @@ PSG衛冕歐冠引球迷暴動 法國各地219傷1死、780人被捕
 
 偵測到源自 OpenAI 的 SynthID 浮水印，表示圖片經由特定 AI 工具生成或編輯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.30.25.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB7-gzC3yLRF2259zJlGzII9vEroEjei5XD977Y8zayMeE_BI8vKF26Kwvsf8vDJ69WtsNUhmhuxOFtPbMbcybNA0xaPayIgQlHTrRBgFAuyDaeO1yHgQn_q8jpVhxGJ0ClIlTJAGlPi7fjFWyrob70uIZrdSZOIOTE-GlcOUNzat-m1P3wB2ciTvzl-8/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.30.25.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-18%2520%25E4%25B8%258B%25E5%258D%25883.31.04.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcSxWyg_MxFWFQrn-hUxSa7nyD_-Z4qpHkzRk4HeBe5GtqU1T6hKWsr9AVQI-XuLNypqdQEY02CIWGcxms-iBQMbdsncjYqXzzZAn8pzFn9VOBELBATL-fwvm2HqdrkXWjQ6Icz8J6Lc_aYZetUMQT4V0H3WWoS6Ixioz-ZsqmOg_T_JVCkKzP-Dx28zs/s1600/%E6%88%AA%E5%9C%96%202026-10-18%20%E4%B8%8B%E5%8D%883.31.04.png?w=1200&ssl=1&quality=75"></div>
 
 【錯誤】網傳「洋流」造勢畫面登上《時代雜誌》封面？經AI後製的真實現場照片
 
 【錯誤】英國美軍基地附近現爆裂物？被捕的五名男子照片已公開？經AI變造的照片
-
-
----
-### 【錯誤】網傳「印尼群組攻略」教移工領百萬老年給付？惡意解讀！不實說法且金額誇大
-
-*2026-10-16*
-
-原始謠傳版本： 並在社群平台流傳類似的影片或圖片： 查證解釋： 資料來源：TikTok - 勞動部勞工保險局 - 諮詢單位：延伸閱讀：
-
-（1）網傳圖片是一名印尼籍移工紀錄自己辦理老年給付的過程，並不代表她已經拿到老年給付。 （2）該名移工現年 32 歲，投保年資 11 年又 118 天，根據現行法規，她須年滿 65 歲，才能領取「老年一次金給付」。 （3）即使以投保最高級距 45,800 元計算，該名移工最多只能拿到 50 至 51 萬元，不可能達到百萬。
-
-網傳「印尼群組交戰攻略領補助」的影片及訊息，內容聲稱有印尼移工在社群平台發布圖片，顯示自己在台灣工作 11 年，即可拿到老年給付 100 萬元。經查證，傳言來自一名印尼籍移工在 TikTok 上的發文，紀錄她在 7 月離開台灣前，至勞保局桃園辦事處「申請」老年給付的過程，並非她「領到」老年給付的過程。該名移工現年 32 歲，在台灣工作投保年資為 11 年又 118 天，根據現行法規，她必須年滿 65 歲，才能領取「老年一次金給付」，即使以最高投保級距 45,800 元試算，該名移工 65 歲時，最多只能領到 50 至 51 萬元，不可能領到百萬，網傳訊息不正確。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhs-ozdYBnz7mJmy6uLCran32tXsD9RhVEP1dJLgLd081iOEgvWbGyu0Fn7p3YuXsyNrWMVeuy8F5vMy509Inm5sJBAS8_0Cwasvc-fVJBV3uT3gSHyJPJZXK8rvidf5G0teBo-mQggDvRoyXfpPseEr-OTAmeGrAAkEwVnXAR-8dy50V_zZqm-nsRawJI%2Fs1600%2Fsocial-cover-1792147466767.png&q=75"></div>
-
-移工在台灣工作11年就能領老年給付100萬元？
-
-外勞部只負責引進外勞，不負責引進後的所有事項。印尼跟越南都已經在群組開交戰攻略領補助了，就外勞部還在睡？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi0PZzR0JDWLjrYCCgm7YvN5GinQE-P0Qp9wN4_fGOmi-OwxQxcDjylG3DSgWzMQOi415kiDEwML3TOTXbjeprKUMuXBzXbqn23JC2NKCrnv9WCUek0y9xbUJr-1e9NmvPmhCsze-VrwTvlJFJjn87PCvv9ZqjpREYfhKE9H0LeX_5v2FjFwCLeeATnbeo%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到 TikTok 用戶「」於 2026 年 7 月 3 日發布的影片，經檢視後，確認即為網傳訊息原始出處。檢視「」過去發布的影片，發現她是一名曾在台灣工作的印尼籍移工，7 月時離開台灣，並於 9 月在印尼圖隆阿貢縣（Tulungagung）的「RSIA Amanda」母嬰專科醫院生下女兒，可以確認是真有其人，並非捏造資訊。網傳圖片一共有 7 張，紀錄她在離開台灣前，持《勞保（就保、災保）被保險人投保資料表》前往勞動部勞工保險局桃園辦事處辦理業務，第 5 張圖片可以看到《勞工保險老年給付申請書及給付收據》的中文申請表，第 6 張圖則為英文版申請表。。根據「nyambek711」以前發布的影片，確認她於 1994 年 7 月出生，現年 32 歲；MyGoPen 詢問勞保局，確認她是在民國 98 年（2009 年）1 月 1 日以後首次參加勞保，到她前去桃園辦事處申請時，投保年資為 11 年又 118 天，而。自 2009 年 1 月 1 日勞保年金施行後，分 3 種請領資格：老年年金給付、老年一次金給付、一次請領老年給付，其中「一次請領老年給付」，必須是 2009 年 1 月 1 日前有勞保年資者，該名移工並不符合這項資格，因此本文不多做討論。「」的條件，須為年滿 60 歲，保險年資合計滿 15 年，並辦理離職退保者。不過，60 歲就能領到老年一次金給付的族群，必須是民國 46 年次、1957年以前出生的勞工，因為自 2026 年 1 月 1 日起，只要是民國 51 年次、1962 年以後出生的勞工，勞保老年年金法定請領年齡都是 65 歲。該名移工在台灣工作未滿 15 年，同樣不符合這項資格。該移工真正適用的是「」，而且因為她是民國 51 年次、1962 年以後出生的勞工，。此外，根據第 5 張圖的資料，顯示該名移工一開始的為 20,008 元，隨著年資增加，投保級距有到最高的 45,800 元。根據「老年一次金給付」標準，保險年資合計每滿 1 年，按其平均月投保薪資發給 1 個月。正常來說，投保級距都是逐年增加，因此會取平均月投保薪資來計算，但傳言聲稱該名移工工作 11 年就能領到百萬，即使是以平均月投保薪資都是最高級距 45,800 元核算，該名移工投保 11 年又 118 天，。於 2026 年 11 月 3 日發布即時新聞澄清，提到目前在台工作的移工多屬青壯年，這些製造業、營造業、農漁業…的產業移工（非家事移工），。其次，目前的法規要求雇主針對在「同一事業單位」工作超過 10 年的移工，開始在「雇主」開立的勞工退休準備金專戶中提撥準備，並不是指移工年資只要超過 10 年就可以領退休金。。總結來說，網傳圖片僅是一名移工申請老年給付的過程，她必須要滿 65 歲以後才能領取，且根據她的平均月投保薪資，不可能領到 100 萬元，傳言錯誤解讀原始圖片內容，容易造成民眾誤解。
-
-她申請的老年給付有兩個重點：（1）65 歲以後才能領取、（2）只能領取老年一次金給付
-
-因此請領年齡為 65 歲，不可能 32 歲就能領到老年給付
-
-「老年一次金給付」最高僅能領到 50 至 51 萬元，不可能出現 100 萬元這種數目
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgW4ivQU11T4OoMyLkI5JD67nuOZqwRzJ_pDDUI9pqZU2lb74z1P_LkSYzpIfZbB1xThDjvZ_-MscxO-HWCWEIJ86cE4OVlvW_YiY4o6_DCJrdkk5QoL_MMf6HJkgvmcTVnP_RvOZICMffuY9gZhGtP6fV1nt2JtD2zxzuQylbbpCBPtH-CztIzld2VLPU%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-工作 10 年還不能領老年給付，那勞退領得到嗎？
-
-適用的是勞退舊制，要請領退休金，必須要符合年資和年齡的門檻；而移工留台，也有期限上的限制，「絕對不是」藍領移工工作 10 年以上即可請領退休金
-
-上述提及的規定僅適用於產業移工，外籍看護等家事移工不適用《勞基法》，沒有勞退舊制及新制適用
-
-老年年金給付的請領資格及給付標準各如何？
-
-老年一次金給付的請領資格及給付標準各如何？
-
-【易誤解】移工婚假14天、產假12週10/1起上路？勿混淆適用對象！產假延長未生效
-
-【誤導】移工來臺費用最高19萬元全由雇主買單？圖卡混淆適用對象與實施時程
-
-【錯誤】政府單位每年豪砸20億養外籍移工及其小孩？安置費每月3萬9？資深謠言

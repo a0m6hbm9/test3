@@ -1,3 +1,23 @@
+### Neymar renews Santos contract through 2027
+
+*2026-12-22 10:00*
+
+added by RTHK
+
+Neymar renews Santos contract through 2027
+
+2026-12-22 HKT 10:00
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=800&ssl=1&quality=75"></div>
+
+Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
+
+Brazilian star Neymar has extended his contract with Santos until the end of 2027, the club announced on Monday. The 34-year-old striker rejoined his boyhood club Santos last year and experienced a strong though injury-plagued 2026 campaign. Neymar had been linked with a rumoured move to North America's Major League Soccer, but will remain with Santos as they return to the Copa Libertadores for the first time since 2021. "The Santos number 10 will continue to delight football fans around the world with his magic on the pitch. The new contract runs until December 31, 2027," said the club. Neymar is Brazil's all-time leading scorer, with 80 goals, and the 222 million euros Paris Saint-Germain paid to sign him from Barcelona in 2017 remains the highest transfer fee in history. Brazilian giants Santos have won the Copa Libertadores – South America's top club competition – three times. Two victories came in the early 1960s, led by the legendary Pele, while a young Neymar led them to a third continental crown in 2011 before departing for Europe two years later. "The dream of a fourth title! Let's go," posted Santos on social media, accompanied by a photo of Neymar sitting next to the Libertadores trophy. Neymar recorded 10 goals and four assists for Santos during the 2026 league season, but was hit with injuries. Santos finished seventh in the domestic league standings, earning a spot in the preliminary stages of the Copa Libertadores. Their continental campaign opens against Chile's Everton in February. Neymar retired from international football following Brazil's disappointing World Cup this summer, which ended with a last-16 loss to Norway. (AFP)
+
+Edited by Nazvi Careem
+
+
+---
 ### Driver killed as car overturns on Mid-levels
 
 *2026-12-22 09:22*
@@ -8,7 +28,7 @@ Driver killed as car overturns on Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882420_2_20261222095354.jpg?w=800&ssl=1&quality=75"></div>
 
 Police say a private car had reportedly overturned on the junction of Robinson Road and Old Peak Road and caught fire. Photo: RTHK
 
@@ -28,11 +48,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -52,7 +72,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -74,7 +94,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -96,7 +116,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -116,7 +136,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -136,7 +156,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -156,7 +176,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -176,7 +196,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -198,7 +218,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -218,7 +238,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -981,23 +1001,3 @@ added by RTHK
 Hong Kong has recorded 24 fatal industrial accidents this year. File photo: RTHK
 
 Commissioner for Labour Sam Hui on Sunday reminded construction contractors to ensure their workers get sufficient protection when they handle materials containing toxic substances. A fatal incident in Sham Shui Po a week ago saw a man die after becoming unconscious while working inside a water tank at a construction site. Another worker was also injured in the incident. Speaking on a TVB programme, Hui said the deceased worker was doing pasting work, and the glue used at the construction site contained dichloromethane – a chemical that can be toxic. "If this chemical evaporates into the air, it can be harmful to the human body," he said. "On a preliminary view, the symptoms it causes, to some extent, appear to correspond with the physical condition of the worker. "But this is a preliminary finding, and we still need to look at environmental evidence to see whether it evaporated into the air, whether it could be detected in the air, and if so, if there is a medical link between it and the deceased worker’s condition." Hui said the use of the chemical in glue was common and reminded contractors to take sufficient protection measures to avoid accidents. Construction workers who handle harmful materials should wear masks, gloves and protective gear to avoid direct contact with such items, he said. Contractors also need to ensure enough ventilation at the construction sites, he added. Hui said while the authorities are still investigating the relation between the chemical and the worker's death, evidence showed the construction site had failed to implement these protection measures. The commissioner went on to say that Hong Kong has recorded 24 fatal industrial accidents this year. He said authorities would adjust the licence renewal requirements for those who handle high-risk works to ensure their awareness on work safety.
-
-
----
-### Vance faces hecklers as he makes his case in Phoenix
-
-*2026-12-20 13:32*
-
-added by RTHK
-
-Vance faces hecklers as he makes his case in Phoenix
-
-2026-12-20 HKT 13:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882217_1_20261220133244.jpg&q=75"></div>
-
-US Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix. Photo: Reuters
-
-US Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month's midterm elections. "I hear the few ankle biters out there.… I know that there are a few people who wish that we had made even more progress over the last couple of years," he said, acknowledging the boos. "And I see a few of them out there chanting right now." Soon after Vance took the stage at the Phoenix Convention Centre to a remix of the Southern rock anthem "Free Bird," clusters of young men in the crowd began chanting "Never Vance" and "End the War." The vice president quickly confronted his detractors at Turning Point USA's AmericaFest conference, normally friendly territory for Republicans. "Here’s my challenge to you: rather than interrupt the speech that all these thousands of people came to hear, why don’t you get your ass on up here and speak for yourself?" Vance said, singling out one individual shouting at him. Louder chants of "JD" and "USA, USA, USA" eventually drowned out the protesters, as security escorted several men from the venue. Vance then delivered a roughly 40-minute speech in which he retold his family story and pitched his populist vision, assailing illegal immigration and aspects of corporate America, drawing frequent applause alongside intermittent jeers. Vance, widely viewed as a leading contender to be the Republican Party's presidential nominee, has used recent public appearances to lay out a broad political philosophy heading into the 2028 presidential election. As in previous speeches, he suggested immigrants in the country illegally were robbing Americans of quality public services, and he criticized the Republican establishment for cozying up to big business at the expense of everyday Americans. "Stop being cheap dates to corporate America," Vance told the crowd in Phoenix. "Fight for the American businesses that align with our values and support our people." The gathering followed major Republican losses in November's midterm elections, which were fuelled partly by a sharp shift toward Democrats among Gen Z voters, born roughly between 1997 and 2012, a core constituency of Turning Point's events. Vance's comments on corporate America drew occasional boos, suggesting his vision is controversial in a Republican Party that once held free-market principles sacred. Some protesters called on Vance to end the US-Israeli war with Iran, a deeply unpopular conflict that has divided the conservative movement. The vice president did not reference the war on Saturday, although previously he blamed the conflict for last month's electoral setback for Republicans. Preston Paris, 21, a Georgia State University student, was among those escorted out by security. He said he and others nearby booed Vance and chanted slogans against him and the Iran war. They also shouted "McEntee," a reference to John McEntee, a former Trump White House aide and conservative social media influencer who has generated some buzz among the online right as a possible, albeit long-shot, presidential contender. "We wanted to make our voices heard regarding JD Vance, in that we don't support him at all," said Paris, who dismissed Vance as "not fit for any sort of office." Saturday's address was Vance's third major speech in recent weeks promoting an economic populist vision focused on helping working Americans afford homes, raise families and achieve financial security rather than simply touting economic growth. The message, criticised as socialist by some within Trump's Maga movement, is aimed at winning back young voters disillusioned by the high cost of living. Invoking the late Charlie Kirk, the founder of Turning Point USA, Vance said Republican leaders owed young Americans solutions to their economic struggles, though he did not offer specific proposals. "We owe them the kind of economy that, whether they have grand ambitions like Charlie or simpler ambitions, can produce the kind of good jobs that allow them to support a family, to buy a house, and to build wealth in the United States of America." (Reuters)
-
-Edited by Tony Sabine

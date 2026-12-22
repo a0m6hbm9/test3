@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T01:35:15+00:00</updated>
+  <updated>2026-12-22T01:59:48+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -261,6 +261,16 @@
     <published>2026-12-21T00:36:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6y88941pj2vo</id>
+    <title>US passes bill to ban prediction market bets on death and war</title>
+    <updated>2026-12-22T01:59:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6y88941pj2vo"/>
+    <summary>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</summary>
+    <published>2026-12-22T01:59:48+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo</id>
     <title>Listen: Andrew heard in background of 'hostile threat' 999 call</title>
     <updated>2026-12-21T17:55:02+00:00</updated>
@@ -299,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo"/>
     <summary>Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.</summary>
     <published>2026-12-21T16:30:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o</id>
-    <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
-    <updated>2026-12-21T22:46:57+00:00</updated>
-    <content type="html"><![CDATA[<p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"/>
-    <summary>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</summary>
-    <published>2026-12-21T22:46:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5evvjwm0l7no</id>

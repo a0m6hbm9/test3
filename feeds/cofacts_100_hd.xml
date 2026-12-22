@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T01:47:16.376000+00:00</updated>
+  <updated>2026-12-22T02:09:39.522000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/28upterwxpxc5</id>
+    <title>LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.googl…</title>
+    <updated>2026-12-22T02:09:39.522000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.google/xEl70S1qr3HgzkUWC
+</p>]]></content>
+    <link href="https://cofacts.tw/article/28upterwxpxc5"/>
+    <summary>LINE不能用了！官方宣布1/1起「直接刪除帳號」訊息照片全消失，1類人全面終止服務 | 陳得馥 | 風生活 - 風傳媒 https://share.google/xEl70S1qr3HgzkUWC</summary>
+    <published>2026-12-22T02:09:39.522000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/oafejxip5co</id>
     <title>https://www.facebook.com/share/v/1GuW1L4nUt/</title>
@@ -3049,18 +3062,5 @@
     <link href="https://cofacts.tw/article/Pjmnk6IBEY7yIwhpD-Tr"/>
     <summary><![CDATA[<]]></summary>
     <published>2026-12-20T13:32:09.054000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2jpzggj0wce2f</id>
-    <title>https://youtube.com/shorts/j999Vvh7wWc?si=r6nEr5CWK9C3RWfm</title>
-    <updated>2026-12-20T13:23:18.183000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/j999Vvh7wWc?si=r6nEr5CWK9C3RWfm
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2jpzggj0wce2f"/>
-    <summary>https://youtube.com/shorts/j999Vvh7wWc?si=r6nEr5CWK9C3RWfm</summary>
-    <published>2026-12-20T13:23:18.183000+00:00</published>
   </entry>
 </feed>

@@ -688,6 +688,40 @@ Hewa调查团队今年夏季获悉此事后，假扮美国情报机构的吹哨�
 
 
 ---
+### 美国圣诞出行高峰遇冬季风暴 西雅图数百航班延误取消
+
+*2026-12-22 10:13｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22ea8f050bb2e5ab9de46357f102d537f9da9789d9adb62ac77b3be592af404c?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国西雅图星期天（12月20日）突降暴雪，积雪厚达13厘米，导致道路湿滑，西雅图－塔科马国际机场三条跑道一度因积雪和结冰全部关闭。 （彭博社）</em></p>
+
+美国即将迎来圣诞假期出行高峰，一股强烈冬季风暴预计从星期二起席卷美国中部及东部地区，可能在假日季最繁忙的几天里扰乱出行。
+
+综合法新社和美联社报道，西北部的西雅图已遭暴雪侵袭，数百趟航班取消，华盛顿州超过35万户家庭和商家断电。
+
+美国天气预报中心预测，这股风暴将于星期二（12月22日）起给中西部部分地区带来超过30厘米的降雪。风暴正从墨西哥湾及大西洋吸纳大量水汽，大气水汽含量接近同期历史纪录，符合厄尔尼诺现象的天气模式。
+
+首都华盛顿及费城预计从星期三（23日）下午开始出现豪雨，随后波及纽约及波士顿。截至圣诞节当天早上，纽约和波士顿的降雨量预计达三英寸（约76毫米），部分地区阵风时速超过80公里。能见度低、道路积水及强风将影响航空及陆路交通。
+
+美国汽车协会估计，今年12月23日至明年1月3日期间，将有1亿2150万美国人出行至少80公里，人数略低于去年的历史纪录。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0b694007b8e85468f0d0fda53977866ae213e853c186ea11acb06c058c46b6e?w=1200&ssl=1&quality=75"></div><p align="center"><em>数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8500c06e754542c870f91254ffcf352f251749d7fd14337a5c62afdc16cd5b6f?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军扬言攻占扎波罗热 乌克兰居民在炮火中迎圣诞</em></p>
+
+美国西北部的交通已受到恶劣天气冲击。西雅图星期天突降暴雪，积雪厚达13厘米，导致道路湿滑，西雅图-塔科马国际机场三条跑道一度因积雪和结冰全部关闭。
+
+航班追踪网站FlightAware的数据显示，该机场星期一（21日）和星期天共有数百趟航班取消或延误，大批旅客滞留机场。
+
+阿拉斯加航空也为一趟航班的乘客受困停机坪数小时致歉。西雅图港务局说，这场风暴的猛烈程度及持续时间前所未见，机场必须持续进行除雪及除冰作业，以确保安全运作。
+
+截至星期一，华盛顿州仍有超过35万户家庭和商家断电，电力公司尚无法确定何时能恢复供电。
+
+气象专家预计，美国东海岸的天气状况将在圣诞节当天显著改善，但新英格兰部分地区仍可能持续降雨及出现小雪。
+
+標籤：美国、机场、风暴、航班
+
+
+---
 ### OpenAI向部分伙伴开放更先进AI模型
 
 *2026-12-22 09:46｜联合早报*
@@ -764,7 +798,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 *2026-12-22 09:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳洲最大连锁超市伍尔沃斯因黑客攻击估计损失超过1亿美元（约1.3亿新元），网上购物服务要到明年才能恢复。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲最大连锁超市伍尔沃斯因黑客攻击估计损失超过1亿美元（约1.3亿新元），网上购物服务要到明年才能恢复。 （路透社）</em></p>
 
 澳大利亚内政部长伯克警告，犯罪团伙可能利用近期网络攻击中窃取的资料发动第二波攻击，并借助人工智能（AI）骗取民众信任，呼吁民众提高警惕。
 
@@ -778,7 +812,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲内政部遭网攻 零售与政务系统连环承压</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
 澳洲总理阿尔巴尼斯星期二告诉记者，网络攻击的速度越来越快，手法越来越复杂，持续性也越来越强。
 
@@ -894,9 +928,9 @@ Anthropic星期一较早时也修订了《Claude宪章》，以防范自主性�
 
 美国也希望推动以军从黎巴嫩南部重新部署。目前，黎巴嫩军方在接管真主党控制地区方面取得进展。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c&q=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
 曾任以军总参谋长的艾森科特本月10日取代内坦亚胡出任总理，承诺结束前任政府造成的政治分裂。尽管特朗普与内坦亚胡关系密切，但他对艾森科特上台表示欢迎，并相信艾森科特将是美国应对伊朗问题的可靠伙伴。
 
@@ -1011,48 +1045,6 @@ IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安�
 黄仁勋说：“我们在模型中纳入安全防护和透明机制……我们将与政策制定者合作，确保AI既开放又安全。”
 
 標籤：黄仁勋、英伟达、晶片、人工智能、AI
-
-
----
-### 美国国会通过人工智能晶片出口管制法案
-
-*2026-12-22 07:16｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4031f7168e611f75b1194896aaf32278f203ea0f16a4ccc6a5de68c91944015e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会星期一（12月21日）一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。 （路透社）</em></p>
-
-美国国会一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。中国誓言采取坚决措施，维护国家利益及中国企业的合法权益。
-
-综合法新社和路透社报道，美国众议院星期一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。法案将交由总统特朗普签署，白宫尚未表明特朗普是否会签署成法。
-
-随着英伟达晶片疑遭转运至中国，以及首席执行官黄仁勋承认与超速国际（Megaspeed）前高管黄乐有婚外情，美国国会要求加强出口管制的呼声日益高涨。
-
-众议院外交事务委员会主席、共和党议员马斯特形容，这是美国国会迄今通过的最全面出口管制一揽子措施，旨在确保美国技术不会被用于增强威胁美国安全的军事力量。
-
-这项立法整合了三项法案，分别为《人工智能监管法案》《晶片安全法案》和《硬件技术管制多边协调法案》。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a?w=1200&ssl=1&quality=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
-
-第一项法案赋予国会更大的权力，监督商务部有关先进晶片出口的决定；第二项要求建立晶片位置验证机制，以打击走私活动，并规定获准出口晶片的企业须通报疑似违规转运事件。
-
-第三项则要求美国盟友采取类似的出口管制措施，尤其是针对输往中国的产品。若盟友不遵守相关规定，它们自身进口美国晶片也可能受阻。
-
-如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。
-
-相关措施预计将对荷兰和日本的晶片制造设备供应商造成冲击。
-
-欧盟委员会主席冯德莱恩星期一批评，美国此举将引入具有域外效力的出口管制措施，连最亲密的伙伴也不例外。她呼吁美方把握法案生效前的时间窗口，与欧盟寻求共识。
-
-荷兰首相耶滕此前也表明，将敦促特朗普反对相关限制措施。
-
-中国外交部发言人郭嘉昆在美国众议院表决前说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
-
-他星期一说：“中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权安全发展利益，保护中国企业正当权益。”
-
-特朗普过去一直力挺英伟达及黄仁勋，并反对部分晶片出口限制措施。目前尚不清楚他是否会动用总统否决权阻止法案生效。
-
-標籤：美国、人工智能、法案
 
 
 ---
@@ -1778,6 +1770,44 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 
 ---
+### 粉碎转投美职联传言 内马尔与桑托斯续约至2027年底
+
+*2026-12-22 10:11｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8aa4c7fc25aeea262538a594b913d45170cdba0ad90c391a487c6e7a52da2e67?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴西球星内马尔与儿时效力的母队桑托斯续约至2027年底。 （法新社档案照）</em></p>
+
+（圣保罗法新电）桑托斯（Santos）星期一（12月21日）宣布，巴西球星 内马尔 （Neymar）已经将和球队的合同延长至2027年底。
+
+这位34岁的前锋去年重新加盟了他的儿时效力的母队桑托斯，并经历了一个表现强劲但同时饱受伤病困扰的2026赛季。
+
+内马尔此前曾传闻可能转会到美国职业足球大联盟（MLS），但他现在铁定留守桑托斯，随队自2021年以来首次征战南美解放者杯。
+
+这家巴西豪门发声明说：“这位桑托斯10号将继续用他在球场上的魔法愉悦全世界的球迷。新合同持续至2027年12月31日。”
+
+内马尔是巴西队历史最佳射脚，总共攻入80球；巴黎圣日耳曼（Paris Saint-Germain）在2017年从巴塞罗那（Barcelona）签下他所支付的2.22亿欧元（约3.09亿新元）至今仍是历史上最高的转会费。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ecda028fe34f7414b850875acde038c1891bbca95e0efaf462aa1664c957fb63?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴西球星内马尔：与姆巴佩失和被迫离开大巴黎</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33a1c198f5470191a6e8f0cc8399067b10664b3127aaaed72a7f72edb1b7324f?w=1200&ssl=1&quality=75"></div><p align="center"><em>生涯进球破500大关 内马尔：绝非易事</em></p>
+
+桑托斯曾三度赢得南美解放者杯冠军这项南美洲顶级俱乐部赛事。
+
+其中两次胜利是在20世纪60年代初由球王比利率领下斩获的，而年轻的内马尔则在2011年率领球队夺得了第三座洲际冠军奖杯，随后于两年后前往欧洲。
+
+桑托斯在社交媒体上发布了一张内马尔坐在解放者杯奖杯旁的照片，并配文：“第四个冠军的梦想！我们出发吧。”
+
+内马尔在2026年联赛赛季中为桑托斯贡献了10个进球和4次助攻，但与此同时也受到了伤病的打击。
+
+桑托斯最终在国内联赛积分榜上排名第七，赢得了参加南美解放者杯初赛的席位。
+
+他们的洲际征程将于2月对阵智利的埃弗顿（Everton）时拉开帷幕。
+
+在今夏巴西队令人失望的世界杯征程以16强负于挪威告终后，内马尔已从国际足球赛事中退役。
+
+標籤：内马尔、足球、巴西
+
+
+---
 ### 阿利松双响送圣诞大礼 10人维拉客挫切尔西迎英超12场不败
 
 *2026-12-22 09:35｜联合早报*
@@ -1936,9 +1966,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 比赛最后几分钟令主场球迷提心吊胆，因为在第87分钟球队已经用完所有换人名额的情况下，普拉多斯（Prados）因伤被迫离场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81323f8ad83367474e29342afd908d0a8165e28cf5886d46113eb8afd0904cd6&q=75"></div><p align="center"><em>拉菲尼亚梅开二度 10人巴塞罗那豪取12连胜结束2026年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81323f8ad83367474e29342afd908d0a8165e28cf5886d46113eb8afd0904cd6?w=1200&ssl=1&quality=75"></div><p align="center"><em>拉菲尼亚梅开二度 10人巴塞罗那豪取12连胜结束2026年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff357f86875271abf728ecbce7a23e8cc225b7fa616f58955e28daf1394f34133&q=75"></div><p align="center"><em>皇马因姆巴佩“辱华”遭中国封杀 特巴斯：有信心年底前解除</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f357f86875271abf728ecbce7a23e8cc225b7fa616f58955e28daf1394f34133?w=1200&ssl=1&quality=75"></div><p align="center"><em>皇马因姆巴佩“辱华”遭中国封杀 特巴斯：有信心年底前解除</em></p>
 
 陷入九人应战的毕尔巴鄂随后凭借门将西蒙（Simon）扑出里克尔梅（Riquelme）完场前的最后一脚射门，锁定三分。
 
@@ -1964,7 +1994,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 马丁内斯此前还曾执教英格兰球队埃弗顿（Everton）和威根（Wigan）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9621b56cd0c68bd3096997b07813d0447c3e649e91d2b8ab63114279228f6e59&q=75"></div><p align="center"><em>英超客场败给阿申纳 曼联90年来首在圣诞垫底</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9621b56cd0c68bd3096997b07813d0447c3e649e91d2b8ab63114279228f6e59?w=1200&ssl=1&quality=75"></div><p align="center"><em>英超客场败给阿申纳 曼联90年来首在圣诞垫底</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67605dd1d40686b9067f85c26b8f2be887b0251fdb497de111f6312cf9eb36fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：前葡萄牙主帅马丁内斯将接掌美国男足</em></p>
 
@@ -2082,7 +2112,7 @@ FIFPRO表明：“此报告呼吁制定以球员为中心的赛程，纳入经�
 
 *2026-12-21 20:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bb67095c6aec92a352a88158e0a0d2ddef996a23a036fa1f9a8cba4cc655215%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年的WTT总决赛在香港举行，巴西的雨果·卡尔德拉诺（左）和中国的孙颖莎（右）分别拿下男单和女单冠军。孙颖莎也联手王楚钦登顶混双。赛事不设男双和女双项目，但明年起也将让男双和女双竞逐。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bb67095c6aec92a352a88158e0a0d2ddef996a23a036fa1f9a8cba4cc655215?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年的WTT总决赛在香港举行，巴西的雨果·卡尔德拉诺（左）和中国的孙颖莎（右）分别拿下男单和女单冠军。孙颖莎也联手王楚钦登顶混双。赛事不设男双和女双项目，但明年起也将让男双和女双竞逐。 （中新社）</em></p>
 
 （北京中新电）世界乒乓球职业大联盟（WTT）星期一（12月21日）发布2027赛季手册，宣布将新增“康复周退赛权”以保护球员健康，也把赛事的总奖金提高9%。
 
@@ -2094,63 +2124,15 @@ WTT表明，为保障运动员的身心健康，在每个赛历年内，每名�
 
 在WTT球星挑战赛和WTT常规挑战赛中，根据国际乒联世界排名直接获得参赛资格的球员人数将有所增加。在球星挑战赛中，直接获得参赛资格的门槛将从世界排名前25位放宽至前36位；在常规挑战赛中，该门槛将从世界排名前15位放宽至前21位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F98eef2fcdc89bb3b312de7ddab6b420402cccad2dac75336996137b9e0ad6826&q=75"></div><p align="center"><em>孙颖莎三冠赛季收官 连续第五年锁定年终世界第一</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/98eef2fcdc89bb3b312de7ddab6b420402cccad2dac75336996137b9e0ad6826?w=1200&ssl=1&quality=75"></div><p align="center"><em>孙颖莎三冠赛季收官 连续第五年锁定年终世界第一</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b6d68729d9dfd139e50f6bd5b2eeb129fa16d9e63ce769a0d4dd3bb56caeb35&q=75"></div><p align="center"><em>透视角：WTT香港总决赛无人卫冕 意味顶尖球员竞争更开放</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b6d68729d9dfd139e50f6bd5b2eeb129fa16d9e63ce769a0d4dd3bb56caeb35?w=1200&ssl=1&quality=75"></div><p align="center"><em>透视角：WTT香港总决赛无人卫冕 意味顶尖球员竞争更开放</em></p>
 
 手册还规定，WTT大满贯赛事至少有一张球台必须使用TTR（视频回放）系统，并建议在WTT冠军赛中使用该系统。
 
 国际乒联主席、WTT董事会主席佩特拉·索林（Petra Sorling）指出：“球员始终是WTT发展的核心。从为球员们创造更适宜的康复空间，到增加双打参赛机会、加强医疗保障和提升赛事体验，每一项变化都是为了满足球员的实际需求。”
 
 標籤：乒乓球
-
-
----
-### 梅西“戴帽”难抢主角风头 特韦斯告别赛上演大四喜
-
-*2026-12-21 18:27｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac11eda5b94ad5c0479f617b261d9afa668433199312c8aa469be0296323fd97%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尽管阿根廷球星梅西（左）攻入三球，但作为告别赛主角的特韦斯（右）也不遑多让，上演大四喜来结束足球生涯。 （法新社）</em></p>
-
-（布宜诺斯艾利斯综合电）阿根廷国家队前射脚特韦斯（Tevez）星期一（12月21日）举行告别赛，最终两队合演一场12球大战，由“阿帕奇十一人队”（Apache XI）以7比5战胜博卡青年（Boca Juniors）传奇队。 梅西 （Messi）上演帽子戏法，特韦斯更以四个进球成为全场焦点，为自己的球员生涯留下难忘一夜。
-
-这场告别赛星光熠熠，多名曾与特韦斯并肩作战的足坛名将齐聚一堂，包括梅西、阿圭罗（Aguero）、吉斯（Giggs）、里奥·费迪南德（Rio Ferdinand）、埃弗拉（Evra）、朴智星、范德萨（van der Sar）、布丰（Buffon）、基耶利尼（Chiellini）和博努奇（Bonucci）等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b02892ad11c33222f4d1f2ac19dae836c0ff7b8b3bde29428e0124800a86203&q=75"></div><p align="center"><em>这场告别赛星光熠熠，包括阿根廷前国脚萨瓦莱塔（左一）与索林（中）、意大利前国脚基耶利尼（左二）、曼联前球星吉斯（右二）与F1现役车手科拉平托（右一）。（法新社）</em></p>
-
-葡萄牙球星“帅罗”克· 罗纳尔多 （Cristiano Ronaldo）也曾受邀参加这场告别赛并有意赴会，但由于艾纳斯（Al Nassr）同一天有沙特阿拉伯超级杯赛事，最终无法成行，错失与梅西成为队友同场竞技的机会。
-
-梅西此役攻入三球，表现抢眼，还助攻他在迈阿密国际（Inter Miami）的主帅基利·冈萨雷斯（Kily Gonzalez）破门。从博卡青年出道的特韦斯则在上半场代表博卡青年传奇队上阵，下半场则披上阿帕奇十一人队球衣，个人全场独进四球，完美谢幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3634706e4d307167e5a1b2fc9e40448a2efa2414dab56814562883cd222931d2&q=75"></div><p align="center"><em>梅西（图）不仅独进三球，还助攻他效力的迈阿密国际主帅基利·冈萨雷斯进球。（法新社）</em></p>
-
-这场告别赛也成为缅怀阿根廷足球传奇 马拉多纳 （Maradona）的温情之夜。特韦斯在第13分钟时示意暂停比赛，并特别换上马拉多纳1981年效力博卡青年时的经典球衣，向这名离世六年的阿根廷球王致敬，引得球迷和包厢内马拉多纳的家人全体起立鼓掌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46a86f6ed48d88d907d471accce1a1b59a3f798423721abe3d91764d95336f9c&q=75"></div><p align="center"><em>借出马拉多纳球衣结五年缘 符策翔分享终会阿根廷好友喜悦</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9621b56cd0c68bd3096997b07813d0447c3e649e91d2b8ab63114279228f6e59&q=75"></div><p align="center"><em>英超客场败给阿申纳 曼联90年来首在圣诞垫底</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25f8120b811d6687c26cb70432cba9ef78f00ed116e5feabb45f94e8274c79a1&q=75"></div><p align="center"><em>特韦斯（左）换上已故阿根廷传奇马拉多纳的球衣，向偶像致敬。（路透社）</em></p>
-
-在座无虚席的糖果盒球场，现场大屏幕还播放了马拉多纳最后一次在这座球场夺冠的视频致敬，进一步将现场气氛推向高潮。这一幕让现场球迷动容，特韦斯和看台上的不少观众也忍不住落泪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd268daec0b65c5a3125d610c148f63e90f2b4921c0be2b68055fbf3519ca7aca&q=75"></div><p align="center"><em>糖果盒球场的大屏幕播放马拉多纳的影片，进一步将现场气氛推向高潮。（路透社）</em></p>
-
-特韦斯的朋友们还身穿上特制的白色球衣，上面拼贴着他效力过的所有俱乐部图案，包括博卡青年、西哈姆（West Ham）、 曼联 （Manchester United）、曼市（Manchester City）、尤文图斯（Juventus）及阿根廷国家队。
-
-现年42岁的特韦斯早在2022年宣布退役，但直到这场告别赛，才正式在自己生涯起步的地方与球迷道别。他赛后感性地说：“我从没想过这一天真的会到来，做梦也没想到会有今天。这一晚对我意义非凡，我会永远把这一切珍藏在心中。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffee382b3f97b8053c8062486796e96839c4d2ff82107587f69b084a2734bda8c&q=75"></div><p align="center"><em>特韦斯赛后感性发言告别绿茵场，正式在自己生涯起步的地方与球迷道别。（路透社）</em></p>
-
-这名足球传奇职业生涯赢得29座冠军奖杯，是阿根廷史上荣誉第三多的球员，仅次于梅西和迪马利亚（Di Maria）。
-
-值得一提的是，当天还有 阿申纳 （Arsenal）对阵曼联（Manchester United）的 英超 焦点战，多名出席特韦斯告别赛的曼联名宿，赛前还抽空聚在一起观看老东家的比赛。
-
-费迪南德在社媒晒出观赛照片，只见他和范德萨、吉斯和朴智星等人眉头紧锁、神情凝重，餐桌上气氛压抑。而在看到曼联队长布鲁诺·费尔南德斯（Bruno Fernandes）依靠罚球在上半场帮球队扳回一城时，众人才鼓掌庆祝。
-
-然而，面对降级危机的曼联最终仍在客场 以2比3不敌阿申纳 ，不仅无缘拿分，排名也跌到榜末，90年来首次在顶级联赛以垫底身份度过圣诞节。
-
-標籤：足球、梅西、曼联、马拉多纳
 
 
 ---
@@ -3110,9 +3092,51 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 美国众议院预计将于当地时间星期一采用快速通道程序对这些法案进行表决，这个程序需要三分之二多数票才能通过。上述法案旨在进一步限制中国获取相关先进技术。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e&q=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
 
 標籤：中美科技战、中美关系
+
+
+---
+### 美国国会通过人工智能晶片出口管制法案
+
+*2026-12-22 07:16｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4031f7168e611f75b1194896aaf32278f203ea0f16a4ccc6a5de68c91944015e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会星期一（12月21日）一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。 （路透社）</em></p>
+
+美国国会一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。中国誓言采取坚决措施，维护国家利益及中国企业的合法权益。
+
+综合法新社和路透社报道，美国众议院星期一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。法案将交由总统特朗普签署，白宫尚未表明特朗普是否会签署成法。
+
+随着英伟达晶片疑遭转运至中国，以及首席执行官黄仁勋承认与超速国际（Megaspeed）前高管黄乐有婚外情，美国国会要求加强出口管制的呼声日益高涨。
+
+众议院外交事务委员会主席、共和党议员马斯特形容，这是美国国会迄今通过的最全面出口管制一揽子措施，旨在确保美国技术不会被用于增强威胁美国安全的军事力量。
+
+这项立法整合了三项法案，分别为《人工智能监管法案》《晶片安全法案》和《硬件技术管制多边协调法案》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e&q=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a?w=1200&ssl=1&quality=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
+
+第一项法案赋予国会更大的权力，监督商务部有关先进晶片出口的决定；第二项要求建立晶片位置验证机制，以打击走私活动，并规定获准出口晶片的企业须通报疑似违规转运事件。
+
+第三项则要求美国盟友采取类似的出口管制措施，尤其是针对输往中国的产品。若盟友不遵守相关规定，它们自身进口美国晶片也可能受阻。
+
+如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。
+
+相关措施预计将对荷兰和日本的晶片制造设备供应商造成冲击。
+
+欧盟委员会主席冯德莱恩星期一批评，美国此举将引入具有域外效力的出口管制措施，连最亲密的伙伴也不例外。她呼吁美方把握法案生效前的时间窗口，与欧盟寻求共识。
+
+荷兰首相耶滕此前也表明，将敦促特朗普反对相关限制措施。
+
+中国外交部发言人郭嘉昆在美国众议院表决前说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
+
+他星期一说：“中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权安全发展利益，保护中国企业正当权益。”
+
+特朗普过去一直力挺英伟达及黄仁勋，并反对部分晶片出口限制措施。目前尚不清楚他是否会动用总统否决权阻止法案生效。
+
+標籤：美国、人工智能、法案
 
 
 ---
@@ -3120,7 +3144,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 23:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70420953e4585de2858a316737673ffd271f76d7a20e0ff12e15c503bc8b0836%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>格陵兰自治政府总理尼尔森透露，委内瑞拉时任总统马杜罗后被美军抓走后，他一度担心自己也会遭遇同样的命运。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70420953e4585de2858a316737673ffd271f76d7a20e0ff12e15c503bc8b0836?w=1200&ssl=1&quality=75"></div><p align="center"><em>格陵兰自治政府总理尼尔森透露，委内瑞拉时任总统马杜罗后被美军抓走后，他一度担心自己也会遭遇同样的命运。 （路透社）</em></p>
 
 格陵兰自治政府总理尼尔森透露，今年初美国总统 特朗普 下令对 委内瑞拉 采取军事行动、抓捕时任总统马杜罗后，他一度担心自己也会遭遇同样的命运。
 
@@ -3132,7 +3156,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 自2019年以来，特朗普一直以国家安全为由，主张美国应购买或取得地理位置具有战略意义、矿产资源丰富的格陵兰岛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86010578517da7dd6475f9fd418daca5518165220646cdd5162b351e99a1be35&q=75"></div><p align="center"><em>委内瑞拉代总统罗德里格斯特赦1200人 包括反对派人士</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86010578517da7dd6475f9fd418daca5518165220646cdd5162b351e99a1be35?w=1200&ssl=1&quality=75"></div><p align="center"><em>委内瑞拉代总统罗德里格斯特赦1200人 包括反对派人士</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=1200&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
@@ -3156,7 +3180,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 23:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92e5ada96f6cf596b92e626d71795bdc1a6cdfb9291ec55b7ef9638bf422fda2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>德国央行的一份报告指出，中国汽车制造商尤其在电动车研发方面取得显著进展，德国车企却在向电动车转型的过程中面临重重困难。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92e5ada96f6cf596b92e626d71795bdc1a6cdfb9291ec55b7ef9638bf422fda2?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国央行的一份报告指出，中国汽车制造商尤其在电动车研发方面取得显著进展，德国车企却在向电动车转型的过程中面临重重困难。 （路透社）</em></p>
 
 德国 央行星期一（12月21日）指出， 中国 在全球市场的竞争已成为制约德国经济增长的因素，凸显德国传统出口导向型工业面临的困境。
 
@@ -3168,9 +3192,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 中国竞争对德国工业的影响不仅限于销售增长放缓，也使德国企业更可能放弃部分现有市场，或不再尝试开拓新市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b6baaaf8a5e9bcc83a1b8e5213361532b46ec7da5cb09843f74ebd6d68ae511&q=75"></div><p align="center"><em>小米汽车明年进军欧洲市场 暗示未来或布局英国</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b6baaaf8a5e9bcc83a1b8e5213361532b46ec7da5cb09843f74ebd6d68ae511?w=1200&ssl=1&quality=75"></div><p align="center"><em>小米汽车明年进军欧洲市场 暗示未来或布局英国</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618&q=75"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c7b20935f4e95a2d717f87aa86b3420e73df50cd84cb930f1a273a1e6437618?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国参院通过法案 拟全面禁止中国汽车进入15年或更久</em></p>
 
 报告指出，上述因素占德国因中国竞争而蒙受的出口损失一半以上。
 
@@ -3198,7 +3222,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 23:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffb54485c726851f30712078fdc1078e0300a0e4aca3f3b897b0333e014f3f1ac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月21日，以色列前总理内坦亚胡在耶路撒冷向以色列议会讲话。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fb54485c726851f30712078fdc1078e0300a0e4aca3f3b897b0333e014f3f1ac?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月21日，以色列前总理内坦亚胡在耶路撒冷向以色列议会讲话。 （法新社）</em></p>
 
 以色列 前总理 内坦亚胡 星期一（12月21日）声称，他曾下令对伊朗发动大规模袭击，但计划被继任者 艾森科特 取消。艾森科特领导的政党随即驳斥这一说法，指内坦亚胡撒谎。
 
@@ -3210,9 +3234,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 他说：“但从作出决定到原定发动袭击之间，政府换届了。”他指责艾森科特和与他长期不和的新任国防部长利伯曼行事仓促。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c&q=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
 艾森科特领导的正直党迅速否认内坦亚胡的说法，并称：“反对党领袖撒谎和散布虚假信息，就像呼吸一样自然。”
 
@@ -3234,7 +3258,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 23:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f902de54f46abd0708b2041e4e0e2241bbefa6414a8f7d2e7968cb873b6e93d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月21日，加沙城一处收容流离失所巴勒斯坦人的联合国近东救济工程处建筑遭以色列袭击。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f902de54f46abd0708b2041e4e0e2241bbefa6414a8f7d2e7968cb873b6e93d?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月21日，加沙城一处收容流离失所巴勒斯坦人的联合国近东救济工程处建筑遭以色列袭击。 （路透社）</em></p>
 
 加沙 当局星期一（12月21日）说， 以色列 军队炮击加沙一处收容流离失所者的联合国援助中心，造成包括一名儿童在内的三人死亡，另有三名男子在另一起空袭中丧命。
 
@@ -3246,7 +3270,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 近东救济工程处发言人说：“这处设施目前已停止运作，没有工作人员驻守。我们没有接到工程处工作人员在这起事件中伤亡的报告。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53&q=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53?w=1200&ssl=1&quality=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
 
@@ -3264,7 +3288,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 22:08｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad6c5f23b268927c2af60e62e6c5c56eda3ac2744e07d5151008585eae112e92%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本政府将为民企提供政和技术支援，以推动它们建设防空壕。图为可供个人在盖房子时订做的地下防护设施。 （互联网照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad6c5f23b268927c2af60e62e6c5c56eda3ac2744e07d5151008585eae112e92?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本政府将为民企提供政和技术支援，以推动它们建设防空壕。图为可供个人在盖房子时订做的地下防护设施。 （互联网照片）</em></p>
 
 日本 地缘政治局势日趋紧张，政府拟加快增建地下避难设施。自民党提出应扩大利用地铁站和地下商业设施等空间，作为紧急避难场所，并通过税务优惠、财政补贴等措施，动员民间企业参与。
 
@@ -3276,9 +3300,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 此外，草案也提出为地下避难设施赋予“双重用途”，既可应对武力攻击，也能在发生大规模灾害时充当疏散场所。当局还计划制作线上地图，让民众在紧急情况也能迅速查找附近可供避难的设施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cb86cafb2783956ade3aa3467af7365e6a8c31f5d4f40de443db5ca746b7d6b&q=75"></div><p align="center"><em>日媒：日本请求美国安排高市早苗G20峰会座位靠近习近平</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cb86cafb2783956ade3aa3467af7365e6a8c31f5d4f40de443db5ca746b7d6b?w=1200&ssl=1&quality=75"></div><p align="center"><em>日媒：日本请求美国安排高市早苗G20峰会座位靠近习近平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
 
 为了推动民间企业建设防空壕，草案提出为民企提供政和技术支援，包括减免土地房屋税，并对可用作避难设施的新建筑放宽容积率限制。此外，政府也将推动企业研发有效利用地下空间的相关技术和标准模型。
 
@@ -3288,7 +3312,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 东京的地下商店街密布，被认为有潜力改造为避难场所。自民党的报告指出，在政府部门集中的东京都千代田区和港区，避难设施对当地人口的覆盖率仅约三至四成。如果白天市中心发生紧急事态，可能出现避难设施不足的情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faacd4f522633d2ef48c0ebefc28b197005d2db6a6409d500e1c539e100146bae&q=75"></div><p align="center"><em>日本青森八户市一家企业研制的核避难所设备，墙壁用的是铅板，并装有摄像头。（互联网照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aacd4f522633d2ef48c0ebefc28b197005d2db6a6409d500e1c539e100146bae?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本青森八户市一家企业研制的核避难所设备，墙壁用的是铅板，并装有摄像头。（互联网照片）</em></p>
 
 东京目前也在响应政府号召，全面加快建设可应对弹道导弹袭击的地下避难设施。
 
@@ -3302,7 +3326,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 21:26｜李秈霓*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
 
 （迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题， 伊朗 全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。
 
@@ -3314,9 +3338,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0&q=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
 
 彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数， 也可能使全球通胀压力持续 。
 
@@ -3350,7 +3374,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 21:16｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
 
 冰岛 警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。
 
@@ -3362,9 +3386,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612&q=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e&q=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e?w=1200&ssl=1&quality=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
 
 体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
 
@@ -3386,7 +3410,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 20:05｜海珂娴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=1200&ssl=1&quality=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
 
 （新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批 英伟达 客户 疑涉及晶片转运活动 ，或向华企提供计算能力。
 
@@ -3398,9 +3422,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 《华尔街日报》发现，这些客户包括一些业务历史不长、涉华关系不明或未公开的公司。自10月底《纽约时报》爆出黄仁勋与超速国际新加坡高管黄乐婚外情，以及由此引发的国家安全争议，英伟达11月起将超速国际等多家公司从官网上的合作伙伴名单中移除。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89&q=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89?w=1200&ssl=1&quality=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314&q=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314?w=1200&ssl=1&quality=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
 
 超速国际因涉嫌向中国走私英伟达晶片，自两年前就受到美国商务部与司法部调查。
 
@@ -3428,7 +3452,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 19:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F764e95f227baf769856b2888c96169701928db9823eb031d3575bb8be8925707%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>检方在声明中说，塞尔维亚前总理武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔的公共资金。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/764e95f227baf769856b2888c96169701928db9823eb031d3575bb8be8925707?w=1200&ssl=1&quality=75"></div><p align="center"><em>检方在声明中说，塞尔维亚前总理武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔的公共资金。 （法新社）</em></p>
 
 塞尔维亚 警方星期一（12月21日）逮捕前总理武切维奇及另外八名嫌疑人，他们涉嫌滥用职权、利用职务影响力谋利和洗钱等贪腐行为。
 
@@ -3440,9 +3464,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 武切维奇于2012年至2022年担任诺维萨德市长，2024年5月出任总理。同年11月， 诺维萨德一座火车站的雨棚坍塌 ，造成多人死亡，引发大规模反政府示威。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873&q=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdad14d03b62e3006257b9c67b06fe8cc2f546062323d549cc402f1b4eae6ee45&q=75"></div><p align="center"><em>塞尔维亚总统武契奇宣布数周后辞职</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dad14d03b62e3006257b9c67b06fe8cc2f546062323d549cc402f1b4eae6ee45?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚总统武契奇宣布数周后辞职</em></p>
 
 武切维奇于去年1月辞职 。抗议运动最终导致执政阵营在今年10月的选举中落败。
 
@@ -3458,7 +3482,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 19:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf03cc68be3b0b208069654c7bba958d302292437f656df4bd6caa82a1c836c4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗货币里亚尔已变得一文不值，黄金因此成了伊朗贸易的首选结算方式。 （档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf03cc68be3b0b208069654c7bba958d302292437f656df4bd6caa82a1c836c4?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗货币里亚尔已变得一文不值，黄金因此成了伊朗贸易的首选结算方式。 （档案照）</em></p>
 
 （伊斯坦布尔讯）《纽约时报》获取并分析的 伊朗 海关记录显示，在 美以对伊朗开战 前夕及战事最初六个月，伊朗政府、企业与政商权贵将黄金当作经济命脉，借此绕开制裁与封锁。
 
@@ -3470,9 +3494,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 记录中并未说明伊朗企业究竟用什么商品换取了黄金，但在伊朗货币里亚尔已一文不值的情况下，黄金成了伊朗贸易的首选结算方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d&q=75"></div><p align="center"><em>美国追加制裁 贝森特：伊朗经济正加速崩溃</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国追加制裁 贝森特：伊朗经济正加速崩溃</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
 流亡伦敦的伊朗前政府官员盖比说，伊朗政府越来越重视以黄金进行出口结算，并用黄金支付进口商品的货款。近年来金价飙升，加上美国金融监管系统主要针对电子交易，难以有效追踪实物黄金流向，使黄金更具吸引力。
 
@@ -3496,7 +3520,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:32｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0909bc1419bee798137aa245466a3a1a4a052d60d25504199cfed6ca381ad845%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国参众两院12月17日推翻总统特朗普对公开更多爱泼斯坦案文件法案的否决，图为当天夕阳下的美国国会大厦。随着国会内外挑战加剧，特朗普正以跛脚总统的姿态迈入新一年。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0909bc1419bee798137aa245466a3a1a4a052d60d25504199cfed6ca381ad845?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国参众两院12月17日推翻总统特朗普对公开更多爱泼斯坦案文件法案的否决，图为当天夕阳下的美国国会大厦。随着国会内外挑战加剧，特朗普正以跛脚总统的姿态迈入新一年。 （路透社）</em></p>
 
 （华盛顿综合电） 美国 参议院星期天（12月20日） 拒绝推进总额达1.15万亿美元（约1.49万亿新元）的《国防授权法案》 ，打破国会连续65年通过年度国防法案的传统。共和党领袖虽力争在明年1月初民主党掌控国会前通过法案，但遭到民主党人的反对，理由是法案未限制 特朗普 政府对伊朗采取军事行动的权力。
 
@@ -3508,9 +3532,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 里德将在新一届国会出任参议院军事委员会主席。他和候任众议院军事委员会主席史密斯已着手协调于明年提出精简版《国防授权法案》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6&q=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6?w=1200&ssl=1&quality=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc60121d1859a01fcc2841d0896cc5b375fe36b15d04e9234ddf4a44a212d0de&q=75"></div><p align="center"><em>特朗普称国防法案若限制对伊动武或将否决</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc60121d1859a01fcc2841d0896cc5b375fe36b15d04e9234ddf4a44a212d0de?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称国防法案若限制对伊动武或将否决</em></p>
 
 对于美国官员据报正为针对古巴的潜在军事行动制定计划，里德星期天说，古巴并未对美国构成迫在眉睫的威胁，特朗普若想对古巴动武须获得国会批准，否则将违反宪法。
 
@@ -3525,33 +3549,3 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 白宫前新闻主任杜布克认为，近期特朗普虽遭遇挫折，但对共和党仍具有相当大的影响力。杜布克说：“他可能是我们见过最强势的跛脚总统之一。让我们拭目以待。”
 
 標籤：美国、特朗普、参议院、国防、共和党
-
-
----
-### 乌军称在东部再收复100平方公里领土
-
-*2026-12-21 17:24｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56fa32124ffd859a6b3465e4898036688a9f3c7bba463ce1f3089b9502a31d16%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰扎波罗热的一棵圣诞树上覆盖着防御无人机袭击的网子，人们在战争中迎来圣诞节。 （法新社）</em></p>
-
-乌克兰 军方高级指挥官星期一（12月21日）说，乌军在旨在击退 俄罗斯 军队的“维瓦尔第”（Vivaldi）军事行动最后阶段，在东部顿涅茨克州和卢甘斯克州再收复100平方公里领土。
-
-路透社报道，乌克兰第三军团司令比列茨基在Telegram发文说，乌军今年春末展开这场分阶段反攻行动，至今已收复约400平方公里领土。
-
-他说：“维瓦尔第行动即将结束，接下来将进入一个新阶段，即决定整场战争命运的顿巴斯争夺战。”
-
-俄罗斯在和平谈判中提出的要求主要围绕顿巴斯地区，施压乌克兰从俄军仍未攻占的地区撤军。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cd1cc275d6275d810a8581e93a779aae859f8bd9d8b6e19afd7fbfd77db9611&q=75"></div><p align="center"><em>俄罗斯转向东南亚招募士兵 高薪工作成诱骗参战幌子</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a950f33b388e3900870b5e92bc4e5caf45973ea8951b0879a81f6864667cb46&q=75"></div><p align="center"><em>俄称乌克兰再次袭击克里米亚大桥 铁路交通中断</em></p>
-
-比列茨基说，乌军在最新阶段行动中，收复了包括比洛霍里夫卡在内的多个村庄，并摧毁了俄军原计划用于进一步推进的据点，造成俄军重大人员损失。
-
-分析人士指出，今年是乌军多年来在战场上取得最大进展的一年。俄军未能取得显著进展，转而加强对民用基础设施和远离前线的城市的袭击。
-
-总部设在芬兰的冲突分析机构“黑鸟”的数据显示，今年1月至11月，俄军净占领的乌克兰领土面积为562平方公里，远低于去年的4232平方公里。
-
-乌克兰武装部队总司令德拉帕特说，乌军今年已收复至少1200平方公里领土。
-
-標籤：乌克兰、俄乌战争、俄罗斯

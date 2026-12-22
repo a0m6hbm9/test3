@@ -1,3 +1,35 @@
+### 新北第20座運動中心啟用！　板橋光復運動中心試營運14天全館免費 - 生活
+
+*2026-12-22 10:00｜華視新聞網*
+
+新北第20座運動中心啟用！ 板橋光復運動中心試營運14天全館免費
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/25/39/bf/ab2539bf4e8de523de93dfa1c8f63535.webp"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+
+繼蘆洲三民運動中心啟用後，新北市迎來第20座國民運動中心，「板橋光復國民運動中心」於21日正式啟用，並從即日起至1月3日展開為期14天試營運全館設施免費體驗，還有一系列免費體驗課程，歡迎市民朋友踴躍一起來運動。
+
+新北市長侯友宜表示，新北市接連迎來兩座第二運動中心啟用，20座運動中心不僅達成市府推動運動建設的重要里程碑，更展現市府打造優質運動環境、推動全民運動的決心。
+
+板橋是新北市人口數最多的行政區，考量人口成長及市民日益增加的運動需求，市府自110年開始規劃板橋第二運動中心，於113年正式開工，歷經2年多的興建，如今順利啟用，進一步完善板橋地區運動設施配置，縮短市民與運動場館的距離，讓運動不必捨近求遠，在生活圈內就能享有優質、便利的運動環境。
+
+新北市已邁入「第二運動中心時代」，市府針對人口密集的行政區積極擴充運動服務量能，同時依據各區運動發展特色及在地需求，落實「一館一特色」政策，兼顧全民運動及基層選手培育需求，讓運動建設從量的擴充走向質的提升，逐步建構更完善、多元且貼近市民需求的運動服務網絡，讓運動走進社區、融入生活，成為市民的日常。
+
+體育局指出，板橋光復運動中心除設置游泳池、健身房、羽球場、綜合球場及多功能教室等基礎運動設施外，更以「自由車」作為場館特色，設置專業自由車訓練室，結合自由車重點運動發展學校「光復高中」，提供競技選手專業訓練及一般民眾運動體驗使用，透過運動場館與學校運動發展相互串聯，讓全民運動與競技運動相輔相成，進一步厚植新北市基層運動人才培育量能。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/af/c0/e6/e8/afc0e6e891710aab1e2f407985130027.webp"></div>
+
+除了豐富的運動設施，板橋光復運動中心更將運動元素轉化為藝術創作，以「從○開始」為公共藝術主題，將自由車的圓環意象、球體的運動軌跡與壺鈴造型融入場館空間，規劃《軌跡》、《自由》、《夜太美－板橋》及《登月計畫》等4件特色藝術作品，透過雕塑、動態裝置及數位互動體驗，讓民眾在運動之餘，也能感受藝術融入生活的趣味，為運動空間增添更多想像與活力。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610233093290.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/49/6f/1d/1d/496f1d1d538c48430c008c7151f88c68.webp"></div>
+
+標籤：板橋、免費、試營運、運動中心、新北
+
+
+---
 ### 時代的眼淚！全台最後一間「儂特利」宣布熄燈　網嘆：童年回憶沒了 - 生活
 
 *2026-12-22 09:45｜華視新聞網*
@@ -52,120 +84,6 @@
 
 
 ---
-### 美眾院通過晶片出口管制法案　AI晶片加裝定位 - 國際
-
-*2026-12-22 09:15｜華視新聞網*
-
-美眾院通過晶片出口管制法案 AI晶片加裝定位
-
-美國眾議院21日以331比0，高票通過晶片出口管制法案，要求加強防堵中國取得美國敏感技術，法案將送交給美國總統川普簽署。
-
-一旦生效，將賦予國會監督先進晶片出口的權限，要求企業追蹤晶片流向，以打擊走私行為，並要求美國盟友進一步限制向中國出售晶片製造設備。這項法案20日已獲參議院無異議通過，接下來將送交總統川普簽署。即使川普否決，從目前兩黨的支持程度來看，參眾兩院仍可望各自湊足推翻否決所需的三分之二多數。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-輝達晶片風波續燒 台12家企業及2個人列美管制清單
-
-原定外銷中國 俄啟用巨型天然氣田供國內需求
-
-停供貨Megaspeed當下即告知 黃仁勳說法出入
-
-澳門主權移交27週年 特首岑浩輝：堅持「愛國者治澳」
-
-SpaceX星艦發射成功挑戰完整回收 助推器已順利返回
-
-巴西夏至：聖嬰加劇極端氣候 暖化威脅貧民性命
-
-美參院通過3項晶片出口管制法案 眾院今表決
-
-輝達擴大國安出口管制 追蹤高階AI晶片防非法轉運
-
-美眾院通過法案禁總統買股票 川普是否簽字引關注
-
-眾院民主黨領袖要求輝達案完整簡報 籲限晶片銷中
-
-輝達壓線補交季報 出口台晶片恐面臨罰款處分
-
-投完票高鐵台中站人潮塞爆 實施進站管制燈號
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107030.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114055.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113652.jpg"></div>
-
-標籤：法案、晶片、出口、眾議院、管制
-
-
----
-### 澳門主權移交27週年　特首岑浩輝：堅持「愛國者治澳」 - 國際
-
-*2026-12-22 09:00｜華視新聞網*
-
-澳門主權移交27週年 特首岑浩輝：堅持「愛國者治澳」
-
-澳門上週日(20)日是主權移交27週年，澳門政府當天在金蓮花廣場舉行「澳門特區成立27週年」的升旗儀式，以及招待酒會。澳門特首「岑浩輝」在酒會上致詞時表示，會帶領澳門和社會各界，更好融入和服務國家發展，還進一步強調，會把國家安全放在首位，堅持全面落實「愛國者治澳」原則。
-
-澳門媒體「澳門平台」對此發表評論指，近年澳門的主調變成經濟實用主義、愛國情懷，以及對安全秩序的重視，葡式風情少了，國際視野與自由主義也少了，取而代之是深度融入「國家發展大局」。此外，港澳特區政府也公告，香港特首李家超，以及澳門特首岑浩輝從20號到22號赴北京，向中國國家主席習近平述職。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-澳門主權移交27年 港澳特首同日赴北京述職
-
-早稻田台灣留學生涉毒 東京地方檢察廳不起訴
-
-美眾院通過晶片出口管制法案 將交由川普簽署
-
-美國通過出口管制法案 歐盟表示遺憾並促對話
-
-陸委會發布澳門移交27年情勢報告 指國安成為社會運作準則
-
-高物價加觀念轉變 越南生育率跌至1.9創65年新低
-
-SpaceX星艦發射成功挑戰完整回收 助推器已順利返回
-
-巴西夏至：聖嬰加劇極端氣候 暖化威脅貧民性命
-
-原定外銷中國 俄啟用巨型天然氣田供國內需求
-
-澳洲網攻恐有第二波 內政部長示警AI語音詐騙
-
-澳門主權移交27年 岑浩輝稱「國家安全」放首位
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：移交、主權、澳門、岑浩輝
-
-
----
-### 創校130年！　淡水國小4.8億新校舍啟用　侯友宜慶冬至入厝 - 綜合
-
-*2026-12-22 09:00｜華視新聞網*
-
-創校130年！ 淡水國小4.8億新校舍啟用 侯友宜慶冬至入厝
-
-擁有130年歷史的新北市淡水國小，迎接全新教學大樓啟用！新北市府斥資4.8億元改建校舍，不只保留校園內超過120歲的老榕樹，建築設計還融入淡水在地特色，因為適逢冬至前夕，新北市長侯友宜也和小朋友一起搓湯圓慶祝。
-
-主持人說：「小朋友，市長有沒有搓的很好。」新北市長侯友宜，和淡水國小的小朋友們，一起搓湯圓，象徵圓圓滿滿，不只提前過節，也為新校舍「入厝」送上祝福，影片說：「聽說我們有新教室了欸，對啊，不知道長什麼樣子，好期待喔。」
-
-擁有130年歷史的淡水國小，由新北市投入4.8億元，興建教學大樓，採用「先建後拆」方式，確保工程期間教學不中斷，新北市長侯友宜說：「從112年動工來到今天就能夠順利完工，先建後拆所以我們要蓋了，再來拆，那也不影響孩子們的學習過程，所以這段走過來我相信，孩子們多少會受到影響，但是影響衝擊到最小。」
-
-另外新校舍還保留校園內，超過120年的老榕樹，建築設計也融入淡水山景，和老街紅磚特色，打造兼具智慧教學，在地文化美感的永續校園，新北市長侯友宜說：「想想看淡水國小130週年，130歲，連那個榕樹都120歲，所以淡水國小是全台灣，第二資深的學校，第二名，這很不簡單呢。」淡水國小走過130年，見證地方發展，也承載許多淡水人的童年記憶，新校舍融入在地風景，也延續百年學校，和地方的情感連結。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114456.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114455.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114452.jpg&q=75"></div>
-
-標籤：侯友宜、國小、校舍、冬至、入厝
-
-
----
 ### 中國11月下旬復駛「中蒙俄國際旅客列車」　遊覽3國 - 國際
 
 *2026-12-21 21:45｜華視新聞網*
@@ -188,9 +106,9 @@ SpaceX星艦發射成功挑戰完整回收 助推器已順利返回
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114412.jpg"></div>
 
 標籤：蒙古、中國、俄羅斯、列車、復駛
 
@@ -234,11 +152,11 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=1"></div>
 
 打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114395.jpg"></div>
 
 柬埔寨跨境博弈集團洗錢近180億 刑事局逮在台15嫌
 
@@ -266,7 +184,7 @@ Anthropic限制AI研究 輝達PO黃仁勳影片暗批
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114385.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114385.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
 
@@ -346,9 +264,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
@@ -374,9 +292,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610073087315.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609273083617.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
@@ -402,9 +320,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611143101111.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611143101111.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc3%2F84%2Ff8%2F84%2Fc384f884ae4ba4ae608820233b746a50.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c3/84/f8/84/c384f884ae4ba4ae608820233b746a50.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
 
@@ -434,9 +352,9 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb9%2Faf%2F72%2F64%2Fb9af7264b0716935a08db7bf32a3f7e8.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b9/af/72/64/b9af7264b0716935a08db7bf32a3f7e8.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114352.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114352.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114351.jpg&q=75"></div>
 
@@ -466,7 +384,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110111.jpg"></div>
 
 標籤：台鐵、台北車站、大廳、北車、移工、黑白格
 
@@ -478,7 +396,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 稱「投共不是投降」 翁曉玲嗆：現在是什麼時代了
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F99%2F45%2F55%2F609945553552749f3bc55b48dd433ac1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/60/99/45/55/609945553552749f3bc55b48dd433ac1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台南殺警案凶手林信吾一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。國民黨立委翁曉玲近日發文痛批總統賴清德，不過有網友留言提到翁曉玲主張「投共刑期降低」，翁曉玲則回應「投共不是投降！現在是什麼時代了」。
 
@@ -488,7 +406,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 對此，翁曉玲也留言回應稱「請你搞清楚法條中『投共』的意思好嗎！投共不是投降！現在是什麼時代了？民進黨政府動不動就給軍人扣『投共帽子』，看誰以後要去當軍人？民進黨最好趕快徵召青鳥、水滴從軍保台，相信大家定會支持提高軍人投共刑期，10年以上更好。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2Faa%2F8b%2F9a%2F89aa8b9aec3a416391fa18fbdc1501ee.webp&q=75"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/aa/8b/9a/89aa8b9aec3a416391fa18fbdc1501ee.webp"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
@@ -516,11 +434,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114135.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114135.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Feb%2F89%2F36%2F22%2Feb8936225f36cfedf15d5806ece62058.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113978.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113978.jpg"></div>
 
 標籤：投降、殺警案、投共、翁曉玲
 
@@ -544,11 +462,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114130.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114130.jpg"></div>
 
 標籤：天氣、冷氣團、降溫、氣象、聖誕節
 
@@ -562,7 +480,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 冬至新吃法！「麥香紅茶煮湯圓」爆紅 網讚：超好吃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ce/8b/9b/5d/ce8b9b5da5c26c56c007a1b9b49970d1.webp"></div>
 
 明(22)日是冬至，剛好這幾天天氣冷颼颼，不少民眾已經買好湯圓回家做準備。而有網友在Threads上分享新吃法，用「麥香紅茶」當湯底，搭配上湯圓「超好吃」。貼文曝光後引發熱議，不少網友實驗後一致好評，也有人建議可以改用無糖紅茶，才不會太甜。
 
@@ -596,11 +514,11 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114144.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114144.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203114002.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F32%2F3b%2Fb9%2Fbf323bb91c6244a8e6fc5a8cca457c4c.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/bf/32/3b/b9/bf323bb91c6244a8e6fc5a8cca457c4c.webp"></div>
 
 台南市開放大型重型機車停放路邊機車格 盼提升停車效率
 
@@ -608,93 +526,77 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 
 ---
-### 北市內湖20個鄰突停電　台電急派員搶修 - 綜合
+### 美眾院通過晶片出口管制法案　AI晶片加裝定位 - 國際
 
-*2026-12-22 09:00｜華視新聞網*
+*2026-12-22 09:15｜華視新聞網*
 
-最新消息，台北市內湖區西湖里，21日晚間，發生停電事故。
+美眾院通過晶片出口管制法案 AI晶片加裝定位
 
-整條巷弄內的民宅，全都黑壓壓一片，屋內無電可用，台電接獲通報後，發現是區段變壓器損壞，影響範圍包含20個鄰，從內湖路一段323巷及285巷都被影響到，台電工程人員從晚間9點展開搶修，預計到11點完成復電。
+美國眾議院21日以331比0，高票通過晶片出口管制法案，要求加強防堵中國取得美國敏感技術，法案將送交給美國總統川普簽署。
+
+一旦生效，將賦予國會監督先進晶片出口的權限，要求企業追蹤晶片流向，以打擊走私行為，並要求美國盟友進一步限制向中國出售晶片製造設備。這項法案20日已獲參議院無異議通過，接下來將送交總統川普簽署。即使川普否決，從目前兩黨的支持程度來看，參眾兩院仍可望各自湊足推翻否決所需的三分之二多數。
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-台北馬拉松跑者與行人險撞 體育局：精進引導措施
-
-黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
-
-新竹尖石鄉車輛翻落邊坡！ 警消.山青摸黑搶救
-
-Anthropic納入那指100成分股 首日交易股價面臨考驗
-
-Anthropic修訂Claude章程 以防範AI代理遭濫用
-
-路透：輝達面臨2份股東提案 要求降低罷免董事門檻揭露遊說金額
-
-IKEA稱合作夥伴遭駭客網攻 顧客資料外洩
-
-歐元區12月消費者信心改善 歐洲股市收高
-
-打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
-
-歐盟汽車排放標準與「歐洲製造」規則未達共識 2027年再議
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114455.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114452.jpg&q=75"></div>
+輝達晶片風波續燒 台12家企業及2個人列美管制清單
 
 原定外銷中國 俄啟用巨型天然氣田供國內需求
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114450.jpg"></div>
+停供貨Megaspeed當下即告知 黃仁勳說法出入
 
-標籤：停電、台電、搶修、內湖
+澳門主權移交27週年 特首岑浩輝：堅持「愛國者治澳」
+
+SpaceX星艦發射成功挑戰完整回收 助推器已順利返回
+
+巴西夏至：聖嬰加劇極端氣候 暖化威脅貧民性命
+
+美參院通過3項晶片出口管制法案 眾院今表決
+
+輝達擴大國安出口管制 追蹤高階AI晶片防非法轉運
+
+美眾院通過法案禁總統買股票 川普是否簽字引關注
+
+眾院民主黨領袖要求輝達案完整簡報 籲限晶片銷中
+
+輝達壓線補交季報 出口台晶片恐面臨罰款處分
+
+投完票高鐵台中站人潮塞爆 實施進站管制燈號
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107030.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114055.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113652.jpg&q=75"></div>
+
+標籤：法案、晶片、出口、眾議院、管制
 
 
 ---
-### 新竹尖石鄉車輛翻落邊坡！　警消.山青摸黑搶救 - 綜合
+### 創校130年！　淡水國小4.8億新校舍啟用　侯友宜慶冬至入厝 - 綜合
 
-*2026-12-22 08:55｜華視新聞網*
+*2026-12-22 09:00｜華視新聞網*
 
-新竹尖石鄉車輛翻落邊坡！ 警消.山青摸黑搶救
+創校130年！ 淡水國小4.8億新校舍啟用 侯友宜慶冬至入厝
 
-昨日傍晚5點12分，新竹尖石鄉一輛車子，不明原因，翻落邊坡。
+擁有130年歷史的新北市淡水國小，迎接全新教學大樓啟用！新北市府斥資4.8億元改建校舍，不只保留校園內超過120歲的老榕樹，建築設計還融入淡水在地特色，因為適逢冬至前夕，新北市長侯友宜也和小朋友一起搓湯圓慶祝。
 
-消防人員抵達後，會同義消及山青，一起投入救援，一番努力後，終於在晚間7點39分，成功把患者拉上來，安全回到道路,所幸他被發現時意識清晰，目前已經送醫，進一步治療。
+主持人說：「小朋友，市長有沒有搓的很好。」新北市長侯友宜，和淡水國小的小朋友們，一起搓湯圓，象徵圓圓滿滿，不只提前過節，也為新校舍「入厝」送上祝福，影片說：「聽說我們有新教室了欸，對啊，不知道長什麼樣子，好期待喔。」
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+擁有130年歷史的淡水國小，由新北市投入4.8億元，興建教學大樓，採用「先建後拆」方式，確保工程期間教學不中斷，新北市長侯友宜說：「從112年動工來到今天就能夠順利完工，先建後拆所以我們要蓋了，再來拆，那也不影響孩子們的學習過程，所以這段走過來我相信，孩子們多少會受到影響，但是影響衝擊到最小。」
 
-路透：輝達面臨2份股東提案 要求降低罷免董事門檻揭露遊說金額
-
-西班牙巴士撞轎車翻落20公尺邊坡 釀83傷
-
-黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先
-
-打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
-
-歐元區12月消費者信心改善 歐洲股市收高
-
-歐盟汽車排放標準與「歐洲製造」規則未達共識 2027年再議
-
-台北馬拉松跑者與行人險撞 體育局：精進引導措施
-
-Anthropic修訂Claude章程 以防範AI代理遭濫用
-
-IKEA稱合作夥伴遭駭客網攻 顧客資料外洩
-
-Anthropic納入那指100成分股 首日交易股價面臨考驗
+另外新校舍還保留校園內，超過120年的老榕樹，建築設計也融入淡水山景，和老街紅磚特色，打造兼具智慧教學，在地文化美感的永續校園，新北市長侯友宜說：「想想看淡水國小130週年，130歲，連那個榕樹都120歲，所以淡水國小是全台灣，第二資深的學校，第二名，這很不簡單呢。」淡水國小走過130年，見證地方發展，也承載許多淡水人的童年記憶，新校舍融入在地風景，也延續百年學校，和地方的情感連結。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094172.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114456.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114452.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114455.jpg"></div>
 
-原定外銷中國 俄啟用巨型天然氣田供國內需求
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114452.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114450.jpg"></div>
-
-標籤：搶救、車輛、翻落
+標籤：侯友宜、國小、校舍、冬至、入厝
 
 
 ---
@@ -824,11 +726,11 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114427.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114427.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -872,11 +774,11 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102962.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
 MLB封館？ 新勞資協議持續卡關 主席現身說法
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094334.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
 
 隊史首冠聽牌！ 單局灌8分 釀酒人10：1勝光芒
 
@@ -888,25 +790,25 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114336.jpg&q=75"></div>
 
@@ -992,13 +894,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -1020,11 +922,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114416.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -1068,15 +970,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -1100,10 +1002,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114164.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114164.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114156.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114156.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -198,6 +198,14 @@ Sugar and fat are in while fibre is out - dietitians and personal trainers expla
 
 
 ---
+### US passes bill to ban prediction market bets on death and war
+
+*2026-12-22 01:59*
+
+Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.
+
+
+---
 ### Listen: Andrew heard in background of 'hostile threat' 999 call
 
 *2026-12-21 17:55*
@@ -227,14 +235,6 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 *2026-12-21 16:30*
 
 Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.
-
-
----
-### OpenAI shuts down AI model after it created virtual world for 'wedding'
-
-*2026-12-21 22:46*
-
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 
 
 ---

@@ -108,7 +108,7 @@ MIA „Rossiya Segodnya“
 
 此前，朝鲜领导人胞妹、朝鲜劳动党中央委员会部长金与正强调，无论韩国或美国发表何种言论，朝鲜作为拥核国家的地位绝对不可侵犯。金正恩也曾明确表示，若有任何企图否定或侵犯朝鲜宪法所确立的拥核国家地位的行为，平壤将视其为公开宣战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0b%2F1074609672_0%3A328%3A2480%3A1320_1920x0_80_0_0_64f9197294530712d0a54040be90b175.jpg.webp&q=75"></div><p align="center"><em>朝鲜称日本正准备成为拥有核动力潜艇的“军事国家” - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0b/1074609672_0:328:2480:1320_1920x0_80_0_0_787998ea71423d28ec985d796f2c89c9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜称日本正准备成为拥有核动力潜艇的“军事国家” - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 朝鲜称日本正准备成为拥有核动力潜艇的“军事国家”
 

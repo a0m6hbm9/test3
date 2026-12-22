@@ -178,6 +178,46 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【詐騙】收到蝦皮、台灣Pay異常消費通知？當心假客服LINE騙你「取消扣款」！看懂官方公告與真偽辨識
+
+*2026-12-22*
+
+原始謠傳版本： 或這個版本 會收到這樣的簡訊 查證解釋： 資料來源：台灣 Pay 官方公告：蝦皮購物官方防詐騙說明： 延伸閱讀：
+
+（1）假冒「台灣 Pay」、「蝦皮購物」名義，要求加 LINE 取消扣款或止付的異常消費簡訊，全都是詐騙！（2）這類訊息多來自境外門號，常捏造高額消費製造恐慌，甚至在假帳號簡介偽造「已認證」或「百萬追蹤」誤導民眾。千萬別點擊或加入，以免被騙。（3）官方不會要求加外部 LINE 處理帳務。有疑問請直接開官方 App 查證、問發卡銀行，或撥打 165 反詐騙專線；沒在用 iMessage 的人，建議到 iPhone「設定」關閉，減少收到釣魚簡訊。
+
+近期民眾回報收到假冒「台灣 Pay」、「蝦皮購物」名義的異常消費簡訊，多半來自境外門號或不明 Email，內容聲稱帳戶遭盜刷、購買高額點數卡，誘導加入假 LINE 辦理「取消扣款」。詐騙集團甚至會在個人簡介偽造「已認證官方帳戶」或百萬追蹤人數來混淆視聽。台灣 Pay 與蝦皮官方均已澄清，絕不會透過簡訊要求加外部 LINE 處理帳務，提醒民眾切勿輕信、點擊連結，更不可提供個資、密碼或驗證碼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgS6ToemsPz3Y9rKdzn0NejdhSRSRulCSmyUOae0ezGhqbh5cfUAgSRcc5vnXmoH7ITnsFDJwkWrA__TZ1HhqXB5aa-qOzvK_dmdmly4SWNJSIeAKPEgEvxrYgAVuCXtbNcnUPV5RYiWSrTtejBfN23jBMNitgsNtg1FAo_M_ML443KJbBBoOtqZ9RU_so%2Fs1600%2Ffnet.jpg&q=75"></div>
+
+收到台灣 Pay 或蝦皮異常消費通知？還要加入不明 LINE 處理？通通是詐騙！
+
+（發訊門號：+63 927 944 5103，iMessage）【台灣 pay 通知】 您的行動支付帳號剛剛在「Coupang 酷澎」購買 Nintendo eShop Card / 任天堂預付卡 NT$ 7000 共 5 筆（合計 NT$35,000），系統將於今晚 23:59 進行批次請款。若非您本人購買，您的支付碼可能已外洩，請立即聯繫支付專員凍結點數序號並取消扣款： 支付客服專線 (Line)：@*****
+
+（發訊門號：+234 808 620 4380，iMessage）【蝦皮購物 支援中心】重要通知：您的帳號出現異常訂單，請立即確認親愛的用戶您好：我們偵測到您的蝦皮帳號出現異常活動：一筆訂單透過陌生裝置登入送出，與您平時的登入地點及消費模式明顯不符。為保障您的權益，請立即核對以下交易。訂單日期：2026/12/17購買內容：蝦皮購物卡 NT90,000目前狀態：已授權，待出貨風險提示：此筆交易涉及高額數位商品，且來源設備未經認證。若您未在指定時間內提出異議，系統將依程序完成綁定卡片之扣款作業，並可能啟動帳戶安全凍結機制。請於 2026/12/17 23:59 前確認交易狀態。如有疑問或需止付協助，請儘速聯繫蝦皮線上客服。Shopee TW 支援客服 LINE：@*****
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhUrYunqBDnQBEZTJlcbOleW8SbTlrRLYzuU1vx_0YxzyruqlBg3q0WVnEKK0cmLDeQ1GjlHFNXk5lLL3to6GFeQYo93zngeTzrT1PESDmfpxbBYbPW-8apbzlTSqKqtDSmM49EjcdbLvqBxXDIGwIToy6HeNDU0rCzTbQvnotdPjvH3HVH24yN49Uh3ec%2Fs1999%2Fimage5-stamped.png&q=75"></div><p align="center"><em>冒用台灣 Pay 和蝦皮購物的扣款簡訊截圖</em></p>
+
+據民眾回報給 MyGoPen 的截圖資訊，異常消費的通知多透過簡訊（SMS）或 iMessage 發送，發訊者多為 +63（菲律賓）、+234（奈及利亞）等境外門號或不明 Email，內容聲稱帳戶遭盜刷、購買高額點數卡或購物卡，製造時間壓力與恐慌，並誘導用戶加入指定的 LINE 帳號辦理「取消扣款」或「止付」。 根據，針對近期不法人士假冒「台灣 Pay」名義發送異常消費簡訊一事，台灣 Pay 官方已發布公告明確指出： （1）：此類誘導用戶加入指定 LINE 帳號辦理取消扣款的訊息，並非由「臺灣行動支付」APP 發送。（2）：請切勿輕信、不要點擊任何不明連結，也不要加入簡訊內的 LINE 帳號，更不可提供個人資料、會員帳號、登入密碼或簡訊驗證碼。（3）：若收到訊息覺得不放心，請自行開啟官方 App 或聯繫原發卡銀行查證；如已不慎提供資料，請立即撥打 165 反詐騙專線通報求助。 （1）官方指定對外客服信箱：（2）官方客服專線：(02) 2630-8181（服務時間：週一至週五 09:00 ~ 18:00） 另外根據，蝦皮官方明確指出，這類要求加入外部 LINE 處理訂單或帳戶異常的訊息為詐騙： （1）：蝦皮購物真正的官方客服 LINE ID 為 @shopee（帳號名稱旁有綠色認證盾牌），絕非詐騙訊息中提供的不明帳號。（2）：蝦皮官方客服絕對不會主動以「帳戶異常」、「即將凍結」或「訂單問題」等理由聯絡用戶，更不會要求用戶加入外部 LINE 帳號處理止付。（3）：若收到異常交易的通知，請不要依照指示操作，切勿點擊任何連結或提供個資與驗證碼。若已不慎提供資料，請立即撥打 165 反詐騙專線通報。 （1）如有任何疑問，建議透過蝦皮 App 右下角 【我的】➜【聯繫蝦皮客服】，使用智慧客服「蝦事通」即時查詢常見問題或取得協助。（2）💬 即時交談客服（文字）：週一至週日 09:00 ~ 18:00（3）📞 網路電話客服（語音）：週一至週五 09:00 ~ 18:00 真正的 LINE 官方帳號：（1）認證盾牌會顯示在聊天室名稱旁、官方帳號主頁。（2）好友人數也僅會顯示在官方帳號主頁的帳號名稱下方。 這些不明 LINE 帳號的個人簡介中，自行打上「已認證官方帳戶 」或「追蹤人數 」等文字誤導民眾。 假借品牌名義的釣魚詐騙，破綻包含：（1）：使用 +63、+966 等境外門號發送 iMessage / 簡訊。（2）：謊稱「購買高額項目」、「今晚 23:59 批次請款」或「帳號可能已被盜用」。（3）：要求加入非官方認證的 LINE ID。民眾務必記住「不點擊、不加好友、不給驗證碼」三原則，有疑慮請直接透過官方客服，原發卡銀行進行查證或撥打 165。平時沒用 iMessage 建議直接關閉：若無使用需求，請前往 iPhone「設定」＞「App」＞「訊息」（舊版 iOS 為「設定」＞「訊息」），。仍需使用時的防護設定：若仍需開啟，建議在「訊息」設定中開啟「過濾未知的寄件人」，並於「傳送與接收」取消勾選電子郵件地址；收到可疑訊息時，直接點擊下方的「回報垃圾訊息」並刪除，避免誤點連結。 假冒「台灣 Pay」與「蝦皮購物」名義、要求加 LINE 取消扣款的異常消費簡訊全都是詐騙！這類訊息多來自 +63、+234 等境外門號，常捏造高額消費製造恐慌，假帳號甚至會在簡介自己打上「已認證」或「百萬追蹤」騙人。官方不會要求加外部 LINE 處理帳務，遇到請記住「不點擊、不加好友、不給驗證碼」，有疑問直接開官方 App、問發卡銀行或打 165 查證；沒在用 iMessage 的人，建議到 iPhone「設定」關閉，減少收到釣魚簡訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjWdCS03y4kYXZ7g3xJzfp7i4ZTgRw3yfcTsR3puMTg0_AZvq65CnIKKKdEtFf96Me0WPoOD2ZTr6aFXXhku4ADkAUd33yRS_xuVZ5otMNJrmrs5rDZMEoj8ZLhdL-z8vNYELKv8afDV8wslNL-2vmwcCPwwvjtXVb6z0em5F1-O0SBYeKY6NQ3-sAYTQs%2Fs1600%2Fshop-aligned.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgwx32z1E7rv8Gzptr4hwVkPGQmbShjFf3l4j-rjQdSb4zD1xlzd1Qsw4_TSGnB4LMUMyv7FP3rD5UbQDEwFc4Q3qUfzJXfIPycvvVdJ9xy3AwXiCwwXkc4SaysUbSfAVH20_DC9spkXArn5Q07lOAz98SJBD4stdif_X9j41Ilj5fCJnXFjlxL6P_vPWU%2Fs1999%2Fimage3.png&q=75"></div><p align="center"><em>台灣 Pay 和蝦皮購物的 LINE 官方帳號與認證標示</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjX8Kj2zYsQru0Qk2wHZKNT99WtbU7_Qa0xIgXTQz6pvP5wMN3867cYGXF66jLMRFTwQ91bj-4jYePLoncWBfNthQCNjgYjEyTQvOZUAUoRoW4lwC_zfCIjAIhG1WcKPQLlzjp9N8Dx2RgIIx3RR7b0Czi71j6P7em6-gWxmK6Zj3sdq8EBvTGOuieGOik%2Fs895%2Fimage4.png&q=75"></div><p align="center"><em>假冒客服的 LINE 帳號把認證字樣或追蹤人數寫在簡介</em></p>
+
+關閉「iMessage」功能（不影響一般簡訊與驗證碼），可減少經由 iMessage 收到的釣魚訊息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgjJn3H_jKNn94iJMjUeK8FtnhlQ_bQXOZBfLbJU7S9xf9OPeh1T6dxE6zYc1rh243o26P9t9XSSwKpcOpRVeUxcladePh2UH9tkHg5Y_OTs1jXHQMnVs5mRwF5DAfOHBI3vknwjiMa8U5y5d4vE49Oezg2Ny4376FUAh6-MjKV71k7tesJ76cXi-9rUCc%2Fs1999%2Fimage2.jpg&q=75"></div><p align="center"><em>台灣 Pay 與蝦皮假客服詐騙防範圖卡</em></p>
+
+近期不法人士假冒「台灣 Pay」名義發送異常消費簡訊提醒
+
+【詐騙】收到Apple、和欣客運、國泰航空iMessage異常扣款通知？當心偽冒LINE客服！教你設定保護自己
+
+【詐騙】電商平台通知雲端發票中獎的Email？當心釣魚郵件！會盜刷信用卡
+
+
+---
 ### 【易誤解】網傳兩千移工2027年取得永久居留權？門檻過低？簡化脈絡！須符合多項條件才能申請
 
 *2026-12-21*
@@ -2043,37 +2083,5 @@ Second World War: Yalta Conference 1945
 China: Chinese President Xi holds China-Russia-US summit with Putin, Trump in China's Shenzhen
 
 【誤導】川普訪華團隊將中國送的禮品全丟進垃圾桶的照片？AI生成！非真實畫面
-
-【錯誤】網傳普丁跪在習近平前面的照片？AI生成非真實畫面
-
-
----
-### 【錯誤】網傳習近平羞辱普丁故意不握手？影像曝光？非真實場面！AI生成影像以假亂真
-
-*2026-11-24*
-
-原始謠傳版本： 並在社群平台流傳： 查證解釋： 資料來源：YouTube - Facebook - Kremlin.ru - 中共外交部 - 延伸閱讀：
-
-（1）網傳影片是 AI 生成影像，並非真實場景。（2）原始影片出自 2026 年 8 月 31 日的雙邊會談，會議前兩人在鏡頭前握手致意，與近期 APEC 峰會無關。
-
-網傳「習近平羞辱普丁」的影片及訊息，畫面顯示俄羅斯總統普丁原本伸手想跟中共領導人習近平握手，但最後一刻習近平手卻放下，讓普丁撲了個空，畫面全被媒體拍下來。經查證，網傳影片出自 X 平台諷刺帳號，該用戶發布許多 AI 生成的影片，網傳片段與近期的 APEC 峰會無關，而是 8 月 31 日普丁與習近平兩人在吉爾吉斯首都比什凱克（Bishkek）會談的畫面，兩人在鏡頭前握手後便開始會議，並無不握手的情事，網傳影片為 AI 生成影像，與實際情況不符。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg94k4ZNCTWGcLAZabw_LMRcc2K-8eNL_JsfAT2_8AfSaR5ZZ3fppDTu7F-Cmr60KmLOkgFZqYSwNukf5o6hlN-GMm2rf8BdMAkrPq460JVL01AWedbIDERQZDK6J7n31U4ueNQaH-06jDLqRSjGahWZWQfXRBxfcNyTX2JA9XmWNky9ZxhqkkHeDBDPaA%2Fs1600%2Fsocial-cover-1795524762465.png&q=75"></div>
-
-普丁是不是被習近平羞辱了？ 普丁的臉色變了.....友誼的小船説翻就翻？兩個人尷尬的樣子。 天哪，我還以為是深度偽造的呢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi5h1f-w_-5kI3QlWnLvuOBr-mAFdMR5z6U57hTcj2-HpTe4tlPjkyXvA6_0dX4mKgBZFaQXgFMP3sgPBLzmhycOWqmRfyZ8CyRWbjLNzABJzZW3mGyw08yihOgEACWAUH1RPYW-r1gVTeUDHhHRsX3LtlS-sc6RPfEnFAAsAEBWvx_3W36l07KZI9WfVE%2Fs1600%2Fimage.jpeg&q=75"></div><p align="center"><em>網傳習近平與普丁影片擷圖</em></p>
-
-MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳片段在 Facebook、Threads、X 等社群平台皆有出現，影片左上角有浮水印「@Av8r07」，以此進行關鍵字搜索，可以找到同名的 X 用戶，他在 2026 年 11 月 19 日發布的（Cold as Ice…），所附影片經檢視後，確認即為網傳影片原始出處。 在個人簡介有註明自己是「諷刺無俚頭貼文者」（Satire Shitposter），發布的影片幾乎都是 AI 生成的迷因影片，可以得知網傳影片有大概率並非真實情況。 以「Putin、Xi、meet」等關鍵字進行搜索，可以找到法新社（AFP）於 2026 年 11 月 18 日在官方 YouTube 頻道，。 進一步反搜後，可以找到俄羅斯外交部於 2026 年 8 月 31 日在 ，提到普丁與習近平在吉爾吉斯首都比什凱克（Bishkek）舉行雙邊會談，所附影片經檢視後，確認與網傳影片為同一場景，由此可知，。 總結來說，網傳影片出自普丁與習近平於 8 月 31 日召開的雙邊會議，再利用 AI 技術，生成兩人不握手的影像，並非真實畫面，網傳訊息不正確。
-
-習近平與普丁在 APEC 峰會期間，確實有公開握手，不過背景一共有 6 面旗幟，網傳片段只有 2 面，顯示並非同一場景
-
-Xi, Putin shake hands before meeting on APEC sidelines | AFP
-
-Russian Foreign Ministry - МИД России
-
-Meeting with President of China Xi Jinping
-
-Xi expects stronger foundation, brighter future for China-Russia ties
 
 【錯誤】網傳普丁跪在習近平前面的照片？AI生成非真實畫面

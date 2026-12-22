@@ -1,3 +1,23 @@
+### Neymar renews Santos contract through 2027
+
+*2026-12-22 10:00*
+
+added by RTHK
+
+Neymar renews Santos contract through 2027
+
+2026-12-22 HKT 10:00
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882427_1_20261222095536.jpg?w=800&ssl=1&quality=75"></div>
+
+Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
+
+Brazilian star Neymar has extended his contract with Santos until the end of 2027, the club announced on Monday. The 34-year-old striker rejoined his boyhood club Santos last year and experienced a strong though injury-plagued 2026 campaign. Neymar had been linked with a rumoured move to North America's Major League Soccer, but will remain with Santos as they return to the Copa Libertadores for the first time since 2021. "The Santos number 10 will continue to delight football fans around the world with his magic on the pitch. The new contract runs until December 31, 2027," said the club. Neymar is Brazil's all-time leading scorer, with 80 goals, and the 222 million euros Paris Saint-Germain paid to sign him from Barcelona in 2017 remains the highest transfer fee in history. Brazilian giants Santos have won the Copa Libertadores – South America's top club competition – three times. Two victories came in the early 1960s, led by the legendary Pele, while a young Neymar led them to a third continental crown in 2011 before departing for Europe two years later. "The dream of a fourth title! Let's go," posted Santos on social media, accompanied by a photo of Neymar sitting next to the Libertadores trophy. Neymar recorded 10 goals and four assists for Santos during the 2026 league season, but was hit with injuries. Santos finished seventh in the domestic league standings, earning a spot in the preliminary stages of the Copa Libertadores. Their continental campaign opens against Chile's Everton in February. Neymar retired from international football following Brazil's disappointing World Cup this summer, which ended with a last-16 loss to Norway. (AFP)
+
+Edited by Nazvi Careem
+
+
+---
 ### Driver killed as car overturns on Mid-levels
 
 *2026-12-22 09:22*
@@ -8,7 +28,7 @@ Driver killed as car overturns on Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882420_2_20261222095354.jpg?w=800&ssl=1&quality=75"></div>
 
 Police say a private car had reportedly overturned on the junction of Robinson Road and Old Peak Road and caught fire. Photo: RTHK
 
@@ -28,11 +48,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -52,7 +72,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -74,7 +94,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -96,7 +116,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -116,7 +136,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -136,7 +156,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -156,7 +176,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -176,7 +196,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -198,7 +218,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -218,7 +238,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -1967,25 +1987,3 @@ The Hang Seng Index started trading for the day up 170 points, or 0.78 percent, 
 Asian equities edged higher on Friday as disappointing earnings from US chipmaker Micron sounded a note of caution for investors after a blistering rally in American tech stocks, while the yen loitered near a four-and-a-half-month low ahead of the Bank of Japan's policy decision. In Hong Kong, the benchmark Hang Seng Index started trading for the day up 170 points, or 0.78 percent, at 22,043. The tech index rose 32 points, or 0.92 percent, to 3,586 while the China Enterprises Index was 51 points, or 0.68 percent, higher at 7,523. On the mainland, the Shanghai Composite Index opened up nine points, or 0.27 percent, at 3,625. The Shenzhen Component Index climbed 96 points, or 0.89 percent, to 10,909, while the ChiNext Index rose 31 points, or 1.32 percent, to 2,397. The gains came after a US rally overnight was halted by Micron Technology announcing a forecast revenue that fell short of investors' expectations. America's largest memory chipmaker said that export controls and weak consumer demand in China, along with data-centre regulation, were denting demand for some of its chips. That pushed Nasdaq futures down 0.9 percent in early Asian hours after the index closed up more than 4 percent during regular trading. Global stocks have been hammered in the past few weeks due to mounting worries about the AI trade, but investors have rushed back into the beaten-down stocks in the past couple of days. "The sheer magnitude of the rally in AI and semiconductor names suggests there is far more at play than a fundamental reassessment of the AI investment cycle," said Chris Weston, head of research at Pepperstone. "The real test of discretionary demand may come once Friday's mechanical flows have passed. The fundamental concerns around AI financing haven't disappeared overnight, but this was an impressive show of strength from the market." The Bank of Japan is widely expected to raise rates later on Friday, and the final major central bank policy decision of the year will give investors an opportunity to assess diverging outlooks for global policy rates. In Tokyo, the Nikkei rose 402 points, or 0.67 percent, to 60,168 and put on more gains to be 713 points higher at one stage before lunch amid wide expectations of a quarter-point rate hike and attention focused on signals of further tightening. In Seoul, the Kospi opened eight points, or 0.16 percent, lower at 5,145 but soon climbed into the black zone to be 16 points up at one stage before noon. (Agencies)
 
 Edited by Raymond Yeung
-
-
----
-### 'Jewish Australians still at risk after Bondi attacks'
-
-*2026-12-18 10:23*
-
-An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish...
-
-added by RTHK
-
-'Jewish Australians still at risk after Bondi attacks'
-
-2026-12-18 HKT 10:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882002_1_20261218100845.jpg&q=75"></div>
-
-An inquiry into the deadly Bondi shootings concluded that there was an “enduring” threat to Jewish Australians. File photo: Reuters
-
-An inquiry into last year's Bondi shootings cleared intelligence agencies from blame on Friday but said that Jewish Australians face a "significant and continuing" threat in a climate of antisemitism. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens wounded when a father and son allegedly opened fire at a Jewish festival on Sydney's famous Bondi Beach last December. An elderly woman wounded in the attack died last month from complications, bringing the death toll to 16. The killings on a beach emblematic of Australians' love of the sea stirred widespread anger over the failure to shield Jewish Australians from harm. In the wake of the shooting, Prime Minister Anthony Albanese tasked a royal commission with investigating the killings and the circumstances surrounding them, as well as antisemitism in Australia and what could be done to strengthen social cohesion. The high-powered inquiry, led by former High Court Justice Virginia Bell, heard from hundreds of witnesses and received more than 20,000 submissions. On Friday, it found "no reasonable basis" to say intelligence failures led to the attack, but said there was an "enduring" threat to Jewish Australians. The report issued 74 recommendations including that all police forces in Australia establish an armed rapid response capacity and provide antisemitism training to officers. Albanese told journalists the report exposed the "scale of antisemitism" in Australia and promised to adopt its recommendations. After several long-running pro-Palestinian protests on Australian campuses in the wake of the Gaza conflict, the report recommended that universities take steps to ban protest encampments and exclude individuals not connected with campus life. "Acceptance of student protest as part of university life does not entail the right to camp on university property," it said, adding that campus activism had been linked with Jewish students and academics being abused and threatened. The Royal Commission also pointed to a "flawed" process that had led deceased shooter Sajid Akram to obtain a firearms license. New South Wales police "did not act with maximum effectiveness in determining to issue the firearms license to the deceased shooter," it said. Despite strong criticism from the Jewish community of coverage of Israel and Gaza by publicly funded broadcasters, the commission "did not find objective evidence to support a finding of bias or lack of balance". However, it pointed a finger at tech giants, with witnesses reporting "abhorrent antisemitic abuse" was widespread on social media. Facebook and Instagram owner Meta has weakened its policies on content removal, and trust and safety staff for the platforms "are typically not based in Australia and, as a general observation, their tolerance for extreme antisemitic content is high," it said. Although Australia was a world leader in seeking to regulate social media, effective enforcement is "a challenge that needs to be addressed", it added. The report recommended a licensing scheme "for persons responsible for an online service". Albanese also announced that the Australian Security and Intelligence Organisation (ASIO) will receive a AU$310 million funding boost to deal with new forms of radicalisation, including online threats. The commission urged Australian states that have rejected a national Gun Buy-Back Scheme announced by Albanese after the attack to accept it. New South Wales state has begun buying back weapons, but conservative rural lawmakers and the far-right party One Nation have campaigned against the scheme, with Queensland and the Northern Territory refusing to participate. The commissioner said reducing the number of weapons circulating is "an obvious and important preventative measure" but the scheme "depends on the cooperation of the states and territories". "The death toll in the eight minutes of terror at Bondi Beach on 14 December 2025 should give pause to Australians in other jurisdictions who question the need to adopt such measures," the report said. Albanese said the report showed the impact of high-powered weapons, causing the loss of life of 10 people in 29 seconds. He said it was "extraordinary" his government had been criticised by political opponents for seeking gun reform in the wake of the tragedy. (AFP)
-
-Edited by Nazvi Careem
