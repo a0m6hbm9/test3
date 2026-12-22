@@ -442,7 +442,7 @@ BIGBANG世巡台北站演出吸引约10万观众捧场
 
 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F21%2FMYH20261221011100038_P1.jpg&q=75"></div>
 
@@ -882,7 +882,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月18日电 朝鲜职业女子足球队“我故乡”俱乐部将于下月赴美国参加2027年国际足联女子冠军杯。在朝美重启对话可能性犹存的情况下，美方是否会批准朝鲜女足队入境备受关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F02%2FPYH2026060203950004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/02/PYH2026060203950004200_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：朝鲜中央电视台6月2日报道称，朝鲜国务委员会委员长金正恩前一天访问劳动党中央干部学校，出席建校80周年纪念活动。图为金正恩（后排居中）在活动上勉励日前在2025—2026赛季亚足联女子冠军联赛上夺冠的“我故乡”女足队球员和教练，并合影留念。 韩联社/朝鲜央视画面（图片仅限韩国国内使用，严禁转载复制）
 
@@ -892,7 +892,7 @@ lizhengyun@yna.co.kr
 
 外界普遍认为，鉴于伊朗国足球员今年6月至7月获签参加美加墨世界杯，美方拒绝朝鲜“我故乡”女足队入境的可能性不大。朝鲜女足队上一次访美还是在2003年9月至10月举行的第四届国际足联女足世界杯期间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F24%2FPYH2026052410260004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/05/24/PYH2026052410260004200_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -946,7 +946,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 

@@ -638,6 +638,36 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
+### 马斯克与SpaceX赠股惠及美国儿童 总值或超200亿美元
+
+*2026-12-22 07:46｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e0e61bac65d74cf55b70aa83152b16be8661407671c60f6aad448843816c1ae?w=800&ssl=1&quality=75"></div><p align="center"><em>全球首富马斯克及旗下SpaceX星期一（12月21日）开始向920万名美国儿童的投资账户发放总值约28亿美元的股票。SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。 （路透社）</em></p>
+
+全球首富马斯克及旗下太空探索技术公司（SpaceX）星期一开始向920万名美国儿童的投资账户发放总值约28亿美元的股票，兑现一项总值可能超过200亿美元的捐赠承诺。
+
+综合路透社和彭博社报道，SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。按星期一（12月21日）午盘股价计算，每个账户获赠的两股股票价值约304美元（约395新元）。
+
+特朗普账户旨在通过享有税务优惠的股票投资账户，帮助未满18岁的美国儿童积累财富。2025年至2028年出生的美国儿童可获得联邦政府一次性注资1000美元，家庭每年则可存入最多5000美元。
+
+不过，计划推出近半年，超过7000万个账户中，大部分仍未被认领。一些家长对计划并不知情，另一些则担心失去政府福利，或不愿参与以特朗普命名的计划。
+
+特朗普星期一在佛罗里达州海湖庄园出席圆桌会议时，呼吁家长尽快认领孩子的账户，并感谢马斯克慷慨捐赠。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b77c1dadd4d6cc4e2e29f39277e9d3153a9b939849314c2e343c93f60f30e72?w=800&ssl=1&quality=75"></div><p align="center"><em>SpaceX与马斯克各捐一股 特朗普账户儿童可获两股</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce8aac584613d9ce959e8a49535ab3714700b619d5c16e48fe892a973e347fb4?w=800&ssl=1&quality=75"></div><p align="center"><em>3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后</em></p>
+
+若所有符合资格的账户均获认领，马斯克与SpaceX捐赠的股票总值可能超过200亿美元。马斯克此前表明，随着更多家长激活孩子的账户，他们将每月发放额外股票。
+
+美国国税局透露，迄今已有超过130亿美元存入特朗普账户。
+
+戴尔科技集团创办人迈克尔·戴尔与妻子此前也承诺捐赠62亿5000万美元，为2500万名美国儿童的账户各注资250美元。不过，戴尔上月底透露，这些账户中仍有超过九成未被认领。
+
+標籤：马斯克、美国、SpaceX、股票
+
+
+---
 ### 黄仁勋向员工道歉 承诺重赢信任
 
 *2026-12-22 07:22｜联合早报*
@@ -686,7 +716,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 这项立法整合了三项法案，分别为《人工智能监管法案》《晶片安全法案》和《硬件技术管制多边协调法案》。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e?w=800&ssl=1&quality=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e&q=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a?w=800&ssl=1&quality=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
 
@@ -844,7 +874,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53?w=800&ssl=1&quality=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15?w=800&ssl=1&quality=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
 
 以色列军方说，正在调查有关通报，并称此前在加沙城造成三名男子死亡的空袭，目标是一名武装分子。
 
@@ -898,7 +928,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-21 21:26｜李秈霓*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230?w=800&ssl=1&quality=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
 
 （迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题， 伊朗 全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。
 
@@ -910,9 +940,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0?w=800&ssl=1&quality=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0&q=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
 
 彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数， 也可能使全球通胀压力持续 。
 
@@ -946,7 +976,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-21 21:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354?w=800&ssl=1&quality=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
 
 冰岛 警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。
 
@@ -958,9 +988,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612&q=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e?w=800&ssl=1&quality=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e&q=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
 
 体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
 
@@ -975,48 +1005,6 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 两头北极熊的遗体将被送往首都雷克雅未克的海洋与淡水研究所进行分析。
 
 標籤：冰岛、动物
-
-
----
-### 美媒：英伟达疑借合规变通 向涉华算力客户供货
-
-*2026-12-21 20:05｜海珂娴*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
-
-（新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批 英伟达 客户 疑涉及晶片转运活动 ，或向华企提供计算能力。
-
-《华尔街日报》星期一（12月21日）引述法庭文件和知情人士消息报道上述情况。这些客户公司无需仰赖与英伟达首席执行官 黄仁勋 的私交达到目的，只需看准英伟达监管疏失、合规捷径及幕后操作行事。
-
-报道称， 英伟达的大部分利润都源于在东南亚市场 的探索扩张战略。公司最初的目标，是向寻求构建自身人工智能（AI）基础设施的国家出售晶片。
-
-后来，英伟达意识到，东南亚本土需求不足以支撑公司在当地建设的大型数据中心，于是开始利用中国市场扩大收益，对一些为中国提供远程计算能力的客户出售更多晶片，过程中获利颇丰。当时的美国监管规则允许这种做法，总部设在新加坡的云计算公司超速国际也是在这个过程中扩张业务。
-
-《华尔街日报》发现，这些客户包括一些业务历史不长、涉华关系不明或未公开的公司。自10月底《纽约时报》爆出黄仁勋与超速国际新加坡高管黄乐婚外情，以及由此引发的国家安全争议，英伟达11月起将超速国际等多家公司从官网上的合作伙伴名单中移除。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314?w=800&ssl=1&quality=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
-
-超速国际因涉嫌向中国走私英伟达晶片，自两年前就受到美国商务部与司法部调查。
-
-黄仁勋在12月初的美国参议院听证会上 首度承认有英伟达晶片流入中国 ，但强调自己对公司的供应链所知甚少。
-
-英伟达拒绝对上述报道置评。它此前曾表明，公司行为符合美国法律。
-
-英伟达在最近提交的监管文件中说：“我们已就晶片转移意图调查向有关部门提供协助，也会继续这么做，但对售后产品，我们并没有实质控制，须依赖客户和合作伙伴的合规计划。”
-
-知情人士告诉《华尔街日报》，英伟达前全球销售主管普里曾多次告诉他的团队，英伟达就像枪械制造商，无需对产品的使用方式与流向负责。
-
-黄仁勋在听证会上承诺，英伟达今后会对自家晶片的使用和最终流向承担更大责任，包括实施更严格的海外销售标准，并聘请公司首位首席合规官。这些举措将彻底改变英伟达企业文化。
-
-知情人士还说，美国有关当局审查力度加大后，公司自去年起促东南亚客户除去中国籍高管，与中国投资者脱钩。即使某些涉华企业开展的业务看起来合法，英伟达也要求对方保持低调。
-
-随着美国政府收紧晶片出口管制，已有 多家曾与英伟达合作的公司进入美贸易部黑名单 ，不获当局许可证与这些公司有业务往来，即属违法。
-
-除了得面对法律挑战， 英伟达切断晶片客户来源 ，也会危及亚洲业务。据悉，亚洲业务占英伟达销售额的三分之一。
-
-標籤：英伟达、晶片、走私、贸易、中国、美国、人工智能、东南亚市场
 
 
 ---
@@ -1502,7 +1490,7 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
 阿末扎希也说，巫统无意“戳穿屋顶”来更换首相，因安华在民调中拥有56%的受欢迎度。戳穿屋顶（tebuk atap）是马国政坛惯用语，意指不经过选举而以其他有争议的方式推翻政府。
 

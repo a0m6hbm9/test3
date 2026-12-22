@@ -1,10 +1,60 @@
+### 早安世界》美眾院通過晶片出口管制法案　擬收緊對中晶片與設備出口
+
+*2026-12-22 07:24｜更新：2026-12-22 07:32*
+
+美國國會議員要求嚴格限制中國取得敏感科技的壓力升高之際，眾議院21日表決通過晶片出口管制法案，內容包括賦予國會監督先進晶片出口的權力、要求企業追蹤晶片流向以打擊走私，並要求美國盟友進一步限制對中國銷售晶片製造設備。
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20230801/2000x1502_wmkn_63703964697448_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國眾議院21日通過晶片出口管制法案。（圖取自Unsplash圖庫）</em></p>
+
+輝達及執行長黃仁勳捲入醜聞、美國國會議員要求嚴格限制中國取得敏感科技的壓力升高之際， 參議院 20日通過出口管制法案。「華爾街日報」報導，輝達原本在東南亞市場業績平平，轉而向 替中國提供遠程算力 的客戶銷售晶片後，變得獲利豐厚，而這些客戶與中國的關聯幾乎不加掩飾。眾議院21日表決通過晶片出口管制法案，內容包括賦予國會監督先進晶片出口的權力、要求企業追蹤晶片流向以打擊走私，並要求美國盟友進一步限制對中國銷售晶片製造設備。法案接下來會送交美國總統川普簽署。（ 看完整報導 ）
+
+副總統蕭美琴9月出訪義大利，幕後推手之一、歐洲議會議員戈齊接受中央社專訪表示，邀請蕭副總統是正確的事，可提升與台灣、民主國家之間的連結，「未來必要時也會持續促進此種合作」。戈齊表示，台灣是重要民主、 理念相近夥伴 ，在歐盟印太戰略中扮演關鍵角色，期望雙邊發展更廣泛的科技夥伴關係，雙方在半導體、人工智慧、數位創新等皆具共同利益。（ 看完整報導 ）
+
+台股21日延續反彈走勢，開高走高，終場收在39520.69點，收復月線，連續第4個交易日收紅。其中，資安概念股及生醫製藥族群表現強勁。專家分析，年底外資放假、賣壓減輕，加上美國新國會、新州政府明年1月陸續換屆，年底前消息面干擾較少，有利內資主導盤勢，推升台股反彈。不過， 台股11月 劇烈震盪，單月下挫4092.28點，當月全體證券商稅後純益較10月大幅縮水81.36%。（ 看完整報導 ）
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加入好友</em></p>
+
+受惠於AI紅利，台灣今年經濟成長率可望創近半世紀新高。不過，中央銀行提醒，AI發展仍面臨中長期5大不確定性，包括產業快速擴張衍生的現金流壓力與債務融資風險、美國高利率可能拖慢產業擴張，以及隨著美中科技角力持續，若中國進一步擴大在非美市場市占率，將排擠對台訂單。央行指出，對於台灣AI供應鏈而言，中長期剛性需求仍在，但營運成本與競爭挑戰等不確定性升高，必須審慎關注。（ 看完整報導 ）
+
+資安專家示警，一些原先用於協助網路安全人員測試與防護自身系統的AI驅動工具，正被駭客用來針對全球各類機構進行網路攻擊。 微軟執行長納德拉 呼籲，業界應讓資安防禦人員提早且以較低成本取得先進AI工具，以因應日益嚴峻的威脅。此外，旅遊訂房平台 Booking.com 揭露，未經授權的第三方可能已存取外部供應商持有的敏感身分驗證資料，包括護照影像、政府核發的身分證件及自拍照。歐洲高速鐵路營運商 歐洲之星 也表示，一家供應商使用的應用程式17日發生資安事件，但客戶的付款、護照及密碼資訊並未外洩。（ 看完整報導 ）
+
+多名民選地方公職當選人遭羈押禁見，能否如期宣誓就職引關注。內政部表示，依法宣誓應公開為之，法院尚未解除禁見前，當選人無法於看守所內宣誓就職。地方民意代表可以由所屬議會最遲於該屆議會第2次定期會畢會前另定日期宣誓，屆期未宣誓視同缺額。羈押中的彰化縣議會議長謝典霖連任縣議員，日前聲請 戒護赴議會宣誓 就職遭地院駁回，團隊提起抗告，台中高分院21日裁定駁回，恐無望連任議長。（ 看完整報導 ）
+
+明德外役監逃犯林信吾2022年8月殺警奪槍，造成2名警員殉職，一審判死， 二審 改判無期徒刑，台南高分檢認為判決有違背法令之處，21日提起 第三審上訴 。 警政署長 也與家屬會面，承諾協助爭取司法救濟。 國民黨立法院黨團 號召民眾上街，23日將舉辦守夜活動； 民進黨立法院黨團 則表示，尊重司法獨立審判，但不代表司法獨立審判結果，社會不能去檢討。 行政院長卓榮泰 表示支持法務部，總統府則指出，司法在維護獨立的同時，也應回應社會對公平正義的期待。（ 看完整報導 ）
+
+世界衛生組織公布中國新疆MERS疫情最新調查結果，3名個案於發病前14天內均無國外旅遊史，為中國自2015年以來首度報告MERS病例，感染來源仍待釐清。疾管署21日再度呼籲，民眾赴中國新疆或中東等流行地區應落實防護措施，避免接觸駱駝及其分泌物，也不要食用駱駝等動物生肉或生飲動物奶，以降低感染風險；返國後若出現發燒或急性呼吸道症狀，應主動通報、儘速就醫。（ 看完整報導 ）
+
+台灣特有珊瑚有開發新藥潛力，國衛院與海生館等跨單位研究發現全球首個海洋天然物衍生的STING蛋白降解劑，並進一步開發具專利保護、可口服的小分子藥物。動物實驗證實，可抑制發炎、改善急性結腸炎，有望拚技轉落地成「護國神珊」。海生館指出，這類珊瑚僅台灣南部特定區域可養殖，未來新藥開發成功，台灣將獲得絕對生產權。研究成果已發表期刊，正朝新藥開發及產業轉譯邁進。（ 看完整報導 ）
+
+AI算力競逐白熱化，大國博弈改寫全球秩序。從爭科技、拚能源到搶太空，2026年國際局勢震盪，台灣也在產業浪潮與政經變局中寫下重要篇章。中央社出版「2027世界年鑑」，分為重大新聞、國內、兩岸與國際四大篇，集結全球駐地記者與資深編輯團隊，彙整年度重要事件，並透過海外記者專題報導深入剖析重大議題，提供讀者查考國內外情勢、掌握世界趨勢的重要參考。（ 看完整報導 ）
+
+從代理日本化學產品業務，到創辦千億崇越集團；從深耕半導體產業，到跨足大健康、水產及餐飲產業，再被延攬入閣，成為引領國家產業政策的經濟部長。崇越集團創辦人郭智輝將這段充滿傳奇的歷程，淬鍊成首部著作「郭智輝的40堂管理課」，為台灣的未來提出解方。郭智輝指出，文字或許改變不了世界，卻能啟發思考、促成行動；當眾人行動匯聚，就可能改變企業、產業，甚至國家的未來。（ 看完整報導 ）
+
+以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+
+---
 ### 美國對進口無煙煤課徵100%關稅　台灣稅率最高15%
 
 *2026-12-22 06:39｜更新：2026-12-22 06:50*
 
 美國對進口無煙煤課徵100%關稅 台灣稅率最高15%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmkn_29593385812490_0.jpg&q=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmkn_29593385812490_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國針對進口無煙煤課徵100%關稅。（圖取自Pixabay圖庫）</em></p>
 
 （中央社華盛頓21日綜合外電報導）白宮今天發布一項公告指出，美國針對進口無煙煤課徵100%關稅，其中台灣的稅率最高15%。
 
@@ -40,7 +90,7 @@
 
 *2026-12-22 06:24｜更新：2026-12-22 06:56｜陳彥鈞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260721%2F2000x1333_wmky_66756082202788_202208230002000000.jpg&q=75"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260721/2000x1333_wmky_66756082202788_202208230002000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為美國紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 （中央社紐約21日綜合外電報導）人工智慧（AI）市場情緒近來經歷波動後有所回升，投資人對於美國國會限制晶片出口的舉措也不以為意，在部分AI類股領漲下，華爾街股市主要指數今天收盤大多揚升。
 
@@ -82,7 +132,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 美眾院通過晶片出口管制法案 將交由川普簽署
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1333_wmky_01446623248494_202603030003000000.jpg&q=75"></div><p align="center"><em>圖為美國國會大廈。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1333_wmky_01446623248494_202603030003000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為美國國會大廈。（中央社檔案照片）</em></p>
 
 （中央社華盛頓21日綜合外電報導）美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。
 
@@ -124,7 +174,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 *2026-12-22 05:44｜更新：2026-12-22 06:56｜陳彥鈞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250503%2F1280x720_wmkn_866334539523_0.jpg&q=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250503/1280x720_wmkn_866334539523_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
 
 （中央社紐約21日綜合外電報導）伊朗及其盟友近期持續對中東地區航運和基礎設施發動襲擊，投資人正評估此事對於原油供應構成的威脅，加上耶誕假期前市場交投清淡，國際油價今天小幅上漲。
 
@@ -156,7 +206,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 安理會選出聯合國代理秘書長 待聯大會議批准
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_788423099734_0.jpg&q=75"></div><p align="center"><em>蓋亞那籍聯合國高階官員波拉德（中）。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_788423099734_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蓋亞那籍聯合國高階官員波拉德（中）。（路透社）</em></p>
 
 （中央社聯合國總部21日綜合外電報導）聯合國安全理事會今天投票決定，蓋亞那籍聯合國高階官員波拉德（Catherine Pollard）出任代理秘書長，任期兩個月。接下來將待聯合國大會批准。
 
@@ -194,7 +244,7 @@ Anthropic納入那指100成分股 首日交易股價面臨考驗
 
 *2026-12-22 04:49｜更新：2026-12-22 06:42｜陳彥鈞*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_513824368482_0.jpg&q=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_513824368482_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
 
 （中央社舊金山21日綜合外電報導）美國人工智慧（AI）巨擘Anthropic今天為生成式AI助理服務Claude推出新防護措施，目標是在自主性日益提高的AI系統承擔更複雜任務之際，防止未經授權行動和有害行為。
 
@@ -236,7 +286,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 *2026-12-22 04:43｜更新：2026-12-22 07:00｜楊惟敬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1499_wmky_60275920635675_202305300083000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1499_wmky_60275920635675_202305300083000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
 
 （中央社聖克拉拉21日綜合外電報導）輝達（Nvidia）執行長黃仁勳今天在寫給員工的年終信闡述公司的優先事項，並敦促員工在公司加強法遵措施之際，繼續維持在人工智慧（AI）領域領先的地位。
 
@@ -269,46 +319,6 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、晶片、輝達
-
-
----
-### 以色列新總理將會晤川普　預告主要商討議題為伊朗
-
-*2026-12-22 03:19｜更新：2026-12-22 06:54｜陳彥鈞*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1080x720_wmkn_266315357321_0.jpg&q=75"></div><p align="center"><em>以色列新任總理艾森科特。（路透社）</em></p>
-
-（中央社耶路撒冷21日綜合外電報導）以色列新任總理艾森科特（Gadi Eisenkot）即將赴美與美國總統川普（Donald Trump）進行首次會晤，他今天針對此事指出，伊朗將是兩人明天的主要商討議題。
-
-法新社報導，艾森科特昨天先在以色列內閣會議預告，他跟川普的會晤將「非常簡短且聚焦重點」。
-
-艾森科特表示：「在充滿風險卻也蘊藏機遇之時期，我們將以負責任態度，推進以色列的國家及安全利益。」
-
-彭博（Bloomberg News）報導，艾森科特今天還說，「議程上的主要議題是伊朗」。
-
-艾森科特強調：「我們將竭盡所能阻止伊朗獲得核武器與非常規武器，不會有任何妥協。」
-
-他也提到，以色列和美國取得了重大軍事成果，且對伊朗實施制裁，但德黑蘭依然擁有濃縮鈾、飛彈及部署代理人勢力的能力，就此問題而言，「還必須採取許多舉措」。
-
-以色列總理辦公室一位官員透露，艾森科特和川普同樣會討論加薩走廊（Gaza Strip）的未來前景。（編譯： 陳彥鈞 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、美國、伊朗、以色列、彭博、川普、加薩走廊
 
 
 ---
@@ -688,6 +698,46 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 
 ---
+### 以色列新總理將會晤川普　預告主要商討議題為伊朗
+
+*2026-12-22 03:19｜更新：2026-12-22 06:54｜陳彥鈞*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1080x720_wmkn_266315357321_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列新任總理艾森科特。（路透社）</em></p>
+
+（中央社耶路撒冷21日綜合外電報導）以色列新任總理艾森科特（Gadi Eisenkot）即將赴美與美國總統川普（Donald Trump）進行首次會晤，他今天針對此事指出，伊朗將是兩人明天的主要商討議題。
+
+法新社報導，艾森科特昨天先在以色列內閣會議預告，他跟川普的會晤將「非常簡短且聚焦重點」。
+
+艾森科特表示：「在充滿風險卻也蘊藏機遇之時期，我們將以負責任態度，推進以色列的國家及安全利益。」
+
+彭博（Bloomberg News）報導，艾森科特今天還說，「議程上的主要議題是伊朗」。
+
+艾森科特強調：「我們將竭盡所能阻止伊朗獲得核武器與非常規武器，不會有任何妥協。」
+
+他也提到，以色列和美國取得了重大軍事成果，且對伊朗實施制裁，但德黑蘭依然擁有濃縮鈾、飛彈及部署代理人勢力的能力，就此問題而言，「還必須採取許多舉措」。
+
+以色列總理辦公室一位官員透露，艾森科特和川普同樣會討論加薩走廊（Gaza Strip）的未來前景。（編譯： 陳彥鈞 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、美國、伊朗、以色列、彭博、川普、加薩走廊
+
+
+---
 ### 早稻田大學生涉買大麻菸油　台灣留學生獲不起訴
 
 *2026-12-22 02:43｜楊惟敬*
@@ -812,7 +862,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 *2026-12-21 22:58｜更新：2026-12-22 07:01｜陳正健*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1920x1000_wmkn_109463909669_0.jpg&q=75"></div><p align="center"><em>德國央行聯邦銀行總部大樓外的標示。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1920x1000_wmkn_109463909669_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國央行聯邦銀行總部大樓外的標示。（路透社）</em></p>
 
 （中央社法蘭克福21日綜合外電報導）德國央行聯邦銀行（Bundesbank）今天表示，中國在全球市場的競爭阻礙德國經濟成長，顯示德國傳統出口導向產業面臨的困境。
 
@@ -854,7 +904,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 *2026-12-21 22:42｜更新：2026-12-22 06:57｜楊昭彥*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1304x890_wmky_535316538852_202611100072000000.jpg&q=75"></div><p align="center"><em>圖為Megaspeed新加坡辦公室。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1304x890_wmky_535316538852_202611100072000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為Megaspeed新加坡辦公室。（中央社檔案照片）</em></p>
 
 （中央社新加坡21日綜合外電報導）新加坡今天表示，將擴大對雲端運算公司Megaspeed的調查範圍，納入另外3家公司，進一步追查涉嫌透過新加坡非法轉運先進半導體所涉及的不實申報問題。
 
@@ -1336,7 +1386,7 @@ Megaspeed、Monster Investment、Aurica及Luxuriate Your Life均未立即回覆�
 
 *2026-12-21 22:22｜更新：2026-12-21 22:40｜曾筠庭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261029%2F2000x1333_wmky_08412842198808_202610250103000000.jpg&q=75"></div><p align="center"><em>台鐵台南車站B1穿堂層的公共鋼琴爆紅，成為熱門景點，旅客及慕名而來的遊客紛紛駐足欣賞表演。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261029/2000x1333_wmky_08412842198808_202610250103000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台鐵台南車站B1穿堂層的公共鋼琴爆紅，成為熱門景點，旅客及慕名而來的遊客紛紛駐足欣賞表演。（中央社檔案照片）</em></p>
 
 （中央社記者 曾筠庭 台北21日電）台南車站公共鋼琴設置公共鋼琴供旅客自由彈奏，但近日音樂著作權集管團體提醒，涉及公開演出須取得授權。經濟部智慧財產局今天表示，公共場所演奏他人音樂原則上涉及公開演出，但符合著作權法第55條規定仍有主張合理使用的空間，後續將邀集集管團體及台鐵討論，兼顧音樂利用與創作者權益。
 
@@ -1742,7 +1792,7 @@ Anthropic在18日收盤勁揚12.78%，收報155.07美元，較IPO發行價上漲
 
 *2026-12-21 18:32｜更新：2026-12-21 23:36｜潘智義*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1200x900_wmky_543927418085_202605120184000000.jpg&q=75"></div><p align="center"><em>上緯控股召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261221/1200x900_wmky_543927418085_202605120184000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>上緯控股召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產。（中央社檔案照片）</em></p>
 
 （中央社記者 潘智義 台北21日電）上緯控股今天召開法說會指出，布局銅箔基板（CCL）上游關鍵材料雙馬來醯亞胺（Bismaleimide）樹脂、無鹵磷系阻燃劑及低介電樹脂與交聯劑，首條產線第1期預計於2027年量產，期望由材料供應角色進一步切入高階電子產業鏈。
 
@@ -1955,47 +2005,3 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國家安全局、量子運算、人工智慧、戴蒙、摩根大通
-
-
----
-### Anthropic提出AI生物學假說　砸1億美元邀科學家驗證
-
-*2026-12-18 14:20｜更新：2026-12-18 14:26｜施施*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmkn_794557997834_0.jpg&q=75"></div><p align="center"><em>人工智慧新創公司Anthropic。（路透社）</em></p>
-
-（中央社舊金山17日綜合外電報導）人工智慧（AI）新創公司Anthropic今天公布數百項由旗下AI模型Claude協助提出的生物學假說，並提供最高價值1億美元的研究補助，廣邀科學家協助驗證。
-
-法新社報導，總部位於舊金山的Anthropic在部落格文章中指出，過去幾個月，公司的分子生物學（molecular biology）研究團隊運用AI代理程式，分析公開基因體資料，「找出數萬項可能的新發現」。
-
-團隊從中挑選數百項假說，彙整成名為「Claude猜想」（Claude Conjectures）的目錄，內容涵蓋鯊魚、蜂鳥、病毒、藻類、果蠅及腫瘤等領域生物學假說。
-
-該公司表示，「每項Claude猜想都提出一項具體主張，說明支持這項主張的證據、解釋其潛在的重要性，並提出進一步研究的構想。」
-
-媒體報導，Anthropic已在舊金山灣區設立實驗室，進行需要實際操作生物材料的濕式實驗室（wet lab）研究。Anthropic今天表示，已開始在自家實驗室測試部分假說。
-
-不過，Anthropic也希望外部科學家參與驗證工作。每項獲選研究計畫可獲得價值12萬美元的補助，其中最多2萬美元用於間接成本，另提供價值10萬美元的Claude抵用額度，供研究之用。
-
-據報導，11月上市的Anthropic曾於9月宣稱在自家實驗室發現一些新酵素，引發部分批評。
-
-上述新計畫推出之際，AI在數學研究領域也引發爭議。Anthropic與競爭對手OpenAI的研究人員先前聲稱，已解開數十年來懸而未決、且設有百萬美元懸賞的數學難題。
-
-OpenAI於16日表示，已證明數學難題「畢爾猜想」（Beal conjecture）。OpenAI今年9月曾提出另一道數學難題納維－斯托克斯方程式（Navier-Stokes equation）的解法；Anthropic研究員阿爾波格（Levent Alpoge）則於11月底發表黎曼猜想（Riemann hypothesis）的證明。（編譯： 施施 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、人工智慧

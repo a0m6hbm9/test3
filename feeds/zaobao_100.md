@@ -638,6 +638,36 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 
 ---
+### 马斯克与SpaceX赠股惠及美国儿童 总值或超200亿美元
+
+*2026-12-22 07:46｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e0e61bac65d74cf55b70aa83152b16be8661407671c60f6aad448843816c1ae?w=800&ssl=1&quality=75"></div><p align="center"><em>全球首富马斯克及旗下SpaceX星期一（12月21日）开始向920万名美国儿童的投资账户发放总值约28亿美元的股票。SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。 （路透社）</em></p>
+
+全球首富马斯克及旗下太空探索技术公司（SpaceX）星期一开始向920万名美国儿童的投资账户发放总值约28亿美元的股票，兑现一项总值可能超过200亿美元的捐赠承诺。
+
+综合路透社和彭博社报道，SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。按星期一（12月21日）午盘股价计算，每个账户获赠的两股股票价值约304美元（约395新元）。
+
+特朗普账户旨在通过享有税务优惠的股票投资账户，帮助未满18岁的美国儿童积累财富。2025年至2028年出生的美国儿童可获得联邦政府一次性注资1000美元，家庭每年则可存入最多5000美元。
+
+不过，计划推出近半年，超过7000万个账户中，大部分仍未被认领。一些家长对计划并不知情，另一些则担心失去政府福利，或不愿参与以特朗普命名的计划。
+
+特朗普星期一在佛罗里达州海湖庄园出席圆桌会议时，呼吁家长尽快认领孩子的账户，并感谢马斯克慷慨捐赠。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b77c1dadd4d6cc4e2e29f39277e9d3153a9b939849314c2e343c93f60f30e72?w=800&ssl=1&quality=75"></div><p align="center"><em>SpaceX与马斯克各捐一股 特朗普账户儿童可获两股</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce8aac584613d9ce959e8a49535ab3714700b619d5c16e48fe892a973e347fb4?w=800&ssl=1&quality=75"></div><p align="center"><em>3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后</em></p>
+
+若所有符合资格的账户均获认领，马斯克与SpaceX捐赠的股票总值可能超过200亿美元。马斯克此前表明，随着更多家长激活孩子的账户，他们将每月发放额外股票。
+
+美国国税局透露，迄今已有超过130亿美元存入特朗普账户。
+
+戴尔科技集团创办人迈克尔·戴尔与妻子此前也承诺捐赠62亿5000万美元，为2500万名美国儿童的账户各注资250美元。不过，戴尔上月底透露，这些账户中仍有超过九成未被认领。
+
+標籤：马斯克、美国、SpaceX、股票
+
+
+---
 ### 黄仁勋向员工道歉 承诺重赢信任
 
 *2026-12-22 07:22｜联合早报*
@@ -686,7 +716,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 这项立法整合了三项法案，分别为《人工智能监管法案》《晶片安全法案》和《硬件技术管制多边协调法案》。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e?w=800&ssl=1&quality=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e&q=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0a88ebcd27b8ce7ed60a6623b8ed6a34b391b4169b1e04b71aafb0806dea25a?w=800&ssl=1&quality=75"></div><p align="center"><em>华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期</em></p>
 
@@ -844,7 +874,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1e9f3306490f1f465a947bee3ab15da81e13aee68a4663f7919bbb0cf20c53?w=800&ssl=1&quality=75"></div><p align="center"><em>绕过国会审查 白宫批准60亿美元对以色列军售</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15?w=800&ssl=1&quality=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
 
 以色列军方说，正在调查有关通报，并称此前在加沙城造成三名男子死亡的空袭，目标是一名武装分子。
 
@@ -898,7 +928,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-21 21:26｜李秈霓*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230?w=800&ssl=1&quality=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc00948cb99a5ed3bb00a5768263d7d7ea0f99880e3f79e32553122eb8ce9a230%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中东海域接连发生船只遇袭事件，加剧市场对原油供应中断的担忧。图为12月18日从阿曼一侧拍摄的霍尔木兹海峡上的船只。 （路透社）</em></p>
 
 （迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题， 伊朗 全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。
 
@@ -910,9 +940,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0?w=800&ssl=1&quality=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9276bd96d369142498cdcf409de8ec57753ecce59a6510a0525d71b0e51ebad0&q=75"></div><p align="center"><em>中东战事扰乱原油贸易 中国炼油商推迟签署供油合约</em></p>
 
 彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数， 也可能使全球通胀压力持续 。
 
@@ -946,7 +976,7 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 *2026-12-21 21:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354?w=800&ssl=1&quality=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70718f66d362a3577d674e8057d57325581bdafa908c82e507941bbdf4799354%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2026年11月25日，加拿大阿尔伯塔省（Alberta）卡尔加里市（Calgary）卡尔加里动物园（Calgary Zoo）内的一只北极熊。 （路透社示意图）</em></p>
 
 冰岛 警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。
 
@@ -958,9 +988,9 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 
 他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd979749207d5089121cca7548ce1c48a7a69144804cabc706e8314207e9c612&q=75"></div><p align="center"><em>印尼林火摧毁家园 红毛猩猩在康复中心重获新生</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e?w=800&ssl=1&quality=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb250a35bc5a725f66918deaf78dde15bd6673ed063258db9af08c8d4e6dab59e&q=75"></div><p align="center"><em>椰子猫疑与妈妈走散 获善心人士及时救援</em></p>
 
 体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
 
@@ -975,48 +1005,6 @@ AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳
 两头北极熊的遗体将被送往首都雷克雅未克的海洋与淡水研究所进行分析。
 
 標籤：冰岛、动物
-
-
----
-### 美媒：英伟达疑借合规变通 向涉华算力客户供货
-
-*2026-12-21 20:05｜海珂娴*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
-
-（新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批 英伟达 客户 疑涉及晶片转运活动 ，或向华企提供计算能力。
-
-《华尔街日报》星期一（12月21日）引述法庭文件和知情人士消息报道上述情况。这些客户公司无需仰赖与英伟达首席执行官 黄仁勋 的私交达到目的，只需看准英伟达监管疏失、合规捷径及幕后操作行事。
-
-报道称， 英伟达的大部分利润都源于在东南亚市场 的探索扩张战略。公司最初的目标，是向寻求构建自身人工智能（AI）基础设施的国家出售晶片。
-
-后来，英伟达意识到，东南亚本土需求不足以支撑公司在当地建设的大型数据中心，于是开始利用中国市场扩大收益，对一些为中国提供远程计算能力的客户出售更多晶片，过程中获利颇丰。当时的美国监管规则允许这种做法，总部设在新加坡的云计算公司超速国际也是在这个过程中扩张业务。
-
-《华尔街日报》发现，这些客户包括一些业务历史不长、涉华关系不明或未公开的公司。自10月底《纽约时报》爆出黄仁勋与超速国际新加坡高管黄乐婚外情，以及由此引发的国家安全争议，英伟达11月起将超速国际等多家公司从官网上的合作伙伴名单中移除。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314?w=800&ssl=1&quality=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
-
-超速国际因涉嫌向中国走私英伟达晶片，自两年前就受到美国商务部与司法部调查。
-
-黄仁勋在12月初的美国参议院听证会上 首度承认有英伟达晶片流入中国 ，但强调自己对公司的供应链所知甚少。
-
-英伟达拒绝对上述报道置评。它此前曾表明，公司行为符合美国法律。
-
-英伟达在最近提交的监管文件中说：“我们已就晶片转移意图调查向有关部门提供协助，也会继续这么做，但对售后产品，我们并没有实质控制，须依赖客户和合作伙伴的合规计划。”
-
-知情人士告诉《华尔街日报》，英伟达前全球销售主管普里曾多次告诉他的团队，英伟达就像枪械制造商，无需对产品的使用方式与流向负责。
-
-黄仁勋在听证会上承诺，英伟达今后会对自家晶片的使用和最终流向承担更大责任，包括实施更严格的海外销售标准，并聘请公司首位首席合规官。这些举措将彻底改变英伟达企业文化。
-
-知情人士还说，美国有关当局审查力度加大后，公司自去年起促东南亚客户除去中国籍高管，与中国投资者脱钩。即使某些涉华企业开展的业务看起来合法，英伟达也要求对方保持低调。
-
-随着美国政府收紧晶片出口管制，已有 多家曾与英伟达合作的公司进入美贸易部黑名单 ，不获当局许可证与这些公司有业务往来，即属违法。
-
-除了得面对法律挑战， 英伟达切断晶片客户来源 ，也会危及亚洲业务。据悉，亚洲业务占英伟达销售额的三分之一。
-
-標籤：英伟达、晶片、走私、贸易、中国、美国、人工智能、东南亚市场
 
 
 ---
@@ -1502,7 +1490,7 @@ AI巨头Anthropic将于今天美国股市开市前，正式被加入纳斯达克
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
 阿末扎希也说，巫统无意“戳穿屋顶”来更换首相，因安华在民调中拥有56%的受欢迎度。戳穿屋顶（tebuk atap）是马国政坛惯用语，意指不经过选举而以其他有争议的方式推翻政府。
 
@@ -2924,7 +2912,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 美国众议院预计将于当地时间星期一采用快速通道程序对这些法案进行表决，这个程序需要三分之二多数票才能通过。上述法案旨在进一步限制中国获取相关先进技术。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e?w=800&ssl=1&quality=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86e49af4240f858843f7e67dde58e39b916eb5f69b9442a3fea46b2dbaf94b2e&q=75"></div><p align="center"><em>美参院通过“史上最严”晶片出口管制法案</em></p>
 
 標籤：中美科技战、中美关系
 
@@ -3142,11 +3130,53 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 
 ---
+### 美媒：英伟达疑借合规变通 向涉华算力客户供货
+
+*2026-12-21 20:05｜海珂娴*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/640ef84025fc62a2f2033233c1cb48b5e25415b12b9a422e5082c10931cc6abf?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达在近期提交的监管文件中说，公司已就晶片转移意图调查向有关部门提供协助，但由于无法实际控制已售出的产品，在合规问题上必须依赖客户和合作伙伴。 （路透社档案照片）</em></p>
+
+（新加坡讯）知情人士透露，除了美方集中调查的超速国际公司之外，还有一大批 英伟达 客户 疑涉及晶片转运活动 ，或向华企提供计算能力。
+
+《华尔街日报》星期一（12月21日）引述法庭文件和知情人士消息报道上述情况。这些客户公司无需仰赖与英伟达首席执行官 黄仁勋 的私交达到目的，只需看准英伟达监管疏失、合规捷径及幕后操作行事。
+
+报道称， 英伟达的大部分利润都源于在东南亚市场 的探索扩张战略。公司最初的目标，是向寻求构建自身人工智能（AI）基础设施的国家出售晶片。
+
+后来，英伟达意识到，东南亚本土需求不足以支撑公司在当地建设的大型数据中心，于是开始利用中国市场扩大收益，对一些为中国提供远程计算能力的客户出售更多晶片，过程中获利颇丰。当时的美国监管规则允许这种做法，总部设在新加坡的云计算公司超速国际也是在这个过程中扩张业务。
+
+《华尔街日报》发现，这些客户包括一些业务历史不长、涉华关系不明或未公开的公司。自10月底《纽约时报》爆出黄仁勋与超速国际新加坡高管黄乐婚外情，以及由此引发的国家安全争议，英伟达11月起将超速国际等多家公司从官网上的合作伙伴名单中移除。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a0325ec7476a61a093ad5c9a9c5147410152f6d46088d5bc267e902f632cc89?w=800&ssl=1&quality=75"></div><p align="center"><em>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314?w=800&ssl=1&quality=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
+
+超速国际因涉嫌向中国走私英伟达晶片，自两年前就受到美国商务部与司法部调查。
+
+黄仁勋在12月初的美国参议院听证会上 首度承认有英伟达晶片流入中国 ，但强调自己对公司的供应链所知甚少。
+
+英伟达拒绝对上述报道置评。它此前曾表明，公司行为符合美国法律。
+
+英伟达在最近提交的监管文件中说：“我们已就晶片转移意图调查向有关部门提供协助，也会继续这么做，但对售后产品，我们并没有实质控制，须依赖客户和合作伙伴的合规计划。”
+
+知情人士告诉《华尔街日报》，英伟达前全球销售主管普里曾多次告诉他的团队，英伟达就像枪械制造商，无需对产品的使用方式与流向负责。
+
+黄仁勋在听证会上承诺，英伟达今后会对自家晶片的使用和最终流向承担更大责任，包括实施更严格的海外销售标准，并聘请公司首位首席合规官。这些举措将彻底改变英伟达企业文化。
+
+知情人士还说，美国有关当局审查力度加大后，公司自去年起促东南亚客户除去中国籍高管，与中国投资者脱钩。即使某些涉华企业开展的业务看起来合法，英伟达也要求对方保持低调。
+
+随着美国政府收紧晶片出口管制，已有 多家曾与英伟达合作的公司进入美贸易部黑名单 ，不获当局许可证与这些公司有业务往来，即属违法。
+
+除了得面对法律挑战， 英伟达切断晶片客户来源 ，也会危及亚洲业务。据悉，亚洲业务占英伟达销售额的三分之一。
+
+標籤：英伟达、晶片、走私、贸易、中国、美国、人工智能、东南亚市场
+
+
+---
 ### 塞尔维亚前总理武切维奇涉贪腐被捕
 
 *2026-12-21 19:53｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F764e95f227baf769856b2888c96169701928db9823eb031d3575bb8be8925707%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>检方在声明中说，塞尔维亚前总理武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔的公共资金。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/764e95f227baf769856b2888c96169701928db9823eb031d3575bb8be8925707?w=800&ssl=1&quality=75"></div><p align="center"><em>检方在声明中说，塞尔维亚前总理武切维奇涉嫌在担任诺维萨德市长期间滥用职权，通过虚增土地征收补偿金额，协助一家私人企业获取数百万塞尔维亚第纳尔的公共资金。 （法新社）</em></p>
 
 塞尔维亚 警方星期一（12月21日）逮捕前总理武切维奇及另外八名嫌疑人，他们涉嫌滥用职权、利用职务影响力谋利和洗钱等贪腐行为。
 
@@ -3158,9 +3188,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 武切维奇于2012年至2022年担任诺维萨德市长，2024年5月出任总理。同年11月， 诺维萨德一座火车站的雨棚坍塌 ，造成多人死亡，引发大规模反政府示威。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873&q=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db671e4fd89c47b2cafc1f8c452196f03888c71d43b478e5d163104dc2f15873?w=800&ssl=1&quality=75"></div><p align="center"><em>俄情报部门被指涉案 塞尔维亚寻求国际协助调查军工厂爆炸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdad14d03b62e3006257b9c67b06fe8cc2f546062323d549cc402f1b4eae6ee45&q=75"></div><p align="center"><em>塞尔维亚总统武契奇宣布数周后辞职</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dad14d03b62e3006257b9c67b06fe8cc2f546062323d549cc402f1b4eae6ee45?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚总统武契奇宣布数周后辞职</em></p>
 
 武切维奇于去年1月辞职 。抗议运动最终导致执政阵营在今年10月的选举中落败。
 
@@ -3176,7 +3206,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 19:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf03cc68be3b0b208069654c7bba958d302292437f656df4bd6caa82a1c836c4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗货币里亚尔已变得一文不值，黄金因此成了伊朗贸易的首选结算方式。 （档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf03cc68be3b0b208069654c7bba958d302292437f656df4bd6caa82a1c836c4?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗货币里亚尔已变得一文不值，黄金因此成了伊朗贸易的首选结算方式。 （档案照）</em></p>
 
 （伊斯坦布尔讯）《纽约时报》获取并分析的 伊朗 海关记录显示，在 美以对伊朗开战 前夕及战事最初六个月，伊朗政府、企业与政商权贵将黄金当作经济命脉，借此绕开制裁与封锁。
 
@@ -3188,9 +3218,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 记录中并未说明伊朗企业究竟用什么商品换取了黄金，但在伊朗货币里亚尔已一文不值的情况下，黄金成了伊朗贸易的首选结算方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d&q=75"></div><p align="center"><em>美国追加制裁 贝森特：伊朗经济正加速崩溃</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/351393d6cb6d324cd39e1404dbc4123627e99fefec4666f562f532d3aaf10c6d?w=800&ssl=1&quality=75"></div><p align="center"><em>美国追加制裁 贝森特：伊朗经济正加速崩溃</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
 流亡伦敦的伊朗前政府官员盖比说，伊朗政府越来越重视以黄金进行出口结算，并用黄金支付进口商品的货款。近年来金价飙升，加上美国金融监管系统主要针对电子交易，难以有效追踪实物黄金流向，使黄金更具吸引力。
 
@@ -3214,7 +3244,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:32｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0909bc1419bee798137aa245466a3a1a4a052d60d25504199cfed6ca381ad845%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国参众两院12月17日推翻总统特朗普对公开更多爱泼斯坦案文件法案的否决，图为当天夕阳下的美国国会大厦。随着国会内外挑战加剧，特朗普正以跛脚总统的姿态迈入新一年。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0909bc1419bee798137aa245466a3a1a4a052d60d25504199cfed6ca381ad845?w=800&ssl=1&quality=75"></div><p align="center"><em>美国参众两院12月17日推翻总统特朗普对公开更多爱泼斯坦案文件法案的否决，图为当天夕阳下的美国国会大厦。随着国会内外挑战加剧，特朗普正以跛脚总统的姿态迈入新一年。 （路透社）</em></p>
 
 （华盛顿综合电） 美国 参议院星期天（12月20日） 拒绝推进总额达1.15万亿美元（约1.49万亿新元）的《国防授权法案》 ，打破国会连续65年通过年度国防法案的传统。共和党领袖虽力争在明年1月初民主党掌控国会前通过法案，但遭到民主党人的反对，理由是法案未限制 特朗普 政府对伊朗采取军事行动的权力。
 
@@ -3226,9 +3256,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 里德将在新一届国会出任参议院军事委员会主席。他和候任众议院军事委员会主席史密斯已着手协调于明年提出精简版《国防授权法案》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6&q=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6?w=800&ssl=1&quality=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc60121d1859a01fcc2841d0896cc5b375fe36b15d04e9234ddf4a44a212d0de&q=75"></div><p align="center"><em>特朗普称国防法案若限制对伊动武或将否决</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc60121d1859a01fcc2841d0896cc5b375fe36b15d04e9234ddf4a44a212d0de?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称国防法案若限制对伊动武或将否决</em></p>
 
 对于美国官员据报正为针对古巴的潜在军事行动制定计划，里德星期天说，古巴并未对美国构成迫在眉睫的威胁，特朗普若想对古巴动武须获得国会批准，否则将违反宪法。
 
@@ -3250,7 +3280,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56fa32124ffd859a6b3465e4898036688a9f3c7bba463ce1f3089b9502a31d16%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰扎波罗热的一棵圣诞树上覆盖着防御无人机袭击的网子，人们在战争中迎来圣诞节。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56fa32124ffd859a6b3465e4898036688a9f3c7bba463ce1f3089b9502a31d16?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰扎波罗热的一棵圣诞树上覆盖着防御无人机袭击的网子，人们在战争中迎来圣诞节。 （法新社）</em></p>
 
 乌克兰 军方高级指挥官星期一（12月21日）说，乌军在旨在击退 俄罗斯 军队的“维瓦尔第”（Vivaldi）军事行动最后阶段，在东部顿涅茨克州和卢甘斯克州再收复100平方公里领土。
 
@@ -3260,9 +3290,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 俄罗斯在和平谈判中提出的要求主要围绕顿巴斯地区，施压乌克兰从俄军仍未攻占的地区撤军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cd1cc275d6275d810a8581e93a779aae859f8bd9d8b6e19afd7fbfd77db9611&q=75"></div><p align="center"><em>俄罗斯转向东南亚招募士兵 高薪工作成诱骗参战幌子</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cd1cc275d6275d810a8581e93a779aae859f8bd9d8b6e19afd7fbfd77db9611?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯转向东南亚招募士兵 高薪工作成诱骗参战幌子</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a950f33b388e3900870b5e92bc4e5caf45973ea8951b0879a81f6864667cb46&q=75"></div><p align="center"><em>俄称乌克兰再次袭击克里米亚大桥 铁路交通中断</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a950f33b388e3900870b5e92bc4e5caf45973ea8951b0879a81f6864667cb46?w=800&ssl=1&quality=75"></div><p align="center"><em>俄称乌克兰再次袭击克里米亚大桥 铁路交通中断</em></p>
 
 比列茨基说，乌军在最新阶段行动中，收复了包括比洛霍里夫卡在内的多个村庄，并摧毁了俄军原计划用于进一步推进的据点，造成俄军重大人员损失。
 
@@ -3280,7 +3310,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d174846cbfc8392e0add1777929dea90f51bf17680bcd259718c66e853b96a7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>55岁的鲁比奥目前似乎是共和党内呼声最高的总统候选人。支持者相信他因为未卷入党内纷争，较有能耐在初选中团结党内各派，与主张民粹主义的现任副总统万斯抗衡。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d174846cbfc8392e0add1777929dea90f51bf17680bcd259718c66e853b96a7?w=800&ssl=1&quality=75"></div><p align="center"><em>55岁的鲁比奥目前似乎是共和党内呼声最高的总统候选人。支持者相信他因为未卷入党内纷争，较有能耐在初选中团结党内各派，与主张民粹主义的现任副总统万斯抗衡。 （路透社档案照片）</em></p>
 
 （华盛顿综合电） 美国 国务卿 鲁比奥 私下向友人透露，对共和党在2028年总统选举中胜出心存疑虑。虽对胜选没把握，他至今仍是共和党呼声最高的候选人，党内大多数人似乎都寄望由他出马。
 
@@ -3292,9 +3322,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 现年55岁的鲁比奥，曾在2015年投入共和党总统候选人党内初选，一年后因声势不及特朗普宣布退选，支持特朗普成为党内总统候选人。如今若再次投入党内初选，就得放弃他热爱的国务卿职务，去应付一场艰难的党内初选，以及最终吃力不讨好的总统选战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0&q=75"></div><p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/425cfcb12223654a239a945ec66f1acaf6ab17d38f271fbd6129c6268dbc06d0?w=800&ssl=1&quality=75"></div><p align="center"><em>王毅鲁比奥G20峰会疑似零互动 相隔数米未见交谈</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a2259bcc2ac452a6ffb753fc7a92d53f452f4293b67d345025dbfb0470d61b6&q=75"></div><p align="center"><em>被拍到与俄外长交谈 鲁比奥捍卫美俄接触</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a2259bcc2ac452a6ffb753fc7a92d53f452f4293b67d345025dbfb0470d61b6?w=800&ssl=1&quality=75"></div><p align="center"><em>被拍到与俄外长交谈 鲁比奥捍卫美俄接触</em></p>
 
 另一方面，美国《华尔街日报》星期天报道，卫生部长小肯尼迪已告诉特朗普政府同僚，他无意在2028年竞选总统。种种迹象显示，他有意动员自己发起的、与特朗普的“让美国再次伟大”相呼应的“让美国再次健康”运动，支持万斯。
 
@@ -3308,7 +3338,7 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 *2026-12-21 17:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9e703af0d1e942d2b077a1dd1845c068f6ab7babbaea44e1d56c167bedd3ab5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>1微软首席执行官纳德拉建议，建立一套整合多个顶尖AI模型的网安防御系统，让用户按成本价使用。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9e703af0d1e942d2b077a1dd1845c068f6ab7babbaea44e1d56c167bedd3ab5?w=800&ssl=1&quality=75"></div><p align="center"><em>1微软首席执行官纳德拉建议，建立一套整合多个顶尖AI模型的网安防御系统，让用户按成本价使用。 （路透社）</em></p>
 
 （华盛顿综合电）微软首席执行官纳德拉警告， 人工智能 （AI）发现软件漏洞的速度已超过企业修补漏洞的速度。他呼吁业界让网络安全人员以更低的成本，优先使用最先进的AI工具。
 
@@ -3320,9 +3350,9 @@ SMRT巴士副董事经理倪政权受询时说，事故中无人受伤。巴士�
 
 法新社报道，黑客已挪用原本供网安人员测试和保护系统的AI工具，筛查更多目标，加快网络攻击速度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e93eb2c0dbab7c39008959cb26d56c44ca2221c2468e41db77fb41ad0b50ef1&q=75"></div><p align="center"><em>微软首席执行长吁向网络安全人员优先开放先进AI工具</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e93eb2c0dbab7c39008959cb26d56c44ca2221c2468e41db77fb41ad0b50ef1?w=800&ssl=1&quality=75"></div><p align="center"><em>微软首席执行长吁向网络安全人员优先开放先进AI工具</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2?w=800&ssl=1&quality=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
 多国政府和企业指出， 英国养老金部门 、 澳大利亚连锁超市伍尔沃斯 （Woolworths）和美国一家大学入学考试机构近期遭遇的重大网络攻击，都与这类工具有关。
 
@@ -3380,7 +3410,7 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 *2026-12-21 17:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e5635c5f1377734ba4533ddaae62fdcd2b657a4a67f64f530f09aa40bfe5e0b?w=800&ssl=1&quality=75"></div><p align="center"><em>12月20日，加沙地带中部努塞拉特多座楼房遭到以色列空袭摧毁。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e5635c5f1377734ba4533ddaae62fdcd2b657a4a67f64f530f09aa40bfe5e0b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月20日，加沙地带中部努塞拉特多座楼房遭到以色列空袭摧毁。 （路透社）</em></p>
 
 随着立场较为温和的 以色列 新政府上台，法国外交部长巴罗星期一（12月21日）短暂进入加沙地带运送援助物资，成为加沙战争爆发以来首名到访当地的外国外长。
 
@@ -3392,9 +3422,9 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 以色列仍严格限制经各口岸进入加沙的人员和物资，并禁止国际媒体记者进入加沙。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/946e7c21ee136a2cabcdde942f048327ebc4012c9c0045d1522567cbcf067ada?w=800&ssl=1&quality=75"></div><p align="center"><em>哈马斯高官批艾森科特公然无视加沙停火协议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F946e7c21ee136a2cabcdde942f048327ebc4012c9c0045d1522567cbcf067ada&q=75"></div><p align="center"><em>哈马斯高官批艾森科特公然无视加沙停火协议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15&q=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dd798ee5f500335cc2cf45745caaaabcccf5a91b996d676411eed976fd76e15?w=800&ssl=1&quality=75"></div><p align="center"><em>法国外长巴罗访问加沙</em></p>
 
 巴罗随七辆卡车进入加沙，送来了法国提供的帐篷，供巴勒斯坦家庭使用。
 
@@ -3414,7 +3444,7 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 *2026-12-21 15:38｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c084bc967c764dc870087ef9f365bdc83a8d29d871cd7c05910d5a80f530a87?w=800&ssl=1&quality=75"></div><p align="center"><em>儿童发展研究指出，父母在理解孩子情绪的同时设立明确的行为界限，并给予孩子面对困难的空间，有助于培养他们的独立性和抗挫能力。 （示意图/Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c084bc967c764dc870087ef9f365bdc83a8d29d871cd7c05910d5a80f530a87%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>儿童发展研究指出，父母在理解孩子情绪的同时设立明确的行为界限，并给予孩子面对困难的空间，有助于培养他们的独立性和抗挫能力。 （示意图/Pixabay）</em></p>
 
 过去10年，强调同理心和尊重儿童情绪的温和育儿法（gentle parenting）在美国广受欢迎。不过，越来越多家长开始反思，过度保护孩子、竭力消除成长过程中的不愉快经历，是否反而削弱了孩子应对挫折及独立解决问题的能力。
 
@@ -3426,9 +3456,9 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 这些研究并不能证明温和育儿法直接导致青少年心理问题，但促使家长重新审视过度保护可能带来的负面影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81d37a0ebddefd29b71327df675b80c56ef90a3c6fda0fb9d886911cc34d0d3b?w=800&ssl=1&quality=75"></div><p align="center"><em>千禧妈妈遇上阿尔法小孩 育儿愈己双向成长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81d37a0ebddefd29b71327df675b80c56ef90a3c6fda0fb9d886911cc34d0d3b&q=75"></div><p align="center"><em>千禧妈妈遇上阿尔法小孩 育儿愈己双向成长</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a097f083f595cd6867e7537310909794d9898dad3fc07216d99358fdfb0bb00?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】高龄妈妈求子路 用母爱跨越重重障碍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a097f083f595cd6867e7537310909794d9898dad3fc07216d99358fdfb0bb00&q=75"></div><p align="center"><em>【视频】高龄妈妈求子路 用母爱跨越重重障碍</em></p>
 
 近年来，一种强调让孩子承担行为后果的育儿方式在美国兴起。部分家长也开始要求学校恢复传统家庭作业，以培养孩子的自律能力。
 
@@ -3450,7 +3480,7 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 *2026-12-21 15:13｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec0a327bea47ed7506d1c8befdeb6acf1a66e6b47bc464fbf2cb7c21439662db?w=800&ssl=1&quality=75"></div><p align="center"><em>为何有些人总是蚊子的“心头好”？研究人员在音乐节招募465人，试图从饮食与生活习惯中找出线索。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec0a327bea47ed7506d1c8befdeb6acf1a66e6b47bc464fbf2cb7c21439662db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为何有些人总是蚊子的“心头好”？研究人员在音乐节招募465人，试图从饮食与生活习惯中找出线索。 （档案照片）</em></p>
 
 喝啤酒的人更招蚊子？荷兰研究人员在音乐节进行的一项实验发现，喝过啤酒的参与者对蚊子更有吸引力，经常涂防晒霜的人则较少吸引蚊子。不过，专家提醒，这些关联尚不足以证明因果关系。
 
@@ -3462,9 +3492,9 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 墨尔本大学医学昆虫学家帕里斯（Véronique Paris）指出，研究没有测量参与者喝酒前的吸引力，因此无法排除这些人原本就比较招蚊子的可能性，也不能直接认定这一差异由啤酒所致。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5eaab5096cd6d4170c814d71c11507db40597d9fa84a7d212266dd660c80b775?w=800&ssl=1&quality=75"></div><p align="center"><em>骨痛热症病例在欧洲10年增三倍 欧盟访新取经防蚊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5eaab5096cd6d4170c814d71c11507db40597d9fa84a7d212266dd660c80b775&q=75"></div><p align="center"><em>骨痛热症病例在欧洲10年增三倍 欧盟访新取经防蚊</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/63054cbcd3488ea892cd645931687fd354aff9d04a57ff04358f415efb019ff9?w=800&ssl=1&quality=75"></div><p align="center"><em>厄尔尼诺热出健康风险 防暑防蚊还要护心肺</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63054cbcd3488ea892cd645931687fd354aff9d04a57ff04358f415efb019ff9&q=75"></div><p align="center"><em>厄尔尼诺热出健康风险 防暑防蚊还要护心肺</em></p>
 
 她说，2022年的另一项研究发现，较吸引蚊子的人，在多年观察期间持续较受蚊子“青睐”，这与皮肤分泌的羧酸含量有关。相关差异可能更多受遗传因素影响，并非改变饮食或生活习惯就能轻易调整。
 
@@ -3480,7 +3510,7 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 *2026-12-21 14:42｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/34c08e8c8abc4a436a05d8a2eb6044dabfb7eced8de3d3c27d846b62271947ac?w=800&ssl=1&quality=75"></div><p align="center"><em>日本三重县伊势市Isekado酒厂的员工清洗啤酒桶，酒厂计划从明年送返地球的约100毫升太空酿酒样本中提取酵母，用于商业酿造。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34c08e8c8abc4a436a05d8a2eb6044dabfb7eced8de3d3c27d846b62271947ac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本三重县伊势市Isekado酒厂的员工清洗啤酒桶，酒厂计划从明年送返地球的约100毫升太空酿酒样本中提取酵母，用于商业酿造。 （路透社）</em></p>
 
 日本两家企业把酿酒实验搬上国际空间站，计划待样本返回地球后，提取太空培养的酵母，酿成可销售的啤酒。
 
@@ -3488,54 +3518,22 @@ OpenAI已终止这些代理的活动，并暂停使用内部实验模型EIM1，�
 
 宇航员上周旋动特制塑料瓶的瓶盖并摇晃瓶身，让储存在瓶盖内的酵母与麦汁混合，启动发酵。地面技术人员则在筑波的日本航天机构，通过专线观看这个关键步骤。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46632cd43620a1a9934d4f7c066c6d2e1d9bd62e188111b404c87339aae50ab3?w=800&ssl=1&quality=75"></div><p align="center"><em>Isekado酒厂陈列的淡色艾尔啤酒，酒厂计划推出以太空培养酵母酿制的新产品，售价和产量尚未确定。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46632cd43620a1a9934d4f7c066c6d2e1d9bd62e188111b404c87339aae50ab3&q=75"></div><p align="center"><em>Isekado酒厂陈列的淡色艾尔啤酒，酒厂计划推出以太空培养酵母酿制的新产品，售价和产量尚未确定。（路透社）</em></p>
 
 太空酿酒的难题在于，微重力环境难以形成自然对流，无法像地面酿造时让酵母和养分自然混合，因此须靠宇航员定时摇瓶。团队也特意选用配方简单的麦汁，以及能经受火箭运输的耐受性较强的酵母。
 
 发酵约两周后，样本将放入冰箱冷藏，预计明年5月左右返回地球。五个塑料瓶内的发酵液合计仅约100毫升，几乎不够品尝，但实验的商业目标在于酵母。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f17551b8bb91d559cdb98e2e2a9d35eb4fbf949433ee42609fd809b5eca79efe?w=800&ssl=1&quality=75"></div><p align="center"><em>日本火星卫星探测器发射成功 将首次采集样本带回地球</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff17551b8bb91d559cdb98e2e2a9d35eb4fbf949433ee42609fd809b5eca79efe&q=75"></div><p align="center"><em>日本火星卫星探测器发射成功 将首次采集样本带回地球</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/14f443c01d4c4c83e8670fe29d16dad7bd75c36edefd81cabfb0d5ea42ec56f9?w=800&ssl=1&quality=75"></div><p align="center"><em>报告：美中位列全球太空基础设施评估前二</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14f443c01d4c4c83e8670fe29d16dad7bd75c36edefd81cabfb0d5ea42ec56f9&q=75"></div><p align="center"><em>报告：美中位列全球太空基础设施评估前二</em></p>
 
 样本返抵地球后，团队将提取在太空繁殖的酵母，酿成拟命名为“太空培养酵母艾尔啤酒”（Space-grown Yeast Ale）的产品。两家企业希望将这款啤酒推向市场，但售价和产量尚未确定。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/63302f27b45c09dd35ce665de5fc73902f770bdd40a09568506affbabd3a38ff?w=800&ssl=1&quality=75"></div><p align="center"><em>Isekado酒厂的太空啤酒项目负责人展示酿酒用的酵母样本。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63302f27b45c09dd35ce665de5fc73902f770bdd40a09568506affbabd3a38ff&q=75"></div><p align="center"><em>Isekado酒厂的太空啤酒项目负责人展示酿酒用的酵母样本。（路透社）</em></p>
 
 这并非全球首次太空发酵实验。美国得州酒厂Starbase Brewing于2025年已有相关尝试，但两家日本企业称，由宇航员亲手摇瓶的酿造方法属首次。
 
 高砂电气还希望，未来若太空酒店成为现实，能在轨道上规模化酿酒，为太空游客供应精酿啤酒。
 
 標籤：日本、太空、酒精、研究
-
-
----
-### 百余名儿童试玩AI玩具 多数不买账更青睐传统玩具
-
-*2026-12-21 14:37｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5b64b9d95ce212ee2d3cb1c3dadca537f52c36bbf4fd9ee5665a280a6cf1384?w=800&ssl=1&quality=75"></div><p align="center"><em>传统玩偶为儿童提供自由发挥想象力的空间，让他们通过角色扮演和创造故事探索情绪、理解人际关系，并培养独立思考能力。 （示意图/Pixabay）</em></p>
-
-玩具制造商纷纷押注人工智能（AI），推出能与儿童对话、讲故事甚至记住个人喜好的智能玩具。不过，一项涉及百余名儿童的试玩活动发现，许多孩子对这些标榜能成为“智能玩伴”的产品并不买账，反而更青睐传统玩具。
-
-《纽约时报》今年8月邀请119名年龄介于六岁至11岁的儿童试玩超过150款玩具，其中包括四款售价介于60美元（近78新元）至300美元的AI玩具。测试发现，AI玩具普遍存在反应迟缓、理解能力不足及对话乏味等问题，孩子往往很快便失去兴趣。
-
-尽管具备游戏、音乐及故事等功能的智能机器人Miko 3获得最多儿童青睐，但这四款AI玩具最终均未入选由儿童票选的24款年度最佳玩具。
-
-华盛顿大学研究人员去年邀请八名儿童试玩AI玩偶，也发现类似问题。孩子起初对玩偶能记住名字及解答数学题感到惊喜，但当玩偶遗忘谈话内容，或在孩子表达悲伤时转移话题，他们便逐渐感到挫败。
-
-参与研究的华盛顿大学副教授叶（Jason Yip）指出，真实的人际关系难免出现摩擦，但AI玩具即使面对孩子无礼的言行，往往也一味迎合。这引发一个值得关注的问题：若不当行为始终不会带来后果，孩子该如何学习与他人相处？
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/99e1dc51a4e2aff8b97ee22a17988f2d64e2297e79633038a9b0fd8e084a22d8?w=800&ssl=1&quality=75"></div><p align="center"><em>钞票摸不到 花钱轻飘飘 阿尔法一代财商怎样教？</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3de1d5506e6ea1eaa32f3e63164cb98ae422c8d8b4fe2f83f9b0ffd5c4eff546?w=800&ssl=1&quality=75"></div><p align="center"><em>告别布娃娃 拥抱对话框：当AI成为知己 孩子失去什么？</em></p>
-
-美国天普大学心理学教授赫什－帕塞克（Kathy Hirsh-Pasek）则指出，传统玩偶让儿童通过想象创造角色和故事，并借此处理情绪与人际关系；若这些互动改由AI主导，玩具原有的成长与发展价值恐被削弱。
-
-尽管争议不断，AI玩具市场仍持续扩大。智能玩具制造商Miko称，已售出超过70万个AI玩具；今年1月公布的一项调查也显示，近半数受访家长已购买或考虑为孩子选购AI玩具。
-
-不过，数据隐私仍是一大隐忧，AI玩具制造商Bondu今年便意外泄露了5万份儿童聊天记录。
-
-一名参与试玩活动的10岁儿童提出的问题，或许道出了AI玩具面临的根本挑战：“为什么不去找真正的朋友，而要和AI玩具待在一起？”
-
-標籤：人工智能、AI、儿童、研究

@@ -1,3 +1,13 @@
+### Murphy and Konstas called into Aussie Test squad after injuries
+
+*2026-12-21 23:36*
+
+Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.
+
+標籤：Sport
+
+
+---
 ### More than 330 older Victorians stranded in hospital
 
 *2026-12-21 22:57｜Jean Bell*
@@ -8,7 +18,7 @@ Rural aged care providers say they are forced to decide who gets a bed and who d
 
 
 ---
-### Christmas Day to bring humid, stormy weather to Top End, BOM says
+### BOM predicts wet Christmas for Darwin as 'monsoon-like conditions' begin
 
 *2026-12-21 22:36｜Roxanne Fitzgerald*
 
@@ -208,7 +218,7 @@ Fifty years after fleeing her violent husband, Helen Cummings still feels lucky 
 
 
 ---
-### Fire bans across most of SA today, as overnight records broken
+### Thousands without power amid catastrophic fire danger day
 
 *2026-12-21 19:11｜Matthew Ward Agius and George Yankovich*
 
@@ -235,13 +245,3 @@ The RSPCA says many of the dogs are in "extremely poor physical condition" after
 The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.
 
 標籤：Weather、Weather Forecasts、Extreme Weather Events、Heatwaves
-
-
----
-### Home Affairs appears to use incomplete template letter in visa rejection notice
-
-*2026-12-21 18:54｜Doug Dingwall*
-
-Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.
-
-標籤：Immigration、Government、Government and Politics、World Politics、Family and Relationships

@@ -1,3 +1,37 @@
+### 特朗普将会晤以色列新总理艾森科特 商讨伊朗局势
+
+*2026-12-22 07:24｜8world*
+
+摘要：特朗普将于22日在海湖庄园会见以色列总理艾森科特，讨论对伊朗战争下一步和区域稳定。
+
+议题包括防止伊朗取得核武、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势。
+
+美国也有意设立试点区域，推动以色列从黎巴嫩南部撤军；这是艾森科特上任后首次访美。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/gadi.jpg?w=800&ssl=1&quality=75"></div>
+
+现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
+
+美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。
+
+《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。
+
+双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。
+
+随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。
+
+艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
+標籤：特朗普、Donald Trump、以色列、艾森科特、Gadi Eisenkot
+
+
+---
 ### 以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡
 
 *2026-12-22 07:16｜8world*
@@ -40,8 +74,6 @@
 
 美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
-
 標籤：US Visa、签证、中国共产党、美国
 
 
@@ -66,6 +98,8 @@
 
 美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
 
@@ -84,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"></div>
 
 格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
 
@@ -108,13 +142,13 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/cover_image.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fcover_image.png%3Fitok%3D0AUMzZWJ&q=75"></div>
 
 美国西雅图塔科马国际机场受降雪天气影响，航班一度暂停起降，多趟航班被取消。（图：路透社）
 
 北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 標籤：Seattle、西雅图、大雪、heavy snow
 
@@ -136,7 +170,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F21%2Fistock-157333811.jpg%3Fitok%3DGWobqg9N&q=75"></div><p align="center"><em>美国国会大厦。 （图：iStock）</em></p>
 
 美国国会众议院一致通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。
 
@@ -146,7 +180,7 @@
 
 中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261221_explainer BN Anwar_vod1</em></p>
 
 
 ---
@@ -164,7 +198,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
 
@@ -182,7 +216,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-992892836_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
 
@@ -200,7 +234,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
 
 切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
 
@@ -224,7 +258,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DAJ6cahE3&q=75"></div><p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em></p>
 
 两家二手车交易公司的业主兼董事为维持生意，挪用顾客款项和贷款资金，导致30名受害者蒙受约116万元的损失，部分顾客付钱买车后，汽车却被信贷公司拖走。
 
@@ -270,7 +304,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_at_11.01.20_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_at_11.01.20_pm.png%3Fitok%3D_967LKnO&q=75"></div>
 
 少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
 
@@ -294,7 +328,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/matthias-oberholzer-c5dc8rhxv8m-unsplash.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DFvbcx9nf&q=75"></div>
 
 手提电话相机。（示意图：Unsplash/Matthias Oberholzer）
 
@@ -360,7 +394,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_231552.png%3Fitok%3DOTKlrVjv&q=75"></div>
 
 民众在雨中排队上巴士。（图：CNA/Lan Yu）
 
@@ -390,7 +424,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 *2026-12-21 22:38｜陈舒航*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F000_d7976wf.jpg%3Fitok%3DG72NfhPF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=800&ssl=1&quality=75"></div>
 
 我国委派调查员对超速国际（Megaspeed）和另外三家公司Monster Investment私人有限公司、Aurica私人有限公司和Luxuriate Your Life私人有限公司展开调查。（图：法新社）
 
@@ -460,7 +494,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F23%2Fqueenastridpark01.jpg%3Fitok%3DPQdH8Rs-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/23/queenastridpark01.jpg?w=800&ssl=1&quality=75"></div>
 
 优质洋房。（图：Samuel Isaac Chua/EdgeProp Singapore）
 
@@ -580,7 +614,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/DSCF1756.JPG?w=800&ssl=1&quality=75"></div>
 
 全国职工总会助理秘书长杨涴淩。（图：人民行动党）
 
@@ -620,7 +654,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FHK1_5879.jpeg%3Fitok%3D0Jq4-bpD&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/HK1_5879.jpeg?w=800&ssl=1&quality=65"></div>
 
 总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
 
@@ -662,7 +696,7 @@ Monster Investment成立于2011年3月，主要从事投资控股业务，注册
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F25%2Fgrab_20260625_123453_742.jpg%3Fitok%3D2DH3tgOu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=800&ssl=1&quality=75"></div>
 
 美国上个星期将13家设在新加坡的公司列入出口管制名单。
 
@@ -762,9 +796,9 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/1783404024-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/img_4006_enhanced_hd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em></p>
 
 標籤：陈运琼、Nicky Tan Ng Kuang、调查员、inspector、超速国际、Megaspeed
 
@@ -832,7 +866,7 @@ ICool由Greaterheat全资拥有，两家公司的公司秘书均为澳大利亚�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DL9L_lEZK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"></div>
 
 阿末扎希（前排中央）主持巫统最高理事会会议后，在新闻发布会上发言。（图：新海峡时报）
 
@@ -850,15 +884,15 @@ BN Withdraws Support For Unity Government
 
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、阿末扎希、Ahmad Zahid、内阁改组
 
@@ -878,7 +912,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 曾任柔佛州务大臣，经历全国大选和州选双双落败的低潮，再重返联邦政坛，如今更出任马来西亚副首相兼国防部长。现年68岁的莫哈末卡立诺丁，政治生涯几经起落，如今再攀高峰。
 
@@ -904,11 +938,11 @@ BN Withdraws Support For Unity Government
 
 从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div><p align="center"><em>巫统拒绝安华内阁改组 不接受副首相及其他官职</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统拒绝安华内阁改组 不接受副首相及其他官职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华换副首相为何换人不换党？ 分析：或意在分化巫统</em></p>
 
@@ -930,7 +964,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DZV1tn1mT&q=75"></div>
 
 巫统今晚召开最高理事会会议，多名担任政府正副部长的巫统领袖及最高理事陆续抵达党总部。（图：东方网）
 
@@ -962,7 +996,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3DheUeVYOy&q=75"></div>
 
 马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
 
@@ -1024,7 +1058,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_212031.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"></div><p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em></p>
 
 涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。
 
@@ -1038,19 +1072,19 @@ BN Withdraws Support For Unity Government
 
 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"></div>
 
 【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"></div>
 
 马国SPM试卷外泄案 涉案教师面控后放声痛哭
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/image_4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"></div>
 
 马国SPM试卷外泄案 三教师不认罪不获保释
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"></div>
 
 標籤：考卷、外泄、SPM、保释
 
@@ -1070,7 +1104,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"></div>
 
 砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 
@@ -1126,7 +1160,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08a77f7c-be39-4b73-b2ff-b52700ad5469/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"></div>
 
 马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
 
@@ -1162,7 +1196,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"></div><p align="center"><em>马来西亚首相安华。（图：星洲网）</em></p>
 
 马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。
 
@@ -1176,19 +1210,19 @@ BN Withdraws Support For Unity Government
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"></div>
 
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、安华、Malaysia、Anwar
 
@@ -1208,7 +1242,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"></div>
 
 马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
 
@@ -1220,7 +1254,7 @@ BN Withdraws Support For Unity Government
 
 19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"></div>
 
 標籤：失踪少女、missing、寻人启事
 
@@ -1240,7 +1274,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"></div><p align="center"><em>马来西亚首相署。（图：法新社）</em></p>
 
 马来西亚国民阵线宣布退出团结政府后，首相安华的动向成了关注焦点。首相办公室证实，安华下午在布城首相署办公室召开会议。
 
@@ -1256,15 +1290,15 @@ BN Withdraws Support For Unity Government
 
 巫统拒绝安华内阁改组 不接受副首相及其他官职
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"></div>
 
 【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国新任副首相。（图：美联社）</em></p>
 
 巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"></div>
 
 安华换副首相为何换人不换党？ 分析：或意在分化巫统
 
@@ -1318,7 +1352,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"></div><p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em></p>
 
 乌克兰表示，军方在东部地区展开的反攻行动中，再夺回100平方公里的土地，使这项行动至今收复的土地面积增到约400平方公里。
 
@@ -1435,38 +1469,6 @@ BN Withdraws Support For Unity Government
 这是阿联酋一个多月来发生的第三起重大交通事故。
 
 標籤：相撞、road accident、卡车、高速公路、交通事故
-
-
----
-### 全球导弹供应吃紧 澳洲加快推进360亿澳元导弹生产计划
-
-*2026-12-21 18:08｜8world*
-
-摘要：全球导弹供应紧张下，澳大利亚将加快推进360亿澳元导弹生产计划。
-
-美企洛克希德·马丁精确打击导弹在澳洲投产时间提前4年至2028年；澳洲也将在维多利亚州建新工厂。
-
-澳洲将拨10亿澳元建高超音速巡航导弹工厂，并可能同日本合作，成为区域导弹零部件生产中心。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180841.png%3Fitok%3DsmpaBpBa&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-伊朗和乌克兰战事导致全球导弹供应紧张，澳大利亚将加快推进耗资360亿澳元的导弹生产计划，为本国军队和国际伙伴提供远程导弹。
-
-《法新社》报道，澳洲今年开始在国内生产制导武器，以增加战备库存，同时也计划向美国供货，未来也可能向日本供应相关武器。
-
-澳洲国防工业部长康罗伊（Pat Conroy）发表声明说，乌克兰和中东冲突带来的教训显而易见，澳洲必须自行生产导弹，以减少对脆弱的全球供应链的依赖。
-
-根据澳洲和美国的联合计划，美国洛克希德·马丁公司精确打击导弹（Precision Strike Missile）在澳洲投产的时间将提前四年到2028年。当局也将在维多利亚州兴建一座新的导弹工厂。
-
-澳洲也将拨款10亿澳元，兴建一座高超音速巡航导弹生产工厂。这款导弹由澳美两国联合研发，今年首次在澳洲沙漠地区进行测试。
-
-此外，澳洲也可能同日本在导弹等制导武器（guided weapons）和弹药的生产方面展开合作，并成为区域导弹零部件生产中心，为美国空军使用的导弹生产零部件。
-
-標籤：导弹、导弹生产计划、远程导弹、missiles
 
 
 ---
@@ -2420,6 +2422,8 @@ Frankie Valli于12月中旬曾因病住院并一度在ICU治疗，具体死因�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_frankie-valli_01.jpg%3Fitok%3DEyHTxjY-&q=75"></div>
+
 （综合讯）美国传奇乐团The Four Seasons主唱Frankie Valli辞世，享耆寿92岁。他凭借极具辨识度的假音唱红“Sherry”等多首金曲，个人代表作“Can't Take My Eyes Off You”更传唱数十年，陪伴几代歌迷成长。年过90岁仍坚持巡演的他，如今告别人生舞台，留下无数经典作品。
 
 Frankie Valli的家属与The Four Seasons透过官方网站公布噩耗，形容他的歌声“成了好几个世代的人生配乐”。
@@ -2458,11 +2462,11 @@ Frankie Valli年过90岁仍继续巡演，一度引发网友猜测他是否被�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：The Four Seasons、Frankie Valli
 
@@ -2481,6 +2485,8 @@ Justin Timberlake表示，这段童年创伤长期影响自己，直到成为父
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_justin-timberlake_01.jpg%3Fitok%3DjWa0wTse&q=75"></div>
 
 （综合讯）美国歌手兼演员Justin Timberlake在Apple TV纪录片“Justin”第3集中，首度公开自己年仅3岁时遭性侵的经历，坦言当时“根本不知道发生了什么事”。直到多年后升格人父，他才意识到这段童年创伤始终影响着自己，更曾一度借酒压抑多年来未曾处理的痛苦。
 
@@ -2526,11 +2532,11 @@ Lynn在纪录片中谈及这段往事，也流露出深深的自责。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Justin Timberlake
 
@@ -2549,6 +2555,8 @@ Lynn在纪录片中谈及这段往事，也流露出深深的自责。
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_charmaine_sheh_01.jpg%3Fitok%3DicH-ZrSf&q=75"></div><p align="center"><em>（图：佘诗曼IG）</em></p>
 
 （综合讯）香港视后佘诗曼痛失慈母！曾于1970年代担任香港电台DJ的佘妈妈Lily离世，享年76岁。佘诗曼昨晚（20日）在IG发长文公布噩耗，形容陪伴母亲走过长达5年的抗病历程，如今终于“毕业”。她感念母亲坚强面对病痛，从不轻易喊苦，更感性约定来世再续母女情：“下一世、下十世、下一百世，你都要做我妈咪，我都要做你的女儿！是亿生亿世呀！”
 
@@ -2590,11 +2598,11 @@ Lynn在纪录片中谈及这段往事，也流露出深深的自责。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：佘诗曼、Charmaine Sheh
 
@@ -2678,11 +2686,11 @@ Lynn在纪录片中谈及这段往事，也流露出深深的自责。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
 
@@ -2728,11 +2736,11 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Marks & Spencer
 
@@ -3014,17 +3022,81 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+
+---
+### 台语歌手蔡义德遇车祸大腿断成4截 深夜心碎发声：比死还难受
+
+*2026-12-22 07:27｜vibes by 8world*
+
+摘要：蔡义德10日凌晨返家途中遇严重车祸，右大腿骨断成4截；同车女儿蔡多多一度昏迷2天，所幸目前已苏醒。
+
+蔡义德经历8小时手术及输血，住院第11天仍称“疼痛加倍”，直言右腿骨折与卧床生活最难熬，后续还需时间修复。
+
+蔡义德感谢警消、台中荣总医疗团队及亲友关心，并宣布原定12月26、27日于台中举行的“声声不息”演唱会延期。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_cai-yi-de-1.jpg?w=800&ssl=1&quality=75"></div>
+
+（综合讯）台语歌手蔡义德10日凌晨返家途中发生严重车祸，右大腿骨断成4截，同车的女儿蔡多多也一度昏迷2天，所幸后来已苏醒。蔡义德昨天（21日）发文吐露养伤心情，坦言到了车祸后第11天依然“疼痛加倍”，但也告诉自己：“不管怎样，我一定要撑过去。”
+
+他回忆9日结束台南的活动后搭车回家，女儿的手机侦测到事故发生在10日12.23am。当时车辆与对向来车相撞，旋转两圈后又撞上路旁电线杆，他形容事发瞬间觉得自己可能就要没命了，心里还惦记着女儿和同车助理是否平安，也特别感谢警消到场抢救。
+
+历经8小时手术及输血，转入病房后才慢慢苏醒。他坦言住院最难熬的两件事，一是右腿骨折、全身疼痛，二是连大小便都得在病床上处理，让他直呼“苦不堪言”，漫漫长夜让他度日如年，也忍不住感叹：“没想到断腿的痛苦是比死还难受。”
+
+蔡义德感谢台中荣总医疗团队照顾，也谢谢龙千玉、翁立友、秀兰玛雅等演艺圈好友和各界关心。但因右大腿伤势严重，还需要一段时间复原，等状况稳定后再登门道谢。他原订12月26、27日在台中中兴大学惠荪堂举办的“声声不息”演唱会也已宣布延期。
+
+12/9台南活动结束返家 多多IPhone手机侦测到12/10凌晨12.23am 车祸当下，晴天霹雳一瞬间命可能就没有了。没想到断腿的痛苦是比死还难受。感谢现场警消人员辛苦的抢救。心想多多及车上助理，是否安全？
+
+历经了8个小时的输血开刀 转入病房慢慢苏醒后 人生最难熬的两件事。 右腿骨折全身疼痛的煎熬及病床上大小号处理！ It was miserable.
+
+慢慢长夜度日如年时间仿佛瞬间过得特别缓慢这次的车祸真是不幸中的大幸。感谢上苍保佑得以存活下来！今天已经第11天了疼痛加倍我需继续努力。不管怎样，我一定要撑过去。感恩台中荣总王舜平主任及荣总医疗团队们的细心照顾 谢谢傅云庆院长杰亮副院长炯祺副院长李茂盛院长林子杰主任王仲琪主任庄李和主任黄金隆主任裘坤元主任郑文郁主任、杨孟寅主任黄大医师等的探视与关怀！
+
+感谢各界亲朋好友满满的温度与爱的关怀 谢谢台塑瑞瑜姐 善志哥 张丽善县长沈国荣资政颜清标董事长许淑华县长王惠美县长黄凯议长怡岳副议长谢谢龙姐立友哥玛雅以及演艺圈好友们的加油打气！
+
+因为这次车祸右大腿受创严重。需要有点时间修复让我状况稳定，再行登门感谢。最后如有遗漏的地方，请大家见谅。我知道各界各地有很多很多好朋友他们都很关心我的状况。义德非常非常感恩大家！有大家的加油，义德会努力赶快好起来的。最后祝福大家出入平安。 一切顺心如意，让大家担心了感恩大家的关心！谢谢感恩
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera02.jpg%3Fitok%3DUeXOzPoB&q=75"></div><p align="center"><em>【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：蔡义德
 
 
 ---
 ### 《搞笑演唱会》许卿焕亲笔信宣布结婚，还透露要当爸爸了！
 
 *2026-12-22 07:15｜vibes by 8world*
+
+摘要：韩国喜剧演员许卿焕21日通过IG亲笔信宣布喜讯，以“一家三口”一次公开结婚和即将当爸的消息。
+
+许卿焕表示，未婚妻并非演艺圈人士，两人正谨慎筹备婚礼，希望外界理解并尊重隐私。
+
+许卿焕也说，婚后会更成熟承担家庭责任，同时继续以喜剧演员身份为观众带来欢乐。
+
+许卿焕2007年经KBS公开招募出道，早年凭《搞笑演唱会》打开知名度，近年活跃于综艺节目。
+
+本摘要由AI辅助生成，仅供参考
+
+---
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_heo-kyung-hwan-1.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -3044,11 +3116,11 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：许卿焕、Heo Kyung Hwan
 
@@ -3096,11 +3168,11 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：谢震廷、Eli Hsieh
 
@@ -3148,11 +3220,11 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：陈奕迅、Eason Chan、王菲、Faye Wong
 
@@ -3192,11 +3264,11 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：袁冰妍、Yuan Bingyan
 
@@ -3242,11 +3314,11 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：黄景瑜、Johnny Huang、胡先煦、Hu Xianxu、沈腾、Shen Teng、腾讯星光大赏
 
@@ -3320,65 +3392,13 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：文昌鸡、海南禽肉、鸡饭、海南鸡饭、本地美食、小贩美食
-
-
----
-### 美国喜剧女星吃比萨噎住险窒息，靠1个手势求救超惊险！
-
-*2026-12-21 17:04｜vibes by 8world*
-
-（综合讯）64岁美国知名喜剧女星Rosie O'Donnell日前与家人聚餐时，竟被一大块比萨卡住喉咙，一度无法呼吸，险些窒息！危急关头，她赶紧比出噎食求救手势，所幸儿子及时反应过来，协助她化险为夷。她事后发文分享惊险经历，让不少网友直呼幸好没事。Rosie O'Donnell前天（19日）发文，透露当天与两个孩子、儿媳及孙子聚餐，一家人原本开心地吃着比萨、闲聊，没想到她突然被一大块饼皮卡住喉咙，“我心想，我一定吞得下去，但我没有，我的空气供应突然被切断”。情急之下，她立即比出国际通用的噎食求救手势，将双手放在颈部。
-
-摘要：64岁美国喜剧女星Rosie O'Donnell与家人聚餐时，被一大块比萨饼皮卡住喉咙，一度无法呼吸，险些发生窒息意外。
-
-Rosie O'Donnell紧急比出噎食求救手势，儿子Blake随即上前拍背，及时助她吐出异物，化解危机。
-
-Rosie O'Donnell事后发文还原经过，并感谢家人陪伴，坦言这场意外让她更珍惜一家人相聚时光。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ent_rosie_odonnell_01.jpg?w=800&ssl=1&quality=75"></div>
-
-（图：Roseann O'Donnell IG）
-
-（综合讯）64岁美国知名喜剧女星Rosie O'Donnell日前与家人聚餐时，竟被一大块比萨卡住喉咙，一度无法呼吸，险些窒息！危急关头，她赶紧比出噎食求救手势，所幸儿子及时反应过来，协助她化险为夷。她事后发文分享惊险经历，让不少网友直呼幸好没事。
-
-Rosie O'Donnell前天（19日）发文，透露当天与两个孩子、儿媳及孙子聚餐，一家人原本开心地吃着比萨、闲聊，没想到她突然被一大块饼皮卡住喉咙，“我心想，我一定吞得下去，但我没有，我的空气供应突然被切断”。
-
-情急之下，她立即比出国际通用的噎食求救手势，将双手放在颈部。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ent_choking-sign_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>国际通用的噎食求救手势（图：互联网）</em></p>
-
-当时站在水槽旁的儿子Blake起初一脸困惑，她赶紧点头，并以眼神向儿子求救。
-
-Rosie O'Donnell回忆，自己当下立即弯腰俯在水槽上，儿子也迅速反应过来，使劲拍打她的背部，“然后‘砰’的一声，它出来了，那块惹祸的饼皮，像飞弹一样飞了出去”。
-
-眼见她终于脱离险境，在场家人这才松了一口气。
-
-经历这场突如其来的意外，Rosie O'Donnell也更加珍惜与家人相聚的时光，感恩表示：“感谢我的家人、这份爱，以及再次回到家里。”
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Rosie O'Donnell
 
 
 ---
@@ -3440,7 +3460,7 @@ The Kallang也在帖文中俏皮写道：“原本只是平凡的一个工作日
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
 ---
 
@@ -3448,11 +3468,11 @@ The Kallang也在帖文中俏皮写道：“原本只是平凡的一个工作日
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：BTS热浪、BTS、BTS V
 
@@ -3520,11 +3540,11 @@ Bev的女儿也是BTS铁粉，却未能成功抢到菲律宾场的演唱会门�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：林慧玲、Rebecca Lim、BTS、BTS热浪
 
@@ -3556,7 +3576,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 从高雄夜市吃到新加坡老巴刹，BTS成员的巡演之旅可谓美食、观光两不误。继沙爹之后，不知还有哪些狮城美食会成功俘虏他们的味蕾？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
@@ -3574,11 +3594,11 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：BTS、BTS热浪、BTS THE CITY ARIRANG SINGAPORE
 
@@ -3690,11 +3710,11 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：星期二特写、星期二特写：海岛岁月、Liang Wern Fook、梁文福、许南盛、Koh Nam Seng、海·岛·岁月
 
@@ -3752,11 +3772,11 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：节目表、TV Highlights
 
@@ -3810,11 +3830,11 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Harry Potter、哈利波特、HBO、Harry Potter and the Philosopher's Stone、圣诞2026
 
@@ -3908,11 +3928,11 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
 
@@ -3972,11 +3992,11 @@ BTS的知名度，早已不限于K-pop圈。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：BTS、BTS WORLD TOUR 'ARIRANG' IN SINGAPORE
 
@@ -4024,11 +4044,11 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：J.Sheon、华艺节、华艺节2027、Huayi – Chinese Festival of Arts 2027
 
@@ -4064,11 +4084,11 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：食谱大全、食谱、猪肉、肉骨茶
 
@@ -4124,11 +4144,11 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：OG Gang、三健客、陈澍城、朱厚任、刘谦益、炒福建虾面、hokkien mee
 
@@ -4184,11 +4204,11 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_lifetips_how-would-you-respond-to-unwanted-criticism_01.png%3Fitok%3DlpNQM_5i&q=75"></div><p align="center"><em>满心欢喜出门，却遇上一场形象批斗会 最聪明的应对，你会吗？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg%3Fitok%3DWVJWjk-C&q=75"></div><p align="center"><em>别人请你到他家吃饭，先想好这5件事</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>别人请你到他家吃饭，先想好这5件事</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ls_lifetips_phone-with-speaker-on-while-taking-to-someone.jpg%3Fitok%3Dkjoeyjif&q=75"></div><p align="center"><em>打电话开免提，是方便自己，还是不尊重对方？</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/20261123_ls_lifetips_phone-with-speaker-on-while-taking-to-someone.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>打电话开免提，是方便自己，还是不尊重对方？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg%3Fitok%3DBJU5OKSR&q=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/15/20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
 
 ---
 
@@ -4196,11 +4216,11 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：个人隐私、社交边界、人际关系、个人信息安全、电话、手机
 
@@ -4268,13 +4288,13 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 你过得好不好，不需要别人打分；你活得舒不舒服，更不需要谁来批准。把笑容留给懂你的人，把好心情留给自己的生活，这才是真正的不卑不亢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg%3Fitok%3DWVJWjk-C&q=75"></div><p align="center"><em>别人请你到他家吃饭，先想好这5件事</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>别人请你到他家吃饭，先想好这5件事</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ls_lifetips_phone-with-speaker-on-while-taking-to-someone.jpg%3Fitok%3Dkjoeyjif&q=75"></div><p align="center"><em>打电话开免提，是方便自己，还是不尊重对方？</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/20261123_ls_lifetips_phone-with-speaker-on-while-taking-to-someone.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>打电话开免提，是方便自己，还是不尊重对方？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_food_3-ways-to-leave-gracefully-if-menu-is-too-expensive_01.jpg%3Fitok%3DjduVmVgM&q=75"></div><p align="center"><em>走进餐厅翻开菜单才发现“吃不起”？3招脱身，既不尴尬又体面</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg%3Fitok%3DBJU5OKSR&q=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/15/20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
 
 ---
 
@@ -4282,11 +4302,11 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：社交、社交礼仪、人际关系、情绪管理、高情商、社交边界
 
@@ -4368,11 +4388,11 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：quiz、心理测验、心理、心理学、性格分析、喝水
 
@@ -4448,10 +4468,10 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_app_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_telegram_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：新山、Sutera Mall、圣诞2026

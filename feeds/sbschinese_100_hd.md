@@ -1,10 +1,104 @@
+### 【聖誕假期】急症室求診人數增 醫生籲提防節日陷阱及出遊風險
+
+*2026-12-22 10:35｜Mikele Syron*
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/a8/6c/7bff793c405da369fa23b0abf656/gettyimages-2153792576.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A man on a wooden stepladder and a woman standing beside him smile as they hang a colorful paper chain across a room decorated with a Christmas tree and holiday garlands</em></p>
+
+急症室醫生提醒澳洲民眾，掛聖誕裝飾亦存在安全風險。 Source: Getty / SolStock
+
+Published 22 December 2026 10:35 am
+
+裝飾聖誕樹時刺傷眼睛，或試玩新收到的聖誕禮物時受傷，可能是你最意想不到會在聖誕假期期間入院的原因。
+
+醫生表示，這些都是每年聖誕期間經常遇到的急症個案，其他較嚴重的事故則包括遇溺及交通意外。
+
+隨著醫院服務需求增加，而其他醫療服務在假期期間亦有所減少，維州急症科醫生呼籲澳洲民眾在節日假期期間做好安全防範措施。
+
+澳洲醫學會 (Australian Medical Association) 副會長、皇家墨爾本醫院急症科醫生懷特勞 (Sarah Whitelaw) 表示，節日假期對前線醫護人員而言，是一段特別具挑戰性的時期。
+
+她在聲明中表示：「當其他人都放假時，急症室反而變得更繁忙。我們見到病情較嚴重的患者人數明顯增加。」
+
+隨著家庭醫生診所、專科門診及非緊急手術中心在暑假期間減少服務，患者在急症室輪候接受治療的時間亦可能延長。
+
+對部份澳洲人而言，早在聖誕節來臨之前，看似沒有危險的掛聖誕裝飾工作，已存在受傷風險。
+
+懷特勞表示，從梯上墮下是醫生每年聖誕期間經常處理的急症個案之一。
+
+她說：「我們亦見到有人在掛裝飾時從梯上墮下，可能導致嚴重受傷。」
+
+單是維州，截至 2023 至 2024 年度的五年間，因在家中從梯上墮下而到急症室求診的個案便有 6,098 宗。
+
+醫生呼籲民眾在裝飾聖誕樹時格外小心，並佩戴護目鏡。
+
+懷特勞說：「令人遺憾的是，醫生亦需要治理誤吞鈕扣電池的幼童，以及在裝飾聖誕樹時遭針葉刺傷眼睛的成年人。」
+
+醫生呼籲家長及照顧者，將鈕扣電池及其他小型裝置放在兒童無法觸及的地方。
+
+聖誕禮物本身亦可能構成安全風險，尤其是對於急不及待試用新交通工具的人士。
+
+懷特勞說：「過去五年，我們亦見到涉及電動滑板車及電動單車的受傷個案有所增加，往往是因為有人在缺乏練習，甚至完全沒有練習的情況下，便騎乘新收到的禮物。」
+
+醫生建議使用者確保電動滑板車及電動單車符合道路交通規例，並時刻佩戴頭盔。
+
+除了受傷個案外，懷特勞表示，急症室在假期期間亦接收更多因無法向平日的醫療服務提供者求診的慢性病患者，以及出現精神健康危機的人士。
+
+醫生指，對於計劃前往大城市以外地區度假的澳洲人而言，提前做好準備尤其重要。
+
+在維州偏遠地區工作的澳洲醫學會維州分會會長賈德金斯 (Simon Judkins) 表示，大批遊客湧入，可能為原本已承受壓力的醫療服務帶來額外負擔。
+
+他說：「計劃前往偏遠地區度假的人士，應在出發前處理好自己的健康問題，因為鄉郊地區的醫療服務一般全年都相當緊張。」
+
+「當遊客抵達當地後遇上醫療緊急事故，當地醫生及護士的工作壓力便會迅速增加，導致輪候時間延長，令正面臨緊急醫療危機的患者處於不安全的環境。」
+
+醫生建議澳洲民眾在外遊前先向家庭醫生求診，確保旅途中有足夠藥物，並預先作好安排，以應對平日求診的專科診所可能暫停服務的情況。
+
+懷特勞亦指，司機因趕時間而發生交通意外，是聖誕期間另一個常見的受傷原因，呼籲長途駕駛人士定時休息。
+
+遇溺是醫生每年節日假期遇到最嚴重的急症個案之一。
+
+懷特勞說：「令人遺憾的是，每年聖誕期間總會發生遇溺事故，無一例外。」
+
+度假人士可能習慣在自己居住地區的水域游泳，但賈德金斯警告，陌生的環境會帶來額外風險。
+
+他說：「在不熟悉的河流、溪流及湖泊游泳，存在額外風險。無論是兒童還是成年人，在陌生水域游泳時都應格外小心。」
+
+醫生呼籲家長及照顧者，在兒童身處水域附近時，必須時刻看管他們。
+
+賈德金斯表示，隨著度假人士進入不熟悉的叢林地區，偏遠地區的醫生亦會接獲更多遭蛇咬傷的個案。他呼籲民眾保持警覺，尤其是在草叢茂密的地方。
+
+與酒精及毒品有關的事故亦是另一項令人憂慮的問題。賈德金斯表示，醫生經常見到聖誕假期期間「與酒精及毒品有關的事故急增」。
+
+他說：「飲酒要有節制，照顧好朋友，確保自己及身邊人士的安全。」
+
+懷特勞表示，炎熱天氣在墨爾本尤其值得關注，當地一些住宅的設計旨在冬季保暖，到了夏季卻可能難以降溫。
+
+嬰兒、長者，以及難以轉移至較涼爽環境的人士，尤其容易受高溫影響。
+
+醫生呼籲民眾在炎熱天氣下多喝水，主動了解年長或較易受高溫影響的親友及鄰居的情況。
+
+賈德金斯說：「天氣特別炎熱，應留意中暑及熱衰竭的徵狀，尤其是長者及嬰兒，確保家人及朋友保持涼爽，攝取足夠水份。」
+
+節日假期期間醫院面對額外壓力，賈德金斯強調，任何需要緊急醫療援助的人士，都不應猶豫，應致電緊急求助熱線 000。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 【上訴失敗】涉培訓中國軍機師 澳籍前美軍機師已引渡美國受審
 
 *2026-12-21 16:59*
 
 涉嫌非法培訓中國軍方機師的澳洲籍前美軍飛行教官杜根 (Daniel Duggan)，經歷長達四年引渡法律攻防後，由澳洲正式引渡赴美，就軍備管制及洗錢等多項聯邦刑事控罪受審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F59%2Ff6ed5ab140a9bd60832cfea3430b%2F20240524182662914100-original.jpg&q=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/40/59/f6ed5ab140a9bd60832cfea3430b/20240524182662914100-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
 
 杜根 (Daniel Duggan) 妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲。 Source: AAP / Bianca De Marchi
 
@@ -50,7 +144,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/48/96/1aaef1244ab889aa5424fecfec27/gettyimages-827446462.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
 
 聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
 
@@ -120,7 +214,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fnews%2Fpublic%2Fwilliam_tyrrell.jpg&q=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/news/public/william_tyrrell.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
 
 此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
 
@@ -134,7 +228,7 @@ Published 21 December 2026 3:57 pm
 
 她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Fimages%2F1%2F7%2F17Apr_WilliamTyrrell_800x600.jpg&q=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/images/1/7/17Apr_WilliamTyrrell_800x600.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
 
 沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
 
@@ -172,7 +266,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲板球球星 Travis Head 在連續 5 場 Test 比賽中，取得過百分，成為球壇焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fc4%2F43%2Fbca3a82d4113a76ec2c722e5b18a%2F20261219130121066268-original.jpg&q=75"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/c4/43/bca3a82d4113a76ec2c722e5b18a/20261219130121066268-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CRICKET AUSTRALIA NEW ZEALAND</em></p>
 
 澳洲板球球員 Travis Head 星期六 (12 月 19 日) 在阿德雷德舉行，澳洲對新西蘭男子第二場 Test 賽事第三天比賽中，取得過百分後慶祝。 Source: AAP / Matt Turner/AAPIMAGE
 
@@ -186,7 +280,7 @@ Presented by Aaron Wan
 
 這名 32 歲球員，成為近 150 年板球歷史上，第二位能夠在同一球場連續 5 場 Test 賽事中，取得過百分的擊球手。另一位締造同樣紀錄的，是新西蘭名將 Kane Williamson。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2b%2F7e%2F2b7b2fc24382b5e992478c424558%2F20251029150898542694-original.jpg&q=75"></div><p align="center"><em>20251029150898542694-original.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/2b/7e/2b7b2fc24382b5e992478c424558/20251029150898542694-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20251029150898542694-original.jpg</em></p>
 
 Kane Williamson 是新西蘭近代最出色的板球擊球手之一。曾在新西蘭 Hamilton 球場締造與 Travis Head 相同紀錄。兩人是板球歷史上僅有達成這項成就的擊球手。 Source: AAP / Andrew Cornaga
 
@@ -195,46 +289,6 @@ Travis Head 表示，這個球場的場地條件適合他的打法。他亦深�
 南澳州長馬馬思諾 (Peter Malinauskas) 提出，可考慮將阿德雷德橢圓球場 Riverbank 看台，以 Travis Head 名字重新命名，表揚他的傑出成就。
 
 馬思諾接受 Fox Cricket 訪問時表示，Riverbank 看台是重新命名的理想選擇。他認為 Travis Head 能夠在連續 5 場 Test 賽事，取得過百分，這項非凡成就，足以令他成為看台命名的人選。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 網絡攻擊風波蔓延 內政部及再有超市零售商相繼受襲
-
-*2026-12-20 13:32*
-
-澳洲網絡攻擊浪潮持續擴大，政府部門及大型零售企業接連成為目標。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F08%2F63%2F35cff9f34a71a47e57973a17f6b1%2F20250408118558981904-original.jpg&q=75"></div><p align="center"><em>20250408118558981904-original.jpg</em></p>
-
-再有數家大型超市及百貨公司，相繼宣布受到網絡攻擊。其中 Aldi 成為最新一家。 Source: AAP / LUKAS COCH
-
-Published 20 December 2026 1:32 pm
-
-Updated 1 day ago, 9:27 am
-
-Presented by Aaron Wan
-
-據報，過去數星期已有超過 60 間澳洲政府部門、企業及機構受到網絡攻擊，包括聯邦律政部、新州警方及 TAFE NSW。
-
-澳洲內政部今天 (星期日) 證實，部份非核心網上服務遭到一次網絡事故影響，已暫停部份網上表格及服務平台，一切以小心為上。又表示已盡可能安排替代措施，讓民眾繼續使用受影響服務。
-
-Aldi 超市表示，部份內部應用程式及供應商系統受網絡安全事故影響，目前正努力恢復服務，強調供應鏈沒有受干擾，顧客資料沒有外洩。
-
-零售商 Kmart 星期五通知顧客，第三方顧客評價及會員服務平台 Yotpo 曾遭黑客入侵，部份顧客資料被未經授權人士取得，包括姓名、電郵地址、訂單編號及購買產品。事件波及 David Jones、Bonds、Kathmandu 及 Rip Curl 等 10 多間零售商。
-
-此外，Woolworths 早前遭受重大網絡攻擊，網上購物服務一度暫停，部份地區至今仍出現貨品供應短缺，是眾多網絡攻擊中，損失最慘重的企業。
-
-內政部長博克 (Tony Burke) 警告，未來數月網絡攻擊將大幅增加。澳洲訊號局 (Australian Signals Directorate) 提醒，由於聖誕假期期間企業人手及監察工作可能減少，因此提高遭受網絡攻擊的風險，呼籲機構及個人及早加強網絡保安。
 
 ---
 
@@ -522,35 +576,33 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-### 聖誕新年假期將至 澳洲短短24小時至少11人死於車禍
+### 網絡攻擊風波蔓延 內政部及再有超市零售商相繼受襲
 
-*2026-12-20 12:52*
+*2026-12-20 13:32*
 
-聖誕將至，澳洲道路接連發生致命交通意外，釀成多人死亡。短短 24 小時，至少 11 人在車禍中喪生。
+澳洲網絡攻擊浪潮持續擴大，政府部門及大型零售企業接連成為目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F98%2F4e%2F18662b574847b839cd63b7ce72f3%2F20261205157434314960-original.jpg&q=75"></div><p align="center"><em>20261205157434314960-original.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/08/63/35cff9f34a71a47e57973a17f6b1/20250408118558981904-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20250408118558981904-original.jpg</em></p>
 
-聖誕及新年假期是交通事故發生的高峰期，警方呼籲市民小心駕駛，否則將面對重罰。 Source: AAP / 9News
+再有數家大型超市及百貨公司，相繼宣布受到網絡攻擊。其中 Aldi 成為最新一家。 Source: AAP / LUKAS COCH
 
-Published 20 December 2026 12:52 pm
+Published 20 December 2026 1:32 pm
 
-Updated 1 day ago, 9:16 am
+Updated 1 day ago, 9:27 am
 
 Presented by Aaron Wan
 
-維州佔了 4 人、新州 3 人、西澳 2 人、南澳及塔州各一人。
+據報，過去數星期已有超過 60 間澳洲政府部門、企業及機構受到網絡攻擊，包括聯邦律政部、新州警方及 TAFE NSW。
 
-其中，西澳一名兩歲幼童被巴士撞倒後不治。
+澳洲內政部今天 (星期日) 證實，部份非核心網上服務遭到一次網絡事故影響，已暫停部份網上表格及服務平台，一切以小心為上。又表示已盡可能安排替代措施，讓民眾繼續使用受影響服務。
 
-警方表示，該女童星期五晚上在 Rockingham 住宅區 Baldivis，被一輛 Transperth 巴士撞倒，送往醫院後傷重不治。
+Aldi 超市表示，部份內部應用程式及供應商系統受網絡安全事故影響，目前正努力恢復服務，強調供應鏈沒有受干擾，顧客資料沒有外洩。
 
-星期四，一名 26 歲單車騎手在 Port Adelaide 同樣遭巴士撞倒身亡；另外星期六早上，兩架車在維州西部 Stawell 附近迎頭相撞，車上司機同告死亡。
+零售商 Kmart 星期五通知顧客，第三方顧客評價及會員服務平台 Yotpo 曾遭黑客入侵，部份顧客資料被未經授權人士取得，包括姓名、電郵地址、訂單編號及購買產品。事件波及 David Jones、Bonds、Kathmandu 及 Rip Curl 等 10 多間零售商。
 
-聯邦緊急事務管理部長麥克貝恩 (Kristy McBain) 表示，道路安全是每個人的責任。
+此外，Woolworths 早前遭受重大網絡攻擊，網上購物服務一度暫停，部份地區至今仍出現貨品供應短缺，是眾多網絡攻擊中，損失最慘重的企業。
 
-麥克貝恩表示：「踏入夏季，大家必須確保不會酒後駕駛，不會受酒精或其他物質影響下開車，駕駛時繫好安全帶，不要觸碰手機，並且按照路面及天氣情況，調整駕駛方式。」
-
-很多州份已開始在這段聖誕及新年假期期間，加強道路安全執法，違例者懲罰會十分嚴重。警方提醒大家，沒有任何事情緊急得值得拿生命冒險。
+內政部長博克 (Tony Burke) 警告，未來數月網絡攻擊將大幅增加。澳洲訊號局 (Australian Signals Directorate) 提醒，由於聖誕假期期間企業人手及監察工作可能減少，因此提高遭受網絡攻擊的風險，呼籲機構及個人及早加強網絡保安。
 
 ---
 
@@ -590,79 +642,13 @@ Share this with family and friends
 
 
 ---
-### 【極端高溫】全國多地發熱浪及山火警告 各州何時降溫？
-
-*2026-12-13 09:33*
-
-澳洲大部份地區受熱浪侵襲，除塔州外，各州及領地已發出熱浪警告。昆州一個偏遠小鎮周五錄得攝氏 44.5 度高溫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F77%2Fe43e7247431db4d05a8ea72a4421%2F20260205199307827484-original.jpg&q=75"></div><p align="center"><em>A man and a woman sit by an ocean pool at Bronte Beach in Sydney</em></p>
-
-維州及南澳部份地區預料周日起降溫，新州東岸可能要到周一晚上才會降溫。 Source: AAP / Jessica Hromas
-
-Published 13 December 2026 9:33 am
-
-Updated 14 December 2026 2:09 pm
-
-澳洲大陸大部份地區正受熱浪侵襲，部份地區周末氣溫預料升至攝氏 45 度。
-
-隨著多地氣溫升至攝氏 30 多度，除塔州外，全澳各州及領地已發出熱浪警告。
-
-位於昆州與北領地交界附近的偏遠小鎮 Urandangi，周五錄得攝氏 44.5 度高溫，是當日全澳最高氣溫。
-
-布里斯本、Ipswich、Goondiwindi、Mapoon、Weipa、Windorah、Aurukun、Boulia、Birdsville 及 Beaudesert，預料出現極端熱浪。
-
-周末熱浪進一步加劇，昆州多地最高氣溫預料升至攝氏 40 度以上。
-
-昆州消防部門周六發出兩項警告，呼籲居民避免接觸該州西北部 Camooweal 及最北部 Helenvale 附近山火產生的濃煙。
-
-新州中北部沿岸地區發出極端熱浪警告，州內大範圍地區亦預料出現嚴重熱浪。
-
-受影響最嚴重的地區，包括：雪梨西部及北部、Gosford、Newcastle、Armidale、Grafton 及 Lismore。
-
-氣溫預料周日升至最高，達攝氏 30 多度至近 40 度至 45 度，到下周較後時間才會回落。
-
-新州由 Northern Slopes 至維州邊境的大範圍地區，周末山火危險級別為「高」(High)，消防人員正致力撲救山火。
-
-首都領地，坎培拉多區氣溫預料升至近攝氏 40 度，包括 Belconnen、Tuggeranong、Woden Valley 及 Gungahlin。
-
-維州東北部及 East Gippsland 預料出現嚴重熱浪，受影響地區包括 Corryong、Mallacoota、Omeo 及周邊地區。氣溫預料升至接近攝氏 40 度，其後逐步回落。
-
-南澳西部氣溫率先升至最高，炎熱天氣其後向東蔓延。Coober Pedy、Oodnadatta、Roxby Downs、Hawker、Leigh Creek、Marree 及 Oak Valley，預料攝氏 30 多度至近 40 至 45 度。
-
-西澳南部內陸地區，包括大維多利亞沙漠 (Great Victoria Desert) 部份地區，氣溫料升至攝氏 40 度以上。
-
-北領地氣溫可能升至攝氏 45 度，雷暴可能帶來乾雷電 (dry lightning) 風險。
-
-氣象專家何特 (Jonathan How) 警告，由於降雨量不足，雷暴可能引發新的山火。
-
-他接受澳洲廣播公司 (ABC) 節目訪問時表示：「這些雷暴帶來的降雨量不多，而土地相當乾燥。因此有可能會引發新的山火。」
-
-維州及南澳部份地區料由周日起降溫，新州東岸氣溫可能要到周一晚上才會回落。
-
-內陸地區氣溫預料持續接近攝氏 40 度，直至下周中期。
-
-塔州周末未有發出熱浪警告，但仍面臨山火威脅，尤其該州東岸 Triabunna 一帶。當局呼籲居民密切留意情況，預料該區發生山火將難以控制。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 新州多個公共機構遭網絡攻擊 涉警方及TAFE
 
 *2026-12-16 09:46*
 
 新州多個公共機構接連遭網絡攻擊，涉及新州警方一間相關服務供應商，以及一個法律援助機構。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F47%2Fec%2Fa08fbf53409f9692abef9de3e5c4%2F20150904001173338224-original.jpg&q=75"></div><p align="center"><em>A close up of a NSW Police uniform with the badge.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/47/ec/a08fbf53409f9692abef9de3e5c4/20150904001173338224-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A close up of a NSW Police uniform with the badge.</em></p>
 
 再有多個公共機構遭網絡攻擊，最新受影響機構涉及新州警方。 Source: AAP / AAPIMAGE
 
@@ -714,7 +700,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 日本知名藝術家、文化勳章得主草間彌生 (Kusama Yayoi)，於 8 月 14 日因多重器官衰竭，在東京都一間醫院離世，享年 97 歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F19%2Fdd%2Ffe5602ef476c845ab9fe80b42f5c%2F20260827120498373952-original.jpg&q=75"></div><p align="center"><em>Japanese artist Yayoi Kusama dies at 97</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/19/dd/fe5602ef476c845ab9fe80b42f5c/20260827120498373952-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Japanese artist Yayoi Kusama dies at 97</em></p>
 
 有「波點女王」之稱的草間彌生逝世，享年 97 歲。 Source: AAP / FRANCK ROBICHON/EPA
 
@@ -734,7 +720,7 @@ Updated 27 August 2026 1:47 pm
 
 繪畫及雕塑外，草間彌生亦涉獵裝置藝術、行為藝術、小說及詩歌創作。她與法國奢侈品牌路易威登 (Louis Vuitton) 合作推出的藝術作品及產品，提高她在大眾文化中的知名度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7e%2F71%2F9e6f554548bc93a78fa2ed8fa9d6%2F20241213138867515427-original.jpg&q=75"></div><p align="center"><em>YAYOI KUSAMA MEDIA PREVIEW</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/7e/71/9e6f554548bc93a78fa2ed8fa9d6/20241213138867515427-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>YAYOI KUSAMA MEDIA PREVIEW</em></p>
 
 墨爾本國家美術館 (NGV) 曾於 2024-2025 年舉行草間彌生大型回顧展。 Source: AAP / CON CHRONIS/AAPIMAGE
 
@@ -764,7 +750,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲各界向逝世的原住民長老羅伯茨 (Rhoda Roberts) 致敬，追憶她作為文化推動者的貢獻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fa1%2Ff854d5774ddcb97eed425b85a2c3%2Frhoda-roberts-ao-2.jpg&q=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/69/a1/f854d5774ddcb97eed425b85a2c3/rhoda-roberts-ao-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
 
 原住民事務部長麥嘉菲 (Malarndirri McCarthy) 感謝羅伯茨 (Rhoda Roberts) 及其家人「一直支持我們整個族群」。 Source: SBS
 
@@ -826,7 +812,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 SBS 常駐長老羅伯茨 (Rhoda Roberts) AO (澳洲官佐勳章) 是一位開創先河的記者、製作人、廣播員、演員及藝術總監，她為媒體、表演及創意藝術界帶來轉變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F21%2F4b%2Fcfae08764d5e8f249524d78a1c00%2Frhoda-roberts.JPG&q=75"></div><p align="center"><em>A woman wearing blue glasses and a denim jacket is sitting in a studio.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/21/4b/cfae08764d5e8f249524d78a1c00/rhoda-roberts.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman wearing blue glasses and a denim jacket is sitting in a studio.</em></p>
 
 Published 22 March 2026 9:28 am
 
@@ -846,7 +832,7 @@ Image: 羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章�
 
 從擔任 2000 年雪梨奧運開幕禮原住民環節《Awakening》的創意總監，到參與 2003 年欖球世界盃、繽紛雪梨燈光音樂節 (Vivid Sydney) 、伽瑪文化藝術節 (Garma Festival) 、2023 年國際足協女子世界盃開幕禮，以及愛麗絲泉 (Alice Springs) Parrtjima Festival 等項目，她的願景為多個重要文化時刻帶來轉變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnitv%2Fpublic%2Frhoda.jpeg&q=75"></div><p align="center"><em>A woman standing in front of three panels of murals outside.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/nitv/public/rhoda.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman standing in front of three panels of murals outside.</em></p>
 
 羅伯茨曾為 SBS 製作及主持多個節目及紀錄片，包括《Vox Populi》。 Source: Supplied
 
@@ -858,7 +844,7 @@ Image: 羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章�
 
 2020 年，她獲委任為非牟利機構 Screenworks 董事會成員，該機構致力支援及推動澳洲地區影視創作人才。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fb2%2F47%2Fa7c7069f46d68a834869ea86580f%2Frhoda-dad.jpg&q=75"></div><p align="center"><em>A photograph of a father and his daughter, posing and smiling.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/b2/47/a7c7069f46d68a834869ea86580f/rhoda-dad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A photograph of a father and his daughter, posing and smiling.</em></p>
 
 年輕時的羅伯茨與父親 Frank Roberts 牧師。 Source: Supplied
 
@@ -876,7 +862,7 @@ SBS 署理董事總經理 Jane Palfreyman 表示，羅伯茨在分享原住民�
 
 「在 SBS，她的影響深遠，最近更以首任常駐長老身份，將文化融入機構核心。她毫不保留地分享其知識、智慧與精神，將繼續引導我們的工作、領導及敘事方式。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7e%2F1f%2Fa46e435543788a615ab0efd54c3b%2Fredhanded-0461.jpg&q=75"></div><p align="center"><em>A woman speaking while standing on a stage. She is standing in front of a screen that says: RHODA ROBERTS.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/7e/1f/a46e435543788a615ab0efd54c3b/redhanded-0461.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman speaking while standing on a stage. She is standing in front of a screen that says: RHODA ROBERTS.</em></p>
 
 SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳洲勳章。 Source: Supplied
 
@@ -902,7 +888,7 @@ SBS 常駐長老羅伯茨於 2016 年因對表演藝術的卓越貢獻獲頒澳�
 
 她亦製作每周一期的全國節目《Deadly Voices from the House》(2016)，並推動 2016 年 Songlines 計畫，該計畫用原住民藝術作品點亮了歌劇院的帆形結構，以 Badu Gili 投影。該計畫於 2018 年全國原住民及島民周 (NAIDOC) 前夕啟動，每天以原住民藝術作品點亮歌劇院東側的貝內隆帆形結構。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa6%2Ffd%2F343f50be4ca8aa377243e3ef0d64%2Ffirst-in-line-presenters.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a6/fd/343f50be4ca8aa377243e3ef0d64/first-in-line-presenters.jpg?w=1200&ssl=1&quality=75"></div>
 
 A female news anchor in an orange-and-black blazer sits next to a male anchor in a suit. There's an Indigenous logo with "First in Line" written at the bottom, behind them.
 
@@ -932,7 +918,7 @@ A female news anchor in an orange-and-black blazer sits next to a male anchor in
 
 2012 年 12 月，羅伯茨與 Stan Grant 一同於烏魯魯主持歷史性的全國直播節目，協助 NITV 免費電視頻道正式啟播。她始終是一位講故事的人，近年亦以顧問發展總監身份參與 NITV 委製紀錄片《 The Colleano Heart 》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fcd%2F38%2F8175b2044cad825f7e76663a4a1a%2Frhoda-solo4.jpg&q=75"></div><p align="center"><em>A woman smiling while sitting in the trunk of a tree as she poses for a photo.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/cd/38/8175b2044cad825f7e76663a4a1a/rhoda-solo4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman smiling while sitting in the trunk of a tree as she poses for a photo.</em></p>
 
 羅伯茨是無數藝術家、演員、音樂人、製作人、記者及文化工作者的導師與朋友。 Source: Supplied
 
@@ -954,7 +940,7 @@ SBS 原住民事務總監、Guugu Yimithirr 及 Birri Gubba 女性 Tanya Denning
 
 羅伯茨經常提及 Lois，既回憶兩人深厚的情誼，亦述說失去她所帶來的長久傷痛。她在近期一次訪問中表示：「自她離開那天起，每晚睡前我都會想起她；每天醒來第一件事亦是想起她。所以，她將永遠保持年輕。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F50%2F80%2Fecc87aca4845b050754cd803e853%2Frhoda-lois.jpg&q=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/50/80/ecc87aca4845b050754cd803e853/rhoda-lois.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A photograph featuring two people smiling.</em></p>
 
 羅伯茨和她的雙胞胎姊妹 Lois (右)。 Source: Supplied
 
@@ -992,7 +978,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲華人公益金 (Australian Chinese Charity Foundation Inc.) 主席鄧小穎在星期六 (2 月 28 日) 在新春晚宴宣布，今年慶祝成立 36 周年，為澳洲華人公益金的商標完成註冊手續， 進一步彰顯組織持續服務社區的堅定承諾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F08%2F1f960ae94a8d8729b9230d008905%2Fannie-tang2.jpg&q=75"></div><p align="center"><em>Annie Tang2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6e/08/1f960ae94a8d8729b9230d008905/annie-tang2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Annie Tang2.jpg</em></p>
 
 澳洲華人公益金主席鄧小穎宣布，為澳洲華人公益金的商標正式完成註冊手續。
 
@@ -1004,7 +990,7 @@ Updated 3 March 2026 11:45 am
 
 負責籌辦新春活動主席鄧佩宜亦指出：「這項年度盛會匯聚社區領袖、家庭及朋友，在團結與喜悅的氛圍中共慶新春。這是一個極具意義的機會，讓我們在弘揚世代相傳傳統文化，同時進一步加強社區之間的聯繫與合作。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F52%2Fd0%2F12a898db4c41b92f23735878c96e%2Flion-dotted-eyes2.jpg&q=75"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/52/d0/12a898db4c41b92f23735878c96e/lion-dotted-eyes2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
 
 澳洲華人公益金主席鄧小穎 (右二)、前聯邦移民及多元文化事務部長盧迪 (Philip Ruddock，左二) 及嘉賓為醒獅點睛。
 
@@ -1028,7 +1014,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 當農曆新年遇上齋戒月，墨爾本一個華人穆斯林家庭，在傳統與信仰之間尋找平衡。對他們而言，送舊迎新與心靈淨化並無衝突，最重要是尊重和包容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F38%2F0215df0e4e6e92b5e9cc08aebcbb%2Fsot-for-ramadan-meets-lny-1.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/40/38/0215df0e4e6e92b5e9cc08aebcbb/sot-for-ramadan-meets-lny-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-1.jpg</em></p>
 
 團圓與齋戒之間。
 
@@ -1040,7 +1026,7 @@ By Molina Liu , Kat Siu
 
 凌晨四時，當大多數人仍在睡夢中，墨爾本 Point Cook 這一家早已忙過不停，在廚房準備各種食材。SBS 普通話訪問當天，正值農曆新年大年初三，同時是齋戒月首日。兩個分別屬於不同文化傳統的重要節日，罕有地重疊，為這個家庭帶來更大意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F7d%2Fcc%2F93e50cee453187134f9bdf98bebf%2Fsot-for-ramadan-meets-lny-2.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/7d/cc/93e50cee453187134f9bdf98bebf/sot-for-ramadan-meets-lny-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-2.jpg</em></p>
 
 清晨已經在廚房準備。 Credit: Molina Liu
 
@@ -1048,13 +1034,13 @@ By Molina Liu , Kat Siu
 
 「今天是第一天，可以吃到早上 5 時 06 分，之後不能進食。晚上 8 時 20 分日落後才可以開齋。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fff%2F01%2Feb21b79c4d74991c2d18aa82fb5c%2Fsot-for-ramadan-meets-lny-3.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/ff/01/eb21b79c4d74991c2d18aa82fb5c/sot-for-ramadan-meets-lny-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-3.jpg</em></p>
 
 齋戒開始前的早餐特別豐富。 Credit: Molina Liu
 
 他們家中雪櫃上，貼有一份根據日出日落時間編排的齋戒月作息表，提醒家人按時用餐。對華人而言，農曆新年是家人與親友團聚的重要節日，楊紅賢一家亦不例外。今年有不少親友專程回到澳洲共聚，迎接新歲 —— 迎接一個穆斯林家庭的農曆新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa0%2F81%2F804639774a518ce1b8e5fa00dfc2%2Fsot-for-ramadan-meets-lny-4.jpg&q=75"></div><p align="center"><em>SOT for 'ramadan meets lny-4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a0/81/804639774a518ce1b8e5fa00dfc2/sot-for-ramadan-meets-lny-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOT for 'ramadan meets lny-4.jpg</em></p>
 
 雪櫃貼有齋戒月作息表。 Credit: Molina Liu
 
@@ -1066,7 +1052,7 @@ By Molina Liu , Kat Siu
 
 「齋戒的意義在於淨化身心，是穆斯林對真主的順服與敬畏，也讓人體會貧困者的不易。適度的飢餓對身體影響不大，齋戒前可多吃水果、多補充水份。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F86%2F5f%2F867377ff401dac94b0774ff05a56%2Fimage-2.JPG&q=75"></div><p align="center"><em>image 2.JPG</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/86/5f/867377ff401dac94b0774ff05a56/image-2.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>image 2.JPG</em></p>
 
 農曆新年遇上齋戒月。 Credit: Molina Liu
 
@@ -1078,7 +1064,7 @@ By Molina Liu , Kat Siu
 
 「農曆新年期間，家人會聚在一起吃團年飯。齋戒月期間，穆斯林家庭也會在日落後相聚吃開齋飯，同樣共享天倫之樂。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F51%2F1e%2Fdd6401da49e8a2bce8c2c7699be0%2Fimage-1.jpg&q=75"></div><p align="center"><em>image 1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/51/1e/dd6401da49e8a2bce8c2c7699be0/image-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>image 1.jpg</em></p>
 
 楊紅賢 (左)、李可可 (中)、白琦 (右)。 Credit: Molina Liu
 
@@ -1108,7 +1094,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 *2026-03-22 10:00｜Niv Sadrolodabaee*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fa1%2Ff854d5774ddcb97eed425b85a2c3%2Frhoda-roberts-ao-2.jpg&q=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/69/a1/f854d5774ddcb97eed425b85a2c3/rhoda-roberts-ao-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A smiling middle-aged woman with long dark hair stands against a plain light background.</em></p>
 
 Federal Minister for Indigenous Australians, Malandirri McCarthy thanked Roberts and her family for "being there for all us mob". Source: SBS
 
@@ -1163,6 +1149,48 @@ By Niv Sadrolodabaee
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
+
+
+---
+### 聖誕新年假期將至 澳洲短短24小時至少11人死於車禍
+
+*2026-12-20 12:52*
+
+聖誕將至，澳洲道路接連發生致命交通意外，釀成多人死亡。短短 24 小時，至少 11 人在車禍中喪生。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/98/4e/18662b574847b839cd63b7ce72f3/20261205157434314960-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261205157434314960-original.jpg</em></p>
+
+聖誕及新年假期是交通事故發生的高峰期，警方呼籲市民小心駕駛，否則將面對重罰。 Source: AAP / 9News
+
+Published 20 December 2026 12:52 pm
+
+Updated 1 day ago, 9:16 am
+
+Presented by Aaron Wan
+
+維州佔了 4 人、新州 3 人、西澳 2 人、南澳及塔州各一人。
+
+其中，西澳一名兩歲幼童被巴士撞倒後不治。
+
+警方表示，該女童星期五晚上在 Rockingham 住宅區 Baldivis，被一輛 Transperth 巴士撞倒，送往醫院後傷重不治。
+
+星期四，一名 26 歲單車騎手在 Port Adelaide 同樣遭巴士撞倒身亡；另外星期六早上，兩架車在維州西部 Stawell 附近迎頭相撞，車上司機同告死亡。
+
+聯邦緊急事務管理部長麥克貝恩 (Kristy McBain) 表示，道路安全是每個人的責任。
+
+麥克貝恩表示：「踏入夏季，大家必須確保不會酒後駕駛，不會受酒精或其他物質影響下開車，駕駛時繫好安全帶，不要觸碰手機，並且按照路面及天氣情況，調整駕駛方式。」
+
+很多州份已開始在這段聖誕及新年假期期間，加強道路安全執法，違例者懲罰會十分嚴重。警方提醒大家，沒有任何事情緊急得值得拿生命冒險。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---

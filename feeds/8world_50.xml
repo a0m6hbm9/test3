@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.8world.com/</id>
   <title>8world 新傳媒中文新聞</title>
-  <updated>2026-12-22T07:16:40+08:00</updated>
+  <updated>2026-12-22T07:24:07+08:00</updated>
   <author>
     <name>8world 新傳媒中文新聞</name>
   </author>
@@ -11,9 +11,52 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.8world.com.ico</icon>
   <subtitle>8world 新傳媒中文新聞 自動轉載 ─ 授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾</subtitle>
   <entry>
+    <id>https://www.8world.com/world/trump-israel-eisenkot-set-to-discuss-iran-3376901</id>
+    <title>特朗普将会晤以色列新总理艾森科特 商讨伊朗局势</title>
+    <updated>2026-12-22T07:24:07+08:00</updated>
+    <author>
+      <name>8world</name>
+    </author>
+    <content type="html"><![CDATA[<p>摘要：特朗普将于22日在海湖庄园会见以色列总理艾森科特，讨论对伊朗战争下一步和区域稳定。
+</p>
+<p>议题包括防止伊朗取得核武、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势。
+</p>
+<p>美国也有意设立试点区域，推动以色列从黎巴嫩南部撤军；这是艾森科特上任后首次访美。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/gadi.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>现年66岁的前国防军总参谋长艾森科特（Gadi Eisenkot）上任以色列新总理。（图：CNN)
+</p>
+<p>美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。
+</p>
+<p>《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。
+</p>
+<p>双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。
+</p>
+<p>随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。
+</p>
+<p>艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。
+</p>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>20261221_explainer BN Anwar_vod1</em>
+</p>]]></content>
+    <link href="https://www.8world.com/world/trump-israel-eisenkot-set-to-discuss-iran-3376901"/>
+    <summary>美国总统特朗普将同以色列总理艾森科特举行会谈，讨论伊朗战争的下一步行动，以及如何维护区域稳定。《彭博社》报道，会谈定今天（22日）在特朗普位于佛罗里达州的海湖庄园举行。这是艾森科特出任以色列总理以来，首次访美。双方将讨论如何防止伊朗取得核武器、推进美国提出的卡萨20点和平计划、稳定约旦河西岸局势和加强以色列同区域邻国的关系。随着黎巴嫩军方在真主党控制的地区取得进展，美国也有意设立试点区域，推动以色列从黎巴嫩南部调走驻军。艾森科特这个月较早时，接替内坦亚胡出任以色列总理。同内坦亚胡关系密切的特朗普对艾森科特上任，表示欢迎，并相信他将成为美国在对伊朗战争中的可靠伙伴。</summary>
+    <category term="特朗普"/>
+    <category term="Donald Trump"/>
+    <category term="以色列"/>
+    <category term="艾森科特"/>
+    <category term="Gadi Eisenkot"/>
+    <published>2026-12-22T07:24:07+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.8world.com/world/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-3376881</id>
     <title>以军炮弹击中卡萨联合国援助中心仓库 造成三人死亡</title>
-    <updated>2026-12-22T07:16:40+08:00</updated>
+    <updated>2026-12-21T23:16:40+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -43,7 +86,7 @@
   <entry>
     <id>https://www.8world.com/world/us-imposes-visa-restrictions-on-alleged-chinese-communist-party-agents-3376876</id>
     <title>美国撤销九人签证 指他们在拉美地区代表中国共产党行事</title>
-    <updated>2026-12-22T07:14:50+08:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -61,10 +104,6 @@
 <p align="center"><em>示意图。（图：路透社）</em>
 </p>
 <p>美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"/>
-</p>
-<p align="center"><em>20261221_explainer BN Anwar_vod1</em>
 </p>]]></content>
     <link href="https://www.8world.com/world/us-imposes-visa-restrictions-on-alleged-chinese-communist-party-agents-3376876"/>
     <summary>美国宣布对加勒比海和拉丁美洲地区的九个人实施签证限制，指他们代表中国共产党行事。美国国务卿卢比奥发表声明说，被撤销签证的人来自伯利兹、牙买加、巴拿马，以及特立尼达和多巴哥。当中包括巴拿马前能源部长、海事管理局前局长，以及特立尼达和多巴哥前国家安全部长。卢比奥说，这四个国家都是美国的坚定伙伴。美国采取行动，是要重申反对北京企图胁迫和腐蚀美国区域伙伴的立场。他也警告，特朗普政府将动用一切可用手段，维护西半球的稳定。</summary>
@@ -77,7 +116,7 @@
   <entry>
     <id>https://www.8world.com/world/nvidias-huang-tells-employees-i-let-you-down-3376871</id>
     <title>黄仁勋年终信向员工致歉 英伟达加强合规管理</title>
-    <updated>2026-12-22T07:09:24+08:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -95,6 +134,10 @@
 <p>2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
 </p>
 <p>美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。 《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。 这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。 黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。 黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。 有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。
+</p>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>20261221_explainer BN Anwar_vod1</em>
 </p>]]></content>
     <link href="https://www.8world.com/world/nvidias-huang-tells-employees-i-let-you-down-3376871"/>
     <summary>美国晶片巨头英伟达首席执行官黄仁勋表示，公司必须维持在人工智能晶片领域的领先优势，同时加强合规管理。《纽约时报》报道，黄仁勋昨天（21日）在发给员工的年终信中表示，英伟达将加强内部管控，进一步保护公司的技术。他透露，公司正在招聘首席合规官，董事会最近也成立了合规委员会。这些措施是为应对黄仁勋近期被揭发的婚外情事件。美国官员指涉事女子同中国情报机构有关联。黄仁勋在信中向员工道歉。他说，过去几个星期对员工来说，非常艰难，也让他深刻反省。他承认辜负了员工的期望，并对自己的私生活过失和为员工带来的痛苦，深感懊悔。他承诺成为更好的领导者。黄仁勋也在信中，重申开放人工智能技术的重要性，让个人和不同规模的企业都有机会创新和竞争。有关注人工智能安全的人士认为，开放式人工智能模型缺乏足够的安全防护措施，可能遭到滥用。对此，黄仁勋表示，公司将加强人工智能模型的安全防护措施，提高透明度，并同政策制定者合作，确保人工智能技术兼具开放性和安全性。</summary>
@@ -107,7 +150,7 @@
   <entry>
     <id>https://www.8world.com/world/greenlands-leader-says-he-feared-us-military-capture-amid-trump-interest-3376861</id>
     <title>格陵兰总理坦言曾担心步马杜罗后尘 遭美军抓捕</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -120,7 +163,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t113354z_1_lynxmpembk0wi_rtroptp_4_usa-trump-greenland-primeminister.jpg%3Fitok%3Dei2Fy3ow&q=75"/>
 </p>
 <p>格陵兰自治政府总理尼尔森（Jens-Frederik Nielsen）。（图：路透社）
 </p>
@@ -135,7 +178,7 @@
   <entry>
     <id>https://www.8world.com/world/flight-cancellations-after-heavy-snowfall-at-sea-tac-international-airport-3376851</id>
     <title>暴风雪袭美国西北部 西雅图机场一度瘫痪逾50万户停电</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -148,13 +191,13 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/cover_image.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fcover_image.png%3Fitok%3D0AUMzZWJ&q=75"/>
 </p>
 <p>美国西雅图塔科马国际机场受降雪天气影响，航班一度暂停起降，多趟航班被取消。（图：路透社）
 </p>
 <p>北美洲西北部沿岸地区降暴雨和大雪，导致美国西雅图国际机场瘫痪，当地超过50万户停电。华盛顿州交通部在网上发文说，这场前天（20日）开始的风暴，来势比预期快又猛，造成多部车辆失控、大树倒下，部分道路受阻。当局还未接到任何人员伤亡的报告。西雅图机场前天一度因为积雪和结冰，关闭了全部三条跑道，取消多趟航班。截至昨天（21日）早上，仍有大批旅客滞留机场。机场也为阿拉斯加航空公司一架客机的乘客前天滞留停机坪长达数小时道歉。当地气象部门预测，在圣诞季旅游高峰期间，美国中西部和东部还将迎来更恶劣的天气。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>20261221_explainer BN Anwar_vod1</em>
 </p>]]></content>
@@ -169,7 +212,7 @@
   <entry>
     <id>https://www.8world.com/world/us-house-approves-chips-export-control-legislation-sends-to-trump-3376846</id>
     <title>美国国会通过出口管制法案 进一步限制中国获取先进晶片</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -184,7 +227,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/21/istock-157333811.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F21%2Fistock-157333811.jpg%3Fitok%3DGWobqg9N&q=75"/>
 </p>
 <p align="center"><em>美国国会大厦。 （图：iStock）</em>
 </p>
@@ -196,7 +239,7 @@
 </p>
 <p>中国外交部昨天敦促美国不要将经贸问题政治化、武器化。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797868848-image.jpg%3Fitok%3DtODcAW4Y&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797868848-image.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>20261221_explainer BN Anwar_vod1</em>
 </p>]]></content>
@@ -207,7 +250,7 @@
   <entry>
     <id>https://www.8world.com/finance/dow-jones-3376841</id>
     <title>美股连续四个交易日上涨 大型科技股领涨</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -220,7 +263,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"/>
 </p>
 <p align="center"><em>示意图。（图：法新社）</em>
 </p>
@@ -237,7 +280,7 @@
   <entry>
     <id>https://www.8world.com/sports/la-liga-3376831</id>
     <title>西甲：毕尔巴鄂2比1击败贝迪斯</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -246,7 +289,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-992892836_0.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"/>
 </p>
 <p align="center"><em>足球。（图：iStock）</em>
 </p>
@@ -261,7 +304,7 @@
   <entry>
     <id>https://www.8world.com/sports/epl-3376826</id>
     <title>英超：切尔西0比2不敌十人埃斯顿维拉</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -270,7 +313,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"/>
 </p>
 <p>切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
 </p>
@@ -285,7 +328,7 @@
   <entry>
     <id>https://www.8world.com/singapore/car-firm-owner-plead-guilty-to-cheating-3376796</id>
     <title>二手车商挪用顾客款项认罪 30客户损失约116万元</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -298,7 +341,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DAJ6cahE3&q=75"/>
 </p>
 <p align="center"><em>国家法院档案照。（图：亚洲新闻台）</em>
 </p>
@@ -339,7 +382,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/cp-all-disinfects-7-eleven-dispenser-viral-clip-3376771</id>
     <title>泰国少年舔7-11饮料机喷嘴 引发卫生疑虑</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -352,7 +395,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_at_11.01.20_pm.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_at_11.01.20_pm.png%3Fitok%3D_967LKnO&q=75"/>
 </p>
 <p>少年在视频中多次舔舐店内饮料机的喷嘴。（图：Thaiger/YalaToDay）
 </p>
@@ -370,7 +413,7 @@
   <entry>
     <id>https://www.8world.com/singapore/malaysian-hotpot-waiter-jailed-for-filming-women-repeatedly-bugis-3376801</id>
     <title>一夜三度用女厕 火锅店男服务员多次偷拍女子判监八周</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -383,7 +426,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/matthias-oberholzer-c5dc8rhxv8m-unsplash.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fmatthias-oberholzer-c5dc8rhxv8m-unsplash.png%3Fitok%3DFvbcx9nf&q=75"/>
 </p>
 <p>手提电话相机。（示意图：Unsplash/Matthias Oberholzer）
 </p>
@@ -446,7 +489,7 @@
   <entry>
     <id>https://www.8world.com/singapore/33-cases-of-physical-abuse-against-public-transport-workers-3376786</id>
     <title>今年首11个月33起公共交通员工遭袭 巴士车长占逾八成</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -459,7 +502,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_231552.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_231552.png%3Fitok%3DOTKlrVjv&q=75"/>
 </p>
 <p>民众在雨中排队上巴士。（图：CNA/Lan Yu）
 </p>
@@ -496,11 +539,11 @@
   <entry>
     <id>https://www.8world.com/singapore/megaspeed-probe-three-companies-corporate-links-3376746</id>
     <title>超速国际案扩大调查 三家受查公司是何背景？</title>
-    <updated>2026-12-21T17:28:06.602193+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>陈舒航</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F000_d7976wf.jpg%3Fitok%3DG72NfhPF&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/000_d7976wf.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>我国委派调查员对超速国际（Megaspeed）和另外三家公司Monster Investment私人有限公司、Aurica私人有限公司和Luxuriate Your Life私人有限公司展开调查。（图：法新社）
 </p>
@@ -566,7 +609,7 @@
   <entry>
     <id>https://www.8world.com/singapore/gcb-and-prestige-landed-homes-report-3376696</id>
     <title>优质洋房平均尺价创21年来新高 高价有地住宅全年交易额创新高</title>
-    <updated>2026-12-21T19:58:05.569531+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -579,7 +622,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F23%2Fqueenastridpark01.jpg%3Fitok%3DPQdH8Rs-&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/23/queenastridpark01.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>优质洋房。（图：Samuel Isaac Chua/EdgeProp Singapore）
 </p>
@@ -711,7 +754,7 @@
   <entry>
     <id>https://www.8world.com/singapore/yeo-wan-ling-on-labour-market-report-3376651</id>
     <title>人工智能冲击就业市场 杨涴淩：须确保员工从转型中受益</title>
-    <updated>2026-12-21T23:12:42.564951+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -724,7 +767,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FDSCF1756.JPG%3Fitok%3Dvv1RXhA8&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/DSCF1756.JPG?w=800&ssl=1&quality=75"/>
 </p>
 <p>全国职工总会助理秘书长杨涴淩。（图：人民行动党）
 </p>
@@ -757,7 +800,7 @@
   <entry>
     <id>https://www.8world.com/singapore/burhan-gafoor-appointed-as-singapore-ambassador-to-usa-3376606</id>
     <title>资深外交官柏罕加福获委任为我国驻美国大使</title>
-    <updated>2026-12-21T23:12:42.564951+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -770,7 +813,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2FHK1_5879.jpeg%3Fitok%3D0Jq4-bpD&q=70"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/HK1_5879.jpeg?w=800&ssl=1&quality=65"/>
 </p>
 <p>总统尚达曼（右）将委任书交给即将上任的新加坡驻美国大使的柏罕加福。（图：数码发展及新闻部/外交部）
 </p>
@@ -806,7 +849,7 @@
   <entry>
     <id>https://www.8world.com/singapore/companies-on-us-entity-list-3376476</id>
     <title>美出口管制名单13家新加坡公司 五家已除名一家更名</title>
-    <updated>2026-12-21T23:12:42.564951+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>陈嘉羚</name>
     </author>
@@ -819,7 +862,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F25%2Fgrab_20260625_123453_742.jpg%3Fitok%3D2DH3tgOu&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/25/grab_20260625_123453_742.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>美国上个星期将13家设在新加坡的公司列入出口管制名单。
 </p>
@@ -876,7 +919,7 @@
   <entry>
     <id>https://www.8world.com/singapore/who-is-nicky-tan-3376396</id>
     <title>受委彻查超速国际及三家公司 陈运琼有何来头？</title>
-    <updated>2026-12-21T19:58:05.569531+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>王善田</name>
     </author>
@@ -925,11 +968,11 @@
 </p>
 <p>陈运琼此次受委，将行使《1967年公司法令》赋予的调查权力，审查超速国际及另外三家公司可能涉及的商业活动、财务交易及管理情况，并向英兰妮提交调查结果。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F07%2F1783404024-image.jpg%3Fitok%3Dh0WnbjwW&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/07/1783404024-image.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>英兰妮委任调查员 彻查超速国际及三家公司</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fimg_4006_enhanced_hd.jpg%3Fitok%3Dd2vaqWom&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/img_4006_enhanced_hd.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>尚穆根：维护我国国际信誉 将委任调查人员彻查超速国际</em>
 </p>]]></content>
@@ -1000,7 +1043,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/zahid-cabinet-reshuffle-3376791</id>
     <title>巫统拒绝安华内阁改组 不接受副首相及其他官职</title>
-    <updated>2026-12-21T19:58:05.569531+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1013,7 +1056,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DL9L_lEZK&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"/>
 </p>
 <p>阿末扎希（前排中央）主持巫统最高理事会会议后，在新闻发布会上发言。（图：新海峡时报）
 </p>
@@ -1031,17 +1074,17 @@
 </p>
 <p>【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>马国新任副首相。（图：美联社）</em>
 </p>
 <p>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"/>
 </p>
 <p>安华换副首相为何换人不换党？ 分析：或意在分化巫统
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://www.8world.com/southeast-asia/zahid-cabinet-reshuffle-3376791"/>
     <summary>巫统最高理事会一致决定拒绝马国首相安华宣布的内阁改组，并明确表示不会接受包括副首相在内的任何政府官职。《新海峡时报》报道，巫统主席阿末扎希表示，巫统最高理事会一致同意拒绝所有涉及巫统及国阵的内阁任命。阿末扎希指出，这包括卡立诺丁被任命为副首相，以及所有部长和副部长职位。巫统此次决定显示其对安华内阁改组的明确立场，拒绝接受任何政府官职。</summary>
@@ -1056,7 +1099,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/who-is-mohamed-khaled-nordin-3376661</id>
     <title>【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1069,7 +1112,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3Ds0ziHboN&q=75"/>
 </p>
 <p align="center"><em>马国新任副首相。（图：美联社）</em>
 </p>
@@ -1097,13 +1140,13 @@
 </p>
 <p>从连续五届当选国会议员，到执掌柔佛州政府，再到大选失利后重返联邦政坛，卡立诺丁如今获委为马国副首相兼国防部长，政治生涯再 迈入新阶段。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>巫统拒绝安华内阁改组 不接受副首相及其他官职</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</em>
 </p>
@@ -1126,7 +1169,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/umno-supreme-council-members-meeting-3376671</id>
     <title>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1139,7 +1182,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DZV1tn1mT&q=75"/>
 </p>
 <p>巫统今晚召开最高理事会会议，多名担任政府正副部长的巫统领袖及最高理事陆续抵达党总部。（图：东方网）
 </p>
@@ -1161,7 +1204,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/why-anwar-replaces-dpm-but-for-another-bn-member-3376656</id>
     <title>安华换副首相为何换人不换党？ 分析：或意在分化巫统</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>陈筠惠</name>
     </author>
@@ -1174,7 +1217,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3DheUeVYOy&q=75"/>
 </p>
 <p>马来西亚首相安华撤换阿末扎希，委任巫统副主席卡立诺丁出任副首相。（图：马新社）
 </p>
@@ -1235,7 +1278,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/three-teachers-in-malaysia-spm-leak-case-granted-bail-3376631</id>
     <title>SPM考卷外泄案三名男教师获准保释 各以3万令吉保外候审</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1248,7 +1291,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_212031.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_212031.png%3Fitok%3D3-kaJcqP&q=75"/>
 </p>
 <p align="center"><em>马来西亚教育文凭考试。（图：马新社）</em>
 </p>
@@ -1264,19 +1307,19 @@
 </p>
 <p>邀举报SPM泄题女考生上节目惹议 马国网红再道歉
 </p>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75"/>
 </p>
 <p>【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
 </p>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75"/>
 </p>
 <p>马国SPM试卷外泄案 涉案教师面控后放声痛哭
 </p>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/image_4.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75"/>
 </p>
 <p>马国SPM试卷外泄案 三教师不认罪不获保释
 </p>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DpPZ3zhXP&q=75"/>
 </p>]]></content>
     <link href="https://www.8world.com/southeast-asia/three-teachers-in-malaysia-spm-leak-case-granted-bail-3376631"/>
     <summary>涉及马来西亚教育文凭（SPM）考卷外泄案的三名男教师，获得怡保高庭批准，各以3万令吉保外候审，并须遵守九项严格的附加条件。《东方日报》报道，法官在庭上谕令三名被告必须遵守九项附加条件，包括交出护照和其他旅行证件，且在案件审结前不得申请新的旅行证件；他们也必须每两个星期前往邻近警局报到一次。此外，三人受禁联系、恐吓或干扰任何控方证人、相关证人或投报者；在2027年1月马来西亚教育文凭相关科目重考结束之前，他们也不得进入任何学校范围、考试中心或考试局相关建筑物。马国上个月底举行的教育文凭考试发生泄题事件，多份试卷在社交媒体上流传。考试局调查后发现，试卷是从霹雳州怡保一所学校的试卷保管库泄露的。事件涉及数学、历史、生物、商业、科学和物理六个科目的八份试卷，导致全国超过42万名考生须在明年1月重考。三名教师这个月7日在怡保地庭面控，各面对八项控状，三人均不认罪。</summary>
@@ -1289,7 +1332,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/gps-respect-decision-anwar-should-stay-till-end-of-term-3376531</id>
     <title>砂盟尊重国阵决定 支持安华续掌政至届满</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1302,7 +1345,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/screenshot_2026-12-13_224717.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2Fscreenshot_2026-12-13_224717.png%3Fitok%3DW3nlDlv3&q=75"/>
 </p>
 <p>砂拉越古晋（Kuching）街头悬挂着砂拉越政党联盟（GPS）的旗帜。（图：CNA）
 </p>
@@ -1360,7 +1403,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/anwar-ibrahim-latest-3376411</id>
     <title>马国内阁改组 原任国防部长出任副首相 安华接掌内政部</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1373,7 +1416,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/08a77f7c-be39-4b73-b2ff-b52700ad5469/image.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F08a77f7c-be39-4b73-b2ff-b52700ad5469%2Fimage.jpg%3Ft%3D1797849165%26size%3DMedium&q=75"/>
 </p>
 <p>马来西亚国民阵线宣布退出首相安华领导的团结政府后，安华宣布，原任国防部长卡立诺丁出任副首相。《星洲网》报道，安华召开记者会宣布，国家元首苏丹依布拉欣已御准国阵主席阿末扎希辞去副首相职务，并委任卡立诺丁接任。8视界新闻记者报道。
 </p>
@@ -1404,7 +1447,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/anwar-government-3376401</id>
     <title>即使国阵议员全数撤回 安华仍有望继续执政</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1417,7 +1460,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/06/screenshot_2026-12-06_234746.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F06%2Fscreenshot_2026-12-06_234746.png%3Fitok%3DIHiWkRIR&q=75"/>
 </p>
 <p align="center"><em>马来西亚首相安华。（图：星洲网）</em>
 </p>
@@ -1433,21 +1476,21 @@
 </p>
 <p>巫统拒绝安华内阁改组 不接受副首相及其他官职
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"/>
 </p>
 <p>【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>马国新任副首相。（图：美联社）</em>
 </p>
 <p>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"/>
 </p>
 <p>安华换副首相为何换人不换党？ 分析：或意在分化巫统
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_anwar_zahid_khaled.jpg%3Fitok%3Det_gmION&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_anwar_zahid_khaled.jpg?w=800&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://www.8world.com/southeast-asia/anwar-government-3376401"/>
     <summary>马来西亚国阵宣布撤回对团结政府的支持，导致政局出现震荡。然而，马国首相安华凭借现有126名国会议席支持，仍有望保住执政地位，砂盟23席成为关键。马国媒体《星洲日报》报道，根据国会下议院现有席次分布，安华原获149名国会议员支持，随着马国政府于今年10月29日与部分反对党及独立国会议员签署信任与供应协议（CSA），支持人数进一步增至156人。若国阵30名国会议员全数撤回支持，其余国会议员维持原有立场，安华仍可获得126名国会议员支持，虽失去国会三分之二多数优势，但仍掌握简单多数。目前，国会下议院222个议席中，有4席悬空，实际在籍国会议员为218人。国阵目前拥有30个国会议席，其中巫统占26席、马华2席，国大党及沙巴人民团结党各占1席。倘若只有巫统26名国会议员撤回支持，其余4名国阵国会议员继续支持安华，后者则可获得130名国会议员支持。</summary>
@@ -1463,7 +1506,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/malaysia-girl-missing-update-3376386</id>
     <title>失踪19岁马国少女证实在台湾 父亲吁删寻人帖</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1476,7 +1519,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/canva_64.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva_64.png%3Fitok%3DjalOQEtq&q=75"/>
 </p>
 <p>马国19岁失踪少女黄鑫汇的父亲。（图：Facebook/Wong Chin Wah）
 </p>
@@ -1488,7 +1531,7 @@
 </p>
 <p>19岁马国少女赴台失联 据报涉诈骗被警方逮捕
 </p>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/screenshot_2026-12-19_213611.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2Fscreenshot_2026-12-19_213611.png%3Fitok%3DqIprfQ5p&q=75"/>
 </p>]]></content>
     <link href="https://www.8world.com/southeast-asia/malaysia-girl-missing-update-3376386"/>
     <summary>马国19岁失踪少女黄鑫汇的父亲透过个人Facebook发文，证实已接获台湾领事馆的正式通知，确认女儿的下落且目前人身安全。《东方日报》报道，黄鑫汇的父亲今天（21日）下午在Facebook发文报平安，促请各界放心，并感谢民众在女儿失踪期间给予的关心、转发与协助。为顾及女儿的隐私，以及避免继续浪费公共资源，他也呼吁公众停止转发，并删除相关的寻人贴文及照片。</summary>
@@ -1500,7 +1543,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/anwar-ibrahim-is-expected-to-hold-a-meeting-3376326</id>
     <title>国阵宣布退出团结政府后 安华今天在首相署召开会议</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1513,7 +1556,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/000_9l827q.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F000_9l827q.jpg%3Fitok%3DQ3Hnu3Yx&q=75"/>
 </p>
 <p align="center"><em>马来西亚首相署。（图：法新社）</em>
 </p>
@@ -1531,17 +1574,17 @@
 </p>
 <p>巫统拒绝安华内阁改组 不接受副首相及其他官职
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_234753.png%3Fitok%3DO6v-_WLr&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_234753.png?w=800&ssl=1&quality=75"/>
 </p>
 <p>【新闻人物】从柔佛州务大臣到副首相 莫哈末卡立诺丁是谁？
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F01%2F2025-11-01_22h16_13.png%3Fitok%3DQ6FSHkK3&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/01/2025-11-01_22h16_13.png?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>马国新任副首相。（图：美联社）</em>
 </p>
 <p>巫统正副部长辞或不辞？多名领袖今晚陆续抵达党总部
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_215803.png%3Fitok%3DI3Qr8TAt&q=75"/>
+<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_215803.png?w=800&ssl=1&quality=75"/>
 </p>
 <p>安华换副首相为何换人不换党？ 分析：或意在分化巫统
 </p>
@@ -1594,7 +1637,7 @@
   <entry>
     <id>https://www.8world.com/world/ukraine-regains-another-100-sq-km-on-east-front-senior-commander-says-3376686</id>
     <title>乌称东部反攻再夺回100平方公里 行动至今收复约400平方公里</title>
-    <updated>2026-12-21T23:30:09.823320+00:00</updated>
+    <updated>2026-12-21T23:47:45.008955+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1607,7 +1650,7 @@
 <p>本摘要由AI辅助生成，仅供参考
 </p>
 <hr/>
-<p align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_221628.png?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_221628.png%3Fitok%3D_ShbDqxb&q=75"/>
 </p>
 <p align="center"><em>俄乌冲突中受损的壁画。（图：路透社）</em>
 </p>
@@ -1753,46 +1796,6 @@
     <category term="高速公路"/>
     <category term="交通事故"/>
     <published>2026-12-21T19:28:27+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/world/australia-speeds-up-long-range-missile-production-3376466</id>
-    <title>全球导弹供应吃紧 澳洲加快推进360亿澳元导弹生产计划</title>
-    <updated>2026-12-21T17:28:06.602193+00:00</updated>
-    <author>
-      <name>8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：全球导弹供应紧张下，澳大利亚将加快推进360亿澳元导弹生产计划。
-</p>
-<p>美企洛克希德·马丁精确打击导弹在澳洲投产时间提前4年至2028年；澳洲也将在维多利亚州建新工厂。
-</p>
-<p>澳洲将拨10亿澳元建高超音速巡航导弹工厂，并可能同日本合作，成为区域导弹零部件生产中心。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_180841.png%3Fitok%3DsmpaBpBa&q=75"/>
-</p>
-<p align="center"><em>示意图。（图：法新社）</em>
-</p>
-<p>伊朗和乌克兰战事导致全球导弹供应紧张，澳大利亚将加快推进耗资360亿澳元的导弹生产计划，为本国军队和国际伙伴提供远程导弹。
-</p>
-<p>《法新社》报道，澳洲今年开始在国内生产制导武器，以增加战备库存，同时也计划向美国供货，未来也可能向日本供应相关武器。
-</p>
-<p>澳洲国防工业部长康罗伊（Pat Conroy）发表声明说，乌克兰和中东冲突带来的教训显而易见，澳洲必须自行生产导弹，以减少对脆弱的全球供应链的依赖。
-</p>
-<p>根据澳洲和美国的联合计划，美国洛克希德·马丁公司精确打击导弹（Precision Strike Missile）在澳洲投产的时间将提前四年到2028年。当局也将在维多利亚州兴建一座新的导弹工厂。
-</p>
-<p>澳洲也将拨款10亿澳元，兴建一座高超音速巡航导弹生产工厂。这款导弹由澳美两国联合研发，今年首次在澳洲沙漠地区进行测试。
-</p>
-<p>此外，澳洲也可能同日本在导弹等制导武器（guided weapons）和弹药的生产方面展开合作，并成为区域导弹零部件生产中心，为美国空军使用的导弹生产零部件。
-</p>]]></content>
-    <link href="https://www.8world.com/world/australia-speeds-up-long-range-missile-production-3376466"/>
-    <summary>伊朗和乌克兰战事导致全球导弹供应紧张，澳大利亚将加快推进耗资360亿澳元的导弹生产计划，为本国军队和国际伙伴提供远程导弹。《法新社》报道，澳洲今年开始在国内生产制导武器，以增加战备库存，同时也计划向美国供货，未来也可能向日本供应相关武器。澳洲国防工业部长康罗伊（Pat Conroy）发表声明说，乌克兰和中东冲突带来的教训显而易见，澳洲必须自行生产导弹，以减少对脆弱的全球供应链的依赖。根据澳洲和美国的联合计划，美国洛克希德·马丁公司精确打击导弹（Precision Strike Missile）在澳洲投产的时间将提前四年到2028年。当局也将在维多利亚州兴建一座新的导弹工厂。澳洲也将拨款10亿澳元，兴建一座高超音速巡航导弹生产工厂。这款导弹由澳美两国联合研发，今年首次在澳洲沙漠地区进行测试。此外，澳洲也可能同日本在导弹等制导武器（guided weapons）和弹药的生产方面展开合作，并成为区域导弹零部件生产中心，为美国空军使用的导弹生产零部件。</summary>
-    <category term="导弹"/>
-    <category term="导弹生产计划"/>
-    <category term="远程导弹"/>
-    <category term="missiles"/>
-    <published>2026-12-21T18:08:43+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/greater-china/hong-kong-winter-monsoon-3376766</id>

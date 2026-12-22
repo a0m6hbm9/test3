@@ -894,28 +894,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 媒体：日本请求美国安排高市早苗G20峰会座位靠近习近平
-
-*2026-12-21 07:54｜俄罗斯卫星通讯社*
-
-共同社12月20日引述日美外交消息人士的话称，日本政府曾在二十国集团（G20）迈阿密峰会前，请求东道国美国将首相高市早苗的座位安排在中国国家主席习近平附近，可能意在为两人创造交谈机会。
-
-G20峰会12月14日至15日在美国迈阿密举行。根据会场座位安排，习近平坐在美国总统特朗普右侧，其旁依次是英国首相伯纳姆和高市早苗。
-
-G20峰会14日开幕前，伯纳姆率先与习近平握手，高市随后越过伯纳姆，探身与习近平握手。据悉，高市就两人再次见面致以问候，并就中国甘肃省发生地震表示慰问。
-
-隔天也主动上前，加入习近平与德国总理默茨等人的交谈，随后通过翻译与习近平交谈约90秒。这是高市去年发表涉台言论引发中日外交风波以来，两人持续时间最长的一次公开交谈。
-
-今年11月，在中国深圳举行的亚太经济合作组织（APEC）峰会上，高市与习近平握手并简短交谈。这是中日关系恶化以来，两人首次面对面互动，但双方未能举行正式双边会谈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F01%2F1068175295_0%3A132%3A600%3A372_1920x0_80_0_0_93e8a75f539565ba60e0fe18cf81dd96.png&q=75"></div><p align="center"><em>习近平会见日本首相高市早苗 - 俄罗斯卫星通讯社, 1920, 16.11.2026</em></p>
-
-日媒：高市寻求APEC期间与习近平进行短暂对话的机会
-
-標籤：美国、日本、中国、外交
-
-
----
 ### 媒体：中国在天基防御系统研发方面取得的成功令美国震惊
 
 *2026-12-21 16:03｜更新：2026-12-21 18:30｜俄罗斯卫星通讯社*
@@ -930,7 +908,7 @@ G20峰会14日开幕前，伯纳姆率先与习近平握手，高市随后越过
 
 美国太空军太空作战司令部司令戴维·米勒表示，中国和俄罗斯已经超越简单的测试阶段，正在积极部署能够削弱或摧毁美国卫星星座的作战系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F08%2F1074529363_0%3A122%3A691%3A398_1920x0_80_0_0_3df5670334614779be9dff0403a3010f.jpg&q=75"></div><p align="center"><em>美太平洋司令部：中国发展先进武器系统“对美国家安全和地区稳定构成持续演变的挑战” - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/08/1074529363_0:122:691:398_1920x0_80_0_0_3df5670334614779be9dff0403a3010f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美太平洋司令部：中国发展先进武器系统“对美国家安全和地区稳定构成持续演变的挑战” - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 美太平洋司令部：中国发展先进武器对美国家安全构成“持续演变的挑战”
 
@@ -952,7 +930,7 @@ G20峰会14日开幕前，伯纳姆率先与习近平握手，高市随后越过
 
 认为台湾地区是中国不可分割的一部分，坚持“一个中国”原则是其他国家希望与中国建立或维持外交关系的先决条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F07%2F1073518153_0%3A107%3A800%3A427_1920x0_80_0_0_6c7e2d284d71499bdf363b420a0a93b2.png&q=75"></div><p align="center"><em>台媒：从美国购买的首架双座F-16V抵达台湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/07/1073518153_0:107:800:427_1920x0_80_0_0_6c7e2d284d71499bdf363b420a0a93b2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台媒：从美国购买的首架双座F-16V抵达台湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 台媒：从美国购买的首架双座F-16V抵达台湾
 
@@ -972,11 +950,39 @@ G20峰会14日开幕前，伯纳姆率先与习近平握手，高市随后越过
 
 美国国会中期选举于11月3日举行。11月7日祝贺民主党获胜，并表示如果他参加选举，共和党本可以取得好得多的结果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F12%2F1074709785_0%3A380%3A3000%3A1580_1920x0_80_0_0_c37b17442e6a746fa50817b68ac231c7.jpg.webp&q=75"></div><p align="center"><em>特朗普支持鲁比奥和万斯在下届美国总统选举中联合竞选 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/12/1074709785_0:380:3000:1580_1920x0_80_0_0_a2606c294cf442e13b97a1f8bee160d8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普支持鲁比奥和万斯在下届美国总统选举中联合竞选 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 特朗普支持鲁比奥和万斯在下届美国总统选举中联合竞选
 
 標籤：特朗普、美国、选举
+
+
+---
+### 世卫组织：中国中东呼吸综合征病毒感染源仍不明
+
+*2026-12-21 19:15｜俄罗斯卫星通讯社*
+
+世界卫生组织（WHO）通报称，中国中东呼吸综合征病毒感染的感染源仍不清楚，已有一人感染该病毒于 12 月下旬死亡。
+
+据世卫组织通报，12月18日，国家疾病预防控制局向世卫组织报告了新疆乌鲁木齐市三例经实验室确诊的中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中一名患者已死亡。
+
+世卫组织通报称：“三名患者均有基础疾病。目前感染源尚未查明，病例之间也未发现直接流行病学关联。”
+
+所有患者均为50岁以上公民，目前正在对367名已发现的接触者进行排查。
+
+世卫组织指出，对潜在感染源和病毒传播途径的调查仍在继续。
+
+世卫组织明确到：“感染源尚未确定，这引发了关于可能传播途径的疑问，包括可能由动物传播（人畜共患途径）或是尚未被发现的人传人传播。为了弄清这些可能性，需要进一步的流行病学调查。”
+
+世卫组织指出，MERS-CoV可以人传人——特别是在密切接触情况下以及医疗机构中。过去，医疗机构中曾记录到病毒在医院患者、医护人员之间传播，进而引发大规模疫情的情况。
+
+历史上，MERS-CoV感染病例主要集中在中东地区；另外在亚洲、欧洲、非洲和北美的一些国家也发现过零星病例。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103127/23/1031272305_0:410:3072:1639_1920x0_80_0_0_0866a20546746f200d0a96f6afe6252e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒 - 俄罗斯卫星通讯社, 1920, 21.02.2025</em></p>
+
+中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒
+
+標籤：中国、病毒、国际
 
 
 ---
@@ -1290,34 +1296,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 世卫组织：中国中东呼吸综合征病毒感染源仍不明
-
-*2026-12-21 19:15｜俄罗斯卫星通讯社*
-
-世界卫生组织（WHO）通报称，中国中东呼吸综合征病毒感染的感染源仍不清楚，已有一人感染该病毒于 12 月下旬死亡。
-
-据世卫组织通报，12月18日，国家疾病预防控制局向世卫组织报告了新疆乌鲁木齐市三例经实验室确诊的中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中一名患者已死亡。
-
-世卫组织通报称：“三名患者均有基础疾病。目前感染源尚未查明，病例之间也未发现直接流行病学关联。”
-
-所有患者均为50岁以上公民，目前正在对367名已发现的接触者进行排查。
-
-世卫组织指出，对潜在感染源和病毒传播途径的调查仍在继续。
-
-世卫组织明确到：“感染源尚未确定，这引发了关于可能传播途径的疑问，包括可能由动物传播（人畜共患途径）或是尚未被发现的人传人传播。为了弄清这些可能性，需要进一步的流行病学调查。”
-
-世卫组织指出，MERS-CoV可以人传人——特别是在密切接触情况下以及医疗机构中。过去，医疗机构中曾记录到病毒在医院患者、医护人员之间传播，进而引发大规模疫情的情况。
-
-历史上，MERS-CoV感染病例主要集中在中东地区；另外在亚洲、欧洲、非洲和北美的一些国家也发现过零星病例。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103127/23/1031272305_0:410:3072:1639_1920x0_80_0_0_af6dc225925f54bd0e1358f89c5e9fb0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒 - 俄罗斯卫星通讯社, 1920, 21.02.2025</em></p>
-
-中国科学家发现利用人类ACE2感染入侵的新型蝙蝠冠状病毒
-
-標籤：中国、病毒、国际
-
-
----
 ### 中国外交部：中方坚决反对美方泛化国家安全、滥用出口管制
 
 *2026-12-21 16:40｜俄罗斯卫星通讯社*
@@ -1330,7 +1308,7 @@ MIA „Rossiya Segodnya“
 
 发言人表示，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益，保护中国企业正当权益。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:445:3072:1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A445%3A3072%3A1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg&q=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 中国外交部：中方坚决反对没有国际法依据的非法单边制裁
 
@@ -1360,7 +1338,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaliy Belousov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:67:3072:1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中俄都支持对方同中亚国家开展友好互利合作 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A67%3A3072%3A1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg&q=75"></div><p align="center"><em>中国外交部：中俄都支持对方同中亚国家开展友好互利合作 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月21日电 中国外交部发言人郭嘉昆12月21日在例行记者会上表示，中俄都支持对方同中亚国家开展友好互利合作。
 
@@ -1368,7 +1346,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，是中国和俄罗斯的共同邻邦，中俄都支持对方同中亚国家开展友好互利合作。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101882/70/1018827079_0:38:1005:440_1920x0_80_0_0_8d3ba0e10ecc384837937bea4856f2e2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>报告：中国对中亚项目投资超430亿美元 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101882%2F70%2F1018827079_0%3A38%3A1005%3A440_1920x0_80_0_0_8d3ba0e10ecc384837937bea4856f2e2.jpg&q=75"></div><p align="center"><em>报告：中国对中亚项目投资超430亿美元 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1398,7 +1376,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Andy Wong
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:195:3072:1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A195%3A3072%3A1923_1920x0_80_0_0_fd91bd4b17be485624aea2dddd2f48cd.jpg&q=75"></div><p align="center"><em>中国外交部：中方坚决反对没有国际法依据的非法单边制裁 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月21日电 中国外交部发言人郭嘉昆12月21日在例行记者会上表示，中方坚决反对没有国际法依据、未经联合国安理会授权的非法单边制裁。
 
@@ -1406,7 +1384,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆表示，中方坚决反对没有国际法依据、未经联合国安理会授权的非法。将采取必要措施，坚定维护本国企业的正当合法权益。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/01/1057397672_0:307:3790:1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 27.06.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 27.06.2026</em></p>
 
 俄外交部：越来越多国家认识到单边制裁不可接受
 
@@ -1438,7 +1416,7 @@ MIA „Rossiya Segodnya“
 
 2023年上半年俄罗斯中文教材销量增长4%
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0b/08/1054780998_0:160:3072:1888_1920x0_80_0_0_f23e90f2baa1c3a8ab60c50fae8e38f3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年上半年俄罗斯中文教材销量增长4% - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F08%2F1054780998_0%3A160%3A3072%3A1888_1920x0_80_0_0_f23e90f2baa1c3a8ab60c50fae8e38f3.jpg&q=75"></div><p align="center"><em>2023年上半年俄罗斯中文教材销量增长4% - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 据新华社报道，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点2026”活动，12月21日在京揭晓2026年度字词。
 
@@ -1446,7 +1424,7 @@ MIA „Rossiya Segodnya“
 
 “汉语盘点”以盘点年度字词的方式为过去一年作出总结，现已迈入第21个年头。主办方表示，在“十五五”新征程上，“盘点”将持续以字词触动时代脉搏，凝聚精神力量。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102728/08/1027280896_0:628:1000:1028_1920x0_80_0_0_db8e15deced2b7a3f078d88c9400b2dc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫斯科红场上的新年装饰 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102728%2F08%2F1027280896_0%3A628%3A1000%3A1028_1920x0_80_0_0_db8e15deced2b7a3f078d88c9400b2dc.jpg&q=75"></div><p align="center"><em>莫斯科红场上的新年装饰 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 外国人眼中的2026年俄语年度词汇为“发展”
 
@@ -1455,6 +1433,28 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：汉语、中国、人工智能
+
+
+---
+### 媒体：日本请求美国安排高市早苗G20峰会座位靠近习近平
+
+*2026-12-21 07:54｜俄罗斯卫星通讯社*
+
+共同社12月20日引述日美外交消息人士的话称，日本政府曾在二十国集团（G20）迈阿密峰会前，请求东道国美国将首相高市早苗的座位安排在中国国家主席习近平附近，可能意在为两人创造交谈机会。
+
+G20峰会12月14日至15日在美国迈阿密举行。根据会场座位安排，习近平坐在美国总统特朗普右侧，其旁依次是英国首相伯纳姆和高市早苗。
+
+G20峰会14日开幕前，伯纳姆率先与习近平握手，高市随后越过伯纳姆，探身与习近平握手。据悉，高市就两人再次见面致以问候，并就中国甘肃省发生地震表示慰问。
+
+隔天也主动上前，加入习近平与德国总理默茨等人的交谈，随后通过翻译与习近平交谈约90秒。这是高市去年发表涉台言论引发中日外交风波以来，两人持续时间最长的一次公开交谈。
+
+今年11月，在中国深圳举行的亚太经济合作组织（APEC）峰会上，高市与习近平握手并简短交谈。这是中日关系恶化以来，两人首次面对面互动，但双方未能举行正式双边会谈。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/01/1068175295_0:132:600:372_1920x0_80_0_0_93e8a75f539565ba60e0fe18cf81dd96.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平会见日本首相高市早苗 - 俄罗斯卫星通讯社, 1920, 16.11.2026</em></p>
+
+日媒：高市寻求APEC期间与习近平进行短暂对话的机会
+
+標籤：美国、日本、中国、外交
 
 
 ---
@@ -2054,7 +2054,7 @@ MIA „Rossiya Segodnya“
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2072,7 +2072,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2392,6 +2392,28 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 美国国务院：美国将向沙特出售价值120亿美元的导弹袭击预警系统
+
+*2026-12-22 07:53｜更新：2026-12-22 08:03｜俄罗斯卫星通讯社*
+
+美国国务院发布消息称，美国将向沙特阿拉伯出售价值120亿美元的导弹预警及卫星通信系统。此举是在沙特与也门“安萨鲁拉”运动（胡塞武装）局势升级的背景下作出的。
+
+声明称：“美国国务院已决定，依据对外军售计划，批准向沙特阿拉伯王国政府潜在出售弹道导弹袭击预警系统、卫星通信系统及配套设备，交易预估价值120亿美元。”
+
+据报道，方面申请采购的内容包括：弹道导弹发射预警卫星、卫星地面控制站、通信保密设备及其他配套设备。
+
+美国国务院声称，此次军售将“通过加强非北约主要盟友的安全，助推实现美国的外交政策与国家安全目标”。
+
+此前，胡塞武装为报复利雅得支持的也门政府军炮击萨那机场，开始在红海袭击沙特油轮。在长达四年的平静期后，胡塞武装与沙特之间的军事行动于8月再度活跃。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103041/78/1030417814_0:85:1200:565_1920x0_80_0_0_8fb05092e2b625cf29a12f78b988423f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯利雅得 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+胡塞武装称袭击利雅得的炼油厂、发电站和塔楼
+
+標籤：国际、沙特、美国、出售、武器、导弹袭击预警系统
+
+
+---
 ### 欧盟委员会对美通过Match Act法案表示遗憾
 
 *2026-12-22 07:31｜俄罗斯卫星通讯社*
@@ -2406,7 +2428,7 @@ MIA „Rossiya Segodnya“
 
 Match Act规定赋予国会监督先进芯片出口的权力，要求企业对其进行追踪以打击走私，并收紧对美国盟友向中国供应芯片制造设备的限制。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:379:3227:1670_1920x0_80_0_0_a1454ea104581a9a6e7b69d3d5f596eb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:379:3227:1670_1920x0_80_0_0_c8d68b2cf703238102001ccc13c6980f.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 美国众议院支持加强对人工智能芯片出口的管制
 
@@ -2432,7 +2454,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:117:3227:1932_1920x0_80_0_0_e17581f24b21982b7a219b305f2d0523.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:117:3227:1932_1920x0_80_0_0_a818ee34378257ec66e852e709d0aa93.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月22日电 美国众议院临时议长比尔·海曾加根据投票结果宣布，众院继参议院之后批准了一项法案，加强对向中国及其他一些国家出口先进人工智能（AI）芯片的管制。
 
@@ -2440,7 +2462,7 @@ MIA „Rossiya Segodnya“
 
 美国商务部6月曾表示，已堵住一个潜在的法律漏洞，该漏洞允许通过第三国向受美国武器禁运的国家出口先进芯片。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/0e/1071255454_0:70:883:423_1920x0_80_0_0_8b73da7212128dedf0c480446c1ba66a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“九章四号”问世 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/0e/1071255454_0:70:883:423_1920x0_80_0_0_8159c63d9876170ddda73c34cf2c4798.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>“九章四号”问世 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2486,13 +2508,13 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Eric Gay
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/1c/1065714495_0:0:1350:759_1920x0_80_0_0_0350ca7e8470bcc5878fc5354c8fdf56.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“星舰”飞船 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/1c/1065714495_0:0:1350:759_1920x0_80_0_0_86f657d567d02095d3abed45671e4ab5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>“星舰”飞船 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月22日电 美国太空探索技术公司（SpaceX）直播显示，“星舰”飞船已开始又一次试飞。
 
 此前报道称，该公司希望在此次测试中能够同时捕获“超重型”助推器和“”上面级。在11月的上一次测试中，未能捕获助推器。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103141/98/1031419872_0:176:1000:576_1920x0_80_0_0_1a5959ef3ff4e56ed89bb9e740b4d725.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SpaceX公司 - 俄罗斯卫星通讯社, 1920, 29.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103141/98/1031419872_0:176:1000:576_1920x0_80_0_0_698e28982c9f378500b8cc0d71de34cc.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>SpaceX公司 - 俄罗斯卫星通讯社, 1920, 29.09.2026</em></p>
 
 SpaceX公司的“星舰”飞船在降落水面时爆炸
 
@@ -2598,7 +2620,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“去年十月，独联体与上海合作组织的联合演习'欧亚-反恐-2026'在白俄罗斯境内举行。明年计划在哈萨克斯坦境内组织此类大规模联合演习”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102721/52/1027215236_0:408:3080:1640_1920x0_80_0_0_4608bbc10ef3b12e441bbe814d46956d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>独联体和上合组织国家在吉尔吉斯斯坦的军演结束 - 俄罗斯卫星通讯社, 1920, 21.09.2023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102721%2F52%2F1027215236_0%3A408%3A3080%3A1640_1920x0_80_0_0_4608bbc10ef3b12e441bbe814d46956d.jpg&q=75"></div><p align="center"><em>独联体和上合组织国家在吉尔吉斯斯坦的军演结束 - 俄罗斯卫星通讯社, 1920, 21.09.2023</em></p>
 
 独联体和上合组织国家在吉尔吉斯斯坦的军演结束
 
@@ -2618,7 +2640,7 @@ MIA „Rossiya Segodnya“
 
 特朗普还认为，民主党人的做法实际上在给伊朗“带来希望”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/07/07/1034028567_0:0:3073:1230_1920x0_80_0_0_211b87e804788f51581b46a0b93d1de9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：美国参议院未能通过1.15万亿美元《国防授权法案》 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F07%2F07%2F1034028567_0%3A0%3A3073%3A1230_1920x0_80_0_0_211b87e804788f51581b46a0b93d1de9.jpg&q=75"></div><p align="center"><em>媒体：美国参议院未能通过1.15万亿美元《国防授权法案》 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 媒体：美国参议院未能通过1.15万亿美元《国防授权法案》
 
@@ -2640,7 +2662,7 @@ MIA „Rossiya Segodnya“
 
 该报特别关注了替代能源和应急准备方面的项目，奥尔特曼最近为此共拨款近220万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/03/0c/1039902970_0:259:1920:1027_1920x0_80_0_0_a3c71ac3c14c6dd0535b8d12a0b0dfb9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国科技公司百度宣布即将推出一个新的人工智能项目 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F0c%2F1039902970_0%3A259%3A1920%3A1027_1920x0_80_0_0_a3c71ac3c14c6dd0535b8d12a0b0dfb9.jpg&q=75"></div><p align="center"><em>中国科技公司百度宣布即将推出一个新的人工智能项目 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 標籤：国际、技术、人工智能
 
@@ -2660,7 +2682,7 @@ CNN电视台土耳其频道此前报道，土耳其采购美国F-35战斗机需�
 
 美国在2019年因购买俄罗斯S-400防空系统将其排除在F-35战斗机生产和供应计划之外并对其国防部门实施制裁。土耳其多次指出这一决定不公平并要求要么让其重新加入计划，要么对其投资进行赔偿。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/11/1074159113_0:409:3072:1638_1920x0_80_0_0_c87a1b45b7e1daa16a93b0d46e17108a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>F-35歼击机 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F11%2F1074159113_0%3A409%3A3072%3A1638_1920x0_80_0_0_c87a1b45b7e1daa16a93b0d46e17108a.jpg&q=75"></div><p align="center"><em>F-35歼击机 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 媒体：土耳其希望从美国获得100架F-35并以折扣价采购F-16
 
@@ -2680,7 +2702,7 @@ CNN电视台土耳其频道此前报道，土耳其采购美国F-35战斗机需�
 
 此前，在美国迈阿密举行的G20峰会上，默茨向俄罗斯外长喊话，要求不要将当前的基辅政权与纳粹分子联系在一起。拉夫罗夫则承诺向德国总理发送一批材料、照片和视频，以帮助德国政府更详细地了解乌克兰正在发生的事情以及弗拉基米尔·泽连斯基政权的真实面目。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/17/1072892342_0:45:1024:455_1920x0_80_0_0_e0e4428539458457e56382f24dff651b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京 - 俄罗斯卫星通讯社, 1920, 23.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F17%2F1072892342_0%3A45%3A1024%3A455_1920x0_80_0_0_2b3123ec6516dca2b6592d56eab5305b.jpg&q=75"></div><p align="center"><em>普京 - 俄罗斯卫星通讯社, 1920, 23.08.2026</em></p>
 
 普京：乌克兰将新纳粹主义作为国家意识形态基础，俄不会容忍
 
@@ -2704,6 +2726,6 @@ CNN电视台土耳其频道此前报道，土耳其采购美国F-35战斗机需�
 
 同年9月，经过漫长的谈判，美国、丹麦和签署了一项协议，扩大了美国在该岛的军事存在。该文件是对自1951年起生效的《格陵兰防务协定》的补充，规定在格陵兰岛南部的纳尔萨克和东部的梅斯特斯维格建立新的军事设施。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:238:3069:1465_1920x0_80_0_0_9a6c2bd6300bf391339d7827b64df13b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269380_0%3A238%3A3069%3A1465_1920x0_80_0_0_84ec77bfda4ae6ad095bc6b8ecc66c2c.jpg.webp&q=75"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 標籤：格陵兰岛、国际、美国

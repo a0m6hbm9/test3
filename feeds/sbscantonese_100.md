@@ -1,3 +1,11 @@
+### 【一筆一刻】移居澳洲重新出發 Winsome以書法及雕刻開創事業
+
+*2026-12-22 10:30*
+
+現居墨爾本的西洋書法及現場雕刻藝術家盧蔚琛 (Winsome)，十多年前因籌備婚禮而接觸西洋書法，從個人興趣逐步發展成事業。移居澳洲後，憑藉沾水筆及雕刻機，在品牌活動與婚禮現場展現手藝。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS九點半新聞 (2026 年 12 月 22 日)
 
 *2026-12-22 09:32*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 10:00*
 
 加拿大冬天向來以冰天雪地見稱，今年踏入 12 月，多個地區仍未迎來初雪，降雪量亦較往年同期少。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【美聯儲加息0.25厘】經濟、通脹及利率預測齊升 明年息口重上5厘？
-
-*2026-12-10 09:46*
-
-美國聯儲局如市場預期加息 0.25 厘，將聯邦基金利率目標區間上調至 4 厘至 4.25 厘。最新利率點陣圖預示明年可能再加息兩次。相隔短短數年，美國會否再次重上 5 厘息口？ #sbsaudiopodcast #sbscantonese #cantonese

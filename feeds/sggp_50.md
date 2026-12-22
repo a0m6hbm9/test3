@@ -72,6 +72,30 @@
 
 
 ---
+### 世界银行批准两笔新贷款 助力越南推进可持续发展
+
+*2026-12-22 06:45*
+
+据越通社报道，世行（WB）执行董事会近日批准两笔新融资，旨在支持越南撬动私人资本、夯实经济基础并拓展可再生能源基础设施，从而推动可持续发展、创造更多高质量就业岗位。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-ha-noi-lua-chon-quy-mo-toi-uu-hieu-suat-su-dung-dien-mat-troi-mai-nha-9179532-4169-8712.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>世界银行批准6.835亿美元贷款项目助力越南实现可持续发展。图自越通社</em></p>
+
+其中，第一笔贷款金额为5亿美元，用于支持越南“强化经济基础与可持续发展政策支持项目”。该项目通过全面深化税制改革、便利地方政府更顺畅获取优惠融资、加强公共投资管理以及提升财政与公共债务透明度，助力提高公共资源的动员与使用效能。
+
+此外，该项目还向吸引私营部门和机构投资者的政策措施提供支持，重点为外国投资者参与越南股市提供便利、调动公共与私营资本用于基础设施投资建设，并推动破产处置机制现代化，帮助具备复苏潜力的企业渡过难关、持续发展。
+
+据测算，到2030年，该项目所支持的各项改革预计将助力GDP增长约1%，撬动约110亿美元私人投资，并新增68万个高质量就业岗位。
+
+在推进政策改革的同时，世界银行（WB）在基础设施领域还批准了一笔1.835亿美元的贷款，用于支持越南“强化可再生能源并网系统项目——克容布克—西宁1号500千伏输电线路”（REACH1）。该项目将为建设全长约330公里的500千伏双回输电线路提供资金，连接西原地区的德乐省与南部地区的西宁省。该线路预计将为南部地区新增2500兆瓦输电容量，并助力私营部门投资的近2000兆瓦风电与太阳能发电接入国家电网。
+
+在未来10年电力需求预计翻倍的背景下，提升输电能力已成为越南能源安全的迫切要求。风电与太阳能的增长速度快于输电基础设施建设步伐，限制了可再生能源向全国主要工业与经济中心供电的能力。
+
+世界银行驻越南、柬埔寨和老挝首席代表玛丽亚姆·谢尔曼（Mariam Sherman）认为，经济改革与深化资本市场发展有助于企业更顺畅地获取发展所需的长期资金；同时，提升电网容量可使新的可再生能源投资项目更具商业可行性。两者均有助于将投资转化为更高的生产率和更优质的就业岗位，从而推动越南经济实现可持续发展。
+
+標籤：世界银行、WB、越南、可持续发展、REACH1、克容布克—西宁、输电线路、可再生能源、玛丽亚姆·谢尔曼、西贡解放日报
+
+
+---
 ### APEC 2027：越南将成为连接亚太与世界的重要桥梁
 
 *2026-12-22 06:00*
@@ -206,11 +230,11 @@
 
 据该厅报告， 2026年，胡志明市民族、信仰与宗教工作总体保持稳定。目前，本市共有43个少数民族，18万2572户、59万零715人；有13个获认可及登记活动的宗教、34个宗教组织、2805个宗教场所及逾288万名信徒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9372-1628-7799.jpeg&q=75"></div><p align="center"><em>民族与宗教部常务副部长阮怀英（左一）、市人委会主席黎国峰（右一）向获表彰的市民族与宗教厅表示祝贺。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9372-1628-7799.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>民族与宗教部常务副部长阮怀英（左一）、市人委会主席黎国峰（右一）向获表彰的市民族与宗教厅表示祝贺。</em></p>
 
 在民族政策方面，该厅为市人委会参谋推动近4万名符合条件的少数民族同胞享有100%医疗保险补助。该政策自2027年1月1日起实施，每年经费约810亿元。同时，拨出5万2518亿元，协助9万1228名少数民族学生、学员及研究生支付学习费用；并向困难同胞提供援助，累计关照1万6867人次，耗资逾1亿2740万元。此外，表彰来自38个坊、乡的532名威信者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9379-1519-317.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9379-1519-317.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
 
 民族与宗教部与市领导祝贺市民族与宗教厅获表彰。
 
@@ -218,7 +242,7 @@
 
 2026年，各民族及宗教团体积极关怀社群，开展修建大团结屋、扶贫济困等慈善公益活动，弘扬团结互助、济世益人的精神，其中华人同胞亦有不少受惠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9380-17-1395.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9380-17-1395.jpeg?w=800&ssl=1&quality=75"></div>
 
 获民族与宗教部表彰的单位。
 
@@ -226,7 +250,7 @@
 
 同时，市人委会主席黎国峰建议该厅进一步增强工作主动性，继承和发挥民族特色优势及潜力，加强有威信者队伍建设，充分发挥其作用，创新工作方式，进一步提高工作效能，为本市经济社会发展作出更大贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9378-5395-3134.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9378-5395-3134.jpeg?w=800&ssl=1&quality=75"></div>
 
 获民族与宗教部表彰的单位。
 
@@ -234,7 +258,7 @@
 
 会议另一重点是推出胡志明市民族与宗教部门数字信息系统（HCM-ISERA）。该系统覆盖全市168个坊、乡及特区，整合民族、宗教、政策法规及数字化转型等资料，现有数据库包括2515个宗教场所、1682个信仰场所及532名有威信者等信息。系统设有宗教、民族、政策法规、数字化转型及人工智能虚拟助手等功能，为各级管理机关、宗教组织及民众提供资料查询、政策咨询和公共服务，推动数据共享及行政管理现代化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_21%2Fimg-9368-3127-6014.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_21/img-9368-3127-6014.jpeg?w=800&ssl=1&quality=75"></div>
 
 胡志明市民族与宗教信息系统正式启用仪式。
 
@@ -250,7 +274,7 @@
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -264,7 +288,7 @@
 
 据越通社报道，关于拐卖儿童的杜撰故事、摆拍的暴力视频、歪曲政策的虚假信息、行政区划调整假地图、金价暴跌谣言以及有关劳动者权益的不实信息等均可能迅速传播，引发社会恐慌，对民众生活造成负面影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so-1-1722-5791.jpg&q=75"></div><p align="center"><em>谅山学生以短剧形式普及防范网络诈骗知识。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-lang-son-bao-ve-tre-em-trong-ky-nguyen-so-1-1722-5791.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山学生以短剧形式普及防范网络诈骗知识。图：越通社</em></p>
 
 网络空间为人们沟通交流、共享知识、获取信息以及传播美好价值提供了巨大机遇。然而，数字平台传播速度快、覆盖范围广、互动性强等特点也正被部分用户利用来散布虚假信息。
 
@@ -296,7 +320,7 @@
 
 政府党委副书记、35号指委会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指委会、指委会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-50-5826.jpg&q=75"></div><p align="center"><em>potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-50-5826.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc.jpg</em></p>
 
 政府党委副书记、35号指委会常务副主任赖春林在会上发表讲话。图自越通社
 
@@ -445,40 +469,6 @@
 越南劳动总联合会将向党、国家及各部委提出建议，继续完善政策，改善投资环境，支持企业发展生产经营；加快社会住房、工人住房以及服务于劳动者生活的配套设施建设。同时，还将提高职业培训质量，促进劳动力供需对接，完善劳动法律，并加强对劳动、社会保险、劳动安全与卫生等政策落实情况的监督检查。
 
 標籤：越南劳动总联合会、越南日本企业协会、越南日本商工会议所（JCCI）、日本企业、劳动关系、社会住房、西贡解放日报
-
-
----
-### 苏林总书记、国家主席：在人民心中传播民兵自卫队“方星”战士形象
-
-*2026-12-21 19:27*
-
-据越通社报道，值越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，党中央军委、国防部在河内举行一等军功勋章授勋仪式暨民兵自卫队先进典型见面会。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/quan-uy-9992-4336.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席、中央军委书记苏林会见中央军委领导。图自越通社</em></p>
-
-党中央总书记、国家主席、中央军委书记苏林出席仪式并发言。
-
-1935年3月28日，党的第一次全国代表大会作出关于“自卫队”的《决议》。经过90年建设、战斗和成长，民兵自卫队在质量、数量和编制装备方面全面发展，综合素质不断提高，满足新时期任务要求。
-
-仪式上，各先进典范分享了实践经验，牢牢掌握当地和居民情况，及时处理突发情况，保护居民区平安；在防灾减灾、搜救中走在前列；积极开展群众工作，支持优抚对象、困难户；严守纪律，将决胜竞赛运动传播到每个单位。
-
-苏林总书记、国家主席在仪式上对自卫民兵队的战绩给予充分肯定，并向他们颁发了一等军功勋章，表彰其在巩固全民国防防线、建设社会主义和保卫祖国中的突出贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/quan-uy-1-4961-3270.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>quan-uy-1.jpg</em></p>
-
-党中央总书记、国家主席、中央军委书记苏林与各位代表合影。图自越通社
-
-苏林总书记、国家主席强调，世界形势正快速、复杂、难以预测地变化。建设和保卫祖国、建设革命化、正规化、精锐化、现代化人民军队和强大、现代的全民国防防线与人民安全防线相结合，特别是新形势下牢固“民心防线”的任务，正对民兵自卫队提出越来越高要求。
-
-苏林总书记、国家主席建议民兵自卫队集中深入贯彻党关于军事、国防的主张路线，建设政治立场坚定、对祖国、党和国家及人民绝对忠诚的民兵自卫队，无愧于基层“祖国铁墙”。按照“强大、覆盖”方针集中建设民兵自卫队。
-
-苏林总书记、国家主席要求提高国防工作、国防和安全知识教育工作效率；重视干部培训，提升乡级军事党支部和民兵自卫队活动效果，满足新时期任务要求。
-
-苏林总书记、国家主席表示，今后国家快速、可持续发展事业非常需要全民族大团结力量，希望民兵自卫队伍继续修养、锻炼，成为基层各领域先锋战士；同全党、全民、全军成功建设和平、独立、富强、繁荣、文明、幸福的越南，牢牢保卫社会主义越南祖国。
-
-苏林总书记、国家主席建议中央军委、国防部、中央机关、各地方党委和政府继续关心，使民兵自卫队圆满完成各项任务作出更多贡献。
-
-標籤：越南、党中央总书记、国家主席、中央军委书记、苏林、民兵自卫队、越南人民军建军82周年、全民国防日37周年、国防部、党中央军委
 
 
 ---
@@ -704,13 +694,47 @@
 
 
 ---
+### 苏林总书记、国家主席：在人民心中传播民兵自卫队“方星”战士形象
+
+*2026-12-21 19:27*
+
+据越通社报道，值越南人民军建军82周年（1944年12月22日—2026年12月22日）和全民国防日37周年（1989年12月22日—2026年12月22日）之际，12月21日下午，党中央军委、国防部在河内举行一等军功勋章授勋仪式暨民兵自卫队先进典型见面会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fquan-uy-9992-4336.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席、中央军委书记苏林会见中央军委领导。图自越通社</em></p>
+
+党中央总书记、国家主席、中央军委书记苏林出席仪式并发言。
+
+1935年3月28日，党的第一次全国代表大会作出关于“自卫队”的《决议》。经过90年建设、战斗和成长，民兵自卫队在质量、数量和编制装备方面全面发展，综合素质不断提高，满足新时期任务要求。
+
+仪式上，各先进典范分享了实践经验，牢牢掌握当地和居民情况，及时处理突发情况，保护居民区平安；在防灾减灾、搜救中走在前列；积极开展群众工作，支持优抚对象、困难户；严守纪律，将决胜竞赛运动传播到每个单位。
+
+苏林总书记、国家主席在仪式上对自卫民兵队的战绩给予充分肯定，并向他们颁发了一等军功勋章，表彰其在巩固全民国防防线、建设社会主义和保卫祖国中的突出贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fquan-uy-1-4961-3270.jpg&q=75"></div><p align="center"><em>quan-uy-1.jpg</em></p>
+
+党中央总书记、国家主席、中央军委书记苏林与各位代表合影。图自越通社
+
+苏林总书记、国家主席强调，世界形势正快速、复杂、难以预测地变化。建设和保卫祖国、建设革命化、正规化、精锐化、现代化人民军队和强大、现代的全民国防防线与人民安全防线相结合，特别是新形势下牢固“民心防线”的任务，正对民兵自卫队提出越来越高要求。
+
+苏林总书记、国家主席建议民兵自卫队集中深入贯彻党关于军事、国防的主张路线，建设政治立场坚定、对祖国、党和国家及人民绝对忠诚的民兵自卫队，无愧于基层“祖国铁墙”。按照“强大、覆盖”方针集中建设民兵自卫队。
+
+苏林总书记、国家主席要求提高国防工作、国防和安全知识教育工作效率；重视干部培训，提升乡级军事党支部和民兵自卫队活动效果，满足新时期任务要求。
+
+苏林总书记、国家主席表示，今后国家快速、可持续发展事业非常需要全民族大团结力量，希望民兵自卫队伍继续修养、锻炼，成为基层各领域先锋战士；同全党、全民、全军成功建设和平、独立、富强、繁荣、文明、幸福的越南，牢牢保卫社会主义越南祖国。
+
+苏林总书记、国家主席建议中央军委、国防部、中央机关、各地方党委和政府继续关心，使民兵自卫队圆满完成各项任务作出更多贡献。
+
+標籤：越南、党中央总书记、国家主席、中央军委书记、苏林、民兵自卫队、越南人民军建军82周年、全民国防日37周年、国防部、党中央军委
+
+
+---
 ### 2027年起，每年11月23日和24日下龙湾将免门票
 
 *2026-12-21 19:03*
 
 据越通社报道，根据广宁市人民议会新通过的决议，国内外游客每年11月23日和24日可免费游览下龙湾、拜子龙湾以及广宁部分旅游景点和博物馆。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long-9215251-6282-4991.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>世界自然遗产——下龙湾汇聚越南自然奇观的瑰丽之地。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long-9215251-6282-4991.jpg&q=75"></div><p align="center"><em>世界自然遗产——下龙湾汇聚越南自然奇观的瑰丽之地。图自越通社</em></p>
 
 该政策在《关于广宁市文化、体育与旅游领域收费标准、征收、缴纳、管理和使用制度的2026年第12号《决议》中作出规定。该决议于2026年12月8日通过，自2026年12月18日起正式生效。
 
@@ -732,13 +756,13 @@
 
 12月21日下午，值2026年圣诞节及2027年元旦即将来临之际，由党中央委员、胡志明市市委副书记、市人民议会主席武文明率领的胡志明市市委、市人民议会、市人委会、市越南祖国阵线委员会代表团已前往越南南方基督教会走访慰问并致以节日祝贺。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/anh-chu-tich-hdnd-tphcm-vo-van-minh-lam-truong-doan-tham-chuc-mung-hoi-thanh-tin-lanh-viet-nam-mien-nam-9078-1092.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人民议会主席武文明率团走访慰问越南南方基督教会。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-chu-tich-hdnd-tphcm-vo-van-minh-lam-truong-doan-tham-chuc-mung-hoi-thanh-tin-lanh-viet-nam-mien-nam-9078-1092.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明率团走访慰问越南南方基督教会。图：越勇</em></p>
 
 在走访慰问期间，市人民议会主席武文明祝愿各位牧师及家属度过一个平安祥和的圣诞佳节，新年身体健康、幸福安康。他同时祝贺越南南方基督教会成功召开代表大会，并祝贺阮友平牧师荣任会长。
 
 谈及胡志明市的发展情况，武文明同志表示，2026年全市社经发展取得多项积极成果，其中经济增长实现两位数增长，财政预算收入突破1000万亿元；多个重点工程和投资项目集中推进落实。市人民议会主席指出，这些成绩凝聚着全市各阶层人民的共同努力，其中包括各宗教同胞和各民族同胞携手共建城市的积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/1-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-7799-6178.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F1-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-7799-6178.jpg&q=75"></div><p align="center"><em>1-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
 
 市人民议会主席武文明与越南南方基督教会会长阮友平牧师亲切交谈。图：越勇
 
@@ -746,7 +770,7 @@
 
 武文明同志强调，胡志明市领导班子希望继续与基督教会保持密切联系、携手同行，本着共同履行对城市发展责任的精神，随时倾听、分享并协助解决教会活动过程中出现的实际困难与问题。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/2-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-6159-8486.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F2-chu-tich-hdnd-tphcm-vo-van-minh-tro-chuyen-cung-muc-su-nguyen-huu-binh-hoi-truong-hoi-thanh-tin-lanh-viet-nam-mien-nam-6159-8486.jpg&q=75"></div><p align="center"><em>2-Chủ tịch HĐND TPHCM Võ Văn Minh trò chuyện cùng Mục sư Nguyễn Hữu Bình, Hội trưởng Hội Thánh Tin lành Việt Nam (miền Nam).jpg</em></p>
 
 ﻿胡志明市人民议会主席武文明与越南南方基督教会会长阮友平牧师亲切交谈。图：越勇
 
@@ -762,7 +786,7 @@
 
 据越通社报道，12月21日，党中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/untitled-3078-73.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府副总理潘文江造访各宗教组织并致以圣诞节祝福</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Funtitled-3078-73.jpg&q=75"></div><p align="center"><em>政府副总理潘文江造访各宗教组织并致以圣诞节祝福</em></p>
 
 造访河内总教区总主教时，潘文江大将代表党和国家领导人向越南主教理事会副主席、河内总教区总主教武文天和各位主教、神父、修士和天主教教友致以平安、欢乐、充满信心与幸福的圣诞祝福。他希望各位神职人员继续为教会和教友作出切实贡献，共同致力于建设日益繁荣富强的国家，让人民生活更加幸福美满。
 
@@ -820,7 +844,7 @@
 
 具体是，斯次公开的信息主要包括两项内容：核销营业执照税欠款以及核销滞纳金。其中，在核销营业执照税欠款方面，纳税人可查询2862、2863、2864项下的营业执照税欠款核销情况，以及4944项下相应产生的营业执照税滞纳金核销信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2F1-website-cua-cuc-thue-nang-cap-phien-ban-moi-bo-sung-mot-so-noi-dung-cong-khai-6497-8418.png&q=75"></div><p align="center"><em>1-Website của Cục Thuế nâng cấp phiên bản mới, bổ sung một số nội dung công khai.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/1-website-cua-cuc-thue-nang-cap-phien-ban-moi-bo-sung-mot-so-noi-dung-cong-khai-6497-8418.png?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Website của Cục Thuế nâng cấp phiên bản mới, bổ sung một số nội dung công khai.png</em></p>
 
 ﻿税务局网站完成新版升级，增设多项信息公开查询内容。图：截图
 
@@ -846,7 +870,7 @@
 
 据越通社报道，值2026年圣诞节之际，党中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会，向各位神职人士、教职人士、修道者以及全体天主教和福音教信教群众致以节日贺信，祝家家户户、人人皆迎一个平安、温暖、蒙受天主厚恩的圣诞节，并在民族大团结中紧密相连。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fkhong-khi-giang-sinh-2379-8860.jpg&q=75"></div><p align="center"><em>河内市圣诞节气氛十分浓厚。图自Vietnam+</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_21/khong-khi-giang-sinh-2379-8860.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>河内市圣诞节气氛十分浓厚。图自Vietnam+</em></p>
 
 裴氏明怀主席在贺信中表示，2026年是国家发生众多重大政治事件的一年，党“十四大”、第十六届国会及2026—2031年任期各级人民议会代表选举，以及越南祖国阵线第十一次全国代表大会均取得圆满成功。
 
@@ -857,44 +881,6 @@
 在国家迈入新发展纪元的背景下，越南祖国阵线中央委员会坚信并期望，凭借与民族同行的优良传统以及近年来取得的成果，各位神职人士以及天主教、福音教同胞将进一步弘扬人文价值，积极有效地投身于爱国竞赛运动，开展社会民生工作，关爱人民生活；齐心协力巩固民族大团结，同全党、全军、全国人民一道，建设富强、繁荣、文明、幸福的越南。
 
 標籤：越南、裴氏明怀、越南祖国阵线中央委员会、神职人士、教职人士、天主教、福音教、信教群众、党“十四大”、第十六届国会
-
-
----
-### 黎明兴总理：推动两级地方政府从顺畅运行迈向高效运转
-
-*2026-12-21 17:22*
-
-据越通社报道，政府总理黎明兴12月21日上午，在河内以线上线下相结合的方式出席内务部门2026年工作总结暨2027年任务部署会议，并与全国各省市连线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-nganh-noi-vu-6713-9662.jpg&q=75"></div><p align="center"><em>政府总理黎明兴出席内务部门2026年工作总结暨2027年任务部署会议。图自越通社</em></p>
-
-据会议报告，2026年，在工作量大、新任务多、难度大且复杂、对质量和进度要求高的背景下，内务部及内务部门发扬团结、责任精神，主动作为、雷厉风行、锐意创新，统筹推进各项交办任务，并取得了诸多重要成果。
-
-体制建设与完善工作取得诸多积极进展，逐步从管理思维向发展赋能思维有力转变，及时将党的路线方针政策制度化；机构精简与健全工作重点从精简机构数量转向提升调整后的运行效能、力度与实效；两级地方政府模式逐步完善，运行平稳顺畅。
-
-行政改革与数字化转型取得多项实质性成果，同革新管理方式、提升国家治理能力和为民服务质量紧密结合。简化行政手续与营商条件，降低合规时间与成本的工作得到坚持推进；国家级及专业数据库建设、联通、共享与开发利用逐步加快，助力提升公开透明度，为民众和企业带来便利。
-
-在听取与会代表意见后并发表指导性讲话后，黎明兴总理评价称，内务工作在构建国家治理体系、建设现代化行政体系、发挥人力资源作用以及保障可持续、包容性社会保障方面具有特别重要的地位。
-
-黎明兴总理明确指出，2026年整个内务部门集中精力完善并提升机构调整后的运行质量，尤其是基层组织机构。在工作量大、新问题多、复杂且无先例可循的条件下，内务部门以极高的努力和决心履行交办任务，主动建言献策并协调解决多项紧迫问题，并取得了诸多重要且较为全面的成果。
-
-基本赞同内务部的报告及各项发言意见，黎明兴总理对内务干部、公务员队伍，尤其是基层队伍的努力、奉献与责任意识予以肯定、奖励和高度评价，赞赏整个内务部门在2026年取得的令人自豪的成果，并指出这些积极成果为全国的整体成就作出了极为重要的贡献。
-
-彻底解决分权与工作岗位设置规定中的堵点与不足
-
-高度评价内务部门取得积极成果的同时，黎明兴总理也坦诚指出了部分存在的问题与不足。黎明兴总理要求内务部高度重视党建工作，将建党整党工作同部门建设及提升公务执行质量紧密结合，压实一把手示范引领责任，严明纪律规矩，加强检查监督，深入推进反腐败、反浪费、反消极现象工作。
-
-黎明兴总理强调，必须奋力拼搏、坚决推进，在立法与执法中实现实质性转变；集中资源建言献策、统筹出台各项文件，彻底解决有关职能、任务、权力下放及工作岗位设置法律法规中的堵点与不足；集中推动两级地方政府从顺畅运行迈向高效运转；持续完善组织机构与编制管理，从源头上革新干部、公务员、事业单位人员管理机制以及引进、重用人才的政策。
-
-黎明兴总理同时指出，要聚焦采取极其具体且强有力的举措发展劳动力市场、大力提升劳动生产率，完善薪酬政策与社会保险制度。
-
-黎明兴总理明确指出，必须全面、高效地推进行政改革与数字化转型，革新基于数据的治理方式；发挥作为政府行政改革与行政手续常设机构的职能作用，与各部委、行业和地方协同，坚决促进流程重组，切实削减行政手续、营商条件、合规成本及不必要的中间环节。
-
-黎明兴总理强调，内务部及内务部门的责任在于积极建言献策并推进机构调整后的运行，特别是精简、高效运转的基层机构；革新干部工作，实质性完善岗位设置体系与编制管理；切实落实优抚政策，发展劳动力市场，确保全面、包容、可持续的社会保障。这是党、国家和人民赋予内务部门的极其重要的重任。
-
-凭借80多年建设与发展的光荣传统，黎明兴总理相信内务部门将继续团结一心、勇毅前行、锐意创新，出色完成各项任务，在2027年取得更多成就，为新发展阶段国家建设事业作出更加卓越的贡献。
-
-標籤：越南、政府总理、黎明兴、内务部、两级地方政府、分权、权力下放、干部、公务员、反腐败
 
 
 ---

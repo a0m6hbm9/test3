@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-21T22:57:57+00:00</updated>
+  <updated>2026-12-21T23:36:35+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020</id>
+    <title>Murphy and Konstas called into Aussie Test squad after injuries</title>
+    <updated>2026-12-21T23:36:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020"/>
+    <summary>Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.</summary>
+    <category term="Sport"/>
+    <published>2026-12-21T23:36:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792</id>
     <title>More than 330 older Victorians stranded in hospital</title>
@@ -29,7 +40,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/top-end-christmas-day-humid-rain-bom-monsoon/107523954</id>
-    <title>Christmas Day to bring humid, stormy weather to Top End, BOM says</title>
+    <title>BOM predicts wet Christmas for Darwin as 'monsoon-like conditions' begin</title>
     <updated>2026-12-21T22:36:38+00:00</updated>
     <author>
       <name>Roxanne Fitzgerald</name>
@@ -318,7 +329,7 @@ Follow the day's financial news and insights from our specialist business report
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274</id>
-    <title>Fire bans across most of SA today, as overnight records broken</title>
+    <title>Thousands without power amid catastrophic fire danger day</title>
     <updated>2026-12-21T19:11:01+00:00</updated>
     <author>
       <name>Matthew Ward Agius and George Yankovich</name>
@@ -360,23 +371,5 @@ Follow the day's financial news and insights from our specialist business report
     <category term="Extreme Weather Events"/>
     <category term="Heatwaves"/>
     <published>2026-12-21T18:57:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/visitor-visas-refused-to-family-members-in-iran/107507564</id>
-    <title>Home Affairs appears to use incomplete template letter in visa rejection notice</title>
-    <updated>2026-12-21T18:54:03+00:00</updated>
-    <author>
-      <name>Doug Dingwall</name>
-    </author>
-    <content type="html"><![CDATA[<p>Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/visitor-visas-refused-to-family-members-in-iran/107507564"/>
-    <summary>Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.</summary>
-    <category term="Immigration"/>
-    <category term="Government"/>
-    <category term="Government and Politics"/>
-    <category term="World Politics"/>
-    <category term="Family and Relationships"/>
-    <published>2026-12-21T18:54:03+00:00</published>
   </entry>
 </feed>

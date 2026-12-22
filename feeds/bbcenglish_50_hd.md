@@ -246,7 +246,7 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Self, 17, wins thriller but Aspinall out
+### Self, 17, wins thriller but Aspinall out of Worlds
 
 *2026-12-21 23:15*
 

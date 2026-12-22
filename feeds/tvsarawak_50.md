@@ -150,34 +150,6 @@ Berita lanjut menyusul. – TVS.
 
 
 ---
-### Arsenal bermandi peluh tewaskan kelab tangga ke-20 liga
-
-*2026-12-20 23:11｜更新：2026-12-21 07:12｜Luqman Muhammad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261220__E33N8VD__v1__HighRes__FblEngPrArsenalManUtd.jpg&q=75"></div>
-
-LONDON, 21 Dis: Pendahulu Liga Perdana Inggeris (EPL), Arsenal, terpaksa berhempas pulas sebelum mengesahkan kemenangan 3-2 ke atas Manchester United dalam aksi mendebarkan di Stadium Emirates, awal pagi tadi.
-
-Kemenangan itu menyaksikan skuad kendalian Mikel Arteta terus mengukuhkan kedudukan di puncak liga, meskipun berdepan tentangan sengit daripada pasukan yang menghuni tangga ke-20.
-
-Arsenal terlebih dahulu membuka jaringan menerusi Christos Tzolis pada minit ketujuh sebelum Piero Hincapie menggandakan kelebihan pada minit ke-32.
-
-Bagaimanapun, Manchester United kembali menghidupkan peluang apabila Bruno Fernandes menyempurnakan sepakan penalti pada masa kecederaan babak pertama untuk merapatkan kedudukan sebelum rehat.
-
-Memasuki babak kedua, Kai Havertz melebarkan semula kelebihan Arsenal menerusi jaringan pada minit ke-49.
-
-Namun, Fernandes sekali lagi mencetak nama sebagai penjaring empat minit kemudian untuk menjadikan kedudukan 3-2.
-
-Walaupun berusaha memburu gol penyamaan, Manchester United gagal memanfaatkan baki perlawanan untuk mengelak kekalahan, sekali gus menyaksikan Arsenal mengutip tiga mata penting di laman sendiri.
-
-Dalam perkembangan lain, keputusan seri 2-2 Crystal Palace ketika menentang Sunderland pada aksi lebih awal menyaksikan Palace keluar daripada kedudukan tercorot, sekali gus memintas Manchester United.
-
-United kini ketinggalan dua mata daripada zon selamat, berdepan risiko tersingkir daripada Liga Perdana Inggeris buat kali pertama sejak 1974 sekiranya gagal memperbaiki kedudukan mereka dalam saingan liga musim ini.
-
-Sementara itu, Arsenal terus mengungguli carta liga dengan 37 mata, lima mata di hadapan Manchester City yang menghuni tangga kedua.-TVS
-
-
----
 ### Pendirian GPS berhubung politik Persekutuan diumum tidak lama lagi
 
 *2026-12-21 12:18｜Nur Suhaida Muliyono*
@@ -214,7 +186,7 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 
 *2026-12-21 04:31｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-21T111300.967.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-21T111300.967.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日讯）针对国阵宣布撤回对团结政府的支持，国阵两名领袖拿督斯里佐哈利阿都甘尼及拿督斯里阿末马斯兰今日受询时，均不愿进一步置评。
 
@@ -231,6 +203,30 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 较早前，国阵主席拿督斯里阿末扎希宣布，国阵决定不再支持团结政府，并撤回对首相拿督斯里安华的信任。
 
 他同时宣布，所有来自国阵的内阁部长及副部长将辞去各自职务。
+
+
+---
+### AirBorneo nafi naikkan harga tambang kelas ekonomi Kuching-KL
+
+*2026-12-21 01:39｜Amirah Shawel*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/airborneo-klia.jpg-e1784538065437.jpeg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 21 Dis: AirBorneo mengesahkan tambang penerbangan kelas Ekonomi bagi laluan Kuching–Kuala Lumpur kekal pada RM374.88 dan tidak mengalami sebarang kenaikan, meskipun dalam tempoh musim perayaan.
+
+Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin memaklumkan harga tambang mencecah ribuan yang tular adalah bagi kelas penerbangan perniagaan sahaja.
+
+Menurutnya, tiket penerbangan kelas ekonomi bagi laluan tersebut telah habis ditempah awal oleh pelanggan AirBorneo.
+
+“Harga tiket kelas Ekonomi (merangkumi semua caj) bagi laluan ini kekal pada kadar tetap, manakala harga tiket kelas Perniagaan kami pula adalah kompetitif berbanding harga pasaran,” katanya menerusi kenyataan.
+
+AirBorneo menegaskan bahawa harga tiket kelas Perniagaan tertakluk kepada penetapan harga pasaran dinamin, selaras dengan amalan industri.
+
+Menurut kenyataan, tambang kelas perniagaan juga kekal kompetitif berbanding tambang kelas sama bagi syarikat penerbangan lain bagi laluan sama.
+
+Beliau turut menggalakkan para penumpang untuk merancang perjalanan dan membuat tempahan yang lebih awal, terutama pada musim perayaan bagi mengelak sebarang kekecewaan.
+
+Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh tertentu termasuk penerbangan dari Kuching ke Kuala Lumpur dari 29 hingga 31 Disember serta dari Kuala Lumpur ke Kuching bermula 1 Januari 2027 setakat 20 Disember.-TVS
 
 
 ---
@@ -337,30 +333,6 @@ Beliau menegaskan, usaha mendapatkan autonomi kesihatan bukan sesuatu yang boleh
 与此同时，沈桂贤也感谢副首相兼能源及水务转型部长拿督阿玛法迪拉尤索夫积极争取拨款，推动这项防洪工程的落实。
 
 他强调，联邦政府与砂政府必须进一步加强合作，通过落实防洪基础设施建设，有效降低水灾风险，保障居民的生命及财产安全。
-
-
----
-### AirBorneo nafi naikkan harga tambang kelas ekonomi Kuching-KL
-
-*2026-12-21 01:39｜Amirah Shawel*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/airborneo-klia.jpg-e1784538065437.jpeg?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 21 Dis: AirBorneo mengesahkan tambang penerbangan kelas Ekonomi bagi laluan Kuching–Kuala Lumpur kekal pada RM374.88 dan tidak mengalami sebarang kenaikan, meskipun dalam tempoh musim perayaan.
-
-Ketua Pegawai Eksekutif AirBorneo, Megat Ardian Aminuddin memaklumkan harga tambang mencecah ribuan yang tular adalah bagi kelas penerbangan perniagaan sahaja.
-
-Menurutnya, tiket penerbangan kelas ekonomi bagi laluan tersebut telah habis ditempah awal oleh pelanggan AirBorneo.
-
-“Harga tiket kelas Ekonomi (merangkumi semua caj) bagi laluan ini kekal pada kadar tetap, manakala harga tiket kelas Perniagaan kami pula adalah kompetitif berbanding harga pasaran,” katanya menerusi kenyataan.
-
-AirBorneo menegaskan bahawa harga tiket kelas Perniagaan tertakluk kepada penetapan harga pasaran dinamin, selaras dengan amalan industri.
-
-Menurut kenyataan, tambang kelas perniagaan juga kekal kompetitif berbanding tambang kelas sama bagi syarikat penerbangan lain bagi laluan sama.
-
-Beliau turut menggalakkan para penumpang untuk merancang perjalanan dan membuat tempahan yang lebih awal, terutama pada musim perayaan bagi mengelak sebarang kekecewaan.
-
-Menurut kenyataan, tempat duduk kelas ekonomi masih tersedia pada tarikh-tarikh tertentu termasuk penerbangan dari Kuching ke Kuala Lumpur dari 29 hingga 31 Disember serta dari Kuala Lumpur ke Kuching bermula 1 Januari 2027 setakat 20 Disember.-TVS
 
 
 ---

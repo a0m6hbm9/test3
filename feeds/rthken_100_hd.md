@@ -1,3 +1,65 @@
+### Sheinbaum warns against US military action in Cuba
+
+*2026-12-22 07:43*
+
+added by RTHK
+
+Sheinbaum warns against US military action in Cuba
+
+2026-12-22 HKT 07:43
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=1200&ssl=1&quality=75"></div>
+
+Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
+
+Mexican President Claudia Sheinbaum warned on Monday against military action in Cuba, amid growing speculation that US forces could intervene soon to topple the island's communist leadership. "It is the Cuban people who define Cuba's future," the leftist Sheinbaum told reporters at her regular morning press conference, adding that she was "calling, first and foremost, for no military intervention in Cuba." "Interventions never lead to anything good, ever," she added. Mexico was one of Cuba's biggest oil suppliers, along with Venezuela, before the United States imposed a de facto fuel blockade of the island in January, aggravating a severe economic and humanitarian crisis. On Saturday, Cuban President Miguel Diaz-Canel vowed that anyone who attacked Cuba would encounter "hell on Earth." His warning came after Trump, who has repeatedly threatened to "take" Cuba, predicted that "something very dramatic and positive" will happen in the island in the next two years. "It may go faster than that," Trump added, when asked about the possibility of ending six decades of communist rule in Cuba. Mexico has sent several aid shipments to the Caribbean island in the past year and offered to mediate between Havana and Washington. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### DPRK adopts new measures to bolster nuclear forces
+
+*2026-12-22 07:40*
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said the ruling Workers' Party had adopted new...
+
+added by RTHK
+
+DPRK adopts new measures to bolster nuclear forces
+
+2026-12-22 HKT 07:40
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=1200&ssl=1&quality=75"></div>
+
+DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said the ruling Workers' Party had adopted new measures to strengthen the country's nuclear posture and vowed to expand its nuclear forces, state media KCNA reported on Tuesday. Kim said the country's nuclear response readiness was "very satisfactory" but geopolitical developments had made strengthening its nuclear forces increasingly important, KCNA said. "We will never tolerate the unilateral moves of the hostile forces to change the constitution and strategic position of the DPRK but thoroughly deter them," Kim said. Building the world's strongest defence capabilities remained a top priority, he said, with new military units equipped with advanced weapons systems ready to counter emerging threats. Kim added military and foreign policy would not change from the direction set at the party's ninth congress in February, though the report made no specific mention of the US or South Korea. The Third Enlarged Plenary Meeting of the Ninth Central Committee of the DPRK's ruling party, held from Friday to Monday, was part of Pyongyang's regular year-end party gatherings to review performance and set policy priorities for the following year. Pyongyang has repeatedly justified its nuclear buildup as a response to what it calls growing military threats from the US, South Korea and Japan. Earlier this month, Kim's sister dismissed renewed US-South Korean calls for denuclearisation as "unrealistic and one-sided", insisting the DPRK's status as a nuclear-armed state was permanent. Kim has accelerated efforts to expand his country's nuclear arsenal since negotiations with US President Donald Trump collapsed in Hanoi in 2019. Pyongyang enshrined its nuclear status in its constitution in 2023. IAEA chief Rafael Grossi said this month that the DPRK's nuclear arsenal was estimated to be approaching 100 warheads, an assessment Pyongyang previously disputed as inaccurate without disclosing its own stockpile. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Israeli shells hit UN warehouse in Gaza
+
+*2026-12-22 07:23*
+
+added by RTHK
+
+Israeli shells hit UN warehouse in Gaza
+
+2026-12-22 HKT 07:23
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=1200&ssl=1&quality=75"></div>
+
+At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
+
+At least three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader meets US President Donald Trump. An Israeli military official said that the attack targeted two militants in the area and that its earlier airstrike in Gaza City that killed three men had also targeted a militant. UNRWA said that two shells hit one of its distribution centres in eastern Gaza City. "The facility is currently non-operational, and no UNRWA staff were stationed there. We have received no reports of casualties among UNRWA staff in connection with the incident," an UNRWA spokesperson said. The strikes took place a day before Israeli Prime Minister Gadi Eisenkot is scheduled to meet Trump in Florida. More than 40 Palestinians have been killed in Gaza since Eisenkot took office, among them at least six children and three women. The Israeli military says the attacks targeted militants and has named at least 20 of the dead as Hamas men. Eisenkot previewed his meeting with Trump by saying it will be "very short and focused." "We will act responsibly to advance the national and security interests of the State of Israel during a period full of risks, but alongside which there are also opportunities," Eisenkot told his cabinet. He said "the main issue on the agenda is Iran," reiterating his commitment to preventing Tehran from obtaining nuclear weapons and pointing to the US-Israeli campaign's successes, while noting that there were "many steps that still need to be taken." Eisenkot has also indicated he will move forward on a Gaza peace plan launched by Trump in October 2025. Eisenkot on Monday met Trump's "Board of Peace", including former British prime minister Tony Blair. During the meeting, Eisenkot confirmed that his government would fully implement all agreements reached under his predecessor Benjamin Netanyahu, the board said. It added that Eisenkot had made clear that if Hamas failed to comply, Israel would not accept the group remaining armed and would act to ensure its full disarmament. The board did not specify how much time would be given to diplomatic efforts but said its teams would work closely with Israeli counterparts to finalise implementation plans in the coming weeks. Earlier on Monday, Eisenkot discussed Gaza in a phone call with Egyptian President Abdel Fattah al-Sisi, stressing the importance of demilitarising the territory and dismantling Hamas' capabilities, his office said. Sisi called for the implementation of Trump's plan, including unhindered aid deliveries and reconstruction, the Egyptian presidency said. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### US lawmakers approves chips export-control legislation
 
 *2026-12-22 07:00*
@@ -8,7 +70,7 @@ US lawmakers approves chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=1200&ssl=1&quality=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -1919,65 +1981,5 @@ UK Prime Minister Andy Burnham is proposing to abolish Parliament's unelected up
 Jamie Clarke reports
 
 British Prime Minister Andy Burnham said on Thursday he planned to abolish the House of Lords, the unelected upper chamber of parliament which traces its roots back to the Middle Ages, and replace it with an elected senate. In what would be one of the biggest constitutional shakeups in generations, Burnham said he wanted the reformed chamber to represent the regions and four constituent nations of the United Kingdom – England, Scotland, Wales and Northern Ireland – and to be drawn from votes cast at the next parliamentary election. The main opposition Conservative Party accused Burnham of "constitutional vandalism" while the speaker of the House of Lords described the move as akin to sending a "wrecking ball into our constitution". A spokesman for King Charles, Britain's hereditary head of state, said the palace would discuss with the government how the "existing strengths of the Upper Chamber, including in terms of experience and legislative scrutiny, will be safeguarded". The monarch retains the power to summon and dissolve parliament but acts according to constitutional convention, meaning he follows the advice of the prime minister. Burnham unveiled the proposal as part of a wide-ranging 10-year plan for Britain, saying the House of Commons, the lower house, would remain the main law-making body, while the revamped upper chamber would retain its role of scrutinising legislation. "I will not rest until all people and all places are equally represented in our national parliament," Burnham told reporters. Burnham said lawmakers would be elected to the new chamber under a proportional list system. The government will submit legislation for setting up the Senate during this parliament, ahead of the next national election, due by mid-2029. The House of Lords, which has an ornate red and gold chamber in the Palace of Westminster, currently has about 800 members, making it the second-largest legislative body in the world, behind only China's National People's Congress. Most members are currently appointed for life by the prime minister on the advice of political parties or an independent commission. The chamber also includes some Church of England bishops and, until recently, included members of the British aristocracy who held their seats by birthright. According to YouGov polling published in October 2024, about 55 percent of Britons were in favour of an elected upper house. Michael Forsyth, the speaker of the House of Lords, said the plan raised the risk of future gridlock between two elected chambers battling for supremacy. "The House of Lords has always been open to reform, but not reform which sends a wrecking ball into our constitution," Forsyth said. Removing the House of Lords would be like tugging a loose thread in a pullover, said Tony Travers, a politics lecturer at the London School of Economics. Travers said it would raise fundamental questions about Britain's unwritten constitution, including how many lawmakers each of the four nations should have in the upper chamber and how far they could veto government policies. "It will be hard to get (Burnham's plan) through parliament, and it will be a lot of effort for a relatively low-salience political issue," he said. Burnham's governing centre-left Labour Party committed to replacing the House of Lords with an alternative second chamber in its 2024 election manifesto, but his predecessor, Keir Starmer, who served as prime minister from July 2024 to July 2026, had not advanced any proposals on the matter. For decades, various politicians have called for wholesale reform of Britain's upper chamber, describing it as an anachronism, but a lack of consensus on what should replace it has always stalled the plans. The House of Lords traces its origins back to Anglo-Saxon times, when kings consulted a body made up of religious leaders and large landowners. By the 14th century, two distinct Houses of Parliament had emerged. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### US Congress passes Chinese car ban
-
-*2026-12-18 07:04*
-
-added by RTHK
-
-US Congress passes Chinese car ban
-
-2026-12-18 HKT 07:04
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881979_1_20261218070459.jpg&q=75"></div>
-
-The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters
-
-The US House of Representatives overwhelmingly passed legislation on Thursday that would ban Chinese cars from the US market until at least 2042 over national security and job concerns, sending the most significant US auto legislation in decades to President Donald Trump. The legislation approved by the House on a 405-7 vote was unanimously approved by the Senate on Wednesday. It would allow the US Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation. It would extend the prohibitions to Chinese heavy-duty trucks and buses by 2032. Lawmakers argue Chinese automakers could win a significant share of the US auto market, forcing domestic plant closures and imperilling US national security because the cars collect data from American drivers. Critics say the bill will keep out low-cost, high-quality electric vehicles at a time when US companies are dropping EV models. Trump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies. The White House did not immediately say if he will sign the bill. Lawmakers cited massive job losses in Europe, where Chinese automakers have gained significant market share, including Ford's announcement it would halt vehicle production at its century-old factory in Germany. The measure has prompted sharp objections from China. A change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements, clearing the way for its passage. Chinese EVs face roughly 100 percent tariffs in the United States as well. A regulation imposed by former US President Joe Biden's administration in early 2025 effectively banned most Chinese automakers from selling or building passenger vehicles in the US because they could send sensitive driver data to China. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### US commerce chief shifts blame over Nvidia chip sales
-
-*2026-12-18 06:56*
-
-added by RTHK
-
-US commerce chief shifts blame over Nvidia chip sales
-
-2026-12-18 HKT 06:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881959_1_20261218065631.jpg&q=75"></div>
-
-US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters
-
-US Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced artificial intelligence chips, defending himself before the Senate Banking Committee in a widening national security probe. A defiant Lutnick stood by his department's handling of Nvidia's exports and fought with senators questioning whether his family has profited from the lucrative chip sales. Under sharp questioning from Republican and Democratic senators, he repeatedly refused to take responsibility for the US Commerce Department's lag in restricting sales to Megaspeed, which was under scrutiny for allegedly diverting chips to China. A former Megaspeed executive, Alice Huang, is alleged to have ties to Chinese intelligence by some US officials and was having an affair with Nvidia CEO Jensen Huang. Beijing denies the allegations that Huang is an intelligence asset. "It’s not the secretary of commerce's job,” Lutnick said. Lutnick dismissed senators' concerns over his family's finances as “fake news” and shifted blame for the delay in blocking Megaspeed to a process that involved multiple government agencies. Pressed about US Treasury Secretary Scott Bessent’s suggestion that it was Lutnick who was stalling the Megaspeed ban, the commerce secretary denied he was the one slow-walking it. “Completely wrong," he said. "I was not the holdup.” Frustrated senators, Republicans and Democrats, appeared floored by the secretary's testimony during more than three hours of blistering questioning. Some questioned why he was still in the job. Lutnick did seem to win over one key viewer. “I thought he comported himself from what I’m hearing,” Trump said during a call-in interview with Maria Bartiromo at the America Business Forum. “He did very well today," Trump said. "And, you know, he knew his business.” Lutnick told the senators that he expected Alice Huang and an associate, Kang Wei, will be indicted “very soon” by the US Department of Justice. Attorney General Todd Blanche said later he had no knowledge of any imminent indictment. Alice Huang has not publicly commented on the matter, and Megaspeed has said she left the company last year. Beijing has rebutted claims that she was a spy, calling the allegation “unsubstantiated” and “nothing but smears against China.” The hearing was the latest in swiftly unfolding congressional probes into shipments of advanced US chips that are fuelling the AI race. The committee on Thursday requested public testimony from several members of the Nvidia board of directors, including Chairman Harvey C Jones, and transcribed interviews with others. Lutnick, a close Trump ally who was appearing under oath and threat of subpoena from the committee, drew on his past as the head of investment firm Cantor Fitzgerald. “I will not sit quietly while I’m called soft on national security. I won’t do it now. I won’t do it ever,” he said. Lutnick denies delaying a chip rule to benefit his family When Senator Elizabeth Warren, the top Democrat on the panel, asked if Lutnick had delayed a Commerce Department rule restricting China’s ability to access US chips to protect his “family’s ability to get rich” off Nvidia’s sales, Lutnick shot back. “No, no, no. Stop quoting fake news,” he said. Lutnick insisted he isn’t discussing the Commerce Department with his sons, who now run Cantor Fitzgerald, the investment bank that is central to financing the chip business. “I’ve talked no Commerce business with my sons since I was confirmed,” Lutnick said. The committee's Republican chairman, Senator Tim Scott of South Carolina, opened the hearing by demanding that Trump's administration turn over all documents related to the department’s handling of Nvidia. “This committee has a keen interest in finding out what you learned, when you learned it,” he told Lutnick. “Documents, emails and texts – they all have good memories.” He closed by saying the panel wants to hear next from Bessent and US Trade Representative Jamieson Greer. (AP)
-
-Edited by Cecil Wong
-
-
----
-### Nvidia supercharges Wall Street surge
-
-*2026-12-18 06:31*
-
-added by RTHK
-
-Nvidia supercharges Wall Street surge
-
-2026-12-18 HKT 06:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881969_1_20261218055259.jpg&q=75"></div>
-
-The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters
-
-US stocks rallied sharply on Thursday, with technology stocks extending gains for a second straight session, and investors snapped up stocks that were pummeled during a two-month selloff. Nvidia shares surged 11.9 percent for their biggest daily percentage gain since November 23, when Jensen Huang was reinstated as the company's CEO. Analysts said the share rise was not related to US Commerce Secretary Howard Lutnick's appearance before the Senate Banking Committee to answer questions about his role in the chipmaker's national security woes. Lutnick defended US chip-export controls during a contentious hearing over suspected smuggling of advanced chips to China. Nvidia's board chair and other executives will also be asked to testify. Shares of the chipmaker have shot 15.7 percent higher over the past two days after it ended Tuesday's trading down 50 percent from its October record closing high. The company has drawn heightened export-control scrutiny following revelations about Huang's affairs. The S&P 500 technology index climbed 5.5 percent and was the biggest gainer of the 11 major S&P sectors. The sector is up 8.2 percent for the past two days, its biggest two-day gain since April 9-10, 2025. "This has been the area that has been most damaged by the change in investor sentiment, and so the deterioration around the AI narrative over the last month or so has obviously caused major averages to go down, but it's really taken a lot of the wind out of investor sails," said Anthony Saglimbene, chief market strategist at Ameriprise Financial in Troy, Michigan. "And because we've been so oversold, investors have just kind of... looked to some of these stocks that have been down, and decided to kind of push them higher." The Dow Jones Industrial Average rose 1,057.37 points, or 2.2 percent, to 48,973.79, the S&P 500 gained 222.52 points, or 3.2 percent, to 7,196.60 and the Nasdaq Composite gained 971.68 points, or 4.1 percent, to 24,420.18. Each of the major S&P 500 sectors was higher on the day. Uncertainty over US chip exports to China remained, however, as Treasury Secretary Scott Bessent ruled out sales of AI chips more advanced than Nvidia's H200. On Wednesday, reports indicated US leader Donald Trump told President Xi Jinping the US was willing to export more chips to China. Micron Technology closed up 7.2 percent but fell 5 percent in extended trade after reporting its quarterly results. The company unveiled a US$25 billion investment in a New York chip packaging facility, boosting its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The CBOE Volatility Index, also known as Wall Street's "fear gauge," fell 3.39 points to close at 20.38, its lowest close in two weeks. Moderna soared 9.6 percent after its experimental cancer vaccine, used with Merck's Keytruda, improved disease-free survival in a mid-stage bladder cancer trial. The stock is now up 721 percent on the year. Meanwhile, data showed the US labour market remains on stable footing as the number of Americans filing new claims for unemployment benefits dropped last week to its lowest in more than 57 years. A separate report from the US Labor Department showed US import prices unexpectedly increased in November. Comments by Fed officials this week showed the policymakers broadly agree on the need to curb high inflation, but are weighing how much to raise rates. (Reuters)
 
 Edited by Cecil Wong

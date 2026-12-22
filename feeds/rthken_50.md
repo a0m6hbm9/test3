@@ -1,3 +1,65 @@
+### Sheinbaum warns against US military action in Cuba
+
+*2026-12-22 07:43*
+
+added by RTHK
+
+Sheinbaum warns against US military action in Cuba
+
+2026-12-22 HKT 07:43
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
+
+Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
+
+Mexican President Claudia Sheinbaum warned on Monday against military action in Cuba, amid growing speculation that US forces could intervene soon to topple the island's communist leadership. "It is the Cuban people who define Cuba's future," the leftist Sheinbaum told reporters at her regular morning press conference, adding that she was "calling, first and foremost, for no military intervention in Cuba." "Interventions never lead to anything good, ever," she added. Mexico was one of Cuba's biggest oil suppliers, along with Venezuela, before the United States imposed a de facto fuel blockade of the island in January, aggravating a severe economic and humanitarian crisis. On Saturday, Cuban President Miguel Diaz-Canel vowed that anyone who attacked Cuba would encounter "hell on Earth." His warning came after Trump, who has repeatedly threatened to "take" Cuba, predicted that "something very dramatic and positive" will happen in the island in the next two years. "It may go faster than that," Trump added, when asked about the possibility of ending six decades of communist rule in Cuba. Mexico has sent several aid shipments to the Caribbean island in the past year and offered to mediate between Havana and Washington. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### DPRK adopts new measures to bolster nuclear forces
+
+*2026-12-22 07:40*
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said the ruling Workers' Party had adopted new...
+
+added by RTHK
+
+DPRK adopts new measures to bolster nuclear forces
+
+2026-12-22 HKT 07:40
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
+
+DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said the ruling Workers' Party had adopted new measures to strengthen the country's nuclear posture and vowed to expand its nuclear forces, state media KCNA reported on Tuesday. Kim said the country's nuclear response readiness was "very satisfactory" but geopolitical developments had made strengthening its nuclear forces increasingly important, KCNA said. "We will never tolerate the unilateral moves of the hostile forces to change the constitution and strategic position of the DPRK but thoroughly deter them," Kim said. Building the world's strongest defence capabilities remained a top priority, he said, with new military units equipped with advanced weapons systems ready to counter emerging threats. Kim added military and foreign policy would not change from the direction set at the party's ninth congress in February, though the report made no specific mention of the US or South Korea. The Third Enlarged Plenary Meeting of the Ninth Central Committee of the DPRK's ruling party, held from Friday to Monday, was part of Pyongyang's regular year-end party gatherings to review performance and set policy priorities for the following year. Pyongyang has repeatedly justified its nuclear buildup as a response to what it calls growing military threats from the US, South Korea and Japan. Earlier this month, Kim's sister dismissed renewed US-South Korean calls for denuclearisation as "unrealistic and one-sided", insisting the DPRK's status as a nuclear-armed state was permanent. Kim has accelerated efforts to expand his country's nuclear arsenal since negotiations with US President Donald Trump collapsed in Hanoi in 2019. Pyongyang enshrined its nuclear status in its constitution in 2023. IAEA chief Rafael Grossi said this month that the DPRK's nuclear arsenal was estimated to be approaching 100 warheads, an assessment Pyongyang previously disputed as inaccurate without disclosing its own stockpile. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Israeli shells hit UN warehouse in Gaza
+
+*2026-12-22 07:23*
+
+added by RTHK
+
+Israeli shells hit UN warehouse in Gaza
+
+2026-12-22 HKT 07:23
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
+
+At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
+
+At least three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader meets US President Donald Trump. An Israeli military official said that the attack targeted two militants in the area and that its earlier airstrike in Gaza City that killed three men had also targeted a militant. UNRWA said that two shells hit one of its distribution centres in eastern Gaza City. "The facility is currently non-operational, and no UNRWA staff were stationed there. We have received no reports of casualties among UNRWA staff in connection with the incident," an UNRWA spokesperson said. The strikes took place a day before Israeli Prime Minister Gadi Eisenkot is scheduled to meet Trump in Florida. More than 40 Palestinians have been killed in Gaza since Eisenkot took office, among them at least six children and three women. The Israeli military says the attacks targeted militants and has named at least 20 of the dead as Hamas men. Eisenkot previewed his meeting with Trump by saying it will be "very short and focused." "We will act responsibly to advance the national and security interests of the State of Israel during a period full of risks, but alongside which there are also opportunities," Eisenkot told his cabinet. He said "the main issue on the agenda is Iran," reiterating his commitment to preventing Tehran from obtaining nuclear weapons and pointing to the US-Israeli campaign's successes, while noting that there were "many steps that still need to be taken." Eisenkot has also indicated he will move forward on a Gaza peace plan launched by Trump in October 2025. Eisenkot on Monday met Trump's "Board of Peace", including former British prime minister Tony Blair. During the meeting, Eisenkot confirmed that his government would fully implement all agreements reached under his predecessor Benjamin Netanyahu, the board said. It added that Eisenkot had made clear that if Hamas failed to comply, Israel would not accept the group remaining armed and would act to ensure its full disarmament. The board did not specify how much time would be given to diplomatic efforts but said its teams would work closely with Israeli counterparts to finalise implementation plans in the coming weeks. Earlier on Monday, Eisenkot discussed Gaza in a phone call with Egyptian President Abdel Fattah al-Sisi, stressing the importance of demilitarising the territory and dismantling Hamas' capabilities, his office said. Sisi called for the implementation of Trump's plan, including unhindered aid deliveries and reconstruction, the Egyptian presidency said. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### US lawmakers approves chips export-control legislation
 
 *2026-12-22 07:00*
@@ -8,7 +70,7 @@ US lawmakers approves chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=800&ssl=1&quality=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -923,63 +985,3 @@ Heavily-armed Israeli soldiers nab a Palestinian man during a West Bank raid. Fi
 The Trump administration moved to advance nearly US$7 billion in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times has reported, citing State Department documents. A spokesman for the department said the administration had moved ahead with notifying Congress of 13 arms sales cases, totaling US$7.775 billion, to four countries. "These sales, which were fully consulted with Congress, deliver important self-defence capabilities for key security partners worldwide and benefit our defence industrial base," the spokesman said in an email, without providing details about the proposed transfers. US senator Jeanne Shaheen, the ranking Democrat on the senate foreign relations committee, said in a statement: "I condemn the State Department's decision to disregard the concerns I have raised and to send US$6 billion in offensive weapons to Israel." US President Donald Trump is expected to meet Israel's new prime minister, Gadi Eisenkot, in Florida next week. The Times reported that the State Department formally notified Congress of the proposed transfers, including tens of thousands of heavy bombs and equipment used in airstrikes, citing the documents. The department also bypassed congressional approval to push through arms sales to the United Arab Emirates, El Salvador and Georgia, the newspaper said, citing a document and a US official. Shaheen called the decision "premature" and urged the administration to "immediately reverse course". "Waiting until the end of this Congress to blow through the longstanding holds that I have placed on these sales is the antithesis of transparency and a wholesale disregard for the critical role Congress plays in ensuring arms sales benefit the national security of the United States," she said. US public support for Israel has fallen, particularly among Democrats but also among Trump's fellow Republicans, over Israel's conduct in the war in Gaza and over the unpopular war Trump launched alongside Israel's then-prime minister, Benjamin Netanyahu, this year against Iran. (Reuters)
 
 Edited by Tony Sabine
-
-
----
-### US pushing for AI takeover of some air-traffic roles
-
-*2026-12-20 06:06*
-
-added by RTHK
-
-US pushing for AI takeover of some air-traffic roles
-
-2026-12-20 HKT 06:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882156_1_20261219172323.jpg&q=75"></div>
-
-A passenger airline jet on a landing approach for LaGuardia Airport in New York. File photo: Reuters
-
-US Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, according to a New York Times report. FAA administrator Bryan Bedford is spearheading the effort, which is in the early stages, the Times said, citing officials and an account of a recent meeting. There is no clear timeline for implementation, it added. According to the report, Chris Wilbanks, the deputy chief of the FAA's air traffic division, said last month that the agency intends to begin allowing AI to "direct aircraft at high altitudes," with human supervisors taking over "in emergencies or other unforeseen circumstances". The FAA has already begun using AI-powered systems including the Strategic Management of Airspace, Routes and Trajectories (Smart) and Flow Management Data and Services (FMDS) platforms. Smart, which was deployed nationwide on November 10, is an AI programme that provides rerouting recommendations to controllers to avoid weather and scheduling-related delays. The technology has raised safety concerns. "The use of artificial intelligence within Smart has rightfully raised serious questions about its reliability and safety benefits, particularly on its potential to interfere with decision-making by experienced air traffic controllers or to hallucinate safety-critical information," Democratic lawmakers said in a statement released by the House Committee on Transportation and Infrastructure in October. The FAA came under scrutiny in November following a nationwide ground stop that left hundreds of thousands of passengers in limbo and disrupted travel worldwide. The ground stop was blamed on a botched replacement of old copper wire communication lines, raising concerns about the country's ageing infrastructure. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Despite parts delays, carnival will open as scheduled
-
-*2026-12-19 22:21*
-
-added by RTHK
-
-Despite parts delays, carnival will open as scheduled
-
-2026-12-19 HKT 22:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882168_1_20261219222123.jpg&q=75"></div>
-
-Carnival organisers say the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. File photo: RTHK
-
-Organisers of the AIA Carnival said it will open at the Central harbourfront on Tuesday as scheduled, even though the amusement rides won't be ready. Shipping delays had pushed back the arrival of some ride components, and the Electrical and Mechanical Services Department announced on Friday that it would not be technically feasible to complete the approval work before the carnival's opening. In a statement, the organisers said extra technicians from around the world have been flown in to finish assembling and testing work, adding that they're working closely with the department. Organisers made it clear the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. They also said holders of tickets for the first three days of the carnival can get them automatically extended.
-
-Edited by Edmond Fong
-
-
----
-### Toll rises in Mediterranean migrant shipwreck
-
-*2026-12-19 21:31*
-
-added by RTHK
-
-Toll rises in Mediterranean migrant shipwreck
-
-2026-12-19 HKT 21:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882166_1_20261219213351.jpg&q=75"></div>
-
-Search and rescue staff look for survivors off Lampedusa. Photo: AFP
-
-The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said. The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing. The dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard. Police found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea. Thirty-two people survived, including four who were hospitalised, the coast guard said. Survivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51. Lampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe. Italian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling. Humanitarian rescue groups criticised Italy’s migration policies following the shipwreck. Giorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean. Meloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)
-
-Edited by Edmond Fong
