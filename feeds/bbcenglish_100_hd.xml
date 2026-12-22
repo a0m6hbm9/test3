@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T19:28:20+00:00</updated>
+  <updated>2026-12-22T20:04:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno"/>
     <summary>The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.</summary>
     <published>2026-12-22T15:18:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
+    <title>What we know about Ukraine's new ballistic missile</title>
+    <updated>2026-12-22T20:04:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine's President Zelensky claims their homemade ballistic missile hit a Russian target successfully for the first time.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
+    <summary>Ukraine's President Zelensky claims their homemade ballistic missile hit a Russian target successfully for the first time.</summary>
+    <published>2026-12-22T20:04:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
@@ -81,24 +91,14 @@
     <published>2026-12-22T12:51:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo</id>
-    <title>Bodycam shows parents pleading with boy, 14, to talk about murdering teenager</title>
-    <updated>2026-12-22T06:15:16+00:00</updated>
-    <content type="html"><![CDATA[<p>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo"/>
-    <summary>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.</summary>
-    <published>2026-12-22T06:15:16+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
     <title>Trump confirms deal to sell historic building near White House to his library foundation</title>
-    <updated>2026-12-22T18:59:35+00:00</updated>
+    <updated>2026-12-22T19:51:49+00:00</updated>
     <content type="html"><![CDATA[<p>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"/>
     <summary>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.</summary>
-    <published>2026-12-22T18:59:35+00:00</published>
+    <published>2026-12-22T19:51:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
@@ -231,6 +231,36 @@
     <published>2026-12-22T11:33:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
+    <title>New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
+    <updated>2026-12-22T14:07:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o"/>
+    <summary>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</summary>
+    <published>2026-12-22T14:07:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm2006njw6vjo</id>
+    <title>Deported foosball champ back in UK for Christmas</title>
+    <updated>2026-12-22T17:59:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm2006njw6vjo"/>
+    <summary>Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.</summary>
+    <published>2026-12-22T17:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo</id>
+    <title>Bodycam shows parents pleading with boy, 14, to talk about murdering teenager</title>
+    <updated>2026-12-22T06:15:16+00:00</updated>
+    <content type="html"><![CDATA[<p>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo"/>
+    <summary>The boy will be sentenced next year after being found guilty of Lilly Jones' murder.</summary>
+    <published>2026-12-22T06:15:16+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cjn55ze74y5vo</id>
     <title>Source of Mers virus cases in China remains unexplained</title>
     <updated>2026-12-22T18:28:47+00:00</updated>
@@ -239,16 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"/>
     <summary>No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.</summary>
     <published>2026-12-22T18:28:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o</id>
-    <title>Major Xbox outage resolved after gamers were unable to log in and play games</title>
-    <updated>2026-12-22T17:21:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Xbox said it was investigating and "working to get things back to normal as soon as possible".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"/>
-    <summary>Xbox said it was investigating and "working to get things back to normal as soon as possible".</summary>
-    <published>2026-12-22T17:21:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8755641ylxeo</id>
@@ -261,34 +281,14 @@
     <published>2026-12-22T18:26:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
-    <title>New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
-    <updated>2026-12-22T14:07:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+    <id>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o</id>
+    <title>Major Xbox outage resolved after gamers were unable to log in and play games</title>
+    <updated>2026-12-22T17:21:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Xbox said it was investigating and "working to get things back to normal as soon as possible".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o"/>
-    <summary>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</summary>
-    <published>2026-12-22T14:07:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck5yy3g28epgo</id>
-    <title>Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer</title>
-    <updated>2026-12-22T14:47:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck5yy3g28epgo"/>
-    <summary>Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.</summary>
-    <published>2026-12-22T14:47:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck0jjwgley8do</id>
-    <title>Jude Bellingham takes his nan to civic honour ceremony</title>
-    <updated>2026-12-22T17:29:46+00:00</updated>
-    <content type="html"><![CDATA[<p>The England star receives the freedom of Dudley at the Black Country Living Museum.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck0jjwgley8do"/>
-    <summary>The England star receives the freedom of Dudley at the Black Country Living Museum.</summary>
-    <published>2026-12-22T17:29:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o"/>
+    <summary>Xbox said it was investigating and "working to get things back to normal as soon as possible".</summary>
+    <published>2026-12-22T17:21:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -331,6 +331,16 @@
     <published>2026-12-22T18:46:10+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o</id>
+    <title>Man Utd consider move for England striker Toney</title>
+    <updated>2026-12-22T19:46:42+00:00</updated>
+    <content type="html"><![CDATA[<p>England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o"/>
+    <summary>England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.</summary>
+    <published>2026-12-22T19:46:42+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
     <title>Catchin' Sachin - predicting when Root might break run-scoring record</title>
     <updated>2026-12-22T07:53:04+00:00</updated>
@@ -349,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o"/>
     <summary>Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.</summary>
     <published>2026-12-22T18:54:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
-    <title>Hood sees off Noppert again to reach third round</title>
-    <updated>2026-12-22T17:56:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
-    <summary>Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.</summary>
-    <published>2026-12-22T17:56:11+00:00</published>
   </entry>
 </feed>

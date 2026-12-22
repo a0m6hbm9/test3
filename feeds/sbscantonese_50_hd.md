@@ -1,3 +1,11 @@
+### Bonus Practice: #125 Returning or exchanging an item (Med) - 【SBS學英語】重溫 125 集：點樣退款、換貨
+
+*2026-12-23 07:00*
+
+Practise speaking the dialogue from episode #125 Returning or exchanging an item. - 讓我們一同練習上星期在第 125 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese # #sbslearnenglish
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 22 日)
 
 *2026-12-22 18:29*
@@ -387,11 +395,3 @@ Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年
 *2026-12-16 16:37*
 
 Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷，至今仍揮之不去，但她從猶太教信仰及庫克群島文化根源中汲取力量，尋找希望。 #sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines
-
-
----
-### 聖誕節暗藏危機 一不小心變寵物「受難日」
-
-*2026-12-16 15:45*
-
-聖誕節普天同慶，但對家中寵物而言，背後可能暗藏危機。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -82,13 +82,13 @@ MIA „Rossiya Segodnya“
 
 俄气工业股份公司：预计到2050年，中国天然气消费量将出现最显著的增长
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103153/27/1031532787_0:160:3073:1888_1920x0_80_0_0_f5889eeaa175d7dbccaee3c804630734.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄气工业股份公司：预计到2050年，中国天然气消费量将出现最显著的增长 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103153/27/1031532787_0:160:3073:1888_1920x0_80_0_0_75914ddf7791420bd1804c950b18c98c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄气工业股份公司：预计到2050年，中国天然气消费量将出现最显著的增长 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 俄罗斯天然气工业股份公司（Gazprom）报告预计，到2050年中国天然气消费量将最为显著，俄罗斯正在增加对中华天然气供应。
 
 报告指出：“俄罗斯天然气工业股份公司正持续加强与全球南方国家的合作；到2050年，这些国家预计将占全球天然气需求的约70%。预计中国消费量将出现最显著的增长。俄罗斯对中国的管道天然气供应量正在逐年增加。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/03/18/1040251727_0:478:2730:1570_1920x0_80_0_0_d8a8c1ef6bc62c4284fd9f3fb2291378.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟天然气库存不到两周减少逾 8% - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/03/18/1040251727_0:478:2730:1570_1920x0_80_0_0_45f06e24ef831a9230cd6495df5d9bb5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟天然气库存不到两周减少逾 8% - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -782,7 +782,7 @@ MIA „Rossiya Segodnya“
 
 博尔津科强调，普列奥布拉任斯基大桥早在苏联时期修建时就采用了所谓的三倍安全系数，而第聂伯河至今仍是乌克兰境内的重要分界线。他认为，如果早在2022年就摧毁第聂伯河上所有关键的过河通道，解放顿涅茨克人民共和国和卢甘斯克人民共和国的行动本可以更加从容、更加顺利。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -808,7 +808,7 @@ MIA „Rossiya Segodnya“
 
 战报指出，俄军“第聂伯”军队集团部队继续消灭在扎波罗热州基洛沃居民点被包围的敌军，挫败了乌军在扎波罗热州奥达罗夫卡居民点的突围企图。过去一昼夜，乌军在该方向损失达20名军人、4辆汽车和2座电子战站。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -1466,6 +1466,68 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 俄罗斯国防部：防空部队一日内击落94架乌克兰无人机
+
+*2026-12-23 04:23｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科电 俄罗斯国防部12月22日称，防空部队12月22日一天内击落94架乌克兰无人机。
+
+国防部发布消息表示：“莫斯科时间上午8点至晚上8点，执勤防空部队在别尔哥罗德州、弗拉基米尔州、卡卢加州、库尔斯克州、奥廖尔州、梁赞州、图拉州和莫斯科州上空摧毁了94架乌克兰固定翼。”
+
+此前，俄罗斯国防部12月22日表示，俄防空系统过去一昼夜摧毁536架无人机。
+
+消息显示：“防空系统击落536架固定翼无人机。”
+
+此外，俄军过去一昼夜还对乌军使用的能源设施、交通设施、无人机生产车间及存放地，以及乌军部队和外国雇佣军在144个地区的临时部署点实施打击。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/15/1053541615_0:146:1900:906_1920x0_80_0_0_7f113a5673cb97d5cf7cd77921c48798.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯防空系统 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+俄罗斯国防部：防空部队一日内击落四架乌克兰无人机
+
+標籤：军事、俄罗斯、乌克兰、无人机
+
+
+---
+### 佩斯科夫：俄罗斯希望下一轮三方会谈将在新年后举行
+
+*2026-12-23 04:10｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+佩斯科夫：俄罗斯希望下一轮三方会谈将在新年后举行
+
+俄罗斯卫星通讯社圣彼得堡电 俄罗斯总统新闻秘书德米特里·佩斯科夫表示，莫斯科希望下一轮俄罗斯、美国和乌克兰参与的三方会谈能在新年假期结束后举行。 2026年12月23日, 俄罗斯卫星通讯社
+
+2026-12-23T04:10+0800
+
+佩斯科夫说：“我们希望新年假期后会举行下一轮谈判。至少俄罗斯对此持开放态度。我们这里说的是三方谈判”。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+国际, 俄罗斯, 美国, 乌克兰, 会谈
+
+© Sputnik / Grigory Sysoev
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/17/1074774907_6:726:2100:1904_1920x0_80_0_0_9852127fa32b14b1183a5182345bde46.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯、美国及乌克兰国旗 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄罗斯卫星通讯社圣彼得堡电 俄罗斯总统新闻秘书德米特里·佩斯科夫表示，莫斯科希望下一轮俄罗斯、美国和乌克兰参与的三方会谈能在新年假期结束后举行。
+
+佩斯科夫说：“我们希望新年假期后会举行下一轮。至少俄罗斯对此持开放态度。我们这里说的是三方谈判”。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/11/1069818665_0:226:1280:738_1920x0_80_0_0_42c72619d09c07fdc2e05d61b9d35fb4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄美乌三方谈判在日内瓦开始 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+
+俄总统新闻秘书：俄罗斯对在俄美乌三方框架内开展工作持开放态度
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、俄罗斯、美国、乌克兰、会谈
+
+
+---
 ### 俄航天集团：国际空间站美国舱段事件没有对俄乘员组造成影响
 
 *2026-12-23 01:38｜俄罗斯卫星通讯社*
@@ -1478,7 +1540,7 @@ MIA „Rossiya Segodnya“
 
 为减轻系统负荷，专家暂时关闭了“和谐”号（Harmony）、“哥伦布”号（Columbus）和“希望”号（Kibo）实验舱内的非核心设备。空间站乘组人员切换了跨接管路，将负荷重新分配至正常运行的回路上。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0b/1034258691_0:284:2001:1084_1920x0_80_0_0_d8cd0a667080087424fa9d00dec83aac.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美国航天局将在月球测试用于月夜条件下月球站运行的技术 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0b/1034258691_0:284:2001:1084_1920x0_80_0_0_930ec50008b5bc36f6a428152031d024.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国航天局将在月球测试用于月夜条件下月球站运行的技术 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 美国航天局将在月球测试用于月夜条件下月球站运行的技术
 
@@ -1532,7 +1594,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫就进程进展对媒体说：“至于后续，我们拭目以待。目前大家可以看到，基辅政权没有表现出多大的灵活性。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:126:1025:536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A126%3A1025%3A536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄罗斯希望新年后继续进行乌问题三方谈判
 
@@ -1634,7 +1696,7 @@ MIA „Rossiya Segodnya“
 
 兰特拉托娃补充说，有记录显示，基辅政权代表对俄罗斯战俘施以电击酷刑，并在他们身上烙上三叉戟印记。她说：“你知道，就像纳粹分子在苏联时期战争期间给俄罗斯士兵打烙印一样，现在同样的法西斯行径正在重演。他们用特制的烙铁在这些士兵身上印上三叉戟标记。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/0a/1058298793_0:410:3072:1639_1920x0_80_0_0_3c6c66c075cf518491adda02c31314f7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/0a/1058298793_0:410:3072:1639_1920x0_80_0_0_224af3135cca665eac0877e51331b730.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验
 
@@ -1702,7 +1764,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Dmitry Astakhov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074231744_755:333:3108:1657_1920x0_80_0_0_0ec8f64568fb659b12eb9c1b7342991d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄总理米舒斯京 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074231744_755%3A333%3A3108%3A1657_1920x0_80_0_0_0ec8f64568fb659b12eb9c1b7342991d.jpg&q=75"></div><p align="center"><em>俄总理米舒斯京 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯总理米哈伊尔·米舒斯京表示，俄罗斯计划将人工智能（AI）技术应用于人民经济和生活的各个领域，为此需要强大的算力支撑。
 
@@ -1712,7 +1774,7 @@ MIA „Rossiya Segodnya“
 
 米舒斯京强调：“重要的是，基础设施建设速度要跟上需求快速增长的步伐。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/01/1057397672_0:307:3790:1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 俄外交部：联大通过俄罗斯提出的人工智能决议草案
 
@@ -1796,35 +1858,11 @@ MIA „Rossiya Segodnya“
 
 据俄罗斯国防部信息，新年和圣诞节期间，在特别军事行动区将实施停火。自莫斯科时间12月24日零时1分至12月26日零时1分天主教圣诞节期间、12月31日零时1分至2027年1月2日零时1分新年期间、2027年1月6日零时1分至1月8日零时1分东正教圣诞节期间，在整条前线上实施停火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F07%2F1065355168_0%3A390%3A3174%3A1660_1920x0_80_0_0_5a4ba21eec5bbbba95a3632a23701de5.jpg.webp&q=75"></div><p align="center"><em>克里米亚大桥 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/07/1065355168_0:390:3174:1660_1920x0_80_0_0_3602b1d3834becb91dbe81df30ce8943.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克里米亚大桥 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 等待克里米亚大桥恢复列车通行的人员正获得一切必要保障
 
 標籤：俄罗斯、乌克兰、乌克兰冲突、国际、克里米亚大桥
-
-
----
-### 俄人权事务代表：俄乌将开展向所有战俘发放新年包裹的行动
-
-*2026-12-22 17:23｜更新：2026-12-22 17:24｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月22日电 俄罗斯人权事务全权代表兰特拉托娃表示，俄罗斯与乌克兰将开展向所有战俘发放新年包裹的人道主义行动。
-
-兰特拉托娃在接受俄罗斯电视台采访时说：“我们（俄罗斯与乌克兰——编注）将在圣诞和新年节日开展发放包裹的大型人道主义行动，将为所有被俘的军人发放保暖衣物和食品。”
-
-她还指出，基辅为协商战俘交换名单制造困难，但俄罗斯愿意接回每一位俄罗斯战俘。
-
-表示，她与乌克兰人权事务专员卢比涅茨的对话是有建设性的。她说：“我们确实能够协商，尽管我们各自坚守自己国家的立场，但我们仍然竭力实现政治以外的人道主义行动。”
-
-此外，兰特拉托娃还表示，她提议在圣诞和新年节日向留在阿廖什基的人们送去人道主义物资，希望乌方能够支持该提议。
-
-兰特拉托娃补充道，乌克兰方面暂未回应在康斯坦丁诺夫卡开展人道主义行动的提议。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074689804_0:134:1024:544_1920x0_80_0_0_4c30905c6c8f983bb988e089f029588a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄人权事务专员：另有700名俄战俘有望在新年前回家 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-俄人权事务专员：另有700名俄战俘有望在新年前回家
-
-標籤：俄罗斯、乌克兰、国际
 
 
 ---
@@ -1886,7 +1924,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Ng Han Guan
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074476581_0:0:2501:1407_1920x0_80_0_0_cfd3a5c8e4dba9b2e5e2295b162ae433.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074476581_0:0:2501:1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月份俄罗斯继续减少中国啤酒进口，进口额较10月份下降25%，至403万美元。
 
@@ -1894,7 +1932,7 @@ MIA „Rossiya Segodnya“
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_26b8ff2ab9ac053dde09db8dbc451968.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1922,7 +1960,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaly Timkiv
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101995/52/1019955232_0:330:2872:1945_1920x0_80_0_0_0a8a9376a57cfb00ef11be7d329caa75.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101995/52/1019955232_0:330:2872:1945_1920x0_80_0_0_cb0965c5152dcd3760ad279411d89849.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，11月份俄罗斯对华大麦出口额达到创纪录的4590万美元。
 
@@ -1932,7 +1970,7 @@ MIA „Rossiya Segodnya“
 
 与此同时，玉米出口额下降超过一半，至170万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/02/1064316669_0:410:3072:1639_1920x0_80_0_0_59c83990e47077e3aa568e83a59d05fa.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A410%3A3072%3A1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg&q=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1966,7 +2004,7 @@ MIA „Rossiya Segodnya“
 
 11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2282,6 +2320,24 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 欧盟外交与安全政策高级代表解释其为何被拒绝参加乌克兰会谈
+
+*2026-12-23 04:00｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科电 欧盟外交与安全政策高级代表卡娅•卡拉斯声称，她被拒绝参与有关乌克兰问题的谈判，因为谈判桌上即便没有她，人数也已经足够多。
+
+卡拉斯在接受爱沙尼亚国家广播电视台（ERR）采访时，被问及有关方面如何向她解释其不应出席乌克兰问题谈判的原因，她表示：“得到的解释是，这是国家元首和政府首脑级别的问题，而且那里的与会人员已经足够多。”
+
+不过，她并未具体说明究竟是谁对她说了这番话。
+
+此前俄罗斯总统弗拉基米尔•普京表示，俄罗斯准备好就乌克兰问题展开对话，包括与的对话，但莫斯科需要弄清楚欧洲准备持什么立场进行谈判。他说，俄罗斯已通过外交渠道邀请欧洲人士前往莫斯科，以阐明他们对乌克兰问题的立场。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/08/1068764790_0:0:3072:1228_1920x0_80_0_0_8dd68d89de22fe52807df528910cc2eb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卡拉斯：若无欧盟援助 乌克兰早已投降 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
+
+標籤：国际、欧盟、乌克兰冲突、会谈
+
+
+---
 ### 美国航天局将在月球测试用于月夜条件下月球站运行的技术
 
 *2026-12-23 00:03｜俄罗斯卫星通讯社*
@@ -2364,7 +2420,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_0a54092d45852b9843564f931c571751.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_3e6f078ca60ab07eb613d04405357005.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔•普京表示，俄罗斯与欧亚经济联盟成员国98%以上的结算以本币进行，保护贸易免受全球政治经济负面趋势的影响。
 
@@ -2372,7 +2428,7 @@ MIA „Rossiya Segodnya“
 
 普京表示：“我们国家之间的几乎所有结算都以本国货币进行，因此，俄罗斯与五个成员国伙伴的贸易中，超过98%的结算以本币进行，这使我们能够可靠保护进出口业务免受全球政治经济负面趋势的影响。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:556:1461:1140_1920x0_80_0_0_b1269988a54cc81e6087b5f352db2b64.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:556:1461:1140_1920x0_80_0_0_e360f43df7f6ca9d90e8edafee662ef0.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元
 
@@ -2404,13 +2460,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Evgeniy Biyatov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101935/29/1019352990_5:0:995:557_1920x0_80_0_0_77f32a8e30dba567d7bac59357fc05b2.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟成员国主要食品已完全实现自给自足 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101935/29/1019352990_5:0:995:557_1920x0_80_0_0_752b4846a055b5c76e15a54050afbb99.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟成员国主要食品已完全实现自给自足 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔•普京表示，欧亚经济联盟成员国主要食品已完全实现自给自足。
 
 普京在扩大会议上表示：“五国食品自给率已超过93%，包括谷物、猪肉、家禽、鸡蛋、牛奶、糖和植物油在内的主要食品，我们完全能够满足自身需求，无需从第三国进口。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074770322_0:104:1280:616_1920x0_80_0_0_1c140e07251999dcea6aed33779db54c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有助于确保其成员国经济的稳定 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074770322_0:104:1280:616_1920x0_80_0_0_c9de6f0d04cfe7d82b1e40fd668a6bbc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有助于确保其成员国经济的稳定 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：欧亚经济联盟有助于确保其成员国经济的稳定
 
@@ -2560,26 +2616,8 @@ MIA „Rossiya Segodnya“
 
 她认为，此是“重要的一点，表明每个金砖国家成员国都认识到这一形式的重要性及其对未来世界秩序承担的责任”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F0a%2F11%2F1062099836_0%3A75%3A914%3A441_1920x0_80_0_0_388cfe9f14613a61863ca8a865adb599.jpg&q=75"></div><p align="center"><em>专家：有必要让金砖国家参与调解乌克兰问题，或许依靠这些国家的维和部队 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/0a/11/1062099836_0:75:914:441_1920x0_80_0_0_388cfe9f14613a61863ca8a865adb599.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：有必要让金砖国家参与调解乌克兰问题，或许依靠这些国家的维和部队 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 专家：有必要让金砖国家参与调解乌克兰问题，或许依靠这些国家的维和部队
 
 標籤：金砖国家、国际、证明
-
-
----
-### 欧委会：欧盟将于今日在900亿欧元贷款框架内向基辅拨款近100亿欧元
-
-*2026-12-22 19:41｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社布鲁塞尔12月22日电 欧盟委员会主席冯德莱恩表示，欧盟将于12月22日向乌克兰拨款近100亿欧元，这笔款项是此前商定的900亿欧元贷款的一部分；自2022年以来，欧盟向基辅提供的资金总额已经达到2660亿欧元。
-
-12月17日，欧委会表示，自2022年以来，欧盟及其成员国向乌克兰提供的资助总额为2562亿美元，其中包括俄罗斯被冻结资产产生的38亿欧元收入。欧盟2026-2027年向提供的900亿欧元贷款中，约600亿欧元用于乌克兰的军事需求，另外300亿欧元用于预算支持。
-
-此外，欧委会还提出2027年向基辅额外提供450亿欧元贷款。关于该提议的讨论停滞不前，计划在明年1月继续讨论。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F07%2F1073110555_0%3A293%3A3072%3A1522_1920x0_80_0_0_41acd29f3e33b2e4fa5b6d6c3c292694.jpg&q=75"></div><p align="center"><em>德国总理认为乌克兰冲突或在2027年春季结束 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-德国总理认为乌克兰冲突或在2027年春季结束
-
-標籤：欧盟、国际、乌克兰、贷款

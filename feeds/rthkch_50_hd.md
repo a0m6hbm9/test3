@@ -8,7 +8,7 @@ added by RTHK
 
 2026-12-23 HKT 03:27
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882516_1_20261223032852.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882516_1_20261223032852.jpg&q=75"></div>
 
 庫什納說美國的安全保障是一項重大而影響深遠的承諾。（路透社資料圖片）
 
@@ -26,7 +26,7 @@ added by RTHK
 
 2026-12-23 HKT 03:12
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882515_1_20261223031804.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>冬季風暴影響美國航空交通。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882515_1_20261223031804.jpg&q=75"></div><p align="center"><em>冬季風暴影響美國航空交通。（法新社）</em></p>
 
 冬季風暴吹襲美國部分地區，全美超過20萬戶仍然停電。根據電力監測網站，華盛頓州的情況最嚴重，近15萬戶停電，其次是俄勒岡州及加州。航班追蹤網站就顯示，聖誕節來臨前，過千美國境內及國際航班延誤或取消。 交通部長達菲說，政府預計本月23日是今個假期最繁忙的出行日，超過4萬9千班航機升降，運輸安全管理局已準備為多達1800萬名旅客安檢。他說就航空出行而言，今個假期的客運量將創下20年來新高。 這股風暴已重創美國西岸，並正移向中西部，預計平安夜吹襲東岸。根據氣象部門，全美大部分地區在本周餘下時間，均處於各類風暴警告之下，星期二將有一條強降雪帶，由密西西比河上游河谷延伸至大平原各州，艾奧瓦、內布拉斯加及堪薩斯州都可能受影響。明尼蘇達州及威斯康星州等中西部以北地區，星期三會落大雪。 編輯：羅宇光
 
@@ -42,7 +42,7 @@ added by RTHK
 
 2026-12-23 HKT 02:13
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882512_1_20261223022851.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882512_1_20261223022851.jpg&q=75"></div>
 
 澤連斯基指責敵人的目標無疑是摧毀所有橋樑。（路透社資料圖片）
 
@@ -60,7 +60,7 @@ added by RTHK
 
 2026-12-23 HKT 01:32
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882511_1_20261223022649.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882511_1_20261223022649.jpg&q=75"></div>
 
 炸藥廠爆炸事故已確認造成20人死亡。（路透社）
 
@@ -78,7 +78,7 @@ added by RTHK
 
 2026-12-23 HKT 00:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882510_1_20261223022431.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882510_1_20261223022431.jpg&q=75"></div>
 
 佩斯科夫指俄烏正磋商交換戰俘工作，準備就緒就可進行。（法新社資料圖片）
 
@@ -96,7 +96,7 @@ added by RTHK
 
 2026-12-23 HKT 00:38
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882509_1_20261223022233.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882509_1_20261223022233.jpg&q=75"></div>
 
 澤連斯基指導彈成功打擊俄羅斯軍事目標。（路透社資料圖片）
 
@@ -114,7 +114,7 @@ added by RTHK
 
 2026-12-23 HKT 00:28
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882506_1_20261223022041.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882506_1_20261223022041.jpg&q=75"></div>
 
 沙皮奇（海報右）被警方拘留。（法新社資料圖片）
 

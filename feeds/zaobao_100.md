@@ -1598,7 +1598,7 @@ AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
 
 安华同天晚些时候指出，国家元首已同意阿末扎希辞去副首相职务，并任命巫统副主席莫哈末卡立接任，同时保留包括国阵成员在内的部长和副部长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe449f3e6d75ef27ec010ea68fa0785e488bf0369de7c3f209baeb37380dff5d6&q=75"></div><p align="center"><em>陆兆福表态力挺安华 支持昌明政府完成任期</em></p>
 
@@ -3272,7 +3272,7 @@ Kimi K3.2 Flash支持长达100万词元（Token）的上下文，可直接处理
 
 德黑兰附近一个城镇星期天（20日）发生汽车爆炸事件，造成两人死亡。当地行政长官塔加维称，这是一起“涉及安全的事件”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c828a58b9200b9b88017b8629823b1e39133a926e1e3c8ff9208e07652c3a1d?w=800&ssl=1&quality=75"></div><p align="center"><em>金价高涨 黄金成伊朗突破美以封锁经济命脉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c828a58b9200b9b88017b8629823b1e39133a926e1e3c8ff9208e07652c3a1d&q=75"></div><p align="center"><em>金价高涨 黄金成伊朗突破美以封锁经济命脉</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
 

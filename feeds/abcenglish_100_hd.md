@@ -1,3 +1,23 @@
+### Historic 112-room governors' residence set for royal refurbishment
+
+*2026-12-22 20:01｜Justin Huntsdale and Brooke Chandler*
+
+Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is set for a royal makeover courtesy of The King's Foundation Australia.
+
+標籤：Monument and Heritage Site、Royalty、History
+
+
+---
+### Threat downgraded for fires near Ballarat
+
+*2026-12-22 19:49*
+
+People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
+
+標籤：Bushfires
+
+
+---
 ### Sam Kerr returns 'home' with new Chelsea deal six months after leaving
 
 *2026-12-22 19:43*
@@ -176,16 +196,6 @@ Australian children are dropping out of community sport before they even reach t
 
 
 ---
-### Every federal MP to receive duress alarm and home security
-
-*2026-12-22 18:00｜Clare Armstrong*
-
-Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
-
-標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
 ### How a scammer turned undercover informant
 
 *2026-12-22 18:00｜Julian Fell and Gina McKeon*
@@ -193,6 +203,16 @@ Every federal MP and senator will be equipped with a personal duress alarm under
 "Daniel Walker" convinced Australians to invest in a scam, then became a witness in an Australian court case.
 
 標籤：Scams and Fraud、Internet、International Law
+
+
+---
+### Every federal MP to receive duress alarm and home security
+
+*2026-12-22 18:00｜Clare Armstrong*
+
+Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
+
+標籤：Federal Government、Government and Politics、Federal Parliament
 
 
 ---
@@ -223,23 +243,3 @@ Rights groups have expressed "grave concern" over Lai's "rapidly worsening" cond
 Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.
 
 標籤：Courts
-
-
----
-### Sixth man jailed over sexual abuse of British woman Joanne Young
-
-*2026-12-22 14:05*
-
-A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.
-
-標籤：Sexual Offences
-
-
----
-### More sellers walk away without a profit amid Australia's housing downturn
-
-*2026-12-22 14:01*
-
-Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.
-
-標籤：Property Prices、Real Estate Industry

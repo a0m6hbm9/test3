@@ -14,6 +14,14 @@ The strikes on bridges come as Ukraine says it has successfully launched a new d
 
 
 ---
+### What we know about Ukraine's new ballistic missile
+
+*2026-12-22 20:04*
+
+Ukraine's President Zelensky claims their homemade ballistic missile hit a Russian target successfully for the first time.
+
+
+---
 ### Six members of Maradona's medical team guilty of contributing to his death
 
 *2026-12-22 17:58*
@@ -54,17 +62,9 @@ Many viewers were angered that the scene was only shown on screens branded as Di
 
 
 ---
-### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
-
-*2026-12-22 06:15*
-
-The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
-
-
----
 ### Trump confirms deal to sell historic building near White House to his library foundation
 
-*2026-12-22 18:59*
+*2026-12-22 19:51*
 
 Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 
@@ -174,19 +174,35 @@ Andy Burnham says new guidance will help parents who are facing pressure to buy 
 
 
 ---
+### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
+
+*2026-12-22 14:07*
+
+Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+
+
+---
+### Deported foosball champ back in UK for Christmas
+
+*2026-12-22 17:59*
+
+Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.
+
+
+---
+### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
+
+*2026-12-22 06:15*
+
+The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
+
+
+---
 ### Source of Mers virus cases in China remains unexplained
 
 *2026-12-22 18:28*
 
 No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.
-
-
----
-### Major Xbox outage resolved after gamers were unable to log in and play games
-
-*2026-12-22 17:21*
-
-Xbox said it was investigating and "working to get things back to normal as soon as possible".
 
 
 ---
@@ -198,27 +214,11 @@ It comes just five days after at least 25 people were killed in another landslid
 
 
 ---
-### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
+### Major Xbox outage resolved after gamers were unable to log in and play games
 
-*2026-12-22 14:07*
+*2026-12-22 17:21*
 
-Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-
-
----
-### Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer
-
-*2026-12-22 14:47*
-
-Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.
-
-
----
-### Jude Bellingham takes his nan to civic honour ceremony
-
-*2026-12-22 17:29*
-
-The England star receives the freedom of Dudley at the Black Country Living Museum.
+Xbox said it was investigating and "working to get things back to normal as soon as possible".
 
 
 ---
@@ -254,6 +254,14 @@ Former world champion Kell Brook comes out of retirement to face fellow Briton C
 
 
 ---
+### Man Utd consider move for England striker Toney
+
+*2026-12-22 19:46*
+
+England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.
+
+
+---
 ### Catchin' Sachin - predicting when Root might break run-scoring record
 
 *2026-12-22 07:53*
@@ -267,11 +275,3 @@ With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, B
 *2026-12-22 18:54*
 
 Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.
-
-
----
-### Hood sees off Noppert again to reach third round
-
-*2026-12-22 17:56*
-
-Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.

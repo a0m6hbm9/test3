@@ -454,7 +454,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:54｜更新：2026-12-22 21:19｜許維庭*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250313/1609x1144_wmky_71817016092_0.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>國軍示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250313%2F1609x1144_wmky_71817016092_0.jpg&q=75"></div><p align="center"><em>國軍示意圖。（中央社檔案照片）</em></p>
 
 （中央社記者 許維庭 台北22日電）立法院司法及法制委員會今天協商陸海空軍刑法修正條文，在場立委與官員討論後達成共識，增訂以言語、文字等方式對敵人表示效忠，致生軍事不利益者，處1年以上7年以下有期徒刑等規定。
 
@@ -494,7 +494,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:47｜更新：2026-12-22 23:16｜陳婕翎*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1338x900_wmky_0_C20261222000150.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總統賴清德（圖）22日晚間到大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，致詞時感謝社福團體的貢獻。中央社記者吳家昇攝 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1338x900_wmky_0_C20261222000150.jpg&q=75"></div><p align="center"><em>總統賴清德（圖）22日晚間到大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，致詞時感謝社福團體的貢獻。中央社記者吳家昇攝 115年12月22日</em></p>
 
 （中央社記者 陳婕翎 台北22日電）總統賴清德今天表示，台灣0到18歲成長津貼被很多人認為是學美國總統川普的政策，其實兩者並不相同，川普只顧其任內出生的孩子，但成長津貼可照顧至前總統馬英九任內出生的孩子。
 
@@ -512,7 +512,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 賴總統表示，他非常希望在經濟持續進步的台灣，不論孩子出生在什麼樣的家庭，只要有心想讀書，政府就有責任提供機會，讓孩子有書可以讀。讓孩子透過教育取得專業知識，改善自己的生活，個人的生活變得更好，國家與社會自然也會跟著進步。（編輯：李亨山）1151222
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1350x900_wmky_0_C20261222000149.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總統賴清德（左3）22日晚間在大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，會中頒獎給獲獎單位並合影留念。右3為台灣社會福利總盟理事長陳節如。中央社記者吳家昇攝 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmky_0_C20261222000149.jpg&q=75"></div><p align="center"><em>總統賴清德（左3）22日晚間在大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，會中頒獎給獲獎單位並合影留念。右3為台灣社會福利總盟理事長陳節如。中央社記者吳家昇攝 115年12月22日</em></p>
 
 ---
 
@@ -538,7 +538,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:30｜更新：2026-12-22 21:36｜陳俊華*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1459x900_wmkn_0_C20261222000157.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>副總統蕭美琴22日下午在教育部長鄭英耀陪同下，參訪高雄市私立高苑高級工商職業學校，瞭解實作教學情形。（總統府提供）中央社記者陳俊華傳真 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1459x900_wmkn_0_C20261222000157.jpg&q=75"></div><p align="center"><em>副總統蕭美琴22日下午在教育部長鄭英耀陪同下，參訪高雄市私立高苑高級工商職業學校，瞭解實作教學情形。（總統府提供）中央社記者陳俊華傳真 115年12月22日</em></p>
 
 （中央社記者 陳俊華 台北22日電）副總統蕭美琴今天表示，教育應讓每個家庭都能負擔，每個孩子都有機會接受教育，期盼透過技職教育提供孩子均等的學習機會，並結合南向政策推動僑生教育，吸引更多國際學生來台學習、築夢。
 
@@ -580,7 +580,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:17｜更新：2026-12-22 20:32｜楊堯茹*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260616/1200x800_wmky_181955451712_202512170198000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為外交部正門口部徽。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260616%2F1200x800_wmky_181955451712_202512170198000000.jpg&q=75"></div><p align="center"><em>圖為外交部正門口部徽。（中央社檔案照片）</em></p>
 
 （中央社記者 楊堯茹 台北22日電）中國發布「中國－中亞外長第7次會晤聯合聲明」重申一個中國原則，外交部今天指出，該聲明嚴重損害台灣主權，惡意曲解聯合國大會第2758號決議，企圖顛倒是非，混淆國際視聽。
 
@@ -616,7 +616,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 19:29｜更新：2026-12-22 21:31｜戴雅真*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x900_wmky_568366419021_202611020110000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為駐日代表李逸洋。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x900_wmky_568366419021_202611020110000000.jpg&q=75"></div><p align="center"><em>圖為駐日代表李逸洋。（中央社檔案照片）</em></p>
 
 （中央社記者 戴雅真 東京22日專電）亞洲台灣商會聯合總會（亞總）第34屆第2次理監事聯席會議外交部歡迎晚宴，昨晚在日本大阪舉行，來自亞洲及世界各地的台商、僑領及貴賓共約1100人與會。駐日代表李逸洋表示，這是近年來在日本舉辦規模最大的台灣晚宴活動，充分展現亞總的組織力與號召力。
 
@@ -662,7 +662,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 21:59｜更新：2026-12-22 22:11｜李依璇*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1261x900_wmkn_0_C20261222003012.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>索馬利蘭「台灣醫學中心」17日舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華（右三）主持，多位索國政府高階要員應邀出席，見證台索醫療合作新里程碑。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1261x900_wmkn_0_C20261222003012.jpg&q=75"></div><p align="center"><em>索馬利蘭「台灣醫學中心」17日舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華（右三）主持，多位索國政府高階要員應邀出席，見證台索醫療合作新里程碑。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
 
 （中央社記者 李依璇 約翰尼斯堡22日專電）索馬利蘭「台灣醫學中心」舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華主持，多位索國政府高階要員應邀出席，見證台索雙邊醫療合作新里程碑。
 
@@ -680,7 +680,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 索國外交部長巴卡曼（Abdirahman Dahir Adam）致詞時指出，台灣醫學中心是台索兩國發展合作的旗艦計畫，期間雖歷經挑戰，幸仍持續往前推進。他也感謝代表處的付出及奉獻，盛讚兩國友好關係長足進展，並期盼未來持續深化及提升雙方友誼。（編輯：陳承功）1151222
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1560x900_wmkn_0_C20261222003013.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>駐索國代表羅震華主持「台灣醫學中心」工程期中進度會勘驗收儀式。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1560x900_wmkn_0_C20261222003013.jpg&q=75"></div><p align="center"><em>駐索國代表羅震華主持「台灣醫學中心」工程期中進度會勘驗收儀式。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
 
 ---
 
@@ -786,7 +786,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 21:37｜更新：2026-12-22 21:48｜戴雅真*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260802/1200x900_wmky_52281666202_202009300209000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為日本防衛省市谷廳舍。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260802%2F1200x900_wmky_52281666202_202009300209000000.jpg&q=75"></div><p align="center"><em>圖為日本防衛省市谷廳舍。（中央社檔案照片）</em></p>
 
 （中央社記者 戴雅真 東京22日專電）日本內閣府今天公布2025年度安全保障重要區域土地及建築物取得情況調查結果，外國人及外資法人在自衛隊基地周邊、離島等地取得的不動產共3649件，占整體3%，與前一年度大致持平。其中，中國以1688件、約46%的占比連續3次居冠，台灣則以452件排名第2。
 
@@ -830,7 +830,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 12:39｜更新：2026-12-22 13:04｜盧映孜*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1231_wmkn_80244177289937_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年2月1日，西藏浪卡子縣牧民抱著一隻羔羊走在羊群前方。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1231_wmkn_80244177289937_0.jpg&q=75"></div><p align="center"><em>2024年2月1日，西藏浪卡子縣牧民抱著一隻羔羊走在羊群前方。 （中新社）</em></p>
 
 （中央社華盛頓21日綜合外電報導）根據基於相關政府文件與官媒報導的最新研究，中國當局以強制就業及懲罰手段迫使西藏農牧民轉為受薪工作，相關計畫以扶貧為名，卻存在國家強迫勞動的高度風險。
 

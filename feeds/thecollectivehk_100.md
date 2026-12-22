@@ -168,7 +168,7 @@ Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小�
 
 發言人續稱，所有懲教院所都設有醫院或診療室，由衞生署派駐的醫生和擁有護理資格的懲教人員提供 24小時醫療服務。如醫生認為有醫療需要，會轉介個別在囚人士到公立醫院作進一步檢查及適當跟進。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222192437im_/https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222192437im_/https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg?w=800&quality=75"></div>
 
 現年 79 歲的黎智英因「串謀勾結外國勢力」罪成，今年二月被判囚 20 年。法官在判詞曾透露其健康狀況，包括患有右眼眼疾、血壓高、體重下降、心悸、脾臟腫大等，亦曾表示牙痛、背痛、腰痛。黎在自 2025 年 9 月起，再出現聽力減退、甲溝炎和甲床剝離等情況。法官在量刑時亦表明，已考慮黎特健康因素，以及預料黎在獄中死亡的預期（prospect of dying in prison)。
 
@@ -176,7 +176,7 @@ Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222192437im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：黎智英
 

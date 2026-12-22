@@ -42,6 +42,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/1ebeefa33c986e66320fcb7c17d490bb.webp?w=1200&ssl=1&quality=75"></div>
+
 持续发力与严惩一切威胁国民经济行为的决心
 
 2026年十二月22日 周二 20:09
@@ -95,6 +97,8 @@
 ### 在阿尔及尔举办系列学术讲座与交流活动
 
 *2026-12-22*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/2f8b1f0f931d5bbcd1ee41ca1f6ac95b.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月22日 周二 19:44
 
@@ -268,6 +272,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/003cb47779216e9edf0e6954c22e3fef.webp?w=1200&ssl=1&quality=75"></div>
+
 埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
 
 2026年十二月22日 周二 19:30
@@ -371,6 +377,8 @@
 ### 第八届撒哈拉旅游国际节闭幕
 
 *2026-12-22*
+
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/9a2ac2b00d409d1d334e0addfcb7faea.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月22日 周二 19:18
 

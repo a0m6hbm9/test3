@@ -1,3 +1,11 @@
+### Bonus Practice: #125 Returning or exchanging an item (Med) - 【SBS學英語】重溫 125 集：點樣退款、換貨
+
+*2026-12-23 07:00*
+
+Practise speaking the dialogue from episode #125 Returning or exchanging an item. - 讓我們一同練習上星期在第 125 集學會的詞彙。 Find the full episode, learning notes and more free resources at SBS Learn English . #sbsaudiopodcast #sbslearnenglish - #sbsaudiopodcast #sbscantonese #cantonese # #sbslearnenglish
+
+
+---
 ### SBS 晚間新聞 (2026 年 12 月 22 日)
 
 *2026-12-22 18:29*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 09:33*
 
 2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 10 日)
-
-*2026-12-10 18:35*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

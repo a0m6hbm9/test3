@@ -36,19 +36,19 @@
 
 現在，全球之聲想邀請各位讀者，親眼來看看這場天災究竟對尼泊爾當地的居民帶來了什麼樣的影響。以下所有照片都是由作者本人 在 2026 年 10 月 7 日，拍攝於怒瓦闊特縣的 比德爾 市。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Tara-Devi-Tamang.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FTara-Devi-Tamang.webp&q=75"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=75"></div><p align="center"><em>散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FDaily-essentials-scattered.webp&q=75"></div><p align="center"><em>散落一地的日用品／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／散落在災區的日常用品（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-half-torn-shelter.webp&q=75"></div><p align="center"><em>半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FA-half-torn-shelter.webp&q=75"></div><p align="center"><em>半毀的避難所，這裡曾是溫暖的家／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=70"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=75"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 

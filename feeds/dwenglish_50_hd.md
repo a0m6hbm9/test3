@@ -1,3 +1,13 @@
+### Ukraine claims first successful use of its own ballistic missile
+
+*2026-12-22 19:58*
+
+Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.
+
+標籤：News
+
+
+---
 ### EU pushes back against new US export controls on AI chips
 
 *2026-12-22 19:35*
@@ -188,21 +198,11 @@ New immigration rules prohibit foreigners and OCI cardholders from participating
 
 
 ---
-### US Congress approves restrictions on AI chip exports
-
-*2026-12-22 06:45*
-
-The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
-
-標籤：News
-
-
----
 ### Germany: Resistance is mounting against the far-right AfD's measures
 
 *2026-12-21 20:00*
 
-For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
+For the first time, the far-right AfD party has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
 
 標籤：Germany
 

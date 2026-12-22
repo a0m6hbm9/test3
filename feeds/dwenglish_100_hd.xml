@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T19:35:00+00:00</updated>
+  <updated>2026-12-22T19:58:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine claims first successful use of its own ballistic missile</title>
+    <updated>2026-12-22T19:58:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.</summary>
+    <category term="News"/>
+    <published>2026-12-22T19:58:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf</id>
     <title>EU pushes back against new US export controls on AI chips</title>
@@ -220,24 +231,13 @@
     <published>2026-12-22T07:08:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf</id>
-    <title>US Congress approves restrictions on AI chip exports</title>
-    <updated>2026-12-22T06:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.</summary>
-    <category term="News"/>
-    <published>2026-12-22T06:45:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany: Resistance is mounting against the far-right AfD's measures</title>
     <updated>2026-12-21T20:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
+    <content type="html"><![CDATA[<p>For the first time, the far-right AfD party has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf"/>
-    <summary>For the first time, the far-right AfD has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</summary>
+    <summary>For the first time, the far-right AfD party has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</summary>
     <category term="Germany"/>
     <published>2026-12-21T20:00:00+00:00</published>
   </entry>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T19:43:05+00:00</updated>
+  <updated>2026-12-22T20:01:05+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/king-refurbishment-governors-retreat-hillview-estate/107507272</id>
+    <title>Historic 112-room governors' residence set for royal refurbishment</title>
+    <updated>2026-12-22T20:01:05+00:00</updated>
+    <author>
+      <name>Justin Huntsdale and Brooke Chandler</name>
+    </author>
+    <content type="html"><![CDATA[<p>Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is set for a royal makeover courtesy of The King's Foundation Australia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/king-refurbishment-governors-retreat-hillview-estate/107507272"/>
+    <summary>Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is set for a royal makeover courtesy of The King's Foundation Australia.</summary>
+    <category term="Monument and Heritage Site"/>
+    <category term="Royalty"/>
+    <category term="History"/>
+    <published>2026-12-22T20:01:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092</id>
+    <title>Threat downgraded for fires near Ballarat</title>
+    <updated>2026-12-22T19:49:08+00:00</updated>
+    <content type="html"><![CDATA[<p>People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092"/>
+    <summary>People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-22T19:49:08+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436</id>
     <title>Sam Kerr returns 'home' with new Chelsea deal six months after leaving</title>
@@ -276,22 +303,6 @@
     <published>2026-12-22T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042</id>
-    <title>Every federal MP to receive duress alarm and home security</title>
-    <updated>2026-12-22T18:00:00+00:00</updated>
-    <author>
-      <name>Clare Armstrong</name>
-    </author>
-    <content type="html"><![CDATA[<p>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042"/>
-    <summary>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-22T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366</id>
     <title>How a scammer turned undercover informant</title>
     <updated>2026-12-22T18:00:00+00:00</updated>
@@ -305,6 +316,22 @@
     <category term="Scams and Fraud"/>
     <category term="Internet"/>
     <category term="International Law"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042</id>
+    <title>Every federal MP to receive duress alarm and home security</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Clare Armstrong</name>
+    </author>
+    <content type="html"><![CDATA[<p>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042"/>
+    <summary>Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
     <published>2026-12-22T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -341,28 +368,5 @@
     <summary>Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.</summary>
     <category term="Courts"/>
     <published>2026-12-22T15:48:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402</id>
-    <title>Sixth man jailed over sexual abuse of British woman Joanne Young</title>
-    <updated>2026-12-22T14:05:47+00:00</updated>
-    <content type="html"><![CDATA[<p>A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402"/>
-    <summary>A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.</summary>
-    <category term="Sexual Offences"/>
-    <published>2026-12-22T14:05:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716</id>
-    <title>More sellers walk away without a profit amid Australia's housing downturn</title>
-    <updated>2026-12-22T14:01:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716"/>
-    <summary>Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.</summary>
-    <category term="Property Prices"/>
-    <category term="Real Estate Industry"/>
-    <published>2026-12-22T14:01:00+00:00</published>
   </entry>
 </feed>
