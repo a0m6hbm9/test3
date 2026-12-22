@@ -32,6 +32,40 @@
 
 
 ---
+### 標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失
+
+*2026-12-23 03:31｜張正芊*
+
+（中央社紐約22日綜合外電報導）國際信用評級機構標準普爾今天將美國人工智慧（AI）晶片大廠輝達（Nvidia）的長期信用評等下調1級，由AA降至AA-，且展望負面，理由是與執行長黃仁勳有關的治理缺失。
+
+綜合法新社和CNCB報導，標普全球評級（S&P Global Ratings）11月下旬已將輝達的信評列入負面觀察名單，當時輝達才在幾天前恢復黃仁勳的執行長職位。標普如今認定，輝達仍存在「高層監督缺失」。
+
+標普解釋降評理由時表示，輝達發生黃仁勳婚外情及可能的走私與間諜活動等醜聞，相關消息令人質疑其高層監督、管理階層問責及風險管理可能存在缺失。
+
+標普在報告中還說，儘管輝達的業務及財務基本面仍強健，但其可能違反美國出口管制及相關調查持續進行，對輝達的信評構成調降風險。
+
+標普指出，輝達的信評展望為負面，反映出近期事態仍在演變；若經進一步評估，或經調查得出或自行揭露的資訊顯示輝達的聲譽或業務前景已明顯受損，其信評還可能再遭調降。（編譯： 張正芊 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：標普全球評級、調降、人工智慧、信評、美國、輝達、標普、黃仁勳
+
+
+---
 ### 烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標
 
 *2026-12-23 02:04｜洪啓原*
@@ -254,46 +288,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
-### 沈伯洋直播改錄播　與妻女露營烤肉、跟幕僚玩遊戲
-
-*2026-12-22 23:01｜許維庭*
-
-（中央社記者 許維庭 台北22日電）民進黨立委沈伯洋選後重啟直播進入第3週，今天改採預錄方式，因此未開放抖內（donate）。節目中他與妻子曾心慧一起烤肉、分享露營經驗，女兒也現身鏡頭前互動，節目最後與幕僚團隊玩團康遊戲，展現選後生活化一面。
-
-沈伯洋在今年九合一選舉代表民進黨參選台北市長，選後重啟直播節目。上週節目開播不到半小時，同時觀看人數突破15萬人，抖內金額也再創新高、突破新台幣300萬元。今天節目則改採預錄方式播出，雖非即時直播，同時觀看人數最高仍達12萬人。
-
-沈伯洋今天在節目一開場就開始烤肉，妻子曾心慧也現身鏡頭前協助準備食材。沈伯洋表示，團隊成員在選舉結束後都相當疲憊，因此大家決定一起外出放鬆、烤肉。
-
-沈伯洋說，這次節目並非即時直播，而是前幾天預先錄製後於今天播出，因此沒有開放抖內功能。他解釋，抖內主要是讓觀眾在直播時留言互動，對於想要抖內互動的朋友，真的非常不好意思，請大家再等一個禮拜。
-
-除了烤肉，沈伯洋也分享露營經驗與裝備。他說，露營是一條「不歸路」，一旦愛上露營就會進入裝備戰，開始添購各式裝備，因此可能逐漸增加花費。但露營是開心的事，能夠親近大自然，從搭帳篷、擺設椅子，到坐下來煮咖啡、泡茶，都是享受露營過程。
-
-直播過程中，沈伯洋展現生活化一面，在分享露營裝備時親暱稱呼妻子「慧慧」；女兒「小麻糬」也現身直播，在品嘗沈伯洋親手烤的肉串後，直言「我覺得好難吃」，讓沈伯洋忍不住回應，「哇，都不給爸爸面子」。
-
-節目後半段，沈伯洋與幕僚團隊一起玩團康遊戲，包括「誰是臥底」及利用注音符號拼詞，現場笑聲不斷，氣氛輕鬆熱絡。
-
-此外，今天適逢冬至，沈伯洋也在社群平台Threads發布製作湯圓的影片。影片中，沈伯洋依照步驟先加入適量糯米粉、調色食材及適量的水，反覆揉捏麵團，完成湯圓後下鍋煮熟。不過，湯圓煮熟後，沈伯洋竟在湯圓加上「東泉辣椒醬」，另類吃法再次引起社群討論。（編輯：林克倫）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：湯圓、沈伯洋、民進黨、露營、九合一選舉、Threads
-
-
----
 ### 副總統盼中央地方共推均衡發展　讓全民共享經濟紅利
 
 *2026-12-22 22:14｜更新：2026-12-22 22:21｜陳俊華*
@@ -335,6 +329,46 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：總統府、蕭美琴、許智傑、立法院、賴瑞隆、賴清德、高雄、邱議瑩、林岱樺、李柏毅
+
+
+---
+### 沈伯洋直播改錄播　與妻女露營烤肉、跟幕僚玩遊戲
+
+*2026-12-22 23:01｜許維庭*
+
+（中央社記者 許維庭 台北22日電）民進黨立委沈伯洋選後重啟直播進入第3週，今天改採預錄方式，因此未開放抖內（donate）。節目中他與妻子曾心慧一起烤肉、分享露營經驗，女兒也現身鏡頭前互動，節目最後與幕僚團隊玩團康遊戲，展現選後生活化一面。
+
+沈伯洋在今年九合一選舉代表民進黨參選台北市長，選後重啟直播節目。上週節目開播不到半小時，同時觀看人數突破15萬人，抖內金額也再創新高、突破新台幣300萬元。今天節目則改採預錄方式播出，雖非即時直播，同時觀看人數最高仍達12萬人。
+
+沈伯洋今天在節目一開場就開始烤肉，妻子曾心慧也現身鏡頭前協助準備食材。沈伯洋表示，團隊成員在選舉結束後都相當疲憊，因此大家決定一起外出放鬆、烤肉。
+
+沈伯洋說，這次節目並非即時直播，而是前幾天預先錄製後於今天播出，因此沒有開放抖內功能。他解釋，抖內主要是讓觀眾在直播時留言互動，對於想要抖內互動的朋友，真的非常不好意思，請大家再等一個禮拜。
+
+除了烤肉，沈伯洋也分享露營經驗與裝備。他說，露營是一條「不歸路」，一旦愛上露營就會進入裝備戰，開始添購各式裝備，因此可能逐漸增加花費。但露營是開心的事，能夠親近大自然，從搭帳篷、擺設椅子，到坐下來煮咖啡、泡茶，都是享受露營過程。
+
+直播過程中，沈伯洋展現生活化一面，在分享露營裝備時親暱稱呼妻子「慧慧」；女兒「小麻糬」也現身直播，在品嘗沈伯洋親手烤的肉串後，直言「我覺得好難吃」，讓沈伯洋忍不住回應，「哇，都不給爸爸面子」。
+
+節目後半段，沈伯洋與幕僚團隊一起玩團康遊戲，包括「誰是臥底」及利用注音符號拼詞，現場笑聲不斷，氣氛輕鬆熱絡。
+
+此外，今天適逢冬至，沈伯洋也在社群平台Threads發布製作湯圓的影片。影片中，沈伯洋依照步驟先加入適量糯米粉、調色食材及適量的水，反覆揉捏麵團，完成湯圓後下鍋煮熟。不過，湯圓煮熟後，沈伯洋竟在湯圓加上「東泉辣椒醬」，另類吃法再次引起社群討論。（編輯：林克倫）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：湯圓、沈伯洋、民進黨、露營、九合一選舉、Threads
 
 
 ---
@@ -420,7 +454,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:54｜更新：2026-12-22 21:19｜許維庭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250313%2F1609x1144_wmky_71817016092_0.jpg&q=75"></div><p align="center"><em>國軍示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250313/1609x1144_wmky_71817016092_0.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>國軍示意圖。（中央社檔案照片）</em></p>
 
 （中央社記者 許維庭 台北22日電）立法院司法及法制委員會今天協商陸海空軍刑法修正條文，在場立委與官員討論後達成共識，增訂以言語、文字等方式對敵人表示效忠，致生軍事不利益者，處1年以上7年以下有期徒刑等規定。
 
@@ -460,7 +494,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:47｜更新：2026-12-22 23:16｜陳婕翎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1338x900_wmky_0_C20261222000150.jpg&q=75"></div><p align="center"><em>總統賴清德（圖）22日晚間到大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，致詞時感謝社福團體的貢獻。中央社記者吳家昇攝 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1338x900_wmky_0_C20261222000150.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總統賴清德（圖）22日晚間到大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，致詞時感謝社福團體的貢獻。中央社記者吳家昇攝 115年12月22日</em></p>
 
 （中央社記者 陳婕翎 台北22日電）總統賴清德今天表示，台灣0到18歲成長津貼被很多人認為是學美國總統川普的政策，其實兩者並不相同，川普只顧其任內出生的孩子，但成長津貼可照顧至前總統馬英九任內出生的孩子。
 
@@ -478,7 +512,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 賴總統表示，他非常希望在經濟持續進步的台灣，不論孩子出生在什麼樣的家庭，只要有心想讀書，政府就有責任提供機會，讓孩子有書可以讀。讓孩子透過教育取得專業知識，改善自己的生活，個人的生活變得更好，國家與社會自然也會跟著進步。（編輯：李亨山）1151222
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmky_0_C20261222000149.jpg&q=75"></div><p align="center"><em>總統賴清德（左3）22日晚間在大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，會中頒獎給獲獎單位並合影留念。右3為台灣社會福利總盟理事長陳節如。中央社記者吳家昇攝 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1350x900_wmky_0_C20261222000149.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總統賴清德（左3）22日晚間在大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，會中頒獎給獲獎單位並合影留念。右3為台灣社會福利總盟理事長陳節如。中央社記者吳家昇攝 115年12月22日</em></p>
 
 ---
 
@@ -504,7 +538,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:30｜更新：2026-12-22 21:36｜陳俊華*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1459x900_wmkn_0_C20261222000157.jpg&q=75"></div><p align="center"><em>副總統蕭美琴22日下午在教育部長鄭英耀陪同下，參訪高雄市私立高苑高級工商職業學校，瞭解實作教學情形。（總統府提供）中央社記者陳俊華傳真 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1459x900_wmkn_0_C20261222000157.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>副總統蕭美琴22日下午在教育部長鄭英耀陪同下，參訪高雄市私立高苑高級工商職業學校，瞭解實作教學情形。（總統府提供）中央社記者陳俊華傳真 115年12月22日</em></p>
 
 （中央社記者 陳俊華 台北22日電）副總統蕭美琴今天表示，教育應讓每個家庭都能負擔，每個孩子都有機會接受教育，期盼透過技職教育提供孩子均等的學習機會，並結合南向政策推動僑生教育，吸引更多國際學生來台學習、築夢。
 
@@ -546,7 +580,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 20:17｜更新：2026-12-22 20:32｜楊堯茹*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260616%2F1200x800_wmky_181955451712_202512170198000000.jpg&q=75"></div><p align="center"><em>圖為外交部正門口部徽。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260616/1200x800_wmky_181955451712_202512170198000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為外交部正門口部徽。（中央社檔案照片）</em></p>
 
 （中央社記者 楊堯茹 台北22日電）中國發布「中國－中亞外長第7次會晤聯合聲明」重申一個中國原則，外交部今天指出，該聲明嚴重損害台灣主權，惡意曲解聯合國大會第2758號決議，企圖顛倒是非，混淆國際視聽。
 
@@ -582,7 +616,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 19:29｜更新：2026-12-22 21:31｜戴雅真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x900_wmky_568366419021_202611020110000000.jpg&q=75"></div><p align="center"><em>圖為駐日代表李逸洋。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x900_wmky_568366419021_202611020110000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為駐日代表李逸洋。（中央社檔案照片）</em></p>
 
 （中央社記者 戴雅真 東京22日專電）亞洲台灣商會聯合總會（亞總）第34屆第2次理監事聯席會議外交部歡迎晚宴，昨晚在日本大阪舉行，來自亞洲及世界各地的台商、僑領及貴賓共約1100人與會。駐日代表李逸洋表示，這是近年來在日本舉辦規模最大的台灣晚宴活動，充分展現亞總的組織力與號召力。
 
@@ -628,7 +662,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 21:59｜更新：2026-12-22 22:11｜李依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1261x900_wmkn_0_C20261222003012.jpg&q=75"></div><p align="center"><em>索馬利蘭「台灣醫學中心」17日舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華（右三）主持，多位索國政府高階要員應邀出席，見證台索醫療合作新里程碑。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1261x900_wmkn_0_C20261222003012.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>索馬利蘭「台灣醫學中心」17日舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華（右三）主持，多位索國政府高階要員應邀出席，見證台索醫療合作新里程碑。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
 
 （中央社記者 李依璇 約翰尼斯堡22日專電）索馬利蘭「台灣醫學中心」舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華主持，多位索國政府高階要員應邀出席，見證台索雙邊醫療合作新里程碑。
 
@@ -646,7 +680,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 索國外交部長巴卡曼（Abdirahman Dahir Adam）致詞時指出，台灣醫學中心是台索兩國發展合作的旗艦計畫，期間雖歷經挑戰，幸仍持續往前推進。他也感謝代表處的付出及奉獻，盛讚兩國友好關係長足進展，並期盼未來持續深化及提升雙方友誼。（編輯：陳承功）1151222
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1560x900_wmkn_0_C20261222003013.jpg&q=75"></div><p align="center"><em>駐索國代表羅震華主持「台灣醫學中心」工程期中進度會勘驗收儀式。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1560x900_wmkn_0_C20261222003013.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>駐索國代表羅震華主持「台灣醫學中心」工程期中進度會勘驗收儀式。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
 
 ---
 
@@ -752,7 +786,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 21:37｜更新：2026-12-22 21:48｜戴雅真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260802%2F1200x900_wmky_52281666202_202009300209000000.jpg&q=75"></div><p align="center"><em>圖為日本防衛省市谷廳舍。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260802/1200x900_wmky_52281666202_202009300209000000.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為日本防衛省市谷廳舍。（中央社檔案照片）</em></p>
 
 （中央社記者 戴雅真 東京22日專電）日本內閣府今天公布2025年度安全保障重要區域土地及建築物取得情況調查結果，外國人及外資法人在自衛隊基地周邊、離島等地取得的不動產共3649件，占整體3%，與前一年度大致持平。其中，中國以1688件、約46%的占比連續3次居冠，台灣則以452件排名第2。
 
@@ -789,48 +823,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：小野田紀美、外國人、防衛省、不動產、日本、內閣府、中國
-
-
----
-### 墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮
-
-*2026-12-22 21:36｜楊昭彥*
-
-（中央社瓜達拉哈拉21日綜合外電報導）墨西哥去年9月發生一起謀殺案，犯嫌不久後即遭逮捕，但案件於本月出現意想不到的轉折，檢方今天指控作家羅德里格斯的吸血鬼題材小說啟發犯罪，他已遭到逮捕。
-
-綜合法新社與西班牙「國家報」（El País）報導，羅德里格斯（Sergio-Jesús Rodríguez）2013年出版的小說「以賽亞書34:14檔案」（Expediente Is 34:14，暫譯）描述的是一名飲血連續殺人犯專門在墨西哥西部哈里斯科州（Jalisco）首府瓜達拉哈拉（Guadalajara）攻擊女高中生的故事。
-
-「墨西哥文學百科全書」（Enciclopedia de la Literatura en México）描述這部小說時寫道，主角不是一名普通罪犯，他嗜血成性、冷酷無情，還經常在受害者心臟部位留下詭異的符號，而當局承受龐大的政治壓力，否認其事，並執意審查媒體報導，試圖掩蓋這些震撼瓜達拉哈拉都會區的慘痛事件。
-
-哈里斯科州檢察官辦公室在聲明中稱，這本書涉嫌「促使另一名男子試圖模仿書中所述，據信因此導致一名年輕營養師於2025年9月喪命」。該名24歲女子遭一名18歲男子持刀刺殺。
-
-羅德里格斯於本月18日遭到逮捕，隨後被控「美化或煽動犯罪」。
-
-檢方表示，已搜索羅德里格斯的住處，查扣逾1000本這部小說。但當局並未禁止販售這本書。
-
-59歲的羅德里格斯已出版逾15本著作，他是小說家及詩人，但大學是在他的出生地瓜達拉哈拉就讀觀光系。
-
-這起案件引發小說家暨編劇歐圖諾（Antonio Ortuño）的批評。他在社群平台X發文寫道，司法體系「竟然認為一個人可以因寫作而獲罪」，「聞所未聞」。
-
-根據墨西哥當局資料，今年1月至10月，墨西哥共有1826名女性遭謀殺，其中79人是在哈里斯科州遇害。（編譯： 楊昭彥 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：瓜達拉哈拉、國家報、哈里斯科州
 
 
 ---

@@ -1,3 +1,71 @@
+### Sam Kerr returns 'home' with new Chelsea deal six months after leaving
+
+*2026-12-22 19:43*
+
+Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming "home".
+
+標籤：Soccer、Sport、Matildas
+
+
+---
+### Mother donates kidney to stranger to help secure one for her son
+
+*2026-12-22 19:37｜Janelle Miles and Emma Pollard*
+
+In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.
+
+標籤：Liver and Kidneys、Medical Procedures
+
+
+---
+### Pensioners say they 'don't stand a chance' to get ahead of mortgage
+
+*2026-12-22 19:31｜Kathryn Bermingham*
+
+A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.
+
+標籤：Mortgages、Cost of Living、Financial Services、State and Territory Government
+
+
+---
+### Fastest BBL century hit as Renegades beat Sixers in high-scoring SCG clash
+
+*2026-12-22 19:29*
+
+Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the fastest century in the competition's history as the Melbourne Renegades claimed a 25-run win over the Sydney Sixers.
+
+標籤：Cricket、Sport
+
+
+---
+### Independent grocers welcome Christmas rush amid Woolworths cyber attack
+
+*2026-12-22 19:23｜Miriah Davis, Lauren Bohane, Kim Honan, Juno Robertson, and Declan Bowring*
+
+With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.
+
+標籤：Retail Industry、Christmas、Online Shopping
+
+
+---
+### Decline in youth crime in NSW prompts rebuke of media coverage, politicians
+
+*2026-12-22 19:23｜Alexander Lewis*
+
+A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.
+
+標籤：Youth Crime
+
+
+---
+### South Korea emerges as key link in Australia's illicit tobacco chain
+
+*2026-12-22 19:20｜Danny Tran*
+
+Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.
+
+
+---
 ### One dead another missing in drowning incident in Victoria
 
 *2026-12-22 18:57*
@@ -18,7 +86,7 @@ The agency running the NDIS paid legal firms more than $70 million last financia
 
 
 ---
-### Antisemitism envoy defends report after 'whitewash', 'deficient' comments
+### Antisemitism envoy backs review into ABC, SBS after royal commission
 
 *2026-12-22 18:37｜Barbara Miller and Victoria Pengilley*
 
@@ -98,7 +166,17 @@ As 2026 draws to a close, the world's attention is focused on the acceleration o
 
 
 ---
-### Security overhaul for MPs following alleged attack on Helen Haines
+### Children are quitting sport earlier as families feel cost pinch
+
+*2026-12-22 18:00｜Marnie Vinall*
+
+Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
+
+標籤：Cost of Living、Sport、Community Organisations、Tennis、Swimming、Australian Rules Football
+
+
+---
+### Every federal MP to receive duress alarm and home security
 
 *2026-12-22 18:00｜Clare Armstrong*
 
@@ -115,16 +193,6 @@ Every federal MP and senator will be equipped with a personal duress alarm under
 "Daniel Walker" convinced Australians to invest in a scam, then became a witness in an Australian court case.
 
 標籤：Scams and Fraud、Internet、International Law
-
-
----
-### Children are quitting sport earlier as families feel cost pinch
-
-*2026-12-22 18:00｜Marnie Vinall*
-
-Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
-
-標籤：Cost of Living、Sport、Community Organisations、Tennis、Swimming、Australian Rules Football
 
 
 ---
@@ -175,73 +243,3 @@ A sixth man has been jailed over the sexual abuse of a British woman who was rep
 Australia's housing downturn continues to impact resales, with an uptick in sellers walking away without a profit in the September quarter. But the vast majority of home owners still sold above what they paid.
 
 標籤：Property Prices、Real Estate Industry
-
-
----
-### Serbia blast death toll climbs to 20, as Russia continues to deny involvement
-
-*2026-12-22 13:32*
-
-US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.
-
-標籤：World Politics、Unrest, Conflict and War
-
-
----
-### Bushfire threat to Launceston suburbs on Tasmania's hottest day since 2020
-
-*2026-12-22 12:31*
-
-Some residents living less than 5 kilometres from Launceston's CBD were told a bushfire threat was imminent and it was too late to leave overnight.
-
-標籤：Bushfires
-
-
----
-### Greenwich not giving up after tribunal quashes Latham vilification decision
-
-*2026-12-22 12:24｜Rudi Maxwell*
-
-The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.
-
-標籤：Courts、LGBTQIA+、State and Territory Parliament、Discrimination、Sexuality
-
-
----
-### Renegades's Fraser-McGurk hits 32-ball century to break BBL record
-
-*2026-12-22 12:22*
-
-The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.
-
-標籤：Cricket、Twenty20
-
-
----
-### Adelaide United sacks men's head coach
-
-*2026-12-22 10:02*
-
-Adelaide United is looking for a new head coach for its men's team after confirming Airton Andrioli's contract had been terminated.
-
-標籤：A-League Men、Soccer
-
-
----
-### Coles has win over ACCC on plans for Australia's biggest outback city
-
-*2026-12-22 09:04｜Jarrod Lucas*
-
-Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.
-
-標籤：Supermarkets、Business and Industry Regulation、Retail Industry、Company News
-
-
----
-### Man charged with murder over Melbourne shopping strip stabbing
-
-*2026-12-22 07:26*
-
-A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.
-
-標籤：Crime

@@ -1,3 +1,37 @@
+### 庫什納稱歐俄就安全框架達共識後美國才考慮為烏克蘭提供安全保障
+
+*2026-12-23 03:27*
+
+added by RTHK
+
+庫什納稱歐俄就安全框架達共識後美國才考慮為烏克蘭提供安全保障
+
+2026-12-23 HKT 03:27
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882516_1_20261223032852.jpg?w=1200&ssl=1&quality=75"></div>
+
+庫什納說美國的安全保障是一項重大而影響深遠的承諾。（路透社資料圖片）
+
+負責烏克蘭問題談判的美方代表、美國總統特朗普女婿庫什納說，只有在歐洲與俄羅斯就新的歐洲安全框架達成共識後，美國才會考慮在戰後為烏克蘭提供安全保障。 美國政治報網站報道，庫什納在發送予政治報的一份書面聲明中說，美國的安全保障是一項重大而影響深遠的承諾，雖然華盛頓對此持開放態度，但無法在脫離具體背景的情況下作出決定。 庫什納說美方首先要確定的事項，包括烏克蘭與烏方的歐洲伙伴願意作出甚麼承諾，以及與俄羅斯達成甚麼安排以緩和局勢及防止衝突。政治報在報道中指出，庫什納的言論表明烏克蘭及其歐洲伙伴若想獲得美國的支持以實現持久和平，必須作出相應妥協，而這番表態可能會進一步加劇歐方、烏方與俄羅斯談判代表之間的緊張關係。 編輯：羅宇光
+
+
+---
+### 美國冬季風暴致逾20萬戶停電　過千境內及國際航班延誤或取消
+
+*2026-12-23 03:12*
+
+added by RTHK
+
+美國冬季風暴致逾20萬戶停電 過千境內及國際航班延誤或取消
+
+2026-12-23 HKT 03:12
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882515_1_20261223031804.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>冬季風暴影響美國航空交通。（法新社）</em></p>
+
+冬季風暴吹襲美國部分地區，全美超過20萬戶仍然停電。根據電力監測網站，華盛頓州的情況最嚴重，近15萬戶停電，其次是俄勒岡州及加州。航班追蹤網站就顯示，聖誕節來臨前，過千美國境內及國際航班延誤或取消。 交通部長達菲說，政府預計本月23日是今個假期最繁忙的出行日，超過4萬9千班航機升降，運輸安全管理局已準備為多達1800萬名旅客安檢。他說就航空出行而言，今個假期的客運量將創下20年來新高。 這股風暴已重創美國西岸，並正移向中西部，預計平安夜吹襲東岸。根據氣象部門，全美大部分地區在本周餘下時間，均處於各類風暴警告之下，星期二將有一條強降雪帶，由密西西比河上游河谷延伸至大平原各州，艾奧瓦、內布拉斯加及堪薩斯州都可能受影響。明尼蘇達州及威斯康星州等中西部以北地區，星期三會落大雪。 編輯：羅宇光
+
+
+---
 ### 俄烏於停火生效前據報加劇以橋樑作為攻擊目標
 
 *2026-12-23 02:13*
@@ -98,7 +132,7 @@ added by RTHK
 
 2026-12-22 HKT 23:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882505_1_20261222234235.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882505_1_20261222234235.jpg&q=75"></div>
 
 民政總署已即時檢視發送電郵的內部程序，以及加強員工指導。（港台圖片）
 
@@ -116,7 +150,7 @@ Visa：美國假日購物季開支按年增長5%
 
 2026-12-22 HKT 23:20
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882498_1_20261222221302.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882498_1_20261222221302.jpg&q=75"></div>
 
 Visa數據顯示美國今年假日購物季消費開支按年增加5%，升幅較去年高一倍。（路透資料圖片）
 
@@ -134,7 +168,7 @@ added by RTHK
 
 2026-12-22 HKT 22:53
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882503_2_20261222225748.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882503_2_20261222225748.jpg&q=75"></div>
 
 公司提醒客戶及業務合作夥伴保持警覺，留意任何異常通訊，或來歷不明人士索取個人資料的要求。（美亞保險公司網頁）
 
@@ -150,7 +184,7 @@ added by RTHK
 
 2026-12-22 HKT 22:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882502_1_20261222224708.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882502_1_20261222224708.jpg&q=75"></div>
 
 美股初段個別發展，納指跌逾1%。（路透資料圖片）
 
@@ -168,7 +202,7 @@ added by RTHK
 
 2026-12-22 HKT 22:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882500_1_20261222224006.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882500_1_20261222224006.jpg&q=75"></div>
 
 王毅說中歐作為世界兩大重要力量，應加強戰略溝通。（路透社資料圖片）
 
@@ -186,7 +220,7 @@ added by RTHK
 
 2026-12-22 HKT 21:27
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882497_1_20261222212752.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882497_1_20261222212752.jpg&q=75"></div>
 
 西雅圖星期日的降雪量，幾乎相當於當地全年正常降雪量。（路透社）
 
@@ -204,7 +238,7 @@ added by RTHK
 
 2026-12-22 HKT 20:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882496_1_20261222204000.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882496_1_20261222204000.jpg&q=75"></div>
 
 一輛輕型貨車駛至南大嶼郊野公園對開時，懷疑失控與一輛私家車相撞。（網上圖片）
 
@@ -1663,33 +1697,3 @@ added by RTHK
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882377_1_20261221224831.jpg&q=75"></div><p align="center"><em>美股初段靠穩。（路透資料圖片）</em></p>
 
 紐約股市開市後靠穩。 道瓊斯指數較早時報49719點，升144點，升幅0.29%。 納斯達克指數報25006點，升118點，升幅0.48%。 標準普爾500指數報7334點，升33點，升幅0.46%。 編輯：宋家樑
-
-
----
-### 陳國基：統籌好各項慶祝活動　陳茂波：全力落實五年規劃
-
-*2026-12-21 22:41*
-
-added by RTHK
-
-陳國基：統籌好各項慶祝活動 陳茂波：全力落實五年規劃
-
-2026-12-21 HKT 22:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882376_1_20261221224146.jpg&q=75"></div>
-
-陳國基表示，會按行政長官指示，統籌好各項慶祝活動；陳茂波表示，特區政府會全力落實首份五年規劃。（港台圖片）
-
-國家主席習近平會見上京述職的行政長官李家超。政務司司長陳國基表示，明年是香港回歸祖國30周年，會按行政長官指示，統籌好各項慶祝活動，與社會各界共同展示「一國兩制」的成功實踐，凝聚愛國愛港力量，增強市民對國家的認同感、自豪感，營造共興回歸、共謀發展的良好氛圍。 財政司司長陳茂波表示，特區政府會繼續融入和服務國家發展大局，全力落實首份五年規劃，鞏固提升傳統優勢，增強發展新動能，不辜負習主席和中央的殷切期望，為香港社會開創更美好的未來，為中國式現代化、全面推進中華民族偉大復興作出新貢獻。 律政司司長林定國表示，會持續推進包括《香港第一個五年規劃》下鞏固香港作為國際法律及解決爭議中心地位的各項政策措施，確保有一個優良法治環境，用好「一國兩制」下香港的普通法制度優勢，保持香港繁榮穩定，貢獻國家強國建設、民族復興。 編輯：任順熙
-
-
----
-### 強積金「全自由行」首階段今日開始實施
-
-*2026-12-21 22:31*
-
-added by RTHK
-
-2026-12-21 HKT 22:31
-
-強積金「全自由行」首階段今日開始實施。 強積金「全自由行」是讓僱員可以把現職僱主所作的強制性供款所產生的強積金累算權益，轉移至他們自選的強積金計劃。 首階段涵蓋約100萬名於去年5月1日或之後，加入職場或曾轉職的僱員；而次階段就涵蓋2025年5月1日之前入職的僱員。他們可選擇將僱主強制性供款全數轉移至僱員自選的強積金計劃下的「專項帳戶」。當局計劃明年年中向立法會提交修訂條例草案。 有強積金顧問建議，僱員要按個人情況決定是否轉移至他們自選的強積金計劃。 編輯：梁家奇

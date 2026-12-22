@@ -278,7 +278,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -414,7 +414,7 @@
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1212,7 +1212,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1240,7 +1240,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1266,7 +1266,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1294,7 +1294,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1806,6 +1806,142 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 
 ---
+### 琼布拉克领跑全球山地度假胜地排名
+
+*2026-12-17 21:55*
+
+中文
+
+* 分析
+
+21:55, 17 12月 2026
+
+（哈萨克国际通讯社讯）位于阿拉木图的琼布拉克（Shymbulak）滑雪度假村在“2026年全球值得一去的100家滑雪度假村”（The Worldworthy 100: Ski Resorts — 2026）国际榜单中荣登榜首。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2025-12-09/2bdb1945-ce5d-44a2-9fe3-053a07a14111.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Шымбұлақта қысқы маусым ресми түрде ашылды</em></p>
+
+Фото: Алматы әкімдігі
+
+据阿拉木图市政府消息，此次排名涵盖了来自26个国家的100个度假胜地。美国布雷肯里奇位列第二，意大利阿尔塔巴迪亚位列第三。
+
+这份百强榜单还包括了采尔马特（瑞士）、霞慕尼和库尔舍韦勒（法国）、惠斯勒黑梳山（加拿大），以及韦尔和阿斯彭-斯诺马斯（美国）等度假胜地。在编制排名时，Worldworthy 参考了游客的反馈与推荐、对度假区宾客的访谈、国际媒体的报道，以及各类旅游指南中的相关信息。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-17/2b519f96-fd21-4f02-9504-fa1f42611c3e.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: «Шымбұлақ» әлемдегі тау курорттарының рейтингінде көш бастады</em></p>
+
+Скрин
+
+山脉与城市距离相近，是阿拉木图的主要优势所在。你既可以在上午前往外伊犁阿拉套山（Trans-Ili Alatau）的山坡上滑雪，也能在当晚回到城里享用晚餐。
+
+此外，尽管琼布拉克位列世界最佳山地度假胜地榜首，但其缆车在 Worldworthy 排名中位列全球第九。另外，基马萨尔 (Kimasar) 和布塔克特 (Butakty) 峡谷的徒步路线也被列入世界百佳徒步路线之列。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+
+
+---
+### 阿斯塔纳入选《孤独星球》2027年全球最佳旅游目的地50强
+
+*2026-12-16 15:22*
+
+15:22, 16 12月 2026
+
+（哈萨克国际通讯社讯）据阿斯塔纳市政府消息，哈萨克斯坦首都阿斯塔纳成功入选国际权威旅游指南《孤独星球》（Lonely Planet）发布的“2027年最佳旅行”（Best in Travel 2027）全球50佳旅游目的地榜单。目前，阿斯塔纳已与全球27个国家开通直飞航线，明年还将承办六项世界锦标赛及多项大型国际活动。
+
+近年来，阿斯塔纳正逐步从单纯的商务中心转型为吸引外国游客的综合性旅游城市。2025年数据显示，到访阿斯塔纳的游客中有69%以休闲度假为目的。发展节事旅游、完善酒店基础设施以及打造新型旅游地标，正持续提升首都的国际吸引力。
+
+阿斯塔纳市政府指出，国际航线加密、海外旅游推广深化、大型活动增多以及旅游基础设施升级，共同推动了游客数量稳步增长。与此同时，游客的到访动机也在发生转变——过去阿斯塔纳主要被视为商务出行目的地，如今越来越多游客专程前来体验其独特建筑风貌、文化生活、美食餐饮以及医疗旅游服务。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/760a038f-ae96-427b-a3b2-c062ac255e1a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Астана әлемдегі үздік 50 туристік бағыттың қатарына енді</em></p>
+
+Фото: Kazinform
+
+目前，阿斯塔纳已开通通往27个国家的49条国际直飞航线。凭借鲜明的现代建筑特色，阿斯塔纳在《孤独星球》“2027年最佳旅行”评选中被重点推荐为对建筑艺术感兴趣的游客极具潜力的目的地。
+
+节事与会展旅游已成为拉动阿斯塔纳客流增长的重要引擎。2026年，恩里克·伊格莱西亚斯演唱会吸引逾3万名观众，其中包括6000多名外国游客；阿斯塔纳动漫展（Comic Con Astana）吸引7.6万人次到访；PGL阿斯塔纳国际电竞锦标赛迎来约2万名观众；“BaiQymyz”美食节和世界摔跤锦标赛也吸引了大量海外观众。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/9be97e7e-3dac-41b6-9df3-dd35a863fcfc.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Астана әлемдегі үздік 50 туристік бағыттың қатарына енді</em></p>
+
+Фото: Астана қаласының әкімдігі
+
+在会展旅游（MICE）领域，阿斯塔纳国际论坛（AIF）和Digital Bridge数字科技论坛等大型活动汇聚了全球商界代表、专家学者、投资者和科技企业，不仅吸引了高消费客群、保障了酒店全年入住率、降低了旅游季节性波动，也进一步拓展了国际经贸联系。2026年，阿斯塔纳已提交10项申办国际大会、会议及其他大型商务活动的申请。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/c7319820-dcb7-423b-8e9a-aa4b80db1c2d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Астана әлемдегі үздік 50 туристік бағыттың қатарына енді</em></p>
+
+市政府透露，2027年阿斯塔纳计划举办拳击、柔道、乒乓球、跆拳道、电子竞技及青年短道速滑等六个项目的世界锦标赛，同时还将承办花样滑冰四大洲锦标赛和欧足联第51届代表大会。全年多元化的活动日程有效覆盖了不同年龄层和兴趣群体的需求，进一步扩大了海外客源地范围。
+
+此外，国家元首近日在同首都各界代表座谈时，还提出建设“冬不拉宫”、“永恒之国宫”、“共和国宫”、“世代传承”桥以及“水中心”生态公园等一批新地标建筑与文化设施的规划，并重点推进新总统图书馆项目。这些项目的落地将进一步丰富阿斯塔纳的城市建筑景观，为国内外游客打造更多文化旅游新名片。
+
+
+---
+### 制造业增速加快：国民经济今年将如何收官
+
+*2026-12-22 21:44*
+
+21:44, 22 12月 2026
+
+（哈萨克国际通讯社讯）2026年，我国不仅实现了经济增长步伐的加快，经济结构也发生了显著变化。尽管采矿业的产量有所下降，但制造业却创下了过去16年来的最高增长率。生产基础的扩大、新产品的引入以及工业合作的发展，创造了新的机遇，为国民经济的增长提供了额外的动力。
+
+制造业为经济增长提供动力
+
+根据哈萨克斯坦国家统计局的数据，2026年1月至11月期间，哈萨克斯坦实际GDP增长率达到4.7%。经济增长速度也在逐步加快：前九个月的增长率为4.2%，前十个月达到4.5%。
+
+值得一提的是，哪些行业对这一结果做出了贡献。非原材料行业对国内生产总值（GDP）增长贡献最大。初步估计显示，该行业的增长率达到5.7%。建筑业、交通运输业和贸易业也出现了较高的增长率。然而，从长远发展的角度来看，工业部门内部正在发生的转变尤为重要。
+
+根据前11个月的统计结果，制造业产量增长了9.9%，这一增速是整个工业部门平均增速的两倍多。与此同时，采矿业同期产量下降了2.9%。
+
+对于哈萨克斯坦而言，这种平衡至关重要。非原材料行业占比的提升，使得国家即便在矿业部门出现不利趋势时，仍能保持经济增长。这表明其经济发展模式正在发生渐进式转变——旨在降低对原材料的依赖，同时增强制造业的作用。
+
+经济多元化一直是哈萨克斯坦的首要任务。国家元首哈斯穆-卓玛尔特·托卡耶夫提出的目标——发展国内工业、深化原材料加工、提升哈萨克斯坦企业的竞争力——目前已体现在经济增长速度和国内生产总值（GDP）结构的变化中。
+
+制造业在经济中的占比正在增长
+
+制造业增长速度的加快，并非仅限于单一年份的表现。该行业的产值在2022年增长了3.6%，2025年增长了7.1%；而在2026年的前11个月里，这一增速达到了9.9%。
+
+这种动态也体现在国民经济结构中。根据2026年前九个月的数据，制造业占GDP的比重达到12.9%，比采矿业高出1.5个百分点。
+
+这两个行业的产值规模已趋于相当。1月至11月期间，制造业企业的产值为30.06万亿坚戈，而采矿业的产值则为29.98万亿坚戈。
+
+值得注意的是，多个行业的工业增长同时实现。机械制造业产量增长21.2%，化学工业增长27%，金属制品制造​​业增长35.2%，食品制造业增长12.5%。
+
+这些行业的发展也会在经济的其他领域产生乘数效应。与单纯增加原材料开采量不同，制造业的扩张能为材料和零部件供应商、运输公司，以及工程和服务型企业创造出更多的市场需求。
+
+因此，工业增长正成为推动经济其他领域发展的动力因素。
+
+生产链正在扩张
+
+2026年的重要成果之一，是国内工业产品种类的日益丰富。哈萨克斯坦正逐步掌握生产链中此前由国外负责的特定环节。
+
+机械制造业在这方面就是一个鲜明的例子。该行业的发展不仅意味着成品机械产量的增加，还意味着零部件和子组件制造技术的精进。这为提高生产本地化水平奠定了基础，从而使最终产品的大部分附加值能够在国内创造。
+
+类似的进程也在化学工业中推进。硫酸和矿物肥料产量的扩大，增强了冶金、农业等其他行业所需的原材料基础。
+
+与此同时，食品工业的发展增加了对农产品原料的国内需求，并通过销售深加工产品，为拓展农业部门的潜力铺平了道路。
+
+这些变革的经济本质在于如何利用现有资源创造更大的附加值。对于拥有丰富矿产、原材料和农业资源的哈萨克斯坦而言，这代表着一条提升经济效率的充满希望的途径。
+
+工业投资创造了新的就业岗位
+
+截至12月中旬，哈萨克斯坦已启动190个工业项目，总价值达1.6万亿坚戈。这些企业一旦达到设计产能，预计将创造13700个就业岗位。
+
+这些投资的意义远不止于其对国内生产总值（GDP）的直接贡献。在建设阶段，它们会带动对建筑材料、设备和承包商服务的需求。一旦投入运营，这些企业将成为经济循环的长期参与者，促进新就业岗位的创造，并为相关工业部门带来订单。
+
+工业部门进一步发展的必要条件之一，是为企业确保长期的销售市场。2026年，各方与哈萨克斯坦本土制造商签署了990份长期合同，总金额达2万亿坚戈。
+
+可预期的需求使企业能够制定多年期投资计划、筹集资金、进行设备升级改造，并扩大产品种类。对于那些正在探索新生产领域的哈萨克斯坦企业而言，这一机制尤为重要。
+
+因此，国内市场正在发生转变——它不再仅仅是消费需求的来源，而已成为推动工业发展的重要工具。
+
+工业发展的下一个阶段会是什么样？
+
+2026年的初步结果显示，哈萨克斯坦的工业多元化进程已开始在各项经济指标中得到清晰体现。这一进程已不再局限于个别企业的投产，而是一个更广泛的发展过程——它涵盖了制造业规模的扩大、产业关联的深化，以及为各类企业创造新的发展机遇。
+
+在下一阶段，关键在于巩固既有增长成果，具体措施包括：提高劳动生产率、深化生产本地化，并扩大制成品的出口。
+
+2026年经济发展的关键成果之一，是在保持资源潜力的同时，扩大哈萨克斯坦的工业能力。随着更多的加工和生产环节在国内集聚，国民经济将能够依托现有资源，创造出更多的收入、就业岗位及投资机会。
+
+
+---
 ### 哈萨克斯坦肉类产量增长3.5%
 
 *2026-12-22 20:52*
@@ -1832,7 +1968,41 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
+
+---
+### 今年前11个月哈萨克斯坦工业生产增长4.1%
+
+*2026-12-22 20:17*
+
+中文
+
+* 分析
+
+20:17, 22 12月 2026
+
+（哈萨克国际通讯社讯）据国家统计局数据，2026年1月至11月，哈萨克斯坦工业生产总量达64.4万亿坚戈（11月为5.8万亿坚戈）。工业生产指数同比增长104.1%。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/ffc76afa-0394-44ed-9049-1e8e2d4cc559.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: өнеркәсіп</em></p>
+
+Фото: Ұлттық статистика бюросы
+
+数据显示，2026年1月至11月，全国大部分地区的工业生产均实现增长。其中，杰特苏州（27.9%）、突厥斯坦州（23.2%）、阿拉木图州（22%）、阿拉木图市（19.6%）和江布尔州（17.1%）的增幅最高。
+
+此外，北哈萨克斯坦地区（12.3%）、阿斯塔纳市（12.8%）、巴甫洛达尔（7.7%）、乌勒套（7.6%）、曼格斯套（4.5%）、克孜勒奥尔达（4.8%）、卡拉干达（4.2%）、阿拜（2.2%）、库斯塔奈（1.8%）和阿克托别 (1.2%)也出现了积极的动态。
+
+报告期内，多种制成品的产量均有所增长。其中，植物油产量达到110万吨，较2025年1月至11月期间增长23.8%。菜籽油产量增长44.6%，未精炼葵花籽油增长23.9%，精炼葵花籽油增长16.5%。
+
+食品生产也呈现积极趋势。鲜牛肉和冷藏牛肉产量达到7.52万吨，同比增长10.7%。牲畜饲料产量达到430万吨，同比增长14.5%。
+
+纺织业也录得增长。棉花产量增长了1.8倍，棉织物产量增长超过三倍。无纺布产量增长了30.6%。
+
+在其他产品类别中，矿泉水和碳酸水的产量增长了17.1%，预制混凝土结构件增长了11.9%，钢管和空心型材增长了30.8%。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2032,7 +2202,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2096,7 +2266,41 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 安理会建议任命凯瑟琳·波拉德为联合国代理秘书长
+
+*2026-12-22 15:22*
+
+中文
+
+* 分析
+
+15:22, 22 12月 2026
+
+（哈萨克国际通讯社讯）据联合国新闻处消息，在遴选古特雷斯继任者的进程持续进行之际，联合国安理会通过了一项决议，建议大会任命凯瑟琳·波拉德为代理秘书长。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/63eb38bd-5a16-4adf-807b-d7cc5c041f95.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Совбез ООН согласовал кандидатуру временного генерального секретаря</em></p>
+
+Фото: x.com/ UN_News_Centre
+
+该提议将提交由193个成员国组成的大会审议，大会拥有作出该任命的权限。
+
+根据决议条款，波拉德将担任代理秘书长两个月，任期为2027年1月1日至2月28日。
+
+安理会当天通过第2846号决议还明确规定，在此情况下，代理秘书长将不被视为下一任秘书长的候选人。
+
+波拉德是圭亚那籍，1989年加入联合国，目前担任负责管理战略、政策和合规事务的副秘书长。
+
+现任秘书长古特雷斯的第二个五年任期将于12月31日结束。
+
+这一消息由本月安理会轮值主席利比里亚常驻联合国代表布朗在安理会会议厅外向记者宣布的，安理会其余的14个成员国代表均到场出席宣布仪式。
+
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2166,7 +2370,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2248,7 +2452,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2450,11 +2654,17 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 委内瑞拉发生3例汉坦病毒死亡病例
 
-*2026-07-22 14:44｜达娜 努尔巴克提*
+*2026-07-22 14:44*
+
+中文
+
+* 分析
+
+14:44, 22 7月 2026
 
 （哈萨克国际通讯社讯）委内瑞拉卫生部21日证实，该国东北部安索阿特吉州已有3人因感染汉坦病毒死亡，目前相关部门已就事件展开全面调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261010023527im_%2Fhttps%3A%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-22%2Ffb54241b-abec-4337-b5b7-9b731eaaf5d8.webp&q=75"></div><p align="center"><em>委内瑞拉发生3例汉坦病毒死亡病例</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-22/fb54241b-abec-4337-b5b7-9b731eaaf5d8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 委内瑞拉发生3例汉坦病毒死亡病例</em></p>
 
 Фото: Anadolu
 
@@ -2466,7 +2676,9 @@ Legacy multi-author rendering via news.Authors removed
 
 卫生部门指出，汉坦病毒主要通过接触受感染啮齿动物的尿液、粪便或唾液传播，尤其多见于农村和农业地区。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2498,7 +2710,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2526,7 +2738,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2656,7 +2868,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2700,7 +2912,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2832,7 +3044,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2984,21 +3196,25 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 哈乌两国正推进80个总值18亿美元合作项目
 
-*2026-07-24 13:50｜更新：2026-07-25 10:21｜达娜 努尔巴克提*
+*2026-07-24 13:50*
+
+13:50, 24 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总理沃勒扎斯·别克帖诺夫与乌兹别克斯坦总理阿卜杜拉·阿里波夫日前在阿克套共同主持召开哈乌双边合作联合政府间委员会第二十三次会议，就深化经贸、投资、工业、交通运输等领域合作进行深入磋商。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007165705im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-24/c45f5885-7f07-45fe-ba17-1fd269dbf899.webp?w=800&quality=75"></div><p align="center"><em>Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
-
-Фото: пресс-служба Правительства РК
 
 会议首先以小范围形式举行，双方回顾了两国元首达成共识的落实情况，并确定了下一阶段合作重点。
 
 别克帖诺夫表示，在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫的共同推动下，哈乌全方位合作持续深化，已成为中亚地区国家合作的典范。去年11月托卡耶夫总统对乌兹别克斯坦进行国事访问，进一步彰显了两国伙伴关系的高水平和互信基础。
 
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/5d6c7781-a95c-430c-a2fb-bfe5c563edb2.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
+Фото: пресс-служба Правительства РК
+
 阿里波夫表示，今年两国元首在布哈拉、阿斯塔纳和突厥斯坦举行会晤期间，为两国政府进一步拓展合作明确了具体任务。乌方愿采取一切必要措施落实相关部署，推动经贸、投资、工业、交通、地方合作及人文交流取得更多成果。
 
 数据显示，2025年哈乌双边贸易额达到48亿美元。2026年前五个月，两国贸易额同比增长37%，达到23亿美元。哈萨克斯坦在冶金、机械制造、石油化工、化工、制药、交通运输装备及建材等领域具有较大出口潜力。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/c089346b-e45a-44f0-845b-1355cbac437d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 别克帖诺夫强调，应高质量落实总金额78亿美元的投资与贸易合作路线图，通过实施相关项目推动贸易结构多元化、扩大双向贸易并吸引更多投资，其中工业合作仍是双方合作的重要方向。
 
@@ -3006,17 +3222,23 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 双方还讨论了交通互联互通和物流通道建设。2025年，哈乌铁路货运量同比增长16%，达到3230万吨。为进一步提升运输能力，两国制定了联合行动计划，拟将铁路运输通道年通行能力由3500万吨提升至6000万吨。
 
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/556fbb05-08fd-4b23-9d6d-8ba3105cb6d9.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 别克帖诺夫表示，应继续加强铁路基础设施建设，进一步拓展与中亚国家的运输联系，并建议研究升级两国相邻铁路区段、增设新的边境口岸。
 
 会议还指出，哈萨克斯坦港口基础设施利用率持续提升，双方在公路运输领域合作不断深化。通过在E-Permit系统中实施外国运输许可证电子交换机制，四年来许可证发放数量增长逾10倍，边境通关时间由9小时缩短至30分钟。
 
 在水资源领域，双方重申将在相互理解、兼顾双方利益的基础上继续深化合作。
 
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/0f9b5bb0-e4ea-4813-afa0-426a445a9939.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
+
 双方还强调加强文化和人文交流的重要性。目前，两国正共同推进将两国历史文化遗产联合申报为联合国教科文组织世界遗产项目——“丝绸之路：费尔干纳—锡尔河走廊”。
 
 会议期间，哈萨克斯坦贸易和一体化部长阿尔曼·沙卡利耶夫、交通部长努尔兰·绍兰巴耶夫、水资源和灌溉部副部长塔尔加特·莫梅舍夫，以及乌兹别克斯坦投资、工业和贸易部长拉济兹·库德拉托夫、交通部长伊尔霍姆·马赫卡莫夫、水利部第一副部长佐基尔·伊什普拉托夫分别作专题汇报。
 
 会议结束后，双方一致同意进一步加强工业、交通运输及过境物流等领域合作，并签署了哈乌双边合作联合政府间委员会第二十三次会议议定书。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-24/7c1b9b38-4a61-4c49-bf67-087ec4354512.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Казахстан и Узбекистан реализуют 80 совместных проектов на $1,8 млрд</em></p>
 
 
 ---
@@ -3046,19 +3268,17 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
 ### 哈萨克斯坦库鲁尔泰选举竞选宣传期启动：媒体、候选人和网络平台需遵守哪些规定？
 
-*2026-07-23 14:19｜更新：2026-07-23 14:24｜木合塔尔 木拉提*
+*2026-07-23 14:19*
+
+14:19, 23 7月 2026
 
 （哈萨克国际通讯社讯）随着哈萨克斯坦库鲁尔泰（Құрылтай）选举竞选宣传期正式开启，哈萨克斯坦总检察院日前发布声明，提醒各政党、候选人、大众媒体及网络平台严格遵守选举宣传相关法律规定。根据现行法律，多项违规行为将面临行政处罚。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007124335im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-23/b9a2df8d-9063-44e2-80f1-08a75766466e.webp?w=800&quality=75"></div><p align="center"><em>Құрылтай сайлау</em></p>
-
-Фото: Kazinform
 
 本次库鲁尔泰选举将产生145个议员席位，共有来自7个政党的545名候选人参与角逐。竞选宣传期将于7月23日18时01分开始，持续至8月21日，8月22日为“静默日”，选举投票将于8月23日举行。
 
@@ -3069,6 +3289,8 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 哈萨克斯坦总检察长副手叶尔兰·乌捷格诺夫表示，公民和社会团体有权在法律框架内支持或反对特定候选人和政党，并依法开展竞选宣传活动。
 
 候选人及其所属政党可通过合法渠道向选民介绍自身的竞选纲领、政治主张及相关活动内容。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2F45862105-3cde-410b-925c-9563abf8a7ed.webp&q=75"></div><p align="center"><em>Image 1: Құрылтай сайлау</em></p>
 
 Фото: Kazinform
 
@@ -3096,33 +3318,55 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 与此同时，地方执行机构和地方自治机构还须按照统一、公平的原则，为候选人与选民见面活动提供场地。违反相关规定的，将被处以30个月计算指数罚款。
 
-Фото: Kazinform
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-07-23%2Fe442603c-3ed5-45ba-b08d-eef4a2d2b452.webp&q=75"></div><p align="center"><em>Image 2: Құрылтай сайлау</em></p>
 
 根据总检察院的声明，所有竞选宣传材料都必须依法公开相关信息，包括：
 
+* 制作单位信息；
+
+* 印刷地点及印刷数量（适用于印刷品）；
+
+* 委托制作人员信息；
+
+* 宣传材料资金来源。
+
+此外，法律还明确禁止：
+
+* 在哈萨克斯坦境外制作竞选宣传材料；
+
+* 发布匿名竞选宣传材料；
+
+* 使用并非为本次选举专门制作的宣传材料。
+
 根据《行政违法法典》的相关规定，不同违规行为将面临相应处罚，包括：
 
-新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
+* 新闻和时事评论节目发布竞选宣传内容：罚款50个月计算指数；
 
-候选人身份记者参与选举报道：罚款20个月计算指数；
+* 候选人身份记者参与选举报道：罚款20个月计算指数；
 
-未平等提供媒体宣传机会：罚款20至50个月计算指数；
+* 未平等提供媒体宣传机会：罚款20至50个月计算指数；
 
-未依法申报有偿宣传服务：罚款30至50个月计算指数；
+* 未依法申报有偿宣传服务：罚款30至50个月计算指数；
 
-制作或传播不符合规定的宣传材料：罚款25个月计算指数；
+* 制作或传播不符合规定的宣传材料：罚款25个月计算指数；
 
-故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
+* 故意损毁合法设置的竞选宣传材料：罚款15个月计算指数。
 
 据了解，本次库鲁尔泰选举共有545名候选人参与145个议员席位的竞争。其中：
 
-“Adilet（公正）”党：186名候选人；
+* “Adilet（公正）”党：186名候选人；
 
-“Auil（乡村）”人民民主爱国党：69名候选人；
+* Respublica党：75名候选人；
 
-“Ak Zhol（光明之路）”民主党：63名候选人；
+* 哈萨克斯坦人民党：72名候选人；
 
-“Baitaq（拜塔克）”绿党：47名候选人；
+* “Auil（乡村）”人民民主爱国党：69名候选人；
+
+* “Ak Zhol（光明之路）”民主党：63名候选人；
+
+* “Baitaq（拜塔克）”绿党：47名候选人；
+
+* 全国社会民主党：33名候选人。
 
 哈萨克斯坦总检察院呼吁所有竞选活动参与方严格遵守相关法律规定，确保本次库鲁尔泰选举竞选宣传活动依法、公平、有序进行。
 
@@ -3150,7 +3394,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3178,4 +3422,4 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

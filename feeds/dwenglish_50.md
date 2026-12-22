@@ -1,3 +1,13 @@
+### EU pushes back against new US export controls on AI chips
+
+*2026-12-22 19:35*
+
+The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.
+
+標籤：News
+
+
+---
 ### Lebanon: Ex-president Michel Aoun slams port blast indictment
 
 *2026-12-22 18:38*
@@ -18,11 +28,11 @@ As Hezbollah calls on Lebanon's prime minister and president to step down, the c
 
 
 ---
-### Maradona death trial: Doctor sentenced to 10 years prison
+### Maradona's personal doctor sentenced to 10 years in prison
 
 *2026-12-22 16:46*
 
-Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
+Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
 
 標籤：News
 
@@ -183,16 +193,6 @@ New immigration rules prohibit foreigners and OCI cardholders from participating
 *2026-12-22 06:45*
 
 The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.
-
-標籤：News
-
-
----
-### Australia says 'offshore' cybercriminals are behind series of hacks
-
-*2026-12-22 04:51*
-
-Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
 
 標籤：News
 

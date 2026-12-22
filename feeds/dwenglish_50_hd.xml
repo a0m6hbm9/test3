@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T18:38:00+00:00</updated>
+  <updated>2026-12-22T19:35:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf</id>
+    <title>EU pushes back against new US export controls on AI chips</title>
+    <updated>2026-12-22T19:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.
+</p>]]></content>
+    <link href="https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.</summary>
+    <category term="News"/>
+    <published>2026-12-22T19:35:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf</id>
     <title>Lebanon: Ex-president Michel Aoun slams port blast indictment</title>
@@ -33,13 +44,13 @@
     <published>2026-12-22T17:11:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf</id>
-    <title>Maradona death trial: Doctor sentenced to 10 years prison</title>
+    <id>https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf</id>
+    <title>Maradona's personal doctor sentenced to 10 years in prison</title>
     <updated>2026-12-22T16:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
+    <content type="html"><![CDATA[<p>Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
 </p>]]></content>
-    <link href="https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Six members of Maradona's medical team were convicted of negligent homicide. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.</summary>
+    <link href="https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.</summary>
     <category term="News"/>
     <published>2026-12-22T16:46:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures "egregious," and leaders in the EU and the Netherlands were also critical of the decision.</summary>
     <category term="News"/>
     <published>2026-12-22T06:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf</id>
-    <title>Australia says 'offshore' cybercriminals are behind series of hacks</title>
-    <updated>2026-12-22T04:51:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.
-</p>]]></content>
-    <link href="https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Australian officials say the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain.</summary>
-    <category term="News"/>
-    <published>2026-12-22T04:51:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>

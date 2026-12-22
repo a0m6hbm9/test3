@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T18:57:19+00:00</updated>
+  <updated>2026-12-22T19:43:05+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,106 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436</id>
+    <title>Sam Kerr returns 'home' with new Chelsea deal six months after leaving</title>
+    <updated>2026-12-22T19:43:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming "home".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436"/>
+    <summary>Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming "home".</summary>
+    <category term="Soccer"/>
+    <category term="Sport"/>
+    <category term="Matildas"/>
+    <published>2026-12-22T19:43:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/kidney-exchange-program-live-donations-from-strangers/107517896</id>
+    <title>Mother donates kidney to stranger to help secure one for her son</title>
+    <updated>2026-12-22T19:37:13+00:00</updated>
+    <author>
+      <name>Janelle Miles and Emma Pollard</name>
+    </author>
+    <content type="html"><![CDATA[<p>In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/kidney-exchange-program-live-donations-from-strangers/107517896"/>
+    <summary>In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.</summary>
+    <category term="Liver and Kidneys"/>
+    <category term="Medical Procedures"/>
+    <published>2026-12-22T19:37:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170</id>
+    <title>Pensioners say they 'don't stand a chance' to get ahead of mortgage</title>
+    <updated>2026-12-22T19:31:26+00:00</updated>
+    <author>
+      <name>Kathryn Bermingham</name>
+    </author>
+    <content type="html"><![CDATA[<p>A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170"/>
+    <summary>A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.</summary>
+    <category term="Mortgages"/>
+    <category term="Cost of Living"/>
+    <category term="Financial Services"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-22T19:31:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/jake-fraser-mcgurk-hits-fastest-bbl-century/107530418</id>
+    <title>Fastest BBL century hit as Renegades beat Sixers in high-scoring SCG clash</title>
+    <updated>2026-12-22T19:29:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the fastest century in the competition's history as the Melbourne Renegades claimed a 25-run win over the Sydney Sixers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/jake-fraser-mcgurk-hits-fastest-bbl-century/107530418"/>
+    <summary>Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the fastest century in the competition's history as the Melbourne Renegades claimed a 25-run win over the Sydney Sixers.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-22T19:29:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100</id>
+    <title>Independent grocers welcome Christmas rush amid Woolworths cyber attack</title>
+    <updated>2026-12-22T19:23:59+00:00</updated>
+    <author>
+      <name>Miriah Davis, Lauren Bohane, Kim Honan, Juno Robertson, and Declan Bowring</name>
+    </author>
+    <content type="html"><![CDATA[<p>With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100"/>
+    <summary>With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.</summary>
+    <category term="Retail Industry"/>
+    <category term="Christmas"/>
+    <category term="Online Shopping"/>
+    <published>2026-12-22T19:23:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386</id>
+    <title>Decline in youth crime in NSW prompts rebuke of media coverage, politicians</title>
+    <updated>2026-12-22T19:23:42+00:00</updated>
+    <author>
+      <name>Alexander Lewis</name>
+    </author>
+    <content type="html"><![CDATA[<p>A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386"/>
+    <summary>A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.</summary>
+    <category term="Youth Crime"/>
+    <published>2026-12-22T19:23:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/south-korea-used-as-illegal-tobacco-transit-point-into-australia/107524414</id>
+    <title>South Korea emerges as key link in Australia's illicit tobacco chain</title>
+    <updated>2026-12-22T19:20:50+00:00</updated>
+    <author>
+      <name>Danny Tran</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/south-korea-used-as-illegal-tobacco-transit-point-into-australia/107524414"/>
+    <summary>Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.</summary>
+    <published>2026-12-22T19:20:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370</id>
     <title>One dead another missing in drowning incident in Victoria</title>
@@ -39,7 +139,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504</id>
-    <title>Antisemitism envoy defends report after 'whitewash', 'deficient' comments</title>
+    <title>Antisemitism envoy backs review into ABC, SBS after royal commission</title>
     <updated>2026-12-22T18:37:20+00:00</updated>
     <author>
       <name>Barbara Miller and Victoria Pengilley</name>
@@ -157,8 +257,27 @@
     <published>2026-12-22T18:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102</id>
+    <title>Children are quitting sport earlier as families feel cost pinch</title>
+    <updated>2026-12-22T18:00:00+00:00</updated>
+    <author>
+      <name>Marnie Vinall</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102"/>
+    <summary>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.</summary>
+    <category term="Cost of Living"/>
+    <category term="Sport"/>
+    <category term="Community Organisations"/>
+    <category term="Tennis"/>
+    <category term="Swimming"/>
+    <category term="Australian Rules Football"/>
+    <published>2026-12-22T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042</id>
-    <title>Security overhaul for MPs following alleged attack on Helen Haines</title>
+    <title>Every federal MP to receive duress alarm and home security</title>
     <updated>2026-12-22T18:00:00+00:00</updated>
     <author>
       <name>Clare Armstrong</name>
@@ -186,25 +305,6 @@
     <category term="Scams and Fraud"/>
     <category term="Internet"/>
     <category term="International Law"/>
-    <published>2026-12-22T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102</id>
-    <title>Children are quitting sport earlier as families feel cost pinch</title>
-    <updated>2026-12-22T18:00:00+00:00</updated>
-    <author>
-      <name>Marnie Vinall</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102"/>
-    <summary>Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology preferences in kids behind the reason.</summary>
-    <category term="Cost of Living"/>
-    <category term="Sport"/>
-    <category term="Community Organisations"/>
-    <category term="Tennis"/>
-    <category term="Swimming"/>
-    <category term="Australian Rules Football"/>
     <published>2026-12-22T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -264,98 +364,5 @@
     <category term="Property Prices"/>
     <category term="Real Estate Industry"/>
     <published>2026-12-22T14:01:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198</id>
-    <title>Serbia blast death toll climbs to 20, as Russia continues to deny involvement</title>
-    <updated>2026-12-22T13:32:24+00:00</updated>
-    <content type="html"><![CDATA[<p>US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198"/>
-    <summary>US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-22T13:32:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172</id>
-    <title>Bushfire threat to Launceston suburbs on Tasmania's hottest day since 2020</title>
-    <updated>2026-12-22T12:31:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Some residents living less than 5 kilometres from Launceston's CBD were told a bushfire threat was imminent and it was too late to leave overnight.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172"/>
-    <summary>Some residents living less than 5 kilometres from Launceston's CBD were told a bushfire threat was imminent and it was too late to leave overnight.</summary>
-    <category term="Bushfires"/>
-    <published>2026-12-22T12:31:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000</id>
-    <title>Greenwich not giving up after tribunal quashes Latham vilification decision</title>
-    <updated>2026-12-22T12:24:55+00:00</updated>
-    <author>
-      <name>Rudi Maxwell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000"/>
-    <summary>The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.</summary>
-    <category term="Courts"/>
-    <category term="LGBTQIA+"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Discrimination"/>
-    <category term="Sexuality"/>
-    <published>2026-12-22T12:24:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158</id>
-    <title>Renegades's Fraser-McGurk hits 32-ball century to break BBL record</title>
-    <updated>2026-12-22T12:22:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158"/>
-    <summary>The opener blasted his way to the fastest century in the competition's history, scoring his ton off 32 balls against the Sydney Sixers.</summary>
-    <category term="Cricket"/>
-    <category term="Twenty20"/>
-    <published>2026-12-22T12:22:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054</id>
-    <title>Adelaide United sacks men's head coach</title>
-    <updated>2026-12-22T10:02:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Adelaide United is looking for a new head coach for its men's team after confirming Airton Andrioli's contract had been terminated.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054"/>
-    <summary>Adelaide United is looking for a new head coach for its men's team after confirming Airton Andrioli's contract had been terminated.</summary>
-    <category term="A-League Men"/>
-    <category term="Soccer"/>
-    <published>2026-12-22T10:02:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160</id>
-    <title>Coles has win over ACCC on plans for Australia's biggest outback city</title>
-    <updated>2026-12-22T09:04:09+00:00</updated>
-    <author>
-      <name>Jarrod Lucas</name>
-    </author>
-    <content type="html"><![CDATA[<p>Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160"/>
-    <summary>Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.</summary>
-    <category term="Supermarkets"/>
-    <category term="Business and Industry Regulation"/>
-    <category term="Retail Industry"/>
-    <category term="Company News"/>
-    <published>2026-12-22T09:04:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760</id>
-    <title>Man charged with murder over Melbourne shopping strip stabbing</title>
-    <updated>2026-12-22T07:26:30+00:00</updated>
-    <content type="html"><![CDATA[<p>A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760"/>
-    <summary>A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.</summary>
-    <category term="Crime"/>
-    <published>2026-12-22T07:26:30+00:00</published>
   </entry>
 </feed>

@@ -2324,7 +2324,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 尼泊爾人每天至少要吃上兩次達八。這道由米飯、扁豆湯及其他時令蔬菜所組成的當地料理，並不僅僅是尼泊爾的國民美食；它也是南亞地區的日常生活之中，不可或缺的傳統料理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/04/dv3.jpg?w=800&ssl=1&quality=75"></div>
 
 以米飯和扁豆為主的「達八」富含碳水化合物、蛋白質、維生素、纖維和多種礦物質，是道營養均衡的料理（攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用）
 
@@ -2338,7 +2338,7 @@ I have the impression a lot is required from African literature, which, by the w
 
 而事實上，就像〔長途〕巴士需要停下來加油，途經 Mugling 的 旅客 也多半會在當地來點達八，先填飽肚子、再重新上路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2FDV2.jpg&q=75"></div><p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/04/DV2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Photo by Jana Ašenbrennerová via Nepali Times. Used with permission.</em></p>
 
 攝影：Jana Ašenbrennerová／ 尼泊爾時報 ／經許可使用
 
@@ -2356,7 +2356,7 @@ When we say dal bhat, it is only a short form that also includes tarkari (curry)
 
 Sharma 又說道：「而且我們吃的實際上不只是白飯──扁豆湯、蔬菜咖哩、還有其他的綠葉蔬菜，每樣配菜都讓米飯嘗起來更加地芳香可口，讓整道料理吃起來更加美味。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/04/dv4-1200x675.jpg?w=800&ssl=1&quality=75"></div>
 
 在當地，達八無疑是道樣式多變的傳統美食；但出了尼泊爾和南亞，它也同樣廣受世人喜愛。
 
@@ -2368,7 +2368,7 @@ Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊�
 
 教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=45"></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2023/04/dv5.jpg"></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
 
 攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
 
@@ -2572,7 +2572,7 @@ Betcha didn't know Taiwan has many indigenous tribes. Here is one, the Seediq �
 
 走路的時候呢，女生應該輕搖款擺；男生則該把衣領立起、昂首闊步，還少不了要戴副眼鏡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2017%2F07%2Fgirls-sits.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2017/07/girls-sits.jpg?w=800&ssl=1&quality=75"></div>
 
 根據刻板印象，女生走路的時候應該要輕搖款擺。
 

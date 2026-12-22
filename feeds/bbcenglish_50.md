@@ -14,19 +14,19 @@ The strikes on bridges come as Ukraine says it has successfully launched a new d
 
 
 ---
-### Man convicted of threatening Andrew Mountbatten-Windsor
-
-*2026-12-22 16:02*
-
-Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
-
-
----
 ### Six members of Maradona's medical team guilty of contributing to his death
 
 *2026-12-22 17:58*
 
 Maradona died while recovering at home from brain surgery to remove a blood clot.
+
+
+---
+### Man convicted of threatening Andrew Mountbatten-Windsor
+
+*2026-12-22 16:02*
+
+Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
 
 
 ---
@@ -75,14 +75,6 @@ Critics say the $25m price tag is a fraction of the value of the Red Cross headq
 *2026-12-22 10:12*
 
 Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
-
-
----
-### Major Xbox outage resolved after gamers were unable to log in and play games
-
-*2026-12-22 17:21*
-
-Xbox said it was investigating and "working to get things back to normal as soon as possible".
 
 
 ---
@@ -190,6 +182,14 @@ No link between the people infected has been identified, leading scientists to s
 
 
 ---
+### Major Xbox outage resolved after gamers were unable to log in and play games
+
+*2026-12-22 17:21*
+
+Xbox said it was investigating and "working to get things back to normal as soon as possible".
+
+
+---
 ### At least 23 killed in second deadly mudslide in Peru
 
 *2026-12-22 18:26*
@@ -203,14 +203,6 @@ It comes just five days after at least 25 people were killed in another landslid
 *2026-12-22 14:07*
 
 Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-
-
----
-### Why I'm choosing to spend Christmas alone
-
-*2026-12-22 00:50*
-
-From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.
 
 
 ---
@@ -248,7 +240,7 @@ The 2022 World Cup was different to those that went before - but what can we exp
 ---
 ### Kerr to rejoin Chelsea - just six months after leaving
 
-*2026-12-22 16:30*
+*2026-12-22 19:28*
 
 Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
 
