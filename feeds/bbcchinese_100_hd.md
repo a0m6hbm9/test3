@@ -636,7 +636,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fafc7%2Flive%2Fe5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg.webp&q=75"></div><p align="center"><em>日本首相高市早苗身穿鮮藍色外套，佩戴珍珠飾物，在日本國旗前對着麥克風發言。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 

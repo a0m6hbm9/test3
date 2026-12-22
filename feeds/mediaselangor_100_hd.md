@@ -1,3 +1,39 @@
+### 女性浮尸腰间绑水泥桶 家属证实死者身份
+
+*2026-12-22 04:28｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>女性浮尸腰间绑水泥桶 家属证实死者身份</em></p>
+
+（莎阿南22日讯）吉兰丹话望生县直落仁祖那（Teluk Renjuna）甘榜河流昨日发现一具女性浮尸，死者身份已确认，为当地一名51岁居民。
+
+话望生警区主任凯里沙菲宜助理总监指出，村民于昨日下午约2时30分发现尸体，当时死者面部朝下，身穿完整衣物。
+
+他说，死者家属居住在距离发现地点不远的甘榜柏鲁鲁岛（Kampung Pulau Beluru），并已确认死者身份。
+
+“遗体已送往话望生医院进行解剖，目前案件暂列为猝死案处理。”
+
+他接受《每日新闻》访问时指出，警方仍在进一步调查，并呼吁公众勿对事件作出任何揣测。知情者受促前往邻近警局提供资料。
+
+另一方面，居民胡先透露，死者生前在一所学校食堂担任厨师，丈夫则自去年起失去音讯。
+
+他说，一名居民当时准备乘搭渡船，将椰子运往陆地时，发现河面有物体漂浮，靠近查看后才发现竟是一具人体。
+
+胡先声称，死者腰间缠有一条绳子，另一端连接着一个装有水泥的水桶，水桶沉在河中。
+
+他也说，数名居民声称，死者的摩托车早在遗体被发现前两三天，便已停放在河边。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每人收RM300载非法移民 本地男遭警方逮捕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>峇都巴辖惊现男浮尸 主谋与另一嫌犯落网</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f63811ffbfe07bfdf485f12e343508d9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>邦咯岛海域惊现男浮尸 身份仍待确认</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/7071086669e605139763bfbb0635957a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>隆动漫展访客携违规品进场 警充公仿真枪角色扮演道具</em></p>
+
+標籤：警方、话望生、浮尸
+
+
+---
 ### 学者建议引入有轨电车 完善住宅区与车站连接
 
 *2026-12-22 04:08｜Nurdini Rosliza*
@@ -62,7 +98,7 @@
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4197080fa70222d6831a85078709fc01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本山口县隧道货卡起火 34人送院治疗</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8044f9a508a53b7c3cb7eed56a0d5803.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>住宅失火3人脱险 47岁女子葬身火海</em></p>
 
@@ -346,19 +382,17 @@ F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻
 
 安华也透露，委任阿米鲁丁的建议已获得雪州苏丹及国家元首苏丹依布拉欣御准。
 
+安华内阁小改组 阿米鲁丁佐汉马末今早宣誓入阁
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f093ec19ab8ce109d5187a8a023ee78.jpg?w=1200&ssl=1&quality=75"></div>
+
 赛夫丁促巫统退出雪州政府 辞去所有政治委任官职
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=1200&ssl=1&quality=75"></div>
 
 明年续拨220万加强疾病预防 阿米鲁丁促民善用免费筛查服务
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/08/7a9c0661d9b6b844664d59fa6044f136.jpg?w=1200&ssl=1&quality=75"></div>
-
-阿米鲁丁促加强执法 取缔无认证鸡只屠宰场
-
-Suhaila Shahrul Annuar
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75"></div>
 
 標籤：阿米鲁丁、大臣、行政运作
 
@@ -476,13 +510,13 @@ Suhaila Shahrul Annuar
 
 阿旺比米说，森普莱则拥有法律教育背景，并具备律师及地方政府主席的经验，相信这些经验有助于他履行上议院作为立法机构的职责。
 
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f093ec19ab8ce109d5187a8a023ee78.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华内阁小改组 阿米鲁丁佐汉马末今早宣誓入阁</em></p>
+
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c61bcfe2a668b43dd69bc5a2f2a74065.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>三人宣誓就任上议员 祖基菲里哈山进入第2届任期</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/7068cf7db6579372239284d6563b5574.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聂阿都宣誓续任上议员</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/e2df89c1a195c4ee51b567ef34035d88.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>预算案聚焦减轻生活成本措施 安华：加强机构协调管控物价</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/d1c016278c0442d50c5e1c2779bddfd7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>感恩次季经济增长5.8% 安华欣慰通胀增幅放缓</em></p>
 
 標籤：佐汉马末、财政部长、上议员、宣誓
 
@@ -644,7 +678,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/5263420ba597ed056e87608003fc7c91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑州—吉隆坡航线货运量激增 陆兆福：大马水果出口中国提速</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
 
 標籤：铁路交通、货运、雪州铁路
 
@@ -676,7 +710,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/828a2bad84f198ac00d3abd9ae445a1a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统国阵撤回对安华支持 国阵部长副部长一致辞职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b4b3cdbcf2b6101db474444ab33ab6e.jpg&q=75"></div><p align="center"><em>佐哈里：尚未阅读文告 婉拒评论国阵撤回支持</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2b4b3cdbcf2b6101db474444ab33ab6e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>佐哈里：尚未阅读文告 婉拒评论国阵撤回支持</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/e53f6983dfc7fc9315e6f7f4b981cc29.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统留守团结政府 阿末扎希否认策反</em></p>
 
@@ -777,46 +811,6 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：益山慈悯市集
-
-
----
-### 关东村明年打造全新地标 艺术设计展现村庄特色
-
-*2026-12-22 00:00｜刘淑美*
-
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/A18.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>关东村明年打造全新地标 艺术设计展现村庄特色</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d95ed42adc0dea57452266bd9e7647fb.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-20-at-14.03.02.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（加影22日讯）关东村计划明年打造全新地标，通过独特的艺术设计展现村庄特色，进一步提升知名度，吸引更多人前来打卡及认识关东村。
-
-关东村村长邱金明接受《雪兰莪媒体》访问时指出，目前已有一批来自柔佛州的文化艺术家着手设计有关地标，设计融入独特的“关东”造型，希望为村庄塑造鲜明的视觉标志。
-
-他说，这座地标将采用太阳能供电，并结合灯光照明及可移动设计，呈现不同的视觉效果。
-
-“最特别的是，灯光投射至地面后，会映出‘关东’两个字，希望这项设计能在明年落实。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F19c123ef2887bdae6ccb4a7e1f498b7e.jpg&q=75"></div>
-
-邱金明指出，相较于其他具有鲜明特色的地方，关东村目前缺乏具代表性的地标，因此希望通过艺术设计展现村庄独有的一面，让更多人认识关东村。
-
-他说，关东村每逢农历新年都会精心布置村庄，相关装饰也颇具人气，吸引不少网红前来拍照打卡。
-
-关东新村 （Kampung Kwan Tung Baru）位于雪兰莪州乌鲁冷岳县，成立于1962年，占地21英亩，是一个以华裔居民为主的重组村，村内也有一户印裔家庭及数年前迁入的马来家庭。
-
-尽管村庄以住宅区为主，缺乏显著的商业活动及特色，但凭借优越的地理位置，不少业者利用村屋设厂，逐渐带动当地工业发展。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa6d20d295376c36539959e5d6ef125ea.jpg&q=75"></div><p align="center"><em>关东村今年重铺10条小巷 明年重点提升老旧暗沟</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F0a76e0f2d6fae9d6df4c4eef5e92d5f9.jpg&q=75"></div><p align="center"><em>关东村“村民卡”亮相 持卡可享专属消费折扣！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F65b956d1f5831492e72e201a2d94d620.jpg&q=75"></div><p align="center"><em>关东国际文化美食吸引约300人 促进人与人及社区交流</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/aba244bee58943606d37aadee918ac21.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州皇家清真寺全年迎客破10万人次 加强伊斯兰旅游地标地位</em></p>
-
-標籤：关东村、地标、邱金明
 
 
 ---
@@ -1038,7 +1032,7 @@ PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3�
 
 对于部分受害者而言，如何获得适当援助，以及通过法律途径寻求公道，仍是一大挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2017%2F04%2Ff28e4027a713ed5ca65fb022f2254a44.jpg&q=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2017/04/f28e4027a713ed5ca65fb022f2254a44.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《沉默的伤痕2》男性也难逃性骚扰 健身教练遭尾随摸身</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F1076b5b9fd67b0cfbf3c34ad53a50190.jpg&q=75"></div><p align="center"><em>反性骚仲裁庭60天审80案 多地闭门进行保护受害人</em></p>
 
@@ -1354,39 +1348,43 @@ Suhaila Shahrul Annuar
 
 
 ---
-### 国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定
+### 关东村明年打造全新地标 艺术设计展现村庄特色
 
-*2026-12-21 09:50｜马新社*
+*2026-12-22 00:00｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6133f7eb393d47b157154714ecc53b49.png&q=75"></div><p align="center"><em>国阵撤挺团结政府仍掌多数席 安华：元首谕令维护政治稳定</em></p>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/A18.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>关东村明年打造全新地标 艺术设计展现村庄特色</em></p>
 
-（吉隆坡21日讯）首相拿督斯里安华指出，尽管国阵宣布撤回对团结政府的支持，但联邦政府仍掌握简单多数议席。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d95ed42adc0dea57452266bd9e7647fb.jpg?w=1200&ssl=1&quality=75"></div>
 
-他说，这个多数优势源自大马半岛、沙巴和砂拉越国会议员的力挺，为政府继续施政直至本届国会任期届满奠定坚实基础。
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-20-at-14.03.02.jpeg?w=1200&ssl=1&quality=75"></div>
 
-“随着国阵主席宣布撤回对团结政府的支持，我要强调，联邦政府依然掌握简单多数议席，包括获得大马半岛、沙巴和砂拉越国会议员的支持和拥护。”
+（加影22日讯）关东村计划明年打造全新地标，通过独特的艺术设计展现村庄特色，进一步提升知名度，吸引更多人前来打卡及认识关东村。
 
-安华说，国家元首苏丹依布拉欣陛下再次谕令，务必继续维护政治稳定和国家行政的连贯，并时刻将人民利益与福祉置于首位。
+关东村村长邱金明接受《雪兰莪媒体》访问时指出，目前已有一批来自柔佛州的文化艺术家着手设计有关地标，设计融入独特的“关东”造型，希望为村庄塑造鲜明的视觉标志。
 
-副首相兼国阵主席拿督斯里阿末扎希博士今早无预警宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
+他说，这座地标将采用太阳能供电，并结合灯光照明及可移动设计，呈现不同的视觉效果。
 
-他发文告说，国阵的所有正副部长已决定，并同意与国阵兼巫统主席一同辞官。
+“最特别的是，灯光投射至地面后，会映出‘关东’两个字，希望这项设计能在明年落实。”
 
-【即时】安华卸任财长职改掌内政部 元首御准扎希辞职卡立接替
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F19c123ef2887bdae6ccb4a7e1f498b7e.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75"></div>
+邱金明指出，相较于其他具有鲜明特色的地方，关东村目前缺乏具代表性的地标，因此希望通过艺术设计展现村庄独有的一面，让更多人认识关东村。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F1b3f5437922d1acdf0b1036b3fa91ae5.jpg&q=75"></div><p align="center"><em>安华返首相署商政局 陆兆福赛夫丁也在场</em></p>
+他说，关东村每逢农历新年都会精心布置村庄，相关装饰也颇具人气，吸引不少网红前来拍照打卡。
 
-国阵30议员撤回支持 安华仍握126席简单多数
+关东新村 （Kampung Kwan Tung Baru）位于雪兰莪州乌鲁冷岳县，成立于1962年，占地21英亩，是一个以华裔居民为主的重组村，村内也有一户印裔家庭及数年前迁入的马来家庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2Fb5bfa5381d95eb2bb9887605029f8ef4.jpg&q=75"></div>
+尽管村庄以住宅区为主，缺乏显著的商业活动及特色，但凭借优越的地理位置，不少业者利用村屋设厂，逐渐带动当地工业发展。
 
-安华伉俪祝华社冬至快乐 盼汤圆传统弘扬团结和谐
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa6d20d295376c36539959e5d6ef125ea.jpg&q=75"></div><p align="center"><em>关东村今年重铺10条小巷 明年重点提升老旧暗沟</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad7e79d5ac566953cb1fcdde2fa45c76.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F0a76e0f2d6fae9d6df4c4eef5e92d5f9.jpg&q=75"></div><p align="center"><em>关东村“村民卡”亮相 持卡可享专属消费折扣！</em></p>
 
-標籤：安华、国阵总辞、简单多数
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F65b956d1f5831492e72e201a2d94d620.jpg&q=75"></div><p align="center"><em>关东国际文化美食吸引约300人 促进人与人及社区交流</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/aba244bee58943606d37aadee918ac21.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州皇家清真寺全年迎客破10万人次 加强伊斯兰旅游地标地位</em></p>
+
+標籤：关东村、地标、邱金明
 
 
 ---
@@ -1424,7 +1422,7 @@ Suhaila Shahrul Annuar
 
 益山慈悯市集今移师4地点 附近居民切勿错过
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：益山慈悯市集
 
@@ -1506,7 +1504,7 @@ Suhaila Shahrul Annuar
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3f3347f33bc1a361a104fe69691148a7.jpg&q=75"></div><p align="center"><em>工业区垃圾新制影响执照更新 游佳豪促MPAJ暂缓寻双赢方案</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed98a675507372e6fbac8036ded83cfe.png&q=75"></div><p align="center"><em>方便学生步行上下学 MPAJ耗43万令吉建人行道</em></p>
 
@@ -1544,7 +1542,7 @@ Suhaila Shahrul Annuar
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7b4ba8727f0f23c75c7afe024c8ee617.jpg&q=75"></div><p align="center"><em>雪邦双溪美拉新添油站 方便龙溪加影及布城车主</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c97d8a4f1bd99d95ab5dde25faf90ed.jpg&q=75"></div><p align="center"><em>龙溪垃圾桶惊现3枚迫击炮弹 警方拆弹组安全销毁</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>龙溪垃圾桶惊现3枚迫击炮弹 警方拆弹组安全销毁</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>龙溪杂货店被匪徒持械抢劫 警方迅捕2男子归案</em></p>
 
@@ -1634,7 +1632,7 @@ Suhaila Shahrul Annuar
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe995137b931e5deb79d82875c672e1ea.jpg&q=75"></div><p align="center"><em>部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div><p align="center"><em>商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed98a675507372e6fbac8036ded83cfe.png&q=75"></div><p align="center"><em>方便学生步行上下学 MPAJ耗43万令吉建人行道</em></p>
 
@@ -2128,7 +2126,7 @@ Siti Rohaizah Zainal
 
 *2025-12-10 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=75"></div>
 
@@ -2194,11 +2192,11 @@ Siti Rohaizah Zainal
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ffc62501b40817cd577e1e493c8c50917.png&q=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/953b73b4036fa790e2d4df6578925bcf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴生肥料加工厂昨晚失火 幸未酿人员伤亡</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F68c3a3a835f7e99369fb57951c6b57c0.jpg&q=75"></div><p align="center"><em>雪州铁路计划优先考量货运衔接 黄思汉：南部路线或率先启动</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fafbf2922a85c3eb59e334ed0895df7b2.jpg&q=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fabfc56397044479baa293c857f87b2f4.jpg&q=75"></div><p align="center"><em>警捣巴生港口贩毒集团 起5205万毒品捕10人</em></p>
 
 標籤：巴生港口、巴生港务局、港口、谢汉廷、蔡胜华、报关行、货运
 
@@ -2276,7 +2274,7 @@ Siti Rohaizah Zainal
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div>
 
@@ -2528,7 +2526,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=75"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c1347021ac8a431a0f6eecd66ccb11c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F8f542438bde79a10131c1038ee4eecf8.jpg&q=75"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
 
@@ -2612,9 +2610,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 下一篇，《雪兰莪媒体》将带读者走进Car Medic——一间合法废车处理中心，追踪一辆废车的解体全过程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=75"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c1347021ac8a431a0f6eecd66ccb11c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F8f542438bde79a10131c1038ee4eecf8.jpg&q=75"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
 
@@ -2842,9 +2840,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9fc762464a3dfe0a29f6384fbae3c073.jpg&q=75"></div><p align="center"><em>莎阿南市厅与动物协会合作 举办动物绝育活动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F04%2Ffecf273664443602f09d0b431c1692eb.jpg&q=75"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/04/fecf273664443602f09d0b431c1692eb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F063e9473d02a910f4ad867098350f377.jpg&q=75"></div><p align="center"><em>地方政府应推TNVR 李霖泰吁以人道方式管理流浪动物</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/063e9473d02a910f4ad867098350f377.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>地方政府应推TNVR 李霖泰吁以人道方式管理流浪动物</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F3699a7c50f9822aeafbc79f9c3a1a106.jpg&q=75"></div><p align="center"><em>政府考虑设立特殊基金 加强流浪动物福利管理</em></p>
 
@@ -2904,9 +2902,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FguMYK8aTIxQ%2Fhqdefault.jpg&q=75"></div><p align="center"><em>🐾 抓不完、关不完，流浪动物问题不断循环…</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F04%2Ffecf273664443602f09d0b431c1692eb.jpg&q=75"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/04/fecf273664443602f09d0b431c1692eb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F063e9473d02a910f4ad867098350f377.jpg&q=75"></div><p align="center"><em>地方政府应推TNVR 李霖泰吁以人道方式管理流浪动物</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/063e9473d02a910f4ad867098350f377.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>地方政府应推TNVR 李霖泰吁以人道方式管理流浪动物</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F3699a7c50f9822aeafbc79f9c3a1a106.jpg&q=75"></div><p align="center"><em>政府考虑设立特殊基金 加强流浪动物福利管理</em></p>
 
@@ -2972,9 +2970,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FguMYK8aTIxQ%2Fhqdefault.jpg&q=75"></div><p align="center"><em>🐾 抓不完、关不完，流浪动物问题不断循环…</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F04%2Ffecf273664443602f09d0b431c1692eb.jpg&q=75"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/04/fecf273664443602f09d0b431c1692eb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄瑞林：流浪动物政策须与时并进 确保动物福利获保障</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F063e9473d02a910f4ad867098350f377.jpg&q=75"></div><p align="center"><em>地方政府应推TNVR 李霖泰吁以人道方式管理流浪动物</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/063e9473d02a910f4ad867098350f377.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>地方政府应推TNVR 李霖泰吁以人道方式管理流浪动物</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F3699a7c50f9822aeafbc79f9c3a1a106.jpg&q=75"></div><p align="center"><em>政府考虑设立特殊基金 加强流浪动物福利管理</em></p>
 
@@ -3114,7 +3112,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 “LRT3的通车对巴生区的居民与商家肯定是利好消息，因为这条现代化的公共交通系统已有效的贯通巴生，为社区发展注入新的活力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff3f68d045f597c219d0ac4d7f9ecd963.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f3f68d045f597c219d0ac4d7f9ecd963.jpg?w=1200&ssl=1&quality=75"></div>
 
 巴生市中心与老街最能体现沉寂的缩影。务边路、太平街与中路，曾是商贸繁盛的地带，但如今人潮锐减，店屋大量空置。
 
@@ -3154,9 +3152,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F1c777f4a6c837035420b47ef728260cb.jpg&q=75"></div><p align="center"><em>LRT3成巴生谷西部重要交通枢纽 阿米鲁丁：惠及逾200万居民</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fc2c1ff0748c7ab0d90358989e8944613.jpg&q=75"></div><p align="center"><em>嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/c2c1ff0748c7ab0d90358989e8944613.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>嘉玛丽雅：LRT3助改变通勤习惯 将与MBPJ商改善周边设施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fe32996b7115b47dabfdffde5f9c42dac.jpg&q=75"></div><p align="center"><em>巴生居民对LRT3充满期待 议员盼善用公共交通接驳服务</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/e32996b7115b47dabfdffde5f9c42dac.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴生居民对LRT3充满期待 议员盼善用公共交通接驳服务</em></p>
 
 標籤：轻快铁第三干线、LRT3、巴生谷、人潮、商机、经济、旅游业
 

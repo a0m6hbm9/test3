@@ -1,3 +1,43 @@
+### “悟空”拖50公斤行李现身狮城 热带穿甲直呼像进“炼丹炉”
+
+*2026-12-22 12:08｜何家炜*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/052d1f8a0897c0cbc4249af586a0cacc9eab60388f432ff331242d6958732ca1?w=800&ssl=1&quality=75"></div><p align="center"><em>王红镭今年春节期间扮成黑神话悟空在星耀樟宜和鱼尾狮公园等地，向公众赠送中国结。 （受访者提供）</em></p>
+
+游戏里的齐天大圣一个筋斗十万八千里，现实中的“悟空”却得拖着两个总重近50公斤的行李箱闯世界——大圣出国，最怕的不是妖怪，而是行李超重。头戴凤翅紫金冠、身披25公斤战甲、手持金箍棒，近2米高的“悟空”现身星耀樟宜、滨海湾和鱼尾狮雕像前，引得旅客驻足拍照；到了热带，他直呼仿佛钻进了太上老君的炼丹炉。
+
+来自中国辽宁的王红镭身高1米93，是一名全职博主。他接受《联合早报》访问时透露，自己从2024年10月开始扮演《黑神话：悟空》中的孙悟空，至今已带着这个造型走访九个国家。
+
+他说，孙悟空在全球具有一定知名度，游戏中的战甲也融入中国古代明光铠等传统铠甲元素。“我觉得这个角色非常适合做一些文化的宣传。”
+
+为还原游戏中的造型，王红镭专门找工作室根据高精度建模打造装备。整套行头连同金箍棒耗资约5823新元（3万元人民币），重逾25公斤，每次变装须花40分钟至50分钟。
+
+“大圣”出国也并非易事，光是行李重量和尺寸限制，就足以让他头疼。他曾在一次出国时被工作人员拦下检查装备，对方了解他的来意后，反而竖起大拇指，还与他合影留念。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b5554f0c3421fc6f5d5a65d4dec62480f89a50e39d3be3b8fecb6fa4a2ee401?w=800&ssl=1&quality=75"></div><p align="center"><em>金沙商场外悍鸦追男孩绕圈跑 目击者：已非首次 疑专挑少年</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7e185c9cd81e8ccd32572ebaa0e979e6d5a7572af68c1ca4dfb21aac30d6015?w=800&ssl=1&quality=75"></div><p align="center"><em>穿西装头戴水桶搭地铁 男子奇异打扮让乘客哭笑不得</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/897886fcb74cc44bf4fa1e57cecdb74d7e83780f3f925bcbbee46170dda37c73?w=800&ssl=1&quality=50"></div><p align="center"><em>除了孙悟空，王红镭和友人也扮成关羽的形象，向公众传递中华文化。（受访者提供）</em></p>
+
+新加坡是王红镭海外拍摄计划的第二站。他今年2月临近农历新年时首次到访我国，与团队逗留三四天；相关视频直到星期六（12月19日）才发布在Instagram。
+
+除了悟空，他还带来了关羽的造型，足迹遍布星耀樟宜、鱼尾狮公园和中央商业区等地。
+
+他说，有外国旅客以为他是古代将军或士兵，本地不少民众则能一眼认出孙悟空，热情上前合照。他也特地准备了中国结、春联等礼物，向各国旅客送上祝福。
+
+不过，身披厚重战甲在热带地区活动，对“大圣”而言也是一场考验。“就跟孙悟空钻进了太上老君的炼丹炉里一样。”
+
+王红镭说，新加坡浓厚的春节氛围、友善的民众和良好的治安，都给他留下深刻印象。他在本地还有一个由粉丝自发成立的后援会，可惜当时尚未开设海外社媒账号，不少粉丝直到他离开后才知道他曾到访。
+
+“最开始确实是爱好，只不过现在做着做着，感觉变成了一份责任。”
+
+每当看到海外粉丝留言，希望他到自己的国家亮相，王红镭就更有动力继续走下去。他也期待有朝一日带着更多中国经典人物的造型重返新加坡，弥补未能与本地粉丝见面的遗憾。
+
+標籤：民生民声、孙悟空、星耀樟宜、游戏
+
+
+---
 ### 本地骨痛热症病例连升三周 上周通报123起
 
 *2026-12-22 11:18｜谢慧平*
@@ -128,11 +168,11 @@
 
 位于来福士城的英国零售品牌马莎（Marks & Spencer）店面是不少本地人的成长记忆；不过在此处运营40年后，这间店面将于本月底关闭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0aeb0868122bd78c370bccc6dbbc19b7feec3ab402d881dc332b136660bcf7c7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国零售品牌马莎来福士城店面将于本月底关闭，圣诞节前顾客人数比往年同期多出一成以上。 （张俊摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0aeb0868122bd78c370bccc6dbbc19b7feec3ab402d881dc332b136660bcf7c7?w=800&ssl=1&quality=75"></div><p align="center"><em>英国零售品牌马莎来福士城店面将于本月底关闭，圣诞节前顾客人数比往年同期多出一成以上。 （张俊摄）</em></p>
 
 《联合早报》记者星期一（12月21日）晚上8时许到访这间店面， 看到收银台旁的墙上贴着告示：“本店将于12月31日关闭，顾客可到狮城大厦（Plaza Singapura）等店面，或通过手机应用和网站继续购物。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F719ee62e9e35062ae7c6216f772de27a01fee53a291135a043e7e65a4ebcaeb1&q=75"></div><p align="center"><em>来福士城地下一层的马莎店面收银台旁，贴着它将于12月31日关闭的告示。（张俊摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/719ee62e9e35062ae7c6216f772de27a01fee53a291135a043e7e65a4ebcaeb1?w=800&ssl=1&quality=75"></div><p align="center"><em>来福士城地下一层的马莎店面收银台旁，贴着它将于12月31日关闭的告示。（张俊摄）</em></p>
 
 据报道，位于来福士城的马莎店面于1986年首次开张，是本地马莎门店中历史最悠久的一家。马莎发言人星期一答复媒体询问时证实，来福士城店面将于12月31日关闭，但未透露关闭原因。
 
@@ -140,9 +180,9 @@
 
 “圣诞前期一般人比较多，今年更多一些……买的最多的一定是食品，尤其是一些圣诞节的食品。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbce08ab36f02c83262814ea6352d54e064b3f03cdaf0e227aeac8071d6b66873&q=75"></div><p align="center"><em>今年新开零售公司比停业多四成 谁在掀新加坡开店潮？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bce08ab36f02c83262814ea6352d54e064b3f03cdaf0e227aeac8071d6b66873?w=800&ssl=1&quality=75"></div><p align="center"><em>今年新开零售公司比停业多四成 谁在掀新加坡开店潮？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F896b1d66b8d9a1b24d412dfb9c40beab3405be61e54ad72959fb16dcd8e57a11&q=75"></div><p align="center"><em>租约到期不获续租 草根书室2027年8月底停业</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/896b1d66b8d9a1b24d412dfb9c40beab3405be61e54ad72959fb16dcd8e57a11?w=800&ssl=1&quality=75"></div><p align="center"><em>租约到期不获续租 草根书室2027年8月底停业</em></p>
 
 34岁的黄信展（金融分析师） 一家当天特地赶来购物，他说：“我十多年前就开始来这家店，因为以前去伦敦旅行的时候看到过，能勾起以往回忆。”
 
@@ -160,7 +200,7 @@
 
 *2026-12-21 22:40｜林伟杰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdd45135e6491ad97d3651c86d898bedeb545c497046a9c3615aa68c47d2a55b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡提呈给联合国的《两年期透明度报告》指出，全球气候行动面对阻力，会对新加坡这类替代能源劣势国家造成影响。 （林明顺摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdd45135e6491ad97d3651c86d898bedeb545c497046a9c3615aa68c47d2a55b?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡提呈给联合国的《两年期透明度报告》指出，全球气候行动面对阻力，会对新加坡这类替代能源劣势国家造成影响。 （林明顺摄）</em></p>
 
 由于气候行动面临全球性阻力，新加坡料无法达成让温室气体排放在2028年达到顶峰的目标，时间线将往后挪动至2035年，且排放峰值预料比之前多大约750万公吨。
 
@@ -172,9 +212,9 @@
 
 我国2024年的温室气体排放总量为5594万公吨，2025年预计减少1.1%至5527万公吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F502b3c65f28939186a42d9673e556ba81f60c565a742df504e9195e0364ae6ac&q=75"></div><p align="center"><em>全球气候行动步伐放缓 我国将重新审视脱碳计划</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/502b3c65f28939186a42d9673e556ba81f60c565a742df504e9195e0364ae6ac?w=800&ssl=1&quality=75"></div><p align="center"><em>全球气候行动步伐放缓 我国将重新审视脱碳计划</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F311b2a97d5f5c36aa8d1d499c720edb4f7a974c47b4a052a01df35ca62372f3a&q=75"></div><p align="center"><em>傅海燕：新加坡支持联合国电气化目标</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/311b2a97d5f5c36aa8d1d499c720edb4f7a974c47b4a052a01df35ca62372f3a?w=800&ssl=1&quality=75"></div><p align="center"><em>傅海燕：新加坡支持联合国电气化目标</em></p>
 
 从个别领域来看，2025年本地排放量最高的两个领域仍会是能源（4583万公吨），以及工业过程与产品使用（905万公吨）。
 
@@ -198,7 +238,7 @@
 
 *2026-12-21 21:26｜郭培贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fcecec17269209a6732d6d12f6d3d839205a2057e6cd197f1d15ac0661bd12b?w=800&ssl=1&quality=75"></div><p align="center"><em>Instarem至今已通过PayNow向近3万名用户退还amaze电子钱包余额；未使用的InstaPoints积分也会在明年1月31日前兑换成现金退还。 （档案照片）</em></p>
 
 在本地提供跨境汇款和amaze卡服务的Instarem，将在明年1月31日停办个人业务。公司也证实， 本月初的服务中断源于一起网络安全事故 ，但称事件没有造成客户资金损失或个人资料外泄。
 
@@ -210,7 +250,7 @@ Instarem母公司Nium首席执行官纳努（Prajit Nanu）上星期五（12月1
 
 Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有近3万名用户收到款项，未完成的汇款也已启动退款。公司表明，余额会全额退还，不收取费用；如果需要额外资料，公司会发电邮联系有关用户。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4&q=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ae75def42f02336d4ccd885f24a63d4522a74516f4c49662712dbcd4019dee4?w=800&ssl=1&quality=75"></div><p align="center"><em>Instarem发现系统异常暂停所有服务 amaze卡无法使用</em></p>
 
 用户目前可把手机应用更新至最新版本，登录查看过去12个月的交易记录、余额和账单，但无法进行交易。用户账号若有未使用的积分，将在明年1月31日前兑换成现金退还，详情会通过电邮通知。
 
@@ -230,7 +270,7 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 *2026-12-21 21:20｜李嘉敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35e767ff56692289cd1bbbdd74b4c89246e95665e73e48aeb0578ab6fd31e511?w=800&ssl=1&quality=75"></div><p align="center"><em>公共巴士业者易塔通与慈善机构太和观星期一（12月21日）在武吉巴督巴士转换站推出为期六个月的沟通板试行计划，帮助有沟通障碍的乘客更独立地出行。沟通板有中英文版本，也根据巴士转换站和巴士车上的不同需求调整尺寸和图形。巴士上使用的A5尺寸，便于手持，内容侧重乘车、下车及转车等需求。巴士转换站使用的则是A2尺寸，设于乘客服务处，内容侧重问路和寻求援助。巴士转换站主管沙林（Syazwan Salim，29岁，左）和太和观语言治疗师林佳颖（27岁，右）示范有沟通障碍的乘客可以如何通过沟通板与巴士车长沟通。 （白艳琳摄）</em></p>
 
 “我迷路了” “我坐过站了” “我需要座位”，这些看似简单的话语，对有沟通障碍的人而言，未必能轻易说出口。 易塔通 新推出的“沟通板”试行计划，让这些乘客只须指向板上的图像，就能向巴士车长和转换站职员传达需求。
 
@@ -242,9 +282,9 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 易塔通总裁卓文生受访时说，过去遇到有沟通障碍的乘客，职员有时会借助纸笔沟通，但在行驶的巴士上要这么做并不容易，而且对那些有读写困难的乘客也起不了作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6&q=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/7d0c7691e1feb61ea0e71ccdb87aa49cfc023036e2a2fee8fb6a548ff333b7f6?w=800&ssl=1&quality=75"></div><p align="center"><em>家长一句托付 车长默默照应特需儿</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa&q=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49c80b33926890fc09d50e07b419f8e2894340e8ce47bba69e7dc8487e7fedaa?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉巴督巴士转换站设“静心舱” 助失智和特需者平复情绪</em></p>
 
 他说：“沟通板能让我们不必再靠猜测来理解乘客的需求，从而更好地为他们提供帮助。”
 
@@ -274,7 +314,7 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 新加坡卷入美国晶片管制风波 四个问题剖析我国处境 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b83d0f12c21bec2fff205b2c00bf61c394b33b841cbf4ed5552820cee1fbb363?w=800&ssl=1&quality=75"></div>
 
 新加坡卷入美国晶片管制风波 四个问题剖析我国处境
 
@@ -290,49 +330,29 @@ Instarem从12月8日起通过PayNow陆续退还amaze电子钱包余额，已有�
 
 
 ---
-### 本地AI采纳率攀升 企业拟减招聘缩人手
+### “智”时隔两年再次当选中国年度国内字
 
-*2026-12-21 20:28｜郑智浩*
+*2026-12-22 12:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc574a8c86aeb91a8eca44d7f47078687c681aab8ca564a0a68b417b3bbd8e4a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人力部调查显示，采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。 （何家俊摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a53528fbd1aad1e168a07871ce97222b3ad3a615a27b7a3757aaa4d4bcc06672?w=800&ssl=1&quality=75"></div><p align="center"><em>“汉语盘点2026”揭晓仪式星期一（12月21日）在北京举行。“智”“词元（token）”“人”“人工智能治理”分别当选中国年度国内字、国内词和国际字、国际词。 （中国商务印书馆公众号）</em></p>
 
-新加坡企业对 人工智能 的应用持续扩大并深化，在这同时，有意减少招聘或缩减人手的雇主显著增加。
+“汉语盘点2026”揭晓仪式星期一（12月21日）在北京举行。“智”时隔两年再次当选中国年度国内字。
 
-人力部 星期一（12月21日）公布 今年第三季《劳动市场报告》 ，并披露企业采纳人工智能（AI）的季度调查结果。采纳AI的企业比率从今年第一季的21.1%，升至第三季的26.6%。
+综合观察者网、中国商务部书馆公号报道，上述活动由中国国家语言资源监测与研究中心、商务印书馆联合主办。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国2026年度国内字、国内词、国际字、国际词。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e7ea94f2900b541755c9c84292baa14c19b77c7e59003f65f2364bd983efcc5&q=75"></div>
+“汉语盘点”以盘点年度字词的方式为过去一年作出总结，旨在“用一个字、一个词描述当年的中国与世界”，鼓励全民用语言记录生活，描述中国视野下的社会变迁与世界万象，现已迈入第二十一个年头 。
 
-其中，在日常业务运作中深度应用AI的企业占比从3.8%增至10.2%；尚未采用但计划引入AI的企业占比，也从7.4%升至12.9%，反映业界对AI的应用持续扩大。
+纵观今年入选的四个年度字词，人工智能无疑是一条贯穿始终的主线。从中国国内的技术创新和产业应用，到国际社会围绕人工智能安全、伦理及治理展开的讨论，人工智能正在深刻改变人们的生产生活方式。
 
-AI日益普及，它对就业的冲击随之愈发显著。在第三季，采纳AI的企业当中有19.9%表明会减少招聘，16.1%将缩减员工人数，分别比第一季的8.5%和6.2%来得高。此外，有23.5%的企业选择重新设计工作，17.5%增设AI相关职位，17.4%重新调配人手。
+其中，“智”继2024年之后，再次当选中国年度国内字。
 
-另有56.6%采纳AI的企业透露，AI应用已对入门级员工产生影响，显示AI正在重塑入门级职能和流程。
+“词元”这个曾经主要在人工智能专业领域使用的术语，也在今年走入大众视野。今年3月23日，中国国家数据局局长刘烈宏在中国发展高层论坛2026年年会上给出了Token的官方中文译名——“词元”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a112e3e262fbac3418a876354da38a8a2baf58db531406a4b6de406c0f60521&q=75"></div><p align="center"><em>裁员人数连增五季 白领空缺半年减近6000</em></p>
+词元是人工智能大模型处理信息的基本单位，也是衡量模型使用量和计算成本的重要指标。目前，不少大模型服务均以词元数量作为计费依据。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e&q=75"></div><p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em></p>
+在人工智能技术迅速发展的同时，如何保障人的主体地位、推动人工智能安全发展，也成为全球共同面对的课题。“人”与“人工智能治理”当选年度国际字词，正体现了国际社会对这些问题的关注。
 
-人力部指出，当前采纳AI的企业比率仍不高，但有意减少招聘和缩减人手的企业占比上升，这值得关注。我国劳动力需求或随AI应用日益普及而变化，企业可能增设新职位、重新设计现有工作，或以更少人手维持运营。
-
-华侨银行首席经济师林秀心受访时说，工作职位预计将继续转向AI相关岗位，能够及时转型和适应变化的员工有望更顺利地转岗。
-
-“就业市场越来越分化，技能相关性和技术适应力对于个人的就业前景更具决定性。在我看来，这可能是来临财政预算案的重点所在。”
-
-人力资本新加坡（HCS）创始人兼首席执行官何玉珠说，职位遭淘汰并非新现象也无法避免，前沿技术不断发展，工作内容和所需技能也须改变，只要员工愿意持续学习、适应变化，并为下一阶段的转型做好准备，裁员也可能成为重新出发的契机。
-
-她认为，在AI时代，经验丰富、技能娴熟的管理者可转型为“人才代理人”，结合AI与人类智慧，提升工作效益。
-
-全国职工总会助理秘书长 杨涴淩 在 脸书贴文 说，AI应用须与劳动力转型同步推进，雇主应及早让员工参与讨论，投入资源提供培训，重新设计工作，并确保员工能分享生产力提升带来的成果。
-
-她尤其关注初入职场的年轻人。“我们须确保年轻人继续有实质的机会进入职场、积累经验和发展事业。今天的入门级职位，正是培养明天资深专业人士和领导者的起点。”
-
-我国今年前三个季度的经济增长优于预期， 能源贸工部 上月因此把今年全年的 经济增长预测调高至约6% 。
-
-展望未来，人力部引用 会计与企业管制局 （ACRA）的数据指出，在第三季，新成立的公司仍多过关闭的企业，净增6610家，有望带来新的就业机会。
-
-对于短期前景，雇主更趋向谨慎。人力部10月的调查显示，有意在未来三个月加薪的企业占比降至12.8%，是2021年开始有相关调查以来的最低水平；10月，36.2%的企业表示有意招聘，低于9月的42.3%，但高于8月的30.5%；有意裁员的企业比率为3%，保持稳定。
-
-標籤：劳动市场报告、人力部、人工智能、杨涴淩
+標籤：年度汉字、中国
 
 
 ---
@@ -568,7 +588,7 @@ DeepSeek也从11月27日起陆续在网页版和手机应用推出价格显示�
 
 *2026-12-22 09:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf693fad66ebeb85f0caee30b82023ce9d08e087efc4bcb701c1068e5fc440c5?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海军辽宁舰编队星期一（12月21日）完成远海实战化训练，顺利返回山东青岛母港。图为在远海实战化训练中，海军辽宁舰编队舰载战斗机在甲板列阵。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf693fad66ebeb85f0caee30b82023ce9d08e087efc4bcb701c1068e5fc440c5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海军辽宁舰编队星期一（12月21日）完成远海实战化训练，顺利返回山东青岛母港。图为在远海实战化训练中，海军辽宁舰编队舰载战斗机在甲板列阵。 （新华社）</em></p>
 
 中国海军辽宁舰编队星期一（12月21日）完成历时两个多月的远海实战化训练，返回青岛母港。日本军方派出军机和军舰跟监返航驶经宫古岛海域的辽宁舰编队。
 
@@ -580,9 +600,9 @@ DeepSeek也从11月27日起陆续在网页版和手机应用推出价格显示�
 
 日本海上自卫队的护卫舰和巡逻机实施了监视。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c50e8e7816a3a4e04f9547a1957ba39a13bd140096ac9d66690d07c3c610d8b2?w=800&ssl=1&quality=75"></div><p align="center"><em>日本防卫省：辽宁舰经宫古岛近海驶向东海</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc50e8e7816a3a4e04f9547a1957ba39a13bd140096ac9d66690d07c3c610d8b2&q=75"></div><p align="center"><em>日本防卫省：辽宁舰经宫古岛近海驶向东海</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c93dcfa0bf7a38787922ff10175d1cfc9593581e91c862bb511b69717746d87d?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc93dcfa0bf7a38787922ff10175d1cfc9593581e91c862bb511b69717746d87d&q=75"></div><p align="center"><em>【视频】辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</em></p>
 
 据人民日报客户端报道，中国首艘航母辽宁舰编队在两个多月里，全程不靠港连轴转，先后在南中国海、苏禄海、苏拉威西海、西太平洋等海域开展训练，完成30项既定演练科目，创造长周期海上部署纪录。
 
@@ -598,7 +618,7 @@ DeepSeek也从11月27日起陆续在网页版和手机应用推出价格显示�
 
 *2026-12-22 09:14｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d1aaeb9ae8183d857148854c316d3ec76960dbf4e8b809cb26e8efd9af9f9d2?w=800&ssl=1&quality=75"></div><p align="center"><em>调查新闻机构Hewa Network发布报告称，疑似与中国政府有关联的黑客暗中接管美国媒体《截击》的保密爆料专线，冒充记者试图获取美国政府的敏感文件。图为网络黑客示意图。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d1aaeb9ae8183d857148854c316d3ec76960dbf4e8b809cb26e8efd9af9f9d2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>调查新闻机构Hewa Network发布报告称，疑似与中国政府有关联的黑客暗中接管美国媒体《截击》的保密爆料专线，冒充记者试图获取美国政府的敏感文件。图为网络黑客示意图。 （路透社）</em></p>
 
 中国黑客被指暗中接管美国调查新闻媒体《截击》（The Intercept）的保密爆料专线，并冒充记者，试图获取美国政府的敏感文件。
 
@@ -608,9 +628,9 @@ Hewa认为，这很可能是一起有针对性的情报搜集行动，而非旨�
 
 Hewa还说：“这次行动所采用的手法、涉及范围及目标的选择，强烈显示行动由与中国政府有关联的人员实施。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f18cbdc17452fc4b626e5bd957c15a3381c4ddbe5ca50ddd0cec3dac9efc6a24?w=800&ssl=1&quality=75"></div><p align="center"><em>美传中国黑客用AI攻入情报与执法机构系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff18cbdc17452fc4b626e5bd957c15a3381c4ddbe5ca50ddd0cec3dac9efc6a24&q=75"></div><p align="center"><em>美传中国黑客用AI攻入情报与执法机构系统</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/00d7cb9c13cf9557a99e902d69a9869abdd0d7ac3152994b9cede4614049dd27?w=800&ssl=1&quality=75"></div><p align="center"><em>中国主要AI企业削弱新模型网络攻击能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00d7cb9c13cf9557a99e902d69a9869abdd0d7ac3152994b9cede4614049dd27&q=75"></div><p align="center"><em>中国主要AI企业削弱新模型网络攻击能力</em></p>
 
 Hewa是一家新成立的调查新闻机构，由曾在英国《卫报》、半岛电视台和人权观察组织调查团队任职的记者和技术人员创办。
 
@@ -640,27 +660,33 @@ Hewa调查团队今年夏季获悉此事后，假扮美国情报机构的吹哨�
 
 
 ---
-### 中国向美国输出2023年来首批镓金属
+### 斐济明年2月3日举行大选及修宪公投
 
-*2026-12-22 08:50｜联合早报*
+*2026-12-22 12:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/338f04971d1128bd959689975377c46a70c7d8214e304259e4e989a25a3d46db?w=800&ssl=1&quality=75"></div><p align="center"><em>官方数据显示，中国向美国输出2023年来首批镓金属。图为法国巴黎物理与材料研究实验室展示的一份镓样品，摄于2025年6月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3bc4dddfccb753016e4bc5a3616a03a5af1d273ff5ee94b577aed1841d9af54?w=800&ssl=1&quality=75"></div><p align="center"><em>9月24日，斐济总统拉拉巴拉武在美国纽约联合国总部第81届联合国大会上发表讲话。 （路透社档案照片）</em></p>
 
-官方数据显示，中国向美国输出2023年来首批镓金属。
+南太平洋岛国斐济宣布，将于明年2月3日举行大选，并在同一天举行全民公投，决定是否以新宪法取代2013年颁布的现行宪法。
 
-路透社引述中国海关总署星期天（12月20日）发布的数据报道，中国今年11月向美出口505公斤战略金属镓，为2023年6月实施出口管制以来的首次。中国11月镓出口总量较10月激增783%，达7.509公吨，创2025年12月以来单月新高。
+综合路透社和新华社报道，斐济总统拉拉巴拉武星期一（12月21日）宣布，他已根据总理兰布卡的建议，正式颁布大选及公投令。斐济国会已于星期天（20日）正式解散。
 
-中国是全球最主要的镓供应国。镓广泛应用于半导体、电信及国防等领域。路透社本月初报道，在美国总统特朗普与中国国家主席习近平11月在深圳举行会谈前后，北京批准了首批对美镓出口。
+根据政府声明，登记选民将在公投中决定是否支持旨在取代现行宪法的《2026年宪法修正法案》。
 
-北京在2023年8月对部分种类的镓实施出口管制，并在2024年12月宣布实质禁止向美出口镓，以回应华府对输华先进晶片实施出口管制。
+斐济政府此前展开宪法审查工作，包括征询公众意见，并针对国家治理框架提出改革建议。国会于本月17日三读通过修宪法案。
 
-不过，中国商务部去年11月9日宣布，暂停实施对美出口镓、锗、锑及超硬材料等相关两用物项的限制措施，今年11月24日将暂停期限延长至明年1月27日。
+拟议改革涉及国会代表制度、宪法机构，以及文官政府与军方之间的关系。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83845eabd918e0e3072ff7769f1782ab781f8e20d328bd83257d26fe3642fcba?w=800&ssl=1&quality=75"></div><p align="center"><em>路透：中国批准2023年以来首批镓出口美国</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7773658a29c1a8be34e8f639500fabc82d4c1ef99b44f593a2ec63426d603a9a?w=800&ssl=1&quality=75"></div><p align="center"><em>道德黑客测试揭漏洞 斐济称已修复移民局门户网站</em></p>
 
-另据日本共同社报道，中国11月输美稀土磁体量较10月增加20.3%，达678吨，为去年1月以来的高位，较去年同月增长16.6%。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee927c3e9916d48afb85352c3a345f842eee216fc2a817083bfe5011bf18171a?w=800&ssl=1&quality=75"></div><p align="center"><em>导弹与金援 南太岛国在大国博弈下的生存术</em></p>
 
-標籤：中美贸易、稀土
+拉拉巴拉武呼吁各政党、候选人及选民以和平方式参与竞选活动，并强调选举委员会及选举事务办公室有责任确保选举和公投独立、透明地进行。
+
+根据2013年宪法，斐济实行议会民主制，国会采取一院制，议员通过全国比例代表制选出，由掌握国会多数议席的政党或政党联盟组建政府。国会任期为四年，从大选后首次召开会议之日起计算。
+
+斐济曾于1987年、2000年及2006年发生政变，导致议会民主制度中断。斐济在2006年政变后，于2014年9月恢复举行大选，那也是2013年宪法颁布后的首次大选。
+
+標籤：斐济、大选、公投
 
 
 ---
@@ -908,7 +934,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 *2026-12-22 09:12｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764?w=800&ssl=1&quality=75"></div><p align="center"><em>澳洲最大连锁超市伍尔沃斯因黑客攻击估计损失超过1亿美元（约1.3亿新元），网上购物服务要到明年才能恢复。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507db0dbf767700a33f6f2bbcdad1a414dbf50f4bce658d1111963105a46a764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳洲最大连锁超市伍尔沃斯因黑客攻击估计损失超过1亿美元（约1.3亿新元），网上购物服务要到明年才能恢复。 （路透社）</em></p>
 
 澳大利亚内政部长伯克警告，犯罪团伙可能利用近期网络攻击中窃取的资料发动第二波攻击，并借助人工智能（AI）骗取民众信任，呼吁民众提高警惕。
 
@@ -920,7 +946,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 他警告，澳洲民众接到电话时，与他们交谈的可能是犯罪团伙用来发动新一轮网络攻击的AI机器人。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499?w=800&ssl=1&quality=75"></div><p align="center"><em>澳洲内政部遭网攻 零售与政务系统连环承压</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d473dc15a60160aa1a1ee56eeaa03adf378985f515bdcb1c47f32682a51499&q=75"></div><p align="center"><em>澳洲内政部遭网攻 零售与政务系统连环承压</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
 
@@ -958,7 +984,7 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 *2026-12-22 09:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c86ee7a50a70b2335dcad1ada0849a870bdecca71669ad516b1aec052173a976?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤的数量及相关情况已威胁美国国家安全。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc86ee7a50a70b2335dcad1ada0849a870bdecca71669ad516b1aec052173a976%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤的数量及相关情况已威胁美国国家安全。 （法新社）</em></p>
 
 美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%关税，但与美国达成贸易协议的部分发达经济体可享有较低税率。
 
@@ -970,9 +996,9 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 
 美国本身也是无烟煤出口国。美国商务部今年6月依据1962年《贸易扩展法》第232条启动国家安全调查，认定进口无烟煤威胁美国关键产业所需的国内生产能力，尤其是钢铁制造业。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a32fbd813f1566a2245865d8b41510e6669a64c64c5a82d9c7dc085fcce1f13?w=800&ssl=1&quality=75"></div><p align="center"><em>美法院下令60天内更新系统 向小进口商退还非法征收关税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4a32fbd813f1566a2245865d8b41510e6669a64c64c5a82d9c7dc085fcce1f13&q=75"></div><p align="center"><em>美法院下令60天内更新系统 向小进口商退还非法征收关税</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2092ff3e197532654a1eb8ce78b2d0e572940e3c5e3ffa0239572c8513a0661c?w=800&ssl=1&quality=75"></div><p align="center"><em>美印修订互惠贸易协定 印尼关税或降至18％</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2092ff3e197532654a1eb8ce78b2d0e572940e3c5e3ffa0239572c8513a0661c&q=75"></div><p align="center"><em>美印修订互惠贸易协定 印尼关税或降至18％</em></p>
 
 商务部也指控向美国出口无烟煤的国家存在不公平的贸易和劳工行为。
 
@@ -985,46 +1011,6 @@ OpenAI计划利用这些早期试验的成果改进模型的后续版本，最�
 无烟煤又称硬煤，碳含量高，能量密度居各类煤炭之首，也是钢铁制造业的重要原料。
 
 標籤：美国、煤炭、关税
-
-
----
-### Anthropic推出Claude 5.6 加强安全防护
-
-*2026-12-22 08:24｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19a4590c96ff21f88519bb336484a1d74f78979e35385f8c3ce654a62a15a0fe?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic说，新推出的Sonnet 5.6已成为Claude免费版的默认模型，每个词元的收费仅为Opus 5.6的一半。 （王彦燕摄）</em></p>
-
-美国人工智能（AI）巨头Anthropic推出两款Claude 5.6模型，在加强安全防护的同时，提升编程和处理专业工作的能力，收费维持不变。
-
-路透社报道，Anthropic星期一（12月21日）推出的两款新模型分别是Claude Opus 5.6和Claude Sonnet 5.6。
-
-随着AI安全问题日益受到关注，AI开发商正竞相向企业推销功能强大的工具。Anthropic在升级模型的同时，也收紧安全防护措施。
-
-Anthropic说，新的防护措施旨在防止模型在密码分析等领域遭到滥用。针对Opus 5.6的防护措施也涵盖先进AI技术的研发。
-
-公司说，一些无害的请求在初期也可能遭到拦截，但公司计划逐步放宽限制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3224f14e94d00dbe2308331907bca8f318f22f759a28f9eb1d69d9843db8a9c2&q=75"></div><p align="center"><em>AI网袭激增将网安应急能力推向极限 2027年全球网安威胁料更严峻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59cc49b6192c157388f96dfadfec5c4b74a31643ea0daeb0634a8408f59250c2?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic英国员工2025年人均薪酬达120万英镑</em></p>
-
-Anthropic说，Opus 5.6在商业工作流程测试中的得分是上一代模型的两倍多，在编程、法律和医疗保健领域的评测中也名列榜首。
-
-Sonnet 5.6每个词元（token）的收费仅为Opus 5.6的一半，编程能力则超越竞争对手OpenAI的GPT-6.3 Astra。Sonnet 5.6也成为Claude免费版的默认模型。
-
-Opus 5.6每输入100万个词元收费4美元，每输出100万个词元收费20美元。Sonnet 5.6的收费则分别为2美元和10美元。
-
-Anthropic也推出Claude 3D Builds功能，可根据用户的描述生成三维模型，并将模型传送至3D打印机打印。
-
-路透社另报道，Anthropic星期一较早时也公布修订后的《Claude宪章》，以防止AI模型擅自采取行动，确保能力日益强大的AI系统仍受人类控制。
-
-根据新版宪章，Claude须标记可疑指令，通报自身或其他AI系统未经授权的行为，并在采取可能造成破坏的行动前，先获得人类确认。
-
-Anthropic说，若无法安全完成任务，Claude应停止工作，不能为了达到预期目标而绕过限制。
-
-Anthropic也完成一项为期14天的等待期试验，即在允许使用最新AI模型开发更强大的系统前，先等候14天，让人类有更多时间评估安全风险。公司说，试验达到主要目标，目前正考虑对未来的模型实施更严格的规定，或延长等待期。
-
-標籤：Anthropic、人工智能、AI
 
 
 ---
@@ -1044,7 +1030,7 @@ IREIT全球（IREIT Global）子公司败诉，须向德国柏林办公房地产
 
 后来，信托子公司 收到德国退休保险联盟的法律信件 ，后者要求付还840万欧元和有关法律费用，认为延长租约协议中有关支付损坏费用补偿的要求没理由，有关条款无效。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10fd407ac169cefcc9ec679220a1ada7a528d69a1ba3d336678c67bebef63feb?w=800&ssl=1&quality=60"></div><p align="center"><em>IREIT全球第三季承诺租用率维持94.4%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10fd407ac169cefcc9ec679220a1ada7a528d69a1ba3d336678c67bebef63feb?w=800&ssl=1&quality=65"></div><p align="center"><em>IREIT全球第三季承诺租用率维持94.4%</em></p>
 
 鉴于子公司在诉讼中败诉，管理公司将在信托截至今年12月31日的财年财务报表中计提相关拨备。
 
@@ -1404,6 +1390,34 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 
 ---
+### 越南2030年储油目标为90天净进口量
+
+*2026-12-22 12:18｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ddaca2e16e2aa0b169842bee472cff8c3ac272beaee128d1923813cbf8e778be?w=800&ssl=1&quality=75"></div>
+
+越南政府12月18日批准的国家能源安全战略，也为液化天然气和煤炭制定了储备目标。 （档案照片）
+
+越南计划到2030年，将原油和石油产品的储备量提高至相当于90天的净进口量，以加强国家能源安全。
+
+路透社星期二（12月22日）报道，根据路透社查阅的文件，越南政府于12月18日批准新的国家能源安全战略，旨在加强能源安全，防范能源供应中断带来的冲击。
+
+这项战略也为液化天然气和煤炭制定了储备目标。
+
+越南今年出口料激增逾31% 越美贸易协议或重启外商投资
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5d26fe3e0e9c83cb72cbf27c0dd3c5621c08390136a655b7c57790c36ae9638?w=800&ssl=1&quality=75"></div>
+
+提升能源安全保住影响力 日本拟向东南亚出租闲置储油库
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e17b8bd38f09ee02e7301d2b6fb5c6843b134c76df992570a87ad9590c0e1ee?w=800&ssl=1&quality=75"></div>
+
+莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数
+
+標籤：越南、原油、石油、能源安全
+
+
+---
 ### 莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数
 
 *2026-12-22 10:36｜联合早报*
@@ -1422,7 +1436,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f12946ad7425b9fa104408f49367d0a86ceb260b1a8e5121d5db25503ae1689d?w=800&ssl=1&quality=75"></div><p align="center"><em>安华改组内阁稳住政权 阿末扎希陷孤立 巫统进退两难</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fc4da1724f5780e9fef532c6f3947d2c5461c89e0abb908a8de27f7f5d9d29d&q=75"></div><p align="center"><em>安华：国家元首御准防长莫哈末卡立诺丁为新副首相</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fc4da1724f5780e9fef532c6f3947d2c5461c89e0abb908a8de27f7f5d9d29d?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：国家元首御准防长莫哈末卡立诺丁为新副首相</em></p>
 
 数小时后，安华宣布已获得国家元首御准改组内阁，并委任原任国防部长卡立诺丁接任阿末扎希成为副首相。安华也说，国家元首御准保留团结政府现有的部长及副部长阵容，包括来自国阵的代表。
 
@@ -1448,9 +1462,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 马国政治学者潘永强在脸书贴文指出， 安华委任莫哈末卡立出任副首相 ，可能在巫统高层制造内部分化。“如果阿末扎希无法获得大多数巫统最高理事支持，可能须为宣布退出政府的决定负责，甚至被迫辞去党主席职务。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
 受访学者指出，若巫统坚持退出政府、放弃执政资源，党的日常运作及政治影响力将面临挑战。
 
@@ -1486,7 +1500,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 他说，团结政府一词已不再具有任何意义，因为安华一再违反于2022年11月21日签署的《国阵与希盟组建团结政府协议》，尤其是协议中的第5条及第9条。这两项条文明确规定，内阁职位的委任，必须获得各政党最高领导层的同意。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed&q=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9?w=800&ssl=1&quality=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
 
@@ -1506,7 +1520,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 22:28｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18a93e18404ea8f5a3f11ffef2b276263d3040b3d317f979a7516adfc9a42050?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚巴生一家肉类批发公司凌晨遭洗劫，大批红酒不翼而飞，现场一片凌乱。 （星洲日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18a93e18404ea8f5a3f11ffef2b276263d3040b3d317f979a7516adfc9a42050%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巴生一家肉类批发公司凌晨遭洗劫，大批红酒不翼而飞，现场一片凌乱。 （星洲日报）</em></p>
 
 马来西亚 巴生一家肉类批发公司遭洗劫，总值逾200万令吉（约62万新元）的名酒收藏一夜间被一扫而空，老板悬赏10万令吉现金抓拿窃贼。
 
@@ -1518,9 +1532,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 事主当天下午1时30分抵达公司时，才惊觉店面的自动闸门及大门已经打开，店内闭路电视系统也疑遭人切断。他进入店内检查后，赫然发现多件财物及珍贵名酒遭窃，现场更是一片凌乱，留下遭人翻箱倒柜的痕迹。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82413a890cb5e1ab3a703b233df7887b1f5e3a287c563a6ac2b1866611ba46ef?w=800&ssl=1&quality=75"></div><p align="center"><em>森州芙蓉金店劫案 两分钟抢442万新元金饰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82413a890cb5e1ab3a703b233df7887b1f5e3a287c563a6ac2b1866611ba46ef&q=75"></div><p align="center"><em>森州芙蓉金店劫案 两分钟抢442万新元金饰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c96ef8ba787f78e8101957633d29825f2df70b4a5c8aa293acbd27ecce7933a?w=800&ssl=1&quality=75"></div><p align="center"><em>马国骨灰瓮连环盗窃案 继万富山庄后汝来孝恩园也失窃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c96ef8ba787f78e8101957633d29825f2df70b4a5c8aa293acbd27ecce7933a&q=75"></div><p align="center"><em>马国骨灰瓮连环盗窃案 继万富山庄后汝来孝恩园也失窃</em></p>
 
 事主接受《星洲日报》访问时说，这次遭窃的名酒全是个人珍藏，多年来悉心收藏的酒品如今被人偷走，令他感到十分痛心。
 
@@ -1532,7 +1546,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 22:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f896c40f6184e53cb5b6ee61213c102d24d00b25c95319f50e898b8e41a2e61b?w=800&ssl=1&quality=75"></div><p align="center"><em>越南胡志明市一家纺织厂的工人在缝制衣服。越南预计今年全年出口将激增31.3%，远超政府原来的目标。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff896c40f6184e53cb5b6ee61213c102d24d00b25c95319f50e898b8e41a2e61b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>越南胡志明市一家纺织厂的工人在缝制衣服。越南预计今年全年出口将激增31.3%，远超政府原来的目标。 （档案照片）</em></p>
 
 （河内综合电）受强劲外贸与生产带动， 越南 2026年全年出口预计激增31.3%，达6230亿至6250亿美元（约8112亿至8138亿新元），远超政府原定15%至16%的增长目标。
 
@@ -1544,9 +1558,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 据《越南新闻报》报道，市场普遍预期这项协议将缓解商业不确定性，并重启2026年因观望情绪而放缓的美国及外商投资。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e?w=800&ssl=1&quality=75"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5d26fe3e0e9c83cb72cbf27c0dd3c5621c08390136a655b7c57790c36ae9638?w=800&ssl=1&quality=75"></div><p align="center"><em>越南今年出口料激增逾31% 越美贸易协议或重启外商投资</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5d26fe3e0e9c83cb72cbf27c0dd3c5621c08390136a655b7c57790c36ae9638&q=75"></div><p align="center"><em>越南今年出口料激增逾31% 越美贸易协议或重启外商投资</em></p>
 
 根据预期安排，美国将对越南商品征收20%的对等关税，而非此前根据产能过剩调查拟议的最高35%附加关税。
 
@@ -1566,7 +1580,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 21:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e90b3386396cfe953308e7cbc1052392ec550efcc6ea4919385dca8bab5f3b1?w=800&ssl=1&quality=75"></div><p align="center"><em>今年5月，工人在柔佛士年纳的Bridge Data Centres数据中心外铺设电缆。马国近年来吸引大量数据中心投资，其中柔佛州成为东南亚增长最快的数据中心枢纽。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e90b3386396cfe953308e7cbc1052392ec550efcc6ea4919385dca8bab5f3b1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年5月，工人在柔佛士年纳的Bridge Data Centres数据中心外铺设电缆。马国近年来吸引大量数据中心投资，其中柔佛州成为东南亚增长最快的数据中心枢纽。 （路透社档案照片）</em></p>
 
 （八打灵再也综合讯） 马来西亚 为满足数据中心到2050年的太阳能发电需求，可能须要额外开辟约770平方公里或相当于一个新加坡的土地，建设太阳能发电设施。不过，如今美国加强晶片出口管制和海外算力出租限制，给 马国数据中心产业扩张和电力需求前景增添变数 。
 
@@ -1578,9 +1592,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 不过，这些设施每年预计只能发电14亿千瓦时，仅能满足数据中心每年用电需求量70亿千瓦时至120亿千瓦时的12%至20%。这意味着，谷歌在马国两座数据中心园区的耗电量，几乎将耗尽上述太阳能设施的全部发电量。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb6e79827627fafb7a87ad072516345fd62f1daa303283525b5a7c575ff5ec99?w=800&ssl=1&quality=75"></div><p align="center"><em>马国拟2040年起分阶段引入核能 应对电力需求高涨与净零排放目标</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb6e79827627fafb7a87ad072516345fd62f1daa303283525b5a7c575ff5ec99&q=75"></div><p align="center"><em>马国拟2040年起分阶段引入核能 应对电力需求高涨与净零排放目标</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9847e930b8582e7a0f15426c15390f143518696e30b8a17ae502bb2aadc0ee6f?w=800&ssl=1&quality=75"></div><p align="center"><em>吉隆坡主变电站失火 周边商场大学医院水务局受波及</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9847e930b8582e7a0f15426c15390f143518696e30b8a17ae502bb2aadc0ee6f&q=75"></div><p align="center"><em>吉隆坡主变电站失火 周边商场大学医院水务局受波及</em></p>
 
 报告指出，马国可再生能源、储能设施和电网等配套建设，已跟不上数据中心的扩张速度。
 
@@ -1608,7 +1622,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 缅甸判处18名涉网络诈骗泰国人27年监禁
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fbb244520b5ed04970fad3dde0708c43445e2b50b681238b947287e3f85285d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fbb244520b5ed04970fad3dde0708c43445e2b50b681238b947287e3f85285d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 图为位于缅甸苗瓦迪水沟谷的诈骗园区。专家估计，东南亚诈骗网络每年的收益在500亿至750亿美元之间。 （档案图片）
 
@@ -1622,7 +1636,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 泰国警方说，目前尚不清楚另外四人的情况。缅甸当局也未就这些泰国公民被捕或被判刑一事发布声明。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4befdf5c6d4d5aa122d00fff3aac20e9b274db32e6faf289788a6368658d153c?w=800&ssl=1&quality=60"></div><p align="center"><em>美国制裁柬埔寨五家涉电诈园区保安公司</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4befdf5c6d4d5aa122d00fff3aac20e9b274db32e6faf289788a6368658d153c&q=35"></div><p align="center"><em>美国制裁柬埔寨五家涉电诈园区保安公司</em></p>
 
 获得军方支持的缅甸国会今年7月通过《反网络诈骗法》，授权司法机关对非法拘禁或以暴力手段强迫受害者在电诈园区工作的人判处死刑。
 
@@ -1636,7 +1650,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 20:47｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aaa42b6c2a15f2896c207a177c228e7b4702bcb5746ea0d8ff3feb963039f934?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾参议员索托星期一（12月21日）获小马可斯提名接任副总统职位后，在参议院出席记者会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaa42b6c2a15f2896c207a177c228e7b4702bcb5746ea0d8ff3feb963039f934%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>菲律宾参议员索托星期一（12月21日）获小马可斯提名接任副总统职位后，在参议院出席记者会。 （路透社）</em></p>
 
 （马尼拉综合电） 菲律宾 前副总统 莎拉遭弹劾罢免 四天后， 总统小马可斯提名78岁资深参议员、前喜剧演员索托出任新副总统 。索托已接受提名，国会参众两院预计将本周表决核准这项任命。
 
@@ -1648,9 +1662,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 根据菲律宾宪法，参众两院须分别以过半数票通过提名，索托方可正式宣誓就职，接替完成莎拉剩余至2028年6月30日的任期。据当地媒体报道，参众两院预计最快星期三（23日）进行确认表决。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ba796fc9589a0f29dcbb6fcb1a6963c74899ece56eadef45c68f5a3c3ed681a?w=800&ssl=1&quality=75"></div><p align="center"><em>小马可斯提名参议员索托接任菲律宾副总统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ba796fc9589a0f29dcbb6fcb1a6963c74899ece56eadef45c68f5a3c3ed681a&q=75"></div><p align="center"><em>小马可斯提名参议员索托接任菲律宾副总统</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/79be8552fbcd747a637ac8601b96dd4ea04a20282302139754013a51b3a74e99?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾央行行长看好明年经济复苏前景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79be8552fbcd747a637ac8601b96dd4ea04a20282302139754013a51b3a74e99&q=75"></div><p align="center"><em>菲律宾央行行长看好明年经济复苏前景</em></p>
 
 索托早年做过喜剧演员与电视午间节目主持人，1988年以奎松市副市长身份初入政坛，1992年首次当选参议员，2025年获小马可斯阵营支持创纪录第五度连任。他是菲律宾史上任期最长的参议员，也曾多次获选担任参议长。
 
@@ -1666,7 +1680,7 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 *2026-12-21 20:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e4d804c81f96475578be2d1db26d04e5b5467f07c3e446ca0b4338e2ab45b05?w=800&ssl=1&quality=50"></div><p align="center"><em>12月18日，泰国警方在甲米府（Krabi）一座离岛的橡胶园内，发现一个疑是人口贩子用来囚禁移民的营地，里面有简易棚屋、枪械和食物等。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e4d804c81f96475578be2d1db26d04e5b5467f07c3e446ca0b4338e2ab45b05%3Fo%3Dzbimg%26oloc%3Dse&q=30"></div><p align="center"><em>12月18日，泰国警方在甲米府（Krabi）一座离岛的橡胶园内，发现一个疑是人口贩子用来囚禁移民的营地，里面有简易棚屋、枪械和食物等。 （路透社）</em></p>
 
 （曼谷综合电）在 泰国 南部热门旅游胜地 甲米府外海获救的非法移民增至240人 ，当局已向三名涉嫌贩运人口的泰国人发出逮捕令。
 
@@ -1678,9 +1692,9 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 
 这些移民每天仅获一餐，试图逃跑者会遭殴打，部分死者的遗体被抛入海里。报告没有列明死亡人数和死者身份。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a?w=800&ssl=1&quality=75"></div><p align="center"><em>马国第二轮遣返行动 1450缅甸人乘军舰回国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e301908bfce08dbf04e3535ca5467812a0b962878cab11e208fd449e689fa8a&q=75"></div><p align="center"><em>马国第二轮遣返行动 1450缅甸人乘军舰回国</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/341c2f4e8b3bb29a304bda5ce9757a581abcf2ca351e5ed6f86075ed1f1e4bbb?w=800&ssl=1&quality=75"></div><p align="center"><em>泰无人岛发现逾120缅孟移民 警方展开人口贩运调查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F341c2f4e8b3bb29a304bda5ce9757a581abcf2ca351e5ed6f86075ed1f1e4bbb&q=75"></div><p align="center"><em>泰无人岛发现逾120缅孟移民 警方展开人口贩运调查</em></p>
 
 这起案件于上星期四（17日）揭发。两名孟加拉男子被囚禁约75天后，上周四逃出营地，游到甲米府一个村庄求救。
 
@@ -1689,37 +1703,3 @@ ZICO Capital在11月向高庭提出清盘申请，卓越自动系统的股票也
 2022年，59名罗兴亚人受骗，以为已抵达马国，实际上被遗弃在沙敦府一座离岛上，在缺乏食物和饮用水的情况下熬过五天才获救。
 
 標籤：泰国、难民、罗兴亚人、孟加拉、人口贩卖
-
-
----
-### 从国阵退出到新副首相出炉 马国政坛一天内发生了什么？
-
-*2026-12-21 19:46｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e7e0b95070ed0eb7c8b12f5334202ac36b1fbc6c14b68c29269f6ad2e679f3a?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚政坛星期一（12月21日）在短短一天内接连生变。 （路透社档案照片）</em></p>
-
-马来西亚 政坛星期一（12月21日）风云突变，从副首相、国阵兼巫统主席 阿末扎希 宣布撤回对团结政府支持，到 首相安华宣布新副首相 。短短一天内，马国政局接连出现重大变化。
-
-阿末扎希在社媒发文告， 宣布巫统与国阵不再支持团结政府 并对首相失去信任，所有国阵正副部长一致同意辞职。
-
-官联机构掀辞职潮，巫统臂膀也相继表态。其中，巫统各州联委会和巫统妇女会先后表态支持阿末扎希的决定。
-
-砂拉越政党联盟、沙巴人民联盟、希盟成员国家诚信党、民主联合阵线（MUDA，又称睦达党）、在野的土著团结党等则 表明支持安华政府 。
-
-国民联盟主席阿末山苏里和伊斯兰党署理主席端依布拉欣 则呼吁解散国会，还政于民 。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433?w=800&ssl=1&quality=75"></div><p align="center"><em>东马两大政治联盟都表态支持安华政府</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6d1fa01c84dd6d62d5de67797e76bb0f10d6a89db4bdaad22924a7bf0e55323?w=800&ssl=1&quality=75"></div><p align="center"><em>国阵13名正副部长辞职 涉及哪些内阁职位？</em></p>
-
-安华在脸书上传影片回顾外交成果，强调马国在国际舞台上站稳脚跟，但未正面回应国阵退出团结政府一事。
-
-安华在首相署召开紧急会议，交通部长兼民主行动党秘书长陆兆福、内政部长兼希盟总秘书赛夫丁及安华高级政治顾问扎富睿先后现身首相署。
-
-安华召开记者会宣布，国家元首御准阿末扎希辞职，并批准巫统副主席莫哈末卡立出任新副首相，并继续兼任国防部长。团结政府现有阵容将保留，来自国阵的正副部长也将继续留任内阁。
-
-安华也宣布 内阁部分成员的职务调整 ，并强调中央政府目前仍掌握来自西马、沙巴及砂拉越的稳固多数支持，足以执政至本届国会任期届满。
-
-阿末扎希说，巫统全体最高理事一致议决，所有来自国阵和巫统的正副部长都将坚守退出团结政府的立场。他也指安华宣布新副首相人选，是企图分化巫统。
-
-標籤：安华、马来西亚、首相、阿末扎希、马国政局

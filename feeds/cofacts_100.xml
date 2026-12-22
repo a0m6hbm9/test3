@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T03:41:03.836000+00:00</updated>
+  <updated>2026-12-22T04:20:42.116000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/tujhbcyyneft</id>
+    <title>https://www.facebook.com/share/v/1E4fecix9d/</title>
+    <updated>2026-12-22T04:20:42.116000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1E4fecix9d/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/tujhbcyyneft"/>
+    <summary>https://www.facebook.com/share/v/1E4fecix9d/</summary>
+    <published>2026-12-22T04:20:42.116000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/18c7abega3iml</id>
     <title>辛苦了!今天的夠用嗎?</title>
@@ -2943,84 +2956,5 @@
     <link href="https://cofacts.tw/article/iDnEk6IBEY7yIwhpT-R7"/>
     <summary>https://line.me/ti/p/sx3_CkMGVU</summary>
     <published>2026-12-20T14:04:05.876000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/fzm_k6IBEY7yIwhpbuS1</id>
-    <title>9:19</title>
-    <updated>2026-12-20T13:58:46.193000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>9:19-
-</p>
-<p>K 66
-</p>
-<p>chavezadrian03@icloud.c...》
-</p>
-<p>今天晚上8:51
-</p>
-<p>您的 Apple ID 是否出現了可疑交易?
-</p>
-<p>系統偵測到一筆消費行為、品項與數
-</p>
-<p>量與您平時紀錄不符,為了保障資金
-</p>
-<p>與帳號安全,請核對以下交易並檢查
-</p>
-<p>安全設定:
-</p>
-<p>2026/12/20 有一筆狀態為「等待付
-</p>
-<p>款」且尚未完成的 Apple 禮品卡訂單:
-</p>
-<p>商品:Apple Gift Card NT$3,000,
-</p>
-<p>共40張,總計 NT$120,000
-</p>
-<p>狀態:扣款失敗,款項尚未支付
-</p>
-<p>此交易被標記的原因為:消費模式與
-</p>
-<p>您一貫習慣有明顯落差,且登入裝置
-</p>
-<p>有異常紀錄,系統已加強監控該來
-</p>
-<p>源。請於 2026/12/20 23:59 前聯繫
-</p>
-<p>Apple 支援中心客服,以免帳號被系
-</p>
-<p>統暫時凍結。
-</p>
-<p>請依實際情況處理:
-</p>
-<p>若確實為本人購買,請勿自行重複付
-</p>
-<p>款,系統將透過您綁定的「信用卡 /
-</p>
-<p>簽帳金融卡」自動扣款並出貨。
-</p>
-<p>若非您授權,代表帳號密碼可能外
-</p>
-<p>洩,請立即聯絡 Apple 支援中心處
-</p>
-<p>理,並建議盡快更新密碼。
-</p>
-<p>Apple 支援官方客服 LINE
-</p>
-<p>ID:@425jqjrr
-</p>
-<p>若未預期收到來自未知寄件人的此訊息,其可能為垃圾訊息。
-</p>
-<p>+
-</p>
-<p>iMessage
-</p>
-<p>回報垃圾訊息
-</p>
-<p>624
-</p>]]></content>
-    <link href="https://cofacts.tw/article/fzm_k6IBEY7yIwhpbuS1"/>
-    <summary>9:19-</summary>
-    <published>2026-12-20T13:58:46.193000+00:00</published>
   </entry>
 </feed>

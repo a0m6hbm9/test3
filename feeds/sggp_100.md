@@ -284,7 +284,7 @@
 
 <div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkdEYahbKKm5t8ch9Mn2chTylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_06-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>在履行国际义务的10多年中，越南志愿军完成了崇高的历史使命，帮助柬埔寨人民摆脱波尔布特种族灭绝制度。图中：1983年5月2日上午，金边市民依依惜别完成国际义务、启程回国的越南志愿军第4军团——九龙兵团干部战士。图自越通社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkCvN5XPhUwxCFl7pUHw1vYylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_08-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>落实党的对外方针，越南是国际社会的好朋友、可信赖伙伴和积极负责任成员，国防部决定派遣越南人民军力量赴土耳其参与人道主义援助和灾害救援（2023年2月）。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRkCvN5XPhUwxCFl7pUHw1vYylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_08-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>落实党的对外方针，越南是国际社会的好朋友、可信赖伙伴和积极负责任成员，国防部决定派遣越南人民军力量赴土耳其参与人道主义援助和灾害救援（2023年2月）。图自越通社</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/gAbiY2qWBmuriD0ews_eYKGL6htotdVRhVPMl6ZrQRlf_L8yTj_SH5GeVMZrNa0tylFAo8fpeHc6DMqJxWnujUHidgF7ZVyZhtvQBWqxWvA/vnanet_09-quan-doi-nhan-dan-viet-nam.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南人民海军日益现代化（庆和省金兰）。图自越通社</em></p>
 
@@ -700,13 +700,13 @@
 ---
 ### 胡志明市平新坊一加油站突发大火
 
-*2026-12-21 20:23｜更新：2026-12-21 21:11｜阮新*
+*2026-12-21 20:23｜阮新*
 
 12月21日傍晚，胡志明市平新坊西麟街一家加油站突发大火，引起周边不少民众惊慌失措。
 
-据初步消息，同日下午5时左右，民众发现位于西麟街的一加油站区域突发猛烈火势与浓烟。火势迅速蔓延，黑色烟柱直冲高空。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-chay-cay-xang-tay-lan-binh-tan-0-8824-1492-9377-5876.jpg&q=75"></div><p align="center"><em>胡志明市平新坊一加油站突发大火</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_21%2Fanh-chay-cay-xang-tay-lan-binh-tan-0-8824-1492-9377-5876.jpg&q=75"></div>
+据初步消息，同日下午5时左右，民众发现位于西麟街的一加油站区域突发猛烈火势与浓烟。火势迅速蔓延，黑色烟柱直冲高空。
 
 在火灾发生过程中，现场传出接连不断的爆响声，令周边居民十分担忧。若干居民反映，事发地点附近区域一度出现停电情况。
 
@@ -2042,15 +2042,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2090,15 +2090,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 

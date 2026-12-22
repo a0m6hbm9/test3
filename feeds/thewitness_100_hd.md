@@ -1,3 +1,47 @@
+### 「人人和平」及姊妹店遭食環票控　被指沒保持食物室清潔　明年1月開審
+
+*2026-12-22 04:18｜The Witness*
+
+北角中菜館「人人和平」及姊妹店西餐廳「Gotthard Base」，被指今年 4 月沒有保持食物室地板及牆身清潔，被食環署票控兩項「食物室不清潔」罪，周一（21 日）在東區裁判法院再訊。被告不認罪，暫委裁判官朱仲強將兩案分別排期於明年 1 月 26 日及 29 日開審。
+
+被告為 MA Catering Limited，被票控兩項「食物室不清潔」罪，指有人提出告發，指被告於 2026 年 4 月 1 日下午 2 時 15 分，身為於北角堡壘街 6 至 8 號地下 A 舖食肆（人人和平）的食物業持牌人，而在該食物業有關處所的食物室的地板及牆身沒有保持清潔。
+
+另罪指，有人提出告發，同日下午 2 時 20 分，身為於北角堡壘街 7 號兆文樓地下 1 號舖食肆（GOTTHARD BASE Restaurant & Lounge）的食物業持牌人，而在該食物業有關處所的食物室的地板沒有保持清潔。
+
+「人人和平」另被指擺放貨架和餐車阻塞逃生通道，被消防處票控「阻塞逃生途徑」罪。被告不認罪，押至明年 1 月 14 日審前覆核。
+
+標籤：法庭、焦點、人人和平、社會、票控、食物室不清潔、食環署
+
+
+---
+### 47人案｜11被告申終極上訴許可　終院12.24頒決定
+
+*2026-12-22 03:55｜The Witness*
+
+47 人案 11 名被告申請終極上訴許可，終審法院將於周四（24 日）就是否批出許可頒布決定。案件在本月 10 日處理上訴許可申請聆訊，署理首席法官李義當天指，傾向就 4 項法律議題批出許可。8 個被告方另各自陳詞，指下級法院判決造成實質及嚴重不公。 11 名被告分別為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。
+
+署理終院首席法官李義， 在本月 10 日聆訊當天 、雙方陳詞之前表明， 就 5 個上訴庭批出證明書的法律議題 ，終院上訴委員會傾向就當中 4 項批准許可：
+
+至於第 4 項議題，即「不干預原則在本案是否適用」，李義表示要待雙方陳詞後再議。
+
+當天大狀關文渭代表被告方陳詞稱，香港行使「三權分立」，這一點在「梁國雄案」獲得法庭確認。除非《基本法》准許，各權力或機關不得干預對方。而《國安法》第 22 條（顛覆政權罪）並沒有任何一處表示此等憲制秩序有變。
+
+李義又指示雙方就另一爭議，即案件有否構成「實質及嚴重的不公平情況」（substantial grave injustice）的範疇陳詞。他強調，終院不會重審案件，亦只會在有嚴重犯錯的情況才干預。庭上提到，11 名被告之中，除何啟明、梁國雄和余慧明外，其餘 8 人均提出此理據，並逐一陳詞。
+
+鄭達鴻一方指，法庭不應臆測亦無權判斷，政府必不會回應「五大訴求」，從而裁斷眾人有顛覆意圖；黃碧雲、林卓廷一方指不應以政黨為基礎，裁斷兩人會無差別否決預算案；吳政亨與楊雪盈亦指下級法院就證據作出錯誤裁斷。
+
+何桂藍一方指，《國安法》實施後，從沒任何跡象指「非法手段」意指違反《基本法》，法律不清晰造成不公。鄒家成與陳志全則分別提出下級法院未恰當考慮「謀劃」不可能性及被告真誠錯信不違法。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+訂閱／贊助／購物 ，支持《法庭線》 報道香港，記錄香港。
+
+標籤：法庭、編輯推介、47人案、串謀顛覆國家政權、國安、終極上訴許可
+
+
+---
 ### 17歲男否認與12歲女友非法性交　事主稱不願意但被說服入殘廁　官裁表證成立
 
 *2026-12-21 10:00｜The Witness*
@@ -209,61 +253,3 @@ X 在提問下指，老師曾教性知識，她亦曾搜尋性交的意思。X �
 第四年，我們仍在現場。 支持《法庭線》 ，讓我們走得更遠。
 
 標籤：法庭、焦點、代理人意圖欺騙其主事人而使用文件、社會、護士、馬會
-
-
----
-### 【一周法庭線報】2026.12.13-12.19　蔡天鳳案；膳心小館被票控；SaveLily事件
-
-*2026-12-19 13:47｜The Witness*
-
-焦點報道：
-
-標籤：podcast、721、savelily、一周法庭線報、宏福苑、白衣人、膳心小館、蔡天鳳、蘇信恩、鄺港傑
-
-
----
-### 《法庭線》焦點報道　2026.12.13-12.19
-
-*2026-12-19 13:00｜The Witness*
-
-蔡天鳳案 3被告全提上訴
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0269_01_link_01-copy.jpg&q=75"></div><p align="center"><em>蔡天鳳 鄺港傑 鄺港智 鄺球</em></p>
-
-膳心小館被控無牌食品製造廠等4罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-07-06.png&q=75"></div><p align="center"><em>膳心小館</em></p>
-
-721白衣人王志榮暴動等判囚7年 刑罰上訴得直減刑至6年半
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_03_link_01-copy.jpg&q=75"></div><p align="center"><em>721白衣人王志榮暴動等判囚7年 刑罰上訴得直 減刑至6年半</em></p>
-
-宏福苑大維修｜7棚工追逾53萬元欠薪 官裁宏業非直接僱主惟大判須代付工資
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-12-01.png&q=75"></div><p align="center"><em>宏福苑 棚網</em></p>
-
-大律師蘇信恩否認非禮及襲擊開審
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F0324_02_link_01-copy.jpg&q=75"></div><p align="center"><em>蘇信恩</em></p>
-
-警員涉隱瞞銀行將物業放租 認欺詐按揭貸款 判240小時社服令
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F03%2FDSC07504-2.jpg&q=75"></div><p align="center"><em>警察 男警 警員</em></p>
-
-民政總署工程督察與承建商東主職員共6人 被控小型工程合約賄賂 准保釋候訊
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0357_02_link_01-copy.jpg&q=75"></div><p align="center"><em>D1 廖錦昌、D2 劉灶培、D3 劉換晨、D4 田君妮、D5 陳律敦、D6 莊恭益</em></p>
-
-陳朗昇阻差罪成申終極上訴許可 終院要求提出不應駁回原因
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-06-01.png&q=75"></div><p align="center"><em>陳朗昇</em></p>
-
-警長妻不滿樓上噪音 投訴警員處理失當不果 司法覆核要求推翻投訴課決定
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_05_link_01-copy.jpg&q=75" alt="警長妻不滿樓上噪音 投訴警員處理失當不果 司法覆核要求推翻投訴課決定"></div>
-
-Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食物對兒子構成酷刑
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0359_06_link_02-copy.jpg&q=75" alt="Save Lily事件｜父母申司法覆核解除保護令 批保良局無新鮮食物對兒子構成酷刑"></div>
-
-標籤：法庭、焦點、一周焦點、宏福苑、王志榮、膳心小館、蔡天鳳、蘇信恩、鄺港傑、鄺港智

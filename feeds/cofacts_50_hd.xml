@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T03:41:03.836000+00:00</updated>
+  <updated>2026-12-22T04:20:42.116000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/tujhbcyyneft</id>
+    <title>https://www.facebook.com/share/v/1E4fecix9d/</title>
+    <updated>2026-12-22T04:20:42.116000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1E4fecix9d/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/tujhbcyyneft"/>
+    <summary>https://www.facebook.com/share/v/1E4fecix9d/</summary>
+    <published>2026-12-22T04:20:42.116000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/18c7abega3iml</id>
     <title>辛苦了!今天的夠用嗎?</title>
@@ -1376,65 +1389,5 @@
     <link href="https://cofacts.tw/article/cDkwmKIBEY7yIwhpkeyP"/>
     <summary>6:38</summary>
     <published>2026-12-21T10:40:49.544000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/bzkwmKIBEY7yIwhpkex1</id>
-    <title>6:37</title>
-    <updated>2026-12-21T10:40:49.518000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>anemariezederkof@mail.dk>
-</p>
-<p>【Apple 重要中心】帳號安
-</p>
-<p>全警示:
-</p>
-<p>您帳號偵測到不正常購買
-</p>
-<p>行為。
-</p>
-<p>2026/12/21有一筆 Apple
-</p>
-<p>禮品卡
-</p>
-<p>訂單付款失敗。
-</p>
-<p>數量:30張・金額:NT$
-</p>
-<p>90,000 ⚫
-</p>
-<p>交易習慣不符且裝置異常。
-</p>
-<p>為保護
-</p>
-<p>帳號安全,防止ID 鎖定。
-</p>
-<p>請於2026/12/21 23:59
-</p>
-<p>前聯絡
-</p>
-<p>Apple 支援中心客服。
-</p>
-<p>訂單詳情:
-</p>
-<p>項目:Apple Store 禮品卡
-</p>
-<p>3000
-</p>
-<p>元(30張)
-</p>
-<p>總計金額:NT$ 90,000
-</p>
-<p>狀態:等待付款
-</p>
-<p>+ iMessage
-</p>
-<p>● 4G734
-</p>]]></content>
-    <link href="https://cofacts.tw/article/bzkwmKIBEY7yIwhpkex1"/>
-    <summary>6:37</summary>
-    <published>2026-12-21T10:40:49.518000+00:00</published>
   </entry>
 </feed>

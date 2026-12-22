@@ -2,7 +2,7 @@
 
 *2026-12-22 01:35*
 
-Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+The European Commission criticised the bill saying it runs counter to shared goals of "ensuring economic security".
 
 
 ---

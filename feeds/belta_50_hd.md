@@ -192,9 +192,15 @@
 ---
 ### 白俄罗斯与俄罗斯签署环境保护领域合作规划
 
-*2026-12-21 18:16*
+*2026-12-21 18:16｜更新：2026-12-21 18:17*
 
-白通社明斯克 12 月 21 日电 白通社报道。白俄罗斯和俄罗斯自然资源部门负责人通过视频会议签署了 2027—2029 年环境保护和合理利用自然资源领域合作规划。
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Flag</em></p>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
+
+白俄罗斯与俄罗斯签署环境保护领域合作规划
 
 规划规定的合作方向有：地质和地下资源利用；发展特别自然保护区、保护生物多样性；在特别自然保护区发展旅游和开展环境教育；保护和合理利用跨境水体；国家生态监督和检查；国家生态鉴定；大气保护；在国际组织框架内协作。
 
@@ -208,7 +214,23 @@
 
 两国环保部门负责人还签署了第 9 次联席会议的决定，把商定的任务和进一步发展白俄罗斯 — 俄罗斯环保合作的后续步骤确定下来。
 
-订阅我们：
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797869351_50456_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797863516_50453_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859389_50452_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859261_50451_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797857585_50450_medium.jpg"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797852692_50448_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -278,7 +300,67 @@
 
 *2026-12-21 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797857585_50450_big.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Rss</em></p>
+
+Tuesday, 22 December 2026
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Flag</em></p>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BelTA</em></p>
+
+卢卡申科在圣彼得堡出席独联体国家元首非正式会晤
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+普京谈独联体：选择保持紧密联系的历史抉择完全正确
+
+利特维诺维奇把巴黎奥运会金牌交给国家奥委会博物馆
+
+外交部会晤：向巴勒斯坦大使转交卢卡申科致阿巴斯的信
+
+白俄罗斯与俄罗斯签署环境保护领域合作规划
+
+库列绍夫国立大学第一副校长：全白俄罗斯人民大会上的总统寄语是成绩与问题的坦诚对话
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+什皮列夫斯卡娅：国家对多子女家庭的每一分支持都应落到孩子身上
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+科特科韦茨：国家对农业的支持将更有针对性
+
+特朗普能一天结束乌克兰战争？潘琴科提出一种可能
+
+警察上校罗曼·罗曼丘克被任命为内务部学院院长
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+白俄罗斯选手德罗兹多夫斯卡娅在马耳他欧洲杯帆船赛分站赛夺冠
+
+马尔扎柳克：主权和独立是白俄罗斯发展年代的主要成就
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+全白俄罗斯人民大会代表：能源应成为国家经济的可靠支柱并超前运行
+
+综合施策与旅游吸引力：布列斯特州如何选择修复对象
+
+全白俄罗斯人民大会代表谈讨论大会信息：后续工作将在各集体中继续
+
+全白俄罗斯人民大会代表：社会领域是我国特别引以为豪的方面
+
+卢卡申科抵达俄罗斯访问，参加独联体和欧亚经济联盟峰会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797857585_50450_big.jpg&q=75"></div>
 
 白通社明斯克12月21日电 白通社记者报道，众议院副议长瓦季姆·伊帕托夫在评论今天举行的众议院理事会会议议程时向记者表示，总统向人民和议会发表咨文中提出的思想将成为议员2027年上半年工作的方向。
 
@@ -286,7 +368,7 @@
 
 瓦季姆·伊帕托夫说：“自然，我们的注意力集中在全白俄罗斯人民大会会议成果上。有鉴于此，已为议员在选区工作提出任务。必须高质量、有针对性地向选民传达最高代表制人民权力机构工作的信息。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET0729_rezultat0729.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET0729_rezultat0729.jpg&q=75"></div>
 
 会议强调，咨文中提出的思想是议员的方向。咨文反映了国家进一步发展问题。咨文大部分用于分析外交活动和国际轨道上存在的威胁。国家元首提出的内政方向在结构上分为十个板块：工业发展、农业、整顿地区秩序、环境整治、地方规划、住房政策、人口安全等。
 
@@ -294,7 +376,7 @@
 
 据瓦季姆·伊帕托夫说，众议院理事会会议还关注监督已通过法律最终条款执行情况的经验，这是众议院的新职能。这位副议长说：“我们监督已通过法律最终条款的执行，使法律完全发挥作用，没有任何保留。”他指出，有时法律生效需要采取一系列法律文件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET0057_rezultat0057.jpg&q=75"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET0057_rezultat0057.jpg&q=75"></div>
 
 具体谈到众议院明年上半年工作前瞻规划，瓦季姆·伊帕托夫指出，根据积累的经验，计划举办各种活动。具体而言，计划举行第二次议会听证会，将献给劳动法典。众议院各常设委员会举办的研讨会已获得好评。
 
@@ -302,7 +384,7 @@
 
 瓦季姆·伊帕托夫指出，相当重视国际立法经验，但提请注意，只有结合既有传统和现实才能将其引入国内立法。他补充说：“在将任何东西引入我国立法之前，我们必须评估所有风险和挑战，以及它对我国能带来多少好处。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET0432_rezultat0432.jpg&q=75"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET0432_rezultat0432.jpg&q=75"></div>
 
 这位副议长提请注意与外交部已建立的合作，外交部定期提供各国通过法律的信息。众议院各常设委员会分析这些信息，并提出可在起草某项法案时使用的内容。
 
@@ -310,11 +392,43 @@
 
 他强调：“这是持续、细致的工作。选区工作确实是相当重要的信息来源。法律必须来自生活这一论点正是通过这种工作实现的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET9813_rezultat9813.jpg&q=75"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FNPET9813_rezultat9813.jpg&q=75"></div>
 
 会议强调，从12月24日起，议员将前往选区，向选民传达国家元首提出的信息以及白俄罗斯社会经济发展规划执行情况。重要的是有值得骄傲的理由。白俄罗斯经济呈现稳定增长。相应地人民生活水平在提高，应当谈论这一点。
 
-订阅我们：
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797869351_50456_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797863516_50453_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859389_50452_medium.jpg"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000022_1797859261_50451_medium.jpg"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797852692_50448_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://chn.belta.by/images/storage/news/with_archive/2026/000019_1797882246_50459_small.jpg"></div>
+
+“精神复兴”奖和文化艺术工作者特别奖颁发
+
+卢卡申科祝贺武装力量总参谋部全体人员和老兵总参谋部成立25周年
+
+noindex /noindex /noindex
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+
+卢卡申科要求不要将资金“死锁”在黄金外汇储备中
+
+卢卡申科承诺研究明斯克及更多地区的住房价格问题
+
+白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000203_b4e79204c8350f71db0058db7b392663_work.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -410,13 +524,13 @@
 
 *2026-12-21 14:07*
 
-<div align="center"><img src="https://chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg"></div><p align="center"><em>Image 1: Rss</em></p>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000015_06c67faab12793f011de90a38aef8cf1_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: Rss</em></p>
 
 Tuesday, 22 December 2026
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 2: Flag</em></p>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BelTA</em></p>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BelTA</em></p>
 
 显示更多
 

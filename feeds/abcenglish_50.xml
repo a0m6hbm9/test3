@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T03:43:18+00:00</updated>
+  <updated>2026-12-22T04:16:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,54 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514</id>
+    <title>14yo boy who left man bleeding, convulsing after rock attack avoids detention</title>
+    <updated>2026-12-22T04:16:46+00:00</updated>
+    <author>
+      <name>Lucy Murray</name>
+    </author>
+    <content type="html"><![CDATA[<p>A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514"/>
+    <summary>A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.</summary>
+    <category term="Assault"/>
+    <category term="Courts"/>
+    <category term="Crime"/>
+    <published>2026-12-22T04:16:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/sa-man-sentenced-to-life-in-prison-for-killing-mother/107527028</id>
+    <title>Man jailed for life for murdering mother in 'vicious' pickaxe attack</title>
+    <updated>2026-12-22T04:00:51+00:00</updated>
+    <author>
+      <name>Eva Blandis</name>
+    </author>
+    <content type="html"><![CDATA[<p>Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/sa-man-sentenced-to-life-in-prison-for-killing-mother/107527028"/>
+    <summary>Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.</summary>
+    <category term="Homicide"/>
+    <category term="Courts"/>
+    <category term="Crime"/>
+    <category term="Domestic Violence"/>
+    <published>2026-12-22T04:00:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590</id>
+    <title>Why Israel's new PM is heading to the White House</title>
+    <updated>2026-12-22T03:56:37+00:00</updated>
+    <author>
+      <name>Sami Sockol and Lachlan Bennett</name>
+    </author>
+    <content type="html"><![CDATA[<p>Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590"/>
+    <summary>Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-22T03:56:37+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464</id>
     <title>Cummins confident he will be 'good to go' in Boxing Day Test</title>
@@ -24,7 +72,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466</id>
-    <title>Breaking: Angus Taylor unveils shadow cabinet shake-up with new AI portfolio</title>
+    <title>Angus Taylor unveils shadow cabinet shake-up with new AI portfolio</title>
     <updated>2026-12-22T03:14:06+00:00</updated>
     <author>
       <name>Courtney Gould</name>
@@ -57,15 +105,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298</id>
-    <title>Inside a battle to protect bushland from bulldozers amid housing crisis</title>
+    <title>Battle to protect bushland from bulldozers amid housing crisis</title>
     <updated>2026-12-22T03:12:22+00:00</updated>
     <author>
       <name>Pip Waller</name>
     </author>
-    <content type="html"><![CDATA[<p>Western Australia's Environmental Protection Authority recommends the approval of a residential development in Hamersley in Perth's north-west despite opposition from the local community.
+    <content type="html"><![CDATA[<p>There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298"/>
-    <summary>Western Australia's Environmental Protection Authority recommends the approval of a residential development in Hamersley in Perth's north-west despite opposition from the local community.</summary>
+    <summary>There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.</summary>
     <category term="Urban Development and Planning"/>
     <category term="Housing Construction Industry"/>
     <category term="Construction and Real Estate Industry"/>
@@ -75,12 +123,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124</id>
-    <title>Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave now'</title>
+    <title>Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave immediately'</title>
     <updated>2026-12-22T03:10:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Residents in some areas of Flinders Island are told to evacuate because of a bushfire authorities say "could put lives in danger and threaten homes".
+    <content type="html"><![CDATA[<p>Residents in some areas of Flinders Island are told to evacuate because of a bushfire that authorities say "could put lives in danger and threaten homes".
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124"/>
-    <summary>Residents in some areas of Flinders Island are told to evacuate because of a bushfire authorities say "could put lives in danger and threaten homes".</summary>
+    <summary>Residents in some areas of Flinders Island are told to evacuate because of a bushfire that authorities say "could put lives in danger and threaten homes".</summary>
     <category term="Bushfires"/>
     <category term="Heatwaves"/>
     <published>2026-12-22T03:10:52+00:00</published>
@@ -122,7 +170,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032</id>
-    <title>Australians urged to buy only what they need amid wave of cyber attacks</title>
+    <title>Australians urged to buy only what they need after wave of cyber attacks</title>
     <updated>2026-12-22T02:42:25+00:00</updated>
     <author>
       <name>Holly Tregenza and Courtney Gould</name>
@@ -336,42 +384,5 @@
     <summary>The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.</summary>
     <category term="World Politics"/>
     <published>2026-12-21T21:44:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/greenland-prepared-for-us-to-capture-its-prime-minister/107526626</id>
-    <title>Greenland's government prepared in case the US captured its prime minister</title>
-    <updated>2026-12-21T21:34:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Greenland's prime minister says he feared the US would capture him this year, similar to the way in which it took Venezuelan leader Nicolás Maduro.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/greenland-prepared-for-us-to-capture-its-prime-minister/107526626"/>
-    <summary>Greenland's prime minister says he feared the US would capture him this year, similar to the way in which it took Venezuelan leader Nicolás Maduro.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-21T21:34:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536</id>
-    <title>Green run-out 'changed the momentum' leading to famous NZ win</title>
-    <updated>2026-12-21T21:10:28+00:00</updated>
-    <author>
-      <name>Michael Doyle</name>
-    </author>
-    <content type="html"><![CDATA[<p>The costly run-out of Cameron Green during Australia's failed run chase in Adelaide  "changed the momentum" of the Test, according to Green's batting partner and captain Steve Smith.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/australia-new-zealand-adelaide-test-cam-green-run-out/107526536"/>
-    <summary>The costly run-out of Cameron Green during Australia's failed run chase in Adelaide  "changed the momentum" of the Test, according to Green's batting partner and captain Steve Smith.</summary>
-    <category term="Sport"/>
-    <published>2026-12-21T21:10:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494</id>
-    <title>Actor Lance Henriksen, star of Millennium and Aliens, dies at 86</title>
-    <updated>2026-12-21T20:58:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494"/>
-    <summary>The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.</summary>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Movies"/>
-    <published>2026-12-21T20:58:52+00:00</published>
   </entry>
 </feed>

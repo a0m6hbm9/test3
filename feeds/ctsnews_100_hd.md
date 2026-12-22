@@ -1,28 +1,208 @@
-### 帛琉總統訪日本呼籲中國尊重　重申力挺台灣 - 國際
+### 航勤公司爆性騷案！　女員工淚控遭私密影像威脅 - 社會
 
-*2026-12-22 11:50｜華視新聞網*
+*2026-12-22 12:20｜華視新聞網*
 
-帛琉總統訪日本呼籲中國尊重 重申力挺台灣
+航勤公司爆性騷案！ 女員工淚控遭私密影像威脅
 
-台灣友邦帛琉的總統惠恕仁，這幾天為明年將登場的「太平洋島國峰會」造訪日本，先後會晤日本防衛大臣小泉進次郎，以及首相高市早苗。惠恕仁在日本接受專訪時，也再次提及帛琉和台灣的邦交，他強調沒有人該干涉帛琉與誰交好，呼籲中國尊重台帛關係。
+國籍航空所屬的航勤公司，爆出職場性騷擾爭議！一名女員工出面控訴，長期遭到同部門男同事言語辱罵，甚至拿私密影像威脅，還曾提出以性行為抵銷欠款。儘管公司今年8月調查認定涉及持續性職場性騷擾，女員工質疑，公司遲遲未明確告知懲處結果，男同事照常上班，自己卻被迫離職。桃園市勞動局已介入調查，釐清公司是否善盡雇主責任。
 
-帛琉總統惠恕仁說：「我用結婚來打個比方，我們在1999年互許終身，結為連理，沒有人應該說，如果你要跟我交朋友，就要跟其他人斷絕關係。」以結婚比喻台灣與帛琉的邦交，近日造訪日本的帛琉總統惠恕仁，21日接受日本媒體專訪，重申台灣是帛琉的堅定夥伴。
+記者會被害人說：「那段時間我每天上班都很害怕，我很害怕手機會想，很害怕走進辦公室的時候，同事看我的眼神是用異樣的眼光。」聲淚俱下控訴，自己遭到職場性擾，當事人站上記者會，親自揭露遭遇，控訴長期遭到同部門男同事性騷擾，不僅言語辱罵，甚至拿私密影像威脅，讓她長期活在恐懼之中。
 
-帛琉總統惠恕仁說：「(與台灣)，是基於互相尊重，自由，民主與法治的關係，身為台灣的夥伴我們感到驕傲。」惠恕仁強調，沒有人該干涉帛琉與誰交好，也要求不斷逼迫帛琉與台斷交的中國，尊重台帛外交關係。
+對話紀錄中可以看到，男同事不但以垃圾等字眼出言辱罵，甚至還威脅散布影片，讓她不堪其擾，被害女子指控，對方提出退還欠款換取一年性行為，直到2026年3月，仍持續傳訊息騷擾，讓她長期活在恐懼之中，而她也曾向公司反映。
 
-帛琉總統惠恕仁說：「所謂的夥伴關係，應該不包括對待他人不公，以及強迫和施壓。」惠恕仁還指出，中國船隻最近常在帛琉專屬經濟區，未經授權進行勘測，他呼籲中方遵守相關規則。
+經過調查，今年8月作出決議，認定涉及持續性職場性騷擾，但當事人質疑，公司始終沒有清楚告知懲處結果，對方仍然照常上班，自己卻得承受持續騷擾帶來的壓力，最後只能選擇離職，長榮航空企業工會顧問周聖凱說：「(公司)要保護受害者，制止加害者後續進行報復，也應該要對加害者做出正確的，合理的懲處。」
 
-惠恕仁也在21日會晤日本防衛大臣小泉進次郎，兩人確認將持續合作，維護自由開放的印太地區。帛琉和日本同時也是，2027年將登場的「第11屆太平洋島國峰會」共同主辦國，惠恕仁也想藉此機會，加強和太平洋重要夥伴的關係。
+桃園市議員黃瓊慧說：「受害人卻在最後，在所有種種輿論的壓力之下離開了公司，那這樣子的調查結果到底算什麼。」黃瓊慧痛批，公司如果繼續沉默，就是告訴所有員工，性騷擾同事不用付出代價。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+對此桃園市勞動局表示，已分別訪談當事人及公司，案件仍在調查審議中，若認定雇主懲戒不當，將要求公司限期處置，若違反主管機關命令，可依法裁處2萬元到100萬元罰鍰，後續將持續追蹤，釐清公司是否善盡雇主責任。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+※尊重身體自主權！請撥打113、110※
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610183091071.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：帛琉、訪日、挺台、惠恕仁
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108183.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
+
+標籤：航勤、威脅、控訴、性騷
+
+
+---
+### 拖吊車「疊疊樂」　2貨車相疊+拖1台　警開罰 - 綜合
+
+*2026-12-22 12:20｜華視新聞網*
+
+拖吊車「疊疊樂」 2貨車相疊+拖1台 警開罰
+
+嘉義縣台82線有駕駛直擊前方的拖吊車竟上演「疊疊樂」，拖吊車車斗上疊了2台貨車，車尾處再拖拉第3台車，讓其他用路人看了心驚膽跳，紛紛躲得遠遠的，而警方看到後認定駕駛已違規，可依道交條例第30條，處3千元以上、1萬8千元以下罰鍰。
+
+前方一輛拖吊車行駛在路上，竟然上演「貨車疊疊樂」，車斗上載了一台藍色貨車，上頭再疊一輛，加裝帆布棚架的貨車，讓其他民眾看了，真的心驚膽跳，民眾說：「太離譜了啦，哪有人拖車車斗疊得這麼高，那會妨害別人的危險，這樣很危險，不應該這樣，遇到這種情形我會趕快閃躲。」
+
+21日下午，嘉義縣台82線上，有駕駛目擊，這台拖吊車大玩疊疊樂，在道路上一路行駛，以一般小貨車車高，大約1.9到2.1公尺來推算，加上底層拖吊車載台，以及中間貨車的高度，整體堆疊高度，保守估計可能超過4.5公尺，直逼紅綠燈號誌線，而且車尾處還拖著第三台貨車，相當危險。
+
+非當事回收車業者莊先生說：「因為他一次載了三輛車，本身它車子重量就已經到了一個極限，頂多就可以載一台，一般回收業通常有專門的車殼的夾子車，就是像五爪的那個夾子，它那個車子本身的重量，它的載重就比較多，後面的斗子它的高度又比較高。」
+
+嘉義縣警局交通隊副隊長林裕棠說：「依據道路交通管理處罰條例第30條規定，可處新台幣3千元以上，1萬8千元以下罰鍰。」再看一次這畫面，兩台貨車上下堆疊在一起，後頭又拖了一台，這樣的堆疊方式，一旦遇上緊急剎車，危險一觸即發，警方要依法開罰。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610053086312.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610023085590.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
+
+標籤：拖吊車、違規、開罰、疊疊樂
+
+
+---
+### 朝野聚焦殺警案判決　行政院長卓榮泰挺檢方上訴 - 政治
+
+*2026-12-22 12:15｜華視新聞網*
+
+朝野聚焦殺警案判決 行政院長卓榮泰挺檢方上訴
+
+台南殺警案二審改判無期徒刑引發社會高度關注，行政院長卓榮泰表態，支持檢方提起第三審上訴，朝野立委也紛紛聲援殉職員警家屬，國民黨團除了號召街頭守夜，更提出修法，主張要檢討殺害、重傷警察等執法人員的假釋制度；民進黨團則聚焦法律適用與量刑爭議。
+
+行政院長卓榮泰說：「有程序可以救濟的情況底下，應該要窮盡各種力量，所以行政院完全支持檢方提起的第三審的上訴。」台南「殺警案」兇嫌「林信吾」，二審改判「無期徒刑」，引發社會譁然，行政院長卓榮泰表態支持檢方，立法院民進黨團，也聲援殉職員警家屬。
+
+聲明中強調，不能讓員警犧牲了生命，卻讓家屬孤單地追尋正義，同時間國民黨團，除了發起守夜行動外，也要推動修法，呼籲檢討殺害、重傷警察等，執法人員的刑責跟假釋制度，並建立明確的「教化可能性」標準，避免讓診斷名稱，成為逃死理由，更進一步主張要補足警力，升級裝備及實戰訓練。
+
+民眾黨團也率領黨團幹部，響應街頭行動，並提出加速排審「無期徒刑不得假釋」，刑法修正草案，(換)，民進黨團則著重在，釐清法律適用與量刑爭議，民眾黨主席黃國昌說：「台灣民眾黨會加速地推動，有關於無期徒刑不得假釋的立法之外，憲法法庭所做出來憲判8(號)的判決，是如何的在扭曲司法正義。」
+
+另外，針對總統府祕書長潘孟安，坦言對「殺警案」判決無法接受，直言會建議總統賴清德，執行已判決確定的死刑案件，國民黨立委羅智強則直指，總統在最短時間內，就會槍決死刑犯，引發爭議，立委(國)羅智強說：「總統府發言人是說死刑執行由法務部，有其嚴謹的法定程序依法辦理，與賴總統無關那為什麼你的總統府祕書長要在立法院，跟大家講你會強力建議賴清德總統來去執行死刑。」
+
+立委(民)莊瑞雄說：「潘孟安祕書長昨天的一個詢答那應該可以看得出來，那是他個人對於死刑執行他自己的一個看法，那不代表我們整個死刑的執行的職權是在總統府。」法務部則澄清，死刑定讞案件，由最高檢察署逐案審核，將會依法執行。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114135.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Feb%2F89%2F36%2F22%2Feb8936225f36cfedf15d5806ece62058.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114349.jpg&q=75"></div>
+
+標籤：卓榮泰、上訴、爭議、修法、殺警案
+
+
+---
+### 北市消防車橫躺路中！　疑過彎失速.水車90度側翻 - 綜合
+
+*2026-12-22 12:10｜華視新聞網*
+
+北市消防車橫躺路中！ 疑過彎失速.水車90度側翻
+
+台北市消防局龍山分隊一輛消防車，22日上午行經萬華區桂林路和梧州街口，疑似因轉彎速度太快，整輛90度側翻，一度占據車道。拖吊車出動趕緊把車輛扶正，不過副駕駛座的玻璃整片破碎，車身也有多處受損，好在兩名消防員沒受傷，台北市消防局表示，這輛車當時被開去加油要回分隊，目前車輛會先進廠檢修。
+
+車來車往的萬華街頭，一輛消防車側翻躺在馬路中間，佔據一個車道，民眾紛紛繞道，現場碎玻璃散落一地，這一翻不只消防車右側窗戶摔到破裂，車身還有多處擦傷凹陷，拖吊車也緊急出動，把消防車拴上鐵鍊，吊臂一左一右慢慢把車輛扶正，記者VS.目擊民眾說：「突然開太快，轉彎太快了啦，水車太重，就突然倒下來，砰一聲，(人有沒有受傷)沒啦，人都沒事。」
+
+有目擊民眾看到翻車全程嚇了一跳，事故發生在22日上午，台北市萬華區，桂林路和梧州街口，一輛台北市消防局，龍山分隊的消防車，90度側翻橫躺在馬路中間，據了解這輛消防車當時沒出勤，只是把車開去加油，要回分隊的路途中，疑似因轉彎時沒減速不小心翻覆，還好駕駛座和副駕兩名消防員，自行脫困沒有大礙。
+
+平時任務就是前往火場救火的消防車，都會配備水箱，車輛重達約7.5公噸，如今疑似過彎沒注意翻車，台北市消防局表示，車輛將會先進廠檢修，後續交由警方協助釐清，詳細肇事原因。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114527.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114525.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114507.jpg"></div>
+
+標籤：消防車、失速、側翻、過彎
+
+
+---
+### 攔救護車「稱被撞」　耽誤患者半小時！騎士恐罰3萬 - 綜合
+
+*2026-12-22 12:05｜華視新聞網*
+
+攔救護車「稱被撞」 耽誤患者半小時！騎士恐罰3萬
+
+新北市新店21日發生離譜攔車事件，一名男子騎車緊跟救護車，甚至直接擋在車前，當時救護車上還載著一名車禍傷患，男子卻遲遲不肯讓路，導致送醫過程整整延誤半小時，他跟警方供稱是被救護車碰撞到才會攔車理論，但員警調閱監視器，確認雙方並未發生碰撞，男子的行為恐怕已經觸法。
+
+救護車一路鳴笛，一名男騎士卻緊跟在後，下一秒更直接擋在救護車前方，說什麼也不肯離開，雙方就這樣卡在路中，附近民眾見狀趕緊報警處理，目擊民眾說：「(騎士)下車去駕駛座那邊要開車門，他發現打不開又去副駕駛那邊，他發現都打不開就去把他車子，逆向騎回來擋在救護車前面。」
+
+事件就發生在新北市新店建國路上，21日早上9點多救護人員執行勤務時，遭到62歲劉姓男騎士當街攔車，當時救護車上是一名車禍受傷的患者，員警到場騎士供稱自己是遭救護車碰撞，才會攔車理論，但救護車駕駛表示根本沒碰撞到他，整個過程耽誤了半個小時，目擊民眾說：「那裡面還有一個病人，那如果是緊急的話真的是延誤到生命危險。」
+
+警方進一步調閱監視器還原事發經過，畫面顯示雙方一路都是直行，並沒有發生碰撞，騎士惡意攔車不只會被開罰，延誤傷患病患就醫，還得將面臨相關刑責，律師包盛顥說：「聽聞救護車鳴笛聲響而未立即避讓，最高可處三萬元罰鍰，導致病患錯過急救時效，病情加重或不幸亡故，另有可能涉及刑法強制罪，過失傷害.過失致死等罪。」
+
+救護車載運傷患和病患分秒必爭，即使發生糾紛也不該拿別人性命開玩笑，萬一耽誤患者送醫時間，恐怕就可能錯失搶救的黃金時機。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111111.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114525.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114507.jpg"></div>
+
+標籤：救護車、攔車、延誤、觸法
+
+
+---
+### 盧秀燕發表「畢業報告」　　2028底牌仍未掀 - 政治
+
+*2026-12-22 12:05｜華視新聞網*
+
+盧秀燕發表「畢業報告」 2028底牌仍未掀
+
+台中市長盧秀燕今(22) 日 主持任內最後一次市政會議，不過外界更關心卸任之後，她的下一步要往哪裡走？尤其選後國民黨內究責聲浪四起、立法院黨團更劍指黨主席鄭麗文，不過，盧秀燕選擇不介入權鬥、喊話黨內團結，私下也勤跑基層、備戰2028。國民黨副主席李乾龍就表示，願意出來為黨服務都樂觀其成。
+
+台中市長盧秀燕說：「8年，2922個日子，我也把我人生最精華的歲月，獻給我最愛的城市，台中。」任內最後一次市政會議，台中市長盧秀燕，拿出8年前的競選面紙，細數任內施政成果，為8年市長生涯畫下句點。但比起政績總結外界更關注的，是卸任之後盧秀燕的下一步，台中市長盧秀燕說：「這8年以來，我用媽媽心來治理台中，治理市政就像持家一樣。」
+
+從治理台中這個家到未來能否扮演，藍營整合關鍵角色，盧秀燕的政治動向也成國民黨選後焦點，面對黨內選後究責聲浪不斷，黨中央與立法院黨團矛盾浮上檯面，盧秀燕沒有加入倒鄭行列，反而主動與鄭麗文碰面，出面喊話團結試圖為黨內紛爭降溫，國民黨副主席李乾龍說：「從開始我就一直很支持她來選黨主席，願意出來為黨服務，為中華民國來服務，我想都樂觀其成。」
+
+無意與黨中央開闢戰場，盧秀燕的態度讓黨內高層高度肯定，另一方面傳出她也啟動「加法戰略」，積極拜會地方首長議會及地方派系要角，並透過盧友會拓展政商人脈，從地方人脈到黨內關係逐步累積政治能量，但對於是否角逐2028總統大位，盧秀燕至今仍未鬆口也讓挺盧陣營開始著急。
+
+立委(國)賴士葆說：「我也公開建議，盧市長要抓住這個機會，向全民來展現她，要承擔的這樣的(意願)。」盧秀燕卸任倒數計時，媽媽市長華麗轉身後，何時揭開2028底牌，不只牽動個人政治前途，也牽動著國民黨未來的權力版圖。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114531.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
+
+標籤：國民黨、盧秀燕、卸任、市政會議
 
 
 ---
@@ -40,11 +220,13 @@
 
 同樣位在台南中西區，老闆將高麗菜、鹹菜、芹菜和肉絲等配料，包進麵團裡，再捏成金元寶的形狀，一顆顆象徵好運，台南冬至包，每家形狀都不一樣，都是有吉祥寓意，也看得出這項台南傳統飲食文化，依舊深受民眾喜愛，一代接著一代傳承下去。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
@@ -72,11 +254,13 @@ Netflix表示，本季白湯匙餐廳陣容同樣星光熠熠，參賽名店包�
 
 Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹飪狂人們」；第1季曾為白湯匙的鄭智善主廚，在本季中也成為黑湯匙「鄭師傅一體」一同參戰。究竟誰能成為下一位料理界新星？又有哪間餐廳能在這場激烈競賽中打響名號？《黑白大廚：料理階級大戰》第3季將於明年1月5日於Netflix全球獨家上線。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/6a/50/de/fe/6a50defe6cead9f8fd5d0266b26e922d.webp"></div>
 
@@ -110,13 +294,15 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/5f/a5/ab/d7/5fa5abd73401c5c82c64873da69c3523.webp"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
@@ -144,331 +330,19 @@ Netflix提到，黑湯匙的參與名單有由第1季料理狂人帶領的「烹
 
 116年新北市將好孕專車服務升級為更便利的工具，詳細資訊可至新北市政府社會局官網及臉書查看，期待透過暖心的服務，陪伴孕產家庭安心迎接新生命。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/2b/86/76/1c/2b86761c122157cb534ff5bbab5ac75b.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107321.jpg"></div>
 
 標籤：好孕專車
-
-
----
-### 中國11月下旬復駛「中蒙俄國際旅客列車」　遊覽3國 - 國際
-
-*2026-12-21 21:45｜華視新聞網*
-
-中國11月下旬復駛「中蒙俄國際旅客列車」 遊覽3國
-
-中國國鐵11月下旬睽違6年來、重新恢復「V3與V4次中蒙俄國際旅客列車」行駛，這列車跨越中國、蒙古國，以及俄羅斯3個國家，每週都會從北京站出發，一路開向蒙古高原，以及俄羅斯的貝加爾湖，全程2666公里、運行55小時。中國官媒報導，路途中列車會沿著貝加爾湖畔運行約5個小時，列車距離湖面很近，民眾就能欣賞美景，一起來看看。
-
-發車鈴聲響起，畫面中這列車，正是11月25日從中國北京站首度開出，的「V3/V4次中蒙俄國際旅客列車」，全程跨越中國蒙古國以及俄羅斯3個國家。
-
-中國旅客說：「心情是十分激動的，我們已經等了好多年了，因為工作的需要，經常去往返那個俄羅斯，或者呢，帶這個旅遊團過去，所以這趟火車呢，就是大大方便了我們組團。」
-
-這輛中蒙俄列車是睽違6年來，也就是2020年疫情後重新復駛，如今每週都會從北京站出發，一路開向蒙古高原以及俄羅斯的貝加爾湖，全程2666公里運行55小時。
-
-這列車總共有16節車廂，其中硬臥舖有8節以上，高級軟臥舖有2節，另外還有1節餐車，甚至還配備隨車翻譯，北京客運段國際車隊列車長劉海軍說：「在出境的過程中，我們的餐車為大家準備了，可口的中式菜餚和西式早點，(列車配備)其中有一名是俄語翻譯，另一名是蒙語翻譯。」
-
-路途中列車會沿著貝加爾湖畔，運行約5個小時，列車距離湖面很近，民眾就能慢慢欣賞湖面風光，最後再抵達終點站「伊爾庫茨克」，馬來西亞旅客說：「我們來旅遊，剛好想到要去俄羅斯(所以就搭這列車)。」
-
-中國旅客說：「特別期待，想透過這次第一次首發，感受一下沿途的這些風光，貝加爾湖的風光。」中國官媒報導，這列車去程為V3，回程則為V4，如今睽違6年後復駛，除了加強中蒙俄3個國家經貿往來，也積極搶攻國際觀光市場。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=75"></div>
-
-標籤：蒙古、中國、俄羅斯、列車、復駛
-
-
----
-### 在英航艦偷裝AirTag　澳網紅：一度想賣情報給中國 - 國際
-
-*2026-12-21 21:30｜華視新聞網*
-
-在英航艦偷裝AirTag 澳網紅：一度想賣情報給中國
-
-英國航空母艦「威爾斯親王號」11月時停靠於挪威奧斯陸，參加「國際海權會議」等論壇。不過最近就有2名澳洲網紅宣稱，他們去年成功登上英國這艘「親王號」，還在艦上偷藏一枚AirTag，甚至坦言，曾一度想把情報賣給中國政府。
-
-這2名澳洲網紅20號發布影片指出，親王號去年停泊在澳洲北部達爾文外海時，他們受到英國海軍媒體聯絡官邀請登艦。其中一名網紅「武洛維奇」拍下把AirTag藏進艦上廁所的過程，之後追蹤動向，顯示這艘航艦行經巴布亞紐幾內亞。「武洛維奇」今年曾飛往中國廣州想賣情報，但他表示他不會說中文，無法賣出追蹤器，也不認為自己有違法，指出影片是為了吸引外界關注美軍在澳洲擴大駐軍。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-中國稀土磁鐵11月出口 對美月增2成、對日大減3成
-
-Anthropic限制AI研究 輝達PO黃仁勳影片暗批
-
-韓國大學生抗議國會彈劾大法院長 30多校共5千人將上街遊行
-
-不滿美軍部署 澳洲YouTuber登英國航艦拍片偷藏追蹤器
-
-北京小飛機撞高樓事故後 中國低空經濟降溫
-
-共和黨明星誰「角逐白宮」？ 范斯被噓.盧比歐民調漲
-
-以色列新總理首度與埃及總統通話 商討瓦解哈瑪斯
-
-曾年收入破百萬 日退休族面臨高物價喊吃不消
-
-美國公布G20晚宴照 高市近乎「消失」網友不滿
-
-法國外長親入加薩運送援助物資 創開戰以來外長首例
-
-馬來西亞內閣改組 防長接任副首相、安華兼掌內政部
-
-烏克蘭指揮官：再收復烏東前線100平方公里土地
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114412.jpg&q=75"></div>
-
-打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=75"></div>
-
-柬埔寨跨境博弈集團洗錢近180億 刑事局逮在台15嫌
-
-標籤：中國、航空母艦、英國、情報、AirTag
-
-
----
-### 打破岸海分治藩籬　52艘多功能艇近岸防衛生力軍 - 綜合
-
-*2026-12-21 21:05｜華視新聞網*
-
-打破岸海分治藩籬 52艘多功能艇近岸防衛生力軍
-
-中國偷渡客搭乘橡皮艇，偷渡闖關來台的灰色侵擾案件層出不窮，過去面對近岸海域的突發狀況，海巡署的岸際巡邏跟海上船艇，分屬不同單位調度，常常是看得見、卻來不及趕到！為了強化近岸海域的治安，原本編制在海巡艦隊的五十二艘多功能艇，正式移撥給各區分署；利用吃水淺、反應快的機動優勢，透過統一指揮、快速反應的岸海聯防執法模式，從明年元旦開始，除了執行重點海域巡查，還有可疑目標的攔檢，全面防堵走私跟偷渡。
-
-分進合擊鉗形攻勢，多功能艇看似分散往不同方向，卻是朝同一個目標高速推進，運用多角度攻擊戰術，迫使對方顧此失彼分散防禦，海巡艇上廣播說：「呼叫吉椿一號，我方將實施登船檢查，請你立即停船配合檢查，立即停船，配合檢查。」
-
-大型巡防艦艇不容易接近的近岸水域，多功能艇吃水淺反應快反而盡顯優勢，不只配置三部三百匹馬力的舷外機，最高航速可達四十五節機動性極高，適合在地形複雜的近岸水域，像是淺灘和漁港周邊穿梭自如。
-
-不管是橡皮艇還是舢舨，就算目標再小也躲不過巡邏監控，面對中國灰色地帶襲擾，海域防衛不再只靠單點防守，花了三個月整合科技設備，串聯近岸監控跟海上巡防，不再發生看得見卻趕不到的狀況。
-
-海洋委員會海巡署署長張忠龍說：「有了多功能巡際艇加入，岸巡隊在近岸海域，海岸的反應速度會更加快，反應的範圍，也會更加地廣，執法的效能，也會更加地扎實。」過去岸際跟海上勤務分屬不同單位調度，現在移撥成軍指揮跟調度更加靈活，明年元旦開始只要發現海上出現可疑目標，就能立刻通知多功能艇直接出動攔查，大幅縮短反應時間，全力防堵走私或偷渡的非法行為，建構更嚴密的岸海聯防網絡。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114395.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114385.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
-
-標籤：台灣、偷渡、中國、海巡艦隊
-
-
----
-### 共和黨明星誰「角逐白宮」？　范斯被噓.盧比歐民調漲 - 國際
-
-*2026-12-21 19:50｜華視新聞網*
-
-共和黨明星誰「角逐白宮」？ 范斯被噓.盧比歐民調漲
-
-距離美國2028年總統大選，還有近兩年的時間，但共和黨內，已經感受得到潛在候選人間的競爭，目前民調顯示，美國國務卿盧比歐，在黨內支持度看漲，希望他出來角逐總統的，已經超越范斯。巧的是范斯近期出席保守派集會時，也被台下反對者用噓聲抗議，人氣似乎面臨挑戰。
-
-美國副總統范斯說：「我看到那邊那位男生。」彷彿傳承川普吵架大王的功力，美國副總統范斯面對台下反對者的噓聲，選擇直球對決，直接點名對方上台。美國副總統范斯說：「與其...與其打斷，這場上千人來聽的演說，你怎麼不快上台，為自己發聲。」
-
-只是這次被噓的場合，是在亞利桑那州保守派青年的大會上，這場尷尬對峙不免讓外界質疑，范斯在保守派人氣中，是否開始動搖，CNN首席數據分析師Harry Enten說：「看看現在，誰領先。」CNN首席數據分析師Harry Enten說：「答案就是盧比歐，就是他，他的支持度來到34%，領先范斯，領先美國副總統范斯，以34%對30%居上風。」
-
-CNN分析目前共和黨內，以盧比歐角逐2028總統大位的呼聲最高，希望他參選的人從一年前的6%暴增到34%，雖然他本人目前還沒把話說死，記者VS.美國國務卿盧比歐說：「(你會待在國務院到總統任期結束嗎)，我喜歡現在的工作，但妳這樣問我2028年的事，很有創意，我很佩服，非常好。」
-
-身兼國安顧問的盧比歐，向來是知名反共大將，如今就連全美第一個舉行初選的新罕布夏州，都顯示他在黨內支持度最高達到32%，而且歷史上國務卿更上一層樓的案例，也不在少數。
-
-CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為總統，你知道，其實歷史接班總統的國務卿，數量是一樣的，有6位後來當選總統。」除了這兩位共和黨大明星，美國眾院議長強生，在最新受訪中的態度，也留下想像空間，不排除參選可能。
-
-相比共和黨的競爭激烈，民主黨內卻還沒有顯著的領頭羊，倒是上回敗給川普的美國前副總統賀錦麗，也還沒放棄希望透露正在考慮中，只是華盛頓郵報最新民調卻很不給面子，高達54%的受訪者認為她不該再選。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：美國、民調、總統大選、共和黨、盧比歐、范斯
-
-
----
-### 經典港味變身！　棒球流沙包.「麻將」蒸點.高蛋白入菜 - 生活
-
-*2026-12-21 19:35｜華視新聞網*
-
-經典港味變身！ 棒球流沙包.「麻將」蒸點.高蛋白入菜
-
-經典的港式點心還可以如何變身？鄰近大巨蛋的港式品牌，推出的棒球造型鹹蛋黃流沙包，是長期以來的鎮店招牌；另外，還有連鎖港式品牌，近期把幾道餐點改用高蛋白的食材，要拚兼具健康與美味；以及新開幕的餐廳，復刻50年代的香港文化，把蒸點用麻將來命名，還裝進鳥籠中，相當吸睛！
-
-薄透細緻的麵皮，疊在龍蝦手工蒸點上，最經典的港式美味，不叫小點而叫「九萬」，沒錯麻將桌上的牌，化作海鮮奶皇包鳳梨酥，藏在小巧的鳥籠中，「提著鳥籠上茶樓」，從餐廳裝潢到料理製作，圍繞著麻將生活文化，重現50年代老香港風情。
-
-餐廳業者說：「因為現在其實大部分的港式點心啊，其實有滿多都是為了追求我們的快速，都會是半成品或加工品，那我們這邊比較不一樣，那其實純手工製作的點心，它的香氣啊，跟Q彈度，我自己在用餐，我其實都會覺得有落差。」
-
-要復刻經典也要求新求變，蘿蔔糕的外型板豆腐的內裡，重口味的港式豆腐煲，改以熬製南瓜為湯底，搭配毛豆豆腐雞胸蝦仁，連鎖港式品牌以「高蛋白」，重新演繹各式港點，蛋塔少了蛋黃，化身「蛋白塔」甜而不膩，要讓對熱量講究的健身族，也能大口品嘗美味。
-
-消費者說：「基本上我都喜歡，港點我都喜歡，(最喜歡)，腐皮捲，蝦仁粉腸啊，還有大巨蛋沙包那個，那個都不錯。」說到港片裡的代表，怎麼能少了這一味，淋上甜豉油的，鮮蝦蒸腸粉，口味帶有微甜鹹香，鄰近台北大巨蛋的，港式茶樓點心品牌，高人氣的還有這一顆，包滿金黃色鹹蛋黃內餡，做成棒球外型的流沙包，多達20幾種道道招牌，從熱粥麵食到甜點，要還原最道地的港式風味。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114380.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
-
-標籤：棒球、造型、麻將、港式點心、流沙包
-
-
----
-### 冬至前夕！　彰化麻糬老店買氣旺　客等半小時才排到 - 生活
-
-*2026-12-21 19:35｜華視新聞網*
-
-冬至前夕！ 彰化麻糬老店買氣旺 客等半小時才排到
-
-明(22)日就是二十四節氣的冬至，除了吃湯圓，彰化不少民眾會買麻糬祭祖，兩間老字號麻糬名店一早就湧現超長排隊人潮，就算天氣寒冷，民眾仍頂著寒風排隊，其中一家甚至開賣短短兩小時就已經完售。
-
-機器剛切好的麻糬包入餡料後裝盒，一開業，員工手沒停過，即便天氣冷颼颼，但民眾仍頂著寒風排隊，沿著牆面往後延伸，排隊隊伍看不到盡頭，大家穿著厚外套就為了搶買這一口傳統古早味。
-
-民眾說：「跟著潮流走啊，，大家就吃開心啊，從小就吃到大，對，滿有名的，9點10分吧排到現在，已經9點49分了。」民眾排了半個多小時才買到，國曆明(22)日就是24節氣的冬至，除了吃湯圓，大家也會買麻糬應景祭祖，而彰化城隍廟旁這間老字號麻糬店今(21)日已經湧現排滿人潮，店家甚至貼出每人限購15盒。
-
-麻糬店業者許嘉元說：「今天一大早就有人準備來買那個明天要拜拜的東西，但是從前天開始生意就開始還不錯了。」同樣搶破頭的還有這家，也是當地老字號麻糬店，排隊等候時間超過一小時，門口也貼上每人限購60粒。
-
-民眾說：「已售完了，已售完，下午兩點(再來)。」不過開賣短短兩個小時，已經賣光光，讓不少晚一步的民眾只能撲空，民眾說：「可能就不會買別家了，聽人家說好像很好吃。」民眾說：「它好吃又便宜啊。」民眾說：「拿最後一個啊，他(沒買到民眾)在瞪我哈哈哈。」老店人氣旺到供不應求，民眾寒風中排隊也甘願，冬至前夕，麻糬買氣強強滾。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114379.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
-
-標籤：排隊、麻糬、祭祖、冬至
-
-
----
-### 屏東裝置藝術現「兩支雞腿」　28年老地標解密 - 綜合
-
-*2026-12-21 19:35｜華視新聞網*
-
-屏東裝置藝術現「兩支雞腿」 28年老地標解密
-
-有民眾日前開車經過屏東市和生路與建國路時，發現安全島的一座裝置藝術，外形神似兩支大雞腿，上網詢問，有人解答，原來這是28年前，現在「全國運動會」前身的「台灣區運動會」，當時在屏東縣舉行時所設立，名稱叫做「起跑」，外觀圓形的部分為頭部，兩邊則是雙腿，代表起跑意象，也有另一種說法，是代表鞠躬方式歡迎外縣市人來屏東市旅遊，不過因為它的外觀太具有想像空間，又重新引發討論。
-
-開車經過屏東和生路與建國路安全島的裝置藝術，這座銅像被說像是兩支大雞腿，日前有外地人看到，好奇詢問這是什麼地標，民眾說：「像鮭魚，一半的那種鮭魚，豬蹄也有人說過。」民眾說：「像馬的屁股，背面這邊，再怎麼看好像，很像是雞腿，可能我肚子餓了。」民眾說：「汽車機構件的某個機構件。」
-
-不只像雞腿，有的人說這是鮭魚或是豬腳，不過這些通通都不是標準答案，這個裝置藝術名稱叫做「起跑」，28年前台灣區運在屏東時設立的。
-
-民眾說：「兩條腿在跑步嗎，你說馬的腿嗎。」民眾說：「看不出來，沒有講可能我也不知道。」民眾說：「沒有(像)，太抽象了。」扶輪社當時出資委請知名設計師李春盛以青銅製作「起跑」，外觀圓形的部分為頭部，兩邊則是雙腿，代表起跑意象，另外也可以看成是兩個人舉起一顆球，代表同心協力，或是低頭彎腰表達歡迎到來及恭送再見。
-
-屏東市公所工務課課員黃振瑞說：「民國85年的時候，由黃(清漢)前市長，同意扶輪社在那邊裝置，一個人90度鞠躬，等於是歡迎外縣市的人，來屏東市旅遊這樣子。」沒想到這回，因為起跑的外型太有想像空間，意外成為民眾眼中的雞腿和豬腳，讓這座28年老地標再度成為討論焦點。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
-
-標籤：全國運動會、裝置藝術、雞腿、地標、起跑
-
-
----
-### 裝置藝術找不到「威利」？　北市觀傳局：呈現繪本意象 - 綜合
-
-*2026-12-21 19:15｜華視新聞網*
-
-裝置藝術找不到「威利」？ 北市觀傳局：呈現繪本意象
-
-今年跨年，台北市政府與經典繪本威利在哪裡合作，在市府周邊及信義區打造多個互動打卡裝置，點亮台北街頭。不過，網路上就有民眾發文表示，在信義區香堤大道上一處燈箱裝置，自己花了半個小時找威利找不到，最後上網查詢才知道，原來威利根本就被裁切掉了，不再裡面。對此，北市府觀傳局也發出聲明，表示相關裝置主要呈現威利繪本意象。
-
-台北市長蔣萬安說：「這裡，是不是這個。」放大眼睛找阿找，最後幾秒鐘終於把威利找到了，台北跨年這回攜手經典繪本威利在哪裡，除了市府周邊設有打卡區，信義區香緹大道更打造許多打卡裝置，台北市長蔣萬安社群發出影片宣傳，不過實際來到街頭你找的到威利嗎。
-
-就有網友發文表示在信義區，的一座燈箱裝置找了半個小時都沒有找到威利，記者莊品達說：「我們也實際找到了這個燈箱，來問問看路過的民眾，知道威利在哪裡嗎。」民眾VS.記者說：「小朋友有找到嗎，欸，沒有。」民眾說：「疑似是那個，可是看起來，看起來好像不是本人。」
-
-貼文一出引發討論繪本原圖也被挖出來，仔細兩相對比就可以發現其實威利根本不在裡面，看看這個在信義區的燈箱，圖片左側有一根長長的船船桅，右側有一座大大灰色城垛，把原本的繪本拿出來看，威利躲在了遠遠的左手邊，但該燈箱完全沒有威利，因為被裁切掉了！
-
-民眾說：「就是在裡面沒有威利嗎，喔。」民眾說：「搞笑，好像給捉弄了。」民眾說：「欸，還好，因為反正好玩就好。」對此北市觀傳局也回應，香堤大道上的裝置物，主要呈現威利繪本意象，相關裝置及圖像均經IP授權方審查核可，這回北市府找來威力陪市民來跨年，要腦力激盪，一起找找威利在哪裡，但因為裁切作業，也讓威利本人，意外神隱！
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611143101111.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc3%2F84%2Ff8%2F84%2Fc384f884ae4ba4ae608820233b746a50.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114372.jpg&q=75"></div>
-
-標籤：繪本、裝置藝術、合作、威利、裁切
-
-
----
-### 蔣小內閣公布！　綠批「教育」.「衛生」有爭議　藍：尊重 - 政治
-
-*2026-12-21 19:15｜華視新聞網*
-
-蔣小內閣公布！ 綠批「教育」.「衛生」有爭議 藍：尊重
-
-台北市長蔣萬安的小內閣人選終於確定，不過有部分人事遭到批評有爭議。像是新任的教育局長張明文，過去在新北市服務時曾被民進黨新北市議員戴瑋姍指控涉嫌關說；另外，新任的衛生局長曾梓展，是從盧秀燕市府借將而來，但他任內曾爆發非洲豬瘟與癌油事件。對於蔣萬安的人事爭議，國民黨議員楊植斗緩頰，尊重市長的用人職權，希望這些首長好好為民服務。
-
-台北市長蔣萬安說：「首先我要非常感謝這四年來，跟我還有整個台北隊大家並肩作戰，共同合作的夥伴每一位局處首長。」台北市長蔣萬安社群發影片，向大家講晚安，不僅感謝過去四年市府同仁的努力，也對即將就任的小內閣喊話。
-
-台北市長蔣萬安說：「那接下來四年我們一定加倍努力。」蔣萬安小內閣人選底定，局處有12人留任，部分新上任的官員，有部分是跟藍營其他市長借將，像是準教育局長張明文，過去是新北市長侯友宜的教育局長，另外準衛生局長曾梓展，則是現任台中市長盧秀燕市府內的衛生局長。
-
-台北市議員(民)洪健益說：「我想問一下蔣萬安一個問題，到底你是交換什麼條件，為什麼要讓這兩位有爭議的，來台北市當局處首長，希望你改革而不是希望你用，政治角度去盤算局處首長的任命。」
-
-進一步來看，被點名的兩位局長過去任內爭議，2020年教育局拍攝洗手舞影片花費9.8萬元，被質疑濫用公帑讓張明文當網紅局長，2021年他還被質疑關說教師甄試，更與民進黨議員戴瑋姍在議場唇槍舌戰。
-
-張明文說：「在公務的處理過程一定都是依照法令，相關的指教意見或是不實的一個報導，我覺得基本上我們都已經澄清說明。」至於曾梓展他在台中衛生局長任內，也有不少矚目事件，包含2025年的非洲豬瘟疫情，另外中聯油脂生產的大豆沙拉油，驗出一級致癌物「苯駢芘」也發生在台中。
-
-台北市議員(國)楊植斗說：「所以我這邊也都沒有預設立場，就是尊重市長的用人職權，而且我會好好的來履行監督的責任，也希望這些首長可以好好為市民來服務。」藍營議員幫忙出面緩頰，北市府新官25日就要走馬上任，新的府會關係會如何，有待後續關注。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb9%2Faf%2F72%2F64%2Fb9af7264b0716935a08db7bf32a3f7e8.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114352.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114351.jpg&q=75"></div>
-
-標籤：台北、洪健益、爭議、張明文、蔣萬安、小內閣
 
 
 ---
@@ -492,11 +366,13 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=75"></div>
 
@@ -546,11 +422,13 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 傳接任李四川副手？ 張麗善：明朗化再向大家報告
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114135.jpg&q=75"></div>
 
@@ -568,7 +446,7 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 今(21)日受大陸冷氣團影響，各地感受寒冷，本島今晨最低溫在南投名間測到9.3度低溫。中央氣象署表示，明(22)日起冷氣團逐漸減弱，清晨天氣仍偏冷，到了白天起氣溫回升。不過週五(25日)有另一大陸冷氣團南下，強度可能更強，預估達強烈大陸冷氣團等級，北部、東半部低溫可能降至10至12度，其他地區約13、14度。
 
@@ -578,17 +456,19 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 而週四(24日)北方高壓又有逐漸南下趨勢，25日台灣又轉為東北季風環境，26日至27日將受大陸冷氣團影響，再度降溫，而且冷空氣強度可能比這波更強，北部、東半部低溫可能降至10至12度，白天高溫約14至15度；其他地區低溫約13至14度，高溫仍有18至19度。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114130.jpg&q=75"></div>
 
 標籤：天氣、冷氣團、降溫、氣象、聖誕節
 
@@ -634,11 +514,13 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 防堵茲卡疫情！ 台中咬人狗坑步道封閉至1/17
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114144.jpg&q=75"></div>
 
@@ -652,65 +534,33 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 
 ---
-### 陳水扁冬至吃湯圓　曬「獵奇梗圖」嚇壞全網！　笑喊：來芝圓大家 - 生活
+### 帛琉總統訪日本呼籲中國尊重　重申力挺台灣 - 國際
 
-*2026-12-22 11:15｜華視新聞網*
+*2026-12-22 11:50｜華視新聞網*
 
-陳水扁冬至吃湯圓 曬「獵奇梗圖」嚇壞全網！ 笑喊：來芝圓大家
+帛琉總統訪日本呼籲中國尊重 重申力挺台灣
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f7/1b/e6/06/f71be606a55fa492d002f3a84631e302.webp"></div><p align="center"><em>圖／翻攝陳水扁臉書</em></p>
+台灣友邦帛琉的總統惠恕仁，這幾天為明年將登場的「太平洋島國峰會」造訪日本，先後會晤日本防衛大臣小泉進次郎，以及首相高市早苗。惠恕仁在日本接受專訪時，也再次提及帛琉和台灣的邦交，他強調沒有人該干涉帛琉與誰交好，呼籲中國尊重台帛關係。
 
-今（22）日是冬至，不少人會應景吃湯圓祈求新的一年平安圓滿，而一向活耀社群的前總統陳水扁一早也發了一張把臉P在湯圓上的梗圖，笑喊「來『芝圓』大家！」頓時逗翻網友，但也紛紛直呼「看到我無法招架的圖」、「我們要過的是冬至，不是中元節....」。
+帛琉總統惠恕仁說：「我用結婚來打個比方，我們在1999年互許終身，結為連理，沒有人應該說，如果你要跟我交朋友，就要跟其他人斷絕關係。」以結婚比喻台灣與帛琉的邦交，近日造訪日本的帛琉總統惠恕仁，21日接受日本媒體專訪，重申台灣是帛琉的堅定夥伴。
 
-陳水扁今早在threads發文貼出一張梗圖，只見他把臉P在湯圓上，芝麻內餡從嘴巴噴湧而出，並配文寫下「今天冬至，阿扁用梗圖來『芝圓』大家！祝大家冬至快樂 平安順心 天天天圓！」雖然相當逗趣，但如此獵奇的畫面，也讓不少人嚇一大跳。
+帛琉總統惠恕仁說：「(與台灣)，是基於互相尊重，自由，民主與法治的關係，身為台灣的夥伴我們感到驕傲。」惠恕仁強調，沒有人該干涉帛琉與誰交好，也要求不斷逼迫帛琉與台斷交的中國，尊重台帛外交關係。
 
-許多網友看到，紛紛回應「扁爸，我們要過的是冬至，不是中元節....」、「我比當年被突襲檢查的公務員還怕」、「我沒有想過我會在阿扁爸爸的版面看到我無法招架的圖」、「阿扁巴巴請您不要這樣！我好多年沒有吃到湯圓了，您這張梗圖讓我有點害怕」、「誰來沒收阿扁的手機！」、「扁哥 你真的嚇到我了」、「一大早上班直接笑出來」、「這⋯這是湯馬士小火車翻版⋯」。
+帛琉總統惠恕仁說：「所謂的夥伴關係，應該不包括對待他人不公，以及強迫和施壓。」惠恕仁還指出，中國船隻最近常在帛琉專屬經濟區，未經授權進行勘測，他呼籲中方遵守相關規則。
 
-就連兒子陳致中也來留言回應老爸，「請問眼鏡是可食的嗎」，其他網友見狀則急忙喊話「爸爸今天手機用太多了，幫他收一下」，對此，陳致中則回覆「還沒到晚上10:30欸」。
+惠恕仁也在21日會晤日本防衛大臣小泉進次郎，兩人確認將持續合作，維護自由開放的印太地區。帛琉和日本同時也是，2027年將登場的「第11屆太平洋島國峰會」共同主辦國，惠恕仁也想藉此機會，加強和太平洋重要夥伴的關係。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2F8b%2F9b%2F5d%2Fce8b9b5da5c26c56c007a1b9b49970d1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114144.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610183091071.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203114002.jpg&q=75"></div>
-
-標籤：陳水扁、網友、湯圓、冬至、脆、梗圖
-
-
----
-### 創校130年！　淡水國小4.8億新校舍啟用　侯友宜慶冬至入厝 - 綜合
-
-*2026-12-22 09:00｜華視新聞網*
-
-創校130年！ 淡水國小4.8億新校舍啟用 侯友宜慶冬至入厝
-
-擁有130年歷史的新北市淡水國小，迎接全新教學大樓啟用！新北市府斥資4.8億元改建校舍，不只保留校園內超過120歲的老榕樹，建築設計還融入淡水在地特色，因為適逢冬至前夕，新北市長侯友宜也和小朋友一起搓湯圓慶祝。
-
-主持人說：「小朋友，市長有沒有搓的很好。」新北市長侯友宜，和淡水國小的小朋友們，一起搓湯圓，象徵圓圓滿滿，不只提前過節，也為新校舍「入厝」送上祝福，影片說：「聽說我們有新教室了欸，對啊，不知道長什麼樣子，好期待喔。」
-
-擁有130年歷史的淡水國小，由新北市投入4.8億元，興建教學大樓，採用「先建後拆」方式，確保工程期間教學不中斷，新北市長侯友宜說：「從112年動工來到今天就能夠順利完工，先建後拆所以我們要蓋了，再來拆，那也不影響孩子們的學習過程，所以這段走過來我相信，孩子們多少會受到影響，但是影響衝擊到最小。」
-
-另外新校舍還保留校園內，超過120年的老榕樹，建築設計也融入淡水山景，和老街紅磚特色，打造兼具智慧教學，在地文化美感的永續校園，新北市長侯友宜說：「想想看淡水國小130週年，130歲，連那個榕樹都120歲，所以淡水國小是全台灣，第二資深的學校，第二名，這很不簡單呢。」淡水國小走過130年，見證地方發展，也承載許多淡水人的童年記憶，新校舍融入在地風景，也延續百年學校，和地方的情感連結。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114456.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114455.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114452.jpg&q=75"></div>
-
-標籤：侯友宜、國小、校舍、冬至、入厝
+標籤：帛琉、訪日、挺台、惠恕仁
 
 
 ---
@@ -734,17 +584,19 @@ CNN首席數據分析師Harry Enten說：「大家總談到副總統接班成為
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114427.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -786,11 +638,13 @@ MLB封館後首次談判 「薪資上限」未達成共識
 
 鈴木誠也披教士新戰袍 學長達比修有親眼見證
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
@@ -808,7 +662,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
@@ -822,11 +676,13 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -960,7 +816,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114415.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -994,11 +850,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114461.jpg"></div>
 
@@ -1050,11 +908,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2rCMPsmlIFk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/43zTFa__ogU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dJNvgHHhCfY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uO3gNKCVIh8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/suww18i7cBk/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q78IgBQGXnA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vPHMDp2icY4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 

@@ -1,3 +1,33 @@
+### 14yo boy who left man bleeding, convulsing after rock attack avoids detention
+
+*2026-12-22 04:16｜Lucy Murray*
+
+A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.
+
+標籤：Assault、Courts、Crime
+
+
+---
+### Man jailed for life for murdering mother in 'vicious' pickaxe attack
+
+*2026-12-22 04:00｜Eva Blandis*
+
+Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.
+
+標籤：Homicide、Courts、Crime、Domestic Violence
+
+
+---
+### Why Israel's new PM is heading to the White House
+
+*2026-12-22 03:56｜Sami Sockol and Lachlan Bennett*
+
+Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?
+
+標籤：World Politics、Unrest, Conflict and War
+
+
+---
 ### Cummins confident he will be 'good to go' in Boxing Day Test
 
 *2026-12-22 03:43*
@@ -8,7 +38,7 @@ Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they
 
 
 ---
-### Breaking: Angus Taylor unveils shadow cabinet shake-up with new AI portfolio
+### Angus Taylor unveils shadow cabinet shake-up with new AI portfolio
 
 *2026-12-22 03:14｜Courtney Gould*
 
@@ -28,21 +58,21 @@ David Shoebridge defends a social media post he wrote this year about Jewish com
 
 
 ---
-### Inside a battle to protect bushland from bulldozers amid housing crisis
+### Battle to protect bushland from bulldozers amid housing crisis
 
 *2026-12-22 03:12｜Pip Waller*
 
-Western Australia's Environmental Protection Authority recommends the approval of a residential development in Hamersley in Perth's north-west despite opposition from the local community.
+There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.
 
 標籤：Urban Development and Planning、Housing Construction Industry、Construction and Real Estate Industry、Environmental Impacts、Housing Policy
 
 
 ---
-### Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave now'
+### Breaking: Bushfire flares up again on Flinders Island, as residents told 'leave immediately'
 
 *2026-12-22 03:10*
 
-Residents in some areas of Flinders Island are told to evacuate because of a bushfire authorities say "could put lives in danger and threaten homes".
+Residents in some areas of Flinders Island are told to evacuate because of a bushfire that authorities say "could put lives in danger and threaten homes".
 
 標籤：Bushfires、Heatwaves
 
@@ -68,7 +98,7 @@ The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northe
 
 
 ---
-### Australians urged to buy only what they need amid wave of cyber attacks
+### Australians urged to buy only what they need after wave of cyber attacks
 
 *2026-12-22 02:42｜Holly Tregenza and Courtney Gould*
 
@@ -215,33 +245,3 @@ As global demand for rare earths grows, Australia is positioning itself as a key
 The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.
 
 標籤：World Politics
-
-
----
-### Greenland's government prepared in case the US captured its prime minister
-
-*2026-12-21 21:34*
-
-Greenland's prime minister says he feared the US would capture him this year, similar to the way in which it took Venezuelan leader Nicolás Maduro.
-
-標籤：World Politics
-
-
----
-### Green run-out 'changed the momentum' leading to famous NZ win
-
-*2026-12-21 21:10｜Michael Doyle*
-
-The costly run-out of Cameron Green during Australia's failed run chase in Adelaide "changed the momentum" of the Test, according to Green's batting partner and captain Steve Smith.
-
-標籤：Sport
-
-
----
-### Actor Lance Henriksen, star of Millennium and Aliens, dies at 86
-
-*2026-12-21 20:58*
-
-The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.
-
-標籤：Arts, Culture and Entertainment、Movies

@@ -1,8 +1,50 @@
+### 华盛顿冬季文化节汇聚世界各国文化
+
+*2026-12-22 04:00｜美国之音*
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w250_r1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+一年一度的“冬季国际使馆文化展”，是华盛顿特区一系列的节日活动之一，有70多家驻美使馆共襄盛举，并有数千名参观者来到现场，体验世界各国的文化，了解不同国家的价值观和传统。
+
+不用离开美国首都，就能在一天里环游世界。
+
+数千人来到罗纳德·里根大厦及国际贸易中心，参加第13届“冬季国际使馆文化展”。
+
+从非洲、亚洲到欧洲、拉丁美洲和中东，各种丰富多彩、形式多样的互动展览，让参观者领略不同国家的文化风貌。
+
+对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+
+经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20峰会落幕 美中能源竞争，谁掌握未来？
+
+標籤：每日视频新闻
+
+
+---
 ### 国会两院通过加强限制向中国出售先进芯片的法案
 
 *2026-12-21 22:50｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb4de8141-b5c4-4c68-eae0-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpeg&q=75"></div><p align="center"><em>美国国会大厦(2026年12月21日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b4de8141-b5c4-4c68-eae0-08df5c48ddaa_cx0_cy3_cw0_w250_r1_s.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦(2026年12月21日)</em></p>
 
 美国众议院星期一(12月21日)傍晚以331票对0票通过了《出口管制现代化法案》(Export Controls Modernization Act)，这部跨党派法案旨在加强对中国和其他受关注国家出口先进超级智能(通常称人工智能或AI)芯片的管控。在此之前，参议院星期日凌晨无异议通过了这部法案。该法案接下来被送交唐纳德·特朗普(Donald Trump)总统签署。
 
@@ -50,7 +92,7 @@
 
 *2026-12-21 21:22｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png&q=75"></div><p align="center"><em>资料图片：美国司法部旗帜。(2025年9月7日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/c1ca5a55-b96e-4c9a-1dff-08ddb86e284a_w250_r1_s.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：美国司法部旗帜。(2025年9月7日)</em></p>
 
 美国司法部路易斯安那东区联邦检察官办公室星期一(12月21日)宣布，一名中国籍研究生因接收涉及对未成年人进行性剥削的材料而被判处10余年监禁。
 
@@ -58,7 +100,7 @@
 
 当局没有公布他就读的学校，只提到他是居住在路易斯安那州新奥尔良市的中国籍研究生，自2021年起持有学术类签证。根据校报《杜兰喧嚣报》(The Tulane Hullabaloo)等当地媒体报道，田佳鑫是杜兰大学(Tulane University)的研究生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg&q=75"></div><p align="center"><em>路易斯安那州司法部以及隶属美国移民及海关执法局(ICE)的国土安全调查局(HSI)公布的田佳鑫(音译)照片</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/2723b2d7-d833-4a82-220a-08df5c3da72b_w250_r0_s.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>路易斯安那州司法部以及隶属美国移民及海关执法局(ICE)的国土安全调查局(HSI)公布的田佳鑫(音译)照片</em></p>
 
 此案始于密西西比州珍珠河县治安官办公室(PRCSO)启动的卧底网络调查。当时他们正在追查在互联网上分享对儿童进行性虐待材料的人员，调查引向一名位于新奥尔良的嫌疑人，该办公室把调查结果通知给路易斯安那调查局(LBI)。
 
@@ -78,7 +120,7 @@
 
 *2026-12-21 21:08｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>黎巴嫩媒体报道，黎巴嫩法官在贝鲁特发布了有关2020年港口爆炸案的起诉书。图为贝鲁特港口的景象。(2026年12月21日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e70c44a7-fb7e-41bd-b56d-13aa558cc37f_cx0_cy10_cw0_w250_r1_s.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩媒体报道，黎巴嫩法官在贝鲁特发布了有关2020年港口爆炸案的起诉书。图为贝鲁特港口的景象。(2026年12月21日)</em></p>
 
 黎巴嫩当局星期一(12月21日)拘留了九名前军方及安全官员，这是2020年贝鲁特港口爆炸事件调查工作的一部分，那起爆炸造成220多人死亡，几千人受伤。
 
@@ -758,6 +800,8 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 华人厨师梁杰财的葬礼周五(12月18日)在纽约布鲁克林举行。现场聚集大批亲友与社区民众送他最后一程。纽约州长霍楚尔与市长马姆达尼双双出席悼念，而针对这起案件涉案青少年的最新裁决，也再度引发社区对司法正义的强烈关注。请看美国之音记者王愉贺从现场发回的报导。
 
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
@@ -775,10 +819,6 @@ G20峰会观察：美方掌握三大议程，中国配合度与美国新国会�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
 
 G20峰会落幕 美中能源竞争，谁掌握未来？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会
 
 標籤：每日视频新闻
 
@@ -898,68 +938,6 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 
 ---
-### 纽约市长和纽约州州长出席华人厨师梁杰财的葬礼；州长承诺照顾梁的家人
-
-*2026-12-18 17:12｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7b45d209-b093-4526-ab03-324f1e6cb381_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年12月18日，在纽约布鲁克林区，人们聚集在殡仪馆外，参加华人厨师梁杰财的葬礼。</em></p>
-
-星期五(12月18日)，在纽约地铁遇袭身亡的华人厨师梁杰财的葬礼在纽约布鲁克林举行。大批民众前往吊唁，纽约市长佐赫兰·马姆达尼(Zohran Mamdani)和纽约州州长凯西·霍楚尔(Kathy Hochul)也亲自前来参加悼念仪式，并发表讲话，其中，霍楚尔承诺将照顾梁的家人。美国政界知名华裔赵小兰表示，就亚裔美国人而言，在梁杰财的经历中，他们应该看到了自己父兄和长辈的身影。
-
-葬礼美国东部时间早上8点在位于布鲁克林的万寿殡仪馆举行，大批民众前来吊唁。美国之音记者从现场发来消息说，由于吊唁的人数众多，纽约市警局也派员维持秩序并实施道路封闭措施。
-
-在唐纳德·特朗普(Donald Trump)总统批准了马姆达尼提出的签证申请后，梁杰财来自中国的亲属也早就抵达纽约参加他的葬礼。
-
-42岁的梁杰财11月25日在布鲁克林一处地铁站惨遭三名未成年人殴打，于12月4日因伤势过重不治身亡。梁杰财的死亡在美国，特别是华人社区，引发广泛的愤怒。他们举行多场集会，抗议者高喊“我们都是梁杰财”（We are Jacky）的口号，要求改善公共安全、追究责任、加强对亚裔美国人的保护。
-
-纽约州长霍楚尔在葬礼上发表讲话。她说: “我希望来到这里，代表2000万纽约州民众传达一个强有力的信息：我们与梁杰财的家人站在一起，我们与梁杰财站在一起，我们与整个社区站在一起，共同缅怀这个被如此残忍地夺去的宝贵生命。”
-
-她承诺将照顾梁的家人。“从今天起，你们就是我们的家人。我们承诺会照顾你们，满足你们的一切需求，不仅是今天，未来也是如此。”她说。
-
-她也对华人社区喊话：“我要说的是，我知道，对于我们的华裔美国人社区，对于纽约州的亚裔美国人来说，失去梁杰财带来的悲痛尤为深切，因为你们当中有太多人曾遭受歧视、轻蔑、言语冒犯和骚扰，而许多人一直在默默忍受。这种沉默必须被打破。我们所有人都必须打破这种沉默。”
-
-她承诺，将竭尽全力，确保法律发挥作用并得到妥善执行，并确保纽约的地铁系统更加安全，包括扩大国民警卫队的部署，继续由州政府提供资金，支持纽约市支付加班费用，以及在每一列地铁列车上安装监控摄像头。
-
-她说：“我们不会停止努力，直到每一个走进我们地铁系统的人，都能拥有他们目前所缺乏的安全感和安心感。”
-
-纽约市长马姆达尼也在葬礼上发言。他说，他了解到梁杰财在家人眼中是“孝顺”的人，是“对家人和长辈怀有深切的责任感的人”。
-
-他说，梁杰财“对纽约的热爱，换来的却是如此残忍的对待”，让他“深感痛心”。他对亚裔美国人在梁杰财惨遭杀害的事件中，“看到了自己和家人的影子，也看到了自己内心最深处的恐惧”也令他心碎。他承诺，在为梁杰财伸张正义的同时，也要“努力建设一座能够彰显他非凡人生的城市，以此向他致敬”。
-
-知名华裔：Jacky的经历让我们看到了父兄和长辈的身影
-
-康涅狄格州华人总检察长汤伟麟(William Tong)星期五也出席了梁杰财的葬礼。他是美国首位华人州总检察长。他在殡仪馆外发表讲话时说，这位42岁的厨师让他想起了自己的父亲。
-
-“对于我们许多人，尤其是华裔美国人，以及像Jacky一样来自广东背景的人来说，这种失去令人深感切肤之痛。我们就是Jacky--或者说，我的父亲就是Jacky，”童说道，“今天站在这里，我深切地感受到他的故事所带来的共鸣。”
-
-他说，他的1971年从广东来到纽约市。他当时前往唐人街，希望能找一份厨师的工作。“正如我所说，我的父亲就是杰基。”
-
-在涉嫌殴打致死梁杰才的三名嫌疑人中，有一人来自康涅狄格州。
-
-曾经出任美国劳工部长的赵小兰星期五上午在X平台发帖悼念梁杰财。 她写道：“Jacky 身上体现了美国许多移民家庭所共有的那种沉稳尊严与奉献精神。他辛勤劳作，不辞劳苦，怀揣着一个朴素而崇高的目标：通过诚实的汗水，为家人创造一个更美好的未来。对于亚裔美国人而言，他的离去让我们感同身受，因为在他的经历中，我们仿佛看到了自己的父亲、兄弟和长辈的身影。”
-
-纽约州参议员陈学理(Steve Chan)星期五也了出席了梁杰财的告别式。他此前提出”梁杰财法”(Jacky's Law)，旨在加重公共交通系统内犯罪的刑事处罚。他在接受美国之音采访时，再次强调必须推动立法。他说，一个“极度漠视”他人生命的人因为年少只被判处18个月监禁，不是“正义”。
-
-他说：“我们不能接受一名年仅12岁的少年，因为鲁莽行为及对他人生命表现出极度漠视，导致梁杰财不幸身亡，结果却只被判处18个月监禁。这不是我所认为的正义。目前有不少秉持常识、重视公共安全的州议员正在推动相关立法。我所提出的法案已经公开，法案编号是纽约州参议院 S9938A 号法案，也就是所谓的梁杰财法。”
-
-曾经在纽约市警察局服务多年的陈学理还说，必须要提高警察在公共场所的能见度，以改善公共安全。
-
-“我们必须支持警察、增加警察人力，也必须提高警察在公共场所的能见度。如果当时梁杰财所在的那个地铁月台上，哪怕只有一名身穿制服的警察驻守，梁杰财今天或许就还活着。”
-
-梁杰财受伤后，他的表弟吴继明(Jiming Wu ) 在众筹平台 GoFundMe 上发起众筹捐款。吴继明在梁杰财的葬礼上发表讲话时对在“艰难的日子”里帮助过他们的世界各地人们表示感谢。
-
-他说，短短几个星期，全球超过100个城市响应，发起了超过 120场和平游行、集会及悼念活动的倡议。 他设立的GoFundMe收到了16万笔捐款，总金额超过1200万美金。
-
-他说：“这些数字最重要的意义，不是证明我们筹集了多少钱，而是一个平凡人的生命能够唤起全世界人的善意和良知”。
-
-吴继明表示，因为每一笔捐款都是一份信任，他“绝对不敢辜负”这份信任所带来的责任。他表示，将“根据捐赠人的意愿，依法透明的管理这笔资金，保障家属权益，并接受专业监督 ”。
-
-他还发出倡议，成立一个“We Are Jacky”的非盈利公益机构，为遭遇暴力和陷入困境的个人与家庭提供法律与医疗、语言、心理沟通以及必要的经济援助。他承诺将用毕生的精力推动这项事业，以“让善意不断延续”。
-
-標籤：美国、每日要闻
-
-
----
 ### 美国官员对VOA表示：中方不准确引述特朗普总统有关台湾的言论
 
 *2026-12-18 15:57｜林枫*
@@ -1054,53 +1032,17 @@ TVBS的报道说，涉案人员至少有10人，而且包括管理人员和普�
 
 
 ---
-### 菲律宾副总统萨拉·杜特尔特遭弹劾免职
-
-*2026-12-18 01:44｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
-
-送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会落幕 美中能源竞争，谁掌握未来？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会
-
-標籤：每日视频新闻
-
-
----
 ### VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
 
 *2026-12-21 22:23｜美国之音*
 
 VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb2bb64c1-3064-42ad-fdac-08df5c4820b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b2bb64c1-3064-42ad-fdac-08df5c4820b1_w250_r1.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年12月21日《VOA今日焦点》重点新闻内容包括： 特朗普要求延长对中国干预美国大选调查，更多细节披露 ；参院民主党领导舒默列举民主党2027年首要任务：智能体优先追求自身目标，OpenAI暂停实验模型 ；罗伯托·马丁内斯将出任美国男足国家队主教练 ；华盛顿冬季文化节汇聚世界各国文化 ；美国植物园节日展览致敬美国国家公园与历史遗迹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F664e40f8-c470-4bb3-8547-08df5c4514b2_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/664e40f8-c470-4bb3-8547-08df5c4514b2_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
 
 VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼
 
@@ -1134,11 +1076,11 @@ VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国�
 
 美国之音中文广播 (2026年12月21日)-特朗普总统将于星期二会晤以色列新总理艾森科特
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w250_r1.jpg?w=1200&ssl=1&quality=75"></div>
 
 今天的重点新闻内容包括：1) 特朗普总统将于星期二会晤以色列新总理艾森科特，预计议题将包括伊朗问题以及美国主导的加沙停火计划2 )参议院民主党领袖舒默说，民主党明年一月掌控参议院以后，将迅速推进相关立法，重点解决生活成本、人工智能等问题 3) 乌克兰发动的袭击损坏了连接俄罗斯与被占领的克里米亚的刻赤大桥，导致这条路线的铁路交通中断 4)美国国会参议院通过了针对先进人工智能芯片及相关设备的新的出口管制立法，旨在限制中国获取此类技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
 
@@ -1305,6 +1247,40 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
 
 標籤：印太、军事、每日要闻
+
+
+---
+### 菲律宾副总统萨拉·杜特尔特遭弹劾免职
+
+*2026-12-18 01:44｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+
+经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20峰会落幕 美中能源竞争，谁掌握未来？
+
+標籤：每日视频新闻
 
 
 ---
