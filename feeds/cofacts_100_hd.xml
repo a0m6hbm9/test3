@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T18:02:21.545000+00:00</updated>
+  <updated>2026-12-22T22:04:33.592000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/lznIn6IBEY7yIwhp5_m8</id>
+    <title>06:02</title>
+    <updated>2026-12-22T22:04:33.592000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>LINE
+</p>
+<p>+
+</p>
+<p>③threads
+</p>
+<p>francisco.c.gonzalez.566小時
+</p>
+<p>Olensjung
+</p>
+<p>4G 51
+</p>
+<p>AI 內容
+</p>
+<p>308 171 544,077 ☐
+</p>
+<p>520winni 10小時
+</p>
+<p>● 南投人也不知道的神秘咖啡廳
+</p>
+<p>在中興新村的某生技公司裡
+</p>
+<p>環境真的很漂亮
+</p>
+<p>Ө
+</p>
+<p>+
+</p>
+<p>☑
+</p>]]></content>
+    <link href="https://cofacts.tw/article/lznIn6IBEY7yIwhp5_m8"/>
+    <summary>06:02</summary>
+    <published>2026-12-22T22:04:33.592000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/rjnrnqIBEY7yIwhpKfju</id>
     <title>2013.12.06 | 立法院第8屆第4會期議案</title>
@@ -2748,20 +2790,5 @@
     <link href="https://cofacts.tw/article/20x5td0h8w8g5"/>
     <summary>https://www.facebook.com/share/1Fe6w3XxYb/?mibextid=wwXIfr</summary>
     <published>2026-12-21T11:49:05.594000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2v8jkjau8oiya</id>
-    <title>求確認，這是否為釣魚網站要求連結？</title>
-    <updated>2026-12-21T11:37:42.334000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>求確認，這是否為釣魚網站要求連結？
-</p>
-<p>我並沒有做這件事情。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2v8jkjau8oiya"/>
-    <summary>求確認，這是否為釣魚網站要求連結？</summary>
-    <published>2026-12-21T11:37:42.334000+00:00</published>
   </entry>
 </feed>

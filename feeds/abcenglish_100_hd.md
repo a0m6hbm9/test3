@@ -1,3 +1,23 @@
+### Trump library foundation to buy Red Cross HQ for White House expansion
+
+*2026-12-22 22:05*
+
+President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
+
+標籤：World Politics
+
+
+---
+### Locals worried as seabed mining green-lit off WA's far northern coast
+
+*2026-12-22 22:00｜Natasha Clark*
+
+Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.
+
+標籤：Mining Environmental Issues、Mineral Sands
+
+
+---
 ### Launceston historic mill damaged in overnight bushfire emergency
 
 *2026-12-22 21:38*
@@ -52,7 +72,7 @@ An indictment over the 2020 Port of Beirut blast ‌has accused more than 50 for
 
 *2026-12-22 21:02｜Charmayne Allison*
 
-Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepdad was dead, and he was charged with his murder.
+Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepfather was dead and he was charged with his murder.
 
 標籤：Domestic Violence、Courts
 
@@ -132,7 +152,7 @@ Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is s
 
 *2026-12-22 19:49*
 
-People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
+People had been urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
 
 標籤：Bushfires
 
@@ -150,7 +170,7 @@ Sam Kerr is to make a sensational return to Chelsea just six months after she le
 ---
 ### Mother donates kidney to stranger to help secure one for her son
 
-*2026-12-22 19:37｜Janelle Miles and Emma Pollard*
+*2026-12-22 19:37｜Janelle Miles*
 
 In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.
 
@@ -225,23 +245,3 @@ Police will continue searching for a second person who remains missing at Gunnam
 The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.
 
 標籤：People With Disability、Government、Government and Politics
-
-
----
-### Antisemitism envoy backs review into ABC, SBS after royal commission
-
-*2026-12-22 18:37｜Barbara Miller and Victoria Pengilley*
-
-The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as "important and authoritative".
-
-標籤：Royal Commissions、Terrorism、Racism
-
-
----
-### All aboard for this week's travel quiz
-
-*2026-12-22 18:30*
-
-Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?
-
-標籤：Travel and Tourism

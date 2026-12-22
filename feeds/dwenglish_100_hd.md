@@ -1,3 +1,13 @@
+### Russia strikes Kyiv ahead of Christmas ceasefire — mayor
+
+*2026-12-22 21:59*
+
+Kyiv's mayor Klitschko said that the Ukrainian capital had been hit with Russian ballistic missiles.
+
+標籤：News
+
+
+---
 ### SpaceX achieves historic milestone in bid for fully reusable rockets
 
 *2026-12-22 21:25*
@@ -985,13 +995,3 @@ Ghanaian President John Mahama signed a number of memoranda of understanding to 
 A century after the death of the "Father of Impressionism," Monet's work still has plenty to teach us. He, too, lived in changing times.
 
 標籤：Culture
-
-
----
-### Bitcoin, crypto shares tumble after AI giants' encryption warning
-
-*2026-12-03 13:45*
-
-Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.
-
-標籤：News

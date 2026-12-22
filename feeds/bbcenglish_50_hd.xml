@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T21:44:53+00:00</updated>
+  <updated>2026-12-22T22:17:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,14 @@
     <published>2026-12-22T20:04:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
-    <title>Man convicted of threatening Andrew Mountbatten-Windsor</title>
-    <updated>2026-12-22T16:02:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+    <id>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo</id>
+    <title>Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world</title>
+    <updated>2026-12-22T21:55:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw200mzxd5y2o"/>
-    <summary>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.</summary>
-    <published>2026-12-22T16:02:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"/>
+    <summary>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.</summary>
+    <published>2026-12-22T21:55:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cq988yn96773o</id>
@@ -71,16 +71,6 @@
     <published>2026-12-22T15:02:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
-    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
-    <updated>2026-12-22T20:27:10+00:00</updated>
-    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
-    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
-    <published>2026-12-22T20:27:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
     <title>Six members of Maradona's medical team guilty of contributing to his death</title>
     <updated>2026-12-22T17:58:06+00:00</updated>
@@ -99,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/crn88j3z3w00o"/>
     <summary>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.</summary>
     <published>2026-12-22T21:24:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
+    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
+    <updated>2026-12-22T20:27:10+00:00</updated>
+    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
+    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
+    <published>2026-12-22T20:27:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cre33wvjq8qno</id>
@@ -252,13 +252,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
-    <title>New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
-    <updated>2026-12-22T14:07:48+00:00</updated>
+    <title>New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda</title>
+    <updated>2026-12-22T22:17:03+00:00</updated>
     <content type="html"><![CDATA[<p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o"/>
     <summary>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</summary>
-    <published>2026-12-22T14:07:48+00:00</published>
+    <published>2026-12-22T22:17:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
@@ -333,12 +333,12 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
     <title>Anderson celebrates birthday with win over Smith</title>
-    <updated>2026-12-22T21:15:27+00:00</updated>
+    <updated>2026-12-22T21:55:19+00:00</updated>
     <content type="html"><![CDATA[<p>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
     <summary>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.</summary>
-    <published>2026-12-22T21:15:27+00:00</published>
+    <published>2026-12-22T21:55:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno</id>

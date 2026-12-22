@@ -1,3 +1,11 @@
+### 【澳元低位橫行幾耐？】五度加息仍難撐匯價 樓市轉弱再添壓力？
+
+*2026-12-23 09:00*
+
+近日澳元兌美元一度跌穿 64 美仙。澳美息差、本地樓市，以及中國經濟和鐵礦石需求，如何影響澳元？未來半年，匯價可能在哪個區間上落？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Bonus Practice: #125 Returning or exchanging an item (Med) - 【SBS學英語】重溫 125 集：點樣退款、換貨
 
 *2026-12-23 07:00*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 10:00*
 
 一對來自瑞典的夫婦，因對英國樂隊 Wham! 聖誕歌曲《Last Christmas》深感厭惡，聲稱要發起眾籌購入版權，令這歌曲從此消失。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 11 日)
-
-*2026-12-11 09:33*
-
-2026 年 12 月 11 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

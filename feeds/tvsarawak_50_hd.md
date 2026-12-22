@@ -156,29 +156,31 @@ Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada
 
 
 ---
-### Isu perparitan Kampung Bintawa diberi perhatian
+### Polis Johor gerakkan 2,269 anggota sempena Krismas, Tahun Baharu
 
-*2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
+*2026-12-22 12:27｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-22-at-20.02.04.jpeg&q=75"></div>
 
-KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
+JOHOR BAHRU, 22 Dis: Seramai 2,269 pegawai dan anggota Polis Diraja Malaysia (PDRM) Kontinjen Johor digerakkan menerusi operasi khas selama 10 hari bermula esok hingga 1 Januari 2027 bagi memastikan keselamatan dan ketenteraman awam sepanjang sambutan Krismas serta Ambang Tahun Baharu.
 
-Sehubungan itu, Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, Dewan Bandaraya Kuching Utara dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi mengadakan tinjauan lapangan bersama Jabatan Pengairan dan Saliran (DID), pagi tadi.
+Ketua Polis Johor, Datuk Ab Rahaman Arsad berkata, operasi itu membabitkan 307 pegawai kanan polis dan 1,962 pegawai rendah polis daripada semua jabatan serta daerah di negeri ini.
 
-Tinjauan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan itu selain meneliti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada pihak berkaitan.
+Menurutnya, pemantauan dan rondaan berterusan akan dilaksanakan dengan memberi tumpuan kepada kawasan tumpuan orang ramai sepanjang musim perayaan dan cuti akhir tahun.
 
-Dr Abdul Rahman yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, tinjauan turun padang itu penting bagi memastikan isu dibangkitkan penduduk dapat dikenal pasti dan diberi perhatian sewajarnya.
+“Antara lokasi keutamaan termasuk pusat beli-belah, kawasan perniagaan, pusat hiburan, kawasan rekreasi, lokasi pelancongan, premis penginapan, lebuh raya utama serta pintu masuk antarabangsa khususnya Tambak Johor dan Linkedua (Tuas),” katanya dalam kenyataan hari ini.
 
-Menurutnya, kerjasama dengan DID amat penting dalam meneliti keadaan infrastruktur saliran sedia ada dan mengenal pasti langkah bersesuaian bagi menangani sebarang kekangan dihadapi.
+Beliau berkata, penguatkuasaan lalu lintas turut dipertingkat bagi mengawal aliran trafik, mengelakkan kesesakan serius dan mengurangkan risiko kemalangan jalan raya.
 
-“Melalui tinjauan ini, kita berharap sebarang permasalahan berkaitan sistem perparitan di Kampung Bintawa dapat dikenal pasti dan seterusnya diambil tindakan oleh pihak berkaitan,” katanya.
+Katanya, tindakan tegas tanpa kompromi akan dikenakan terhadap pengguna jalan raya yang melakukan kesalahan berbahaya, termasuk memandu di bawah pengaruh alkohol.
 
-Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama semua pihak bagi memastikan penyelesaian yang bersesuaian dapat dilaksanakan.
+Menurut Ab Rahaman, penugasan itu turut mengambil kira peningkatan pergerakan orang ramai serta kemasukan pelancong dari Singapura sempena cuti akhir tahun dan kempen Tahun Melawat Johor.
 
-“Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
+Dalam pada itu, beliau menasihatkan orang ramai yang merancang pulang bercuti supaya mengambil langkah keselamatan sebelum meninggalkan kediaman masing-masing.
 
-Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
+“Pastikan semua pintu dan tingkap dikunci dengan sempurna, memutuskan bekalan elektrik bagi peralatan yang tidak diperlukan serta menyimpan barangan berharga di tempat selamat.
+
+“Orang ramai juga digalakkan memanfaatkan aplikasi Volunteer Smartphone Patrol (VSP) atau mengisi borang secara manual di balai polis berhampiran bagi merekodkan maklumat ketiadaan mereka di rumah,” katanya. – TVS
 
 
 ---
@@ -295,6 +297,32 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
 
 他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
+
+
+---
+### Isu perparitan Kampung Bintawa diberi perhatian
+
+*2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
+
+KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
+
+Sehubungan itu, Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, Dewan Bandaraya Kuching Utara dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi mengadakan tinjauan lapangan bersama Jabatan Pengairan dan Saliran (DID), pagi tadi.
+
+Tinjauan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan itu selain meneliti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada pihak berkaitan.
+
+Dr Abdul Rahman yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, tinjauan turun padang itu penting bagi memastikan isu dibangkitkan penduduk dapat dikenal pasti dan diberi perhatian sewajarnya.
+
+Menurutnya, kerjasama dengan DID amat penting dalam meneliti keadaan infrastruktur saliran sedia ada dan mengenal pasti langkah bersesuaian bagi menangani sebarang kekangan dihadapi.
+
+“Melalui tinjauan ini, kita berharap sebarang permasalahan berkaitan sistem perparitan di Kampung Bintawa dapat dikenal pasti dan seterusnya diambil tindakan oleh pihak berkaitan,” katanya.
+
+Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama semua pihak bagi memastikan penyelesaian yang bersesuaian dapat dilaksanakan.
+
+“Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
+
+Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
 
 
 ---

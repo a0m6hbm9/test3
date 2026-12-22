@@ -1,40 +1,10 @@
-### 三重警車支援勤務深夜和機車碰撞　騎士傷重不治
-
-*2026-12-23 04:13｜更新：2026-12-23 04:21｜王鴻國*
-
-三重警車支援勤務深夜和機車碰撞 騎士傷重不治
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000001.jpg&q=75"></div><p align="center"><em>新北市警察局三重分局員警駕駛警車於22日深夜與機車發生車禍，造成機車騎士死亡。（翻攝照片）中央社記者王鴻國攝 115年12月23日</em></p>
-
-（中央社記者新北23日電）新北市政府警察局三重分局新警車於昨天深夜近12時執行支援勤務途中，鳴笛穿越光復路一段與興德路口時，與21歲江姓騎士的機車發生車禍，江男傷重不治。
-
-三重分局今天清晨以訊息說明，二重派出所詹姓員警當時接獲通報執行支援勤務，途中均依規定開啟警示燈及鳴放警鳴器，根據監視畫面，警車穿越路口時與機車發生碰撞，騎士傷重不治。
-
-三重分局對此深表遺憾與哀痛，目前已由交通分隊進行現場勘查與採證，駕駛員警酒測值為0，詳細肇事原因、責任，分局將秉持客觀、公正立場，全力配合檢察官調查釐清。後續將全力協助家屬處理喪葬及相關事宜。（編輯：洪啓原）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新北市政府警察局三重分局
-
-
----
 ### 星艦上節太空船順利著陸　SpaceX首次完整回收火箭
 
-*2026-12-23 05:35｜洪啓原*
+*2026-12-23 05:35｜更新：2026-12-23 06:16｜洪啓原*
 
 （中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）繼昨天在德州發射塔回收「星艦」（Starship）火箭下節助推器後，今天成功回收上節太空船，朝完全可重複使用的軌道火箭邁進一大步。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmkn_60083326941353_0.jpg&q=75"></div><p align="center"><em>星艦火箭穩穩停靠在發射塔的機械臂中。（圖取自x.com/SpaceX）</em></p>
 
 法新社報導，SpaceX直播畫面顯示，這艘龐大的星艦火箭緩緩下降，穩穩停靠在發射塔的機械臂中。就在不到一天前，火箭下節助推器已順利返回發射塔。
 
@@ -68,9 +38,85 @@
 
 
 ---
+### 市場憂美中重啟晶片戰　美股收黑費半重挫逾4%
+
+*2026-12-23 06:04｜洪啓原*
+
+市場憂美中重啟晶片戰 美股收黑費半重挫逾4%
+
+（中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，限制中國取得晶片與高階算力後，北京揚言採取報復行動，引發外界擔心美中重啟晶片戰，科技股應聲下跌。美股今天多收低，其中費半重摔超過4%。
+
+道瓊工業指數微跌18.60點或0.04%，收報49781.23點。
+
+標普500指數下挫31.09點或0.42%，收在7318.07點。
+
+那斯達克指數滑落271.30點或1.08%，收24745.98點。
+
+費城半導體指數大跌462.98點或4.57%，收9662.64點。（編譯：）1151223
+
+Anthropic納入那指100首日 早盤股價大跌11%
+
+Anthropic納入那指100成分股 首日交易股價面臨考驗
+
+美光財測未滿足市場期待 早盤重挫逾10%
+
+美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：標普500指數、費城半導體指數、那斯達克指數、美國國會、道瓊工業指數、中國
+
+
+---
+### 荷莫茲海峽附近再傳油輪遇襲　油價勁揚逾3%
+
+*2026-12-23 05:57｜張正芊*
+
+荷莫茲海峽附近再傳油輪遇襲 油價勁揚逾3%
+
+（中央社紐約22日綜合外電報導）荷莫茲海峽（Strait of Hormuz）附近油輪遇襲情勢加劇，伊朗今天聲稱又有4艘油輪起火；加上耶誕節假期即將到來，金融市場交易清淡，國際油價今天應聲勁揚3%多。
+
+紐約商品交易所西德州中級原油2月交割價上漲2.67美元或3.27%，收每桶84.34美元。
+
+倫敦北海布倫特原油2月交割價揚升3.29美元或3.63%，收每桶93.90美元。（編譯：）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦北海布倫特原油、油輪、荷莫茲海峽、西德州中級原油、伊朗、國際油價、紐約商品交易所
+
+
+---
 ### 美參院委員會1月傳喚防長赫格塞斯　就伊朗戰爭議題作證
 
-*2026-12-23 05:23｜張正芊*
+*2026-12-23 05:23｜更新：2026-12-23 06:16｜張正芊*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x640_wmkn_798414437209_0.jpg&q=75"></div><p align="center"><em>美國國防部長赫格塞斯將出席1月12日舉行的聽證會。（路透社）</em></p>
 
 （中央社華盛頓22日綜合外電報導）即將出任美國聯邦參議院軍事委員會主席的民主黨籍參議員利德（Jack Reed）今天宣布，委員會已傳喚美國國防部長赫格塞斯出席1月12日舉行的聽證會，就伊朗戰爭議題作證。
 
@@ -78,7 +124,7 @@
 
 利德在聲明中說，美方與伊朗交戰已進入第10個月，美國國會卻未曾就這場戰爭的理由、代價、行為或預期結果舉行過任何公開聽證會，委員會將以全面、嚴格方式檢視這些事務。
 
-傳喚信還提醒赫格塞斯「應準備說明，為何美國國防部未能針對一系列廣泛的可預期狀況擬定應變計畫，包括伊朗對荷莫茲海峽的封鎖，及對美國和盟邦與夥伴的設施採取報復」。（編譯： 張正芊 ）1151223
+傳喚信還提醒赫格塞斯「應準備說明，為何美國國防部未能針對一系列廣泛的可預期狀況擬定應變計畫，包括伊朗對荷莫茲海峽的封鎖，及對美國和盟邦與夥伴的設施採取報復」。（編譯：張正芊）1151223
 
 ---
 
@@ -102,7 +148,9 @@
 ---
 ### 彭博：墨西哥擬調整台灣晶片貨值申報方式　縮減對美貿易順差
 
-*2026-12-23 04:19*
+*2026-12-23 04:19｜更新：2026-12-23 06:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1359_wmkn_54256707162398_0.jpg&q=75"></div><p align="center"><em>墨西哥提議調整AI晶片等貨運申報方式，使貨值不計入墨西哥對美國的貿易順差。（示意圖／圖取自pixabay圖庫）</em></p>
 
 （中央社台北23日綜合外電報導）彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
 
@@ -144,9 +192,43 @@
 
 
 ---
+### 三重警車支援勤務深夜和機車碰撞　騎士傷重不治
+
+*2026-12-23 04:13｜更新：2026-12-23 04:21｜王鴻國*
+
+三重警車支援勤務深夜和機車碰撞 騎士傷重不治
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000001.jpg&q=75"></div><p align="center"><em>新北市警察局三重分局員警駕駛警車於22日深夜與機車發生車禍，造成機車騎士死亡。（翻攝照片）中央社記者王鴻國攝 115年12月23日</em></p>
+
+（中央社記者新北23日電）新北市政府警察局三重分局新警車於昨天深夜近12時執行支援勤務途中，鳴笛穿越光復路一段與興德路口時，與21歲江姓騎士的機車發生車禍，江男傷重不治。
+
+三重分局今天清晨以訊息說明，二重派出所詹姓員警當時接獲通報執行支援勤務，途中均依規定開啟警示燈及鳴放警鳴器，根據監視畫面，警車穿越路口時與機車發生碰撞，騎士傷重不治。
+
+三重分局對此深表遺憾與哀痛，目前已由交通分隊進行現場勘查與採證，駕駛員警酒測值為0，詳細肇事原因、責任，分局將秉持客觀、公正立場，全力配合檢察官調查釐清。後續將全力協助家屬處理喪葬及相關事宜。（編輯：洪啓原）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新北市政府警察局三重分局
+
+
+---
 ### 標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失
 
-*2026-12-23 03:31｜張正芊*
+*2026-12-23 03:31｜更新：2026-12-23 06:12｜張正芊*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1024x768_wmky_521266782188_c20260118000034.jpg&q=75"></div><p align="center"><em>標準普爾點名輝達的監督與治理缺失。圖為輝達台北內湖辦公室。（中央社檔案照片）</em></p>
 
 （中央社紐約22日綜合外電報導）國際信用評級機構標準普爾今天將美國人工智慧（AI）晶片大廠輝達（Nvidia）的長期信用評等下調1級，由AA降至AA-，且展望負面，理由是與執行長黃仁勳有關的治理缺失。
 
@@ -156,7 +238,7 @@
 
 標普在報告中還說，儘管輝達的業務及財務基本面仍強健，但其可能違反美國出口管制及相關調查持續進行，對輝達的信評構成調降風險。
 
-標普指出，輝達的信評展望為負面，反映出近期事態仍在演變；若經進一步評估，或經調查得出或自行揭露的資訊顯示輝達的聲譽或業務前景已明顯受損，其信評還可能再遭調降。（編譯： 張正芊 ）1151223
+標普指出，輝達的信評展望為負面，反映出近期事態仍在演變；若經進一步評估，或經調查得出或自行揭露的資訊顯示輝達的聲譽或業務前景已明顯受損，其信評還可能再遭調降。（編譯：張正芊）1151223
 
 ---
 
@@ -180,7 +262,9 @@
 ---
 ### 烏克蘭：FP-7彈道飛彈首度成功打擊俄羅斯目標
 
-*2026-12-23 02:04｜洪啓原*
+*2026-12-23 02:04｜更新：2026-12-23 06:09｜洪啓原*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1236_wmkn_92121738859241_0.jpg&q=75"></div><p align="center"><em>烏克蘭總統澤倫斯基發布一段FP-7彈道飛彈擊中目標的影片，（圖取自x.com/ZelenskyyUa）</em></p>
 
 （中央社基輔22日綜合外電報導）烏克蘭總統澤倫斯基說，基輔已使用新型國產FP-7彈道飛彈首度成功打擊一個俄羅斯軍事目標。他另與美國總統川普通話，隨後發文說基輔將在不久的未來收到新一批關鍵防空彈藥。
 
@@ -197,6 +281,8 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 澤倫斯基與川普（Donald Trump）通話後在社群媒體Telegram發文說，烏克蘭預計於不久的未來收到新一批關鍵防空彈藥。
 
 他說：「謝謝美方針對防空做的決定…攔截飛彈的供應又有新進展，預計很快就會送達。」（編譯： 洪啓原 ）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261002%2F2000x2000_wmkn_66373254337542_0.jpg&q=75"></div><p align="center"><em>烏克蘭已首度在實戰中部署FP-7戰術彈道飛彈。（中央社製圖）</em></p>
 
 ---
 
@@ -215,74 +301,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：澤倫斯基、赫松州、基輔、烏克蘭、俄羅斯、川普
-
-
----
-### 烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使
-
-*2026-12-23 01:52｜張正芊*
-
-（中央社基輔22日綜合外電報導）烏克蘭總統澤倫斯基今天宣布外交人事大變動，將派駐美國、英國和法國等10多國大使更新。其中8月懸缺至今的正式駐美大使由現任駐挪威大使哈夫里許（Oleksii Havrysh）出任。
-
-路透社報導，哈夫里許將是美國總統川普（Donald Trump）去年1月重返白宮後，烏克蘭的第3位駐美大使。
-
-其中首位大使瑪卡羅娃（Oksana Markarova）因在川普打選戰期間觸怒其後來執政團隊，而遭基輔撤換；接任的斯特法尼希納（Olha Stefanishyna）則由於在烏克蘭捲入貪腐案，8月遭澤倫斯基（Volodymyr Zelenskyy）撤職。此後基輔持續積極尋找合適人選。
-
-烏克蘭總統府官方網站今天公布這10多國的大使任命案。烏克蘭通訊社「烏克蘭國際傳真社」（Interfax Ukraine）報導，澤倫斯基表示：「我要求外交部長…根據烏克蘭在能源、重建及經濟活動方面的需求，更新我們在世界各地的國家級和區域級目標。」
-
-澤倫斯基還說，他會請求烏克蘭前外交部長克林金（Pavlo Klimkin）出任駐法國大使，而原本擔任駐英國大使的烏克蘭前最高軍事將領扎盧茲尼（Valerii Zaluzhnyi）在請辭後，他將任命現任駐丹麥大使亞涅夫斯基（Andrii Yanevskyi）接任。（編譯： 張正芊 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：外交、澤倫斯基、英國、美國、烏克蘭、法國、川普
-
-
----
-### 美祭出口管制重燃晶片戰疑慮　歐股收高不受影響
-
-*2026-12-23 01:50｜洪啓原*
-
-美祭出口管制重燃晶片戰疑慮 歐股收高不受影響
-
-（中央社倫敦22日綜合外電報導）美國國會通過嚴格的晶片出口管制法案，將使中國更難獲取晶片與高階算力，美國科技股盤中應聲下挫，歐股主要指數因科技股占比較低、不受影響，今天終場收紅。
-
-倫敦FTSE 100指數上漲48.87點或0.45%，收報10802.32點。
-
-法蘭克福DAX指數上揚152.96點或0.59%，收在25939.93點。
-
-巴黎CAC 40指數挺升45.53點或0.55%，收8267.09點。（編譯：）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國會、中國、DAX
 
 
 ---
@@ -656,29 +674,19 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
-### 索馬利蘭「台灣醫學中心」工程期中會勘　盼促進醫療合作
+### 烏克蘭外交人事大變動　澤倫斯基任命駐美英法等10多國新大使
 
-*2026-12-22 21:59｜更新：2026-12-22 22:11｜李依璇*
+*2026-12-23 01:52｜張正芊*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1261x900_wmkn_0_C20261222003012.jpg&q=75"></div><p align="center"><em>索馬利蘭「台灣醫學中心」17日舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華（右三）主持，多位索國政府高階要員應邀出席，見證台索醫療合作新里程碑。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
+（中央社基輔22日綜合外電報導）烏克蘭總統澤倫斯基今天宣布外交人事大變動，將派駐美國、英國和法國等10多國大使更新。其中8月懸缺至今的正式駐美大使由現任駐挪威大使哈夫里許（Oleksii Havrysh）出任。
 
-（中央社記者 李依璇 約翰尼斯堡22日專電）索馬利蘭「台灣醫學中心」舉行興建工程期中進度會勘驗收儀式，由駐索國代表羅震華主持，多位索國政府高階要員應邀出席，見證台索雙邊醫療合作新里程碑。
+路透社報導，哈夫里許將是美國總統川普（Donald Trump）去年1月重返白宮後，烏克蘭的第3位駐美大使。
 
-駐索國代表處發布新聞稿，由台灣援助索國興建的台灣醫學中心目前樓層樓板已完工，施工進度達50%，並於17日進行工程期中進度會勘驗收。
+其中首位大使瑪卡羅娃（Oksana Markarova）因在川普打選戰期間觸怒其後來執政團隊，而遭基輔撤換；接任的斯特法尼希納（Olha Stefanishyna）則由於在烏克蘭捲入貪腐案，8月遭澤倫斯基（Volodymyr Zelenskyy）撤職。此後基輔持續積極尋找合適人選。
 
-代表處指出，台灣醫學中心位於索國首都哈爾格薩總醫院（Hargeisa Group Hospital）院區內，為獨立醫療院所，預計2028年4月完工。該中心將設置97張病床，預計成為索國境內最現代化的醫療機構。
+烏克蘭總統府官方網站今天公布這10多國的大使任命案。烏克蘭通訊社「烏克蘭國際傳真社」（Interfax Ukraine）報導，澤倫斯基表示：「我要求外交部長…根據烏克蘭在能源、重建及經濟活動方面的需求，更新我們在世界各地的國家級和區域級目標。」
 
-代表處表示，這項工程由台灣援助2200萬美元（約新台幣7億3千萬元），並由台灣醫療專業設計及工程承包商濠毅興業公司承攬興建。未來台灣醫學中心將結合台索醫療合作計畫，協助提升索國醫療照護品質，改善當地醫療服務。
-
-根據新聞稿，羅震華於會中致詞，首先感謝索國政府協助促成台灣醫學中心計畫。他表示，台灣不吝將獨步全球的優良醫療照護品質與索國分享，盼在台索雙方共同努力下，台灣醫學中心能夠如期完竣，促進索國公衛發展。
-
-他指出，台灣在索國推行「以人為本」的雙邊合作，在當地2021年國會及地方選舉、2024年總統及政黨選舉，台灣均給予民主支持，而其他各領域從公衛、農業、資訊科技、高等教育、軍事安全、石油探勘、關鍵礦產開發、漁業、投資到人道援助等，也都可見台灣致力促進雙方合作，深化兩國交誼。
-
-他強調，台灣將持續以外交槓桿催化國際社會對台索關係之支持。
-
-索國外交部長巴卡曼（Abdirahman Dahir Adam）致詞時指出，台灣醫學中心是台索兩國發展合作的旗艦計畫，期間雖歷經挑戰，幸仍持續往前推進。他也感謝代表處的付出及奉獻，盛讚兩國友好關係長足進展，並期盼未來持續深化及提升雙方友誼。（編輯：陳承功）1151222
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1560x900_wmkn_0_C20261222003013.jpg&q=75"></div><p align="center"><em>駐索國代表羅震華主持「台灣醫學中心」工程期中進度會勘驗收儀式。（駐索馬利蘭代表處提供）中央社記者李依璇約翰尼斯堡傳真 115年12月22日</em></p>
+澤倫斯基還說，他會請求烏克蘭前外交部長克林金（Pavlo Klimkin）出任駐法國大使，而原本擔任駐英國大使的烏克蘭前最高軍事將領扎盧茲尼（Valerii Zaluzhnyi）在請辭後，他將任命現任駐丹麥大使亞涅夫斯基（Andrii Yanevskyi）接任。（編譯： 張正芊 ）1151223
 
 ---
 
@@ -686,7 +694,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -696,7 +704,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：索馬利蘭、羅震華
+標籤：外交、澤倫斯基、英國、美國、烏克蘭、法國、川普
 
 
 ---
@@ -777,6 +785,46 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：巴瑞克、貝爾格勒、俄羅斯軍事情報局、塞爾維亞、紐約時報、俄羅斯
+
+
+---
+### 富士山封山期救援將收費　山梨縣直升機5分鐘2100元
+
+*2026-12-22 22:12｜高照芬*
+
+（中央社東京22日綜合外電報導）對於在富士山封山期間「魯莽」攀登、最後需要出動直升機救援的登山客，日本山梨縣將收取每5分鐘飛行時間1萬300日圓（約新台幣2100元）的費用，並計畫自明年9月起實施。
+
+綜合法新社、共同社報導，這項收費措施是山梨縣為遏止「魯莽」攀登富士山行為所採取的行動之一。富士山高3776公尺，山形對稱，是日本最高峰，也是一座活火山，全年大部分時間都被積雪覆蓋。
+
+富士山登山步道僅於7月初至9月初開放，由於山區環境可能迅速變得險惡，當局不鼓勵民眾在夏季以外的時間登山。
+
+山梨縣知事長崎幸太郎（Kotaro Nagasaki）今天告訴記者：「我們已決定封山期攀登富士山、最後需要直升機救援的登山客，將須支付費用。」
+
+山梨縣表示，直升機每5分鐘飛行時間收取1萬300日圓。據當地媒體報導，一次救援行動通常耗時約1小時。
+
+長崎幸太郎說，此舉主要是「優化救援行動的成本，並確保登山客安全」。
+
+他說，若登山客在富士山封山期間登山，事先向相關當局妥善申報，並採取充分安全防護措施，將收取較少的費用。
+
+靜岡縣最近也宣布將對富士山封山期「魯莽登山」、需要直升機救援的人收取類似費用，每5分鐘飛行時間收取1萬1800日圓（約新台幣2400元）費用。（譯者： 高照芬 /核稿：劉淑琴）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：靜岡縣、富士山、山梨縣
 
 
 ---
@@ -1460,44 +1508,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
-### 台加更新供應鏈韌性合作架構　聚焦關鍵礦物潔淨能源等領域
-
-*2026-12-22 18:58｜曾筠庭*
-
-（中央社記者 曾筠庭 台北22日電）第22屆台加經貿對話會議今天在台北舉行，經濟部表示，雙方共同更新「供應鏈韌性合作架構」行動計畫，將聚焦關鍵礦物、潔淨能源、綠色運輸及先進製造等領域，透過產業對接促進具體合作，並同意成立「經濟安全工作小組」持續就相關議題交流。
-
-經濟部今天發布新聞稿指出，第22屆「台加經貿對話會議」（CTEC）由經濟部政務次長江文若與加拿大全球事務部助理副部長艾偉敦（Weldon Epp）共同主持，雙方就經濟安全、供應鏈韌性、能源、智慧財產權、原住民族事務、文化及金融合作等議題交換意見，並更新供應鏈韌性合作架構行動計畫。
-
-經濟部說明，本次更新的行動計畫將聚焦關鍵礦物、潔淨能源、綠色運輸及先進製造等領域，透過多元交流及產業對接，促進雙邊具體合作。此外，雙方也同意成立經濟安全工作小組，持續就相關議題進行交流。
-
-江文若表示，面對全球經貿秩序重塑及供應鏈重組，與理念相近的經貿夥伴深化合作更顯重要。台加產業高度互補，在航太、離岸風電、關鍵礦物及AI基礎建設等領域都有廣大合作空間，深化產業合作不僅能為雙方企業創造商機，也有助於建構可信賴且具韌性的全球供應鏈。
-
-加方共同主席、助理副部長艾偉敦表示，預期台灣今年經濟成長率將超過13%，且台灣是加拿大在印太地區第6大貿易夥伴，台加經貿對話會議的重要性因此更加提升，雙方可藉此將共同優先事項與合作轉化為具體商機。
-
-經濟部指出，此次也在會中再次促請加拿大支持台灣加入「跨太平洋夥伴全面進步協定」（CPTPP），並盼雙方儘速完成「貿易合作架構協議」（TCFA）簽署，進一步完善雙邊經貿合作架構。
-
-經濟部表示，台加經貿關係日益緊密，今年1至11月雙邊貿易總額達56.6億美元，較去年同期成長26%。投資方面，加拿大對台投資主要聚焦離岸風電及太陽能等再生能源領域，台商則積極布局加拿大半導體研發、生技製藥及金融等產業，展現雙方產業互補優勢及多元合作潛力。（編輯：林克倫）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：跨太平洋夥伴全面進步協定、離岸風電、經濟部、加拿大
-
-
----
 ### 晶片出口管制法案衝擊AI類股　美股開低
 
 *2026-12-22 22:49｜更新：2026-12-22 23:16｜楊昭彥*
@@ -1529,6 +1539,40 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：那斯達克綜合指數、標準普爾500指數、人工智慧、美國國會、道瓊工業指數、中國
+
+
+---
+### 美祭出口管制重燃晶片戰疑慮　歐股收高不受影響
+
+*2026-12-23 01:50｜洪啓原*
+
+美祭出口管制重燃晶片戰疑慮 歐股收高不受影響
+
+（中央社倫敦22日綜合外電報導）美國國會通過嚴格的晶片出口管制法案，將使中國更難獲取晶片與高階算力，美國科技股盤中應聲下挫，歐股主要指數因科技股占比較低、不受影響，今天終場收紅。
+
+倫敦FTSE 100指數上漲48.87點或0.45%，收報10802.32點。
+
+法蘭克福DAX指數上揚152.96點或0.59%，收在25939.93點。
+
+巴黎CAC 40指數挺升45.53點或0.55%，收8267.09點。（編譯：）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國國會、中國、DAX
 
 
 ---
@@ -1741,48 +1785,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、興勤電子、中山
-
-
----
-### 市場評估美晶片出口管制影響　亞股收盤走勢不一
-
-*2026-12-22 17:34｜洪培英*
-
-（中央社香港22日綜合外電報導）隨著全球股市反彈行情似乎逐漸失去動能，亞洲股市今天表現疲弱，收盤漲跌互見。同時，投資人正評估美國最新晶片出口管制措施的影響，中國已對此表達強烈不滿。
-
-法新社報導，人工智慧（AI）熱潮的前景仍存在疑慮，持續籠罩市場交易氛圍；此外，市場也關注進一步升息的可能性，以及企業獲利能力。
-
-美國國會通過旨在收緊晶片出口管制的重要法案，市場信心因此受到考驗。這些晶片是AI運作的關鍵。
-
-這項法案可能導致美中貿易緊張局勢再度升溫，也引發美國盟友的疑慮，因為它們可能同樣受到影響。
-
-新法案必須經過美國總統川普（Donald Trump）簽署才能正式生效，不過川普先前已表達反對立場，並可能動用否決權。
-
-然而，因這套法案在美國參眾兩院均獲無異議通過，即便川普否決，國會仍達足以推翻總統否決的2/3多數。
-
-美國收緊晶片出口管制，也加深市場對AI產業投資前景的疑慮。過去數月來，企業投入該領域的龐大資金引發市場不安，目前仍缺乏明確跡象顯示，這些投資短期內能帶來回報。
-
-亞洲股市今天開盤時原本表現亮眼，但隨著交易日推進，漲勢逐漸消退。
-
-香港、雪梨、威靈頓及馬尼拉股市收漲；東京、首爾、上海與台北股市則收跌。（編譯： 洪培英 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：亞洲股市、人工智慧、美國國會、美國、川普、中國
 
 
 ---

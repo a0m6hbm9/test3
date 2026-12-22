@@ -14,11 +14,11 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 
 ---
-### Man convicted of threatening Andrew Mountbatten-Windsor
+### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
 
-*2026-12-22 16:02*
+*2026-12-22 21:55*
 
-Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 
 
 ---
@@ -46,14 +46,6 @@ Farmers are angry store vegetable bags are being sold for 1p while they struggle
 
 
 ---
-### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
-
-*2026-12-22 20:27*
-
-She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
-
-
----
 ### Six members of Maradona's medical team guilty of contributing to his death
 
 *2026-12-22 17:58*
@@ -67,6 +59,14 @@ Maradona died while recovering at home from brain surgery to remove a blood clot
 *2026-12-22 21:24*
 
 Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+
+
+---
+### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
+
+*2026-12-22 20:27*
+
+She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
 
 
 ---
@@ -190,9 +190,9 @@ Andy Burnham says new guidance will help parents who are facing pressure to buy 
 
 
 ---
-### New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda
+### New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda
 
-*2026-12-22 14:07*
+*2026-12-22 22:17*
 
 Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
 
@@ -256,7 +256,7 @@ The 2022 World Cup was different to those that went before - but what can we exp
 ---
 ### Anderson celebrates birthday with win over Smith
 
-*2026-12-22 21:15*
+*2026-12-22 21:55*
 
 Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
 

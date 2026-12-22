@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T21:38:58+00:00</updated>
+  <updated>2026-12-22T22:05:16+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636</id>
+    <title>Trump library foundation to buy Red Cross HQ for White House expansion</title>
+    <updated>2026-12-22T22:05:16+00:00</updated>
+    <content type="html"><![CDATA[<p>President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636"/>
+    <summary>President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.</summary>
+    <category term="World Politics"/>
+    <published>2026-12-22T22:05:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216</id>
+    <title>Locals worried as seabed mining green-lit off WA's far northern coast</title>
+    <updated>2026-12-22T22:00:48+00:00</updated>
+    <author>
+      <name>Natasha Clark</name>
+    </author>
+    <content type="html"><![CDATA[<p>Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216"/>
+    <summary>Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.</summary>
+    <category term="Mining Environmental Issues"/>
+    <category term="Mineral Sands"/>
+    <published>2026-12-22T22:00:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484</id>
     <title>Launceston historic mill damaged in overnight bushfire emergency</title>
@@ -85,10 +111,10 @@
     <author>
       <name>Charmayne Allison</name>
     </author>
-    <content type="html"><![CDATA[<p>Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepdad was dead, and he was charged with his murder.
+    <content type="html"><![CDATA[<p>Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepfather was dead and he was charged with his murder.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/ryan-bayldon-lumsden-murder-trial-not-guilty/107529606"/>
-    <summary>Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepdad was dead, and he was charged with his murder.</summary>
+    <summary>Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepfather was dead and he was charged with his murder.</summary>
     <category term="Domestic Violence"/>
     <category term="Courts"/>
     <published>2026-12-22T21:02:52+00:00</published>
@@ -208,10 +234,10 @@
     <id>https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092</id>
     <title>Threat downgraded for fires near Ballarat</title>
     <updated>2026-12-22T19:49:08+00:00</updated>
-    <content type="html"><![CDATA[<p>People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
+    <content type="html"><![CDATA[<p>People had been urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092"/>
-    <summary>People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.</summary>
+    <summary>People had been urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.</summary>
     <category term="Bushfires"/>
     <published>2026-12-22T19:49:08+00:00</published>
   </entry>
@@ -233,7 +259,7 @@
     <title>Mother donates kidney to stranger to help secure one for her son</title>
     <updated>2026-12-22T19:37:13+00:00</updated>
     <author>
-      <name>Janelle Miles and Emma Pollard</name>
+      <name>Janelle Miles</name>
     </author>
     <content type="html"><![CDATA[<p>In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.
 </p>]]></content>
@@ -342,32 +368,5 @@
     <category term="Government"/>
     <category term="Government and Politics"/>
     <published>2026-12-22T18:42:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504</id>
-    <title>Antisemitism envoy backs review into ABC, SBS after royal commission</title>
-    <updated>2026-12-22T18:37:20+00:00</updated>
-    <author>
-      <name>Barbara Miller and Victoria Pengilley</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as "important and authoritative".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504"/>
-    <summary>The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as "important and authoritative".</summary>
-    <category term="Royal Commissions"/>
-    <category term="Terrorism"/>
-    <category term="Racism"/>
-    <published>2026-12-22T18:37:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/travel-quiz-december-23/107501978</id>
-    <title>All aboard for this week's travel quiz</title>
-    <updated>2026-12-22T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/travel-quiz-december-23/107501978"/>
-    <summary>Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?</summary>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-22T18:30:00+00:00</published>
   </entry>
 </feed>

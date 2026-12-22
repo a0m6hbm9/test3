@@ -716,6 +716,54 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### “北溪”管道遭恐怖袭击
+
+*2025-09-26 23:31｜更新：2025-09-27 00:28｜俄罗斯卫星通讯社*
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=1200&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+
+“北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=1200&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=1200&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=1200&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+
+员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=1200&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=1200&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=1200&quality=75"></div>
+
+2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
+
+若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=1200&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+
+"北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=1200&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+
+瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=1200&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+
+瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
+
+弗拉基米尔·普京在2024年2月接受塔克·卡尔森采访时，就谁炸毁了“北溪”管道作出了解释。
+
+塔克：“那天我很忙，我没有炸毁北溪管道。”
+
+普京：“你个人可能有不在场证明，但中情局没有不在场证明。”
+
+標籤：北溪、北溪-2、новый лонгрид для белой редактуры、国际、俄罗斯、Новый лонгрид для белой редактуры
+
+
+---
 ### 俄军事专家：扎波罗热普列奥布拉任斯基大桥曾是乌军第聂伯河左岸部队的关键补给通道
 
 *2026-12-23 02:50｜更新：2026-12-23 05:14｜俄罗斯卫星通讯社*
@@ -730,7 +778,7 @@ MIA „Rossiya Segodnya“
 
 博尔津科强调，普列奥布拉任斯基大桥早在苏联时期修建时就采用了所称的三倍安全系数，而第聂伯河至今仍是乌克兰境内的重要分界线。他认为，如果早在2022年就摧毁第聂伯河上所有关键的过河通道，解放顿涅茨克人民共和国和卢甘斯克人民共和国的行动本可以更加顺利。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -756,7 +804,7 @@ MIA „Rossiya Segodnya“
 
 战报指出，俄军“第聂伯”军队集团部队继续消灭在扎波罗热州基洛沃居民点被包围的敌军，挫败了乌军在扎波罗热州奥达罗夫卡居民点的突围企图。过去一昼夜，乌军在该方向损失达20名军人、4辆汽车和2座电子战站。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -1920,7 +1968,7 @@ MIA „Rossiya Segodnya“
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1992,7 +2040,7 @@ MIA „Rossiya Segodnya“
 
 11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2308,6 +2356,24 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 马斯克：从轨道返回的“星舰”两级都适合再次发射
+
+*2026-12-23 06:24｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿12月23日电 美国亿万富翁、SpaceX公司创始人埃隆·马斯克12月22日表示，“星舰”飞船飞行后被捕获的两级均保持正常状态，适合再次发射。
+
+此前12月22日，SpaceX在新一次测试中首次成功捕获“”飞船的两级。第7分钟，超重型助推器降落在发射台。随后成功捕获“星舰”上面级，此前它在轨飞行约一昼夜。
+
+马斯克在X上写道：“助推器和运载火箭状态都很好，将再次发射。可重复使用是实现其他星球居住可能性的根本性突破，因为依靠一次性火箭这是无法实现的。”
+
+他还强调，此次测试是人类历史上首次飞船在轨道飞行后完整返回。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/1c/1065714495_0:0:1350:541_1920x0_80_0_0_09b371a39cd29a464edf42eba8eb4974.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>“星舰”飞船 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+標籤：国际、科技、航天、伊隆•马斯克
+
+
+---
 ### 英国首相：脱欧后的英国依旧是“深一脚浅一脚的”
 
 *2026-12-23 05:51｜俄罗斯卫星通讯社*
@@ -2322,7 +2388,7 @@ MIA „Rossiya Segodnya“
 
 在2016年6月举行的全民公投中，52%的英国民众投票赞成退出欧盟。2020年1月31日，英国在加入欧盟47年后正式“脱欧”。“脱欧”过渡期于同年12月31日结束，在此期间，欧盟所有规范和法律仍在英国适用，英国公民可以按照简化程序出入境。自2021年1月1日起，英欧贸易与合作协议正式生效。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/14/1072406390_0:410:3072:1639_1920x0_80_0_0_03b8b29e4d44fc14e6779a45f06fabcd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：英国首相希望让英国重返欧盟 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/14/1072406390_0:410:3072:1639_1920x0_80_0_0_b70ef685a9955e4c495e20a333f0e608.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：英国首相希望让英国重返欧盟 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
 
 標籤：国际、英国、脱欧、方向
 
@@ -2486,7 +2552,7 @@ NASA发布消息说：“在计划进行的三次基础设施技术测试中的�
 
 今年10月，NASA领导层重申计划在2028年“阿耳忒弥斯4”号任务框架下实现宇航员登月。NASA局长艾萨克曼当时明确表示，登陆和随后部署永久月球站的目标区域仍是月球南极地区。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102444/06/1024440617_0:332:2500:1332_1920x0_80_0_0_d7f691efbb5c8097be9a9bf9b27370a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑客利用人工智能攻击NASA及数十个美国部门 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102444%2F06%2F1024440617_0%3A332%3A2500%3A1332_1920x0_80_0_0_d7f691efbb5c8097be9a9bf9b27370a3.jpg&q=75"></div><p align="center"><em>黑客利用人工智能攻击NASA及数十个美国部门 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 媒体：黑客利用人工智能攻击NASA及数十个美国部门
 
@@ -2514,7 +2580,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Konstantin Mikhalchevsky
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/1d/1041180657_0:161:3071:1888_1920x0_80_0_0_009539ea41822a9d3e821aa83c85c731.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：获取能源资源的便利给欧亚经济联盟成员国带来优势 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F1d%2F1041180657_0%3A161%3A3071%3A1888_1920x0_80_0_0_009539ea41822a9d3e821aa83c85c731.jpg&q=75"></div><p align="center"><em>普京：获取能源资源的便利给欧亚经济联盟成员国带来优势 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔·普京表示，欧亚经济联盟对于获取能源资源拥有最有利的条件，这为联盟成员国带来了优势。
 
@@ -2522,7 +2588,7 @@ MIA „Rossiya Segodnya“
 
 普京在扩大会议上表示：“在欧亚联盟内部获取的最有利和竞争条件，为我们各国的经济带来了显著优势”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:608:3044:1826_1920x0_80_0_0_b6f4e5433341d87c93039635458cf194.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074758653_0%3A608%3A3044%3A1826_1920x0_80_0_0_b6f4e5433341d87c93039635458cf194.jpg&q=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响
 
@@ -2552,7 +2618,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_3e6f078ca60ab07eb613d04405357005.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_0a54092d45852b9843564f931c571751.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔•普京表示，俄罗斯与欧亚经济联盟成员国98%以上的结算以本币进行，保护贸易免受全球政治经济负面趋势的影响。
 
@@ -2560,7 +2626,7 @@ MIA „Rossiya Segodnya“
 
 普京表示：“我们国家之间的几乎所有结算都以本国货币进行，因此，俄罗斯与五个成员国伙伴的贸易中，超过98%的结算以本币进行，这使我们能够可靠保护进出口业务免受全球政治经济负面趋势的影响。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:556:1461:1140_1920x0_80_0_0_e360f43df7f6ca9d90e8edafee662ef0.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101364%2F62%2F1013646275_0%3A556%3A1461%3A1140_1920x0_80_0_0_b1269988a54cc81e6087b5f352db2b64.jpg&q=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元
 
@@ -2592,13 +2658,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Evgeniy Biyatov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101935/29/1019352990_5:0:995:557_1920x0_80_0_0_752b4846a055b5c76e15a54050afbb99.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟成员国主要食品已完全实现自给自足 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101935%2F29%2F1019352990_5%3A0%3A995%3A557_1920x0_80_0_0_752b4846a055b5c76e15a54050afbb99.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟成员国主要食品已完全实现自给自足 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔•普京表示，欧亚经济联盟成员国主要食品已完全实现自给自足。
 
 普京在扩大会议上表示：“五国食品自给率已超过93%，包括谷物、猪肉、家禽、鸡蛋、牛奶、糖和植物油在内的主要食品，我们完全能够满足自身需求，无需从第三国进口。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074770322_0:104:1280:616_1920x0_80_0_0_c9de6f0d04cfe7d82b1e40fd668a6bbc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有助于确保其成员国经济的稳定 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074770322_0%3A104%3A1280%3A616_1920x0_80_0_0_c9de6f0d04cfe7d82b1e40fd668a6bbc.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有助于确保其成员国经济的稳定 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：欧亚经济联盟有助于确保其成员国经济的稳定
 
@@ -2630,7 +2696,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaliy Belousov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:437:1461:1259_1920x0_80_0_0_610e7a423299411f5203ff70c8a6cc87.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101364%2F62%2F1013646275_0%3A437%3A1461%3A1259_1920x0_80_0_0_610e7a423299411f5203ff70c8a6cc87.jpg&q=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统普京表示，2026年欧亚经济联盟国家间贸易总额预计将突破1000亿美元大关。
 
@@ -2640,7 +2706,7 @@ MIA „Rossiya Segodnya“
 
 2025年，欧亚经济联盟国家间的贸易额约为950亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:65:3074:1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A65%3A3074%3A1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg&q=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作
 
@@ -2649,25 +2715,3 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：普京、国际、欧亚经济联盟
-
-
----
-### 美航空航天局长：若无军方保护太空对宇航员而言已不再安全
-
-*2026-12-22 22:22｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社华盛顿12月22日电 美国国家航空航天局（NASA）局长贾里德•艾萨克曼在休斯顿约翰逊航天中心举行的记者招待会上表示，太空对美国宇航员而言已不再安全，他们现在需要国家太空军的保护。
-
-艾萨克曼说：“现实情况是，已不再是曾经的和平之地。我们的宇航员将身处已经存在一些构成威胁物体的太空，我们将指望太空军的同仁来保障我们的安全。”
-
-他说，如果没有太空军的执勤，美国国家航空航天局将无法在近地轨道、月球空间和月球表面执行任务。他将太空军的作用与美国海军在确保商业航运安全方面的作用相提并论，但没有具体说明军方将如何保护宇航员。
-
-此前，美国总统唐纳德•特朗普称，美国正在太空测试武器，并且在这一领域显著领先于俄罗斯和中国。
-
-俄罗斯外交部发言人玛丽亚•扎哈罗娃表示，美国为了在太空领域占据全球主导地位，正在实施极其危险的方针。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/07/1c/1052129592_0:0:3071:1228_1920x0_80_0_0_1153e30befbfb81d11da59db4322b50e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国太空探索技术公司猎鹰9号火箭在美国卡纳维拉尔角发射升空。此次火箭发射将星链V2迷你互联网卫星送入预定轨道 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
-
-媒体：中国在天基防御系统研发方面取得的成功令美国震惊
-
-標籤：美国、太空、国际、安全

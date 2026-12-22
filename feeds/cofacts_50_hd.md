@@ -1,3 +1,39 @@
+### 06:02
+
+*2026-12-22 22:04｜Cofacts 真的假的（社群查核資料）*
+
+LINE
+
++
+
+③threads
+
+francisco.c.gonzalez.566小時
+
+Olensjung
+
+4G 51
+
+AI 內容
+
+308 171 544,077 ☐
+
+520winni 10小時
+
+● 南投人也不知道的神秘咖啡廳
+
+在中興新村的某生技公司裡
+
+環境真的很漂亮
+
+Ө
+
++
+
+☑
+
+
+---
 ### 2013.12.06 | 立法院第8屆第4會期議案
 
 *2026-12-22 18:02｜Cofacts 真的假的（社群查核資料）*
@@ -1205,11 +1241,3 @@ https://www.facebook.com/share/v/1CvGDbix3b/
 *2026-12-22 05:48｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1FoS9D9xDE/
-
-
----
-### https://www.threads.com/share/GP12LJE28
-
-*2026-12-22 05:36｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/GP12LJE28

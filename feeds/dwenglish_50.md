@@ -1,3 +1,13 @@
+### Russia strikes Kyiv ahead of Christmas ceasefire — mayor
+
+*2026-12-22 21:59*
+
+Kyiv's mayor Klitschko said that the Ukrainian capital had been hit with Russian ballistic missiles.
+
+標籤：News
+
+
+---
 ### SpaceX achieves historic milestone in bid for fully reusable rockets
 
 *2026-12-22 21:25*
@@ -483,15 +493,5 @@ Germany's car industry risks being left behind in the shift to electric mobility
 *2026-12-16 07:08*
 
 Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.
-
-標籤：World
-
-
----
-### AfD control of eastern state tests postwar consensus in Germany
-
-*2026-12-15 22:06*
-
-Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
 
 標籤：World
