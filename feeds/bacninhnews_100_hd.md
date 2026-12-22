@@ -1068,7 +1068,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月15日，在线旅游平台安可达公布了面向计划于2027年春季度蜜月的新婚夫妇的六大理想目的地榜单。越南共有会安、大叻和富国三个代表入选，与日本京都、印度尼西亚巴厘岛和泰国清迈并列。
 
@@ -1670,7 +1670,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 

@@ -370,6 +370,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=75"></div>
+
 2026年十二月22日 周二 20:02
 
 布维拉——过去两天，朱尔朱拉山脉高地及蒂克日达（Tikjda，位于布维拉东北部）一带降下大雪。周二一早，这里便吸引了大批游客，其中包括来自周边省份、前来欣赏大自然在冬季奉上的美景的家庭。
@@ -379,6 +381,8 @@
 ### 第八届撒哈拉旅游国际节闭幕
 
 *2026-12-22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9a2ac2b00d409d1d334e0addfcb7faea.webp&q=75"></div>
 
 2026年十二月22日 周二 19:18
 
@@ -404,6 +408,8 @@
 
 *2026-12-22*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F77228a50c1e35e9d6c337f031de84794.webp&q=75"></div>
+
 库伊德里主持药用胶囊生产工业单位落成典礼
 
 2026年十二月22日 周二 18:56
@@ -416,7 +422,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/02135365b891578a114b5c1b88302a9c.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F02135365b891578a114b5c1b88302a9c.webp&q=75"></div>
 
 发布2026年度工作总结并签署多项行业协议
 

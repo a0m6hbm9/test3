@@ -1,3 +1,13 @@
+### SpaceX achieves historic milestone in bid for fully reusable rockets
+
+*2026-12-22 21:25*
+
+SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.
+
+標籤：News
+
+
+---
 ### Gaza's Board of Peace ceasefire process stalls amid political deadlock
 
 *2026-12-22 20:41*
@@ -775,16 +785,6 @@ Nazis are common villains in video games. They require little explanation and gi
 Elon Musk wants a million people on Mars, and a permanent civilization there would need children born on the red planet. Biologist Scott Solomon explains why no one knows yet what Mars gravity would do to them.
 
 標籤：Science
-
-
----
-### Jewish voices sound alarm as far-right AfD takes power in German state
-
-*2026-12-10 15:11*
-
-Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.
-
-標籤：Germany
 
 
 ---

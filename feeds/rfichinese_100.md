@@ -872,13 +872,13 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-21 21:00｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 22:00
 
 今天《世界报》头版国内议题聚焦明年即将结束总统任期的马克龙，回顾其执政初曾承诺民主复兴，但任内却不断强化总统权力，不断绕过议会、借助宪法第49.3条强行推进立法，及至2024年6月未经与总理及两院议长商议，独自解散议会。头版标题就是“超级总统之弊”。国际议题重点集中于中东，关注黎巴嫩真主党周日在贝鲁特发动大规模示威，公开挑战政府解除其武装的决定，双方对峙加剧，同时，以色列下台前总理内塔尼亚胡及右翼盟友借街头抗议，质疑埃森科特的执政，周六连续第二个周末的千人集会引发激烈冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa65b3b38-fd80-11f1-8957-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26353386771413.jpg&q=75"></div><p align="center"><em>2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a65b3b38-fd80-11f1-8957-c96e65c7c051/w:1024/p:16x9/AP26353386771413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。</em></p>
 
 2026年12月19日，一名男子走过北京一处《沙丘3》电影广告牌前。 AP Photo/Maria Teresa Hernandez - Maria Teresa Hernandez
 
@@ -3368,6 +3368,10 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3387,6 +3391,10 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 哥伦比亚一天两起攻击事件 至少13死2伤
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
 
 （法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
 

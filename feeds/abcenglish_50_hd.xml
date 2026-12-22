@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T21:18:11+00:00</updated>
+  <updated>2026-12-22T21:38:58+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,46 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484</id>
+    <title>Launceston historic mill damaged in overnight bushfire emergency</title>
+    <updated>2026-12-22T21:38:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484"/>
+    <summary>Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.</summary>
+    <category term="Fires"/>
+    <published>2026-12-22T21:38:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660</id>
+    <title>Spanish court upholds Rubiales conviction for non-consensual World Cup kiss</title>
+    <updated>2026-12-22T21:34:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660"/>
+    <summary>Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.</summary>
+    <category term="Courts"/>
+    <category term="Soccer"/>
+    <category term="Sport"/>
+    <published>2026-12-22T21:34:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610</id>
+    <title>Man's best friend to detect tree-killing pest in world-first</title>
+    <updated>2026-12-22T21:28:04+00:00</updated>
+    <author>
+      <name>Lauren Smith</name>
+    </author>
+    <content type="html"><![CDATA[<p>As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610"/>
+    <summary>As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach.</summary>
+    <category term="Pests, Diseases and Control Methods"/>
+    <category term="Pests - Horticulture"/>
+    <category term="Trees"/>
+    <published>2026-12-22T21:28:04+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/wa-economy-bracing-for-global-storms/107526108</id>
     <title>WA economy is sailing smoothly but global storms could rock the boat</title>
@@ -55,7 +95,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/bureau-of-meteorology-forecasts-storms-and-tropical-low/107528688</id>
-    <title>BOM watches possible Christmas Day cyclone in north Qld</title>
+    <title>BOM watches possible Christmas Day cyclone in far north Qld</title>
     <updated>2026-12-22T21:00:05+00:00</updated>
     <author>
       <name>Emily Anderson</name>
@@ -100,6 +140,7 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"/>
     <summary>Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <category term="Business, Economics and Finance"/>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
     <category term="Currency"/>
@@ -328,48 +369,5 @@
     <summary>Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?</summary>
     <category term="Travel and Tourism"/>
     <published>2026-12-22T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690</id>
-    <title>Taxi Santa spreads joy in tough times despite sweltering heat</title>
-    <updated>2026-12-22T18:30:00+00:00</updated>
-    <author>
-      <name>Aiden McNamara</name>
-    </author>
-    <content type="html"><![CDATA[<p>A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690"/>
-    <summary>A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".</summary>
-    <category term="Christmas"/>
-    <published>2026-12-22T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732</id>
-    <title>Chanel Contos on starting a national movement about consent</title>
-    <updated>2026-12-22T18:30:00+00:00</updated>
-    <author>
-      <name>Adelaide Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732"/>
-    <summary>The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.</summary>
-    <category term="Education Policy"/>
-    <category term="Political Campaigns"/>
-    <published>2026-12-22T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270</id>
-    <title>NDIS provider slammed over failure to pay workers properly</title>
-    <updated>2026-12-22T18:14:28+00:00</updated>
-    <author>
-      <name>Sandy Powell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270"/>
-    <summary>Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.</summary>
-    <category term="Industrial Relations"/>
-    <published>2026-12-22T18:14:28+00:00</published>
   </entry>
 </feed>

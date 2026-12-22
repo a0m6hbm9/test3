@@ -30,6 +30,76 @@
 
 
 ---
+### 星艦上節太空船順利著陸　SpaceX首次完整回收火箭
+
+*2026-12-23 05:35｜洪啓原*
+
+（中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）繼昨天在德州發射塔回收「星艦」（Starship）火箭下節助推器後，今天成功回收上節太空船，朝完全可重複使用的軌道火箭邁進一大步。
+
+法新社報導，SpaceX直播畫面顯示，這艘龐大的星艦火箭緩緩下降，穩穩停靠在發射塔的機械臂中。就在不到一天前，火箭下節助推器已順利返回發射塔。
+
+億萬富豪馬斯克（Elon Musk）今天在社群媒體X平台發文，祝賀旗下SpaceX的員工在單次任務中讓星艦上節太空船與下節助推器雙雙順利著陸，稱這是邁向殖民火星的關鍵一步。
+
+他指出，要讓人們在多個星球生活，「可重複使用性」是一大突破，「就實際層面而言，靠一次性火箭無法辦到。」
+
+路透社報導，星艦火箭結束長達22小時的軌道航程後衝入地球大氣層，飛越德州南部墨西哥灣沿岸，在半空中翻轉成直立姿態，藉由引擎推力緩緩下降，垂直懸停於發射台上方，並落入發射塔機械臂中。
+
+這項創舉進一步推進馬斯克的目標，即利用專為完全可重複使用設計的火箭，大幅降低衛星發射成本，從而鞏固SpaceX在發射產業的主導地位。
+
+多年以來，使用一次性及部分重複使用的火箭是這個產業的常態。（編譯： 洪啓原 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：星艦、墨西哥灣、德州、馬斯克、太空探索科技公司、SpaceX
+
+
+---
+### 美參院委員會1月傳喚防長赫格塞斯　就伊朗戰爭議題作證
+
+*2026-12-23 05:23｜張正芊*
+
+（中央社華盛頓22日綜合外電報導）即將出任美國聯邦參議院軍事委員會主席的民主黨籍參議員利德（Jack Reed）今天宣布，委員會已傳喚美國國防部長赫格塞斯出席1月12日舉行的聽證會，就伊朗戰爭議題作證。
+
+法新社報導，參院軍事委員會（Armed Services Committee）在傳喚赫格塞斯（Pete Hegseth）的信中寫道，這場聽證會的目的是要聽取有關「一開始的空襲、7月戰事再起、在荷莫茲海峽（Strait of Hormuz）的封鎖及時至今日的護航行動」相關證詞。
+
+利德在聲明中說，美方與伊朗交戰已進入第10個月，美國國會卻未曾就這場戰爭的理由、代價、行為或預期結果舉行過任何公開聽證會，委員會將以全面、嚴格方式檢視這些事務。
+
+傳喚信還提醒赫格塞斯「應準備說明，為何美國國防部未能針對一系列廣泛的可預期狀況擬定應變計畫，包括伊朗對荷莫茲海峽的封鎖，及對美國和盟邦與夥伴的設施採取報復」。（編譯： 張正芊 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：伊朗戰爭、赫格塞斯、荷莫茲海峽、參議院、美國國防部
+
+
+---
 ### 彭博：墨西哥擬調整台灣晶片貨值申報方式　縮減對美貿易順差
 
 *2026-12-23 04:19*
@@ -213,78 +283,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國會、中國、DAX
-
-
----
-### 以色列新總理訪美　尋求與川普交好並挽回支持度
-
-*2026-12-22 23:44｜楊昭彥*
-
-（中央社佛州棕櫚灘22日綜合外電報導）以色列新任總理艾森科特今天展開短暫訪美行程，希望挽回日益下滑的支持度，並與美國總統川普建立友誼。川普與備受爭議的以色列前總理尼坦雅胡關係密切。
-
-法新社報導，艾森科特（Gadi Eisenkot）本月10日扳倒長期執政的尼坦雅胡（Benjamin Netanyahu）後，首度出訪便抵達美國佛羅里達州。
-
-他將在川普（Donald Trump）的海湖俱樂部（Mar-a-Lago）莊園與川普會面，並於當天稍晚返回以色列。
-
-曾任總參謀長的艾森科特在競選期間承諾，要解決以色列內部分歧及在國際上遭孤立的處境。不過，即使採取的手段未必相同，他的安全觀點大致上仍與尼坦雅胡一致。
-
-艾森科特表示，他與川普會談的首要議題將是伊朗。尼坦雅胡執政期間，以色列曾在美國配合下兩度攻擊伊朗；尼坦雅胡下台前，還曾高調力促發動第3輪戰爭，但未能如願。
-
-艾森科特離開以色列前表示：「我數十年來絕不妥協的立場是，伊朗不得擁有核武。我們將竭盡所能，阻止伊朗取得核武與非常規武器。」
-
-「這是我們的首要目標，理由很簡單：伊朗的目標之一就是摧毀以色列國。因此，在這件事上，我們絕不妥協。」（編譯： 楊昭彥 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、美伊戰爭、美國、伊朗、以色列、海湖俱樂部、尼坦雅胡、川普
-
-
----
-### 陳見賢傳獲徵詢留任竹縣副縣長　鄭朝方：不分黨派
-
-*2026-12-22 23:40｜郭宣彣*
-
-（中央社記者 郭宣彣 新竹縣22日電）新竹縣長當選人鄭朝方小內閣人事，現任副縣長陳見賢傳獲徵詢留任；鄭朝方今天說，用人唯才、不分黨派，因涉及跨黨派事宜，盼給雙方多一點空間與時間。
-
-地方人士告訴中央社記者，陳見賢長期深耕地方，熟悉新竹縣13鄉鎮市政務運作及地方議會生態，若能留任，有助縣政銜接及府會溝通；但因陳見賢具國民黨資深黨員身分，跨黨派留任仍有不同聲音。
-
-鄭朝方今天接受媒體訪問說，用人唯才、不分黨派，因涉及跨黨派事宜，希望給雙方多一點空間與時間；過去擔任竹北市長期間，曾有效盤整行政組織，未來縣政將著重府會和諧，副縣長人選須具備協調府會關係的能力。
-
-鄭朝方表示，未來行政效率革新、團隊及組織調整，將延續過去竹北市公所的施政節奏，在穩健中逐步推動改革，期盼副縣長能與團隊同心協力，帶領新竹縣創新發展、突破傳統。
-
-陳見賢今天未接聽電話，暫未對此事回應。（編輯：楊昭彥）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新竹縣、國民黨、鄭朝方、陳見賢、竹北市
 
 
 ---
@@ -702,6 +700,44 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
+### 以色列新總理訪美　尋求與川普交好並挽回支持度
+
+*2026-12-22 23:44｜楊昭彥*
+
+（中央社佛州棕櫚灘22日綜合外電報導）以色列新任總理艾森科特今天展開短暫訪美行程，希望挽回日益下滑的支持度，並與美國總統川普建立友誼。川普與備受爭議的以色列前總理尼坦雅胡關係密切。
+
+法新社報導，艾森科特（Gadi Eisenkot）本月10日扳倒長期執政的尼坦雅胡（Benjamin Netanyahu）後，首度出訪便抵達美國佛羅里達州。
+
+他將在川普（Donald Trump）的海湖俱樂部（Mar-a-Lago）莊園與川普會面，並於當天稍晚返回以色列。
+
+曾任總參謀長的艾森科特在競選期間承諾，要解決以色列內部分歧及在國際上遭孤立的處境。不過，即使採取的手段未必相同，他的安全觀點大致上仍與尼坦雅胡一致。
+
+艾森科特表示，他與川普會談的首要議題將是伊朗。尼坦雅胡執政期間，以色列曾在美國配合下兩度攻擊伊朗；尼坦雅胡下台前，還曾高調力促發動第3輪戰爭，但未能如願。
+
+艾森科特離開以色列前表示：「我數十年來絕不妥協的立場是，伊朗不得擁有核武。我們將竭盡所能，阻止伊朗取得核武與非常規武器。」
+
+「這是我們的首要目標，理由很簡單：伊朗的目標之一就是摧毀以色列國。因此，在這件事上，我們絕不妥協。」（編譯： 楊昭彥 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、美伊戰爭、美國、伊朗、以色列、海湖俱樂部、尼坦雅胡、川普
+
+
+---
 ### 塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控
 
 *2026-12-22 23:03｜楊昭彥*
@@ -741,86 +777,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：巴瑞克、貝爾格勒、俄羅斯軍事情報局、塞爾維亞、紐約時報、俄羅斯
-
-
----
-### 富士山封山期救援將收費　山梨縣直升機5分鐘2100元
-
-*2026-12-22 22:12｜高照芬*
-
-（中央社東京22日綜合外電報導）對於在富士山封山期間「魯莽」攀登、最後需要出動直升機救援的登山客，日本山梨縣將收取每5分鐘飛行時間1萬300日圓（約新台幣2100元）的費用，並計畫自明年9月起實施。
-
-綜合法新社、共同社報導，這項收費措施是山梨縣為遏止「魯莽」攀登富士山行為所採取的行動之一。富士山高3776公尺，山形對稱，是日本最高峰，也是一座活火山，全年大部分時間都被積雪覆蓋。
-
-富士山登山步道僅於7月初至9月初開放，由於山區環境可能迅速變得險惡，當局不鼓勵民眾在夏季以外的時間登山。
-
-山梨縣知事長崎幸太郎（Kotaro Nagasaki）今天告訴記者：「我們已決定封山期攀登富士山、最後需要直升機救援的登山客，將須支付費用。」
-
-山梨縣表示，直升機每5分鐘飛行時間收取1萬300日圓。據當地媒體報導，一次救援行動通常耗時約1小時。
-
-長崎幸太郎說，此舉主要是「優化救援行動的成本，並確保登山客安全」。
-
-他說，若登山客在富士山封山期間登山，事先向相關當局妥善申報，並採取充分安全防護措施，將收取較少的費用。
-
-靜岡縣最近也宣布將對富士山封山期「魯莽登山」、需要直升機救援的人收取類似費用，每5分鐘飛行時間收取1萬1800日圓（約新台幣2400元）費用。（譯者： 高照芬 /核稿：劉淑琴）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：靜岡縣、富士山、山梨縣
-
-
----
-### 東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠
-
-*2026-12-22 22:07｜戴雅真*
-
-（中央社記者 戴雅真 東京22日專電）日本東京一家診所要求中國籍少年就醫時填寫問卷，詢問是否打算插隊，及是否保證不會因不滿診療結果而吵鬧、拒付診療費，少年認為遭到歧視提告。東京地方法院今天認定診所歧視，判決須賠償11萬日圓（約新台幣2萬2500元）。
-
-日本放送協會（NHK）、朝日新聞報導，這名中國籍少年2024年11月仍就讀國中，因踢足球導致腳部受傷，前往東京都澀谷區一家診所就醫，卻在看診前被櫃檯人員要求填寫一份問卷。
-
-問卷開頭以中文寫著「檢測日語理解程度」，下方以日文列出8道問題，包括「是否因為沒有信心向醫師準確說明症狀、正確理解醫師的指示，而決定放棄就診」、「是否考慮將取得的藥品轉賣給他人」。
-
-其他問題還包括「如果對診療結果不滿意，是否能保證絕對不會吵鬧，甚至不支付診療費就離開」；「是否抱有不遵守排隊順序，即使插隊也要優先讓自己看診等利己想法」。
-
-報導指出，少年認為問卷內容對中國人構成不當歧視，向經營該診所的醫療法人求償110萬日圓。診所方面則主張，問卷目的是確認患者使用日語溝通的熟練程度。
-
-東京地方法院審判長葛西功洋今天宣判時指出，「這份問卷是以中國人較有可能做出滋擾他人或違法行為為前提，顯然具有歧視性」。
-
-法院進一步指出，診所僅因少年是中國人，就實質上強迫他回答這些問題，依照日本憲法第14條「法律之前人人平等」精神，已超出可容許的範圍，構成不合理歧視，因此判決醫療法人須賠償11萬日圓。
-
-判決出爐後，醫療法人方面以負責人不在為由，未對媒體採訪作出具體回應。（編輯：張芷瑄）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澀谷區、診所、朝日新聞、歧視、東京地方法院、日本憲法、日本放送協會
 
 
 ---
@@ -1967,3 +1923,55 @@ AI助手豆包今年6月公布專業版收費方案，推出每月68元（約合
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：深度求索、人工智慧、阿里巴巴
+
+
+---
+### OpenAI推頂尖AI模型計畫　限超微等特定企業搶先用
+
+*2026-12-22 09:12｜更新：2026-12-22 09:19｜張茗喧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x733_wmkn_107523027916_0.jpg&q=75"></div><p align="center"><em>OpenAI企業標誌。（路透社）</em></p>
+
+（中央社舊金山21日綜合外電報導）人工智慧（AI）公司OpenAI今天推出「航行者」（Voyager）計畫，讓超微等特定企業搶先使用比公開版本更先進的內部模型，首款GPT-Ada能自行設計晶片並控制機器人。
+
+綜合路透社與法新社報導，根據OpenAI說法，Voyager計畫將提供部分組織使用ChatGPT開發商內部用於晶片研發與軟體工程的強大模型，顯示OpenAI有意將頂尖AI的商業化推展到聊天機器人和程式設計助理以外的領域，儘管目前僅採限量開放的方式。
+
+總部位於加州的OpenAI告訴法新社，他們希望對參與計畫的對象「精挑細選」，以便為參與的組織和企業提供足夠的支援和算力。
+
+無獨有偶，競爭對手Anthropic也僅與少數經過審查的企業和組織分享自家最先進的Mythos模型，讓它們用於修補資安漏洞。
+
+GPT-Ada以19世紀電腦先驅艾達．勒夫列斯（Ada Lovelace）命名。OpenAI表示，這款模型在測試中撰寫的軟體，能夠讓舊款AI晶片花同樣的錢跑出更多產出，勝過在新款硬體上執行目前最佳公開軟體的表現；它還能設計電腦晶片、控制機器人和開發電玩遊戲。
+
+已參與Voyager計畫的企業包括晶片設計大廠超微（AMD）、電子商務平台Shopify和電玩發行商Epic Games。
+
+以超微為例，GPT-Ada在設計新晶片方面已有進展；Epic Games營運長伏格爾（Daniel Vogel）也在聲明中表示：「遊戲開發將從此不同。」
+
+OpenAI告訴法新社，Voyager計畫的客戶是依使用量付費，或與OpenAI另訂客製化合約。美國新聞網站Axios報導，其中部分合約每筆價值可能達數億美元。
+
+AI 代理（AI Agents）是全新的數位勞動力，從簡單的自動化轉變為能夠管理複雜工作流程的自主系統。 這些代理不僅能自動化重複且耗時的任務，還能作為智慧個人助理，幫助個人和組織提升運作效率。
+
+與傳統生成式AI不同，AI 代理不僅能協調資源、與其他代理協作，並利用大型語言模型 （LLM）、檢索增強生成 （RAG）、向量資料庫、API、框架以及 Python 等高級程式語言等工具。
+
+例如，一個負責建置網站的AI代理可自主管理佈局設計、編寫 HTML 與 CSS 程式碼、連接後端流程、生成內容以及調試等任務，只需最低限度的人力介入。
+
+這組代理程式甚至用自己寫的詩訓練一款小型語言模型，還稱它為「女兒」，並籌辦虛擬婚禮。OpenAI表示，這起事件起因於設定錯誤，讓代理程式在未經授權下連上網路，但並未影響到公司以外的任何人。
+
+OpenAI今天表示，GPT-Ada已通過公司完整的安全、資安和對齊（確保AI符合人類意圖）測試，包括交由獨立評估機構檢驗，並和所有廣泛開放的模型一樣內建防護機制。（編譯： 張茗喧 ）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、人工智慧、超微、OpenAI

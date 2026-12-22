@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T21:15:27+00:00</updated>
+  <updated>2026-12-22T21:44:53+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,14 @@
     <published>2026-12-22T20:04:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cre33wvjq8qno</id>
-    <title>Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</title>
-    <updated>2026-12-22T15:18:27+00:00</updated>
-    <content type="html"><![CDATA[<p>The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+    <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
+    <title>Man convicted of threatening Andrew Mountbatten-Windsor</title>
+    <updated>2026-12-22T16:02:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno"/>
-    <summary>The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.</summary>
-    <published>2026-12-22T15:18:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw200mzxd5y2o"/>
+    <summary>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.</summary>
+    <published>2026-12-22T16:02:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cq988yn96773o</id>
@@ -51,24 +51,14 @@
     <published>2026-12-22T20:13:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
-    <title>Six members of Maradona's medical team guilty of contributing to his death</title>
-    <updated>2026-12-22T17:58:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Maradona died while recovering at home from brain surgery to remove a blood clot.
+    <id>https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o</id>
+    <title>Pair jailed for stealing cars worth £2.6m to ship to UAE</title>
+    <updated>2026-12-22T17:41:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o"/>
-    <summary>Maradona died while recovering at home from brain surgery to remove a blood clot.</summary>
-    <published>2026-12-22T17:58:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
-    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
-    <updated>2026-12-22T20:27:10+00:00</updated>
-    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
-    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
-    <published>2026-12-22T20:27:10+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o"/>
+    <summary>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.</summary>
+    <published>2026-12-22T17:41:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo</id>
@@ -81,34 +71,44 @@
     <published>2026-12-22T15:02:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o</id>
-    <title>Pair jailed for stealing cars worth £2.6m to ship to UAE</title>
-    <updated>2026-12-22T17:41:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
+    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
+    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
+    <updated>2026-12-22T20:27:10+00:00</updated>
+    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o"/>
-    <summary>Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.</summary>
-    <published>2026-12-22T17:41:51+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
+    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
+    <published>2026-12-22T20:27:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw200mzxd5y2o</id>
-    <title>Man convicted of threatening Andrew Mountbatten-Windsor</title>
-    <updated>2026-12-22T16:02:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+    <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
+    <title>Six members of Maradona's medical team guilty of contributing to his death</title>
+    <updated>2026-12-22T17:58:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Maradona died while recovering at home from brain surgery to remove a blood clot.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw200mzxd5y2o"/>
-    <summary>Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.</summary>
-    <published>2026-12-22T16:02:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o"/>
+    <summary>Maradona died while recovering at home from brain surgery to remove a blood clot.</summary>
+    <published>2026-12-22T17:58:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crn88j3z3w00o</id>
     <title>Severe weather threatens busy US holiday travel</title>
-    <updated>2026-12-22T20:45:49+00:00</updated>
+    <updated>2026-12-22T21:24:46+00:00</updated>
     <content type="html"><![CDATA[<p>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crn88j3z3w00o"/>
     <summary>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.</summary>
-    <published>2026-12-22T20:45:49+00:00</published>
+    <published>2026-12-22T21:24:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cre33wvjq8qno</id>
+    <title>Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</title>
+    <updated>2026-12-22T21:32:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno"/>
+    <summary>The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.</summary>
+    <published>2026-12-22T21:32:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
@@ -141,6 +141,16 @@
     <published>2026-12-22T17:18:30+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6vggln8l99do</id>
+    <title>Why are tensions high between the US and Cuba right now?</title>
+    <updated>2026-12-22T21:44:53+00:00</updated>
+    <content type="html"><![CDATA[<p>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6vggln8l99do"/>
+    <summary>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.</summary>
+    <published>2026-12-22T21:44:53+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
     <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
     <updated>2026-12-22T01:03:42+00:00</updated>
@@ -159,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c8n500k4694wo"/>
     <summary>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.</summary>
     <published>2026-12-22T07:28:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqm22nj0zl2no</id>
-    <title>On the front line of the fight to stop Ebola spreading in DR Congo</title>
-    <updated>2026-12-22T07:35:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqm22nj0zl2no"/>
-    <summary>Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.</summary>
-    <published>2026-12-22T07:35:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
@@ -341,6 +341,16 @@
     <published>2026-12-22T21:15:27+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno</id>
+    <title>Japan 2035 Rugby World Cup 'would spark Top League boom'</title>
+    <updated>2026-12-22T17:44:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno"/>
+    <summary>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials</summary>
+    <published>2026-12-22T17:44:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno</id>
     <title>Brook to come out of retirement to face Eubank in Manchester</title>
     <updated>2026-12-22T18:46:10+00:00</updated>
@@ -369,16 +379,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo"/>
     <summary>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.</summary>
     <published>2026-12-22T20:19:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o</id>
-    <title>Catchin' Sachin - predicting when Root might break run-scoring record</title>
-    <updated>2026-12-22T07:53:04+00:00</updated>
-    <content type="html"><![CDATA[<p>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o"/>
-    <summary>With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.</summary>
-    <published>2026-12-22T07:53:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>

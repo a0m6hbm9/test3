@@ -168,7 +168,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=75"></div>
 
 標籤：全國運動會、裝置藝術、雞腿、地標、起跑
 
@@ -232,7 +232,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2Fc9%2F90%2F77%2F5ac990778c74b69fe2986ead04c0b94a.webp&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107914.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107914.jpg&q=75"></div>
 
 標籤：任務、運動部、運動幣、揮汗有禮
 
@@ -244,7 +244,7 @@
 
 Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨年」來了
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/28/62/fa/cf/2862facf433926da0747697fe7848536.webp"></div><p align="center"><em>圖片翻攝自 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute 臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F28%2F62%2Ffa%2Fcf%2F2862facf433926da0747697fe7848536.webp&q=1"></div><p align="center"><em>圖片翻攝自 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute 臉書</em></p>
 
 網友於 2023 年發起要在跨年夜當日「在大安森林公園一邊哭一邊跨年」活動，致敬電影《愛情萬歲》30 週年，意外引起網路關注，活動當日也吸引了百人到場響應。活動也吸引國家電影及視聽文化中心響應，進而舉辦「大安森林一邊哭（ 一邊看電影 ）一邊跨年」，首場活動更邀請到導演蔡明亮、主演楊貴媚及李康生到場，引發話題。而國家電影及視聽文化中心近日正式宣布今年也將舉辦「在大安森林公園一邊哭（一邊看電影）一邊跨年㊂ 」。
 
@@ -364,7 +364,7 @@ Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114816.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114816.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -440,7 +440,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

@@ -716,58 +716,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### “北溪”管道遭恐怖袭击
-
-*2025-09-26 23:31｜更新：2026-11-11 22:17｜俄罗斯卫星通讯社*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F11%2F1048767085_0%3A0%3A3640%3A2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg&q=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
-
-“北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75"></div><p align="center"><em>“北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620803_395%3A0%3A901%3A900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg&q=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620824_75%3A0%3A1275%3A900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg&q=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620865_75%3A0%3A1275%3A900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg&q=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
-
-员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103159%2F94%2F1031599456_0%3A0%3A1000%3A541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg&q=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053654801_0%3A0%3A0%3A0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png&q=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053655236_0%3A0%3A0%3A0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png&q=75"></div>
-
-2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
-
-若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1b%2F1044305868_227%3A0%3A921%3A694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg&q=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
-
-"北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F10%2F1047983529_204%3A0%3A757%3A553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
-
-瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067622736_140%3A0%3A699%3A559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
-
-瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
-
-弗拉基米尔·普京在2024年2月接受塔克·卡尔森采访时，就谁炸毁了“北溪”管道作出了解释。
-
-塔克：“那天我很忙，我没有炸毁北溪管道。”
-
-普京：“你个人可能有不在场证明，但中情局没有不在场证明。”
-
-標籤：北溪、北溪-2、новый лонгрид для белой редактуры、国际、俄罗斯、Новый лонгрид для белой редактуры
-
-
----
 ### 俄军事专家：扎波罗热普列奥布拉任斯基大桥曾是乌军第聂伯河左岸部队的关键补给通道
 
 *2026-12-23 02:50｜更新：2026-12-23 05:14｜俄罗斯卫星通讯社*
@@ -782,7 +730,7 @@ MIA „Rossiya Segodnya“
 
 博尔津科强调，普列奥布拉任斯基大桥早在苏联时期修建时就采用了所称的三倍安全系数，而第聂伯河至今仍是乌克兰境内的重要分界线。他认为，如果早在2022年就摧毁第聂伯河上所有关键的过河通道，解放顿涅茨克人民共和国和卢甘斯克人民共和国的行动本可以更加顺利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -808,7 +756,7 @@ MIA „Rossiya Segodnya“
 
 战报指出，俄军“第聂伯”军队集团部队继续消灭在扎波罗热州基洛沃居民点被包围的敌军，挫败了乌军在扎波罗热州奥达罗夫卡居民点的突围企图。过去一昼夜，乌军在该方向损失达20名军人、4辆汽车和2座电子战站。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -1814,7 +1762,7 @@ MIA „Rossiya Segodnya“
 
 米舒斯京强调：“重要的是，基础设施建设速度要跟上需求快速增长的步伐。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/01/1057397672_0:307:3790:1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 俄外交部：联大通过俄罗斯提出的人工智能决议草案
 
@@ -1840,7 +1788,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“所有这些都为我们每个国家带来实际回报，积极影响关键的宏观经济指标，并有助于确保我们经济的稳定与韧性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069763206_0:410:3072:1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟
 
@@ -2360,6 +2308,26 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 英国首相：脱欧后的英国依旧是“深一脚浅一脚的”
+
+*2026-12-23 05:51｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科电 英国首相伯纳姆表示，脱欧后的英国依旧是“深一脚浅一脚的”，并且对前进方向缺乏清晰认知。
+
+在英国喜剧播客节目《育儿地狱》（Parenting Hell）中说：“我认为，我们缺乏的正是这种感觉——英国在走向何方。毫无疑问，在‘脱欧’后的十年里，我们仍然有些‘跌跌撞撞’的。”
+
+伯纳姆指出，在困难不断出现的情况下，重要的是英国至少应明确前进方向。
+
+2026年9月，伯纳姆当时表示，脱欧弊大于利，他强调，退出欧盟削弱了对移民的管控。当时他还承诺将制定对欧关系新方针。
+
+在2016年6月举行的全民公投中，52%的英国民众投票赞成退出欧盟。2020年1月31日，英国在加入欧盟47年后正式“脱欧”。“脱欧”过渡期于同年12月31日结束，在此期间，欧盟所有规范和法律仍在英国适用，英国公民可以按照简化程序出入境。自2021年1月1日起，英欧贸易与合作协议正式生效。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/14/1072406390_0:410:3072:1639_1920x0_80_0_0_03b8b29e4d44fc14e6779a45f06fabcd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：英国首相希望让英国重返欧盟 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
+
+標籤：国际、英国、脱欧、方向
+
+
+---
 ### 斯洛伐克总理：部分欧盟国家希望乌克兰冲突持续下去，乌克兰政客不想和平
 
 *2026-12-23 05:38｜俄罗斯卫星通讯社*
@@ -2374,7 +2342,7 @@ MIA „Rossiya Segodnya“
 
 菲佐指出，（达成）乌克兰和平协议将需要大量妥协和让步，基辅的政客应停止以西方国家的利益为指导，应去寻求解决这一局势。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/10/1059097408_0:567:3072:1796_1920x0_80_0_0_323bc615fe47a42557586ee468015d0b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>斯洛伐克总理菲佐 - 俄罗斯卫星通讯社, 1920, 27.09.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/10/1059097408_0:567:3072:1796_1920x0_80_0_0_20a88797240d4e475374e53a5438469c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>斯洛伐克总理菲佐 - 俄罗斯卫星通讯社, 1920, 27.09.2026</em></p>
 
 菲佐总理：斯洛伐克士兵不会参与北约挑起的与俄冲突
 
@@ -2584,7 +2552,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_0a54092d45852b9843564f931c571751.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_3e6f078ca60ab07eb613d04405357005.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄与欧亚经济联盟超98%结算使用本币， 保护贸易免受外部压力影响 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统弗拉基米尔•普京表示，俄罗斯与欧亚经济联盟成员国98%以上的结算以本币进行，保护贸易免受全球政治经济负面趋势的影响。
 
@@ -2592,7 +2560,7 @@ MIA „Rossiya Segodnya“
 
 普京表示：“我们国家之间的几乎所有结算都以本国货币进行，因此，俄罗斯与五个成员国伙伴的贸易中，超过98%的结算以本币进行，这使我们能够可靠保护进出口业务免受全球政治经济负面趋势的影响。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:556:1461:1140_1920x0_80_0_0_b1269988a54cc81e6087b5f352db2b64.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101364/62/1013646275_0:556:1461:1140_1920x0_80_0_0_e360f43df7f6ca9d90e8edafee662ef0.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京总统：预计2026年欧亚经济联盟国家间的贸易额将突破1000亿美元
 
@@ -2703,41 +2671,3 @@ MIA „Rossiya Segodnya“
 媒体：中国在天基防御系统研发方面取得的成功令美国震惊
 
 標籤：美国、太空、国际、安全
-
-
----
-### 胡塞武装：打击沙特石油天然气设施和港口
-
-*2026-12-22 22:00｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社贝鲁特12月22日电 也门“安萨尔 真主”运动（胡塞武装）军事发言人‌叶海亚·萨里阿表示，胡塞武装对沙特东部省天然气处理厂、利雅得沙特阿美公司设施和吉赞港实施了打击。 2026年12月22日, 俄罗斯卫星通讯社
-
-2026-12-22T22:00+0800
-
-萨里阿表示，对“乌斯曼尼亚”（Al-Uthmaniyah）天然气处理厂的打击引发大规模火灾，吉赞港遭受重大损失。但萨里阿没有透露利雅得沙特阿美设施的受损情况。。 萨里阿指出，打击是对包括针对也门首都萨那“阿赫法德·比拉勒”营地在内沙特空军行动的回应。据初步消息，营地遭袭造成13人死亡，另有18人受伤，其中包括妇女和儿童。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-© AP Photo / Hani Mohammed
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/09/0a/1067394469_0:78:1324:823_1920x0_80_0_0_28214099c09ca42459ddb7dd881f1997.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡塞武装：打击沙特石油天然气设施和港口 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-俄罗斯卫星通讯社贝鲁特12月22日电 也门“安萨尔 真主”运动（胡塞武装）军事发言人‌叶海亚·萨里阿表示，胡塞武装对沙特东部省天然气处理厂、利雅得沙特阿美公司设施和吉赞港实施了打击。
-
-萨里阿表示，对“乌斯曼尼亚”（Al-Uthmaniyah）天然气处理厂的打击引发大规模火灾，吉赞港遭受重大损失。但萨里阿没有透露利雅得阿美设施的受损情况。。
-
-萨里阿指出，打击是对包括针对也门首都萨那“阿赫法德·比拉勒”营地在内沙特空军行动的回应。据初步消息，营地遭袭造成13人死亡，另有18人受伤，其中包括妇女和儿童。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/0e/1073603956_0:216:1281:728_1920x0_80_0_0_848ba98f887e6a99da3133680cc56a12.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯航空兵 F-15SA Eagle 战机 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-胡塞武装称一昼夜内沙特航空兵对也门发动124次打击
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：胡塞武装、国际、沙特、石油天然气

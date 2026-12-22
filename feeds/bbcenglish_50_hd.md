@@ -14,11 +14,11 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 
 ---
-### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+### Man convicted of threatening Andrew Mountbatten-Windsor
 
-*2026-12-22 15:18*
+*2026-12-22 16:02*
 
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
 
 
 ---
@@ -30,19 +30,11 @@ The catch of Starship Flight 16's upper stage marks the first time both stages o
 
 
 ---
-### Six members of Maradona's medical team guilty of contributing to his death
+### Pair jailed for stealing cars worth £2.6m to ship to UAE
 
-*2026-12-22 17:58*
+*2026-12-22 17:41*
 
-Maradona died while recovering at home from brain surgery to remove a blood clot.
-
-
----
-### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
-
-*2026-12-22 20:27*
-
-She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
+Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
 
 
 ---
@@ -54,27 +46,35 @@ Farmers are angry store vegetable bags are being sold for 1p while they struggle
 
 
 ---
-### Pair jailed for stealing cars worth £2.6m to ship to UAE
+### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
 
-*2026-12-22 17:41*
+*2026-12-22 20:27*
 
-Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
+She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
 
 
 ---
-### Man convicted of threatening Andrew Mountbatten-Windsor
+### Six members of Maradona's medical team guilty of contributing to his death
 
-*2026-12-22 16:02*
+*2026-12-22 17:58*
 
-Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+Maradona died while recovering at home from brain surgery to remove a blood clot.
 
 
 ---
 ### Severe weather threatens busy US holiday travel
 
-*2026-12-22 20:45*
+*2026-12-22 21:24*
 
 Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+
+
+---
+### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+
+*2026-12-22 21:32*
+
+The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
 
 
 ---
@@ -102,6 +102,14 @@ The live-action adaptation of The Legend of Zelda, based on the Nintendo series,
 
 
 ---
+### Why are tensions high between the US and Cuba right now?
+
+*2026-12-22 21:44*
+
+A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+
+
+---
 ### Seven of the biggest scientific discoveries this year - and an exclusive reveal
 
 *2026-12-22 01:03*
@@ -115,14 +123,6 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 *2026-12-22 07:28*
 
 BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
-
-
----
-### On the front line of the fight to stop Ebola spreading in DR Congo
-
-*2026-12-22 07:35*
-
-Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
 
 
 ---
@@ -262,6 +262,14 @@ Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith
 
 
 ---
+### Japan 2035 Rugby World Cup 'would spark Top League boom'
+
+*2026-12-22 17:44*
+
+The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
+
+
+---
 ### Brook to come out of retirement to face Eubank in Manchester
 
 *2026-12-22 18:46*
@@ -283,14 +291,6 @@ England striker Ivan Toney is one of the forwards Manchester United are looking 
 *2026-12-22 20:19*
 
 Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.
-
-
----
-### Catchin' Sachin - predicting when Root might break run-scoring record
-
-*2026-12-22 07:53*
-
-With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
 
 
 ---

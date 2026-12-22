@@ -1,3 +1,13 @@
+### SpaceX achieves historic milestone in bid for fully reusable rockets
+
+*2026-12-22 21:25*
+
+SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.
+
+標籤：News
+
+
+---
 ### Gaza's Board of Peace ceasefire process stalls amid political deadlock
 
 *2026-12-22 20:41*
@@ -485,13 +495,3 @@ Never before has so much cocaine been produced, consumed and seized worldwide. E
 Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
 
 標籤：World
-
-
----
-### How Germany wants to attract more people to voluntary service
-
-*2026-12-15 19:15*
-
-Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.
-
-標籤：Germany

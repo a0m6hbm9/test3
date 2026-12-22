@@ -156,27 +156,29 @@ Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada
 
 
 ---
-### 沈桂贤：国选或提前举行 砂须做好准备
+### Isu perparitan Kampung Bintawa diberi perhatian
 
-*2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
+*2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
 
-（古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
+KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
 
-他表示，根据法律规定，一旦全国大选举行，砂也必须参与，并不能获得豁免。
+Sehubungan itu, Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, Dewan Bandaraya Kuching Utara dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi mengadakan tinjauan lapangan bersama Jabatan Pengairan dan Saliran (DID), pagi tadi.
 
-“国会本届5年任期预计将在明年这个时候届满。因此，无论如何，明年这个时候都有可能举行全国大选。”
+Tinjauan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan itu selain meneliti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada pihak berkaitan.
 
-他指出，全国大选究竟会提前举行，还是稍后举行，仍取决于政局的发展，但砂拉越必须做好充分准备。
+Dr Abdul Rahman yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, tinjauan turun padang itu penting bagi memastikan isu dibangkitkan penduduk dapat dikenal pasti dan diberi perhatian sewajarnya.
 
-沈桂贤昨晚出席古晋浮罗岸大白猫雕像圣诞及元旦新装推介仪式后，接受媒体访问时，如是表示。
+Menurutnya, kerjasama dengan DID amat penting dalam meneliti keadaan infrastruktur saliran sedia ada dan mengenal pasti langkah bersesuaian bagi menangani sebarang kekangan dihadapi.
 
-另一方面，沈桂贤认为，联邦政局的变化未必会立即影响砂争取卫生自主权的进程。
+“Melalui tinjauan ini, kita berharap sebarang permasalahan berkaitan sistem perparitan di Kampung Bintawa dapat dikenal pasti dan seterusnya diambil tindakan oleh pihak berkaitan,” katanya.
 
-他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
+Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama semua pihak bagi memastikan penyelesaian yang bersesuaian dapat dilaksanakan.
 
-他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
+“Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
+
+Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
 
 
 ---
@@ -269,6 +271,30 @@ Ahmad Zahid turut memaklumkan bahawa semua menteri dan timbalan menteri daripada
 他也澄清，过去更换节庆服装时若出现轻微延误，并不代表市政局不尊重其他节庆，而是制作及调整过程需要时间。
 
 黄鸿圣补充，每逢不同节庆更换大白猫雕像服装，都需要发挥创意，让每套设计各具特色，同时呈现砂丰富多元的节庆文化。
+
+
+---
+### 沈桂贤：国选或提前举行 砂须做好准备
+
+*2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
+
+（古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
+
+他表示，根据法律规定，一旦全国大选举行，砂也必须参与，并不能获得豁免。
+
+“国会本届5年任期预计将在明年这个时候届满。因此，无论如何，明年这个时候都有可能举行全国大选。”
+
+他指出，全国大选究竟会提前举行，还是稍后举行，仍取决于政局的发展，但砂拉越必须做好充分准备。
+
+沈桂贤昨晚出席古晋浮罗岸大白猫雕像圣诞及元旦新装推介仪式后，接受媒体访问时，如是表示。
+
+另一方面，沈桂贤认为，联邦政局的变化未必会立即影响砂争取卫生自主权的进程。
+
+他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
+
+他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。
 
 
 ---

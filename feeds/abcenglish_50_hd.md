@@ -1,3 +1,33 @@
+### Launceston historic mill damaged in overnight bushfire emergency
+
+*2026-12-22 21:38*
+
+Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.
+
+標籤：Fires
+
+
+---
+### Spanish court upholds Rubiales conviction for non-consensual World Cup kiss
+
+*2026-12-22 21:34*
+
+Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.
+
+標籤：Courts、Soccer、Sport
+
+
+---
+### Man's best friend to detect tree-killing pest in world-first
+
+*2026-12-22 21:28｜Lauren Smith*
+
+As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach.
+
+標籤：Pests, Diseases and Control Methods、Pests - Horticulture、Trees
+
+
+---
 ### WA economy is sailing smoothly but global storms could rock the boat
 
 *2026-12-22 21:18｜Keane Bourke*
@@ -28,7 +58,7 @@ Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to 
 
 
 ---
-### BOM watches possible Christmas Day cyclone in north Qld
+### BOM watches possible Christmas Day cyclone in far north Qld
 
 *2026-12-22 21:00｜Emily Anderson*
 
@@ -54,7 +84,7 @@ A men's support group in Kakadu National Park is helping tackle issues like dome
 
 Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 
-標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
+標籤：Business, Economics and Finance、Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
 
 
 ---
@@ -215,33 +245,3 @@ The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the
 Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?
 
 標籤：Travel and Tourism
-
-
----
-### Taxi Santa spreads joy in tough times despite sweltering heat
-
-*2026-12-22 18:30｜Aiden McNamara*
-
-A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day "a little bit better".
-
-標籤：Christmas
-
-
----
-### Chanel Contos on starting a national movement about consent
-
-*2026-12-22 18:30｜Adelaide Miller*
-
-The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.
-
-標籤：Education Policy、Political Campaigns
-
-
----
-### NDIS provider slammed over failure to pay workers properly
-
-*2026-12-22 18:14｜Sandy Powell*
-
-Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to slam the company.
-
-標籤：Industrial Relations
