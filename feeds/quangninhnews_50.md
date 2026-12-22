@@ -102,7 +102,7 @@
 
 组委会为女子21.1公里项目的前三名选手颁奖。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZu7O6jIAIJDzFqKdCJoLm_11j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMeJtDT86vF65ZJaRWw6K35JPd2l_GvxNflGIKV4ENxEQ9-NXZrSAQgB-IIsGEZ6hLY/1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZu7O6jIAIJDzFqKdCJoLm_11j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMeJtDT86vF65ZJaRWw6K35JPd2l_GvxNflGIKV4ENxEQ9-NXZrSAQgB-IIsGEZ6hLY/1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg.avif"></div><p align="center"><em>1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg</em></p>
 
 组委会为21.1公里项目的前三名选手颁奖。
 
@@ -154,7 +154,7 @@
 
 此次演出为展示广宁和广西独具特色的文化艺术、自然风光和人文风貌提供了契机，也为双方艺术家交流经验、共同创作和同台演出创造了条件。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg</em></p>
 
 两地代表和艺术家共同高歌《广宁—广西友谊之歌》。
 
@@ -174,7 +174,7 @@
 
 无论是搭配糯米饭、越式蒸粉卷，还是佐酒小酌，墨鱼饼都别具风味。刚出锅的墨鱼饼金黄热腾，蘸上少许辣椒鱼露或辣椒酱，再配上一小撮香草，更是鲜香可口。如今在广宁，几乎家家户户办喜宴都少不了这道佳肴。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4/1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4/1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif"></div><p align="center"><em>1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg</em></p>
 
 一桌极具先安风味的特色佳肴。
 
@@ -292,7 +292,7 @@ Halong Sailing Festival 2026
 
 赛后，组委会为获奖球队和球员举行颁奖仪式。蒙阳坊队、陆魂乡队和平辽队分获冠、亚、季军。此外，组委会还颁发了多项个人奖项。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>8999-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>8999-11zon.jpg</em></p>
 
 东道主陆魂队表现出色，夺得亚军。
 
@@ -634,7 +634,7 @@ Halong Sailing Festival 2026
 
 其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=40"></div><p align="center"><em>888-5829-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=35"></div><p align="center"><em>888-5829-11zon.jpg</em></p>
 
 68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
 
@@ -794,11 +794,11 @@ Halong Sailing Festival 2026
 
 辉英歌手演唱歌曲《神圣的安子山》。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTrUMHEu-NxnxcF1bpmHur8OtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DYe42fEWDtGr3cYgK7ugN2dL97DXy6_asmqrxT9GJ7Yy-XoZyqzdsodaAQtlVaG7eU/1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTrUMHEu-NxnxcF1bpmHur8OtR6pCtH1ZYPqQgUmiPLeMmScQ4suYMNUMlgtnOc2DYe42fEWDtGr3cYgK7ugN2dL97DXy6_asmqrxT9GJ7Yy-XoZyqzdsodaAQtlVaG7eU/1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg.avif"></div><p align="center"><em>1796517904664-2088294943275380667-4393741527670148537-4ad96860490ff9030cbc83a4754683ed-11zon.jpg</em></p>
 
 与广宁艺术家们文艺演出在歌曲《广宁迈入新时代》的歌声中落下帷幕。共同献上了精彩纷呈的文艺演出
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTBLdrcC1XblVeGsEPhiCNvecTiu4mFV4_cgITw3Q_IDw/img-4830-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>img-4830-11zon.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTViFsMl43w-fShXWTqNWBTBLdrcC1XblVeGsEPhiCNvecTiu4mFV4_cgITw3Q_IDw/img-4830-11zon.jpg.avif"></div><p align="center"><em>img-4830-11zon.jpg</em></p>
 
 与会代表、越南佛教教会代表和参演艺术家合影留念。
 
@@ -826,7 +826,7 @@ Halong Sailing Festival 2026
 
 稻熟时节的东五梯田宛如一幅巨型画卷。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9wQbAXDOWopwp7L2grnGfv/xdn2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>xdn2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9wQbAXDOWopwp7L2grnGfv/xdn2.jpg.avif"></div><p align="center"><em>xdn2.jpg</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8oWzcaJys21PZUiLkbxpXZ/xdn3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>xdn3.jpg</em></p>
 
@@ -836,11 +836,11 @@ Halong Sailing Festival 2026
 
 山子族少女脸上洋溢着丰收的喜悦。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_2MKP-C5pnrI7ll5fyeREb/xdn4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>xdn4.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_2MKP-C5pnrI7ll5fyeREb/xdn4.jpg.avif"></div><p align="center"><em>xdn4.jpg</em></p>
 
 山子族妇女一袭靛蓝传统衣衫，在金色稻浪的映衬下格外亮眼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--MuWzQL64YxiicpblK1_baM50GmqQ1Evw-FgUu5S4amQ/anh-6928-20261126.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>anh-6928-20261126.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--MuWzQL64YxiicpblK1_baM50GmqQ1Evw-FgUu5S4amQ/anh-6928-20261126.jpg.avif"></div><p align="center"><em>anh-6928-20261126.jpg</em></p>
 
 直接在山坡梯田上脱粒打谷。
 
@@ -878,7 +878,7 @@ Halong Sailing Festival 2026
 
 河林煤炭股份公司机械化采煤一工区的机电工人阮忠坚以传承“纪律与同心”的优良传统为荣，坚定地坚守在负300米深处的井下岗位上。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQXeuaGkkInFjmKz3xpsCB9gtj9yoBXaMJyHYQRoyzlf/6-11zon-2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>6-11zon-2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQXeuaGkkInFjmKz3xpsCB9gtj9yoBXaMJyHYQRoyzlf/6-11zon-2.jpg.avif"></div><p align="center"><em>6-11zon-2.jpg</em></p>
 
 河林煤炭股份公司的工人检查机械化采煤工作面的支架系统。
 
@@ -904,7 +904,7 @@ Halong Sailing Festival 2026
 
 (本报讯）186年前的1840年，越南阮朝时期，安朗山区响起了最初的采煤镐声，标志着越南煤炭开采业的开端。从这一历史起点出发，广宁矿区走过了漫长的发展历程，镌刻着一代代矿工顽强斗争、勤劳奉献和开拓创新的历史印记。这些历史记忆通过各类建筑、实物和革命历史遗迹得以留存，并成为传承矿区工人阶级“纪律与同心”传统、激发自豪感的“红色地标”。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXf1mupyP_MM-ZUhRpZqu2kMntEWBTJD8xetgwGYwj1-jULsAod1fJPvi3VuV54rjJITTdaJ3WYKRwFxdk4QusFpRmpR7LC3LYTZyfVpPryPHkbwgPkW4A5gU2cZMWIAjxHjpSb7rF35iE63gZEKSNZMTK9ol1ZL1NJ94zRlmMzyE/khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXf1mupyP_MM-ZUhRpZqu2kMntEWBTJD8xetgwGYwj1-jULsAod1fJPvi3VuV54rjJITTdaJ3WYKRwFxdk4QusFpRmpR7LC3LYTZyfVpPryPHkbwgPkW4A5gU2cZMWIAjxHjpSb7rF35iE63gZEKSNZMTK9ol1ZL1NJ94zRlmMzyE/khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg.avif"></div><p align="center"><em>khu-vuc-den-tho-vua-minh-mang-va-tong-doc-hai-yen-ton-that-bat-cung-cac-vi-to-nghe-nganh-than-11zon.jpg</em></p>
 
 供奉明命帝、海安总督尊室弼及煤炭行业祖师的祠庙群，保存着与广宁煤炭开采历史息息相关的珍贵遗迹。
 
@@ -912,7 +912,7 @@ Halong Sailing Festival 2026
 
 煤炭行业的共青团团员、青年在了解明命帝关于开采煤炭的谕旨。这道谕旨是广宁矿区煤炭开采业发展历程的开端。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYKmqbHC3bYUx8T5k_hZ3QKT6flslh1zzCNk4Rc-2IfakmnbzH-Q6n-uE_rq1j1UvHwV5MMH4jGDN9DfNVKdhAAS0HdZST6h0-V_JAbc06Qmjyck_vQM842py7bglTq36zbaLGblMutFkKJXdXqb4dcpOSeclSK9RL5iAliyBk6b9wktnoE8qEtlyvm_Gn_XWZ5Vmsr3B1pbzXMwsCBVPQZ2Y193cIQPx00DXALq_ChAtKYN1MRqLzbT_jZKOMMEN6v2IK46a405dC21WhVH36xGNoKdV4ymrYtP4ygR9qAy/hien-nay-tai-nha-truyen-thong-cong-ty-tuyen-than-cua-ong-con-luu-giu-nhieu-hien-vat-trong-khai-thac-than-nhu-cuoc-xeng-thoi-ky-phap-thuoc-nhung-vat-dung-nay-phan-anh-dieu-kien-lao-dong-khac-nghiet-c-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>hien-nay-tai-nha-truyen-thong-cong-ty-tuyen-than-cua-ong-con-luu-giu-nhieu-hien-vat-trong-khai-thac-than-nhu-cuoc-xeng-thoi-ky-phap-thuoc-nhung-vat-dung-nay-phan-anh-dieu-kien-lao-dong-khac-nghiet-c-11zon.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYKmqbHC3bYUx8T5k_hZ3QKT6flslh1zzCNk4Rc-2IfakmnbzH-Q6n-uE_rq1j1UvHwV5MMH4jGDN9DfNVKdhAAS0HdZST6h0-V_JAbc06Qmjyck_vQM842py7bglTq36zbaLGblMutFkKJXdXqb4dcpOSeclSK9RL5iAliyBk6b9wktnoE8qEtlyvm_Gn_XWZ5Vmsr3B1pbzXMwsCBVPQZ2Y193cIQPx00DXALq_ChAtKYN1MRqLzbT_jZKOMMEN6v2IK46a405dC21WhVH36xGNoKdV4ymrYtP4ygR9qAy/hien-nay-tai-nha-truyen-thong-cong-ty-tuyen-than-cua-ong-con-luu-giu-nhieu-hien-vat-trong-khai-thac-than-nhu-cuoc-xeng-thoi-ky-phap-thuoc-nhung-vat-dung-nay-phan-anh-dieu-kien-lao-dong-khac-nghiet-c-11zon.jpg.avif"></div><p align="center"><em>hien-nay-tai-nha-truyen-thong-cong-ty-tuyen-than-cua-ong-con-luu-giu-nhieu-hien-vat-trong-khai-thac-than-nhu-cuoc-xeng-thoi-ky-phap-thuoc-nhung-vat-dung-nay-phan-anh-dieu-kien-lao-dong-khac-nghiet-c-11zon.jpg</em></p>
 
 法国殖民统治时期使用的镐、铁锹等简陋采煤工具，现珍藏于越南国家煤炭矿产工业集团（TKV）翁门选煤公司传统展览馆。
 
@@ -932,7 +932,7 @@ Halong Sailing Festival 2026
 
 位于鸿基筛煤厂一带的37毫米高射炮阵地于1997年被列为国家级历史遗迹，见证了矿区工人一边坚持生产、一边战斗、保卫家乡的峥嵘岁月。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpyZaam-eYDO2J_WQfo7AN8ecTiu4mFV4_cgITw3Q_IDw/dsc09750-11zon.jpg.avif"></div><p align="center"><em>dsc09750-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXabeSUW1OZgoUj1uMchEjpyZaam-eYDO2J_WQfo7AN8ecTiu4mFV4_cgITw3Q_IDw/dsc09750-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>dsc09750-11zon.jpg</em></p>
 
 1959年胡志明主席与调奈煤矿干部、工人交谈的地方，如今已成为一处“红色地标”，时刻提醒当代矿工牢记主席的嘱托，传承和弘扬“纪律与同心”的优良传统。
 
@@ -976,7 +976,7 @@ Halong Sailing Festival 2026
 
 在最高点，花岗岩材质的1297号界碑巍然屹立，划定着国家界线。来到这里的游客不仅是为了观赏风景或纾解徒步攀登后的疲惫，更是为了亲手触摸界碑，在祖国边疆要塞留下具有神圣意义纪念意义的合影。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4z_arRgvqhnpS-mS4zKSgGyuFFf8AFUZU6sksxcq32vV9Uf8zwbhWuAhIeU7FIJhaIZSIHOF82yC3nSNPkbe8IXjvjZjEAwqlYW2Ml_GGdGIGUzV-exAO-i9vmbiy_sz3U/bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4z_arRgvqhnpS-mS4zKSgGyuFFf8AFUZU6sksxcq32vV9Uf8zwbhWuAhIeU7FIJhaIZSIHOF82yC3nSNPkbe8IXjvjZjEAwqlYW2Ml_GGdGIGUzV-exAO-i9vmbiy_sz3U/bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg.avif"></div><p align="center"><em>bqn_tl_7-khoanh-khac-check-in-ben-cot-moc-bien-gioi-1297-tren-dinh-nui-jpg-20261031.jpg</em></p>
 
 在山顶1297号边境界碑旁打卡的难忘瞬间。
 
@@ -1014,11 +1014,11 @@ Halong Sailing Festival 2026
 
 三索 坡道街角因色彩艳丽的三角梅花架而更添生机，过往行人和年轻人纷纷驻足，在花架旁拍照留念。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja5CE9BvI2IgPEtjORIl92GT/anh-2144.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>anh-2144.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja5CE9BvI2IgPEtjORIl92GT/anh-2144.jpg.avif"></div><p align="center"><em>anh-2144.jpg</em></p>
 
 下午4时起，水面上的阳光渐渐柔和，陆门两岸也随之迎来一天中由白昼转入傍晚的时光。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja7Tyh_0O7tOM3IItGAgEB-0/anh-8195.jpg.avif"></div><p align="center"><em>anh-8195.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja7Tyh_0O7tOM3IItGAgEB-0/anh-8195.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>anh-8195.jpg</em></p>
 
 晴空之下，拜寨桥、缆车系统和太阳摩天轮将海湾两岸连接起来，共同构成一道亮丽的风景。
 
@@ -1036,7 +1036,7 @@ Halong Sailing Festival 2026
 
 夕阳渐渐西沉，湾畔道路呈现出宁静清凉的氛围。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdssMmgZqDocMpggXNYTE3BzXseyo5EixEQqWyqbLc3s/11.jpg.avif"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdssMmgZqDocMpggXNYTE3BzXseyo5EixEQqWyqbLc3s/11.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11.jpg</em></p>
 
 当夕阳渐渐西沉，市民和游客仍流连于海湾之畔，悠闲漫步，静静欣赏一天中最后一抹温柔的阳光。
 
@@ -1078,7 +1078,7 @@ Halong Sailing Festival 2026
 
 除了在充氧水盆中游动的鲜鱼外，竹荚鱼、蓝圆鲹等成批捕捞的鱼类则铺上冰块，存放在专用塑料托盘中保鲜。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAv4Rp3MatsowTB5G1MHcppg1D5nr35NP9SEaNVs73FhUA/anh-9-dsc00862-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>anh-9-dsc00862-11zon.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXYZyyrrActuErYLcrr9-GAv4Rp3MatsowTB5G1MHcppg1D5nr35NP9SEaNVs73FhUA/anh-9-dsc00862-11zon.jpg.avif"></div><p align="center"><em>anh-9-dsc00862-11zon.jpg</em></p>
 
 整个夜间，商贩们始终忙碌在一盆盆鲜鱼旁，亲手用筐逐条挑选符合客户规格要求的鱼。
 
@@ -1350,7 +1350,7 @@ Halong Sailing Festival 2026
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
 
 钙麟国际集装箱码头一角。
 

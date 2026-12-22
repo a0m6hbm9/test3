@@ -54,7 +54,7 @@ Hwang Beonggik介绍说，荣州市每年接收约700名外国劳动者。他表
 
 加内什·库马尔·什雷斯塔中将在致辞中对越南人民军建军82周年表示热烈祝贺，并高度评价越南维和力量为履行联合国阿卜耶伊临时安全部队使命所作出的积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fk2kzlZlYllElLYalomau5/4-1429.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>4-1429.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fk2kzlZlYllElLYalomau5/4-1429.jpg.avif"></div><p align="center"><em>4-1429.jpg</em></p>
 
 与会代表在纪念典礼期间合影留念。（中孝 摄）
 
@@ -80,7 +80,7 @@ Hwang Beonggik介绍说，荣州市每年接收约700名外国劳动者。他表
 
 原越共中央政治局委员、原国会主席阮生雄，越共中央委员、政府党委副书记阮氏线，中央有关部委、行业与河内市代表，各协会、行业协会代表，以及近100名受表彰的优秀企业家和企业代表出席典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU36qbgNOmW9sTxt4Z_v_Gj8J-EiPuD2kk4_qeYTS7rkw/khenthuong2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>khenthuong2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU36qbgNOmW9sTxt4Z_v_Gj8J-EiPuD2kk4_qeYTS7rkw/khenthuong2.jpg.avif"></div><p align="center"><em>khenthuong2.jpg</em></p>
 
 河内市领导向企业和企业家颁发奖状。（图片来源：NT）
 
@@ -2132,7 +2132,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-21 22:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnS40K9zG68HkVQNiqrMfgrt3kFD0ZiqvIW1CfYLXJLIHw/px0a1634.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnS40K9zG68HkVQNiqrMfgrt3kFD0ZiqvIW1CfYLXJLIHw/px0a1634.jpg.webp"></div>
 
 据越通社报道，12月21日，越南外交部长黎怀忠在河内会见了前来辞行拜会的联合国驻越协调员宝琳·塔梅西斯（Pauline Tamesis）。
 
@@ -3006,7 +3006,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 此次参观行程的一大亮点是传统艺术体验与交流活动。各位代表了解了传统戏剧的化妆艺术，亲身体验绘制戏剧脸谱，并欣赏了具有代表性的传统戏剧选段。融合唱腔、表演、舞蹈和传统武术的精彩演出，展现了昔日武术之乡平定传统戏剧艺术的魅力。 e
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx/1512gl3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1512gl3.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKNdsuLEp5BHtuc3cw6LWU5TaMm9-8MFuLmCZwH9gdRjx/1512gl3.jpg.avif"></div><p align="center"><em>1512gl3.jpg</em></p>
 
 各位代表参观文化名人陶晋祠。
 
@@ -3198,7 +3198,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-11 18:26｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAENLQfdqn6dLDdJgLILaHiTTv7jcM_goL-l-i0ixLcC3gfMFiFnQHRCViOLD4qrhWttcfulH5QxIOWrig9NSu78pQ8L1NYltQ6DcQlbeXzIKSf6gkNFrwMQ2nFOuM-Bz7o/vnanet-potal-tra-viet-nam-cau-noi-van-hoa-tai-ngay-tra-quoc-te-o-unesco.jpg.webp"></div>
 
 越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
 

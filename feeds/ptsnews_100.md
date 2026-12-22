@@ -472,7 +472,7 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 
 除此之外，運動部也推出「數位榮譽證書」，並依每週上傳運動數據次數分為一般組與專業組單季累計通過審查週數達5週者可獲得銅級證書、7週為銀級、9週以上為金級。獲得證書的民眾，可憑證書進一步換取「做運動」、「看比賽」與「添裝備」等分級優惠。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305606/conversions/01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305606%2Fconversions%2F01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp&q=75"></div>
 
 
 ---
@@ -1038,7 +1038,7 @@ Phía Bộ Lao động cho biết dự kiến sẽ đệ trình các đề xuấ
 
 Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305552/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305552%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Tại nhà nghỉ núi Gia Minh, Đài Đông, tuyết đầu mùa đã rơi vào tối ngày 20/12. Chỉ sau nữa giờ, tuyết đã phủ dày khoảng 1cm. Sáng 21/12, khu vực núi có nắng trở lại, tuy nhiên lớp tuyết vẫn chưa tan.
 
@@ -1130,7 +1130,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305547/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305547%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เมื่อคืนวานนี้ (20 ธ.ค. 69) บริเวณที่พักบนเขาที่ทะเลสาบเจียหมิงหู เมืองไถตง มีหิมะแรกของฤดูหนาวตกลงมา โดยตกสะสมหนาถึง 1 เซนติเมตรในครึ่งชั่วโมง แม้เช้าวันรุ่งขึ้นจะมีแดดออกแล้ว แต่หิมะก็ยังไม่ละลาย
 
@@ -1146,7 +1146,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 เมื่อ 4 ปีก่อน ตำรวจไถหนาน 2 นาย ถูกนายหลินซิ่นอู๋ นักโทษแหกคุกขณะได้รับอนุญาตให้ไปใช้แรงงานนอกเรือนจำ สังหารขณะติดตามรถที่ถูกขโมย เบื้องต้นศาลชั้นต้นพิพากษาประหารชีวิต 2 กระทง แต่เมื่อวันศุกร์ที่ผ่านมา ศาลอุทธรณ์ไถหนานพิจารณาแล้วเห็นว่าเป็นผลจากภาวะติดสุรารุนแรงและเขายังมีโอกาสกลับคืนสู่สังคม จึงลดโทษเหลือจำคุกตลอดชีวิต ซึ่งจุดกระแสวิพากษ์วิจารณ์อย่างหนักในสังคม
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305546/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305546%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ==พี่สาวของเจ้าหน้าที่ตำรวจ ผู้เสียชีวิตขณะปฏิบัติหน้าที่ == อย่าปล่อยให้ชีวิตของตำรวจที่ปฏิบัติหน้าที่แนวหน้า ต้องแลกกับความหละหลวมของระบบอีกต่อไป
 
@@ -1166,7 +1166,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 เมื่อวันศุกร์ที่ผ่านมา พรรคก๊กมินตั๋งยื่นเรื่องขออนุมัติใช้จ่ายงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP แต่สุดท้ายก็ผ่านฉลุย หากขั้นตอนทุกอย่างราบรื่น คาดว่าจะเข้าบัญชีเร็วสุด 26 ม.ค. 2570 มีลุ้นได้ก่อนตรุษจีน
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305545/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305545%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เมื่อวันที่ 18 ธันวาคม พรรคก๊กมินตั๋งยื่นญัตติขออนุมัติงบ 2.357 แสนล้านเหรียญไต้หวัน เพื่อแจกเงิน 10,000 เหรียญไต้หวันให้ประชาชนถ้วนหน้า พร้อมดันเข้าสภาวาระที่ 2 ทันที ทำให้ต้องเปิดศึกโหวตกันอีกรอบ สุดท้ายมติผ่านความเห็นชอบด้วยคะแนนเสียง 45 เสียง ท่ามกลางเสียงค้านจากพรรค TPP และการไม่ร่วมโหวตของ สส. พรรค DPP ด้านรัฐบาลเร่งเดินหน้าดำเนินการเบิกจ่าย หากทุกอย่างราบรื่น คาดว่าเงินงวดแรกจะเข้าบัญชีเร็วสุดวันที่ 26 มกราคม 2570 พร้อมเปิดให้กดเงินสดผ่านตู้ ATM ในวันที่ 15 กุมภาพันธ์ และรับเงินสดหน้าเคาน์เตอร์ที่ทำการไปรษณีย์ในวันที่ 22 กุมภาพันธ์
 
@@ -1178,7 +1178,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 การประท้วงปัญหาค่าครองชีพในฝรั่งเศสยังคงยืดเยื้อ ประชาชนรวมตัวลงถนนอีกครั้งในช่วงสุดสัปดาห์สุดท้ายก่อนคริสต์มาส แม้รัฐจะระดมกำลังตำรวจและสั่งห้ามชุมนุมในย่านใจกลางหลายเมือง แต่ยังมีผู้ชุมนุมทะลุ 7 หมื่นคน ส่งผลกระทบต่อยอดขายช่วงเทศกาล และทำให้บรรยากาศในย่านการค้าตึงเครียด
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305544/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305544%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ตำรวจฝรั่งเศสใช้แก๊สน้ำตาสลายการชุมนุมในกรุงปารีส ท่ามกลางกลุ่มควันที่ปกคลุมถนน แม้ทางการประกาศห้ามเดินขบวนในย่านใจกลางเมืองล่วงหน้า แต่ยังมีผู้ประท้วงออกมาชุมนุม โดยบางพื้นที่เกิดการปะทะและทำลายทรัพย์สิน กระทรวงมหาดไทยฝรั่งเศสเปิดเผยสถิติเมื่อช่วงเย็นวันที่ 19 ธ.ค. ว่า มีผู้ร่วมชุมนุมทั่วประเทศราว 73,000 คน ในจำนวนนี้อยู่ในกรุงปารีส 5,500 คน ขณะที่รัฐบาลระดมกำลังตำรวจและทหารสารวัตร 70,000 นายดูแลความเรียบร้อย และมีผู้ถูกจับกุมทั่วประเทศมากกว่า 600 คน
 
@@ -1212,7 +1212,7 @@ Ormas majikan mendesak pemerintah untuk segera membentuk mekanisme tenaga pengga
 
 Massa udara dingin menurunkan salju di Gunung Hehuanshan kemarin sore. Hingga pagi ini pun, pengunjung terus berdatangan untuk berburu salju. Menjelang malam, Stasiun Pengamat Cuaca Gunung Yushan melaporkan adanya presipitasi beku, sementara salju pertama tahun ini juga turun di Danau Jiaming Taitung.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305542/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305542%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Tanggal 20 malam, Pondok Danau Jiaming, Taitung diguyur salju pertama yang mencapai ketebalan satu sentimeter dalam setengah jam. Meski matahari bersinar tanggal 21 pagi, salju tetap belum mencair.
 
@@ -1228,7 +1228,7 @@ Hujan yang disertai graupel turun di Pondok Songxue Gunung Hehuanshan tanggal 20
 
 Empat tahun silam, dua aparat kepolisian mati dibunuh narapidana bernama Lin Hsin-wu yang kabur dari rumah tahanan di Tainan. Dalam sidang tingkat pertama, Lin dijatuhi hukuman mati. Namun, dalam sidang banding Jumat lalu, Pengadilan Tinggi Cabang Tainan mengubah vonis tersangka menjadi hukuman penjara seumur hidup atas pertimbangan bahwa ia mengalami gangguan penggunaan alkohol parah dan kemungkinan rehabilitasi sosial di masa mendatang. Hal ini pun memicu amarah publik.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305541/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305541%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ==Tu Yi-ting // Kakak kedua almarhum polisi== Jangan lagi biarkan nyawa polisi yang bertugas di garis depan Menjadi korban untuk menutupi kelemahan dan kelalaian hukum
 
@@ -1266,7 +1266,7 @@ Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menc
 
 2022年逃犯林信吾殺害警員凃明誠、曹瑞傑，致兩人殉職，2023年一審判處死刑，日前二審則改判無期徒刑，台南高分檢今（21）日提起第三審上訴。此案一、二審對被告是否「可教化」做出不同判斷，且「重度酒精使用障礙症」是否能作為免死的依據，引發爭論。全案始末與判決理由究竟為何？
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-cover_lg.webp&q=75"></div>
 
 2022年8月，外役監逃犯林信吾持彈簧刀砍殺查緝贓車的員警凃明誠、曹瑞傑，兩人皆傷重不治殉職。該案於2023年 一審判決林信吾死刑 ，時隔逾2年， 二審於18日撤銷原判決 ，並改判無期徒刑，引發社會譁然；21日台南高分檢聲明，認為原判決事實認定與法律適用有違背法令之處，上訴三審。
 
@@ -1278,7 +1278,7 @@ Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menc
 
 林信吾隨即展開逃亡，經警方圍捕，隔日清晨4時多在新竹落網，逃亡17個小時。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305535/conversions/01MABWH9MVMZFWJ8M92853ST1X-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>林信吾落網（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305535%2Fconversions%2F01MABWH9MVMZFWJ8M92853ST1X-webp.webp&q=75"></div><p align="center"><em>林信吾落網（圖／資料照）</em></p>
 
 法院認為，雖林信吾有酒精使用障礙症，但犯案時辨識能力及意志行為控制與一般人無異，逃亡時也未有酒醉的現象，並無刑法減刑的適用。法院也認為，林信吾自購買刀時即預設要與他人一決生死，且依其犯案情節，均可認定被告殺害手段實屬「情節最重大之罪」。
 
@@ -1846,7 +1846,7 @@ Konfederasi Umum Buruh (CGT) mendesak pemerintah memperkuat layanan publik, menc
 
 2026年亞洲青年暨青少年射箭錦標賽，台灣小將接連2天傳出佳績，昨（19）日反曲弓U21混雙決賽，台灣組合劉泰宇、風佑築拿下金牌，20歲的風佑築更締造連續2屆亞青混雙摘金紀錄。今日複合弓U21男團決賽，台灣的林翰霆、顏子翔、高誠恩，聯手以總分203比194逆轉勝印度，勇奪金牌。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305466/conversions/VhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305466%2Fconversions%2FVhqSkfP7fR8qVudvhfPgvj6qusrUgYb6p5LVFJHB-cover_lg.webp&q=75"></div>
 
 台灣小將接連射出10分箭，雖然分數暫時落後，但反攻追分的氣勢已經揚起，不過印度隊也不是省油的燈，分數持續拉鋸。
 

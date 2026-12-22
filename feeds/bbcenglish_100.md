@@ -1,24 +1,16 @@
 ### Sixth man jailed for sexual abuse of Joanne Young
 
-*2026-12-22 11:03*
+*2026-12-22 11:20*
 
 Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
 
 
 ---
-### Rape charity 'inundated' with calls after Joanne Young case
+### Cases like Joanne Young 'more common than previously thought', rape charity says
 
-*2026-12-22 10:49*
+*2026-12-22 11:15*
 
 Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
-
-
----
-### US Congress passes AI chip export restrictions in wake of Nvidia scandal
-
-*2026-12-22 06:54*
-
-China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
 
 
 ---
@@ -38,11 +30,27 @@ Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose
 
 
 ---
+### US Congress passes AI chip export restrictions in wake of Nvidia scandal
+
+*2026-12-22 06:54*
+
+China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+
+
+---
 ### Inside the benefits hotspot where young people are fighting to escape joblessness
 
 *2026-12-22 06:00*
 
 As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+
+
+---
+### Watch: Winter solstice sunrise celebrations at Stonehenge
+
+*2026-12-22 10:03*
+
+There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
 
 
 ---
@@ -59,14 +67,6 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 *2026-12-22 00:08*
 
 Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-
-
----
-### Thousands watch winter solstice Stonehenge sunrise
-
-*2026-12-22 09:39*
-
-The first sunrise after the shortest day of the year was met with cheering crowds and druid ceremonies.
 
 
 ---

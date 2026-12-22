@@ -1,3 +1,81 @@
+### 雪州贸消局严打侵犯版权 今年充公物品逾285万
+
+*2026-12-22 11:46｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/63e56f81673764c9345969a2e5656d73.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州贸消局严打侵犯版权 今年充公物品逾285万</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea4789a0534681f71a3a2686ba78622d.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南22日讯）雪兰莪州国内贸易及生活成本局（KPDN）今年在1987年版权法令下，展开执法行动，查获总值超过285万令吉的物品。
+
+该局今日发文告指出，今年执法人员共展开32次检查行动，成功查获29宗违法案件，其中包括一宗在电影院内未经授权录制电影的案件。
+
+“充公物品总值285万7592令吉，反映贸消部持续致力打击侵犯版权活动，并维护作品版权持有人及国家创意产业的权益。”
+
+“这项执法成果也证明，贸消部持续高度重视版权保护工作，并通过检查、监督、侦查违法行为及持续执法等方式，加强版权保护。”
+
+雪州内贸局表示，配合学校假期，当局昨日（21日）在9个电影放映厅展开特别行动，以侦查未经授权录制电影的违法活动。
+
+有关行动从上午10时持续至下午5时，共出动17名执法人员，并获得电影院业者及管理层配合。
+
+“在电影院内非法录制电影是一项严重的问题，因为有关行为可能损害版权所有人的权利与利益。”
+
+“此外，这类行为也会对本地电影业，以及艺术与创意工作者，带来负面影响。”
+
+此外，该部也提醒民众，购买电影票并不代表观众有权在未经版权所有人授权的情况下，录制、复制、传播或重新播放电影内容。
+
+“根据1987年版权法令第43A（1）条文，任何人在电影放映厅内录制整部电影或部分内容，一旦罪成，可被判罚款1万至10万令吉，或监禁最高5年，或两者兼施。”
+
+“至于根据同一法令第43A（2）条文，任何企图犯下上述罪行者若罪成，可被判罚款5000至5万令吉，或监禁最高一年，或两者兼施。”
+
+与此同时，当局也呼吁民众尊重版权、支持本地艺术工作者的作品，并积极举报任何违反版权法令的行为。
+
+民众可通过WhatsApp（019-848 8000）、热线（1-800-886-800）、电邮（e-aduan@kpdn.gov.my），或Ez ADU KPDN手机应用程序，提出投诉。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/d0239e783a156bb3daf503ae689f2707.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>疑非法转售1公斤包装食油 雪内贸局捣破违规商家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/8b6cbbff5b2b81b291e918b4c1735194.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州KPDN检查挤压玩具贩售商 开4罚单惩处未标价者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/7ec9c6e5e2be66fec16f1c9b36a5f156.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>內贸局突袭史里肯邦安一店 起获疑仿冒护肤品</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/5b29db192ed44b1b21c241d95cd1e8dc.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>eCOSS系统除名179公司 违反补贴包装食用油规定</em></p>
+
+標籤：KPDN、版权、执法行动
+
+
+---
+### 印尼今午发生5级地震 未构成海啸威胁
+
+*2026-12-22 11:20｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f23a6b9d01679a8f80a9c73ac5f37fd0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼今午发生5级地震 未构成海啸威胁</em></p>
+
+（莎阿南22日讯）印尼巽他海峡今日下午发生5级地震，所幸未对我国构成海啸威胁。
+
+马来西亚气象局今日透过脸书发文指出，今日下午5时06分发生的地震，位于南纬6.3度、东经104.2度，距离印尼班达楠榜西南方159公里处.
+
+气象局指出，这起地震震源深度约79公里。
+
+当局也表示，此次地震不会对马来西亚构成海啸威胁。
+
+印尼马鲁古群岛强震 7.2级地震未引发海啸
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/171bc573bc2c3621ab2f7773e024980e.webp?w=1200&ssl=1&quality=75"></div>
+
+印尼多海域料掀4公尺巨浪 峇厘岛周边也受影响
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/10/5b1410eec74f26c6f41afe8a9375e89e.jpg?w=1200&ssl=1&quality=75"></div>
+
+印尼班达海今午地震 大马气象局：无海啸威胁
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/cb2c63d8d8ff9267e119647cf5623d80.png?w=1200&ssl=1&quality=75"></div>
+
+印尼东部发生6.3级地震 峇厘岛等数岛屿有震感
+
+標籤：印尼、地震、海啸
+
+
+---
 ### 巴生明日起迎新一波大涨潮 最高水位达5.1米
 
 *2026-12-22 11:12｜雪兰莪媒体团队*
@@ -24,13 +102,13 @@
 
 27/12（星期日）8.07am〰️4.9米 & 8.45pm〰️5.0米
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Ffec35b61f58177b0936527a230f3ca3d.png&q=75"></div><p align="center"><em>专家预警：满月叠加豪雨 恐引发复合型洪灾</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/fec35b61f58177b0936527a230f3ca3d.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家预警：满月叠加豪雨 恐引发复合型洪灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc2ff1984737cb14d7e6a8aab7d32ab72.jpg&q=75"></div><p align="center"><em>巴生水灾热点减至13处 当局加强清沟防范大涨潮</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c2ff1984737cb14d7e6a8aab7d32ab72.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴生水灾热点减至13处 当局加强清沟防范大涨潮</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe19d52bad688ec1430f4a5a63c99ab55.jpg&q=75"></div><p align="center"><em>大涨潮24日来袭 雪州加强监控35个沿海高风险区</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e19d52bad688ec1430f4a5a63c99ab55.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大涨潮24日来袭 雪州加强监控35个沿海高风险区</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8918e871738e2d6546727b969aca9d2f.jpg&q=75"></div><p align="center"><em>沙白安南防潮堤加固见效 11月大涨潮成功挡水</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8918e871738e2d6546727b969aca9d2f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙白安南防潮堤加固见效 11月大涨潮成功挡水</em></p>
 
 標籤：大涨潮、巴生县土地局、巴生
 
@@ -88,13 +166,13 @@
 
 阿米鲁丁与拿汀斯里玛斯迪雅娜结婚，两人育有6名孩子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e4c1d3fa730c6b7452b96d4e78d2eff0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛夫丁促巫统退出雪州政府 辞去所有政治委任官职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div><p align="center"><em>赛夫丁促巫统退出雪州政府 辞去所有政治委任官职</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c979b0b670cdcb0cfd61d43d92648da0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4305656f5004cb74b1b8b1963d996698.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4305656f5004cb74b1b8b1963d996698.jpg&q=75"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
 
 標籤：阿米鲁丁、雪州大臣、首相署部长
 
@@ -186,7 +264,7 @@
 
 法庭最终批准三名被告各以4500令吉及一名担保人保外候审，并将案件定于明年2月19日过堂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>拳殴踩踏腹背及石头敲头 4岁男童疑遭继父虐打致死</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>拳殴踩踏腹背及石头敲头 4岁男童疑遭继父虐打致死</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/6d8a133cd47306ea1893a5bd4d5e2a7a.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>疑勒毙弟弟 男子延扣7天助查</em></p>
 
@@ -230,7 +308,7 @@
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ad7e79d5ac566953cb1fcdde2fa45c76.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e4c1d3fa730c6b7452b96d4e78d2eff0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
 標籤：首相、安华、国阵总辞
 
@@ -240,7 +318,7 @@
 
 *2026-12-22 10:05｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75"></div><p align="center"><em>雷雨延续至晚上9时 全国6州属局部地区受影响</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雷雨延续至晚上9时 全国6州属局部地区受影响</em></p>
 
 马来西亚气象局预测全国6个州属包括雪兰莪、吉隆坡和布城，将继续迎来雷雨天气至今日晚上9时。
 
@@ -264,9 +342,9 @@
 
 气象局发雷雨预告 雪州沙白安南等4州受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/443809559236872b0fdd03c6bae53fdd.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/01396a5312e4d2a344fa7774ed725a48.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
 
 標籤：天气预报、气象局、雷暴
 
@@ -332,7 +410,7 @@
 
 安华指出，部分国阵部长及副部长已向国家元首苏丹依布拉欣陛下表明，愿意继续在政府中服务。因此，陛下谕令，待正式辞呈提呈后再作定夺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F334b8e55d248d9100b8515410692daeb.png&q=75"></div><p align="center"><em>巫统最高理事会拍板 维持退出团结政府拒认内阁改组</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/334b8e55d248d9100b8515410692daeb.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统最高理事会拍板 维持退出团结政府拒认内阁改组</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/6f828a9fa01a142ec436cd3a2bf375cc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：若经济进一步恶化 不排除考虑削减部长薪资</em></p>
 
@@ -366,7 +444,7 @@
 
 益山慈悯市集今移师4地点 附近居民切勿错过
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F443e3c528fc3d7a6e8e764cb6f0cd37f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/443e3c528fc3d7a6e8e764cb6f0cd37f.jpg?w=1200&ssl=1&quality=75"></div>
 
 不必一早赶巴刹！慈悯市集明雪州4地点开市
 
@@ -494,7 +572,7 @@ MPAJ今日透过脸书发文指出，有关社媒流传该大道斜坡状况的�
 
 部分厂家非法倾倒垃圾 李文彬：就指定承包商制安排对话会
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e995137b931e5deb79d82875c672e1ea.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe995137b931e5deb79d82875c672e1ea.jpg&q=75"></div>
 
 工业区垃圾新制影响执照更新 游佳豪促MPAJ暂缓寻双赢方案
 
@@ -548,7 +626,7 @@ MPAJ今日透过脸书发文指出，有关社媒流传该大道斜坡状况的�
 
 *2026-12-22 08:28｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>气象局发雷雨预告 雪州沙白安南等4州受影响</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/443809559236872b0fdd03c6bae53fdd.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>气象局发雷雨预告 雪州沙白安南等4州受影响</em></p>
 
 （莎阿南22日讯）雷雨来袭！全国4个州属包括雪兰莪，预计将迎来雷雨天气，直至今日晚上8时。
 
@@ -560,15 +638,15 @@ MPAJ今日透过脸书发文指出，有关社媒流传该大道斜坡状况的�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0ec391ce5b1c82ac56415ec6977f3365.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/01396a5312e4d2a344fa7774ed725a48.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
 
 雪州8县料雷雨至7pm 民众受促做好防范
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F0daa8290a091ccbc711eae13821563bf.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0daa8290a091ccbc711eae13821563bf.png?w=1200&ssl=1&quality=75"></div>
 
 雪州3县区雷雨预警至傍晚6时 气象局促民众留意最新天气资讯
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fca3117b463b348ca90ddef06928a4dcc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ca3117b463b348ca90ddef06928a4dcc.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：雷雨、天气预报、气象局
 
@@ -602,7 +680,7 @@ MPAJ今日透过脸书发文指出，有关社媒流传该大道斜坡状况的�
 
 她也向法庭透露，自己有精神健康问题，并持有残疾人士（OKU）卡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>涉冒用他人身份假扮医生 女子应征诊所职位被捕</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒用他人身份假扮医生 女子应征诊所职位被捕</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/e94b33c93f394973cb45c505248dccb8.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>反复胃痛别轻视 医生警告“自我诊断”或延误肠癌治疗</em></p>
 
@@ -746,11 +824,11 @@ PTGS合规与执法组首席助理主任诺妮亚妮指出，当局于本月17�
 
 国阵30议员撤回支持 安华仍握126席简单多数
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/02/b5bfa5381d95eb2bb9887605029f8ef4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F02%2Fb5bfa5381d95eb2bb9887605029f8ef4.jpg&q=75"></div>
 
 巫统国阵撤回对安华支持 国阵部长副部长一致辞职
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/828a2bad84f198ac00d3abd9ae445a1a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div>
 
 218名议员中获126人支持 安华：行政事务照常运作
 
@@ -830,9 +908,9 @@ PTGS合规与执法组首席助理主任诺妮亚妮指出，当局于本月17�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>经营模式令人起疑 警方证实昨查涉案金店</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
 
 標籤：金店、AMLA、录口供
 
@@ -898,7 +976,7 @@ PTGS合规与执法组首席助理主任诺妮亚妮指出，当局于本月17�
 
 槟城霹雳路商店前斗殴 警起获铁棒椅子头盔捕3人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75"></div>
 
 推槟城港口私人5G试点计划 张念群冀扩大工业领域应用
 
@@ -1021,44 +1099,6 @@ PTGS合规与执法组首席助理主任诺妮亚妮指出，当局于本月17�
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/94762e883684b50ad78d4be202b1ad75.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际冲突加剧骇客攻击风险 张念群促各机构加强网安审计</em></p>
 
 標籤：骇客、警方、银行户头
-
-
----
-### 旺罗斯迪辞去MPUPK特别顾问职
-
-*2026-12-22 05:57｜马新社*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/11/41c821a0aab2370f387135d658b36553.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>旺罗斯迪辞去MPUPK特别顾问职</em></p>
-
-（北根22日讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
-
-他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
-
-“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
-
-他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
-
-旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
-
-巫统主席拿督斯里阿末扎希博士昨晚指出，巫统接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
-
-国阵正副部长去留未定 安华指示现任部长继续履职
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bb169f188fdb8f0dc4fa130fc5a120a5.webp?w=1200&ssl=1&quality=75"></div>
-
-巫统最高理事会拍板 维持退出团结政府拒认内阁改组
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F334b8e55d248d9100b8515410692daeb.png&q=75"></div>
-
-巫统丹州主席阿末嘉兹兰 辞FELCRA主席职即日生效
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/03/2157c89998a6ebb37b387f4454565ebb.jpg?w=1200&ssl=1&quality=75"></div>
-
-赛夫丁促巫统退出雪州政府 辞去所有政治委任官职
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：巫统、旺罗斯迪、国阵总辞
 
 
 ---
@@ -1256,7 +1296,7 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 
 商铺失火波及毗邻民宅 MPAJ：若发现违例行为必对付
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fbf015fd6e7408fd5423b4f4f3a2e1716.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/bf015fd6e7408fd5423b4f4f3a2e1716.webp?w=1200&ssl=1&quality=75"></div>
 
 標籤：MPAJ、班登、匹克球
 
@@ -1306,7 +1346,7 @@ KDEBWM希望通过这项行动，确保商业区的环境持续保持清洁，�
 
 博特拉商学院工商管理硕士课程主任阿末拉兹曼指出，有轨电车可补充现有铁道网络，连接住宅区与主要车站，解决居民从住家前往车站，以及从车站抵达最终目的地的首末一里路接驳难题。
 
-他接受《当今雪州》访问时表示，提供有轨电车服务，不仅能让居民更便捷地出行，也有助于缓解当前严重的交通拥堵问题。
+他接受《雪兰莪媒体》访问时表示，提供有轨电车服务，不仅能让居民更便捷地出行，也有助于缓解当前严重的交通拥堵问题。
 
 他强调，完善住宅区与车站之间的交通连接，是提升公共交通实用性的关键，也能减少民众对私家车的依赖。
 
@@ -1450,7 +1490,7 @@ MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/bc9779487b651adf07e0f570bedb57b0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉罗兴亚难民罪案199宗 雪州全国居首占近三成</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Faa5c6e7e7bfc9f357dbab7bddb75f590.webp&q=75"></div><p align="center"><em>警民携手防罪 雪州今年罪案率下降</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>警民携手防罪 雪州今年罪案率下降</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/cfa0d20560d20301385f9c304480c49f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李健聪夜骑参与摩托巡逻 关注八打灵社区治安</em></p>
 
@@ -1492,11 +1532,11 @@ MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f093ec19ab8ce109d5187a8a023ee78.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe4c1d3fa730c6b7452b96d4e78d2eff0.jpg&q=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e4c1d3fa730c6b7452b96d4e78d2eff0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：新任大臣受委后 才调阿米鲁丁上京</em></p>
 
 赛夫丁促巫统退出雪州政府 辞去所有政治委任官职
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F3386c62297ac991640771403a05b6daf.jpg&q=75"></div>
 
 標籤：阿米鲁丁、大臣、行政运作
 
@@ -1589,54 +1629,6 @@ MBSJ取缔怡观园违例食肆 发7张通知书充公桌椅
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/51ce7a27c6a182a96902f0550db587da.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州弃婴案居全国之冠 政府应加速设婴儿保护舱</em></p>
 
 標籤：BINGKAS 3.0、弱势群体、谢安宝
-
-
----
-### 莎阿南上城租金争议 PKNS：商贩享3个月租金豁免
-
-*2026-12-22 01:54｜雪兰莪媒体团队*
-
-PKNS斥资5000万令吉兴建新莎阿南上城及单亲妈妈大厦，提供3个月租金豁免并承担营运差额，同时推行创业发展计划，惟商贩仍忧租金上涨。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3945ef935ed5577d1791734da37c32fb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莎阿南上城租金争议 PKNS：商贩享3个月租金豁免</em></p>
-
-（莎阿南22日讯）雪兰莪州发展机构（PKNS）斥资5000万令吉兴建新莎阿南上城（Uptown Shah Alam）及单亲妈妈大厦，持续为小商贩创造发展空间与创业机会，提升民众的社会经济地位。
-
-该机构发表文告指出，这项发展计划是其企业社会责任（CSR）的一部分，旨在为小商贩提供现代化、舒适且有利于经营的商业环境。
-
-文告解释，为减轻小商贩的负担，商业单位租金已设定在合理水平，但目前的租金收入仍不足以支付整个建筑群的营运与维护费用。
-
-雪州发展机构将继续承担相关差额，作为履行企业社会责任、扶持本地企业家的一项举措。
-
-此外，该机构也提供3个月的租金豁免，以减轻商贩在筹备开业及迁入新单位期间的财务压力。
-
-文告指出，充足的租金收入是确保建筑物获得妥善维护的关键，有助于维持设施品质，打造舒适且具吸引力的环境，为商贩和访客带来长期利益。
-
-雪州发展机构强调，其愿景不仅是提供经商空间，也包括推行创业发展计划，协助商贩提升经营能力与竞争力，并培育符合当前市场需求、持续进步的创业文化。
-
-莎阿南上城 将成为小商贩稳固生意基础、提升创业能力的起步平台。该机构希望，商贩能在3至4年内将业务拓展至更高层次，进而入驻其旗下其他商业产业，包括雪州发展机构大厦（Kompleks PKNS）、Datum Jelatek购物中心及万宜EVO Mall。
-
-该机构认为，这种发展模式也能为新一批小商贩腾出空间，让他们在莎阿南上城开启创业之路，确保创业机会持续涌现。
-
-文告表示，这项倡议的成功，将以小商贩能否成长为成功、具竞争力且自立的企业家为衡量标准，从而建立可持续的创业生态系统，提升社区经济水平。
-
-《当今雪州》早前报道，莎阿南上城的小商贩对租金上涨表达担忧，并希望雪州发展机构持续策划活动，吸引人流前往他们即将迁入的新地点——和睦市集（Pasar Muhibah）。
-
-莎阿南上城商贩公会主席 哈山诺鲁丁 表示，这些举措至关重要，既能协助商贩恢复自冠病疫情以来受影响的收入，也有助于他们应对线上生意的竞争。
-
-峇都知甲区州议员 丹尼尔 则促请雪州发展机构重新检讨莎阿南上城的租金结构，避免加重小商贩的经济负担。
-
-他说，机构应重新评估各类商业单位的建议租金，并将商贩须承担的其他开销纳入考量，包括店铺押金、水电费及装修费用。
-
-他指出，目前用作参考的其他商业地点中，旺沙美拉华蒂翠湖园（Danau Kota）的租金约为200至300令吉，Aneka Walk则为每平方尺5令吉。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6b37d4408801f463179171b3d6d3a741.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上城商贩望PKNS办活动引客 维持合理租金助渡难关</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/100dc4b78240116db8ce7309e94b6eb0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莎阿南上城新商场租金引忧虑 丹尼尔促PKNS重新检讨</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/72dad1cbe00140e1a3205519bea9ec47.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>莎阿南上城商业综合体 料今年第三季竣工启用</em></p>
-
-標籤：莎阿南上城、PKNS、租金
 
 
 ---

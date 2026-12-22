@@ -472,7 +472,7 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 
 除此之外，運動部也推出「數位榮譽證書」，並依每週上傳運動數據次數分為一般組與專業組單季累計通過審查週數達5週者可獲得銅級證書、7週為銀級、9週以上為金級。獲得證書的民眾，可憑證書進一步換取「做運動」、「看比賽」與「添裝備」等分級優惠。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305606/conversions/01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305606%2Fconversions%2F01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp&q=75"></div>
 
 
 ---
@@ -1038,7 +1038,7 @@ Phía Bộ Lao động cho biết dự kiến sẽ đệ trình các đề xuấ
 
 Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305552/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305552%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Tại nhà nghỉ núi Gia Minh, Đài Đông, tuyết đầu mùa đã rơi vào tối ngày 20/12. Chỉ sau nữa giờ, tuyết đã phủ dày khoảng 1cm. Sáng 21/12, khu vực núi có nắng trở lại, tuy nhiên lớp tuyết vẫn chưa tan.
 
@@ -1130,7 +1130,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305547/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305547%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เมื่อคืนวานนี้ (20 ธ.ค. 69) บริเวณที่พักบนเขาที่ทะเลสาบเจียหมิงหู เมืองไถตง มีหิมะแรกของฤดูหนาวตกลงมา โดยตกสะสมหนาถึง 1 เซนติเมตรในครึ่งชั่วโมง แม้เช้าวันรุ่งขึ้นจะมีแดดออกแล้ว แต่หิมะก็ยังไม่ละลาย
 

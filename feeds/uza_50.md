@@ -572,6 +572,6 @@
 
 在乌兹别克斯坦共和国旅游委员会与我国驻巴基斯坦大使馆合作下，为在国外广泛宣传乌兹别克斯坦旅游潜力，正在组织巴基斯坦纳格什班迪教团领袖和大型学者对我国进行考察访问。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/01/23/15/32/VBwo6gjEvlV1BXyPuda5sw5bdS5YNpB5_low.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/01/23/15/32/VBwo6gjEvlV1BXyPuda5sw5bdS5YNpB5_low.png?w=800&ssl=1&quality=70"></div>
 
 2025年乌兹别克斯坦和巴基斯坦之间的旅游互访量将大幅增长

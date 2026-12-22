@@ -1,3 +1,37 @@
+### 汽车藏逾500条漏税香烟 马国司机兀兰关卡被捕
+
+*2026-12-22 19:01｜8world*
+
+摘要：移民与关卡局本月9日在兀兰关卡破获一起走私漏税香烟案，起获超过500条漏税香烟。
+
+漏税香烟藏在一辆马来西亚注册汽车的后车厢，以及驾驶座、副驾驶座和后排座位的脚垫下。
+
+50岁马来西亚籍男司机被捕，并连同起获的漏税香烟移交新加坡关税局进一步调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/939781599_1721716272875188_66563021538110792_n.jpeg?w=800&ssl=1&quality=75"></div>
+
+一辆马来西亚注册汽车的后车厢和座位脚垫下藏有超过500条漏税香烟。（图：Facebook/移民与关卡局）
+
+移民与关卡局人员在兀兰关卡破获一起走私漏税香烟案，从一辆马来西亚注册的汽车的后车厢和座位脚垫下搜出超过500条漏税香烟，一名50岁马来西亚籍男司机被捕。
+
+移民与关卡局今天（22日）在Facebook发文说，案件发生在这个月9日。
+
+当时，移民与关卡局搜查与检查人员指示涉事汽车接受进一步检查，随后在汽车后车厢以及驾驶座、副驾驶座和后排座位的脚垫下，发现藏匿的漏税香烟。
+
+涉案司机随后被捕，并连同起获的漏税香烟移交新加坡关税局进一步调查。
+
+duty unpaid cigarettes
+
+Woodlands checkpoint
+
+標籤：漏税香烟、duty unpaid cigarettes、兀兰关卡、Woodlands checkpoint
+
+
+---
 ### 行动党重申支持安华政府 陆兆福：巫统退出又来怪行动党
 
 *2026-12-22 18:29｜8world*
@@ -150,32 +184,6 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 女子12次冒用双胞胎姐妹护照通关 判监两年三个月
-
-*2026-12-22 18:12｜8world*
-
-摘要：一名22岁女子遗失护照后，12次冒用双胞胎姐妹的护照通关，最终因涉及毒品罪行，在兀兰关卡被捕而东窗事发。
-
-女子在兀兰关卡因涉及毒品罪行被捕，冒用护照的罪行随之曝光，被判监约两年三个月。
-
-移民与关卡局将逐步推出自动化乘客通关系统，加强识别冒用他人身份者及伪造证件的能力。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-1145472551.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-本地一名女子遗失自己的护照后，先后12次冒用双胞胎姐妹的护照出入境，直到因涉及毒品罪行在兀兰关卡被捕，才东窗事发。 22岁的新加坡籍女子Arwen Ooi今天（22日）被判坐牢约两年三个月。她承认四项抵触《护照法令》的冒用他人护照通关罪，以及一项吸食冰毒的控状，另有九项控状由法官下判时一并考虑。 据亚洲新闻台CNA报道，案情显示，被告去年12月遗失护照，后来想前往马来西亚，便在双胞胎姐妹Eowyn Ooi不知情的情况下，擅自取用对方的护照出国。 由于两人共用一个房间，被告知道对方的护照收在哪里。 今年2月11日，被告乘车经过兀兰关卡前往马来西亚，并出示姐妹的护照通关。当关卡人员叫出姐妹的名字时，被告也应声，顺利获准离境。 被告当天早上返回我国时，再次冒用姐妹的护照通关。此后，她又十次冒用对方的护照。 被告通过即时通讯软件Telegram联系私召车司机，乘车往返新马，如此一来她不需要提供生物识别信息。
-
-今年4月15日，被告经兀兰关卡入境时，再次出示姐妹的护照。不料，中央肃毒局人员在兀兰关卡截查她乘坐的汽车，并因毒品相关罪行将她逮捕。 被告的尿液样本对冰毒呈阳性反应。她随后被还押在戒毒所接受医疗观察，再因涉及出入境罪行，被移民与关卡局拘留。 吸食冰毒的罪名一旦成立，可被判坐牢一年至十年、罚款2万元，或两者兼施。 冒用他人护照通关的罪名一旦成立，则可被判坐牢最长十年、罚款最高1万元，或两者兼施。
-
-移民与关卡局今年5月宣布，将逐步推出自动化乘客通关系统。这可能是全球首个可让同车多名乘客自动通关的系统。 有关系统的通道配备防伪技术及多模式生物识别验证技术，以加强当局识别冒用他人身份者和伪造证件的能力。 本地上个月也发生类似案件。本地一名男子因冒用双胞胎兄弟的护照离境，以及涉及其他滥用电脑罪行，被判坐牢超过一年。
-
-標籤：护照、passport、冒用、判监
-
-
----
 ### 安华斥责国阵违背承诺 未支持团结政府完成五年任期
 
 *2026-12-22 18:09｜8world*
@@ -223,6 +231,32 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/johan.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
+
+
+---
+### 女子12次冒用双胞胎姐妹护照通关 判监两年三个月
+
+*2026-12-22 18:12｜8world*
+
+摘要：一名22岁女子遗失护照后，12次冒用双胞胎姐妹的护照通关，最终因涉及毒品罪行，在兀兰关卡被捕而东窗事发。
+
+女子在兀兰关卡因涉及毒品罪行被捕，冒用护照的罪行随之曝光，被判监约两年三个月。
+
+移民与关卡局将逐步推出自动化乘客通关系统，加强识别冒用他人身份者及伪造证件的能力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-1145472551.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+本地一名女子遗失自己的护照后，先后12次冒用双胞胎姐妹的护照出入境，直到因涉及毒品罪行在兀兰关卡被捕，才东窗事发。 22岁的新加坡籍女子Arwen Ooi今天（22日）被判坐牢约两年三个月。她承认四项抵触《护照法令》的冒用他人护照通关罪，以及一项吸食冰毒的控状，另有九项控状由法官下判时一并考虑。 据亚洲新闻台CNA报道，案情显示，被告去年12月遗失护照，后来想前往马来西亚，便在双胞胎姐妹Eowyn Ooi不知情的情况下，擅自取用对方的护照出国。 由于两人共用一个房间，被告知道对方的护照收在哪里。 今年2月11日，被告乘车经过兀兰关卡前往马来西亚，并出示姐妹的护照通关。当关卡人员叫出姐妹的名字时，被告也应声，顺利获准离境。 被告当天早上返回我国时，再次冒用姐妹的护照通关。此后，她又十次冒用对方的护照。 被告通过即时通讯软件Telegram联系私召车司机，乘车往返新马，如此一来她不需要提供生物识别信息。
+
+今年4月15日，被告经兀兰关卡入境时，再次出示姐妹的护照。不料，中央肃毒局人员在兀兰关卡截查她乘坐的汽车，并因毒品相关罪行将她逮捕。 被告的尿液样本对冰毒呈阳性反应。她随后被还押在戒毒所接受医疗观察，再因涉及出入境罪行，被移民与关卡局拘留。 吸食冰毒的罪名一旦成立，可被判坐牢一年至十年、罚款2万元，或两者兼施。 冒用他人护照通关的罪名一旦成立，则可被判坐牢最长十年、罚款最高1万元，或两者兼施。
+
+移民与关卡局今年5月宣布，将逐步推出自动化乘客通关系统。这可能是全球首个可让同车多名乘客自动通关的系统。 有关系统的通道配备防伪技术及多模式生物识别验证技术，以加强当局识别冒用他人身份者和伪造证件的能力。 本地上个月也发生类似案件。本地一名男子因冒用双胞胎兄弟的护照离境，以及涉及其他滥用电脑罪行，被判坐牢超过一年。
+
+標籤：护照、passport、冒用、判监
 
 
 ---
@@ -388,69 +422,41 @@ Johor Bahru-Singapore Rapid Transit System
 
 
 ---
-### 印尼部署近14万6000名安保人员 确保圣诞元旦庆祝活动顺利进行
+### Grab明年起调高平台与合作伙伴费 召车及配送服务均上涨
 
-*2026-12-22 17:20｜8world*
+*2026-12-22 18:32｜8world*
 
-摘要：印尼警方23日起至下月3日展开圣诞和元旦安保行动，全国部署近14万5900名人员。
+摘要：召车及配送平台Grab将从下个星期五起调高平台与合作伙伴费，其中召车服务的费用将增加0.20元，配送服务则增加0.10元。
 
-行动覆盖3万2800多座教堂、4500多个旅游景点、2700多个购物中心及1700多个跨年场所，并设2592个执勤站。
+Grab召车服务的平台与合作伙伴费将从1.20元增至1.40元，配送服务则从0.60元增至0.70元。
 
-警方把教堂列为首要保护对象，也将在交通枢纽加强安保，并视情况实施交通管制防堵塞。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_172011.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安保人员。（图：雅加达环球报）</em></p>
-
-印度尼西亚警方将在全国部署将近14万5900名安保人员，并设立2592个执勤站，以加强重要公共场所的安保工作，确保圣诞节和元旦庆祝活动顺利进行。
-
-《雅加达环球报》（Jakarta Globe）报道，印尼国家警察总长苏尤迪（Suyudi Ario Seto）宣布这个消息时说，这项安保行动将从明天（23日）起启动，直到下个月3日，涵盖3万2800多座教堂、4500多个旅游景点、2700多座个购物中心、以及1700多个举办跨年庆祝活动的场所。
-
-苏尤迪指出，保护教堂将是警方的首要任务。警方已同宗教领袖及社区组织密切协调，并将在庆祝活动开始前，对教堂进行检查。
-
-至于旅游景点，警方将根据安全风险及预计游客人数，调整警力部署。
-
-苏尤迪呼吁旅游业者密切留意景点的游客人数，防止过度拥挤。
-
-当局也将在巴士总站、海港、火车站及机场，加强安保措施，并将根据现场情况采取交通管制措施、调整道路安排，以避免交通拥堵。
-
-標籤：安保人员、圣诞节、元旦、庆祝活动
-
-
----
-### 汽车藏逾500条漏税香烟 马国司机兀兰关卡被捕
-
-*2026-12-22 19:01｜8world*
-
-摘要：移民与关卡局本月9日在兀兰关卡破获一起走私漏税香烟案，起获超过500条漏税香烟。
-
-漏税香烟藏在一辆马来西亚注册汽车的后车厢，以及驾驶座、副驾驶座和后排座位的脚垫下。
-
-50岁马来西亚籍男司机被捕，并连同起获的漏税香烟移交新加坡关税局进一步调查。
+Grab也透露，帮助司机合作伙伴抵消燃油成本的燃油附加费将延长至明年2月28日。目前每趟交通行程的燃油附加费是0.90元。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/939781599_1721716272875188_66563021538110792_n.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/untitled_design_1.jpg?w=800&ssl=1&quality=75"></div>
 
-一辆马来西亚注册汽车的后车厢和座位脚垫下藏有超过500条漏税香烟。（图：Facebook/移民与关卡局）
+Grab将从下个星期五（1月1日）起调高平台与合作伙伴费。（图：Facebook/Grab）
 
-移民与关卡局人员在兀兰关卡破获一起走私漏税香烟案，从一辆马来西亚注册的汽车的后车厢和座位脚垫下搜出超过500条漏税香烟，一名50岁马来西亚籍男司机被捕。
+召车及配送平台Grab将从下个星期五（1月1日）起调高平台与合作伙伴费（Platform and Partner Fee），其中召车服务的费用将增加0.20元，配送服务则增加0.10元。
 
-移民与关卡局今天（22日）在Facebook发文说，案件发生在这个月9日。
+Grab今天（22日）在发给用户的电邮中表示，费用调整后，Grab召车服务的平台与合作伙伴费将从1.20元增至1.40元，配送服务则从0.60元增至0.70元。
 
-当时，移民与关卡局搜查与检查人员指示涉事汽车接受进一步检查，随后在汽车后车厢以及驾驶座、副驾驶座和后排座位的脚垫下，发现藏匿的漏税香烟。
+平台与合作伙伴费是用于支持司机及配送员的各项福利，包括强制性公积金缴交款项、工伤赔偿保险及身心健康福利。同时，费用也用于平台的日常维护及服务提升。
 
-涉案司机随后被捕，并连同起获的漏税香烟移交新加坡关税局进一步调查。
+Grab表示，此次调高费用是为了应付我国《平台人员法令》下逐步调高的公积金缴交款项，同时改善司机及配送员的福利，以及持续优化平台服务。
 
-duty unpaid cigarettes
+针对平台与合作伙伴费用是否会每年都调涨，Grab指出，公司会定期检讨，而非按照固定的年度时间表调整费用。
 
-Woodlands checkpoint
+公司表示，根据《平台人员法令》，强制性公积金缴交率将逐步调高，直至2029年。平台会根据届时的法定要求、合作伙伴福利及平台营运成本，以及调整对消费者和合作伙伴的影响，慎重考虑任何后续收费调整。
 
-標籤：漏税香烟、duty unpaid cigarettes、兀兰关卡、Woodlands checkpoint
+另外，Grab也透露，帮助司机合作伙伴抵消燃油成本的燃油附加费将延长至明年2月28日。
+
+目前每趟交通行程的燃油附加费是0.90元。Grab强调，这笔钱全数归司机。除了标准德士（Standard Taxi）服务之外，Grab的其他载客服务都会征收。
+
+標籤：grab、平台与合作伙伴费用、涨价、platform fee、price increase
 
 
 ---
@@ -628,45 +634,35 @@ SMRT汤申—东海岸线列车工程维修副经理蒂亚娜（Dyana）说：�
 
 
 ---
-### 明年起叉车操作员须每三年接受复训 人力部执法行动发现逾千起违规行为
+### 印尼部署近14万6000名安保人员 确保圣诞元旦庆祝活动顺利进行
 
-*2026-12-22 14:44｜8world*
+*2026-12-22 17:20｜8world*
 
-摘要：明年1月1日起，叉车操作员完成劳动力技能资格叉车操作课程后，须每三年复训一次。
+摘要：印尼警方23日起至下月3日展开圣诞和元旦安保行动，全国部署近14万5900名人员。
 
-人力部为加强雇主对相关安全规定的认识，在今年9月至11月展开580多次执法行动，共发现1146起违规行为，并因此向叉车业者发出四张停工令，以及76张销案罚单。
+行动覆盖3万2800多座教堂、4500多个旅游景点、2700多个购物中心及1700多个跨年场所，并设2592个执勤站。
 
-当局指出，常见问题包括叉车维修不善、钥匙管理不当和交通管理不足等。
+警方把教堂列为首要保护对象，也将在交通枢纽加强安保，并视情况实施交通管制防堵塞。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/whatsapp_image_2026-12-22_at_2.51.13_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_172011.png%3Fitok%3DUoIX2V5S&q=75"></div><p align="center"><em>安保人员。（图：雅加达环球报）</em></p>
 
-人力部为加强雇主对相关安全规定的认识，在今年9月至11月展开580多次执法行动，在检查过程中发现，叉车操作方面有待改善的主要问题。（图：Facebook/人力部）
+印度尼西亚警方将在全国部署将近14万5900名安保人员，并设立2592个执勤站，以加强重要公共场所的安保工作，确保圣诞节和元旦庆祝活动顺利进行。
 
-从明年1月1日起，叉车操作员必须每三年接受一次复训，以确保操作技能符合要求，并加强安全操作意识。人力部今年9月至11月展开超过580次工作场所车辆安全检查，发现1146起违规行为，罚款总额达12万7250元。
+《雅加达环球报》（Jakarta Globe）报道，印尼国家警察总长苏尤迪（Suyudi Ario Seto）宣布这个消息时说，这项安保行动将从明天（23日）起启动，直到下个月3日，涵盖3万2800多座教堂、4500多个旅游景点、2700多座个购物中心、以及1700多个举办跨年庆祝活动的场所。
 
-人力部今天（22日）在Facebook发文强调，叉车操作安全不容忽视，稍有疏忽就可能导致员工重伤，甚至丧命。
+苏尤迪指出，保护教堂将是警方的首要任务。警方已同宗教领袖及社区组织密切协调，并将在庆祝活动开始前，对教堂进行检查。
 
-从明年起，叉车操作员在完成劳动力技能资格（WSQ）叉车操作课程后，必须每三年接受一次复训。
+至于旅游景点，警方将根据安全风险及预计游客人数，调整警力部署。
 
-人力部为加强雇主对相关安全规定的认识，在今年9月至11月展开580多次执法行动，共发现1146起违规行为，并因此向叉车业者发出四张停工令，以及76张销案罚单，罚款总额达12万7250元。
+苏尤迪呼吁旅游业者密切留意景点的游客人数，防止过度拥挤。
 
-当局在检查过程中发现，叉车操作方面有待改善的主要问题包括：叉车或设备处于不安全状态、叉车维修保养不善、车辆启动钥匙管理不当和交通管理措施不足、未确定或标明储物架的安全承载重量及工作场所整理不善，以及机器的活动部件未装设防护装置。
+当局也将在巴士总站、海港、火车站及机场，加强安保措施，并将根据现场情况采取交通管制措施、调整道路安排，以避免交通拥堵。
 
-不过，当局也发现，一些雇主采取了良好的安全措施，包括妥善保养叉车、确保操作员系好安全带、管控车辆启动钥匙的使用，以及在高架储物区安装防护栏。
-
-人力部指出，这些措施有助防止事故发生，挽救员工的性命。
-
-当局提醒，雇主和委托方必须确保只有受过培训的操作员才能操作叉车，并妥善保养叉车，在使用前进行检查，以及落实适当的安全措施。
-
-雇主和委托方也应制定有效的工作场所交通管理计划，明确划分车辆行驶路线、行人走道和过路处，并实施适当的车速管制措施，确保叉车、其他车辆和行人的安全。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/06/istock-1886894287.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年起本地叉车操作员 须参加升级版叉车操作员复训课程</em></p>
-
-標籤：叉车、叉车操作员、forklift、人力部、Ministry of Manpower、复训
+標籤：安保人员、圣诞节、元旦、庆祝活动
 
 
 ---
@@ -2336,7 +2332,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 郑斌辉参演网络短剧大反派，理财投资只信自己
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
 
@@ -2344,7 +2340,13 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_linyun_vod_01.png%3Fitok%3DKsX5C-Ne&q=75"></div><p align="center"><em>20261221_ent_linyun_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_vibes_replay2026_featureimage1920x1080.jpg%3Fitok%3Dlp9ALmX6&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
 
@@ -2388,7 +2390,7 @@ BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_bts-2.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2422,7 +2424,7 @@ BTS 结束吉隆坡周末演唱会后，12月14日抵达樟宜机场，为4场Ar
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -2449,6 +2451,8 @@ BTS 结束吉隆坡周末演唱会后，12月14日抵达樟宜机场，为4场Ar
 ---
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_david_eunghao_taypinghui_rurusama.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
 
 Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance），邀来角色扮演者（ Cosplayer ） Rurusama ，以及出生于柬埔寨、从小在本地长大的 David 黄豪担纲主演。资深阿哥 郑斌辉 、许美珍、陈建彬及金银姬等也加盟演出。
 
@@ -2492,13 +2496,17 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/23/20250523_ent_taypinghui_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera02.jpg%3Fitok%3DUeXOzPoB&q=75"></div><p align="center"><em>【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -2524,7 +2532,7 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -2550,13 +2558,19 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F20260518_ls_cloudfields-alfresco-dining.jpg%3Fitok%3DSOzttzfY&q=75"></div><p align="center"><em>藏在陈文烈大厦的宝藏餐厅！Cloudfields推出米其林主厨限定菜单</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/1797898817-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261222_ENT_Video-2-Tay-Ping-Hui-father_vod</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797697816-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261219_ENT_Performances-Weibo-Gala-2026_vod_01</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=800&ssl=1&quality=75"></div>
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -2606,7 +2620,7 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -2632,7 +2646,7 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -2672,7 +2686,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -2697,8 +2711,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_david_eunghao_taypinghui_rurusama.jpg%3Fitok%3D_gJjeHtZ&q=75"></div><p align="center"><em>郑斌辉参演网络短剧大反派，理财投资只信自己</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -2788,7 +2800,7 @@ LUMU Café 地址：391 Orchard Road, Takashimaya Shopping Centre #03-09 & #03-1
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -2894,7 +2906,7 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -2944,7 +2956,7 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3056,7 +3068,7 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3095,6 +3107,20 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 对于多名知名网红账号遭禁言、视频被清空一事，抖音官方客服表示，相关处置大多涉及违反《抖音社区自律公约》，至于各个网红究竟涉及哪些违规行为、禁言期限多长，以及未来是否能恢复更新，目前有待平台进一步说明。
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_dengxuanfeng_food_chinese_blogger.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_linyun_vod_01.png%3Fitok%3DKsX5C-Ne&q=75"></div><p align="center"><em>20261221_ent_linyun_vod_01</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/1797697816-image.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261219_ENT_Performances-Weibo-Gala-2026_vod_01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_vibes_replay2026_featureimage1920x1080.jpg%3Fitok%3Dlp9ALmX6&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera02.jpg%3Fitok%3DUeXOzPoB&q=75"></div><p align="center"><em>【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3168,7 +3194,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3216,7 +3242,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3278,7 +3304,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3304,7 +3330,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-7.png?w=800&ssl=1&quality=75"></div>
 
@@ -3366,7 +3392,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3416,7 +3442,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3532,7 +3558,7 @@ BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3594,7 +3620,7 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3644,7 +3670,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/20250611_ent_harrypotter.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/31/20250531_ent_harrypotter.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/31/20250531_ent_harrypotter.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
 
 ---
 
@@ -3652,7 +3678,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3676,7 +3702,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261219 ent bestards 01</em></p>
 
@@ -3750,7 +3776,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3814,7 +3840,7 @@ BTS的知名度，早已不限于K-pop圈。
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3864,7 +3890,7 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3936,7 +3962,7 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -4224,7 +4250,7 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -4302,7 +4328,7 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -4440,7 +4466,7 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -4466,7 +4492,7 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
 
@@ -4518,7 +4544,7 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -4594,7 +4620,7 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 

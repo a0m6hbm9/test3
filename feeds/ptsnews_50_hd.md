@@ -4,7 +4,7 @@
 
 立法院今（22）日三讀通過《病人自主權利法》部分條文修正案，修法重點包括明定關係人不得妨礙醫療機構執行病人預立之醫療決定，也不得代為撤回或變更；擴大預立醫療照護諮商服務提供者；開放以電子文件形式簽署預立醫療決定，以及增列「最低意識狀態」為適用預立醫療之臨床條件。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp&q=75"></div>
 
 《病人自主權利法》部分條文修正案於8月朝野協商取得共識後，今日在立院正式三讀通過，修正內容涵蓋8條預立醫療決定之相關條文。
 
@@ -26,7 +26,7 @@
 
 日本某高中教職員木村元紀因與2名女子合謀虐殺55隻倉鼠，還將過程拍攝影片販售牟利，日本地方法院昨（21）日依違反《動物福利法》，判處木村1年6個月監禁。日本專門處理動物虐待案件律師指出，這是日本動物虐待案件中罕見判處監禁案例，可做為未來相關案件的審判及調查先例。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305652/conversions/4p0gvpHlnAbOdvXE1BYc0swLw9nQ8f6yOLvNWXUU-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本一名男子將虐殺倉鼠過程拍攝影片牟利，21日遭判處1年6個月監禁。圖非當事倉鼠。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305652%2Fconversions%2F4p0gvpHlnAbOdvXE1BYc0swLw9nQ8f6yOLvNWXUU-cover_lg.webp&q=75"></div><p align="center"><em>日本一名男子將虐殺倉鼠過程拍攝影片牟利，21日遭判處1年6個月監禁。圖非當事倉鼠。（圖／資料照）</em></p>
 
 日本一名高中教職員木村元紀，於今（2026）年2月和3月間分別與2名女子合謀，在岩手縣瀧澤市的飯店中，以踩踏方式虐殺55隻倉鼠，甚至還拍攝下施虐過程影片販售牟利，日本盛岡地方法院21日依 違反《動物福利法》 ，判處木村1年6個月監禁與29萬日圓罰金。
 
@@ -66,7 +66,7 @@
 
 一名參與攀登中央尖山隊伍的約65歲趙姓男子，20日在木杆鞍部附近疑因淋雨失溫，無法自行前往山屋避難。中市消防局雖於隔日凌晨派員前往救援，但趙男仍於救難人員抵達前罹難，遺體今（22）日以直升機吊掛下山。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>消防署出動直升機搬運罹難者（圖／消防署特搜隊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305647%2Fconversions%2F82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-cover_lg.webp&q=75"></div><p align="center"><em>消防署出動直升機搬運罹難者（圖／消防署特搜隊）</em></p>
 
 一支原定於17日至21日攀登中央尖山的14人登山隊伍，隊上一名年約65歲的趙姓男子，20日回程時於南湖溪木屋與木杆鞍部之間失溫，有躁動、胡言亂語情形，且無法自行前往山屋避難，隊伍因此向外求援。
 
@@ -74,7 +74,7 @@
 
 救難隊員抵達後確認趙男已經罹難，在將遺體安置後，消防署特搜隊22日上午出動直升機，將趙男遺體吊掛至東勢河濱公園，後續交由員警及家屬處理。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305648/conversions/01MAEAAJN2HAB51AET36GPZ189-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>罹難者遺體已載運下山（圖／台中市消防局）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305648%2Fconversions%2F01MAEAAJN2HAB51AET36GPZ189-webp.webp&q=75"></div><p align="center"><em>罹難者遺體已載運下山（圖／台中市消防局）</em></p>
 
 根據太管處了解，趙男參與的登山隊伍應為自組團，申請入園時以約4團分開申請，但實際上為14人一起行進的隊伍。失事當天由於全隊腳程不一拉長隊伍，加上當時天候狀況不佳、該路段訊號也不好，導致並非所有成員都能互相掌握情況。20日下午5時該團即有人通報隊員失聯，但報案人在晚間抵達山屋，並未在趙男身邊。
 
@@ -138,7 +138,7 @@
 
 一名長榮航勤女性員工指控，長期遭到同部門男同事以性影像威脅、辱罵，公司今（2026）年8月雖決議成立性騷擾，卻未告知懲處結果，被害人最後被迫離職並罹患重度憂鬱症，今（22）日長榮航空企業工會偕同當事人出面痛批資方失責；勞動局則表示，若認定懲戒不適當將命限期改善，屆期未改可依《性別平等工作法》開罰2萬至100萬元。長榮航勤則回應，全案調查後，已依規定向主管機關通報，後續申訴人以電子郵件詢問具體懲處內容，也已回覆，未來將持續強化職場性騷擾防治。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305635/conversions/JMu7s6LjKnugydNN26fhw2lYRBLDiakG1av538PQ-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305635%2Fconversions%2FJMu7s6LjKnugydNN26fhw2lYRBLDiakG1av538PQ-cover_lg.webp&q=75"></div>
 
 戴著帽子和口罩，長榮航勤一名女性員工指控，遭到同部門男同事長期以性影像威脅、辱罵，不滿公司今年8月決議「成立持續性職場性騷擾」，卻沒有告知任何懲處內容。加害人照常上班、持續騷擾，被害人最後被迫離職、身心重創。
 
@@ -456,23 +456,23 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 
 運動部今（22）日宣布，2027年「揮汗有禮」方案，將從明（2027）年1月18日開跑，全年共分為4季、每季12週，只要是年滿16歲國民，每週完成一項指定運動任務並上傳紀錄，經審核通過即可領取50元運動幣，可至超商、超市等合作通路折抵指定健康商品，每季分別提供200萬份獎勵。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305626/conversions/6m4mkg9ZAL9SsbeC0PqLwq63uWNw8HNNOPqmM342-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305626%2Fconversions%2F6m4mkg9ZAL9SsbeC0PqLwq63uWNw8HNNOPqmM342-cover_lg.webp&q=75"></div>
 
 運動部今日公布2027年「 揮汗有禮 」全新四季運動任務方案，活動將於明年1月18日起開跑，並分為4季、每季12週，合計共48週活動，凡是年滿16歲且在台灣設籍國民，以及符合永久居留資格的外籍人士皆可參加，完成指定任務者即可至超商等通路兌換健康好禮。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305603/conversions/01MAE0F4W19HQFR95ZQX1C2QP6-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／運動部）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305603%2Fconversions%2F01MAE0F4W19HQFR95ZQX1C2QP6-webp.webp&q=75"></div><p align="center"><em>（圖／運動部）</em></p>
 
 根據運動部規劃，本次任務對象分為一般民眾與65歲以上民眾，兩者區別在於達成任務門檻，只要在活動當週，完成單次運動30分鐘以上、累積單日步數、單次跑步或騎乘自行車距離等4項任務的其中一項，即可上傳運動紀錄，經審核通過後就能領取獎勵。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305604/conversions/01MAE0F50N1KGYR2JK9P2W40YA-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305604%2Fconversions%2F01MAE0F50N1KGYR2JK9P2W40YA-webp.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305605/conversions/01MAE0F558927Q58KVJ2X43T5H-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305605%2Fconversions%2F01MAE0F558927Q58KVJ2X43T5H-webp.webp&q=75"></div>
 
 此次運動部將提供50元運動幣作為每週完成任務之獎勵，每季總獎勵份數為200萬份，民眾領取後可到全台合作超商、量販店等通路折抵指定健康商品。而在本次合作通路中，萊爾富宣布提供加碼10元；7-11、全家及全聯等通路則加碼5元。
 
 除此之外，運動部也推出「數位榮譽證書」，並依每週上傳運動數據次數分為一般組與專業組單季累計通過審查週數達5週者可獲得銅級證書、7週為銀級、9週以上為金級。獲得證書的民眾，可憑證書進一步換取「做運動」、「看比賽」與「添裝備」等分級優惠。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305606/conversions/01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305606%2Fconversions%2F01MAE0F59QRCSN4R4V4G2KCAQM-webp.webp&q=75"></div>
 
 
 ---
@@ -530,7 +530,7 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 
 今（21）日是日本「昭和南海地震」80週年，當年這場強震及海嘯，奪走超過1400條人命，下一場巨大地震的威脅，是日本防災界的心頭大患。最新研究推估，南海海槽板塊交界處累積的能量，一旦全面釋放，足以引發規模8.5的地震。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305591/conversions/6TKeVpUIm7jIPeX6fmHmcwMn9cu2Tdyin5IXJoOf-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305591%2Fconversions%2F6TKeVpUIm7jIPeX6fmHmcwMn9cu2Tdyin5IXJoOf-cover_lg.webp&q=75"></div>
 
 警報聲響起，民眾冒雨往避難所移動，20日是日本德島縣海陽町照例舉行海嘯避難演習。80年前的12月21日，規模8.0的昭和南海地震重創四國與關西。如何讓震災記憶不隨時間淡去，成了當地重要課題。
 
@@ -552,7 +552,7 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 
 《沙丘：第三部》和《復仇者聯盟5》，兩大強檔在年底同時上映，合計貢獻4.43億美元，打破了北美周末票房紀錄。不過《沙丘》的服裝設計師卻在接受時尚雜誌專訪時表示，主角的長袍造型靈感來源是達賴喇嘛，這句話立刻在中國引發政治風波，《沙丘》的宣傳和首映活動都接連遭到取消。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305592/conversions/3UrtnnxOZuipHMZdf4bbMOgrJJEw2ttuVYSiIhFq-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305592%2Fconversions%2F3UrtnnxOZuipHMZdf4bbMOgrJJEw2ttuVYSiIhFq-cover_lg.webp&q=75"></div>
 
 電影院外大排長龍，更有民眾特別打扮成角色造型出席。
 
@@ -634,7 +634,7 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 
 受到低氣壓通過影響，日本關東甲信地區這兩天開始下雪，東京都中心觀測到今（2026）年第一場雪，比往年平均早了14天，各地氣溫驟降、路面結冰，也造成東京至少3名中高齡居民跌倒受傷，神奈川箱根町有6件車輛打滑事故，長野還有約150人，因為積雪無法下山，一度受困山區。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305556/conversions/PoBTlW9dkeUTzNoJVRzemBn118CxFxCI0OFXSad8-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305556%2Fconversions%2FPoBTlW9dkeUTzNoJVRzemBn118CxFxCI0OFXSad8-cover_lg.webp&q=75"></div>
 
 靄靄白雪蓋住了道路邊的整片草坪，受到低氣壓與鋒面通過影響，日本關東甲信地區20日到21日各地紛紛大雪，包括東京都中心、橫濱與水戶等地，都觀測到今年第一場雪。東京下雪的日期，比往年平均早14天，也比去年早13天，還有3名50到69歲民眾，因為天冷路滑，跌倒送醫。
 
@@ -864,7 +864,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 少子女化持續衝擊台灣醫療體系，林口長庚醫院嬰兒第一病房昨（20日）晚正式關閉，院方表示，因應近年出生嬰兒數逐年下降，為妥善配置醫療資源，將兩大嬰兒病房做整合，衛福部則強調，將主動了解。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305563/conversions/xoerSJTqVczbLgNDKDPSAcFBMuwDggm5dHETJWvG-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305563%2Fconversions%2FxoerSJTqVczbLgNDKDPSAcFBMuwDggm5dHETJWvG-cover_lg.webp&q=75"></div>
 
 少子女化浪潮衝擊台灣醫療體系，林口長庚醫院嬰兒第一病房，疑似因少子女化及兒科醫師人力不足，20日晚間正式關閉，有資深護理師在社群上表達不捨，也有不少家長留言，向醫護人員表達感謝。
 
@@ -968,7 +968,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 台中市南屯區的黎新公園，近日有民眾目擊，有騎士違規騎著機車直接闖入公園，沿著人行步道一路催油門，讓帶著孩子、寵物來散步的民眾看了好傻眼。民眾表示，孩子在公園玩還曾經差點被機車撞上，質疑公園明明設有禁止車輛進入的告示，卻還是有人無視規定。對此，主管機關養工處表示，違規最高可處6000元罰鍰。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305588/conversions/eN7fOnEoeZSH1K7YH313xpCCTzjAPGhDjoC2r9C0-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305588%2Fconversions%2FeN7fOnEoeZSH1K7YH313xpCCTzjAPGhDjoC2r9C0-cover_lg.webp&q=75"></div>
 
 騎士將機車騎上公園人行步道，把人行步道當成馬路，一路猛催油門，目擊民眾攔都攔不住，相當傻眼，因為先前民眾曾帶孩子到公園玩，險些就被違規的摩托車撞到。
 
@@ -992,7 +992,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 國防安全研究院刊登一篇文章指出，今（2026）年1至11月共機擾台共2558架次，較去年同期減少約48%，但活動樣態出現變化，進入台灣東部空域架次較去年增加，施壓也更集中於聯合戰備警巡日。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305539/conversions/nbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年共機進入識別區數量與位置（圖／根據國防安全研究院圖資重製）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305539%2Fconversions%2FnbQsih4OODkxHH7k98UfcpB3eUHHlUYFQS9cNpD0-cover_lg.webp&q=75"></div><p align="center"><em>2026年共機進入識別區數量與位置（圖／根據國防安全研究院圖資重製）</em></p>
 
 由空軍中校陳冠豪撰寫、刊登在 國防安全研究院 的文章指出，共機擾台次數發生「量減質變」，並分析今年共機在台海周邊活動的新樣貌。
 
@@ -1004,7 +1004,7 @@ Twinkle AI創辦人黃亮勳回應，「出版社可以想看看說我們怎麼�
 
 若以進入防空識別區的架次觀察，壓力集中於「聯合戰備警巡」的情形更為明顯。今年中共僅實施36天警巡，約占全部日數的11%，但這些日數的總架次，卻占同期進入識別區架次的37%，顯示今年施壓重心就落在警巡日上。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305537/conversions/01MABZ2GKZ1V2N68STVH46D6E2-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1至11月共機架次與聯合戰備警巡（圖／國防安全研究院）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305537%2Fconversions%2F01MABZ2GKZ1V2N68STVH46D6E2-webp.webp&q=75"></div><p align="center"><em>2026年1至11月共機架次與聯合戰備警巡（圖／國防安全研究院）</em></p>
 
 
 ---
@@ -1038,7 +1038,7 @@ Phía Bộ Lao động cho biết dự kiến sẽ đệ trình các đề xuấ
 
 Do ảnh hưởng của đợt không khí lạnh, các khu vực núi cao tuyết rơi trắng xóa. Tại Tùng Tuyết Lâu, tuyết bắt đầu rơi từ chiều qua đến sáng nay, thu hút đông đảo người dân đến ngắm. Đến tối, trạm khí tượng Ngọc Sơn ghi nhận hiện tượng mưa tuyết, trong khi hồ Gia Minh ở Đài Đông cũng đón đợt tuyết đầu mùa.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305552/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305552%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Tại nhà nghỉ núi Gia Minh, Đài Đông, tuyết đầu mùa đã rơi vào tối ngày 20/12. Chỉ sau nữa giờ, tuyết đã phủ dày khoảng 1cm. Sáng 21/12, khu vực núi có nắng trở lại, tuy nhiên lớp tuyết vẫn chưa tan.
 
@@ -1054,7 +1054,7 @@ Tại nhà nghỉ Tùng Tuyết Lâu trên núi He-huan, chiều 20/12, ban đ�
 
 Dư luận Đài Loan dậy sóng cuối tuần qua, sau phán quyết phúc thẩm vụ án hai cảnh sát bị sát hại vào bốn năm trước ở Đài Nam. Thời điểm đó, trong quá trình truy tìm phương tiện bị đánh cắp, hai cảnh sát đã bị kẻ vượt ngục Lâm Tín Ngô đâm tử vong. Ở phiên tòa sơ thẩm, bị cáo bị tuyên 2 án tử hình. Tuy nhiên, tại phiên phúc thẩm hôm thứ sáu tuần trước, tòa án Đài Nam đã giảm án xuống chung thân, với lý do bị cáo mắc chứng rối loạn sử dụng rượu nặng và vẫn còn khả năng cải tạo, tái hòa nhập xã hội.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305551/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305551%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ==Chị gái của cảnh sát hy sinh== Đừng để sinh mạng của những cảnh sát tuyến đầu trở thành cái giá phải trả cho sự trì trệ của toàn hệ thống.
 
@@ -1074,7 +1074,7 @@ Nhóm ủy viên lập pháp Quốc Dân Đảng kêu gọi người dân tham g
 
 Vào thứ 6 tuần trước, Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản kinh phí 235,7 tỷ Đài tệ trong chương trình phát tiền mặt 10.000 cho toàn dân. Đồng thời, chuyển thẳng sang vòng thảo luận thứ 2. Đề xuất được thông qua bất chấp sự phản đối từ Đảng Dân Chúng và việc không bỏ phiếu của Đảng Dân Tiến. Nếu thuận lợi, đợt đầu có thể được chuyển vào tài khoản sớm nhất ngày 26/1, giúp người dân có cơ hội nhận tiền trước Tết Nguyên Đán.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305550/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305550%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Các nghị sĩ liên tục hô khẩu hiệu tại nghị trường. Trong ngày 18 thì Đảng Quốc Dân bất ngờ đề xuất giải ngân trước khoản ngân sách 235,7 tỷ Đài tệ và chuyển thẳng sang vòng thứ 2. Động thái này khiến Viện Lập Pháp một lần nữa diễn ra màn bỏ phiếu căng thẳng. Trong khi Đảng Dân Chúng phản đối, thì các nghị sĩ Đảng Dân Tiến không tham gia bỏ phiếu, đề xuất cuối cùng vẫn được thông qua với 45 phiếu tán thành. Chính phủ cũng dự kiến đẩy nhanh các thủ tục tiếp theo. Nếu thuận lợi, đợt tiền đầu tiên sớm nhất sẽ được chuyển vào tài khoản người dân vào ngày 26/1/2027. Từ ngày 15/2, người dân có thể đến các cây ATM để rút tiền mặt, còn từ 22/2, có thể đến quầy giao dịch tại các bưu điện để nhận tiền.
 
@@ -1086,7 +1086,7 @@ Các nghị sĩ liên tục hô khẩu hiệu tại nghị trường. Trong ngà
 
 Các cuộc biểu tình phản đối chi phí sinh hoạt tăng cao tại Pháp tiếp tục lan rộng ngay trong dịp mua sắm cuối cùng trước lễ Giáng sinh. Dù chính phủ triển khai đông đảo lực lượng cảnh sát và ra lệnh cấm tuần hành tại nhiều thành phố, nhưng vẫn có hơn 70.000 người tham gia biểu tình, khiến hoạt động kinh doanh bị ảnh hưởng nghiêm trọng. Bầu không khí căng thẳng bao trùm lên những khu phố vốn bước vào mùa mua sắm cao điểm nhất năm.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305549/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305549%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Cảnh sát dùng bình xịt hơi cay để giải tán người biểu tình, đường phố Paris ngập trong làn khói. Mặc dù trước đó đã có lệnh cấm tuần hành ở trung tâm thành phố, nhưng người biểu tình vẫn xuống đường, khiến các cuộc đụng độ và phá hoại lan tỏa ở một số khu vực. Bộ Nội vụ Pháp thông báo vào tối ngày 19/12, có khoảng 73.000 người đã tham gia các cuộc biểu tình trên toàn quốc, trong đó ở Paris có khoảng 5.500 người xuống đường biểu tình. Chính phủ đã huy động khoảng 70.000 cảnh sát và hiến binh dự phòng, hiện cả nước có hơn 600 người bị bắt.
 
@@ -1130,7 +1130,7 @@ Liên đoàn Lao động Pháp đang yêu cầu chính phủ phân bổ nguồn 
 
 อิทธิพลของมวลอากาศเย็น ส่งผลให้พื้นที่ภูเขาสูงมีหิมะตก โดยที่อาคารซงเสวี่ย ที่พักบนเขาเหอฮวนซาน เริ่มมีหิมะตกตั้งแต่บ่ายวานนี้ จนเช้าวันนี้ยังมีคนขึ้นไปดูหิมะ ขณะที่ช่วงค่ำสถานีตรวจวัดอากาศอวี้ซานตรวจพบฝนน้ำแข็ง ส่วนที่ทะเลสาบเจียหมิงหู เมืองไถตง ก็มีหิมะแรกของฤดูหนาวตกลงมาให้ได้เห็น
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305547/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305547%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เมื่อคืนวานนี้ (20 ธ.ค. 69) บริเวณที่พักบนเขาที่ทะเลสาบเจียหมิงหู เมืองไถตง มีหิมะแรกของฤดูหนาวตกลงมา โดยตกสะสมหนาถึง 1 เซนติเมตรในครึ่งชั่วโมง แม้เช้าวันรุ่งขึ้นจะมีแดดออกแล้ว แต่หิมะก็ยังไม่ละลาย
 

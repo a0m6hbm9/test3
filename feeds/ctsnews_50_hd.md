@@ -142,486 +142,6 @@ YouTuber 阿格力VS.立委(民)沈伯洋說：「聽說委員很喜歡露營是
 
 
 ---
-### 運動部明年續推「揮汗有禮」活動！　分4季發放「50元運動幣」每季限量200萬份 - 生活
-
-*2026-12-22 13:00｜華視新聞網*
-
-明年續發「50元運動幣」 運動部曝新任務方案
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/29/48/65/b9/294865b9653292a379c3aae7dbd2165b.webp"></div><p align="center"><em>(圖/運動部 提供)</em></p>
-
-運動部今（22）日舉辦「揮汗有禮」延續活動公開抽籤直播，並正式公布「116年揮汗有禮推動方案」，預計自明年1月18日起跑，全年規劃為4季，完成每週指定任務並通過審查，即可領取「50元運動幣」，每季限量200萬份。此外116年特別針對65歲以上長者調降部分門檻，希望可以讓更多民眾將運動融入日常生活。
-
-運動部表示，為帶動全民運動風氣，今年9月首度推出「揮汗有禮」活動，民眾完成指定運動任務並上傳紀錄，審核通過即可至超商、超市及量販店等合作通路兌換健康好禮。活動上線僅2週便吸引逾200萬人響應、累計上傳超過300萬筆運動紀錄，300萬份「50元揮汗有禮加碼券」迅速發放一空。
-
-為延續這股運動熱潮，運動部隨即推動「揮汗有禮」延續活動，將政策效益從「鼓勵開始運動」深化為「養成持續運動習慣」。經統計，最終共有56萬7,549人獲得金級證書（達9週以上）、62萬5,469人獲得銀級證書（達7週以上）、66萬4,167人獲得銅級證書（達5週以上），展現國人高度的運動參與熱忱。
-
-運動部也在今日正式公布「116年揮汗有禮推動方案」，包括5大重點：
-
-第一、參與資格與期程： 凡年滿16歲以上且於國內現有戶籍之國民皆可參加，另規劃開放取得永久居留許可資格等外籍人士亦可參加（開放日期將另行公告）。活動自116年1月18日起跑，全年規劃為4季、每季12週（共計48週），各季期程分別為：第一季1月18日至4月11日、第二季4月12日至7月4日、第三季7月5日至9月26日、第四季9月27日至12月19日。
-
-第二、每週任務與鼓勵高齡參與： 每週一至週日為一個任務週期，民眾可依自身體能擇一完成「單次運動30分鐘以上」、「單日累積8,000步以上」、「單次健走或跑步5公里以上」或「單次騎自行車15公里以上」並上傳紀錄。
-
-為鼓勵高齡者安心動起來，116年特別針對65歲以上長者調降部分門檻，單日步數調整為6,000步以上、單次健走或跑步3公里以上、單次騎自行車10公里以上，單次運動時間則維持30分鐘以上。
-
-第三、任務獎勵： 民眾完成每週指定任務並通過審查，即可領取「50元運動幣」，至全臺超商、量販店等合作通路折抵指定健康商品（每季限量200萬份，發完為止）。
-
-第四、全新「分級數位榮譽證書」： 116年同步推出不限名額的分級數位榮譽證書，依每週運動頻率分為「一般組」（每週至少上傳1次）及「專業組」（每週至少上傳3次）。各季期滿後獨立結算，累計通過審查達5週、7週及9週者，分別核發銅級、銀級及金級證書。累積四季收集之證書可拼組成一張完整的專屬圖樣。民眾憑證書可至合作店家享有「做運動」、「看比賽」及「添裝備」等分級專屬優惠，實際優惠依各季及店家公告為準。
-
-第五、使用期限與彈性機制： 50元運動幣及證書優惠使用期限皆至「次季截止日」止（第四季取得者須於116年12月31日前使用完畢）。
-
-此外，活動官網同步優化操作體驗，當週運動紀錄可延至次週一上傳，並於規定期間內提供「審核前抽換1次」及「駁回後補正1次」（需於當季結束前完成）的彈性機制，讓參與更便利。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/5a/c9/90/77/5ac990778c74b69fe2986ead04c0b94a.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033107914.jpg"></div>
-
-標籤：任務、運動部、運動幣、揮汗有禮
-
-
----
-### SpaceX發射星艦　挑戰完整回收上下兩節火箭 - 國際
-
-*2026-12-22 12:55｜華視新聞網*
-
-SpaceX發射星艦 挑戰完整回收上下兩節火箭
-
-美國太空探索科技公司SpaceX，21日在德州第16次測試發射旗下重型運載火箭SpaceX這次試飛將挑戰完整回收上下兩節火箭。下節助推器目前已順利返回發射塔，上節太空船則是預計在軌道上部署24枚星鏈衛星後，返回地球，如果上節太空船這次也能順利重返基地，將創下首次助推器與太空船都完整回收的創舉，未來有望大幅降低發射成本。
-
-火箭引擎點燃瞬間，濃濃白色煙霧從發射台四周猛烈竄出，轟隆巨響中，火箭緩緩拔地而起直衝雲霄，太空探索公司SpaceX，21日下午在德州南部，第16次測試發射旗下重型運載火箭，SpaceX直播說：「收到飛行控制中心的指令，猛禽引擎壓力良好，飛行軌跡良好，即將達到最大動圈速度。」
-
-星艦不僅順利升空，更首度成功回收超級重型助推器，寫下重要里程碑，SpaceX直播說：「助推器成功降落，筷子(機械臂)抓住助推器了。」運用如同筷子的機械臂技術，星艦下節的助推器，成功重返星際基地，至於順利升空的星艦太空船，則是預計在軌道上部署24枚星鏈衛星後返回地球。
-
-如果太空船也能順利重返基地，將代表星艦首次實現，助推器與太空船的完整回收，未來有望大幅降低發射成本，朝著人類登陸火星的目標再邁進一步，前NASA太空人焦立中說：「我想也許再8年左右，也許我們會看到人類首次在火星上行走。」
-
-美國總統川普，也在同天宣布，SpaceX創辦人馬斯克先前承諾，要送給美國兒童的2股股票，已經撥入所有已啟用的川普帳戶，美國總統川普說：「我們必須感謝一位了不起的人，在我心目中，他是偉大的人物，那就是馬斯克以及SpaceX。」路透社報導，總價超過28億美元，折合約新台幣925億元的首批股票，已經存入全美920萬名兒童的投資帳戶中。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611153101293.jpg"></div>
-
-標籤：回收、火箭、SPACEX、星艦
-
-
----
-### 國民黨搶北市議會龍頭　李乾龍陪同陳炳甫拜票 - 政治
-
-*2026-12-22 12:55｜華視新聞網*
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114554.jpg"></div><p align="center"><em>國民黨搶北市議會龍頭 李乾龍陪同陳炳甫拜票</em></p>
-
-台北市議會正副議長選舉進入倒數，國民黨力拚守住議會龍頭，今(22)日由黨副主席李乾龍陪同陳炳甫、葉林傳，接連拜會無黨籍議員，爭取支持。不過，當初選舉期間藍白攜手合作，如今卻因副議長人選各有堅持，選前藍白合，選後議會龍頭之爭能否再度攜手，成為投票前最大變數。
-
-握手寒暄，四人握手留下合影，國民黨台北市議長候選人陳炳甫，以及副議長候選人葉林傳，22日上午在黨副主席李乾龍陪同之下，親自登門拜會無黨籍新科議員陳怡潔，緊接著又拜訪議員徐立信，積極替正副議長選舉拉票，但這場拜會背後其實各有盤算。
-
-台北市議員(無黨籍)陳怡潔說：「正副議長其實其實我們跟徐立信議員，其實都有同樣的共識，就是未來看哪一個候選人對於小黨，或者是無黨有更多的照顧，而且對市民的利益為最先優先。」當初選舉期間藍白攜手合作，如今選後進入議會龍頭之爭，雙方卻各有堅持。
-
-攤開這屆台北市議會61席次，國民黨拿下28席，民進黨則是23席，民眾黨的6席無黨籍2席，以及新黨與社民黨各1席，都成為關鍵少數，國民黨力拚守住議會龍頭，積極向各黨派爭取支持，但藍白合作卻先出現變數。
-
-民眾黨日前表態，推出自家議員張志豪角逐副議長，希望與陳炳甫組成藍正白副，若國民黨無法接受，不排除自行推出正副議長人選，民眾黨議員張志豪更透露，國民黨至今沒有進一步接觸，更直接點名台北市長蔣萬安，希望出面協調，台北市長蔣萬安說：「其實我們一直都有在溝通協調，但最後一定還是要尊重議會自治，以及各黨團的決定。」
-
-台北市議長候選人(國)陳炳甫說：「我想目前沒有什麼破局不破局啦，我們都還在努力。」國民黨想守住議會龍頭還得跨過一道道協商難關，25日投票前藍白究竟能不能談出共識，仍有待觀察不到最後一刻誰也說不準。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114561.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114348.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
-
-標籤：國民黨、議會、議長、李乾龍、陳炳甫
-
-
----
-### 關渡宮對面藏「超迷你」媽祖廟！　屋頂比成人還矮 - 綜合
-
-*2026-12-22 12:55｜華視新聞網*
-
-關渡宮對面藏「超迷你」媽祖廟！ 屋頂比成人還矮
-
-台北市北投區，知名關渡宮，它的正對面，隱藏著一間比人還要矮的迷你媽祖廟，不過最近廟裡的銅製香爐遭竊，信眾急得上網協尋，為了避免再度遭竊，也將改用瓷製香爐。
-
-{華視新聞記者李思琪說：「提到台北的關渡宮，相信大家都不陌生，不過您知道嗎，在關渡宮的正對面，還有這間迷你的媽祖廟，究竟有多迷你，記者本人比它的屋頂，還要高。」鮮紅色廟身屋簷兩端翹起，兩側還刻有金色對聯，麻雀雖小五臟俱全。
-
-座落在關渡碼頭旁的港口宮，供奉媽祖庇佑漁民出入平安，和對面氣派的關渡宮相比，顯得格外低調，關渡宮信徒說：「我來這邊很多次，幾乎每年過年也都會過來，那今天是走過來這邊，欸不曉得說這邊，還有一個宮在這裡，這應該是漁民在拜的。」
-
-不過最近這間，迷你媽祖廟，卻疑似遭小偷盯上，三只茶杯一字排開，供桌上散落大片香灰，正中央只留下一圈圓形印記，原本擺在這裡的銅製香爐，竟然不翼而飛，附近居民說：「晚上這邊比較沒有人，但是就是，也沒有什麼監視器，因為它這裡很偏僻，這個附近的治安，稍微要維護一下，不然的話這麼好一個風景，其實有時候我們要走過來，我們也會怕。」
-
-宗教爆報貼文，找不到香爐下落，信眾21日上網發文協尋，目前先擺上臨時香爐，讓香客繼續參拜，至於新香爐，這回可得換個材質，記者VS.協助港口宮廟務人員說：「先用個臨時的啦，臨時的，那應該是不正常的人拿的啦，頭腦不正常啦，現在(銅)一公斤，大概100多塊，2-3公斤而已，(所以大概2-300塊而已)，對，2-300塊，香爐買好了，這次不買銅的，到時候給媽祖擲茭，用瓷的。」
-
-新買的瓷製香爐，就等擇日安爐，只是為了區區幾百塊，竟敢在媽祖眼皮子底下動手，也讓信眾直呼不可思議。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109238.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107366.jpg"></div>
-
-標籤：媽祖廟、關渡宮、遭竊
-
-
----
-### 鹽琉線客輪撞「竹筏」　1男落海船員急丟救生圈救援 - 綜合
-
-*2026-12-22 12:55｜華視新聞網*
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114552.jpg"></div><p align="center"><em>鹽琉線客輪撞「竹筏」 1男落海船員急丟救生圈救援</em></p>
-
-屏東鹽埔漁港一艘開往小琉球的客輪，21日晚上才剛出港不久，就和海上另一艘竹筏碰撞，竹筏解體散落，上面一名男子漂流在海中央，幸好客輪上工作人員及時丟下救生圈救援。
-
-船員說：「這裡這裡。」船上工作人員將救生圈奮力一丟，因為他們發現，海面上竟然有一名身穿紅色上衣的男子，載浮載沉等待救援，落海男子VS.船長說：「你怎麼沒開燈，我有閃燈啦，沒有，有啦。」被救起的男子一臉驚恐。
-
-事情發生在21日晚上6點45分，一艘準備要由屏東鹽埔魚港，載客開往小琉球大福漁港的末班船，才剛出港不久，船隻就突然減速，隨即傳出碰撞聲響，船員立刻仔細查看，發現是一艘在夜間航行的小竹筏，疑似因為沒開燈，所以導致客輪視線不良，才會撞上去，造成竹筏解體。零件散落海上漂流，男子也只好抱著浮木等待救援，屏東縣交通旅遊處副處長張瑞裕說：「竹筏主人隨即被救起，人員皆平安，縣府也同步通報航港局釐清相關原因。」
-
-第五岸巡隊鹽埔安檢所所長少校胡舜評說：「兩船人員均安，兩造已達成和解共識，後續由保險公司調解賠償事宜。」所幸男子成功被救起後，由客輪載回鹽埔漁港，所幸意外沒有造成任何人員傷亡，至於男子為何會出現在海上，疑似是因為11月到2月正是鰻苗捕撈季，想要出海捕鰻苗，卻不慎發生碰撞，但詳細原因還需等待相關單位釐清。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/db/14/b6/9d/db14b69d49599b8251d784c542e78d87.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f9/f7/24/64/f9f72464e2fd7c2dee7f46fdc6f2966d.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114645.jpg"></div>
-
-標籤：竹筏、救援、落海、客輪
-
-
----
-### 準議員王妃倒數3天就任　搶先公布「免費選民服務」！全網驚嘆 - 生活
-
-*2026-12-22 12:47｜華視新聞網*
-
-準議員王妃倒數3天就任 搶先公布「免費選民服務」！全網驚嘆
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/df/fe/ff/48/dffeff481338db55df6b96c645e2d465.webp"></div><p align="center"><em>圖／翻攝王妃臉書</em></p>
-
-桃園市議員當選人「王妃天崩開局穿越整頓霸凌者佀廣洋」（簡稱王妃）倒數3天就任議員，沒想到，近日就搶先公開選民服務，竟是邀請30位律師線上駐點提供免費法律諮詢，時間固定於每週一、三的晚間7點至9點，引來不少網友大讚「真的有把人民放在心上」。
-
-王妃日前發文透露準備工作進度，表示已經找到服務處，感謝從大學就認識的好朋友協助她與屋主簽約溝通。她也興奮透露，服務處的裝潢將會可愛溫馨，喊話有需要可以常來找她。沒想到，相隔不久，她再分享進度，竟然是直接端出豪華律師名單，宣布服務處開張後，將會提供免費諮詢，特別邀請專業執業律師線上駐點，為大家提供最實用的法律建議。
-
-她也貼上報名網址，喊話民眾不論在生活或工作上，如果遇到說不清楚的法律糾紛或收到法院通知不知所措，千萬不要慌張，歡迎來找律師們聊聊。貼文一出，網友紛紛驚呼「妳的律師群也太強大了吧」、「妳這直接公布每位律師的名字太猛啦！超級公開透明」、「妳的律師名單也太多了吧！」、「不要一上來就這麼認真做事， 你要其他的議員臉往哪裡放」、「這選民服務太強啦」、「跨縣市可以嗎」、「哇太佛心了，是線上駐點，而且是免費，感謝王妃」。
-
-對此，王妃也表示，最近正慢慢學習如何組織團隊、建立制度，讓服務更有效率，目前有3個主要社群平台和信箱，儘管訊息海量，她仍盡力一則一則回應，因為每則訊息背後都可能是需要被重視的故事。她也說，希望不辜負大家的信任，將一步一步慢慢學習、進步，期盼能成為讓大家安心託付的民意代表。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/b8/12/03/47/b81203472e14be1077204a6a93a83d2d.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/77/d1/1a/b6/77d11ab6a0be18817414eac28e63585b.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106971.jpg"></div>
-
-標籤：律師、議員、桃園、服務處、免費、選民服務、諮詢、王妃
-
-
----
-### 風大高樓「吹笛」　居民控擾半年　建商：勘查擬改善 - 綜合
-
-*2026-12-22 12:35｜華視新聞網*
-
-風大高樓「吹笛」 居民控擾半年 建商：勘查擬改善
-
-台中豐原車站旁兩棟新蓋好的社區大樓，每當強風吹過，就會傳出宛如吹笛子的尖銳聲響，附近居民長達半年飽受噪音折磨，甚至難以入眠。建商初步研判，可能是焊接孔洞造成的聲響，將再次派員勘查改善，環保局也將函請都發局協助督促。
-
-大風呼嘯而過，伴隨宛如吹笛子的尖銳聲響，音量大到讓附近居民不堪其擾，循著聲音找尋源頭，發現噪音就來自這兩棟高樓建築，地點就在台中豐原車站旁的社區大樓，附近住戶說大約半年前，就開始出現這種笛聲噪音，當地住戶說：「晚上的時候就吹整晚的，睡眠品質會很差啊。」
-
-拿出手機播放錄下的聲音，住戶無奈地說只要大風一刮，不分白天黑夜噪音就會響起，嚴重打擾睡眠，當地住戶說：「很大聲的那個，晚上就都是那麼大，到現在很久了也一直都沒改善啊。」向市府反映遲遲未能解決問題，住戶只盼相關單位能儘快介入改善。
-
-當事建設公司發言人張小姐說：「焊接跟孔洞就兩個地方先下去做處理，那我們確實也有處理了，接下來就必須還要等有風，因為有風我們才能確定，是不是從這個方向處理是不是正確的。」建商解釋今年10月份就曾進行改善工程，沒想到成效不彰，目前已經要求施工廠商及建築師，再次到頂樓勘查研擬改善方案。
-
-環保局也表示日前派員到場稽查，確實聽見明顯風切聲，測得整體環境音量達65.6分貝，但由於當時風速過大，不符合噪音管制標準的量測條件，後續將函請建商研議改善，希望儘快消除擾人的風切聲，還給附近居民安寧的生活環境。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102901.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114544.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114545.jpg"></div>
-
-標籤：建商、噪音、高樓
-
-
----
-### 鄭朝方佈局擬穩內借將　副縣長陳見賢可望留任 - 政治
-
-*2026-12-22 12:35｜華視新聞網*
-
-鄭朝方佈局擬穩內借將 副縣長陳見賢可望留任
-
-新竹縣長當選人鄭朝方，耶誕節即將就職，外界關注他的小內閣名單，不過到現在為止，還是強調穩健中漸變，似乎還沒定案；外傳雙副手可能會採取雙軌佈局，除了穩定組織之外，也要跟中央借將！所以新竹縣政壇，目前呼聲最高的，就是現任副縣長陳見賢，雖然他十月開始請假，目前沒有表態，但從以往和鄭家人的互動，似乎交情相當不錯。
-
-新竹縣副縣長陳見賢(2025.11.27)說：「以身為新竹縣民為榮，好不好。」新竹縣副縣長陳見賢去年底在縣議會，宣布投入縣長選舉幾十人大陣仗力挺，其中有個身影雖然站得非常邊邊角角，還是被認出來就是鄭朝方縣議員哥哥，鄭朝鐘當時的鄭朝方已經被外界點名，披綠袍選縣長而且雙方互動不只如此，大合照C位。
-
-今年四月陳見賢雖然沒有獲藍營提名，但宴請包括鄭朝方等十三位鄉鎮市長，當時民進黨縣長人選鄭朝方呼聲很高，引發外界聯想即使彼此分屬藍綠兩黨，私下互動不錯鄭朝方勝選後跨黨借將，小內閣名單陳見賢很可能留任副縣長，新竹縣長當選人鄭朝方說：「府會和諧，所以呢副縣長的人選喔，在這一個功能上面，必須要發揮，因為呢，有牽涉到跨黨派的事情，所以我想要給雙方，多一點的空間。」
-
-陳見賢被視為新竹縣政壇關鍵操盤手，政治實力橫跨府會黨務還有基層社團，擁有深厚的組織網絡地方普遍都支持，他續任副縣長既熟悉也穩定府會運作，所以陳見賢動向備受矚目但他從十月，就請假到現在手機關機無法取得說法，鄭朝方的另一位副手可能向中央借將，新竹縣長當選人鄭朝方說：「我們效率革新，那對於整個行政團隊，還有組織的改變，當然是從穩健中來做漸變。」
-
-地方重大建設高度仰賴中央資源挹注，如果透過借將強化跟中央政府的聯繫，在爭取建設經費同時搭建起關鍵橋樑，進而加速落實他第一任四年施政目標，和他用人唯才不分黨派理念不謀而合。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110308.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611123100268.jpg"></div>
-
-標籤：副縣長、留任、陳見賢、鄭朝方
-
-
----
-### 北車大廳「黑白格」移工席地坐　台鐵未勸阻稱：開放空間 - 生活
-
-*2026-12-21 12:25｜華視新聞網*
-
-北車大廳「黑白格」移工席地坐 台鐵未勸阻稱：開放空間
-
-台北車站的「黑白格大廳」到底能不能席地而坐？有民眾因此與台鐵值班站長爆發爭執，20日有家事移工團體與家庭雇主協會，分別在台北車站兩側集結發聲，活動結束後，有不少移工在北車大廳內坐著聚會，引發民眾不滿，質疑台鐵疑為何不驅趕或開罰。不過台鐵公司也強調，大廳本就是開放性公共空間，如果有影響通行或違反站區管理，會進行勸導及必要措施。
-
-民眾VS.台北車站副站長說：「(罰)700塊，(尊重你們表達的意見)，我們這邊大廳有開放，(這裡不能坐)。」台北車站大廳內，一名婦人情緒激動與台鐵人員爭論，起因是她認為，大廳內不該有人席地而坐。
-
-民眾VS.台北車站副站長VS.鐵路警察說：「你要檢舉哪條，有這麼多警察這邊也是接受，如果你要檢舉，他違反什麼法也是要有理。」婦人質疑為何不依法開罰，或勸導大廳內坐著的外籍移工離開，鐵路警察則告知婦人，他們並未違反法規，台鐵人員也耐心解釋，民眾VS.台北車站副站長說：「這個地方就是開放給大家，(沒有開放)，就像您也是可以來這邊表達您的意見這樣。」
-
-衝突場面就發生在昨(20)日有家事移工團體與家庭雇主協會，分別在台北車站兩側集結發聲爭取自身權益，活動結束以後，有不少移工聚集在車站大廳內席地而坐，引發婦人不滿。民眾VS.台北車站副站長說：「不能坐在這裡，(我們有公告)。」
-
-事件迅速在網路上引發熱議，有網友認為部分台灣人也會坐在大廳，不該特別針對外籍移工，不過也有民眾認為這樣確實影響動線，擔心發生緊急事件時逃生路線受阻。
-
-台鐵強調，黑白格多功能展演區屬「開放性公共空間」，秉持維護旅客通行安全，公共秩序及環境整潔的原則，如有影響通行會進行勸導，也就是說大廳在未出租舉辦活動時，可以席地而坐不過禁止躺臥，車站通道等區域才是禁止坐躺臥，屢勸不聽可開罰7500元。
-
-不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110111.jpg"></div>
-
-標籤：台鐵、台北車站、大廳、北車、移工、黑白格
-
-
----
-### 稱「投共不是投降」　翁曉玲嗆：現在是什麼時代了 - 政治
-
-*2026-12-21 12:45｜華視新聞網*
-
-稱「投共不是投降」 翁曉玲嗆：現在是什麼時代了
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/60/99/45/55/609945553552749f3bc55b48dd433ac1.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-台南殺警案凶手林信吾一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。國民黨立委翁曉玲近日發文痛批總統賴清德，不過有網友留言提到翁曉玲主張「投共刑期降低」，翁曉玲則回應「投共不是投降！現在是什麼時代了」。
-
-翁曉玲發文痛批前總統蔡英文、賴清德二位總統，不只支持廢死、拒絕執行死刑，還重用一群廢死大法官，作出荒唐的實質廢死判決，「你們真有苦民所苦嗎？台南殺警案發生時，你們兩位有嚴厲譴責兇手，要求司法重判嗎？」
-
-不過，有網友留言認為，翁曉玲主張「投共刑期降低」，也是變相告知軍人投共沒這麼嚴重，間接把人民曝露在危險中，「這件不需要你出來蹭。」
-
-對此，翁曉玲也留言回應稱「請你搞清楚法條中『投共』的意思好嗎！投共不是投降！現在是什麼時代了？民進黨政府動不動就給軍人扣『投共帽子』，看誰以後要去當軍人？民進黨最好趕快徵召青鳥、水滴從軍保台，相信大家定會支持提高軍人投共刑期，10年以上更好。」
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/89/aa/8b/9a/89aa8b9aec3a416391fa18fbdc1501ee.webp"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-殺警案改判無期家屬泣 台南高分檢今正式上訴
-
-殺警案改判無期引公憤 網號召「全台鳴笛15秒」抗議
-
-朝野聚焦殺警案判決 行政院長卓榮泰挺檢方上訴
-
-訪談錄新書發表 游錫堃：台灣民主是大家共同打拚成果
-
-赴日出席亞總活動 江啟臣：支持台商是跨黨派最大共識
-
-殺警案凶手林信吾二審逃死 台南高分檢今正式上訴
-
-外交部盼立陶宛通過避免雙重課稅 營造企業投資有利環境
-
-殺警案凶嫌逆轉逃死 家屬泣訴：兩公約未禁死刑
-
-逆轉！台南殺警案二審改判無期 殉職警大姊當場氣昏
-
-警政署長會晤台南殉職雙警家屬 張榮興：全力協助上訴、訴訟費用全額支應
-
-視察新北三重安芯中心 卓揆：智慧科技強化公安
-
-小內閣出爐！ 陳素月：已滿編.僅剩4職缺能任命
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114349.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/81/c8/16/ed/81c816ed91449b648a6a53aca7e7d2c5.webp"></div>
-
-標籤：投降、殺警案、投共、翁曉玲
-
-
----
-### 下波冷氣團可能更強！　氣象署曝聖誕節降溫「北部探10度」 - 氣象
-
-*2026-12-21 12:15｜華視新聞網*
-
-下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-今(21)日受大陸冷氣團影響，各地感受寒冷，本島今晨最低溫在南投名間測到9.3度低溫。中央氣象署表示，明(22)日起冷氣團逐漸減弱，清晨天氣仍偏冷，到了白天起氣溫回升。不過週五(25日)有另一大陸冷氣團南下，強度可能更強，預估達強烈大陸冷氣團等級，北部、東半部低溫可能降至10至12度，其他地區約13、14度。
-
-中央氣象署預報員趙竑表示，今偏向東北風環境，桃園以北、東半部雲量偏多，清晨各地局部低溫約10至14度，最低溫在馬祖僅6.7度，本島最低溫則在南投名間，只有9.3度，嘉義東區也只有9.6度，各地感受寒冷。
-
-而明日起大陸冷氣團逐漸減弱，各地清晨天氣仍偏冷，白天起氣溫回升；明後兩天南方水氣增多，基隆北海岸、東半部地區及恆春半島有局部短暫雨，大臺北地區及南部山區亦有零星短暫雨，其他地區為多雲。
-
-而週四(24日)北方高壓又有逐漸南下趨勢，25日台灣又轉為東北季風環境，26日至27日將受大陸冷氣團影響，再度降溫，而且冷空氣強度可能比這波更強，北部、東半部低溫可能降至10至12度，白天高溫約14至15度；其他地區低溫約13至14度，高溫仍有18至19度。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
-
-標籤：天氣、冷氣團、降溫、氣象、聖誕節
-
-
----
-### 時代的眼淚！全台最後一間「儂特利」宣布熄燈　網嘆：童年回憶沒了 - 生活
-
-*2026-12-22 09:45｜華視新聞網*
-
-時代的眼淚！全台最後一間「儂特利」宣布熄燈 網嘆：童年回憶沒了
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/37/f2/71/d3/37f271d37e6e34abe0f95c97518bf36e.webp"></div><p align="center"><em>(圖/翻攝自 儂特利 臉書)</em></p>
-
-連鎖速食品牌「儂特利」（LONTALAE）全台僅存最後一間門市「仁愛店」在21日宣布，因租約到期，將於12月30日結束營業。儂特利於1986年在台北士林開設第一家門市，全盛時期在全台曾擁有20多間分店，如今最後一間分店也將關門，讓不少在地人感慨與不捨。
-
-儂特利仁愛店表示，感謝顧客多年來的支持，因租約到期，本店將營業至12/30，「謝謝您長期以來的支持及惠顧。感謝有您。」儂特利也推出優惠，即日起點「超值套餐」可樂.七喜免費升級成大杯；「義式蕃茄蔬菜湯」原價$50，點「超值套餐」換購不加價；新增「咖哩可樂餅」咖哩與馬鈴薯完美交融，外酥內軟，口感綿密，特價$45，點「超值套餐」 +$6可換購。
-
-儂特利於1972年在日本創立，1986年進軍台灣，在台北士林開設第一家門市，以鮮蝦漢堡、玉米布丁酥與薯球等品項獲得不少顧客喜愛。儂特利全盛時期在全台曾擁有20多間分店，後因速食競爭激烈以及經營易手，到了2019年時，全台僅剩仁愛店一間門市，如今也確定將在12月30日熄燈。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107773.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114461.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114457.jpg&q=1"></div>
-
-標籤：優惠、結束營業、速食、儂特利
-
-
----
-### 強冷空氣週五來襲「挑戰寒流」！　氣象署曝「最冷時段」：低溫探9度 - 氣象
-
-*2026-12-22 11:25｜華視新聞網*
-
-連假恐有「寒流」來襲 全台急凍「低溫探9度」
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
-
-今(22)日白天氣溫回升，中央氣象署表示，今日起到週四(24日)各地氣溫回暖，但到了週五(25日)行憲紀念日有強烈大陸冷氣團南下，先濕冷後乾冷，有機會達到寒流等級。週六(26日)、週日(27日)兩天全台明顯感受寒冷，中部以北及宜花地區低溫可能降到9度，南部及台東13度。週六3千公尺以上山區有零星降雪。
-
-中央氣象署技正謝佩芸表示，今適逢冬至，全台清晨最低溫在連江南竿以及新竹關西8.6度，苗栗西湖也測到9.8度低溫。白天起全台氣溫回升，北部及東半部高溫約20到23度，中南部則可以來到23至25度，整體感受較舒適。
-
-謝佩芸指出，明(23)、後(24)兩日白天高溫達舒適程度，但夜間清晨偏涼，早出晚歸要注意保暖。而到了週五下一波強冷空氣南下，從週五開始北部氣溫下降非常明顯，冷空氣強度可能更強，不排除達到寒流等級，因此週六、週日全台明顯感受寒冷，氣象署預估，中部以北、宜花地區低溫可能只有9-11度，南部及花東約13-14度。
-
-降雨部分，今明兩天迎風面基隆北海岸、東半部地區及恆春半島有局部短暫雨，今晚起大台北、南部地區及中部山區亦有零星短暫雨。週五、週六北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。週日起轉為乾冷天氣，僅東半部地區及恆春半島有零星短暫雨。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/e2/96/a5/38/e296a538bdbae4c135a47305b4d9498e.webp"></div>
-
-氣象署提醒，週六、週日中部以北及宜花高溫僅14至18度，南部及台東19至21度，澎湖18至20度，金門15至17度，馬祖10至12度；低溫部分，中部以北及宜花9至12度，南部及台東13至15度，澎湖16至17度，金門11至12度，馬祖9度。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/5f/a5/ab/d7/5fa5abd73401c5c82c64873da69c3523.webp"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
-
-標籤：寒流、天氣、冷氣團、降溫、氣象
-
-
----
 ### 審判瑕疵！網紅稱不會拋下病母　交保1年潛逃中國 - 社會
 
 *2026-12-22 18:40｜華視新聞網*
@@ -812,6 +332,324 @@ SpaceX發射星艦 挑戰完整回收上下兩節火箭
 
 
 ---
+### 殺警案凶嫌二審逃死！　台南高分院：維護法官依法審判 - 社會
+
+*2026-12-22 18:15｜華視新聞網*
+
+殺警案凶嫌二審逃死！ 台南高分院：維護法官依法審判
+
+台南殺警案凶嫌林信吾，二審時遭高等法院改判無期徒刑、逃過死刑，引發社會嘩然。昨(21)日台南高分院院長李文賢首度露面，維護法官依法審判，並表示只憑個人喜好的過激反應，並非民主社會的表現。不過這番話再度引發熱議，台南高分院過去也曾經在重大案件做出死刑判決，面對殺警案卻和一審不同調，理由是因為凶嫌有重度酒精障礙，但家屬至今仍對判決難以接受。
+
+高等法院台南分院院長李文賢說：「我做為一個二審法院的院長，我有責任維護法官依法審判，不受任何干擾。」台南高分院院長針對台南殺警案判決，21日首度公開露面，強調「依法審判」，殺警案凶嫌林信吾，二審從死刑改判無期徒刑後，台南高分院面臨各界指責，受害家屬更難以接受。
+
+殉職員警涂明誠二姐說：「我再說一次，兩公約從來沒有禁止死刑。」高等法院台南分院院長李文賢說：「法官，如果因為這樣退縮了，我想這個整個社會，可能會失去了，可以就個案客觀中立審判的一個機制。」
+
+院長首度出面說明，但這番話卻再度引發社會嘩然，不過台南高分院，過去在矚目案件中，曾經判過死刑，2000年，陳文魁持槍闖進里長服務處，造成兩死三傷，逃亡時還涉嫌勒贖，遭台南高分院判7次死刑。
+
+另一起震驚社會的，台南歸仁雙屍命案，被告謝志宏，被指控性侵殺人，也曾一度被判死刑，但這回殺警案卻和一審法院不同調，台南歸仁雙屍案中，謝志宏曾被判9度死刑，最終事證查明無罪獲釋。
+
+里長槍擊案死囚陳文魁，經歷高分院五度更審並上訴最高院後，判死刑定讞，林信吾殺警案，一審被判死目前二審高分院判無期徒刑。非本案律師李育昇說：「林信吾二審改判無期徒刑的關鍵，在於法院認定他罹患重度酒精使用障礙症，二審法院認為這項重度疾病，跟犯罪行為，具有高度的關聯性，降低了他在道德上，應受責難的程度。」
+
+兩名員警，值勤時遭殺害殉職，凶手卻能逃死，台南高分檢對此提出上訴堅持得判死，如今台南高分院，堅稱秉持專業反擊外界言論，卻再度引發議論。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114596.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114566.jpg"></div>
+
+標籤：台南、死刑、法官、無期徒刑、殺警案
+
+
+---
+### 北車大廳「黑白格」移工席地坐　台鐵未勸阻稱：開放空間 - 生活
+
+*2026-12-21 12:25｜華視新聞網*
+
+北車大廳「黑白格」移工席地坐 台鐵未勸阻稱：開放空間
+
+台北車站的「黑白格大廳」到底能不能席地而坐？有民眾因此與台鐵值班站長爆發爭執，20日有家事移工團體與家庭雇主協會，分別在台北車站兩側集結發聲，活動結束後，有不少移工在北車大廳內坐著聚會，引發民眾不滿，質疑台鐵疑為何不驅趕或開罰。不過台鐵公司也強調，大廳本就是開放性公共空間，如果有影響通行或違反站區管理，會進行勸導及必要措施。
+
+民眾VS.台北車站副站長說：「(罰)700塊，(尊重你們表達的意見)，我們這邊大廳有開放，(這裡不能坐)。」台北車站大廳內，一名婦人情緒激動與台鐵人員爭論，起因是她認為，大廳內不該有人席地而坐。
+
+民眾VS.台北車站副站長VS.鐵路警察說：「你要檢舉哪條，有這麼多警察這邊也是接受，如果你要檢舉，他違反什麼法也是要有理。」婦人質疑為何不依法開罰，或勸導大廳內坐著的外籍移工離開，鐵路警察則告知婦人，他們並未違反法規，台鐵人員也耐心解釋，民眾VS.台北車站副站長說：「這個地方就是開放給大家，(沒有開放)，就像您也是可以來這邊表達您的意見這樣。」
+
+衝突場面就發生在昨(20)日有家事移工團體與家庭雇主協會，分別在台北車站兩側集結發聲爭取自身權益，活動結束以後，有不少移工聚集在車站大廳內席地而坐，引發婦人不滿。民眾VS.台北車站副站長說：「不能坐在這裡，(我們有公告)。」
+
+事件迅速在網路上引發熱議，有網友認為部分台灣人也會坐在大廳，不該特別針對外籍移工，不過也有民眾認為這樣確實影響動線，擔心發生緊急事件時逃生路線受阻。
+
+台鐵強調，黑白格多功能展演區屬「開放性公共空間」，秉持維護旅客通行安全，公共秩序及環境整潔的原則，如有影響通行會進行勸導，也就是說大廳在未出租舉辦活動時，可以席地而坐不過禁止躺臥，車站通道等區域才是禁止坐躺臥，屢勸不聽可開罰7500元。
+
+不過由於台鐵台北車站商場，已經由新光三越取得經營權，後續將進行施工改造，黑白格大廳預估在明年6月，就會走入歷史。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110111.jpg&q=75"></div>
+
+標籤：台鐵、台北車站、大廳、北車、移工、黑白格
+
+
+---
+### 稱「投共不是投降」　翁曉玲嗆：現在是什麼時代了 - 政治
+
+*2026-12-21 12:45｜華視新聞網*
+
+稱「投共不是投降」 翁曉玲嗆：現在是什麼時代了
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F99%2F45%2F55%2F609945553552749f3bc55b48dd433ac1.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+台南殺警案凶手林信吾一審遭判2個死刑，台南高分院18日二審逆轉改判無期徒刑，引發社會譁然。國民黨立委翁曉玲近日發文痛批總統賴清德，不過有網友留言提到翁曉玲主張「投共刑期降低」，翁曉玲則回應「投共不是投降！現在是什麼時代了」。
+
+翁曉玲發文痛批前總統蔡英文、賴清德二位總統，不只支持廢死、拒絕執行死刑，還重用一群廢死大法官，作出荒唐的實質廢死判決，「你們真有苦民所苦嗎？台南殺警案發生時，你們兩位有嚴厲譴責兇手，要求司法重判嗎？」
+
+不過，有網友留言認為，翁曉玲主張「投共刑期降低」，也是變相告知軍人投共沒這麼嚴重，間接把人民曝露在危險中，「這件不需要你出來蹭。」
+
+對此，翁曉玲也留言回應稱「請你搞清楚法條中『投共』的意思好嗎！投共不是投降！現在是什麼時代了？民進黨政府動不動就給軍人扣『投共帽子』，看誰以後要去當軍人？民進黨最好趕快徵召青鳥、水滴從軍保台，相信大家定會支持提高軍人投共刑期，10年以上更好。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2Faa%2F8b%2F9a%2F89aa8b9aec3a416391fa18fbdc1501ee.webp&q=75"></div><p align="center"><em>(圖/翻攝自 臉書)</em></p>
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+殺警案改判無期家屬泣 台南高分檢今正式上訴
+
+殺警案改判無期引公憤 網號召「全台鳴笛15秒」抗議
+
+朝野聚焦殺警案判決 行政院長卓榮泰挺檢方上訴
+
+訪談錄新書發表 游錫堃：台灣民主是大家共同打拚成果
+
+赴日出席亞總活動 江啟臣：支持台商是跨黨派最大共識
+
+殺警案凶手林信吾二審逃死 台南高分檢今正式上訴
+
+外交部盼立陶宛通過避免雙重課稅 營造企業投資有利環境
+
+殺警案凶嫌逆轉逃死 家屬泣訴：兩公約未禁死刑
+
+逆轉！台南殺警案二審改判無期 殉職警大姊當場氣昏
+
+警政署長會晤台南殉職雙警家屬 張榮興：全力協助上訴、訴訟費用全額支應
+
+視察新北三重安芯中心 卓揆：智慧科技強化公安
+
+小內閣出爐！ 陳素月：已滿編.僅剩4職缺能任命
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114529.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114349.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/81/c8/16/ed/81c816ed91449b648a6a53aca7e7d2c5.webp"></div>
+
+標籤：投降、殺警案、投共、翁曉玲
+
+
+---
+### 下波冷氣團可能更強！　氣象署曝聖誕節降溫「北部探10度」 - 氣象
+
+*2026-12-21 12:15｜華視新聞網*
+
+下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+今(21)日受大陸冷氣團影響，各地感受寒冷，本島今晨最低溫在南投名間測到9.3度低溫。中央氣象署表示，明(22)日起冷氣團逐漸減弱，清晨天氣仍偏冷，到了白天起氣溫回升。不過週五(25日)有另一大陸冷氣團南下，強度可能更強，預估達強烈大陸冷氣團等級，北部、東半部低溫可能降至10至12度，其他地區約13、14度。
+
+中央氣象署預報員趙竑表示，今偏向東北風環境，桃園以北、東半部雲量偏多，清晨各地局部低溫約10至14度，最低溫在馬祖僅6.7度，本島最低溫則在南投名間，只有9.3度，嘉義東區也只有9.6度，各地感受寒冷。
+
+而明日起大陸冷氣團逐漸減弱，各地清晨天氣仍偏冷，白天起氣溫回升；明後兩天南方水氣增多，基隆北海岸、東半部地區及恆春半島有局部短暫雨，大臺北地區及南部山區亦有零星短暫雨，其他地區為多雲。
+
+而週四(24日)北方高壓又有逐漸南下趨勢，25日台灣又轉為東北季風環境，26日至27日將受大陸冷氣團影響，再度降溫，而且冷空氣強度可能比這波更強，北部、東半部低溫可能降至10至12度，白天高溫約14至15度；其他地區低溫約13至14度，高溫仍有18至19度。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
+
+標籤：天氣、冷氣團、降溫、氣象、聖誕節
+
+
+---
+### 時代的眼淚！全台最後一間「儂特利」宣布熄燈　網嘆：童年回憶沒了 - 生活
+
+*2026-12-22 09:45｜華視新聞網*
+
+時代的眼淚！全台最後一間「儂特利」宣布熄燈 網嘆：童年回憶沒了
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/37/f2/71/d3/37f271d37e6e34abe0f95c97518bf36e.webp"></div><p align="center"><em>(圖/翻攝自 儂特利 臉書)</em></p>
+
+連鎖速食品牌「儂特利」（LONTALAE）全台僅存最後一間門市「仁愛店」在21日宣布，因租約到期，將於12月30日結束營業。儂特利於1986年在台北士林開設第一家門市，全盛時期在全台曾擁有20多間分店，如今最後一間分店也將關門，讓不少在地人感慨與不捨。
+
+儂特利仁愛店表示，感謝顧客多年來的支持，因租約到期，本店將營業至12/30，「謝謝您長期以來的支持及惠顧。感謝有您。」儂特利也推出優惠，即日起點「超值套餐」可樂.七喜免費升級成大杯；「義式蕃茄蔬菜湯」原價$50，點「超值套餐」換購不加價；新增「咖哩可樂餅」咖哩與馬鈴薯完美交融，外酥內軟，口感綿密，特價$45，點「超值套餐」 +$6可換購。
+
+儂特利於1972年在日本創立，1986年進軍台灣，在台北士林開設第一家門市，以鮮蝦漢堡、玉米布丁酥與薯球等品項獲得不少顧客喜愛。儂特利全盛時期在全台曾擁有20多間分店，後因速食競爭激烈以及經營易手，到了2019年時，全台僅剩仁愛店一間門市，如今也確定將在12月30日熄燈。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107773.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114461.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114457.jpg"></div>
+
+標籤：優惠、結束營業、速食、儂特利
+
+
+---
+### 強冷空氣週五來襲「挑戰寒流」！　氣象署曝「最冷時段」：低溫探9度 - 氣象
+
+*2026-12-22 11:25｜華視新聞網*
+
+連假恐有「寒流」來襲 全台急凍「低溫探9度」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div><p align="center"><em>(圖/氣象署 提供)</em></p>
+
+今(22)日白天氣溫回升，中央氣象署表示，今日起到週四(24日)各地氣溫回暖，但到了週五(25日)行憲紀念日有強烈大陸冷氣團南下，先濕冷後乾冷，有機會達到寒流等級。週六(26日)、週日(27日)兩天全台明顯感受寒冷，中部以北及宜花地區低溫可能降到9度，南部及台東13度。週六3千公尺以上山區有零星降雪。
+
+中央氣象署技正謝佩芸表示，今適逢冬至，全台清晨最低溫在連江南竿以及新竹關西8.6度，苗栗西湖也測到9.8度低溫。白天起全台氣溫回升，北部及東半部高溫約20到23度，中南部則可以來到23至25度，整體感受較舒適。
+
+謝佩芸指出，明(23)、後(24)兩日白天高溫達舒適程度，但夜間清晨偏涼，早出晚歸要注意保暖。而到了週五下一波強冷空氣南下，從週五開始北部氣溫下降非常明顯，冷空氣強度可能更強，不排除達到寒流等級，因此週六、週日全台明顯感受寒冷，氣象署預估，中部以北、宜花地區低溫可能只有9-11度，南部及花東約13-14度。
+
+降雨部分，今明兩天迎風面基隆北海岸、東半部地區及恆春半島有局部短暫雨，今晚起大台北、南部地區及中部山區亦有零星短暫雨。週五、週六北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。週日起轉為乾冷天氣，僅東半部地區及恆春半島有零星短暫雨。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/e2/96/a5/38/e296a538bdbae4c135a47305b4d9498e.webp"></div>
+
+氣象署提醒，週六、週日中部以北及宜花高溫僅14至18度，南部及台東19至21度，澎湖18至20度，金門15至17度，馬祖10至12度；低溫部分，中部以北及宜花9至12度，南部及台東13至15度，澎湖16至17度，金門11至12度，馬祖9度。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/5f/a5/ab/d7/5fa5abd73401c5c82c64873da69c3523.webp"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ffe%2F58%2F8f%2Ff1fe588f24078fc0c37f5c68e317296f.webp&q=75"></div>
+
+標籤：寒流、天氣、冷氣團、降溫、氣象
+
+
+---
+### 彰議長選舉　藍面臨分裂　傳同綠營合　許原龍：先管自己 - 政治
+
+*2026-12-22 19:30｜華視新聞網*
+
+彰議長選舉 藍面臨分裂 傳同綠營合 許原龍：先管自己
+
+彰化議長謝典霖因案遭羈押禁見，聲請「戒護就職」被法院駁回，裁定不得再抗告，25日議長改選，傳出謝家為了延續家族政治能量，轉向推派和家族友好的新科縣議員顧勝敏，以及資深議員陳玉姬來角逐正副議長，而現任副議長許原龍早就表態選議長，但原本的搭檔黃正盛卻落選打亂布局，外界傳出他可能會與民進黨合作，對此許原龍回應「先管好自己就好」，面對藍營分裂，國民黨團預計24日再開會決定人選。
+
+彰化縣議長謝典霖，捲入貪污被羈押禁見，日前聲請「戒護就職」遭法院駁回，律師再提抗告法院再駁回，並裁定不得再抗告，25日議長就要改選。
+
+即便謝典霖在獄中，無法參與就職典禮，謝家也不打算放棄議長大位，傳出要推謝家友好的，新科縣議員顧勝敏，以及資深議員陳玉姬，來角逐正副議長，試圖阻斷現任副議長許原龍挑戰議長之路。
+
+現任副議長許原龍，本來計畫搭檔縣議員黃正盛，來選正副議長，但黃正盛意外落選打亂布局，外界評估，如果要對抗謝家選上議長，許原龍恐怕得跟民進黨合作。
+
+彰化縣副議長許原龍說：「我就是先拚自己的議長，比較重要，(副議長)誰要選我也不知道。」是否爭取與綠營合作，許原龍低調沒證實。不過今年彰化縣議會席次，總共55席過半門檻28席，國民黨26席、民進黨16席，藍綠兩黨都無法「單獨過半」，勢必得尋求其他黨派支持。
+
+彰化縣長當選人陳素月說：「各縣市的議會，或者目前都有這種藍綠合作的現象，如果有空間的話，我們是不排除這樣子的方向。」
+
+彰化縣議員(國)曹嘉豪說：「只有許原龍副議長，有表態說要參選議長，副議長人選，目前還沒有正式的人表態，預計12月24日早上10點，會再做一次進行討論。」面對藍營在議長選舉，可能分裂，黨部選前開會要喬出適合的人選。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113548.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110294.jpg"></div>
+
+標籤：彰化、議長、改選、謝典霖、許原龍
+
+
+---
+### 劉芩妤嗆打壓沒落幕　黨定調3票挺藍正副議長 - 政治
+
+*2026-12-22 19:30｜華視新聞網*
+
+劉芩妤嗆打壓沒落幕 黨定調3票挺藍正副議長
+
+民眾黨新科議員劉芩妤日前表示，選前被地方國民黨的主委打壓這個事情沒有結束，不過針對今日黨中央決定，台中市民眾黨三席議會，團進團出力挺國民黨正副議長候選人。先前台中市議員江和樹爆料，稱綠營開條件不只給副議長，對此民進黨台中市議員周永鴻批評，民眾黨捨棄了副議長跟追求台中更好的機會，寧願去為人作嫁。
+
+台中市議員當選人(眾)劉芩妤說：「選前被地方國民黨的主委打壓，這個事情沒有結束。」上節目大吐苦水民眾黨台中市新科議員劉芩妤，不滿選戰期間說好藍白合，民眾黨候選人卻頻頻被打壓。
+
+台中市議員當選人(眾)劉芩妤說：「有非常多白營支持者對於這次的議長選舉，他們也會有他們的想法跟意見，他們覺得說你選前被欺負，選後議長還要投國民黨嗎。」
+
+回顧選戰期間，國民黨立委葉元之原先安排陪同民眾黨劉芩妤掃街，卻被台中市黨部臨時喊卡兩人只好改為線上直播，選前留下的歧見一度成了藍白協商正副議長的一大阻礙。
+
+來看新一屆台中市議會席次分布，65席議員當中，民進黨拿下29席、國民黨28席、無黨籍5席、民眾黨3席，分別是江和樹、連小華以及劉芩妤，同時間無黨籍議員吳佩芸22日跟著一起北上民眾黨，根據江和樹轉述，會跟民眾黨團進團出投票。
+
+另外北屯區無黨籍議員段體佩表態挺藍，藍營若未跑票，加上白營及無黨共有33票，領先民進黨29席，藍營佔優勢也傳出民進黨也向民眾黨遞出橄欖枝。
+
+台中市議員(眾)江和樹說：「有一席副議長的一個部分嘛，當然可以再談，但這當中我們就沒有想到談的這件事情，因為我們既然沒有想要跟人家談，就不要再去問說還有什麼更好的方式。」
+
+民進黨台中市議會黨團總召周永鴻說：「捨棄了副議長跟那個追求台中更好的機會，寧願去為人作嫁，正副議長也都國民黨的，這個是令人想不透的地方，失望但卻不意外。」儘管民眾黨手握關鍵席次，但最終如何投票與誰合作，也將牽動新一屆台中市議會的政治版圖。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113901.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114765.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114766.jpg"></div>
+
+標籤：國民黨、打壓、議長、民眾黨、劉芩妤
+
+
+---
 ### 台灣限定吉伊卡哇壽桃來了！　12/25開賣、整理券發放時段出爐 - 娛樂
 
 *2026-12-22 18:05｜華視新聞網*
@@ -982,7 +820,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
@@ -1090,13 +928,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 台海危機30週年！對峙的兩岸關係 韌性台灣全民防衛｜華視新聞雜誌
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/MQRr-tv4F9U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/XG3ynVJUFic/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kNgASHPTC2c/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gyqQXvX7dow/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
@@ -1178,58 +1016,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 
 ---
-### 冷氣團影響至明晨　白天回溫迎風面仍有雨 - 氣象
-
-*2026-12-22 12:25｜華視新聞網*
-
-今(22)日大陸冷氣團減弱，但各地清晨仍偏冷，臺南以北及宜蘭低溫12到15度，高屏及花東約16到17度，尤其西半部及金門局部地區有9至11度低溫，請注意保暖；白天氣溫回升，宜花高溫約21、22度，其他地區則可以來到23至25度，整體感受較舒適；環境吹東北風轉東風，迎風面的基隆北海岸、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴的天氣，晚起有中層水氣移入，大臺北、南部地區及中部山區會有零星降雨機率。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-今「冬至」冷氣團續影響 白天回溫迎風面有雨
-
-下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
-
-連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
-
-今晨鋒面通過 中部以北大雨特報 午後雨緩
-
-冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
-
-入冬首波冷氣團今晚報到 全台有感降溫明後天最冷
-
-強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
-
-今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
-
-入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
-
-今北部.宜蘭整日冷 中部以北.宜花低溫12度
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kjYU41C3gvQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1ObDf_VPnBM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/b7ESIIUHpVI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114532.jpg"></div>
-
-最後市政會議！ 陳其邁感性致謝 拍畢業照離情依依
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114530.jpg"></div>
-
-拖吊車「疊疊樂」 2貨車相疊+拖1台 警開罰
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114531.jpg"></div>
-
-航勤公司爆性騷案！ 女員工淚控遭私密影像威脅
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
 ### 藍委籲普發石油津貼1萬　主計長：油價凍漲優先 - 綜合
 
 *2026-04-14 08:45｜華視新聞網*
@@ -1274,15 +1060,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -1312,7 +1098,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3xXzTLowl0U/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/55/e1/cc/c1/55e1ccc17a54374693b66aa4f67af4ea.webp"></div>
 

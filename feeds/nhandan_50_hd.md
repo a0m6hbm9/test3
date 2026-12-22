@@ -54,7 +54,7 @@ Hwang Beonggik介绍说，荣州市每年接收约700名外国劳动者。他表
 
 加内什·库马尔·什雷斯塔中将在致辞中对越南人民军建军82周年表示热烈祝贺，并高度评价越南维和力量为履行联合国阿卜耶伊临时安全部队使命所作出的积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fk2kzlZlYllElLYalomau5/4-1429.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>4-1429.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fk2kzlZlYllElLYalomau5/4-1429.jpg.avif"></div><p align="center"><em>4-1429.jpg</em></p>
 
 与会代表在纪念典礼期间合影留念。（中孝 摄）
 
@@ -80,7 +80,7 @@ Hwang Beonggik介绍说，荣州市每年接收约700名外国劳动者。他表
 
 原越共中央政治局委员、原国会主席阮生雄，越共中央委员、政府党委副书记阮氏线，中央有关部委、行业与河内市代表，各协会、行业协会代表，以及近100名受表彰的优秀企业家和企业代表出席典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU36qbgNOmW9sTxt4Z_v_Gj8J-EiPuD2kk4_qeYTS7rkw/khenthuong2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>khenthuong2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU36qbgNOmW9sTxt4Z_v_Gj8J-EiPuD2kk4_qeYTS7rkw/khenthuong2.jpg.avif"></div><p align="center"><em>khenthuong2.jpg</em></p>
 
 河内市领导向企业和企业家颁发奖状。（图片来源：NT）
 

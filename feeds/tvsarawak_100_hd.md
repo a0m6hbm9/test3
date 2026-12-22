@@ -124,7 +124,7 @@
 
 *2026-12-21 12:18｜Nur Suhaida Muliyono*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T201557.083.png?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 21 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg dijangka mengeluarkan kenyataan rasmi bagi pihak Gabungan Parti Sarawak (GPS) dalam masa terdekat berhubung perkembangan politik semasa di peringkat Persekutuan.
 
@@ -402,100 +402,6 @@ Mahkamah Sesyen, yang menolak permohonan ikat jamin ketiga-tiga tertuduh, menyif
 
 
 ---
-### 古晋东嶽观改选理事会 方文祥蝉联主席
-
-*2026-12-21 10:53｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
-
-方文祥在致词时，特别感谢砂副总理拿督阿玛沈桂贤多年来关心及协助该观提升工程，同时感谢砂其他宗教事务单位给予拨款支持。
-
-他说，过去3年来，在沈桂贤及相关单位协助下，该观先后获得3次拨款，包括一次10万令吉及两次各45万令吉，累计达100万令吉。
-
-他指出，该观提升工程分为3个阶段，首阶段扩建感恩堂，以及第2阶段翻新屋顶，均已顺利完成。第3阶段则包括扩建阳台、兴建多用途礼堂及增设壁画，预计明年农历新年前全面竣工。
-
-他表示，随着第3阶段工程完成，道观设施及活动空间将进一步完善，为未来举办宗教、文化、教育及慈善活动提供更好的条件。
-
-方文祥也感谢社会各界善信长期以来的慷慨捐助，让各项提升工程得以逐步落实。他强调，道观不仅是善信膜拜祈福的场所，也应成为传承中华文化及服务社会的重要平台。
-
-谈及道观历史，他指出，古晋东嶽观主祀东嶽大帝，历史可追溯至上世纪50年代。当年先贤从中国福建莆田带着东嶽大帝画像来到古晋，从此落地生根，至今香火延续超过70年。
-
-他说，经过一代又一代先贤、理事及善信的努力，该观于2002年5月10日正式落成启用，成为融合传统与现代建筑风格的宗教场所。
-
-他强调，该观多年来持续举办传统宗教及文化活动，致力弘扬正信宗教信仰，并推动中华文化、传统习俗及孝道精神的传承。
-
-他认为，面对时代变迁，道观除了延续传统，也应积极吸引年轻一代参与，让老、中、青三代携手推动发展，同时加强慈善及社会公益工作，为社区作出更多贡献。
-
-他指出，一个组织的价值不仅在于建筑及设施是否完善，更重要的是成员能否团结合作、持续付出，为社会带来实际贡献。
-
-方文祥也感谢历届理事会、炉主、头家、妇女组、青年团及神事组成员，以及全体会员多年来的支持与付出，并希望新届理事继续携手推动道观发展，让古晋东嶽观在传承传统文化的同时，与时并进。
-
-另外，会员大会也选出24名新届理事，复选定于本月27日晚上举行。
-
-
----
-### “望仆号”国际书船抵古晋 沈桂贤：助推广阅读与英语文化交流
-
-*2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T143425.279.png&q=75"></div>
-
-（古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
-
-砂副总理拿督阿玛沈桂贤表示，“望仆号”到访古晋，有助于推广阅读文化、提升英语水平及促进国际文化交流，进一步推动砂拉越人才发展。
-
-他说，该船汇聚来自35个国家的志愿者，而砂拉越拥有超过20个族群，充分体现多元文化交流的意义。
-
-他指出，古晋是不同种族及宗教信仰和谐共处的城市，民众彼此尊重，体现“团结之城”的精神。
-
-沈桂贤也强调，阅读是个人与社会发展的重要基础。书籍不仅能够启发思维、拓宽视野，也让人们接触不同理念、文化及各种可能性。
-
-他说，民众也能从书籍中汲取知识，将有价值的理念结合本地实际情况加以落实，让砂拉越在国家建设过程中与世界接轨。
-
-沈桂贤日前在古晋港务局辖下的朋岭码头，出席“望仆号”国际书船开幕仪式时，如是表示。
-
-他补充，提升读写能力也是砂总理推动时砂发展计划的重要一环，而“望仆号”不仅为志愿者提供交流平台，也让民众以合理价格获取优质教育及阅读资源。
-
-“望仆号”是一艘全长85.5米的海上书展船，由GBA Ships负责营运，展售超过2000种不同领域的书籍。
-
-该船于2026年12月20日至2027年1月3日停靠古晋朋岭码头，开放时间为每逢星期六至星期三，下午2时至晚上9时，最迟入场时间为晚上8时30分；星期四及星期五休馆。
-
-入场费为13岁至59岁访客每人2令吉，12岁及以下儿童，以及60岁及以上长者则免费入场。
-
-民众可通过线上售票网站预订入场券，相关链接也可通过“望仆号”马来西亚官方脸书及Instagram账号（@DoulosHopeMalaysia）的个人简介栏获取。
-
-
----
-### Sebulan menyamar pelanggan sebelum rompak kedai emas RM14.1 juta
-
-*2026-12-21 10:59｜更新：2026-12-21 11:01｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/rompak-emas.jpg-e1797850622190.jpeg?w=1200&ssl=1&quality=75"></div>
-
-SEREMBAN, 21 Dis: Licik menyamar sebagai pelanggan selama sebulan bagi mengintip pergerakan di sebuah kedai emas di Jalan Yamtuan di sini sebelum melarikan barangan bernilai RM14.1 juta, namun taktik kumpulan penjenayah itu akhirnya tumpas selepas sembilan ahli sindiket termasuk seorang wanita diberkas polis.
-
-Pengarah Jabatan Siasatan Jenayah (JSJ) Bukit Aman, Datuk M. Kumar berkata, kesemua suspek warga tempatan berusia antara 32 hingga 43 tahun termasuk ketua sindiket tersebut ditahan menerusi beberapa siri operasi di sekitar Negeri Sembilan dan Selangor.
-
-“Kejayaan tersebut hasil penubuhan pasukan petugas khas oleh JSJ Kontinjen Negeri Sembilan bersama JSJ Bukit Aman yang menjalankan risikan dan siasatan lanjut.
-
-“Pasukan khas itu ditubuhkan susulan laporan polis berhubung kejadian rompakan kedai emas di Seremban pada 30 November lalu yang mengakibatkan kerugian dianggarkan RM14.1 juta,” katanya pada sidang media hari ini.
-
-Kumar berkata, suspek wanita berkenaan merupakan isteri kepada salah seorang suspek lelaki yang ditahan dan polis percaya kumpulan sindiket itu mempunyai kepakaran dalam melakukan jenayah samun terancang.
-
-“Sindiket berkenaan dipercayai melakukan intipan terhadap premis terbabit kira-kira sebulan sebelum kejadian dengan menyamar sebagai pelanggan untuk meninjau keadaan kedai.
-
-“Hasil tangkapan itu, polis turut merampas barang kemas dipercayai hasil rompakan seberat kira-kira 12.9 kilogram dengan nilai semasa dianggarkan RM5.9 juta,” katanya.
-
-Jelas beliau, barangan kemas tersebut ditemukan disorok di beberapa lokasi berasingan termasuk di dalam rumah, parkir kereta serta dipercayai ditanam di dalam tanah.
-
-“Selain barang kemas, polis turut merampas telefon bimbit, empat kenderaan termasuk sebuah kereta Honda Civic yang dipercayai digunakan ketika kejadian serta sepucuk pistol tiruan.
-
-“Siasatan mendapati kenderaan yang digunakan ketika rompakan memakai nombor pendaftaran palsu dan bukan milik suspek,” katanya. -TVS
-
-
----
 ### 砂盟支持昌明政府续执政至国会解散
 
 *2026-12-22 03:31｜更新：2026-12-22 03:54｜Siaw Yan*
@@ -531,6 +437,72 @@ Jelas beliau, barangan kemas tersebut ditemukan disorok di beberapa lokasi beras
 另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
 
 在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
+
+
+---
+### “望仆号”国际书船抵古晋 沈桂贤：助推广阅读与英语文化交流
+
+*2026-12-21 10:57｜更新：2026-12-21 10:59｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-21T143425.279.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋21日讯）“望仆号”（Doulos Hope）国际书船已停靠古晋朋岭码头，展售超过2000种书籍，涵盖教育、科学、医学、艺术、语言、烹饪、体育、宗教及儿童文学等领域，为砂拉越民众提供接触知识与不同文化的平台。
+
+砂副总理拿督阿玛沈桂贤表示，“望仆号”到访古晋，有助于推广阅读文化、提升英语水平及促进国际文化交流，进一步推动砂拉越人才发展。
+
+他说，该船汇聚来自35个国家的志愿者，而砂拉越拥有超过20个族群，充分体现多元文化交流的意义。
+
+他指出，古晋是不同种族及宗教信仰和谐共处的城市，民众彼此尊重，体现“团结之城”的精神。
+
+沈桂贤也强调，阅读是个人与社会发展的重要基础。书籍不仅能够启发思维、拓宽视野，也让人们接触不同理念、文化及各种可能性。
+
+他说，民众也能从书籍中汲取知识，将有价值的理念结合本地实际情况加以落实，让砂拉越在国家建设过程中与世界接轨。
+
+沈桂贤日前在古晋港务局辖下的朋岭码头，出席“望仆号”国际书船开幕仪式时，如是表示。
+
+他补充，提升读写能力也是砂总理推动时砂发展计划的重要一环，而“望仆号”不仅为志愿者提供交流平台，也让民众以合理价格获取优质教育及阅读资源。
+
+“望仆号”是一艘全长85.5米的海上书展船，由GBA Ships负责营运，展售超过2000种不同领域的书籍。
+
+该船于2026年12月20日至2027年1月3日停靠古晋朋岭码头，开放时间为每逢星期六至星期三，下午2时至晚上9时，最迟入场时间为晚上8时30分；星期四及星期五休馆。
+
+入场费为13岁至59岁访客每人2令吉，12岁及以下儿童，以及60岁及以上长者则免费入场。
+
+民众可通过线上售票网站预订入场券，相关链接也可通过“望仆号”马来西亚官方脸书及Instagram账号（@DoulosHopeMalaysia）的个人简介栏获取。
+
+
+---
+### 古晋东嶽观改选理事会 方文祥蝉联主席
+
+*2026-12-21 10:53｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-6.30.28-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋21日讯）古晋东嶽观昨晚举行2026年至2029年度新届理事会改选，方文祥太平局绅获得全体会员一致支持，成功蝉联主席。
+
+方文祥在致词时，特别感谢砂副总理拿督阿玛沈桂贤多年来关心及协助该观提升工程，同时感谢砂其他宗教事务单位给予拨款支持。
+
+他说，过去3年来，在沈桂贤及相关单位协助下，该观先后获得3次拨款，包括一次10万令吉及两次各45万令吉，累计达100万令吉。
+
+他指出，该观提升工程分为3个阶段，首阶段扩建感恩堂，以及第2阶段翻新屋顶，均已顺利完成。第3阶段则包括扩建阳台、兴建多用途礼堂及增设壁画，预计明年农历新年前全面竣工。
+
+他表示，随着第3阶段工程完成，道观设施及活动空间将进一步完善，为未来举办宗教、文化、教育及慈善活动提供更好的条件。
+
+方文祥也感谢社会各界善信长期以来的慷慨捐助，让各项提升工程得以逐步落实。他强调，道观不仅是善信膜拜祈福的场所，也应成为传承中华文化及服务社会的重要平台。
+
+谈及道观历史，他指出，古晋东嶽观主祀东嶽大帝，历史可追溯至上世纪50年代。当年先贤从中国福建莆田带着东嶽大帝画像来到古晋，从此落地生根，至今香火延续超过70年。
+
+他说，经过一代又一代先贤、理事及善信的努力，该观于2002年5月10日正式落成启用，成为融合传统与现代建筑风格的宗教场所。
+
+他强调，该观多年来持续举办传统宗教及文化活动，致力弘扬正信宗教信仰，并推动中华文化、传统习俗及孝道精神的传承。
+
+他认为，面对时代变迁，道观除了延续传统，也应积极吸引年轻一代参与，让老、中、青三代携手推动发展，同时加强慈善及社会公益工作，为社区作出更多贡献。
+
+他指出，一个组织的价值不仅在于建筑及设施是否完善，更重要的是成员能否团结合作、持续付出，为社会带来实际贡献。
+
+方文祥也感谢历届理事会、炉主、头家、妇女组、青年团及神事组成员，以及全体会员多年来的支持与付出，并希望新届理事继续携手推动道观发展，让古晋东嶽观在传承传统文化的同时，与时并进。
+
+另外，会员大会也选出24名新届理事，复选定于本月27日晚上举行。
 
 
 ---

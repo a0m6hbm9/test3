@@ -788,7 +788,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 為了加速跨年疏運人流，北捷表示，鄰近跨年晚會的市政府站及國父紀念館站，全面啟用閘門LED通行識別指示燈，改以更直覺的綠、紅燈號顯示票卡感應，加速旅客通行。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-a4eaa49f-54b0-46b4-ad91-13eb34c1388e.webp?w=800&ssl=1&quality=50"></div><p align="center"><em>台北捷運宣布，自2026年12月31日6時至2027年1月1日24時「連續42小時不收班」。台北捷運 提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-a4eaa49f-54b0-46b4-ad91-13eb34c1388e.webp?w=800&ssl=1&quality=45"></div><p align="center"><em>台北捷運宣布，自2026年12月31日6時至2027年1月1日24時「連續42小時不收班」。台北捷運 提供</em></p>
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-led-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>捷運國父紀念館站閘門「LED通行識別指示燈」全數啟用。台北捷運提供</em></p>
 
