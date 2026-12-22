@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T07:26:30+00:00</updated>
+  <updated>2026-12-22T09:04:09+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160</id>
+    <title>Coles scores landmark outback win against competition regulator</title>
+    <updated>2026-12-22T09:04:09+00:00</updated>
+    <author>
+      <name>Jarrod Lucas</name>
+    </author>
+    <content type="html"><![CDATA[<p>Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160"/>
+    <summary>Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.</summary>
+    <category term="Supermarkets"/>
+    <category term="Business and Industry Regulation"/>
+    <category term="Retail Industry"/>
+    <category term="Company News"/>
+    <published>2026-12-22T09:04:09+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760</id>
     <title>Man charged with murder over Melbourne shopping strip stabbing</title>
@@ -364,18 +381,5 @@
     <category term="Courts"/>
     <category term="Domestic Violence"/>
     <published>2026-12-22T01:25:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232</id>
-    <title>Woman dies in workplace incident in Adelaide parklands</title>
-    <updated>2026-12-22T01:18:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232"/>
-    <summary>Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.</summary>
-    <category term="Workplace Accidents and Incidents"/>
-    <category term="Police"/>
-    <category term="Ambulance Service"/>
-    <published>2026-12-22T01:18:57+00:00</published>
   </entry>
 </feed>

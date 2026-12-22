@@ -1,3 +1,39 @@
+### ASML warns new US curbs may make chip situation worse
+
+*2026-12-22 17:20*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+ASML warns new US curbs may make chip situation worse
+
+2026-12-22 HKT 17:20
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882472_1_20261222164522.jpg?w=800&ssl=1&quality=75"></div>
+
+ASML says it is concerned the act may affect companies and industries across the United States, Europe and other economies. File photo: Reuters
+
+Edited by Altis Wong
+
+
+---
+### Looming US tech curbs weigh on HK, regional markets
+
+*2026-12-22 17:12*
+
+added by RTHK
+
+Looming US tech curbs weigh on HK, regional markets
+
+2026-12-22 HKT 17:12
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882467_1_20261222160137.jpg?w=800&ssl=1&quality=65"></div>
+
+The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
+
+Chinese mainland stocks fell on Tuesday after the US House advanced legislation to tighten restrictions on Chinese tech companies' access to AI chips. In Hong Kong, the benchmark Hang Seng Index ended trading for the day by edging up 15 points, or 0.1 percent, to 22,230 turnover of HK$169.87 billion. The tech index dropped 97 points, or 2.7 percent, to 3,545 while the China Enterprises Index fell 22 points, or 0.3 percent, to 7,581. On the mainland, the Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on turnover of 644.18 billion yuan. The Shenzhen Component Index lost 211 points, or 1.95 percent, to end at 10,621 on turnover of 789.82 billion yuan while the ChiNext Index fell 80 points, or 3.4 percent, to 2,284 on turnover of 363.55 billion yuan. Shanghai's tech-focused Star50 index dropped around 3.5 percent. Leading the losses were 5G communication companies, with a sub-index tracking the sector tumbling 6.1 percent. AI and semiconductor shares also posted sizeable losses, with their respective sub-indexes plunging about four percent each. Meanwhile, China's securities regulator vowed to increase efforts to mitigate risks posed by AI to fairness and system security in capital markets, the China Securities Journal reported on Tuesday. Intel has won major purchase commitments for its new AI chips in China, sources told Reuters, seizing an opening in the world's second-largest economy created by rival Nvidia's deepening troubles. In Tokyo, the Nikkei ended 425 points, or 0.69 percent, lower at 61,013, reversing early gains amid more than three percent losses for chip-testing equipment makers Advantest and Tokyo Electron as well as a negative turn for SoftBank Group as OpenAI's potential IPO valuation fuel concerns. The broader Topix rose 11 points, or 0.3 percent, to 3,921. In Seoul, the Kospi fell 116 points, or 2.21 percent, to 5,173 as US chip-export curbs were telling in falls of 3.61 percent for Samsung Electronics and 5.21 percent for SK hynix. (Agencies)
+
+
+---
 ### New snub for Anwar as deputy PM move fails to pay of
 
 *2026-12-22 15:51*
@@ -105,6 +141,8 @@ Winter solstice warms up business at wet market
 <div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882449_1_20261222130819.jpg?w=800&ssl=1&quality=75"></div>
 
 Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
+
+Last updated: 2026-12-22 HKT 17:23
 
 Edited by Altis Wong
 
@@ -238,10 +276,6 @@ Driver killed, minibus 'almost crushed' in Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
-
-Reports indicate the private vehicle crashed through the exterior wall of a housing estate and nearly fell onto a minibus before bursting into flames. Photo: RTHK
-
 A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver. The minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle “falling out of the sky” at the intersection with Old Peak Road Dashcam footage from the minibus showed the private vehicle landed on the road, upside-down, around one second before the larger vehicle bumped into it despite braking hard. “If I had been about half a second faster, that car would have landed right on my seat,” the driver said. "All of a sudden there was a loud bang, and the car was already overturned before it hit the ground. "When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker.” The driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail. The driver, a 62-year-old man, was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire. Part of the road was temporarily closed to traffic after the accident. _____________________________
 
 Last updated: 2026-12-22 HKT 12:23
@@ -260,11 +294,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -284,7 +318,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -306,7 +340,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -328,7 +362,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -348,7 +382,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -368,7 +402,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -388,7 +422,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -408,7 +442,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -430,7 +464,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -450,7 +484,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -470,7 +504,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=800&ssl=1&quality=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -490,7 +524,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=800&ssl=1&quality=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -510,7 +544,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=800&ssl=1&quality=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -1937,47 +1971,5 @@ IShowSpeed surpasses 64m subscribers in HK
 IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
 
 American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren Watkins Jr, the 21-year-old online personality was in the city as part of his second Asian tour. He began streaming around noon, exploring Hong Kong from a ride on the Aqua Luna to a visit to fortune tellers on Temple Street. "To be honest, next time I'm going to learn Cantonese ... I'm going to learn more languages when I come come back. I promise you all," he said. At around 3.15pm, he reached 64 million subscribers and celebrated with fans by doing a backflip. In the afternoon, he visited the old Yau Ma Tei police station with his brother before taking a helicopter tour around Hong Kong Island. "I love my Hong Kong fans...the support you all give me is unmatchable," he said. Throughout the livestream, IShowSpeed was greeted by local stars, including Cantopop group Grasshopper, singer Gareth.T and actor Tony Hung.
-
-Edited by Tony Sabine
-
-
----
-### IShowSpeed livestreams HK on second Asian tour
-
-*2026-12-18 16:06*
-
-added by RTHK
-
-IShowSpeed livestreams HK on second Asian tour
-
-2026-12-18 HKT 16:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882039_1_20261218144315.jpg&q=75"></div>
-
-IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream
-
-American YouTube star and streamer IShowSpeed arrived in Hong Kong on Friday as part of his second Asian tour. The 21-year-old, whose real name is Darren Watkins Jr, began his livestream around noon in Central, meeting fans as he made his way through the city. On the way to Central Pier, he played Beyblades and rode bikes with locals. Some fans were ecstatic to see their idol, including students who chased IShowSpeed to give him gifts. Before boarding the Aqua Luna, the iconic boat with red sails, he performed a deity-worshipping ritual in keeping with local customs. He went on to ride the city’s sightseeing bus, play rugby with the SAR team, and visit Kowloon Walled City Park, where he signed autographs and took photos with fans. With more than 63 million YouTube subscribers, IShowSpeed is making his second visit to Hong Kong after a first last April. His nearly 10-hour livestream last year took him across Hong Kong Island and Kowloon, with stops at iconic spots including Ocean Park and Temple Street Night Market.
-
-Edited by Tony Sabine
-
-
----
-### 'Only 20pc of HK firms meet cybersecurity standards'
-
-*2026-12-18 16:02*
-
-added by RTHK
-
-'Only 20pc of HK firms meet cybersecurity standards'
-
-2026-12-18 HKT 16:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75"></div>
-
-Hong Kong Productivity Council executive director Edmond Lai, left, urges local businesses to strengthen their cybersecurity governance. Photo: RTHK
-
-Edmond Lai speaks to Marcus Lum
-
-Results of a recently conducted survey found that while nearly two-thirds of Hong Kong enterprises use at least two types of third-party IT and cloud services, only 20 percent meet basic security governance standards. The study, carried out by the Hong Kong Productivity Council and released on Friday, polled 574 local companies during the second half of the year. The council's executive director, Edmond Lai, said only a fifth of the surveyed firms reached a passing level, urging businesses to bolster their defences immediately. “We have seen recent cases that because one service provider are being used by many different clients of the same industry,” he said. “When they are being impacted, we see that multiple organisations in Hong Kong are facing the issue of their services being affected, or more importantly, or urgently, the privacy data being breached.” He noted that slow response times from service providers often leave clients unaware that their systems have been compromised. Lai urged businesses to collect only necessary personal data and delete it once used, warning that retaining redundant information adds both operational burdens and costs. He also welcomed the recent overhaul of the Personal Data (Privacy) Ordinance as a major step forward that would improve the city's overall cybersecurity landscape. “It can help the companies to really think about what kind of data they really need to collect, and how long do they really need to keep it,” he said, citing examples of companies keeping the information of people who had already deceased. “Hopefully with this enhancement of laws, it can force a lot of the organisations to really improve in this aspect,” he added. The ordinance amendments include mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. Lai stressed that companies must adopt a new mindset and bear full responsibility for safeguarding the personal data entrusted to them by clients.
 
 Edited by Tony Sabine

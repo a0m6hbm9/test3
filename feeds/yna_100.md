@@ -630,7 +630,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 特朗普强调韩美同盟关系的重要性，并表示愿与韩方在包括美国对韩贸易逆差、驻韩美军经费等在内的所有问题上紧密合作，推动同盟关系在军事上、经济上朝着更加互惠互利的方向发展。魏圣洛说，美方重点介绍贸易逆差逐渐扩大的情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902230001300_P4.jpg?w=800&ssl=1&quality=65"></div>
 
 就特朗普在现场直播环节提到驻韩美军撤军可能性一事，青瓦台负责人表示，特朗普的发言主要涉及贸易逆差问题，而非地区局势或安全相关内容，不宜对相关言论进行过度解读。
 

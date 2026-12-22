@@ -100,7 +100,7 @@
 
 1945年9月23日法国殖民者再次开枪侵略我国后，响应胡伯伯发出的全国抗战号召，秉持抗击外国侵略者的爱国精神，西南部地区军民组织了多场战斗，给敌军造成重大损失。其中，最具代表性的是芹苴寻于（Tầm Vu）大捷。1946年至1948年间接连进行的四次伏击战，不仅使法军的扫荡和补给图谋破产，还标志着革命武装力量的跨越式成长和人民团结的力量。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q/hatien.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q/hatien.jpg.webp"></div>
 
 1945年底，法军从丐冷战线出发占领丐则，企图打通通往隆美、渭清、迪石和上乌明北部地区的道路。芹苴、迪石的主力部队与新富盛乡游击队坚守阵地，在这条交通要道上不断阻击敌军。掌握敌方运兵运粮机动车队的行动规律后，我军决定在寻于桥头设伏。
 
@@ -494,7 +494,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 该队取得的成就为临时安全部队有效履行所赋予的任务作出了贡献。该队的工作也得到了南苏丹政府、阿卜耶伊特别行政区、阿卜耶伊行政长官以及当地各社区的高度评价。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVQvfHrJpXzan3prCAAEirg/khen1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>khen1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVQvfHrJpXzan3prCAAEirg/khen1.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>khen1.jpg</em></p>
 
 联合国副秘书长让-皮埃尔·拉克鲁瓦信函全文。（图片来源：越南维和局）
 
@@ -1496,15 +1496,13 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 *2026-12-22 09:17｜更新：2026-12-22 09:27｜Nhan Dan Online*
 
-2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
-
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2lzlsi9KVtiq_z5mJdEldFpCk1RNfCdzf9gd5gFU7d6Q/1.png.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月07日星期一 20:28
+2026年12月22日星期二 09:17
 
-12月7日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.80点和226.51点。
+2026年12月22日上午，越南国家银行所公布的越盾对美元的中心汇率为23183。
 
 標籤：越南外汇、黄金市场、中心汇率、'越南外汇、中心汇率'
 

@@ -1,3 +1,33 @@
+### Rare, massive mosaic unearthed at Alexander the Great's school
+
+*2026-12-22 09:21*
+
+Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.
+
+標籤：News
+
+
+---
+### Berliners celebrate Christmas in many languages
+
+*2026-12-22 09:17*
+
+Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
+
+標籤：Germany
+
+
+---
+### AI advances heighten cybersecurity risks for digital banking
+
+*2026-12-22 09:04*
+
+Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.
+
+標籤：Business
+
+
+---
 ### Germany news: Merz rejects joint working group on AfD ban
 
 *2026-12-22 08:12*
@@ -175,26 +205,6 @@ Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a 
 For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here's why.
 
 標籤：Science
-
-
----
-### Germany news: One in 10 people have to work over Christmas
-
-*2026-12-21 09:34*
-
-Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.
-
-標籤：News
-
-
----
-### Over 120 migrants found on Thai island in human trafficking probe
-
-*2026-12-21 09:00*
-
-Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.
-
-標籤：News
 
 
 ---
@@ -485,13 +495,3 @@ Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's def
 Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?
 
 標籤：World
-
-
----
-### International Criminal Court receives EU's Sakharov Prize
-
-*2026-12-15 13:14*
-
-The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
-
-標籤：News

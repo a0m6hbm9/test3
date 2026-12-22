@@ -1,3 +1,33 @@
+### Rare, massive mosaic unearthed at Alexander the Great's school
+
+*2026-12-22 09:21*
+
+Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.
+
+標籤：News
+
+
+---
+### Berliners celebrate Christmas in many languages
+
+*2026-12-22 09:17*
+
+Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
+
+標籤：Germany
+
+
+---
+### AI advances heighten cybersecurity risks for digital banking
+
+*2026-12-22 09:04*
+
+Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.
+
+標籤：Business
+
+
+---
 ### Germany news: Merz rejects joint working group on AfD ban
 
 *2026-12-22 08:12*
@@ -175,26 +205,6 @@ Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a 
 For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here's why.
 
 標籤：Science
-
-
----
-### Germany news: One in 10 people have to work over Christmas
-
-*2026-12-21 09:34*
-
-Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.
-
-標籤：News
-
-
----
-### Over 120 migrants found on Thai island in human trafficking probe
-
-*2026-12-21 09:00*
-
-Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.
-
-標籤：News
 
 
 ---
@@ -985,13 +995,3 @@ A group of current and former players including Ilkay Gündogan, Mario Götze an
 Viewers around the world are watching six Finnish puppies grow up live, around the clock. A neurologist says Slow TV like this can lower your heart rate and help you relax.
 
 標籤：Science
-
-
----
-### Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?
-
-*2026-12-03 10:49*
-
-A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.
-
-標籤：Business

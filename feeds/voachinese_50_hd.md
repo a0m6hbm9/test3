@@ -892,7 +892,7 @@ G20峰会观察：美方掌握三大议程，中国配合度与美国新国会�
 
 *2026-12-18 19:52｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4effccb3-47ca-4b47-b620-a5b58b2fc085_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4effccb3-47ca-4b47-b620-a5b58b2fc085_w250_r1_s.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料照片：位于克里米亚刻赤海峡的克里米亚大桥此前遇袭受损情况卫星照片。(2026年11月19日)</em></p>
 
 俄罗斯在克里米亚地区扶植的领导人谢尔盖·阿克肖诺夫(Sergei Aksyonov)表示，乌克兰星期五(12月18日)再次对连接俄罗斯与被占领的克里米亚之间大桥发动空袭，导致大桥的铁路运输停摆数小时。基辅方面尚未对此作出回应。
 

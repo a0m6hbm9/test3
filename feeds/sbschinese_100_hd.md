@@ -2,25 +2,25 @@
 
 *2026-12-22 18:32｜Jack Revell*
 
-兩黨聯盟的前排議員進行聖誕節改組，提拔關鍵人物，以關注人工智能和網絡安全。
+兩黨聯盟前排議員進行聖誕節改組，提拔關鍵人物，以關注人工智能和網絡安全。
 
 <div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d2/c2/4b52c90144f6b5b035fc2ec4e8d0/f0fba955-1f68-4770-a5ef-f03b0bffc27d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Angus Taylor, standing in a hallway and speaking.</em></p>
 
-Angus Taylor promoted Victorian MP Aaron Violi and formally handed Andrew Hastie the home affairs and cybersecurity portfolios. Source: AAP / Mick Tsikas
+反對黨領袖泰勒宣布改組影子內閣名單。 Source: AAP / Mick Tsikas
 
 Published 22 December 2026 6:32 pm
 
-反對黨領袖泰勒周二 (12 月 22 日) 宣布改組影子內閣並公布人員名單，表示他們將更加專注於「對澳洲人真正重要的」領域，並體現了「團隊的深厚人才和經驗」。
+反對黨領袖泰勒周二 (12 月 22 日) 宣布改組影子內閣，並公布人員名單，表示將更專注於「對澳洲人真正重要」領域，並體現「團隊的深厚人才和經驗」。
 
-參議員杜尼安 (Jonathon Duniam) 在 10 月辭職後，代理其內政及移民事務的黑斯廷 (Andrew Hastie) 正式接手，同時兼任網絡安全事務。
+參議員杜尼安 (Jonathon Duniam) 在 10 月辭職後，代理內政及移民事務的黑斯廷 (Andrew Hastie) 正式接手，同時兼任網絡安全事務。
 
 科學、技術和數碼經濟事務發言人維奧利 (Aaron Violi) 接替黑斯廷的工業事務，並新增人工智能事務，同時擔任網絡安全事務助理發言人。
 
-多人獲得提拔。來自昆州的眾議員派克 (Henry Pike) 負責國家殘障保險計劃 (NDIS) 和福利方面的改革，參議員哥連斯 (Jess Collins) 則任國防基建、國際發展和印太事務助理發言人。
+多人獲得提拔。來自昆州的眾議員派克 (Henry Pike) 負責國家殘障保險計劃 (NDIS) 和福利方面改革，參議員哥連斯 (Jess Collins) 任國防基建、國際發展和印太事務助理發言人。
 
-泰勒藉此批評聯邦政府對網絡攻擊浪潮的處理方式，形容政府“反應遲鈍”。他指，本次改組後，有三人負責網絡事務，是因為他們擁有國防、工業和諮詢方面的經驗，而「團隊的力量」能夠靈活行動。
+泰勒批評聯邦政府對網絡攻擊的處理方式，形容政府「反應遲鈍」。他指這次改組後，有三人負責網絡事務，因為他們擁有國防、工業和諮詢方面的經驗，而「團隊力量」能夠靈活行動。
 
-泰勒要求總理與美國達成協議，保證澳洲儘早獲得先進人工智能工具，並向北京施壓，確保中國開源模型的安全保障。
+泰勒要求總理與美國達成協議，保證澳洲盡早獲得先進人工智能工具，並向北京施壓，確保中國開源模型的安全保障。
 
 ---
 
@@ -46,7 +46,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 22 December 2026 1:18 pm
 
-Updated 3 hrs ago, 5:03 pm
+Updated 4 hrs ago, 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 

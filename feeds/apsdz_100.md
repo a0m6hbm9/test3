@@ -246,6 +246,18 @@
 
 
 ---
+### 阿尔及利亚-阿曼苏丹国议会友好小组正式成立
+
+*2026-12-22*
+
+阿尔及利亚-阿曼苏丹国议会友好小组正式成立
+
+2026年十二月22日 周二 10:22
+
+成立仪式由国民人民议会副议长贝勒卡塞姆·梅斯纳迪（Belgacem Mesnadi）主持。出席仪式的人员包括阿曼苏丹国驻阿尔及利亚大使馆临时代办伊沙克·本·叶海亚·阿尔·阿姆里（Ishaq Bin Yahya Al Amri），以及外交部代表努雷丁·哈德夫（Noureddine Hadef）。
+
+
+---
 ### 共和国总统在部长会议上作出的各项决定，体现了国家持续推进改革与发展进程的努力
 
 *2026-12-22*
@@ -290,7 +302,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fab465ca5ff28dfe1817ffd504822f802.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ab465ca5ff28dfe1817ffd504822f802.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:22
 
@@ -302,7 +314,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd13509fd15d6274d6f735597df4354d0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d13509fd15d6274d6f735597df4354d0.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及利亚AL24 News电视台记者苏海拉·阿基拉尔逝世：总统府新闻传播总局致以诚挚哀悼
 
@@ -316,27 +328,13 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3baa49529e8d7084e0db8fa68f5a3559.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/3baa49529e8d7084e0db8fa68f5a3559.webp?w=800&ssl=1&quality=75"></div>
 
 获奖者高度赞赏共和国总统对科研与创作的一贯支持
 
 2026年十二月19日 周六 18:52
 
 阿尔及尔——第二届“共和国总统阿拉伯语与文学奖”部分获奖者周六在阿尔及尔高度赞赏共和国总统阿卜杜勒马吉德·特本在阿拉伯语领域对科学研究与创作给予的一贯支持。
-
-
----
-### 阿尔及利亚：弘扬中庸与适度价值观、打击恐怖主义与极端主义的灯塔
-
-*2026-12-19*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fe5108957e28cd20af8ab6d1fd33c7a56.webp&q=75"></div>
-
-阿尔及利亚：弘扬中庸与适度价值观、打击恐怖主义与极端主义的灯塔
-
-2026年十二月19日 周六 18:22
-
-阿尔及尔——萨赫勒伊玛目、宣教士与学者联盟（LOPIS）主席阿布卡尔·瓦拉尔·马杜（Abkar Oualar Madou）高度赞赏阿尔及利亚在弘扬中庸与适度价值观以及打击恐怖主义和极端主义方面的先锋经验，并肯定其在共和国总统阿卜杜勒马吉德·特本远见卓识政策的引领下，为维护非洲大陆稳定与发展所发挥的作用。
 
 
 ---
@@ -356,7 +354,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F67757c3028fbab13e320dfd1b2e3bfc6.webp&q=30"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/67757c3028fbab13e320dfd1b2e3bfc6.webp?w=800&ssl=1&quality=40"></div>
 
 贝尼塔穆市历史古迹“阿齐扎宫”启动修复工程
 
@@ -370,7 +368,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F416d67269eaf0550058cc9bb0115403b.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/416d67269eaf0550058cc9bb0115403b.webp?w=800&ssl=1&quality=75"></div>
 
 专家欢迎共和国总统关于控制通胀和强化价格调控机制的指示
 
@@ -384,7 +382,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fcfcf014bf1fe69d8fe8c1f15538ebfc1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/cfcf014bf1fe69d8fe8c1f15538ebfc1.webp?w=800&ssl=1&quality=75"></div>
 
 克里库强调将青年和微型企业纳入循环经济的重要性
 
@@ -398,41 +396,13 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F26e0c8505299cc76a9adc42e2ff13963.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/26e0c8505299cc76a9adc42e2ff13963.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统关于上调工资和养老金的决定获广泛欢迎
 
 2026年十二月21日 周一 18:13
 
 奥兰——共和国总统阿卜杜勒马吉德·特本在周日主持召开的部长会议上作出的关于完成工资、退休金及失业津贴上调的决定，获得了公民、工会人士和职业界人士的广泛欢迎。
-
-
----
-### 证实摩洛哥卷入毒害阿尔及利亚水体的科学证据
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde74ad21cd74caecd5bd987f485cf130.webp&q=75"></div>
-
-证实摩洛哥卷入毒害阿尔及利亚水体的科学证据
-
-2026年十二月21日 周一 18:02
-
-阿尔及尔——摩洛哥政权（Makhzen）执意通过向跨境水道系统性排放工业、采矿和生活废弃物，毒害阿尔及利亚西部边境的穆伊拉河水体。
-
-
----
-### 科学与实地证据揭露摩洛哥政权犯下危害环境与人类的罪行
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8e88ed39e63e00d050985e67e053d476.webp&q=75"></div>
-
-科学与实地证据揭露摩洛哥政权犯下危害环境与人类的罪行
-
-2026年十二月21日 周一 17:42
-
-阿尔及尔——特莱姆森阿布·贝克尔·贝勒卡伊德大学水利系主任洛特菲·贝纳达（Lotfi Benadda）提交了科学与实地证据，揭示了经由特莱姆森省穆伊拉河来自摩洛哥的污染程度，并揭露了摩洛哥政权执意通过向跨境水道排放工业、采矿和生活废弃物来毒害阿尔及利亚水体的行径——这构成了针对环境和人类的既成罪行。
 
 
 ---

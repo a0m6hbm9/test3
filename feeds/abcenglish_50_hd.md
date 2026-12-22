@@ -1,3 +1,13 @@
+### Coles scores landmark outback win against competition regulator
+
+*2026-12-22 09:04｜Jarrod Lucas*
+
+Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.
+
+標籤：Supermarkets、Business and Industry Regulation、Retail Industry、Company News
+
+
+---
 ### Man charged with murder over Melbourne shopping strip stabbing
 
 *2026-12-22 07:26*
@@ -235,13 +245,3 @@ More rain is on the way for the Sunshine State but stormy skies are expected to 
 Matthew John Harkins appears in court charged with two counts of attempted murder.
 
 標籤：Courts、Domestic Violence
-
-
----
-### Woman dies in workplace incident in Adelaide parklands
-
-*2026-12-22 01:18*
-
-Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.
-
-標籤：Workplace Accidents and Incidents、Police、Ambulance Service

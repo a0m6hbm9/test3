@@ -1,3 +1,39 @@
+### ASML warns new US curbs may make chip situation worse
+
+*2026-12-22 17:20*
+
+added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+
+ASML warns new US curbs may make chip situation worse
+
+2026-12-22 HKT 17:20
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882472_1_20261222164522.jpg?w=800&ssl=1&quality=75"></div>
+
+ASML says it is concerned the act may affect companies and industries across the United States, Europe and other economies. File photo: Reuters
+
+Edited by Altis Wong
+
+
+---
+### Looming US tech curbs weigh on HK, regional markets
+
+*2026-12-22 17:12*
+
+added by RTHK
+
+Looming US tech curbs weigh on HK, regional markets
+
+2026-12-22 HKT 17:12
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882467_1_20261222160137.jpg?w=800&ssl=1&quality=65"></div>
+
+The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
+
+Chinese mainland stocks fell on Tuesday after the US House advanced legislation to tighten restrictions on Chinese tech companies' access to AI chips. In Hong Kong, the benchmark Hang Seng Index ended trading for the day by edging up 15 points, or 0.1 percent, to 22,230 turnover of HK$169.87 billion. The tech index dropped 97 points, or 2.7 percent, to 3,545 while the China Enterprises Index fell 22 points, or 0.3 percent, to 7,581. On the mainland, the Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on turnover of 644.18 billion yuan. The Shenzhen Component Index lost 211 points, or 1.95 percent, to end at 10,621 on turnover of 789.82 billion yuan while the ChiNext Index fell 80 points, or 3.4 percent, to 2,284 on turnover of 363.55 billion yuan. Shanghai's tech-focused Star50 index dropped around 3.5 percent. Leading the losses were 5G communication companies, with a sub-index tracking the sector tumbling 6.1 percent. AI and semiconductor shares also posted sizeable losses, with their respective sub-indexes plunging about four percent each. Meanwhile, China's securities regulator vowed to increase efforts to mitigate risks posed by AI to fairness and system security in capital markets, the China Securities Journal reported on Tuesday. Intel has won major purchase commitments for its new AI chips in China, sources told Reuters, seizing an opening in the world's second-largest economy created by rival Nvidia's deepening troubles. In Tokyo, the Nikkei ended 425 points, or 0.69 percent, lower at 61,013, reversing early gains amid more than three percent losses for chip-testing equipment makers Advantest and Tokyo Electron as well as a negative turn for SoftBank Group as OpenAI's potential IPO valuation fuel concerns. The broader Topix rose 11 points, or 0.3 percent, to 3,921. In Seoul, the Kospi fell 116 points, or 2.21 percent, to 5,173 as US chip-export curbs were telling in falls of 3.61 percent for Samsung Electronics and 5.21 percent for SK hynix. (Agencies)
+
+
+---
 ### New snub for Anwar as deputy PM move fails to pay of
 
 *2026-12-22 15:51*
@@ -105,6 +141,8 @@ Winter solstice warms up business at wet market
 <div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882449_1_20261222130819.jpg?w=800&ssl=1&quality=75"></div>
 
 Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
+
+Last updated: 2026-12-22 HKT 17:23
 
 Edited by Altis Wong
 
@@ -238,10 +276,6 @@ Driver killed, minibus 'almost crushed' in Mid-levels
 
 2026-12-22 HKT 09:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882420_2_20261222095354.jpg&q=75"></div>
-
-Reports indicate the private vehicle crashed through the exterior wall of a housing estate and nearly fell onto a minibus before bursting into flames. Photo: RTHK
-
 A vehicle reportedly crashed through the wall of a Mid-levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver. The minibus was carrying ten passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle “falling out of the sky” at the intersection with Old Peak Road Dashcam footage from the minibus showed the private vehicle landed on the road, upside-down, around one second before the larger vehicle bumped into it despite braking hard. “If I had been about half a second faster, that car would have landed right on my seat,” the driver said. "All of a sudden there was a loud bang, and the car was already overturned before it hit the ground. "When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker.” The driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail. The driver, a 62-year-old man, was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire. Part of the road was temporarily closed to traffic after the accident. _____________________________
 
 Last updated: 2026-12-22 HKT 12:23
@@ -260,11 +294,11 @@ SpaceX targets first double catch after rocket launch
 
 2026-12-22 HKT 09:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_1_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882416_2_20261222085935.jpg?w=800&ssl=1&quality=75"></div>
 
 Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
 
@@ -284,7 +318,7 @@ OpenAI offers select firms access to powerful AI model
 
 2026-12-22 HKT 08:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882409_1_20261222081437.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882409_1_20261222081437.jpg?w=800&ssl=1&quality=75"></div>
 
 OpenAI says a new programme called Voyager would give select partners access to advanced AI models that can design computer chips, control robots and build video games. Image: Reuters
 
@@ -306,7 +340,7 @@ Malaysia PM says govt can still see out full term
 
 2026-12-22 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882408_1_20261222080317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882408_1_20261222080317.jpg?w=800&ssl=1&quality=75"></div>
 
 Anwar Ibrahim said his government continues to command a comfortable majority in parliament even after a key coalition partner said it was withdrawing its support. Photo: Reuters
 
@@ -328,7 +362,7 @@ Transfer window offers slim hope to rock-bottom Man U
 
 2026-12-22 HKT 07:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882406_1_20261222071200.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882406_1_20261222071200.jpg?w=800&ssl=1&quality=75"></div>
 
 United will spend Christmas at the bottom of the Premier League for the first time in 90 years after sitting on 11 points from 16 games. Photo: Reuters
 
@@ -348,7 +382,7 @@ Roberto Martinez takes over as USA coach
 
 2026-12-22 HKT 07:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882378_1_20261221234049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882378_1_20261221234049.jpg?w=800&ssl=1&quality=75"></div>
 
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
@@ -368,7 +402,7 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 
 2026-12-22 HKT 07:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882399_1_20261222061804.jpg?w=800&ssl=1&quality=75"></div>
 
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
@@ -388,7 +422,7 @@ UK man who raped, drugged wife gets at least 24 years
 
 2026-12-22 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882380_1_20261222004304.jpg?w=800&ssl=1&quality=75"></div>
 
 Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
 
@@ -408,7 +442,7 @@ Sheinbaum warns against US military action in Cuba
 
 2026-12-22 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882389_1_20261222021313.jpg?w=800&ssl=1&quality=75"></div>
 
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
@@ -430,7 +464,7 @@ DPRK adopts new measures to bolster nuclear forces
 
 2026-12-22 HKT 07:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882407_1_20261222074011.jpg?w=800&ssl=1&quality=75"></div>
 
 DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
 
@@ -450,7 +484,7 @@ Israeli shells hit UN warehouse in Gaza
 
 2026-12-22 HKT 07:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882387_2_20261222072327.jpg?w=800&ssl=1&quality=75"></div>
 
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
@@ -470,7 +504,7 @@ US lawmakers approve chips export-control legislation
 
 2026-12-22 HKT 07:00
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882405_1_20261222070057.jpg?w=800&ssl=1&quality=75"></div>
 
 The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
 
@@ -490,7 +524,7 @@ Wall Street bounces on renewed appetite for AI stocks
 
 2026-12-22 HKT 06:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882396_1_20261222055503.jpg?w=800&ssl=1&quality=75"></div>
 
 Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
 
@@ -510,7 +544,7 @@ added by RTHK
 
 2026-12-21 HKT 22:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882375_1_20261221223505.jpg?w=800&ssl=1&quality=75"></div>
 
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
@@ -949,51 +983,5 @@ WHO chief visits Ebola-stricken area in DR Congo
 Congolese officials say the Ebola virus has claimed the lives of 6,800 people in the country. File photo: Reuters
 
 The head of the World Health Organization on Sunday toured a Democratic Republic of the Congo district stricken by the Ebola virus but also hit by attacks by armed groups. Tedros Adhanom Ghebreyesus went to Mabalako in North Kivu province, a hotspot of the virus that has killed 6,800 people from 13,566 recorded cases, according to DR Congo authorities. The town was one of several districts in North Kivu and neighbouring Ituri province attacked by Allied Democratic Forces militants in November, who killed at least 110 people. "Health facilities were looted and burned, and health workers were forced to flee," Tedros said. "Women have been left without maternity care and children without routine health services." The WHO said more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting. "We have come to show our solidarity after the tragic attack that you suffered in November," Tedros told people from the town gathered in a stadium. While they knew what to do to end the Ebola epidemic, the insecurity in the region had to end so that they could get that done, he added. Noting that Ebola cases had doubled since the attacks, he repeated his call for a truce, adding: "The best medicine is peace." For the moment, the virus continued to spread, he added, noting that there had been 138 attacks on healthcare centres. Police this week fired warning shots to disperse protesters in the nearby city of Beni angry at the government response to the Ebola outbreak. Trials on two vaccines started in DR Congo two weeks ago and Tedros said on X that he had also visited one testing centre in Ituri and a camp for the displaced in the province. The WHO says it has recorded 119 attacks on health centres or medical workers combating Ebola since the outbreak was reported in May. Tedros said ahead of his visit that in the four DR Congo provinces where there is no violence, doctors have halted the spread of Ebola. "In the four provinces where violence continues, transmission continues," he added. On Sunday, he pointed out that six out of 10 people who died of Ebola did so outside treatment centres. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Real Madrid down Depor, Atletico win
-
-*2026-12-21 07:30*
-
-added by RTHK
-
-Real Madrid down Depor, Atletico win
-
-2026-12-21 HKT 07:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882264_1_20261221071201.jpg&q=75"></div>
-
-Real Madrid remain eight points behind leaders Barcelona after winning 3-0 at Depor. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882264_2_20261221071201.jpg&q=75"></div>
-
-Atletico steadied their La Liga campaign before the winter break with a 2-0 away win over Celta Vigo. Photo: Reuters
-
-Kylian Mbappe struck twice for Real Madrid in a solid 3-0 win at Deportivo La Coruna on Sunday to stay eight points behind leaders Barcelona. Jude Bellingham netted Los Blancos' third to wrap up the win, a day after champions Barcelona beat Real Sociedad 3-0 to move temporarily 11 points ahead at the top. Earlier, Atletico Madrid, third, secured a first win in four La Liga matches by beating Celta Vigo 2-0 before Spain's winter break. Mbappe's goals took him to 25 for the season across all competitions in 24 appearances, but neither he nor Madrid were at their best in Galicia. "It was a difficult game against a tricky opponent with fantastic fans," coach Jose Mourinho told Real Madrid TV. "The result doesn't reflect the trouble we had." Mourinho, whose Porto team eliminated Depor at Riazor stadium in the 2004 Champions League semi-finals before going on to win the trophy, started with Yan Diomandé on the left wing and Vinicius Junior on the bench. Ivory Coast international Diomandé was a nuisance from the start and teed up Mbappe inside the first minute, but the French superstar was denied from just a few yards out by Depor goalkeeper Leo Roman. Mbappe did put the ball in the net a few minutes later but was correctly flagged offside. At the other end, Depor threatened through in-form forward Bil Nsongo, but Thibaut Courtois stopped his effort. Madrid took the lead after 20 minutes when David Mella handled a Diomandé cross in the area and Mbappe dispatched the resulting penalty. Mbappe's goal meant he has scored against every team he has faced in La Liga since joining Real Madrid in 2024. Despite finding the net the forward was below his usual level on his 28th birthday, and largely cut a frustrated figure until he grabbed another midway through the second half. Deportivo's Mario Soriano carelessly gave the ball away and Arda Guler played in Mbappe with just Roman to beat for his 25th goal of the season across all competitions. Bellingham bagged Madrid's third to close out the game with a drive from the edge of the box after escaping the attention of former Barcelona midfielder Marc Casado. Mbappe was substituted after shoving Casado as both sides clashed in a spiky final few minutes. Out-of-form winger Vinicius came on for the final part of the game. "It's an extraordinarily difficult decision for me to leave one of the best players in the world on the bench, it hurts my heart when I do it," added Mourinho. Promoted Depor are 13th and coach Antonio Hidalgo said he was happy with their display despite the result. "I'm left with a bittersweet feeling. I'm very happy with the team's work," he said. Diego Simeone's Atletico, 13 points behind leaders Barcelona, ended a poor run with Marcos Llorente and David Hancko's goals at Balaidos stadium. Atletico were able to keep a clean sheet after shipping 10 goals in their previous three league games, despite the absence of Julian Alvarez and Alex Baena among other important players. Despite that, Simeone said he wanted more from his side in 2027. "This victory gives me no peace of mind because we're in a place where we need to be better and where high standards are expected of us, as they should be," said the coach. "It's good that high standards are expected of us because Atletico Madrid is growing, and that growth will make us all better." Spain international Llorente sent visitors Atletico ahead just before the interval after an even opening period. Cristian Romero deflected Alejandro Grimaldo's cross back to Llorente on the edge of the box and he crashed a powerful drive home. Atletico goalkeeper Jan Oblak saved well from Marcos Alonso in the second half, but the hosts could not find an equaliser. Slovakian defender Hancko wrapped up the three points by finishing off a loose ball after a corner was not properly cleared. Claudio Giraldez's Celta Vigo, 16th, have gone eight games without a win across all competitions. Alaves moved ninth with a 2-0 home win over struggling Elche 19th, while Getafe climbed to 16th with a 1-0 victory against Levante, 18th. Mid-table Rayo Vallecano beat winless Malaga 3-2 in an entertaining clash which left the Andalusians nine points from safety. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Ipswich sack manager Gary O'Neil
-
-*2026-12-21 07:28*
-
-Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second botto...
-
-added by RTHK
-
-Ipswich sack manager Gary O'Neil
-
-2026-12-21 HKT 07:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882269_1_20261221072825.jpg&q=75"></div>
-
-Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters
-
-Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second bottom of the Premier League. Former Wolves and Strasbourg boss O'Neil paid the price for a 10-game winless run, including four defeats in his final four matches in charge. "The club can confirm that it has parted company with manager Gary O'Neil with immediate effect," Ipswich said in a statement. O'Neil was appointed as boss at Portman Road in June after Kieran McKenna's surprise decision to step down after leading the club to a third promotion in four seasons. Ipswich started the season brightly with three wins in their opening six league games. But they have slipped into relegation trouble since with a solitary point from their last seven games. In doing so Ipswich set an unwanted Premier League record by making it 35 matches in a row in the top flight without a clean sheet. The Ipswich support turned on O'Neil during last weekend's 3-0 home defeat to Newcastle, in which all the goals came in the opening nine minutes. There were further chants of "you're getting sacked in the morning" by the frustrated visiting fans at the Amex Stadium as Brighton ran riot on Sunday. The club's hierarchy did not even wait until Monday with Ipswich sitting above only Manchester United in the table after the final round of matches before Christmas. However, they are only one point adrift of safety and have three of their next four matches at home over the busy festive period of Premier League games. (AFP)
 
 Edited by Cecil Wong

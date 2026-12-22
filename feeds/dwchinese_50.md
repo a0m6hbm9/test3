@@ -1642,7 +1642,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 自2025年11月以來，中日關係持續冰冷。儘管習近平與高市早秒近日在G20峰會上有所接觸，但新簽署的日台貿易協議令緊張局勢再度升溫。分析人士指出，北京雖態度強硬、來勢洶洶，卻受制於自身經濟困境，反制空間有限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75"></div><p align="center"><em>高市早苗與習近平握手，川普和伯納姆在側</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229722_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>高市早苗與習近平握手，川普和伯納姆在側</em></p>
 
 高市早苗在G20會場主動與習近平握手，雙方短暫交談 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 

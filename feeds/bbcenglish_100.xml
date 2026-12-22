@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-22T08:12:50+00:00</updated>
+  <updated>2026-12-22T09:42:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,24 +31,34 @@
     <published>2026-12-22T06:15:16+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck5yypl4ydgro</id>
-    <title>'Silence isn't an option': Joanne Young urges men to speak up after ex-husband jailed for life</title>
-    <updated>2026-12-21T19:25:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.
+    <id>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo</id>
+    <title>Rape charity 'inundated' with calls after Joanne Young case</title>
+    <updated>2026-12-22T09:42:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The CEO of Rape Crisis warns such abuse is "significantly more common than we previously thought".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck5yypl4ydgro"/>
-    <summary>Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.</summary>
-    <published>2026-12-21T19:25:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"/>
+    <summary>The CEO of Rape Crisis warns such abuse is "significantly more common than we previously thought".</summary>
+    <published>2026-12-22T09:42:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo</id>
     <title>HMRC denies 'covering up' hack stealing 8.5 million people's data</title>
-    <updated>2026-12-22T07:54:31+00:00</updated>
+    <updated>2026-12-22T09:12:49+00:00</updated>
     <content type="html"><![CDATA[<p>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"/>
     <summary>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.</summary>
-    <published>2026-12-22T07:54:31+00:00</published>
+    <published>2026-12-22T09:12:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
+    <title>Inside the benefits hotspot where young people are fighting to escape joblessness</title>
+    <updated>2026-12-22T06:00:13+00:00</updated>
+    <content type="html"><![CDATA[<p>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
+    <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
+    <published>2026-12-22T06:00:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o</id>
@@ -61,14 +71,14 @@
     <published>2026-12-22T00:08:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
-    <title>Inside the benefits hotspot where young people are fighting to escape joblessness</title>
-    <updated>2026-12-22T06:00:13+00:00</updated>
-    <content type="html"><![CDATA[<p>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+    <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
+    <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
+    <updated>2026-12-22T01:03:42+00:00</updated>
+    <content type="html"><![CDATA[<p>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
-    <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
-    <published>2026-12-22T06:00:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwlym70y08n7o"/>
+    <summary>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.</summary>
+    <published>2026-12-22T01:03:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
@@ -83,32 +93,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5y44dn09g93o</id>
     <title>Mahmood's immigration rules threaten future of science in UK, academics warn</title>
-    <updated>2026-12-22T05:06:48+00:00</updated>
+    <updated>2026-12-22T08:59:04+00:00</updated>
     <content type="html"><![CDATA[<p>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c5y44dn09g93o"/>
     <summary>More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.</summary>
-    <published>2026-12-22T05:06:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
-    <title>SpaceX successfully catches booster after Starship rocket launch</title>
-    <updated>2026-12-21T22:13:31+00:00</updated>
-    <content type="html"><![CDATA[<p>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqg77970yn5lo"/>
-    <summary>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.</summary>
-    <published>2026-12-21T22:13:31+00:00</published>
+    <published>2026-12-22T08:59:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckg558lj0m70o</id>
-    <title>Government borrows less than expected in November</title>
-    <updated>2026-12-22T08:12:50+00:00</updated>
+    <title>UK government borrows less than expected in November</title>
+    <updated>2026-12-22T08:59:14+00:00</updated>
     <content type="html"><![CDATA[<p>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckg558lj0m70o"/>
     <summary>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.</summary>
-    <published>2026-12-22T08:12:50+00:00</published>
+    <published>2026-12-22T08:59:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq6228l377mdo</id>
@@ -121,16 +121,6 @@
     <published>2026-12-22T03:36:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
-    <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
-    <updated>2026-12-22T01:03:42+00:00</updated>
-    <content type="html"><![CDATA[<p>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwlym70y08n7o"/>
-    <summary>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.</summary>
-    <published>2026-12-22T01:03:42+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
     <title>'I even got into his van': How I spotted the signs of a scam before handing over any cash</title>
     <updated>2026-12-22T07:28:17+00:00</updated>
@@ -141,14 +131,14 @@
     <published>2026-12-22T07:28:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o</id>
-    <title>Ukrainians in 'tormented city' see life upended by Russian strikes</title>
-    <updated>2026-12-21T18:35:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
+    <id>https://www.bbc.co.uk/news/videos/cqm22nj0zl2no</id>
+    <title>On the front line of the fight to stop Ebola spreading in DR Congo</title>
+    <updated>2026-12-22T07:35:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o"/>
-    <summary>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.</summary>
-    <published>2026-12-21T18:35:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cqm22nj0zl2no"/>
+    <summary>Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.</summary>
+    <published>2026-12-22T07:35:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo</id>
@@ -159,6 +149,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo"/>
     <summary>From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.</summary>
     <published>2026-12-22T00:50:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrkkm5v2038o</id>
+    <title>Ukrainians in 'tormented city' see life upended by Russian strikes</title>
+    <updated>2026-12-21T18:35:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkkm5v2038o"/>
+    <summary>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.</summary>
+    <published>2026-12-21T18:35:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw077e72y5mxo</id>
@@ -231,14 +231,14 @@
     <published>2026-12-22T06:03:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo</id>
-    <title>Man City appeal hearing concludes with outcome expected in January</title>
-    <updated>2026-12-21T21:09:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+    <id>https://www.bbc.co.uk/news/videos/cqg77970yn5lo</id>
+    <title>SpaceX successfully catches booster after Starship rocket launch</title>
+    <updated>2026-12-21T22:13:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"/>
-    <summary>Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.</summary>
-    <published>2026-12-21T21:09:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cqg77970yn5lo"/>
+    <summary>The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.</summary>
+    <published>2026-12-21T22:13:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckddd7d41nljo</id>
@@ -249,6 +249,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckddd7d41nljo"/>
     <summary>Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.</summary>
     <published>2026-12-22T01:42:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo</id>
+    <title>Singapore jails man who punched passenger for reclining seat on flight</title>
+    <updated>2026-12-22T09:11:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo"/>
+    <summary>Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.</summary>
+    <published>2026-12-22T09:11:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo</id>
@@ -279,6 +289,16 @@
     <link href="https://www.bbc.co.uk/news/articles/crlyy43184q7o"/>
     <summary>With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.</summary>
     <published>2026-12-22T03:30:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm9ddyl099qpo</id>
+    <title>India bans foreigners from joining anti-government protests</title>
+    <updated>2026-12-22T07:46:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm9ddyl099qpo"/>
+    <summary>The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.</summary>
+    <published>2026-12-22T07:46:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -331,14 +351,14 @@
     <published>2026-12-22T07:31:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko</id>
-    <title>Rooney to star in new BBC football quiz show</title>
-    <updated>2026-12-22T08:00:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo</id>
+    <title>Lyon overlooked again as Australia call up Murphy</title>
+    <updated>2026-12-22T09:29:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko"/>
-    <summary>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?</summary>
-    <published>2026-12-22T08:00:07+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo"/>
+    <summary>Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.</summary>
+    <published>2026-12-22T09:29:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o</id>
@@ -351,13 +371,13 @@
     <published>2026-12-22T06:31:41+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o</id>
-    <title>Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run</title>
-    <updated>2026-12-21T22:52:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.
+    <id>https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko</id>
+    <title>Rooney to star in new BBC football quiz show</title>
+    <updated>2026-12-22T08:00:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o"/>
-    <summary>Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.</summary>
-    <published>2026-12-21T22:52:40+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko"/>
+    <summary>Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?</summary>
+    <published>2026-12-22T08:00:07+00:00</published>
   </entry>
 </feed>

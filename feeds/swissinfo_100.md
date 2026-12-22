@@ -1,3 +1,23 @@
+### 美进口无烟煤100%关税2027年初生效　台湾等国上限15%
+
+*2026-12-22 08:50｜更新：2026-12-22 09:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582466.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿21日电） 美国总统川普今天宣布，基于国家安全考量，将对进口无烟煤课徵新的100%关税，新关税将于美东时间2027年1月11日凌晨零时1分生效；台湾及日本、韩国等贸易伙伴的合计关税税率上限则为15%。
+
+川普（Donald Trump）在白宫发布的公告中表示：「无烟煤输入美国的数量及相关情况，已对美国国家安全构成威胁。」
+
+无烟煤又称硬煤，是一种高含碳量的化石燃料，在各类煤炭中拥有最高的能量密度，也是炼钢过程中的重要原料。
+
+公告中指出，来自台湾、日本、韩国、瑞士、列支敦斯登及欧洲联盟（European Union）成员国的进口无烟煤，合计关税税率上限为15%；来自英国的进口无烟煤则适用10%税率。这些税率与美国和上述贸易伙伴在贸易协议中议定的上限一致。
+
+美国本身也出口无烟煤。美国商务部基于国家安全理由展开调查后，美方于今天采取这项措施。商务部指控，向美国出口无烟煤的国家涉及不公平贸易及劳动行为。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 苏黎世州政府反对全面禁止智能眼镜
 
 *2026-12-22 08:30｜SWI swissinfo.ch*
@@ -324,7 +344,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 00:50｜更新：2026-12-22 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581331.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581331.jpg%3Fver%3D4abde78a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨22日电） 澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。
 
@@ -356,7 +376,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 秘书长人选出炉 波拉德有望暂时带领联合国
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581208.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581208.jpg%3Fver%3D71a63a2e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社联合国总部21日电） 在联合国秘书长即将卸任之际，联合国安全理事会今天票选出盖亚那籍联合国高阶官员波拉德（Catherine Pollard）出任代理秘书长。
 
@@ -374,7 +394,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 22:20｜更新：2026-12-21 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581194.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581194.jpg%3Fver%3Dccfe9d9a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷21日电） 以色列新任总理艾森科特即将造访美国并首度以总理之姿会见美国总统川普（Donald Trump）。他今天就此预告，伊朗将是主要议题。
 
@@ -392,7 +412,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:20｜更新：2026-12-21 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579075.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579075.jpg%3Fver%3Dffb2b9a8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦21日电） 英国一名男子邀请在网路上找到的陌生人，性侵失去意识的妻子，将面临长期徒刑。检察官今天表示，这名男子表面是「完美」的顾家好男人，私底下却过着不堪的双面生活。
 
@@ -426,7 +446,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:05｜更新：2026-12-21 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579089.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579089.jpg%3Fver%3D2be4d04b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雷克雅维克21日电） 冰岛媒体报导，当局出动直升机、无人机及热成像摄影机搜捕2头北极熊后，下令将它们射杀。这2头北极熊可能是一对母子。
 
@@ -640,13 +660,13 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 房租和医保费不断上涨，瑞士低收入家庭的经济压力日益加大。不少家庭不得不削减食品开支、减少子女的课外活动，甚至放弃就医。单亲家庭的处境尤为艰难，瑞士城市地区有四分之一的单亲家庭领取社会救助。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3851bad7851544104c4f93053469b366b9e02155-92550078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士低收入家庭的经济负担有所加重</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F3851bad7851544104c4f93053469b366b9e02155-92550078.jpg%3Fver%3D02ec0cdd&q=75"></div><p align="center"><em>2026年，瑞士低收入家庭的经济负担有所加重</em></p>
 
 2026年，瑞士低收入家庭的经济负担进一步加重。 Keystone-SDA
 
 据慈善组织明爱(Caritas)称，物价上涨给家庭带来越来越大的经济压力，单亲家庭尤其如此。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/a-happy-family.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fa-happy-family.jpg%3Fver%3D306b7f63&q=75"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
 
 此内容发布于 2026年08月08日 瑞士常常让人联想到财富、自然风光和井然有序的社会生活，而瑞士电影也大多善于维护这种形象。然而，在影片《幸福家庭》中，导演扬-埃里克·马克颠覆了这一刻板印象，将瑞士的贫穷人群的真实生活展现得淋漓尽致。
 
@@ -654,7 +674,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 根据瑞士联邦政府的家庭预算调查，房租和能源费用平均占低收入家庭税前总收入的34%以上。明爱组织还指出，住房短缺问题依然存在，医疗保险费也在不断上涨。该机构预计，2027年这一状况也难有改善。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/11/148dcd1e9a143cf7630b6bf216bf772b33f65453-90502359.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>贫困：瑞士尚未实现其既定目标。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F11%2F148dcd1e9a143cf7630b6bf216bf772b33f65453-90502359.jpg%3Fver%3Daad18d59&q=75"></div><p align="center"><em>贫困：瑞士尚未实现其既定目标。</em></p>
 
 此内容发布于 2025年12月02日 瑞士仍未达到其减贫目标。根据瑞士首个全国贫困监测调查，2023年有8.1%的人口生活在最低生计线以下。
 
@@ -682,7 +702,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 多年来，拉美富裕客户的资金不断流向 美国 ，如今这一趋势正在发生变化。隆奥银行指出，地缘政治的不确定性促使资金回流 瑞士 。凭借稳定的政治制度、可靠的法律环境和长远的经营理念，瑞士银行正重获拉美客户青睐。#瑞士银行 #财富管理 #全球金融
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/239633a0f3bd3ae8f5dc1fca8a57274ccbdcb899-92548352.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“瑞士银行正在拉丁美洲市场重振旗鼓”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F239633a0f3bd3ae8f5dc1fca8a57274ccbdcb899-92548352.jpg%3Fver%3D3834e4e8&q=75"></div><p align="center"><em>“瑞士银行正在拉丁美洲市场重振旗鼓”</em></p>
 
 “瑞士银行正在拉丁美洲市场重新夺回失地。” Keystone-SDA
 
@@ -698,7 +718,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 目前，南欧市场的增长势头更为强劲，隆奥银行在该地区的业务增速已超过欧洲国内生产总值(GDP)的增速。意大利、西班牙和希腊是其重点市场。坎普特别指出：“意大利很可能是目前我们在该地区增长最快的市场。”该行不仅受益于新财富的不断涌现，也得益于老客户日益加深的信任。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/03/649900774_highres.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏黎世的魅力不止一面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F03%2F649900774_highres.jpg%3Fver%3Db17f79b9&q=75"></div><p align="center"><em>苏黎世的魅力不止一面。</em></p>
 
 此内容发布于 2025年03月31日 特朗普政府的新政不仅给周边邻国及贸易对手带来了压力，更让美国民众人心惶惶。美国富豪开始寻求美元以外的投资方式。瑞士作为持久而稳定的金融中心，成为富人分散投资的首选国家。
 
@@ -1227,29 +1247,5 @@ Arctic Wolf表示，这些工具目前主要用于加快资深骇客的工作流
 事实上GTA 6在11月上市后，伊朗玩家已加入全球玩家抢购行列；但每套约100美元（约新台币3310元）售价，对伊朗民众而言是笔不小开销，因为伊朗货币已大幅贬值，尤其在中东战争爆发后。
 
 伊朗之前也对GTA系列游戏实施过禁令，同样因为内容问题。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 俄控乌克兰再袭克里米亚大桥
-
-*2026-12-20 08:50｜更新：2026-12-20 09:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92573769.jpg%3Fver%3Dc18328b1&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社莫斯科20日电） 俄罗斯官员表示，乌克兰今天再对连接克里米亚半岛与俄国的大桥展开新一波无人机与飞弹攻击，导致桥上铁路交通在2天内二度中断。俄罗斯2014年并吞克里米亚半岛。
-
-莫斯科扶植的克里米亚行政首长阿克瑟诺夫（Sergei Aksyonov）在即时通讯软体Max发文说，乌克兰在最新攻势中发射飞弹并出动逾200架无人机。
-
-他说：「敌军再度袭击克里米亚大桥，目前交通暂停。」
-
-基辅18日刚袭击这座大桥，造成交通中断数小时。
-
-乌军在11月攻击克里米亚大桥，导致该桥主跨坍塌、车辆交通全面中断后，该座公路桥仅剩火车维持通行。
-
-俄罗斯总统普丁（Vladimir Putin）当时谴责这起针对他所谓「纯民用」基础设施的攻击，矢言展开报复令敌方「更加痛苦」的打击。
-
-俄乌过去2个月彼此持续升高远程打击行动，莫斯科持续锁定乌克兰能源网络，基辅则袭击俄国炼油厂与工厂。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

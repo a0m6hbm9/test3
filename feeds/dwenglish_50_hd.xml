@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T08:12:00+00:00</updated>
+  <updated>2026-12-22T09:21:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf</id>
+    <title>Rare, massive mosaic unearthed at Alexander the Great's school</title>
+    <updated>2026-12-22T09:21:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.
+</p>]]></content>
+    <link href="https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.</summary>
+    <category term="News"/>
+    <published>2026-12-22T09:21:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/berliners-celebrate-christmas-in-many-languages/a-80271164?maca=en-rss-en-all-1573-rdf</id>
+    <title>Berliners celebrate Christmas in many languages</title>
+    <updated>2026-12-22T09:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
+</p>]]></content>
+    <link href="https://www.dw.com/en/berliners-celebrate-christmas-in-many-languages/a-80271164?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.</summary>
+    <category term="Germany"/>
+    <published>2026-12-22T09:17:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf</id>
+    <title>AI advances heighten cybersecurity risks for digital banking</title>
+    <updated>2026-12-22T09:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.</summary>
+    <category term="Business"/>
+    <published>2026-12-22T09:04:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Merz rejects joint working group on AfD ban</title>
@@ -207,28 +240,6 @@
     <summary>For kids, presents are meant to be a source of happiness and fun. But some plastic gifts can be a health risk. Here's why.</summary>
     <category term="Science"/>
     <published>2026-12-21T11:20:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: One in 10 people have to work over Christmas</title>
-    <updated>2026-12-21T09:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-one-in-10-people-have-to-work-over-christmas/live-80269141?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Christmas is fast approaching, which means roughly 90% of people in Germany will have a few days off. About one in 10 will still have to clock in over the festive period, according to new statistics.</summary>
-    <category term="News"/>
-    <published>2026-12-21T09:34:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf</id>
-    <title>Over 120 migrants found on Thai island in human trafficking probe</title>
-    <updated>2026-12-21T09:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.
-</p>]]></content>
-    <link href="https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.</summary>
-    <category term="News"/>
-    <published>2026-12-21T09:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?</summary>
     <category term="World"/>
     <published>2026-12-15T13:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf</id>
-    <title>International Criminal Court receives EU's Sakharov Prize</title>
-    <updated>2026-12-15T13:14:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.
-</p>]]></content>
-    <link href="https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.</summary>
-    <category term="News"/>
-    <published>2026-12-15T13:14:00+00:00</published>
   </entry>
 </feed>

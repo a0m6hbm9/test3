@@ -14,19 +14,27 @@ The boy will be sentenced next year after being found guilty of Lilly Jones' mur
 
 
 ---
-### 'Silence isn't an option': Joanne Young urges men to speak up after ex-husband jailed for life
+### Rape charity 'inundated' with calls after Joanne Young case
 
-*2026-12-21 19:25*
+*2026-12-22 09:42*
 
-Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.
+The CEO of Rape Crisis warns such abuse is "significantly more common than we previously thought".
 
 
 ---
 ### HMRC denies 'covering up' hack stealing 8.5 million people's data
 
-*2026-12-22 07:54*
+*2026-12-22 09:12*
 
 Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
+
+
+---
+### Inside the benefits hotspot where young people are fighting to escape joblessness
+
+*2026-12-22 06:00*
+
+As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
 
 
 ---
@@ -38,11 +46,11 @@ Some areas are not using health visitors for vital checks on a huge scale in Eng
 
 
 ---
-### Inside the benefits hotspot where young people are fighting to escape joblessness
+### Seven of the biggest scientific discoveries this year - and an exclusive reveal
 
-*2026-12-22 06:00*
+*2026-12-22 01:03*
 
-As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
+From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
 
 
 ---
@@ -56,23 +64,15 @@ Rights groups say Iran has intensified its use of torture against detainees sinc
 ---
 ### Mahmood's immigration rules threaten future of science in UK, academics warn
 
-*2026-12-22 05:06*
+*2026-12-22 08:59*
 
 More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.
 
 
 ---
-### SpaceX successfully catches booster after Starship rocket launch
+### UK government borrows less than expected in November
 
-*2026-12-21 22:13*
-
-The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
-
-
----
-### Government borrows less than expected in November
-
-*2026-12-22 08:12*
+*2026-12-22 08:59*
 
 Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
 
@@ -86,14 +86,6 @@ More rain, snow, and powerful winds are on the horizon for the US this week as m
 
 
 ---
-### Seven of the biggest scientific discoveries this year - and an exclusive reveal
-
-*2026-12-22 01:03*
-
-From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
-
-
----
 ### 'I even got into his van': How I spotted the signs of a scam before handing over any cash
 
 *2026-12-22 07:28*
@@ -102,11 +94,11 @@ BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard
 
 
 ---
-### Ukrainians in 'tormented city' see life upended by Russian strikes
+### On the front line of the fight to stop Ebola spreading in DR Congo
 
-*2026-12-21 18:35*
+*2026-12-22 07:35*
 
-Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
+Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.
 
 
 ---
@@ -115,6 +107,14 @@ Zaporizhzhia is closer to the front line than any other major Ukrainian city, an
 *2026-12-22 00:50*
 
 From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.
+
+
+---
+### Ukrainians in 'tormented city' see life upended by Russian strikes
+
+*2026-12-21 18:35*
+
+Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.
 
 
 ---
@@ -174,11 +174,11 @@ For families experiencing grief, Christmas can be a poignant reminder of those t
 
 
 ---
-### Man City appeal hearing concludes with outcome expected in January
+### SpaceX successfully catches booster after Starship rocket launch
 
-*2026-12-21 21:09*
+*2026-12-21 22:13*
 
-Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.
+The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.
 
 
 ---
@@ -187,6 +187,14 @@ Manchester City's appeal hearing against an independent commission's verdict tha
 *2026-12-22 01:42*
 
 Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
+
+
+---
+### Singapore jails man who punched passenger for reclining seat on flight
+
+*2026-12-22 09:11*
+
+Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
 
 
 ---
@@ -211,6 +219,14 @@ Prediction platforms are facing growing scrutiny after users appeared to cash in
 *2026-12-22 03:30*
 
 With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.
+
+
+---
+### India bans foreigners from joining anti-government protests
+
+*2026-12-22 07:46*
+
+The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
 
 
 ---
@@ -254,11 +270,11 @@ Thomas Tuchel must find a long-term replacement for England striker Harry Kane. 
 
 
 ---
-### Rooney to star in new BBC football quiz show
+### Lyon overlooked again as Australia call up Murphy
 
-*2026-12-22 08:00*
+*2026-12-22 09:29*
 
-Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?
+Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.
 
 
 ---
@@ -270,8 +286,8 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 
 
 ---
-### Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run
+### Rooney to star in new BBC football quiz show
 
-*2026-12-21 22:52*
+*2026-12-22 08:00*
 
-Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.
+Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?
