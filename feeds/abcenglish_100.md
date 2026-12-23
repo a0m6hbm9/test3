@@ -1,3 +1,93 @@
+### Aussie who stunned former darts champ knocked out of world titles
+
+*2026-12-23 20:03*
+
+Raymond Smith's unlikely run at the PDC World Darts Championship has ended after a gripping five-set match with Scotsman Alan Soutar.
+
+標籤：Darts、Sport
+
+
+---
+### Letters from Australia's first convicts reunite families with their past
+
+*2026-12-23 20:02｜Clancy Balen*
+
+For the descendants of the HMS Calcutta, the letters offer a glimpse into the lives, hopes and fears of their ancestors. A German historian is now working to trace more families connected to the historic voyage.
+
+標籤：History、Colonialism、Human Interest、Government and Politics、Prisons
+
+
+---
+### Star sailor Jackson returns to Sydney to Hobart hunting more success
+
+*2026-12-23 19:51*
+
+Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.
+
+標籤：Sailing、Sport
+
+
+---
+### Sidra left Gaza for a prosthetic arm. Then its batteries were taken away
+
+*2026-12-23 19:48｜Caitlin Kelly*
+
+Israeli restrictions on essential supplies entering Gaza are preventing thousands of Gazans from accessing and maintaining prosthetic limbs.
+
+標籤：Unrest, Conflict and War、People With Disability
+
+
+---
+### Breaking: Police search for five people off Tasmania's east coast
+
+*2026-12-23 19:46*
+
+A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.
+
+標籤：Marine Incidents、Missing Person
+
+
+---
+### Heat a 'killer' in the ACT, says territory ambulance boss
+
+*2026-12-23 19:41｜Annabel Whitehouse*
+
+While the temperatures in the capital are cool at the moment, authorities are warning Canberrans to be prepared for the next inevitable heat wave.
+
+標籤：Extreme Weather Events、Heatwaves
+
+
+---
+### How a policeman's affair sparked a century-old Brisbane murder mystery
+
+*2026-12-23 19:39｜Ciara Jones*
+
+The bodies of two lovers were discovered in Brisbane on Christmas Eve in 1926. A century on, the killer has never been found.
+
+標籤：Homicide、Law, Crime and Justice
+
+
+---
+### Wet and windy Christmas for Sydney as Perth turns up the heat
+
+*2026-12-23 19:36｜Jason Dasey*
+
+Hazardous surf conditions threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.
+
+標籤：Weather Forecasts、Christmas
+
+
+---
+### Storms expected for south-east Queensland before 'fresher' Christmas Day
+
+*2026-12-23 19:31*
+
+The weather bureau says a system coming in from the west will flush out all the moisture from recent rain, while heatwave conditions persist in the far north.
+
+標籤：Weather、Weather Forecasts
+
+
+---
 ### Praise for firefighters who saved Victorian home as three others destroyed
 
 *2026-12-23 19:24｜Anna McGuinness, Kate Ashton, and Sacha Payne*
@@ -48,7 +138,7 @@ Sashi is one of 20 residents moving into a $8.5 million social housing complex m
 
 
 ---
-### Illicit tobacco shutdown powers used for first time in Tasmania
+### Stores given 90-day forced shutdown over illicit tobacco sales
 
 *2026-12-23 18:44*
 
@@ -92,7 +182,7 @@ Despite declaring the Flinders Island fire "under control" last week, the island
 
 *2026-12-23 18:34｜Rudi Maxwell*
 
-Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.
+Applying for a rental property means providing a host of personal information, which is risky in the current climate of frequent data breaches.
 
 標籤：Consumer Protection、Rental Housing、Technology、Data Privacy
 
@@ -155,93 +245,3 @@ Retailers are bringing Boxing Day sales forward as the changing economic landsca
 Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.
 
 標籤：Unrest, Conflict and War、World Politics、Territorial Disputes
-
-
----
-### NZ mayor vows to stop drinking after threatening reporter, but refuses to resign
-
-*2026-12-23 13:22*
-
-Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.
-
-標籤：Local Government、World Politics
-
-
----
-### Dead beached whale likely to be rare species
-
-*2026-12-23 08:58｜Matthew Ward Agius*
-
-A potentially rare fin whale beached near Port Augusta has died, with warnings issued to steer clear of its carcass.
-
-標籤：Animals、Marine Biology
-
-
----
-### 13yo accused of carjacking bailed to facility in another town
-
-*2026-12-23 07:54｜James Elton*
-
-A judge has today granted bail to a 13-year-old boy accused of carjacking an elderly pensioner in an NT town. At a mention of the case last week, about a dozen people attended the court in what they described as a "protest".
-
-標籤：Youth Crime
-
-
----
-### Airbnb, Sportsbet donated to Victorian Labor ahead of disastrous election
-
-*2026-12-23 07:34｜Alex Sinnott*
-
-Billionaires, unions and big business have all been revealed as donors to Victoria's major political parties in a fresh disclosure of political donation annual returns.
-
-標籤：Government and Politics、State and Territory Elections
-
-
----
-### Passenger rail for Mount Barker 'pie in the sky', says transport minister
-
-*2026-12-23 07:26｜Matthew Ward Agius*
-
-Citing a "$30 billion plus" price tag, SA Transport Minister Joe Szakacs has ruled out an extension of the metropolitan rail network to Mount Barker.
-
-標籤：Rail Transport Industry、State and Territory Government、Urban Development and Planning、Road Transport Industry
-
-
----
-### Theft of endangered parrots devastates daughter of sanctuary founder
-
-*2026-12-23 06:25｜Sandy Powell*
-
-The theft of seven critically endangered swift parrots stolen from captivity in northwest Tasmania has left the sanctuary operator devastated.
-
-標籤：Endangered and Protected Species
-
-
----
-### Helicopter, boats called in to evacuate Three Capes bushwalkers
-
-*2026-12-23 06:17｜Adam Holmes*
-
-A helicopter ride is not for everyone, especially a nervous flyer. But when a bushfire is nearby, the nerves will just have to wait.
-
-標籤：Bushfires、Travel and Tourism、Government and Politics、Environment
-
-
----
-### Renshaw in doubt for Boxing Day after battling through running session
-
-*2026-12-23 06:06*
-
-Matt Renshaw struggles as he tests out his sore hamstring just days out from the Boxing Day Test at the MCG.
-
-標籤：Cricket、Sport
-
-
----
-### Police investigating after suspected human remains found on Qld riverbank
-
-*2026-12-23 06:00*
-
-A fisherman reported the suspicious package at Booyan Boat Ramp, north of Bundaberg, with police determining it could contain human remains.
-
-標籤：Police

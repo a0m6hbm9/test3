@@ -58,6 +58,16 @@ Many German state governments have large budget deficits, and they are raising t
 
 
 ---
+### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
+
+*2026-12-23 13:17*
+
+A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
+
+標籤：World
+
+
+---
 ### Can the US and China preserve their brittle truce in 2027?
 
 *2026-12-23 12:09*
@@ -145,16 +155,6 @@ The countdown to Ebola-free status began when the last patient was discharged fr
 At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a "massive strike."
 
 標籤：News
-
-
----
-### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
-
-*2026-12-23 06:02*
-
-A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
-
-標籤：World
 
 
 ---

@@ -706,7 +706,7 @@ SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 S
 
 Published 23 December 2026 9:06 am
 
-Updated 21 hrs ago, 9:13 am
+Updated 22 hrs ago, 9:13 am
 
 2026年，澳大利亚联邦政坛经历了悲剧冲击、一国党（One Nation）崛起，以及围绕移民、生活成本和住房问题展开的熟悉争论。
 

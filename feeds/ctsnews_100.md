@@ -16,7 +16,7 @@
 
 CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國接受健康檢查，但尚不清楚他們接下來的去向。」泰國警方目前已逮捕1名泰國籍男子，依非法拘禁和綁架勒索等，相關罪名起訴，同時通緝另兩名嫌犯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115234.jpg&q=75"></div>
 
@@ -76,7 +76,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612043108562.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612043108470.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612043108470.jpg&q=1"></div>
 
 標籤：電腦、秦慧珠、蔣萬安
 
@@ -110,7 +110,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 *2026-12-23 16:05｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F01%2Fc9%2F57%2F6001c957a078371e9c7104604698db97.webp&q=1"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F01%2Fc9%2F57%2F6001c957a078371e9c7104604698db97.webp&q=75"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
 
 新北市三重警分局1輛巡邏車昨(22)晚前往支援途中，鳴笛闖紅燈穿越光復路一段與興德路口時，與綠燈直行的21歲江姓騎士發生碰撞，江男傷重送醫不治。江男母親今(23)日下午到殯儀館相驗，江母悲痛控訴警察為了處理情侶吵架而鳴笛、闖紅燈，「開得飛快完全不煞車，就把我兒子撞死了！我要負責的人負責，下地獄的人下地獄。」
 
@@ -138,13 +138,13 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
 
 事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=75"></div>
 
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
@@ -182,13 +182,41 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/dd/2f/15/82/dd2f158225c09de6ab81335a260f02df.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
 
 標籤：動物園、台北、停車場、北市動物園
+
+
+---
+### 週五全台氣溫驟降　元旦還有一波冷空氣「北部恐有雨」 - 氣象
+
+*2026-12-23 11:50｜華視新聞網*
+
+週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=1"></div><p align="center"><em>(圖/氣象署)</em></p>
+
+本週五(25日)首波強烈大陸冷氣團南下，有機會達到寒流等級，中央氣象署表示，最冷時段落在週六(26日)晚間到週日(27日)清晨，全台各地都有可能降到10度低溫。這波冷空氣預計影響到下週一(28日)清晨，到了31日至元旦預估有另一波冷空氣報到。
+
+氣象署表示，週五強烈大陸冷氣團或寒流南下，中部以北及東北部氣溫下降，其他地區入夜後氣溫明顯下降，這波冷空氣最冷時段落在週六晚間到週日清晨，中部以北及宜蘭低溫9至11度，南部及花東12至14度，澎湖15至16度，金門10至11度，馬祖8至9度。氣象署提醒，南部及台東局部地區也可能出現10度低溫。
+
+降雨方面，週五、週六水氣偏多，北部、東半部地區及恆春半島有局部短暫雨，中南部山區亦有零星短暫雨。週日轉為乾冷天氣，東半部地區及恆春半島有零星短暫雨，其他地區為多雲到晴。
+
+到了下週一強烈大陸冷氣團或寒流減弱，各地早晚天氣仍寒冷，白天起氣溫回升。而環境持續轉乾，各地大多為多雲到晴。不過到了下週四(31日)至明年1月1日，將有另一波冷空氣南下，北部、東北部及東部天氣轉涼；北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/46/9c/1b/89469c1b85cf18356428d5ad614c1050.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+
+標籤：寒流、跨年、天氣、冷氣團、降溫、氣象
 
 
 ---
@@ -208,7 +236,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 民眾說：「覺得看時間趕不趕跟餓不餓，因為假如說很餓的話，你就不用，這樣無腦就比較方便，假如說時間比較悠閒，比較多人，就可以大家各自點自己想吃的，也比較方便。」豐富天婦羅搭配熱騰騰白飯或麵，淋上醬汁讓人吃飽吃巧，要輕鬆點還是自由選，就看饕客自己想怎麼吃。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115216.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115216.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115211.jpg&q=75"></div>
 
@@ -276,11 +304,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 秦慧珠開箱蔣萬安桌前電腦 揭幕僚提示內容
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115217.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115217.jpg&q=75"></div>
 
 季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115218.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115218.jpg&q=75"></div>
 
 歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
 
@@ -308,7 +336,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=1"></div>
 
@@ -340,7 +368,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -450,9 +478,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115247.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

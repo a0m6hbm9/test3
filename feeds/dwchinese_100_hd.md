@@ -898,7 +898,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《法蘭克福匯報》評論稱，英偉達事件帶給德國的重要警示是，在同中國打交道時，不應將商業利益和安全利益混為一談。《焦點》雜誌評論稱，儘管中國經濟已經度過了高速增長的黃金時期，但仍足以對西方世界構成嚴峻挑戰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80148121_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月3日，英偉達總裁黃仁勳出席國會聽證會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148121_605.jpg&q=75"></div><p align="center"><em>12月3日，英偉達總裁黃仁勳出席國會聽證會。</em></p>
 
 德語媒體：英偉達事件帶給德國的警示 圖片來源： Kenny Holston/The New York Times/dpa/picture alliance
 

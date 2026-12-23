@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T18:43:15+00:00</updated>
+  <updated>2026-12-23T20:04:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -52,13 +52,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
-    <title>Medals stolen from ex armed forces minister</title>
-    <updated>2026-12-23T17:41:21+00:00</updated>
+    <title>Charity offers £50k for ex-minister's stolen medals</title>
+    <updated>2026-12-23T20:04:41+00:00</updated>
     <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
     <summary>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
-    <published>2026-12-23T17:41:21+00:00</published>
+    <published>2026-12-23T20:04:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o</id>
@@ -101,14 +101,14 @@
     <published>2026-12-23T16:53:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqy00g67lxndo</id>
-    <title>Joanne Young praised for 'remarkable' volunteering during court case</title>
-    <updated>2026-12-23T12:48:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
+    <id>https://www.bbc.co.uk/news/articles/cm5yy3yleev6o</id>
+    <title>BBC appeals to UN against Iran after being called 'military target'</title>
+    <updated>2026-12-23T19:38:54+00:00</updated>
+    <content type="html"><![CDATA[<p>The broadcaster says journalists working for its Persian service and their families face escalating threats.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqy00g67lxndo"/>
-    <summary>Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.</summary>
-    <published>2026-12-23T12:48:59+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm5yy3yleev6o"/>
+    <summary>The broadcaster says journalists working for its Persian service and their families face escalating threats.</summary>
+    <published>2026-12-23T19:38:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crd66qdx25e7o</id>
@@ -251,6 +251,16 @@
     <published>2026-12-23T12:36:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqy00g67lxndo</id>
+    <title>Joanne Young praised for 'remarkable' volunteering during court case</title>
+    <updated>2026-12-23T12:48:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqy00g67lxndo"/>
+    <summary>Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.</summary>
+    <published>2026-12-23T12:48:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cme33zrnk2ero</id>
     <title>Hezbollah supporters disrupt Beirut airport access as protests intensify</title>
     <updated>2026-12-23T16:56:28+00:00</updated>
@@ -259,16 +269,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cme33zrnk2ero"/>
     <summary>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.</summary>
     <published>2026-12-23T16:56:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck622rypgmezo</id>
-    <title>Greek PM's nephew briefly detained over refusal to testify in wiretap scandal</title>
-    <updated>2026-12-23T18:27:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck622rypgmezo"/>
-    <summary>Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.</summary>
-    <published>2026-12-23T18:27:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c935ry5zke5o</id>

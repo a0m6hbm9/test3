@@ -22,7 +22,7 @@
 
 一些英國政界人士及人權組織敦促英國政府和首相貝安德（Andy Burnham）對有關報導作出回應。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一雙手打開一個棕色錢包，裡面裝有現金，包括數張100加元紙鈔及一張50加元紙鈔。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 保守黨國會下議院議員艾麗西亞·卡恩斯（Alicia Kearns）星期二在社交平台X發文寫道：「首相必須緊急取得有關（黎智英）健康狀況的最新消息，並確保英國官員能夠接觸他，以評估其健康狀況。」
 
@@ -310,7 +310,7 @@ PA Media
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一雙手打開一個棕色錢包，裡面裝有現金，包括數張100加元紙鈔及一張50加元紙鈔。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
@@ -606,8 +606,6 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 加拿大新公布的網路攻擊應變指引，引發各界討論如何做好準備，以應對可能利用人工智慧（AI）發動的網路攻擊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7f6%2Flive%2F171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg.webp&q=75"></div><p align="center"><em>一雙手打開一個棕色錢包，裡面裝有現金，包括數張100加元紙鈔及一張50加元紙鈔。</em></p>
-
 圖像加註文字， 加拿大總理馬克·卡尼（Mark Carney）表示，加拿大民眾應準備「少量」現金，以應對數位系統可能暫時中斷的情況。
 
 隨著外界愈來愈擔心金融機構可能遭到利用人工智慧（AI；人工智能）發動的網路攻擊，加拿大政府正急於向民眾保證，他們的銀行存款是安全的。
@@ -625,6 +623,8 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 本月，加拿大政府公布了一份檢查清單，協助家庭為數位系統長時間中斷做好準備，其中包括建議民眾在手邊保留一些現金。
 
 卡尼總理強調，民眾必須為自然災害、野火等緊急情況做好準備，但他也警告，加拿大必須面對一項新的挑戰：網路攻擊可能暴露人們如今對科技的高度依賴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 卡尼上週表示：「網路攻擊可能導致城市中心及其他地區的系統在一段時間內中斷運作。」
 
@@ -926,7 +926,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7f6%2Flive%2F171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg.webp&q=75"></div><p align="center"><em>一雙手打開一個棕色錢包，裡面裝有現金，包括數張100加元紙鈔及一張50加元紙鈔。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 
@@ -2263,8 +2263,6 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 世衛組織20日的疫情通報稱 ，50多歲男患者早於11月21日入院，入院前九天開始出現寒顫和肌肉疼痛症狀，並在症狀出現六天後發燒和咳嗽。他目前已經康復。
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一雙手打開一個棕色錢包，裡面裝有現金，包括數張100加元紙鈔及一張50加元紙鈔。</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 

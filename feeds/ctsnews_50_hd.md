@@ -18,7 +18,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115234.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115234.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115238.jpg&q=75"></div>
 
@@ -152,7 +152,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114854.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114855.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114855.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114856.jpg&q=75"></div>
 
@@ -170,7 +170,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 台北市立動物園今（23）日表示，為配合捷運環狀線南環段 Y01 站及「生態主題園區及周邊停車場 BOT/OT 案」開發案的地下共構工程，位於該基地的「捷運動物園站地下停車場」 將於 2026 年 12 月 31 日晚間 7 點後 正式關閉並停止營運，以全面封閉基地進行地下共構工程施工。園方提醒，開車前來動物園的遊客們，請利用動物園站堤外停車場及捷運木柵機廠停車場，更鼓勵遊客們選擇便利、環境友善的綠色交通，搭乘捷運、公車前來動物園。 圖 / 北市動物園
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb4%2Fd3%2F96%2Fdc%2Fb4d396dcbbe59b3133df30cb7e270a00.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb4%2Fd3%2F96%2Fdc%2Fb4d396dcbbe59b3133df30cb7e270a00.webp&q=75"></div>
 
 動物園指出，原鄰近台北市立動物園的「園外服務中心（Zoo Mall）」於 2014 年停用拆除後，闢為保育公園及水舞廣場等公園綠地，其地下一、二層停車場仍由委託單位營運持續對外提供停車服務。今為配合捷運環狀線南環段 Y01 站及台北市政府推動該基地的「生態主題園區及周邊停車場 BOT/OT案」開發案的地下共構工程，需全面封閉基地進行下構施工，因此原位於基地內的「捷運動物園站地下停車場」（位於文山區新光路二段28號）委外廠商將自 2026 年 12 月 31 日夜間 7 點正式結束營業並於同日清空停車場不再開放。
 
@@ -182,13 +182,41 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
 
 標籤：動物園、台北、停車場、北市動物園
+
+
+---
+### 週五全台氣溫驟降　元旦還有一波冷空氣「北部恐有雨」 - 氣象
+
+*2026-12-23 11:50｜華視新聞網*
+
+週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=1"></div><p align="center"><em>(圖/氣象署)</em></p>
+
+本週五(25日)首波強烈大陸冷氣團南下，有機會達到寒流等級，中央氣象署表示，最冷時段落在週六(26日)晚間到週日(27日)清晨，全台各地都有可能降到10度低溫。這波冷空氣預計影響到下週一(28日)清晨，到了31日至元旦預估有另一波冷空氣報到。
+
+氣象署表示，週五強烈大陸冷氣團或寒流南下，中部以北及東北部氣溫下降，其他地區入夜後氣溫明顯下降，這波冷空氣最冷時段落在週六晚間到週日清晨，中部以北及宜蘭低溫9至11度，南部及花東12至14度，澎湖15至16度，金門10至11度，馬祖8至9度。氣象署提醒，南部及台東局部地區也可能出現10度低溫。
+
+降雨方面，週五、週六水氣偏多，北部、東半部地區及恆春半島有局部短暫雨，中南部山區亦有零星短暫雨。週日轉為乾冷天氣，東半部地區及恆春半島有零星短暫雨，其他地區為多雲到晴。
+
+到了下週一強烈大陸冷氣團或寒流減弱，各地早晚天氣仍寒冷，白天起氣溫回升。而環境持續轉乾，各地大多為多雲到晴。不過到了下週四(31日)至明年1月1日，將有另一波冷空氣南下，北部、東北部及東部天氣轉涼；北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/46/9c/1b/89469c1b85cf18356428d5ad614c1050.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+
+標籤：寒流、跨年、天氣、冷氣團、降溫、氣象
 
 
 ---
@@ -210,7 +238,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115216.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115211.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115211.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115213.jpg&q=75"></div>
 
@@ -450,9 +478,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115247.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

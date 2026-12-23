@@ -30,9 +30,9 @@ Presenter Michael Parkinson asked Clint Eastwood about his introverted personali
 
 
 ---
-### Medals stolen from ex armed forces minister
+### Charity offers £50k for ex-minister's stolen medals
 
-*2026-12-23 17:41*
+*2026-12-23 20:04*
 
 Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 
@@ -70,11 +70,11 @@ Calls for a rethink of the Reform UK leader's security increased after the killi
 
 
 ---
-### Joanne Young praised for 'remarkable' volunteering during court case
+### BBC appeals to UN against Iran after being called 'military target'
 
-*2026-12-23 12:48*
+*2026-12-23 19:38*
 
-Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
+The broadcaster says journalists working for its Persian service and their families face escalating threats.
 
 
 ---
@@ -190,19 +190,19 @@ Independent researchers say the vulnerability is theoretical - but if acted on c
 
 
 ---
+### Joanne Young praised for 'remarkable' volunteering during court case
+
+*2026-12-23 12:48*
+
+Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
+
+
+---
 ### Hezbollah supporters disrupt Beirut airport access as protests intensify
 
 *2026-12-23 16:56*
 
 Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
-
-
----
-### Greek PM's nephew briefly detained over refusal to testify in wiretap scandal
-
-*2026-12-23 18:27*
-
-Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.
 
 
 ---

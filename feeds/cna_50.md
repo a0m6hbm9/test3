@@ -58,6 +58,84 @@
 
 
 ---
+### 俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海
+
+*2026-12-24 04:01｜陳正健*
+
+（中央社基輔23日綜合外電報導）烏克蘭外交部長西比哈（Andriy Sybiga）表示，在俄烏耶誕停火預定生效前數小時，俄羅斯於今天晚間發動攻擊，導致紅十字國際委員會（ICRC）基輔總部起火。
+
+法新社記者在基輔目擊，紅十字國際委員會基輔總部遭攻擊後陷入火海。西比哈指出，紅十字國際委員會一棟建築物「嚴重受損」，目前沒有傳出人員傷亡。
+
+紅十字國際委員會對此發出強烈譴責，該組織主席艾格爾（Mirjana Spoljaric Egger）在攻擊後發布聲明表示：「這種情況不能再繼續下去。」
+
+艾格爾指出：「國際人道法明確規定，平民及民用物體，包括人道救援設施在內，任何時候都必須免於攻擊。」
+
+烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天誓言，俄羅斯若違反為期48小時的耶誕停火，烏方將予以「回應」。（編譯： 陳正健 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：澤倫斯基、紅十字會、紅十字國際委員會、基輔、烏克蘭、俄羅斯、俄烏戰爭
+
+
+---
+### 英媒：中俄聯手監控英國國會政要　鎖定批評中國者
+
+*2026-12-24 03:23｜陳正健*
+
+（中央社倫敦23日綜合外電報導）英國「每日電訊報」（Daily Telegraph）披露，中國與俄羅斯一名情報頭子聯手，涉嫌企圖駭入英國資深國會議員的電腦系統，其情報行動鎖定9名批評中國的知名人士。
+
+「每日電訊報」取得的簡訊顯示，為中俄工作的間諜涉嫌合作展開一項秘密情報行動，目標是英國知名的中國批評者。這是中俄情報人員涉嫌在英國聯手執行情蒐行動的首起已知案例。
+
+英國有9名知名的中國批評人士成為目標，包括前大臣史密斯（Iain Duncan Smith）、圖根哈特（Tom Tugendhat）、勞頓（Tim Loughton）、歐布萊恩（Neil O'Brien），以及下議院副議長甘尼（Nusrat Ghani）。
+
+「每日電訊報」分析英國反恐警方從該國商人米勒（John Miller）取得的數千則簡訊，揭露中俄的聯合行動。
+
+米勒現年63歲，出生於英國，持有美國永久居留權，恐在擺脫美國聯邦調查局（FBI）追查後逃往北京。當局已對他發布國際逮捕令。
+
+他至少曾在5家英國公司任職，其中一家似乎曾協助媒合在中國的英語教師職缺，但該公司目前已解散。米勒被捕時，鄰居形容他「風趣、友善，而且完全正常」。
+
+米勒找來保加利亞籍的魯塞夫（Orlin Roussev）協助監視這些國會議員。魯塞夫後來因領導俄羅斯間諜網而遭判刑入獄。英國軍情五處（MI5）已告知上述議員這項計畫。
+
+這項行動據稱是中國更大規模計畫的一環，企圖透過抹黑中共政權的反對者，以及騷擾公開批評中共政權的人士，干預西方國家。
+
+英國國會保守黨影子國家安全事務大臣克恩斯（Alicia Kearns）表示：「莫斯科和北京彼此之間的不信任程度，可能比表面上更深，但在監視英國這件事上，兩國卻是共犯。」
+
+克恩斯指出：「他們的目標或許不同，但使用相同的工具與手法，如今我們也知道，他們正聯手破壞國會議員的工作。」（編譯： 陳正健 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：議員、監控、圖根哈特、史密斯、英國國會、美國聯邦調查局、俄羅斯、每日電訊報、中國
+
+
+---
 ### 馬斯克打造光明之路　「盲視」首植人體只待核准
 
 *2026-12-24 02:35｜屈享平*
@@ -229,94 +307,6 @@ SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：真實社群、奧斯卡、克林伊斯威特、好萊塢、川普
-
-
----
-### AI熱潮帶旺半導體設備商　美對中管制恐衝擊營收
-
-*2026-12-24 00:12｜楊昭彥*
-
-（中央社紐約23日綜合外電報導）全球人工智慧（AI）晶片競賽讓半導體設備商成為主要受惠者，但美國國會通過晶片出口管制法案，擬收緊對中國的管制，恐使業者難以觸及該市場部分利潤豐厚的業務。
-
-晶片設計商輝達（Nvidia）與超微（AMD）受到的新一波衝擊較小，因為之前設下的限制已讓兩家公司幾乎被排除在中國資料中心市場之外。
-
-路透社整理部分面臨新限制風險的企業如下：
-
-ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設備可在先進晶片上製作最精細的電路。截至9月27日止的季度，中國占其設備銷售額的23%，高於前一季的14%。
-
-分析師估計，美國國會通過的出口管制法案，可能衝擊這家荷蘭企業約半數的中國業務。
-
-此外，已裝機設備的維護服務約占9月當季銷售額的28%。由於在中國維護設備將須取得美國許可，ASML警告，履行維護責任可能變得複雜。
-
-● 應用材料（Applied Materials）
-
-這家美國供應商生產沉積、蝕刻及其他晶片製造設備，並提供維護服務。中國占其營收超過1/4，因此該公司新設備訂單及持續性的維護收入都面臨風險。
-
-應用材料維護已裝機設備的服務部門，約占最近一季營收的18%。
-
-● 科林研發（Lam Research）
-
-總部位於加州的科林研發生產蝕刻與沉積設備，這些設備用於在晶片上蝕刻電路及沉積材料，客戶則包括三星（Samsung）、SK海力士（SK Hynix）及美光（Micron）等記憶體大廠。
-
-中國占科林研發9月當季營收近30%。而銷售備用零件及提供服務的客戶支援部門，約占科林研發當季營收的1/3。
-
-科磊專精於檢測與製程控制系統，用於找出晶片生產過程中的缺陷。該公司近20%營收來自中國，服務業務則仰賴已裝機的設備。
-
-● 東京威力科創（Tokyo Electron）
-
-這家日本晶片設備商供應塗佈、蝕刻及清洗設備。截至9月30日止的季度，中國占其總銷售額的36.4%。
-
-東京威力科創旗下銷售零件、提供維護服務及翻新設備的現場解決方案（Field Solutions）事業部門，約占當季營收的20%，但公司未單獨揭露中國占該部門業務的比重。（編譯： 楊昭彥 ）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：晶片出口管制法案、東京威力科創、應用材料、科林研發、人工智慧、美國國會、輝達、艾司摩爾、中國
-
-
----
-### 南山人壽斥資63.5億元　買下桃園楊梅大型倉儲
-
-*2026-12-23 23:05｜蘇思云*
-
-（中央社記者 蘇思云 台北23日電）南山人壽今天晚間公告，以新台幣63.5億元向英屬開曼群島商威獅倉儲股份有限公司購置桃園市楊梅區瑞坪段16筆土地及梅獅路倉儲。此案建物位在梅獅路二段666號，全棟總樓地板面積約2萬84坪，地上8層，屋齡約1年，為一棟高規格現代化倉儲，可供倉儲物流業者使用。
-
-南山人壽表示，此案為高規格現代化大型倉儲不動產，在樓層高度、樓地板載重及相關設備配置等方面，符合現代化倉儲規格及相關產業使用需求，且鄰近物流倉儲產業聚集區域，距龍潭科學園區車程約4分鐘，交通便利，具備區位優勢。
-
-至於投資報酬率，南山人壽表示，此案是依保險法投資不動產規定，以收取穩定長期租金收益為目的購置。現況出租率100%，購置後由南山人壽繼受現有租賃契約，租金收益率符合主管機關認定有關即時利用並有收益的規定。
-
-根據公告，此次交易標的包括楊梅區瑞坪段16筆土地以及梅獅路二段666號及同號3樓、5樓、7樓等4戶。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：南山人壽
 
 
 ---
@@ -660,6 +650,62 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 
 ---
+### AI熱潮帶旺半導體設備商　美對中管制恐衝擊營收
+
+*2026-12-24 00:12｜楊昭彥*
+
+（中央社紐約23日綜合外電報導）全球人工智慧（AI）晶片競賽讓半導體設備商成為主要受惠者，但美國國會通過晶片出口管制法案，擬收緊對中國的管制，恐使業者難以觸及該市場部分利潤豐厚的業務。
+
+晶片設計商輝達（Nvidia）與超微（AMD）受到的新一波衝擊較小，因為之前設下的限制已讓兩家公司幾乎被排除在中國資料中心市場之外。
+
+路透社整理部分面臨新限制風險的企業如下：
+
+ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設備可在先進晶片上製作最精細的電路。截至9月27日止的季度，中國占其設備銷售額的23%，高於前一季的14%。
+
+分析師估計，美國國會通過的出口管制法案，可能衝擊這家荷蘭企業約半數的中國業務。
+
+此外，已裝機設備的維護服務約占9月當季銷售額的28%。由於在中國維護設備將須取得美國許可，ASML警告，履行維護責任可能變得複雜。
+
+● 應用材料（Applied Materials）
+
+這家美國供應商生產沉積、蝕刻及其他晶片製造設備，並提供維護服務。中國占其營收超過1/4，因此該公司新設備訂單及持續性的維護收入都面臨風險。
+
+應用材料維護已裝機設備的服務部門，約占最近一季營收的18%。
+
+● 科林研發（Lam Research）
+
+總部位於加州的科林研發生產蝕刻與沉積設備，這些設備用於在晶片上蝕刻電路及沉積材料，客戶則包括三星（Samsung）、SK海力士（SK Hynix）及美光（Micron）等記憶體大廠。
+
+中國占科林研發9月當季營收近30%。而銷售備用零件及提供服務的客戶支援部門，約占科林研發當季營收的1/3。
+
+科磊專精於檢測與製程控制系統，用於找出晶片生產過程中的缺陷。該公司近20%營收來自中國，服務業務則仰賴已裝機的設備。
+
+● 東京威力科創（Tokyo Electron）
+
+這家日本晶片設備商供應塗佈、蝕刻及清洗設備。截至9月30日止的季度，中國占其總銷售額的36.4%。
+
+東京威力科創旗下銷售零件、提供維護服務及翻新設備的現場解決方案（Field Solutions）事業部門，約占當季營收的20%，但公司未單獨揭露中國占該部門業務的比重。（編譯： 楊昭彥 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：晶片出口管制法案、東京威力科創、應用材料、科林研發、人工智慧、美國國會、輝達、艾司摩爾、中國
+
+
+---
 ### 美初領失業救濟金人數持平　網攻干擾數據判讀
 
 *2026-12-23 22:49｜楊昭彥*
@@ -817,86 +863,6 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：聯邦準備理事會、商務部
-
-
----
-### 瑞士名錶勞力士系統被駭　個資外流急向客戶示警
-
-*2026-12-23 21:48｜更新：2026-12-23 22:20｜楊昭彥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F899x600_wmkn_606642762545_0.jpg&q=75"></div><p align="center"><em>瑞士精品腕錶製造商勞力士（Rolex）發生駭客入侵事件，包括「勞力士韓國」與「勞力士香港」據報均發送訊息通知受影響客戶，外洩資料包括姓名、生日、電郵地址等。（路透社）</em></p>
-
-（中央社首爾/香港23日綜合外電報導）瑞士精品腕錶製造商勞力士（Rolex）發生駭客入侵事件，包括「勞力士韓國」與「勞力士香港」據報均發送訊息通知受影響客戶，外洩資料包括姓名、生日、電郵地址等。
-
-韓國「每日經濟新聞」（Maeil Business Newspaper）報導，勞力士韓國昨天以「資安事件通知」為題，發送簡訊告知受影響客戶。
-
-該公司表示，本月初，一名身分不明的第三方在未經授權的情況下，存取勞力士瑞士總部營運的部分資訊科技（IT）系統。
-
-可能外洩的個資包括姓名、生日、電話號碼、地址及電子郵件地址。公司表示，入侵者並未存取密碼、銀行及付款資訊。
-
-勞力士韓國已向相關監管機關通報此事，並採取隔離受影響系統、更換身分驗證憑證等安全措施，同時與外部資安公司合作應對。
-
-勞力士韓國表示，目前尚未發現外洩資料遭濫用的跡象，但無法排除有人冒用勞力士名義進行網路釣魚詐騙、身分冒用或其他詐欺，造成二次損害，呼籲客戶對於來路不明的電子郵件、電話及簡訊，務必提高警覺。
-
-另據香港01報導，有網友昨天在社交平台表示，收到由勞力士香港發出的簡訊，指公司本月上旬獲悉系統遭未經授權存取，涉及部份客戶個資，公司已採取應對及補救措施。
-
-香港私隱專員公署今天表示，初步資料顯示，這起事件可能影響約15萬7050人的個資，其中可能包括姓名、香港身分證號碼、護照號碼、相片、出生日期、地址、電子郵件地址、電話號碼、財務資料、雇傭資料、社交媒體帳戶資料、性別及國籍等。
-
-近來全球企業遭受的網攻數量激增。根據美國珠寶產業專業媒體National Jeweler，瑞士國家網路安全中心（NCSC）上週發布公告指出，11月接獲82起網路攻擊通報，是每月平均40起的兩倍多，12月迄今更已超過100起。（編譯： 楊昭彥 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-
----
-### 印尼多地豪雨成災　當局加強假期防災準備
-
-*2026-12-23 21:42｜羅薇佳*
-
-（中央社記者 羅薇佳 雅加達23日專電）印尼雨季豪雨持續，多地連日降雨引發洪水及土石流，造成住宅區淹水、道路受阻。隨著耶誕節及跨年假期將至，印尼政府持續針對返鄉路線及觀光景點加強防災準備。
-
-印尼國家災害應變總署（BNPB）統計，12月以來印尼全國已發生88起洪水及8起土石流，其中廖內省（Riau）及西蘇門答臘省（West Sumatra）災情較為嚴重，部分地區因河川暴漲而淹水。
-
-雅加達郵報（Jakarta Post）今天報導，廖內省有超過9200戶家庭受洪水影響，分布於10個鄉鎮，造成3人死亡、1人失蹤；西蘇門答臘省有9765戶家庭受災，分布於14個縣市，造成3人死亡。
-
-豪雨及土石流也影響交通。報導指出，爪哇島（Java）日惹特區（Yogyakarta）18日發生土石流，3輛載有遊客、因道路受阻暫停路邊的車輛遭沖落山谷，造成2人死亡、9人受傷；首都雅加達（Jakarta）19日晚間至20日清晨也因豪雨淹水，部分社區及道路積水，短暫影響雅加達快捷專線巴士（TransJakarta）公車服務。
-
-為因應年終假期，印尼國家災害應變總署已將70個縣市列入災害警戒，並向可能受災地區配送物資；另也針對爪哇島、峇里島（Bali）及蘇門答臘島（Sumatra）的返鄉路線和觀光景點繪製災害風險地圖，標示易發生災害的區域，供民眾安排行程時參考。
-
-此外，印尼當局已在亞齊省（Aceh）、雅加達大都會區及東爪哇省（East Java）展開人工天氣調節作業，調派約25架民用及軍用飛機播撒雲種，促使降雨在海上形成，以減少陸地降雨量，降低洪水及土石流風險。
-
-印尼氣象氣候暨地球物理局（BMKG）局長費薩爾（Teuku Faisal Fathani）表示，印尼雨季高峰將持續至明年2月；耶誕節及跨年期間當局將加強天氣資訊服務，並提醒民眾出遊前掌握沿途及目的地天氣狀況。（編輯：陳慧萍）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：印尼氣象氣候暨地球物理局、印尼、雅加達郵報、印尼國家災害應變總署
 
 
 ---
@@ -1277,6 +1243,38 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣金融服務業聯合總會、林衍茂、壽險公會、國泰金、國泰人壽、彭金隆、產險公會、金管會、李長庚
+
+
+---
+### 南山人壽斥資63.5億元　買下桃園楊梅大型倉儲
+
+*2026-12-23 23:05｜蘇思云*
+
+（中央社記者 蘇思云 台北23日電）南山人壽今天晚間公告，以新台幣63.5億元向英屬開曼群島商威獅倉儲股份有限公司購置桃園市楊梅區瑞坪段16筆土地及梅獅路倉儲。此案建物位在梅獅路二段666號，全棟總樓地板面積約2萬84坪，地上8層，屋齡約1年，為一棟高規格現代化倉儲，可供倉儲物流業者使用。
+
+南山人壽表示，此案為高規格現代化大型倉儲不動產，在樓層高度、樓地板載重及相關設備配置等方面，符合現代化倉儲規格及相關產業使用需求，且鄰近物流倉儲產業聚集區域，距龍潭科學園區車程約4分鐘，交通便利，具備區位優勢。
+
+至於投資報酬率，南山人壽表示，此案是依保險法投資不動產規定，以收取穩定長期租金收益為目的購置。現況出租率100%，購置後由南山人壽繼受現有租賃契約，租金收益率符合主管機關認定有關即時利用並有收益的規定。
+
+根據公告，此次交易標的包括楊梅區瑞坪段16筆土地以及梅獅路二段666號及同號3樓、5樓、7樓等4戶。（編輯：楊蘭軒）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：南山人壽
 
 
 ---
