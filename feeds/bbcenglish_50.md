@@ -1,8 +1,16 @@
-### Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
+### Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96
 
-*2026-12-23 05:21*
+*2026-12-23 12:30*
 
-After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
+Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.
+
+
+---
+### 'Camera captures a lot if you allow it': Eastwood on being an introvert
+
+*2026-12-23 15:16*
+
+Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
 
 
 ---
@@ -86,19 +94,19 @@ Eastwood led the revival of the western genre and proved himself just as success
 
 
 ---
-### 'He was Hollywood': Showbiz mourns Clint Eastwood
-
-*2026-12-23 12:30*
-
-Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.
-
-
----
 ### In pictures: Legendary actor and director's life on screen and off
 
 *2026-12-23 02:35*
 
 See images from his most famous films and a life that took him from the Oscars to the White House.
+
+
+---
+### Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
+
+*2026-12-23 05:21*
+
+After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
 
 
 ---
@@ -184,7 +192,7 @@ Defender Richard Taylor, 26, has been suspended by the club while an investigati
 ---
 ### Pet owners given more information on vet costs as reforms kick in
 
-*2026-12-23 10:39*
+*2026-12-23 15:14*
 
 Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans
 
@@ -262,11 +270,11 @@ Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest dra
 
 
 ---
-### 'What happened to us can happen today' - Man Utd's relegation warning
+### Why are players complaining of an Ally Pally draught?
 
-*2026-12-23 06:57*
+*2026-12-23 14:04*
 
-Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
+Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
 
 
 ---

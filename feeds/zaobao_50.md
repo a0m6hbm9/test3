@@ -1,4 +1,4 @@
-### 机器人辅助手术首用于膀胱严重萎缩症 助医生精准缝合300多次
+### 治疗先天性膀胱严重萎缩症 机器人辅助手术助医生精准缝合
 
 *2026-12-23 22:40｜张俊*
 
@@ -20,7 +20,7 @@
 
 新的机器人辅助手术只须开六个微小切口，术后隔天就能坐在椅子上进行物理治疗，住院约八天就能出院。
 
-虽然机器人辅助手术在本地已有超过20年历史，却是首次用来治疗膀胱严重萎缩症。这个手术尤其复杂，包括切割病患小肠，再用小肠组织为膀胱缝合出一个比膀胱大三倍的附加空间，总共需要缝合300多次，是一般前列腺手术缝合次数的20多倍。
+虽然机器人辅助手术在全球已有超过20年历史，在本地却是首次用来治疗膀胱严重萎缩症。这个手术尤其复杂，包括切割病患小肠，再用小肠组织为膀胱缝合出一个比膀胱大三倍的附加空间，总共需要缝合300多次，是一般前列腺手术缝合次数的20多倍。
 
 “在传统手术中，我们能直接触碰到病患体内弯曲的肠道，但对于机器人辅助手术，我们只能用‘筷子’在病患腹腔内迂回完成各种操作。”
 
@@ -1114,13 +1114,41 @@ Anthropic目前使用数以千计的AI代理来提高工作效率，工作量相
 
 
 ---
+### 放贷业者ATW金融集团提交初步招股书 准备在凯利板上市
+
+*2026-12-23 22:46｜王阳发*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8bbae1a9bd73b2a5315e76cc814ae52beb2b4b74efa7cfca8aa37253ce65f898?w=800&ssl=1&quality=75"></div><p align="center"><em>根据星期三（12月23日）提交新交所的初步招股书，ATW金融集团执行主席林子惟与大股东赵锦华（译音，Chiu Kim Wah）目前各自持有集团50%股权。 （档案照片）</em></p>
+
+放贷业者ATW金融集团有限公司（ATW Financial Group Limited）已向新加坡交易所（SGX）提交初步 招股书 ，准备在 凯利板 上市。
+
+晋化资本（Evolve Capital Advisory）是ATW金融集团 首次公开售股 上市的保荐机构、发行经理及配售代理。
+
+根据星期三（12月23日）提交新交所的初步招股书，ATW金融集团执行主席林子惟与大股东赵锦华（译音，Chiu Kim Wah）目前各自持有集团50%股权。
+
+ATW金融集团是一家控股公司，旗下子公司自2010年已营业至今。
+
+集团主要在新加坡为个人消费者及企业客户提供信贷解决方案。它的B2C（面向个人）放贷业务在《放贷人法令》（Moneylenders Act）授予的放贷牌照下运营，为个人提供消费信贷解决方案。它的B2B（面向企业）放贷业务包括《放贷人法令》下的“豁免放贷”活动，旨在为企业提供融资解决方案。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877?w=800&ssl=1&quality=75"></div><p align="center"><em>金味集团获新交所原则上批准转往主板挂牌</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0188a3b7decbb3be95c4ac96bb1bdca2751e994253e30dfd17bd14b6de13628?w=800&ssl=1&quality=75"></div><p align="center"><em>放贷业者GoFund提交初步招股书 准备在凯利板上市</em></p>
+
+集团的B2C及B2B贷款额分别约1206万元及1213万元，分别占整体贷款组合的49.9%及50.1%。
+
+2026财年上半年，集团未经审计营收同比增加2.6%至539万元，净利同比增加9.78%至295万元；2025财年，集团经审计营收增加23.7%至1055万元，净利则增加38.5%至574万元。
+
+標籤：放贷公司、招股书、凯利板、首次公开售股、上市
+
+
+---
 ### Acrophyte酒店信托仍正进行战略评估 股价大跌13.95%
 
 *2026-12-23 22:29｜萧维旸*
 
 Acrophyte酒店信托仍正进行战略评估 股价大跌13.95%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fafafdeaed6766191907c784c94cc0064db8010253235bcd6396b7bc32aa1d237%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/afafdeaed6766191907c784c94cc0064db8010253235bcd6396b7bc32aa1d237?w=800&ssl=1&quality=75"></div>
 
 Acrophyte酒店信托强调，不保证最终会达成任何交易。若有任何重大进展，信托会适时公布。图为信托在美国的资产。 （档案照片）
 
@@ -1134,11 +1162,13 @@ Acrophyte酒店信托强调，不保证最终会达成任何交易。若有任�
 
 IREIT全球子公司败诉 须赔偿前德国租户1170万元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10fd407ac169cefcc9ec679220a1ada7a528d69a1ba3d336678c67bebef63feb&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10fd407ac169cefcc9ec679220a1ada7a528d69a1ba3d336678c67bebef63feb?w=800&ssl=1&quality=60"></div>
 
 Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13?w=800&ssl=1&quality=75"></div>
+
+放贷业者ATW金融集团提交初步招股书 准备在凯利板上市
 
 標籤：房地产投资信托
 
@@ -1150,7 +1180,7 @@ Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
 在凯利板交易的金味集团（Kimly）获得新加坡交易所原则上批准转往主板挂牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa89b1b38f4fddf4b7d1c7566c39fd02c097f3e7d2fca195dbc9761d8240c02c7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a89b1b38f4fddf4b7d1c7566c39fd02c097f3e7d2fca195dbc9761d8240c02c7?w=800&ssl=1&quality=75"></div>
 
 金味集团将在明年1月27日召开的常年股东大会上，寻求股东同意转往主板。 （档案照片）
 
@@ -1164,7 +1194,7 @@ Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
 金味2026财年净利跌12%至2920万元 建议派发终期股息1分
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877?w=800&ssl=1&quality=75"></div>
 
 放贷业者GoFund提交初步招股书 准备在凯利板上市
 
@@ -1178,7 +1208,7 @@ Acrophyte酒店信托仍正进行战略评估 股价大跌13.95%
 
 *2026-12-23 22:00｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9513527f239072d1b948cdee7722d1e839244d0c859e6b17b0143649b3dd7ffc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>GoFund集团（GoFund Group）已向新加坡交易所（SGX）提交初步招股书。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9513527f239072d1b948cdee7722d1e839244d0c859e6b17b0143649b3dd7ffc?w=800&ssl=1&quality=75"></div><p align="center"><em>GoFund集团（GoFund Group）已向新加坡交易所（SGX）提交初步招股书。 （档案照片）</em></p>
 
 放贷业者GoFund集团（GoFund Group）已向新加坡交易所（SGX）提交初步 招股书 ，准备在 凯利板 上市。
 
@@ -1200,7 +1230,7 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 *2026-12-23 21:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3017ca16d824d6d4cb880097cec159c50a2cef4a6a84004214aaefd2405a3e8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《日本经济新闻》12月23日报道，两家公司正就丰田可能向日产注资以及建立发动机采购合作关系展开初步谈判。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3017ca16d824d6d4cb880097cec159c50a2cef4a6a84004214aaefd2405a3e8?w=800&ssl=1&quality=75"></div><p align="center"><em>《日本经济新闻》12月23日报道，两家公司正就丰田可能向日产注资以及建立发动机采购合作关系展开初步谈判。 （路透社）</em></p>
 
 丰田 汽车回应可能向 日产 注资的报道说，公司目前并未考虑任何资本联盟。此前《日本经济新闻》报道称，这家全球销量最大的汽车制造商正与日产汽车磋商深化合作事宜。
 
@@ -1212,9 +1242,9 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 日产则向彭博社透露，公司一直在评估增强竞争力和创造价值的机会，但拒绝进一步置评。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F133e66493542c973f9d8ff323ea815259f23fbb24a4f6e3282c3c44915c1db6c&q=75"></div><p align="center"><em>丰田拟在华首次采用自研一体化压铸技术造电动车</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/133e66493542c973f9d8ff323ea815259f23fbb24a4f6e3282c3c44915c1db6c?w=800&ssl=1&quality=75"></div><p align="center"><em>丰田拟在华首次采用自研一体化压铸技术造电动车</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f848aa8065f7fb95c5ab7d39e09eec5afda7051a46188ef6516eed03e5215ef&q=75"></div><p align="center"><em>日本三大车商上半年在华新车销量均下滑</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f848aa8065f7fb95c5ab7d39e09eec5afda7051a46188ef6516eed03e5215ef?w=800&ssl=1&quality=75"></div><p align="center"><em>日本三大车商上半年在华新车销量均下滑</em></p>
 
 日产一直在推进大规模成本削减计划，包括 裁员 和关闭工厂，以改善财务状况。但该公司仍面临沉重的偿债压力，且难以与迅速发展的中国竞争对手抗衡。日产股价今年以来已下跌约35%。
 
@@ -1228,7 +1258,7 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 *2026-12-23 21:29｜李可爱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593?w=800&ssl=1&quality=75"></div>
 
 美国华尔街股市主要股指期货在星期三（12月23日）小幅走高。美国将在稍后公布11月份的个人消费支出（PCE）数据，也就是美联储的首选通胀指标，以及第三季度国内生产总值（GDP）的最终值。在这些数据出炉之前，华尔街持观望态度，暂未进行大规模押注。
 
@@ -1254,15 +1284,15 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 盘前活跃股按序：英伟达、闪迪（SanDisk）、Strategy Inc、英特尔（Intel）和IREN Ltd。截稿时，除了英特尔股价下跌之外，其他四只活跃股的股价全部上升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3049af66e1c5d487d0348d3162ef6fa50ddc9b44b3ef075042bcd8e346e5aee7&q=75"></div><p align="center"><em>迪士尼旗下漫威新片《复仇者联盟5》（Avengers: Doomsday）首周末在北美拿下3亿6500万美元票房，创当地开画纪录。迪士尼集团业务能否在2027年延续相对强势的表现，最终还是要看一部卖座电影带来的热度，能在银幕之外为集团带进多少额外收入和盈利。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3049af66e1c5d487d0348d3162ef6fa50ddc9b44b3ef075042bcd8e346e5aee7?w=800&ssl=1&quality=75"></div><p align="center"><em>迪士尼旗下漫威新片《复仇者联盟5》（Avengers: Doomsday）首周末在北美拿下3亿6500万美元票房，创当地开画纪录。迪士尼集团业务能否在2027年延续相对强势的表现，最终还是要看一部卖座电影带来的热度，能在银幕之外为集团带进多少额外收入和盈利。（法新社）</em></p>
 
 迪士尼（The Walt Disney Company）
 
 当华尔街还在盘算着AI各大巨头借了多少钱、晶片又能卖到哪里时，娱乐巨头迪士尼却交出了一张漂亮的成绩单。该集团旗下漫威新片《复仇者联盟5》（Avengers: Doomsday）首周末在北美拿下3亿6500万美元票房，创当地开画纪录，全球票房估计达9亿7500万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28&q=75"></div><p align="center"><em>中东袭击事件 国际原油期货价涨逾3%至每桶93美元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28?w=800&ssl=1&quality=75"></div><p align="center"><em>中东袭击事件 国际原油期货价涨逾3%至每桶93美元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20befa86e286c4190c4acecd412a5abc26265bb60bd9cf89dd4d1e87c8c63060&q=75"></div><p align="center"><em>Anthropic研究应对量子计算威胁 比特币一度大涨逾7%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20befa86e286c4190c4acecd412a5abc26265bb60bd9cf89dd4d1e87c8c63060?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic研究应对量子计算威胁 比特币一度大涨逾7%</em></p>
 
 出色的票房纪录让迪士尼股价在隔夜闭市时上涨1.09%，报132.15美元，连续第四个交易日走高。在同一天，纳斯达克综合指数是下跌了1.08%，标准与普尔500指数也退低0.42%。截至隔夜为止，迪士尼的股价在今年累计上涨约15%，跑赢标准与普尔500指数同期的约7.4%涨幅。
 
@@ -1286,7 +1316,7 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 *2026-12-23 20:59｜李蕙心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F044a1e9451d8d648d987145eacf797eb2ffd5d19cef4aa70261efd8cf40effbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>截至星期三（12月23日），富时海峡时报全股必需消费品指数过去一年下跌10.7%至342.52。尽管进场门槛较低，分析师认为，消费股因多重因素而承压，未来走势不容乐观。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/044a1e9451d8d648d987145eacf797eb2ffd5d19cef4aa70261efd8cf40effbd?w=800&ssl=1&quality=75"></div><p align="center"><em>截至星期三（12月23日），富时海峡时报全股必需消费品指数过去一年下跌10.7%至342.52。尽管进场门槛较低，分析师认为，消费股因多重因素而承压，未来走势不容乐观。 （档案照片）</em></p>
 
 新加坡物价高企，加上 新柔地铁 通车后部分购物需求流向马国，可能加剧新加坡零售、医疗和美容业者的竞争。股票分析师预测， 消费股 明年走势将趋缓，但超市股会有较好表现。
 
@@ -1298,9 +1328,9 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合早报》访问时，引述一份调查报告指出，随着跨境交通更加便利，新加坡消费者每年在柔佛新山的额外消费额可能达到10亿5000万元，其中日用品和杂货的占比最高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440&q=75"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440?w=800&ssl=1&quality=75"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff92b83eaf419568c0a375dce473c764b6b4d19a0279ab170445bacd0185b2850&q=75"></div><p align="center"><em>DFI零售：收购星巴克亚洲特许经营业务 预计明年带来高达6.5亿美元收入</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f92b83eaf419568c0a375dce473c764b6b4d19a0279ab170445bacd0185b2850?w=800&ssl=1&quality=75"></div><p align="center"><em>DFI零售：收购星巴克亚洲特许经营业务 预计明年带来高达6.5亿美元收入</em></p>
 
 此外，第三季的零售销售指数显示消费需求趋缓，家庭对价格可能变得更敏感，优先购买生活必需品以及更实惠的替代品。
 
@@ -1310,7 +1340,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 另外， 气候变暖 可能导致区域农业供应紧缩，推高棕油、糖、咖啡和其他食品的价格，还可能导致食品制造商和餐饮业者成本上涨。能源价格波动则加大消费品公司的成本压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12dd759702b35b9127ca6bf5b57e2b684fe53875b39e1519b9aaf850707bfe65&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12dd759702b35b9127ca6bf5b57e2b684fe53875b39e1519b9aaf850707bfe65?w=800&ssl=1&quality=75"></div>
 
 报告说：“我们对消费领域仍持审慎态度，典当业是唯一获得我们正面评级的子行业。个股表现很可能日益受定价能力、维持盈利率的能力、盈利韧性，以及估值水平等因素影响而呈现分化。”
 
@@ -1340,7 +1370,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 *2026-12-23 20:57｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1f1f58ade4bff913ad4cd5531465bbe2572c87817c903f5e7d33517d4d8bd74%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>竞消委针对这个拟议交易已进行两个阶段的审查。它在2月27日展开第一阶段审查，并在审查过后于4月27日向有关各方提出它关注的竞争问题。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1f1f58ade4bff913ad4cd5531465bbe2572c87817c903f5e7d33517d4d8bd74?w=800&ssl=1&quality=75"></div><p align="center"><em>竞消委针对这个拟议交易已进行两个阶段的审查。它在2月27日展开第一阶段审查，并在审查过后于4月27日向有关各方提出它关注的竞争问题。 （档案照片）</em></p>
 
 新加坡竞争与消费者委员会 有条件批准了SUTL企业（SUTL Enterprise）以4000万元 收购 岌巴湾滨海俱乐部（Marina at Keppel Bay，下称MKB）的拟议交易。
 
@@ -1352,9 +1382,9 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 竞消委接受的最终承诺包括对湿式停泊费用（Wet Berth Fees）涨幅设定上限、给予包船运营商额外折扣、两家码头承诺保持最低服务水平，以及两家码头将各为商业休闲船只提供一个临时停靠泊位。这些承诺将为期五年，与包船运营商有关的承诺的有效期另加两年。SUTL集团每六个月须向竞消委提交独立监督机构的合规报告。客户也可以向监督机构反映合规方面的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb50762143ae0beb8889b1388326300bf09f0f3f5eaa3ad3d6a2bb19cd88bef09&q=75"></div><p align="center"><em>SUTL为收购岌巴湾滨海俱乐部提多项承诺 竞消委征公众意见</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b50762143ae0beb8889b1388326300bf09f0f3f5eaa3ad3d6a2bb19cd88bef09?w=800&ssl=1&quality=75"></div><p align="center"><em>SUTL为收购岌巴湾滨海俱乐部提多项承诺 竞消委征公众意见</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3369930a538f6222e66f51be3526719dfe9db5a17a290ea837fbd669d4ba53c&q=75"></div><p align="center"><em>承诺方案未能化解疑虑 竞消委就岌巴湾滨海俱乐部收购案展开第二阶段审查</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3369930a538f6222e66f51be3526719dfe9db5a17a290ea837fbd669d4ba53c?w=800&ssl=1&quality=75"></div><p align="center"><em>承诺方案未能化解疑虑 竞消委就岌巴湾滨海俱乐部收购案展开第二阶段审查</em></p>
 
 竞消委因此批准这个拟议交易，前提是SUTL集团落实并遵守相关承诺。
 
@@ -1366,7 +1396,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 *2026-12-23 20:25｜李蕙心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a26a5643d698f9a8e4aa3157e9bc03ddfdc744b09000df225d80bd44aa2182c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>有消息指英伟达租下邵氏大厦的一个高楼层。业界人士指出，公司迁往邵氏大厦，相信包含了扩充业务的考量。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a26a5643d698f9a8e4aa3157e9bc03ddfdc744b09000df225d80bd44aa2182c?w=800&ssl=1&quality=75"></div><p align="center"><em>有消息指英伟达租下邵氏大厦的一个高楼层。业界人士指出，公司迁往邵氏大厦，相信包含了扩充业务的考量。 （档案照片）</em></p>
 
 美国人工智能晶片巨头 英伟达 （Nvidia）据传已租下 邵氏大厦 （Shaw Tower）面积约2万平方英尺的办公楼层。
 
@@ -1378,7 +1408,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 《联合早报》向管理大厦的联实集团（Lendlease）求证，至截稿时联实并未做出回应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89eb17ef6e9e124380c97224140cf8354ccd299c5958be618477d055aca5fa55&q=75"></div><p align="center"><em>全新邵氏大厦竣工 六成办公空间已租出或深入磋商中</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/89eb17ef6e9e124380c97224140cf8354ccd299c5958be618477d055aca5fa55?w=800&ssl=1&quality=75"></div><p align="center"><em>全新邵氏大厦竣工 六成办公空间已租出或深入磋商中</em></p>
 
 英伟达的核心产品原本是图形处理器（GPU），但随着 人工智能 成为趋势，公司研发的先进 晶片 ，令其成为引领人工智能技术的科技公司之一。不过，英伟达近日卷入美国政府针对人工智能晶片走私和出口管制的打击行动。
 
@@ -1406,7 +1436,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 *2026-12-23 19:26｜萧维旸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F010c757bc7e68a70b12265ff49d0c90a0c99d0e340b0d82b91729a9c2e0a763b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从第三季开始，市场对于AI泡沫化的担忧愈演愈烈，让科技股承受卖压。半年以来，快捷达环球下跌超过60%；永科控股面对超过50%的跌幅；福根集团、纳峰科技则双双下跌超过40%。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/010c757bc7e68a70b12265ff49d0c90a0c99d0e340b0d82b91729a9c2e0a763b?w=800&ssl=1&quality=75"></div><p align="center"><em>从第三季开始，市场对于AI泡沫化的担忧愈演愈烈，让科技股承受卖压。半年以来，快捷达环球下跌超过60%；永科控股面对超过50%的跌幅；福根集团、纳峰科技则双双下跌超过40%。 （档案照片）</em></p>
 
 人工智能 （AI）领域潮起潮落，加上美国加强管制先进 晶片 出口，本地科技公司股价也随之跌宕起伏。大部分公司今年以来获得不俗涨幅，最高上扬超过170%；但将时间缩短至过去半年，这些公司则都出现大跌，部分跌幅甚至超过60%，反映出市场情绪趋于谨慎。
 
@@ -1420,9 +1450,9 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27da259501ccce6827256a6fc4ff053d271c63ca0ac23316d20a7367f6784a2b&q=75"></div><p align="center"><em>海庭供应商BloomFoss提交初步招股书 料成明年凯利板首个IPO</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc59af352f719b3b9e86000015cf1685cd833dbe52673136187df6a7c646adf67&q=75"></div><p align="center"><em>永科控股股价跌14% 目标价砍半评级降为持有</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c59af352f719b3b9e86000015cf1685cd833dbe52673136187df6a7c646adf67?w=800&ssl=1&quality=75"></div><p align="center"><em>永科控股股价跌14% 目标价砍半评级降为持有</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a579ea70d783d2480a8f43e60ac96f6da5b68ece42a2d2d2ba48cbee64bd331&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a579ea70d783d2480a8f43e60ac96f6da5b68ece42a2d2d2ba48cbee64bd331?w=800&ssl=1&quality=75"></div>
 
 大华继显股票经纪王瀚挥接受《联合早报》访问时指出，目前大部分科技股的估值已变得有吸引力，但不意味着投资者可以立即进场，因科技股依然难逃几项负面因素影响。
 
@@ -1455,40 +1485,6 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 王瀚挥也持相同看法，指出与美国和香港相比，新加坡股市的交易流动性、券商研究覆盖率、机构投资者参与深度都有待加强。他预料新加坡建立更完善的生态系统后，才会吸引更多科技企业前来挂牌。
 
 標籤：科技股、半导体、半导体业、晶片、人工智能、AI、永科控股、纳峰科技、新加坡交易所
-
-
----
-### 园景业者GEBE公司提交初步招股书 准备在凯利板上市
-
-*2026-12-23 19:17｜王阳发*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdcc8bd033b6ee101a4a69840b410e881acd22c870353b3e8f87bef2a656929c8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>GEBE公司已向新交所提交初步招股书，计划在凯利板上市。 （档案照片）</em></p>
-
-园景服务与 可持续发展 解决方案供应商GEBE公司已向新加坡交易所（SGX）提交初步 招股书 ，计划配售新股和股东献售股（vendor share），以便在 凯利板 上市。
-
-大华继显（UOB Kay Hian）是GEBE公司 首次公开售股 上市的保荐机构、发行经理及配售代理。
-
-GEBE是一家控股公司，旗下核心运营子公司为创立于1991年的Garden Beau私人有限公司。
-
-GEBE公司星期三（12月23日）宣布向新交所提交初步招股书时指出，独资子公司Garden Beau在新加坡私人园景服务新项目市场中，被认为是五大主要参与者中规模最大的一家，估计2025年的市场份额约14.4%。
-
-根据初步招股书，GEBE公司执行主席卓玉芳和丈夫史蒂文·郑（译音，Steven Tay）各自持有公司50%股权。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27da259501ccce6827256a6fc4ff053d271c63ca0ac23316d20a7367f6784a2b&q=75"></div><p align="center"><em>海庭供应商BloomFoss提交初步招股书 料成明年凯利板首个IPO</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877&q=75"></div><p align="center"><em>金味集团拟从凯利板转至主板上市</em></p>
-
-GEBE公司2026财年上半年未经审计营收同比增加4.27%至522万元，主要受园景项目营收增加的带动，净利同比增加26.31%至263万元。2025财年，它经审计营收下降13%至922万元，因为有两个大项目已接近完成，净利则增加11.22%至295万元。
-
-从2023财年至2026财年上半年，GEBE公司的营收高度依赖两大客户，这两大客户在2023财年和2026财年上半年占营收超过80%，在2024财年和2025财年占营收超过98%。
-
-它星期三发布消息时也指出，公司在2023财年、2024财年、2025财年、2025财年上半年及2026财年上半年的毛利率分别约为77.4%、65.5%、70.3%、72.9%和85.5%。
-
-根据研究公司弗若斯特沙利文（Frost & Sullivan）的市场报告，新加坡整体园景行业及服务市场的规模，预计将从2025年的估计约12亿元增长至2031年的15亿5000万元。同期，私人园景服务市场规模预计将从约7亿零530万元增长至9亿零750万元。
-
-到2030年，新加坡计划实现多项目标，包括：恢复80公顷的森林、海洋及沿海栖息地；在至少50%的花园和公园内进行生态栖息地修复；以及建成500公里的公园连道网络（Park Connector Network）。
-
-標籤：招股书、凯利板、首次公开售股、可持续发展
 
 
 ---
@@ -1592,31 +1588,31 @@ GEBE公司2026财年上半年未经审计营收同比增加4.27%至522万元，�
 
 
 ---
-### 明年1月起 新加坡和外国旅客入境马国前须填数码入境卡
+### 明年1月起 新加坡和外国旅客入境马国前须填电子入境卡
 
-*2026-12-23 20:39｜联合早报*
+*2026-12-23 20:39｜卢慧菁*
 
-明年1月起 新加坡和外国旅客入境马国前须填数码入境卡
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc878ab8f48e5e67a8fafcc7dcf4452818f44f5877121090afae5b71a0755f597%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>明年1月起，经由新山苏丹依斯干达大厦及其他指定关卡入境马国的外国旅客，须在入境前的三天内填写电子入境卡。 （档案照片）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc878ab8f48e5e67a8fafcc7dcf4452818f44f5877121090afae5b71a0755f597%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+2027年1月1日起，外国旅客入境 马来西亚 前须填写电子入境卡，这包括新加坡护照持有者。
 
-自明年1月起，经由新山苏丹依斯干达大厦及其他指定关卡入境马国的外国旅客，须在入境前的三天内填写数码入境卡。 （档案照片）
+马国边境管制与保护机构星期三（12月23日）在脸书发文说，自明年1月起，经由新山苏丹依斯干达大厦及其他指定关卡 入境 马国的外国旅客，须在入境前的三天内填写电子入境卡。
 
-自明年1月1日起，外国旅客须在入境马来西亚前填写数码入境卡，包括新加坡护照持有者。
+部分旅客可豁免，包括持文莱身份证、文莱和马国旅游便利证件、泰国和印度尼西亚跨境通行证的旅客。
 
-马来西亚边境管制与保护机构星期三（12月23日）在脸书发文说，自明年1月起，经由新山苏丹依斯干达大厦及其他指定关卡入境马国的外国旅客，须在入境前的三天内填写数码入境卡。
+当局推出的新版电子入境卡涵盖两项申报内容，即行程资料和健康状况。旅客可通过MyNIISe 2.0手机应用或国家综合移民系统（NIISe）官方网站提交电子入境卡。
 
-马国当局指出，旅客可通过MyNIISe 2.0手机应用程序或NIISe官方网站提交电子入境卡。新版数码入境卡包含两项主要申报内容，即行程资料和健康状况。
+马国早在2023年12月宣布，所有外国旅客须上网填写入境卡，新加坡公民等七类旅客可获豁免。不过，最新豁免名单涵盖的旅客类别已有所减少。
 
-马国1月4日起 禁止拖欠交通罚单的外国车辆离境
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6420788ce47519c7bcdd50ad1fccde869e1eb657db7fe099c922f4ae52729ba&q=75"></div><p align="center"><em>马国1月4日起 禁止拖欠交通罚单的外国车辆离境</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6420788ce47519c7bcdd50ad1fccde869e1eb657db7fe099c922f4ae52729ba&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2&q=75"></div><p align="center"><em>新柔地铁兀兰北站及关卡面积约一般地铁站10倍 一地两检通关便捷</em></p>
 
-新柔地铁兀兰北站及关卡面积约一般地铁站10倍 一地两检通关便捷
+对此，榜鹅居民陈方晖（55岁）接受《联合早报》访问时说，他每月平均至少一次会在平日开车到新山购物和用餐。他早前已下载MyNIISe手机应用，也曾尝试使用二维码通关，但因技术问题，最后还是使用护照入境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2&q=75"></div>
+他说，从陆路入境马国须填写电子入境卡有些麻烦，尤其是临时想到新山一日游的人，可能会因此不便。
 
-普拉博沃：出任总统首个月曾拒10亿美元贿赂
+偶尔在周末到新山消费的陈姓公务员（45岁）说，他尚未下载相关应用程序。考虑到马国政策时有调整，日后新加坡公民或可豁免填写入境卡，因此他打算等到下次去新山时再决定是否下载。
 
 標籤：马来西亚、关卡、入境、新加坡
 
@@ -1794,21 +1790,23 @@ GEBE公司2026财年上半年未经审计营收同比增加4.27%至522万元，�
 
 （吉隆坡综合讯） 马来西亚 国防部长莫哈末卡立宣布辞职，并透露首相 安华 曾多次献议他出任副首相，但他认为不应越过国民阵线兼巫统主席阿末扎希，因此主动向阿末扎希通报此事。
 
+与此同时，巫统总秘书阿斯拉夫公开巫统12名正副部长的辞职信，证明他们均已向安华提交辞呈。
+
 《星洲日报》报道，莫哈末卡立星期三（12月23日）在国防部为他举办的欢送仪式上说，他将根据巫统的指示辞去防长职务，星期四（24日）生效。
 
 莫哈末卡立也是巫统副主席。这是国阵星期一（21日）宣布退出联邦团结政府以来，莫哈末卡立首次公开露面并回应辞职一事。
 
 当被问及若安华拒绝接受辞呈，莫哈末卡立强调，服从党的决定是首要原则，他会坚持立场。
 
-莫哈末卡立也透露，安华此前曾就委任副首相一事多次致电他，但他察觉安华并未与也是副首相的阿末扎希商讨，因此决定主动告知阿末扎希。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F204af47a60c87cba546aaaa8874cb5608826b19e76469cb8976bffe3b703fd94&q=75"></div><p align="center"><em>国阵正副部长去留未定 安华暂缓公布内阁阵容</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd73fbbe3ddc31dd6cbe00cc67d7e2846676761d72c47dd03d4a99bf91cc9b6d5&q=75"></div><p align="center"><em>莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数</em></p>
 
+莫哈末卡立也透露，安华此前曾就委任副首相一事多次致电他，但他察觉安华并未与也是副首相的阿末扎希商讨，因此决定主动告知阿末扎希。
+
 他强调，在党内立场尚未明确之前，他不会单方面接受出任副首相的献议。“首相称想委任我为副首相，因为他与阿末扎希之间存在问题，但我告知他：‘你必须与阿末扎希讨论才行’。”
 
-阿末扎希星期一宣布，国阵撤回对团结政府的支持，巫统所有正副部长也一致同意辞去政府职务。
+阿末扎希星期一宣布，国阵撤回对团结政府的支持，巫统所有正副部长也将辞去政府职务。
 
 安华当天下午宣布内阁改组，指国家元首苏丹依布拉欣已御准阿末扎希辞去副首相职务，并委任莫哈末卡立接任副首相，但莫哈末卡立隔天没有到王宫宣誓就职。
 
@@ -1818,9 +1816,11 @@ GEBE公司2026财年上半年未经审计营收同比增加4.27%至522万元，�
 
 阿末扎希星期一（21日）主持巫统最高理事会会议后重申，国阵拒绝接受任何内阁及政治委任职位，包括副首相职。
 
-据网媒“当今大马”报道，巫统总秘书阿斯拉夫说，国阵全体内阁成员都已呈交辞职信。
+不过，安华隔天声称，有部分国阵正副部长向国家元首表明，愿意继续留在政府内服务，因此他暂缓公布内阁新阵容，待他们正式提交辞职信后再决定。
 
-早前，安华声称有部分国阵正副部长向国家元首表明，愿意继续留在政府内服务，因此他暂缓公布内阁新阵容，待他们正式提交辞职信后再决定。
+针对此事，巫统总秘书阿斯拉夫星期三在脸书公开所有巫统正副部长的辞职信。他说，包括阿末扎希在内的七名巫统部长和五名副部长已全数呈辞，足以说明安华企图透过内阁改组分化巫统领导层的做法已告失败。
+
+不过，阿斯拉夫只公开巫统正副部长的辞职信，并未包括沙巴国阵成员沙巴人民团结党主席、天然资源及环境永续部长亚瑟古律的辞呈。沙巴人民团结党早前否认退出团结政府。
 
 另一方面，马国坊间盛传国家元首星期二早上拒绝阿末扎希的觐见要求，因为阿末扎希违背了元首要求各方维护政治稳定的谕令。不过，阿末扎希的前政治秘书、巫统最高理事拉兹兰驳斥传闻，并指这是安华领导的希望联盟试图抹黑巫统的伎俩。
 

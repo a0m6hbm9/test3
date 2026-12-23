@@ -1,3 +1,133 @@
+### 五天未获物流公司上门取件 商家暂关Lazada网店
+
+*2026-12-23 23:16｜8world*
+
+摘要：本地一家户外用品商家申诉，Ninja Van长达五天未上门取件，加上多次尝试联系Lazada真人客服不果，决定暂时关闭网店。
+
+Lazada表示，受物流服务调整影响的商家将从本月29日起改用Lazada Logistics，平台也正检讨和改善客服流程。
+
+受影响商家不会因买家或系统取消订单而受罚，若订单履约表现因物流延误受到影响，也可在适用情况下申请豁免。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_lazada_pickup.jpg?w=1200&ssl=1&quality=75"></div>
+
+本地户外用品商家The Outdoor Tactical Shop在社交媒体平台Facebook发文说，由于Ninja Van迟迟未上门收取包裹，顾客不断催促商家发货。（图：Facebook/The Outdoor Tactical Shop）
+
+本地一家商家申诉，物流公司Ninja Van长达五天未上门收取包裹，多次尝试联系Lazada真人客服不果后，决定暂时关闭在这个平台上的网店。Lazada受询时表示，受物流服务调整影响的商家将从本月29日起更换物流服务供应商，平台也正检讨和改善客服流程。 本地户外用品商家The Outdoor Tactical Shop在社交媒体平台Facebook发文说，由于Ninja Van迟迟未上门收取包裹，顾客不断催促商家发货。 商家曾尝试要求Lazada更换末端配送服务供应商，但经过多次尝试，仍无法通过平台的人工智能客服系统联系上真人客服人员。在耗费数小时仍无法解决问题后，商家决定暂时关闭Lazada网店，直至另行通知。
+
+Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这起事件，并对商家所经历的不便表示遗憾。 随着Ninja Van停止个人对个人的配送、取件和投递服务，Lazada正在调整物流安排，并已在本月16日通知受影响的商家，他们的物流服务供应商将从本月29日起更换为Lazada Logistics。 平台正同物流合作伙伴紧密合作，尽可能减少过渡期间的服务中断。 发言人表示，遇到问题的商家可通过客户经理、业务发展代表或商家客服渠道寻求协助，包括要求平台重新评估物流服务供应商的分配安排。 针对这起事件，发言人承认有关商家未能联系上客服人员，并表示平台正积极检讨和改善客服流程，确保商家能够及时获得协助。
+
+发言人也表示，如果订单由买家或系统取消，受影响的商家不会因此受到取消订单的处罚。 如果商家的订单履行表现因物流延误而受到影响，也可通过商家客服渠道寻求协助，并在适用的情况下申请豁免。 发言人表示，平台将继续为商家提供支持，并尽可能减少对商家业务运作的影响。 《8视界新闻网》已联系Ninja Van，以了解更多详情。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
+標籤：物流公司、Ninja Van、Lazada、网购平台
+
+
+---
+### 日本名古屋疑发生街头抢劫案 一名男子被抢走逾1亿日元
+
+*2026-12-23 23:03｜8world*
+
+摘要：日本名古屋23日傍晚疑似发生街头抢劫案，一名30岁男子被抢走1亿2000万日元现金。
+
+男子在名古屋市东区街头遭棒状物击打头部，可能也被喷洒喷雾剂；无生命危险。
+
+爱知县警方相信有3名嫌犯乘白色休旅车逃离，正追查下落。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_230630.png?w=1200&ssl=1&quality=75"></div>
+
+日本名古屋疑似发生街头抢劫案，一名男子遭人袭击，被抢走1亿2千万日元。（图：中京电视台）
+
+日本名古屋疑似发生街头抢劫案，一名男子遭人袭击，被抢走1亿2000万日元，或约96万5000新元的现金，当地警方正在追查嫌犯的下落。
+
+《共同网》报道，这起事件发生在当地时间今天（23日）傍晚6点前，地点是名古屋市东区泉一丁目的街头。
+
+一名30岁男子遭人用棒状物击打头部，装有1亿2000万日元现金的手提包随即被抢走。
+
+报道说，男子可能也遭人喷洒喷雾剂，但没有生命危险。
+
+爱知县警方认为这是一起街头抢劫案，相信有三名嫌犯乘坐白色休旅车逃离现场，目前正追查他们的下落。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：日本、Japan、街头抢劫、robbery
+
+
+---
+### 韩国越多人改买现成泡菜 传统习俗逐渐式微
+
+*2026-12-23 22:45｜林妍叔*
+
+摘要：韩国亲手腌制越冬泡菜的传统逐渐式微，更多家庭改买现成泡菜。
+
+调查显示，购买现成泡菜的韩国家庭比率从2020年不到三成升至逾四成。
+
+韩国泡菜去年出口额创1亿6400万美元新高，但业者仍面对低价中国进口泡菜竞争。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+韩国泡菜出口到全球100多个国家，但这道韩国国民美食的前景却隐忧重重。越来越多当地人因腌制泡菜费时费力，改而购买现成泡菜，传统的越冬泡菜制作习俗逐渐式微。
+
+数百人齐聚韩国光州泡菜城，参加年度泡菜制作节。世世代代以来，韩国人都会在入冬前大量腌制泡菜，以便在漫长的寒冬食用。
+
+这个参加制作泡菜的市民说以前腌制泡菜就像小型邻里聚会，他很怀念那段日子。如今人们可以在泡菜城购买预先腌好的大白菜和调味料，省去繁琐的准备工序。
+
+一名受访者说，要她从头到尾自己腌制泡菜，她可应付不来。调查显示购买现成泡菜的韩国家庭比率，已从2020年的不到三成增到四成以上。有泡菜工厂就表示，今年的整体销售额倍增。高档泡菜也越来越受欢迎，有业者的销售额去年就激增42%。不过,韩国泡菜业者仍面对低价中国进口泡菜的竞争。
+
+一名泡菜研究所的专家指出，韩国泡菜必须以品质取胜，突出保健价值。韩国泡菜去年的出口额创下1亿6400万美元的新高。亲手腌制泡菜的韩国人越来越少，这道国民美食却在现成泡菜助推下，继续风靡国际。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
+標籤：韩国、泡菜、South Korea、Kimchi
+
+
+---
 ### 文庆路住宅单位遭破门行窃 涉案六旬男子三小时内落网
 
 *2026-12-23 21:32｜8world*
@@ -12,9 +142,23 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75"></div><p align="center"><em>示意图。（图：TODAY）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/B43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：TODAY）</em></p>
 
 文庆路上段一个住宅单位发生破门行窃案，警方在接获报案后三小时内，逮捕一名涉嫌干案的60岁男子。警方今天（23日）发表文告说，昨天中午12点左右接获报案，指文庆路上段一个住宅单位发生破门行窃案。勿洛警署的警员展开后续调查，并借助警方电眼和闭路电视拍下的画面，确认男子的身份，在接获报案后三小时内将他逮捕。男子将在明天（24日）被控上法庭。他涉嫌触犯《刑事法典》第451条文，即破门入屋以干下可判监禁的罪行。一旦罪成，可被判坐牢最长十年及罚款。警方提醒公众，即使只是短暂外出，也应确保门窗和其他出入口锁好，同时避免在屋内存放大量现金和贵重物品。公众也可在出入口安装防盗警报器、感应灯或闭路电视，并定期检查，确保设备运作正常。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：housebreaking、破门行窃、文庆路
 
@@ -36,8 +180,6 @@
 
 ---
 
-马国柔佛有望实现今年吸引1200万名过夜游客的目标
-
 马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。
 
 柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。
@@ -47,6 +189,20 @@
 这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。 受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。
 
 生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：马来西亚、柔佛州、Malaysia、Johor
 
@@ -66,7 +222,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3DUSjuikA9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2312umno.jpg?w=1200&ssl=1&quality=75"></div>
 
 巫统总秘书阿斯拉夫。（图：UMNO Online）
 
@@ -74,11 +230,31 @@
 
 其中，天然资源及环境永续部长亚瑟古律（Arthur Joseph Kurup）的辞职情况仍有待确认。 亚瑟古律较早前在社媒Facebook透露，自己正在越南代表马国出席研讨会，并强调对国家的责任与承诺不变。 媒体已联系亚瑟确认是否已提呈辞职信。 随着国阵主席阿末扎希宣布撤回对首相安华领导的团结政府的支持，国阵内阁成员纷纷辞职。 据早前报道，巫统最高理事会已指示国阵国会议员辞去内阁职务，并提醒他们，若选择继续留在安华领导的政府，可能面对党纪处分，甚至法律行动。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁：安华曾多次致电 建议委任他为副首相</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：马国国阵退出团结政府、巫统、辞职、阿末扎希、安华
 
 
 ---
-### 涉在缅甸经营诈骗园区 中国男子被日本引渡赴美
+### 涉在缅甸经营诈骗园区 中国男子被日本引渡赴美面控
 
 *2026-12-23 22:20｜8world*
 
@@ -92,7 +268,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/07/istock-1056779176_handcuff_arrest.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 一名中国籍男子涉嫌在东南亚经营网络诈骗园区，骗取美国公民数十亿美元的款项，被日本引渡到美国面对提控。
 
@@ -107,6 +283,20 @@
 美国联邦检察官表示，苏元淼涉嫌领导一个中国犯罪集团，经营诈骗园区，骗取美国公民的积蓄，并虐待人口贩运的受害者。
 
 近年来，东南亚诈骗集团每年从全球网民手中骗取数百亿美元。随着缅甸和柬埔寨加大打击诈骗活动的力度，部分犯罪集团已转移到规模较小的据点，继续从事诈骗活动。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：诈骗园区、scam centre、缅甸
 
@@ -128,7 +318,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_215549.png%3Fitok%3DvZtMcXoR&q=75"></div><p align="center"><em>芬兰空军。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_215549.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰空军。（图：美联社）</em></p>
 
 芬兰空军在芬兰领空击落一架疑似无人机，相关部门正调查这起涉嫌侵犯领空的事件。
 
@@ -137,6 +327,20 @@
 芬兰军方较早前表示，正在西海岸展开反无人机行动，但拒绝透露被击落的飞行器是否从西面进入芬兰领空。
 
 今年以来，多架军用无人机从东面误入芬兰、爱沙尼亚、拉脱维亚和立陶宛领空，其中大部分来自乌克兰，引发外界担忧俄乌战争可能蔓延到同俄罗斯接壤的北大西洋公约组织成员国。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：芬兰、Finland、侵犯领空、airspace
 
@@ -156,7 +360,39 @@
 
 ---
 
-一辆失控的巴士在中央快速公路与多辆车辆发生碰撞。警方已在武吉知马快速公路、靠近万礼立交桥前截停巴士，司机也已被控制。警方在Facebook发文表示，事发时巴士上没有乘客，并呼吁公众避开有关路段。警方说，司机相信有精神疾病病史，目前没有证据显示这是一起恐怖袭击事件。
+一辆失控的巴士在中央快速公路与多辆车辆发生碰撞。警方已在武吉知马快速公路、靠近万礼立交桥前截停巴士，司机也已被控制。警方在Facebook发文表示，事发时巴士上没有乘客，并呼吁公众避开有关路段。
+
+警方说，司机相信有精神疾病病史，目前没有证据显示这是一起恐怖袭击事件。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design_1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design.jpg?w=1200&ssl=1&quality=75"></div>
+
+网上流传的视频显示，一辆白色巴士在多个车道之间来回穿行，并同其他车辆发生擦撞，多辆警车在后方追赶。
+
+巴士车头看来严重受损，挡风玻璃也已碎裂。
+
+一名现场目击者告诉《8视界新闻网》记者，当时她正从乌节路开车前往中央快速公路，并在中央快速公路遇到塞车，没想到原来是这么一起严重事故。
+
+她说，看到现场有超过八辆警车和四辆救护车，但并没有看到巴士，路上也站着许多人，有些人看似受了轻伤。
+
+根据她所提供的视频，路边停着多辆遭撞毁的汽车与货车，有些车身严重受损，路上还散落着车子的残骸，可见情况相当严重。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：accident、交通意外
 
@@ -188,6 +424,20 @@
 
 针对个人资料保护委员会建议，无法充分保护个人资料的机构应将相关数据库转为离线状态，或减少持有的个人资料，龚君文认为，这些做法切实可行，不意味着数码化发展倒退。 他说，不少企业仍保存着多年前的顾客记录、未获录取的求职者资料，以及用于系统测试的资料副本。这些已经不再使用的资料，继续存放在网上，只会增加风险。 企业可以先将资料分类，日常营运所需的资料继续保留在线上，但加强保护；不常使用但仍须保存的资料可转为离线存档，超过保存期限的资料则应删除。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：网络攻击、网安事故、网络安全、个人资料保护、中小企业
 
 
@@ -206,7 +456,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fjhasbwf.png%3Fitok%3DBVgYLqWt&q=75"></div><p align="center"><em>示意图。（图：曼谷邮报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/jhasbwf.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：曼谷邮报）</em></p>
 
 泰国即将迎来新一轮冷空气，北半部地区这个周末将出现降温和强风天气，其中东北部地区的气温最多可能下降7摄氏度。
 
@@ -222,109 +472,21 @@
 
 另一方面，受东北季候风影响，泰国湾南部海域的浪高介于两到三米，雷雨地区的浪高可能超过三米。当局提醒沿海居民提防巨浪，并吁请小型船只暂时不要出海。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：曼谷、Bangkok、降温
-
-
----
-### 香港流感活跃度再次快速回升 已连续四个星期上升
-
-*2026-12-23 21:22｜8world*
-
-摘要：香港流感活跃度连续4周上升，已进入冬季流感季节。
-
-截至19日一周，呼吸道样本阳性率升至9.18%，公立医院流感相关入院率也高于基线。
-
-当局预计流感活跃度未来数周进一步上升，可能持续至明年农历新年；本季已通报1126起重症或死亡病例。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F08%2Fw.jpg%3Fitok%3DsfbsUI0t&q=75"></div><p align="center"><em>香港。（图：iStock）</em></p>
-
-香港的流感活跃度自上个月底开始再次快速回升，至今已经连续四个星期上升，显示香港已经进入冬季流感季节。
-
-《香港电台》报道，香港卫生署卫生防护中心每个星期从呼吸道样本中检测到的阳性比率在过去几个星期上升，在截至19日的一周比率为9.18%，公立医院流感相关入院率也回升，两个数字都高于基线水平。
-
-当局预计，流感活跃度在未来几个星期将进一步上升，并有很高几率会持续到明年的农历新年。
-
-此外，截至昨天（22日），香港本流感季共通报了1126起重症或死亡病例，当中超过八成是年长者，大部分患有长期疾病。
-
-在儿童方面，又有一名三岁女童感染甲型流感后并发急性坏死性脑病变，目前情况危急。这也是香港今年第32起儿童流感重症病例。
-
-標籤：香港、Hong Kong、流感、influenza
-
-
----
-### 圣诞节停火协议生效前夕 俄罗斯向乌克兰发动袭击
-
-*2026-12-23 21:14｜8world*
-
-摘要：俄罗斯在圣诞节停火生效前夕袭击基辅等乌克兰城市，造成至少14人死亡、数十人受伤。
-
-基辅2死20伤，能源设施受损约33万人断电；扎波罗热9人死亡，东南部另有3人遇难。
-
-泽连斯基谴责俄方停火前持续攻击；首轮48小时停火将于新加坡时间24日清晨5点生效。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_211511.png%3Fitok%3D7DKacirN&q=75"></div><p align="center"><em>俄罗斯军队。（图：路透社）</em></p>
-
-俄罗斯在圣诞节停火协议生效前夕，向乌克兰首都基辅和多个主要城市发射导弹和无人机，造成至少14人死亡，数十人受伤。
-
-《路透社》报道，乌克兰当局表示，东南部城市扎波罗热有九人丧命。
-
-首都基辅则有两人死亡，20人受伤。乌克兰主要电力供应商表示，俄军袭击导致基辅的能源基础设施受损，约33万人断电。
-
-另外，乌克兰东南部也有三人在俄军的炮击和无人机袭击中丧命。
-
-乌克兰总统泽连斯基表示，俄罗斯昨晚（22日）发射了大约30枚弹道导弹，今天（23日）又发射新一轮巡航导弹，袭击能源和物流设施，以及城市民生基础设施。
-
-他谴责俄罗斯在双方同意的圣诞节停火生效前继续发动攻击，并呼吁国际社会不要对此保持沉默。
-
-俄罗斯国防部则表示，俄军袭击了基辅、扎波罗热、敖德萨等地的军事、能源和港口设施。
-
-俄乌双方都否认蓄意攻击平民。根据双方达成的协议，第一轮为期48小时的圣诞节停火，将在新加坡时间明天（24日）清晨5点生效。双方都承诺遵守停火安排。
-
-標籤：俄罗斯、Russia、Ukraine、乌克兰
-
-
----
-### 中国考虑进一步收紧稀土出口限制 以反制美国通过晶片管制法案
-
-*2026-12-23 21:05｜8world*
-
-摘要：据报道，中国考虑进一步收紧稀土出口限制，甚至可能全面禁出口，以反制美国晶片管制法案。
-
-限制或扩大至含中国稀土材料的外国制造晶片设备，可能影响全球半导体制造商。
-
-北京是否已决定实施新限制仍不确定；现有暂停措施明年1月10日届满，中美正商讨延长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-据报道，中国考虑进一步收紧稀土出口限制，甚至可能全面禁止出口稀土，以反制美国国会通过晶片管制法案。
-
-《路透社》引述知情人士的话说，北京也在考虑将限制扩大到含有中国稀土材料的外国制造晶片设备。这可能影响包括美国在内的全球半导体制造商。
-
-美国国会星期一通过新法案，要求荷兰、日本等盟友收紧对中国的晶片制造设备出口限制，否则可能面对美国的单方面限制措施。
-
-知情人士说，中国官员今年十月曾警告欧洲晶片制造设备供应商，如果配合影响中国的美国限制措施，他们将须面对后果。
-
-报道指出，目前还无法确定北京是否已决定实施新限制，以及哪些市场可能受到影响。
-
-中国目前已限制七种稀土元素的出口，相关产品必须取得许可证才能出口。
-
-中国去年10月曾宣布更广泛的限制措施，包括管制含有少量中国稀土材料的外国制造产品，但随后在同美国达成贸易休战协议后，暂停实施有关措施。
-
-暂停期限将在明年1月10日届满，两国目前正商讨延长安排。
-
-標籤：中美关系、中国、China、稀土
 
 
 ---
@@ -345,6 +507,20 @@
 我国网安进入高度戒备状态，受访专家呼吁企业和机构立即行动，将网络安全列为首要任务。专家建议商家减少暴露在网上的资料，并主动、定期检查系统弱点，比攻击者先行一步解决疏漏，才能有效提高防护。
 
 新加坡科技设计大学信息系统科技与设计实务副教授龚君文表示：“不只是新加坡，我们的邻国马来西亚、印度、印尼、日本过去几个星期也先后提高了警戒那个成效就需要（商家）把那个网络安全看成必要，因为很多公司都能省就省，也有的企业买了很多防护工具，却没有足够的人手跟预算去设置和管理，一定要双双管齐下。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：网络安全、cybersecurity
 
@@ -398,6 +574,20 @@
 
 阿都阿兹指出，适逢年底学校假期及佳节，跨境交通需求有所增加。随着跨境德士配额扩大，协会目前也正在为新加入的司机处理相关行政事宜。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：新柔地铁系统、RTS
 
 
@@ -438,6 +628,26 @@
 
 任何人经营、管理或协助管理色情交易场所，一旦罪成，可被判监禁最长五年、罚款最高10万元，或两者兼施。重犯可被判监禁最长七年、罚款最高15万元，或两者兼施。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261125-jk-massage-parlour-raid-3.jpg%3Fitok%3D_uKJW-_z&q=75"></div><p align="center"><em>警方突击按摩院与住宅 六女涉卖淫被捕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F20261001_suspected_vice-related_activities.jpg%3Fitok%3DxW3tnjI2&q=75"></div><p align="center"><em>警方取缔芽笼按摩院 两女涉色情活动被捕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F05%2Fhero_image_-_2026-06-05t114353.021.jpg%3Fitok%3DwTjYC4PP&q=75"></div><p align="center"><em>邻里按摩院暗藏春色 警方突击检查逮捕五女</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：实龙岗路上段、upper serangoon road、扫黄、卖淫活动、按摩院、妇女宪章、SPF
 
 
@@ -473,6 +683,20 @@
 面对激烈的市场竞争，罗如億只把巧克力蛋糕的售价每公斤调高三到五元，涨幅仍不足以抵消增加的成本。至于为圣诞节推出的树桐蛋糕，则维持去年的售价。
 
 “消费者对价格较为敏感，如果商品涨价，就可能减少购买，所以我们宁可薄利多销，也要留住顾客。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：Christmas、logcakes、树桐蛋糕、圣诞蛋糕
 
@@ -532,6 +756,28 @@
 
 当局将继续严厉打击非法持有和使用注销车辆的行为。公众若掌握有关非法活动的资料，可通过OneMotoring网站向陆交局举报。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DFDmyEUaa&q=75"></div><p align="center"><em>当局九天扣押126辆已注销车辆 一男子涉49次使用注销车辆被控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F24%2Fistock-1182613090.jpg%3Fitok%3DnW6h0FLo&q=75"></div><p align="center"><em>陆交局今年扣押440辆涉违规车辆 两人涉虚报出口被控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fderegistered_vehicles.png%3Fitok%3DTO9j9wF1&q=75"></div><p align="center"><em>当局展开全岛联合执法行动 扣押91辆注销车辆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F22%2Fcar_scrapyard_unsplash_daniel_miksha.png%3Fitok%3DkLAdd2Ax&q=75"></div><p align="center"><em>政府拟修法加强陆路交通监管 注销车辆管制将强化</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：已注销车辆、deregistered vehicle、陆路交通管理局、Land Transport Authority、新加坡警察部队、Singapore Police Force
 
 
@@ -576,6 +822,20 @@
 
 上个月公寓转售未计贷款杠杆的资本回报率中位数为32.9%。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：私人公寓转售价、私人公寓交易量、房地产市场交易网SRX、房地产网站99.co、condo
 
 
@@ -597,6 +857,20 @@
 12月第二轮 拥车证 投标结果出炉，除了摩托车组的成交价上涨，其他组别都下滑，当中大型及豪华车组的成交价猛挫逾三成，创超过13年来最大单轮跌幅。 根据今天（23日）公布的投标结果，中小型车组（A组）成交价下跌1万3789元，报11万5001元。 大型及豪华车组（B组）成交价下跌3万8988元，报9万零1元，跌幅达30.23%，创2013年3月以来最大单轮跌幅，成价也跌至近三年来的最低水平。 中小型车组成价比大型及豪华车组高出2万5000元，是2010年以来最大反向差距。 货车和巴士组（C组）成交价也减少1412元，报9万1589元。 唯一上涨的摩托车组（D组）微涨300元，报1万零801元。 公开组（E组）下跌1万1847元，报11万7042元。 大型及豪华车组成价也低于货车和巴士组，是2018年7月以来首次出现的情况。 陆路交通管理局表示，多数组别的拥车证成价下滑，相信同佳节期间购车需求减少有关。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fsg_coe_vertical_table_chart_1.png%3Fitok%3DqraqwrWR&q=75"></div><p align="center"><em>12月第二轮拥车证公开投标成价。</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：COE、拥车证、拥车证投标价
 
@@ -638,33 +912,21 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3Dm9LxmByc&q=75"></div><p align="center"><em>中国时隔11年再现中东呼吸综合征病例 三人确诊一人死亡</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：中东呼吸综合征、MERS、新疆、Xinjiang、传染病管理局、CDA、Communicable Disease Agency
-
-
----
-### 两小时内连破四起走私案 逾640条和2900多包漏税烟被起获
-
-*2026-12-23 14:28｜8world*
-
-摘要：移民与关卡局人员本月14日在兀兰关卡短短两个小时内，连破四起利用汽车走私漏税香烟的案件，共起获640多条及2900多包漏税香烟。
-
-涉案的四辆汽车均在马来西亚注册，漏税香烟被藏在引擎盖下或经过改装的暗格内。四名年龄介于21岁到46岁的马来西亚籍男女被捕。
-
-四名嫌犯及相关证物已移交新加坡关税局进一步调查。当局将继续进行安全检查，侦查和遏制走私活动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes.png%3Fitok%3D91QYn4dj&q=75"></div>
-
-移民与关卡局人员在引擎盖下和车内外多个经改装的暗格中发现大量漏税烟。（图：Facebook/ICA)
-
-移民与关卡局人员在兀兰关卡短短两个小时内，连破四起利用汽车走私漏税香烟的案件，共起获640多条及2900多包漏税香烟，四名马来西亚籍男女被捕。 移民与关卡局今天（23日）在Facebook发文说，四辆马来西亚注册汽车是在这个月14日早上5点到7点多之间，在兀兰关卡遭到截查。 当天清晨5点左右，关卡人员对一辆汽车展开进一步检查时，发现引擎盖下藏着40多条和600多包漏税烟。一名30岁的马来西亚籍男子被捕。 差不多同个时候，关卡人员又在另一辆车的引擎盖下，发现了100多条及400多包漏税香烟。一名21岁的马来西亚籍女子因此被捕。 约20分钟后，关卡人员对另一辆汽车进行深入检查时，发现车内多个经过改装的暗格藏有300多条及1000多包漏税烟，并逮捕一名34岁的马来西亚籍男子。 到了早上7点15分左右，关卡人员在收到综合目标中心（Integrated Targeting Centre）的情报后，再截查一辆汽车，结果又在车内多个经过改装的暗格中发现了200多条及900多包漏税香烟，逮捕一名46岁的马来西亚籍男子。 四名涉案男女及相关证物已移交新加坡关税局，以作进一步调查。 移民与关卡局强调，维护我国边境安全是当局的首要任务，当局将继续进行安全检查，侦查和遏制走私活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes_2.png%3Fitok%3DEjVrie2K&q=75"></div>
-
-標籤：移民与关卡局、ica、漏税烟、走私 smuggle
 
 
 ---
@@ -686,7 +948,7 @@
 
 从1月起非马国公民公民入境马来西亚将需要填写数码入境卡。（图：facebook/AKPS BSI）
 
-从下个月1日起，入境马来西亚的外国游客必须在抵境三天内填写马来西亚数码入境卡（Malaysia Digital Arrival Card，简称MDAC），包括所有新加坡护照持有者。
+从下个月1日起，入境马来西亚的外国游客必须在抵境前三天内填写马来西亚数码入境卡（Malaysia Digital Arrival Card，简称MDAC），包括所有新加坡护照持有者。
 
 马国边境管制与保护机构（AKPS）在社交网站Facebook发文说，所有通过苏丹依斯干达大厦（BSI）或其他指定关卡入境马国的新加坡护照持有者，都必须在抵境前填写并提交数码入境卡，以确保在办理通关手续时更加顺畅。
 
@@ -697,6 +959,20 @@
 马国永久居民、长期准证持有者，以及外交人员可豁免提交数码入境卡，但仍需提交健康申报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_101219.png%3Fitok%3DPuJpOOBT&q=75"></div><p align="center"><em>马国明年起启用新版数码入境卡 外国旅客须申报健康资料</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：马来西亚、入境卡、Malaysia、arrival card
 
@@ -720,7 +996,7 @@
 
 受访民众表示，平时仍会选择乘搭巴士，赶时间或遇上关卡交通拥堵时，才会考虑乘搭新柔地铁。（图：王靖婕）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F695fb418-db69-4f95-8251-b52900c647e6%2Fimage.jpg%3Ft%3D1798028030%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/695fb418-db69-4f95-8251-b52900c647e6/image.jpg?w=1200&ssl=1&quality=75"></div>
 
 新柔地铁（RTS Link）票价出炉，往返新柔两地的马国民众会否改变现有的出行习惯？受访民众表示，平时仍会选择乘搭巴士，赶时间或遇上关卡交通拥堵时，才会考虑乘搭新柔地铁。
 
@@ -738,15 +1014,29 @@
 
 下图带你了解，搭乘新柔地铁上、下班的预计车资，以及每月跨境通勤的交通开销。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Frts-gfx-1.png%3Fitok%3Dnk2iTE7W&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/rts-gfx-1.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Frts-gfx-2a.png%3Fitok%3Du5Dk7IIb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/rts-gfx-2a.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Frts-gfx-3a.png%3Fitok%3DgITAJ2nk&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/rts-gfx-3a.png?w=1200&ssl=1&quality=75"></div>
 
 我国将在明年调高外国车辆入境准证收费。一旦新柔地铁开跑，马国车主会放弃开车，改搭地铁吗？马国车主蔡国霖表示，入境费调高后，自己会尽量减少到新加坡的次数，但若有必要入境，仍倾向开车，而不是搭地铁。 他解释，由于不熟悉本地的巴士及地铁路线，即使搭地铁到兀兰北站，仍须转乘其他交通工具才能抵达目的地。 如果选择乘搭私召车，加上新柔地铁的车资，整体交通开销与开车入境相比，可能相差不远。 另一名马国车主黄楚富则有不同的看法。由于妻子和孩子都在新加坡工作和生活，他经常开车往返两地，有时也会从新山购买生活必需品带到新加坡。
 
 不过，一旦入境准证收费调高、每年十天免费入境优惠取消，他认为继续在平日开车入境已不符经济效益，因此将考虑改搭新柔地铁或巴士。 他也和其他受访的乘客一样，愿意花9令吉搭地铁过来狮城，回程若不赶时间或关卡交通不太拥堵，则将选择乘搭巴士。 他认为，新柔地铁开跑将能改善关卡拥堵的问题，乘客可在出发站完成两国的通关手续，无须像搭巴士一样，在两国关卡分别下车再重新排队等候巴士，能省下不少时间。 不过，若要携带行李前往机场，或购买较多生活必需品带到新加坡，他认为开车始终比较方便。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia
 
@@ -775,6 +1065,20 @@
 警方早前表示，有视频显示，在致命袭击发生前，同一批人曾经对西尔瓦施暴。 据印尼媒体报道，西尔瓦长期遭受霸凌，四名被告也曾虐待其他儿童。 这起案件上个月在玛琅市引发连续数日的骚乱。示威者闯入一名嫌犯居住的住宅区，与警方发生冲突，并纵火焚烧两辆汽车。 为保护未成年被告的身份，星期二的聆讯闭门进行，并特地安排在另一座城市举行，以避免再次引发骚乱。 西尔瓦的一些家属出席聆讯，母亲米斯蒂亚妮（Mistiani）在法庭外接受媒体访问说，得知女儿临死前的遭遇，她感到非常悲痛。 她说：“我的孩子当时已经奄奄一息，却仍然遭虐待。” 四名被告的律师哈里扬托（Hariyanto）表示，其四名当事人已向死者家属表达歉意。 他说：“我们将密切关注整个审讯过程，确保司法程序能够真正伸张正义。” 法院预计于明年1月7日就这起案件作出裁决。
 
 警方目前也在调查另外四名年龄介于15岁至19岁的涉案者，怀疑他们事发时也在场目睹袭击过程，却没有出手制止。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：霸凌、控谋杀罪、致死、青少年、东爪哇省
 
@@ -810,6 +1114,20 @@
 
 白米供应紧张可能导致米价居高不下，加剧食品通胀，并加重民众的生活负担。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：印度尼西亚、Indonesia、白米、rice、El Niño、厄尔尼诺
 
 
@@ -838,15 +1156,29 @@
 
 马国国防部今天（23日）为他举办欢送仪式。他在仪式结束后召开新闻发布会，说明获邀出任副首相，以及党决定退出团结政府的缘由。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3Ddo5AyaNn&q=75"></div><p align="center"><em>巫统总秘书：国阵所有内阁成员已提辞呈</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2312umno.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统总秘书：国阵所有内阁成员已提辞呈</em></p>
 
 卡立诺丁：安华曾多次致电 建议委任他为副首相
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/screenshot_2026-12-21_172820.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国国阵退出团结政府、马来西亚、malaysia、卡立诺丁、Khaled Nordin
 
@@ -866,7 +1198,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_174218.png%3Fitok%3D979T05lt&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_174218.png?w=1200&ssl=1&quality=75"></div>
 
 马来西亚砂拉越民都鲁（Bintulu）今天（23日）中午突遭旋风袭击。（图：东方日报）
 
@@ -886,6 +1218,20 @@
 
 网民@azrinaem也分享了同样的现象画面，并且在帖文中表示，希望这场龙卷风不要著陆。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：马来西亚、Malaysia、砂拉越、Sarawak
 
 
@@ -904,7 +1250,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_rts_jeffrey_lai.jpg%3Fitok%3DU64bRJmn&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_rts_jeffrey_lai.jpg?w=1200&ssl=1&quality=75"></div>
 
 赖君杰表示，新柔地铁通勤费每月近1000令吉，或削弱新山置业吸引力。（图：CNA、星洲网）
 
@@ -936,6 +1282,20 @@
 
 “有了这个便利，我们只能说一定是利多于弊的。对双边的经济也好，对双边的发展也好，肯定是利多于弊的。”
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia、新加坡、Singapore、赖君杰、Jeffrey Lai、票价、Ticket prices
 
 
@@ -954,7 +1314,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
 
 马来西亚国防部长卡立诺丁宣布，今天（23日）是他最后一天上班，明天（24日）正式卸下职务。
 
@@ -969,6 +1329,20 @@
 安华同天下午宣布，。不过，，拒绝接受新委任。
 
 国家元首已御准阿末扎希辞职，并委任卡立诺丁接任
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：马来西亚、Malaysia、卡立诺丁、Khaled Nordin、马国国阵退出团结政府
 
@@ -998,7 +1372,71 @@
 
 ，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：菲律宾、Philippines、Vicente Sotto
+
+
+---
+### 圣诞节停火协议生效前夕 俄罗斯向乌克兰发动袭击
+
+*2026-12-23 21:14｜8world*
+
+摘要：俄罗斯在圣诞节停火生效前夕袭击基辅等乌克兰城市，造成至少14人死亡、数十人受伤。
+
+基辅2死20伤，能源设施受损约33万人断电；扎波罗热9人死亡，东南部另有3人遇难。
+
+泽连斯基谴责俄方停火前持续攻击；首轮48小时停火将于新加坡时间24日清晨5点生效。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_211511.png%3Fitok%3D7DKacirN&q=75"></div><p align="center"><em>俄罗斯军队。（图：路透社）</em></p>
+
+俄罗斯在圣诞节停火协议生效前夕，向乌克兰首都基辅和多个主要城市发射导弹和无人机，造成至少14人死亡，数十人受伤。
+
+《路透社》报道，乌克兰当局表示，东南部城市扎波罗热有九人丧命。
+
+首都基辅则有两人死亡，20人受伤。乌克兰主要电力供应商表示，俄军袭击导致基辅的能源基础设施受损，约33万人断电。
+
+另外，乌克兰东南部也有三人在俄军的炮击和无人机袭击中丧命。
+
+乌克兰总统泽连斯基表示，俄罗斯昨晚（22日）发射了大约30枚弹道导弹，今天（23日）又发射新一轮巡航导弹，袭击能源和物流设施，以及城市民生基础设施。
+
+他谴责俄罗斯在双方同意的圣诞节停火生效前继续发动攻击，并呼吁国际社会不要对此保持沉默。
+
+俄罗斯国防部则表示，俄军袭击了基辅、扎波罗热、敖德萨等地的军事、能源和港口设施。
+
+俄乌双方都否认蓄意攻击平民。根据双方达成的协议，第一轮为期48小时的圣诞节停火，将在新加坡时间明天（24日）清晨5点生效。双方都承诺遵守停火安排。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
+標籤：俄罗斯、Russia、Ukraine、乌克兰
 
 
 ---
@@ -1025,6 +1463,26 @@
 梁杰财遇害后，纽约市警察局（NYPD）宣布在地铁系统增派300名警员巡逻，并获得国民警卫队（National Guard）支援。 不过，亚裔社群对于如何加强安全保障，有不一样的看法。 金雅英指出，许多居民，尤其是曾发生类似事件的社区，要求当局重新加强保安措施。 但另一方面，也有人担心，加强保安是否会导致政府扩大监控，进而让新移民或移民家庭面临新的风险。 她呼吁设立由警方以外的独立机构负责的机制，专门追踪针对亚裔的事件，并强调当局不应只在案件受到关注时才采取行动，而应在媒体关注热度消退后，继续推动相关改革。 梁杰才遇害案并非纽约华裔社群近期发生的唯一暴力事件。 上个月，皇后区法拉盛（Flushing）一名按摩院女员工遭人刺伤身亡；同月，另一名华裔妇女在唐人街的公寓内遭性侵及杀害。
 
 纽约市有超过150万名亚裔居民。自19世纪以来，亚裔移民一直是当地多元文化的重要组成部分。 然而，亚裔社群对安全的担忧并非新现象。冠病疫情期间，针对亚裔的骚扰及暴力事件更为严重。 哥伦比亚大学中国社会政策中心（China Center for Social Policy）研究团队一份报告显示，2022年有70%纽约华裔居民在日常生活中经历种族歧视。 尽管纽约市警察局记录的反亚裔仇恨犯罪案件数量在疫情后大幅下降，但初步数据显示，今年的案件总数已比去年全年多。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2FScreenshot%25202026-12-05%2520073011.png%3Fitok%3DmMVpsWk6&q=75"></div><p align="center"><em>美国民众出席梁杰财葬礼 要求当局修改青少年暴力犯罪量刑法律</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.55.33_pm.png%3Fitok%3DklVEihPA&q=75"></div><p align="center"><em>梁杰财葬礼18日举行 纽约市长将亲自出席</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、地铁遇袭、Subway Attack、亚裔、纽约市
 
@@ -1059,6 +1517,20 @@
 矿工已沿着通风井爬到矿井内的最高处，等待水位下降。救援人员需要专门的机械设备才能展开营救行动。
 
 当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
 
@@ -1102,6 +1574,20 @@
 
 法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：职场、老板、boss、人工智能、Artificial Intelligence
 
 
@@ -1140,6 +1626,20 @@
 
 秘鲁气象部门已发布预警，预计中部和南部高原地区将持续出现中到大雨，直到星期三（23日）。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：秘鲁、Peru、泥石流、avalanche
 
 
@@ -1169,6 +1669,20 @@
 有关会议显示，霹雳州政府的日常行政工作仍在进行。
 
 目前，霹雳州议会是否会正式解散，仍有待进一步消息。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
 
@@ -1200,6 +1714,20 @@
 
 过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：特斯拉、tesla、United States、美国
 
 
@@ -1228,65 +1756,115 @@
 
 不过，韩国央行行长申铉松上星期表示，政府迁移央行总部的计划将削弱国际社会对中央银行体系的信心，并对韩国的国际信誉造成负面影响。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：Bank of Korea、South Korea、韩国、韩国央行
 
 
 ---
-### 日本东京发生列车脱轨 传四人受伤全线停运
+### 香港流感活跃度再次快速回升 已连续四个星期上升
 
-*2026-12-23 10:31｜8world*
+*2026-12-23 21:22｜8world*
 
-摘要：日本东京京成电铁押上线23日上午发生列车脱轨事故，第三和第四节车厢脱轨。
+摘要：香港流感活跃度连续4周上升，已进入冬季流感季节。
 
-京成电铁称接获4人受伤消息，正进一步核实；警方调查事故详情并协助乘客疏散。
+截至19日一周，呼吸道样本阳性率升至9.18%，公立医院流感相关入院率也高于基线。
 
-乘客通过梯子离开车厢并沿铁轨步行疏散；押上线全线暂停运行，复驶时间未定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道，传出有四人受伤，全线已暂停运行。
-
-据日本广播协会（NHK）报道，这起事故发生在当地时间上午约8点40分，地点位于京成电铁（Keisei Electric Railway）押上线的押上站与京成曳舟站之间（Oshiage Station and Keisei Hikifune Station, Oshiage Line），涉及一列下行普通列车。 据大都会警察局（Metropolitan Police Department）表示，当局于上午约8点40分，接获目击者拨打110报警，指一列京成电铁押上线列车，在墨田区京岛一丁目（Kyōjima 1-chome, Sumida Ward)附近，发出异常声响后停下。 NHK直升机于上午9点10分过后拍摄的画面显示，一列红色列车停在铁轨上，其中一节车厢明显向侧边偏移，车轮已脱离轨道。
-
-\#列车乘客沿铁轨步行疏散 现场也可见消防人员赶抵了解情况，乘客则通过梯子离开车厢，并沿着铁轨步行疏散。 京成电铁证实，列车的第三节及第四节车厢脱轨，目前事故原因不明。 京成电铁也表示，接获四人受伤的消息，正在进一步核实。警方则正调查事故详情，包括是否有人受伤，并协助乘客疏散至安全地点。 报道说，受事故影响，京成电铁押上线全线暂停运行，目前尚未确定恢复通车时间。
-
-標籤：日本、Japan、脱轨
-
-
----
-### 澳洲证券监管机构为防网络攻击 暂停线上服务至明年1月4日
-
-*2026-12-23 10:08｜8world*
-
-澳大利亚证券监管机构将关闭线上服务直到明年1月4日。澳洲证券和投资委员会（ASIC）今天（23日）宣布，将根据政府及网络安全机构的建议，暂时关闭旗下的线上登记系统、服务平台及交易服务。服务暂停期间，公众将无法查阅线上登记资料、注册公司或商业名称、更新公司资料，也无法提交文件及监管报告。委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
-
-摘要：澳大利亚证券和投资委员会23日宣布，暂时关闭线上登记系统、服务平台及交易服务，直到明年1月4日。
-
-服务暂停期间，公众无法查阅登记资料、注册公司或商业名称、更新公司资料，或提交文件和监管报告。
-
-委员会称，这是预防性网络安全措施；受影响者若无法按时提交文件，当局不会采取监管行动或追讨逾期费。
+当局预计流感活跃度未来数周进一步上升，可能持续至明年农历新年；本季已通报1126起重症或死亡病例。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F08%2Fw.jpg%3Fitok%3DsfbsUI0t&q=75"></div><p align="center"><em>香港。（图：iStock）</em></p>
 
-2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
+香港的流感活跃度自上个月底开始再次快速回升，至今已经连续四个星期上升，显示香港已经进入冬季流感季节。
 
-澳大利亚证券监管机构将关闭线上服务直到明年1月4日。
+《香港电台》报道，香港卫生署卫生防护中心每个星期从呼吸道样本中检测到的阳性比率在过去几个星期上升，在截至19日的一周比率为9.18%，公立医院流感相关入院率也回升，两个数字都高于基线水平。
 
-澳洲证券和投资委员会（ASIC）今天（23日）宣布，将根据政府及网络安全机构的建议，暂时关闭旗下的线上登记系统、服务平台及交易服务。
+当局预计，流感活跃度在未来几个星期将进一步上升，并有很高几率会持续到明年的农历新年。
 
-服务暂停期间，公众将无法查阅线上登记资料、注册公司或商业名称、更新公司资料，也无法提交文件及监管报告。
+此外，截至昨天（22日），香港本流感季共通报了1126起重症或死亡病例，当中超过八成是年长者，大部分患有长期疾病。
 
-委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。
+在儿童方面，又有一名三岁女童感染甲型流感后并发急性坏死性脑病变，目前情况危急。这也是香港今年第32起儿童流感重症病例。
 
-委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
 
-標籤：澳大利亚、Australia、澳洲证券和投资委员会、ASIC、网络威胁、cybersecurity
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：香港、Hong Kong、流感、influenza
+
+
+---
+### 中国考虑进一步收紧稀土出口限制 以反制美国通过晶片管制法案
+
+*2026-12-23 21:05｜8world*
+
+摘要：据报道，中国考虑进一步收紧稀土出口限制，甚至可能全面禁出口，以反制美国晶片管制法案。
+
+限制或扩大至含中国稀土材料的外国制造晶片设备，可能影响全球半导体制造商。
+
+北京是否已决定实施新限制仍不确定；现有暂停措施明年1月10日届满，中美正商讨延长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+据报道，中国考虑进一步收紧稀土出口限制，甚至可能全面禁止出口稀土，以反制美国国会通过晶片管制法案。
+
+《路透社》引述知情人士的话说，北京也在考虑将限制扩大到含有中国稀土材料的外国制造晶片设备。这可能影响包括美国在内的全球半导体制造商。
+
+美国国会星期一通过新法案，要求荷兰、日本等盟友收紧对中国的晶片制造设备出口限制，否则可能面对美国的单方面限制措施。
+
+知情人士说，中国官员今年十月曾警告欧洲晶片制造设备供应商，如果配合影响中国的美国限制措施，他们将须面对后果。
+
+报道指出，目前还无法确定北京是否已决定实施新限制，以及哪些市场可能受到影响。
+
+中国目前已限制七种稀土元素的出口，相关产品必须取得许可证才能出口。
+
+中国去年10月曾宣布更广泛的限制措施，包括管制含有少量中国稀土材料的外国制造产品，但随后在同美国达成贸易休战协议后，暂停实施有关措施。
+
+暂停期限将在明年1月10日届满，两国目前正商讨延长安排。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
+標籤：中美关系、中国、China、稀土
 
 
 ---
@@ -1311,6 +1889,20 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1798023348-image.jpg%3Fitok%3D4Jyp6SVS&q=75"></div><p align="center"><em>中国时隔11年再现MERS病例 我国加强入境筛查</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3Dm9LxmByc&q=75"></div><p align="center"><em>新疆出现中东呼吸综合征病例 传染病管理局：加强边境防疫</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：中东呼吸综合征、MERS、中国新疆、病源、传播途径
 
@@ -1352,6 +1944,20 @@
 
 有关协会强调，商家在提供宠物友好服务时，也应兼顾其他消费者的权益。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：中国、China、宠物、pet dog
 
 
@@ -1381,6 +1987,20 @@
 氯霉素是一种抗生素，中国禁止将它用于食用动物养殖。人体摄入残留在食品中的氯霉素，可能损害造血功能，并增加细菌产生耐药性的风险。
 
 此外，当局也发现多种食品不符合食品安全标准，包括鸡肉、长豆角、辣椒、香蕉、带子、海虾和海鱼，涉及农兽药残留和重金属超标等问题。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国、China、chinese sausage、腊肠
 
@@ -1426,6 +2046,20 @@
 
 受访律师指出，若楼下住户能证明渗漏造成财产损失，可依法要求赔偿维修、清洁及房屋贬值等损失。不过，要求对方强制置换或购买房屋，获得法院支持的可能性较低。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：独居老人、elderly man、湖南、China、中国
 
 
@@ -1459,6 +2093,20 @@
 《新城广播》报道，中国外交部发言人郭嘉昆在例行记者会上，没有证实黎智英住院，但指出，香港特区政府对所有在囚人员一视同仁，严格按照法律规定，确保羁押环境安全、人道和健康，并提供适当和及时的医疗照顾。
 
 79岁的黎智英今年2月因涉及勾结外国势力和发布煽动刊物，被判坐牢20年，是香港国安法实施以来最重的刑罚。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：Jimmy Lai、黎智英、Hong Kong、香港
 
@@ -1496,6 +2144,20 @@
 
 根据《中华人民共和国消费者权益保护法》，鲜花等容易腐坏的商品，一般不适用于七日无理由退货规定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：中国、China、长春、玫瑰
 
 
@@ -1528,6 +2190,20 @@
 
 当局也将加强研究及规范AI技术在短视频中的应用，以维护公众利益，并改善网络环境。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
 
@@ -1557,6 +2233,20 @@
 此外，姚文表示，对中、马两国进一步深化经济合作的潜力充满信心，并指出，中国能够为马国产品提供庞大的市场。
 
 他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：榴梿、durian
 
@@ -1588,6 +2278,20 @@
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -1615,6 +2319,20 @@
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1652,6 +2370,20 @@
 
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
 
@@ -1678,6 +2410,20 @@
 
 交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国
 
 
@@ -1699,6 +2445,20 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
@@ -1728,6 +2488,20 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府
 
 
@@ -1755,6 +2529,20 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：华尔街股市
 
@@ -1800,6 +2588,20 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
 
 
@@ -1834,6 +2636,20 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 丹戎巴葛和达士敦山一带目前汇集餐饮业者、精品酒店、创意工作室和专业服务公司等。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：丹戎巴葛、tanjong pagar、受保留店屋、conservation shophouses、达士敦、duxton
 
 
@@ -1857,6 +2673,20 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
 中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。 新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。 货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。 泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
 
 標籤：泰铢、Thai Baht、currency、下跌、旅游业、美元
 
@@ -1886,6 +2716,20 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 日本央行行长植田和男（Kazuo Ueda）预计将召开记者会，说明这次加息的决定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：raise interest、加息、日本央行、japan central bank
 
 
@@ -1912,6 +2756,20 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：华尔街股市、Wall Street stock、stock market、美国
 
 
@@ -1933,6 +2791,20 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
@@ -1970,6 +2842,20 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 international oil price
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -1987,6 +2873,20 @@ international oil price
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：西班牙甲组足球联赛、La Liga
 
@@ -2008,6 +2908,20 @@ international oil price
 
 英格兰超级足球联赛消息：切尔西以0比2，输给十人作战的埃斯顿维拉。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：英格兰超级足球联赛、EPL
 
 
@@ -2021,6 +2935,20 @@ international oil price
 巴列卡诺以3比2，击退马拉加。（图：Facebook/巴列卡诺）
 
 西班牙甲组足球联赛消息：巴列卡诺以3比2，击退马拉加。塞尔塔以0比2，不敌马德里竞技队。赫塔费以1比0，战胜莱万特。阿拉维斯以2比0，击败埃尔切。拉科鲁尼亚以0比3，惨败给皇家马德里队。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：西班牙甲组足球联赛、巴列卡诺、马拉加、La Liga
 
@@ -2036,6 +2964,20 @@ international oil price
 
 意大利甲组足球联赛消息：菲奥伦蒂那以1比3，输给博洛尼亚。都灵以1比0，击退卡利亚里。威尼斯以1比2，不敌蒙扎。热那亚以0比2，败给乌迪内。亚特兰大以2比2，踢和那波利。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：意大利甲组足球联赛、菲奥伦蒂那、Italy Serie A、博洛尼亚、Fiorentina、Bologna
 
 
@@ -2049,6 +2991,20 @@ international oil price
 柏林联盟以1比5，惨败给霍芬海姆。（图：路透社）
 
 德国甲组足球联赛消息：柏林联盟以1比5，惨败给霍芬海姆。弗赖堡以2比1，小胜斯图加特。沙尔克以2比1，险胜门兴格拉德巴赫。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：德国甲组足球联赛、Bundesliga、柏林联盟、霍芬海姆、Union Berlin、Hoffenheim
 
@@ -2065,6 +3021,20 @@ international oil price
 英格兰超级足球联赛消息：阿申纳以3比2，击退曼彻斯特联队，继续高居积分榜榜首，曼联继续忝陪末席。诺丁汉森林以2比1，击败埃弗顿。桑德兰以2比2，踢和水晶宫。布莱顿以4比0，轻取伊普斯维奇。
 
 English Premier League
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：英格兰超级足球联赛、English Premier League、阿申纳、曼彻斯特联队、Arsenal、Manchester United
 
@@ -2096,6 +3066,20 @@ English Premier League
 
 无论目标大小，我国新一代选手都已蓄势待发，朝着更快、更高、更强的目标迈进。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国提高全国网络威胁警戒级别 吁各机构立即加强防御措施</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城有约 | 别把年终回顾变“自我审判”！</em></p>
+
 標籤：珊蒂、Shanti Pereira、黄颉歆、Maxine Wong、黄喆𪥰、Ng Zhe Nin、运动员
 
 
@@ -2109,6 +3093,20 @@ English Premier League
 曼彻斯特市队以2比1，击败赫尔市。（图：法新社）
 
 英格兰超级足球联赛消息:曼彻斯特市队以2比1，击败赫尔市后，累计31分，在积分榜上暂列第二，落后少赛一场的领头羊阿申纳3分。利物浦以2比1，打败托特纳姆。利兹联队以3比0，轻取富勒姆。布伦特福德以1比4，不敌纽卡斯尔。伯恩茅斯以1比1，踢和考文垂。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：英格兰超级足球联赛
 
@@ -2150,6 +3148,20 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F28%2F2026-10-27t134401z_1_lop348627102026rp1_rtrmadp_baseimage-960x540_soccer-china-mbappe.jpg%3Fitok%3DPqg6afh4&q=75"></div><p align="center"><em>西甲联盟就姆巴佩涉华言论向中国球迷致歉</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：姆巴佩、皇家马德里队、西甲、中国、停播
 
 
@@ -2168,6 +3180,20 @@ English Premier League
 
 利物浦以4比2，击退伯恩茅斯，晋升四强。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：English League Cup、英格兰足球联赛杯、Crystal Palace、Sunderland A.F.C.
 
 
@@ -2182,6 +3208,20 @@ English Premier League
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
 
@@ -2195,6 +3235,20 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75"></div>
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798036816-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女童不慎跌入泳池 酒店总经理飞奔救人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_title_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/980986981_1173768212019805_2241531941750097001_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/taxi11.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_hs_seg1_2_thumb_0.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
@@ -2336,6 +3390,8 @@ English Premier League
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 （图：Warabimochi Kamakura）
 
 曾掀起排队热潮的日本人气蕨饼专卖店 Warabimochi Kamakura （镰仓蕨饼），进军新加坡不到3年，全岛4家分店相继结束营业。
@@ -2357,6 +3413,8 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F17%2F20241017_ls_warabimochi-kamakura.jpg%3Fitok%3DGFvDmY7Z&q=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F07%2F20240307_ls_warabimochi-kamakura_02.jpg%3Fitok%3Del3Cerqv&q=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798015215-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_LS_tian_tian_hae_mee_vod</em></p>
 
 ---
 
@@ -2515,6 +3573,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -2850,7 +3910,7 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 *2026-12-23 22:28｜高明*
 
-摘要：文章指出，头发直卷主要受基因影响，关键在于毛囊形状与发丝内部角蛋白分布；自然卷遇湿气更易吸水膨胀，卷度也会更明显。
+摘要：头发直卷主要受基因影响，关键在于毛囊形状与发丝内部角蛋白分布；自然卷遇湿气更易吸水膨胀，卷度也会更明显。
 
 自然卷的先天弧度与支撑力可提升蓬松感，让发量看起来更多，也能起到修饰脸型的效果。
 
@@ -2861,6 +3921,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2893,6 +3955,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 自带蓬松感与故事感的自然卷，正是别人求之不得的时尚利器！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ls_fashion_why-faye-wongs-bun-looks-so-good_01.jpeg%3Fitok%3DrevfMoVk&q=75"></div><p align="center"><em>也想梳个王菲式丸子头？你要先具备这些条件！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798015215-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_LS_tian_tian_hae_mee_vod</em></p>
 
 ---
 
@@ -2986,6 +4050,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
@@ -3055,6 +4121,8 @@ Rupert Grint将于2027年2月加盟纽约百老汇版演出17周，Tom Felton则
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_daniel-radcliffe.png%3Fitok%3DdrfUooIV&q=75"></div>
 
@@ -3126,6 +4194,8 @@ HBO全新“Harry Potter”剧集将改编自系列首部小说“Harry Potter a
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
@@ -3151,6 +4221,8 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75"></div><p align="center"><em>买单时，你会看一眼总额就付钱，还是仔细核对明细？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798015215-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_LS_tian_tian_hae_mee_vod</em></p>
 
 ---
 
@@ -3183,6 +4255,8 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3242,6 +4316,8 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
@@ -3299,6 +4375,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3388,6 +4466,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div>
+
 涉嫌闯红灯撞伤老伯，本地知名电影人云晖翔被控危险驾驶！
 
 曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
@@ -3445,6 +4525,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -3523,6 +4605,8 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3630,6 +4714,8 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
@@ -3702,6 +4788,8 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
@@ -3760,6 +4848,8 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
@@ -3807,6 +4897,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3898,6 +4990,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 材料：猪排骨/500g盐/适量面粉A（All-purpose Flour）/适量南乳块/2块南乳汁/3汤匙蒜末/15g姜汁/30g* 蚝油/1茶匙五香粉/半茶匙白胡椒粉/半茶匙蛋白/2个面粉B/15g玉米淀粉/15g做法：1. 猪排骨洗净后充分沥干水分，加入少许盐抓匀，腌制10分钟。2. 撒入适量面粉A，轻轻抓拌，让排骨表面均匀裹上一层薄粉。3. 将南乳块压成泥，加入南乳汁、蒜末、姜汁、蚝油、五香粉及白胡椒粉。4. 加入蛋白、面粉B和玉米淀粉，充分搅拌，形成浓稠均匀的腌料。5. 将排骨放入南乳腌料中，充分抓拌，让每一块排骨均匀裹上腌料，腌制30分钟。建议放入冰箱冷藏2小时，或隔夜腌制更入味。6. 锅中倒入适量食用油，加热至170°C。放入排骨，以中小火分批油炸约8分钟。炸至外皮呈金黄色、内部熟透后即可捞起，放在网架上沥油，静置3分钟。7. 将油温提高至180°C，再次放入排骨复炸3分钟。炸至外皮颜色更金黄、酥脆，即可捞起沥油。8. 趁热装盘，可撒上少许白芝麻和葱花点缀，即可享用。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_chinese-fermented-red-bean-curd-fried-pork-ribs-recipe.jpeg%3Fitok%3DZqwGFJ3M&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -3947,6 +5041,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4012,6 +5108,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
 
 （综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
@@ -4061,6 +5159,8 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 ---
 
 不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 涉嫌闯红灯撞伤老伯，本地知名电影人云晖翔被控危险驾驶！
 
@@ -4113,6 +5213,8 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
@@ -4400,6 +5502,8 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera01.jpg%3Fitok%3DFJ_-0h1j&q=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera04.jpg%3Fitok%3DYLDG3v91&q=75"></div><p align="center"><em>体验雪地活动，小朋友最喜欢铲雪（图：李宛纹）</em></p>
@@ -4479,6 +5583,8 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 

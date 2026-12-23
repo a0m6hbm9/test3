@@ -1,114 +1,268 @@
-### 年轻一代越南侨胞促进越捷文化交流交融
+### 在经济增长新周期中发挥企业力量
 
-*2026-12-23 19:02｜Nhan Dan Online*
+*2026-12-23 22:21｜Nhan Dan Online*
 
-12月19日，第二届“连心圣诞”活动在捷克共和国布拉格12区举行，吸引近400人参加。该活动由Olymp School教育中心与捷越友好协会和Paddy协会联合举办，免费向公众开放。
+投资、贸易以及体制变革正为越南经济步入新增长周期奠定有利基础。然而，为保持可持续发展势头，企业界的主动投资能力、资金使用效率以及提升生产率的能力具有尤为重要的意义。
 
-近400名人参加了活动，其中众多越南和捷克儿童及家庭齐聚首都布拉格，在温馨的文化交流氛围中共迎圣诞佳节。活动不仅为参与者带来了丰富的节日体验，也进一步拉近了两个社群之间的距离，传播海外年轻一代越南人对民族文化的热爱，鼓励他们在融入当地社会的同时，不忘民族文化根脉。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0QKlx-uaMYa52XOtDzvnTCvIgzLph0jPj9rH4-2CD4Ne8kSc839F-EqBYrftdasXB_OYgEqS63QY5C86HqhSxK5MudPibcvUx6Rji1wKGFYw/z8613004655288-1329791e7bd6748dffc26b2a9db6da8020261221141115-1332.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
+FiinGroup及FiinRatings董事长阮光顺评价称，在投资与贸易的拉动下，越南经济正保持积极发展势头。2026年前9个月，越南国内生产总值（GDP）实现高增长，仅第三季度已达9.95%。前11个月，进出口总额达1.13万亿多美元，同比增长35%，其中出口额达5650亿美元，增长31%。值得关注的是，得益于与人工智能（AI）相关的科技产品需求增加，电子产品对出口额增长的贡献率达61%。国家预算投资资金也增长了20%。
 
-在年末喜庆热闹的节日氛围中，越南和捷克家庭共同参加了多项两国文化特色的体验活动。孩子们通过装饰姜饼、倒蜡占卜、按照传统方式切苹果等活动，了解捷克人的圣诞习俗。此外，孩子们还有机会进一步感受越南文化，了解即将到来的越南农历新年及其文化内涵。
+FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长周期，公共投资通过一系列基础设施项目继续发挥重要作用。与此同时，越南投资集团（VIG）代表陈德评价称，体制变革、组织机构改革、证券市场升级以及国际金融中心建设等举措正为经济注入更多新动能。
 
-活动现场安排了丰富多彩的创意活动、互动游戏、文艺表演和美食品尝。组委会还为到场儿童准备了数百份圣诞礼物。
+然而，企业依然面临资金成本和流动性压力。平均贷款利率已从7.85%上升至9.75%。步入2027年，全球贸易、能源价格以及汇率方面的风险可能继续影响生产经营活动。年底资金需求攀升也给银行系统带来额外压力。
 
-活动的意义不仅在于丰富多彩的娱乐项目，更在于越南和捷克儿童之间自然而融洽的交流互动。孩子们一起参与游戏、体验不同的文化、分享节日的欢乐，彼此之间在语言、习俗和生活环境方面的差异也因此逐渐缩小。
+除了融资能力之外，投资资源的利用效率是决定长期增长质量的关键因素。阮成忠先生表示，对交通基础设施、海港和能源的投资在初期能够产生强劲动力。然而，在各项工程竣工投入使用后，经济体需要有效利用所形成的优势，以保持发展势头。缩短运输时间、降低物流成本是帮助企业扩大经营规模和提升竞争力的重要条件。
 
-参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
+增长质量应体现在生产率和利润率的改善上，而不能仅仅依赖信贷扩张带来的营收增长。此外，发展退出渠道，特别是首次公开募股（IPO），也有助于提升市场对长期投资者的吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FjlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N%2F6.jpg.avif&q=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+将投资、体制改革和营商环境改善所带来的优势转化为企业的生产率、运营效率和竞争力将是越南迈向两位数可持续增长目标的重要基础。（完）
 
-Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
-
-旅捷越南人和越裔捷克人社群是布拉格乃至捷克社会的重要组成部分，为当地文化多样性作出了积极贡献。随着越来越多年轻一代在捷克出生并长大，如何营造良好的教育环境，让他们既能融入当地社会，又能传承越南语和民族文化，显得愈发重要。
-
-Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希望帮助在越南和捷克两种文化环境中成长的孩子们正确认识两种文化的交融，将其视为自身的优势和骄傲。
-
-她指出，孩子们可以与捷克朋友一起欢度圣诞节，同时也能自信地向他们介绍越南春节及传统习俗。融入当地社会并不意味着放弃自身文化特色。通过一系列交流活动，越南和捷克两国的家庭也有了更多相聚、增进了解的机会，并携手为孩子们营造更加良好的成长环境。
-
-这也是捷克越南人协会联合会副主席黄晋平特别关注的问题。他认为，在捷克出生和长大的越裔年轻一代在融入当地社会方面具有诸多优势，但仍需鼓励他们学习和保护越南语及民族文化。
-
-捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6%2F9.jpg.avif&q=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
-
-捷克特殊教育教师达利博尔·兹多宾斯基（Dalibor Zdobinský）则认为，越南文化在一定程度上已成为捷克文化的一部分。两种文化能够在多元、开放的环境中和谐共存、相互补充、共同发展。
-
-以打造越南和捷克家庭年度文化交流平台为目标，“连心圣诞”活动不仅是一项迎接节日的庆祝活动，也传递了增进理解、尊重文化差异、加强社群联系的积极理念。
-
-Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语为学生提供学业辅导和教育咨询服务，服务对象涵盖从幼儿园到大学各个阶段的学生。除教学培训外，该机构还注重培养学生的各项技能、传承文化特色，并帮助越南年轻一代在多元文化环境中健康成长。
-
-对于海外越南年轻一代而言，在多元文化环境中成长，既有助于开阔视野、提升融入能力，也使他们有机会成为连接越南与居住国的桥梁。在这一过程中，越南语、传统习俗和民族文化价值始终是维系他们与故乡和民族根脉之间联系的重要纽带。
-
-通过圣诞节期间一系列简单而温馨的活动，孩子们对自身越南血脉和文化根源的自豪感得到进一步增强。同时，活动也鼓励他们自信融入当地社会，成为具有开放视野、良好素养和社会责任感的公民。（完）
-
-標籤：侨胞、连心圣诞、捷克、民族文化、'侨胞、民族文化'
+標籤：经济增长、企业、投资、'经济增长、投资'
 
 
 ---
-### 第十二届越南新闻工作者协会执行委员会亮相【组图】
+### 以文化交流活动培育越泰友谊
 
-*2026-12-23 19:01｜Nhan Dan Online*
+*2026-12-23 22:08｜Nhan Dan Online*
 
-12月23日上午，越南新闻工作者协会第十二次全国代表大会（2026—2031年任期）举行正式会议，代表着全国2.4万多名会员的539名代表出席会议。
+12月22日，越共中央总书记、国家主席苏林夫人吴芳璃和泰国总理阿努廷·参威拉军夫人塔纳农·参威拉军在泰国出席“遗产丝线、编织情谊”时装秀和“越南河粉——遗产之旅”美食节。
 
-越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席大会并发表指导性讲话。
+这两项活动是越南与泰国建交50周年（1976—2026年）系列庆祝活动的组成部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_0J3US_1HgUYDX8C5D6juPpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb02.png.avif&q=75"></div><p align="center"><em>261223hnb02.png</em></p>
+时装秀展示了由越南和泰国设计师创作的三个系列，共79款设计作品。
 
-越南新闻工作者协会第十二次全国代表大会现场。
+此次时装秀的亮点是一个包含21款设计作品的联合系列，两国设计师在创作中互换使用对方国家的面料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-YMfHBf7vNWcap0EzKakJTpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb03.png.avif&q=75"></div><p align="center"><em>261223hnb03.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW67wEbRUW_mZzHW0EN6PTO8XG8fCSmVKghKMP9LMzuzQ/ngophuongly2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ngophuongly2.jpg</em></p>
 
-党、国家领导人和与会代表出席大会。
+越共中央总书记、国家主席苏林夫人吴芳璃和泰国总理阿努廷·参威拉军夫人塔纳农·参威拉军在泰国出席“越南河粉——遗产之旅”美食节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_T06vvvb9DdFYIs_MUnRnFpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb04.png.avif&q=75"></div><p align="center"><em>261223hnb04.png</em></p>
+泰国上议院议长蒙坤·素拉沙乍（Mongkol Surasajja）以及泰国政府和国会领导人、各国驻泰国大使馆代表和泰国友人等众多嘉宾一同出席河粉美食节。
 
-各位老新闻工作者出席大会。
+活动上，嘉宾们一同参观，了解从平原到高原各类河粉背后的故事及其在食材、烹制方法上的独特之处，并通过品尝河内河粉、南定河粉、西贡河粉、鸡肉河粉、玉米河粉和河粉卷，感受不同风味。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8Lg_nlufg2SL1SyNn3bMpYpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb05.png.avif&q=75"></div><p align="center"><em>261223hnb05.png</em></p>
+標籤：越南、泰国、文化、美食街、'越南、美食街'
 
-与会代表面向国旗庄严敬礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-tKDLdTC7-jnXUCI4cs_zQpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb06.png.avif&q=75"></div><p align="center"><em>261223hnb06.png</em></p>
+---
+### 越南政府常务副总理范嘉足：以实质成效作为商务活动的衡量标准
 
-越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
+*2026-12-23 21:52｜更新：2026-12-23 22:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yhr7e66XZdmDhzHUW00x3pCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb07.png.avif&q=75"></div><p align="center"><em>261223hnb07.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1cyiGLccvrk4ouvg3RSG6dHkO3i02eaoDnB-9VyY4dbg/01-9939.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-越南新闻工作者协会常务副主席阮德利在会上作报告。
+12月23日下午，越南政府常务副总理范嘉足出席由工贸部举办的2026年商务参赞会议全体会议并发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG9VVs0j5E_B5gwubNLHOEHwpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb08.png.avif&q=75"></div><p align="center"><em>261223hnb08.png</em></p>
+范嘉足副总理在会上发言时评价称，2026年，在世界形势快速变化、难以预测的背景下，越南对外贸易首次突破1万亿美元大关，全年预计超过1.25万亿美元；出口增长34.9%，是既定目标的两倍，为国家经济增长、宏观经济稳定以及国际地位的提升作出了重要贡献。
 
-各位代表出席大会。
+为完成新阶段的任务，范嘉足副总理要求越南驻外商务机构必须统一认识。具体而言，商务机构是国家综合能力的重要组成部分；须从“贸易额增长思维”向“贸易治理思维”转变；以实质成效作为唯一的衡量标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb09.png.avif&q=75"></div><p align="center"><em>261223hnb09.png</em></p>
+范嘉足副总理要求工贸部向驻外商务机构系统下达具体任务，以开拓新市场、新商品以及化解贸易关系中的困难和障碍的成果作为评估工作效能的标准。
 
-越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在会上发表指导性讲话。
+为进一步提升下一阶段的工作效能，范嘉足副总理建议商务机构系统在对外工作中推进“三大转变”：从“开路”转向“同行”，紧跟承诺兑现、合同签署及商品打入市场过程；从“吸引”转向“转化”资源，将合作同技术转让、人才培养以及提升国内企业能力紧密结合；从“参与”转向“主动塑造规则”，及时掌握并就涉及环境、劳工、数据及原产地追溯等新标准建言献策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8gctx30ODnwcpg3F_d-SxQpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb10.png.avif&q=75"></div><p align="center"><em>261223hnb10.png</em></p>
+同时，工贸部需将商务机构系统置于早期预警机制的核心位置，将市场信息与海关及国内生产数据联通，以识别风险、建立须监测商品与市场清单并制定应对方案；主动与所在国有关部门沟通，推动平衡、可持续的贸易关系，坚决打击原产地欺诈和非法转口行为。
 
-越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决向第十二届越南新闻工作者协会执行委员会赠送鲜花。
+范嘉足副总理还要求将外部机遇与国内供给能力紧密结合。各地方需明确协调窗口、具体产品与项目清单以及对接各市场的具体路线图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8HqpNiVkyJheyO6E8xUeI-pCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb11.png.avif&q=75"></div><p align="center"><em>261223hnb11.png</em></p>
+与此同时，需着力建设一支政治立场坚定、精通经济与国际法、熟练掌握外语和科技、富有服务精神的商务干部队伍。
 
-越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明向不再参加选举的第十一届越南新闻工作者协会委员赠送鲜花。
+范嘉足副总理建议外交部与工贸部梳理并健全重点地区的商务机构网络；财政部研究制定灵活的财政机制，支持市场调研开发、贸易促进以及数字化转型进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_ypWry_19Ck6zfp_9JjCBqpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb12.png.avif&q=75"></div><p align="center"><em>261223hnb12.png</em></p>
+农业与环境部需配合破除技术壁垒，加快推进农林水产品市场开放进程；支持企业满足检疫、食品安全、原产地追溯及环保标准等要求。
 
-大会表决通过大会决议。
+各协会和企业须主动利用商务机构网络，以获取信息、寻找合作伙伴、拓展市场并解决进出口过程中面临的困难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-KWOPEllOT_xycrXLqHp1JpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb13.png.avif&q=75"></div><p align="center"><em>261223hnb13.png</em></p>
+范嘉足副总理相信商务机构系统将继续创新思维、果断行动，充分发挥一线力量作用，助力越南商品和企业走得更远，建设独立、自主且高效融入世界的经济体。
 
-新一届越南新闻工作者协会主席黎国明同与会代表合影。
+工贸部部长黎孟雄在发言中表示，会后工贸部将立即指导各商务机构将指导意见具体化为2027年工作计划；同时要求各位参赞及商务处处长创新思维，以实质成效作为工作衡量标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb14.png.avif&q=75"></div><p align="center"><em>261223hnb14.png</em></p>
+会议期间，工贸部向9个成绩突出的商务机构集体颁发了部长奖状。（完）
 
-新一届越南新闻工作者协会主席黎国明同与会代表合影。
+標籤：常务副总理、范嘉足、商务活动、'常务副总理、商务活动'
 
-標籤：越南新闻工作者协会、全国代表大会、'越南新闻工作者协会、全国代表大会'
+
+---
+### 越共中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
+
+*2026-12-23 21:40｜更新：2026-12-23 22:24｜Nhan Dan Online*
+
+越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+就两国形势与合作方向交换意见时，郑文决同志高度评价越中关系取得的积极发展；强调需继续巩固社会基础，增进两国人民特别是青年一代的相互了解与友好情谊。在数字媒体和社交媒体影响力日益深远的背景下，思想与宣传工作机构需创新传播内容与方式，主动弘扬两国关系的美好价值，为减少虚假信息的影响作出贡献。
+
+郑文决同志建议广东省委宣传部加强理论交流，分享实践经验；协调开展面向青年一代的传统友好教育；推动新闻、媒体、出版、电影和文化领域合作。特别是双方需研究并协调推出关于越中友好关系的媒体产品，合作宣传推广2027 APEC越南年，其中包括“从深圳到富国”APEC媒体传播合作计划。
+
+胡劲军同志高度评价越共中央宣教部部长郑文决的交流意见和合作建议，认为这些都是切实可行的内容，为今后一段时期的落实工作指明了诸多方向，特别是广东省与越南在宣传、新闻和媒体领域的合作。在自身工作岗位上，胡劲军同志将推动与越南在新闻、文化和纪录片等领域的交流与合作。
+
+胡劲军同志指出，深圳APEC会议结束不到一个月，已有多批越南工作代表团前往深圳学习、交流经验并就具体问题开展对接合作。胡劲军同志强调，广东愿提供支持、分享经验，为协助越南成功举办2027年APEC会议作出贡献。
+
+胡劲军同志对越南整体经济特别是河内市的活力，以及越南青年一代在国家革新与发展事业中展现出的热情、创新与干劲表示印象深刻，并希望两国媒体机构在两党、两国高层领导的引领和定向下，继续发挥作用，为深化新时期友好合作关系作出切实贡献。
+
+此前，12月22日，胡劲军同志一行造访了越南通讯社，并与越通社社长武越庄共同启动了“从深圳到富国”APEC媒体传播合作计划。（完）
+
+標籤：中央宣教部部长、郑文决、中国广东省委、胡劲军、'中央宣教部部长、胡劲军'
+
+
+---
+### 越南政府总理黎明兴将赴中国出席湄公河—澜沧江合作第五次领导人会议
+
+*2026-12-23 21:14｜更新：2026-12-23 22:10｜Nhan Dan Online*
+
+应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴中国出席湄公河—澜沧江合作第五次领导人会议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3VYEdKk0FZfApprVLni_jJ_qCQ0WvAxDacU64z4HPug/dsc-982.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+2026年12月19日星期六 22:08
+
+中国全国政协主席王沪宁将率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。中国中央广播电视总台越南语部主任、越南问题研究员魏为强调，这次访问的目的和意义主要有三点。
+
+標籤：越南政府总理黎明兴、中华人民共和国国务院总理李强、湄公河—澜沧江合作、'越南政府总理黎明兴、湄公河—澜沧江合作'
+
+
+---
+### 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
+
+*2026-12-23 20:15｜更新：2026-12-23 22:11｜Nhan Dan Online*
+
+越共中央完善法律制度指导委员会（指导委员会）12月23日下午在河内召开第二次会议。越共中央总书记、国家主席、指导委员会主任苏林主持会议。
+
+越南政府总理黎明兴、越南国会主席陈青敏、越共中央书记处常务书记陈锦秀等领导人与会。
+
+会议听取、讨论并就6项报告和方案提出意见，重点聚焦以下内容：越南法律规范性文件体系全面梳理结果及总体处理方案；《新时代越南法律体系完善战略》方案；为确保按三级政府模式运行的国家机构具备配套法律依据而由国会、国会常务委员会权限内修订、补充、新颁布法律规范性文件的结果；《完善人民法院审判监督和再审程序政策与法律》方案；《加强党对当前行政判决执行工作的领导》方案；以及指导委员会2027年工作计划草案。
+
+越共中央总书记、国家主席苏林在会议总结讲话中充分肯定了指导委员会常设机构及相关单位严肃、负责任的筹备工作；同时强调贯穿始终的要求是将立法与执法紧密结合起来；立法工作必须真正走在前列、开路引领，主动构建疏通和解放一切发展资源的制度框架。
+
+关于法律规范性文件体系全面梳理结果及总体处理方案，指导委员会要求抓紧落实梳理结果，强化主要负责人责任；大力创新思维，坚决摒弃“管不了就禁”的思维。梳理结果必须进行标准化。对相互矛盾、重叠、存在不足及不符合实际情况的规定的处理工作必须在2027年内基本完成。推动从被动接收反映向主动早发现、及时疏通法律堵点转变；加强数字技术应用并严格执行《法律规范性文件颁布法》。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfFxsivtmeVl2vUNb1Zv3wS_Nd_AnrNUQ0-356t9l05fmVVdoioNL55h0oYjmmUuHjyQbvGcm2qnu1jJntEE_ye0/2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg</em></p>
+
+关于《新时代越南法律体系完善战略》方案草案，指导委员会一致同意草案中的指导观点、目标以及各项任务和解决方案。该战略必须明确体现新发展阶段法律体系革新的愿景，全面涵盖政策和法律的全生命周期；从政策制定阶段起就将立法与执法紧密结合起来。
+
+关于为确保按三级政府模式运行的国家机构具备配套法律依据而由国会、国会常务委员会权限内修订、补充、新颁布法律规范性文件的结果，指导委员会高度评价国会党委领导、指导国会和国会常务委员会按权限修订、补充、新颁布法律规范性文件，及时为机构精简重组以及连续、顺畅运行提供了法律依据；要求将工作重心转向完善体制，以提升运行效能、效力、效率以及服务群众和企业的质量。
+
+关于《完善人民法院审判监督和再审程序政策与法律》方案，指导委员会对方案中的观点、目标和各组解决方案达成了共识；指出需继续明确按审判监督程序受理、处理要求复审已生效判决和裁定申请的主体、条件、期限、内容及程序；关于审查抗诉的通知与建议；重复申请的处理标准；抗诉依据；抗诉权限以及审判监督、再审合议庭的权限。
+
+关于《加强党对当前行政判决执行工作的领导》方案，指导委员会基本同意方案中的观点、目标以及各项任务和解决方案。重点是全面确立主要负责人的表率责任和个人责任；明确组织机构重组后各机关、单位的承继义务；完善保障执行的措施，以及针对拖延执行、不执行或阻碍执行判决行为的法律制裁与党纪处分。
+
+关于2027年工作计划草案，指导委员会基本赞同各项重点任务、具体任务以及2027年拟举行的4次会议议程；指示指导委员会常设机构吸纳指导委员会各成员的意见，并进行梳理完善并呈报正式签署《指导委员会2027年工作计划》。（完）
+
+標籤：法律完善指委会、苏林总书记、管不了就禁、2027清堵点、三级政府、审判监督、行政判决执行、'法律完善指委会、行政判决执行'
+
+
+---
+### 促进投资，拓展新的发展空间，推动边境地区物流业发展
+
+*2026-12-17 19:06｜更新：2026-12-23 22:10｜Nhan Dan Online*
+
+12月17日上午，谅山省人民委员会与越南工商联合会（VCCI）联合举办第八次边境地区物流论坛。越共中央书记处书记、政府副总理范氏清茶出席论坛并发表指导性讲话。
+
+本次论坛以“促进投资，拓展新的发展空间，推动边境地区物流业发展”为主题。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVUL8GrPA_w3XuQj1NA8cJY/ls2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls2.jpg</em></p>
+
+越共中央书记处书记、政府副总理范氏清茶与谅山省人民委员会领导交谈。（国达 摄）
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUn2uxxTPwN0DfJLqeyo8zi/ls3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls3.jpg</em></p>
+
+中央各部门领导出席论坛。（国达 摄）
+
+谅山省委副书记、省人民委员会主席阮景全在论坛开幕致辞中强调，谅山省承办今天这一意义重大的活动是一个巨大荣誉，同时也体现了中央和企业界对该省发展潜力、优势及发展愿景的关心与信任。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV0jus7gQMfKJ8E1MQuzEt9/ls4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls4.jpg</em></p>
+
+谅山省委副书记、省人民委员会主席阮景全致开幕辞。（国达 摄）
+
+谅山省的发展渴望不止于成为货物中转地或过境通道，而是着力建设现代化的口岸经济、贸易和物流中心，重点发展三个相互衔接的空间：口岸经济与物流空间，工业园区、工业集群内的加工制造业空间，以及城市、服务业和绿色能源发展空间。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVy_pp3SILyXCsff608RV0J/ls5.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls5.jpg</em></p>
+
+中央各集团、企业代表出席论坛。（国达 摄）
+
+越共中央委员、中央政策与战略部副部长阮黄江在论坛上发表讲话时表示，越共中央政治局关于新阶段区域发展和国家发展空间布局的第27号决议要求，朝着多层次、多极化、区域互联的方向重新布局发展空间，有效开发行政单位调整后的新空间。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUmYQf21BiodBqW7biNcigk/ls6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls6.jpg</em></p>
+
+越共中央委员、中央政策与战略部副部长阮黄江在论坛上发表讲话。（国达 摄）
+
+与此同时，关于建设海洋强国的第20号决议提出，到2030年将全国物流成本降至占国内生产总值（GDP）的12%以下。《2025—2035年越南物流服务发展战略和展望至2050年》明确将谅山—河内经济走廊及北部边境各经济走廊列为重点发展区域。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXL59Cy-49bY3iyHacj-cy4/ls7.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls7.jpg</em></p>
+
+谅山省委常委会各位委员。（国达 摄）
+
+他强调，物流不再只是单纯的配套服务，而应成为整个经济体系的组织、衔接和运行能力。越南北部边境地区不仅要成为“门户”，还应发展成为“区域联运和物流中心”。为此，需要有重点地促进投资，朝着区域互联的方向重新布局发展空间，大力发展多式联运，建设智慧口岸，力争到2030年将物流成本从目前占国内生产总值的16%—17%降至12%以下。
+
+越南工商联合会副主席黄光防重申，VCCI愿与谅山省及边境地区各地方携手合作，共同制定政策、改善营商环境，同时汇总本届论坛提出的建议，并向政府及各部委反映。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU5cfNYtK-ndN3mgslB1sJ8/ls8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls8.jpg</em></p>
+
+越南工商联合会副主席黄光防在论坛上发言。（国达 摄）
+
+第八次边境地区物流论坛重点围绕两个主题展开讨论：完善供应链以吸引投资促进区域经济发展，以及发展战略物流基础设施以服务进出口贸易。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWk7uMzLCJMdFE2ChJV_dEK/ls9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls9.jpg</em></p>
+
+论坛讨论环节。（国达 摄）
+
+GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山省投资公路和铁路交通基础设施、社会住房、农产品和药材深加工以及发展医疗基础设施的机会。该企业代表认为，谅山省需充分利用商贸往来优势并推动其转化，吸引更多生产、加工、分销和服务活动，从而增强投资吸引力，在当地创造更多就业机会和经济价值。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWPibRsjYcwpFCH3RAqQJC-/ls10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls10.jpg</em></p>
+
+谅山省向各集团、投资者颁发投资主张批准决定和投资登记证书。（国达 摄）
+
+论坛上，谅山省向国内外集团、投资者颁发投资主张批准决定和投资登记证书，并签署合作协议和投资备忘录，共涉及33个项目，注册资本总额达63.045万亿越南盾。 越共中央书记处书记、政府副总理范氏清茶在论坛上发表指导性讲话时强调，在2026年经济社会发展图景中，谅山省作为中国—越南—东盟贸易轴线上的战略枢纽的地位日益凸显。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWzPcKvVQ7mSY8uojwIDi18/ls12.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls12.jpg</em></p>
+
+越共中央书记处书记、政府副总理范氏清茶发表指导性讲话。（国达 摄）
+
+她指出，必须从单纯利用口岸优势和发展物流服务的思维大力转向建设国家物流能力，并与《2025—2035年越南物流服务发展战略和展望至2050年》、越共中央总书记、国家主席苏林的指导精神，以及关于建设海洋强国的第20号决议等重大方向相结合，形成跨区域联动的共振效应。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXeXw7464kQRVTX39utH1pR/ls13.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls13.jpg</em></p>
+
+政府副总理范氏清茶在论坛上发表指导性讲话。（国达 摄）
+
+她要求，谅山省需集中同步落实六大重点任务：完善经济空间，在六条向心经济走廊和横向经济走廊上加强区域内、跨区域和跨境互联互通；推动战略基础设施和多式联运物流实现突破，与友谊—芝陵、同登—茶岭高速公路以及两条标准轨铁路走廊相衔接，并调动民间资本和外国投资。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyX5k3fKbO4410aI9zVZH0aL/ls14.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ls14.jpg</em></p>
+
+越共中央委员、谅山省委书记黄国庆致答辞。（国达 摄）
+
+注重提高边境贸易经济的体制和治理质量，加大分级放权力度，推进行政手续改革，在友谊口岸和新清口岸建设智慧、绿色、可持续口岸；创新投资促进工作，从吸引资金转向吸引发展能力、高新技术和深加工项目，并与国内企业形成实质性联动，以生产能力、附加值、就业和收入作为衡量标准。
+
+同时，她建议谅山省大力发展数字物流、绿色物流，推广应用人工智能，提升越南企业生态系统水平，推动边境地区经济发展与人力资源培训、社会民生保障、少数民族地区文化特色保护、环境保护以及巩固国防安全相结合。
+
+她强调，今天获颁投资证书的各个项目是否真正取得实效，只能以项目实施进度、资金到位情况以及在推动谅山省成为充满活力、可持续发展的边境贸易和物流中心的进程中，边境地区群众切实获得的利益来检验。（完）
+
+標籤：谅山省、促进投资、边境地区、物流业、'谅山省、物流业'
+
+
+---
+### 越老边界合作：深化务实合作 维护边境稳定
+
+*2026-12-23 20:06｜更新：2026-12-23 22:09｜Nhan Dan Online*
+
+越老边境代表团第35次年度会议2026年12月21日至22日在河内举行，全面评估了过去一年来的协调合作成果。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJMXW30LKIDqodS54yA5ExqE2uVg26Q8loVK_RoutRjuVXSHR-f1x1BEC16Mf6Eid_eL8MIY1XmgLdYskjQCncgx-23ogJcrcOtsQsluas3q3YbbEbxdUimEPZsOqho8BO_Dds5_UdXmjIbhXgNw-k2/hai-truong-doan-bien-gioi-viet-nam-lao-trao-bien-ban-ghi-nhan-ket-qua-cuoc-hop-thuong-nien-lan-thu.jpg.webp"></div>
+
+越老边境代表团第35次年度会议2026年12月21日至22日在河内举行。越南边界代表团以外交部常务副部长阮明宇为团长，老挝边界代表团以外交部副部长阿努帕布·翁诺克欧（Anouparb Vongnorkeo）为团长。
+
+在越老伟大友谊、特殊团结、全面合作与战略对接关系不断走深走实的背景下，维护和平、稳定、友好、合作与共同发展的边界线既是管理和捍卫领土主权的要求，又是为巩固两国特殊团结，深化“战略对接”内涵作出贡献。
+
+本着坦诚、互信和相互理解的精神，双方坦诚交换了意见，全面评估了过去一年来的协调合作成果。在世界和地区形势复杂多变的背景下，越老边境地区的安全、政治以及社会治安秩序始终保持稳定；边界线和界碑得到良好管理与维护；双边联合巡逻以及打击各类跨境犯罪工作得到紧密、高效开展；口岸体系规划投资和跨境交通基础设施联通工作持续受到重视与推进，为两国地方民间交流、边境贸易及经济社会发展创造了有利条件。上述成果有助于巩固与加强越老两党、两国和两国人民之间的伟大友谊、特殊团结、全面合作与战略对接关系。
+
+根据新时期边界工作要求及两国高层协议具体化需求，双方就下一阶段合作方向达成一致，旨在确保边界线和界碑稳定清晰；为人员、车辆和货物跨境往来提供便利，将双边贸易额今后达到100亿美元；促进两国边境地区合作发展，为双方企业赴对方国家投资提供便利；制定越老边界线和界碑双边联合检查计划；研究修订和补充2016年签署的《越老陆地边界和边境口岸管理制度协定》，为边界管理保护和共同发展合作创造更为便利条件。
+
+双方相信本次会议成果以及2027年边界合作成就将为“2027年越老团结友好与对接年”作出切实贡献，助力维护和平、稳定、友好、合作与发展的越老边界线。
+
+会议结束时，双方签署了记录会议成果的纪要，一致同意于2027年第四季度在老挝举行越老边境代表团第36次年度会议。（完）
+
+標籤：越老边境代表团第35次年度会议、越老、边境地区、边界线、老挝、融入国际、'越老边境代表团第35次年度会议、融入国际'
 
 
 ---
@@ -118,7 +272,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 截至2026年12月21日，对实体经济发放的信贷余额约达21.49千万亿越盾，较2025年底增长15.5%，超过15%的目标水平。这是越南国家银行副行长范清河23日在河内举行的2026年银行活动成果及2027年任务部署新闻发布会上公布的最新信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1ZzoooLzMyoCvhbJJKWr_mhuEtuYnuPLhfy1sm0NkwRQ%2F003a-8305.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1ZzoooLzMyoCvhbJJKWr_mhuEtuYnuPLhfy1sm0NkwRQ/003a-8305.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 范清河副行长表示，在全球经济和金融市场复杂变化的背景下，国家银行同步、灵活调控货币政策工具，与财政政策和其他宏观政策密切配合，坚定优先控制通胀目标，为维护宏观经济稳定和支持可持续增长作出贡献。
 
@@ -144,7 +298,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg%2F01-1363.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg/01-1363.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社驻曼谷记者报道，访问期间，吴芳璃夫人与泰国总理夫人塔纳农·参威拉军共同出席“遗产之丝：编织友谊”时装展演和“越南河粉：遗产之旅”美食节，并于12月21日晚出席“越南文化日”活动开幕式，12月23日共同参观泰国国家博物馆。一系列文化交流活动增进了两国人民的相互了解和友好情谊，推动越泰全面战略伙伴关系不断深化。
 
@@ -190,13 +344,171 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 
 ---
+### 越南政府副总理胡国勇圣诞节期间在顺化市开展节前走访慰问活动
+
+*2026-12-23 17:49｜更新：2026-12-23 19:09｜Nhan Dan Online*
+
+12月23日，在天主教顺化总教区，由越共中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3cFjwb8uP5E2k08auE5SRTsdhUCvw7WftUTj2eutdY1Q/001-7005.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+会见中，胡国勇副总理向邓德银及顺化市神职人员、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。
+
+回顾2026年国家发展形势，胡国勇副总理强调，这是举行许多重大政治事件的一年，如越共十四大、国会代表和各级人民议会选举，众多天主教同胞积极参与。国家在经济、政治和对外三个领域取得了许多突出成果。这些共同成就中有全国天主教同胞，特别是顺化总教区教徒的重要贡献。
+
+值此机会，胡国勇副总理希望顺化总教区继续与顺化市和国家在新发展征程上同行，同时肯定政府和顺化市政府始终为各宗教在法律规定框架内稳定活动和发展创造一切便利条件。
+
+约瑟·邓德银对国家的突出发展成就、国家国际地位以及顺化自成为中央直辖市以来的积极转变感到高兴和骄傲。
+
+面对国家新机遇，约瑟·邓德银强调，顺化教友社群将继续发扬协作精神，与政府和人民携手建设顺化市日益发展，为落实党、国家发展目标作出贡献，建设国家日益美好、繁荣并提高国际地位。（完）
+
+標籤：政府副总理、圣诞节、顺化市、走访慰问、'政府副总理、走访慰问'
+
+
+---
+### 第十二届越南新闻工作者协会执行委员会亮相【组图】
+
+*2026-12-23 19:01｜Nhan Dan Online*
+
+12月23日上午，越南新闻工作者协会第十二次全国代表大会（2026—2031年任期）举行正式会议，代表着全国2.4万多名会员的539名代表出席会议。
+
+越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席大会并发表指导性讲话。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_0J3US_1HgUYDX8C5D6juPpCk1RNfCdzf9gd5gFU7d6Q/261223hnb02.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb02.png</em></p>
+
+越南新闻工作者协会第十二次全国代表大会现场。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-YMfHBf7vNWcap0EzKakJTpCk1RNfCdzf9gd5gFU7d6Q/261223hnb03.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb03.png</em></p>
+
+党、国家领导人和与会代表出席大会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_T06vvvb9DdFYIs_MUnRnFpCk1RNfCdzf9gd5gFU7d6Q/261223hnb04.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb04.png</em></p>
+
+各位老新闻工作者出席大会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8Lg_nlufg2SL1SyNn3bMpYpCk1RNfCdzf9gd5gFU7d6Q/261223hnb05.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb05.png</em></p>
+
+与会代表面向国旗庄严敬礼。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-tKDLdTC7-jnXUCI4cs_zQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb06.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb06.png</em></p>
+
+越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yhr7e66XZdmDhzHUW00x3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb07.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb07.png</em></p>
+
+越南新闻工作者协会常务副主席阮德利在会上作报告。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG9VVs0j5E_B5gwubNLHOEHwpCk1RNfCdzf9gd5gFU7d6Q/261223hnb08.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb08.png</em></p>
+
+各位代表出席大会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb09.png</em></p>
+
+越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在会上发表指导性讲话。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8gctx30ODnwcpg3F_d-SxQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb10.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb10.png</em></p>
+
+越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决向第十二届越南新闻工作者协会执行委员会赠送鲜花。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8HqpNiVkyJheyO6E8xUeI-pCk1RNfCdzf9gd5gFU7d6Q/261223hnb11.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb11.png</em></p>
+
+越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明向不再参加选举的第十一届越南新闻工作者协会委员赠送鲜花。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_ypWry_19Ck6zfp_9JjCBqpCk1RNfCdzf9gd5gFU7d6Q/261223hnb12.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb12.png</em></p>
+
+大会表决通过大会决议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-KWOPEllOT_xycrXLqHp1JpCk1RNfCdzf9gd5gFU7d6Q/261223hnb13.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb13.png</em></p>
+
+新一届越南新闻工作者协会主席黎国明同与会代表合影。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb14.png</em></p>
+
+新一届越南新闻工作者协会主席黎国明同与会代表合影。
+
+標籤：越南新闻工作者协会、全国代表大会、'越南新闻工作者协会、全国代表大会'
+
+
+---
+### 黎明兴总理与第十四届中央委员会候补委员知识更新培训班学员开展专题交流【组图】
+
+*2026-12-23 15:25｜更新：2026-12-23 18:59｜Nhan Dan Online*
+
+越共中央政治局委员、越南政府总理黎明兴12月23日上午在胡志明国家政治学院同第十四届中央委员会候补委员知识更新培训班学员就“提升政府治理能力，为快速、可持续发展和两位数增长注入强劲动力”主题开展专题交流。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI1tsPb0JJQxQSAb5scUcBSHkO3i02eaoDnB-9VyY4dbg/dsc-2907.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+2026年12月21日星期一 22:19
+
+政府总理黎明兴：工贸行业需在经济自主能力方面实现实质性转变
+
+12月21日，越南政府总理黎明兴在河内出席工贸行业2026年工作总结暨2027年任务部署会议。
+
+標籤：黎明兴、专题交流、越共十四届中央候补委员、'黎明兴、越共十四届中央候补委员'
+
+
+---
+### ART协定谈判结束：服务于国家利益与发展目标的全面成果
+
+*2026-12-23 20:32｜更新：2026-12-23 22:09｜Nhan Dan Online*
+
+值此在美国出席二十国集团（G20）峰会之际，当地时间12月14日下午，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署了关于结束越南与美国互惠、公平、平衡贸易协定（ART协定）谈判的联合声明。在接受越通社记者采访时，越南前外交部副部长、前驻美国大使范光荣全面分析了所取得的成果以及面临的机遇与挑战。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJDyEI3xt6igODuLFVDm3Xg8XG8fCSmVKghKMP9LMzuzQ/dai-su.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越南前外交部副部长、前驻美国大使范光荣表示，ART协定谈判历时一年半有余，自2025年4月启动，共进行了7轮正式面对面谈判以及多轮部长级和技术级线上会议。建交30多年来，两国关系已提升为全面战略伙伴关系，其中经贸是发展最快的支柱。目前，美国是越南第二大贸易伙伴和第一大出口市场。
+
+为了客观、全面地评价谈判结果，范光荣先生认为不能仅仅着眼于税率水平或市场开放程度，而应基于5项重要标准。一是对美国市场的利益——该市场占越南商品出口总额的近三分之一。二是供应链的稳定性，保障进口、生产、出口活动，提升附加值并创造就业。
+
+三是两个经济体之间的互补性，因为越南也需要美国的高质量工业品和农产品。四是科技与创新合作，打造新的发展动力并推动增长模式转型。五是关税对比关系，力争实现与地区整体水平相当的税率，以避免在竞争中处于不利地位。
+
+关于对等、公平与平衡，范光荣先生强调，越南多年来对美国保持贸易顺差；来自该市场的出口收入有助于平衡越南与世界的整体进出口贸易。因此，市场开放需要放在维持这一最大出口市场需求的关联中来考量。
+
+除关税外，2025年10月26日公布的ART协定框架联合声明还提及确定可享受0%对等关税的商品清单、消除贸易壁垒、加强知识产权、劳工和数字经济等领域的合作。稳定且可预期的税率水平也将有助于稳定越南的投资环境，尽管开放市场会带来新的竞争压力。
+
+回望历史，两国于2000年签署双边贸易协定（BTA，2001年贸易额约达15亿美元）；2006年达成加入世贸组织（WTO）协议；2007年签署贸易与投资框架协定（TIFA，当年贸易额达117.9亿美元，较2001年增长近8倍）。随着两国关系于2013年提升为全面伙伴关系、2023年提升为全面战略伙伴关系，ART协定被确认将在2000年BTA和2007年TIFA的基础上得到继承与发展。
+
+关于关税问题，范光荣先生相信越南将实现两大目标，即税率远低于美方此前提出的最高35%加征税率，并与地区整体水平相当。
+
+第二，越南需继续完善体制，促进贸易便利化，确保商品原产地规则，保护知识产权并打击贸易欺诈；企业需深入研究可享受较低税率或0%对等关税的商品清单。
+
+第三，政府和企业需制定实施计划，自主提升产品质量和附加值。这与党的重要决议精神相契合。（完）
+
+標籤：越美ART协定、范光荣、评估标准、0%对等关税、供应链稳定、BTA、TIFA、原产地、产权、'越美ART协定
+
+
+---
+### 越南与日本第十二次国防政策对话在胡志明市举行
+
+*2026-12-23 19:59｜更新：2026-12-23 22:09｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULwQiPVkAXOGurOAoCFb1EWHkO3i02eaoDnB-9VyY4dbg/dsc08269.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+据越通社报道，越南与日本第十二次国防政策对话12月23日下午在胡志明市举行。越南国防部副部长阮长胜上将与日本防卫审议官安藤敦史（Ando Atsushi）共同主持对话。
+
+会上，阮长胜上将强调，越日第十二次国防政策对话具有重要意义，旨在落实两国高层关于防务合作的共识，增强两国国防部之间互信、紧密与务实的关系，推动双边防务合作不断发展，与越日全面战略伙伴关系相称。
+
+在两国良好关系的基础上，自2025年2月在日本举行第十一次国防政策对话以来，越日防务合作继续得到双方重视，并取得了突出务实成果，如高层互访频繁，各项对话与磋商机制有效维持等。
+
+日本防卫审议官安藤敦史对越日第十二次国防政策对话重要意义的评价表示赞同。他表示，在2026年举行的多次会谈中，越南国防部部长与日本防卫大臣就推动双边防务合作迈上新台阶的诸多内容深入交换意见。
+
+在本次国防政策对话上，双方就共同关心的国际问题交换意见，评估双方合作情况，并围绕未来加强防务合作进行讨论。此次对话是双方分享目标以及困难和障碍的重要框架，旨在基于各自的理解、经验和优势，进一步推动防务合作。
+
+对于未来合作方向，在已签署文件和协议的基础上，双方将重点推进各层级，特别是高层互访，有效维持现有合作机制；加强军兵种合作、国防工业、人员培训、联合国维和行动以及多边合作，相互支持对方圆满履行2027—2030年周期东盟防长扩大会议（ADMM+）专家工作组的共同主席职责等。
+
+当天下午，第二次越日外交和国防副部长级对话（2+2对话）在胡志明市举行。（完）
+
+標籤：越南与日本第十二次国防政策对话、胡志明市、防务合作、国防政策、越日、日本、融入国际、国防安全、'越南与日本第十二次国防政策对话、国防安全'
+
+
+---
 ### 2026年胡志明市国际音乐节启幕 预计吸引逾20万人次
 
 *2026-12-23 18:27｜更新：2026-12-23 19:10｜Nhan Dan Online*
 
 2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0ifnplt4RDPmrGlkHuhgOFJ_qCQ0WvAxDacU64z4HPug%2F01-729.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0ifnplt4RDPmrGlkHuhgOFJ_qCQ0WvAxDacU64z4HPug/01-729.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据组委会介绍，2026年HOZO音乐节围绕知识互联、人才培养和艺术展演三大支柱展开。位于市中心的两大艺术空间将同步运行：设在黎利大道的HOZO Super Fest舞台汇聚越南及国际艺人；阮惠步行街则用于举办社区互动活动以及面向青年艺人的HOZO国际灵感新星舞台（HIIT）。
 
@@ -216,299 +528,13 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 
 ---
-### 越南政府副总理胡国勇圣诞节期间在顺化市开展节前走访慰问活动
-
-*2026-12-23 17:49｜更新：2026-12-23 19:09｜Nhan Dan Online*
-
-12月23日，在天主教顺化总教区，由越共中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3cFjwb8uP5E2k08auE5SRTsdhUCvw7WftUTj2eutdY1Q%2F001-7005.jpg.webp&q=75"></div>
-
-会见中，胡国勇副总理向邓德银及顺化市神职人员、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。
-
-回顾2026年国家发展形势，胡国勇副总理强调，这是举行许多重大政治事件的一年，如越共十四大、国会代表和各级人民议会选举，众多天主教同胞积极参与。国家在经济、政治和对外三个领域取得了许多突出成果。这些共同成就中有全国天主教同胞，特别是顺化总教区教徒的重要贡献。
-
-值此机会，胡国勇副总理希望顺化总教区继续与顺化市和国家在新发展征程上同行，同时肯定政府和顺化市政府始终为各宗教在法律规定框架内稳定活动和发展创造一切便利条件。
-
-约瑟·邓德银对国家的突出发展成就、国家国际地位以及顺化自成为中央直辖市以来的积极转变感到高兴和骄傲。
-
-面对国家新机遇，约瑟·邓德银强调，顺化教友社群将继续发扬协作精神，与政府和人民携手建设顺化市日益发展，为落实党、国家发展目标作出贡献，建设国家日益美好、繁荣并提高国际地位。（完）
-
-標籤：政府副总理、圣诞节、顺化市、走访慰问、'政府副总理、走访慰问'
-
-
----
-### 黎明兴总理与第十四届中央委员会候补委员知识更新培训班学员开展专题交流【组图】
-
-*2026-12-23 15:25｜更新：2026-12-23 18:59｜Nhan Dan Online*
-
-越共中央政治局委员、越南政府总理黎明兴12月23日上午在胡志明国家政治学院同第十四届中央委员会候补委员知识更新培训班学员就“提升政府治理能力，为快速、可持续发展和两位数增长注入强劲动力”主题开展专题交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI1tsPb0JJQxQSAb5scUcBSHkO3i02eaoDnB-9VyY4dbg%2Fdsc-2907.jpg.webp&q=75"></div>
-
-2026年12月21日星期一 20:34
-
-越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动
-
-12月21日，在胡志明国家政治学院，越共中央政治局委员、中央书记处常务书记陈锦秀在第十四届中央委员会候补委员知识更新培训班上，就“在新发展纪元建设全面廉洁坚强、‘是道德、是文明’的党，承担领导、执政使命”专题进行交流。
-
-標籤：黎明兴、专题交流、越共十四届中央候补委员、'黎明兴、越共十四届中央候补委员'
-
-
----
-### 黎明兴总理：提升政府治理能力 推动实现两位数增长
-
-*2026-12-23 15:37｜更新：2026-12-23 18:59｜Nhan Dan Online*
-
-越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2kncLxzTMySQfTLMLBRLptHkO3i02eaoDnB-9VyY4dbg%2F01-4594.jpg.webp&q=75"></div>
-
-当天上午，黎明兴总理在胡志明国家政治学院向第十四届中央委员会候补委员知识更新培训班作主题为《提升政府治理能力，为快速可持续发展和两位数增长创造强劲突破》的专题报告。
-
-黎明兴总理指出，越共十四大开启了越南民族发展的新纪元。2026—2030年是实现两个百年战略目标的关键阶段，经济必须实现突破，力争达到两位数增长。为此，除党和国家提出重大方针政策外，还必须切实提升政府治理能力和各级、各部门及地方的执行效能。
-
-他表示，政府治理能力主要体现在七个方面：战略分析预测和政策应对，体制政策建设与完善，组织实施和协调，资源动员与配置，数据和技术应用，凝聚社会共识与履行问责责任以及执行评估和监督。
-
-围绕这七个方面，政府将采取一系列措施：提高对全球经济、技术转型和地缘政治变化的分析预测能力，增强政策应对的及时性和灵活性；提高法律法规质量，解决规定之间相互重叠、矛盾等问题；完善部门间及中央与地方的协调机制，明确公务执行责任，及时调整不称职、未完成任务的干部，同时保护敢想敢干、为共同利益担当的干部。
-
-加大资源筹集和统筹配置力度，提高资源使用效益：将预算和人员编制分配与具体任务及实际成效挂钩，结合投资资本使用效率指标（ICOR），科学配置国家资源，优先投向重点经济区域、增长极和战略基础设施；完善相关机制，积极吸引社会资本参与公私合作（PPP）项目；发展现代化中长期资本市场，鼓励发行企业债券；充分利用国家信用评级提升带来的有利条件，拓宽国际融资渠道，吸引成本合理、期限较长、来源稳定的国际资金以及国际投资基金和长期间接投资资本。
-
-此外，政府将加强政策宣传和社会对话，及时回应社会关切，发挥新闻媒体和数字平台作用，增强人民、企业及投资者信心；完善政策评估机制，加强监察检查，及时发现和处理违规、腐败、浪费及执行中的瓶颈问题。
-
-黎明兴总理强调，2026年取得的成果为实现发展目标奠定了重要基础，但仍有许多工作需要做得更好、更快、更有效。他要求各位学员深入贯彻相关方针和任务，认真落实越共十四大决议、第18-KL/TW号结论、中央委员会第四次会议各项决议和结论以及政府和各部门、地方的行动计划。
-
-他表示，凭借革新40年来积累的基础和2026年取得的增长成果，越南有条件实现2026—2030年两位数增长和快速可持续发展目标。整个政治体系必须统一认识、坚决行动、严格监督，全力完成各项发展任务。
-
-专题报告结束后，黎明兴总理还与学员就公共投资和公共资产反浪费、发展国内企业、降低物流成本、改革通关手续、提高劳动力市场质量、保障能源安全、运行两级地方政府模式、人工智能应用、社会保障及公务执行中的回避和推诿责任等问题进行了交流讨论。（完）
-
-標籤：黎明兴总理、治理能力、两位数增长、政府、政府总理、'黎明兴总理、政府总理'
-
-
----
-### 潘文江大将会见柬埔寨内政部国务秘书森里·迪
-
-*2026-12-23 15:21｜更新：2026-12-23 15:55｜Nhan Dan Online*
-
-12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg%2F01-3086.jpg.webp&q=75"></div>
-
-会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。
-
-潘文江大将强调，近期越柬国防合作继续务实、有效发展，突出结果体现在代表团互访、高层交往及各级别接触，对话、磋商和交流活动，干部培训，边境管理与保护，国防工业，军医学，越柬友谊纪念碑的保护与维护，搜寻归集并将越南志愿军和专家在历次战争期间牺牲于柬埔寨的烈士遗骸运送回国，以及在多边论坛上相互支持等领域。
-
-森里·迪大将向潘文江大将通报了此前与越南政府机要办会谈的成果，以及近期越柬两国机要机构合作取得的成果；并感谢潘文江大将对双方合作给予的支持。
-
-潘文江大将高度评价越柬两国机要机构合作成果，支持双方会谈成果以及商定的合作方向和内容。政府副总理、国防部长潘文江建议，今后双方加强代表团互访、专业经验分享以及人力资源培训等方面的合作。
-
-潘文江大将强调，越南国防部领导始终支持并为两国机要机构加强合作创造一切有利条件，为进一步深化越柬睦邻友好、传统友谊、全面合作和长期稳定关系作出贡献。（完）
-
-標籤：潘文江大将、柬埔寨内政部、柬埔寨内政部国务秘书、森里·迪、潘文江、'潘文江大将、潘文江'
-
-
----
-### 庆和省迎来两艘搭载6500名游客的国际超级邮轮
-
-*2026-12-23 15:48｜Nhan Dan Online*
-
-12月23日，越南庆和省迎来“爱达·花城号”（Adora Flora City）和“蓝宝石公主号”（Sapphire Princess）两艘国际邮轮，搭载近6500名来自多个国家和地区的游客。两艘邮轮均停靠金兰国际港。
-
-当天上午约7时，载有约2700名乘客的“蓝宝石公主号”与载有近3800名国际游客的“爱达·花城号”安全停靠金兰港。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eM7vCh22kTc6qc7rws3KjV%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
-
-国际超级邮轮安全停靠金兰港。（武新 摄）
-
-停靠金兰国际港后，“爱达·花城号”和“蓝宝石公主号”上的游客将由旅行社组织前往游览婆那加占婆塔、长山传统手工艺村体验点、龙山寺、钟屿石岬角（Hòn Chồng）、芽庄夜市及石头教堂等景点。
-
-两艘邮轮将于当天下午离港：“蓝宝石公主号”于18时启航前往同奈省福安港；“爱达·花城号”则于19时启航继续前往中国广州。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_etfZfIJB9NYZ1YvRyY42MM%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
-
-邮轮靠港后，旅行社将组织游客前往庆和省各景点观光游览。（武新 摄）
-
-据庆和省文化、体育与旅游厅统计，2026年初以来，庆和省已累计接待54艘次国际邮轮，上岸观光游客超过95879人次。根据各邮轮公司注册的航期，预计2026年庆和省还将再接待7艘次国际邮轮。
-
-这是庆和省邮轮旅游活动复苏与发展的积极信号，为该省2026年旅游业的成功作出重要贡献。（完）
-
-標籤：庆和省、金兰国际港、国际邮轮、游客、旅游业、'庆和省、旅游业'
-
-
----
-### 越南与奥地利加强科技创新合作
-
-*2026-12-23 14:12｜更新：2026-12-23 15:48｜Nhan Dan Online*
-
-越南驻奥地利大使武黎泰黄12月22日会见奥地利前总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972-2027年）作准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULhmleKWhocq1MK9wpIcaOTcjufusa0h7kcXytDeuHQkrB5LJFkpodzTqoh0cCHqwxQCaIkrQmFPFzqIgN7o1uOuI9QnTi2B5um49rOBKUGBR5Dt4tNnmqA5wfvVcmOHW4%2Fao-mong-muon-hop-tac-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-voi-viet-nam.jpg.webp&q=75"></div>
-
-据越通社驻欧洲记者报道，武黎泰黄大使表示，2027年是越奥关系发展的重要节点。双方将借此回顾建交55年来的合作成果，并进一步推动双边关系迈上新台阶，特别是深化科技创新合作。
-
-越南将科学技术、创新和数字化转型确定为推动经济社会发展、提升国家竞争力的重要动力，力争到2045年成为发达高收入国家。武黎泰黄大使指出，奥地利在越南重点发展的多个战略技术领域具有明显优势，拥有先进的科研创新体系和一批世界领先的核心技术企业。
-
-自2025年以来，越南驻奥地利大使馆积极开展科技外交，与奥方合作伙伴成功举办4届越奥科技论坛，推动两国政府部门、科研机构、高校和科技企业建立联系，合作领域涵盖人工智能、半导体、网络安全、人工智能机器人、量子技术及现代交通基础设施建设。
-
-库尔茨先生表示，希望依托Dream集团主席兼联合创始人的身份，积极寻找与越南有关机构、组织和企业的合作机会，重点拓展人工智能应用和网络安全领域合作。
-
-库尔茨先生还透露，计划于2027年9月在奥地利萨尔茨堡举办国际科技高层论坛，希望越南代表积极参与，借此加强越南与全球领先科技企业的联系。他表示支持推动越奥关系发展的各项倡议，愿为加强两国政府和企业界对接发挥积极作用，并希望尽早访问越南，拓展科技合作、推动技术转让，为2027年越奥关系发展注入新动力。(完)
-
-標籤：越南、奥地利、武黎泰黄、塞巴斯蒂安·库尔茨、越奥关系、建交55周年、科技合作、科技创新、人工智能、网络安全
-
-
----
-### 越南新闻工作者协会第十二次全国代表大会拉开序幕【组图】
-
-*2026-12-23 14:12｜更新：2026-12-23 15:40｜Nhan Dan Online*
-
-12月23日上午，越南新闻工作者协会第十二次全国代表大会（2026-2031年任期）在河内召开正式会议。540名代表出席会议。
-
-越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决，越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明，中央各部委、行业和地方领导以及代表新闻工作者队伍的540名正式代表一同出席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg%2F02-3581.jpg.avif&q=75"></div><p align="center"><em>02-3581.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2s6Z2ouq2RmsFnC0G15AEI%2F03-8195.jpg.avif&q=75"></div><p align="center"><em>03-8195.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p33zeY_zF5C9xuoJ4WfgILH%2F04-6263.jpg.avif&q=75"></div><p align="center"><em>04-6263.jpg</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1joqfxtjQSaDn5yi7hh4t4%2F05-202.jpg.avif&q=75"></div><p align="center"><em>05-202.jpg</em></p>
-
-越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明（右二）和各位代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2ebgO5V4i8eA3DL_oen9E6%2F06-9351.jpg.avif&q=75"></div><p align="center"><em>06-9351.jpg</em></p>
-
-越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0GaVAmOw4u7JqfBW41mrSH%2F07-4064.jpg.avif&q=75"></div><p align="center"><em>07-4064.jpg</em></p>
-
-与会代表向国旗敬礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y%2F08-9825.jpg.avif&q=75"></div><p align="center"><em>08-9825.jpg</em></p>
-
-与会代表向国旗敬礼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2tnUaQT2q80T3eVH8FvaDb%2F09-2062.jpg.avif&q=75"></div><p align="center"><em>09-2062.jpg</em></p>
-
-主席团指引会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBB1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
-
-越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
-
-《人民报》社代表出席大会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
-
-《人民报》社代表出席大会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBsrt8-TLMTbAeDPYM-cMI-%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
-
-標籤：越南新闻工作者协会、全国代表大会、'越南新闻工作者协会、全国代表大会'
-
-
----
-### 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容【组图】
-
-*2026-12-23 13:30｜更新：2026-12-23 15:39｜Nhan Dan Online*
-
-12月23日上午，由越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明率领的越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div><p align="center"><em>02.jpg</em></p>
-
-越南新闻工作者协会党委常委会委员、党部执委会、常务委员会、越南新闻工作者协会执委会委员和540名代表一同参加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div><p align="center"><em>03.jpg</em></p>
-
-越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div><p align="center"><em>04.jpg</em></p>
-
-越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div><p align="center"><em>05.jpg</em></p>
-
-在庄严肃穆的气氛中，在胡志明主席灵前，各位代表对这位深受爱戴的民族领袖、越南革命新闻业的创始人——他老人家的巨大功劳表示无限感激之情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div><p align="center"><em>06.jpg</em></p>
-
-越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div><p align="center"><em>07.jpg</em></p>
-
-越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div><p align="center"><em>08.jpg</em></p>
-
-越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div><p align="center"><em>09.jpg</em></p>
-
-越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
-
-標籤：越南新闻工作者协会、黎国明、胡志明主席、'越南新闻工作者协会、胡志明主席'
-
-
----
-### 越共中央总书记、国家主席苏林：推动数字扫盲从普及知识转向提升人的能力
-
-*2026-12-23 11:33｜更新：2026-12-23 13:12｜Nhan Dan Online*
-
-越共中央总书记、国家主席苏林强调，要将数字扫盲运动提升为新时代越南人的能力建设任务，推动工作重点从普及知识转向提升人的能力、从学习成果转向实际价值，切实提高国家劳动生产率，帮助民众掌握数字技术和人工智能（AI）的应用能力。
-
-苏林总书记、国家主席12月23日在国会大厦举行的全国数字扫盲模式推广会议上发表指导讲话时指出，数字扫盲不仅要提高民众使用技术的能力，更要通过技术提高民智，培养科学思维、创新能力和自主学习能力，全面提升新时代越南人的综合素质。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfHKeIsoRjmd8RIDbxo4-IrYn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏在会上致开幕词。</em></p>
-
-国会主席陈青敏在开幕致辞中表示，越共中央总书记、国家主席苏林曾于2025年9月13日指示，应将“数字扫盲—数字国会”计划推广至整个政治体系。本次会议旨在总结经验、交流创新模式，推动“数字扫盲”运动在全国有效开展，落实越共中央政治局第57-NQ/TW号决议，提升全民数字素养，确保数字时代不让任何人掉队。
-
-国会主席陈青敏指出，中央检查委员会2026年12月7日公布的第57号决议专项监督报告指出，当前落实决议面临六大瓶颈和五大风险，涉及领导指导与成效评估、资源使用、科技任务管理、科研成果转化、数字基础设施和人才建设，以及形式主义、资源浪费、信息安全、担当不足和部分2030年目标难以实现等问题。
-
-他建议与会代表深入评估落实成效，找准基层基础设施、数字技能和群众使用技术习惯等方面的障碍，交流适合不同地区和群体的创新做法，提出可持续推广方案，推动“数字扫盲”与社区数字技术工作组、祖国阵线及各政治社会组织紧密结合，切实解决资源、基础设施和协调机制等困难。
-
-苏林总书记、国家主席发表讲话，要求及时更新学习内容，紧密结合各行业、各职业和不同群体的实际需求，重点提高民众获取、吸收和应用科学技术最新成果的能力，特别是数字技术和人工智能的应用能力。民众既要学会利用人工智能获取新知识，也要避免过度依赖机器提供的信息，不能将属于人的责任交给机器，并须提高个人、机构和国家的信息安全保护意识。
-
-苏林总书记、国家主席强调，必须以实际成效衡量数字扫盲运动，重点考察学习者掌握了哪些新能力、这些能力创造了什么价值，包括干部是否提高工作效率和服务质量，劳动者是否提升技能、生产率和收入，企业是否降低成本、增强竞争力。各行业、各机构和地方应从实际工作中确定亟待解决的问题，进而明确学习内容和技术应用方向，防止运动流于形式，沦为在数字平台上考证、拿证。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfJuvUUVBgSJRWUJBkVAEPHsn-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席发表讲话。</em></p>
-
-他建议各级党委和党组织推动数字扫盲运动覆盖各阶层群众。干部、党员特别是各单位主要负责人必须率先学习、以身作则，并对本单位的实施成效负责；人民群众是这项运动最广泛的主体。
-
-苏林总书记、国家主席要求，在做好政治体系内部学习工作的同时，为生产经营领域、工人、农民、个体经营户和中小企业提供必要支持，特别关注因技术发展面临失业风险、需要转岗就业的群体，协助他们掌握适应新岗位所需的知识和技能。同时，要关心老年人、残疾人、偏远地区群众以及技术应用困难群体，根据实际需求提供指导和帮助，让技术更加易用、更符合群众需要。
-
-在组织实施方面，各部门要密切配合，统筹建设学习课程、教材和数字平台。各项计划应统一基本技能要求，同时丰富学习资料和方式；已经获得认可的学习成果不应重复认证。必要的知识和技能应免费向民众提供，并创造条件推动经常性学习、终身学习，使学习融入工作和生活。
-
-苏林总书记、国家主席建议，中央第57号决议指导委员会在2027年内全面检查全国数字扫盲运动实施情况，推动各项计划和模式协调开展；完善国家数字学习平台，彻底解决学习成果互联互通和认证问题，建立科学的评估机制，衡量运动对劳动生产率、工作效率和生活质量的实际影响，特别注重提升企业、劳动者和各阶层群众的技术应用能力。
-
-国会党委要继续发挥带头作用，完善和共享学习资料，推广实践经验，配合开展政治体系知识和技能更新计划，开发服务于国会及各级人民议会工作的专业内容，并采取适当方式将运动推广至广大选民。
-
-中央组织部牵头落实新颁布的知识和技能更新计划，将提高干部科技能力与创新领导、管理方式及履职成效相结合。
-
-各级党委、政府、祖国阵线和政治社会组织要制定具体计划，将数字扫盲运动落实到各个社区和不同群体，推动基层取得实际成效；定期检查、总结，及时解决困难，推广有效做法，纠正形式主义和浪费现象。
-
-此前，在听取会议报告和讨论意见后，苏林总书记、国家主席高度评价第57号决议实施工作及数字扫盲运动取得的成果，同时指出，国会党委已明确相关模式尚未全面推广至各级人民议会和广大选民，学习成果互联互通及认证工作仍存在障碍。目前，工作主要统计完成学习的人数，尚未衡量学习后工作效率和服务群众质量的实际变化。他要求在2027年集中解决这些问题。
-
-此次会议由国会党委、国会常务委员会与中央科学技术、创新和数字化转型发展指导委员会联合举行，在国会大厦延鸿会议厅设主会场，并与34个省市及乡、坊、特区分会场进行视频连线。
-
-越共中央总书记、国家主席苏林出席会议并发表指导讲话。越共中央政治局委员、国会党委书记、国会主席陈青敏主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKdFlOIANR5-YLRcYEGV1TDWYOuvilVtaL48Cs1i9O6unCET_YRz9u_IDVqrE5WNX4aXCtqG2R_9gK-aKMXgpJpOqBIDFbmo1uofRGz6bnKtPw%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so.jpg.avif&q=75"></div><p align="center"><em>苏林与出席主会场的越共中央政治局委员、书记处书记共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动 （图片来源：越通社）</em></p>
-
-会议期间，苏林总书记、国家主席与出席主会场的越共中央政治局委员、中央书记处共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动。（完）
-
-標籤：苏林、数字扫盲运动、数字扫盲、第57号决议、数字化转型、人工智能、数字技术、国家数字学习平台、劳动生产率、终身学习
-
-
----
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-23 18:01｜更新：2026-12-23 19:10｜Nhan Dan Online*
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -519,82 +545,6 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 与日本、澳大利亚和印度尼西亚同分在C组，越南U17女足将有机会与不同技术水平的对手过招历练，同时力争跻身八强，晋级四分之一决赛，并进一步向世界杯入场券发起冲击。（完）
 
 標籤：越南足协、'越南足协'
-
-
----
-### 非洲地位进一步提升
-
-*2026-12-23 11:58｜更新：2026-12-23 13:12｜Nhan Dan Online*
-
-三年来，非洲联盟（非盟）在二十国集团（G20）中的地位发生了根本性变化。这一代表着14亿多人口的组织积极参与二十国集团，为发展中国家提升在全球经济规则制定中的话语权注入了强大动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1M8oNmqFSP2awRH0jtPmd8pCk1RNfCdzf9gd5gFU7d6Q%2F1.jpg.webp&q=75"></div>
-
-几十年来，全球经济治理体系中一直存在一个长期悖论：世界上大部分人口在那些直接决定自身未来发展方向的论坛上，代表性却十分有限。贸易、利率、信贷和气候融资等方面的规则往往从发达国家的视角出发制定，而由此产生的不利影响却主要由发展中经济体承担，尤其是非洲国家。
-
-非盟于2023年在新德里峰会上正式加入二十国集团，继而南非于2025年担任二十国集团轮值主席国，并积极参与2026年12月在迈阿密举行的二十国集团领导人峰会，由此可以看出，非洲大陆的作用日益凸显，逐步从边缘的“受邀方”转变为政策制定的直接参与者。
-
-埃塞俄比亚政策研究所高级专家巴拉夫·德米西认为，二十国集团是发展中国家推动解决减贫、保障粮食安全、实现工业化和可持续发展等关键问题的重要平台。
-
-作为正式成员，非盟在协调各成员国立场、形成统一共识方面具备有利条件，从而将《2063年议程》的核心优先事项纳入二十国集团的行动计划和联合声明。整个非洲大陆形成的共同声音，而非各国单独发声，能够在国际议程设置和谈判中形成更大的影响力。
-
-非洲在二十国集团框架下积极推动的另一项紧迫议题是改革国际金融体系和多边开发银行。现实表明，许多非洲经济体正面临不合理的高融资成本和沉重的公共债务负担，导致用于医疗卫生、教育和关键基础设施建设的投资资源受到挤压。
-
-通过二十国集团机制，非盟获得了更多政策工具，可以推动全球金融机构改革资源配置机制，增加优惠性融资，并推动债务重组机制朝着更加公平、及时的方向调整，从而畅通资金流动渠道，为绿色增长和经济结构转型提供支持。
-
-除了非洲自身的内生动力外，全球南方国家话语权的提升，也离不开主要经济体与发展中国家之间的协调合作。
-
-国际专家认为，中国等主要经济体从一开始就积极支持非盟成为二十国集团正式成员，将发展问题置于二十国集团议程的核心位置，并积极推动南南合作，为全球治理体系改革进程注入了新的动力。
-
-在贸易保护主义、单边关税措施以及经济碎片化趋势日益加剧的背景下，凝聚共识，维护以规则为基础的多边贸易体系、缩小技术差距，对新兴经济体而言具有至关重要的意义。
-
-然而，观察人士也指出，获得二十国集团正式成员资格仅仅是必要条件。非盟面临的真正挑战在于如何保持内部团结，提高政策协调能力，并将外交承诺转化为具体的投资和贸易项目，切实造福非洲人民。从战略矿产资源的深加工、可再生能源开发，到有效落实非洲大陆自由贸易区（AfCFTA）建设，每一步都需要坚定的决心和长远的战略眼光。
-
-放眼全球，二十国集团不断扩大非洲的参与空间、提升非洲的地位，充分体现了国际关系民主化的发展趋势。一个真正可持续的全球治理体系，只有倾听各地区的声音，保障各方的正当利益，特别是全球南方国家的正当利益，才能真正实现可持续发展。非洲实质性参与二十国集团不仅为这片大陆开辟了新的发展机遇，也有助于构建一个更加平衡、公平、繁荣共享的世界经济秩序。（完）
-
-標籤：非洲、二十国集团、G2、非盟、'非洲、非盟'
-
-
----
-### APEC 2027：数字化体验提升富国岛旅游价值
-
-*2026-12-23 10:50｜更新：2026-12-23 13:10｜Nhan Dan Online*
-
-吸引更多国际游客固然重要，但越南若要将旅游业真正打造为支柱产业，还需提高游客消费水平、延长停留时间、丰富旅游体验。随着富国岛筹备举办2027年亚太经合组织（APEC）会议，这一要求愈发迫切。届时，来自21个成员经济体的代表将齐聚富国岛，为越南展示现代化、专业化且富有民族特色的国家形象提供重要契机。
-
-越共中央政治局2026年8月22日颁布的第26-NQ/TW号决议提出，到2030年，越南国际游客接待量达到4500万至5000万人次，国内游客达到1.6亿人次，旅游总收入达到800亿至900亿美元，对国内生产总值（GDP）的直接贡献率达到10%至12%。决议同时强调，要重点开发高消费、长停留的客源市场，建设智慧旅游生态系统、国家旅游数据库和数字平台。
-
-APEC 2027不仅考验富国岛的国际会议组织与接待能力，也是展示当地旅游服务和文化特色的重要契机。如何整合基础设施、旅游产品和服务，让游客更便捷地体验当地文化、美食、艺术和自然风光，是提升旅游价值的关键所在。
-
-2025年，越南接待国际游客近2120万人次，2026年计划接待2500万人次，但游客人均消费仍有提升空间。太阳集团数字与数据业务部总监阮德龙介绍，据企业分析，来自中国、韩国、日本和印度的游客人均消费约为800至900美元，美国和澳大利亚游客约为1400美元，较相应客源市场赴泰游客低约30%至40%。
-
-目前，越南旅游服务仍较为分散，约80%的在线预订市场份额由外国平台占据，既影响游客体验，也制约国内企业获取客户、利用数据和留存交易价值的能力。
-
-富国岛旅游基础设施正加快完善。2025年，该岛接待国际游客近180万人次。富国国际机场于2026年2月14日创下单日接待50架次国际航班的纪录；农历新年期间接待旅客超过16.6万人次，其中国际游客占60%。太阳富国航空运营一年后已开通16条国际航线。
-
-据阮德龙先生介绍，富国岛正在扩建机场，新建T2航站楼和跑道，力争2027年将年接待能力提升至2000万人次；同时推进APEC会议与展览中心、连接机场与会议中心的轻轨以及新增1.5万多间五星级酒店客房等项目。太阳富国航空计划将机队扩大至60架，国际航线覆盖40多个目的地。
-
-太阳集团旗下旅游、度假和航空业务每年服务游客超过2000万人次，其中大部分为国际游客。阮德龙先生认为，扩大接待能力的同时，还须打通各项服务，为游客提供便捷、连贯的旅行体验，进一步提高旅游附加值。
-
-Visit Vietnam打造数字旅游入口
-
-为整合旅游服务，太阳集团正投资开发越南旅游数据平台Visit Vietnam，项目得到公安部、越南国家旅游局、国家数据协会及有关合作伙伴支持。阮德龙先生表示，经过试运行，该平台已连接1000多家合作伙伴和10万个目的地，采取开放模式，面向全国企业、服务商和旅游目的地；企业计划到2027年将合作伙伴数量扩大至1万家。
-
-在APEC 2027期间，Visit Vietnam有望成为服务国际代表和游客的数字入口，提供从信息查询、行程规划到服务预订的全流程支持。游客可查询越南和富国的旅游信息，通过官方系统了解电子签证办理指南，并利用多语言人工智能助手获取个性化建议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKcmZWS4X2kUBIlfaBrnbJAiDuym134hB34kdRbTCgUI5QEyIgbWeYFZKE9O3YrCFa2tRVjAqi9G5WFMpJNXkxWbRNxucXYmAJ1we0XQFIKo1g%2Fvnanet-potal-phu-quoc-ghi-danh-vao-top-10-hon-dao-nghi-duong-noi-bat-nam.jpg.avif&q=75"></div><p align="center"><em>富国岛跻身2026年十大热门度假岛屿 图自越通社</em></p>
-
-会议期间，AI Trip Planner功能可根据代表的空闲时间和个人兴趣规划行程，推荐当地美食、景点、度假、娱乐和文化活动。平台还将连接餐厅、旅游景点、艺术演出及娱乐设施，逐步整合预订和支付服务，减少语言、信息和交易障碍。
-
-阮德龙先生指出，Visit Vietnam重点推进三项工作：整合旅游信息与服务，运用大数据、人工智能和数字支付改善体验，建设开放平台吸引企业参与并为管理部门提供数据支持。
-
-APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色旅游产品创造机会，让当地企业直接接触国际游客，扩大旅游收益。太阳集团表示，正与Visa和NCB合作推进数字支付、数据应用及国际市场推广，并在富国岛试点酒店值机服务；同时通过新加坡ITB Asia旅游展开展合作伙伴对接，重点拓展韩国、中国、日本、印度和东南亚市场。
-
-为进一步发挥Visit Vietnam的作用，太阳集团建议在依法合规的前提下，推动平台与出入境、航空、交通和住宿等专业系统开展受控数据共享，并考虑将其认定为富国岛APEC 2027期间服务国际代表、记者和游客的官方信息及数字服务渠道。企业还建议推动遗产景点和传统手工艺村落普及非现金支付，支持小微企业和个体经营户接入开放平台，加强与安江省的协调合作，让更多地方文化产品和服务进入国际旅游市场。
-
-第26-NQ/TW号决议提出建设智慧旅游生态系统、国家旅游数据库和数字旅游平台，Visit Vietnam等模式可为完善国家旅游生态系统提供实践经验。APEC 2027则是检验富国岛实体基础设施与数字服务、规模化旅游项目与地方特色产品协同能力的重要契机。通过整合数据、服务和企业资源，富国岛有望为国际游客提供更加便捷、丰富的旅游体验，让游客在参加会议和休闲度假之余深入了解当地文化特色，同时为地方企业创造更多发展机会，进一步提升越南旅游业的附加值和国际竞争力。（完）
-
-標籤：越南旅游、APEC 2027、富国岛、国际游客、旅游消费、Visit Vietnam、数字旅游、智慧旅游、旅游基础设施、人工智能
 
 
 ---
@@ -742,13 +692,63 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 
 ---
+### 年轻一代越南侨胞促进越捷文化交流交融
+
+*2026-12-23 19:02｜Nhan Dan Online*
+
+12月19日，第二届“连心圣诞”活动在捷克共和国布拉格12区举行，吸引近400人参加。该活动由Olymp School教育中心与捷越友好协会和Paddy协会联合举办，免费向公众开放。
+
+近400名人参加了活动，其中众多越南和捷克儿童及家庭齐聚首都布拉格，在温馨的文化交流氛围中共迎圣诞佳节。活动不仅为参与者带来了丰富的节日体验，也进一步拉近了两个社群之间的距离，传播海外年轻一代越南人对民族文化的热爱，鼓励他们在融入当地社会的同时，不忘民族文化根脉。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
+
+在年末喜庆热闹的节日氛围中，越南和捷克家庭共同参加了多项两国文化特色的体验活动。孩子们通过装饰姜饼、倒蜡占卜、按照传统方式切苹果等活动，了解捷克人的圣诞习俗。此外，孩子们还有机会进一步感受越南文化，了解即将到来的越南农历新年及其文化内涵。
+
+活动现场安排了丰富多彩的创意活动、互动游戏、文艺表演和美食品尝。组委会还为到场儿童准备了数百份圣诞礼物。
+
+活动的意义不仅在于丰富多彩的娱乐项目，更在于越南和捷克儿童之间自然而融洽的交流互动。孩子们一起参与游戏、体验不同的文化、分享节日的欢乐，彼此之间在语言、习俗和生活环境方面的差异也因此逐渐缩小。
+
+参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+
+Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
+
+旅捷越南人和越裔捷克人社群是布拉格乃至捷克社会的重要组成部分，为当地文化多样性作出了积极贡献。随着越来越多年轻一代在捷克出生并长大，如何营造良好的教育环境，让他们既能融入当地社会，又能传承越南语和民族文化，显得愈发重要。
+
+Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希望帮助在越南和捷克两种文化环境中成长的孩子们正确认识两种文化的交融，将其视为自身的优势和骄傲。
+
+她指出，孩子们可以与捷克朋友一起欢度圣诞节，同时也能自信地向他们介绍越南春节及传统习俗。融入当地社会并不意味着放弃自身文化特色。通过一系列交流活动，越南和捷克两国的家庭也有了更多相聚、增进了解的机会，并携手为孩子们营造更加良好的成长环境。
+
+这也是捷克越南人协会联合会副主席黄晋平特别关注的问题。他认为，在捷克出生和长大的越裔年轻一代在融入当地社会方面具有诸多优势，但仍需鼓励他们学习和保护越南语及民族文化。
+
+捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
+
+捷克特殊教育教师达利博尔·兹多宾斯基（Dalibor Zdobinský）则认为，越南文化在一定程度上已成为捷克文化的一部分。两种文化能够在多元、开放的环境中和谐共存、相互补充、共同发展。
+
+以打造越南和捷克家庭年度文化交流平台为目标，“连心圣诞”活动不仅是一项迎接节日的庆祝活动，也传递了增进理解、尊重文化差异、加强社群联系的积极理念。
+
+Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语为学生提供学业辅导和教育咨询服务，服务对象涵盖从幼儿园到大学各个阶段的学生。除教学培训外，该机构还注重培养学生的各项技能、传承文化特色，并帮助越南年轻一代在多元文化环境中健康成长。
+
+对于海外越南年轻一代而言，在多元文化环境中成长，既有助于开阔视野、提升融入能力，也使他们有机会成为连接越南与居住国的桥梁。在这一过程中，越南语、传统习俗和民族文化价值始终是维系他们与故乡和民族根脉之间联系的重要纽带。
+
+通过圣诞节期间一系列简单而温馨的活动，孩子们对自身越南血脉和文化根源的自豪感得到进一步增强。同时，活动也鼓励他们自信融入当地社会，成为具有开放视野、良好素养和社会责任感的公民。（完）
+
+標籤：侨胞、连心圣诞、捷克、民族文化、'侨胞、民族文化'
+
+
+---
 ### 500个昼夜行动：DPAA承诺加大对越搜寻烈士遗骸支持力度
 
 *2026-12-23 15:56｜更新：2026-12-23 18:59｜Nhan Dan Online*
 
 克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0szFTuKqUqWeNvVRFNEwx8FQ8i6a4rYoa1jyDfqF_l7smYZYcTxLOB3NEjPHMNY0dtt0hmzdAAXrDm0LVrjSR7oacxoE1V44pQS8_Q_a74htIoZ3AeFX_we-UXYx4rcQiKtli4rFfnSKYon3r3kyif8XG8fCSmVKghKMP9LMzuzQ%2F0121730-vna-potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-stand-cropped-5208.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0szFTuKqUqWeNvVRFNEwx8FQ8i6a4rYoa1jyDfqF_l7smYZYcTxLOB3NEjPHMNY0dtt0hmzdAAXrDm0LVrjSR7oacxoE1V44pQS8_Q_a74htIoZ3AeFX_we-UXYx4rcQiKtli4rFfnSKYon3r3kyif8XG8fCSmVKghKMP9LMzuzQ/0121730-vna-potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-stand-cropped-5208.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 历经40多年，搜寻战争失踪军人合作已成为弥合创伤、建立互信和推动越美关系的象征。麦基格表示，上世纪80年代初，尽管面临经济制裁和贸易禁运，越南仍主动提出协助美方搜寻失踪军人，为两国1995年实现外交关系正常化作出了贡献。
 
@@ -768,7 +768,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 经历数日严寒后，2026年圣诞节前夕河内天气放晴、气温回升，为民众和游客上街、融入首都各处正在不断升温的圣诞气氛创造了有利条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKgXOpHE4beNm5WOcETV4dEIIYiwiSyGQjqYWPZsw-3BjU5xe4WUKGngs-vW2AMzFW5A7bW0c4qZ7OvZJtVF0KQ%2Fvnapotalhanoironrangchaodongiangsinh20269236842.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKgXOpHE4beNm5WOcETV4dEIIYiwiSyGQjqYWPZsw-3BjU5xe4WUKGngs-vW2AMzFW5A7bW0c4qZ7OvZJtVF0KQ/vnapotalhanoironrangchaodongiangsinh20269236842.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 临近圣诞节，河内仿佛披上新衣，色彩绚丽。圣诞树、圣诞老人模型、驯鹿、雪屋以及装饰灯光系统出现在多条街道、建筑工程和公共空间，吸引众多民众和游客参观拍照。
 
@@ -796,7 +796,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 伊朗拥有世界领先的天然气储量，却陷入能源危机的悖论。当2026年底冬季寒潮使部分地区气温降至零下16摄氏度以下时，这个资源丰富的国家不得不关闭政府办公机构并转向在线教学以节约能源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJpk--CGSPqxZHDBKo9ZWjw465-k4tvWiA6SZIV_CsbqqQpNUTXwnc3_YHeYBVO3ek%2F7424b935de7c5d22046d.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJpk--CGSPqxZHDBKo9ZWjw465-k4tvWiA6SZIV_CsbqqQpNUTXwnc3_YHeYBVO3ek/7424b935de7c5d22046d.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 伊朗的能源危机已超出冬季常见的供需失衡问题范畴，演变为一场具有系统性影响、后果严重的冲击。伊朗每天短缺约1.3亿立方米天然气。长时间轮流停电打乱了民众日常生活节奏，供暖系统频繁中断使冬日的寒冷更加严酷。值得注意的是，许多生产设施因缺电被迫缩减产能或停产多日。生产线断裂使大批企业面临关闭风险，可能加重本已因通胀和长期制裁而动荡的经济负担。
 
@@ -828,7 +828,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 裴黎泰大使建议双方继续加强代表团互访，尤其是高级代表团和专业代表团；有效落实已签署的各项协定和协议；加快若干协定的谈判进程，其中包括重新接受公民返回的协定，力争在2027年签署；加强在预防和打击跨国犯罪、人口贩运、非法移民、网络安全、安全工业、消防与搜救、监狱管理等方面的合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfH-1HKtYDLaaMUkN1_WV2BNR4ycxLR5pHgJ0Xlxylhr6%2Fanh-thai.jpg.avif&q=75"></div><p align="center"><em>各位代表合影留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfH-1HKtYDLaaMUkN1_WV2BNR4ycxLR5pHgJ0Xlxylhr6/anh-thai.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表合影留念。</em></p>
 
 裴黎泰大使高度评价匈牙利内政部及职能机构与越南驻匈使馆在保护在匈越南公民工作中的配合，并建议匈牙利内政部继续关心并为越南人社群稳定生活、良好融入当地社会、积极为匈牙利经济社会发展作出贡献创造便利条件。
 
@@ -954,7 +954,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 40年来，在国家革新和发展进程中，河内市始终发挥模范带头作用，率先落实各项任务，取得了多项重要成就，将建设文明、现代、人民幸福的首都这一目标逐步转化为现实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpWfdX7STDzCJesKyIucQZQJ_qCQ0WvAxDacU64z4HPug%2F111.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpWfdX7STDzCJesKyIucQZQJ_qCQ0WvAxDacU64z4HPug/111.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 这些也为河内稳步迈入新的发展时代奠定了重要基础。
 
@@ -990,13 +990,43 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 
 ---
+### 黎明兴总理：提升政府治理能力 推动实现两位数增长
+
+*2026-12-23 15:37｜更新：2026-12-23 18:59｜Nhan Dan Online*
+
+越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2kncLxzTMySQfTLMLBRLptHkO3i02eaoDnB-9VyY4dbg/01-4594.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+当天上午，黎明兴总理在胡志明国家政治学院向第十四届中央委员会候补委员知识更新培训班作主题为《提升政府治理能力，为快速可持续发展和两位数增长创造强劲突破》的专题报告。
+
+黎明兴总理指出，越共十四大开启了越南民族发展的新纪元。2026—2030年是实现两个百年战略目标的关键阶段，经济必须实现突破，力争达到两位数增长。为此，除党和国家提出重大方针政策外，还必须切实提升政府治理能力和各级、各部门及地方的执行效能。
+
+他表示，政府治理能力主要体现在七个方面：战略分析预测和政策应对，体制政策建设与完善，组织实施和协调，资源动员与配置，数据和技术应用，凝聚社会共识与履行问责责任以及执行评估和监督。
+
+围绕这七个方面，政府将采取一系列措施：提高对全球经济、技术转型和地缘政治变化的分析预测能力，增强政策应对的及时性和灵活性；提高法律法规质量，解决规定之间相互重叠、矛盾等问题；完善部门间及中央与地方的协调机制，明确公务执行责任，及时调整不称职、未完成任务的干部，同时保护敢想敢干、为共同利益担当的干部。
+
+加大资源筹集和统筹配置力度，提高资源使用效益：将预算和人员编制分配与具体任务及实际成效挂钩，结合投资资本使用效率指标（ICOR），科学配置国家资源，优先投向重点经济区域、增长极和战略基础设施；完善相关机制，积极吸引社会资本参与公私合作（PPP）项目；发展现代化中长期资本市场，鼓励发行企业债券；充分利用国家信用评级提升带来的有利条件，拓宽国际融资渠道，吸引成本合理、期限较长、来源稳定的国际资金以及国际投资基金和长期间接投资资本。
+
+此外，政府将加强政策宣传和社会对话，及时回应社会关切，发挥新闻媒体和数字平台作用，增强人民、企业及投资者信心；完善政策评估机制，加强监察检查，及时发现和处理违规、腐败、浪费及执行中的瓶颈问题。
+
+黎明兴总理强调，2026年取得的成果为实现发展目标奠定了重要基础，但仍有许多工作需要做得更好、更快、更有效。他要求各位学员深入贯彻相关方针和任务，认真落实越共十四大决议、第18-KL/TW号结论、中央委员会第四次会议各项决议和结论以及政府和各部门、地方的行动计划。
+
+他表示，凭借革新40年来积累的基础和2026年取得的增长成果，越南有条件实现2026—2030年两位数增长和快速可持续发展目标。整个政治体系必须统一认识、坚决行动、严格监督，全力完成各项发展任务。
+
+专题报告结束后，黎明兴总理还与学员就公共投资和公共资产反浪费、发展国内企业、降低物流成本、改革通关手续、提高劳动力市场质量、保障能源安全、运行两级地方政府模式、人工智能应用、社会保障及公务执行中的回避和推诿责任等问题进行了交流讨论。（完）
+
+標籤：黎明兴总理、治理能力、两位数增长、政府、政府总理、'黎明兴总理、政府总理'
+
+
+---
 ### 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
 *2026-12-23 08:13｜Nhan Dan Online*
 
 12月22日下午，越南政府总理黎明兴出席监察部门2026年工作总结暨2027年任务部署会议。会议以线上线下相结合方式举行，主会场设在政府监察总署，连线至全国各省市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTq14yEMbE0HHtKOLDUkwSU8J_qCQ0WvAxDacU64z4HPug%2Fc10.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTq14yEMbE0HHtKOLDUkwSU8J_qCQ0WvAxDacU64z4HPug/c10.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据会议报告显示，2026年，监察部门朝着突出重点、聚焦关键的方向创新工作方式，集中力量排查易滋生腐败、浪费和消极现象的领域。单次监察平均时长缩短约80%，从平均492天降至100天以内。通过加强督促落实监察结论，共追回资金并以其他方式处理涉款合计6.613万亿越盾。共有340359人申报财产和收入，其中5519人接受核查。政府监察总署还参谋制定并推动越共中央政治局颁布关于创新监察工作的第32-NQ/TW号决议；完成监察部门约98%档案文件的数字化工作，并将数字数据平台投入试运行。
 
@@ -1024,7 +1054,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 12月22日下午，越南国会主席陈青敏在国会大厦会见前来履新拜会的丹麦王国驻越南特命全权大使莉娜·甘德勒瑟·汉森。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpDwOx3gB-POd0JSkg0TICyzFrn37CS3XdUxoc_aiYpCA%2F20261222-bnd.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpDwOx3gB-POd0JSkg0TICyzFrn37CS3XdUxoc_aiYpCA/20261222-bnd.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社百搭，会见中，国会主席陈青敏重申，越南始终重视同丹麦的关系。丹麦是最早同越南建立外交关系的西欧国家之一。国会主席陈青敏对越丹两国在友谊和政治互信日益巩固的基础上，双方合作不断丰富、深入和务实感到高兴。双方经贸和投资合作继续成为一大亮点。2026年前10个月双边贸易额达约6.72亿美元。目前丹麦在越南共有注册资本总额约24.8亿美元的180个投资项目，。
 
@@ -1165,6 +1195,100 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 莱州省委书记、省人民议会主席黎明银在总结讲话中要求各级党委、党组织向全省干部、党员和人民宣传、传达并深刻领会该决议。省人民委员会需要迅速成立省级2026至2030年阶段国家目标计划指导委员会；将决议的目标、指标、任务和措施具体化到五年和年度计划中；优先安排、整合、有效调动各种资源来落实。（完）
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
+
+
+---
+### 越南新闻工作者协会第十二次全国代表大会拉开序幕【组图】
+
+*2026-12-23 14:12｜更新：2026-12-23 15:40｜Nhan Dan Online*
+
+12月23日上午，越南新闻工作者协会第十二次全国代表大会（2026-2031年任期）在河内召开正式会议。540名代表出席会议。
+
+越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决，越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明，中央各部委、行业和地方领导以及代表新闻工作者队伍的540名正式代表一同出席。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg/02-3581.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>02-3581.jpg</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2s6Z2ouq2RmsFnC0G15AEI/03-8195.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>03-8195.jpg</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p33zeY_zF5C9xuoJ4WfgILH/04-6263.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>04-6263.jpg</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1joqfxtjQSaDn5yi7hh4t4/05-202.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>05-202.jpg</em></p>
+
+越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明（右二）和各位代表。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2ebgO5V4i8eA3DL_oen9E6/06-9351.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>06-9351.jpg</em></p>
+
+越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席会议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0GaVAmOw4u7JqfBW41mrSH/07-4064.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>07-4064.jpg</em></p>
+
+与会代表向国旗敬礼。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y/08-9825.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08-9825.jpg</em></p>
+
+与会代表向国旗敬礼。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2tnUaQT2q80T3eVH8FvaDb/09-2062.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>09-2062.jpg</em></p>
+
+主席团指引会议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBB1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>10.jpg</em></p>
+
+越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11.jpg</em></p>
+
+《人民报》社代表出席大会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>12.jpg</em></p>
+
+《人民报》社代表出席大会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBsrt8-TLMTbAeDPYM-cMI-/13.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>13.jpg</em></p>
+
+標籤：越南新闻工作者协会、全国代表大会、'越南新闻工作者协会、全国代表大会'
+
+
+---
+### 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容【组图】
+
+*2026-12-23 13:30｜更新：2026-12-23 15:39｜Nhan Dan Online*
+
+12月23日上午，由越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明率领的越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1kpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>02.jpg</em></p>
+
+越南新闻工作者协会党委常委会委员、党部执委会、常务委员会、越南新闻工作者协会执委会委员和540名代表一同参加。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1srt8-TLMTbAeDPYM-cMI-/03.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>03.jpg</em></p>
+
+越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1usMX3bwEXvvBiB3Pa6ytL/04.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>04.jpg</em></p>
+
+越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2x2FQK_DtZ-1ROPZ6611jV/05.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>05.jpg</em></p>
+
+在庄严肃穆的气氛中，在胡志明主席灵前，各位代表对这位深受爱戴的民族领袖、越南革命新闻业的创始人——他老人家的巨大功劳表示无限感激之情。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>06.jpg</em></p>
+
+越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1nwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>07.jpg</em></p>
+
+越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08.jpg</em></p>
+
+越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0DtA8fUJSR4x6jt0xjMAwL/09.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>09.jpg</em></p>
+
+越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
+
+標籤：越南新闻工作者协会、黎国明、胡志明主席、'越南新闻工作者协会、胡志明主席'
 
 
 ---
@@ -1318,126 +1442,48 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 
 ---
-### 北宁市破解难题，增加建材供应，推动建材价格公开透明
+### 2026年，谅山省海关工作取得积极成效
 
-*2026-12-10 08:08｜更新：2026-12-23 19:01｜Nhan Dan Online*
+*2026-12-17 18:09｜更新：2026-12-23 22:09｜Nhan Dan Online*
 
-12月10日，在北宁市第一届人民议会（2026—2031年任期）第三次会议质询会上，有关部门就建筑材料价格波动和供应短缺这一备受人民议会代表、企业和选民关注的问题作出回应，并提出解决措施。
+据第六区海关分局的报告，经谅山省口岸进出口活动征收的国家财政收入约达23.2万亿越盾。2026年，经该省各口岸的货物进出口总额预计达1320.6亿美元，同比增长39.59%，约占全国进出口总额的11%。
 
-在北宁市人民议会会议质询会上，北宁市第8代表团代表杨氏清玄对当地建筑材料，特别是填土、砂石等材料价格大幅波动、供应短缺表示担忧。她指出，建设部门与财政部门联合公布的建筑材料价格与市场实际交易价格存在较大差距，给工程预算编制、工程款结算及决算带来困难，并影响公共投资项目的实施进度。
+12月16日下午，第六区海关分局举行2026年工作总结暨2027年工作任务部署会议。
 
-北宁市谅江坊党委书记、人民议会主席阮清松代表也表达了类似关切。他反映说，不少项目于2021年至2022年间开工建设，但在实施过程中遇到诸多困难，导致项目工期延长。目前，建筑材料价格大幅上涨，与合同签订时相比存在较大差距。而已签订的合同大多为总价合同或固定单价合同，在投入成本发生变化的情况下，缺乏调整价格的依据，进而影响了各地公共投资资金的拨付进度。
+谅山省委委员、第六区海关分局党委书记、分局局长阮文环同志表示，2026年，海关部门集中改变管理方式，从以纸质单证为主转向以数据为基础，强化风险管理和合规评估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8uQPP-KwMv18IOrthEoeJDGoxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oF9VpKtlF5i071DiYGZfpPNylIBNCLCyy8SdY0o95MfUNzPvOPkTZ2qX3zYIS_2Kxk%2F1796881352830-9201840430120896965-g748831405963029266-3c839bca5aafd29677f4e77bdb6ca972.jpg.avif&q=75"></div><p align="center"><em>北宁市第一届人民议会（2026—2031年任期）第三次会议质询会现场。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtau7yWxJe5htAxakpST-fzXw6YkB6CLQIoa6MOotiOKvh/hai-quan.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省委、省人民委员会、海关局及第六区海关分局领导一同出席会议。（国达 摄）</em></p>
 
-代表们建议，市政府采取措施，解决建筑材料价格上涨带来的困难，避免影响工程建设进度和公共投资资金拨付，特别是针对已移交乡级政府实施、采用总价合同或固定单价合同的项目。同时，重新评估建筑材料价格调查和发布机制，尤其是填土价格的调查和公布方式，使公布价格更加符合矿山实际储量和供应能力。
+海关部门推进改革、数字化转型和风险管理的各项举措都与谅山省智慧口岸和数字口岸平台建设方向高度契合，为该分局运用自主研发的业务软件、高效处理大量业务创造了有利条件。
 
-北宁市地处北部重点经济区和首都地区。近年来，一批国家重点项目和重点工程陆续在该市实施，其中包括四环路项目、嘉平国际机场及其配套项目、嘉平机场至河内直达道路，以及未来拟实施的五环路、河内—广宁高速铁路、老街—河内—海防铁路等项目。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtant0E2D98bastkP7GSV8jSx2D_SnW4UIzpyI102OQSBL/img.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省委委员、第六区海关分局党委书记、分局局长阮文环同志在会上发表讲话（国达 摄）</em></p>
 
-与此同时，北宁市多个交通基础设施和技术基础设施建设项目也在同步推进，进一步加剧了建筑材料供应紧张和价格上涨的态势。受原材料价格波动和供应短缺影响，建筑材料价格频繁出现异常涨跌，导致价格调查数据在采集后不久便可能因市场变化而失去时效性。
+该分局仅用5个月就完成了9.6万亿越盾的法定收入指标，并于第三季度提前3个月完成18.1万亿越盾的奋斗目标。2026年1月1日至12月12日，该分局实现财政收入累计22.2317万亿越盾，达预算的231.6%和奋斗目标的122.83%；全年财政收入预计达23.2万亿越盾。该分局是海关部门首个超额完成法定收入指标的单位，收入增长速度位居全行业首位。
 
-对于各地和企业在建筑材料供应方面遇到的困难，北宁市建设局局长阮越雄表示，目前该市多个重点项目同步推进，导致建筑材料需求大幅增加，而北宁本地缺乏砂、石、砾石等矿产资源，所需建筑材料主要依靠外地供应。
+海关监管、打击走私和商业欺诈及非法跨境运输货物等工作持续加强，执法方式进一步向刑事追责转变。该分局在边境知识产权保护执法方面也位居全行业前列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8usqtc0NTU8G65LzYkworj9oxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oE34ixH99dfb3-yVNV-Pvhyy3tjTIlSUe-FOMFRp61abbp9ZNHSr3cQpUEXcA3Eh6Y%2F1796881357206-9201840430120896965-g748831405963029266-ba78f2692f8b307e3d1310097712e7bb.jpg.avif&q=75"></div><p align="center"><em>北宁市建设局局长阮越雄回答质询。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtant0E2D98bastkP7GSV8jSwgtN3XIW0i5wLsrMtyJcmv/img-3622.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省委副书记、省人民委员会主席阮景全在会上发表讲话。（国达 摄）</em></p>
 
-另一方面，建筑材料价格还受到市场波动的影响，尤其是油价波动推高了运输成本。此外，部分项目业主在确定材料价格和编制工程预算时，采用的方法与实际情况存在一定差距。由于原材料价格波动和供应短缺，建筑材料价格持续出现异常涨跌，导致价格调查数据在采集后不久便可能失去时效性。
+谅山省委副书记、省人民委员会主席阮景全同志在会上发表指导讲话时指出，上述成绩充分体现了分局领导集体指挥有力、管理严格、责任明确的工作作风，特别是单位主要负责人发挥了核心引领作用，展现出创新思维、果断决策和勇于担当的精神。
 
-谈及解决措施，阮越雄局长表示，建设局将向市人民委员会提出建议，全面摸排本地建筑材料资源，研究回收利用河底废旧材料，并建议对矿产勘探、开采区域进行调查和公布。同时，建设局将与有关部门协调，调节材料供应，统筹跨省矿产资源，加强对矿产开采、运输和供应环节的检查，确保材料按要求运往指定地点。
+他要求，2027年伊始，该单位继续确保新组织架构高效运转，严格执行行政纪律，严明工作秩序。
 
-北宁市建设局局长阮越雄强调：“必须区分国家管理部门公布建筑材料价格信息、各工程项目确定材料适用价格以及调整建设合同价格这三个不同环节。国家管理部门公布的建筑材料价格信息并不直接决定工程合同价格，也不能代替合同双方的约定，更不意味着承包商可以据此自动要求调整合同价格。是否调整合同价格应由项目业主与合同当事人依据法律规定和已签订的合同约定进行审查并作出决定。”
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtant0E2D98bastkP7GSV8jSwMm2osE8bScH97qtl7-j4Q/img-1702.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>海关局党委书记、局长阮文寿在会上发表讲话。（国达 摄）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8tlJa7Sfe9webL3zKaeJq_BoxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oG38A8bpWehcYmTjX1RHnfkj64jFenz-Fa2mwI-6a5lDzPjuZhJlVbNSIsrTmJLh5A%2F1796881349827-9201840430120896965-g748831405963029266-583880f953a1671824fed889329f6768.jpg.avif&q=75"></div><p align="center"><em>北宁市人民议会副主席林氏香成在质询会上作总结讲话。</em></p>
+此外，该分局要积极与省人民委员会协调配合，围绕口岸经济增长和国家财政收入目标提供有针对性的参谋建议；主动把握两条高速公路互联互通带来的机遇，吸引战略投资者和外商直接投资企业；充分发挥其作为省389号指导委员会核心成员单位的作用。
 
-目前，建设局已建立“建筑材料价格数据库管理系统”网站，企业、项目业主、项目管理委员会、施工承包商、咨询单位及有关机构均可通过该网站提供建筑材料价格信息。该系统旨在建立公开透明的建筑材料价格信息数据库，方便各方查询和参考，为建设投资成本管理提供依据。
+海关局党委书记、局长阮文寿同志对第六区海关分局所取得的积极成绩表示欣慰，并强调，该单位团结协作，加强领导和指导工作，全面完成了各项工作任务。
 
-在质询会总结发言时，北宁市人民议会副主席林氏香成建议市人民委员会、各部门及有关单位继续加强建筑材料价格管理，及时更新价格信息，确保信息公开透明、符合市场实际情况。同时，要主动指导项目业主和施工承包商，帮助其解决建设投资成本管理和合同履行过程中遇到的困难，防止相关问题影响工程建设进度和公共投资资金拨付。（完）
+此外，海关局局长阮文寿还要求该分局认真分析未完成通关后稽查收入指标和职权范围内立案指标的原因，并采取措施加以改进。
 
-標籤：北宁市、建材价格、建材供应、公共投资、'北宁市、公共投资'
+他表示，预计2027年边境贸易规模将继续扩大，但也面临诸多挑战，包括传统进口商品类别带来的财政收入减少、农产品检疫要求日趋严格、原产地欺诈风险上升以及独立运输、过境运输和跨境电子商务等领域的违规行为日趋复杂。
 
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtant0E2D98bastkP7GSV8jSx6jw94LRUvRewE9NjWCjKE/img-4837.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省委书记向第六区海关分局局长授予一级战功勋章。（国达 摄）</em></p>
 
----
-### 海军军种参谋部在北宁开展义诊赠药及慰问活动
+此外，海关部门将运行新的组织架构，实施《海关法》（修订版），推进数字海关系统建设和海关档案数字化。在此基础上，他建议第六区海关分局继续紧跟政府和财政部的指导要求，贯彻落实全行业工作部署，采取有力措施，力争出色完成各项重点工作任务。
 
-*2026-12-17｜更新：2026-12-23 19:01｜Nhan Dan Online*
+值此之际，第六区海关分局荣获政府竞赛锦旗；该单位多个集体和个人荣获二级、三级战功勋章和三级劳动勋章以及政府总理奖状。谅山省委委员、第六区海关分局党委书记、局长阮文环同志荣获国家主席授予的一级战功勋章。
 
-12月17日下午，在北宁市雅南乡，海军军种参谋部与北宁市委宣教部、雅南乡党委联合开展义诊、健康咨询、免费发药及慰问活动，对象为当地优抚家庭、有功人员及困难学生。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtant0E2D98bastkP7GSV8jSz5atomk9ulNzh1Y8oikpwB/img-138.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>第六区海关分局集体接受政府颁授的竞赛锦旗。（国达 摄）</em></p>
 
-此次活动具有深刻的政治、社会和人文意义，体现了“饮水思源”“知恩图报”的传统美德、互助互爱的精神以及“胡伯伯部队——海军战士”的崇高品德。这也是面向全国抗战80周年（1946年12月19日—2026年12月19日）的务实活动。
-
-活动中，海军军种参谋部工作组为当地100名群众义诊、提供健康咨询并免费发药；向优抚家庭和有功人员赠送慰问品；向困难学生发放15份慰问品；向雅南第一小学赠送礼物，并向该校一至三年级的380名学生发放冬衣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fBwlgesYqmnYWPAQU2EJNM%2F2-9042.jpg.avif&q=75"></div><p align="center"><em>2-9042.jpg</em></p>
-
-工作组为雅南乡群众义诊、提供健康咨询并免费发药。（安珍 摄）
-
-在向雅南乡群众赠送慰问品时，海军军种参谋部党委书记、海军军种副参谋长、海军少将黄良玉强调，对海军军种广大官兵尤其是参谋部官兵而言，同人民的血肉联系既是传统，也是神圣崇高的责任。在捍卫海洋岛屿主权的任务中，人民的同心支持是巨大的力量，也是鼓舞官兵圆满完成各项任务的动力源泉。
-
-此次义诊、健康咨询、免费发药及慰问活动饱含海军军种参谋部官兵对当地人民的深情厚谊，有助于携手关爱社区健康，分担群众家庭和学生的困难；同时激励各家庭不断奋进，建设温饱幸福的生活；并希望学生们克服困难、勤奋好学、锤炼品德，成长为对社会有用的人才。
-
-当天，工作组与各位代表还前往位于雅南乡的“胡伯伯教导人民公安六条”纪念区敬香。（完）
-
-標籤：北宁、免费发药、免费义诊、有福家庭、困难学生、'北宁、困难学生'
-
-
----
-### 越南老街—中国红河国际自行车赛：深化双方友谊与合作
-
-*2026-12-21 21:06｜更新：2026-12-21 22:18｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag%2Fdua-xe-dap.jpg.webp&q=75"></div>
-
-12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
-
-据越通社报道，老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
-
-本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
-
-本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
-
-闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
-
-標籤：越南、中国、老街、红河、自行车赛、'越南、自行车赛'
-
-
----
-### 2026年国际体育舞蹈系列赛在宁平省举行
-
-*2026-12-21 06:25｜Nhan Dan Online*
-
-越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_2Fp4Apu7W7cXq067x_eZFg%2F261220a10.png.webp&q=75"></div>
-
-2026年国际体育舞蹈系列赛由世界体育舞蹈联合会（WDSF）世界成人拉丁舞锦标赛，WDSF亚洲青年拉丁舞及标准舞锦标赛以及WDSF亚洲壮年二组拉丁舞锦标赛组成，共吸引来自35个国家和地区的1000多名运动员参赛。
-
-本次赛事是评估越南运动员的培训工作及竞技水平的契机，同时为国内外运动员交流切磋搭建重要平台。
-
-宁平省文化体育旅游厅副厅长、赛事组委会主任阮孟强在致开幕辞时强调，2026年国际体育舞蹈系列赛的承办有利于宣传本省形象、吸引游客，也有助于推动本省乃至越南的经济社会发展。
-
-赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
-
-標籤：体育舞蹈、宁平省、世界体育舞蹈联合会、'体育舞蹈、世界体育舞蹈联合会'
-
-
----
-### 2027 APEC越南年：南非专家高度评价越南增长动力与东道主作用
-
-*2026-12-23 14:44｜更新：2026-12-23 15:55｜Nhan Dan Online*
-
-在全球经济依然充满波动的背景下，越南正崛起为经济增长与吸引投资的亮点，并积极筹备履行2027年亚太经合组织（APEC）会议东道主职责。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
-
-南非全球对话研究所（IGD）高级研究员阿什拉夫·帕特尔（Ashraf Patel）在接受越通社驻南非记者采访时高度评价越南在2026年取得的令人瞩目的经济社会发展成就，以及越南在筹备主办2027年APEC会议中所展现的作用与地位。
-
-帕特尔先生认为，越南成功实现了经济增长与经济发展的相互促进。国内生产总值（GDP）的高速增长有力吸引了外商直接投资（FDI），而FDI又通过补充资金和提升生产率反哺经济增长。他列举了2026年越南显著的投资吸引力：截至2026年11月30日，越南FDI注册总额达581.1亿美元，同比增长72.5%，实际到位资金预计达268亿美元。
-
-这位全球对话研究所专家指出，按购买力平价（PPP）计算，越南经济规模已突破1万亿美元大关，并正朝着两位数增长以及到2045年成为发达国家的目标迈进。越南已不再仅仅是一个专门出口纺织服装和鞋类的新兴市场，而是正在崛起为制造、电子与科技领域的重要中心。此前，世界银行（WB）也记录到，得益于出口和公共投资的拉动，2025年越南经济增长率达到8%，增速位居东盟首位。
-
-帕特尔先生指出，注重投资建设服务于生产和出口的高质量基础设施，这一政策是推动增长的“火车头”。此外，信息技术服务和旅游业等新增长极正创造大量就业岗位，助力越南保持均衡发展道路，成为过去十年亚洲的典型成功案例。凭借较高的劳动生产率、便利的互联互通网络以及作为亚洲支柱经济体重要伙伴的地位，越南正在多元化且极具韧性的供应链中占据稳固位置。
-
-谈及越南主办2027年APEC会议，帕特尔先生高度评价“共建自立自强、创新创意与共同繁荣的新纪元”这一主题，以及三大政策优先事项：提升经济生产率；促进区域贸易与投资；增强经济韧性与活力并提升民众生活质量。
-
-从南非和非洲的视角出发，帕特尔先生认为该地区可以向越南借鉴诸多实践经验，包括面向主力出口产业的产能建设战略与贸易政策、加大对机械设备及研发（R&D）的投入以及可持续能源转型。他强调，南非需要向越南学习的关键要素在于提高劳动生产率，同时升级公路、港口、铁路基础设施，并发展以旅游业为重点的服务经济，以培育新的增长动力和创造更多就业机会。（完）
-
-標籤：2027 APEC越南年、南非专家、东道主、全球经济、亚太经合组织、'2027 APEC越南年、亚太经合组织'
+標籤：谅山省、海关工作、财政收入、进出口总额、'谅山省、进出口总额'

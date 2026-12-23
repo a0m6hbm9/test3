@@ -1,4 +1,4 @@
-### Balochistan attack hits Pakistan's mineral ambitions
+### Pakistan's mineral ambitions hampered by division, violence
 
 *2026-12-23 14:15*
 

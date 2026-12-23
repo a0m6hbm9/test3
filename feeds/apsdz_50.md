@@ -258,37 +258,11 @@
 
 
 ---
-### 埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F003cb47779216e9edf0e6954c22e3fef.webp&q=75"></div>
-
-埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
-
-2026年十二月22日 周二 19:30
-
-阿尔及尔——周二在阿尔及尔举办的首届埃米尔·阿卜杜勒-卡迪尔国际研讨会的与会者重点阐述了这一历史人物作为文明对话桥梁以及和平共处启发性典范的作用。
-
-
----
-### 阿塔夫抵达莫斯科出席第七届阿俄合作论坛
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff743166fbfccd6a24d3aa0594354eaf8.webp&q=75"></div>
-
-2026年十二月22日 周二 17:48
-
-阿尔及尔——外交部发布公报称，受共和国总统阿卜杜勒-马吉德·特本指派，国务部长、外交、海外侨民及非洲事务部长艾哈迈德·阿塔夫于周二抵达莫斯科，出席部长级第七届阿俄合作论坛会议。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -312,7 +286,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -336,7 +310,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -360,7 +334,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -384,7 +358,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -404,7 +378,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=800&ssl=1&quality=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

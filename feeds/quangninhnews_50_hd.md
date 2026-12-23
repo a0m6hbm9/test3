@@ -1,10 +1,74 @@
+### 广宁市鸿基教区为迎接一个平安、温馨的圣诞节做准备
+
+*2026-12-23 12:07｜新闻 - 广宁报纸*
+
+（本报讯）距离2026年圣诞节仅剩几天，连日来，广宁市鸿基教区约4500名教民正忙着装饰家园和教堂，为迎接一个平安、温馨的圣诞节做准备。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw/2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg</em></p>
+
+下龙市鸿基教堂忙着装饰，为迎接圣诞节的到来做好准备。
+
+近日，鸿基教区的教民家庭纷纷开展清洁、装饰工作，以迎接圣诞节的到来。圣诞树是各家各户节日装饰的主要元素，为家中增添了欢乐、温馨的节日氛围。与此同时，鸿基教堂区域也正在加紧完成各项装饰布置，为即将举行的圣诞庆祝活动做好准备，确保整个教堂既庄严肃穆，又华丽庄重。今年圣诞节，鸿基教区计划动员社会力量筹集资金，向40多名残疾人、贫困学生和困难家庭赠送礼物，包括奖学金、轮椅和现金。这一务实活动有助于传递关爱与分享的精神，并向千家万户送上圣诞和新年的平安祝福。
+
+標籤：圣诞节
+
+
+---
+### 广宁在2026年全国电子商务指数排名中位列第9位
+
+*2026-12-23 12:07｜新闻 - 广宁报纸*
+
+（本报讯）根据越南电子商务协会发布的《2026年越南电子商务指数报告》，广宁以14.5分位列全国34个省市第九位。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9PrJ-xyXy1GGUVzqf4Msjd/221226a1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>221226a1.jpg</em></p>
+
+鸿基坊磷蝶墨鱼丸经营户通过直播带货销售产品。
+
+这一结果反映了当地电子商务的应用水平，同时也表明其电子商务发展仍具有较大潜力。该指数主要从三个方面进行评估，包括企业与消费者之间的电子商务交易、企业间电子商务交易，以及人力资源和信息技术基础设施。为进一步提升排名，广宁需要继续加大对企业和个体经营户的支持力度，推动数字技术应用，拓展线上经营渠道，不断提升电子商务基础设施水平。在排行榜中，胡志明市以91.1分位居榜首，河内以87.5分紧随其后，位列第二。
+
+標籤：2026年全国电子商务
+
+
+---
+### 让游客念念不忘的广宁美食
+
+*2026-12-22 17:51｜新闻 - 广宁报纸*
+
+（本报讯）越南广宁地貌多样，历史悠久，文化底蕴深厚，多民族聚居于此。海洋文化、矿工文化与当地各民族文化在此交融共生，孕育出独具特色的广宁饮食文化，也让当地餐桌呈现出丰富多样的风味。许多游客正是通过一道道地道美食，记住了广宁。
+
+许多游客初到广宁，总想品尝一下当地的特色墨鱼饼。如今，芒街、云屯、姑苏等地均有制作墨鱼饼，其中尤以下龙墨鱼饼最为驰名。
+
+无论是搭配糯米饭、越式蒸粉卷，还是佐酒小酌，墨鱼饼都别具风味。刚出锅的墨鱼饼金黄热腾，蘸上少许辣椒鱼露或辣椒酱，再配上一小撮香草，更是鲜香可口。如今在广宁，几乎家家户户办喜宴都少不了这道佳肴。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4/1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg</em></p>
+
+一桌极具先安风味的特色佳肴。
+
+在广宁，制作墨鱼饼的商户众多。原料墨鱼是否新鲜、墨鱼泥中拌入多少肥肉以增香添润，以及胡椒与各类调味料的配比是否得当，都直接决定了成品的品质。经过初炸、真空包装和冷冻保鲜后，墨鱼饼得以长途运输，不仅方便游客作为伴手礼馈赠亲友，也让这道下龙特色美食远销海外多国。
+
+广宁的另一种特色海产——沙虫，如今已远销世界多个国家。这种体态柔软的海产在广宁沿海多地均有分布，其中尤以观澜沙虫个头最为肥大、肉质最为鲜美。沙虫捕捞上岸后，先洗净泥沙，再将虫体由内向外翻转，置于炭火上以适中温度烘干。食用方法十分简便，只需入锅干炒或放入空气炸锅烘烤数分钟，口感便十分酥脆，无论是蘸辣椒酱还是直接品尝，都别具风味。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXbav4v73_sOoedsNIngghXEPhJsMAPIk6ZNKG91215T/20251102.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>20251102.jpg</em></p>
+
+在广宁各乡、坊及特区举办的文化节上，展示和推介当地特色美食与农特产品，始终是不可或缺的重要环节。
+
+多年来，在广宁东部地区的传统宴席、春节家宴乃至先人忌日祭席上，总少不了一盘沙虫干。而鲜沙虫则可与假蒟叶同煮，或搭配苤蓝、青蒜快炒；烹饪方式虽不繁复，却能最大程度保留这一海洋馈赠浓郁本真的鲜美。
+
+如今，沙虫还被用于酿制鱼露。懂行的食客常说，哪家粉店熬制高汤时放上一小把广宁沙虫干，无论用这锅汤烹制河粉还是米线，汤头都格外清甜鲜美。
+
+在广宁各乡、坊及特区举办的文化节庆活动中，“宴席评比”始终是一项不可或缺的重要内容。当地民众不仅借此向八方游客推介家乡的特色佳肴，也让祖辈代代相传的精湛烹饪技艺得以保护与传承，进一步彰显这些传统美食的文化价值。
+
+標籤：美食
+
+
+---
 ### 2027年广宁预计将迎来近80艘次国际邮轮
 
 *2026-12-22 17:50｜新闻 - 广宁报纸*
 
 （本报讯）据广宁市文化体育与旅游厅消息，2027年，广宁预计将迎来近80艘次国际邮轮，约11.63万人次游客将乘坐邮轮前来观光体验。值得关注的是，多个大型邮轮品牌继续将下龙列为国际航线的停靠港，彰显了下龙在区域邮轮旅游网络中的吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXd4XLrtvJRpnA603LC0QgmUVx8og08k5Gk9wnyDa28vsfRiztJXfz64XJhaxJQ30SMkc7vtoG7_DI0Z7QvGRmuBFshfQ9XaWKqJzDEKDi4DA%2F825353069-1508964621278244-499806473021872833-n.jpg.avif&q=75"></div><p align="center"><em>825353069-1508964621278244-499806473021872833-n.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXd4XLrtvJRpnA603LC0QgmUVx8og08k5Gk9wnyDa28vsfRiztJXfz64XJhaxJQ30SMkc7vtoG7_DI0Z7QvGRmuBFshfQ9XaWKqJzDEKDi4DA/825353069-1508964621278244-499806473021872833-n.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>825353069-1508964621278244-499806473021872833-n.jpg</em></p>
 
 邮轮停泊在下龙国际客运港。
 
@@ -22,29 +86,115 @@
 
 （本报讯）12月19日，2026年广宁市陆魂油茶花节在陆魂乡正式拉开帷幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8uitS1lrDCnVcNGLFoaQ3A%2F1.jpg.avif&q=75"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8uitS1lrDCnVcNGLFoaQ3A/1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1.jpg</em></p>
 
 2026年广宁市陆魂油茶花节
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8r8g2fFjacp0jFjVvveXOF%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8r8g2fFjacp0jFjVvveXOF/2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2.jpg</em></p>
 
 开幕式活动中的天琴弹唱表演节目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q90tyxAd-RJlFlnYTYm6kyz%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q90tyxAd-RJlFlnYTYm6kyz/3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>3.jpg</em></p>
 
 各村屯参加“新米饭美食大赛”，展示当地传统美食和独具特色的饮食文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9NNMw8Yg9LuEzVneqw0JT-%2F4.jpg.avif&q=75"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9NNMw8Yg9LuEzVneqw0JT-/4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>4.jpg</em></p>
 
 运动员们在2026年广宁市少数民族体育比赛中展开角逐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8R5fIYEpsHXyLO_5Y94ww0%2F5.jpg.avif&q=75"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8R5fIYEpsHXyLO_5Y94ww0/5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>5.jpg</em></p>
 
 游客在陆魂乡游览，欣赏洁白的油茶花。
 
 2026年陆魂油茶花节活动丰富多彩。开幕式上，一场深深植根于当地各民族文化特色的文艺演出精彩上演，众多当地艺人和演员参与其中。节日期间，还举办了丰富多样的体验活动和地方特色产品展示活动。体育赛事同样精彩纷呈，其中最引人注目的是2026年广宁市少数民族传统体育比赛，设有抛绣球、推棍、弩射、拔河和山地越野跑等5个比赛项目。此外，2026年广宁市少数民族女子足球锦标赛（公开赛）以及各类民间游戏也为节日增添了浓厚的交流互动和团结友好氛围。
 
 標籤：油茶花节
+
+
+---
+### 万安亭、庙大祈福庙会开幕
+
+*2026-12-23 22:36｜新闻 - 广宁报纸*
+
+12月22日上午，广宁市越兴坊举办2026年万安亭、庙历史遗迹群大祈福庙会开幕仪式。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG3ff4le_mekDwTddEkGM2qxSno6bXJ3o-FNf3guHc3mQ/dinh-6052.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dinh-6052.jpg</em></p>
+
+迎神队伍从万安庙出发前往万安亭。
+
+大祈福庙会是当地居民精神生活中具有重要意义的民间文化节庆活动，旨在缅怀先辈功德，同时保护并弘扬家乡优秀的传统文化价值。
+
+祭礼部分举行了多项重要仪式，包括上香、祭神、敲钟、宣读神谱、从万安庙迎神至万安亭，以及击鼓鸣锣宣布开会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFN6YQoPfAjBlA5T0Dp41Q9xSno6bXJ3o-FNf3guHc3mQ/dinh-9702.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dinh-9702.jpg</em></p>
+
+身着传统服饰的仪仗队伍、绚丽多彩的旗幡华盖以及震耳欲聋的锣鼓声，共同营造出庄严神圣、富有文化底蕴的氛围，吸引了众多当地群众和游客的关注。
+
+庄重的祭礼过后，庙会文体活动热闹展开，包括拔河、推棍、象棋、击鼓、斗鸡、乒乓球等独具特色的民间文化体育项目。这些活动不仅营造了欢乐祥和的节庆气氛，还增进了社区各阶层群众之间的团结与交流。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFn_urloadxufeAliOhmEZe/dinh.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dinh.jpg</em></p>
+
+亭院内举行祭神仪式。
+
+参加庙会的游客还可欣赏富有传统文化特色的文艺节目，并在25个“一乡一品”、农产品、特产及地域美食展位前参观、体验和选购，展位集中推介了越兴坊及周边地区的代表性产品。
+
+万安亭、庙庙会是越兴坊人民回顾历史传统、教育年轻一代饮水思源的重要契机，同时也有助于推介家乡风貌与当地人文形象。
+
+这也是保护和弘扬历史文化遗产价值与传统信仰习俗的重要活动，为增强社区凝聚力、丰富当地群众精神文化生活作出了积极贡献。
+
+標籤：万安亭庙会
+
+
+---
+### 中国-越南： 以艺术语言连接文化
+
+*2026-12-23 22:35｜新闻 - 广宁报纸*
+
+近日，在广宁市规划、会展宫举行的“广宁—广西：齐聚一堂—共放异彩”文艺演出，营造了热烈而洋溢着友好情谊的交流氛围，增进了两国两地之间的互动。
+
+近日，在广宁市规划、会展宫举行的“广宁—广西：齐聚一堂—共放异彩”文艺晚会，营造了热烈而洋溢着友好情谊的交流氛围，增进了两国两地之间的互动。
+
+广宁市人民委员会副主席武氏梅英表示，近年来，越南广宁与中国广西密切配合，在经贸、旅游、文化及人文交流等领域取得了务实的合作成效。在这一合作关系中，文化、艺术与旅游发挥着尤为重要的作用，是连接民心与民心的桥梁。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri/vt1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vt1.jpg</em></p>
+
+由音乐家德郑作曲、黎自明填越南语词、梁天宇填中文词的歌曲《友谊之河》，在歌手玉河、乔明的深情演绎以及小提琴独奏和舞蹈团的配合下，拉开了晚会的帷幕。
+
+通过民歌小调、曼妙舞姿、悠扬旋律以及绚丽的传统艺术色彩，两地人民有了更多机会增进对彼此国家、人民及文化价值的了解。正是这些相似之处，为广宁市与广西壮族自治区进一步拓展合作、发挥各自优势、共同创造新价值奠定了良好基础。
+
+此次演出汇聚了越南与广西庞大的演艺阵容，包括来自广宁市艺术剧院、越南国家歌舞剧院、河城杂技团的歌手与艺术家，以及约30至40名广西的艺术家、民间艺人、歌手、舞蹈演员和乐手。此外，还有约50名专业舞蹈及杂技演员、25名乐手、20名合唱团成员、20组少年儿童歌舞表演队伍以及20名时装模特共同参演。
+
+广宁艺术家带来了舞蹈《东北色彩》，生动刻画了平辽地区的山间晨曦与芦苇花海，以及山只族的节庆活动和推棍、拔河、足球等传统体育项目。歌曲《圣境》（杜和安作曲）展现了安子山云雾缭绕的奇幻意境。歌舞表演《海上定情》再现了下龙湾畔熙熙攘攘、充满活力的撒网捕鱼劳动场景。穿插其间的广西艺术家节目同样精彩纷呈：舞蹈《春江水》重现了春日采茶的优美画面，器乐合奏《火之舞》《马骨胡天歌弦乐》《天曲》则充分汲取了壮族民歌的艺术精髓。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAN4sY_UeyV3WX0mm2PINS/vt2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vt2.jpg</em></p>
+
+两国模特同台展示民族服饰。
+
+唢呐独奏《百鸟朝凤》（任同祥编曲、王福建配器）惟妙惟肖地模仿了百鸟齐鸣的动听乐章。串烧《你好，广宁市——广宁迈入新时代》将现代舞编排与高空吊环杂技巧妙融合。歌曲《广宁—广西友谊之歌》以宏大的合唱、舞蹈、儿童演出、彩旗鲜花以及璀璨的电子烟花将气氛推向高潮。
+
+这场文艺演出是一场文化色彩与艺术心灵的盛会，成为一座稳固的文化桥梁，助力两地友好合作关系不断向纵深发展。
+
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ/vt3.jpg.avif"></div><p align="center"><em>vt3.jpg</em></p>
+
+文艺演出在两国歌手共同唱响的《广宁—广西友谊之歌》中圆满落幕。
+
+越南国家歌舞剧院歌手郭梅诗表示：“这场演出对两国艺术家之间的文化艺术交流具有重要意义。通过这个舞台，我们每一位艺术家都能向中国朋友充分展示越南民族丰富多彩的文化底蕴，尤其是居住在广宁地区的各少数民族的独特风采。”
+
+標籤：中越文艺演出
+
+
+---
+### 广宁酒店入选“无烟典范酒店”榜单
+
+*2026-12-23 22:34｜新闻 - 广宁报纸*
+
+在全国37家入围2026年第二届“无烟典范酒店”评选及表彰名单的酒店中，广宁市有一家酒店入选，即广宁芒青酒店。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKQKJ26OWiGJoY7Xqe2KURRoMRU6idB56jpqJXZthFZuc9V81r3jV5k-dilhmRFwh3USIEG_gMDE4c2dLBFZg2MF/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+广宁市在每年11月23日和11月24日对部分名胜古迹、文化设施及博物馆实行免门票政策
+
+標籤：无烟典范酒店
 
 
 ---
@@ -127,174 +277,6 @@
 本届下龙国际帆船赛于12月16日至19日举行，由巡洲游艇码头与Seanata联合主办，共有来自7个国家和地区的11支船队、47名选手参赛。经过3天、9轮激烈角逐，各支船队在世界遗产海域展开精彩对决，为下龙市旅游业和海上体育活动增添了新的亮点。
 
 標籤：国际帆船赛
-
-
----
-### 广宁市鸿基教区为迎接一个平安、温馨的圣诞节做准备
-
-*2026-12-23 12:07｜新闻 - 广宁报纸*
-
-（本报讯）距离2026年圣诞节仅剩几天，连日来，广宁市鸿基教区约4500名教民正忙着装饰家园和教堂，为迎接一个平安、温馨的圣诞节做准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw%2F2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif&q=75"></div><p align="center"><em>2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg</em></p>
-
-下龙市鸿基教堂忙着装饰，为迎接圣诞节的到来做好准备。
-
-近日，鸿基教区的教民家庭纷纷开展清洁、装饰工作，以迎接圣诞节的到来。圣诞树是各家各户节日装饰的主要元素，为家中增添了欢乐、温馨的节日氛围。与此同时，鸿基教堂区域也正在加紧完成各项装饰布置，为即将举行的圣诞庆祝活动做好准备，确保整个教堂既庄严肃穆，又华丽庄重。今年圣诞节，鸿基教区计划动员社会力量筹集资金，向40多名残疾人、贫困学生和困难家庭赠送礼物，包括奖学金、轮椅和现金。这一务实活动有助于传递关爱与分享的精神，并向千家万户送上圣诞和新年的平安祝福。
-
-標籤：圣诞节
-
-
----
-### 广宁在2026年全国电子商务指数排名中位列第9位
-
-*2026-12-23 12:07｜新闻 - 广宁报纸*
-
-（本报讯）根据越南电子商务协会发布的《2026年越南电子商务指数报告》，广宁以14.5分位列全国34个省市第九位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9PrJ-xyXy1GGUVzqf4Msjd%2F221226a1.jpg.avif&q=75"></div><p align="center"><em>221226a1.jpg</em></p>
-
-鸿基坊磷蝶墨鱼丸经营户通过直播带货销售产品。
-
-这一结果反映了当地电子商务的应用水平，同时也表明其电子商务发展仍具有较大潜力。该指数主要从三个方面进行评估，包括企业与消费者之间的电子商务交易、企业间电子商务交易，以及人力资源和信息技术基础设施。为进一步提升排名，广宁需要继续加大对企业和个体经营户的支持力度，推动数字技术应用，拓展线上经营渠道，不断提升电子商务基础设施水平。在排行榜中，胡志明市以91.1分位居榜首，河内以87.5分紧随其后，位列第二。
-
-標籤：2026年全国电子商务
-
-
----
-### 让游客念念不忘的广宁美食
-
-*2026-12-22 17:51｜新闻 - 广宁报纸*
-
-（本报讯）越南广宁地貌多样，历史悠久，文化底蕴深厚，多民族聚居于此。海洋文化、矿工文化与当地各民族文化在此交融共生，孕育出独具特色的广宁饮食文化，也让当地餐桌呈现出丰富多样的风味。许多游客正是通过一道道地道美食，记住了广宁。
-
-许多游客初到广宁，总想品尝一下当地的特色墨鱼饼。如今，芒街、云屯、姑苏等地均有制作墨鱼饼，其中尤以下龙墨鱼饼最为驰名。
-
-无论是搭配糯米饭、越式蒸粉卷，还是佐酒小酌，墨鱼饼都别具风味。刚出锅的墨鱼饼金黄热腾，蘸上少许辣椒鱼露或辣椒酱，再配上一小撮香草，更是鲜香可口。如今在广宁，几乎家家户户办喜宴都少不了这道佳肴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4%2F1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif&q=75"></div><p align="center"><em>1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg</em></p>
-
-一桌极具先安风味的特色佳肴。
-
-在广宁，制作墨鱼饼的商户众多。原料墨鱼是否新鲜、墨鱼泥中拌入多少肥肉以增香添润，以及胡椒与各类调味料的配比是否得当，都直接决定了成品的品质。经过初炸、真空包装和冷冻保鲜后，墨鱼饼得以长途运输，不仅方便游客作为伴手礼馈赠亲友，也让这道下龙特色美食远销海外多国。
-
-广宁的另一种特色海产——沙虫，如今已远销世界多个国家。这种体态柔软的海产在广宁沿海多地均有分布，其中尤以观澜沙虫个头最为肥大、肉质最为鲜美。沙虫捕捞上岸后，先洗净泥沙，再将虫体由内向外翻转，置于炭火上以适中温度烘干。食用方法十分简便，只需入锅干炒或放入空气炸锅烘烤数分钟，口感便十分酥脆，无论是蘸辣椒酱还是直接品尝，都别具风味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXbav4v73_sOoedsNIngghXEPhJsMAPIk6ZNKG91215T%2F20251102.jpg.avif&q=75"></div><p align="center"><em>20251102.jpg</em></p>
-
-在广宁各乡、坊及特区举办的文化节上，展示和推介当地特色美食与农特产品，始终是不可或缺的重要环节。
-
-多年来，在广宁东部地区的传统宴席、春节家宴乃至先人忌日祭席上，总少不了一盘沙虫干。而鲜沙虫则可与假蒟叶同煮，或搭配苤蓝、青蒜快炒；烹饪方式虽不繁复，却能最大程度保留这一海洋馈赠浓郁本真的鲜美。
-
-如今，沙虫还被用于酿制鱼露。懂行的食客常说，哪家粉店熬制高汤时放上一小把广宁沙虫干，无论用这锅汤烹制河粉还是米线，汤头都格外清甜鲜美。
-
-在广宁各乡、坊及特区举办的文化节庆活动中，“宴席评比”始终是一项不可或缺的重要内容。当地民众不仅借此向八方游客推介家乡的特色佳肴，也让祖辈代代相传的精湛烹饪技艺得以保护与传承，进一步彰显这些传统美食的文化价值。
-
-標籤：美食
-
-
----
-### 2000名选手参加2026年茶古半程马拉松赛
-
-*2026-12-21 08:50｜新闻 - 广宁报纸*
-
-（本报讯）12月19日，以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛在越南 广宁市芒街一坊茶古国家旅游区沙尾边境宣传信息群举行，吸引了来自越南多个省市的2000名选手参赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZuxu_urpiyUBpaZs1gBDwb01j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMc-TQhRKQWV1rp8HVsecbDrHyHyJG7NkU3BmnVFm6HfHmWmOIfyuPyZe4fIri0XJv8%2F1797688452557-4367498472003052973-4367498472003052973-c18f900b889aee6a4e2a1f8784969ede.jpg.avif&q=75"></div><p align="center"><em>1797688452557-4367498472003052973-4367498472003052973-c18f900b889aee6a4e2a1f8784969ede.jpg</em></p>
-
-以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛吸引了来自越南多个省市的2000名选手参赛。
-
-本届赛事由芒街一坊人民委员会联合有关单位举办，设5公里、10公里和21.1公里三个比赛项目。茶古滨海赛道地势平坦，沿途自然风光优美，让选手们在比赛之余尽享海滨跑步的乐趣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZviUGH8n0VETsLpjQovIH-r1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMdVhOltEgNrr4L8TdFxR-hz59-BFexk3-amTUUkvvOq92U5AzPYAkAlQ5WePgeZfE4%2F1797688452587-4367498472003052973-4367498472003052973-a5b10a04a887fb9e5c7f1206610a7c46.jpg.avif&q=75"></div><p align="center"><em>1797688452587-4367498472003052973-4367498472003052973-a5b10a04a887fb9e5c7f1206610a7c46.jpg</em></p>
-
-选手们在茶古滨海赛道上参加5公里、10公里和21.1公里三个项目的角逐。赛事组织、现场助威和安全保障工作均得到周密安排。
-
-本届赛事旨在向市内外游客进一步推广芒街—茶古的风土人情和独特自然风光。经过4个多小时的赛事活动，组委会为各个项目、各年龄组的优胜选手颁发了奖项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZvmkcVVOU6yEKyBAcgKOSip1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMe_jBZy8jNDq-WJ5NGRe-O17BcGJc5ppHsQAxeEgC5GjAzu582wgkxbjdXbEBcLx-4%2F1797688452435-4367498472003052973-4367498472003052973-0e09c373c126363ebb7f7676be3a894a.jpg.avif&q=75"></div><p align="center"><em>1797688452435-4367498472003052973-4367498472003052973-0e09c373c126363ebb7f7676be3a894a.jpg</em></p>
-
-组委会为女子21.1公里项目的前三名选手颁奖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZu7O6jIAIJDzFqKdCJoLm_11j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMeJtDT86vF65ZJaRWw6K35JPd2l_GvxNflGIKV4ENxEQ9-NXZrSAQgB-IIsGEZ6hLY%2F1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg.avif&q=75"></div><p align="center"><em>1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg</em></p>
-
-组委会为21.1公里项目的前三名选手颁奖。
-
-本届赛事的成功举办，有助于推动跑步运动普及和群众体育发展，也丰富了当地的体育旅游活动和产品，进一步提升了茶古乃至整个芒街的旅游吸引力。
-
-標籤：马拉松
-
-
----
-### “广宁—广西：欢聚一堂 共绽光彩”文艺演出举行
-
-*2026-12-19 15:54｜新闻 - 广宁报纸*
-
-（本报讯）12月18日晚，以“广宁—广西：欢聚一堂 共绽光彩”为主题的2026年越南广宁与中国广西文艺演出在广宁市规划、展览与博览会宫举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWcn-gnFUWoWTNFNJ0pKR-cecTiu4mFV4_cgITw3Q_IDw%2F1d0a1223-11zon.jpg.avif&q=75"></div><p align="center"><em>1d0a1223-11zon.jpg</em></p>
-
-广宁市委委员、市人民委员会副主席武氏梅英出席活动。广宁市有关部门、地方、机关、学校和武装力量单位的代表以及众多观众一同观看了演出。中方出席活动的有广西艺术团团长何晓平，以及随团前来的艺术家、歌手和演员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbIq4jPUdekZ_2YW9NDPcTNecTiu4mFV4_cgITw3Q_IDw%2Fimg-6128-11zon.jpg.avif&q=75"></div><p align="center"><em>img-6128-11zon.jpg</em></p>
-
-广宁市委委员、市人民委员会副主席武氏梅英致欢迎辞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZa_H6a5yv2n_MSlyUwQkopbecTiu4mFV4_cgITw3Q_IDw%2Fimg-6098-11zon.jpg.avif&q=75"></div><p align="center"><em>img-6098-11zon.jpg</em></p>
-
-与会代表和众多观众观看演出。
-
-活动中，武氏梅英向来自中国广西壮族自治区的各位代表、艺术家和演员表示热烈欢迎。她表示，此次文艺演出是两地特色文化交相辉映、艺术家以艺会友、两地人民增进友谊的美好契机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbv5TNZC70I37RGxJtFLwVoecTiu4mFV4_cgITw3Q_IDw%2Fimg-6228-11zon.jpg.avif&q=75"></div><p align="center"><em>img-6228-11zon.jpg</em></p>
-
-广西艺术团表演舞蹈《春江水》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWK5lFiZLK37ImQAynmG_lDecTiu4mFV4_cgITw3Q_IDw%2F1d0a1282-11zon.jpg.avif&q=75"></div><p align="center"><em>1d0a1282-11zon.jpg</em></p>
-
-广西艺术团表演民族器乐合奏《火之舞》。
-
-演出将音乐、舞蹈与现代舞台技术相结合，通过精心编排的声乐、舞蹈和器乐节目，充分展现两地鲜明的文化特色。双方艺术家同台献艺，成为演出的一大亮点。《友谊之河》、独弦琴独奏、古筝合奏以及民族服饰展示等节目，生动展现了两地文化交融和人民之间的深厚情谊。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZZNGL89TAjZMumHmVhXszXuecTiu4mFV4_cgITw3Q_IDw%2Fimg-6172-11zon.jpg.avif&q=75"></div><p align="center"><em>img-6172-11zon.jpg</em></p>
-
-歌手郭梅诗演唱已故作曲家杜和安创作的歌曲《圣境》。
-
-此次演出是响应“2026—2027年越中旅游合作年”的活动之一，有助于加强两地文化艺术交流，巩固两地人民的友谊，增进相互了解，进一步拉近彼此的距离。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZYVNlRJBUpK7Xl2_oV5N_qSecTiu4mFV4_cgITw3Q_IDw%2Fimg-6215-11zon.jpg.avif&q=75"></div><p align="center"><em>img-6215-11zon.jpg</em></p>
-
-广宁市艺术剧院演员表演海上情歌歌舞节目。
-
-此次演出为展示广宁和广西独具特色的文化艺术、自然风光和人文风貌提供了契机，也为双方艺术家交流经验、共同创作和同台演出创造了条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c%2F1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif&q=75"></div><p align="center"><em>1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg</em></p>
-
-两地代表和艺术家共同高歌《广宁—广西友谊之歌》。
-
-此次演出也成为广宁2026年秋冬季旅游促消费活动的一大亮点，既有助于推广广宁旅游目的地形象，也为两地文化旅游合作和民间交流注入了新的活力。
-
-標籤：广西
-
-
----
-### 下龙国际帆船赛正式开幕
-
-*2026-12-19 09:24｜新闻 - 广宁报纸*
-
-（本报讯）12月17日上午，下龙国际帆船赛（Halong Sailing Festival 2026）在越南广宁市巡洲坊正式开赛，来自多个国家和地区的帆船齐聚世界遗产下龙湾水域，展开精彩角逐。
-
-Halong Sailing Festival 2026
-
-）在越南广宁市巡洲坊正式开赛，来自多个国家和地区的帆船齐聚世界遗产下龙湾水域，展开精彩角逐。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXU7cBCI6nuwEfD4Sxte2NT0x6MT3905NvZBv1EmV_rnD%2F25.jpg.avif&q=75"></div><p align="center"><em>25.jpg</em></p>
-
-12月18日上午，各支赛队准备在下龙湾赛道上展开角逐。
-
-本届赛事共有来自7个国家和地区的11支参赛队伍、47名运动员参加。国际参赛队伍的参与，使赛事呈现出不同经验与技能之间的多元较量。以“加速、突破、超越极限”为口号，本届赛事不仅为观众带来精彩的海上体育竞技，还将进一步宣传世界遗产下龙湾的秀美风光，打造特色旅游产品，逐步提升下龙在国际帆船运动版图中的地位。各赛段将于12月18日至19日继续举行。
-
-標籤：帆船
 
 
 ---
@@ -602,33 +584,87 @@ Halong Sailing Festival 2026
 
 
 ---
-### 越南广宁市芒街一坊拓展边境旅游空间
+### 2000名选手参加2026年茶古半程马拉松赛
 
-*2026-12-12 08:14｜新闻 - 广宁报纸*
+*2026-12-21 08:50｜新闻 - 广宁报纸*
 
-（本报讯）依托区位和旅游资源优势，芒街一坊正统筹推进多项举措，进一步挖掘边境旅游潜力。
+（本报讯）12月19日，以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛在越南 广宁市芒街一坊茶古国家旅游区沙尾边境宣传信息群举行，吸引了来自越南多个省市的2000名选手参赛。
 
-芒街一坊区位优势突出，经芒街国际口岸和北仑河一桥、二桥可直达中国广西省东兴市。当地拥有7个市场和商贸中心、4家口岸免税店、132家住宿接待单位和15家旅行社。辖区内有15处旅游景点，包括茶古海滩、沙尾角、茶古红树林、茶古亭、南寿寺、芒街教堂和卡龙河沿岸风景区等。这些条件为开发串联城区、口岸和滨海地区的旅游线路创造了有利条件。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZuxu_urpiyUBpaZs1gBDwb01j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMc-TQhRKQWV1rp8HVsecbDrHyHyJG7NkU3BmnVFm6HfHmWmOIfyuPyZe4fIri0XJv8/1797688452557-4367498472003052973-4367498472003052973-c18f900b889aee6a4e2a1f8784969ede.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797688452557-4367498472003052973-4367498472003052973-c18f900b889aee6a4e2a1f8784969ede.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXa9VQSD9hh5ac74fpvGaYarV-oBrvb0cPZ0y6G-lZ_dKJJ_vyhERWDpwBnh4A4Bo1A%2Fimg20261029153747-1-11zon.jpg.avif&q=75"></div><p align="center"><em>img20261029153747-1-11zon.jpg</em></p>
+以“迈步祖国最北端”为主题的2026年茶古半程马拉松赛吸引了来自越南多个省市的2000名选手参赛。
 
-中国游客经芒街国际口岸北仑河二桥通道入境越南。
+本届赛事由芒街一坊人民委员会联合有关单位举办，设5公里、10公里和21.1公里三个比赛项目。茶古滨海赛道地势平坦，沿途自然风光优美，让选手们在比赛之余尽享海滨跑步的乐趣。
 
-芒街一坊人民委员会将边境旅游和滨海旅游作为两大发展重点，持续深化跨境旅游合作，不断丰富旅游产品。当地依托芒街国际口岸，积极加强与国际旅行社的合作，定期联合组织旅游线路考察活动（Famtrip），大力推广“芒街一坊—东兴”旅游线路。针对一日游游客，当地重点开发边境风光游、宗教与民俗文化体验、市场及免税店购物、越中美食品鉴等特色旅游产品。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZviUGH8n0VETsLpjQovIH-r1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMdVhOltEgNrr4L8TdFxR-hz59-BFexk3-amTUUkvvOq92U5AzPYAkAlQ5WePgeZfE4/1797688452587-4367498472003052973-4367498472003052973-a5b10a04a887fb9e5c7f1206610a7c46.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797688452587-4367498472003052973-4367498472003052973-a5b10a04a887fb9e5c7f1206610a7c46.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTvi95mqY6HfxbMwWVO7tRDS5OWE01CAEcMKs7nq1Rr_svVGB0e_z70unbhRqxKjQeLm6satTifyzJtxd9dny1nnxA6RbiiBCMsKP9ybeN-caF3gTvpPZq8RfCBlAuiYIABpv00iRqklkJ2aC5qUCvN5xOK7iYVXj9yAhPDdD8gP%2F1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg.avif&q=75"></div><p align="center"><em>1796375567534-7523521471170002645-7523521471170002645-067a311076ac6a262a3fe9e892d08c27-1-11zon.jpg</em></p>
+选手们在茶古滨海赛道上参加5公里、10公里和21.1公里三个项目的角逐。赛事组织、现场助威和安全保障工作均得到周密安排。
 
-游客参观芒街一坊沙尾边境宣传展示区。
+本届赛事旨在向市内外游客进一步推广芒街—茶古的风土人情和独特自然风光。经过4个多小时的赛事活动，组委会为各个项目、各年龄组的优胜选手颁发了奖项。
 
-近日，芒街一坊人民委员会出台了《茶古片区发展规划（至2030年、展望2045年）》，提出将遗产经济发展、夜间旅游产品开发与当地夜间经济发展有机结合。根据计划，当地将在茶古和长尾两个街区重点试行夜间经营模式，营业时间为每日18时至次日6时。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZvmkcVVOU6yEKyBAcgKOSip1j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMe_jBZy8jNDq-WJ5NGRe-O17BcGJc5ppHsQAxeEgC5GjAzu582wgkxbjdXbEBcLx-4/1797688452435-4367498472003052973-4367498472003052973-0e09c373c126363ebb7f7676be3a894a.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797688452435-4367498472003052973-4367498472003052973-0e09c373c126363ebb7f7676be3a894a.jpg</em></p>
 
-为提升夜间旅游吸引力，芒街一坊正优化步行街、海鲜美食街和“一乡一品”（OCOP）产品展示与销售区的布局，并在这些街区组织街头艺术表演。同时，当地积极鼓励企业投资将住宿设施提升至五星级标准，吸引知名时尚和体育品牌入驻茶古地区开设门店，并大力发展高端海上娱乐服务。
+组委会为女子21.1公里项目的前三名选手颁奖。
 
-当地还依托“探访祖国边陲文化遗产”旅游线路，深入挖掘和弘扬本土文化价值。该线路串联茶古亭、茶古教堂和沙尾边境宣传展示区，游客还可通过拉网、织网、钓鱿鱼等活动，亲身体验渔村生活。此外，当地持续举办“阔步祖国边陲”马拉松赛和大型沙滩体育赛事，这些活动也成为吸引国内外游客的重要亮点。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWd6hMGW49JJA272uJBCQZu7O6jIAIJDzFqKdCJoLm_11j1X9-50-GJGYGTtLjRTJ3ENKMgOkMcLZraQ1eU7lMeJtDT86vF65ZJaRWw6K35JPd2l_GvxNflGIKV4ENxEQ9-NXZrSAQgB-IIsGEZ6hLY/1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797688452451-4367498472003052973-4367498472003052973-1b4d53ff95d837de88f4e27e3603843f.jpg</em></p>
 
-今年以来，芒街一坊已接待游客超过400万人次，旅游服务收入超过11.6万亿越南盾。下一步，当地将继续完善基础设施，提升服务质量，进一步巩固其作为越南东北边陲集口岸旅游、滨海旅游和夜间消费于一体的旅游目的地地位，为游客营造文明、安全的旅游环境。
+组委会为21.1公里项目的前三名选手颁奖。
 
-標籤：芒街
+本届赛事的成功举办，有助于推动跑步运动普及和群众体育发展，也丰富了当地的体育旅游活动和产品，进一步提升了茶古乃至整个芒街的旅游吸引力。
+
+標籤：马拉松
+
+
+---
+### “广宁—广西：欢聚一堂 共绽光彩”文艺演出举行
+
+*2026-12-19 15:54｜新闻 - 广宁报纸*
+
+（本报讯）12月18日晚，以“广宁—广西：欢聚一堂 共绽光彩”为主题的2026年越南广宁与中国广西文艺演出在广宁市规划、展览与博览会宫举行。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWcn-gnFUWoWTNFNJ0pKR-cecTiu4mFV4_cgITw3Q_IDw/1d0a1223-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1d0a1223-11zon.jpg</em></p>
+
+广宁市委委员、市人民委员会副主席武氏梅英出席活动。广宁市有关部门、地方、机关、学校和武装力量单位的代表以及众多观众一同观看了演出。中方出席活动的有广西艺术团团长何晓平，以及随团前来的艺术家、歌手和演员。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbIq4jPUdekZ_2YW9NDPcTNecTiu4mFV4_cgITw3Q_IDw/img-6128-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-6128-11zon.jpg</em></p>
+
+广宁市委委员、市人民委员会副主席武氏梅英致欢迎辞。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZa_H6a5yv2n_MSlyUwQkopbecTiu4mFV4_cgITw3Q_IDw/img-6098-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-6098-11zon.jpg</em></p>
+
+与会代表和众多观众观看演出。
+
+活动中，武氏梅英向来自中国广西壮族自治区的各位代表、艺术家和演员表示热烈欢迎。她表示，此次文艺演出是两地特色文化交相辉映、艺术家以艺会友、两地人民增进友谊的美好契机。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZbv5TNZC70I37RGxJtFLwVoecTiu4mFV4_cgITw3Q_IDw/img-6228-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-6228-11zon.jpg</em></p>
+
+广西艺术团表演舞蹈《春江水》。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWK5lFiZLK37ImQAynmG_lDecTiu4mFV4_cgITw3Q_IDw/1d0a1282-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1d0a1282-11zon.jpg</em></p>
+
+广西艺术团表演民族器乐合奏《火之舞》。
+
+演出将音乐、舞蹈与现代舞台技术相结合，通过精心编排的声乐、舞蹈和器乐节目，充分展现两地鲜明的文化特色。双方艺术家同台献艺，成为演出的一大亮点。《友谊之河》、独弦琴独奏、古筝合奏以及民族服饰展示等节目，生动展现了两地文化交融和人民之间的深厚情谊。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZZNGL89TAjZMumHmVhXszXuecTiu4mFV4_cgITw3Q_IDw/img-6172-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-6172-11zon.jpg</em></p>
+
+歌手郭梅诗演唱已故作曲家杜和安创作的歌曲《圣境》。
+
+此次演出是响应“2026—2027年越中旅游合作年”的活动之一，有助于加强两地文化艺术交流，巩固两地人民的友谊，增进相互了解，进一步拉近彼此的距离。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXckSxXNk_9F45gcL2iygiZYVNlRJBUpK7Xl2_oV5N_qSecTiu4mFV4_cgITw3Q_IDw/img-6215-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-6215-11zon.jpg</em></p>
+
+广宁市艺术剧院演员表演海上情歌歌舞节目。
+
+此次演出为展示广宁和广西独具特色的文化艺术、自然风光和人文风貌提供了契机，也为双方艺术家交流经验、共同创作和同台演出创造了条件。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg</em></p>
+
+两地代表和艺术家共同高歌《广宁—广西友谊之歌》。
+
+此次演出也成为广宁2026年秋冬季旅游促消费活动的一大亮点，既有助于推广广宁旅游目的地形象，也为两地文化旅游合作和民间交流注入了新的活力。
+
+標籤：广西
 
 
 ---
@@ -677,30 +713,6 @@ Halong Sailing Festival 2026
 两地艺术家将借此机会欢聚一堂、交流互鉴，展示各具特色、丰富多彩的文化艺术风貌。此次活动将进一步增进两地民众之间的相互了解和友谊，拓展文化、艺术和旅游领域的合作。广宁也将借此机会展示当地丰富的文化和自然遗产、独特的山海风光及旅游发展潜力，推介特色旅游产品，让更多中国民众和游客了解广宁。
 
 標籤：广宁—广西
-
-
----
-### 推进芒街—东兴智慧口岸建设
-
-*2026-12-10 10:57｜新闻 - 广宁报纸*
-
-（本报讯）近日，越中海关第十二次“两国四方”会谈在中国广西钦州市举行。中国南宁海关与越南第六、第八和第十六区域海关就多项重要议题达成共识，重点推进芒街—东兴、友谊—友谊关两对口岸的智慧口岸建设，并研究将这一模式推广至茶岭—龙邦口岸。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRQdHajk88JMG3dd34S3ikHbPGwFO-eHFwx3IlPBZjhDEyvaJdWS9TSfeM0ZZjM8hA%2F261203-144150-11zon.jpg.avif&q=75"></div><p align="center"><em>261203-144150-11zon.jpg</em></p>
-
-越中海关第十二次“两国四方”会谈现场。
-
-为适应进出口货运量持续增长的需要，各方同意加强协作，推进海关监管方式现代化，提升口岸通关能力，保障边境安全。各方将重点推进芒街—东兴、友谊—友谊关两对国际口岸的智慧口岸建设，同时研究在茶岭—龙邦口岸推广这一模式的可行性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRQdHajk88JMG3dd34S3ikGeeuYywIzknOVtTXT-zSUdFbLkUlqJWtnwglOm5CXwFA%2F261203-861-11zon.jpg.avif&q=75"></div><p align="center"><em>261203-861-11zon.jpg</em></p>
-
-南宁海关和越南第十六、第八、第六区域海关负责人在会谈期间签署合作纪要。
-
-在推进贸易便利化的同时，各方同意继续定期交换信息，按季度开展信息交流，并协同实施“湄公河之龙”行动，重点打击陆地边境和海上的走私、非法运输毒品和违禁品以及货物原产地欺诈等违法活动。
-
-会谈结束后，越南第八区域海关将继续与南宁海关协调落实各项共识，重点推进芒街—东兴智慧口岸建设合作，进一步提升监管效能，为货物进出口提供便利，更好发挥芒街口岸在越中贸易往来中的纽带作用。
-
-標籤：合作
 
 
 ---

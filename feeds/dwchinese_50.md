@@ -62,6 +62,50 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 
 ---
+### 兩家日企遭罰 中國商務部稱其非法出口鎵
+
+*2026-12-23 14:47｜德才*
+
+中國商務部表示，對兩家日本企業作出處罰，原因是兩家企業在未經允許的情況下出口關鍵礦產鎵。商務部稱，此次處罰針對個別企業，不會影響中日貿易關係。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71366774_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為鎵晶體</em></p>
+
+中國商務部稱，兩家日企」非法出口鎵「 圖片來源： Hendrik Schmidt/dpa/picture alliance
+
+（德國之聲中文網）中國商務部在周三（12月23日）的一份聲明中表示，兩家企業——信越（長汀）科技有限公司和贛州三德稀土產業有限公司，規避中國的出口管制措施，大量出口鎵。中國商務部稱，今年6月和7月進行了相應的調查。
+
+中國商務部表示，已勒令兩家企業停止非法活動。其非法所得被沒收，信越（長汀）被處以4.45億元人民幣的罰款，贛州三德被處以7355萬元罰款。
+
+中國商務部稱，相關案件僅針對個別違法違規企業，不影響中日正常經貿往來，誠信守法的外資企業完全無需擔心。
+
+日本經濟產業省表示，獲悉此事，將密切關注事態發展，與相關企業保持溝通以應對此事。
+
+信越（長汀）的母公司日本信越化學工業公司表示，正在研究中方發出的通知。
+
+贛州三德稀土工業有限公司在接受路透社電話採訪時表示，不能發表評論。
+
+據中國企業資料庫企查查，贛州三德是日本礦產企業三德公司控股67%的子公司。
+
+中國控制著鎵的供應。 鎵是一種戰略礦產 ，可用於智慧型手機、汽車、光伏板以及軍事設備中的晶片，也可作為添加劑用於稀土磁體。
+
+2023年，北京開始對鎵實施出口管制 。
+
+日本首相高市早苗2025年11月「台灣有事」言論後， 中國受到出口管制的礦產對日輸出量銳減 。
+
+今年1月，北京禁止向日本出口「有助於提升日本軍事實力」的民用和軍用「兩用物項」。
+
+2月和6月，中國商務部先後將40家日本實體列入出口管制管控名單，稱相關實體「參與提升日本軍事實力」。當時，中國商務部發言人表示，中方措施僅針對少數日本實體，相關措施僅針對兩用物項，不影響中日正常經貿往來，誠信守法的日本實體完全無需擔心。
+
+更多閱讀：相隔十年 中國再度利用稀土「卡日本脖子」
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。
+
+
+---
 ### 法國攝影師吉爾布的照片獲UNICEF德國分會年度大獎：10歲烏克蘭男孩羅曼身披燒傷疤痕，目光堅定
 
 *2026-12-23 12:29｜德正*
@@ -812,7 +856,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《新蘇黎世報》評論指出，技術官僚曾是中國經濟快速發展的重要推手，但習近平曠日持久的政治清洗運動，卻令黨政官員膽戰心驚，已大都不敢作為。這對疲軟的國民經濟來說，無疑是一針毒劑。《商報》評論稱，一些西方企業高管對中國經濟模式贊不絕口之際，中國企業家們卻怨聲載道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80034136_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
 
 德語媒體：政治清洗癱瘓了中國經濟 圖片來源： Ng Han Guan/AP Photo/picture alliance
 
@@ -826,7 +870,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 馬興瑞和陳吉寧都是由24人組成的中共中央政治局的成員。去年一月和十月， 習近平 就已經罷免了另外兩名政治局委員。政治局出現四個空缺的情形，此前只有在1976年文革末期的動蕩時期出現過。這也說明了當前政治氣氛的緊張程度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70905002_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
 
 新蘇黎世報：政治局中出現四個空缺的情況文革後從未有過。 圖片來源： Yue YueweiXinhua//picture alliance
 
@@ -848,7 +892,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這種說法本身並沒有錯， 中國 按照計畫打造關鍵產業的能力確實令人贊嘆。然而，這一模式也暴露出了其嚴重的弊端。僅汽車行業，目前就有上百家企業在相互競爭。殘酷無情的價格戰不僅吞噬了利潤，也將嚴重的過剩產能推向了世界市場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236377_605.jpg&q=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236377_605.jpg&q=1"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
 
 商報：中國企業家只能想方設法進入利潤更多的市場 圖片來源： DW
 
@@ -1392,7 +1436,7 @@ Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
 英偉達CEO黃仁勳在年終信函裡向員工表達歉意，承諾將努力成為一名更好的領導者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196075_605.jpg&q=75"></div><p align="center"><em>黃仁勳特寫</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196075_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳特寫</em></p>
 
 黃仁勳：努力成為一名更好的領導者 圖片來源： Ryoichiro Kida/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -1778,7 +1822,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 知名藝術家艾未未在中國曾被秘密拘押81天。但在德國電視一台一檔時政脫口秀節目中，他表示，自己希望回到中國生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F66843606_605.jpg&q=75"></div><p align="center"><em>艾未未</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/66843606_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>艾未未</em></p>
 
 （資料圖片）艾未未：「是的，我想念中國，即使我在那裡受到如此糟糕的對待。」 圖片來源： :Justin Ng/Avalon/Photoshot/picture alliance / Photoshot
 
@@ -1932,7 +1976,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 上海報業旗下的澎湃新聞12月11日發布題為《追蹤瀕死病豬宰銷產業鏈》的調查報導和影片，揭露哈爾濱豬販收購的病豬在官方認定的屠宰企業拿到「合格證」後被做成加工肉類流向市場。哈爾濱市稱連夜開展調查，但上述報導和影片在平台上下架。江蘇《新華日報》15日就監管問題提出"四問"的文章發表後，也在網上被刪除。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F16596502_605.jpg&q=75"></div><p align="center"><em>豬肉和砍刀</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/16596502_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>豬肉和砍刀</em></p>
 
 中國的食安問題屢屢靠媒體曝光 圖片來源： picture-alliance/dpa
 
@@ -1940,7 +1984,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 12月12日，哈爾濱市聯合調查組發布情況通報稱，已針對相關報導成立聯合調查組，連夜開展調查並控制了相關責任人，查封了有關現場，案件正在深入調查中。截至12月17日，哈爾濱官方尚未公佈最終流向名單。哈爾濱福潤食品今年3月被當地列為農業產業化重點龍頭企業。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50444267_605.jpg&q=75"></div><p align="center"><em>豬肉攤</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/50444267_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>豬肉攤</em></p>
 
 消費者能否吃上「放心肉」 圖片來源： picture-alliance/AP Photo/F. Ting
 
@@ -1974,7 +2018,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73594974_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -1988,7 +2032,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79933740_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -2026,7 +2070,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 *2026-12-13 07:55｜德才*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76919021_605.jpg&q=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76919021_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
 
 知情人士稱，DeepSeek在IPO中尋求約2500億美元估值，接近10月融資時的三倍。 資料圖片 圖片來源： CFOTO/IMAGO
 
@@ -2070,7 +2114,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 美國科技巨頭英偉達表示，計畫將保留提供給海外的部分AI系統的所有權，以便追蹤誰在使用這些系統。美國國會議員則表示，必須先查清該公司先進晶片如何已經被轉運到中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80148184_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
 
 黃仁勳：英偉達將保留供應海外的部分系統的所有權 圖片來源： Mark Schiefelbein/AP Photo/dpa/picture alliance
 
@@ -2116,7 +2160,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 中國投入巨資發展人工智慧，但回報不足，同時需要防範可能來自美國的衝擊。北京方面推行的「低成本」人工智慧戰略，能否經受住這兩重考驗？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568114_605.jpg&q=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568114_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
 
 儘管股市遭遇重挫，中國仍持續大量注資人工智慧領域 圖片來源： Long Wei/Utuku/Feature China/Avalon/Photoshot/picture alliance
 
@@ -2136,7 +2180,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 9月，中國工業和訊息化部設定了目標，計畫到2030年將AI算力提升至現有水準的四倍以上。與此同時，騰訊和阿里巴巴等中國科技巨頭也在繼續投入數十億美元，用於建設新的數據中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77473765_605.jpg&q=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77473765_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
 
 據 SemiAnalysis 統計，中國擁有超過一千座數據中心 圖片來源： CFOTO/picture alliance
 
@@ -2162,7 +2206,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 與美國同行一樣，中國的AI企業也面臨著盈利難題。它們中的大多數以「開放權重」（open weights）的形式發布模型，允許任何人免費下載並運行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79709489_605.jpg&q=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79709489_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
 
 根據中國網路络訊息中心的數據，中國約有7億人——相當於美國人口的兩倍——使用人工智慧 圖片來源： CFOTO/picture alliance
 
@@ -2200,7 +2244,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正在行動起來，開發本國資源的同時，也尋求與國外建立合作夥伴關係。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73142834_605.jpg&q=75"></div><p align="center"><em>黑土礦產和器械</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73142834_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黑土礦產和器械</em></p>
 
 中國的一處稀土礦。目前中國主導稀土產業 圖片來源： Xinhua/imago images
 
@@ -2264,7 +2308,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2278,7 +2322,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2312,7 +2356,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70936866_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2346,7 +2390,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2505,103 +2549,3 @@ Stephen表示，跨國公司或許能夠安排員工在海外工作，但規模�
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 DW中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖文與影音報導。
-
-
----
-### 給記憶打包歸檔：「白紙運動」紀錄片導演周子傑的創傷日記
-
-*2026-12-11 09:53｜周昱君*
-
-90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
-
-2022年11月27日「白紙運動」期間，當時在美國加州讀書的中國紀錄片工作者周子傑，在校門口拍下了海外華人的抗議。（畫面提供：周子傑） 圖片來源： Zhou Zijie
-
-（德國之聲中文網）2025年8月21日，中國青年導演周子傑在四川成都的租屋處，響起了敲門聲。惡夢從此開始——十多個「國保」一個接一個闖入；手機、電腦、硬碟等各種設備被拿走，護照被扣，人也被帶去盤問，做了三天筆錄。此後三不五時，國保就會來電威脅或查問，周子傑開始偷偷錄下這些通話。
-
-「你『白紙』那個影片在幾個硬盤裡放了？」資深的國保「李哥」在一通電話裡問道。他罵周子傑「漢奸」，並且語帶威嚇：「你做的這種事情……只要是旁觀者看，就是反動的事情，懂了吧？」
-
-周子傑做的事情，是在自己學校門口拍下了海外華人的「 白紙運動 」現場。2022年他在美國加州學電影，聽聞抗議消息，單純想著要去紀錄。那之後的兩年，他持續拍攝曾參與「白紙」的留學生王涵，但並沒有打算以這場運動本身為主題。畢業回國後，他低調剪片，一年多無事發生，直到他跟少數同行分享，卻遭舉報。
-
-結果，周子傑拍攝王涵的故事還沒有完成，反而先在今年「白紙運動」滿四週年之際，發表紀錄片 《對不起我錄音了》 ，揭露自己與國保如何打交道。
-
-所謂的「國保」，是負責「維穩」，或者說負責中國國內「政治安全保衛」的警察。周子傑在紀錄片中，把他們稱作「國王的秘密使者」。
-
-「這是一部政治驚悚片。」周子傑告訴DW。
-
-面對國保，他故作鎮定、假作輕鬆。他感覺自己在公權力面前「手無縛雞之力」，但有一次他單獨約了最年輕的那位國保到咖啡廳，聊起彼此的成長過程，表面上竟是相談甚歡。
-
-「我有一種幻覺，好像就在那兩個小時以內，咖啡廳的我們倆好像就真的變成了朋友。但是離開那個咖啡廳，過幾天他又開始檢查我在哪兒、在做什麼，他又變回了一個體制內的警官人員。」
-
-從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
-
-2025年，周子傑遭紀錄片同行舉報曾拍攝「白紙」等敏感政治議題。大約一年的時間，他的行蹤處於國保監控，國保叫他一起吃飯，也不能不去。（畫面提供：周子傑） 圖片來源： Zhou Zijie
-
-案件之初、在周子傑還不知道自己會不會進監獄的時候，他感覺自己有很嚴重的斯德哥爾摩症候群，希望成為國保的「朋友」。
-
-「我期待他給我的量刑要少一點……因為其實這種口袋罪，尋釁滋事罪，有多麼嚴重就是他們一句話的事情。」
-
-跟年輕國保單獨喝咖啡，卻是在結案之後。周子傑表示，他的目的是儘可能瞭解對方的成長軌跡：「為什麼我們年紀差不多，就算你加入了體制內，你還是覺得你做的這個工作是無比正確的？」
-
-在咖啡廳裡，這位年輕國保向周子傑傾吐職場辛酸，例如中國官場的應酬文化，讓「一喝就要吐」的他再怎麼不喜歡喝酒，還是得喝；但同時，他言談卻也表露出與中國政府一致的世界觀：「（白紙）就跟你看那『 八九六四 』一樣，好多人其實就是被搧風點火煽起去的。」
-
-儘管兩人的觀念迥異，周子傑卻說，「我超級能理解他」。國保可以說是一份「很難說不」的工作：首先考取並不容易，而一旦進去了，就會獲得身邊的人欣羨的眼光，擁有不同於中國一般人的高收入和保障。
-
-除此之外，接受官方灌輸的價值體系，「其實是輕鬆的吧，可以幫助他去抵抗那麼高壓的工作，所有的答案，比如香港、新疆都視為什麼『暴徒』，那幾乎你就不用再去思考背後的原因了」。在周子傑看來，這位國保已經失去了「作為公民的生活想像力」。
-
-公開發表《對不起我錄音了》不久，已離開中國的周子傑寫了一封信給這位年輕國保，發在社群平台，隔著一片大洋問對方，「 當國保真的快樂嗎？ 」
-
-「我會不會同情他？我覺得不會。」周子傑說。
-
-「你有什麼樣的意識形態，對你來說肯定是對你自己最有利的意識形態……你選擇的，肯定對你來說是正確的。但對我來說，我選擇不願意生活在那種情況下，不願意埋藏這個創傷。」
-
-結案那天的場景還歷歷在目。從那時起，周子傑就確定自己不想再留在中國。
-
-「他們（國保）要灌我喝醉，然後我狂吐，吐完了以後，我也沒辦法回我自己住的家。我住的家已經退回給房東了，因為我在那邊，我睡不著覺，天天做惡夢。然後我就坐在已經進不去的公寓一樓外面大門的地上，剛吐完，頭暈目眩。我覺得，就真的不想生活在這個地方了。」
-
-2026年6月，已經取回護照的周子傑發現自己並沒有受到邊控（邊境控制），於是設法抵達美國，開始移民的新生活。離開中國之前，他把從小到大跟家人朋友的照片和自己的日記，全部掃瞄成電子檔，「儘可能把多一點的記憶給帶走，因為也不知道下次回去是什麼時候了」。
-
-《對不起我錄音了》這部片對周子傑而言，既是療癒自己的創傷，也是「給大家的記憶提供一個版本」，希望起到「材料歸檔」的作用。他想讓以後的人在搜尋「白紙運動」時，看到的不只有「共產黨下台」這樣口號式的訴求，還能看到學生曾有過的切身感受，以及一個影像工作者是如何因紀錄「白紙」，而被國保威脅。
-
-因拍攝「白紙」而入獄者，早有前例。網名Plato的中國紀錄片導演 陳品霖 在「白紙」一週年的時候發表 《烏魯木齊中路》 ，幾天後就被抓走，最後在2025年被 以「尋釁滋事罪」判刑3年半 。
-
-有陳品霖的前車之鑑，周子傑卻沒有停下來、還是繼續剪輯，「是有些僥倖心理」。周子傑「潤」美後決定公開發表《對不起我錄音了》，如今看待陳品霖，也會有「倖存者的愧疚感，我現在還能夠正常的呼吸，有陽光、相對自由的生活」。
-
-雖然身在海外，周子傑要發影片前還是不忘謹慎，避免自己因官方施壓，而被迫刪除下架影片。他事先洽談了許多自媒體與海外異議人士，跟他們聯合發佈，包含「李老師不是你老師」。曾參與「白紙」的夏巢川等人，也轉發此片。
-
-這部片也在紐約的中國獨立電影節（IndieChina Film Festival）播映。去年首次舉辦時，這個影展 遭中國政府打壓 ，被迫取消；今年雖然仍受到外部干擾，但後來頂住了壓力成功閉幕。
-
-該電影節策展人、紀錄片工作者朱日坤向DW表示，周子傑的片子讓他很受感動：「我們總會擔心，中國沒有人繼續做紀錄當下激烈的社會運動的電影作品，事實上應該是，這樣的作品還是會不斷出現的。」
-
-有的「白紙」親歷者則想起了過去的自己。周子傑片中放入了網友拍攝的成都抗議現場，其中一段畫面的原始拍攝者Jackey（化名），因為看到這部片，而主動與周子傑聯繫。
-
-Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時我感覺自己站在一個歷史的節點、一個漩渦，然後我被捲進去了，但之後我的生活可能又趨於平淡了。」
-
-「我覺得我可以反覆去咀嚼那個時候的自己……那個時候，我的信念很單一，就一個執念，就是我一定要去參加，我一定要去發聲。」後來，Jackey到海外求學，「白紙」當下曾有的熱血沸騰已經消退，中國的前景也不容他樂觀看待，但他說，還是希望華人社群，能夠記得「白紙」。
-
-《對不起我錄音了》帶來的迴響規模，是周子傑沒有預料到的。很久沒聯繫的同學和以前的同事紛紛來問他情況；重慶老家的警方也注意到這部片，找上了他的父母。
-
-「感恩節那天吧，晚上的時候突然就接到我爸的電話，讓我馬上接電話，三、四個電話我都沒看到，看他非常非常著急。打過去，我感覺我爸說話的語氣不太正常……感覺他旁邊應該是站了很多人。」
-
-為了讓爸媽能從警局脫身，周子傑答應把紀錄片從自己的X平台帳號撤下，並退出了一些映後講座活動。「被喝茶」這件事，帶給他父母很大的壓力；因為他的讓步，家人暫時沒有受到進一步的施壓，「但是我不知道那個最終的處罰，可能他們（警方）討論出結果了以後，是否還有第二輪、第三輪，我就不知道了」。
-
-周子傑自認不是政治運動者，但政治卻又「如此粗暴、如此簡單」地影響他的生活，「好像染上了鼻炎……鼻炎就會一直陪伴著你，只是空氣好的時候你鼻炎就減輕一點」。
-
-回想起「白紙」，周子傑把它形容為「幻覺一般的希望之火，這個火本身就是一個幻象，幻象被吹滅了以後，情況越變越糟」。
-
-「我也不希望呼籲更多的人走上街頭，因為在中國目前，走上街頭的代價非常非常大……但是如果你做好了這個代價的準備，或者做好了安全的措施，我當然希望大家能夠勇敢說出自己真正的聲音。如果沒有做好這個準備，它背後的代價，我這裡也算是一個案例。」
-
-周子傑原先用來發佈紀錄片的社群帳號，已宣佈不會再常態經營。他還說，他並不願意「心情一直停留在白紙」，不願意成為民運界的政治明星，更不願人生從此只圍繞著「反共」這件事。
-
-「現在就是給記憶打一個包，然後move on（往前走）。」
-
-如今的周子傑，正朝著成為廚師而努力，紀錄片退居為愛好。儘管因「白紙」而起的 「政治抑鬱」 或許永遠不會治好，但他還是希望每天好好生活，好好跟身邊的人相處。「我反而希望我的廚藝好一點，能給身邊的朋友帶來更多切切實實的愛吧，」他說。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文與影音報導。

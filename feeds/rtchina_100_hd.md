@@ -1502,69 +1502,11 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 
 ---
-### 威胁全世界？乌克兰与加拿大的核项目
-
-*2026-12-18 12:00*
-
-作为与加拿大共同开展的一项倡议的一部分，乌克兰已经着手筹建一座核燃料生产工厂。基辅是否可能通过与渥太华的合作获得核武器？俄罗斯和国际社会又将如何作出反应？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23ffdbde1ddc54e60dbd67.png&q=75"></div><p align="center"><em>威胁全世界？乌克兰与加拿大的核项目</em></p>
-
-乌克兰能源部长杰尼斯·什梅加尔宣布，基辅已经开始筹建一座核燃料生产工厂。什梅加尔在与世界银行常务副行长安娜·比耶尔德共同出席活动时表示，铀精矿的浓缩加工将由加拿大卡梅科公司在加拿大境内完成。
-
-什梅加尔声称，乌克兰拥有欧洲大陆最大的铀储量，在全球排名第五。他指出：“我们正在继续推动核能战略朝着垂直一体化的方向发展。”
-
-作为该项目的一部分，铀矿运营企业与负责运营乌克兰核电站的国有企业乌克兰国家核能发电公司已经进行了整合。
-
-根据公布的方案，乌克兰计划自主开采铀矿、生产铀精矿及成品核燃料，同时在个别技术环节引入国际合作伙伴。
-
-此前，德国哈迪斯资源公司已经与乌克兰签署了一份有关在乌克兰境内联合开采铀矿的意向书。双方希望引入投资和现代技术，扩大开采规模，并将乌克兰纳入欧洲核燃料供应链。值得指出的是，根据欧盟理事会在战争爆发前的一项评估，乌克兰拥有约占全球总量2%的铀储量。
-
-早在2025年12月，俄罗斯辐射、化学和生物防护部队司令阿列克谢·尔季谢夫就曾警告基辅制造所谓“脏弹”的风险。
-
-据尔季谢夫称，乌克兰总统办公室前主任安德烈·叶尔马克曾亲自监督在未通知国际原子能机构的情况下，将乏核燃料运入乌克兰的工作。据俄罗斯新闻社报道，相关运输路线经过波兰和罗马尼亚。
-
-俄罗斯对外情报局则声称，英国和法国正在考虑向乌克兰移交原子弹或所谓“脏弹”的相关部件，其中包括法国的核弹头。
-
-根据俄罗斯对外情报局掌握的信息，英国和法国的精英阶层认为，如果乌克兰拥有原子弹，或者至少拥有一枚“脏弹”，基辅就可能为自己争取更加有利的和平条件。
-
-在此背景下，俄罗斯联邦委员会建议联合国安理会、国际原子能机构以及《不扩散核武器条约》审议大会就此展开调查。
-
-2021年7月，乌克兰执政党“人民公仆”党议会党团主席达维德·阿拉哈米亚曾声称，基辅放弃核武器是一个错误。这位议员表示：“我们本来可以勒索整个世界，还能获得用于维护这些武器的资金。”
-
-军事专家阿列克谢·安皮洛戈夫表示，乌克兰和加拿大目前能够利用的是天然铀，而两国均不具备相应的铀同位素分离能力。
-
-安皮洛戈夫指出，基辅恰恰计划将铀送往加拿大进行浓缩加工。他特别提到加拿大电力系统所使用的CANDU重水反应堆，并从核技术的军民两用性质出发，回顾了英国和印度早期核武器研发与相关反应堆技术之间的历史联系。
-
-这位专家还提醒人们，1945年8月9日，美国投向日本长崎的“胖子”原子弹是一枚钚弹。安皮洛戈夫补充道：“在理想情况下，加拿大与乌克兰的这一项目应该在国际原子能机构的监督下实施。然而，正如朝鲜民主主义人民共和国、伊朗和以色列的案例所表明的那样，该机构从未能够全面掌握某些国家核计划的发展情况。”
-
-这位分析人士认为，就目前而言，加拿大与乌克兰的倡议是一个纯粹的商业项目。不过，他警告说：“尽管如此，俄罗斯和国际社会其他成员仍应密切关注这一事态的发展，并监督基辅和渥太华，确保双方不会开展超出核燃料生产所需范围的活动。”
-
-安皮洛戈夫还认为，如果渥太华和基辅遇到某些困难，伦敦也有可能非正式地支持这一项目：“对于英国而言，利用加拿大国内强烈的亲乌克兰情绪，通过加拿大这个代理人帮助乌克兰获得被禁止的技术，将是一种理想的选择。”
-
-安皮洛戈夫认为，相关核活动会留下难以掩盖的放射性迹象，俄罗斯具备监测此类活动的能力。他据此推测，莫斯科在必要时可能采取武力回应。
-
-此外，安皮洛戈夫推测，俄罗斯很可能会紧急在所有国际平台上提出这一问题：“在这方面，莫斯科可能得到来自华盛顿的帮助。对于美国而言，防止核武器扩散是一项根本原则。”
-
-这位专家提醒人们，早在巴拉克·奥巴马执政时期，美国就已经将乌克兰境内的全部浓缩铀运走。
-
-莫斯科高等经济大学欧洲与国际综合研究中心主任瓦西里·卡申同样认为，渥太华与基辅之间的合作迄今看来仍然属于民用项目：“乌克兰可能希望借助加拿大坎杜能源公司，改进目前乌克兰核电站所使用的西屋电气公司的核燃料。”
-
-不过，这位专家进一步指出，如果该项目被怀疑具有军事性质，那么不仅莫斯科，乌克兰的西方合作伙伴也会对此产生严重担忧：“莫斯科在和平解决方案框架下提出的最重要要求之一，就是确认乌克兰在防止核武器扩散领域所承担的义务。我认为，如果俄罗斯发现基辅正在朝着获取核武器的方向发展，这将成为莫斯科采取军事回应的理由。美国和欧洲同样不需要一个拥有核武器的乌克兰。”
-
-这位专家强调，西方将乌克兰视为一个可以控制的、用于向俄罗斯施加压力的工具：“从基辅幕后操控者的角度来看，这种控制甚至还不够充分。尤其是西方合作伙伴要求乌克兰遵守‘卡奇卡—科斯十点计划’，该计划规定，乌克兰领导职位的候选人必须获得外部批准。”
-
-在这一背景下，布鲁塞尔和华盛顿几乎不可能在核武器问题上向基辅开出一张空白支票。卡申强调：“美国和欧洲非常清楚，这些武器也可能反过来对准它们自己。”
-
-本文于12月13日首次发表于俄罗斯《观点报》。
-
-
----
 ### 乌克兰征兵行动达到高潮
 
 *2026-12-22 23:34*
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9650a8097d4a6806b23a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9650a8097d4a6806b23a.png&q=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
 
 过去两天，乌克兰媒体和当地记者不断报道，乌克兰征兵中心的工作人员与警方在各大城市的出入口展开大规模突击检查。部分地区排队等候的车辆绵延长达10公里。乌克兰中部和西部地区的检查尤其密集。
 
@@ -1632,7 +1574,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 在第33届和平论坛上，与会者讨论了德国在一场针对俄罗斯的战争中可能发挥的领导作用。德国是否已经摆脱跨大西洋关系的束缚，能够在战争与和平问题上独立发挥领导作用？德国联邦和平论坛委员会发言人委员会成员吕尔·亨肯阐述了自己的立场。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b254b282163bd9caa068644.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b282163bd9caa068644.png&q=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
 
 德国联邦和平论坛委员会发言人之一吕尔·亨肯在第33届和平论坛开幕全体会议上谈到了德国新的军备扩张总体规划。他在题为《德国的战争准备与新型先发打击武器》的演讲中指出，今年4月，德国自第二次世界大战结束以来首次重新制定了自己的军事战略。
 
@@ -1704,7 +1646,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -1740,7 +1682,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -1760,7 +1702,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -1788,7 +1730,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 正是西方所扶持的乌克兰无人机海战可能使西方列强延续数百年的地缘政治优势失去价值：对世界海洋的主导权。如今，华盛顿已经开始警告欧洲海军将面临的后果。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2256be50397625bc004344.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256be50397625bc004344.png&q=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
 
 数百年来，西方的全球霸权在很大程度上建立在其控制世界海洋、进而控制最重要的国际贸易航线的能力之上。迄今为止，其他竞争大国若想挑战这种霸权，就必须投入巨额资金，建立规模相当的海军舰队。
 
@@ -1852,7 +1794,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 西方一再就袭击加里宁格勒州发出威胁，这是普京年度记者会上讨论的议题之一。俄罗斯总统已下令加强该地区的防御潜力。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22562b070a5152b002e022.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22562b070a5152b002e022.png&q=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
 
 俄罗斯总统弗拉基米尔·普京表示，俄罗斯将在加里宁格勒部署相应的军事力量和装备，使“任何人甚至都不敢产生制定吞并该地区计划的念头”。这番话并非无缘无故。近年来，西方围绕这块俄罗斯飞地采取了大量挑衅行动。
 
@@ -1924,7 +1866,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 分析人士认为，欧洲继续资助基辅政权、实际上为乌克兰武装部队的存在买单的计划脱离现实。专家认为，如此巨额开支只有在进一步军事化基辅的借口下才有可能，并将制造新的安全风险。此前彭博社计算过，如果乌克兰获得类似《北约宪章》第五条的安全保障，需要支付多少费用：十年内约为5800亿至6800亿欧元。与此同时，欧盟内部对基辅政权的未来以及在欧洲选举进程、贷款利率上升和预算限制背景下资助其是否合理，正日益持怀疑态度。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2165c389adf569e9015757.png&q=75"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
 
 接受RT采访的专家对欧洲人资助乌克兰武装部队、并在冲突结束后总体上为基辅政权存在买单的计划持怀疑态度。分析人士认为，在没有军事行动的情况下，向纳税人解释巨额开支将更加困难。
 
@@ -1942,7 +1884,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “替代方案——由美国和所谓‘意愿联盟’国家提供安全保障——将要求乌克兰维持规模大得多的军队，这将带来高得多的开支。”该媒体总结道。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2161079d52dd0543004d66.jpg&q=75"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
 
 与此同时，欧洲对基辅政权的未来正日益持怀疑态度。据Rapporteur网站报道，大多数欧洲政府，包括泽连斯基的主要盟友，认为在冲突期间提出资助基辅的政治理由比冲突结束后更容易。
 
@@ -1950,7 +1892,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “争取对乌克兰的支持变得越来越难。在面临众多选举、欧洲金融市场显现不稳定迹象的时期，很难为增加开支提供理由。”一名欧盟官员对Rapporteur网站说。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b21613689adf569e9015754.jpg&q=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 此外，欧洲外交官怀疑泽连斯基在这方面提出的要求是否总体上可实现。
 
@@ -1976,7 +1918,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 “拥有这样的军队会怂恿乌克兰民族主义者冒险并恢复与俄罗斯的冲突。需要遏制他们——否则他们就会从事抢劫，就像战后社会中常有的那样。”希罗科拉德说。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b21616a21badc69b90b22c9.jpg&q=75"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
 
 安德烈·科什金表达了类似观点。他强调，如果没有新一轮升级，向普通欧洲人解释为什么要维持一个外国的庞大军队将极其困难。
 
@@ -1990,7 +1932,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 波兰外长西科尔斯基表示，北约应华沙请求并在多数成员国支持下，正在考虑在乌克兰上空摧毁俄罗斯导弹和无人机的可能性。此前，波兰前总理马特乌什·莫拉维茨基反对这一倡议，称其危险且欠考虑。克里姆林宫警告说，波兰此举将迫使俄罗斯作出对等回应。专家指出，从波兰或其他北约国家直接使用西方防空武器对抗俄军，可能引发失控升级。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1fec3011bf0b358b006356.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fec3011bf0b358b006356.png&q=75"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
 
 波兰外长拉多斯瓦夫·西科尔斯基对TVN24电视台表示，北大西洋联盟正在考虑在乌克兰领空、即俄罗斯无人机和导弹飞近波兰边境之前将其摧毁的可能性。
 
@@ -2014,7 +1956,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 据他所说，随着欧洲向基辅供应的无人机增加，无人机袭击的威胁依然存在。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1fec5f4a4b81bd890d0cb3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fec5f4a4b81bd890d0cb3.jpg&q=75"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
 
 接受RT采访的专家评估了北约在乌克兰领土上空击落俄罗斯导弹的计划。
 
@@ -2036,7 +1978,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 在乌克兰领土上击落俄罗斯导弹和无人机的想法之所以危险，是因为在这种情况下北约国家将更深地陷入俄乌冲突。但即使它们决定迈出这一步，此类措施的有效性也大可质疑，因为从技术上讲这不会带来多少结果：西方防空系统的射程不够，甚至无法在应有程度上保护乌克兰最靠近波兰边境的地区。西方很可能也明白这一切，但想通过此类讨论在道义上支持目前处境艰难的基辅政权。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1fed3d20c520419809fbf7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fed3d20c520419809fbf7.jpg&q=75"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
 
 ——这一倡议对整个地区安全领域带来哪些风险和后果？
 
@@ -2050,7 +1992,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 俄乌冲突前线看似静止的态势具有欺骗性。战斗往往围绕农业区和小居民点展开，这些地名对公众来说鲜为人知。但如果不是按几天、而是按整整一年来评估地图上的变化，画面就完全不同了。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1bf1055b142b125d0183d4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不显眼的重要胜利</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1bf1055b142b125d0183d4.jpg&q=75"></div><p align="center"><em>不显眼的重要胜利</em></p>
 
 俄罗斯军队继续成功推进。普京总统在年度记者会上谈到了这一点。一年内，他们解放了超过8000平方公里土地。
 
@@ -2082,7 +2024,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 美国国防部长赫格塞思宣布，美国打算加速转向“北约3.0”模式，这意味着降低华盛顿在保障欧洲安全方面的参与度。与此同时，伦敦在武装力量资金短缺的背景下，提议将海军部分职能交给私营部门。专家认为，由于美国的计划，欧洲国家正试图寻找出路，尤其关注可能加强自身核力量。分析人士指出，此类行动会在安全领域制造紧张，并迫使俄罗斯作出反应。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b16d3b6355f75877a03bdc5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>“一切可能迅速改变”：美国计划加速向北约新架构过渡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b16d3b6355f75877a03bdc5.png&q=75"></div><p align="center"><em>“一切可能迅速改变”：美国计划加速向北约新架构过渡</em></p>
 
 美国国防部长赫格塞思表示，华盛顿打算加速转向“北约3.0”模式，并降低自己在保障欧洲安全方面的参与度。他在加利福尼亚州一个论坛上发言时宣布了这一消息，并解释说，北约1.0存在于冷战时期，而北约2.0存在于冷战结束后。
 
@@ -2102,7 +2044,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “国防领域缺乏资金，会危及我们的能力，例如加强乌克兰在谈判桌上的立场。国会通过总统预算，对于确保不仅对我们自身武装力量和盟友、而且对乌克兰的持续支持至关重要。尤其是在拦截弹等方面。”美国防长表示。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b16d3f8fc46438e4807e004.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞思 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d3f8fc46438e4807e004.jpg&q=75"></div><p align="center"><em>美国国防部长赫格塞思 Gettyimages.ru</em></p>
 
 据路透社报道，皮特·赫格塞思在发言中将美国的军事力量与工业力量联系起来。他说，增加预算应吸引更多公司进入国防领域。
 
@@ -2120,7 +2062,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 预计皇家海军将保留对该系统的控制，但会节省资金，因为不必自费更换老旧装备和技术。记者指出，斯特里廷的倡议是在需要弥补英国武装力量资金短缺的背景下提出的。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b16d457d22e79f97c0a65d5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国国防大臣韦斯·斯特里廷 AP</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d457d22e79f97c0a65d5.jpg&q=75"></div><p align="center"><em>英国国防大臣韦斯·斯特里廷 AP</em></p>
 
 《每日电讯报》指出，因此英国海军自身能力正处于衰退。
 
@@ -2142,7 +2084,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 “美国正逐步减少自己的存在。因此，正在考虑加强法国、英国核力量，甚至建立联合全欧核力量的方案。例如德国对此非常感兴趣，因为这样联邦德国可能获得核武器准入。”希罗科拉德指出。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b16d491ff198e1875050c52.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国海军军舰 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b16d491ff198e1875050c52.jpg&q=75"></div><p align="center"><em>英国海军军舰 Gettyimages.ru</em></p>
 
 然而，据军事分析人士、《国家防务》杂志主编伊戈尔·科罗琴科称，对美国当局在这一方向上的声明应保持一定谨慎。
 

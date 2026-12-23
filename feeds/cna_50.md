@@ -1,26 +1,22 @@
-### 日本沖繩將舉行大規模居民撤離演練　日媒：以台灣有事為前提
+### 年節將至　鄭麗君：明年1月擴大聯合稽查大型百貨及美食街
 
-*2026-12-23 22:22｜更新：2026-12-23 22:27｜陳鎧妤*
+*2026-12-23 22:46｜更新：2026-12-23 23:02｜賴于榛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260717%2F2000x1333_wmkn_316626741395_0.jpg&q=75"></div><p align="center"><em>日本政府宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。日媒報導說，此次演練是以「台灣有事」為前提。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_532158405093_202607110098000000.jpg&q=75"></div><p align="center"><em>圖為百貨商場美食街。（中央社檔案照片）</em></p>
 
-（中央社台北23日電）日本政府今天宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。演練是假設「某國與日本關係惡化」，判斷「該國對沖繩縣部分地區持續發動武力攻擊的可能性升高」，並認定已進入「武力攻擊預測事態」。日媒報導說，此次演練是以「台灣有事」為前提。
+（中央社記者 賴于榛 台北23日電）行政院日前針對百貨公司或大型賣場美食街等進行聯合查核，共查核13家百貨公司、3間賣場與31家餐廳，結果衛生、建築、消防等3項安全管理缺失者皆逾半；行政院副院長鄭麗君今天主持行政院消保會議時，除指示限期改善、依法查處，也因年節將至，要求明年1月擴大聯合稽查大型百貨及美食街。
 
-根據日本內閣官房、防災廳及消防廳今天共同發布的 文件 ，此次演練列為令和8年度國家重點訓練，將由沖繩縣、先島群島5個市町村（石垣市、宮古島市、多良間村、竹富町、與那國町）、九州7縣、山口縣，以及相關政府部門共同參與。
+行政院晚間透過新聞稿指出，鄭麗君今天主持行政院消費者保護會第102次會議，聽取「市售行動電源品質檢測及標示查核」及「百貨公司及賣場美食街聯合查核」等報告，並通過經濟部研擬的「中古汽車買賣定型化契約應記載及不得記載事項」修正草案。
 
-演練假設「某國與日本之間的關係惡化」，日本政府根據某國的動向進行分析，客觀上已可判斷，「該國對沖繩縣部分地區持續發動武力攻擊的可能性升高」。日本政府綜合判斷當前局勢後，認定已進入「武力攻擊預測事態」，並實施沖繩縣、先島群島5個市町村居民的跨區域撤離。
+行政院指出，消保處今年10月底至11月間，會同新北市、桃園市、台中市、嘉義市、宜蘭縣、台南市、高雄市及台東縣政府的衛生、建管及消防主管機關進行聯合查核，共計查核16家百貨公司或賣場，其中建築安全管理計10家不符合規定、消防安全管理12家不符合規定，衛生安全管理部分查核31家餐廳，其中17家餐廳不符合規定。
 
-文件註明，此次演練「並非針對任何特定事態」。演練分為圖上訓練（模擬演練）及實動訓練（實地演練）。明年1月22日上午進行模擬演練，由日本中央政府發布避難措施指示，沖繩縣發布避難指示，先島群島5個市町村制定居民撤離計畫，山口縣及九州7縣則負責救援工作。
+鄭麗君聽取報告後指示，請各主管機關儘速責成地方政府，就此次稽查發現的不合格業者要求限期改善，並依法查處，衛福部也應督導地方政府提高衛生安全稽查頻率，要求業者落實安全管理法遵，並投保產品責任險；內政部則要督導地方政府要求業者提升建築及消防安全管理，就此次所查獲違規建築與消防部分應立即拆除或改善，並持續追蹤管理等。
 
-明年1月22日下午及23日下午進行實地及模擬演練，實施跨縣域大規模居民撤離。
+此外，由於年節將至，鄭麗君要求消保處會同相關主管機關及地方政府，自明年1月起，擴大辦理各縣市大型百貨公司或賣場美食街的聯合稽查，以維護消費者安全及權益。
 
-文件顯示，日本警察廳、海上保安廳、防衛省及自衛隊等約130個機關將參與演練。
+近年行動電源自燃案件頻傳，消保處6月間購樣20件，由經濟部標準檢驗局進行檢測，發現購樣項目安全全數符合規定，但在額定電容量、重要零組件比對、標示查核等計有12件不符規定。
 
-日本時事通信社（Jiji Press）今天報導說，此次演練是以「台灣有事」為前提，模擬沖繩縣部分地區即將遭受武力攻擊，迫使居民撤離的情況。
-
-2025年，日本政府首度公布因應「台灣有事」等情況的計畫，包括在約6天內撤離沖繩、先島群島約12萬名居民及觀光客，安排前往九州及山口縣共32個市町安置。（編輯： 陳鎧妤 /楊昇儒）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1500_wmkn_52286405520396_0.jpg&q=75"></div><p align="center"><em>（圖取自日本防災廳網頁bousai.go.jp/index.html）</em></p>
+鄭麗君指示，經濟部應持續加強行動電源檢驗，且要洽請有關的公會、協會及地方政府加強宣導強化業者法遵意識，並要強化源頭管理及邊境檢驗措施，以及進行後市場稽查，確保符合法規。（編輯：林克倫）1151223
 
 ---
 
@@ -38,23 +34,21 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：台灣有事、防衛省、沖繩縣、日本政府
+標籤：鄭麗君、行動電源、行政院消費者保護會、行政院、消保處
 
 
 ---
-### 沙丘3中國宣傳接連喊卡　央視原定週末重播前作也遭撤換
+### 南山人壽斥資63.5億元　買下桃園楊梅大型倉儲
 
-*2026-12-23 22:28｜廖文綺*
+*2026-12-23 23:05｜蘇思云*
 
-（中央社台北23日電）科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
+（中央社記者 蘇思云 台北23日電）南山人壽今天晚間公告，以新台幣63.5億元向英屬開曼群島商威獅倉儲股份有限公司購置桃園市楊梅區瑞坪段16筆土地及梅獅路倉儲。此案建物位在梅獅路二段666號，全棟總樓地板面積約2萬84坪，地上8層，屋齡約1年，為一棟高規格現代化倉儲，可供倉儲物流業者使用。
 
-新加坡聯合早報今天下午報導，央視電影頻道節目表顯示，將於26日晚間播出「沙丘上」和「沙丘下」（即「沙丘」和「沙丘：第二部」），並於27日下午重播。
+南山人壽表示，此案為高規格現代化大型倉儲不動產，在樓層高度、樓地板載重及相關設備配置等方面，符合現代化倉儲規格及相關產業使用需求，且鄰近物流倉儲產業聚集區域，距龍潭科學園區車程約4分鐘，交通便利，具備區位優勢。
 
-不過晚間查看央視電影頻道節目表，26日與27日本該是沙丘上下集播出的時段，已被法國電影「尼基塔」（台灣稱霹靂煞）上下集取代。
+至於投資報酬率，南山人壽表示，此案是依保險法投資不動產規定，以收取穩定長期租金收益為目的購置。現況出租率100%，購置後由南山人壽繼受現有租賃契約，租金收益率符合主管機關認定有關即時利用並有收益的規定。
 
-「沙丘：第三部」（中國大陸稱「沙丘3」）預定於31日在中國上映，日前卻因服裝設計師透露片中男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）服裝靈感來自於達賴喇嘛的穿著，而在中國引起爭議，原定於19、20日的多場試映場，以及21、22日的中國首映禮及相關觀影活動都遭臨時取消。
-
-目前「沙丘3」的上映日期仍是「2026年12月31日」，在中國售票平台「貓眼」上仍能購買31日以後的電影票。不過前幾日還有販售26日後場次，現在也已不可見。（編輯： 廖文綺 /陳鎧妤）1151223
+根據公告，此次交易標的包括楊梅區瑞坪段16筆土地以及梅獅路二段666號及同號3樓、5樓、7樓等4戶。（編輯：楊蘭軒）1151223
 
 ---
 
@@ -72,33 +66,61 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：達賴喇嘛、中國
+標籤：南山人壽
 
 
 ---
-### 美國第3季GDP成長率終值4.3%　未修正符合市場預期
+### 投資人評估最新通膨數據　美國股市開盤走勢分歧
 
-*2026-12-23 22:19｜更新：2026-12-23 22:39｜陳彥鈞*
+*2026-12-23 22:50｜陳彥鈞*
 
-美國第3季GDP成長率終值4.3% 未修正符合市場預期
+投資人評估最新通膨數據 美國股市開盤走勢分歧
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F899x600_wmkn_160815541297_0.jpg&q=75"></div><p align="center"><em>美國商務部經濟分析局23日公布數據顯示，第3季國內生產毛額（GDP）年化季增率終值為4.3%，與第2次估值、市場預期都相同。（路透社）</em></p>
+（中央社紐約23日綜合外電報導）美國商務部稍早公布11月個人消費支出（PCE）物價指數較去年同期攀升3.8%，這強化投資人對於明年貨幣政策進一步緊縮的預期心理，美股主要指數今天開盤互有漲跌且幅度不大。
 
-（中央社華盛頓23日綜合外電報導）美國商務部經濟分析局（Bureau of Economic Analysis）今天公布數據顯示，第3季國內生產毛額（GDP）年化季增率終值為4.3%，與第2次估值、市場預期都相同。
+道瓊工業指數開盤小漲58.9點或0.12%，報49840.13點。
 
-美國商務部經濟分析局指出，第3季實質GDP成長主要來自投資、消費支出和政府支出的增加，但這些增幅被出口減少部分抵銷。
+標準普爾500指數開盤微跌1.1點或0.02%，報7316.93點。
 
-彭博（Bloomberg News）訪問51位經濟學家，針對美國第3季GDP成長率給出的預估中位數同樣是4.3%。
+那斯達克指數開盤小挫24.2點或0.10%，報24721.83點。（編譯：）1151223
 
-美國商務部經濟分析局的資料還提到，第2季實質GDP則成長2.2%。（編譯：）1151223
+美股夜盤複委託服務第2波 元大證、國泰證上線
 
-美聯準會官員估2027年將再次升息 因應高通膨
+市場憂美中重啟晶片戰 美股收黑費半重挫逾4%
 
-無視川普降息要求 聯準會升息1碼且明年恐持續緊縮
+---
 
-美國11月PCE年增率3.8%高於預期 為聯準會添升息壓力
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-美國第3季GDP大幅上修 10月PCE續揚強化升息預期
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：那斯達克指數、標準普爾500指數、美國商務部、道瓊工業指數、開盤
+
+
+---
+### 美初領失業救濟金人數持平　網攻干擾數據判讀
+
+*2026-12-23 22:49｜楊昭彥*
+
+（中央社華盛頓23日綜合外電報導）美國上週初次申請失業救濟金人數持平，但數州失業保險系統遭網路攻擊，干擾數據，使勞動市場情勢難以釐清。
+
+美國勞工部今天表示，截至12月19日為止的那一週，經季節調整後的初領失業救濟金人數維持在18萬1000人。路透社訪調經濟學家原先預估為19萬人。
+
+初領失業救濟金人數自6月初攀升至23萬人後，整體呈下降趨勢，目前處於1969年以來低檔。經濟學家仍認為勞動市場穩定。
+
+不過，至少有17州受到網路攻擊影響，包括馬里蘭州、紐澤西州、賓州及德州，部分州已暫時關閉失業保險入口網站。勞工部已就這些攻擊展開刑事調查。
+
+經濟學家預期，待這些問題解決後，申請人數將增加。年終假期也可能使數據出現波動。（編譯： 楊昭彥 ）1151223
 
 ---
 
@@ -116,7 +138,145 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：國內生產毛額、彭博
+標籤：紐澤西州、馬里蘭州、美國勞工部、美國、德州、賓州
+
+
+---
+### 中華電每名員工將發3萬元激勵金　歷年新高
+
+*2026-12-23 22:46｜江明晏*
+
+中華電每名員工將發3萬元激勵金 歷年新高
+
+（中央社記者台北23日電）中華電信2026年營收與獲利雙雙持續成長，市值突破新台幣兆元大關，中華電今天召開董事會，通過發放每名員工3萬元一次性激勵金，為歷年最高。
+
+中華電近年來業績與股價均節節攀升，持續在年終為員工爭取激勵獎金。中華電表示，今天召開臨時董事會，通過發放每人3萬元一次性激勵金，創歷年新高，將經營成果與全體員工共享。過往中華電曾發放每名員工2萬元激勵金。
+
+中華電表示，2026年營收與獲利雙雙持續成長，市值突破兆元大關且穩健攀升。中華電近期盤中股價突破174.5元，刷新歷史新高，穩坐台灣上市公司市值排行第9名。（編輯：楊蘭軒）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中華電信
+
+
+---
+### 中共高官接連被雙開 私看有嚴重政治問題書籍引熱議
+
+*2026-12-23 22:33｜張淑伶*
+
+（中央社記者 張淑伶 北京23日電）最近幾天，前中共浙江省委書記易煉紅、前重慶市長胡衡華都被「雙開」（開除黨籍和公職），且皆被指「私自閱看有嚴重政治問題的書籍」，引發熱議。有中國媒體人分析，這些書籍可能和汙衊國家領導人及醜化國家形象等有關。
+
+中共中央紀委、國家監委網站今天發布，對前重慶市委副書記、前市長胡衡華嚴重違紀違法問題進行了立案審查調查。經查，他的政績觀扭曲錯位，盲目引進項目，私自閱看有嚴重政治問題的書籍；組織觀念缺失，漠視民主集中制；廉潔底線失守，搞家族式腐敗等。
+
+胡衡華遭指構成嚴重職務違法並涉嫌受賄、濫用職權犯罪，決定予以開除黨籍和開除公職處分；終止其中共20大代表資格；收繳其違紀違法所得；將其涉嫌犯罪問題移送檢察機關依法審查起訴。
+
+胡衡華是在今年3月被帶走調查，他與2月落馬的易煉紅曾搭檔主政湖南長沙市近3年。易煉紅在兩天之前的21日被宣布雙開，無獨有偶，兩人諸多被查出的問題中，都有「私自閱看有嚴重政治問題的書籍」。
+
+儘管「私自閱看有嚴重政治問題的書籍」並非新鮮的指控，但最近的通報再度引發網友關注：他們看的究竟是什麼書？
+
+曾是「南方週末」記者的獨立媒體人褚朝新今天在其微信公眾號發文，從「中國共產黨紀律處分條例」來看，「有嚴重政治問題」的內容包括：違背、歪曲中共的改革開放決策，妄議黨中央大政方針，破壞黨的集中統一，醜化黨和國家形象，或者詆毀、汙衊黨和國家領導人、英雄模範，或者歪曲中共歷史、中華人民共和國歷史、人民軍隊歷史等。
+
+此外，「私自閱看」意味著可能是被抄家、抄辦公室時被查出這些書籍。
+
+他並整理，2026年1月至今，已有超過10名官員被通報存在類似的問題。（編輯：廖文綺）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：胡衡華、易煉紅、省委、國家監委、中共中央紀委
+
+
+---
+### 長榮航擬斥資67億美元　增購16架波音787-9客機
+
+*2026-12-23 22:33｜江明晏*
+
+（中央社記者 江明晏 台北23日電）長榮航空擴大長程機隊布局，董事會今天通過向波音公司（Boeing）增購16架787-9客機，並向奇異（GE）採購4具備份發動機，兩項交易金額上限合計達69.96億美元，折合新台幣約2316億元。
+
+長榮航公告，董事會通過向美國波音公司（The Boeing Company）購買16架787-9型客機，交易總金額不超過67.57億美元。
+
+長榮航也公告，董事會通過，一共購買4具GEnx-1B74/75備份發動機，交易總金額不超過2.39億美元。
+
+長榮航先前於8月13日經董事會決議向General Electric Company購買1具GEnx-1B74/75備份發動機，該筆交易金額依規定未達公告申報標準，今天經董事會決議向同一交易相對人購買3具同型號備份發動機。（編輯：楊蘭軒）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：長榮航空、波音
+
+
+---
+### 消保會議通過　修正泡水車分級定義、增電動車規範
+
+*2026-12-23 22:32｜賴于榛*
+
+（中央社記者 賴于榛 台北23日電）行政院副院長鄭麗君今天主持行政院消費者保護會議，會中通過「中古汽車買賣定型化契約應記載及不得記載事項」修正草案，除增訂電動汽車相關資訊揭露義務，也修正汽車泡水事故分級定義，改以是否超過機油尺、引擎蓋等作為分級標準。
+
+行政院晚間發布新聞稿指出，鄭麗君今天主持行政院消費者保護會第102次會議，聽取「市售行動電源品質檢測及標示查核」及「百貨公司及賣場美食街聯合查核」等報告，並通過經濟部研擬的「中古汽車買賣定型化契約應記載及不得記載事項」修正草案。
+
+在中古汽車買賣定型化契約應記載及不得記載事項修正草案部分，此次修正增訂電動汽車相關資訊揭露義務，包括汽車的能源種類及馬力等，且為強化保固責任的明確性，也規定業者應與消費者約定是否提供保固，如雙方約定提供保固，應記載保固期間或保固里程範圍及保固項目，如約定未提供保固，應於契約中具體敘明未提供保固的理由。
+
+草案也規範，業者若有轉介貸款的情形，應告知消費者貸款機構相關資訊及貸款契約內容等重要資訊；草案同時將現行規定定金不得超過價金10%，修正調降為5%；另為避免業者制約消費者僅能與業者合作的保險公司或貸款機構辦理保險、貸款，草案也明定不得記載排除或限制消費者自由投保保險或貸款的權利。
+
+現行規定就泡水車分類為全部泡水車、一半泡水車、浸水車，由於分類用詞與相對水位高度的說明不易理解，因此草案參酌實務狀況修正汽車泡水事故分級，將汽車發生泡水事故分為3級，第一級，水位超過腳踏墊，未超過車座椅或機油尺；第2級，水位超過車座椅或機油尺，未超過引擎蓋；第3級則為水位超過引擎蓋。此外，泡水車若為電動車，若水位超過動力電池組件，也應揭露資訊。
+
+鄭麗君指示，請經濟部依法公告新規範，以多元方式加強宣導新制相關內容，並適時辦理契約查核，以維護消費者權益。（編輯：林克倫）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：電動汽車、美食街、消費者、鄭麗君、電動車、行動電源、行政院、經濟部
 
 
 ---
@@ -176,78 +336,6 @@
 
 
 ---
-### 國台辦聲稱中華民國已被取代　陸委會：不存在取代或繼承關係
-
-*2026-12-23 22:16｜廖文綺*
-
-（中央社記者 廖文綺 台北23日電）港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。
-
-香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。最後和平宣言中沒有出現關於二戰歷史相關表述。
-
-中國大陸國台辦發言人張晗今天聲稱，「中華人民共和國中央人民政府，自1949年10月1日成立起，已取代中華民國政府成為代表全中國的唯一合法政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。
-
-對此，陸委會今天下午以書面回應，中華人民共和國在二次大戰結束後4年才成立，二戰的勝利與其無關，且國際文件或條約也從未提及將台灣歸還中華人民共和國。
-
-陸委會強調，中華民國成立迄今屹立不搖，與中華人民共和國互不隸屬，不存在取代或繼承的關係，歷史事實就是歷史事實，不會因為北京當局扭曲的片面敘事而改變。（編輯：陳鎧妤）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：第二次世界大戰、南華早報、陸委會、國台辦、中華人民共和國
-
-
----
-### 美國11月PCE年增率3.8%高於預期　為聯準會添升息壓力
-
-*2026-12-23 22:14｜更新：2026-12-23 22:34｜楊昭彥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_64082299684308_202305040001000000.jpg&q=75"></div><p align="center"><em>圖為聯準會總部外觀。（中央社檔案照片）</em></p>
-
-（中央社華盛頓23日綜合外電報導）今天公布的美國個人消費支出（PCE）物價指數顯示，11月物價上漲壓力仍居高不下，令人不安。PCE是美國聯邦準備理事會（Fed）偏好的通膨指標。
-
-美聯社報導，商務部今天公布，11月PCE物價指數較去年同期上漲3.8%，高於聯準會2%的目標，但較10月的3.9%年增率略為回落。
-
-財經媒體CNBC報導，11月數據高於道瓊（Dow Jones）調查預估的3.7%。
-
-由於汽油價格大幅下跌，11月物價較10月僅上漲0.1%。若扣除波動較大的食品與能源項目，核心PCE較10月上升0.2%，較2025年11月則上升3.4%。
-
-聯準會不滿抑制通膨的進展，本月稍早宣布今年第2度調升基準利率，並暗示明年將持續升息。
-
-聯準會透過調升基準利率對抗物價上漲，而隨著時間推移，這可能推升汽車貸款、房貸及信用卡借款成本。聯準會則希望藉由抑制借貸與消費，為經濟與通膨降溫。（編譯： 楊昭彥 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯邦準備理事會、商務部
-
-
----
 ### 卓榮泰：常態化推動檳榔廢園及轉作　加強查處違法種植
 
 *2026-12-23 22:06｜更新：2026-12-23 22:14｜賴于榛*
@@ -287,40 +375,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：檳榔、電子煙、農糧署、農業部、卓榮泰、監察院
-
-
----
-### 今彩539第115309期　頭獎2注中獎
-
-*2026-12-23 22:04*
-
-今彩539第115309期 頭獎2注中獎
-
-（中央社台北23日電）今彩539第115309期開獎，中獎號碼36、16、12、32、37；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。
-
-3星彩中獎號碼455，壹獎55注中獎，每注獎金5000元。
-
-4星彩中獎號碼0715，壹獎48注中獎，每注獎金5萬元。
-
-實際中獎獎號及派彩內容，以台彩公司公布為準。1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台彩公司、今彩539、4星彩、3星彩
 
 
 ---
@@ -402,9 +456,11 @@
 ---
 ### 歲末迎婚嫁喜事　府提醒新人可申請總統副總統賀電
 
-*2026-12-23 19:15｜葉素萍*
+*2026-12-23 19:15｜更新：2026-12-23 23:02｜葉素萍*
 
 歲末迎婚嫁喜事 府提醒新人可申請總統副總統賀電
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_119552575601_202605220063000000.jpg&q=75"></div><p align="center"><em>圖為總統府外觀。（中央社檔案照片）</em></p>
 
 （中央社記者台北23日電）歲末年終，不少新人準備攜手邁入人生新階段。總統府今天提醒，無論是年底即將完成終身大事，或已排定明年文定、結婚、歸寧宴客的新人，都可提前申請總統、副總統結婚賀電，為幸福的起點留下紀念。
 
@@ -568,29 +624,29 @@
 
 
 ---
-### 複合式威脅成常態　賴總統籲整合三軍戰力
+### 日本沖繩將舉行大規模居民撤離演練　日媒：以台灣有事為前提
 
-*2026-12-23 18:54｜葉素萍*
+*2026-12-23 22:22｜更新：2026-12-23 22:27｜陳鎧妤*
 
-（中央社記者 葉素萍 台北23日電）總統賴清德今天主持國軍重要高階幹部授勳授階典禮。賴總統指出，當前區域情勢與戰爭型態快速演變，複合式威脅已成常態，站在國軍轉型的關鍵時刻，期勉將領跳脫單一軍種思維，以整體防衛需求為核心，整合三軍戰力與國防資源。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260717%2F2000x1333_wmkn_316626741395_0.jpg&q=75"></div><p align="center"><em>日本政府宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。日媒報導說，此次演練是以「台灣有事」為前提。（圖取自Unsplash圖庫）</em></p>
 
-賴總統主持「中華民國115年12月份國軍重要高階幹部授勳授階典禮」，頒授勳章表彰鍾樹明、鄭榮豐、呂坤修及黃志偉等4名上將，並授階李天龍及李慶然上將。
+（中央社台北23日電）日本政府今天宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。演練是假設「某國與日本關係惡化」，判斷「該國對沖繩縣部分地區持續發動武力攻擊的可能性升高」，並認定已進入「武力攻擊預測事態」。日媒報導說，此次演練是以「台灣有事」為前提。
 
-國軍這波高階人事異動，國防部軍備副部長鍾樹明、空軍司令鄭榮豐將轉任總統府戰略顧問，陸軍司令呂坤修調任軍備副部長，副總長執行官黃志偉接任空軍司令，李天龍接任陸軍司令，李慶然調任副總長執行官。
+根據日本內閣官房、防災廳及消防廳今天共同發布的 文件 ，此次演練列為令和8年度國家重點訓練，將由沖繩縣、先島群島5個市町村（石垣市、宮古島市、多良間村、竹富町、與那國町）、九州7縣、山口縣，以及相關政府部門共同參與。
 
-賴總統致詞指出，授勳與晉任是對將領成績的肯定，職務交接也承載著國軍領導團隊傳承、持續推進國防建設的重任。
+演練假設「某國與日本之間的關係惡化」，日本政府根據某國的動向進行分析，客觀上已可判斷，「該國對沖繩縣部分地區持續發動武力攻擊的可能性升高」。日本政府綜合判斷當前局勢後，認定已進入「武力攻擊預測事態」，並實施沖繩縣、先島群島5個市町村居民的跨區域撤離。
 
-賴總統表示，鍾樹明在軍備副部長任內，督導國軍完成「多功能無人載具系統」自製開發、系統運作驗證等任務，並掌握彈藥研製及核心料件商源等關鍵能量；鄭榮豐擔任空軍司令期間，面對共機長期襲擾，帶領官兵沉著應對，任內更督導完成AJT型機全數交機、首批MQ-9B無人機接裝，並透過寰展計畫整合防空系統，擘畫多層次立體防空與「台灣之盾」藍圖。
+文件註明，此次演練「並非針對任何特定事態」。演練分為圖上訓練（模擬演練）及實動訓練（實地演練）。明年1月22日上午進行模擬演練，由日本中央政府發布避難措施指示，沖繩縣發布避難指示，先島群島5個市町村制定居民撤離計畫，山口縣及九州7縣則負責救援工作。
 
-賴總統指出，呂坤修擔任陸軍司令期間，完成M1A2T戰車成軍及海馬士多管火箭系統等新式裝備接裝，這次調任軍備副部長，將借重其實務經驗，讓軍備籌獲更符合實戰需求，讓每一分國防資源都能轉化為更強大的戰力。
+明年1月22日下午及23日下午進行實地及模擬演練，實施跨縣域大規模居民撤離。
 
-賴總統說，黃志偉在副總長執行官任內，透過漢光演習驗證無人機部隊應用、不對稱作戰與分散式後勤等新思維，期待黃志偉接任空軍司令後，強化重層防空、結合無人機與新興科技應用，同時落實對飛行員及地勤官兵的照顧，全面提升空防戰力。
+文件顯示，日本警察廳、海上保安廳、防衛省及自衛隊等約130個機關將參與演練。
 
-賴總統也期許李天龍持續精進訓練、強化聯合作戰，深入基層傾聽官兵需求；李慶然則發揮空軍專業，協助參謀總長提升三軍聯合作戰的整合與效能。
+日本時事通信社（Jiji Press）今天報導說，此次演練是以「台灣有事」為前提，模擬沖繩縣部分地區即將遭受武力攻擊，迫使居民撤離的情況。
 
-賴總統強調，當前區域情勢與戰爭型態快速演變，複合式威脅已成常態，國軍正站在轉型的關鍵時刻，期盼將領跳脫單一軍種思維，以整體防衛需求為核心，從聯合作戰與實戰化角度，整合三軍戰力與國防資源。
+2025年，日本政府首度公布因應「台灣有事」等情況的計畫，包括在約6天內撤離沖繩、先島群島約12萬名居民及觀光客，安排前往九州及山口縣共32個市町安置。（編輯： 陳鎧妤 /楊昇儒）1151223
 
-賴總統表示，要持續深化國防自主，掌握關鍵技術並強化防衛韌性，和平從來不是憑空而來，必須為長遠安全做好最扎實的準備，以實力確保和平，打造現代化、專業化且深獲國人信賴的國軍勁旅，讓台灣擁有更堅實的防衛力量。（編輯：王揚宇）1151223
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1500_wmkn_52286405520396_0.jpg&q=75"></div><p align="center"><em>（圖取自日本防災廳網頁bousai.go.jp/index.html）</em></p>
 
 ---
 
@@ -608,7 +664,89 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：李慶然、李天龍、M1A2T戰車、鄭榮豐、漢光演習、黃志偉、鍾樹明、賴清德、呂坤修
+標籤：台灣有事、防衛省、沖繩縣、日本政府
+
+
+---
+### 美國第3季GDP成長率終值4.3%　未修正符合市場預期
+
+*2026-12-23 22:19｜更新：2026-12-23 22:54｜陳彥鈞*
+
+美國第3季GDP成長率終值4.3% 未修正符合市場預期
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F899x600_wmkn_160815541297_0.jpg&q=75"></div><p align="center"><em>美國商務部經濟分析局23日公布數據顯示，第3季國內生產毛額（GDP）年化季增率終值為4.3%，與第2次估值、市場預期都相同。（路透社）</em></p>
+
+（中央社華盛頓23日綜合外電報導）美國商務部經濟分析局（Bureau of Economic Analysis）今天公布數據顯示，第3季國內生產毛額（GDP）年化季增率終值為4.3%，與第2次估值、市場預期都相同。
+
+美國商務部經濟分析局指出，第3季實質GDP成長主要來自投資、消費支出和政府支出的增加，但這些增幅被出口減少部分抵銷。
+
+彭博（Bloomberg News）訪問51位經濟學家，針對美國第3季GDP成長率給出的預估中位數同樣是4.3%。
+
+美國商務部經濟分析局的資料還提到，第2季實質GDP則成長2.2%。（編譯：）1151223
+
+投資人評估最新通膨數據 美國股市開盤走勢分歧
+
+美初領失業救濟金人數持平 網攻干擾數據判讀
+
+美國11月PCE年增率3.8%高於預期 為聯準會添升息壓力
+
+美聯準會官員估2027年將再次升息 因應高通膨
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國內生產毛額、彭博
+
+
+---
+### 美國11月PCE年增率3.8%高於預期　為聯準會添升息壓力
+
+*2026-12-23 22:14｜更新：2026-12-23 22:34｜楊昭彥*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_64082299684308_202305040001000000.jpg&q=75"></div><p align="center"><em>圖為聯準會總部外觀。（中央社檔案照片）</em></p>
+
+（中央社華盛頓23日綜合外電報導）今天公布的美國個人消費支出（PCE）物價指數顯示，11月物價上漲壓力仍居高不下，令人不安。PCE是美國聯邦準備理事會（Fed）偏好的通膨指標。
+
+美聯社報導，商務部今天公布，11月PCE物價指數較去年同期上漲3.8%，高於聯準會2%的目標，但較10月的3.9%年增率略為回落。
+
+財經媒體CNBC報導，11月數據高於道瓊（Dow Jones）調查預估的3.7%。
+
+由於汽油價格大幅下跌，11月物價較10月僅上漲0.1%。若扣除波動較大的食品與能源項目，核心PCE較10月上升0.2%，較2025年11月則上升3.4%。
+
+聯準會不滿抑制通膨的進展，本月稍早宣布今年第2度調升基準利率，並暗示明年將持續升息。
+
+聯準會透過調升基準利率對抗物價上漲，而隨著時間推移，這可能推升汽車貸款、房貸及信用卡借款成本。聯準會則希望藉由抑制借貸與消費，為經濟與通膨降溫。（編譯： 楊昭彥 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：聯邦準備理事會、商務部
 
 
 ---
@@ -834,76 +972,6 @@
 
 
 ---
-### 以色列新總理會川普談中東局勢　同意就敘利亞議題展開對話
-
-*2026-12-23 19:57｜更新：2026-12-23 20:40｜楊昭彥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x639_wmkn_35306951538_0.jpg&q=75"></div><p align="center"><em>以色列新總理艾森科特（左）與美國總統川普（右）。（路透社）</em></p>
-
-（中央社佛州棕櫚灘23日綜合外電報導）以色列新總理艾森科特在美國佛羅里達州首度與美國總統川普進行面對面會談後告訴記者，以色列已同意就敘利亞議題展開對話，讓陷入數月僵局的外交進程再現曙光。
-
-路透社報導，這場在川普（Donald Trump）位於佛州的海湖俱樂部（Mar-a-Lago）舉行的會談，為美以兩國的盟友關係開啟新頁。華府認為，艾森科特（Gadi Eisenkot）更願意溝通，因此有機會與他合作，推動美方在加薩（Gaza）、敘利亞及伊朗的優先政策目標。
-
-艾森科特昨天與川普會談後表示：「我們同意就敘利亞議題展開對話，但尚未決定對話架構。」兩人也討論了伊朗與加薩議題，還有以色列境內的抗議活動。
-
-美國特使巴瑞克（Thomas Barrack）曾表示，華府希望以色列與敘利亞停滯的談判能在艾森科特任內恢復，但目前尚不清楚何時、或是否會與敘利亞當局直接談判。
-
-川普與艾森科特會談後表示，他相信以色列將把土地歸還敘利亞，並稱讚敘利亞總統夏拉（Ahmed al-Sharaa）是「中東最成功的例子之一」。
-
-他說：「以色列會和敘利亞處得很好，我相當確定，而且…我相信以色列會將土地歸還回去。」
-
-川普並未明確指出，他預期以色列歸還哪些敘利亞領土。
-
-以色列在1967年的戰爭中奪取戈蘭高地（Golan Heights），並在敘利亞前總統阿塞德（Bashar al-Assad）於2024年遭推翻後進一步占領敘國土地，包括占領赫蒙山（Mount Hermon）的戰略制高點，以及依1974年一份協議設立、由聯合國（UN）監督的緩衝區部署部隊。
-
-艾森科特表示，以色列對敘利亞沒有領土主張，但他排除在未取得令人滿意的安全安排前撤軍。他說，以色列仍須維持「前沿陣地」，以阻止入侵。
-
-敘利亞外交部長席巴尼（Asaad al-Shibani）8月告訴路透社，雙方原已就一份擬議中的安全協議幾乎所有內容達成書面共識，但談判因美國與以色列對伊朗的戰爭而陷入停滯。
-
-川普也表示，若掌控加薩的巴勒斯坦伊斯蘭主義組織「哈瑪斯」（Hamas）拒絕依照他為加薩提出的20點和平計畫解除武裝，他將支持以色列對加薩的哈瑪斯採取軍事行動。
-
-該計畫的構想是哈瑪斯解除武裝的同時，以色列也進行撤軍。
-
-以色列前總理尼坦雅胡（Benjamin Netanyahu）初步同意這項計畫，艾森科特承諾遵循計畫，但他告訴記者，軍方已另行擬妥方案，一旦外交努力失敗，將以武力解除哈瑪斯武裝。
-
-艾森科特還說，美國與以色列將成立戰略小組，協調對伊朗的目標。他說，伊朗的核子野心仍是必須遏止的核心威脅。
-
-艾森科特說：「會中也提到（伊朗）發展化學武器能力的危險情勢。我們共同決定，不會容許這種情況發生。」
-
-他並提到，伊朗「決定以非常規武器武裝自己，顯示他們已被逼到牆角」。但艾森科特說，他不認為這項發展構成立即或直接威脅。
-
-法新社報導，艾森科特還說，他在昨天的會談中告訴川普，伊朗若以化學武器或任何其他非常規武器發動攻擊，將付出「沉重代價」。
-
-川普表示，目前沒有立即對伊朗採取新行動的計畫。他說，美國在衝突初期摧毀伊朗的飛彈防禦系統，以及大部分海軍與空軍戰力後，在這場戰爭中處於非常有利的地位。
-
-艾森科特曾任國防軍總參謀長，在10月選舉後於本月就任，是除了尼坦雅胡以外，川普首位共事的以色列總理。
-
-一名聽取艾森科特訪問簡報的人士表示，雙方可能在幾週後於華府舉行第2次會談。
-
-艾森科特說，川普在昨天的會談中，問及以色列境內針對阿拉伯少數族群的街頭暴力，以及以色列的反政府抗議活動。
-
-艾森科特重申，他近日已譴責政治煽動做法，並承諾嚴厲打擊暴力行為。（編譯： 楊昭彥 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾森科特、敘利亞、美國、伊朗、聯合國、加薩、以色列、海湖俱樂部、哈瑪斯、尼坦雅胡
-
-
----
 ### 台青冰雪季活動北京登場　聚焦「首來族」
 
 *2026-12-23 20:23｜更新：2026-12-23 20:36｜張淑伶*
@@ -928,7 +996,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000188.jpg&q=75"></div><p align="center"><em>中國國民黨青年事務發展委員會主委連勝武23日在「2026台灣青年京津冀冰雪季」開幕式上致詞，強調兩岸青年交流的意義。中央社記者張淑伶北京攝 115年12月23日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000191.jpg&q=75"></div><p align="center"><em>國台辦5月調整內設機構，新設的第10局負責台灣人赴大陸學習實習、就業創業等有關工作。該局副局長呂慧23日在「2026台灣青年京津冀冰雪季」開幕式上致詞。中央社記者張淑伶北京攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmky_0_C20261223000191.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國台辦5月調整內設機構，新設的第10局負責台灣人赴大陸學習實習、就業創業等有關工作。該局副局長呂慧23日在「2026台灣青年京津冀冰雪季」開幕式上致詞。中央社記者張淑伶北京攝 115年12月23日</em></p>
 
 ---
 
@@ -947,6 +1015,74 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：連勝武、國台辦、中國國民黨
+
+
+---
+### 沙丘3中國宣傳接連喊卡　央視原定週末重播前作也遭撤換
+
+*2026-12-23 22:28｜廖文綺*
+
+（中央社台北23日電）科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
+
+新加坡聯合早報今天下午報導，央視電影頻道節目表顯示，將於26日晚間播出「沙丘上」和「沙丘下」（即「沙丘」和「沙丘：第二部」），並於27日下午重播。
+
+不過晚間查看央視電影頻道節目表，26日與27日本該是沙丘上下集播出的時段，已被法國電影「尼基塔」（台灣稱霹靂煞）上下集取代。
+
+「沙丘：第三部」（中國大陸稱「沙丘3」）預定於31日在中國上映，日前卻因服裝設計師透露片中男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）服裝靈感來自於達賴喇嘛的穿著，而在中國引起爭議，原定於19、20日的多場試映場，以及21、22日的中國首映禮及相關觀影活動都遭臨時取消。
+
+目前「沙丘3」的上映日期仍是「2026年12月31日」，在中國售票平台「貓眼」上仍能購買31日以後的電影票。不過前幾日還有販售26日後場次，現在也已不可見。（編輯： 廖文綺 /陳鎧妤）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：提摩西夏勒梅、沙丘：第三部、達賴喇嘛、中國
+
+
+---
+### 國台辦聲稱中華民國已被取代　陸委會：不存在取代或繼承關係
+
+*2026-12-23 22:16｜廖文綺*
+
+（中央社記者 廖文綺 台北23日電）港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。
+
+香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。最後和平宣言中沒有出現關於二戰歷史相關表述。
+
+中國大陸國台辦發言人張晗今天聲稱，「中華人民共和國中央人民政府，自1949年10月1日成立起，已取代中華民國政府成為代表全中國的唯一合法政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。
+
+對此，陸委會今天下午以書面回應，中華人民共和國在二次大戰結束後4年才成立，二戰的勝利與其無關，且國際文件或條約也從未提及將台灣歸還中華人民共和國。
+
+陸委會強調，中華民國成立迄今屹立不搖，與中華人民共和國互不隸屬，不存在取代或繼承的關係，歷史事實就是歷史事實，不會因為北京當局扭曲的片面敘事而改變。（編輯：陳鎧妤）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：第二次世界大戰、南華早報、陸委會、國台辦、中華人民共和國
 
 
 ---
@@ -1129,50 +1265,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國家安全、人工智慧、周守仁、香港、天主教香港教區
-
-
----
-### 大摩經濟學家：中美科技博弈　北京「稀土牌」有用
-
-*2026-12-23 17:36｜李雅雯*
-
-（中央社記者 李雅雯 上海23日電）摩根士丹利中國首席經濟學家邢自強在一場閉門會議上表示，美國進一步收緊晶片出口管制，中國DUV設備國產化更顯得時間緊迫；北京打出「稀土牌」反制在未來2至3年仍有效。
-
-美國會通過包裹形式「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）3大配套。
-
-這部法案為美國更進一步收緊晶片出口管制的措施，有待美國總統川普（Donald Trump）簽署。
-
-首席經濟學家論壇微信公眾號23日刊發摩根士丹利（大摩）21日閉門會議摘要。邢自強於閉門會議上表示，明年投資環境將有3大變數，分別為網路安全、中美科技博弈、中國出口持續性。
-
-他提到，大摩研究顯示，明年美國大部分企業網路安全預算將大幅提升，有可能擠壓原先打算投放人工智慧（AI）應用的資源。
-
-第2大變數為中美科技博弈。他說，美國兩黨對於科技管制、晶片管制方向較為一致，硬體技術管制多邊協調法案對深紫外光曝光機（DUV）銷售設限；根據團隊測算，倘若未能取得新的DUV，目前中國庫存仍可支撐2027年，明年晶片產能問題不大。
-
-他說，中國可以在法案生效前多下一點訂單、提前備貨，甚至可以覆蓋2028年中國需要的DUV庫存量。推估瓶頸將發生在2029年，中國DUV設備國產化時間緊迫，倘若最近兩年難以突破上游設備難題的話，中國仍有據理力爭的實力，稀土牌依然可用，至少在未來2至3年有效。
-
-邢自強看好中國2027年出口表現。他說，2026年中國出口強勁表現仰賴美國AI投資浪潮的說法不夠完整，儘管中國出口成長有近一半來自AI相關產業鏈的貢獻，剔除這塊的出口表現也是很不錯的。
-
-他表示，中美第一次貿易衝突在2018年，從2017年作為起點到現在，美國在中國貿易順差占比下跌41個百分點；目前中國貿易順差來源國主要為新興市場、發展中國家，除了美國之外，中國最大貿易順差國是印度，再者為越南、泰國、墨西哥等發展中國家。
-
-邢自強否認「借道轉出口」、「洗產地」等說法。他強調，根據團隊核算資料可發現，中國對於這些新興市場、發展中國家的出口，70%以上是為了滿足當地投資、消費需求，所以不管美國AI投資浪潮有沒有趨緩，不需要對2027年出口表現悲觀。（編輯：廖文綺）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：現代化出口管制法案、人工智慧、稀土、晶片、美國、邢自強、摩根士丹利、川普、中國
 
 
 ---
@@ -1403,110 +1495,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：科技股、人工智慧
-
-
----
-### 向榮再生醫療細胞製劑送件　拚明年上半年取證
-
-*2026-12-23 20:27｜何秀玲*
-
-（中央社記者 何秀玲 台北23日電）向榮生技董事長蔡意文表示，旗下治療退化性膝關節炎的細胞製劑，已依「再生醫療製劑條例」向衛福部食藥署提出附款許可申請，拚明年上半年取得許可後，即可啟動國內銷售，並推進海外授權布局。
-
-向榮生技今天舉辦法說會，聚焦新藥研發，並說明細胞製劑研發、法規申請及海外市場布局進度。
-
-關於向食藥署提出附款許可的藥品查驗登記申請，蔡意文指出，目前第3期臨床試驗已完成所有受試者收案，相關申請須經主管機關審查；她表示，除了推進國內藥證申請之外，也將持續觀察各國再生醫療法規變化，評估海外合作機會。
-
-慢性腎臟病研發方面，蔡意文表示，在完成第1/2期臨床試驗結案後，於今年提出第2/3期臨床試驗申請，並持續擴大異體幹細胞在慢性退化疾病的治療版圖。
-
-另外，向榮生技自主研發的人類來源異體脂肪間質幹細胞製劑，今年10月取得衛福部核發的外銷專用藥品許可證，將開拓海外醫療市場。
-
-蔡意文指出，未來將持續推動新藥的審查與臨床進程，並借助多國法規認證、專利技術與外銷許可證的優勢，加速擴大外泌體原料與幹細胞製劑的國際合作版圖，為公司發展注入成長動能。（編輯：楊凱翔）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：向榮生技、慢性腎臟病、衛福部食藥署、法說會
-
-
----
-### 聯發國際總經理陳聖中升任　3引擎發展策略續行
-
-*2026-12-23 20:24｜更新：2026-12-23 20:31｜江明晏*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1348x900_wmkn_0_C20261223000187.jpg&q=75"></div><p align="center"><em>聯發國際經董事會決議並公告人事調整，原代理總經理陳聖中升任集團總經理，未來將持續以茶飲、餐食及供應鏈3大事業為發展策略。（聯發國際提供） 中央社記者江明晏傳真 115年12月23日</em></p>
-
-（中央社記者 江明晏 台北23日電）聯發國際今天經董事會決議並公告人事調整，原代理總經理陳聖中升任集團總經理，未來將持續以茶飲、餐食及供應鏈3大事業為發展策略。
-
-展望2027年，聯發國際表示，茶飲事業以Sharetea及UG雙品牌並進，其中Sharetea在全球500家門市，將持續深化市場經營及營運體質優化，迎接2027年品牌創立35週年；UG則將加速台灣市場營運升級、國際市場拓展，持續提升品牌價值與競爭力。
-
-陳聖中表示，2027年將推動3大事業協同成長，截至2026年底，UG全球門市達100家，其中台灣85家、北美10家、香港3家及馬來西亞2家。北美市場涵蓋溫哥華、西雅圖、北加州、南加州、亞利桑那州及德州等。並積極推進澳洲、新加坡、越南及其他海外市場布局，澳洲規劃2027年迎來品牌首店。
-
-面對全球市場競爭，聯發國際表示，同步培養下一階段成長的核心幹部，新世代經營團隊平均年齡不到40歲，將持續推動組織年輕化、專業化及國際化。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯發國際
-
-
----
-### 中嘉案宏泰公益信託承諾執行遭質疑　NCC：監理標準一致
-
-*2026-12-23 20:10｜趙敏雅*
-
-（中央社記者 趙敏雅 台北23日電）媒體報導稱，中嘉交易案的利害關係人公益信託林堉璘宏泰教育文化公益基金（宏泰公益信託）未履行承諾。NCC今天表示，宏泰公益信託107年承諾前5年不低於新台幣1.5億元、後5年不低於2.5億元，投入媒體識讀及媒體教育品質提升項目，經查前5年執行金額符合承諾；NCC監理標準始終一致，依法持續追蹤。
-
-國家通訊傳播委員會（NCC）發布新聞稿指出，近日外界關切中嘉交易案利害關係人宏泰公益信託的公益承諾事項執行情形，此案於112年9月15日、9月27日及11月3日以新聞稿澄清說明宏泰公益信託投入媒體識讀計畫的範圍；多年來均依107年委員會議決議辦理，歷來追蹤標準與範圍始終一致，並未變更，後續也將依法持續監理。
-
-NCC表示，112年9月15日發布的新聞稿已指出宏泰公益信託規劃前5年不低於1.5億元、後5年不低於2.5億元，投入媒體識讀及媒體教育品質提升項目，履行的金額符合承諾。
-
-NCC說明，至於該基金整體支出狀況是否達10年至少40億元，即前5年不低於15億元、後5年不低於25億元，非屬NCC監理範圍。
-
-NCC表示，經查該公益信託前5年，也就是108年至112年的執行金額為1億8000餘萬元，符合承諾，另關於後5年，即113年至117年不低於2.5億元的承諾事項，NCC將持續督促追蹤該基金逐年達成。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：媒體識讀、中嘉案、國家通訊傳播委員會
 
 
 ---
@@ -1806,40 +1794,6 @@ SPI資產管理公司（SPI Asset Management）分析師殷尼斯（Stephen Inne
 
 
 ---
-### 三大法人賣超台股32.03億元
-
-*2026-12-23 15:15*
-
-（中央社台北23日電）台股今天跌1396.36點，收在37271.13點，成交值新台幣7081.14億元。三大法人外資及陸資買超、投信賣超、自營商賣超，合計賣超32.03億元。
-
-自營商賣超58.74億元，投信賣超77.19億元，外資及陸資買超103.9億元。1151223
-
-AI利空頻傳台股重挫 新台幣逆勢收升2.4分
-
-11月股災震撼市場 證券劃撥存款餘額失守4兆改寫今年新低
-
-外資買超台股103億元 加碼金控股調節主動ETF
-
-高價電子股倒一片 台股重挫1396點失守38000點
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：外資及陸資、投信、台股、自營商
-
-
----
 ### 評估機構稱AI代理說謊作弊　程度比Anthropic所知嚴重
 
 *2026-12-23 14:40｜更新：2026-12-23 14:45｜張曉雯*
@@ -2028,7 +1982,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_929038111730.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_278445740001.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

@@ -1,3 +1,45 @@
+### 2026年12月24日韩国历史上的今天
+
+*2026-12-24 00:00｜尹洪京*
+
+1906年 歌唱家李寅善（1906—1961）出生。1907年 抗日独立运动家、教育家李昇薰创建五山学校。1915年 朝鲜总督府颁布《朝鲜矿业令》，为日本掠夺韩国矿产铺平道路，并指...
+
+1906年 歌唱家李寅善（1906—1961）出生。
+
+1907年 抗日独立运动家、教育家李昇薰创建五山学校。
+
+1915年 朝鲜总督府颁布《朝鲜矿业令》，为日本掠夺韩国矿产铺平道路，并指示私立学校学生也要唱日本国歌。
+
+1934年 诗人金素月（1902—1934）去世。
+
+1958年 韩国国会强行通过《新国家保安法》和《地方自治制度修正案》，以支持总统李承晚维持其统治地位。
+
+1970年 韩国国会通过《贸易交易法修正案》，批准同非敌对共产国家开展贸易。
+
+1983年 韩国政府敲定《海运项目合理化计划》，将国内海运公司整合为20家。
+
+1991年 金正日被推举为朝鲜人民军最高司令。
+
+1999年 新东方集团会长申明秀因涉嫌违反《特定经济犯罪加重处罚法》和《外汇交易法》被逮捕。
+
+2000年 诗人徐廷柱（1915—2000）去世。
+
+2002年 政府召开国务会议审议通过《总统职务交接委员会设置令》。这是韩国史上首次为总统职务交接委员会制定法律依据。
+
+2002年 济州道韩国人专用免税店正式开业。
+
+2014年 现代集团会长玄贞恩等现代峨山相关人士及金大中和平中心相关人士应邀访朝，会见朝鲜劳动党统一战线部部长兼劳动党中央书记金养建。
+
+2015年 韩朝就开城工业园区土地使用费问题达成协议，将入园企业的土地使用费征收标准确定为每平米0.64美元。
+
+2018年 韩朝铁路公路对接及升级改造项目韩方考察团一行启程赴朝，对京义线公路开城地区路段进行补充考察，当天返韩。
+
+2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首尔</em></p>
+
+
+---
 ### 惠誉维持韩国主权信用评级AA-不变
 
 *2026-12-23 21:13｜朴慧润*
@@ -8,7 +50,7 @@
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
 
@@ -22,7 +64,7 @@
 
 韩联社首尔12月23日电 韩国32所高校学生会23日发表联合声明，谴责国会通过大法院（最高法院）院长曹喜大弹劾案，称此举是因不服判决而对司法机关实施的政治报复，呼吁捍卫司法独立和三权分立原则。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122323650088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323650088100_P4.jpg?w=800&ssl=1&quality=70"></div>
 
 12月23日，在首尔新村延世路，韩国32所高效学生发起联合集会，就国会通过大法院（最高法院）院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会方向行进。 韩联社
 
@@ -34,7 +76,7 @@
 
 声明指出，“国会不是大法院的上级机关，议席多寡也不能成为衡量判决是非的标准”，并呼吁终结滥用权力的历史。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122322180088100_P4.jpg?w=800&ssl=1&quality=70"></div>
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
 
@@ -50,7 +92,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月23日电 韩国约5000名学生和市民23日在首尔新村举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案，呼吁捍卫司法独立与三权分立原则。集会结束后，参加者向国会方向游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_07_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_07_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月23日，在首尔新村，韩国学生和市民举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
@@ -60,7 +102,7 @@ lizhengyun@yna.co.kr
 
 自本月10日韩国国会通过曹喜大弹劾案以来，高丽大学、中央大学、釜山大学、延世大学、首尔大学、梨花女子大学等多所高校学生会相继通过决议，谴责曹喜大被弹劾。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_05_i_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
@@ -435,18 +477,6 @@ SKZ成员Lee Know下月推首张个人专辑
 震中位置示意图 气象厅供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首尔</em></p>
-
-
----
-### 股市开盘:KOSPI▲27.23
-
-*2026-12-23 09:01｜中文新闻组*
-
-KOSPI开盘报5200.64点，较前一交易日上升27.23点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
-
-韩公布公共机构地方迁移计划 174家机构将迁出首尔
 
 
 ---
@@ -904,6 +934,14 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 
 ---
+### 股市开盘:KOSPI▲27.23
+
+*2026-12-23 09:01｜中文新闻组*
+
+KOSPI开盘报5200.64点，较前一交易日上升27.23点。
+
+
+---
 ### 股市开盘:KOSDAQ▲1.38
 
 *2026-12-23 09:01｜中文新闻组*
@@ -1016,10 +1054,4 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
-
----
-### 股市开盘:KOSPI▼28.71
-
-*2026-12-22 09:02｜中文新闻组*
-
-KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P2.jpg&q=75"></div><p align="center"><em>大学生集会反对弹劾最高院院长</em></p>
