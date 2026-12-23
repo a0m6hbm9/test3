@@ -818,7 +818,7 @@
 
 韩国国会12月10日在共同民主党及四个进步派政党的主导下，通过曹喜大弹劾案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b0d3fd08ebf1011b98f9b70e5eee1651dcddb1f8c1ec55d7a8c9823a687b1b7?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大法院院长律师促宪法法院驳回弹劾案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b0d3fd08ebf1011b98f9b70e5eee1651dcddb1f8c1ec55d7a8c9823a687b1b7&q=75"></div><p align="center"><em>韩国大法院院长律师促宪法法院驳回弹劾案</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd472ff4e2f005e2be207a45a2478b2c24b4bc117a7fa3493326287c31b59b5e&q=75"></div><p align="center"><em>韩国最高法院院长遭弹劾 多所高校学生会发起抗议</em></p>
 

@@ -218,20 +218,6 @@
 
 
 ---
-### 拉布先生会见联合国驻阿尔及利亚常驻协调员
-
-*2026-12-23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc02181ca3ed5c7caeca93693f86c76c9.webp&q=75"></div>
-
-拉布先生会见联合国驻阿尔及利亚常驻协调员
-
-2026年十二月23日 周三 10:33
-
-阿尔及尔——财政部长穆罕默德·拉明·拉布（Mohammed Lamine Lebbou）于周二会见了联合国驻阿尔及利亚常驻协调员、萨维娜·阿马萨里大使（Savina Ammassari）。双方就将加强阿尔及利亚与联合国之间合作的前景进行了讨论，同时回顾了国家经济财政政策的主要方向。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*

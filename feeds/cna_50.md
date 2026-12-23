@@ -58,6 +58,62 @@
 
 
 ---
+### AI熱潮帶旺半導體設備商　美對中管制恐衝擊營收
+
+*2026-12-24 00:12｜楊昭彥*
+
+（中央社紐約23日綜合外電報導）全球人工智慧（AI）晶片競賽讓半導體設備商成為主要受惠者，但美國國會通過晶片出口管制法案，擬收緊對中國的管制，恐使業者難以觸及該市場部分利潤豐厚的業務。
+
+晶片設計商輝達（Nvidia）與超微（AMD）受到的新一波衝擊較小，因為之前設下的限制已讓兩家公司幾乎被排除在中國資料中心市場之外。
+
+路透社整理部分面臨新限制風險的企業如下：
+
+ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設備可在先進晶片上製作最精細的電路。截至9月27日止的季度，中國占其設備銷售額的23%，高於前一季的14%。
+
+分析師估計，美國國會通過的出口管制法案，可能衝擊這家荷蘭企業約半數的中國業務。
+
+此外，已裝機設備的維護服務約占9月當季銷售額的28%。由於在中國維護設備將須取得美國許可，ASML警告，履行維護責任可能變得複雜。
+
+● 應用材料（Applied Materials）
+
+這家美國供應商生產沉積、蝕刻及其他晶片製造設備，並提供維護服務。中國占其營收超過1/4，因此該公司新設備訂單及持續性的維護收入都面臨風險。
+
+應用材料維護已裝機設備的服務部門，約占最近一季營收的18%。
+
+● 科林研發（Lam Research）
+
+總部位於加州的科林研發生產蝕刻與沉積設備，這些設備用於在晶片上蝕刻電路及沉積材料，客戶則包括三星（Samsung）、SK海力士（SK Hynix）及美光（Micron）等記憶體大廠。
+
+中國占科林研發9月當季營收近30%。而銷售備用零件及提供服務的客戶支援部門，約占科林研發當季營收的1/3。
+
+科磊專精於檢測與製程控制系統，用於找出晶片生產過程中的缺陷。該公司近20%營收來自中國，服務業務則仰賴已裝機的設備。
+
+● 東京威力科創（Tokyo Electron）
+
+這家日本晶片設備商供應塗佈、蝕刻及清洗設備。截至9月30日止的季度，中國占其總銷售額的36.4%。
+
+東京威力科創旗下銷售零件、提供維護服務及翻新設備的現場解決方案（Field Solutions）事業部門，約占當季營收的20%，但公司未單獨揭露中國占該部門業務的比重。（編譯： 楊昭彥 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：晶片出口管制法案、東京威力科創、應用材料、科林研發、人工智慧、美國國會、輝達、艾司摩爾、中國
+
+
+---
 ### 南山人壽斥資63.5億元　買下桃園楊梅大型倉儲
 
 *2026-12-23 23:05｜蘇思云*
@@ -269,38 +325,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：胡衡華、易煉紅、省委、國家監委、中共中央紀委
-
-
----
-### 長榮航擬斥資67億美元　增購16架波音787-9客機
-
-*2026-12-23 22:33｜江明晏*
-
-（中央社記者 江明晏 台北23日電）長榮航空擴大長程機隊布局，董事會今天通過向波音公司（Boeing）增購16架787-9客機，並向奇異（GE）採購4具備份發動機，兩項交易金額上限合計達69.96億美元，折合新台幣約2316億元。
-
-長榮航公告，董事會通過向美國波音公司（The Boeing Company）購買16架787-9型客機，交易總金額不超過67.57億美元。
-
-長榮航也公告，董事會通過，一共購買4具GEnx-1B74/75備份發動機，交易總金額不超過2.39億美元。
-
-長榮航先前於8月13日經董事會決議向General Electric Company購買1具GEnx-1B74/75備份發動機，該筆交易金額依規定未達公告申報標準，今天經董事會決議向同一交易相對人購買3具同型號備份發動機。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：長榮航空、波音
 
 
 ---
@@ -894,74 +918,6 @@
 
 
 ---
-### 路透：中國考慮擴大稀土出口管制　報復美國晶片法案
-
-*2026-12-23 20:45｜更新：2026-12-23 20:53｜劉淑琴*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F800x600_wmkn_902628202929_0.jpg&q=75"></div><p align="center"><em>路透社引述知情人士報導，中國正考慮擴大稀土出口限制，甚至可能全面禁止出口，以報復美國旨在限制中國取得先進AI晶片及晶片製造設備的全面性法案。（示意圖／shutterstock圖庫）</em></p>
-
-（中央社北京23日綜合外電報導）路透社引述2名知情人士報導，中國正考慮擴大稀土出口限制，甚至可能全面禁止出口，以報復美國旨在限制中國取得先進人工智慧（AI）晶片及晶片製造設備的全面性法案。
-
-路透社報導，其中一名消息人士表示，北京也在評估是否將管制範圍擴大至含有中國稀土的外國製晶片製造設備。此舉可能使中國取得牽制全球半導體製造商的籌碼，包括美國業者。
-
-這項先前未曾披露的討論顯示，面對華府持續升高的科技管制，北京仍有意運用其在關鍵礦物領域的主導地位反制美國，也引發外界憂心，美國限制中國晶片產業發展的措施，可能干擾美國本土及盟友的半導體供應鏈。
-
-美國國會21日通過晶片出口管制法案，將施壓荷蘭、日本等盟友加強對中國銷售晶片製造設備的限制，否則將面臨美國單方面懲罰措施。美國總統川普昨天被問及是否簽署法案時，並未表態。
-
-一名曾聽取相關簡報的消息人士透露，中國官員早在10月與歐洲晶片製造設備供應商會談時，就曾提出警告，若這些業者配合損害中國企業的美方限制措施，恐將面臨後果。
-
-路透社無法確認北京是否已決定實施任何相關措施，也無法確認哪些市場可能成為管制目標。
-
-華府顧問公司DGA集團（DGA Group）合夥人崔歐洛（Paul Triolo）指出，任何這類報復行動，「都將大幅提高美國『硬體技術管制多邊協調法案』（MATCH Act）執行過程中的風險，使華府與盟友面臨限制中國半導體製造能力的努力，反而可能削弱自身實力的局面」。
-
-中國現行出口管制範圍較窄，要求出口17種稀土元素中的7種，以及部分相關產品須申請許可。
-
-路透社5月分析中國海關數據發現，自2025年4月出口管制生效以來，對先進製造業至關重要的3種稀土元素，包括釔、鏑與鋱，出口量已大幅減少約50%。
-
-北京2025年10月進一步宣布大範圍限制措施，規定部分外國製產品即使所含受管制中國稀土原料價值僅占產品總值0.1%，仍須申請出口許可。
-
-這些規定也加強對先進晶片製造及相關設備的審查，做法與華府限制外國製產品輸往中國的措施相似。
-
-北京隨後將這些措施暫緩實施，作為與華府達成貿易休兵的一部分。暫緩期限將於明年1月10日屆滿，目前兩國正磋商延長貿易休兵。
-
-根據國際能源總署（IEA）數據，2024年中國占全球磁鐵用稀土精煉產量的91%，以及高性能燒結永久磁鐵產量的94%。
-
-全球最先進微影設備的唯一供應商、荷蘭艾司摩爾（ASML）在最新年報中表示，公司自2024年初起便針對中國稀土限制措施預作準備，聚焦在設備使用的磁鐵。艾司摩爾婉拒置評。
-
-一名美國官員及另外2名知情人士透露，多家美國企業正等待中國稀土磁鐵及相關產品的一年期一般許可證展延，其中許多許可證已於11月到期。
-
-這名美國官員表示，華府預期北京在決定如何報復前，會先評估新法案的執行情況。
-
-中國今年4月推出相關法規，允許當局懲處協助執行北京認定違法的海外限制措施的外國企業，包括凍結資產、禁止貿易及處以罰款。
-
-中國商務部昨天揚言將採取反制措施；中國半導體行業協會昨天一度發表聲明，呼籲北京政府制裁推動單邊限制措施的外國企業，並重新審定美國晶片關稅。相關聲明後來遭刪除。
-
-美國晶片法案也引發荷蘭強烈反對。荷蘭總理葉騰（Rob Jetten）表示，他上週已向川普直言，這是一項「非常糟糕的法案」。日本經濟產業大臣赤澤亮正也指出，新法案可能損害其他國家自主決定出口管制措施的權利。
-
-中國歐盟商會（European Union Chamber of Commerce in China）表示，新法案可能使會員企業陷入兩難：不配合將面臨美國懲罰，配合則可能遭到中國報復。
-
-中國歐盟商會說：「歐洲企業恐再次陷入進退兩難的處境。」（編譯： 劉淑琴 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：晶片出口管制法案、人工智慧、稀土、美國、國際能源總署、艾司摩爾、中國商務部
-
-
----
 ### 台青冰雪季活動北京登場　聚焦「首來族」
 
 *2026-12-23 20:23｜更新：2026-12-23 20:36｜張淑伶*
@@ -1299,6 +1255,38 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣金融服務業聯合總會、林衍茂、壽險公會、國泰金、國泰人壽、彭金隆、產險公會、金管會、李長庚
+
+
+---
+### 長榮航擬斥資67億美元　增購16架波音787-9客機
+
+*2026-12-23 22:33｜江明晏*
+
+（中央社記者 江明晏 台北23日電）長榮航空擴大長程機隊布局，董事會今天通過向波音公司（Boeing）增購16架787-9客機，並向奇異（GE）採購4具備份發動機，兩項交易金額上限合計達69.96億美元，折合新台幣約2316億元。
+
+長榮航公告，董事會通過向美國波音公司（The Boeing Company）購買16架787-9型客機，交易總金額不超過67.57億美元。
+
+長榮航也公告，董事會通過，一共購買4具GEnx-1B74/75備份發動機，交易總金額不超過2.39億美元。
+
+長榮航先前於8月13日經董事會決議向General Electric Company購買1具GEnx-1B74/75備份發動機，該筆交易金額依規定未達公告申報標準，今天經董事會決議向同一交易相對人購買3具同型號備份發動機。（編輯：楊蘭軒）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：長榮航空、波音
 
 
 ---
@@ -1972,7 +1960,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F500x497_590465964710.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_278419641867.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

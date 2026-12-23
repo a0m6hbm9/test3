@@ -182,7 +182,7 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 *2026-12-23 00:52｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-8.33.17-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-8.33.17-AM.jpeg&q=75"></div>
 
 MUKAH, 23 Dis: Seramai 200 keluarga golongan asnaf di kawasan Parlimen Mukah menerima sumbangan bakul makanan bernilai keseluruhan RM60,000 menerusi inisiatif kebajikan Ahli Parlimen Mukah, Dato Hanifah Hajar Taib.
 
@@ -202,23 +202,27 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 
 
 ---
-### 古晋再传投资诈骗案 退休教师被骗近62万
+### 砂森林企业机构澄清 无涉及红毛猩猩保育筹款
 
-*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
+*2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
 
-（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
+（古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 
-古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
+该机构发文告指出，SFC并未主办或经办相关筹款活动，也没有任何善款是代表该机构筹集。
 
-受害者与对方接洽后信以为真，并同意分批转账投资。
+此外，该机构也未参与有关善款的筹集、管理、分配及发放工作。
 
-从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
+SFC强调，有关善款的管理及使用，完全由筹款活动的主办单位负责，并承担相应责任。
 
-直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
+该机构表示，虽然欢迎各界以实际行动支持野生动物保育工作，但所有筹款活动都必须秉持透明、诚信及问责原则。
 
-警方目前援引刑事法典第420条文（欺骗）调查此案。
+SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相关保育区，也不代表获得该机构支持或授权，更不意味着双方存在官方联系或合作关系。
+
+该机构严正看待任何不实声称SFC参与筹款活动的行为，并保留在必要时采取适当行动的权利。
+
+同时，民众受促在捐款前，先核实筹款主办单位的真实性，并了解筹款目的及善款用途，以免受误导。
 
 
 ---
@@ -388,27 +392,23 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 
 ---
-### 砂森林企业机构澄清 无涉及红毛猩猩保育筹款
+### 古晋再传投资诈骗案 退休教师被骗近62万
 
-*2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
+*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
 
-（古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
+（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
 
-该机构发文告指出，SFC并未主办或经办相关筹款活动，也没有任何善款是代表该机构筹集。
+古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
 
-此外，该机构也未参与有关善款的筹集、管理、分配及发放工作。
+受害者与对方接洽后信以为真，并同意分批转账投资。
 
-SFC强调，有关善款的管理及使用，完全由筹款活动的主办单位负责，并承担相应责任。
+从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
 
-该机构表示，虽然欢迎各界以实际行动支持野生动物保育工作，但所有筹款活动都必须秉持透明、诚信及问责原则。
+直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
 
-SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相关保育区，也不代表获得该机构支持或授权，更不意味着双方存在官方联系或合作关系。
-
-该机构严正看待任何不实声称SFC参与筹款活动的行为，并保留在必要时采取适当行动的权利。
-
-同时，民众受促在捐款前，先核实筹款主办单位的真实性，并了解筹款目的及善款用途，以免受误导。
+警方目前援引刑事法典第420条文（欺骗）调查此案。
 
 
 ---

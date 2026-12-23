@@ -658,7 +658,7 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 *2026-12-22 09:28｜更新：2026-12-22 09:45｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8isADXyffink2mzjRHnyNQamObDdYddPUVzPAEQHhU1YmSSVD-ExynmOzyOsFf8qm9lcgePsQ8Su49geZq_fjuD/vnanet-potal-du-lich-an-giang-but-pha-ngoan-muc-8849576.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8isADXyffink2mzjRHnyNQamObDdYddPUVzPAEQHhU1YmSSVD-ExynmOzyOsFf8qm9lcgePsQ8Su49geZq_fjuD%2Fvnanet-potal-du-lich-an-giang-but-pha-ngoan-muc-8849576.jpg.webp&q=75"></div>
 
 越通社河内——据越通社驻莫斯科记者报道，俄罗斯旅游经营者协会（ATOR）副主席塔拉斯·科比什恰诺夫（Taras Kobishchanov）表示，今年年初至12月11日，俄罗斯游客赴越南跟团游预订量首次超过泰国。 科比什恰诺夫援引俄罗斯一家大型旅行社的统计数据指出，就在一年前，局面还截然相反——泰国游预订量曾是越南的一倍以上。但如今形势已发生逆转。具体而言，赴越南跟团游订单量较2025年同期激增83%。相反，赴泰国度假区的旅游需求却呈下降趋势，订单量减少23%，游客人数下降14%。 在最畅销旅游目的地排行榜上，越南已跃升至第5位，将泰国挤至第6位。2025年泰国占总预订订单的9.1%，越南仅占4.3%；而如今越南的市场份额已升至7.7%，反超泰国的6.9%。
 

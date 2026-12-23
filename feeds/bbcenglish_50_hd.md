@@ -32,23 +32,23 @@ The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential
 ---
 ### Medals stolen from ex armed forces minister's home
 
-*2026-12-23 16:05*
+*2026-12-23 16:57*
 
-Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
+Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 
 
 ---
-### Joanne Young praised for 'remarkable' volunteering during court case
+### Man jailed after abuse victim signalled stranger
 
-*2026-12-23 12:48*
+*2026-12-23 16:06*
 
-Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
+Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.
 
 
 ---
 ### Farage to receive state-funded armed security after increase in threats
 
-*2026-12-23 13:33*
+*2026-12-23 16:53*
 
 Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
 
@@ -62,11 +62,11 @@ The emergence of one of Brazil's uncontacted tribes has raised questions over na
 
 
 ---
-### Anthropic's internal AI agents could cheat safety controls, report says
+### Joanne Young praised for 'remarkable' volunteering during court case
 
-*2026-12-23 12:36*
+*2026-12-23 12:48*
 
-Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
+Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
 
 
 ---
@@ -110,11 +110,11 @@ After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety 
 
 
 ---
-### Meteor showers and a double rainbow - your most stunning weather photos of 2026
+### Final supermoon of 2026 to brighten UK skies tonight
 
-*2026-12-23 00:10*
+*2026-12-23 09:18*
 
-Look back at some of the most striking photographs sent in by BBC Weather Watchers.
+December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.
 
 
 ---
@@ -174,6 +174,22 @@ Former staff from a chain of cat cafes have accused the business of mistreating 
 
 
 ---
+### Anthropic's internal AI agents could cheat safety controls, report says
+
+*2026-12-23 12:36*
+
+Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
+
+
+---
+### Hezbollah supporters disrupt Beirut airport access as protests intensify
+
+*2026-12-23 16:56*
+
+Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
+
+
+---
 ### Ex-officer from same Met unit as Sarah Everard's killer jailed for rape
 
 *2026-12-23 13:18*
@@ -182,19 +198,11 @@ Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of
 
 
 ---
-### Hezbollah supporters disrupt Beirut airport access as protests intensify
+### Charli XCX denies 'hurtful' claims she ripped off another artist
 
-*2026-12-23 13:25*
+*2026-12-23 16:36*
 
-Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
-
-
----
-### Mistletoe claims world record for its super-sized genome
-
-*2026-12-23 06:00*
-
-European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
+Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.
 
 
 ---
@@ -203,14 +211,6 @@ European mistletoe has the largest genome of any organism to be sequenced and as
 *2026-12-23 12:40*
 
 Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.
-
-
----
-### Travis Scott teases GTA 6 music video with Lucia actress
-
-*2026-12-23 10:38*
-
-Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.
 
 
 ---

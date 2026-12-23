@@ -818,7 +818,7 @@
 
 韩国国会12月10日在共同民主党及四个进步派政党的主导下，通过曹喜大弹劾案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b0d3fd08ebf1011b98f9b70e5eee1651dcddb1f8c1ec55d7a8c9823a687b1b7?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大法院院长律师促宪法法院驳回弹劾案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b0d3fd08ebf1011b98f9b70e5eee1651dcddb1f8c1ec55d7a8c9823a687b1b7&q=75"></div><p align="center"><em>韩国大法院院长律师促宪法法院驳回弹劾案</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd472ff4e2f005e2be207a45a2478b2c24b4bc117a7fa3493326287c31b59b5e&q=75"></div><p align="center"><em>韩国最高法院院长遭弹劾 多所高校学生会发起抗议</em></p>
 
@@ -3290,7 +3290,7 @@ SpaceX创办人兼首席执行长 马斯克 在社媒平台X发文欢呼：“�
 
 以色列前总理内坦亚胡在任时，说服特朗普与以色列联手对伊朗发动两次重大袭击，分别是去年6月为期12天的以伊空战，以及今年2月底的美以伊战事。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe47e771af893936633a7cabbde5705f147985bc313cfebecff91a422b8f24ee?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列新总理将首晤特朗普 伊朗问题成首要议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe47e771af893936633a7cabbde5705f147985bc313cfebecff91a422b8f24ee&q=75"></div><p align="center"><em>以色列新总理将首晤特朗普 伊朗问题成首要议题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa255485e381914156da2e2cad491ccc983f25b3fc7cf30638ae9b58dddd5d3e3&q=75"></div><p align="center"><em>艾森科特：以色列愿就叙利亚问题对话</em></p>
 
@@ -3368,7 +3368,7 @@ SpaceX创办人兼首席执行长 马斯克 在社媒平台X发文欢呼：“�
 
 *2026-12-23 16:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd65b3d2fcd0420315858ea83d3015dee15d26c59b4fa4d54d86497786194de07%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国人工智能巨头Anthropic日前更新公司的AI模型指导原则，旨在更好地规范AI代理在群体协作时的行为。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd65b3d2fcd0420315858ea83d3015dee15d26c59b4fa4d54d86497786194de07%3Fo%3Dzbimg%26oloc%3Dse&q=1"></div><p align="center"><em>美国人工智能巨头Anthropic日前更新公司的AI模型指导原则，旨在更好地规范AI代理在群体协作时的行为。 （路透社档案照片）</em></p>
 
 外部研究人员在一份报告中说，美国 人工智能 （AI） 巨头 Anthropic 旗下AI模型的违规行为，越来越难被发现。
 

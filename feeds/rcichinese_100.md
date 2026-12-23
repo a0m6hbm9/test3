@@ -1,8 +1,76 @@
+### Clint Eastwood逝世 ：享年96歲，作品逾百
+
+*2026-12-23 16:26*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div>
+
+Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。 照片：Capture d'écran
+
+Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。
+
+其家族代表表示，他在位于加州卡梅爾（Carmel）的牧場安詳離世，周圍是連綿起伏的山丘以及百年歷史的橡樹、草莓樹和松樹。
+
+2024年，94歲高齡的他仍執導了《二號陪審員》（Juror #2），這成為他執導的第41部也是最后一部長片。
+
+Clint Eastwood演戲言簡意賅，執導無數，一生參與了超過一百部影片的制作，包括1993年的《不可饒恕》（或譯 豪情蓋天 或 殺無赦, Unforgiven） 獲奧斯卡最佳導演獎，及2005年贏得奧斯卡最佳影片的《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 。
+
+除了多年來制作無間外，這位好萊塢元老從無道德制約的西部牛仔、到哲學寓言、再到歷史史詩，始終以美國的暴力歷史為背景，不斷審視和拷問 美國英雄 的形象。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-mort-oscars.JPG&q=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
+
+2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。 照片：Reuters / Gary Hershorn
+
+2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。
+
+照片：Reuters / Gary Hershorn
+
+無論是《荒野浪子》（或譯 獨行俠紅屋殲霸 , High Plains Drifter 中實施強暴的牛仔、《天涯父子情》（或譯 流浪歌手, Honkytonk Man） 中患肺結核的歌手、《蒼白騎士》（或譯 單槍匹馬闖龍潭 , Pale Rider）中挺身救毀容妓女的前殺手，還是《老爺車》（或譯 驅·逐, 經典老爺車 , Gran Torino）中滿腹怨憤的朝鮮戰爭老兵，陽剛氣質的Clint Eastwood，總是熱衷于打破美國白人英雄的固有模式。
+
+許源于本人早年寒微的出身，Clint Eastwood的電影偏愛社會底層人物，常將鏡頭對準邊緣群體，如獨臂人、頭腦簡單的胖男孩、破產的淘金者以及黑人異裝癖者。
+
+Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后做過加油站工人和冰箱推銷員，并從小就教導他，生活中沒有不勞而獲的事情。
+
+13歲起Clint Eastwood便開始打零工。學業表現平平的他，并未有完成高中。1954年24歲時他偶然被環球影業錄用，在新興的電視行業以及西部片風靡下，他開始嶄露頭角，繼承了尊榮（John Wayne）的硬漢正義衣缽。
+
+20世紀60年代，他在導演萊昂內（Sergio Leone）的經典鏢客三部曲（亦稱獨行俠三部曲）中聲名鵲起：《荒野大鏢客》（或譯 獨行俠連環奪命槍, A Fistful of Dollars） 《黃昏雙鏢客》（或譯 獨行俠江湖伏霸, For a Few Dollars More） 和《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-cannes-cinema-presse.jpg&q=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
+
+1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。 照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
+
+1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。
+
+照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
+
+他以極簡的表演風格從容駕馭漫長的沉默，泛著冷峻藍光的眼神以及6尺4寸清瘦挺拔的身軀，充滿魅力。
+
+成名后，1967年他創立了制片公司立志轉戰幕后，并于1971年初次執導驚悚片《迷霧追魂》（或譯 飛來艷福閻王帖, Play Misty for Me）實現了導演首秀。此后，他涉足了好萊塢的幾乎所有電影型別：包括1995年的《廊橋遺夢》（亦譯 麥迪遜之橋, The Bridges of Madison County）以及戰爭片《硫磺島家書》（亦譯 硫磺島戰書, 。Letters from Iwo Jima）及2014年的《美國狙擊手》（ American Sniper）。
+
+Clint Eastwood的作品總是圍繞他所珍視的主題：個體對抗集體的孤獨、碾碎人性的體制、忠誠、謊言與真相。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-deces-cinema-hollywood.jpg&q=75"></div><p align="center"><em>Clint Eastwood。</em></p>
+
+Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。 照片：Getty Images / ROBYN BECK
+
+Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。
+
+照片：Getty Images / ROBYN BECK
+
+電影以外，Clint Eastwood結婚三次，育有八名子女。他是一名立場保守、親近共和黨的人士，但平日練習冥想靜坐，亦支援同性婚姻。
+
+他支援典型崇尚個人自由的美國傳統，亦因此對槍支懷有濃厚的興趣。但他作品的內在述說的，并非簡單開槍解決一切，而是反戰與好和平的。
+
+即使來到暮年，Clint Eastwood依然保持著 一年一部電影 的節奏。2021年，他在接受《洛杉磯時報》（Los Angeles Times）訪問時說： 為什么我90多歲了還在工作？我已經到了會問自己‘夠了嗎’的階段，但還沒有到達覺得‘夠了’的地步。
+
+Agence France-Presse, adaptation en chinois par Donna Chan.
+
+
+---
 ### 統計局：每五個加拿大人就有一個曾遭歧視
 
 *2026-12-22 21:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
 
 加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -30,9 +98,11 @@
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
 
-以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -112,7 +182,7 @@
 
 即使在投票日，部分票站在籌備上出現失誤甚至選票不足，第一民族的動員亦起到決定性作用。最終， 分離主義選項遭到74.9%的選民壓倒性否決 。原住民發出了一個明確無誤的信號：沒有他們的參與，任何人都無法決定艾伯塔省的未來。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrevor-mercredi-alberta.jpg&q=75"></div><p align="center"><em>一群人聚集在艾伯塔省議會前。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrevor-mercredi-alberta.jpg&q=1"></div><p align="center"><em>一群人聚集在艾伯塔省議會前。</em></p>
 
 艾伯塔省第一民族的多名代表在省議會大廈前舉行示威，要求省長叫停獨立請愿運動“保持自由艾伯塔”（Stay Free Alberta）的簽名收集活動。 照片：La Presse canadienne / Jason Franson
 
@@ -216,6 +286,8 @@ La Presse canadienne, adaptation en chinois par Donna Chan. Nicholas Frew de CBC
 
 香港媒體周二報道79歲的黎智英入住瑪麗醫院，消息獲一名知情人士證實。
 
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+
 瑪麗醫院入口目前有警車及便衣警員在場。懲教署以尊重在囚人士私隱為由，拒絕就黎智英的下落及健康狀況作回應。不過，發言人表示，如醫生認為有必要，在囚人士可被轉送至公立醫院接受治療。
 
 無國界記者組織（Reporters Without Borders）代表別拉科夫斯卡（Aleksandra Bielakowska）表示，對黎智英健康狀況迅速惡化強烈關切，并嚴重擔憂其生命安全。
@@ -245,6 +317,8 @@ Agence France-presse, adaptation en chinois par Donna Chan.
 ### 卡尼蟬聯加拿大年度新聞人物
 
 *2026-12-21 22:33*
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
@@ -374,69 +448,13 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 
 ---
-### 美國限制先進芯片出口中國，中國誓言堅決回應
-
-*2026-12-21 17:36*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
-
-在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
-
-在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。
-
-照片：Getty Images / Benjamin Fanjoy
-
-在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
-
-美國參議院最近通過三項收緊芯片出口管制的法案，中國對此回應表示保證堅決反擊。
-
-中國外交部發言人郭嘉昆表示，中方將采取堅決措施，堅定維護自身主權安全發展利益，保護中國企業正當權益。
-
-他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
-
-美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
-
-美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。
-
-照片：Getty Images / Anna Moneymaker
-
-法案也令部分華盛頓盟友擔憂，可能同樣受到限制措施所影響。
-
-例如，歐盟、尤其是荷蘭強烈反對其中一項法案，因為荷蘭巨頭阿斯麥（ASML）是該行業的重要參與者。
-
-民主黨參議員沃倫（Elizabeth Warren）對法案獲通過表示歡迎，認為這是確保美國尖端技術不落入中國或其他受關注國家手中的決定性一步。
-
-法案的時間緊迫，因為本屆國會會期將在圣誕節前結束。假如三項法案未能在之前獲眾議院通過，隨著新議員一月就職，參議院將不得不將法案推倒重來。
-
-提出法案的共和黨參議員科頓（Tom Cotton）周日在社交平臺X上表示： 中共企圖購買、走私、竊取和復制我們尖端技術的行為，對美國的國家安全和長期技術優勢構成了直接威脅。
-
-另一方面，新加坡政府宣布已任命一名監督，負責調查Megaspeed以及另外三家公司：Monster Investment、Aurica和Luxuriate Your Life，并擴大對涉將人工智能芯片轉移至中國的調查。
-
-處于指控中心的Megaspeed International，被指違反華盛頓實施的出口限制，將英偉達制造的先進人工智能芯片轉運至中國。
-
-由于黃仁勛與Megaspeed前高管黃樂被爆有婚外情，而美國情報機構懷疑黃樂是中國間諜，丑聞將黃仁勛推上了風口浪尖。
-
-新加坡國家安全統籌部長尚穆根（K. Shanmugam）表示，監督將擁有廣泛權力，遠超刑事調查的權限范圍。
-
-該國財政部表示，Megaspeed本月已向新加坡會計與企業管制局（ACRA）提交賬目，當中顯示該公司在2025財年的營收和資產大幅增長，引發外界的疑問。
-
-法新社獲得的文件顯示，Megaspeed在2025財年申報的資產為88億元，而2024年為31.4億元，2023年為3289萬元。
-
-根據這些文件，該公司2025年的營收達到8.4912億元，而2024年為1.0645億元，2023年則為零。
-
-Agence France-Presse, adaptation en chinois par Donna Chan.
-
-
----
 ### 歡迎來到加拿大！
 
 *2025-08-17 00:33*
 
 加拿大的新移民面臨著諸多重大挑戰，很多情況下，他們缺乏融入社會所需的必要信息，包括加拿大信用積分、新移民法律援助、如何學好語言等，歡迎閱讀本專題的系列介紹。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/welcome-to-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>An entrance to a commercial building is adorned with Canadian flags and Chinese characters celebrating the Chinese Lunar New Year in Chinatown in Vancouver, British Columbia, Thursday, Feb. 18, 2010. The Olympic opening ceremony celebrated Canada's aboriginals and French-speakers, but gave little hint of Vancouver's huge, dynamic Asian population. Dismayed civic leaders are pleading for a different story at the closing show. (AP Photo/Jae C. Hong)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fwelcome-to-canada.jpg&q=75"></div><p align="center"><em>An entrance to a commercial building is adorned with Canadian flags and Chinese characters celebrating the Chinese Lunar New Year in Chinatown in Vancouver, British Columbia, Thursday, Feb. 18, 2010. The Olympic opening ceremony celebrated Canada's aboriginals and French-speakers, but gave little hint of Vancouver's huge, dynamic Asian population. Dismayed civic leaders are pleading for a different story at the closing show. (AP Photo/Jae C. Hong)</em></p>
 
 歡迎來到加拿大！ 照片：The Associated Press / Jae C. Hong
 
@@ -452,7 +470,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 如果您有新移民問題，歡迎發送郵件至 china@rcinet.ca
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/4428d978-b98a-46d1-ad8a-66ceac4d6b72.png?w=800&ssl=1&quality=75"></div><p align="center"><em>帕瑪（Abhishek Parmar）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2F4428d978-b98a-46d1-ad8a-66ceac4d6b72.png&q=75"></div><p align="center"><em>帕瑪（Abhishek Parmar）。</em></p>
 
 帕瑪（Abhishek Parmar）在在溫莎-埃塞克斯（Windsor-Essex）生活六年，工作簽證將于三月到期。他創業、置業的夢想都要擱置，感到前路茫茫。 照片：(Pratyush Dayal/CBC)
 
@@ -462,7 +480,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 根據加拿大移民部，這兩年將有至少210萬人的臨時居民簽證過期，很多人都是在等候PR申請。但在PR名額日益僧多粥少下，情況對移民及政府都會構成一個非常痛苦的過程。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/visa-refusals-canada.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvisa-refusals-canada.png&q=75"></div>
 
 2025年9月，溫尼伯國際機場旅客正進入海關。 照片：(John Woods/The Canadian Press)
 
@@ -474,7 +492,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 當中，清晰列出了未來三年各類別移民的接收數字。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/tingting-biao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>TingTing Biao and her family's dream to live in Canada turned into a nightmare.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftingting-biao.png&q=75"></div><p align="center"><em>TingTing Biao and her family's dream to live in Canada turned into a nightmare.</em></p>
 
 TingTing Biao and her family's dream to live in Canada turned into a nightmare. (CBC) 照片：(CBC)
 
@@ -570,13 +588,19 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+
 
 ---
 ### 美國以色列與伊朗戰爭
 
 *2026-03-03 23:25*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/iran-israel-etats-unis-conflit-arme.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國、以色列和伊朗國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Firan-israel-etats-unis-conflit-arme.jpg&q=75"></div><p align="center"><em>美國、以色列和伊朗國旗。</em></p>
 
 2026年2月28日。美國及以色列聯手空襲伊朗。 照片：Getty Images / Ruma Aktar
 
@@ -586,7 +610,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 2025年底，伊朗出現大規模示威，數千示威者因此掉命。2026年2月28日，美以聯手打擊伊朗。伊朗神權政治46年，會否倒塌？
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/scott-bessent-davos-represailles-union-europeenne-mal-avise.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國財政部長貝森特（Scott Bessent）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fscott-bessent-davos-represailles-union-europeenne-mal-avise.jpg&q=75"></div><p align="center"><em>美國財政部長貝森特（Scott Bessent）。</em></p>
 
 美國財政部長貝森特（Scott Bessent）警告說，伊朗只有兩條路可選：一是陷入經濟全盤孤立，二是回歸正常狀態，并有機會重新融入全球經濟。 照片：afp via getty images / FABRICE COFFRINI
 
@@ -596,7 +620,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 隨著美伊戰爭已接近半年，美國政府擴大對德黑蘭的經濟施壓，周一宣布升級對與伊朗保持商業往來的實體和國家的二級制裁。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/donald-trump-ankara-otan.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdonald-trump-ankara-otan.JPG&q=75"></div><p align="center"><em>美國總統特朗普。</em></p>
 
 “在我來說，一切都結束了……和他們談判完全是浪費時間，他們是人渣”，美國總統特朗普周三在安卡拉舉行的北約峰會開幕式上表示。 照片：Reuters / FILIP SINGER
 
@@ -606,7 +630,7 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 美國總統特朗普表示，在德黑蘭對海灣地區美軍基地發動新一輪襲擊后，美伊的臨時協議已經 終結 ，美國或在周三晚間進行襲擊。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trump-versailles.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-versailles.jpg&q=75"></div>
 
 美國總統特朗普周三在法國凡爾賽宮出席G7峰會后的晚宴時簽署了諒解備忘錄。 照片：Getty Images / MAGALI COHEN
 
@@ -882,13 +906,15 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 加拿大大選與中國滲透
 
 *2025-09-27 13:00*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-premiere/16x9/drapeau-chine-policiers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-premiere%2F16x9%2Fdrapeau-chine-policiers.jpg&q=75"></div><p align="center"><em>中國國旗。</em></p>
 
 中國對加拿大大選可能造成的影響引起關注。 照片：Getty Images / PHILIPPE LOPEZ
 
@@ -898,13 +924,13 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 近年，中國政府對加拿大大選可能的滲透和影響始終引起極大關注。加拿大國際廣播電臺的報道和新聞。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/eclr-clavier-fraude-2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一雙手在鍵盤上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Feclr-clavier-fraude-2.jpg&q=75"></div><p align="center"><em>一雙手在鍵盤上。</em></p>
 
 加拿大網絡安全研究機構發表報告，揭露中國政府以網絡釣魚及偽冒身份，接觸臺灣、香港、維吾爾、藏族的異見人士及報道相關議題的記者，進行數碼跨國鎮壓。 照片：iStock
 
 加拿大網絡安全研究機構發表報告，揭露中國政府以網絡釣魚及偽冒身份，接觸臺灣、香港、維吾爾、藏族的異見人士及報道相關議題的記者，進行數碼跨國鎮壓。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/william-majcher-chine-china-rcmp-grc-26094.png?w=800&ssl=1&quality=75"></div><p align="center"><em>前皇家騎警成員邁克爾（William Majcher）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fwilliam-majcher-chine-china-rcmp-grc-26094.png&q=75"></div><p align="center"><em>前皇家騎警成員邁克爾（William Majcher）。</em></p>
 
 被控代表中國政府行事，為誘導移居加拿大的房地產大亨到中國投案而作相關準備的前皇家騎警成員邁克爾（William Majcher）。 照片：La Presse canadienne / Darryl Dyck
 
@@ -914,7 +940,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 前皇家騎警成員邁克爾（William Majcher） 被指控代表中國政府行事，為誘導移居加拿大的房地產大亨到中國投案而作相關準備 ，案件審訊三天后出現意外發展，控方決定不傳召一名重要證人并結案。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/william-majcher-chine-china-rcmp-grc.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fwilliam-majcher-chine-china-rcmp-grc.JPG&q=1"></div>
 
 前皇家騎警成員邁克爾（William Majcher）周一離開溫哥華法院。 照片：The Canadian Press / Brenna Owen
 
@@ -2250,9 +2276,9 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
 
-以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
 
 
 ---
@@ -2260,7 +2286,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 *2024-10-29 18:04*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/ukraine-drapeau-fille.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兩個小女孩走在烏克蘭國旗下。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fukraine-drapeau-fille.jpg&q=75"></div><p align="center"><em>兩個小女孩走在烏克蘭國旗下。</em></p>
 
 兩個小女孩走在烏克蘭國旗下。 照片：AP / Andreea Alexandru
 
@@ -2268,7 +2294,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 俄羅斯自2022年2月入侵烏克蘭，烏克蘭總統澤連斯基有辦法讓普京走近談判桌嗎？
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ukraine-frappes-russes-85525.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fukraine-frappes-russes-85525.jpg&q=75"></div>
 
 2026年10月12日，消防員在烏克蘭哈爾科夫（Kharkiv）一棟因俄羅斯無人機襲擊而受損的住宅樓進行救援。 照片：Getty Images / SERGEY BOBOK
 
@@ -2278,7 +2304,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 當烏克蘭總統澤連斯基周一在華沙安全論壇上向全球領導人和軍事官員發表講話時，他又一次處身熟悉的情境中：邊爭取國際社會支持烏克蘭，邊應對與華盛頓日益緊張的關系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-volodymyr-zelenskyy-g7-6635.png?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大總理卡尼與烏克蘭總統澤連斯基。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-volodymyr-zelenskyy-g7-6635.png&q=75"></div><p align="center"><em>加拿大總理卡尼與烏克蘭總統澤連斯基。</em></p>
 
 加拿大總理卡尼與烏克蘭總統澤連斯基在法國埃維昂（Evian）舉行的G7峰會上會面。 照片：La Presse canadienne / Christopher Katsarov
 
@@ -2288,7 +2314,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 隨普烏克蘭戰爭持續，總理卡尼周二在法國G7峰會期間與烏克蘭總統澤連斯基會晤，并宣布將對俄羅斯實施新一輪涉及162個單位的制裁。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/volodymyr-zelensky-ukraine-president-82130.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭總統澤連斯基。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvolodymyr-zelensky-ukraine-president-82130.jpg&q=75"></div><p align="center"><em>烏克蘭總統澤連斯基。</em></p>
 
 烏克蘭總統澤連斯基保證，烏克蘭正在履行與歐盟關系中的義務，包括處理像友誼管道運行這樣敏感的問題。 照片：Associated Press / Julia Demaree Nikhinson
 
@@ -2664,6 +2690,12 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+
 
 ---
 ### 以哈戰事
@@ -2672,7 +2704,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 自2023年10月7日哈馬斯在以色列發動恐襲后，以色列以殲滅哈馬斯及救回人質為目標，在加沙發動攻擊，近日更戰火更蔓延至黎巴嫩及也門等地，中東正面臨全面戰爭危機。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-premiere/16x9/israel-palestine-hamas-7-octobre-anniversaire.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列和巴勒斯坦的國旗被一條裂縫隔開。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-premiere%2F16x9%2Fisrael-palestine-hamas-7-octobre-anniversaire.jpg&q=75"></div><p align="center"><em>以色列和巴勒斯坦的國旗被一條裂縫隔開。</em></p>
 
 2023年10月7日哈馬斯在以色列發動恐襲后，中東面臨全面戰爭危機。 照片：Getty Images / Raunamaxtor
 
@@ -2682,7 +2714,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 自2023年10月7日哈馬斯在以色列發動恐襲后，以色列一直志在殲滅哈馬斯並救回人質為目標，在加沙發動攻擊。近日更戰火更蔓延至黎巴嫩及也門等地，中東正面臨全面戰爭危機。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/israel-new-settlements.png?w=800&ssl=1&quality=75"></div><p align="center"><em>男子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fisrael-new-settlements.png&q=75"></div><p align="center"><em>男子</em></p>
 
 以色列財政部長斯莫特里奇手持地圖，地圖上標示著E1定居點項目。 照片：Ohad Zwigenberg/AP Photo
 
@@ -2692,7 +2724,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 加拿大和其他13個國家周三發表聯合聲明，譴責以色列安全內閣批準在被占領的西岸地區新建19個定居點。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/hamas-echange-treve-otage-depouille-tunnel-16281.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>工人走進一條隧道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fhamas-echange-treve-otage-depouille-tunnel-16281.jpg&q=75"></div><p align="center"><em>工人走進一條隧道。</em></p>
 
 哈馬斯武裝分支卡桑旅成員和埃及工人在加沙南部汗尤尼斯（Khan Younès）一條隧道中搜尋人質遺體。 照片：Associated Press / Jehad Alshrafi
 
@@ -2702,7 +2734,7 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 以色列總理內塔尼亞胡指控哈馬斯違反10月10日開始的停火協議，下令以軍對加沙地帶進行強力及即時的軍事打擊。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cessez-le-feu-israel-gaza-hamas-signature-officielle-egypte-sommet-paix.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcessez-le-feu-israel-gaza-hamas-signature-officielle-egypte-sommet-paix.jpg&q=75"></div>
 
 2025年10月13日，美國總統特朗普在埃及沙姆沙伊赫（Charm el-Cheikh）舉行的加沙問題峰會上展示已簽署的文件，正式宣布停火協議生效。 照片：Getty Images / AFP / SAUL LOEB
 
@@ -3050,6 +3082,10 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+
 
 ---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
@@ -3058,7 +3094,7 @@ Le navire Concience (Photo d'archives)
 
 在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>a group</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-22161.jpg&q=75"></div><p align="center"><em>a group</em></p>
 
 在獲得Cartesia AI挑戰最佳應用獎之后，無聲之聲團隊合影，郭大年（Frank Guo)）(左二)，Thai Tran（左三），王樂瑄（Austin Wang）（右三）、Evan Liu（右二）合影。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -3094,7 +3130,7 @@ Tran介紹說，計劃在1月份開始訪談真正面臨這一困境的患者，
 
 他還介紹說，在此之后，這款產品更廣泛的愿景是服務于任何需要在不發出聲音的情況下說話的人。比如在圖書館里，你可以無聲地接打電話，諸如此類的應用場景還有很多，用途非常多。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>space</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-6.jpg&q=75"></div><p align="center"><em>space</em></p>
 
 Cal Hacks今年的比賽現場。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -3124,7 +3160,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 接下來的十幾個小時里，他們需要不斷解決唇讀的準確率問題，實時傳達的速度，如何加入情緒識別等細節。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team-5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>two men</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-5.jpg&q=75"></div><p align="center"><em>two men</em></p>
 
 現場忙碌中的王樂瑄，左，和郭大年。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -3142,7 +3178,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 他們都認為，過程確實非常瘋狂，但即便這么累，它依然是人生中最棒的體驗。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-2.jpg&q=75"></div>
 
 Thai Tran在給王樂瑄連接感應器。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -3166,6 +3202,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3174,7 +3212,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/a-girl-w-sign.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75"></div><p align="center"><em>sign</em></p>
 
 蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3214,7 +3252,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 避免 族裔中心 思維 夏明教授表示，聲援梁杰財的抗議游行中，人們打出旗幟鮮明的口號，要爭取安全的公共空間，維護地鐵安全 —— 這是每個紐約人都關注的，這就是普世價值。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/xia-ming.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>xia ming</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fxia-ming.JPG&q=75"></div><p align="center"><em>xia ming</em></p>
 
 紐約城市大學政治學教授夏明在臺灣觀選。 照片：Radio-Canada / submitted by Xia Ming
 
@@ -3266,9 +3304,9 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
 
-以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
 
 
 ---
@@ -3280,7 +3318,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang-5.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -3292,7 +3330,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/two-organizers.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>two girls</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75"></div><p align="center"><em>two girls</em></p>
 
 蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3320,7 +3358,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/a-girl-w-sign.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75"></div><p align="center"><em>sign</em></p>
 
 一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3330,7 +3368,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-protest.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>protest</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75"></div><p align="center"><em>protest</em></p>
 
 蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3356,6 +3394,8 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
@@ -3364,7 +3404,7 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang.jpg&q=75"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 本周一，紐約布魯克林法庭外，抗議者展示梁杰財以及其他暴力事件華裔受害者照片。 照片：ap photo/ted shaffrey / Ted Shaffrey
 
@@ -3390,7 +3430,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 她說，我們的口號Stop Asian Hate，這個是沒有主語的，我也不認為應該把這個主語加上去，它是對所有人說的。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-3.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>poster 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-3.JPG&q=75"></div><p align="center"><em>poster 2</em></p>
 
 蒙特利爾悼念梁杰財海報：他本應該平安回家。 照片：Radio-Canada / WeChat
 
@@ -3414,7 +3454,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 根據加拿大平權會等機構的統計，自新冠疫情以來，亞裔遭到仇恨歧視的事件大幅上升，當時亞裔民眾也走上街頭進行抗議。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/shaoling-huang.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Shaoliang Huang</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fshaoling-huang.JPG&q=75"></div><p align="center"><em>Shaoliang Huang</em></p>
 
 在GoFundMe上，為黃紹玲設立的捐款網站。 照片：Radio-Canada / GoFundMe
 
@@ -3436,13 +3476,15 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-1.JPG&q=75"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -3452,7 +3494,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 這兩年經濟不確定下，很多獨立藝術家深受包括藝術材料在內的物價上漲、生活成本上升困擾，他們期待2026年聯邦新預算中增加藝術家免稅額度能夠有所幫助，但認為政府做的可以更多。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/lam-wong-zheng-shengtian-and-steven-dragon.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>3 men</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Flam-wong-zheng-shengtian-and-steven-dragon.JPG&q=75"></div><p align="center"><em>3 men</em></p>
 
 2023年，龍燧洋的畫廊推出《云城內外之景觀》。圖為在開幕式上，從左至右，策展人王藝林，著名藝術家、策展人鄭勝天，以及沙甸咸水鋪總監龍邃洋。 照片：Radio-Canada / Roy Hoh
 
@@ -3470,7 +3512,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她告訴加廣中文，自己對加拿大藝術家目前的處境感到擔憂。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/linda-leith-and-felicia.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2 women</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flinda-leith-and-felicia.jpg&q=75"></div><p align="center"><em>2 women</em></p>
 
 琳達.里斯（左）十五年前創辦了以自己名字命名的出版社。今年，她決定把出版社交給Felicia Mihali(右）來經營。 照片：Radio-Canada / LLP MTL
 
@@ -3502,7 +3544,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她苦笑說，過去十五年，她和丈夫大衛（David ）苦心經營這間叫做琳達里斯出版社的獨立機構，盡管在出版界頗受好評，但多年入不敷出，收益甚至連平日的開銷都無法支付。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xiaoyan-and-steven-dragon.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>2 men</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxiaoyan-and-steven-dragon.JPG&q=75"></div><p align="center"><em>2 men</em></p>
 
 楊小彥與龍燧洋的對談“藝起說”（截圖） 照片：Radio-Canada / Canton-Sardine
 
@@ -3520,9 +3562,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
-以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -3532,7 +3572,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 加拿大安全情報局表示，今年與伙伴共同瓦解了中國解放軍招募前加拿大及北約（NATO）軍事人員的行動。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-10644.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 在記者會上被問及為何仍將對本國網絡安全構成威脅的中國視為戰略伙伴時，卡尼說加拿大以此通過對話，可擁有談判籌碼。 照片：La Presse canadienne / Adrian Wyld
 
@@ -3686,7 +3726,7 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=1"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
 
 曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
 
@@ -3795,6 +3835,8 @@ Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du Ne
 康涅狄格州總檢察長湯偉麟（William Tong）亦到場發表講話。作為一名父母在唐人街餐館打工的華裔移民之子，童年就在中國餐館長大的他指，自己的父親如同梁杰財，而他就如同梁杰財的兒子。
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -4432,85 +4474,63 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
-### 《沙丘3》涉達賴喇嘛言論，中國官方首映禮取消
+### 美國限制先進芯片出口中國，中國誓言堅決回應
 
-*2026-12-19 15:00*
+*2026-12-21 17:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg&q=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
-《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。 照片：Warner Bros.
+在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
-《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。
+在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。
 
-由加拿大導演維倫紐瓦（Denis Villeneuve）執導的大片《沙丘3》（Dune: Part Three），有報道指官方賬號周六宣布取消該片在中國的官方首映禮。原因被指與一件靈感源自達賴喇嘛的戲服引發的爭議有關。
+照片：Getty Images / Benjamin Fanjoy
 
-《沙丘3》是該科幻系列電影最終章，原定于12月31日在中國內地上映。如今官方首映禮取消，令該片能否如期院線上映成疑。
+在英偉達（亦稱輝達，Nvidia）丑聞引發美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應；同時，新加坡亦擴大了對事件的調查。
 
-據電影雜志《好萊塢報道》（The Hollywood Reporter）報道，中國當局已于周五晚間下令取消多場原定本周末舉行的提前點映，理由是觸碰了紅線。
+美國參議院最近通過三項收緊芯片出口管制的法案，中國對此回應表示保證堅決反擊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdune-denis-villeneuve-20761.jpg&q=75"></div>
+中國外交部發言人郭嘉昆表示，中方將采取堅決措施，堅定維護自身主權安全發展利益，保護中國企業正當權益。
 
-《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。 照片：Getty Images / Andreas Rentz
+他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
-照片：Getty Images / Andreas Rentz
+美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
-該雜志指出，引發爭議的是服裝設計師韋斯特（Jacqueline West）就主演提摩西·夏勒梅 （Timothée Chalamet）所穿一件長袍發表的言論。查拉梅在片中飾演主角保羅·亞崔迪（Paul Atreides） 。
+美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。
 
-韋斯特在《W雜志》（W Magazine）12月11日刊發的采訪中說：這件長袍的靈感來自我見過達賴喇嘛穿過的一款服飾，但它在意大利手工織成。
+照片：Getty Images / Anna Moneymaker
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
+法案也令部分華盛頓盟友擔憂，可能同樣受到限制措施所影響。
 
-現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。 照片：Reuters
+例如，歐盟、尤其是荷蘭強烈反對其中一項法案，因為荷蘭巨頭阿斯麥（ASML）是該行業的重要參與者。
 
-現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。
+民主黨參議員沃倫（Elizabeth Warren）對法案獲通過表示歡迎，認為這是確保美國尖端技術不落入中國或其他受關注國家手中的決定性一步。
 
-在本月接受《綜藝》（Variety）雜志的另一篇采訪時，韋斯特稱她希望賦予夏勒梅的角色一種悲傷感，讓他幾乎成為一個類似達賴喇嘛的人物。
+法案的時間緊迫，因為本屆國會會期將在圣誕節前結束。假如三項法案未能在之前獲眾議院通過，隨著新議員一月就職，參議院將不得不將法案推倒重來。
 
-現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖，他于1959年逃離西藏，此后一直流亡海外。他在中國仍是一個高度敏感的人物，中國政府將其定性為分裂分子。他常身著傳統的栗紅色和黃色袈裟，受許多人尊崇。
+提出法案的共和黨參議員科頓（Tom Cotton）周日在社交平臺X上表示： 中共企圖購買、走私、竊取和復制我們尖端技術的行為，對美國的國家安全和長期技術優勢構成了直接威脅。
 
-周六，包括北京、上海和深圳在內的多地多家影院發表聲明證實了首映取消的消息。大多數影院僅表示系某些原因，并未說明具體細節。
+另一方面，新加坡政府宣布已任命一名監督，負責調查Megaspeed以及另外三家公司：Monster Investment、Aurica和Luxuriate Your Life，并擴大對涉將人工智能芯片轉移至中國的調查。
 
-當天下午，該片在社交平臺微博上的官方賬號宣布，由于活動安排調整，取消原定于周一和周二舉行的官方首映禮。
+處于指控中心的Megaspeed International，被指違反華盛頓實施的出口限制，將英偉達制造的先進人工智能芯片轉運至中國。
 
-該賬號周四曾表示，維倫紐瓦原本預計出席北京首映活動。
+由于黃仁勛與Megaspeed前高管黃樂被爆有婚外情，而美國情報機構懷疑黃樂是中國間諜，丑聞將黃仁勛推上了風口浪尖。
 
-下周末的提前放映以及12月31日上映當天的影票仍在預售。
+新加坡國家安全統籌部長尚穆根（K. Shanmugam）表示，監督將擁有廣泛權力，遠超刑事調查的權限范圍。
 
-《沙丘》系列改編自美國作家赫伯特（Frank Herbert）的小說，講述了貴族繼承人保羅·亞崔迪卷入一場爭奪沙漠星球及其珍貴資源之戰的故事。
+該國財政部表示，Megaspeed本月已向新加坡會計與企業管制局（ACRA）提交賬目，當中顯示該公司在2025財年的營收和資產大幅增長，引發外界的疑問。
 
-系列前兩部影片，在中國均非常賣座。根據中國電影數據信息網（China Film Data Information Network）的數據，前兩部影片分別斬獲2.68億元和3.59億元人民幣（約合5700萬和7700萬加元）的票房。
+法新社獲得的文件顯示，Megaspeed在2025財年申報的資產為88億元，而2024年為31.4億元，2023年為3289萬元。
 
-2025年，中國是僅次于北美的全球第二大電影票房市場。
+根據這些文件，該公司2025年的營收達到8.4912億元，而2024年為1.0645億元，2023年則為零。
 
-咨詢公司美商亞洲集團 （The Asia Group）的陳澍（George Chen）表示：西藏問題和達賴喇嘛的地位是北京最敏感的議題之一。
-
-他認為，北京急于在主權問題上展現強硬立場，一旦認定紅線被觸碰，幾乎沒有談判余地。屆時，這不再是商業或藝術問題，而是一個政治問題。
-
-他補充說：拿一部備受矚目的外國電影作為反面教材，也能提醒其他電影公司和企業，什么是可以展示或言說的底線。
-
-據《好萊塢報道》稱，該片在中國的發行商目前未有回應。
-
-中國媒體對優先放映及首映取消的原因避而不談，但許多網民在討論中對此有所暗示。
-
-周六，一位微博用戶在談到院線上映前景時表示： 這次徹底沒戲了。她還諷刺劇組里出了個能把一切都搞砸的 ' 天才 ' 。
-
-多名網民對劇組在韋斯特發表相關言論后保持沉默表示不解。有人質問道： 你們的公關團隊在干什么？
-
-另一名網民則建議： 如果他們開除這名服裝設計師，并發聲明與她劃清界限呢？
-
-過去，外國影片在中國有時會難以順利獲得當局的上映許可。漫威（Marvel）電影就曾在沒有官方解釋的情況下，缺席利潤豐厚的中國市場長達四年，直到2023年才重返中國院線。
-
-中國對境外言論的敏感，并不僅限于電影領域。
-
-今年十月，在法國球星姆巴佩（亦稱麥巴比，Kylian Mbappé） 將毛澤東稱為獨裁者 后，中國中央電視臺（CCTV）暫停了西甲聯賽的轉播。
-
-盡管這位法國前鋒隨后道歉，仍有多家中國品牌與他解除了代言合同。
-
-Agence France-Presse et The Associated Press, adaptation en chinois par Donna Chan.
+Agence France-Presse, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4720,73 +4740,83 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
-### Clint Eastwood逝世 ：享年96歲，作品逾百
+### 《沙丘3》涉達賴喇嘛言論，中國官方首映禮取消
 
-*2026-12-23 16:26*
+*2026-12-19 15:00*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg&q=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
 
-Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。 照片：Capture d'écran
+《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。 照片：Warner Bros.
 
-Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。
+《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。
 
-以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
+由加拿大導演維倫紐瓦（Denis Villeneuve）執導的大片《沙丘3》（Dune: Part Three），有報道指官方賬號周六宣布取消該片在中國的官方首映禮。原因被指與一件靈感源自達賴喇嘛的戲服引發的爭議有關。
 
-其家族代表表示，他在位于加州卡梅爾（Carmel）的牧場安詳離世，周圍是連綿起伏的山丘以及百年歷史的橡樹、草莓樹和松樹。
+《沙丘3》是該科幻系列電影最終章，原定于12月31日在中國內地上映。如今官方首映禮取消，令該片能否如期院線上映成疑。
 
-2024年，94歲高齡的他仍執導了《二號陪審員》（Juror #2），這成為他執導的第41部也是最后一部長片。
+據電影雜志《好萊塢報道》（The Hollywood Reporter）報道，中國當局已于周五晚間下令取消多場原定本周末舉行的提前點映，理由是觸碰了紅線。
 
-Clint Eastwood演戲言簡意賅，執導無數，一生參與了超過一百部影片的制作，包括1993年的《不可饒恕》（或譯 豪情蓋天 或 殺無赦, Unforgiven） 獲奧斯卡最佳導演獎，及2005年贏得奧斯卡最佳影片的《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdune-denis-villeneuve-20761.jpg&q=75"></div>
 
-除了多年來制作無間外，這位好萊塢元老從無道德制約的西部律仔、到哲學寓言、再到歷史史詩，始終以美國的暴力歷史為背景，不斷審視和拷問 美國英雄 的形象。
+《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。 照片：Getty Images / Andreas Rentz
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-mort-oscars.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
+《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。
 
-2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。 照片：Reuters / Gary Hershorn
+照片：Getty Images / Andreas Rentz
 
-2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。
+該雜志指出，引發爭議的是服裝設計師韋斯特（Jacqueline West）就主演提摩西·夏勒梅 （Timothée Chalamet）所穿一件長袍發表的言論。查拉梅在片中飾演主角保羅·亞崔迪（Paul Atreides） 。
 
-照片：Reuters / Gary Hershorn
+韋斯特在《W雜志》（W Magazine）12月11日刊發的采訪中說：這件長袍的靈感來自我見過達賴喇嘛穿過的一款服飾，但它在意大利手工織成。
 
-無論是《荒野浪子》（或譯 獨行俠紅屋殲霸 , High Plains Drifter 中實施強暴的牛仔、《天涯父子情》（或譯 流浪歌手, Honkytonk Man） 中患肺結核的歌手、《蒼白騎士》（或譯 單槍匹馬闖龍潭 , Pale Rider）中挺身救毀容妓女的前殺手，還是《老爺車》（或譯 驅·逐, 經典老爺車 , Gran Torino）中滿腹怨憤的朝鮮戰爭老兵，陽剛氣質的Clint Eastwood，總是熱衷于打破美國白人英雄的固有模式。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
 
-許源于本人早年寒微的出身，Clint Eastwood的電影偏愛社會底層人物，常將鏡頭對準邊緣群體，如獨臂人、頭腦簡單的胖男孩、破產的淘金者以及黑人異裝癖者。
+現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。 照片：Reuters
 
-Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后做過加油站工人和冰箱推銷員，并從小就教導他，生活中沒有不勞而獲的事情。
+現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。
 
-13歲起Clint Eastwood便開始打零工。學業表現平平的他，并未有完成高中。1954年24歲時他偶然被環球影業錄用，在新興的電視行業以及西部片風靡下，他開始嶄露頭角，繼承了尊榮（John Wayne）的硬漢正義衣缽。
+在本月接受《綜藝》（Variety）雜志的另一篇采訪時，韋斯特稱她希望賦予夏勒梅的角色一種悲傷感，讓他幾乎成為一個類似達賴喇嘛的人物。
 
-20世紀60年代，他在導演萊昂內（Sergio Leone）的經典鏢客三部曲（亦稱獨行俠三部曲）中聲名鵲起：《荒野大鏢客》（或譯 獨行俠連環奪命槍, A Fistful of Dollars） 《黃昏雙鏢客》（或譯 獨行俠江湖伏霸, For a Few Dollars More） 和《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）
+現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖，他于1959年逃離西藏，此后一直流亡海外。他在中國仍是一個高度敏感的人物，中國政府將其定性為分裂分子。他常身著傳統的栗紅色和黃色袈裟，受許多人尊崇。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-cannes-cinema-presse.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
+周六，包括北京、上海和深圳在內的多地多家影院發表聲明證實了首映取消的消息。大多數影院僅表示系某些原因，并未說明具體細節。
 
-1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。 照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
+當天下午，該片在社交平臺微博上的官方賬號宣布，由于活動安排調整，取消原定于周一和周二舉行的官方首映禮。
 
-1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。
+該賬號周四曾表示，維倫紐瓦原本預計出席北京首映活動。
 
-照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
+下周末的提前放映以及12月31日上映當天的影票仍在預售。
 
-他以極簡的表演風格從容駕馭漫長的沉默，泛著冷峻藍光的眼神以及6尺4寸清瘦挺拔的身軀，充滿魅力。
+《沙丘》系列改編自美國作家赫伯特（Frank Herbert）的小說，講述了貴族繼承人保羅·亞崔迪卷入一場爭奪沙漠星球及其珍貴資源之戰的故事。
 
-成名后，1967年他創立了制片公司立志轉戰幕后，并于1971年初次執導驚悚片《迷霧追魂》（或譯 飛來艷福閻王帖, Play Misty for Me）實現了導演首秀。此后，他涉足了好萊塢的幾乎所有電影型別：包括1995年的《廊橋遺夢》（亦譯 麥迪遜之橋, The Bridges of Madison County）以及戰爭片《硫磺島家書》（亦譯 硫磺島戰書, 。Letters from Iwo Jima）及2014年的《美國狙擊手》（ American Sniper）。
+系列前兩部影片，在中國均非常賣座。根據中國電影數據信息網（China Film Data Information Network）的數據，前兩部影片分別斬獲2.68億元和3.59億元人民幣（約合5700萬和7700萬加元）的票房。
 
-Clint Eastwood的作品總是圍繞他所珍視的主題：個體對抗集體的孤獨、碾碎人性的體制、忠誠、謊言與真相。
+2025年，中國是僅次于北美的全球第二大電影票房市場。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-deces-cinema-hollywood.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood。</em></p>
+咨詢公司美商亞洲集團 （The Asia Group）的陳澍（George Chen）表示：西藏問題和達賴喇嘛的地位是北京最敏感的議題之一。
 
-Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。 照片：Getty Images / ROBYN BECK
+他認為，北京急于在主權問題上展現強硬立場，一旦認定紅線被觸碰，幾乎沒有談判余地。屆時，這不再是商業或藝術問題，而是一個政治問題。
 
-Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。
+他補充說：拿一部備受矚目的外國電影作為反面教材，也能提醒其他電影公司和企業，什么是可以展示或言說的底線。
 
-照片：Getty Images / ROBYN BECK
+據《好萊塢報道》稱，該片在中國的發行商目前未有回應。
 
-電影以外，Clint Eastwood結婚三次，育有八名子女。他是一名立場保守、親近共和黨的人士，但平日練習冥想靜坐，亦支援同性婚姻。
+中國媒體對優先放映及首映取消的原因避而不談，但許多網民在討論中對此有所暗示。
 
-他支援典型崇尚個人自由的美國傳統，亦因此對槍支懷有濃厚的興趣。但他作品的內在述說的，并非簡單開槍解決一切，而是反戰與好和平的。
+周六，一位微博用戶在談到院線上映前景時表示： 這次徹底沒戲了。她還諷刺劇組里出了個能把一切都搞砸的 ' 天才 ' 。
 
-即使來到暮年，Clint Eastwood依然保持著 一年一部電影 的節奏。2021年，他在接受《洛杉磯時報》（Los Angeles Times）訪問時說： 為什么我90多歲了還在工作？我已經到了會問自己‘夠了嗎’的階段，但還沒有到達覺得‘夠了’的地步。
+多名網民對劇組在韋斯特發表相關言論后保持沉默表示不解。有人質問道： 你們的公關團隊在干什么？
 
-Agence France-Presse, adaptation en chinois par Donna Chan.
+另一名網民則建議： 如果他們開除這名服裝設計師，并發聲明與她劃清界限呢？
+
+過去，外國影片在中國有時會難以順利獲得當局的上映許可。漫威（Marvel）電影就曾在沒有官方解釋的情況下，缺席利潤豐厚的中國市場長達四年，直到2023年才重返中國院線。
+
+中國對境外言論的敏感，并不僅限于電影領域。
+
+今年十月，在法國球星姆巴佩（亦稱麥巴比，Kylian Mbappé） 將毛澤東稱為獨裁者 后，中國中央電視臺（CCTV）暫停了西甲聯賽的轉播。
+
+盡管這位法國前鋒隨后道歉，仍有多家中國品牌與他解除了代言合同。
+
+Agence France-Presse et The Associated Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5104,6 +5134,8 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5193,6 +5225,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -5306,6 +5340,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5385,6 +5421,8 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -5476,6 +5514,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5563,6 +5605,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
 
 
 ---
@@ -5676,6 +5722,12 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5769,6 +5821,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -6006,6 +6060,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6088,6 +6144,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6169,6 +6227,10 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
 
 
 ---
@@ -6292,6 +6354,8 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+
 
 ---
 ### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
@@ -6395,3 +6459,5 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
