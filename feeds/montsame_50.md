@@ -2,7 +2,7 @@
 
 *2026-12-21 08:08｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 将于2026年12月21日至12月27日举行的活动目录：
 
@@ -46,7 +46,7 @@
 
 *2026-12-18 13:28｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ff9MCPQtQXZq8x56vA&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 专门为在蒙古国经营的外国投资者，特别是中国投资者及企业提供税务、财务、会计及法律专业咨询和综合服务的“英泰斯国际事务所 ”公司，今天在乌兰巴托市“Polaris”综合大楼召开年度工作总结会议。
 
@@ -108,7 +108,7 @@
 
 *2026-12-23 09:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FjJjEuamAegTrdj6oR&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 蒙通社乌兰巴托12月23日电， “ToyArt Studio”创始人扎·娜木图雅在匈牙利首都布达佩斯开设了个人艺术画廊，并以蒙古画家巴·奥特贡图布登的部分代表作品举办了首场画展。
 
@@ -134,7 +134,7 @@
 
 蒙通社乌兰巴托12月23日电，据蒙通社驻东戈壁省记者报道，大戈壁保护区管理局于12月21日在边境地区开展了野生动物监测工作。监测结果显示，由于大戈壁保护区“B区”今年冬季气候条件较为温和，在限制区和保...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTvg7tTAfgBQZDMvAC&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 东戈壁省：在大戈壁保护区开展野生动物监测工作
 
@@ -176,7 +176,7 @@
 
 *2026-12-23 07:57｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTvg7tTAfgBQZDMvAC&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 双方就“绿色长城”项目未来合作事宜交换意见
 
@@ -198,7 +198,7 @@
 
 *2026-12-23 06:46｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ff9MCPQtQXZq8x56vA&q=75"></div>
 
 蒙通社乌兰巴托12月23日电， 蒙古国国家大呼拉尔主席桑·宾巴朝格特格上周会见了即将结束任期的日本驻蒙古国大使井川原贤。会见伊始，国家大呼拉尔主席桑·宾巴朝格特格指出，蒙日两国合作关系正在各个领域积极发展，双方关系已提升至“促进和平与繁荣的特别战略伙伴关系”水平。
 
@@ -338,7 +338,7 @@
 
 *2026-12-22 03:21｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FNpSM3exf2FJkQFeC9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026汕头马拉松比赛于12月20日在中国广东省汕头市举行，来自全球各地近两万名参赛选手相聚汕头。蒙古国田径运动员、国际大师丹·甘图勒嘎参加本次比赛半程马拉松，以1小时09分02秒成绩夺冠。
 
@@ -362,7 +362,7 @@
 
 *2026-12-21 09:52｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FaefW6rS6ypov4w2yF&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 据首都行政长官办公厅新闻办消息，首都行政长官办公厅、乌兰巴托投资与管理证券公司以及香港海通国际证券集团有限公司共同签署了三方投资与合作协议。
 
@@ -384,7 +384,7 @@
 
 *2026-12-21 08:47｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fp6g4pbhNPPPz4ENEg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 2026年世界柔道大师赛于12月18日至20日在塔吉克斯坦杜尚别举行，蒙古选手包·甘海其在女子63公斤级比赛中获得银牌。
 
@@ -404,7 +404,7 @@
 
 *2026-12-21 08:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FgfvYnyK5xA6cvLf5n&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 蒙古国科学院国际研究所与俄罗斯联邦驻蒙古国大使馆合作，在蒙古国科学院下设立了俄罗斯研究中心。
 
@@ -558,7 +558,7 @@
 
 *2026-12-14 10:01｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FgfvYnyK5xA6cvLf5n&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
 
@@ -1224,7 +1224,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F02dfb187ca338c4f111435841120e5d9.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6af53b161face.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6a8ff3fc5ab27.jpeg&q=75"></div><p align="center"><em>COP 17 时装秀</em></p>
 
@@ -1326,7 +1326,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F375b48c9240a3b2fce52680b4d768825.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6af53b161face.png&q=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6af53b161face.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌布苏省狩猎区盘羊数量增至1960只</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6ac8ac5212648.png&q=75"></div>
 

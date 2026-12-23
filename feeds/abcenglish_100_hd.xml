@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T22:00:44+00:00</updated>
+  <updated>2026-12-23T22:38:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210</id>
+    <title>Clint Eastwood's biggest hits and where to watch them</title>
+    <updated>2026-12-23T22:38:37+00:00</updated>
+    <author>
+      <name>Fergus Gregg, Eden  Regan, and Anna Cox</name>
+    </author>
+    <content type="html"><![CDATA[<p>From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210"/>
+    <summary>From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles.</summary>
+    <category term="Film Industry"/>
+    <published>2026-12-23T22:38:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384</id>
+    <title>Pickleball offers hope for struggling outback tennis club</title>
+    <updated>2026-12-23T22:37:33+00:00</updated>
+    <author>
+      <name>Tim Little</name>
+    </author>
+    <content type="html"><![CDATA[<p>Once home to a young Pat Rafter, a struggling outback tennis club has been saved by an entirely different sport.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384"/>
+    <summary>Once home to a young Pat Rafter, a struggling outback tennis club has been saved by an entirely different sport.</summary>
+    <category term="Tennis"/>
+    <category term="Sports Industry"/>
+    <category term="Rural and Remote Communities"/>
+    <published>2026-12-23T22:37:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638</id>
     <title>Australia's new lobster rival in China is growing fast</title>
@@ -29,7 +59,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178</id>
-    <title>Vietnamese airline to launch Australian domestic carrier in 2027</title>
+    <title>Airline expected to launch new 'value-based' domestic flights in 2027</title>
     <updated>2026-12-23T21:39:30+00:00</updated>
     <author>
       <name>Liana Walker and Sarah Richards</name>
@@ -79,10 +109,10 @@
     <author>
       <name>Alex Sinnott</name>
     </author>
-    <content type="html"><![CDATA[<p>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the UK provides a cautionary tale.
+    <content type="html"><![CDATA[<p>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the English experience provides a cautionary tale.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722"/>
-    <summary>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the UK provides a cautionary tale.</summary>
+    <summary>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the English experience provides a cautionary tale.</summary>
     <category term="State and Territory Government"/>
     <category term="State and Territory Parliament"/>
     <category term="Recycling and Waste Management"/>
@@ -194,7 +224,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/israel-restrictions-prevent-gaza-amputees-from-prosthetic-limbs/107528086</id>
-    <title>Sidra left Gaza for a prosthetic arm. Then its batteries were taken away</title>
+    <title>Eight-year-old left Gaza for a prosthetic arm. Then Israel took away its batteries</title>
     <updated>2026-12-23T19:48:04+00:00</updated>
     <author>
       <name>Caitlin Kelly</name>
@@ -348,33 +378,5 @@
     <summary>Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.</summary>
     <category term="Social Housing"/>
     <published>2026-12-23T18:57:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/tas-illicit-tobacco-store-closures/107533376</id>
-    <title>Stores given 90-day forced shutdown over illicit tobacco sales</title>
-    <updated>2026-12-23T18:44:52+00:00</updated>
-    <content type="html"><![CDATA[<p>In July, Tasmania's Health Department was given the power to shut down stores that were found to be selling illicit tobacco products. Those powers have now been used against six stores.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/tas-illicit-tobacco-store-closures/107533376"/>
-    <summary>In July, Tasmania's Health Department was given the power to shut down stores that were found to be selling illicit tobacco products. Those powers have now been used against six stores.</summary>
-    <category term="Public Health"/>
-    <category term="Health Policy"/>
-    <category term="Nicotine"/>
-    <published>2026-12-23T18:44:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058</id>
-    <title>Ukraine changed its war tactics and battlefield data shows it's working</title>
-    <updated>2026-12-23T18:42:37+00:00</updated>
-    <author>
-      <name>Luke Cooper</name>
-    </author>
-    <content type="html"><![CDATA[<p>On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058"/>
-    <summary>On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.</summary>
-    <category term="War"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-23T18:42:37+00:00</published>
   </entry>
 </feed>

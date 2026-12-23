@@ -168,7 +168,7 @@
 
 另一宗是 7 月 14 日發生在東涌一個公營房屋地盤，62 歲地盤工工作期間暈倒送院不治，工權會指，黃色工作暑熱警告，在當日大部份時間生效。工權會幹事劉家樂指，家屬實際工傷索償會有困難，現時判斷是否工傷有「單一因果關係」要求，「究竟個工友嘅工傷甚至死亡，係咪必然由嗰個熱壓力引起呢，而要排除佢個人（身體）因素去計算」，建議將熱疾病納入職業病範圍，或者降低整體補償門檻。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A0250.jpeg?w=800&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223192421im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2F0N5A0250.jpeg&q=75"></div>
 
 另外高處墮下死亡個案今年錄得 15 宗，較去年增加五宗，有四宗是事主從兩米以下高度墮下身亡，工權會建議加強安全教育及巡查，確保僱主提供正確梯台、工作平台使用。
 
@@ -189,6 +189,32 @@
 <div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：奪命工傷、工業傷亡權益會
+
+
+---
+### 聖誕文告2026｜周守仁樞機指過度強調國安造成不滿　未能平衡　人會失內心平安
+
+*2026-12-23 14:57｜更新：2026-12-23 15:06｜集誌社記者*
+
+天主教香港教區主教周守仁樞機發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223105839im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7736.jpeg?w=800&quality=75"></div>
+
+周守仁樞機表示，香港跟許多國家和地區一樣，正準備慶祝聖誕節。他表示，在天主眼中，每一個人都同樣寶貴。他提及，當今全球局勢變幻不定，充滿張力，未來難以預測，也令人難以樂觀；面對種種沉重的生活壓力，許多人感困擾、焦慮。
+
+指過度強調國全 未能平衡會失內心平安 他特別提及國家安全，指這無疑是一項嚴肅要求。但在香港這類人口稠密城市，「當過度強調國家安全，已對人們心理狀態帶來負面影響，造成焦慮、不滿、挫敗以及「習得性無助」（learned helplessness）。當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」他說，促進社會和諧關鍵，「與其說是外在的安全，不如說是人內心的平和，以及在他們重視的各種關係中得見和平」。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223105839im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7634-2-e1745294601915.jpeg?w=800&quality=75"></div>
+
+除了國家安全，他在聖誕文告中，也提及人工智能，指人工智能的興起凸顯了「結果論」的價值觀——單憑結果便足以凌駕任何的手段。
+
+他指人工智能缺乏意識，無法擁有經驗，沒有軀體；只能依據「來自別人經驗的數據」，進行演算法推算。他指，體驗式學習是人性化的，遠比演算法式的「學習」重要。「人工智能又怎能取代人類的學習呢？」
+
+周守仁樞機也關心年輕人，他在聖誕文告表示，注意到某些地區和國家，青少年犯罪率及自殺率上升。「為甚麼多了年輕人訴諸暴力與犯法？抑鬱與無助是背後的成因之一。」他指要正視一個誤導印象，認為「脆弱」在社會中沒有位置。他指這種印象，傷害了年輕人及許多人。
+
+他指隨著人工智能變得愈來愈強大，人的脆弱便會被進一步放大，變得更加不被接納。他表示，天主子選擇擁抱人性的軟弱，在脆弱當中，韌力與智慧有所成長。「一個無法接納人性軟弱的社會，只能夠活在虛假與謊言之中。」
+
+標籤：聖誕文告
 
 
 ---
@@ -278,59 +304,39 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 
 
 ---
-### 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟　戶戶送申剔除　法官拒絕：應在審訊探討
-
-*2026-12-23 09:00｜更新：2026-12-23 09:30｜集誌社記者*
-
-2022 年底，前戶戶送外賣員駱思俊（阿俊）騎著電動滑板車取外賣途中撞上燈柱，右邊頭部重傷，頭骨被撞凹，其後入稟區域法院提出僱員補償訴訟。戶戶送早前申請剔除案件，法官羅麗萍周二（22 日）頒下判詞拒絕申請，認為僱傭關係爭議應在審訊中處理。戶戶送須支付外賣員一方就剔除案件申請的訟費。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3427.jpeg?w=800&quality=75"></div><p align="center"><em>戶戶送外賣員駱思俊（中）及太太（右），今年十月到區域法院，出席戶戶送申請剔除案件的訴訟。（資料圖片）</em></p>
-
-法官判詞中指，申請人駱思俊的訴狀所提出的僱員補償請求，足夠且清晰地陳述是基於「受僱於戶戶送期間，因工作發生意外而受人身傷害」的事實，並就受顧性質列出四頁具體細節。
-
-內容明顯足以支持一項合理訴訟理由（reasonable cause of action），且至少具備勝訴之可能性。官拒納答辯方戶戶送指《供應商協議》本身足以否定僱傭關係存在，不認同申請人簽署協議即足以否定其主張有合理訴訟理由，即僱傭關係。
-
-法官亦不認同戶戶送一方主張申請人提出訴訟構成醜聞、瑣碎無理或無理纏訟，指兩者是否存在僱傭關係，實在沒有簡單答案，外賣員一方提出，在時間壓力下工作、受戶戶送所訂規則的約束、受戶戶送嚴密監控工作等重大爭議，視乎具體事實而定，應在審訊中檢視證據和充分探討。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07564.jpeg?w=800&quality=1"></div>
-
-對於戶戶送一方引用另一戶戶送外賣員 Gurung 一案及英國戶戶送外賣員的案例，法官認為兩案只聚焦總體合約（umbrella contract）。官續指，Gurung 案並未充分考慮或者分別外賣員遇到意外時正在履行的外賣合約或僱傭工作，抑或可能會引致臨時性僱傭（casual employment）的特定外賣合約。官因此不跟從 Gurung 案的裁決。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07408.jpeg?w=800&quality=75"></div>
-
-戶戶送一方指，申請人曾以非僱員身份提出「團體個人意外保險」賠償，申請獲賠 90,433.82 元，再提出訴訟構成濫用法院程序（abuse of the process of the court）。法官認為，戶戶送未成功舉證本案顯而易見地（plain and obvious）不存在僱傭關係。官認同外賣員一方提出，假如戶戶送是僱主，該「團體個人意外保險」等同減輕或減免戶戶送根據《僱員補償條例》應負擔的補償責任，是無效且為條例所禁止。
-
-官拒絕申請，戶戶送須支付外賣員一方就剔除案件申請的訟費。
-
-申請人駱思俊在 2024 年提出僱員補償訴訟，指 Deliveroo Hong Kong Limited 是他的僱主，而他在 2022 年 12 月 29 日傍晚騎著電動滑板車並作為送遞員工作，期間遇上意外，因此頭部受傷。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3415.jpeg?w=800&quality=75"></div><p align="center"><em>戶戶送代表律師較早前出席法庭聆訊。（資料圖片）</em></p>
-
-相關報道： 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟 戶戶送指車手非僱員申剔除 官六個月內裁決是否剔除 戶戶送工傷｜撞凹頭骨 記憶變差 資方視自僱 外送員爭賠償碰壁
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：戶戶送工傷
-
-
----
 ### 工傷後遺｜清潔工病假紙被質疑　總監召見觸發情緒病　小童群益會否認欺凌　或追究不實指控
 
-*2026-12-23 01:30｜更新：2026-12-23 14:34｜集誌社記者*
+*2026-12-23 01:30*
 
-娟姐（化名）是小童群益會兒童中心職工，負責清潔工作。四年前她工傷後，獲醫生發 13 星期病假紙，被上司質疑，要求她到醫院取得醫生證明屬實，最終她放棄休假。前年再因為工作問題，被高層召見她五小時，雙方有爭論，其間娟姐提出要清潔房間及用膳被拒絕，此後娟姐會因為見到該高層，而出現恐慌症狀。 娟姐要求機構對她的精神創傷作道歉，協助她的勞工組織，本月曾到機構示威，有人報警求助。 小童群益會發聲明回應事件指，曾建議調職，惟遭拒絕而「五小時會面」中，上司主要是澄清工作要求，並無欺凌或禁止職工離開，又指涉事職工及其夥伴，曾兩度在中心引發混亂、派發失實傳單，會對不實指控，保留追究權利。
+娟姐（化名）是小童群益會兒童中心職工，負責清潔工作。四年前她工傷後，獲醫生發 13 星期病假紙，被上司質疑，要求她到醫院取得醫生證明屬實，最終她放棄休假。前年再因為工作問題，被高層召見她五小時，雙方有爭論，其間娟姐提出要清潔房間及用膳被拒絕，此後娟姐會因為見到該高層，而出現恐慌症狀。
+
+娟姐要求機構對她的精神創傷作道歉，協助她的勞工組織，本月曾到機構示威，有人報警求助。
+
+小童群益會發聲明回應事件指，曾建議調職，惟遭拒絕而「五小時會面」中，上司主要是澄清工作要求，並無欺凌或禁止職工離開，又指涉事職工及其夥伴，曾兩度在中心引發混亂、派發失實傳單，會對不實指控，保留追究權利。
+
+工傷後主動要求復工 同一手再受傷
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-02-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
 
 娟姐（化名）自 2008 年起於小童群益會一兒童中心擔任職工，2021年，她在工作中左手手掌受傷，之後患上情緒病，後主動向醫生提出復工。
 
 2022 年 5 月，她以「輕工」模式復工，約一星期後，中心裝修，娟姐幫忙搬櫃期間，左手手臂再度拉傷，兩次工傷令她手不時會突然發痛和手震。
 
+醫生再開 13 星期假 主任質疑有誤
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-06-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
 娟姐後來變成有時會放病假、有時以輕工模式復工的情況。2023 年 11 月，娟姐放取精神科醫生建議的病假後再傷復工，同時呈交精神科和骨科醫生的醫生紙。中心林主任收到之後，質疑已事隔一年，骨科醫生同時開出 13 星期病假和建議 13 星期避免粗重工作是出錯。人事部其後要求娟姐取得醫院書面解釋，但醫院職員拒絕娟姐要求，她最終決定放棄，在未見到醫生的情況下，要求醫院更改假紙到當日完結，並在次日復工。
 
+考績評語批管理情緒不佳、推卸責任
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-15-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
 娟姐以為事件告一段落，她 2024 年 2 月收到考積，雖總分仍屬良好，但上司在評語中寫到她管理情緒不佳，又指她將病假紙事件的責任推卸給會方。娟姐形容，當刻感到很辛苦，於是申訴。
+
+被上司召見五小時 總監指責多投訴
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-19-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
 
 同年 9 月 20 日娟姐再復工。她因為清潔安排的問題，被總監甘先生召見近五小時，雙方又就此前病假紙、考績等事爭吵。根據錄音，娟姐再向甘先生解釋，甘先生最終接受，但用相當強烈的語氣說：「我頭先唔啱！」
 
@@ -338,45 +344,83 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 
 其後又提及到考績時，甘先生說不是很大件事，娟姐則以強硬語氣指對自己很大件事，因自己有要求。甘先生又回應，要明白别人的看法，「有時候調整下啲諗法，去適應呢個社會囉。」
 
+拒絕事主離開 稱想講清楚先
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-21-683x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
+
 召見接近兩小時時，娟姐提出要清潔房間然後用膳，甘先生拒絕，「我想講清楚啲先，我唔想突然間又咁樣，每一次都突然間傾唔到，傾到最後衰咗又走喇！」娟姐說：「我真係唔知點，嗰一刻係慌到，我唔夠膽去逆佢意，我好驚呀。」
+
+兩度見到總監便恐慌
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-17-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 去年初完成判傷復工後，娟姐分別在二月和六月兩度見到甘先生便出現恐慌反應，最終分別召救護車到急症室及入院到精神科求診。基督教工業委員會去年初介入後，三方在四月會面。
 
 工委會向機構要求甘先生道歉及在他到訪中心前通知，避免觸發娟姐的創傷後遺症狀。據了解，小童群益會書面回覆否則全部指控，對於甘先生到訪中心前通知以避免二人接觸，會方認為要求不合理拒絕。直到娟姐 7 月獲精神科醫生開出證明，建議採取隔離措施，會方答應。
 
+要求解釋沒做事 再觸發恐慌
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-5-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
 去年 11 月 6 日，甘先生透過通訊軟件聯絡林主任，要娟姐解釋為何他看到娟姐前一天下午 三時至四時只是站著沒做事，再次觸發娟姐的恐慌症狀，「自己就覺得仲可以做到啲咩呢，我就行出去死畀你睇！」惟她身體不自覺震動而無法走出去，最後癱坐在地上，之後在工委會幹事陪同下再度入院。
+
+正申索精神創傷工傷
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-2-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
 
 事件之後，娟姐決定就五小時召見報工傷，機構不承認。她希望甘先生道歉，機構承認事件對她的精神創傷，「（道歉）非常重要，佢抹殺咗我呢 18 年服務呢個社區嘅工作。」娟姐將向僱主提出工傷補償訴訟，申請法緩被拒，現正上訟。工委會項目幹事蔡美琦表示，暫時判斷上訴成功機會不大，因法例缺乏對精神損傷保障，過往案例亦確立老闆罵員工是職權範圍。」
 
+小童群益會：建議調職遭拒絕
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-8-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
 小童群益會回覆《集誌社》查詢，指自 2021 年起已配合涉事職工需要，提供工作調適並建議調職，惟遭拒絕；勞工處、私隱專員公署跟進個案後亦無裁定投訴成立。會方指，因涉及私隱及法律程序，不便透露詳情。
 
+並無欺凌或禁止職工離開
+
 會方又指「五小時會面」指控，經翻查由該職工提供的錄音，服務總監並無欺凌或禁止職工離開，主要是互相溝通澄清工作要求，及給予對方足夠的發言時間，並按對方的要求聆聽，嘗試緩和對方的情緒。
+
+工委會抗議 警到場
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
 
 工委會本月 12 日到中心門外拉起橫額及派傳單，蔡美琦解釋，行動是希望令家長都知道事件和觸法娟姐創傷後遺症的背後原因，「因為其實過往每次娟姐有創傷後遺症，然後佢哋中心主任都會話佢嘅不是、話佢發癲，甚至 11 月 6 號嗰次話佢影響到服務使用者，令到嘅小朋友好驚，我哋都覺得係一個唔係好公道嘅講法。」
 
 行動期間，至少九名警員先後接報到場，要求在場人士出示身份證，期間一名警署警長一度要求他們留下，並向蔡解釋指行為有機會破壞社會安寧。最後在場人士獲警方放行，自行散去。
 
+會方指對不實指控保留追究權利
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-9-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
 會方又強調首要保障兒童及青少年安全，免受滋擾，表示涉事職工及其夥伴曾兩度在中心引發混亂、拉橫額及派發失實傳單，令兒童受驚、家長不安，會對不實指控保留追究權利。
 
 勞工處回覆查詢，案件已交由法院處理，不會評論有關個案；警方指當日接報有人聚集，人員接報到場，發現上址有六人聚集並展示標語，他們其後自行散去。事件列作「公眾集會」。
 
----
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-4-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192538im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：工傷
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 13</em></p>
 
 
 ---
 ### 47人案｜11 被告申終極上訴許可　終院 12.24 頒決定
 
-*2026-12-22 15:46｜集誌社記者*
+*2026-12-22 15:46*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-12-22 * 3:46 pm * 集誌社記者
+
+分享：
 
 47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，司法機構資料顯示，終審法院將於本周四 12 月 24 日平安夜當天早上 10 時宣布決定，預計需時 5 分鐘。當日除法官霍兆剛外，其餘兩名法官李義及林文瀚均正在休假。
 
-11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）
+_11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-1024x538.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 11 名提上訴被告為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。 案件本月初聆訊 ，法官李義當天表示，就五項上訴庭批出證明書的法律議題，傾向就其中四項法律議題批出上訴許可。另有 8 名被告爭議案件涉實質及嚴重不公。
 
@@ -386,10 +430,36 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 
 相關報道： 47人案｜11 名被告申終極上訴許可 法庭押後頒決定 官：傾向就四法律議題批出許可
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
+
+Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小童群益會否認欺凌 或追究不實指控 Next
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261222082852im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：47人案、終審法院、終極上訴許可
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>

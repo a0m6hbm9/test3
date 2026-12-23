@@ -152,11 +152,35 @@
 
 
 ---
+### 晉運城化工廠爆炸至今2死
+
+*2026-12-24 06:39｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/523bd1876b8ad5cf38b7a3a608d6a2ab.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 山西省運城市新絳縣化工廠發生爆炸，至今 2人死亡，現場救援工作持續。
+
+事發於週三 (23日)晚，新絳縣經濟技術開發區的德鑫化工公司發生爆炸，伴隨較大火勢與濃煙，周圍多個建築受波及，窗戶被震碎，當地消防應急部門隨即調集周邊救援力量趕赴現場增援。(曾雪菲 鄭家賜)
+
+
+---
+### 法國明年總統選舉投票日期提前一周
+
+*2026-12-24 06:31｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b97302c8d99bcfae2a1a7cc2ff7504cb.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 法國總統府愛麗舍宮宣布，經與各主要政黨磋商，2027年總統選舉投票將提前 1星期，首輪投票由 2027年 4月 18日提前至 4月 11日舉行，次輪由原定 5月 2日，提前至 4月 25日舉行。
+
+法國總統選舉日期曾引發爭議。支持提前舉行投票的人士認為，原定第二輪投票日期臨近“五一”國際勞動節，可能影響投票安排。政府之前則傾向於維持原定日期，理由包括學校假期安排以及提高投票率等因素。(鄭家賜 曾雪菲)
+
+
+---
 ### 週三逾66.6萬人次出入境
 
 *2026-12-24 00:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbbd1dc5f1145d407de3fc2e67f56ee75.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bbd1dc5f1145d407de3fc2e67f56ee75.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，昨日週三 (23日)全日，各口岸共錄得逾 66.6萬人次出入境，當中入境 33.3萬人次，出境 33.2萬人次。
 
@@ -168,7 +192,7 @@
 
 *2026-12-23 23:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7dea5d9bc0ab721398d1938e2df0497.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7dea5d9bc0ab721398d1938e2df0497.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 央視報道，山西省運城市新絳縣有廠區發生爆炸，當地消防應急部門調集周邊救援力量趕赴現場增援。
 
@@ -180,13 +204,13 @@
 
 *2026-12-23 23:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8867570a26f6ff0f81fead34426ed6a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8867570a26f6ff0f81fead34426ed6a.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa10b32fb307d1165742386e71984f6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa10b32fb307d1165742386e71984f6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57e82520758499a19f39f3ebacea11d1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57e82520758499a19f39f3ebacea11d1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2be625cde42267f349faf0633a29e43.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2be625cde42267f349faf0633a29e43.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警察局表示，將於節假日期間針對酒駕違法行為，在主幹道、口岸周邊等地隨機設置路障截查車輛，以及對駕駛者展開呼氣酒精測試，加強打擊及阻嚇酒後駕駛行為。
 
@@ -198,7 +222,7 @@
 
 *2026-12-23 23:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe30d9c71101eee017d9d79905871fee5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e30d9c71101eee017d9d79905871fee5.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本政府 2027財年預算案料將再創新高，一般會計支出總額預計達到破紀錄的 151.7萬億日元。預算案將於週五 (25日)經日本內閣會議正式敲定，如獲通過，日本新財年一般會計支出規模將連續 3年刷新歷史最高紀錄，同時，新財年防衛預算規模亦將創下歷史新高。
 
@@ -294,7 +318,7 @@
 
 *2026-12-23 21:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2537efcb4b77121af1182307411e05f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b2537efcb4b77121af1182307411e05f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯在節日停火前夕，對烏克蘭多地實施大規模襲擊，並擊落逾 1,000架烏方無人機。
 
@@ -560,7 +584,7 @@ SpaceX創辦人馬斯克在社交平台表示，回收的飛船與助推器均�
 
 *2026-12-23 17:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9110da6ca351e9b5bbb850f55b6dcc4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9110da6ca351e9b5bbb850f55b6dcc4.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國新辦舉行中外記者見面會，航天員張志遠、黎家盈、齊尚阿里返回地球後首次公開亮相。首位香港載荷專家黎家盈受訪時以“感恩、值得、責任”概括太空之旅，她感恩祖國給予機會，帶著香港市民的夢想飛上太空，並完成了祖國和人民賦予的使命。
 
@@ -1356,7 +1380,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 23:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb000c76d27b5c09728738b207ef26f23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b000c76d27b5c09728738b207ef26f23.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家發改委等 8部門聯合印發關於完善民營企業參與國家重大項目建設長效機制的實施方案，鼓勵民企參與國家重大項目建設。
 
@@ -1370,36 +1394,10 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 22:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09ca371470139e44cd6f2e75d69de4fd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/09ca371470139e44cd6f2e75d69de4fd.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中共中央政治局委員、外長王毅應約同歐盟外交與安全政策高級代表卡拉斯通電話。
 
 王毅表示，國家主席習近平同歐洲理事會主席科斯塔、歐盟委員會主席馮德萊恩，在美國邁阿密 20國集團峰會期間舉行建設性會晤，為中歐關係下步發展作出戰略指引、明確重點方向。他稱，中國是歐洲的夥伴而不是對手，希望歐方秉持對華客觀理性認知，堅持對華夥伴定位和互利合作主基調。中歐作為世界兩大重要力量，應加強戰略溝通，共同應對全球性挑戰，為促進世界和平穩定發揮積極作用。
 
 外交部引述卡拉斯表示，歐方願同中方繼續保持交流對話良好勢頭，她期待赴華舉行新一輪歐中高級別戰略對話。歐方願同中方一道推進歐中關係健康穩定發展，並為解決當前緊迫國際地區問題共同作出努力。 (梁婉琦 潘幸暉)
-
-
----
-### 馬來西亞暫緩改組內閣
-
-*2026-12-22 22:17｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd49482b7e3cae234b56a110430c13e57.jpg&q=75"></div>
-
-(澳門電台消息) 馬來西亞總理安華發聲明稱，在來自國民陣線的部長和副部長辭職事宜進一步明確前，將暫緩調整內閣人事安排。
-
-安華表示，部分來自國陣的部長和副部長有意辭職，但當中有些人早前已向最高元首易卜拉欣表達繼續留任意願，鋻於相關人員去留尚未明確，因此將暫緩人事安排，並按照易卜拉欣的建議，等待有關人員正式提交辭呈。他強調，組建團結政府時與國陣達成的協議之一，是國陣將在完整的 5年任期內支持本屆政府。
-
-馬來西亞團結政府成員之一的國陣日前宣布，不再支持現任團結政府，所有來自國陣的部長和副部長決定辭職。安華稱，易卜拉欣已批准國陣主席扎希德辭去副總理職務，並批准任命國防部長哈立德接任副總理，但哈立德週二 (22日) 未有出席宣誓就職儀式。 (潘幸暉 梁婉琦)
-
-
----
-### 冬至日至晚上9時52.2萬人次出入境
-
-*2026-12-22 21:23｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F03dbe29af5913a86361c91ed90541e7f.jpg&q=75"></div>
-
-(澳門電台消息) 今日 (22日) 冬至，治安警公布，截至晚上 9時，本澳各口岸錄得 52.2萬人次出入境，當中入境 26.6萬人次，出境 25.5萬人次。
-
-期內有 8.3萬人次旅客入境，主要經關閘口岸，其次是港珠澳大橋；出境旅客則有 7.7萬人次。 (譚偉浩 梁婉琦)

@@ -1050,19 +1050,11 @@ RelatedNews Recommended
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24*
+*2026-12-14 16:24｜BERNAMA*
 
-|
+用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-14/12/2026 04:24 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1070,7 +1062,15 @@ RelatedNews Recommended
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-KEYWORDS
+RelatedNews Recommended
+
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
+
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
 
 ---

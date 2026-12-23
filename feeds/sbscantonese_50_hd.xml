@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-23T18:30:00+11:00</updated>
+  <updated>2026-12-24T09:00:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-broker-explainer-bank-of-mum-and-dad-home-deposit-gift-or-loan/s01bhmyl9</id>
+    <title>【父母幫付首期】「送」與「借」都要申報？大額轉賬會被查問？</title>
+    <updated>2026-12-24T09:00:00+11:00</updated>
+    <content type="html"><![CDATA[<p>靠「父母銀行」買第一間樓，首期是「送」還是「借」，各要準備甚麼文件，又會如何影響按揭審批？銀行何時會查問大額轉賬來源？何謂銀行認可的儲蓄？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-broker-explainer-bank-of-mum-and-dad-home-deposit-gift-or-loan/s01bhmyl9"/>
+    <summary><![CDATA[靠「父母銀行」買第一間樓，首期是「送」還是「借」，各要準備甚麼文件，又會如何影響按揭審批？銀行何時會查問大額轉賬來源？何謂銀行認可的儲蓄？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-24T09:00:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261223-sbscantonese-nightly-news/bjhr2i371</id>
     <title>SBS晚間新聞 (2026 年 12 月 23 日)</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/online-food-delivery-costs-can-add-up-for-consumers-and-businesses/85gge2d6w"/>
     <summary><![CDATA[澳洲網上外賣平台年度收入，據報於 2025 年增至 19 億元，估計約 45% 澳洲成年人，過去 12 個月曾使用至少一個網上外賣平台，每張訂單平均消費約 51 元。外賣平台為消費者帶來便利，但可能存在收費陷阱。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-17T14:42:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/unemployment-rate-declines-slightly-to-4-8pc/bqq6ooxip</id>
-    <title>11月失業率微跌至4.8% 全職職位減少逾4萬個</title>
-    <updated>2026-12-17T14:06:00+11:00</updated>
-    <content type="html"><![CDATA[<p>統計局公布最新就業數據，失業率較上月微跌 0.1%。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/unemployment-rate-declines-slightly-to-4-8pc/bqq6ooxip"/>
-    <summary><![CDATA[統計局公布最新就業數據，失業率較上月微跌 0.1%。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-17T14:06:00+11:00</published>
   </entry>
 </feed>

@@ -72,7 +72,7 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -162,7 +162,7 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798019935_50507_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -252,7 +252,7 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798019935_50507_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -352,7 +352,7 @@ Wednesday, 23 December 2026
 
 卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -374,7 +374,53 @@ noindex /noindex /noindex
 
 *2026-12-23 19:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798031721_50515_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+白俄罗斯国家军工委员会加强与俄罗斯伙伴在航空技术维护方面的合作
+
+国家银行：“克罗克”二维码支付服务将在贸易和服务领域分阶段推行
+
+欧亚经济委员会介绍关于建立欧亚经济联盟天然气和石油共同市场的决定
+
+欧亚经济委员会：缅甸和尼加拉瓜获得观察员地位证明欧亚经济联盟吸引力
+
+卢卡申科签署命令，批准162人加入白俄罗斯国籍
+
+白俄罗斯对沙特阿拉伯农工综合体产品出口前10个月增长超过3倍
+
+滑雪运动员帕尔菲奥诺娃赢得东欧杯分站赛青年组集体出发冠军
+
+西韦茨：没有媒体参与就无法开展法律启蒙工作
+
+来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
+
+佳琴科：白俄罗斯优先保持宗教间和平与和谐
+
+图尔钦主持开发银行监事会会议：投资项目的融资与出口均实现增长
+
+克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
+
+白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
+
+正畸医生详解：牙套与隐形矫治器该如何选择
+
+雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
+
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798031721_50515_big.jpg&q=75"></div>
 
 白通社莫斯科12月23日电 白通社报道，白通社从欧亚经济委员会新闻处获悉，欧亚经济委员会一体化与宏观经济委员（部长）达尼亚尔·伊马纳利耶夫在评论前一天最高欧亚经济理事会会议通过的相关决定时表示，缅甸联邦共和国和尼加拉瓜共和国获得欧亚经济联盟观察员国地位，证明欧亚一体化具有吸引力。
 
@@ -386,7 +432,39 @@ noindex /noindex /noindex
 
 目前古巴、伊朗和乌兹别克斯坦也拥有欧亚经济联盟观察员地位。
 
-订阅我们：
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798010062_50499_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798008638_50497_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798000589_50494_medium.png?w=1200&ssl=1&quality=75"></div>
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797959920_50490_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797959745_50489_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797960270_50492_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
 
 
 ---
@@ -558,13 +636,13 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798034648_50521_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798030284_50513_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798030284_50513_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798026626_50510_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798019935_50507_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -650,9 +728,9 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798026850_50511_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -846,13 +924,13 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032377_50517_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798031912_50516_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798031912_50516_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -874,53 +952,7 @@ noindex /noindex /noindex
 
 *2026-12-23 16:27*
 
-Wednesday, 23 December 2026
-
-白俄罗斯国家军工委员会加强与俄罗斯伙伴在航空技术维护方面的合作
-
-国家银行：“克罗克”二维码支付服务将在贸易和服务领域分阶段推行
-
-欧亚经济委员会介绍关于建立欧亚经济联盟天然气和石油共同市场的决定
-
-欧亚经济委员会：缅甸和尼加拉瓜获得观察员地位证明欧亚经济联盟吸引力
-
-卢卡申科签署命令，批准162人加入白俄罗斯国籍
-
-白俄罗斯对沙特阿拉伯农工综合体产品出口前10个月增长超过3倍
-
-滑雪运动员帕尔菲奥诺娃赢得东欧杯分站赛青年组集体出发冠军
-
-西韦茨：没有媒体参与就无法开展法律启蒙工作
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
-
-佳琴科：白俄罗斯优先保持宗教间和平与和谐
-
-图尔钦主持开发银行监事会会议：投资项目的融资与出口均实现增长
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-正畸医生详解：牙套与隐形矫治器该如何选择
-
-雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
-
-“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
-
-最高法院介绍全白俄罗斯人民大会选举的新法官
-
-卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
-
-白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
-
-莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
-
-波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
-
-俄白联盟国家最高国务委员会会议计划于1月26日举行
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798031912_50516_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798031912_50516_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月23日电 白通社记者报道，白俄罗斯宗教和民族事务专员奥列格·佳琴科在白俄罗斯战略研究所“民族宗教领域现实趋势”专家研讨会期间向记者表示，白俄罗斯优先保持宗教间和平与和谐。
 
@@ -932,85 +964,13 @@ Wednesday, 23 December 2026
 
 今天在明斯克发布了白俄罗斯民族宗教状况年度研究。代表性社会学调查由白俄罗斯国家科学院社会学研究所受白俄罗斯战略研究所委托，于2025年8月和2026年5月以问卷方式开展。每次调查样本为随机多阶段地域抽样，1500名受访者参加。
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798049597_50525_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798032527_50518_medium.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032377_50517_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798033754_50520_medium.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科指出世界对欧亚经济联盟的兴趣在增长
-
-卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
-
-卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
-
-卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
-
-普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
-
-卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+订阅我们：
 
 
 ---
 ### 图尔钦主持开发银行监事会会议：投资项目的融资与出口均实现增长
 
-*2026-12-23 16:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798030284_50513_big.jpg&q=75"></div><p align="center"><em>Image 18</em></p>
-
-白通社明斯克12月23日电 白通社记者报道，白俄罗斯总理亚历山大·图尔钦主持召开“白俄罗斯共和国发展银行”开放式股份公司监事会会议。
-
-亚历山大·图尔钦说：“2026年初步结果已知。银行为经济提供了大量财政支持。出口融资超过50亿卢布，发放投资贷款超过40亿卢布。超过4亿卢布用于支持中小企业近1000个项目。地区规划28个投资项目完工，信贷支持额6.4亿卢布。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3529_1.JPG&q=75"></div><p align="center"><em>Image 19</em></p>
-
-议程是批准银行2027年工作文件，包括主要活动指标以及收支和资本投资预算。总理指出：“总统和政府确定了2027年工作主要参数。优先方向众所周知，何况前几天刚举行了全白俄罗斯人民大会例会，国家元首明确强调了我们的工作重点。”
-
-发展银行董事会主席谢尔盖·斯托利亚尔丘克介绍，2026年成果显示银行完成了监事会规定的所有指标。同时投资和出口组合显著增长，分别增长20%和30%。他指出：“超过120家生产商利用了出口支持。为向20个国家的出口提供了融资。总体而言，2026年白俄罗斯约5%的商品出口由发展银行提供融资。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0967_1.JPG&q=75"></div><p align="center"><em>Image 20</em></p>
-
-在中小企业领域，旅游业融资增长活跃。谢尔盖·斯托利亚尔丘克强调：“总体在旅游方向，我们在全国为370多个项目提供了贷款。这甚至超过我们2025年底确定的初步预期。这说明所选战略、方针的正确性以及发展银行去年底推出的旅游支持工具的可及性。所有计划实施旅游领域项目的人都利用了这一机会。我们看到，优惠利率产品非常受欢迎。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1000_1-1.JPG&q=75"></div><p align="center"><em>Image 21</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0952_1.JPG&q=75"></div><p align="center"><em>Image 22</em></p>
-
-他还指出，中小企业融资组合中投资占比达到历史最高，为80%。
-
-这位发展银行董事会主席指出：“至于2027年，我们将根据指示更新产品线。我们预测出口和投资融资增长不低于13%，旅游业增长超过17%。这些已经是现实、准备就绪的项目。我们看到中小企业领域出现重新审视投资项目实施战略的趋势：他们更倾向于投资而非流动资金。所有人都着眼于发展，看到前景并正确利用这一点。”
-
-预计2027年中小企业融资将增长10%。考虑到政府支持服务业的方针，银行开发了新产品。预计明年中小企业板块融资额一半以上将用于支持服务业，包括旅游业。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0717_1.JPG&q=75"></div><p align="center"><em>Image 23</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3374_1.JPG&q=75"></div><p align="center"><em>Image 24</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0737_1.JPG&q=75"></div><p align="center"><em>Image 25</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3397_1.JPG&q=75"></div><p align="center"><em>Image 26</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0752_1.JPG&q=75"></div><p align="center"><em>Image 27</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3293_1.JPG&q=75"></div><p align="center"><em>Image 28</em></p>
-
-订阅我们：
-
-
----
-### 克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-*2026-12-23 15:31｜更新：2026-12-23 15:45*
+*2026-12-23 16:00｜更新：2026-12-23 16:52*
 
 Wednesday, 23 December 2026
 
@@ -1058,51 +1018,57 @@ Wednesday, 23 December 2026
 
 俄白联盟国家最高国务委员会会议计划于1月26日举行
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798030284_50513_big.jpg&q=75"></div>
 
-白通社别雷尼奇12月23日电 白通社记者报道，在共和国新年慈善行动“我们的孩子”框架内，白俄罗斯总统办公厅主任德米特里·克鲁托伊带着礼物来到别雷尼奇特殊寄宿学校参加新年早会。
+白通社明斯克12月23日电 白通社记者报道，白俄罗斯总理亚历山大·图尔钦主持召开“白俄罗斯共和国发展银行”开放式股份公司监事会会议。
 
-莫吉廖夫州执行委员会主席阿纳托利·伊萨琴科、总统助理兼莫吉廖夫州监察员娜杰日达·科特科韦茨也成为节日嘉宾。
+亚历山大·图尔钦说：“2026年初步结果已知。银行为经济提供了大量财政支持。出口融资超过50亿卢布，发放投资贷款超过40亿卢布。超过4亿卢布用于支持中小企业近1000个项目。地区规划28个投资项目完工，信贷支持额6.4亿卢布。”
 
-寄宿学校学生与教师一起准备了现代版童话《狼和七只小山羊》、舞蹈、圆圈舞，并与严寒老人和雪姑娘见面。他们与嘉宾一起唱歌、跳圆圈舞、点燃枞树彩灯。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3529_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5443_result.jpg&q=75"></div>
+议程是批准银行2027年工作文件，包括主要活动指标以及收支和资本投资预算。总理指出：“总统和政府确定了2027年工作主要参数。优先方向众所周知，何况前几天刚举行了全白俄罗斯人民大会例会，国家元首明确强调了我们的工作重点。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5460_result.jpg&q=75"></div>
+发展银行董事会主席谢尔盖·斯托利亚尔丘克介绍，2026年成果显示银行完成了监事会规定的所有指标。同时投资和出口组合显著增长，分别增长20%和30%。他指出：“超过120家生产商利用了出口支持。为向20个国家的出口提供了融资。总体而言，2026年白俄罗斯约5%的商品出口由发展银行提供融资。”
 
-德米特里·克鲁托伊祝贺孩子们时说，来他们这里做客总是很大的快乐。他说：“演出一年比一年精彩。这是你们和老师们的功劳。新年对任何孩子来说都是最奇妙的节日。成年人的任务就是一定要让它成为这样的节日。我想祝你们明年有有趣的发现。也许有些事情你们不会一次就做成，但你们要记住，导师就在你们身边。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0967_1.JPG&q=75"></div>
 
-总统办公厅主任还感谢教育机构团队的工作。
+在中小企业领域，旅游业融资增长活跃。谢尔盖·斯托利亚尔丘克强调：“总体在旅游方向，我们在全国为370多个项目提供了贷款。这甚至超过我们2025年底确定的初步预期。这说明所选战略、方针的正确性以及发展银行去年底推出的旅游支持工具的可及性。所有计划实施旅游领域项目的人都利用了这一机会。我们看到，优惠利率产品非常受欢迎。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5931_result-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1000_1-1.JPG&q=75"></div>
 
-早会童话的主角是孩子们，八年级学生亚历山大·基谢列夫扮演狼。这位少年说：“今天一切都很棒，所有人都得到了好心情！我喜欢新年，总是期待它。因为这是梦想成真的节日。我梦想所有亲人和所有人永远健康。我还梦想进入学院学习焊工。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0952_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5312_result.jpg&q=75"></div>
+他还指出，中小企业融资组合中投资占比达到历史最高，为80%。
 
-童话中的小山羊角色由更小的孩子扮演，其中包括马克西姆·克雷先科夫。这个男孩喜欢跳圆圈舞和跳舞，还会唱歌。这名学生分享感受说：“我们来了这么多客人！我们欢迎所有人。”
+这位发展银行董事会主席指出：“至于2027年，我们将根据指示更新产品线。我们预测出口和投资融资增长不低于13%，旅游业增长超过17%。这些已经是现实、准备就绪的项目。我们看到中小企业领域出现重新审视投资项目实施战略的趋势：他们更倾向于投资而非流动资金。所有人都着眼于发展，看到前景并正确利用这一点。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5492_result.jpg&q=75"></div>
+预计2027年中小企业融资将增长10%。考虑到政府支持服务业的方针，银行开发了新产品。预计明年中小企业板块融资额一半以上将用于支持服务业，包括旅游业。
 
-十年级学生基拉·佩夫兹纳计划报考莫吉廖夫国立经济工业技术学院。目前她享受节日和不仅作为观众而且作为早会积极参与者的机会。她分享说：“每年都有客人来参加我们的早会，带来自己的演出。我们总是欢迎客人，他们也总是喜欢我们这里。新年前夕我总是充满情绪，因为似乎魔法真的存在，所有愿望一定会实现。我梦想所有人永远健康，世界和平。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0717_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5839_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3374_1.JPG&q=75"></div>
 
-寄宿学校目前有113名4至17岁的儿童，今天没有一个人被忽视。孩子们收到了甜点礼物，寄宿学校获得了改善物质技术基础的证书和带投影仪的互动地板，将用于教学和儿童康复。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0737_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798049597_50525_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3397_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798032527_50518_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0752_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032377_50517_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3293_1.JPG&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798033754_50520_medium.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798035192_50522_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798031912_50516_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798031309_50514_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798032740_50519_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798034648_50521_medium.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798026626_50510_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798019935_50507_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -1117,6 +1083,46 @@ noindex /noindex /noindex
 普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
 
 卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+
+---
+### 克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
+
+*2026-12-23 15:31*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_big.jpg&q=75"></div><p align="center"><em>Image 14</em></p>
+
+白通社别雷尼奇12月23日电 白通社记者报道，在共和国新年慈善行动“我们的孩子”框架内，白俄罗斯总统办公厅主任德米特里·克鲁托伊带着礼物来到别雷尼奇特殊寄宿学校参加新年早会。
+
+莫吉廖夫州执行委员会主席阿纳托利·伊萨琴科、总统助理兼莫吉廖夫州监察员娜杰日达·科特科韦茨也成为节日嘉宾。
+
+寄宿学校学生与教师一起准备了现代版童话《狼和七只小山羊》、舞蹈、圆圈舞，并与严寒老人和雪姑娘见面。他们与嘉宾一起唱歌、跳圆圈舞、点燃枞树彩灯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5443_result.jpg&q=75"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5460_result.jpg&q=75"></div><p align="center"><em>Image 16</em></p>
+
+德米特里·克鲁托伊祝贺孩子们时说，来他们这里做客总是很大的快乐。他说：“演出一年比一年精彩。这是你们和老师们的功劳。新年对任何孩子来说都是最奇妙的节日。成年人的任务就是一定要让它成为这样的节日。我想祝你们明年有有趣的发现。也许有些事情你们不会一次就做成，但你们要记住，导师就在你们身边。”
+
+总统办公厅主任还感谢教育机构团队的工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5931_result-1.jpg&q=75"></div><p align="center"><em>Image 17</em></p>
+
+早会童话的主角是孩子们，八年级学生亚历山大·基谢列夫扮演狼。这位少年说：“今天一切都很棒，所有人都得到了好心情！我喜欢新年，总是期待它。因为这是梦想成真的节日。我梦想所有亲人和所有人永远健康。我还梦想进入学院学习焊工。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5312_result.jpg&q=75"></div><p align="center"><em>Image 18</em></p>
+
+童话中的小山羊角色由更小的孩子扮演，其中包括马克西姆·克雷先科夫。这个男孩喜欢跳圆圈舞和跳舞，还会唱歌。这名学生分享感受说：“我们来了这么多客人！我们欢迎所有人。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5492_result.jpg&q=75"></div><p align="center"><em>Image 19</em></p>
+
+十年级学生基拉·佩夫兹纳计划报考莫吉廖夫国立经济工业技术学院。目前她享受节日和不仅作为观众而且作为早会积极参与者的机会。她分享说：“每年都有客人来参加我们的早会，带来自己的演出。我们总是欢迎客人，他们也总是喜欢我们这里。新年前夕我总是充满情绪，因为似乎魔法真的存在，所有愿望一定会实现。我梦想所有人永远健康，世界和平。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5839_result.jpg&q=75"></div><p align="center"><em>Image 20</em></p>
+
+寄宿学校目前有113名4至17岁的儿童，今天没有一个人被忽视。孩子们收到了甜点礼物，寄宿学校获得了改善物质技术基础的证书和带投影仪的互动地板，将用于教学和儿童康复。
+
+订阅我们：
 
 
 ---
@@ -1220,13 +1226,13 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032377_50517_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798033754_50520_medium.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798033754_50520_medium.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798031912_50516_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798031912_50516_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 
@@ -1316,11 +1322,11 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798034648_50521_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798030284_50513_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798030284_50513_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798019935_50507_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=1200&ssl=1&quality=75"></div>
 
 noindex /noindex /noindex
 

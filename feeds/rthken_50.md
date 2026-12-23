@@ -1,3 +1,23 @@
+### US says trade truce with China extended until July
+
+*2026-12-24 06:35*
+
+added by RTHK
+
+US says trade truce with China extended until July
+
+2026-12-24 HKT 06:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882661_1_20261224063508.jpg&q=75"></div>
+
+The Trump administration announced the six-month extension of the Busan trade agreement just over a week after Presidents Xi Jinping and Donald Trump met on the sidelines of the G20 summit. File photo: Reuters
+
+The United States and China have agreed to another extension of a trade truce, freezing tariff levels through July 10, 2027, the Trump administration announced on Wednesday. Through the truce, the two sides have agreed to keep tariff rates low on each other and ease export restrictions, such as on China’s rare earth products that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles. The truce came after Trump waged a tariff war in early 2025 with China, pushing up the tariff on Chinese imports to as high as 145 percent. After rounds of negotiations by their respective trade teams, the two leaders met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce, which was already extended once to January 10. Extending the truce again "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,” Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a statement on Wednesday. China did not offer any immediate confirmation of the US announcement. Trump, speaking Wednesday at Mar-a-Lago in Florida, touted his “strong relationship” with Xi, saying he is “a fantastic person” and the two leaders “get along great, and that’s a very positive thing.” He mentioned their dinner following the G20 summit in Miami last week, saying their close relationship is “good for China and it’s good for us because China is our number one buyer, and they’re going to buy now more than they’ve ever bought before.” Of the trade deal, he said: “Both sides will avoid further escalation. That means tariffs.” The extension comes shortly after the US Congress passed a bill that would ramp up restrictions against China and further curb its access to powerful US computing chips. In response, Beijing has warned of possible countermeasures that could upset the trade truce. Trump has yet to sign the bill into law. On Wednesday, Trump said the US will continue to sell chips overseas but “at a little bit lower level.” “We'll be selling them all over the world and making a lot of money,” Trump said. “And hopefully the world will be reliant on us, not on other countries, for making the chips.” (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### AI hotline helps youngsters tackle relationship issues
 
 *2026-12-23 22:24*
@@ -967,25 +987,5 @@ Major transport push to meet Christmas festive rush
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
 MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the interdepartmental working group on festival arrangements announcing extra capacity across land transport links ahead of the holiday. The working group, led by Chief Secretary Eric Chan, said the Transport Department has been steering local and cross-boundary public transport operators to step up services before and after the Christmas holiday. That includes extra East Rail line trips between Admiralty and Lo Wu/Lok Ma Chau stations at different times based on passenger demand, and additional daily short-haul trips on the Guangzhou-Shenzhen-Hong Kong Express Rail Link between West Kowloon and Futian stations. Other cross-boundary links are also being boosted, it said. The frequency of the Hong Kong-Zhuhai-Macao Bridge shuttle bus, known as the Gold Bus, will be increased to an average of about one minute during peak hours. Cross-boundary coach services will be strengthened, and the frequency of local franchised bus B routes connecting land boundary control points will be raised beyond the normal weekend level. Operators will arrange additional vehicles and manpower to meet demand, the government said. Authorities said passenger and vehicle traffic at land control points will rise significantly before and after the holiday, especially with an inbound peak expected on Sunday afternoon and evening, when waiting times for public transport will be longer. Travellers are urged to plan their trips early, allow sufficient travelling time, avoid peak hours as far as possible, and choose suitable control points according to their needs. Motorists were also warned that the temporary link bridge connecting the HZMB Zhuhai port and Qinglu South Road has been closed to all traffic while traffic at the Zhuhai crossing and nearby roads has become very busy during holiday peaks, so they should use public transport where possible. Special traffic arrangements may be implemented at Shenzhen Bay port and Huanggang port subject to actual conditions, and cross-boundary cars may face longer waits, authorities said.
-
-Edited by Nazvi Careem
-
-
----
-### Woman dies, four injured in Lantau traffic accident
-
-*2026-12-22 11:03*
-
-added by RTHK
-
-Woman dies, four injured in Lantau traffic accident
-
-2026-12-22 HKT 11:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
-
-A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
-
-A woman died and four others were injured after two vehicles collided near Pak Kung Au on Tung Chung Road on Tuesday morning. The crash happened at around 8am, with photos showing one of the vehicles, a car, had crashed into a hillside while the other, a light goods vehicle, had overturned and was severely damaged. Police said a female passenger in the light goods vehicle died after being taken to North Lantau Hospital. Another passenger and the driver of the light goods vehicle – along with the driver and a passenger in the private car – were also injured.
 
 Edited by Nazvi Careem

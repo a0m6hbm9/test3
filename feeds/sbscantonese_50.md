@@ -1,3 +1,11 @@
+### 【父母幫付首期】「送」與「借」都要申報？大額轉賬會被查問？
+
+*2026-12-24 09:00*
+
+靠「父母銀行」買第一間樓，首期是「送」還是「借」，各要準備甚麼文件，又會如何影響按揭審批？銀行何時會查問大額轉賬來源？何謂銀行認可的儲蓄？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS晚間新聞 (2026 年 12 月 23 日)
 
 *2026-12-23 18:30*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 14:42*
 
 澳洲網上外賣平台年度收入，據報於 2025 年增至 19 億元，估計約 45% 澳洲成年人，過去 12 個月曾使用至少一個網上外賣平台，每張訂單平均消費約 51 元。外賣平台為消費者帶來便利，但可能存在收費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 11月失業率微跌至4.8% 全職職位減少逾4萬個
-
-*2026-12-17 14:06*
-
-統計局公布最新就業數據，失業率較上月微跌 0.1%。 #sbsaudiopodcast #sbscantonese #cantonese

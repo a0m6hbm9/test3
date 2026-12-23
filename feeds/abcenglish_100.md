@@ -1,3 +1,23 @@
+### Clint Eastwood's biggest hits and where to watch them
+
+*2026-12-23 22:38｜Fergus Gregg, Eden  Regan, and Anna Cox*
+
+From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles.
+
+標籤：Film Industry
+
+
+---
+### Pickleball offers hope for struggling outback tennis club
+
+*2026-12-23 22:37｜Tim Little*
+
+Once home to a young Pat Rafter, a struggling outback tennis club has been saved by an entirely different sport.
+
+標籤：Tennis、Sports Industry、Rural and Remote Communities
+
+
+---
 ### Australia's new lobster rival in China is growing fast
 
 *2026-12-23 22:00｜Joanna Prendergast*
@@ -8,7 +28,7 @@ Within two years Vietnam has become the largest supplier of lobster into China, 
 
 
 ---
-### Vietnamese airline to launch Australian domestic carrier in 2027
+### Airline expected to launch new 'value-based' domestic flights in 2027
 
 *2026-12-23 21:39｜Liana Walker and Sarah Richards*
 
@@ -42,7 +62,7 @@ Tim Short survived a road crash that happened on his way home from work. Sixteen
 
 *2026-12-23 20:53｜Alex Sinnott*
 
-Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the UK provides a cautionary tale.
+Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the English experience provides a cautionary tale.
 
 標籤：State and Territory Government、State and Territory Parliament、Recycling and Waste Management
 
@@ -118,7 +138,7 @@ Australia's reigning female sailor of the year Stacey Jackson is back to contest
 
 
 ---
-### Sidra left Gaza for a prosthetic arm. Then its batteries were taken away
+### Eight-year-old left Gaza for a prosthetic arm. Then Israel took away its batteries
 
 *2026-12-23 19:48｜Caitlin Kelly*
 
@@ -225,23 +245,3 @@ Australians may be cutting back this Christmas, but seafood remains a festive fa
 Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
 
 標籤：Social Housing
-
-
----
-### Stores given 90-day forced shutdown over illicit tobacco sales
-
-*2026-12-23 18:44*
-
-In July, Tasmania's Health Department was given the power to shut down stores that were found to be selling illicit tobacco products. Those powers have now been used against six stores.
-
-標籤：Public Health、Health Policy、Nicotine
-
-
----
-### Ukraine changed its war tactics and battlefield data shows it's working
-
-*2026-12-23 18:42｜Luke Cooper*
-
-On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.
-
-標籤：War、Unrest, Conflict and War

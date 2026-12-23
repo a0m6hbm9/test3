@@ -152,11 +152,35 @@
 
 
 ---
+### 晉運城化工廠爆炸至今2死
+
+*2026-12-24 06:39｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/523bd1876b8ad5cf38b7a3a608d6a2ab.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 山西省運城市新絳縣化工廠發生爆炸，至今 2人死亡，現場救援工作持續。
+
+事發於週三 (23日)晚，新絳縣經濟技術開發區的德鑫化工公司發生爆炸，伴隨較大火勢與濃煙，周圍多個建築受波及，窗戶被震碎，當地消防應急部門隨即調集周邊救援力量趕赴現場增援。(曾雪菲 鄭家賜)
+
+
+---
+### 法國明年總統選舉投票日期提前一周
+
+*2026-12-24 06:31｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b97302c8d99bcfae2a1a7cc2ff7504cb.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 法國總統府愛麗舍宮宣布，經與各主要政黨磋商，2027年總統選舉投票將提前 1星期，首輪投票由 2027年 4月 18日提前至 4月 11日舉行，次輪由原定 5月 2日，提前至 4月 25日舉行。
+
+法國總統選舉日期曾引發爭議。支持提前舉行投票的人士認為，原定第二輪投票日期臨近“五一”國際勞動節，可能影響投票安排。政府之前則傾向於維持原定日期，理由包括學校假期安排以及提高投票率等因素。(鄭家賜 曾雪菲)
+
+
+---
 ### 週三逾66.6萬人次出入境
 
 *2026-12-24 00:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbbd1dc5f1145d407de3fc2e67f56ee75.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bbd1dc5f1145d407de3fc2e67f56ee75.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，昨日週三 (23日)全日，各口岸共錄得逾 66.6萬人次出入境，當中入境 33.3萬人次，出境 33.2萬人次。
 
@@ -168,7 +192,7 @@
 
 *2026-12-23 23:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7dea5d9bc0ab721398d1938e2df0497.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7dea5d9bc0ab721398d1938e2df0497.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 央視報道，山西省運城市新絳縣有廠區發生爆炸，當地消防應急部門調集周邊救援力量趕赴現場增援。
 
@@ -180,13 +204,13 @@
 
 *2026-12-23 23:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8867570a26f6ff0f81fead34426ed6a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8867570a26f6ff0f81fead34426ed6a.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa10b32fb307d1165742386e71984f6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa10b32fb307d1165742386e71984f6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57e82520758499a19f39f3ebacea11d1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57e82520758499a19f39f3ebacea11d1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2be625cde42267f349faf0633a29e43.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2be625cde42267f349faf0633a29e43.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警察局表示，將於節假日期間針對酒駕違法行為，在主幹道、口岸周邊等地隨機設置路障截查車輛，以及對駕駛者展開呼氣酒精測試，加強打擊及阻嚇酒後駕駛行為。
 
@@ -198,7 +222,7 @@
 
 *2026-12-23 23:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe30d9c71101eee017d9d79905871fee5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e30d9c71101eee017d9d79905871fee5.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本政府 2027財年預算案料將再創新高，一般會計支出總額預計達到破紀錄的 151.7萬億日元。預算案將於週五 (25日)經日本內閣會議正式敲定，如獲通過，日本新財年一般會計支出規模將連續 3年刷新歷史最高紀錄，同時，新財年防衛預算規模亦將創下歷史新高。
 
@@ -294,7 +318,7 @@
 
 *2026-12-23 21:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2537efcb4b77121af1182307411e05f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b2537efcb4b77121af1182307411e05f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯在節日停火前夕，對烏克蘭多地實施大規模襲擊，並擊落逾 1,000架烏方無人機。
 
@@ -560,7 +584,7 @@ SpaceX創辦人馬斯克在社交平台表示，回收的飛船與助推器均�
 
 *2026-12-23 17:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9110da6ca351e9b5bbb850f55b6dcc4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9110da6ca351e9b5bbb850f55b6dcc4.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國新辦舉行中外記者見面會，航天員張志遠、黎家盈、齊尚阿里返回地球後首次公開亮相。首位香港載荷專家黎家盈受訪時以“感恩、值得、責任”概括太空之旅，她感恩祖國給予機會，帶著香港市民的夢想飛上太空，並完成了祖國和人民賦予的使命。
 
@@ -699,33 +723,3 @@ NBA在官方網站發布消息，聯盟理事會投票一致通過擴軍方案�
 美國總統特朗普：“（總統先生，你會簽署國會通過的晶片法案嗎？）我們會看看，我才剛收到，正在檢視法案。”
 
 特朗普周二向《華爾街日報》表示，如果法案正式成法，可能損害美國晶片產業，令晶片企業的股價大幅下跌，對美國不利。外界關注特朗普會否利用“口袋否決權”，不主動簽署法案，令法案隨著下月3日國會換屆後失效。
-
-
----
-### 2間被罰在華日企涉違規出口管制金屬
-
-*2026-12-23 15:30｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffaef8f5111cd056c7784684f1cee1f14.jpg&q=75"></div>
-
-(澳門電台消息) 商務部稱，2間在華日資企業涉嫌規避中國出口管制措施，被行政處罰，分別處以罰款約 4.45億元和 7,300多萬元。
-
-發言人稱，今年 (2026年)6月和 7月，對信越 (長汀)科技有限公司和贛州三德稀土產業有限公司立案調查。2間企業規避中國出口管制措施，未經許可擅自大量出口管制物項金屬鎵。商務部責令 2間企業停止違法行為，沒收違法所得，並處以罰款。
-
-發言人稱，相關案件僅針對個別違法違規企業，不影響中日正常經貿往來。發言人強調，無論國內企業還是國外企業，在華開展經營都應嚴格遵守中國法律法規。(鄭婉英 林智文)
-
-
----
-### 公建局常態化實施全年暴雨應急渠務工作
-
-*2026-12-23 15:29｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F824f6ffe0385110b741a6597c89335d4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8edecb4bfadd1b5227060f726da8ecd7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d7f03ff6cefdbc1f16f380778809254.jpg&q=35"></div>
-
-(澳門電台消息) 公共建設局表示，鑑於本月(12月)曾罕見發出紅色暴雨警告信號，面對極端天氣常態化挑戰，已常態化實施全年暴雨應急渠務工作，確保在突發強降雨下能迅速派員應對疏導積水。
-
-當局稱，先後完成多個主要旅遊景點、活動場地及人流密集區域的清疏工作，確保排水系統暢通。公建局呼籲廣大市民、旅客及商戶共同愛護公共渠網，切勿將垃圾、油脂或雜物倒入雨水井及公共渠道；局方將密切留意節慶期間及天氣變化下的渠網運作情況，動態調整巡查及應急安排。 (陳彩新 雷翠雲)

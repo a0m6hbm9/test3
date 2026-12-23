@@ -1,3 +1,23 @@
+### US says trade truce with China extended until July
+
+*2026-12-24 06:35*
+
+added by RTHK
+
+US says trade truce with China extended until July
+
+2026-12-24 HKT 06:35
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882661_1_20261224063508.jpg&q=75"></div>
+
+The Trump administration announced the six-month extension of the Busan trade agreement just over a week after Presidents Xi Jinping and Donald Trump met on the sidelines of the G20 summit. File photo: Reuters
+
+The United States and China have agreed to another extension of a trade truce, freezing tariff levels through July 10, 2027, the Trump administration announced on Wednesday. Through the truce, the two sides have agreed to keep tariff rates low on each other and ease export restrictions, such as on China’s rare earth products that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles. The truce came after Trump waged a tariff war in early 2025 with China, pushing up the tariff on Chinese imports to as high as 145 percent. After rounds of negotiations by their respective trade teams, the two leaders met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce, which was already extended once to January 10. Extending the truce again "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,” Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a statement on Wednesday. China did not offer any immediate confirmation of the US announcement. Trump, speaking Wednesday at Mar-a-Lago in Florida, touted his “strong relationship” with Xi, saying he is “a fantastic person” and the two leaders “get along great, and that’s a very positive thing.” He mentioned their dinner following the G20 summit in Miami last week, saying their close relationship is “good for China and it’s good for us because China is our number one buyer, and they’re going to buy now more than they’ve ever bought before.” Of the trade deal, he said: “Both sides will avoid further escalation. That means tariffs.” The extension comes shortly after the US Congress passed a bill that would ramp up restrictions against China and further curb its access to powerful US computing chips. In response, Beijing has warned of possible countermeasures that could upset the trade truce. Trump has yet to sign the bill into law. On Wednesday, Trump said the US will continue to sell chips overseas but “at a little bit lower level.” “We'll be selling them all over the world and making a lot of money,” Trump said. “And hopefully the world will be reliant on us, not on other countries, for making the chips.” (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### AI hotline helps youngsters tackle relationship issues
 
 *2026-12-23 22:24*
@@ -2075,21 +2095,3 @@ Israel PM vows no surrender after violent protests
 A person is hurried away in a stretcher as Israeli right-wing supporters protest against the new government led by Gadi Eisenkot. Photo: Reuters
 
 Israeli Prime Minister Gadi Eisenkot on Sunday condemned violence the previous night during mass right-wing protests against him and his government, vowing not to give in. "We will not surrender to violence," Eisenkot said at a cabinet meeting. He also called on the opposition to "act responsibly". "I'm asking the opposition, the leaders of the opposition, the people who oppose us, to act responsibly. Words have meaning, and we saw it yesterday through the number of injured in the protests," Eisenkot said. Israeli authorities said on Sunday morning they had detained 45 people during right-wing protests in Tel Aviv, where dozens of police officers were injured. According to the police, 43 of their officers were hurt in the violence, including 13 who were taken to hospital. Magen David Adom, Israel's Red Cross equivalent, said its staff evacuated 34 injured, including nine police. Among those injured, according to MDA, were "a 25-year-old man suffering head trauma and two teenagers aged 17" who were all now in a moderate condition. The remaining 31 were only lightly injured. Earlier, Security Minister Yair Golan directly blamed opposition leader and former prime minister Benjamin Netanyahu, who had drummed up the protest, for the violence. "Netanyahu incites hatred against Israeli police officers and puts their lives in danger," Golan posted on X. "The police are not the enemies of the people: they are the people," he added, saying Netanyahu "should be ashamed". "I hold him responsible for the consequences of his inciting hatred." (AFP)
-
-
----
-### SpaceX aims again for Starship rocket double catch
-
-*2026-12-20 17:56*
-
-added by RTHK
-
-SpaceX aims again for Starship rocket double catch
-
-2026-12-20 HKT 17:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882226_1_20261220175624.jpg&q=75"></div>
-
-Sunday's orbital flight is set to last about 22.5 hours. File photo: Reuters
-
-SpaceX is gearing up for its next test flight on Sunday, when it will try once more to catch both stages of its next-generation Starship rocket. Elon Musk's company made history last month with the first-ever "catch" of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas. SpaceX has caught the other piece, the lower-stage booster, a handful of times since first doing so in late 2024. But last month, the booster aborted the attempt on its descent and splashed down in the Gulf of Mexico instead. Pairing the two accomplishments would mark a milestone in the space industry's decades-long pursuit of a fully reusable rocket system that would cut costs and allow for more frequent launches. "If successful, this will mark the first full recovery of an orbital launch system," SpaceX said in a statement. Standing 124 metres tall, Starship is the world's biggest and most powerful rocket system. It is key to Musk's long-term vision of colonising Mars, with one version set to act as a Moon lander during upcoming Nasa Artemis missions. Other versions are intended to deploy Starlink internet satellites – as Starship has successfully done in prior tests – and, more ambitiously, orbital data centres. Sunday's orbital flight is set to last about 22.5 hours, capped by another spaceship catch. The booster catch attempt was to take place about six minutes into the mission. SpaceX said it had identified "low fuel mass" in the booster as the reason for scratching last month's attempt to catch it, and had implemented fixes. SpaceX will deploy 24 Starlink satellites, three equipped with cameras to watch the spaceship's all-important heat shield, which allows it to safely re-enter Earth's atmosphere, and gather data on its performance. There is still work to be done for the project that is significantly delayed. SpaceX said it was incorporating lessons from past flights to improve the heat shield, such as a curved design for the tiles that reduces heating in the gaps between them. A highly robust heat shield is key to quickly turning around spaceships for re-use. A forthcoming challenge is the unresolved problem of transferring fuel to the spaceship in orbit, a requirement for journeys beyond low-Earth orbit to the Moon or Mars. The idea is to place one Starship in orbit then have it refueled via multiple "tankers". But because the fuel is super-cooled, heat from the Sun will cause some to evaporate, with the rate of that loss key to whether the platform is viable. SpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency. (AFP)

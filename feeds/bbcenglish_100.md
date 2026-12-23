@@ -30,6 +30,14 @@ Presenter Michael Parkinson asked Clint Eastwood about his introverted personali
 
 
 ---
+### Severe weather sweeps across US on busiest travel day before Christmas
+
+*2026-12-23 22:16*
+
+Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+
+
+---
 ### Lord offers £50k for ex-minister's stolen medals
 
 *2026-12-23 20:04*
@@ -266,7 +274,7 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 *2026-12-23 21:57*
 
-Three-time winner Michael van Gerwen produces a clinical display to beat Keane Barry and move into the PDC World Championship third round.
+Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.
 
 
 ---

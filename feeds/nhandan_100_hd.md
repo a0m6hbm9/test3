@@ -2364,11 +2364,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTp8_DimJQIsher9cHH27rrInJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
 
-2026年12月23日星期三 08:54
+2026年12月12日星期六 08:08
 
-越南外汇和黄金市场的相关信息【图表新闻】
+2026年前11个月，越南对外投资资金达34.6亿美元【图表新闻】
 
-2026年12月23日上午，越南国家银行所公布的越盾对美元的中心汇率为25722。
+2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
 
 標籤：越南证券市场、越南指数、河内指数、'越南证券市场、河内指数'
 
