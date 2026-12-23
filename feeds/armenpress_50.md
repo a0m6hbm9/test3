@@ -1,10 +1,28 @@
+### 奥韦尔丘克表示，对增加亚美尼亚与俄罗斯贸易所需步骤有明确理解
+
+*2026-12-23 10:58*
+
+奥韦尔丘克表示，对增加亚美尼亚与俄罗斯贸易所需步骤有明确理解
+
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/QJ1q6rz20KLCsyVJriT5kExSsGSzRads8Pf7Nz4J.webp?w=800&ssl=1&quality=75"></div>
+
+俄罗斯副总理阿列克谢.奥韦尔丘克在新闻简报会上告诉记者，亚美尼亚与俄罗斯之间的贸易今年有所下降。
+
+同时，他指出，两国都准备讨论贸易发展，并且清楚需要采取哪些步骤。
+
+“上周，举行了与亚美尼亚共和国的政府间委员会会议。我们非常详细地讨论了可能影响贸易发展的所有问题。原则上，我们理解需要做什么来促进贸易。我们理解亚美尼亚首先需要做什么，因为事实上，农产品和加工产品存在某些问题。我们愿意就此问题进行对话，以确保进入我们市场的商品完全符合我们制定的所有标准和质量要求，”阿列克谢.奥韦尔丘克说。
+
+自2026年6月以来，俄罗斯限制进口原产于或出口自亚美尼亚的受检疫管制产品，以及这些产品经俄罗斯领土过境到欧亚经济联盟国家。
+
+
+---
 ### 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦期待亚美尼亚在2027年12月1日前就欧亚经济联盟成员国身份举行全民公投
 
 *2026-12-22 20:26*
 
 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦期待亚美尼亚在2027年12月1日前就欧亚经济联盟成员国身份举行全民公投
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FrLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/rLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp?w=800&ssl=1&quality=75"></div>
 
 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦总统在圣彼得堡欧亚经济联盟峰会成果后通过的联合声明中表示，希望亚美尼亚在2027年12月1日前就继续留在欧亚经济联盟举行全民公投。据亚美尼亚通讯社报道，这一内容在克里姆林宫官方网站上的文件中发布的。
 
@@ -20,7 +38,7 @@
 
 *2026-12-22 20:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2F4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp&q=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
 
 白俄罗斯总统亚历山大.卢卡申科在最高欧亚经济理事会扩大会议上发表讲话时向亚美尼亚人道歉。
 
@@ -40,7 +58,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。据亚美尼亚通讯社报道，会议由俄罗斯联邦总统弗拉基米尔.普京主持。闭门形式会议结束后，欧亚经济最高理事会扩大形式会议开始。此前，俄罗斯总统新闻秘书德米特里.佩斯科夫在接受《消息报》采访时指出，亚美尼亚未来继续参与欧亚经济联盟的问题将在12月22日于圣彼得堡举行的欧亚经济最高理事会会议上讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FeTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp&q=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/eTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。
 
@@ -56,7 +74,7 @@
 
 *2026-12-22 17:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F24%2FMxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp&q=75"></div><p align="center"><em>佩斯科夫称亚美尼亚计划就欧亚经济联盟与欧盟之间的选择举行的全民公投是“不可逆转点”</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>佩斯科夫称亚美尼亚计划就欧亚经济联盟与欧盟之间的选择举行的全民公投是“不可逆转点”</em></p>
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫认为，2027年在亚美尼亚计划举行的全民公投是亚美尼亚在欧亚经济联盟和欧盟之间做选择问题上的“不可逆转点”。
 
@@ -188,7 +206,7 @@
 
 *2026-12-21 16:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F24%2FMxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp&q=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫表示，俄罗斯的出发点是亚美尼亚没有退出任何联合一体化机构。
 
@@ -644,20 +662,6 @@ TRIPP的扩展是一项历史性进展：帕什尼扬
 
 
 ---
-### 乌兹别克斯坦将通过TRIPP每年运输至少100万吨货物
-
-*2026-12-16 09:54*
-
-乌兹别克斯坦将通过TRIPP每年运输至少100万吨货物
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FBCR9962infUQ6BumSvRuPQzH8vN31lxEuI0wIbpN.webp&q=75"></div>
-
-乌兹别克斯坦总统沙夫卡特.米尔济约耶夫在《特朗普国际和平与繁荣之路》宣言签署仪式上表示，乌兹别克斯坦准备为实施“特朗普国际和平与繁荣之路”（TRIPP）作出重要贡献。
-
-“我相信，我们将共同把TRIPP打造成贸易、合作和我们各国人民繁荣的重要动脉。我们将沿这条路线每年运输至少100万吨货物。我们打算将来将这一数字提高到500万吨。将我们的地区打造成单一经济发展区，将使我们能够通过现代交通走廊连接亚洲和欧洲市场，并为伟大的丝绸之路注入新的活力，”米尔济约耶夫说。
-
-
----
 ### 唐纳德.特朗普被授予亚美尼亚最高国家荣誉——荣耀勋章
 
 *2026-12-16 09:54*
@@ -681,34 +685,6 @@ TRIPP最初是一个区域项目，现在正在成为一个全球项目。这是
 总统先生，我个人、亚美尼亚共和国公民以及亚美尼亚共和国本身，对您迄今所做的一切和现在正在做的一切深表感谢。我非常荣幸向您颁发亚美尼亚共和国最高国家荣誉，以表彰您作为亚美尼亚与阿塞拜疆和平缔造者的功绩。谢谢。”
 
 《特朗普国际和平与繁荣之路协议宣言》由亚美尼亚总理尼科尔.帕什尼扬、美国总统唐纳德.特朗普、阿塞拜疆总统伊利哈姆.阿利耶夫、土耳其总统雷杰普.塔伊普.埃尔多安、哈萨克斯坦总统卡西姆-若马尔特.托卡耶夫和乌兹别克斯坦总统沙夫卡特.米尔济约耶夫签署。
-
-
----
-### 亚美尼亚驻美国大使在G20峰会前会见国际领先公司的高管
-
-*2026-12-14 18:09*
-
-亚美尼亚驻美国大使在G20峰会前会见国际领先公司的高管
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F14%2FrhFaX9vcaAiojUbmMG9g7qIvm5HPzMEBaT8vvtei.webp&q=75"></div>
-
-在迈阿密G20峰会前夕，亚美尼亚驻美国大使纳雷克.姆克尔强在《全球商业领袖峰会》框架内与领先国际公司的高管举行了一系列会晤和讨论。
-
-据亚美尼亚驻美国大使馆发布的声明，会晤重点关注扩大与亚美尼亚合作以及在技术、创新和其他领域发展伙伴关系的机会。
-
-联邦快递总裁兼首席执行官拉杰什.苏布拉马尼亚姆、
-
-戴尔科技创始人、董事长兼首席执行官迈克尔.戴尔、
-
-PayPal总裁兼首席执行官恩里克.洛雷斯、
-
-Anthropic联合创始人兼首席执行官达里奥.阿莫代伊、
-
-ServiceNow董事长兼首席执行官比尔.麦克德莫特、
-
-Salesforce董事长兼首席执行官马克.贝尼奥夫。
-
-讨论期间，大使强调了亚美尼亚作为区域技术和投资中心的潜力，介绍了为发展商业环境正在采取的举措，并概述了与国际公司互利合作的机会。
 
 
 ---
@@ -1115,3 +1091,11 @@ Salesforce董事长兼首席执行官马克.贝尼奥夫。
 据“亚美尼亚通讯社”报道，视频中唐纳德·特朗普指着尼科尔.帕什尼扬说：“他是冠军，是赢家。”
 
 亚美尼亚总理回应道：“非常感谢，这归功于您。”
+
+
+---
+### 莫斯科的帕什尼扬-普京会晤
+
+*2026-12-02 20:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F2ON4ujwtxNQ%2Fhqdefault.jpg&q=75"></div>

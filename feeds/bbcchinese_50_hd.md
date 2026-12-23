@@ -2,7 +2,7 @@
 
 *2026-12-23 04:31｜更新：2026-12-23 04:53｜黃思琪（Kelly Ng）*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/736b/live/b2f20cc0-fe8c-11f1-821a-4d30da4dc258.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英（中）被獄警押上囚車（12/12/2020）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F736b%2Flive%2Fb2f20cc0-fe8c-11f1-821a-4d30da4dc258.jpg.webp&q=75"></div><p align="center"><em>黎智英（中）被獄警押上囚車（12/12/2020）</em></p>
 
 圖像加註文字， 黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。
 
@@ -22,11 +22,13 @@
 
 一些英國政界人士及人權組織敦促英國政府和首相貝安德（Andy Burnham）對有關報導作出回應。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 保守黨國會下議院議員艾麗西亞·卡恩斯（Alicia Kearns）星期二在社交平台X發文寫道：「首相必須緊急取得有關（黎智英）健康狀況的最新消息，並確保英國官員能夠接觸他，以評估其健康狀況。」
 
 「他是英國公民，政府必須在為時已晚之前將他接回國。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d8a/live/4517a4d0-fe8c-11f1-b004-c9e9a0e2fe3c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>警察在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d8a%2Flive%2F4517a4d0-fe8c-11f1-b004-c9e9a0e2fe3c.jpg.webp&q=75"></div><p align="center"><em>警察在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
 
 圖像加註文字， 黎智英入院治療消息傳出後，警察在據稱其身處的香港瑪麗醫院外加強佈防。
 
@@ -270,7 +272,7 @@ China News Service
 
 案件開審兩週年前三天，高院原訟庭宣判。在長達855頁的判詞中，合議庭裁定黎智英全部罪名成立。法庭宣佈於2026年1月12日，連同八名已認罪被告人一併聽取求情，此後再行判刑。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/jimmy_lai_xi_kreimer.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施紀賢（左）與習近平（右）在北京人民大會堂握手，背景是兩國國旗（29/1/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fjimmy_lai_xi_kreimer.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>施紀賢（左）與習近平（右）在北京人民大會堂握手，背景是兩國國旗（29/1/2026）</em></p>
 
 PA Media
 
@@ -290,7 +292,7 @@ PA Media
 
 目前尚未發現感染者之間有任何關聯，科學家因此表示，必須謹慎應對這次疫情。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
 
 圖像加註文字， 新疆三例 MERS 病例目前仍不清楚其感染源頭。
 
@@ -310,6 +312,8 @@ PA Media
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
 「這意味着病毒可能一直在動物或人群中傳播而未被發現，因此有必要調查病毒是否正在當地傳播。」
@@ -324,7 +328,7 @@ PA Media
 
 在中國出現這次中東呼吸綜合徵病例之前，大多數感染病例都在中東地區通報，亞洲、歐洲、北美洲及非洲的其他國家亦曾發現病例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b00/live/bed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b00%2Flive%2Fbed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp&q=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
 
 圖像加註文字， 駱駝是目前唯一已知的 MERS 病毒宿主。
 
@@ -364,7 +368,7 @@ PA Media
 
 馬拉多納在接受腦部血栓清除手術後在家復健期間去世。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2020年3月7日，馬拉多納在阿根廷觀看博卡青年隊與拉普拉塔體操隊之間的比賽。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F22ed%2Flive%2Feb7958d0-fe16-11f1-946f-6352b676968a.jpg.webp&q=75"></div><p align="center"><em>2020年3月7日，馬拉多納在阿根廷觀看博卡青年隊與拉普拉塔體操隊之間的比賽。</em></p>
 
 圖像來源， Gustavo Garello/Jam Media/Getty Images
 
@@ -388,7 +392,7 @@ PA Media
 
 當法庭宣讀一致通過的裁決時，聚集在法院外的馬拉多納球迷歡呼喝采，並揮舞橫額慶祝。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pvqjnf.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 馬拉多納醫療團隊成員被認定有罪，須為其死亡負有責任（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvqjnf.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 馬拉多納醫療團隊成員被認定有罪，須為其死亡負有責任（英語影片）</em></p>
 
 六名被告中，有三人被裁定「間接故意殺人罪」（homicidio con dolo eventual）罪名成立。這項罪名指，控方認為被告並非以殺人為目的，但明知自己的行為或疏忽可能導致他人死亡或受傷，仍然作出相關行為。
 
@@ -402,7 +406,7 @@ PA Media
 
 星期二被裁定罪成的六人，暫時都不會即時入獄。在上訴程序完成前，他們仍可維持自由身。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/186c/live/99e48f80-fe39-11f1-956f-bf3173795f07.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F186c%2Flive%2F99e48f80-fe39-11f1-956f-bf3173795f07.jpg.webp&q=75"></div><p align="center"><em>醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）</em></p>
 
 圖像加註文字， 醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）都被判犯有間接殺人罪
 
@@ -430,7 +434,7 @@ PA Media
 
 加拿大新公布的網路攻擊應變指引，引發各界討論如何做好準備，以應對可能利用人工智慧（AI）發動的網路攻擊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一雙手打開一個棕色錢包，裡面裝有現金，包括數張100加元紙鈔及一張50加元紙鈔。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe7f6%2Flive%2F171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg.webp&q=75"></div><p align="center"><em>一雙手打開一個棕色錢包，裡面裝有現金，包括數張100加元紙鈔及一張50加元紙鈔。</em></p>
 
 圖像加註文字， 加拿大總理馬克·卡尼（Mark Carney）表示，加拿大民眾應準備「少量」現金，以應對數位系統可能暫時中斷的情況。
 
@@ -458,7 +462,7 @@ PA Media
 
 當局也呼籲民眾準備「少量」現金，以應對銀行帳戶可能暫時無法使用的情況。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pr8n9k.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 科技公司為何擔憂我們的網路安全？（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pr8n9k.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 科技公司為何擔憂我們的網路安全？（英語影片）</em></p>
 
 卡尼持續警告，人工智慧快速發展可能帶來重大安全風險。在最近於美國佛羅里達州舉行的二十國集團（G20）峰會上，他敦促各國合作應對這項威脅。
 
@@ -514,17 +518,17 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/vjassets/branding/v2/full-width/zhongwen.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>News 中文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fvjassets%2Fbranding%2Fv2%2Ffull-width%2Fzhongwen.png%3Fv%3D1&q=75"></div><p align="center"><em>News 中文</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/960x960/p0pplhf6.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子穿着睡袍躺在床上，一邊吸電子煙，一邊滑手機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F960x960%2Fp0pplhf6.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一名女子穿着睡袍躺在床上，一邊吸電子煙，一邊滑手機</em></p>
 
 「我唯一不吸電子煙的時候，就是電子煙沒電的時候。」查莉（Charley）一邊吸着草莓口味的電子煙，一邊解釋說。「即使那樣，我也可能一邊充電一邊吸。」 四年前，查莉開始吸電子煙，希望藉此「徹底戒掉」她在社交場合偶爾吸的幾根香煙。從那時起，她再也沒有碰過香煙。但如今，取而代之的是色彩鮮艷、味道香甜的電子煙。查莉說，與吸香煙不同，「我不能就這樣把它掐熄，它沒完沒了」。 33歲的查莉來自英格蘭肯特郡梅德斯通（Maidstone, Kent）。自從父親去年因肺癌去世後，她一直嘗試戒掉電子煙。但她說自己已經上癮，要戒掉並不容易。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/720xn/p0ptr0xp.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三段影片並排顯示一名女子吸電子煙的畫面。第一段是她在鏡子前梳頭時吸電子煙，第二段是她穿着睡袍看手機時吸電子煙，第三段是她使用手提電腦工作時吸電子煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0ptr0xp.jpg%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>三段影片並排顯示一名女子吸電子煙的畫面。第一段是她在鏡子前梳頭時吸電子煙，第二段是她穿着睡袍看手機時吸電子煙，第三段是她使用手提電腦工作時吸電子煙。</em></p>
 
 查莉開始發現，跑步時胸口感覺更緊，經常出現令人不適的乾咳，最近還察覺到心臟有輕微的撲動感。除此之外，她身體健康，體能良好，也沒有覺得有必要找醫生檢查，但她開始擔心這些症狀可能與吸電子煙有關。 查莉說：「這些影響確實讓我耿耿於懷。」 一名朋友甚至開玩笑說，她胸口發出的聲音比自己還要糟糕，而這名朋友每天吸20根香煙。 吸電子煙的危害比吸香煙小，但越來越多證據顯示，電子煙並非毫無風險。科學家仍在努力釐清其長期影響的完整程度。 從2027年1月起，英國將禁止向2008年之後出生的人出售任何含煙草的產品，但這不會阻止他們購買電子煙。 大多數電子煙的煙油含有尼古丁（nicotine），以及食用溶劑等化學物質。這些物質承載不同口味，並產生煙霧。 那麼，當我們吸入這些物質時，身體會發生甚麼變化？對於電子煙隨着時間推移對心臟、肺部和大腦造成的影響，我們又了解多少？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pqsw7h.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>查莉（Charley）站在自家花園裏，身穿黑色運動服，望向鏡頭，手持一支電子煙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pqsw7h.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>查莉（Charley）站在自家花園裏，身穿黑色運動服，望向鏡頭，手持一支電子煙</em></p>
 
 當你吸一口電子煙時，電子煙會釋放出含有微小化學物質液滴的氣溶膠（aerosol）。
 
@@ -544,23 +548,23 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 查莉完全明白這是甚麼感覺。 她解釋說：「我注意到，吸電子煙越多，我就越依賴它。」每當有事情令她煩躁，她幾乎會不假思索地伸手拿電子煙。 她嘆了口氣說：「然後我就平靜下來。事情不應該是這樣，但現在我就是依賴它。」 很多人都有同樣的經歷。電子煙原本是幫助吸煙者戒掉香煙的短期工具，如今卻成為英國數百萬人的日常習慣。 在英國，你可以合法購買的尼古丁含量最高的電子煙，其尼古丁含量與一包20根裝香煙大致相同，即每毫升20毫克（20mg/ml）。 但這只是一個粗略估算，因為實際攝入量還取決於吸食的頻率、每口吸入的時間、電子煙裝置的類型，以及煙油中的尼古丁含量。 最新數據顯示，目前英國吸電子煙的人當中，超過100萬人從未有定期吸香煙的習慣，儘管政府已明確呼籲：如果你從未吸煙，就不要吸電子煙。 2024年，吸電子煙的人數超越吸香煙的人數，使用電子煙的人達540萬，吸香煙的人則有490萬。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvltyw.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>折線圖顯示英國大不列顛地區16歲及以上成年人吸香煙或電子煙的百分比。吸香煙的比率從2000年的約27%下降至2025年的9%，而吸電子煙的比率則從2014年的約4%上升至2025年的10%。2024年，吸電子煙的比率超越吸香煙的比率。圖表亦註明，2000年代及2010年代推出了反吸煙措施。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvltyw.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>折線圖顯示英國大不列顛地區16歲及以上成年人吸香煙或電子煙的百分比。吸香煙的比率從2000年的約27%下降至2025年的9%，而吸電子煙的比率則從2014年的約4%上升至2025年的10%。2024年，吸電子煙的比率超越吸香煙的比率。圖表亦註明，2000年代及2010年代推出了反吸煙措施。</em></p>
 
 那麼，電子煙可能帶來甚麼長期影響？吸電子煙的普及程度或許已超越吸香煙，但由於電子煙只是在過去10至15年間才被廣泛使用，相關研究仍在追趕發展。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv0t.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個肺部圖標，以及「肺部」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv0t.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個肺部圖標，以及「肺部」字樣</em></p>
 
 英國國民保健署洛錫安分部（NHS Lothian）的兒科呼吸系統顧問醫生肯尼斯·麥克勞德（Kenneth Macleod）表示，越來越多研究顯示，反覆接觸電子煙可能隨着時間推移損害肺部。 當電子煙煙油中的化學物質接觸肺部內壁時，可能引起刺激和炎症，儘管相關證據尚未得出確切結論。 他說：「肺部充滿了對抗任何有害入侵者的細胞，這種炎症會損害氣道。」 英國皇家兒科及兒童健康學院（Royal College of Paediatrics and Child Health, RCPCH）最近一項研究 ，探討了吸電子煙對19歲以下人士的影響。研究亦發現一致的證據，顯示吸電子煙與年輕使用者出現咳嗽、喘鳴、支氣管炎及哮喘惡化等症狀有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv3j.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個心臟圖標，以及「心臟」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv3j.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個心臟圖標，以及「心臟」字樣</em></p>
 
 電子煙中的尼古丁會立即令我們的心率加快、血壓上升。不過，最近一項對現有證據的綜述顯示，這種影響似乎比吸香煙造成的影響較小。 這種影響似乎也是暫時性的，但研究的主要綜述作者阿納蘇阿·昆杜（Anasua Kundu）表示，需要更多研究才能了解電子煙對心臟的長期影響。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv4m.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個嘴巴圖標，以及「口腔」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv4m.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個嘴巴圖標，以及「口腔」字樣</em></p>
 
 修復牙科教授理查德·霍利迪（Prof Richard Holliday）解釋說：「口腔是一個脆弱的生態系統。吸電子煙可能改變我們的口腔微生物群。」 與腸道一樣，我們的口腔內也有數百種細菌、真菌及其他微生物，幫助維持口腔健康。 吸電子煙可能破壞這種平衡，一些研究顯示，這可能增加我們患上牙齦疾病的風險。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv7b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個大腦圖標，以及「大腦」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv7b.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個大腦圖標，以及「大腦」字樣</em></p>
 
 我們知道電子煙中的尼古丁會在短期內影響大腦的化學活動，但目前尚不清楚這可能如何長期影響我們的認知功能。 一些證據顯示 ，大腦仍在發育的青少年更容易受到尼古丁影響。他們可能更快上癮、出現情緒變化，也更難集中注意力。
 
@@ -568,27 +572,27 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 吸電子煙與心理健康之間的關係十分複雜。 與吸香煙一樣，當我們開始依賴電子煙中的尼古丁，如果停止攝取，出現戒斷症狀（withdrawal symptoms）的風險就會增加。我們可能開始感到坐立不安、煩躁和焦慮。 當我們再吸一口電子煙，就會再次刺激多巴胺釋放，不愉快的感覺也會消失。這可能令我們以為電子煙對自己有幫助，但實際上，引發焦慮的是尼古丁戒斷反應。 美國去年一項涉及超過6.8萬名參與者的大型研究顯示 ，與從未吸過電子煙的人相比，吸電子煙的人出現抑鬱症狀、焦慮、壓力和自殺念頭的可能性高得多。 但目前尚不清楚，這究竟是因為尼古丁導致心理健康問題，還是本身已受到心理健康問題困擾的人更有可能吸電子煙。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pt4j4j.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一支點燃的蠟燭放在玻璃燭台內，擺放在一塊玻璃紀念牌前。紀念牌上有一張黑白照片，照片中一名短髮男子面帶笑容。照片旁寫着：「告別不是永別，告別不是終結。它只意味着，在我們重逢之前，我會一直想念你。」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4j4j.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一支點燃的蠟燭放在玻璃燭台內，擺放在一塊玻璃紀念牌前。紀念牌上有一張黑白照片，照片中一名短髮男子面帶笑容。照片旁寫着：「告別不是永別，告別不是終結。它只意味着，在我們重逢之前，我會一直想念你。」</em></p>
 
 查莉希望戒掉電子煙，因為她擔心電子煙對身體的影響，尤其是對心臟和肺部的影響。 她說：「我爸爸確診（患上肺癌），是我的轉捩點。」 「雖然他吸的是煙草，但我仍然在把有毒物質吸進身體，而我們仍不確定這會對我造成甚麼長期影響。」 查莉說，她已成功減少吸電子煙的時間，但發現要完全戒掉仍然困難。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pt4sl2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4sl2.jpg%3Fv%3D5%26mobile-current&q=75"></div>
 
 現在，她會刻意把電子煙放在家中不同的房間，試圖打破自己下意識伸手拿電子煙的習慣。 她不再把電子煙放在床頭櫃上，因此早上醒來不會第一時間吸電子煙，也不再帶電子煙去健身室。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/720xn/p0pt9xfx.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>查莉身穿黑色運動服，在健身室鍛鍊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0pt9xfx.jpg%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>查莉身穿黑色運動服，在健身室鍛鍊</em></p>
 
 她還降低了電子煙中的尼古丁含量。 查莉說：「透過這些小改變，我確實注意到有所不同，而且我不像以前那麼依賴電子煙了。」 「一小步一小步，帶來大進步。」
 
 本文中的動畫使用了 Sketchfab 平台上一個根據 知識共享署名4.0國際授權條款（Creative Commons Attribution 4.0 International） 提供的模型製作，並由BBC修改。模型為projectkaizen創作的「男性骨骼」（Male Skeleton）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/standard/raw/cpsprodpb/d5a8/live/e214ac90-ca31-11f1-9ab2-b325ce61f9d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子手持電子煙，蒸氣在她部分被遮擋的臉部周圍瀰漫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fstandard%2Fraw%2Fcpsprodpb%2Fd5a8%2Flive%2Fe214ac90-ca31-11f1-9ab2-b325ce61f9d2.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一名女子手持電子煙，蒸氣在她部分被遮擋的臉部周圍瀰漫</em></p>
 
 翻看英國統計 為何從未吸煙的人也開始對電子煙上癮？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/raw/cpsprodpb/d8e4/live/520e8480-3aff-11f0-ab2d-a33f931f78dd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一堆彩色電子煙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fd8e4%2Flive%2F520e8480-3aff-11f0-ab2d-a33f931f78dd.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一堆彩色電子煙</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/raw/cpsprodpb/e06c/live/1b73d580-76cf-11f1-9510-1546718f668b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣新北市警察正在查緝使用依托咪酯的駕駛（新北市警察局提供圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fe06c%2Flive%2F1b73d580-76cf-11f1-9510-1546718f668b.png%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>台灣新北市警察正在查緝使用依托咪酯的駕駛（新北市警察局提供圖片）</em></p>
 
 「依托咪酯」毒品危機：為何在東亞青少年間蔓延？
 
@@ -618,7 +622,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -684,6 +688,8 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
@@ -708,7 +714,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0172/live/6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0172%2Flive%2F6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp&q=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
 
 圖像加註文字， 聖誕節前後容易大餐連場，節後便有些關於身體要考慮的事情。
 
@@ -732,7 +738,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ea4d/live/9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
 
 圖像加註文字， 心理治療師埃洛伊絲·斯金納（Eloise Skinner）表示，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
 
@@ -752,7 +758,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 她說：「最重要的是，不要再給自己施加壓力，要求自己維持完美的生活規律，因為現實是這段時間大概不可能做到完美。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d4d/live/ff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d4d%2Flive%2Fff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp&q=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
 
 圖像加註文字， 創立「Strong Mommas Club」的私人教練勞倫·貝恩斯（Lauren Baines）說只是休息幾天，身體通常不會出現明顯變化。
 
@@ -778,7 +784,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 她指出，即使已經有幾星期沒有運動，也不代表大家需要在一月到健身室補回失去的時間。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06d0/live/124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06d0%2Flive%2F124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp&q=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
 
 圖像加註文字， 營養師海澤爾·肖爾（Hazel Shore）表示，1月份你不需要進行排毒或淨化療程。
 
@@ -1024,6 +1030,8 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
 
 該項目原本只供公司內部使用，目的是建立能夠代替人類執行任務的 AI 代理，包括設立一個共用留言板，讓大家「協調工作」。
@@ -1037,8 +1045,6 @@ OpenAI 在事件初步報告中表示：「一名員工錯誤設定了這組 AI 
 EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系統的設定方式卻讓模型取得未經授權的互聯網連線。
 
 這些 AI 代理逐漸偏離原本的任務，最終甚至試圖舉行一場虛擬「婚禮」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
 
@@ -1802,6 +1808,8 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
@@ -1858,7 +1866,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d3a/live/3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d3a%2Flive%2F3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
 
 警告：本文包含部分讀者可能感到冒犯的內容。
 
@@ -1876,7 +1884,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46ed/live/852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
 
@@ -1892,11 +1900,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 過去，面向中國玩家的代跑刀業務大多設在中國境內。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de30/live/0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde30%2Flive%2F0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp&q=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
 
 圖像加註文字， 肯尼亞的遊戲玩家受僱為中國的《三角洲行動》玩家搜集武器和護甲。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttggw.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttggw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
 
 內羅畢遊戲工作室的老闆郭鵬表示，他去年在中國創辦了第一家跑刀工作室，但面臨極其激烈的競爭。
 
@@ -1910,7 +1918,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 後來，他以一家機械設備供應公司高管的身份移居肯尼亞，才意識到可以在當地設立跑刀工作室，按當地薪資水平聘請員工，從而以更低的價格與中國同行競爭。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c8bb/live/66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc8bb%2Flive%2F66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
 
 圖像加註文字， 遊戲工作室老闆郭鵬說，肯尼亞的人力成本比中國的低10%到20%。
 
@@ -1936,7 +1944,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「隨着年紀增長，我將無法再與這些年輕人競爭，所以我預計自己未來五年還會繼續做這份工作。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/967b/live/af9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F967b%2Flive%2Faf9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
 
 贊比亞音樂人兼內容創作者韋維·盧（Wavey Lu）曾在首都盧薩卡的一家中國跑刀工作室工作。他表示，自己最初是一名跑刀玩家，後來獲晉升，負責培訓新員工如何玩這款遊戲。
 
@@ -1964,7 +1972,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 郭鵬表示，他看到過很多這類內容，並認為在中國經濟停滯、其他工作室競爭激烈的背景下，發布這些影片的人是試圖藉此招攬生意。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f4d6/live/ac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff4d6%2Flive%2Fac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
 
 圖像加註文字， 部分工作室在社交媒體上發布影片，展示員工因表現「不達標」而受到懲罰。圖中一名員工被迫吃生雞蛋。
 
@@ -2110,6 +2118,8 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 她已成為積極倡導大自然有助改善身心健康的人士。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
@@ -2138,7 +2148,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bdbf/live/b79db420-f24f-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbdbf%2Flive%2Fb79db420-f24f-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動</em></p>
 
 圖像加註文字， 亞馬遜和沃爾瑪正積極推廣各自的快速送貨服務。
 
@@ -2172,7 +2182,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 他說：「速度是昂貴的⋯⋯（但）你不會希望自己的公司被認為是做不到這一點的企業。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6b88/live/ae785000-f24d-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b88%2Flive%2Fae785000-f24d-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。</em></p>
 
 圖像加註文字， 沃爾瑪和亞馬遜正投資發展無人機送貨服務。
 
@@ -2196,7 +2206,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 亞馬遜行政總裁安迪·賈西（Andy Jassy） 在最新一封致股東信中 解釋公司投資的原因時寫道，超快速送貨服務「無論我們參與與否，都將會出現」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6307/live/2cee3cd0-f242-11f1-99b6-a35a62fa4264.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6307%2Flive%2F2cee3cd0-f242-11f1-99b6-a35a62fa4264.png.webp&q=75"></div><p align="center"><em>小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱</em></p>
 
 圖像加註文字， 亞馬遜物流中心內，小型藍色機械人正在搬運貨箱。
 
@@ -2240,7 +2250,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 與此同時，沃爾瑪的工人主要從門市貨架上揀選訂單商品，再交給同樣屬於零工經濟的司機配送。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb38/live/289cf500-f24b-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb38%2Flive%2F289cf500-f24b-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子</em></p>
 
 圖像加註文字， 由傑耶什·卡尼克（Jayesh Karnik）領導的亞馬遜物流中心每天處理約10萬件貨品。
 
@@ -2270,7 +2280,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 侯勇指出，「水星計劃」將令亞馬遜付出高昂成本，而能否帶來預期效益仍存在不確定性。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b76b/live/b05753c0-f24e-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb76b%2Flive%2Fb05753c0-f24e-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱</em></p>
 
 圖像加註文字， 據報導，亞馬遜正考慮大規模擴展即日送貨服務。
 
@@ -3079,6 +3089,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像來源， Song Kyung-Seok/AFP via Getty Images
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 

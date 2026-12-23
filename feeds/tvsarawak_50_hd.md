@@ -1,3 +1,63 @@
+### 圣诞顶价统制今开跑 砂8种商品顶价下调
+
+*2026-12-23 07:30｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋23日讯）配合圣诞佳节来临，国内贸易及生活成本部今日起落实2026年圣诞佳节顶价统制计划（SHMMP），砂共有14种商品被列为价格统制品，其中8种商品顶价较去年有所下调，1种商品则维持原价。
+
+国内贸易及生活成本部砂分局局长马修多米尼指出，今年的圣诞佳节顶价统制计划从12月23日至27日落实，为期5天，涵盖佳节前两天、圣诞节当天及佳节后两天。
+
+他说，今年大部分受统制商品的顶价保持稳定，其中活老鸡、进口圆包菜、中国进口红萝卜、青灯笼椒、大红洋葱、大黄洋葱、中国进口马铃薯及活猪共8种商品的顶价较去年下调，红辣椒的顶价则维持不变。
+
+马修多米尼今日联同该部砂分局副局长兼砂执法主任诺玛斯瓦里，以及代表砂副总理出席的砂总理政治秘书许德婉，前往味源港Emart超级市场展开巡视，实地了解商家落实佳节顶价统制计划的情况。
+
+此次在砂落实顶价统制的14种商品分别为：
+
+9. 进口圆包菜（来自印尼及中国，不包括大白菜，仅限西马半岛及砂）
+
+13. 猪肉（瘦肉及肥肉，仅限沙巴、砂及纳闽联邦直辖区）
+
+14. 猪腩肉（仅限沙巴、砂及纳闽联邦直辖区）
+
+所有受统制商品均不得以超过政府宪报所规定的最高价格出售。
+
+马修多米尼表示，此次顶价管制计划的实施期限是根据当前市场情况制定，旨在确保消费者能以合理价格购买商品，同时避免商家因统制期限过长而承受过大经营压力。
+
+他指出，除了市场供需、当前成本、天气及工资水平等因素，当局在制定受统制商品名单、最高价格及实施期限时，也充分参考农业及粮食安全部、相关政府机构及业界人士的意见。
+
+“国内贸易及生活成本部也持续与农业及粮食安全部保持紧密合作，确保顶价统制计划实施期间，受统制商品供应充足。”
+
+为确保商家遵守规定，国内贸易及生活成本部砂分局已动员213名执法人员及105名价格监督人员，共318人，在全砂各战略地点展开监督及执法行动。
+
+执法人员将深入超级市场、公共巴刹、市集及杂货店等商业场所，检查商品供应及价格情况，同时调查消费者投诉，并依法对违规商家采取行动。
+
+当局也将进一步加强执法人员及价格监督人员在消费者聚集地点的巡查力度，以营造安全、诚信及符合商业道德的消费环境。
+
+全年查逾12万商业场所 充公物品总值逾1884万
+
+截至2026年12月20日，国内贸易及生活成本部砂分局共检查12万零307个商业场所，并援引该部所执行的各项法令处理498宗案件。
+
+期间，充公物品总值达1884万6605令吉58仙，现场开出罚款共收取25万2100令吉。
+
+此外，自今年1月1日至12月20日展开的OPS KESAN执法行动中，当局共检查267个商业场所，涉及935个商品库存单位（SKU），并援引《2011年价格管制及反暴利法令》开设9份调查档案。
+
+马修多米尼提醒，所有商家必须严格遵守政府所规定的最高价格，并为受统制商品使用粉红色价格标签。凡违反规定者，将受到《2011年价格管制及反暴利法令》对付。
+
+若以超过规定顶价的价格出售受统制商品，个人一旦罪成，最高可被判罚款10万令吉或监禁不超过3年，或两者兼施，亦可被处以最高5万令吉销案罚款；企业则最高可被判罚款50万令吉，或被处以最高25万令吉销案罚款。
+
+至于未按规定使用粉红色价格标签的商家，个人一旦罪成，最高可被判罚款1万令吉，或被处以最高5000令吉销案罚款；企业则最高可被判罚款2万令吉，或被处以最高1万令吉销案罚款。
+
+此次顶价统制计划将依据《2011年价格管制及反暴利法令》，在养殖场、批发及零售层面落实。民众可浏览该部官方网站（www.kpdn.gov.my），查询政府宪报所规定的商品最高价格。
+
+当局也呼吁民众积极配合监督工作，一旦发现商家违规，可通过以下管道作出投诉：
+
+WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-800 手机应用程式：Ez ADU KPDN
+
+当局希望通过商家、消费者及执法单位共同配合，确保圣诞佳节期间商品供应充足、价格合理，并切实保障消费者权益。
+
+
+---
 ### 中国促大马增加榴梿产量 鲜果进口首九月增330%
 
 *2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
@@ -68,7 +128,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 *2026-12-23 04:11｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-50.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-50.jpg?w=1200&ssl=1&quality=75"></div>
 
 （布城23日讯）尽管国阵宣布撤回对团结政府的支持，首相拿督斯里安华保证，政府行政运作将一切如常，确保各部门事务顺利进行。
 
@@ -83,40 +143,6 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 国阵随后也宣布，旗下所有部长及8名副部长将辞去职务。
 
 国阵指出，团结政府在内阁职位委任方面，违反了双方在组建团结政府时所达成的协议。
-
-
----
-### 婆航推出“JUH SG!” 促进砂新旅游交流
-
-*2026-12-23 04:03｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-AIRBORNEO-JUH-SG.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋23日讯）从古晋飞往新加坡，仅需1小时35分钟！为进一步推动两地旅游业发展，婆罗洲航空（AirBorneo）携手新加坡旅游局（STB），正式推出“JUH SG! CLOSER. MORE FUN.”旅游推广活动，让砂民众更便捷地探索狮城。
-
-这项旅游推广活动从2026年12月18日持续至2027年2月28日，重点推介直飞新加坡的航班及全方位航空服务，为旅客提供更加便捷的出行体验。
-
-婆罗洲航空首席执行员梅格阿迪安发文告指出，这项举措也将进一步加强砂拉越与新加坡之间的经济及社会联系。
-
-“无论是探亲、商务、求学，还是短期度假，新加坡对许多砂拉越民众而言，已是一个熟悉的目的地。通过‘JUH SG!’旅游推广活动，我们希望展现出行的便利，只需搭乘一趟直飞航班，即可享有行李托运、机上餐饮及座位选择服务。”
-
-与此同时，新加坡旅游局东南亚区执行董事Terrence Voon表示，东马一直是新加坡旅游业的重要客源市场。
-
-他希望通过此次合作，吸引更多砂拉越旅客到访新加坡，体验当地丰富多元的旅游魅力。
-
-婆罗洲航空每周提供4趟古晋往返新加坡的航班，分别于星期二、星期三、星期四及星期六执飞。
-
-从古晋出发的航班于晚上7时35分起飞，而从新加坡樟宜机场返程的航班则于晚上10时起飞。
-
-每张机票均包含18公斤托运行李、10公斤手提行李、机上餐饮及座位选择服务。
-
-配合此次旅游推广活动，婆罗洲航空也推出一段60秒的宣传短片，由旗下空服人员担任活动宣传大使。
-
-短片重点推介新加坡多个热门旅游景点，包括星耀樟宜、飞禽公园、新加坡缆车及新加坡海洋生态馆，同时展现当地丰富的购物、文化遗产及美食体验。
-
-为彰显砂本土特色，活动名称“JUH SG!”结合了砂拉越马来方言中意为“一起走吧”的“JUH”，以及代表新加坡的英文缩写“SG”，借此拉近两地民众的距离。
-
-有兴趣的民众可通过婆罗洲航空官方网站（ www.airborneo.com）预订机票，须符合相关条款与条件。
 
 
 ---
@@ -172,32 +198,6 @@ Dalam pada itu, beliau menasihatkan orang ramai yang merancang pulang bercuti su
 
 
 ---
-### Isu perparitan Kampung Bintawa diberi perhatian
-
-*2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
-
-KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
-
-Sehubungan itu, Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, Dewan Bandaraya Kuching Utara dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi mengadakan tinjauan lapangan bersama Jabatan Pengairan dan Saliran (DID), pagi tadi.
-
-Tinjauan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan itu selain meneliti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada pihak berkaitan.
-
-Dr Abdul Rahman yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, tinjauan turun padang itu penting bagi memastikan isu dibangkitkan penduduk dapat dikenal pasti dan diberi perhatian sewajarnya.
-
-Menurutnya, kerjasama dengan DID amat penting dalam meneliti keadaan infrastruktur saliran sedia ada dan mengenal pasti langkah bersesuaian bagi menangani sebarang kekangan dihadapi.
-
-“Melalui tinjauan ini, kita berharap sebarang permasalahan berkaitan sistem perparitan di Kampung Bintawa dapat dikenal pasti dan seterusnya diambil tindakan oleh pihak berkaitan,” katanya.
-
-Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama semua pihak bagi memastikan penyelesaian yang bersesuaian dapat dilaksanakan.
-
-“Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
-
-Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
-
-
----
 ### Gas metana dikesan di tapak penggerudian di Sebuyau
 
 *2026-12-22 13:08｜TVS*
@@ -228,6 +228,32 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 
 ---
+### Isu perparitan Kampung Bintawa diberi perhatian
+
+*2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T191341.541.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
+
+Sehubungan itu, Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, Dewan Bandaraya Kuching Utara dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi mengadakan tinjauan lapangan bersama Jabatan Pengairan dan Saliran (DID), pagi tadi.
+
+Tinjauan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan itu selain meneliti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada pihak berkaitan.
+
+Dr Abdul Rahman yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, tinjauan turun padang itu penting bagi memastikan isu dibangkitkan penduduk dapat dikenal pasti dan diberi perhatian sewajarnya.
+
+Menurutnya, kerjasama dengan DID amat penting dalam meneliti keadaan infrastruktur saliran sedia ada dan mengenal pasti langkah bersesuaian bagi menangani sebarang kekangan dihadapi.
+
+“Melalui tinjauan ini, kita berharap sebarang permasalahan berkaitan sistem perparitan di Kampung Bintawa dapat dikenal pasti dan seterusnya diambil tindakan oleh pihak berkaitan,” katanya.
+
+Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama semua pihak bagi memastikan penyelesaian yang bersesuaian dapat dilaksanakan.
+
+“Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
+
+Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
+
+
+---
 ### 南砂六桂堂选出新届理事会 创会会长方文祥续掌会务
 
 *2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
@@ -253,6 +279,40 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 他指出，到了北宋初年，翁乾度六子先后在三次科举考试中考取进士，创下「三科六进士」的佳绩，六兄弟同朝为官、声名显赫，因而有「六桂联辉」之美誉。
 
 方文祥强调，此次会员大会除了处理会务，也肩负组织交接与传承的重要意义，希望会员秉持团结、包容及互相尊重的精神，共同选出有责任感及热忱的理事团队。
+
+
+---
+### 婆航推出“JUH SG!” 促进砂新旅游交流
+
+*2026-12-23 04:03｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-AIRBORNEO-JUH-SG.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋23日讯）从古晋飞往新加坡，仅需1小时35分钟！为进一步推动两地旅游业发展，婆罗洲航空（AirBorneo）携手新加坡旅游局（STB），正式推出“JUH SG! CLOSER. MORE FUN.”旅游推广活动，让砂民众更便捷地探索狮城。
+
+这项旅游推广活动从2026年12月18日持续至2027年2月28日，重点推介直飞新加坡的航班及全方位航空服务，为旅客提供更加便捷的出行体验。
+
+婆罗洲航空首席执行员梅格阿迪安发文告指出，这项举措也将进一步加强砂拉越与新加坡之间的经济及社会联系。
+
+“无论是探亲、商务、求学，还是短期度假，新加坡对许多砂拉越民众而言，已是一个熟悉的目的地。通过‘JUH SG!’旅游推广活动，我们希望展现出行的便利，只需搭乘一趟直飞航班，即可享有行李托运、机上餐饮及座位选择服务。”
+
+与此同时，新加坡旅游局东南亚区执行董事Terrence Voon表示，东马一直是新加坡旅游业的重要客源市场。
+
+他希望通过此次合作，吸引更多砂拉越旅客到访新加坡，体验当地丰富多元的旅游魅力。
+
+婆罗洲航空每周提供4趟古晋往返新加坡的航班，分别于星期二、星期三、星期四及星期六执飞。
+
+从古晋出发的航班于晚上7时35分起飞，而从新加坡樟宜机场返程的航班则于晚上10时起飞。
+
+每张机票均包含18公斤托运行李、10公斤手提行李、机上餐饮及座位选择服务。
+
+配合此次旅游推广活动，婆罗洲航空也推出一段60秒的宣传短片，由旗下空服人员担任活动宣传大使。
+
+短片重点推介新加坡多个热门旅游景点，包括星耀樟宜、飞禽公园、新加坡缆车及新加坡海洋生态馆，同时展现当地丰富的购物、文化遗产及美食体验。
+
+为彰显砂本土特色，活动名称“JUH SG!”结合了砂拉越马来方言中意为“一起走吧”的“JUH”，以及代表新加坡的英文缩写“SG”，借此拉近两地民众的距离。
+
+有兴趣的民众可通过婆罗洲航空官方网站（ www.airborneo.com）预订机票，须符合相关条款与条件。
 
 
 ---
@@ -330,7 +390,7 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 *2026-12-22 09:00｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Datuk-Dr-Lee-.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDatuk-Dr-Lee-.jpg&q=75"></div>
 
 （古晋22日讯）随着首相安华宣布新内阁阵容，并委任国防部长拿督斯里莫哈末卡立诺丁为副首相，巫统内部出现不同反应，党内局势再度引发关注。沙巴大学社会科学与人文系副教授拿督李国宗博士认为，部分巫统领袖对相关课题保持沉默，加上多名重量级领袖缺席昨晚的记者会，反映巫统内部可能出现进一步分化的趋势。
 
@@ -376,7 +436,7 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 *2026-12-22 08:41｜更新：2026-12-22 08:47｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-49.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-49.jpg&q=75"></div>
 
 （布城22日讯） 尽管国阵宣布撤回对团结政府的支持，但部分国阵部长及副部长此前已向国家元首表明愿意继续留在政府服务。首相拿督斯里安华表示，在有关人士尚未正式提呈辞职信，以及相关情况尚未明朗之前，他决定暂缓作出内阁人事调整。
 
@@ -392,7 +452,7 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 *2026-12-22 07:25｜更新：2026-12-22 08:17｜Kah Joo*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/928262569_1713943496754542_7734901824729444177_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F928262569_1713943496754542_7734901824729444177_n.jpg&q=75"></div>
 
 （古晋22日讯） 古晋浮罗岸的大白猫雕像换上圣诞及元旦新装，为砂拉越增添浓厚的节庆气氛，同时展现砂多元文化，以及各族群与不同宗教之间相互尊重、和谐共处的精神。
 
@@ -415,27 +475,3 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 他也澄清，过去更换节庆服装时若出现轻微延误，并不代表市政局不尊重其他节庆，而是制作及调整过程需要时间。
 
 黄鸿圣补充，每逢不同节庆更换大白猫雕像服装，都需要发挥创意，让每套设计各具特色，同时呈现砂丰富多元的节庆文化。
-
-
----
-### 沈桂贤：国选或提前举行 砂须做好准备
-
-*2026-12-22 05:19｜更新：2026-12-22 07:12｜Kah Joo*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-21T201557.083.png&q=75"></div>
-
-（古晋22日讯） 砂副总理拿督阿玛沈桂贤指出，联邦政局近期的发展，可能促使全国大选提前举行。鉴于国会本届任期预计明年届满，砂必须提前做好准备，以应对各种可能性。
-
-他表示，根据法律规定，一旦全国大选举行，砂也必须参与，并不能获得豁免。
-
-“国会本届5年任期预计将在明年这个时候届满。因此，无论如何，明年这个时候都有可能举行全国大选。”
-
-他指出，全国大选究竟会提前举行，还是稍后举行，仍取决于政局的发展，但砂拉越必须做好充分准备。
-
-沈桂贤昨晚出席古晋浮罗岸大白猫雕像圣诞及元旦新装推介仪式后，接受媒体访问时，如是表示。
-
-另一方面，沈桂贤认为，联邦政局的变化未必会立即影响砂争取卫生自主权的进程。
-
-他强调，卫生自主权并非仅凭一名部长或首相作出决定，就能在短时间内实现。
-
-他说，这项工作需要时间，也有赖于现任及未来联邦政府的持续配合，以加快卫生自主权的落实进程。

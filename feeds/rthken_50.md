@@ -1,3 +1,43 @@
+### Japan firms fined for illegal critical mineral export
+
+*2026-12-23 15:26｜Tony Sabine*
+
+added by RTHK
+
+Japan firms fined for illegal critical mineral export
+
+2026-12-23 HKT 15:26
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882592_1_20261223152629.jpg&q=75"></div>
+
+Beijing says it fined two Japanese firms for illegally exporting large quantities of a critical mineral. File photo: Xinhua
+
+The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally exporting gallium, a strategic mineral subject to the country's export controls. The ministry launched investigations into Shin-Etsu (Changting) Technology Co., Ltd. and Ganzhou Santoku Rare Earth Industries Co., Ltd. in June and July 2026, respectively, over suspected violations of China's Export Control Law, a ministry spokesperson said in a statement. Investigations found that the two companies had circumvented China's export control measures and exported large quantities of gallium without authorisation, the statement said. In accordance with relevant laws and regulations, and taking into account the facts, nature, circumstances and severity of the violations, the ministry ordered the two companies to cease their illegal activities and confiscated their illegal gains. The two companies were fined approximately 445 million yuan and 73.55 million yuan, respectively. The cases concern only the individual companies involved in the violations and would not affect normal economic and trade ties between China and Japan, the spokesperson stressed, adding that foreign-invested enterprises that operate with integrity and abide by the law had nothing to worry about. All companies, domestic and foreign alike, must strictly comply with Chinese laws and regulations when doing business in China, the spokesperson said. (Xinhua)
+
+Edited by Tony Sabine
+
+
+---
+### Worker killed in Tseung Kwan O industrial accident
+
+*2026-12-23 15:07*
+
+added by RTHK
+
+Worker killed in Tseung Kwan O industrial accident
+
+2026-12-23 HKT 15:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882585_1_20261223150751.jpg&q=75"></div>
+
+Police say the worker was certified dead at the construction site. File photo: RTHK
+
+A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwan O, with photos showing that the crane's jib appeared to have snapped. Police were alerted to the incident at around 1.30pm. The man was certified dead at the scene. The Labour Department is investigating the case.
+
+Edited by Tony Sabine
+
+
+---
 ### 'Authorities ready for massive holiday travel rush'
 
 *2026-12-23 12:58*
@@ -8,11 +48,11 @@ added by RTHK
 
 2026-12-23 HKT 12:58
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882574_1_20261223125848.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882574_1_20261223125848.jpg&q=75"></div>
 
 SAR authorities have been working with their mainland counterparts to ensure smooth passenger flows at immigration facilities during the busy holiday period. File photo: RTHK
 
-About 8.83 million passengers are expected to pass through land boundary control points during the Christmas and New Year festive periods, with Shenzhen Bay Port to operate round the clock on New Year's Eve, the interdepartmental working group on festival arrangements announced on Wednesday. Citing Immigration Department estimates, the working group said around 10.38 million passengers, including Hong Kong residents and visitors, will pass through the city's sea, land and air control points between December 24 and 27 and from December 31 to January 3. Outbound and inbound passenger traffic using land control points will be relatively higher on Christmas Day, at about 769,000 passengers, and on December 27, at about 744,000. Lo Wu, the Lok Ma Chau Spur Line and Shenzhen Bay control points are expected to be busy, with daily averages of about 230,000, 200,000 and 170,000 passengers respectively. In view of a series of New Year's Eve countdown events, the working group said the Hong Kong-Zhuhai-Macao Bridge Hong Kong Port and Huanggang Port would maintain 24-hour operations as usual. With a consensus reached with Guangdong and Shenzhen authorities, the working group said two special arrangements would apply on New Year's Eve. Passenger clearance at Lo Wu, which usually closes at midnight, would be extended to 3am, with the last East Rail Line train from Admiralty to Lo Wu departing at 1.56am; and passenger and passenger vehicle clearance at Shenzhen Bay Port would operate overnight, providing round-the-clock services. During the extended hours at Shenzhen Bay Port — from midnight to 6.30am on New Year's Day — only cross-boundary private cars issued with Closed Road Permits for Huanggang Port may use the Huanggang crossing, while cars holding permits for Shenzhen Bay, Huanggang, Heung Yuen Wai, Man Kam To or Sha Tau Kok may use Shenzhen Bay during those early hours to help divert traffic. The Immigration Department, the Police Force, Customs and the MTR Corporation will set up a joint command centre at Lo Wu, and the department will maintain close communication with mainland authorities, the working group said.
+Total arrivals and departures at various land boundary control points during the Christmas and New Year festive periods are expected to reach 8.83 million, with Shenzhen Bay port to operate round the clock on New Year's Eve, the interdepartmental working group on festival arrangements announced on Wednesday. Citing Immigration Department estimates, the working group said there will be around 10.38 million trips, made by Hong Kong residents and visitors, through the city's sea, land and air control points between December 24 and 27 and from December 31 to January 3. Outbound passenger traffic through the land control points is expected to peak on Christmas Day, at about 769,000, while inbound passenger traffic is forecast to be busiest on December 27, at about 744,000. Lo Wu, the Lok Ma Chau Spur Line and Shenzhen Bay control points are expected to be busy, with daily averages of about 230,000, 200,000 and 170,000 arrivals and departures respectively. In view of a series of New Year's Eve countdown events, the working group said the Hong Kong-Zhuhai-Macao Bridge Hong Kong port and Huanggang port would maintain 24-hour operations as usual. With a consensus reached with Guangdong and Shenzhen authorities, the working group said two special arrangements would apply on New Year's Eve. Passenger clearance at Lo Wu, which usually closes at midnight, would be extended to 3am, with the last East Rail Line train from Admiralty to Lo Wu departing at 1.56am; and passenger and passenger vehicle clearance at Shenzhen Bay port would operate overnight, providing round-the-clock services. During the extended hours at Shenzhen Bay port — from midnight to 6.30am on New Year's Day — only cross-boundary private cars issued with Closed Road Permits for Huanggang port may use the Huanggang crossing, while cars holding permits for Shenzhen Bay, Huanggang, Heung Yuen Wai, Man Kam To or Sha Tau Kok may use Shenzhen Bay during those early hours to help divert traffic. The Immigration Department, the police, Customs and the MTR Corporation will set up a joint command centre at Lo Wu, and the department will maintain close communication with mainland authorities, the working group said.
 
 Edited by Tony Sabine
 
@@ -28,7 +68,7 @@ CHP chief calls on parents to get their kids flu jabs
 
 2026-12-23 HKT 12:46
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882572_1_20261223124642.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882572_1_20261223124642.jpg&q=75"></div>
 
 The CHP is urging parents who have not yet vaccinated their children to ensure they get their flu jabs. File photo: RTHK
 
@@ -48,7 +88,7 @@ Govt proposes licensing regime for claw machines
 
 2026-12-23 HKT 12:25
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882566_1_20261223122509.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882566_1_20261223122509.jpg&q=75"></div>
 
 Claw machine shops will need a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Photo: RTHK
 
@@ -68,9 +108,9 @@ Unregistered weight-loss injections seized in Tuen Mun
 
 2026-12-23 HKT 12:12
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882565_1_20261223115713.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
 
-The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
+The Department of Health warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
 
 Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday. The haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines. Officers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate. Tirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea. Oral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes. Topical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site. Under the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons. The inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires. Products containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription. The Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number. The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.
 
@@ -88,11 +128,11 @@ Five injured in Tokyo train derailment
 
 2026-12-23 HKT 11:21
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
 
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
-A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed, Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)
+A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed. Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)
 
 Edited by Nazvi Careem
 
@@ -110,7 +150,7 @@ Yemen's Houthis say at least 19 killed in Saudi strike
 
 2026-12-23 HKT 11:11
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
 
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
@@ -130,7 +170,7 @@ Hang Seng shrugs off Wall Street tech slump
 
 2026-12-23 HKT 11:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
 
 The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
 
@@ -150,7 +190,7 @@ Hollywood icon Clint Eastwood dies at 96
 
 2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882555_2_20261223103152.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
 
 Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
@@ -170,7 +210,7 @@ Trump ponders veto on bill to curb chip exports
 
 2026-12-23 HKT 10:02
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -194,7 +234,7 @@ No new Iran plan, Trump says after meeting Eisenkot
 
 Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
 
-US President Donald Trump said Tuesday after meeting Israel's new prime minister Gadi Eisenkot that they had "no immediate plan" for dealing with Iran following their joint offensive earlier this year. "We'll see what happens. There's no immediate plan. we're not looking for anything immediate. Iran is doing very poorly," Trump told reporters after meeting Eisenkot for the first time at his Mar-a-Lago resort. Trump said Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after longtime Israeli Prime Minister Benjamin Netanyahu, who was replaced by Eisenkot, earlier on Tuesday called for new strikes on Iran. Speaking on Gaza, Trump said it'll be up to Eisenkot to decide how to handle Hamas, but that he would support his decision to go in to disarm the Palestinian militant group if it came to that. On Syria, Trump said he expected the new Israeli leader to have good relations with Damascus. "We dropped the (US) sanctions, and that gave them a chance to breathe, and Syria is doing very well right now. Yeah, they would like to see Israel get off their land," Trump told reporters. The US leader also said he expected protests drummed up by Netanyahu against Eisenkot to "settle down." "We discussed it (the protests) for a minute and I don't think the prime minister felt very strongly about it. Look, he had a race, a very powerful race. Bibi is a respected man. And I would imagine that would all settle down," Trump said. Eisenkot in turn hailed Trump as Israel's "best friend" following the talks. "It is a true honour to be here with President Trump, the best friend of Israel. I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting," Eisenkot told reporters. Eisenkot, who took office this month, is the first Israeli prime minister Trump has worked with other than Netanyahu. Trump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters the new Israeli leader "looks like a nice man to me." "I hear he's plenty tough, too," Trump added of the former Israeli military chief. For Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump's peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues. Americans' favourable views of Israel have fallen significantly in recent years, with 42 percent expressing a favourable view in May, down from 66 percent in mid-2018, according to Reuters/Ipsos polling. Eisenkot will face the challenge of reversing that trend, said Jonathan Rynhold, a political scientist at Bar-Ilan University in greater Tel Aviv. "Netanyahu was extremely unpopular with the American public, including the American Jewish public. Eisenkot is an unknown quantity," Rynhold said. "And so he will start in a better place than Netanyahu, but he will still have to work hard to improve Israel's standing." (Agencies)
+US President Donald Trump said Tuesday after meeting Israel's new prime minister Gadi Eisenkot that they had "no immediate plan" for dealing with Iran following their joint offensive earlier this year. "We'll see what happens. There's no immediate plan. we're not looking for anything immediate. Iran is doing very poorly," Trump told reporters after meeting Eisenkot for the first time at his Mar-a-Lago resort. Trump said Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after former Israeli prime minister Benjamin Netanyahu, who was replaced by Eisenkot, earlier on Tuesday called for new strikes on Iran. Speaking on Gaza, Trump said it'll be up to Eisenkot to decide how to handle Hamas, but that he would support his decision to go in to disarm the Palestinian militant group if it came to that. On Syria, Trump said he expected the new Israeli leader to have good relations with Damascus. "We dropped the (US) sanctions, and that gave them a chance to breathe, and Syria is doing very well right now. Yeah, they would like to see Israel get off their land," Trump told reporters. The US leader also said he expected protests drummed up by Netanyahu against Eisenkot to "settle down." "We discussed it (the protests) for a minute and I don't think the prime minister felt very strongly about it. Look, he had a race, a very powerful race. Bibi is a respected man. And I would imagine that would all settle down," Trump said. Eisenkot in turn hailed Trump as Israel's "best friend" following the talks. "It is a true honour to be here with President Trump, the best friend of Israel. I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting," Eisenkot told reporters. Eisenkot, who took office this month, is the first Israeli prime minister Trump has worked with other than Netanyahu. Trump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters the new Israeli leader "looks like a nice man to me." "I hear he's plenty tough, too," Trump added of the former Israeli military chief. For Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump's peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues. Americans' favourable views of Israel have fallen significantly in recent years, with 42 percent expressing a favourable view in May, down from 66 percent in mid-2018, according to Reuters/Ipsos polling. Eisenkot will face the challenge of reversing that trend, said Jonathan Rynhold, a political scientist at Bar-Ilan University in greater Tel Aviv. "Netanyahu was extremely unpopular with the American public, including the American Jewish public. Eisenkot is an unknown quantity," Rynhold said. "And so he will start in a better place than Netanyahu, but he will still have to work hard to improve Israel's standing." (Agencies)
 
 Edited by Cecil Wong
 
@@ -336,7 +376,7 @@ SpaceX's Starship lands in first 'double-catch'
 
 The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
 
-SpaceX completed the first full recovery of an orbital rocket on Tuesday with the landing of its Starship spacecraft in Texas a day after the rocket's booster made an identical touchdown, a breakthrough in Elon Musk's drive to cut the cost of space launches with fully reusable spacecraft. The 17-story-tall Starship orbiter plunged through Earth's atmosphere at the end of a 22-hour orbital voyage, sailed over the South Texas Gulf Coast, flipped itself upright in midair and descended under engine power until it was caught by the launch tower's giant robotic arms. Both parts of Starship – the core upper-stage orbiter and the Super Heavy booster that propels it into space – have executed similar "catch" landings in previous test flights independently, but never before sequentially in a single mission. The latest feat advances SpaceX's goal to dramatically cut the cost of launching satellites with a rocket designed to be fully reusable, bolstering the company's dominance in a launch industry where expendable and partially reusable rockets have long been the norm. "Both ship and booster are in good shape and will be reflown," a jubilant Musk said on X after the landing. "Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets." Starship already ranks as the world's most powerful rocket. Its latest test flight was a gauge of its durability and agility, as Musk envisions re-flying Starships as frequently as commercial airplanes. SpaceX managed to catch-land the Starship orbiter for the first time in November – at the end of Starship's 15th test flight – and did so with the Super Heavy on three previous occasions, the last time in March 2025. Musk sees Starship as crucial to SpaceX's broader goals to expand its Starlink satellite constellation and eventually deploy a vast network of AI data-processing satellites called Starmind. Nasa is also hoping the rocket can land astronauts on the moon by 2028. The rocket's 21-story-tall Super Heavy booster returned to its launch tower six minutes after a blastoff on Monday that had sent the 17-story-tall orbiter into space. As Starship cruised on through orbit, SpaceX ground crews worked overnight to move the Super Heavy booster off the launchpad to make way for Starship's return. Musk has described a fully reusable spacecraft from booster to capsule as the "Holy Grail of rocketry," a cost-cutting objective similarly applied to SpaceX's workhorse Falcon 9. That rocket's first stage is reusable but its second stage is discarded in the ocean after each mission. Starship's 16th test flight since beginning in 2023 was the third to also deploy a batch of operational Starlink satellites to orbit. That makes the mission both a revenue-generating endeavour for SpaceX's internet connectivity business and the latest high-stakes test for a spacecraft still under development. Musk has said he expects to achieve a pace of weekly Starship launches by the first half of 2027. SpaceX is expected to begin flying the vehicle from a new Florida launchpad as early as February. Nasa has helped fund Starship's development with roughly US$3.2 billion since selecting the rocketship in 2021 to serve as a lunar lander for its astronauts under the multibillion-dollar Artemis moon program. SpaceX has put at least US$15 billion of its own funds into the rocket's development. Nasa's goal to fly astronauts to the moon on Starship in 2028 could be delayed, analysts and industry engineers say. Starship must first demonstrate a novel process of transferring super-cooled propellant between two Starships in space and conduct uncrewed lunar landings before flying humans. Amazon founder Jeff Bezos' space venture Blue Origin, whose New Glenn rocket will rival SpaceX's launch business, is also developing a moon lander for Nasa. Its Blue Moon lander is poised to join Starship and another spacecraft, Nasa's Orion capsule, in Earth orbit next year for the Artemis III mission, a docking dress rehearsal before Nasa's planned moon landings begin with Artemis IV. (Reuters)
+SpaceX completed the first full recovery of an orbital rocket on Tuesday with the landing of its Starship spacecraft in Texas a day after the rocket's booster made an identical touchdown, a breakthrough in Elon Musk's drive to cut the cost of space launches with fully reusable spacecraft. The 17-story-tall Starship orbiter plunged through Earth's atmosphere at the end of a 22-hour orbital voyage, sailed over the South Texas Gulf Coast, flipped itself upright in midair and descended under engine power until it was caught by the launch tower's giant robotic arms. Both parts of Starship – the core upper-stage orbiter and the Super Heavy booster that propels it into space – have executed similar "catch" landings in previous test flights independently, but never before sequentially in a single mission. The latest feat advances SpaceX's goal to dramatically cut the cost of launching satellites with a rocket designed to be fully reusable, bolstering the company's dominance in a launch industry where expendable and partially reusable rockets have long been the norm. "Both ship and booster are in good shape and will be reflown," a jubilant Musk said on X after the landing. "Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets." Starship already ranks as the world's most powerful rocket. Its latest test flight was a gauge of its durability and agility, as Musk envisions re-flying Starships as frequently as commercial airplanes. SpaceX managed to catch-land the Starship orbiter for the first time in November – at the end of Starship's 15th test flight – and did so with the Super Heavy on three previous occasions, the last time in March 2025. Musk sees Starship as crucial to SpaceX's broader goals to expand its Starlink satellite constellation and eventually deploy a vast network of AI data-processing satellites called Starmind. Nasa is also hoping the rocket can land astronauts on the moon by 2028. The rocket's 21-story-tall Super Heavy booster returned to its launch tower six minutes after a blastoff on Monday that had sent the 17-story-tall orbiter into space. As Starship cruised on through orbit, SpaceX ground crews worked overnight to move the Super Heavy booster off the launchpad to make way for Starship's return. Musk has described a fully reusable spacecraft from booster to capsule as the "Holy Grail of rocketry," a cost-cutting objective similarly applied to SpaceX's workhorse Falcon 9. That rocket's first stage is reusable but its second stage is discarded in the ocean after each mission. Starship's 16th test flight since beginning in 2023 was the third to also deploy a batch of operational Starlink satellites to orbit. That makes the mission both a revenue-generating endeavour for SpaceX's internet connectivity business and the latest high-stakes test for a spacecraft still under development. Musk has said he expects to achieve a pace of weekly Starship launches by the first half of 2027. SpaceX is expected to begin flying the vehicle from a new Florida launchpad as early as February. Nasa has helped fund Starship's development with roughly US$3.2 billion since selecting the rocketship in 2021 to serve as a lunar lander for its astronauts under the multibillion-dollar Artemis moon programme. SpaceX has put at least US$15 billion of its own funds into the rocket's development. Nasa's goal to fly astronauts to the moon on Starship in 2028 could be delayed, analysts and industry engineers say. Starship must first demonstrate a novel process of transferring super-cooled propellant between two Starships in space and conduct uncrewed lunar landings before flying humans. Amazon founder Jeff Bezos' space venture Blue Origin, whose New Glenn rocket will rival SpaceX's launch business, is also developing a moon lander for Nasa. Its Blue Moon lander is poised to join Starship and another spacecraft, Nasa's Orion capsule, in Earth orbit next year for the Artemis III mission, a docking dress rehearsal before Nasa's planned moon landings begin with Artemis IV. (Reuters)
 
 Edited by Cecil Wong
 
@@ -947,45 +987,5 @@ Ten-man Villa survive VAR chaos to beat Chelsea
 The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
 
 Brazilian winger Alysson scored twice and had a red card overturned as 10-man Aston Villa beat Chelsea 2-0 in a chaotic clash on Monday to extend their unbeaten Premier League run to 12 games. The home side twice had goals ruled out by VAR as they failed to take advantage of a sending-off for midfielder Joao Gomes 10 minutes after the half-time break. Midway through the second period Villa were briefly down to nine men when Alysson was shown a straight red card after bringing down Pep Chavarria but it was downgraded to a yellow after a VAR check. Chelsea poured forward in the desperate search for a goal but Villa held firm. Unai Emery's new-look side took just one point from their first four games this season but are playing with confidence and swagger as they push for a Champions League spot. The victory lifts Villa, unbeaten away in the Premier League since their first game of season, up to seventh in the table. The game in London pitted a number of former teammates against each other. Villa opened the scoring in the ninth minute when former Chelsea forward Nicolas Jackson fed John McGinn on the edge of the area, who in turn found Johan Manzambi on the left with a neat first-time pass. The Swiss forward swung in a cross to the back post, where Alysson leapt above Chavarria to head past goalkeeper Emiliano Martinez. Chelsea found their feet and former Villa forward Morgan Rogers registered their first shot on target with half an hour gone, goalkeeper Zion Suzuki tipping his curler behind. The home team dominated possession but Villa continued to threaten on the break and they doubled their lead in the 37th minute. Manzambi beat Estevao on the left and found Alysson, who controlled a ball that was just behind him to rifle home his fourth goal in two games. Veteran Chelsea forward Danny Welbeck, who had been a bystander in the first half, had the ball in the net early in the second period but the goal was ruled out for offside after a VAR check. The game changed complexion 10 minutes after half time when Villa's Gomes was sent off for a second bookable offence, a late foul on Moises Caicedo, prompting a furious reaction from Emery on the touchline. Chelsea boss Xabi Alonso introduced Cole Palmer and Joao Pedro, who had not played for two months. More drama followed almost immediately as 20-year-old Alysson was shown a straight red card. But referee John Brooks was sent to the TV monitor by VAR and downgraded the red to a yellow, ruling that it was not serious foul play. Ten minutes later Pedro appeared to have given Chelsea late hope when he tapped home but the goal was again ruled out for another narrow offside following a VAR check. Chelsea, packed with forward power, kept pushing but 10-man Villa survived 10 minutes of stoppage time. The inconsistent Blues, freescoring but porous at the back, will spend Christmas 10th in the table. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### UK man who raped, drugged wife gets at least 24 years
-
-*2026-12-22 07:47*
-
-added by RTHK
-
-UK man who raped, drugged wife gets at least 24 years
-
-2026-12-22 HKT 07:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882380_1_20261222004304.jpg&q=75"></div>
-
-Joanne Young has been praised for bravery after waiving her right to anonymity so her husband could be named. Photo: Reuters
-
-A British man who raped his unconscious wife and invited strangers he found online to sexually abuse her was jailed on Monday for at least 24 years, as a judge branded him extremely dangerous. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a 50-year-old former Conservative councillor, admitted drugging and raping his then-wife over more than a decade. Joanne Young, who the court heard became pregnant and miscarried during the abuse, has been praised for bravery after waiving her right to anonymity so her husband could be named. Handing him a life imprisonment sentence – stated as 25 years but reduced to 24 years because he had already spent nearly a year in custody – Judge Pushpinder Saini said the "campaign of rape" Philip Young inflicted on his then-wife was "of the most wicked and deceptive type imaginable." "You pose an extreme level of danger to the public, and particularly to women in any relationship with you," the judge added. "The seriousness of the multiple offences of rape, taken together with all the other offences on this indictment, is such as to justify the imposition of a sentence of life imprisonment." Saini said it was "hard to believe that you will ever be released" but a parole board would eventually decide that. Philip Young stared ahead expressionless, his hands behind his back, and nodded before being led away. Sitting in court, Joanne Young looked up at the ceiling shortly after the sentence was delivered before exchanging glances with family members flanking her. The 49-year-old had earlier described her ex-husband's betrayal as "indescribable" and something that she and her children would "never recover from." The couple's three children were aged 14, 17 and 18 at the time of his arrest in 2024. "He betrayed me, violated me and pretended to be someone he was not for years of my life," she said in a victim statement, adding that the abuse had "broken me." Joanne Young became pregnant in 2017. As her husband had previously had a vasectomy, she revealed fearing she would be suspected of infidelity that could end her marriage. "I miscarried and he watched me grieve. It was only during the trial that I learned the truth," she added. Prosecutor Sarah Jones told the hearing Young had "presented himself as the perfect husband, father, businessman" and that "no-one in their circle had any notion as to the double life he was leading." The case comes after Pelicot's husband was found guilty in France in 2024 of inviting scores of men to rape her while she was unconscious. Joanne Young's ordeal has also raised awareness of organised drug-facilitated sexual assault in the UK, with multiple cases related to the crime ongoing across the country. Philip Young pleaded guilty earlier this year to 56 charges including rape, voyeurism and administering a substance with intent to stupefy or overpower. Dean Hamilton, 47, who also previously admitted to raping and sexually assaulting an incapacitated Joanne Young, was sentenced on Monday to 10 years and six months in prison. Three other men convicted last month after denying sexual assault charges were also jailed – for between nine and more than 14 years – while a fourth will be sentenced on Tuesday. Their trial heard that Young had sedated his wife over a 13-year period in their family home in Swindon, southwestern England, often after nights out. He recruited men he found on websites like Craigslist and Grindr to have sex with her while she was heavily drugged. He took and uploaded hundreds of intimate images of his then-wife without her knowledge or consent, which was how his crimes initially came to light. Joanne Young sat in court throughout their weeks-long trial, with prosecutors hailing her "extraordinary dignity and bravery." While building the case, prosecutors sought the help of French investigators who had been involved in the trial of Dominique Pelicot, who secretly drugged his wife Gisèle for years. Some 51 men including the victim's former husband were convicted of raping and sexually abusing her while she was unconscious. Meeting for the first time this month, Joanne Young told the 74-year-old Pelicot that she had given her the confidence to "stand up and be strong." A trial of nine men accused of various sexual offences against a woman abused by her husband in Stockport, northwest England, remains ongoing. Meanwhile earlier this month, police in Scotland said they were investigating 18 cases of drug-facilitated sexual assault. They warned that men conspiring online to abuse unconscious women was happening on an "industrial" scale. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Sheinbaum warns against US military action in Cuba
-
-*2026-12-22 07:43*
-
-added by RTHK
-
-Sheinbaum warns against US military action in Cuba
-
-2026-12-22 HKT 07:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882389_1_20261222021313.jpg&q=75"></div>
-
-Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
-
-Mexican President Claudia Sheinbaum warned on Monday against military action in Cuba, amid growing speculation that US forces could intervene soon to topple the island's communist leadership. "It is the Cuban people who define Cuba's future," the leftist Sheinbaum told reporters at her regular morning press conference, adding that she was "calling, first and foremost, for no military intervention in Cuba." "Interventions never lead to anything good, ever," she added. Mexico was one of Cuba's biggest oil suppliers, along with Venezuela, before the United States imposed a de facto fuel blockade of the island in January, aggravating a severe economic and humanitarian crisis. On Saturday, Cuban President Miguel Diaz-Canel vowed that anyone who attacked Cuba would encounter "hell on Earth." His warning came after Trump, who has repeatedly threatened to "take" Cuba, predicted that "something very dramatic and positive" will happen in the island in the next two years. "It may go faster than that," Trump added, when asked about the possibility of ending six decades of communist rule in Cuba. Mexico has sent several aid shipments to the Caribbean island in the past year and offered to mediate between Havana and Washington. (AFP)
 
 Edited by Cecil Wong

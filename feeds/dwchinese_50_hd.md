@@ -4,11 +4,11 @@
 
 美國國會趕在耶誕節假期前通過了《2026年出口管制現代化法案》，但美國總統川普仍在猶豫是否簽署入法，稱他考慮到該法案可能影響股市和產業，同時也擔心破壞美中關係。許多美國媒體揣測他可能行使否決權。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80276179_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為今年9月24日，川普與習近平在白宮會晤。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80276179_605.jpg&q=75"></div><p align="center"><em>圖為今年9月24日，川普與習近平在白宮會晤。（資料照）</em></p>
 
 川普和習近平今年曾舉行四場「川習會」，兩次在中國、兩次在美國。 圖片來源： Kylie Cooper/REUTERS
 
-（德國之聲中文網）美國國會參眾兩院先後通過了 號稱「史上最全面」的出口管製法案 ，已送交美國總統 川普 。不過，川普週二（12月22日）被問及到底簽不簽，他語帶保留：「我們再看看，我現在正在研究，才剛拿到而已。」
+（德國之聲中文網）美國國會參眾兩院先後通過了 號稱「史上最全面」的出口管制新法案 ，已送交美國總統 川普 。不過，川普週二（12月22日）被問及到底簽不簽，他語帶保留：「我們再看看，我現在正在研究，才剛拿到而已。」
 
 多家美媒觀察指，川普對於國會的新法案，展現出懷疑的態度。《華爾街日報》22日發佈川普的專訪，川普認為此法案可能危害美國的晶片產業，「會重挫股票，這對我們不好，因為我們在製造晶片」。
 
@@ -28,7 +28,7 @@
 
 今年以來，川普已跟中國國家主席習近平見了四次面，最近一次的「 川習會 」是在邁阿密的二十國集團（G20）峰會期間。專家分析指，美中兩國都希望透過頻繁的元首會晤，來延長貿易戰「休兵」，但更敏感、關乎美中高科技角力的出口管制議題，雙方並未在峰會上深談。
 
-隨著美國國會通過新法案，美國如今不只管控高階晶片和半導體設備出口至中國，也進一步涵蓋了中國透過 海外資料中心遠端存取 AI算力的問題。中國外交部和商務部已陸續回應，批評美國「長臂管轄」，中國將會反制。
+隨著美國國會通過新法案，美國如今不只管控高階晶片和半導體設備出口至中國，也進一步涵蓋了中國透過 海外資料中心遠端獲取 AI算力的問題。中國外交部和商務部已陸續回應，批評美國「長臂管轄」，中國將會反制。
 
 彭博分析指，川普如今進退兩難，既要延續自身「美國優先」的主張，又要平衡跟中國、跟歐盟的關係；與此同時，美國國會也不會對他跟習近平等各國領導人臨場發揮達成的交易，都照單全收。
 
@@ -58,7 +58,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -72,7 +72,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 美國商務部長盧特尼克（Howard Lutnick）是否對企業「放水」，也面臨質疑。盧特尼克上週出席參院銀行委員聽證會，會議上兩黨議員都批評他太晚把涉嫌走私、非法轉運輝達晶片的新加坡公司Megaspeed納入實體清單。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80260281_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80260281_605.jpg&q=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
 
 美國參議員班克斯（Jim Banks）認為，美國商務部長盧特尼克（圖中站立者）本可阻止美國高階晶片流入中國，但他卻太晚把Megaspeed公司列入實體清單。 圖片來源： Win McNamee/AP Photo/Getty Images/dpa/picture alliance
 
@@ -96,7 +96,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese，看更多深入淺出的圖�
 
 在輝達與Megaspeed的爭議之中，最受質疑的問題之一就是海外資料中心。過去幾年，美國政府主要管控半導體設備和高階AI晶片出口，為的是防止中國將之用於解放軍發展，不利於美國國安。儘管如此，還是時有媒體消息稱中企透過各種管道取得發展AI所需的資源，例如在東南亞租用資料中心，藉此獲取美國先進AI算力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80136336_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136336_605.jpg&q=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
 
 12月以來，黃仁勳多次赴華府參加國會聽證會，但許多議員認為他對敏感提問都表現出不知情、不瞭解的態度，因此對他是否足夠坦白，打上問號。 圖片來源： Michael Brochstein/Sipa USA/picture alliance
 
@@ -1906,7 +1906,7 @@ DW 中文有 Instagram ！歡迎搜尋 dw.chinese ，看更多深入淺出的圖
 
 從汽車到機械，中國企業正不斷搶佔德國出口商的市場份額。德國聯邦銀行最新研究顯示，來自中國的競爭顯著抑制了德國出口，令出口增長損失約兩成。但德國央行建議通過改善投資環境、促進創新、深化歐盟內部市場等方式提高競爭力，而非採取全面保護主義措施。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68898652_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國國旗（左）與中國國旗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68898652_605.jpg&q=75"></div><p align="center"><em>圖為德國國旗（左）與中國國旗</em></p>
 
 德國聯邦銀行最新研究顯示，來自中國的競爭顯著抑制了德國出口 圖片來源： Michael Kappeler/dpa/picture alliance
 
@@ -2002,7 +2002,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 上海報業旗下的澎湃新聞12月11日發布題為《追蹤瀕死病豬宰銷產業鏈》的調查報導和影片，揭露哈爾濱豬販收購的病豬在官方認定的屠宰企業拿到「合格證」後被做成加工肉類流向市場。哈爾濱市稱連夜開展調查，但上述報導和影片在平台上下架。江蘇《新華日報》15日就監管問題提出"四問"的文章發表後，也在網上被刪除。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/16596502_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉和砍刀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F16596502_605.jpg&q=75"></div><p align="center"><em>豬肉和砍刀</em></p>
 
 中國的食安問題屢屢靠媒體曝光 圖片來源： picture-alliance/dpa
 
@@ -2010,7 +2010,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 12月12日，哈爾濱市聯合調查組發布情況通報稱，已針對相關報導成立聯合調查組，連夜開展調查並控制了相關責任人，查封了有關現場，案件正在深入調查中。截至12月17日，哈爾濱官方尚未公佈最終流向名單。哈爾濱福潤食品今年3月被當地列為農業產業化重點龍頭企業。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/50444267_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉攤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50444267_605.jpg&q=75"></div><p align="center"><em>豬肉攤</em></p>
 
 消費者能否吃上「放心肉」 圖片來源： picture-alliance/AP Photo/F. Ting
 

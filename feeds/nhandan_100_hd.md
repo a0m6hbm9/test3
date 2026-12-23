@@ -80,9 +80,9 @@
 
 全国数字扫盲模式推广会议11月23日上午召开，会议主会场设在国会大厦的延鸿厅，并通过线上方式连线各地及各相关机构。越共中央总书记、国家主席苏林出席并发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GiEkfynkEv5aDN_Z3bbbot9m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7567jpg.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及各位代表前来出席会议。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GiEkfynkEv5aDN_Z3bbbot9m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7567jpg.jpg.avif"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及各位代表前来出席会议。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FU1O_M3E_8SQtFkZ2SJfhP/20261223-bnd.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席在数字扫盲模式推广运营数据中心的留言簿上留言。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FU1O_M3E_8SQtFkZ2SJfhP/20261223-bnd.jpg.avif"></div><p align="center"><em>苏林总书记、国家主席在数字扫盲模式推广运营数据中心的留言簿上留言。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FehUx3L_NCsiv1Fcsuab149m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7941jpg.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及党和国家领导人在数字扫盲模式推广运营数据中心。</em></p>
 
@@ -92,7 +92,7 @@
 
 <div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FYpO1C-s-dTL8RQpvrSW8rJ_qCQ0WvAxDacU64z4HPug/20261223-bnd-1808.jpg.avif"></div><p align="center"><em>各位领导参观数字扫盲模式推广运营数据中心。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1F1Es2FYIjnYauKiN84XxDmJ_qCQ0WvAxDacU64z4HPug/20261223-bnd-8143.jpg.avif"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1F1Es2FYIjnYauKiN84XxDmJ_qCQ0WvAxDacU64z4HPug/20261223-bnd-8143.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心。</em></p>
 
 標籤：苏林、陈青敏、数字扫盲运动、数字扫盲、'苏林、数字扫盲'
 
@@ -140,7 +140,7 @@
 
 越共中央总书记、国家主席苏林出席会议并发表指导讲话。越共中央政治局委员、国会党委书记、国会主席陈青敏主持会议。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKdFlOIANR5-YLRcYEGV1TDWYOuvilVtaL48Cs1i9O6unCET_YRz9u_IDVqrE5WNX4aXCtqG2R_9gK-aKMXgpJpOqBIDFbmo1uofRGz6bnKtPw/vnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so.jpg.avif"></div><p align="center"><em>苏林与出席主会场的越共中央政治局委员、书记处书记共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动 （图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKdFlOIANR5-YLRcYEGV1TDWYOuvilVtaL48Cs1i9O6unCET_YRz9u_IDVqrE5WNX4aXCtqG2R_9gK-aKMXgpJpOqBIDFbmo1uofRGz6bnKtPw/vnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林与出席主会场的越共中央政治局委员、书记处书记共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动 （图片来源：越通社）</em></p>
 
 会议期间，苏林总书记、国家主席与出席主会场的越共中央政治局委员、中央书记处共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动。（完）
 
@@ -152,7 +152,7 @@
 
 *2026-12-23 11:29｜更新：2026-12-23 13:10｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDvD7nLoeACEOflkBXdzwy8XG8fCSmVKghKMP9LMzuzQ/tphcm.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDvD7nLoeACEOflkBXdzwy8XG8fCSmVKghKMP9LMzuzQ/tphcm.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 合并后，胡志明市明确物流业不仅是需要优先投资发展的服务领域，更是重构增长模式、提高生产率、充分发挥新经济空间潜力的重要动力。
 
@@ -386,7 +386,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTK_UQKUgSluMs8dLhZQqakLLzKZA0RjssigM58qK6uVdw/20261222-bnd-1970.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见了丹麦驻越南大使丽娜·甘德洛斯·汉森。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTKZHyooKRZfwTzI5NTRApnSERs8_shVAV1AwKLrnF29wQ/20261222-bnd-7875.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在会见中发表讲话。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTKZHyooKRZfwTzI5NTRApnSERs8_shVAV1AwKLrnF29wQ/20261222-bnd-7875.jpg.avif"></div><p align="center"><em>国会主席陈青敏在会见中发表讲话。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTJW-fjpzSYYdjkVPm0QS22J4_1nbsYlRPvUOzzMQWPPFA/20261222-bnd-6438.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>丹麦驻越南大使丽娜·甘德洛斯·汉森在会见中发表讲话。</em></p>
 
@@ -406,7 +406,7 @@
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KusuzfmdVZRfdo72FCpJI0WhWFfWWI96jpP2yKaSqXTspCk1RNfCdzf9gd5gFU7d6Q/img-8160.jpg.avif"></div><p align="center"><em>越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KusuzfmdVZRfdo72FCpJI0WhWFfWWI96jpP2yKaSqXTspCk1RNfCdzf9gd5gFU7d6Q/img-8160.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动。</em></p>
 
 越共中央书记处常务书记陈锦秀与第十四届中央委员会候补委员开展党建交流主题活动
 
@@ -528,7 +528,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 特别是，昆丁（Kon Chênh）村的水槽祭祀节将再现与当地社区传统信仰相关的精神文化空间。祭祀水神、迎水入村、演奏锣钲、跳爽舞庆祝新水以及其他社区活动等仪式和活动将向游客展示，从而传播世代传承和保护的文化价值。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcCx2FQK_DtZ-1ROPZ6611jV/md5.jpg.avif"></div><p align="center"><em>广义省芒登（Măng Đen）乡人民委员会举行新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcCx2FQK_DtZ-1ROPZ6611jV/md5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>广义省芒登（Măng Đen）乡人民委员会举行新闻发布会。</em></p>
 
 除传统文化活动外，文化周还设有专门空间，宣传推广当地特色产品。芒登特色咖啡体验区将在芒登艺术园持续开放，让游客有机会体验咖啡烘焙、冲泡和品尝过程，了解咖啡文化，并参加连接咖啡原料种植区的参观旅游线路。
 
@@ -558,7 +558,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 越南正迎来依托基础设施同步建设、质量标准化和公私合作（PPP）三大支柱发展会奖旅游（MICE）的良好机遇。签证政策放宽与航线网络拓展，为开拓包括俄罗斯在内的潜力市场创造了广阔前景。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL5WbUPwKkGrs1YLQVgS-Zb8fTi1ml0mb66mzSEfvOeW8Kz51G6c6WBq_Eyd4NhNiNsa1cmRMsw6jHnr4NScCnDHCl0-m8jwaTLjsaWoFRpxifuzukkb1XWbzKW9PPFghY/vnanet-potal-du-lich-mice-tu-dia-diem-sang-trai-nghiem-gia-tang-gia-tri-kinh-te.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL5WbUPwKkGrs1YLQVgS-Zb8fTi1ml0mb66mzSEfvOeW8Kz51G6c6WBq_Eyd4NhNiNsa1cmRMsw6jHnr4NScCnDHCl0-m8jwaTLjsaWoFRpxifuzukkb1XWbzKW9PPFghY/vnanet-potal-du-lich-mice-tu-dia-diem-sang-trai-nghiem-gia-tang-gia-tri-kinh-te.jpg.webp"></div>
 
 在全球各旅游目的地竞争日趋激烈的背景下，发展会奖旅游、打造富有吸引力的旅游产品是越南旅游业的重要发展方向之一。
 
@@ -646,7 +646,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1/5-5766.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>5-5766.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1/5-5766.jpg.avif"></div><p align="center"><em>5-5766.jpg</em></p>
 
 越南国会主席陈青敏与中国全国政协主席王沪宁参观两国关系图片展。
 
@@ -670,7 +670,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 出席会见的越南代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr/11-2303.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>11-2303.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr/11-2303.jpg.avif"></div><p align="center"><em>11-2303.jpg</em></p>
 
 出席会见的中国代表。
 
@@ -720,7 +720,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 裴黎泰大使建议双方继续加强代表团互访，尤其是高级代表团和专业代表团；有效落实已签署的各项协定和协议；加快若干协定的谈判进程，其中包括重新接受公民返回的协定，力争在2027年签署；加强在预防和打击跨国犯罪、人口贩运、非法移民、网络安全、安全工业、消防与搜救、监狱管理等方面的合作。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfH-1HKtYDLaaMUkN1_WV2BNR4ycxLR5pHgJ0Xlxylhr6/anh-thai.jpg.avif"></div><p align="center"><em>各位代表合影留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfH-1HKtYDLaaMUkN1_WV2BNR4ycxLR5pHgJ0Xlxylhr6/anh-thai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位代表合影留念。</em></p>
 
 裴黎泰大使高度评价匈牙利内政部及职能机构与越南驻匈使馆在保护在匈越南公民工作中的配合，并建议匈牙利内政部继续关心并为越南人社群稳定生活、良好融入当地社会、积极为匈牙利经济社会发展作出贡献创造便利条件。
 
@@ -780,7 +780,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 农林水产品方面，前11个月出口额达701亿美元，同比增长9.5%。值得注意的是，前11个月蔬果出口额达近92亿美元，同比增长18.4%。预计全年有望达到或超过100亿美元，其中，榴莲继续发挥主力作用。据越南咖啡与可可协会预计，2026年越南咖啡出口量约180万吨，创汇超80亿美元。今年最后一个月水产品出口额有望保持在10亿美元左右，推动全年出口额达到约125亿美元，较2025年增长近11%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKfH0LGAGcwSt9waOMeLFsqVCcHmH9ETmnLrQXpFn2fXT1CVp-muvTgWgV3CR91AMKe-NnV14d7eNoIMbmB_E31nBdC0HTsJtT9BYZvCj-ztBx5Dt4tNnmqA5wfvVcmOHW4/vnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>纺织服装业预计2026年出口额将达480亿美元。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKfH0LGAGcwSt9waOMeLFsqVCcHmH9ETmnLrQXpFn2fXT1CVp-muvTgWgV3CR91AMKe-NnV14d7eNoIMbmB_E31nBdC0HTsJtT9BYZvCj-ztBx5Dt4tNnmqA5wfvVcmOHW4/vnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu.jpg.avif"></div><p align="center"><em>纺织服装业预计2026年出口额将达480亿美元。（图片来源：越通社）</em></p>
 
 纺织服装业预计2026年出口额将达480亿美元，同比增长3.9%。在美国市场，越南继续保持最大服装供应国地位，市场份额达22.6%；在欧盟市场，越南从第六位跃升至第四位。
 
@@ -1306,7 +1306,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg/1-1572.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD02Y2Guy-uDE2r_v77gzksZzxb7yGh1L9XUVwQ9hIyEmg/1-1572.jpg.webp"></div>
 
 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁表演舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。
 

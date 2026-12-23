@@ -1,3 +1,211 @@
+### 玻利维亚暴雨成灾 至少六人死亡 35名矿工受困
+
+*2026-12-23 15:48｜8world*
+
+摘要：厄尔尼诺引发玻利维亚暴雨成灾，造成至少6人死亡、60多人失踪。
+
+拉巴斯以北马皮里镇一座金矿被河水灌入，35名矿工受困地下。
+
+矿工已爬到通风井高处待援；救援人员需专门机械设备展开营救。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_154740.png%3Fitok%3DRvoZK0xU&q=75"></div>
+
+玻利维亚马皮里镇暴雨成灾，35名矿工受困。（图：美联社）
+
+受厄尔尼诺现象影响，导致玻利维亚暴雨成灾，造成至少六人死亡，60多人失踪，另外35名矿工受困。
+
+《法新社》报道，受困矿工所在的金矿位于距离玻利维亚行政首都拉巴斯以北约320公里的马皮里镇。
+
+当地民防部门表示，救援人员正争分夺秒，设法营救受困矿工。
+
+军方表示，事发时，矿工正在一座只有一个出入口的地下矿井作业，附近河流的河水涌入矿井，导致矿工受困。
+
+矿工已沿着通风井爬到矿井内的最高处，等待水位下降。救援人员需要专门的机械设备才能展开营救行动。
+
+当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
+
+標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
+
+
+---
+### 老板用AI写电邮派工作 员工抱怨：感觉被AI骚扰
+
+*2026-12-23 15:39｜8world*
+
+摘要：越来越多管理人员用AI写报告、发信息、追踪进度，但员工反映因此收到更多冗长指示、工作量增加。
+
+法国调查显示，55%管理人员每周至少使用一次AI工具处理报告、数据分析和同事沟通。
+
+专家提醒，AI可协助生产和组织工作，但团队沟通不应只为省时间而交给AI，管理仍须以人为本。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DeOPgcEOp&q=75"></div><p align="center"><em>示意图。（图：Pexels）</em></p>
+
+从撰写电邮、制作报告，到利用人工智能（AI）代理追踪工作进度，越来越多管理人员将AI融入日常管理。不过，老板利用AI节省时间的同时，却可能给员工带来更多工作和冗长的信息，甚至有员工直言，感觉自己正被老板的AI“骚扰”。
+
+法新社报道，法国一项调查显示，55%的管理人员每星期至少使用一次人工智能工具，处理撰写报告、分析数据和向同事发送信息等工作。
+
+一名曾在瑞士一家媒体担任社交媒体经理的女子表示，过去发现自己经常重复向员工传达相同信息，却没有达到效果，于是开始尝试利用生成式AI给予团队反馈，结果令她相当满意。
+
+此外，大型科技企业高层也开始利用AI协助管理。Google首席执行官皮查伊（Sundar Pichai）利用AI代理追踪工作进度；Meta首席执行官扎克伯格据报尝试打造AI分身与员工互动；瑞典金融科技公司Klarna首席执行官西米亚特科夫斯基（Sebastian Siemiatkowski）则曾以AI虚拟分身发布季度业绩。
+
+不过，并非所有员工都欢迎老板利用AI管理团队。
+
+一名时尚初创公司的客户经理说，老板几乎所有工作成果都经过AI处理，就连发给员工的信息也不例外。同事之间甚至开玩笑称：“我们的老板就是ChatGPT。”
+
+她称老板利用AI生成过于复杂的Excel文件和晦涩难懂的简报，导致员工还得花时间修改和精简。
+
+另一名在阿姆斯特丹科技初创公司工作的员工也表示，自从老板大量使用AI代理后，她不断收到由AI草拟的工作指示，工作量随之增加，让她感觉自己像是被“骚扰”。
+
+法国国家数字科学与技术研究所（INRIA）社会学家弗格森（Yann Ferguson）指出，AI正改变管理人员的工作方式，尤其是负责管理大型团队的中层主管。
+
+不过，AI生成的电邮可能过于冗长、缺乏人情味，甚至未能准确反映实际情况。他认为，人与人之间的沟通是管理工作的重要部分，不应单纯为了节省时间而交给AI。
+
+法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
+
+標籤：职场、老板、boss、人工智能、Artificial Intelligence
+
+
+---
+### 秘鲁山区发生泥石流 至少31人死亡
+
+*2026-12-23 15:31｜8world*
+
+摘要：秘鲁南部普诺地区21日晚发生泥石流，至少31人死亡、逾100人受伤。
+
+受灾车辆包括两辆载有数十名乘客的巴士，部分乘客逃生，另一些人被河水冲走。
+
+秘鲁5天内发生第二起泥石流；气象部门预警中南部高原强降雨将持续至23日。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fafp_e39c7t4.jpg%3Fitok%3Dsgdn8DPJ&q=75"></div>
+
+一辆巴士被泥石流冲走。（图：秘鲁内政部/ 法新社）
+
+受强降雨影响，秘鲁山区发生泥石流，造成至少31人死亡，超过100人受伤。这是秘鲁五天内发生的第二起泥石流。
+
+《法新社》报道，泥石流发生在星期一（21日）)晚上，地点是南部的普诺地区的一个小镇。
+
+当地镇长表示，搜救人员已经找到31具遗体，包括六名儿童和25名成年人。
+
+秘鲁国家民防机构指出，被泥石流波及的车辆包括两辆载有数十名乘客的巴士。部分乘客砸破车窗逃生，另一些人则被湍急的河水冲走。
+
+当地媒体报道，连接秘鲁和巴西的公路有超过200米的路段坍塌。
+
+秘鲁中部城市万卡韦利卡上个星期也发生山体滑坡，数十栋房屋被掩埋，造成25人死亡。
+
+秘鲁部分地区目前正值雨季，北部沿海等地区则受到厄尔尼诺现象冲击，发生致命洪灾。
+
+秘鲁气象部门已发布预警，预计中部和南部高原地区将持续出现中到大雨，直到星期三（23日）。
+
+標籤：秘鲁、Peru、泥石流、avalanche
+
+
+---
+### 巫统霹雳州联委会传寻求解散州议会 州政局走向引关注
+
+*2026-12-23 15:19｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_3.png%3Fitok%3DCPLvXhAM&q=75"></div>
+
+马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。（图：星洲网）
+
+马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。有关传言引发当地团结政府可能出现变化的关注。
+
+马国《星洲日报》报道，据消息透露，霹雳州务大臣兼巫统霹雳州联委会主席沙拉尼·穆罕默德（Saarani Mohamad）昨晚召开会议，一致决定遵从巫统最高理事会的指示，寻求解散州议会。
+
+消息指出，巫统主席阿末扎希（Ahmad Zahid Hamidi）召开的最高理事会会议，决定维持退出联邦团结政府，以及要求国阵（Barisan Nasional）正副部长集体辞职的立场，同时推动霹雳州选举。
+
+据悉，沙拉尼已要求觐见霹雳州苏丹纳兹林沙。
+
+此前，政坛不断传出霹雳州议会可能解散、提前举行州选举的消息。不过，沙拉尼此前表示，霹雳州不会单独提前举行州选举，而是会等到联邦政府宣布解散国会后，才在隔天解散州议会，以确保全国大选与州选举同步举行。
+
+与此同时，伊斯兰党霹雳州主席拿督依德里斯阿末（Idris Ahmad）已率团拜访沙拉尼，引发外界揣测国阵与国盟（Perikatan Nasional）是否可能展开合作。
+
+另一方面，沙拉尼昨天（22日）傍晚在Facebook发文表示，他主持了霹雳州房地产局会议，来自公正党、负责霹雳州房屋及地方政府事务的行政议员拿督黄诗情也有出席。
+
+有关会议显示，霹雳州政府的日常行政工作仍在进行。
+
+目前，霹雳州议会是否会正式解散，仍有待进一步消息。
+
+標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
+
+
+---
+### 菲律宾国会通过提名 索托将接替莎拉出任副总统
+
+*2026-12-23 14:28｜8world*
+
+摘要：菲律宾国会通过总统小马可斯提名，支持资深参议员维森特·索托出任副总统。
+
+索托将接替遭弹劾罢免的莎拉·杜特尔特，完成剩余任期至2028年6月。
+
+莎拉因涉嫌拥有来源不明财富被裁定罪成，遭罢免并被终身禁止担任公职。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t062553z_2_lynxmpembm0du_rtroptp_4_philippines-politics.jpg%3Fitok%3DEKDahuDI&q=75"></div>
+
+2026年12月21日，菲律宾总统小马可斯提名参议员维森特·索托填补前副总统莎拉·杜特尔特遭弹劾后留下的副总统空缺。（图：路透社）
+
+菲律宾国会表决通过总统小马可斯的提名，支持资深参议员维森特·索托（Vicente Sotto）出任副总统，接替遭弹劾罢免的莎拉·杜特尔特。
+
+《路透社》报道，索托将完成莎拉剩余的任期，直到2028年6月。
+
+78岁的索托曾是喜剧演员和电视节目主持人。他在1988年踏入政坛，曾在2022年竞选副总统，但败给莎拉。
+
+后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。
+
+，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
+
+標籤：菲律宾、Philippines、Vicente Sotto
+
+
+---
+### 印尼快艇失控撞向香蕉船 年轻妈妈遭撞落海死亡
+
+*2026-12-23 14:50｜8world*
+
+摘要：印尼明古鲁市MDLand海滨度假村星期一（21日）发生香蕉船意外，一名20岁女游客死亡。
+
+拖曳香蕉船的快艇疑似失控回冲，撞倒多名游客；死者丈夫腿部骨折，另一人受伤。
+
+警方初步调查指疑有技术故障，包括牵引绳断裂；两名香蕉船业者被捕助查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_144346.png%3Fitok%3DD9rx8SGn&q=75"></div>
+
+快艇突然回头冲向香蕉船，酿一死二伤。（图：网络）
+
+印度尼西亚明古鲁省（Bengkulu）一个旅游海岛发生夺命意外，一艘拖曳香蕉船的快艇疑似出现技术故障，快艇突然失控转回头冲向身后的香蕉船，撞倒多名游客，导致一名20岁的年轻妈妈死亡，她的丈夫和另一人受伤。
+
+安塔拉通讯社（Antara）报道，这起意外是星期一（21日）在明古鲁省首府明古鲁市一家名为MDLand海滨综合度假村发生。
+
+视频画面显示，载着大约十人的香蕉船突然停在海面上，下一秒，负责拖曳香蕉船的快艇突然转回头，冲向香蕉船，直接撞倒香蕉船后方的四名游客。快艇的驾驶员发现后立刻跳下水救人。
+
+报道指出，来自南苏门答腊省卢布克林高市，现年20岁的茱莉亚（Julia）事后被送院治疗，但最终抢救无效身亡。她的丈夫也在事故中受伤，腿部骨折。
+
+当地警方透露，初步调查结果显示涉事的香蕉船疑似发生技术故障，包括快艇尾部牵引香蕉船的连接绳断裂。警方也逮捕两名香蕉船业者助查。
+
+標籤：banana boat、香蕉船、撞击、死亡、印尼
+
+
+---
 ### 湖南独居翁离世尸水渗漏 楼下住户要求赔偿一套房
 
 *2026-12-23 14:47｜8world*
@@ -12,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
 中国湖南省一名70多岁独居老人，不幸在家中去世，遗体多日未处理产生的尸水渗漏至楼下住户家中，导致该住户家人受惊吓，家具也受损。
 
@@ -38,10 +246,6 @@
 
 受访律师指出，若楼下住户能证明渗漏造成财产损失，可依法要求赔偿维修、清洁及房屋贬值等损失。不过，要求对方强制置换或购买房屋，获得法院支持的可能性较低。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：独居老人、elderly man、湖南、China、中国
 
 
@@ -60,17 +264,13 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes.png%3Fitok%3D91QYn4dj&q=75"></div>
 
 移民与关卡局人员在引擎盖下和车内外多个经改装的暗格中发现大量漏税烟。（图：Facebook/ICA)
 
 移民与关卡局人员在兀兰关卡短短两个小时内，连破四起利用汽车走私漏税香烟的案件，共起获640多条及2900多包漏税香烟，四名马来西亚籍男女被捕。 移民与关卡局今天（23日）在Facebook发文说，四辆马来西亚注册汽车是在这个月14日早上5点到7点多之间，在兀兰关卡遭到截查。 当天清晨5点左右，关卡人员对一辆汽车展开进一步检查时，发现引擎盖下藏着40多条和600多包漏税烟。一名30岁的马来西亚籍男子被捕。 差不多同个时候，关卡人员又在另一辆车的引擎盖下，发现了100多条及400多包漏税香烟。一名21岁的马来西亚籍女子因此被捕。 约20分钟后，关卡人员对另一辆汽车进行深入检查时，发现车内多个经过改装的暗格藏有300多条及1000多包漏税烟，并逮捕一名34岁的马来西亚籍男子。 到了早上7点15分左右，关卡人员在收到综合目标中心（Integrated Targeting Centre）的情报后，再截查一辆汽车，结果又在车内多个经过改装的暗格中发现了200多条及900多包漏税香烟，逮捕一名46岁的马来西亚籍男子。 四名涉案男女及相关证物已移交新加坡关税局，以作进一步调查。 移民与关卡局强调，维护我国边境安全是当局的首要任务，当局将继续进行安全检查，侦查和遏制走私活动。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes_2.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes_2.png%3Fitok%3DEjVrie2K&q=75"></div>
 
 標籤：移民与关卡局、ica、漏税烟、走私 smuggle
 
@@ -90,7 +290,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/93ee2d3f173f8cc9e702a4cd22eaccd1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F93ee2d3f173f8cc9e702a4cd22eaccd1.jpg%3Fitok%3DjTo1ZFNS&q=75"></div>
 
 香港壹传媒创始人黎智英。（图：香港商业电台）
 
@@ -103,10 +303,6 @@
 香港惩教署则以保护个人隐私为由，拒绝透露黎智英的下落和健康状况。当局表示，所有惩教设施都有医护人员全天候驻守，必要时会安排囚犯到公立医院接受治疗。
 
 79岁的黎智英今年2月因涉及勾结外国势力和发布煽动刊物，被判坐牢20年，是香港国安法实施以来最重的刑罚。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：Jimmy Lai、黎智英、Hong Kong、香港
 
@@ -126,7 +322,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-2208277878.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-2208277878.jpg%3Fitok%3DMHDLIiBa&q=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
 
 中国吉林长春一名男子，花275元人民币（约53新币）订购99朵玫瑰花求婚，事后却嫌价格太贵，要求退货并全额退款。
 
@@ -162,43 +358,11 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/07/21/computer_crime.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F07%2F21%2Fcomputer_crime.jpg%3Fitok%3D15rWDBu6&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 数码发展及新闻部长杨莉明表示，随着全球的网络安全威胁不断增加，政府将制定更多实用指南，协助企业、个人和家庭应对不同类型的数码服务中断。 杨莉明在社交媒体平台Facebook发文说，我国已调高全国网络威胁的警戒级别。不过，这并不意味着我们的基本服务即将中断，但也不能排除这种情况发生的可能性。 杨莉明指出，随着人们越来越依赖数码服务，无论服务中断是由网络攻击、技术故障还是紧急修补安全漏洞所引起，公众都应该做好应对准备。 杨莉明表示，人们可以从两方面做准备，第一是保护自己免受诈骗。诈骗分子可能利用外泄的个人资料来行骗，他们也可能诱骗人们点击有害链接或下载有害软件，因此保持高度警惕至关重要。 第二是将应对数码服务中断变成一种生活习惯。她举例说，如果手机网络服务中断，公众可以改用无线网络；如果家中的宽带网络服务中断，则可通过手机热点上网。这些都是个人和家庭能采取的措施，以减少数码服务中断对日常生活的影响。 政府接下来也将提供更多这类资讯协助公众。
 
 標籤：数码发展及新闻部长杨莉明、网络安全
-
-
----
-### 本地网络安全事故激增 个资保护委员会将加强执法
-
-*2026-12-23 12:28｜8world*
-
-摘要：本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会将加大执法力度，尤其是针对忽视已知风险和现有指导建议的机构。
-
-无法充分保护个人资料的机构应将相关数据库下线，或减少所持有的个人资料。机构也不能因外包服务而免除保护个人资料的责任。
-
-金融管理局昨天（22日）要求金融机构加强佳节期间的网络安全监测和应对能力，加快修补关键安全漏洞，并做好应对事故的准备。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/08/istock-1090870004.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-近期本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会（Personal Data Protection Commission，简称PDPC）将加大执法力度，对未能妥善保护个人资料的机构采取行动。如果机构无法充分保护所持有的个人资料，就应该将存有个人资料的数据库下线，或减少所持有的个人资料。 委员会今天（23日）发表文告说，当局正同新加坡网络安全局和其他政府机构密切合作，提升各机构的基本网络安全防护水平。委员会指出，公众的信任是我国推动数码发展的重要基石，各机构有责任妥善保护公众提供给机构的个人资料。 根据《个人资料保护法令》，机构只能基于适当目的收集个人资料，并采取合理的安全防护措施，包括及时修补系统漏洞和通过多重身份验证机制加强账户安全。机构也不得继续保留不再需要的个人资料。如果发生可能对个人造成重大损害的资料外泄事故，机构必须通知受影响人士。 此外，机构在聘用第三方服务供应商时，也必须进行尽职调查，了解供应商是否也委托其他供应商提供服务，并采取措施确保资料传输过程的安全。 委员会指出，当局严肃看待机构违反《个人资料保护法令》的行为。当局一直通过发布指导建议、同机构沟通和提供相关资源，协助机构加强个人资料保护措施。 委员会专员黄慧雯也在职场社交平台LinkedIn发文说，对于没有采取合理安全防护措施的机构，尤其是那些忽视已知风险和现有指导建议的机构，当局准备采取更严厉的执法行动。
-
-黄慧雯指出，全球正面对一波网络攻击浪潮，新加坡也不例外。本地各行各业，无论规模大小的机构，都不断受到网络攻击。 她指出，各机构不能忽视基本的网络安全防护措施。保护个人资料不仅是为了遵守监管规定，也是企业对客户应尽的责任，更是维系客户信任的基础。 她也提醒机构，必须了解哪些服务供应商可以访问他们的系统和资料，以及供应商如何保护这些系统和资料。将服务外包并不意味着可以免除保护个人资料的责任。
-
-黄慧雯呼吁机构立即检讨并加强以下五个领域的防护措施： 1. 网络和设备安全：限制不必要的网络访问，防止存有个人资料的数据库被直接通过互联网访问，同时防范网络钓鱼和恶意软件。 2. 系统维护：掌握数码资产的情况，及时修补关键安全漏洞，并移除或更换存有个人资料但已不再使用的系统。 3. 访问权限管理：要求管理员账户和数据库的登录必须采用多重身份验证机制，使用高强度密码，限制访问权限，并撤销不必要的访问权限。 4. 减少持有的个人资料：只收集或保留必要的资料，销毁不再需要的记录，对个人资料进行加密，并限制大批量复制或导出资料。 5. 侦测和应对资料外泄事故：监测可疑活动，定期展开安全评估，并制定事故应对和系统恢复计划。
-
-当局表示，保护个人资料是各方的共同责任。公众应该了解自己向机构提供了哪些个人资料，以及这些资料将作何用途，并只在适当情况下提供必要的个人资料。 如果接到个人资料外泄的通知，公众就应该采取防范措施，例如更改受影响账户中可能已泄露的密码。 公众也应对来历不明的电话和简讯保持警惕，避免同疑似诈骗分子接触。如果怀疑遇到诈骗，可拨打1799反诈骗热线查询，并向警方报案。
-
-另一方面，新加坡金融管理局昨天（22日）也向金融机构发出最新指导建议，要求金融机构总裁确保佳节期间有足够的网络安全监测和应对能力，加快修补关键安全漏洞，并做好启动事故应对和业务持续运作计划的准备。 金管局也要求金融机构确保关键的第三方服务供应商同样保持警惕，并做好应对网络安全事故的准备。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：网络安全事故、个人资料外泄、个人资料保护委员会
 
 
 ---
@@ -216,7 +380,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3Dz5QTwoUj&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 我国网络安全威胁日益严峻，网络安全局已提高全国网络威胁警戒级别（National Cyber Threat Alert Level，简称NCTAL），并敦促所有机构立即采取行动，加强网络防御和应对能力。 我国网络安全专员兼网络安全局局长方素仪今天（23日）向本地各机构领导人发出公开信指出，过去几个月，本地网络安全事故激增，不少涉及个人资料外泄，受影响的机构遍布各行各业，规模大小不一。 海外营运技术系统遭到网络攻击的事件，包括欧洲冷藏系统遇袭事件，也显示网络攻击可能干扰实际业务运作，我国也面对类似的攻击企图。 方素仪指出，人工智能技术的发展，让攻击者能更快发现和利用安全漏洞，以更低的成本和技术门槛发动更大规模的攻击，就连较小型的机构也成为攻击的目标。 不过，近期许多网络安全事故源于原本可以防范的基本安全漏洞，例如软件未及时修补，以及访问权限管理不严。现有的网络安全措施依然有效，但机构必须更迅速、严格和持续地落实这些措施。 方素仪强调，机构不能再把网络安全仅仅视为合规要求，或单靠定期安全评估，而是必须将网络安全融入日常业务运作。
 
@@ -225,6 +389,78 @@
 2. 及早发现漏洞 定期主动检查系统，尤其是连接互联网的系统，并进行更严格的安全测试。 3. 迅速修补漏洞 优先处理风险较高的漏洞。如果无法立即修补，就应采取临时防护措施，并更换无法获得充分安全保障的老旧系统。 4. 做好应对准备 妥善管理敏感资料，不再保留不必要的资料，监测可疑活动、安全备份重要资料，并定期测试事故应对和恢复计划。 网络安全局正同业界及关键信息基础设施业主密切合作，加快部署先进的网络安全技术，主动识别安全漏洞和侦测网络威胁。当局也将为中小企业推出更多援助措施。 遭遇网络攻击的机构可拨打网络安全事故求助热线6890-9555，或通过我国电脑紧急反应组（SingCERT）向网络安全局通报事故。 方素仪敦促所有董事会和总裁立即检讨机构的网络防御措施，指示管理层弥补不足，并确保有足够的资源落实相关措施。
 
 標籤：网络威胁、新加坡网络安全局、网络安全警戒
+
+
+---
+### 新疆出现中东呼吸综合征病例 传染病管理局：加强边境防疫
+
+*2026-12-23 15:48｜8world*
+
+摘要：新疆乌鲁木齐出现MERS死亡病例后，新加坡传染病管理局将加强防疫，把健康申报范围扩大至来自新疆的旅客。
+
+新加坡至今未接获MERS病例通报；因与新疆无直飞航班、往来旅客不多，输入风险目前评估偏低。
+
+来自受影响地区且申报症状的入境旅客将被转介医疗评估；当局也提醒医生和医院提高警惕。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+中国新疆乌鲁木齐出现中东呼吸综合征（MERS）死亡病例，我国传染病管理局强调本地至今未接获相关病例通报，但当局将加强防疫措施，将入境旅客健康申报范围扩大至来自新疆的旅客。
+
+传染病管理局今天（23日）在答复《8视界新闻网》询问时表示，我国至今未接获任何中东呼吸综合征病例通报。
+
+当局也说，由于新加坡和新疆之间没有直飞航班，往来旅客人数也不多，当局评估病毒输入我国的风险目前偏低。
+
+不过，作为预防措施，当局将加强边境卫生防疫措施，扩大电子健康申报卡及海事健康申报的适用范围。来自受影响地区并申报出现相关症状的入境旅客，将在入境关卡获转介接受医疗评估。
+
+当局也将发出通告，提醒医生和医院提高警惕，并在所有海陆空出入境关卡张贴健康公告。
+
+当局也将发出通告，提醒医生和医院提高警惕，并在所有海陆空关卡张贴健康公告。
+
+中东呼吸综合征病毒主要通过接触受感染的骆驼或受病毒污染的动物制品传播，人传人的情况较为罕见。
+
+当局提醒前往受影响地区的旅客避免接触骆驼等动物，也不要处理或食用生的或未煮熟的动物制品。
+
+如果在旅途中或回国后出现发烧、咳嗽或呼吸急促等症状，应戴上外科口罩、尽快求医，并向医生说明近期的旅游史，以及是否曾接触骆驼或相关制品，或身体不适的人。
+
+当局将继续密切关注事态发展，并视情况调整公共卫生措施。
+
+《8视界新闻网》早前报道，这是中国时隔11年再次出现中东呼吸综合征病例，已有三人确诊，一人死亡。
+
+標籤：中东呼吸综合征、MERS、新疆、Xinjiang、传染病管理局、CDA、Communicable Disease Agency
+
+
+---
+### 本地网络安全事故激增 个资保护委员会将加强执法
+
+*2026-12-23 12:28｜8world*
+
+摘要：本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会将加大执法力度，尤其是针对忽视已知风险和现有指导建议的机构。
+
+无法充分保护个人资料的机构应将相关数据库下线，或减少所持有的个人资料。机构也不能因外包服务而免除保护个人资料的责任。
+
+金融管理局昨天（22日）要求金融机构加强佳节期间的网络安全监测和应对能力，加快修补关键安全漏洞，并做好应对事故的准备。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F08%2Fistock-1090870004.jpg%3Fitok%3D1AQMn-EK&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+近期本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会（Personal Data Protection Commission，简称PDPC）将加大执法力度，对未能妥善保护个人资料的机构采取行动。如果机构无法充分保护所持有的个人资料，就应该将存有个人资料的数据库下线，或减少所持有的个人资料。 委员会今天（23日）发表文告说，当局正同新加坡网络安全局和其他政府机构密切合作，提升各机构的基本网络安全防护水平。委员会指出，公众的信任是我国推动数码发展的重要基石，各机构有责任妥善保护公众提供给机构的个人资料。 根据《个人资料保护法令》，机构只能基于适当目的收集个人资料，并采取合理的安全防护措施，包括及时修补系统漏洞和通过多重身份验证机制加强账户安全。机构也不得继续保留不再需要的个人资料。如果发生可能对个人造成重大损害的资料外泄事故，机构必须通知受影响人士。 此外，机构在聘用第三方服务供应商时，也必须进行尽职调查，了解供应商是否也委托其他供应商提供服务，并采取措施确保资料传输过程的安全。 委员会指出，当局严肃看待机构违反《个人资料保护法令》的行为。当局一直通过发布指导建议、同机构沟通和提供相关资源，协助机构加强个人资料保护措施。 委员会专员黄慧雯也在职场社交平台LinkedIn发文说，对于没有采取合理安全防护措施的机构，尤其是那些忽视已知风险和现有指导建议的机构，当局准备采取更严厉的执法行动。
+
+黄慧雯指出，全球正面对一波网络攻击浪潮，新加坡也不例外。本地各行各业，无论规模大小的机构，都不断受到网络攻击。 她指出，各机构不能忽视基本的网络安全防护措施。保护个人资料不仅是为了遵守监管规定，也是企业对客户应尽的责任，更是维系客户信任的基础。 她也提醒机构，必须了解哪些服务供应商可以访问他们的系统和资料，以及供应商如何保护这些系统和资料。将服务外包并不意味着可以免除保护个人资料的责任。
+
+黄慧雯呼吁机构立即检讨并加强以下五个领域的防护措施： 1. 网络和设备安全：限制不必要的网络访问，防止存有个人资料的数据库被直接通过互联网访问，同时防范网络钓鱼和恶意软件。 2. 系统维护：掌握数码资产的情况，及时修补关键安全漏洞，并移除或更换存有个人资料但已不再使用的系统。 3. 访问权限管理：要求管理员账户和数据库的登录必须采用多重身份验证机制，使用高强度密码，限制访问权限，并撤销不必要的访问权限。 4. 减少持有的个人资料：只收集或保留必要的资料，销毁不再需要的记录，对个人资料进行加密，并限制大批量复制或导出资料。 5. 侦测和应对资料外泄事故：监测可疑活动，定期展开安全评估，并制定事故应对和系统恢复计划。
+
+当局表示，保护个人资料是各方的共同责任。公众应该了解自己向机构提供了哪些个人资料，以及这些资料将作何用途，并只在适当情况下提供必要的个人资料。 如果接到个人资料外泄的通知，公众就应该采取防范措施，例如更改受影响账户中可能已泄露的密码。 公众也应对来历不明的电话和简讯保持警惕，避免同疑似诈骗分子接触。如果怀疑遇到诈骗，可拨打1799反诈骗热线查询，并向警方报案。
+
+另一方面，新加坡金融管理局昨天（22日）也向金融机构发出最新指导建议，要求金融机构总裁确保佳节期间有足够的网络安全监测和应对能力，加快修补关键安全漏洞，并做好启动事故应对和业务持续运作计划的准备。 金管局也要求金融机构确保关键的第三方服务供应商同样保持警惕，并做好应对网络安全事故的准备。
+
+標籤：网络安全事故、个人资料外泄、个人资料保护委员会
 
 
 ---
@@ -242,7 +478,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fistock-2244001331.jpg%3Fitok%3Dy8FSHwXK&q=75"></div>
 
 我国11月整体通胀率升至2.3%。（图：iStock）
 
@@ -270,7 +506,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/01/24/istock-1483323773.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F01%2F24%2Fistock-1483323773.jpg%3Fitok%3DmRa--UYz&q=75"></div>
 
 一些慈善机构表示筹款活动因生活成本上涨等因素面临更大挑战。（图：iStock）
 
@@ -296,7 +532,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_house_of_tan_yeok_nee_and_temasek_shophouse.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_house_of_tan_yeok_nee_and_temasek_shophouse.jpg%3Fitok%3DJWywzHjN&q=75"></div>
 
 坐落在槟榔路的资政第（图左）和位于乌节路的淡马锡店屋（图右）。（图：House of Tan Yeok Nee、CNA/Lan Yu）
 
@@ -316,75 +552,7 @@
 
 亚太地区文化遗产保护奖自2000年设立以来，旨在表彰个人、社区和机构在修复、保护及活化文化遗产方面所作出的贡献，并鼓励私人领域与公共部门携手保护文化遗产。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：新加坡、Singapore、联合国教科文组织、UNESCO、亚太地区文化遗产保护奖、资政第、House of Tan Yeok Nee、淡马锡店屋、Temasek Shophouse
-
-
----
-### 马国贩毒集团涉嫌借政党活动掩饰犯罪 警方发出警告
-
-*2026-12-23 12:49｜8world*
-
-摘要：马来西亚警方指贩毒集团涉嫌借政党、非政府组织、商业和社区活动扩大势力、掩饰犯罪。
-
-部分集团通过提供就业争取基层支持，沙巴集团甚至试图把嫌犯包装成政治人物。
-
-警方称沙巴是区域毒品转运站，自2023年起持续执法，并警告若不打击，集团可能壮大。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_1.png?w=1200&ssl=1&quality=75"></div>
-
-马国武吉安曼肃毒部总监胡申。（图：东方日报）
-
-马来西亚警方发现，国内贩毒集团涉嫌通过参与政党、非政府组织、商业活动和社区运动，扩大势力，掩饰犯罪活动。
-
-部分集团甚至采用类似“罗宾汉”的手法，通过提供就业机会，争取基层民众支持。
-
-马国武吉安曼肃毒部总监胡申接受《马来西亚前锋报》访问时指出，沙巴的大型贩毒集团也采用类似手法，甚至试图把相关嫌犯塑造成政治人物，以扩大影响力。例如，相信同沙巴贩毒集团有关联的嫌犯大卫乌丁（Devid Udin）就曾被集团试图包装并推举为政治偶像。
-
-胡申表示，沙巴长期以来是马来西亚半岛、菲律宾和印尼加里曼丹之间的毒品转运站，多个大型贩毒集团都活跃于当地。马国警方从2023年起，陆续对这些集团展开执法行动。
-
-胡申警告，如果警方没有持续打击，这些贩毒集团可能发展成类似哥伦比亚大毒枭埃斯科瓦尔领导的庞大犯罪组织。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：马来西亚、Malaysia、贩毒集团、drug cartel
-
-
----
-### 特斯拉遭控未及时刹车或警告 致命车祸死者家属提告
-
-*2026-12-23 12:46｜8world*
-
-摘要：美国特斯拉遭车祸死者家属起诉，指司机辅助软件未及时警告或刹车。
-
-44岁医生赛义德去年5月驾驶Model 3并启动自动驾驶仪，最终在伊利诺州与拖车相撞身亡。
-
-诉状称车辆摄像系统事前11.2秒已侦测到拖车会横穿行驶路线，却未刹车、转向或警告。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg?w=1200&ssl=1&quality=75"></div>
-
-2026年1月28日，一辆搭载FSD 14.2.2.3版辅助驾驶软件的特斯拉Model 3，在美国加利福尼亚州达纳角市的高速公路上行驶。（图：路透社）
-
-美国电动车特斯拉（Tesla）被一名车祸死者的家属起诉，指公司的司机辅助软件没有在侦测到危险情况后及时发出警告或刹车。
-
-来自伊利诺州第二大城市皮奥瑞亚（Peoria）的44岁肾内科医生赛义德（Syed Imam）去年五月在67号国道驾驶特斯拉Model 3时，启动自动驾驶仪，不料，一辆拖车在靠近蒙茅斯（Monmouth）的路段，进入他行驶的车道。
-
-电动车的摄像系统在车祸发生的11.2秒前侦测到拖车，并预测拖车会横穿电动车的行驶路线，但它既没有刹车，也没有转向，也没有向司机发出警告。最终，电动车以高速驶向卡车，导致赛义德丧命。
-
-过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
-
-標籤：特斯拉、tesla、United States、美国
 
 
 ---
@@ -450,10 +618,6 @@
 
 不过，公共领域的垃圾丢弃量回升到2亿2770万公斤，同比增加5.6%。每人每天平均丢弃365克垃圾。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：公共领域、绿色公共服务计划、GreenGov.sg、碳排放量、节能、用水量、垃圾、永续发展与环境部、MSE
 
 
@@ -472,9 +636,11 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/19/screenshot_2025-09-19_152536.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F19%2Fscreenshot_2025-09-19_152536.png%3Fitok%3DnScdUIF7&q=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
 
 本地一起涉及设施管理服务的贪污案，10名男子涉嫌行贿和受贿，今天（23日）被控上庭，涉及的贿款总额至少达12万8000元。 贪污调查局发文告说，55岁被告李良发（Lee Liang Huat）在案发时担任设施管理与工程公司CBM的综合设施服务部门主管，之后出任首席运营官。根据领英上的资料，他在公司服务接近15年。CBM是城市发展集团（City Developments）旗下的全资子公司，成立至今已55年。 李良发涉嫌在2018年至今年1月期间收取贿赂，以协助涉案公司推进同CBM的业务往来。他共面对12项控状。 其中一家承包商Technicon Engineering 的三名董事郭国雄（Quek Kok Siong Ronald，55岁）、吴玉汶（Ng Yoke Mun，56岁）、谢财直（Cheah Chye Ti，51岁），以及47岁股东吴益铭（Ng Yeok Ming），涉嫌串谋向李良发行贿至少2万5000元。据Technicon公司网站所述，三名董事是公司的创办人，于2004年创办该公司。 另五名涉嫌行贿的被告为iFacilities董事经理杨钦雄（Yeo Chin Hsiung）、DS M&E董事邵亮鸿（Siew Leong Hoong）、John Holland Engineering董事方耀苹（Png Yew Peng）、 Chao Jun Electrical 董事黎己勇（Li Jiyong）和Ngee Chin Engineering董事经理卢业卓（Loh Niap Tuak）。五人个别涉嫌行贿的最低金额介于5000元至6万元。 其中，卢业卓被指在2023年7月至今年1月期间多次行贿，总额至少为6万元，共面对六条控状。黎己勇则面对两项控状，其余七人各面对一项控状。 贪污调查局强调，我国对贪污行为采取零容忍态度。贪污罪名一旦成立，可被判坐牢最长五年、罚款最高10万元，或两者兼施。涉及合并控状的罪名一旦成立，刑罚可加倍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DBwL6ZdFZ&q=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
 
 標籤：贪污案、CPIB、anti-corruption、行贿、收贿
 
@@ -483,12 +649,6 @@
 ### 涉冒充政府官员诈骗案 23岁马国女被告被押回案发现场
 
 *2026-12-23 11:17｜曾琬瑜*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女被告，今早（23日）被警方押回三巴旺通道第479座组屋附近的游乐场进行案情重组，过程持续约五分钟。
 
@@ -518,7 +678,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 警员在游乐场向被告询问有关案情。整个案情重组过程持续约五分钟，警方随后将她带离现场。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/pic2.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fpic2.jpeg%3Fitok%3DaCyhPEks&q=75"></div>
 
 涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女子Nurain Binti Otoh Baharim，今早（23日）被警方押回案发现场进行案情重组。（图：曾琬瑜）
 
@@ -536,47 +696,39 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 警方提醒公众，政府官员绝不会通过电话要求公众转账或交出首饰。公众如有疑问，可拨打24小时防诈骗热线1799查询。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：冒充政府官员诈骗案、Government Official Impersonation Scam
 
 
 ---
-### 韩国艺匠倒闭 消协为四对新人找到婚纱照
+### 马国贩毒集团涉嫌借政党活动掩饰犯罪 警方发出警告
 
-*2026-12-23 11:05｜8world*
+*2026-12-23 12:49｜8world*
 
-摘要：韩国艺匠今年8月突然倒闭，消协已寻回73件婚纱相册和相框，并确认其中部分婚纱照属于四对新人。
+摘要：马来西亚警方指贩毒集团涉嫌借政党、非政府组织、商业和社区活动扩大势力、掩饰犯罪。
 
-希望寻回婚纱照但尚未向消协投诉的顾客，最迟应在明年2月28日提出投诉，并提供相关证明文件和资料。
+部分集团通过提供就业争取基层支持，沙巴集团甚至试图把嫌犯包装成政治人物。
 
-消协从8月14日至11月30日共接获222起投诉，消费者申报的预付款损失超过78万9000元，其中64名顾客希望寻回婚纱照。
+警方称沙巴是区域毒品转运站，自2023年起持续执法，并警告若不打击，集团可能壮大。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-本地婚礼摄影工作室韩国艺匠（Korea Artiz Studio）今年8月14日突然倒闭后，新加坡消费者协会从店内取回相册和相框共73件，至今已确认其中部分婚纱照属于四对新人。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_1.png%3Fitok%3D4x7Bjob2&q=75"></div>
 
-消协今天（23日）发文告，呼吁有意取回婚纱照但尚未向消协投诉的顾客，最迟在明年2月28日提出投诉。
+马国武吉安曼肃毒部总监胡申。（图：东方日报）
 
-从韩国艺匠倒闭当天到11月30日，消协共接获222起针对这家工作室的投诉，消费者申报的预付款损失超过78万9000元。其中，64名顾客向消协求助，希望找回婚纱照。
+马来西亚警方发现，国内贩毒集团涉嫌通过参与政党、非政府组织、商业活动和社区运动，扩大势力，掩饰犯罪活动。
 
-消协表示，一直同Avery Corporate Advisory的清盘人密切合作，寻回遗留在工作室的相册和相框，并设法物归原主。
+部分集团甚至采用类似“罗宾汉”的手法，通过提供就业机会，争取基层民众支持。
 
-为方便消协核实物主身份，顾客应提供与韩国艺匠签订的合约或商家开出的发票、付款证明，以及有助辨认相册或相框的照片。如有相册或合约编号，也应一并提供。
+马国武吉安曼肃毒部总监胡申接受《马来西亚前锋报》访问时指出，沙巴的大型贩毒集团也采用类似手法，甚至试图把相关嫌犯塑造成政治人物，以扩大影响力。例如，相信同沙巴贩毒集团有关联的嫌犯大卫乌丁（Devid Udin）就曾被集团试图包装并推举为政治偶像。
 
-顾客可拨打消协热线62775100，或上网填写 投诉表格 。
+胡申表示，沙巴长期以来是马来西亚半岛、菲律宾和印尼加里曼丹之间的毒品转运站，多个大型贩毒集团都活跃于当地。马国警方从2023年起，陆续对这些集团展开执法行动。
 
-消协会长杨益财说，对许多新人而言，婚纱照记录了人生中一些最珍贵的时刻。他希望能协助更多新人寻回这些珍贵的回忆。
+胡申警告，如果警方没有持续打击，这些贩毒集团可能发展成类似哥伦比亚大毒枭埃斯科瓦尔领导的庞大犯罪组织。
 
-他指出，商家倒闭给消费者造成的不仅是金钱损失，失去婚纱照等无法替代的纪念品，也可能给消费者带来沉重打击。
-
-杨益财建议消费者在购买婚纱摄影配套时，同商家协商，按照服务和产品的交付进度分期付款，待商家履行所有约定的服务并交齐产品后，才付清余款。消费者也应尽可能在电子版照片备妥后，尽早向商家索取。
-
-標籤：婚纱照、倒闭、新加坡消费者协会、CASE
+標籤：马来西亚、Malaysia、贩毒集团、drug cartel
 
 
 ---
@@ -594,7 +746,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3DrO3V9QV8&q=75"></div>
 
 阿末扎希的前政治秘书拉兹兰。（图：当今大马）
 
@@ -611,10 +763,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 早前报道，阿末扎希昨天早上曾要求觐见国家元首，希望解释当前政治局势，但遭到拒绝。
 
 报道引述匿名消息人士称，国家元首拒绝有关请求，是因为阿末扎希违背了维护政治稳定和政府连续性的谕令。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、阿末扎希、Ahmad Zahid、马国国家元首、苏丹依布拉欣、Sultan Ibrahim Sultan Iskandar
 
@@ -637,10 +785,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：毒品、drugs、警方、police、冰毒
 
@@ -674,7 +818,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 BN Withdraws Support For Unity Government
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
@@ -683,10 +827,6 @@ BN Withdraws Support For Unity Government
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
@@ -721,10 +861,6 @@ BN Withdraws Support For Unity Government
 俄罗斯招募越来越多来自非洲、亚洲和拉丁美洲的人员参战。目前已有数百名东南亚人证实在俄罗斯军队服役，不少人在不清楚具体工作内容的情况下被卷入战争。
 
 一些受招募者和家属早前告诉《法新社》，他们实际获得的报酬远低于当初承诺的金额。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：参战、高薪、俄乌战争、失联
 
@@ -786,11 +922,15 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
 標籤：马国国阵退出团结政府、Fahmi Fadzil、法米、安华、Anwar
 
@@ -870,10 +1010,6 @@ BN Withdraws Support For Unity Government
 
 家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：失联、missing person、马国女子
 
 
@@ -908,7 +1044,7 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
@@ -919,108 +1055,38 @@ BN Withdraws Support For Unity Government
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、陆兆福、Anthony Loke
 
 
 ---
-### 议员有权拒入阁 马国学者：缺席宣誓不应视为不忠
+### 特斯拉遭控未及时刹车或警告 致命车祸死者家属提告
 
-*2026-12-22 16:38｜8world*
+*2026-12-23 12:46｜8world*
 
-摘要：马来西亚学者指出，卡立诺丁缺席宣誓不应被视为对国家元首不忠，过去也有国会议员拒任副部长先例。
+摘要：美国特斯拉遭车祸死者家属起诉，指司机辅助软件未及时警告或刹车。
 
-学者说，卡立诺丁可直接向国家元首说明不愿受委，基于礼仪也应作出解释；相信相关程序已履行。
+44岁医生赛义德去年5月驾驶Model 3并启动自动驾驶仪，最终在伊利诺州与拖车相撞身亡。
 
-宪法专家指出，首相委任议员入阁前须获同意，法律没有机制可强迫任何人违愿宣誓就职。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_at_4.41.54_pm.png%3Fitok%3DcqbZrD0A&q=75"></div>
-
-学者表示婉拒入阁曾有先例，也并非是对国家元首不忠。（图：东方日报）
-
-马来西亚学者指出，巫统副主席莫哈末卡立诺丁缺席宣誓仪式不应被视为对国家元首不忠，而且， 并非史无前例。
-
-马国马来文媒体《每日新闻》报道，马国理科大学政治分析员西瓦穆鲁甘表示，类似事件早在第五任首相阿都拉执政时期便曾发生。
-
-2008年，两名国阵国会议员东姑阿兹兰及阿尼法阿曼，就曾拒绝接受副部长的委任。
-
-他指出，拒绝出任部长或副部长，并不代表对国家元首不忠。当事人可以直接向元首表达不愿接受委任的意愿，无须透过第三方。
-
-他也补充，基于礼仪及对王室制度的尊重，卡立诺丁可以向元首作出解释。他相信卡立诺丁已履行相关程序，只是没有透过媒体公开说明。
-
-针对阿末扎希辞去副首相职务后留下的空缺，他指出，联邦宪法并未规定内阁必须设有副首相。
-
-事实上，前首相慕尤丁及依斯迈沙比利执政期间，马国也曾没有副首相。不过，从政治角度来看，政府仍须设法处理有关空缺，以维持领导层稳定。
-
-另一方面，宪法专家旺阿末法兹指出，首相委任国会议员进入内阁前，必须先获得对方同意。
-
-他说，这涉及个人权利和自由的原则，因为内阁成员必须承担集体责任，不能反对内阁所作出的决定。
-
-他指出，强迫一名国会议员继续留在内阁，也形同限制其言论自由，以及行使联邦宪法所赋予国会议员的权利。
-
-他解释，即使国会议员是根据联邦宪法第 43 （ 2 ）（ b ）条文，在首相建议下获得委任，仍有权拒绝接受职位，或在上任后辞职。法律也没有机制可以强迫任何人在违背个人意愿的情况下宣誓就职。
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar
-
-
----
-### 安华斥责国阵违背承诺 未支持团结政府完成五年任期
-
-*2026-12-22 18:09｜8world*
-
-摘要：马来西亚首相安华斥责国阵违背2022年共同组建团结政府时、支持政府完成5年任期的承诺。
-
-安华称尽管国阵撤回支持，他仍获下议院218名议员中126人支持，足以维持执政。
-
-国阵主席阿末扎希21日宣布撤回支持，正副部长将辞职，并挑战安华解散国会还政于民。
+诉状称车辆摄像系统事前11.2秒已侦测到拖车会横穿行驶路线，却未刹车、转向或警告。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_180911.png%3Fitok%3Da-LTCDDb&q=75"></div><p align="center"><em>马国首相安华。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg%3Fitok%3DeaDahk0O&q=75"></div>
 
-马来西亚首相安华斥责国民阵线违背当初共同组建团结政府时、支持政府完成五年任期的承诺。
+2026年1月28日，一辆搭载FSD 14.2.2.3版辅助驾驶软件的特斯拉Model 3，在美国加利福尼亚州达纳角市的高速公路上行驶。（图：路透社）
 
-马国《东方日报》报道，安华下午举行特别记者会时，展示国阵同希盟在2022年11月22日达成的协议，并表示，协议的其中一项条款规定国会不得在任期届满前提前解散，而政府也将完成五年执政任期。
+美国电动车特斯拉（Tesla）被一名车祸死者的家属起诉，指公司的司机辅助软件没有在侦测到危险情况后及时发出警告或刹车。
 
-安华也强调，尽管国阵撤回对团结政府的支持，
+来自伊利诺州第二大城市皮奥瑞亚（Peoria）的44岁肾内科医生赛义德（Syed Imam）去年五月在67号国道驾驶特斯拉Model 3时，启动自动驾驶仪，不料，一辆拖车在靠近蒙茅斯（Monmouth）的路段，进入他行驶的车道。
 
-但他仍获得国会下议院218名议员当中126人的支持，足够维持执政优势。
+电动车的摄像系统在车祸发生的11.2秒前侦测到拖车，并预测拖车会横穿电动车的行驶路线，但它既没有刹车，也没有转向，也没有向司机发出警告。最终，电动车以高速驶向卡车，导致赛义德丧命。
 
-国阵兼巫统主席阿末扎希昨天（21日）宣布，国阵正式撤回对团结政府的支持，所有正副部长都一致同意辞去政府职务。
+过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
 
-阿末扎希昨晚（21日）主持巫统最高理事会会议后，更挑战安华，如果相信自身拥有百分之56的民意支持率，就应解散国会，还政于民。
-
-不过，阿末扎希也强调，国阵无意透过政治密谋推翻现有政府，也无意取代安华的首相职位。
-
-BN Withdraws Support For Unity Government
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
-
-消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
+標籤：特斯拉、tesla、United States、美国
 
 
 ---
@@ -1048,10 +1114,6 @@ BN Withdraws Support For Unity Government
 
 不过，韩国央行行长申铉松上星期表示，政府迁移央行总部的计划将削弱国际社会对中央银行体系的信心，并对韩国的国际信誉造成负面影响。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：Bank of Korea、South Korea、韩国、韩国央行
 
 
@@ -1070,7 +1132,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/cover_image.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcover_image.png%3Fitok%3D55nvGKzZ&q=75"></div>
 
 日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道。（图：X/@Edityla3）
 
@@ -1079,10 +1141,6 @@ BN Withdraws Support For Unity Government
 据日本广播协会（NHK）报道，这起事故发生在当地时间上午约8点40分，地点位于京成电铁（Keisei Electric Railway）押上线的押上站与京成曳舟站之间（Oshiage Station and Keisei Hikifune Station, Oshiage Line），涉及一列下行普通列车。 据大都会警察局（Metropolitan Police Department）表示，当局于上午约8点40分，接获目击者拨打110报警，指一列京成电铁押上线列车，在墨田区京岛一丁目（Kyōjima 1-chome, Sumida Ward)附近，发出异常声响后停下。 NHK直升机于上午9点10分过后拍摄的画面显示，一列红色列车停在铁轨上，其中一节车厢明显向侧边偏移，车轮已脱离轨道。
 
 \#列车乘客沿铁轨步行疏散 现场也可见消防人员赶抵了解情况，乘客则通过梯子离开车厢，并沿着铁轨步行疏散。 京成电铁证实，列车的第三节及第四节车厢脱轨，目前事故原因不明。 京成电铁也表示，接获四人受伤的消息，正在进一步核实。警方则正调查事故详情，包括是否有人受伤，并协助乘客疏散至安全地点。 报道说，受事故影响，京成电铁押上线全线暂停运行，目前尚未确定恢复通车时间。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：日本、Japan、脱轨
 
@@ -1104,7 +1162,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
 
 2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
 
@@ -1117,10 +1175,6 @@ BN Withdraws Support For Unity Government
 委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。
 
 委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：澳大利亚、Australia、澳洲证券和投资委员会、ASIC、网络威胁、cybersecurity
 
@@ -1152,10 +1206,6 @@ BN Withdraws Support For Unity Government
 
 艾森科特则盛赞特朗普是以色列“最好的朋友”，并感谢特朗普为以色列国家安全与繁荣作出的贡献。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
 
 
@@ -1186,10 +1236,6 @@ BN Withdraws Support For Unity Government
 
 如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：特朗普、Donald Trump、晶片、chips、United States、美国
 
 
@@ -1218,10 +1264,6 @@ BN Withdraws Support For Unity Government
 
 日本也承诺考虑采购核动力潜艇，预计将在2028年3月前作出决定。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：North Korea、Japan、朝鲜、日本、军事
 
 
@@ -1240,7 +1282,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t194347z_832586143_rc20dpa28yo7_rtrmadp_3_christmas-season-usa-travel.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t194347z_832586143_rc20dpa28yo7_rtrmadp_3_christmas-season-usa-travel.jpg%3Fitok%3D3oen09GG&q=75"></div>
 
 2026年12月22日，美国科罗拉多州博尔德市迎来降雪，一名男子在印有复古可口可乐广告的旧杂货店外铲雪。（图：路透社）
 
@@ -1254,153 +1296,7 @@ BN Withdraws Support For Unity Government
 
 目前，已有超过1000趟国内和国际航班延误或取消。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：美国、United States、冬季风暴、Severe weather
-
-
----
-### 特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-*2026-12-23 07:30｜8world*
-
-摘要：美国总统特朗普首次同以色列新任总理艾森科特面对面会谈，双方盟友关系进入新阶段。
-
-艾森科特此行重点之一是同特朗普建立互信，并让特朗普相信自己言出必行。
-
-艾森科特预计将敦促特朗普维持美国每年38亿美元对以军事援助至2028年。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3DB3uK2Vp4&q=75"></div>
-
-2026年12月22日，美国总统特朗普在佛罗里达州海湖庄园迎接以色列总理艾森科特。（图：路透社）
-
-美国总统特朗普首次同以色列新任总理艾森科特面对面会谈，为两国盟友关系开启新篇章。
-
-特朗普在佛罗里达州海湖庄园的入口迎接艾森科特，并告诉记者，在他看来，艾森科特似乎是个不错的人，据说也相当强硬。
-
-知情人士说，艾森科特此行的首要任务之一，是同特朗普建立互信，并让特朗普相信自己言出必行。
-
-预计，艾森科特将敦促特朗普维持美国每年向以色列提供的38亿美元军事援助，直到2028年。特朗普今年11月曾宣布，他和以色列前总理内坦亚胡已同意在今年结束这项援助。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
-
-
----
-### 英伟达成立临时运营团队 应对黄仁勋无法履职情况
-
-*2026-12-23 07:23｜8world*
-
-摘要：英伟达设立临时首席运营团队，准备在首席执行官黄仁勋突然无法领导时接手运营。
-
-黄仁勋已向管理层和董事会提交书面接班计划，并希望卸任前一年通知公司以物色接班人。
-
-英伟达也改革合规制度，包括聘请前美国情报官员及改以出租部分AI晶片；新合规主管汇报安排引发监管担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
-
-2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
-
-晶片巨头英伟达设立临时首席运营团队（interim chief operating team），以便在公司首席执行官黄仁勋突然无法继续领导公司时接手工作。
-
-黄仁勋在一档播客节目中表示，他和董事会成立的临时首席运营团队由公司首席财务官，以及负责晶片和系统销售及供应链的高层主管组成，确保公司即使在他缺席的情况下，也能如常交出季度业绩。
-
-黄仁勋也说，他最近已向管理团队和董事会提交一份书面接班计划，并会持续完善。
-
-他说，这项计划旨在让公司高层拥有充足的内部人才储备，同时保留考虑外部人选的空间。理想情况下，他希望能在卸任前一年通知公司，让董事会有足够时间物色接班人。
-
-黄仁勋也详细介绍了获董事会支持的合规制度改革，包括聘请具有美国情报机构工作经验的前官员担任内部人员，以及将部分人工智能晶片改为出租而非出售，以遏制晶片绕过出口管制流入受限制市场。
-
-不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
-
-
----
-### 泽连斯基同特朗普通话 美国承诺提供更多防空系统
-
-*2026-12-23 07:18｜8world*
-
-乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。他说，基辅非常期待能够再让另外700名士兵回家。俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
-
-摘要：乌克兰总统泽连斯基同美国总统特朗普通电话，美国承诺向乌克兰供应更多防空系统。
-
-泽连斯基说，美乌已就防空问题作出决定，拦截导弹供应取得新进展，预计很快抵达乌克兰。
-
-泽连斯基也希望不久后同俄罗斯再交换战俘，让另外700名乌军士兵回家。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F06%2F000_36lr2jv.jpg%3Fitok%3DbpPMsIY4&q=75"></div>
-
-乌克兰总统泽连斯基、美国候任总统特朗普。（图：法新社）
-
-乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。
-
-媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。
-
-另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。
-
-他说，基辅非常期待能够再让另外700名士兵回家。
-
-俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：乌克兰、Ukraine、United States、美国
-
-
----
-### 法国记者证发放机构遭网络攻击 3万5000名记者资料被盗
-
-*2026-12-23 07:14｜8world*
-
-摘要：法国官方记者证发放机构遭网络攻击，全国3万5000名注册记者个人资料被盗。
-
-外泄资料包括姓名、照片、出生资料、国籍、住址、电邮和电话；银行卡资料未被盗。
-
-巴黎检察署网络犯罪部门已调查；无国界记者谴责事件危及记者安全，并将采取法律行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-法国负责发放官方记者证的机构遭到网络攻击，全国3万5000名注册记者的个人资料被盗。
-
-有关机构发电邮通知受影响的记者说，被盗的个人资料包括姓名、照片、出生日期和地点、国籍、住家地址、电邮地址和电话号码等，但银行卡资料没有被盗。
-
-巴黎检察署向法新社证实，网络犯罪部门已着手调查事件。目前没有任何组织或个人声称干案。
-
-媒体监督组织“无国界记者”谴责这起网络攻击事件严重侵犯记者的隐私和危及他们的安全，并宣布将采取法律行动。组织也警告，资料外泄可能给受影响的新闻工作者带来严重后果，呼吁他们提高警惕。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：法国、France、记者、cyberattack、网络攻击
 
 
 ---
@@ -1418,7 +1314,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/istock-2153478836.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国展开专项行动，严厉打击人工智能（AI)滥用乱象，包括利用人工智能冒充真人、假扮贫困人士博取同情，以及编造悲惨经历短视频吸引流量等行为，至今已删除逾30万条短视频，并处罚超过6万4000个账号。
 
@@ -1431,10 +1327,6 @@ BN Withdraws Support For Unity Government
 中国网信办表示，已依法依规对涉事账号采取处罚措施，并将进一步加强对网络平台的监管，督促平台履行内容审核责任，提升短视频内容质量。
 
 当局也将加强研究及规范AI技术在短视频中的应用，以维护公众利益，并改善网络环境。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
@@ -1454,7 +1346,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
 
@@ -1465,10 +1357,6 @@ BN Withdraws Support For Unity Government
 此外，姚文表示，对中、马两国进一步深化经济合作的潜力充满信心，并指出，中国能够为马国产品提供庞大的市场。
 
 他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：榴梿、durian
 
@@ -1500,10 +1388,6 @@ BN Withdraws Support For Unity Government
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -1531,10 +1415,6 @@ BN Withdraws Support For Unity Government
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1579,10 +1459,6 @@ BN Withdraws Support For Unity Government
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
@@ -1632,10 +1508,6 @@ BN Withdraws Support For Unity Government
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -1659,10 +1531,6 @@ BN Withdraws Support For Unity Government
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -1698,10 +1566,6 @@ BN Withdraws Support For Unity Government
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：香港、Hong Kong、股票交易
 
 
@@ -1727,10 +1591,6 @@ BN Withdraws Support For Unity Government
 也有人不畏寒风，在红磡大环山公园附近海域晨泳。尽管气温在天亮后略微回升，但仍可见外出民众穿上羽绒服，戴上手套和毛线帽御寒。一些市民表示打算通过热食来取暖。
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：气温、香港天文台、寒冷天气
 
@@ -1768,10 +1628,6 @@ BN Withdraws Support For Unity Government
 
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
 
@@ -1797,9 +1653,5 @@ BN Withdraws Support For Unity Government
 道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
 
 交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797997512-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉冒充政府官员诈骗 被告面对媒体低头不语</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国

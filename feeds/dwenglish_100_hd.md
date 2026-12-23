@@ -1,3 +1,13 @@
+### Hollywood monument Clint Eastwood has died
+
+*2026-12-23 07:57*
+
+A spaghetti western star whose "Dirty Harry" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.
+
+標籤：World
+
+
+---
 ### Kenya: Ebola outbreak over, says Health Ministry
 
 *2026-12-23 06:32*
@@ -42,7 +52,7 @@ The IMF approved another $1.6 billion for Kyiv but warned that public debt could
 
 *2026-12-23 04:01*
 
-From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. The actor and filmmaker has died at 96.
+From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.
 
 標籤：News
 
@@ -185,16 +195,6 @@ Pyongyang is dramatically ramping up its campaign to steal crypto, using state-s
 Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?
 
 標籤：World
-
-
----
-### Germany: Two arrested over plot to attack weapons factory
-
-*2026-12-22 10:55*
-
-Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.
-
-標籤：News
 
 
 ---

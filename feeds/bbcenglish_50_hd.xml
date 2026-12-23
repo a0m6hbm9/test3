@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T06:49:31+00:00</updated>
+  <updated>2026-12-23T07:21:26+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,13 +22,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqgkk722013zo</id>
-    <title>Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire</title>
-    <updated>2026-12-23T03:54:52+00:00</updated>
+    <title>Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire</title>
+    <updated>2026-12-23T07:21:26+00:00</updated>
     <content type="html"><![CDATA[<p>In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqgkk722013zo"/>
     <summary>In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.</summary>
-    <published>2026-12-23T03:54:52+00:00</published>
+    <published>2026-12-23T07:21:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
@@ -81,14 +81,14 @@
     <published>2026-12-23T06:15:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn00er4ddzzo</id>
-    <title>Teenager found with fatal stab wounds after crash</title>
-    <updated>2026-12-22T17:14:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Police were called to reports of a crash and found a 17-year-old with stab wounds.
+    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
+    <title>UK renews calls for release of Jimmy Lai following reports of hospitalisation</title>
+    <updated>2026-12-23T02:01:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn00er4ddzzo"/>
-    <summary>Police were called to reports of a crash and found a 17-year-old with stab wounds.</summary>
-    <published>2026-12-22T17:14:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
+    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.</summary>
+    <published>2026-12-23T02:01:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
@@ -101,14 +101,14 @@
     <published>2026-12-22T20:04:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
-    <title>UK renews calls for release of Jimmy Lai following reports of hospitalisation</title>
-    <updated>2026-12-23T02:01:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
+    <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
+    <title>Girl, 12, finds 700,000-year-old mammoth tooth</title>
+    <updated>2026-12-23T05:57:57+00:00</updated>
+    <content type="html"><![CDATA[<p>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
-    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.</summary>
-    <published>2026-12-23T02:01:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9m228z88rgdo"/>
+    <summary>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.</summary>
+    <published>2026-12-23T05:57:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo</id>
@@ -241,14 +241,14 @@
     <published>2026-12-22T22:37:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
-    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
-    <updated>2026-12-22T20:27:10+00:00</updated>
-    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
+    <id>https://www.bbc.co.uk/news/articles/cmn00er4ddzzo</id>
+    <title>Teenager found with fatal stab wounds after crash</title>
+    <updated>2026-12-22T17:14:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Police were called to reports of a crash and found a 17-year-old with stab wounds.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
-    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
-    <published>2026-12-22T20:27:10+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmn00er4ddzzo"/>
+    <summary>Police were called to reports of a crash and found a 17-year-old with stab wounds.</summary>
+    <published>2026-12-22T17:14:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cx622r8r0mqqo</id>
@@ -321,6 +321,16 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o</id>
+    <title>'What happened to us can happen today' - Man Utd's relegation warning</title>
+    <updated>2026-12-23T06:57:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o"/>
+    <summary>Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.</summary>
+    <published>2026-12-23T06:57:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
     <title>Anderson celebrates birthday with win over Smith</title>
     <updated>2026-12-22T22:59:36+00:00</updated>
@@ -329,16 +339,6 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
     <summary>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.</summary>
     <published>2026-12-22T22:59:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o</id>
-    <title>Man Utd consider move for England striker Toney</title>
-    <updated>2026-12-22T19:46:42+00:00</updated>
-    <content type="html"><![CDATA[<p>England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o"/>
-    <summary>England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.</summary>
-    <published>2026-12-22T19:46:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno</id>
@@ -351,14 +351,14 @@
     <published>2026-12-22T18:46:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo</id>
-    <title>It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?</title>
-    <updated>2026-12-22T15:33:06+00:00</updated>
-    <content type="html"><![CDATA[<p>The 2022 World Cup was different to those that went before - but what can we expect in 2034?
+    <id>https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo</id>
+    <title>Ipswich close to appointing England assistant Barry</title>
+    <updated>2026-12-22T20:19:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo"/>
-    <summary>The 2022 World Cup was different to those that went before - but what can we expect in 2034?</summary>
-    <published>2026-12-22T15:33:06+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo"/>
+    <summary>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.</summary>
+    <published>2026-12-22T20:19:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno</id>
@@ -369,16 +369,6 @@
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno"/>
     <summary>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials</summary>
     <published>2026-12-22T17:44:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo</id>
-    <title>Ipswich close to appointing England assistant Barry</title>
-    <updated>2026-12-22T20:19:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo"/>
-    <summary>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.</summary>
-    <published>2026-12-22T20:19:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>

@@ -1,3 +1,211 @@
+### 玻利维亚暴雨成灾 至少六人死亡 35名矿工受困
+
+*2026-12-23 15:48｜8world*
+
+摘要：厄尔尼诺引发玻利维亚暴雨成灾，造成至少6人死亡、60多人失踪。
+
+拉巴斯以北马皮里镇一座金矿被河水灌入，35名矿工受困地下。
+
+矿工已爬到通风井高处待援；救援人员需专门机械设备展开营救。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_154740.png%3Fitok%3DRvoZK0xU&q=75"></div>
+
+玻利维亚马皮里镇暴雨成灾，35名矿工受困。（图：美联社）
+
+受厄尔尼诺现象影响，导致玻利维亚暴雨成灾，造成至少六人死亡，60多人失踪，另外35名矿工受困。
+
+《法新社》报道，受困矿工所在的金矿位于距离玻利维亚行政首都拉巴斯以北约320公里的马皮里镇。
+
+当地民防部门表示，救援人员正争分夺秒，设法营救受困矿工。
+
+军方表示，事发时，矿工正在一座只有一个出入口的地下矿井作业，附近河流的河水涌入矿井，导致矿工受困。
+
+矿工已沿着通风井爬到矿井内的最高处，等待水位下降。救援人员需要专门的机械设备才能展开营救行动。
+
+当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
+
+標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
+
+
+---
+### 老板用AI写电邮派工作 员工抱怨：感觉被AI骚扰
+
+*2026-12-23 15:39｜8world*
+
+摘要：越来越多管理人员用AI写报告、发信息、追踪进度，但员工反映因此收到更多冗长指示、工作量增加。
+
+法国调查显示，55%管理人员每周至少使用一次AI工具处理报告、数据分析和同事沟通。
+
+专家提醒，AI可协助生产和组织工作，但团队沟通不应只为省时间而交给AI，管理仍须以人为本。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DeOPgcEOp&q=75"></div><p align="center"><em>示意图。（图：Pexels）</em></p>
+
+从撰写电邮、制作报告，到利用人工智能（AI）代理追踪工作进度，越来越多管理人员将AI融入日常管理。不过，老板利用AI节省时间的同时，却可能给员工带来更多工作和冗长的信息，甚至有员工直言，感觉自己正被老板的AI“骚扰”。
+
+法新社报道，法国一项调查显示，55%的管理人员每星期至少使用一次人工智能工具，处理撰写报告、分析数据和向同事发送信息等工作。
+
+一名曾在瑞士一家媒体担任社交媒体经理的女子表示，过去发现自己经常重复向员工传达相同信息，却没有达到效果，于是开始尝试利用生成式AI给予团队反馈，结果令她相当满意。
+
+此外，大型科技企业高层也开始利用AI协助管理。Google首席执行官皮查伊（Sundar Pichai）利用AI代理追踪工作进度；Meta首席执行官扎克伯格据报尝试打造AI分身与员工互动；瑞典金融科技公司Klarna首席执行官西米亚特科夫斯基（Sebastian Siemiatkowski）则曾以AI虚拟分身发布季度业绩。
+
+不过，并非所有员工都欢迎老板利用AI管理团队。
+
+一名时尚初创公司的客户经理说，老板几乎所有工作成果都经过AI处理，就连发给员工的信息也不例外。同事之间甚至开玩笑称：“我们的老板就是ChatGPT。”
+
+她称老板利用AI生成过于复杂的Excel文件和晦涩难懂的简报，导致员工还得花时间修改和精简。
+
+另一名在阿姆斯特丹科技初创公司工作的员工也表示，自从老板大量使用AI代理后，她不断收到由AI草拟的工作指示，工作量随之增加，让她感觉自己像是被“骚扰”。
+
+法国国家数字科学与技术研究所（INRIA）社会学家弗格森（Yann Ferguson）指出，AI正改变管理人员的工作方式，尤其是负责管理大型团队的中层主管。
+
+不过，AI生成的电邮可能过于冗长、缺乏人情味，甚至未能准确反映实际情况。他认为，人与人之间的沟通是管理工作的重要部分，不应单纯为了节省时间而交给AI。
+
+法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
+
+標籤：职场、老板、boss、人工智能、Artificial Intelligence
+
+
+---
+### 秘鲁山区发生泥石流 至少31人死亡
+
+*2026-12-23 15:31｜8world*
+
+摘要：秘鲁南部普诺地区21日晚发生泥石流，至少31人死亡、逾100人受伤。
+
+受灾车辆包括两辆载有数十名乘客的巴士，部分乘客逃生，另一些人被河水冲走。
+
+秘鲁5天内发生第二起泥石流；气象部门预警中南部高原强降雨将持续至23日。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fafp_e39c7t4.jpg%3Fitok%3Dsgdn8DPJ&q=15"></div>
+
+一辆巴士被泥石流冲走。（图：秘鲁内政部/ 法新社）
+
+受强降雨影响，秘鲁山区发生泥石流，造成至少31人死亡，超过100人受伤。这是秘鲁五天内发生的第二起泥石流。
+
+《法新社》报道，泥石流发生在星期一（21日）)晚上，地点是南部的普诺地区的一个小镇。
+
+当地镇长表示，搜救人员已经找到31具遗体，包括六名儿童和25名成年人。
+
+秘鲁国家民防机构指出，被泥石流波及的车辆包括两辆载有数十名乘客的巴士。部分乘客砸破车窗逃生，另一些人则被湍急的河水冲走。
+
+当地媒体报道，连接秘鲁和巴西的公路有超过200米的路段坍塌。
+
+秘鲁中部城市万卡韦利卡上个星期也发生山体滑坡，数十栋房屋被掩埋，造成25人死亡。
+
+秘鲁部分地区目前正值雨季，北部沿海等地区则受到厄尔尼诺现象冲击，发生致命洪灾。
+
+秘鲁气象部门已发布预警，预计中部和南部高原地区将持续出现中到大雨，直到星期三（23日）。
+
+標籤：秘鲁、Peru、泥石流、avalanche
+
+
+---
+### 巫统霹雳州联委会传寻求解散州议会 州政局走向引关注
+
+*2026-12-23 15:19｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_3.png%3Fitok%3DCPLvXhAM&q=75"></div>
+
+马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。（图：星洲网）
+
+马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。有关传言引发当地团结政府可能出现变化的关注。
+
+马国《星洲日报》报道，据消息透露，霹雳州务大臣兼巫统霹雳州联委会主席沙拉尼·穆罕默德（Saarani Mohamad）昨晚召开会议，一致决定遵从巫统最高理事会的指示，寻求解散州议会。
+
+消息指出，巫统主席阿末扎希（Ahmad Zahid Hamidi）召开的最高理事会会议，决定维持退出联邦团结政府，以及要求国阵（Barisan Nasional）正副部长集体辞职的立场，同时推动霹雳州选举。
+
+据悉，沙拉尼已要求觐见霹雳州苏丹纳兹林沙。
+
+此前，政坛不断传出霹雳州议会可能解散、提前举行州选举的消息。不过，沙拉尼此前表示，霹雳州不会单独提前举行州选举，而是会等到联邦政府宣布解散国会后，才在隔天解散州议会，以确保全国大选与州选举同步举行。
+
+与此同时，伊斯兰党霹雳州主席拿督依德里斯阿末（Idris Ahmad）已率团拜访沙拉尼，引发外界揣测国阵与国盟（Perikatan Nasional）是否可能展开合作。
+
+另一方面，沙拉尼昨天（22日）傍晚在Facebook发文表示，他主持了霹雳州房地产局会议，来自公正党、负责霹雳州房屋及地方政府事务的行政议员拿督黄诗情也有出席。
+
+有关会议显示，霹雳州政府的日常行政工作仍在进行。
+
+目前，霹雳州议会是否会正式解散，仍有待进一步消息。
+
+標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
+
+
+---
+### 菲律宾国会通过提名 索托将接替莎拉出任副总统
+
+*2026-12-23 14:28｜8world*
+
+摘要：菲律宾国会通过总统小马可斯提名，支持资深参议员维森特·索托出任副总统。
+
+索托将接替遭弹劾罢免的莎拉·杜特尔特，完成剩余任期至2028年6月。
+
+莎拉因涉嫌拥有来源不明财富被裁定罪成，遭罢免并被终身禁止担任公职。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t062553z_2_lynxmpembm0du_rtroptp_4_philippines-politics.jpg%3Fitok%3DEKDahuDI&q=75"></div>
+
+2026年12月21日，菲律宾总统小马可斯提名参议员维森特·索托填补前副总统莎拉·杜特尔特遭弹劾后留下的副总统空缺。（图：路透社）
+
+菲律宾国会表决通过总统小马可斯的提名，支持资深参议员维森特·索托（Vicente Sotto）出任副总统，接替遭弹劾罢免的莎拉·杜特尔特。
+
+《路透社》报道，索托将完成莎拉剩余的任期，直到2028年6月。
+
+78岁的索托曾是喜剧演员和电视节目主持人。他在1988年踏入政坛，曾在2022年竞选副总统，但败给莎拉。
+
+后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。
+
+，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
+
+標籤：菲律宾、Philippines、Vicente Sotto
+
+
+---
+### 印尼快艇失控撞向香蕉船 年轻妈妈遭撞落海死亡
+
+*2026-12-23 14:50｜8world*
+
+摘要：印尼明古鲁市MDLand海滨度假村星期一（21日）发生香蕉船意外，一名20岁女游客死亡。
+
+拖曳香蕉船的快艇疑似失控回冲，撞倒多名游客；死者丈夫腿部骨折，另一人受伤。
+
+警方初步调查指疑有技术故障，包括牵引绳断裂；两名香蕉船业者被捕助查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_144346.png%3Fitok%3DD9rx8SGn&q=75"></div>
+
+快艇突然回头冲向香蕉船，酿一死二伤。（图：网络）
+
+印度尼西亚明古鲁省（Bengkulu）一个旅游海岛发生夺命意外，一艘拖曳香蕉船的快艇疑似出现技术故障，快艇突然失控转回头冲向身后的香蕉船，撞倒多名游客，导致一名20岁的年轻妈妈死亡，她的丈夫和另一人受伤。
+
+安塔拉通讯社（Antara）报道，这起意外是星期一（21日）在明古鲁省首府明古鲁市一家名为MDLand海滨综合度假村发生。
+
+视频画面显示，载着大约十人的香蕉船突然停在海面上，下一秒，负责拖曳香蕉船的快艇突然转回头，冲向香蕉船，直接撞倒香蕉船后方的四名游客。快艇的驾驶员发现后立刻跳下水救人。
+
+报道指出，来自南苏门答腊省卢布克林高市，现年20岁的茱莉亚（Julia）事后被送院治疗，但最终抢救无效身亡。她的丈夫也在事故中受伤，腿部骨折。
+
+当地警方透露，初步调查结果显示涉事的香蕉船疑似发生技术故障，包括快艇尾部牵引香蕉船的连接绳断裂。警方也逮捕两名香蕉船业者助查。
+
+標籤：banana boat、香蕉船、撞击、死亡、印尼
+
+
+---
 ### 湖南独居翁离世尸水渗漏 楼下住户要求赔偿一套房
 
 *2026-12-23 14:47｜8world*
@@ -12,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
 中国湖南省一名70多岁独居老人，不幸在家中去世，遗体多日未处理产生的尸水渗漏至楼下住户家中，导致该住户家人受惊吓，家具也受损。
 
@@ -56,13 +264,13 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes.png%3Fitok%3D91QYn4dj&q=75"></div>
 
 移民与关卡局人员在引擎盖下和车内外多个经改装的暗格中发现大量漏税烟。（图：Facebook/ICA)
 
 移民与关卡局人员在兀兰关卡短短两个小时内，连破四起利用汽车走私漏税香烟的案件，共起获640多条及2900多包漏税香烟，四名马来西亚籍男女被捕。 移民与关卡局今天（23日）在Facebook发文说，四辆马来西亚注册汽车是在这个月14日早上5点到7点多之间，在兀兰关卡遭到截查。 当天清晨5点左右，关卡人员对一辆汽车展开进一步检查时，发现引擎盖下藏着40多条和600多包漏税烟。一名30岁的马来西亚籍男子被捕。 差不多同个时候，关卡人员又在另一辆车的引擎盖下，发现了100多条及400多包漏税香烟。一名21岁的马来西亚籍女子因此被捕。 约20分钟后，关卡人员对另一辆汽车进行深入检查时，发现车内多个经过改装的暗格藏有300多条及1000多包漏税烟，并逮捕一名34岁的马来西亚籍男子。 到了早上7点15分左右，关卡人员在收到综合目标中心（Integrated Targeting Centre）的情报后，再截查一辆汽车，结果又在车内多个经过改装的暗格中发现了200多条及900多包漏税香烟，逮捕一名46岁的马来西亚籍男子。 四名涉案男女及相关证物已移交新加坡关税局，以作进一步调查。 移民与关卡局强调，维护我国边境安全是当局的首要任务，当局将继续进行安全检查，侦查和遏制走私活动。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes_2.png%3Fitok%3DEjVrie2K&q=75"></div>
 
 標籤：移民与关卡局、ica、漏税烟、走私 smuggle
 
@@ -82,7 +290,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/93ee2d3f173f8cc9e702a4cd22eaccd1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F93ee2d3f173f8cc9e702a4cd22eaccd1.jpg%3Fitok%3DjTo1ZFNS&q=75"></div>
 
 香港壹传媒创始人黎智英。（图：香港商业电台）
 
@@ -114,7 +322,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-2208277878.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-2208277878.jpg%3Fitok%3DMHDLIiBa&q=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
 
 中国吉林长春一名男子，花275元人民币（约53新币）订购99朵玫瑰花求婚，事后却嫌价格太贵，要求退货并全额退款。
 
@@ -150,41 +358,11 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/07/21/computer_crime.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F07%2F21%2Fcomputer_crime.jpg%3Fitok%3D15rWDBu6&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 数码发展及新闻部长杨莉明表示，随着全球的网络安全威胁不断增加，政府将制定更多实用指南，协助企业、个人和家庭应对不同类型的数码服务中断。 杨莉明在社交媒体平台Facebook发文说，我国已调高全国网络威胁的警戒级别。不过，这并不意味着我们的基本服务即将中断，但也不能排除这种情况发生的可能性。 杨莉明指出，随着人们越来越依赖数码服务，无论服务中断是由网络攻击、技术故障还是紧急修补安全漏洞所引起，公众都应该做好应对准备。 杨莉明表示，人们可以从两方面做准备，第一是保护自己免受诈骗。诈骗分子可能利用外泄的个人资料来行骗，他们也可能诱骗人们点击有害链接或下载有害软件，因此保持高度警惕至关重要。 第二是将应对数码服务中断变成一种生活习惯。她举例说，如果手机网络服务中断，公众可以改用无线网络；如果家中的宽带网络服务中断，则可通过手机热点上网。这些都是个人和家庭能采取的措施，以减少数码服务中断对日常生活的影响。 政府接下来也将提供更多这类资讯协助公众。
 
 標籤：数码发展及新闻部长杨莉明、网络安全
-
-
----
-### 本地网络安全事故激增 个资保护委员会将加强执法
-
-*2026-12-23 12:28｜8world*
-
-摘要：本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会将加大执法力度，尤其是针对忽视已知风险和现有指导建议的机构。
-
-无法充分保护个人资料的机构应将相关数据库下线，或减少所持有的个人资料。机构也不能因外包服务而免除保护个人资料的责任。
-
-金融管理局昨天（22日）要求金融机构加强佳节期间的网络安全监测和应对能力，加快修补关键安全漏洞，并做好应对事故的准备。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/08/istock-1090870004.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-近期本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会（Personal Data Protection Commission，简称PDPC）将加大执法力度，对未能妥善保护个人资料的机构采取行动。如果机构无法充分保护所持有的个人资料，就应该将存有个人资料的数据库下线，或减少所持有的个人资料。 委员会今天（23日）发表文告说，当局正同新加坡网络安全局和其他政府机构密切合作，提升各机构的基本网络安全防护水平。委员会指出，公众的信任是我国推动数码发展的重要基石，各机构有责任妥善保护公众提供给机构的个人资料。 根据《个人资料保护法令》，机构只能基于适当目的收集个人资料，并采取合理的安全防护措施，包括及时修补系统漏洞和通过多重身份验证机制加强账户安全。机构也不得继续保留不再需要的个人资料。如果发生可能对个人造成重大损害的资料外泄事故，机构必须通知受影响人士。 此外，机构在聘用第三方服务供应商时，也必须进行尽职调查，了解供应商是否也委托其他供应商提供服务，并采取措施确保资料传输过程的安全。 委员会指出，当局严肃看待机构违反《个人资料保护法令》的行为。当局一直通过发布指导建议、同机构沟通和提供相关资源，协助机构加强个人资料保护措施。 委员会专员黄慧雯也在职场社交平台LinkedIn发文说，对于没有采取合理安全防护措施的机构，尤其是那些忽视已知风险和现有指导建议的机构，当局准备采取更严厉的执法行动。
-
-黄慧雯指出，全球正面对一波网络攻击浪潮，新加坡也不例外。本地各行各业，无论规模大小的机构，都不断受到网络攻击。 她指出，各机构不能忽视基本的网络安全防护措施。保护个人资料不仅是为了遵守监管规定，也是企业对客户应尽的责任，更是维系客户信任的基础。 她也提醒机构，必须了解哪些服务供应商可以访问他们的系统和资料，以及供应商如何保护这些系统和资料。将服务外包并不意味着可以免除保护个人资料的责任。
-
-黄慧雯呼吁机构立即检讨并加强以下五个领域的防护措施： 1. 网络和设备安全：限制不必要的网络访问，防止存有个人资料的数据库被直接通过互联网访问，同时防范网络钓鱼和恶意软件。 2. 系统维护：掌握数码资产的情况，及时修补关键安全漏洞，并移除或更换存有个人资料但已不再使用的系统。 3. 访问权限管理：要求管理员账户和数据库的登录必须采用多重身份验证机制，使用高强度密码，限制访问权限，并撤销不必要的访问权限。 4. 减少持有的个人资料：只收集或保留必要的资料，销毁不再需要的记录，对个人资料进行加密，并限制大批量复制或导出资料。 5. 侦测和应对资料外泄事故：监测可疑活动，定期展开安全评估，并制定事故应对和系统恢复计划。
-
-当局表示，保护个人资料是各方的共同责任。公众应该了解自己向机构提供了哪些个人资料，以及这些资料将作何用途，并只在适当情况下提供必要的个人资料。 如果接到个人资料外泄的通知，公众就应该采取防范措施，例如更改受影响账户中可能已泄露的密码。 公众也应对来历不明的电话和简讯保持警惕，避免同疑似诈骗分子接触。如果怀疑遇到诈骗，可拨打1799反诈骗热线查询，并向警方报案。
-
-另一方面，新加坡金融管理局昨天（22日）也向金融机构发出最新指导建议，要求金融机构总裁确保佳节期间有足够的网络安全监测和应对能力，加快修补关键安全漏洞，并做好启动事故应对和业务持续运作计划的准备。 金管局也要求金融机构确保关键的第三方服务供应商同样保持警惕，并做好应对网络安全事故的准备。
-
-標籤：网络安全事故、个人资料外泄、个人资料保护委员会
 
 
 ---
@@ -202,7 +380,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/02/17/istock-2035601113.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3Dz5QTwoUj&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 我国网络安全威胁日益严峻，网络安全局已提高全国网络威胁警戒级别（National Cyber Threat Alert Level，简称NCTAL），并敦促所有机构立即采取行动，加强网络防御和应对能力。 我国网络安全专员兼网络安全局局长方素仪今天（23日）向本地各机构领导人发出公开信指出，过去几个月，本地网络安全事故激增，不少涉及个人资料外泄，受影响的机构遍布各行各业，规模大小不一。 海外营运技术系统遭到网络攻击的事件，包括欧洲冷藏系统遇袭事件，也显示网络攻击可能干扰实际业务运作，我国也面对类似的攻击企图。 方素仪指出，人工智能技术的发展，让攻击者能更快发现和利用安全漏洞，以更低的成本和技术门槛发动更大规模的攻击，就连较小型的机构也成为攻击的目标。 不过，近期许多网络安全事故源于原本可以防范的基本安全漏洞，例如软件未及时修补，以及访问权限管理不严。现有的网络安全措施依然有效，但机构必须更迅速、严格和持续地落实这些措施。 方素仪强调，机构不能再把网络安全仅仅视为合规要求，或单靠定期安全评估，而是必须将网络安全融入日常业务运作。
 
@@ -211,6 +389,78 @@
 2. 及早发现漏洞 定期主动检查系统，尤其是连接互联网的系统，并进行更严格的安全测试。 3. 迅速修补漏洞 优先处理风险较高的漏洞。如果无法立即修补，就应采取临时防护措施，并更换无法获得充分安全保障的老旧系统。 4. 做好应对准备 妥善管理敏感资料，不再保留不必要的资料，监测可疑活动、安全备份重要资料，并定期测试事故应对和恢复计划。 网络安全局正同业界及关键信息基础设施业主密切合作，加快部署先进的网络安全技术，主动识别安全漏洞和侦测网络威胁。当局也将为中小企业推出更多援助措施。 遭遇网络攻击的机构可拨打网络安全事故求助热线6890-9555，或通过我国电脑紧急反应组（SingCERT）向网络安全局通报事故。 方素仪敦促所有董事会和总裁立即检讨机构的网络防御措施，指示管理层弥补不足，并确保有足够的资源落实相关措施。
 
 標籤：网络威胁、新加坡网络安全局、网络安全警戒
+
+
+---
+### 新疆出现中东呼吸综合征病例 传染病管理局：加强边境防疫
+
+*2026-12-23 15:48｜8world*
+
+摘要：新疆乌鲁木齐出现MERS死亡病例后，新加坡传染病管理局将加强防疫，把健康申报范围扩大至来自新疆的旅客。
+
+新加坡至今未接获MERS病例通报；因与新疆无直飞航班、往来旅客不多，输入风险目前评估偏低。
+
+来自受影响地区且申报症状的入境旅客将被转介医疗评估；当局也提醒医生和医院提高警惕。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+中国新疆乌鲁木齐出现中东呼吸综合征（MERS）死亡病例，我国传染病管理局强调本地至今未接获相关病例通报，但当局将加强防疫措施，将入境旅客健康申报范围扩大至来自新疆的旅客。
+
+传染病管理局今天（23日）在答复《8视界新闻网》询问时表示，我国至今未接获任何中东呼吸综合征病例通报。
+
+当局也说，由于新加坡和新疆之间没有直飞航班，往来旅客人数也不多，当局评估病毒输入我国的风险目前偏低。
+
+不过，作为预防措施，当局将加强边境卫生防疫措施，扩大电子健康申报卡及海事健康申报的适用范围。来自受影响地区并申报出现相关症状的入境旅客，将在入境关卡获转介接受医疗评估。
+
+当局也将发出通告，提醒医生和医院提高警惕，并在所有海陆空出入境关卡张贴健康公告。
+
+当局也将发出通告，提醒医生和医院提高警惕，并在所有海陆空关卡张贴健康公告。
+
+中东呼吸综合征病毒主要通过接触受感染的骆驼或受病毒污染的动物制品传播，人传人的情况较为罕见。
+
+当局提醒前往受影响地区的旅客避免接触骆驼等动物，也不要处理或食用生的或未煮熟的动物制品。
+
+如果在旅途中或回国后出现发烧、咳嗽或呼吸急促等症状，应戴上外科口罩、尽快求医，并向医生说明近期的旅游史，以及是否曾接触骆驼或相关制品，或身体不适的人。
+
+当局将继续密切关注事态发展，并视情况调整公共卫生措施。
+
+《8视界新闻网》早前报道，这是中国时隔11年再次出现中东呼吸综合征病例，已有三人确诊，一人死亡。
+
+標籤：中东呼吸综合征、MERS、新疆、Xinjiang、传染病管理局、CDA、Communicable Disease Agency
+
+
+---
+### 本地网络安全事故激增 个资保护委员会将加强执法
+
+*2026-12-23 12:28｜8world*
+
+摘要：本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会将加大执法力度，尤其是针对忽视已知风险和现有指导建议的机构。
+
+无法充分保护个人资料的机构应将相关数据库下线，或减少所持有的个人资料。机构也不能因外包服务而免除保护个人资料的责任。
+
+金融管理局昨天（22日）要求金融机构加强佳节期间的网络安全监测和应对能力，加快修补关键安全漏洞，并做好应对事故的准备。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F08%2Fistock-1090870004.jpg%3Fitok%3D1AQMn-EK&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+近期本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会（Personal Data Protection Commission，简称PDPC）将加大执法力度，对未能妥善保护个人资料的机构采取行动。如果机构无法充分保护所持有的个人资料，就应该将存有个人资料的数据库下线，或减少所持有的个人资料。 委员会今天（23日）发表文告说，当局正同新加坡网络安全局和其他政府机构密切合作，提升各机构的基本网络安全防护水平。委员会指出，公众的信任是我国推动数码发展的重要基石，各机构有责任妥善保护公众提供给机构的个人资料。 根据《个人资料保护法令》，机构只能基于适当目的收集个人资料，并采取合理的安全防护措施，包括及时修补系统漏洞和通过多重身份验证机制加强账户安全。机构也不得继续保留不再需要的个人资料。如果发生可能对个人造成重大损害的资料外泄事故，机构必须通知受影响人士。 此外，机构在聘用第三方服务供应商时，也必须进行尽职调查，了解供应商是否也委托其他供应商提供服务，并采取措施确保资料传输过程的安全。 委员会指出，当局严肃看待机构违反《个人资料保护法令》的行为。当局一直通过发布指导建议、同机构沟通和提供相关资源，协助机构加强个人资料保护措施。 委员会专员黄慧雯也在职场社交平台LinkedIn发文说，对于没有采取合理安全防护措施的机构，尤其是那些忽视已知风险和现有指导建议的机构，当局准备采取更严厉的执法行动。
+
+黄慧雯指出，全球正面对一波网络攻击浪潮，新加坡也不例外。本地各行各业，无论规模大小的机构，都不断受到网络攻击。 她指出，各机构不能忽视基本的网络安全防护措施。保护个人资料不仅是为了遵守监管规定，也是企业对客户应尽的责任，更是维系客户信任的基础。 她也提醒机构，必须了解哪些服务供应商可以访问他们的系统和资料，以及供应商如何保护这些系统和资料。将服务外包并不意味着可以免除保护个人资料的责任。
+
+黄慧雯呼吁机构立即检讨并加强以下五个领域的防护措施： 1. 网络和设备安全：限制不必要的网络访问，防止存有个人资料的数据库被直接通过互联网访问，同时防范网络钓鱼和恶意软件。 2. 系统维护：掌握数码资产的情况，及时修补关键安全漏洞，并移除或更换存有个人资料但已不再使用的系统。 3. 访问权限管理：要求管理员账户和数据库的登录必须采用多重身份验证机制，使用高强度密码，限制访问权限，并撤销不必要的访问权限。 4. 减少持有的个人资料：只收集或保留必要的资料，销毁不再需要的记录，对个人资料进行加密，并限制大批量复制或导出资料。 5. 侦测和应对资料外泄事故：监测可疑活动，定期展开安全评估，并制定事故应对和系统恢复计划。
+
+当局表示，保护个人资料是各方的共同责任。公众应该了解自己向机构提供了哪些个人资料，以及这些资料将作何用途，并只在适当情况下提供必要的个人资料。 如果接到个人资料外泄的通知，公众就应该采取防范措施，例如更改受影响账户中可能已泄露的密码。 公众也应对来历不明的电话和简讯保持警惕，避免同疑似诈骗分子接触。如果怀疑遇到诈骗，可拨打1799反诈骗热线查询，并向警方报案。
+
+另一方面，新加坡金融管理局昨天（22日）也向金融机构发出最新指导建议，要求金融机构总裁确保佳节期间有足够的网络安全监测和应对能力，加快修补关键安全漏洞，并做好启动事故应对和业务持续运作计划的准备。 金管局也要求金融机构确保关键的第三方服务供应商同样保持警惕，并做好应对网络安全事故的准备。
+
+標籤：网络安全事故、个人资料外泄、个人资料保护委员会
 
 
 ---
@@ -228,7 +478,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fistock-2244001331.jpg%3Fitok%3Dy8FSHwXK&q=75"></div>
 
 我国11月整体通胀率升至2.3%。（图：iStock）
 
@@ -256,7 +506,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/01/24/istock-1483323773.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F01%2F24%2Fistock-1483323773.jpg%3Fitok%3DmRa--UYz&q=75"></div>
 
 一些慈善机构表示筹款活动因生活成本上涨等因素面临更大挑战。（图：iStock）
 
@@ -282,7 +532,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_house_of_tan_yeok_nee_and_temasek_shophouse.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_house_of_tan_yeok_nee_and_temasek_shophouse.jpg%3Fitok%3DJWywzHjN&q=75"></div>
 
 坐落在槟榔路的资政第（图左）和位于乌节路的淡马锡店屋（图右）。（图：House of Tan Yeok Nee、CNA/Lan Yu）
 
@@ -303,68 +553,6 @@
 亚太地区文化遗产保护奖自2000年设立以来，旨在表彰个人、社区和机构在修复、保护及活化文化遗产方面所作出的贡献，并鼓励私人领域与公共部门携手保护文化遗产。
 
 標籤：新加坡、Singapore、联合国教科文组织、UNESCO、亚太地区文化遗产保护奖、资政第、House of Tan Yeok Nee、淡马锡店屋、Temasek Shophouse
-
-
----
-### 马国贩毒集团涉嫌借政党活动掩饰犯罪 警方发出警告
-
-*2026-12-23 12:49｜8world*
-
-摘要：马来西亚警方指贩毒集团涉嫌借政党、非政府组织、商业和社区活动扩大势力、掩饰犯罪。
-
-部分集团通过提供就业争取基层支持，沙巴集团甚至试图把嫌犯包装成政治人物。
-
-警方称沙巴是区域毒品转运站，自2023年起持续执法，并警告若不打击，集团可能壮大。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_1.png?w=800&ssl=1&quality=75"></div>
-
-马国武吉安曼肃毒部总监胡申。（图：东方日报）
-
-马来西亚警方发现，国内贩毒集团涉嫌通过参与政党、非政府组织、商业活动和社区运动，扩大势力，掩饰犯罪活动。
-
-部分集团甚至采用类似“罗宾汉”的手法，通过提供就业机会，争取基层民众支持。
-
-马国武吉安曼肃毒部总监胡申接受《马来西亚前锋报》访问时指出，沙巴的大型贩毒集团也采用类似手法，甚至试图把相关嫌犯塑造成政治人物，以扩大影响力。例如，相信同沙巴贩毒集团有关联的嫌犯大卫乌丁（Devid Udin）就曾被集团试图包装并推举为政治偶像。
-
-胡申表示，沙巴长期以来是马来西亚半岛、菲律宾和印尼加里曼丹之间的毒品转运站，多个大型贩毒集团都活跃于当地。马国警方从2023年起，陆续对这些集团展开执法行动。
-
-胡申警告，如果警方没有持续打击，这些贩毒集团可能发展成类似哥伦比亚大毒枭埃斯科瓦尔领导的庞大犯罪组织。
-
-標籤：马来西亚、Malaysia、贩毒集团、drug cartel
-
-
----
-### 特斯拉遭控未及时刹车或警告 致命车祸死者家属提告
-
-*2026-12-23 12:46｜8world*
-
-摘要：美国特斯拉遭车祸死者家属起诉，指司机辅助软件未及时警告或刹车。
-
-44岁医生赛义德去年5月驾驶Model 3并启动自动驾驶仪，最终在伊利诺州与拖车相撞身亡。
-
-诉状称车辆摄像系统事前11.2秒已侦测到拖车会横穿行驶路线，却未刹车、转向或警告。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg?w=800&ssl=1&quality=75"></div>
-
-2026年1月28日，一辆搭载FSD 14.2.2.3版辅助驾驶软件的特斯拉Model 3，在美国加利福尼亚州达纳角市的高速公路上行驶。（图：路透社）
-
-美国电动车特斯拉（Tesla）被一名车祸死者的家属起诉，指公司的司机辅助软件没有在侦测到危险情况后及时发出警告或刹车。
-
-来自伊利诺州第二大城市皮奥瑞亚（Peoria）的44岁肾内科医生赛义德（Syed Imam）去年五月在67号国道驾驶特斯拉Model 3时，启动自动驾驶仪，不料，一辆拖车在靠近蒙茅斯（Monmouth）的路段，进入他行驶的车道。
-
-电动车的摄像系统在车祸发生的11.2秒前侦测到拖车，并预测拖车会横穿电动车的行驶路线，但它既没有刹车，也没有转向，也没有向司机发出警告。最终，电动车以高速驶向卡车，导致赛义德丧命。
-
-过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
-
-標籤：特斯拉、tesla、United States、美国
 
 
 ---
@@ -448,11 +636,11 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/19/screenshot_2025-09-19_152536.png?w=800&ssl=1&quality=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F19%2Fscreenshot_2025-09-19_152536.png%3Fitok%3DnScdUIF7&q=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
 
 本地一起涉及设施管理服务的贪污案，10名男子涉嫌行贿和受贿，今天（23日）被控上庭，涉及的贿款总额至少达12万8000元。 贪污调查局发文告说，55岁被告李良发（Lee Liang Huat）在案发时担任设施管理与工程公司CBM的综合设施服务部门主管，之后出任首席运营官。根据领英上的资料，他在公司服务接近15年。CBM是城市发展集团（City Developments）旗下的全资子公司，成立至今已55年。 李良发涉嫌在2018年至今年1月期间收取贿赂，以协助涉案公司推进同CBM的业务往来。他共面对12项控状。 其中一家承包商Technicon Engineering 的三名董事郭国雄（Quek Kok Siong Ronald，55岁）、吴玉汶（Ng Yoke Mun，56岁）、谢财直（Cheah Chye Ti，51岁），以及47岁股东吴益铭（Ng Yeok Ming），涉嫌串谋向李良发行贿至少2万5000元。据Technicon公司网站所述，三名董事是公司的创办人，于2004年创办该公司。 另五名涉嫌行贿的被告为iFacilities董事经理杨钦雄（Yeo Chin Hsiung）、DS M&E董事邵亮鸿（Siew Leong Hoong）、John Holland Engineering董事方耀苹（Png Yew Peng）、 Chao Jun Electrical 董事黎己勇（Li Jiyong）和Ngee Chin Engineering董事经理卢业卓（Loh Niap Tuak）。五人个别涉嫌行贿的最低金额介于5000元至6万元。 其中，卢业卓被指在2023年7月至今年1月期间多次行贿，总额至少为6万元，共面对六条控状。黎己勇则面对两项控状，其余七人各面对一项控状。 贪污调查局强调，我国对贪污行为采取零容忍态度。贪污罪名一旦成立，可被判坐牢最长五年、罚款最高10万元，或两者兼施。涉及合并控状的罪名一旦成立，刑罚可加倍。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DBwL6ZdFZ&q=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
 
 標籤：贪污案、CPIB、anti-corruption、行贿、收贿
 
@@ -461,12 +649,6 @@
 ### 涉冒充政府官员诈骗案 23岁马国女被告被押回案发现场
 
 *2026-12-23 11:17｜曾琬瑜*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女被告，今早（23日）被警方押回三巴旺通道第479座组屋附近的游乐场进行案情重组，过程持续约五分钟。
 
@@ -496,7 +678,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 警员在游乐场向被告询问有关案情。整个案情重组过程持续约五分钟，警方随后将她带离现场。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/pic2.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fpic2.jpeg%3Fitok%3DaCyhPEks&q=75"></div>
 
 涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女子Nurain Binti Otoh Baharim，今早（23日）被警方押回案发现场进行案情重组。（图：曾琬瑜）
 
@@ -518,41 +700,35 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 
 ---
-### 韩国艺匠倒闭 消协为四对新人找到婚纱照
+### 马国贩毒集团涉嫌借政党活动掩饰犯罪 警方发出警告
 
-*2026-12-23 11:05｜8world*
+*2026-12-23 12:49｜8world*
 
-摘要：韩国艺匠今年8月突然倒闭，消协已寻回73件婚纱相册和相框，并确认其中部分婚纱照属于四对新人。
+摘要：马来西亚警方指贩毒集团涉嫌借政党、非政府组织、商业和社区活动扩大势力、掩饰犯罪。
 
-希望寻回婚纱照但尚未向消协投诉的顾客，最迟应在明年2月28日提出投诉，并提供相关证明文件和资料。
+部分集团通过提供就业争取基层支持，沙巴集团甚至试图把嫌犯包装成政治人物。
 
-消协从8月14日至11月30日共接获222起投诉，消费者申报的预付款损失超过78万9000元，其中64名顾客希望寻回婚纱照。
+警方称沙巴是区域毒品转运站，自2023年起持续执法，并警告若不打击，集团可能壮大。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-本地婚礼摄影工作室韩国艺匠（Korea Artiz Studio）今年8月14日突然倒闭后，新加坡消费者协会从店内取回相册和相框共73件，至今已确认其中部分婚纱照属于四对新人。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_1.png%3Fitok%3D4x7Bjob2&q=75"></div>
 
-消协今天（23日）发文告，呼吁有意取回婚纱照但尚未向消协投诉的顾客，最迟在明年2月28日提出投诉。
+马国武吉安曼肃毒部总监胡申。（图：东方日报）
 
-从韩国艺匠倒闭当天到11月30日，消协共接获222起针对这家工作室的投诉，消费者申报的预付款损失超过78万9000元。其中，64名顾客向消协求助，希望找回婚纱照。
+马来西亚警方发现，国内贩毒集团涉嫌通过参与政党、非政府组织、商业活动和社区运动，扩大势力，掩饰犯罪活动。
 
-消协表示，一直同Avery Corporate Advisory的清盘人密切合作，寻回遗留在工作室的相册和相框，并设法物归原主。
+部分集团甚至采用类似“罗宾汉”的手法，通过提供就业机会，争取基层民众支持。
 
-为方便消协核实物主身份，顾客应提供与韩国艺匠签订的合约或商家开出的发票、付款证明，以及有助辨认相册或相框的照片。如有相册或合约编号，也应一并提供。
+马国武吉安曼肃毒部总监胡申接受《马来西亚前锋报》访问时指出，沙巴的大型贩毒集团也采用类似手法，甚至试图把相关嫌犯塑造成政治人物，以扩大影响力。例如，相信同沙巴贩毒集团有关联的嫌犯大卫乌丁（Devid Udin）就曾被集团试图包装并推举为政治偶像。
 
-顾客可拨打消协热线62775100，或上网填写 投诉表格 。
+胡申表示，沙巴长期以来是马来西亚半岛、菲律宾和印尼加里曼丹之间的毒品转运站，多个大型贩毒集团都活跃于当地。马国警方从2023年起，陆续对这些集团展开执法行动。
 
-消协会长杨益财说，对许多新人而言，婚纱照记录了人生中一些最珍贵的时刻。他希望能协助更多新人寻回这些珍贵的回忆。
+胡申警告，如果警方没有持续打击，这些贩毒集团可能发展成类似哥伦比亚大毒枭埃斯科瓦尔领导的庞大犯罪组织。
 
-他指出，商家倒闭给消费者造成的不仅是金钱损失，失去婚纱照等无法替代的纪念品，也可能给消费者带来沉重打击。
-
-杨益财建议消费者在购买婚纱摄影配套时，同商家协商，按照服务和产品的交付进度分期付款，待商家履行所有约定的服务并交齐产品后，才付清余款。消费者也应尽可能在电子版照片备妥后，尽早向商家索取。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/19/6064553896119570953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协接获66起投诉</em></p>
-
-標籤：婚纱照、倒闭、新加坡消费者协会、CASE
+標籤：马来西亚、Malaysia、贩毒集团、drug cartel
 
 
 ---
@@ -570,7 +746,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3DrO3V9QV8&q=75"></div>
 
 阿末扎希的前政治秘书拉兹兰。（图：当今大马）
 
@@ -642,7 +818,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 BN Withdraws Support For Unity Government
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
@@ -746,7 +922,7 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
@@ -868,7 +1044,7 @@ BN Withdraws Support For Unity Government
 
 BN Withdraws Support For Unity Government
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
@@ -884,95 +1060,33 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 议员有权拒入阁 马国学者：缺席宣誓不应视为不忠
+### 特斯拉遭控未及时刹车或警告 致命车祸死者家属提告
 
-*2026-12-22 16:38｜8world*
+*2026-12-23 12:46｜8world*
 
-摘要：马来西亚学者指出，卡立诺丁缺席宣誓不应被视为对国家元首不忠，过去也有国会议员拒任副部长先例。
+摘要：美国特斯拉遭车祸死者家属起诉，指司机辅助软件未及时警告或刹车。
 
-学者说，卡立诺丁可直接向国家元首说明不愿受委，基于礼仪也应作出解释；相信相关程序已履行。
+44岁医生赛义德去年5月驾驶Model 3并启动自动驾驶仪，最终在伊利诺州与拖车相撞身亡。
 
-宪法专家指出，首相委任议员入阁前须获同意，法律没有机制可强迫任何人违愿宣誓就职。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_at_4.41.54_pm.png%3Fitok%3DcqbZrD0A&q=75"></div>
-
-学者表示婉拒入阁曾有先例，也并非是对国家元首不忠。（图：东方日报）
-
-马来西亚学者指出，巫统副主席莫哈末卡立诺丁缺席宣誓仪式不应被视为对国家元首不忠，而且， 并非史无前例。
-
-马国马来文媒体《每日新闻》报道，马国理科大学政治分析员西瓦穆鲁甘表示，类似事件早在第五任首相阿都拉执政时期便曾发生。
-
-2008年，两名国阵国会议员东姑阿兹兰及阿尼法阿曼，就曾拒绝接受副部长的委任。
-
-他指出，拒绝出任部长或副部长，并不代表对国家元首不忠。当事人可以直接向元首表达不愿接受委任的意愿，无须透过第三方。
-
-他也补充，基于礼仪及对王室制度的尊重，卡立诺丁可以向元首作出解释。他相信卡立诺丁已履行相关程序，只是没有透过媒体公开说明。
-
-针对阿末扎希辞去副首相职务后留下的空缺，他指出，联邦宪法并未规定内阁必须设有副首相。
-
-事实上，前首相慕尤丁及依斯迈沙比利执政期间，马国也曾没有副首相。不过，从政治角度来看，政府仍须设法处理有关空缺，以维持领导层稳定。
-
-另一方面，宪法专家旺阿末法兹指出，首相委任国会议员进入内阁前，必须先获得对方同意。
-
-他说，这涉及个人权利和自由的原则，因为内阁成员必须承担集体责任，不能反对内阁所作出的决定。
-
-他指出，强迫一名国会议员继续留在内阁，也形同限制其言论自由，以及行使联邦宪法所赋予国会议员的权利。
-
-他解释，即使国会议员是根据联邦宪法第 43 （ 2 ）（ b ）条文，在首相建议下获得委任，仍有权拒绝接受职位，或在上任后辞职。法律也没有机制可以强迫任何人在违背个人意愿的情况下宣誓就职。
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar
-
-
----
-### 安华斥责国阵违背承诺 未支持团结政府完成五年任期
-
-*2026-12-22 18:09｜8world*
-
-摘要：马来西亚首相安华斥责国阵违背2022年共同组建团结政府时、支持政府完成5年任期的承诺。
-
-安华称尽管国阵撤回支持，他仍获下议院218名议员中126人支持，足以维持执政。
-
-国阵主席阿末扎希21日宣布撤回支持，正副部长将辞职，并挑战安华解散国会还政于民。
+诉状称车辆摄像系统事前11.2秒已侦测到拖车会横穿行驶路线，却未刹车、转向或警告。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_180911.png%3Fitok%3Da-LTCDDb&q=75"></div><p align="center"><em>马国首相安华。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg%3Fitok%3DeaDahk0O&q=75"></div>
 
-马来西亚首相安华斥责国民阵线违背当初共同组建团结政府时、支持政府完成五年任期的承诺。
+2026年1月28日，一辆搭载FSD 14.2.2.3版辅助驾驶软件的特斯拉Model 3，在美国加利福尼亚州达纳角市的高速公路上行驶。（图：路透社）
 
-马国《东方日报》报道，安华下午举行特别记者会时，展示国阵同希盟在2022年11月22日达成的协议，并表示，协议的其中一项条款规定国会不得在任期届满前提前解散，而政府也将完成五年执政任期。
+美国电动车特斯拉（Tesla）被一名车祸死者的家属起诉，指公司的司机辅助软件没有在侦测到危险情况后及时发出警告或刹车。
 
-安华也强调，尽管国阵撤回对团结政府的支持，
+来自伊利诺州第二大城市皮奥瑞亚（Peoria）的44岁肾内科医生赛义德（Syed Imam）去年五月在67号国道驾驶特斯拉Model 3时，启动自动驾驶仪，不料，一辆拖车在靠近蒙茅斯（Monmouth）的路段，进入他行驶的车道。
 
-但他仍获得国会下议院218名议员当中126人的支持，足够维持执政优势。
+电动车的摄像系统在车祸发生的11.2秒前侦测到拖车，并预测拖车会横穿电动车的行驶路线，但它既没有刹车，也没有转向，也没有向司机发出警告。最终，电动车以高速驶向卡车，导致赛义德丧命。
 
-国阵兼巫统主席阿末扎希昨天（21日）宣布，国阵正式撤回对团结政府的支持，所有正副部长都一致同意辞去政府职务。
+过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
 
-阿末扎希昨晚（21日）主持巫统最高理事会会议后，更挑战安华，如果相信自身拥有百分之56的民意支持率，就应解散国会，还政于民。
-
-不过，阿末扎希也强调，国阵无意透过政治密谋推翻现有政府，也无意取代安华的首相职位。
-
-BN Withdraws Support For Unity Government
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_razlan_rafii.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
-
-消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
+標籤：特斯拉、tesla、United States、美国
 
 
 ---
@@ -1018,7 +1132,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/cover_image.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcover_image.png%3Fitok%3D55nvGKzZ&q=75"></div>
 
 日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道。（图：X/@Edityla3）
 
@@ -1048,7 +1162,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
 
 2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
 
@@ -1168,7 +1282,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t194347z_832586143_rc20dpa28yo7_rtrmadp_3_christmas-season-usa-travel.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t194347z_832586143_rc20dpa28yo7_rtrmadp_3_christmas-season-usa-travel.jpg%3Fitok%3D3oen09GG&q=75"></div>
 
 2026年12月22日，美国科罗拉多州博尔德市迎来降雪，一名男子在印有复古可口可乐广告的旧杂货店外铲雪。（图：路透社）
 
@@ -1186,132 +1300,6 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-*2026-12-23 07:30｜8world*
-
-摘要：美国总统特朗普首次同以色列新任总理艾森科特面对面会谈，双方盟友关系进入新阶段。
-
-艾森科特此行重点之一是同特朗普建立互信，并让特朗普相信自己言出必行。
-
-艾森科特预计将敦促特朗普维持美国每年38亿美元对以军事援助至2028年。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3DB3uK2Vp4&q=75"></div>
-
-2026年12月22日，美国总统特朗普在佛罗里达州海湖庄园迎接以色列总理艾森科特。（图：路透社）
-
-美国总统特朗普首次同以色列新任总理艾森科特面对面会谈，为两国盟友关系开启新篇章。
-
-特朗普在佛罗里达州海湖庄园的入口迎接艾森科特，并告诉记者，在他看来，艾森科特似乎是个不错的人，据说也相当强硬。
-
-知情人士说，艾森科特此行的首要任务之一，是同特朗普建立互信，并让特朗普相信自己言出必行。
-
-预计，艾森科特将敦促特朗普维持美国每年向以色列提供的38亿美元军事援助，直到2028年。特朗普今年11月曾宣布，他和以色列前总理内坦亚胡已同意在今年结束这项援助。
-
-標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
-
-
----
-### 英伟达成立临时运营团队 应对黄仁勋无法履职情况
-
-*2026-12-23 07:23｜8world*
-
-摘要：英伟达设立临时首席运营团队，准备在首席执行官黄仁勋突然无法领导时接手运营。
-
-黄仁勋已向管理层和董事会提交书面接班计划，并希望卸任前一年通知公司以物色接班人。
-
-英伟达也改革合规制度，包括聘请前美国情报官员及改以出租部分AI晶片；新合规主管汇报安排引发监管担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
-
-2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
-
-晶片巨头英伟达设立临时首席运营团队（interim chief operating team），以便在公司首席执行官黄仁勋突然无法继续领导公司时接手工作。
-
-黄仁勋在一档播客节目中表示，他和董事会成立的临时首席运营团队由公司首席财务官，以及负责晶片和系统销售及供应链的高层主管组成，确保公司即使在他缺席的情况下，也能如常交出季度业绩。
-
-黄仁勋也说，他最近已向管理团队和董事会提交一份书面接班计划，并会持续完善。
-
-他说，这项计划旨在让公司高层拥有充足的内部人才储备，同时保留考虑外部人选的空间。理想情况下，他希望能在卸任前一年通知公司，让董事会有足够时间物色接班人。
-
-黄仁勋也详细介绍了获董事会支持的合规制度改革，包括聘请具有美国情报机构工作经验的前官员担任内部人员，以及将部分人工智能晶片改为出租而非出售，以遏制晶片绕过出口管制流入受限制市场。
-
-不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
-
-
----
-### 泽连斯基同特朗普通话 美国承诺提供更多防空系统
-
-*2026-12-23 07:18｜8world*
-
-乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。他说，基辅非常期待能够再让另外700名士兵回家。俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
-
-摘要：乌克兰总统泽连斯基同美国总统特朗普通电话，美国承诺向乌克兰供应更多防空系统。
-
-泽连斯基说，美乌已就防空问题作出决定，拦截导弹供应取得新进展，预计很快抵达乌克兰。
-
-泽连斯基也希望不久后同俄罗斯再交换战俘，让另外700名乌军士兵回家。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F06%2F000_36lr2jv.jpg%3Fitok%3DbpPMsIY4&q=75"></div>
-
-乌克兰总统泽连斯基、美国候任总统特朗普。（图：法新社）
-
-乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。
-
-媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。
-
-另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。
-
-他说，基辅非常期待能够再让另外700名士兵回家。
-
-俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
-
-標籤：乌克兰、Ukraine、United States、美国
-
-
----
-### 法国记者证发放机构遭网络攻击 3万5000名记者资料被盗
-
-*2026-12-23 07:14｜8world*
-
-摘要：法国官方记者证发放机构遭网络攻击，全国3万5000名注册记者个人资料被盗。
-
-外泄资料包括姓名、照片、出生资料、国籍、住址、电邮和电话；银行卡资料未被盗。
-
-巴黎检察署网络犯罪部门已调查；无国界记者谴责事件危及记者安全，并将采取法律行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-法国负责发放官方记者证的机构遭到网络攻击，全国3万5000名注册记者的个人资料被盗。
-
-有关机构发电邮通知受影响的记者说，被盗的个人资料包括姓名、照片、出生日期和地点、国籍、住家地址、电邮地址和电话号码等，但银行卡资料没有被盗。
-
-巴黎检察署向法新社证实，网络犯罪部门已着手调查事件。目前没有任何组织或个人声称干案。
-
-媒体监督组织“无国界记者”谴责这起网络攻击事件严重侵犯记者的隐私和危及他们的安全，并宣布将采取法律行动。组织也警告，资料外泄可能给受影响的新闻工作者带来严重后果，呼吁他们提高警惕。
-
-標籤：法国、France、记者、cyberattack、网络攻击
-
-
----
 ### 中国严打人工智能滥用乱象 删除逾30万条短视频
 
 *2026-12-23 11:34｜8world*
@@ -1326,7 +1314,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/istock-2153478836.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国展开专项行动，严厉打击人工智能（AI)滥用乱象，包括利用人工智能冒充真人、假扮贫困人士博取同情，以及编造悲惨经历短视频吸引流量等行为，至今已删除逾30万条短视频，并处罚超过6万4000个账号。
 
@@ -1358,7 +1346,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
 
@@ -2250,7 +2238,7 @@ Clint Eastwood活生前最后一次担任主角的作品，是2021 年自导自�
 
 除了感叹众星优越的骨相，这组照片也掀起一场关于审美与辨识度的讨论。有网友直言，“鼻子决定颜值上限”，也有部分海外网友一度误以为照片是医美参考模板。另有网友认为，趋于相似的鼻影及修容手法，让部分艺人在相同拍摄角度下少了几分个人特色，引发关于五官精致度与个人辨识度的讨论。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_china_celebs_side_profile_2.jpg%3Fitok%3DZb177kSD&q=75"></div>
 
 ---
 
@@ -2296,13 +2284,13 @@ Warabimochi Kamakura是在2024年2月于One Holland Village开设本地首家分
 
 Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有约50家分店。除了招牌蕨饼，加入蕨饼小颗粒的Strawberry Yoghurt、抹茶及咖啡牛奶等甜品饮料，也深受食客喜爱。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura3.jpg%3Fitok%3DGMWAPlWl&q=75"></div>
 
 （图：Warabimochi Kamakura）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/17/20241017_ls_warabimochi-kamakura.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F17%2F20241017_ls_warabimochi-kamakura.jpg%3Fitok%3DGFvDmY7Z&q=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/07/20240307_ls_warabimochi-kamakura_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F07%2F20240307_ls_warabimochi-kamakura_02.jpg%3Fitok%3Del3Cerqv&q=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
 
 ---
 
@@ -2504,6 +2492,160 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 
 ---
+### 食谱：南乳炸排骨
+
+*2026-12-23 15:39｜vibes by 8world*
+
+材料：猪排骨/500g盐/适量面粉A（All-purpose Flour）/适量南乳块/2块南乳汁/3汤匙蒜末/15g姜汁/30g* 蚝油/1茶匙五香粉/半茶匙白胡椒粉/半茶匙蛋白/2个面粉B/15g玉米淀粉/15g做法：1. 猪排骨洗净后充分沥干水分，加入少许盐抓匀，腌制10分钟。2. 撒入适量面粉A，轻轻抓拌，让排骨表面均匀裹上一层薄粉。3. 将南乳块压成泥，加入南乳汁、蒜末、姜汁、蚝油、五香粉及白胡椒粉。4. 加入蛋白、面粉B和玉米淀粉，充分搅拌，形成浓稠均匀的腌料。5. 将排骨放入南乳腌料中，充分抓拌，让每一块排骨均匀裹上腌料，腌制30分钟。建议放入冰箱冷藏2小时，或隔夜腌制更入味。6. 锅中倒入适量食用油，加热至170°C。放入排骨，以中小火分批油炸约8分钟。炸至外皮呈金黄色、内部熟透后即可捞起，放在网架上沥油，静置3分钟。7. 将油温提高至180°C，再次放入排骨复炸3分钟。炸至外皮颜色更金黄、酥脆，即可捞起沥油。8. 趁热装盘，可撒上少许白芝麻和葱花点缀，即可享用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_chinese-fermented-red-bean-curd-fried-pork-ribs-recipe.jpeg%3Fitok%3DZqwGFJ3M&q=75"></div>
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+猪排骨/500g 盐/适量 面粉A（All-purpose Flour）/适量 南乳块/2块 南乳汁/3汤匙 蒜末/15g 姜汁/30g * 蚝油/1茶匙 五香粉/半茶匙 白胡椒粉/半茶匙 蛋白/2个 面粉B/15g 玉米淀粉/15g
+
+1. 猪排骨洗净后充分沥干水分，加入少许盐抓匀，腌制10分钟。 2. 撒入适量面粉A，轻轻抓拌，让排骨表面均匀裹上一层薄粉。 3. 将南乳块压成泥，加入南乳汁、蒜末、姜汁、蚝油、五香粉及白胡椒粉。 4. 加入蛋白、面粉B和玉米淀粉，充分搅拌，形成浓稠均匀的腌料。 5. 将排骨放入南乳腌料中，充分抓拌，让每一块排骨均匀裹上腌料，腌制30分钟。建议放入冰箱冷藏2小时，或隔夜腌制更入味。 6. 锅中倒入适量食用油，加热至170°C。放入排骨，以中小火分批油炸约8分钟。炸至外皮呈金黄色、内部熟透后即可捞起，放在网架上沥油，静置3分钟。 7. 将油温提高至180°C，再次放入排骨复炸3分钟。炸至外皮颜色更金黄、酥脆，即可捞起沥油。 8. 趁热装盘，可撒上少许白芝麻和葱花点缀，即可享用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ls_food_steamed-pork-ribs-with-black-bean-sauce-recipe.jpeg%3Fitok%3DrqUwngqf&q=75"></div><p align="center"><em>食谱：豉汁蒸排骨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2Fsweet-and-sour-pork-ribs-recipe.jpeg%3Fitok%3DJdNagcl2&q=75"></div><p align="center"><em>食谱：糖醋排骨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2F20260407_ls_food_baked-beer-ribs-recipe.jpeg%3Fitok%3DYTysPqL-&q=75"></div><p align="center"><em>食谱：烤啤酒排骨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_food_crispy-salt-and-pepper-pork-ribs-recipe.jpeg%3Fitok%3Dq2wa06ej&q=75"></div><p align="center"><em>食谱：咸酥排骨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F18%2F20250618-_ls_food_pork-ribs-king-recipe.jpg%3Fitok%3D3aE5gz49&q=75"></div><p align="center"><em>食谱：排骨王</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F12%2F20240812_ls_food_pepper-salt-pork-ribs.jpg%3Fitok%3DFtfPzcsq&q=75"></div><p align="center"><em>食谱：椒盐排骨</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：食谱大全、食谱、猪肉、排骨、南乳
+
+
+---
+### 日本歌姬中岛美嘉声带生茧，歌唱活动喊卡！
+
+*2026-12-23 15:34｜vibes by 8world*
+
+摘要：中岛美嘉证实罹患声带息肉，将暂别歌坛，暂停所有歌唱活动，专心接受治疗与休养。
+
+官方表示，不涉及演唱的工作将照常进行，团队也正以2027年3月恢复音乐活动为目标调整安排。
+
+中岛美嘉今年已数度出现喉咙不适，台北、东京演出都受影响；如今病因确认，再度引发外界关注她的健康状况。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁
+
+中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”
+
+曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_mika-nakashima.jpg%3Fitok%3DAbFBWrCV&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯）日本歌姬中岛美嘉健康亮红灯！她近日证实声带生茧，将暂别歌坛，专心接受治疗，消息一出令歌迷担忧。
+
+中岛美嘉官方网站昨天（22日）发布公告，透露她经医生诊断确认为声带息肉（俗称声带生茧），为专心治疗及休养，将暂时停止所有歌唱活动。不过，不涉及演唱的工作仍会照常进行，团队也正以2027年3月恢复音乐活动为目标，调整接下来的工作安排。
+
+所属经纪公司也向工作人员及一直以来支持她的歌迷致歉，希望她能顺利参加明年3月举行的“HY SKY Fes 2027”音乐节。
+
+中岛美嘉的嗓子其实早已出现状况。今年5月，她在台北举行巡回演唱会时，首场演出便曾因喉咙不适一度中断。11月8日，她在东京开唱时再度出现喉咙不适的情况，被迫提前结束演出。
+
+11月16日，她出席香港演唱会记者会时，还曾向外界报平安，表示自己已无大碍，并为让歌迷担心而致歉。如今证实患上声带息肉，再度引起外界对她健康状况的关注。
+
+阅文音乐节首波阵容揭晓 Billkin、徐佳莹、中岛美嘉等齐聚狮城！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F21%2F20241021_ent_yuewenmusicfestival.jpg%3Fitok%3DvkrVRJA5&q=75"></div>
+
+【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
+
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：中岛美嘉、Mika Nakashima
+
+
+---
+### 钟嘉欣重提旧爱伍允龙挨轰炒作，遭质疑为救演唱会票房！
+
+*2026-12-23 14:55｜vibes by 8world*
+
+摘要：钟嘉欣宣布明年首度登上香港红馆开唱，却因宣传期谈及与伍允龙的8年地下情并公开道歉，意外引发借旧爱炒作演唱会的质疑。
+
+门票本月14日开售后，网民发现售票平台仍有不少相连座位，因而关注演唱会销情，并质疑钟嘉欣的票房号召力。
+
+网上也出现所谓“4大死因”讨论，批评钟嘉欣久居加拿大、宣传策略、社媒经营不足，以及歌唱与舞蹈实力；也有人认为她更适合较小场馆。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_linda-chung.png%3Fitok%3DJIVfKb7g&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+
+（综合讯） 钟嘉欣 宣布明年首度登上香港红馆开唱，近来马不停蹄为演唱会宣传，却因受访时 罕谈与旧爱伍允龙长达8年的地下情 ，更公开向对方道歉，意外掀起争议。不少网民质疑她在演唱会宣传期间重提昔日恋情，有借旧爱炒作、挽救票房之嫌。
+
+钟嘉欣演唱会门票于本月14日公开发售，有网民发现售票平台上仍有不少相连座位可供选择，甚至能一次购买17个相连座位，因而质疑门票销售情况不如预期。
+
+恰逢钟嘉欣近日受访时主动谈起与伍允龙的昔日恋情，让部分网民将两件事联想在一起，质疑她为何选在演唱会宣传期间重提旧情，更批评她借前男友制造话题，为演唱会造势。
+
+与此同时，不少网民也在社交平台Threads上替多次申请红馆档期未果的谢安琪抱不平，钟嘉欣的歌唱实力及票房号召力也因此成为讨论焦点。
+
+更有网民列出钟嘉欣演唱会的所谓“4大死因”，包括她移居加拿大多年，如今回港开唱给人“捞金”的感觉、宣传期间借旧情制造话题、未积极经营面向香港粉丝的社交媒体账号，以及歌唱和舞蹈实力备受质疑。
+
+除了宣传手法引发争议，演唱会的票价及售票情况也成为网民热议的话题。钟嘉欣早前透露有意加场，也让部分网民感到不解，认为以她的市场号召力，或许更适合在规模较小的场馆开唱。
+
+还有网民拿她与其他香港歌手作比较，直言：“当卢巧音都只能在麦花臣场馆开唱的时候，钟嘉欣凭什么能开红馆？”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ent_linda-chung_01.jpg%3Fitok%3DXge5CrhW&q=75"></div><p align="center"><em>认TVB曾设禁爱令！钟嘉欣罕揭8年地下情的无奈，向旧爱伍允龙道歉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_linda-chung-1.jpg%3Fitok%3D9mRHGOcI&q=75"></div><p align="center"><em>钟嘉欣回应“TVB欠她一个视后” 淡然说：不需要一个奖项来告诉自己什么</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F24%2F20260824_ent_lindachung.jpg%3Fitok%3DGRaJYdqx&q=75"></div><p align="center"><em>钟嘉欣祝福观众“忙”惹争议，回应网民批如“职场诅咒”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F18%2F20260218_ent_linda-chung_01.jpg%3Fitok%3D5QKHjUXa&q=75"></div><p align="center"><em>钟嘉欣新春摆摊风评逆转？网友偶遇证人品</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：钟嘉欣、Linda Chung
+
+
+---
 ### CORTIS严成玹惊传韧带受伤！公司宣布调整年末3大演出
 
 *2026-12-23 14:12｜vibes by 8world*
@@ -2520,7 +2662,7 @@ BIGHIT MUSIC表示将以医生建议和严成玹健康为先，灵活调整年�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_cortis-seonghyeon2.jpg?w=800&ssl=1&quality=40"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_cortis-seonghyeon2.jpg%3Fitok%3Dm6GwCCn6&q=45"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）韩国男团 CORTIS 成员严成玹（SEONGHYEON）近日传出受伤消息，让粉丝忧心不已！
 
@@ -2538,15 +2680,15 @@ BIGHIT MUSIC发声明指出，医疗团队建议严成玹在康复期间避免�
 
 严成玹也透露，目前正积极接受治疗，希望早日康复，再次在舞台上尽情跳舞。他承诺今后练习时会更加小心，并暖心安慰粉丝：“不要太担心，再给我一点时间，等我回来哦。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_cortis-seonghyeon.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_cortis-seonghyeon.png%3Fitok%3DDi1Gtsys&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261104_ent_joe-chaw-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>曹格儿子Joe恋爱脑公开女友 打曲棍球结识CORTIS赵雨凡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_joe-chaw-1.jpg%3Fitok%3Dfd5ZqDRF&q=75"></div><p align="center"><em>曹格儿子Joe恋爱脑公开女友 打曲棍球结识CORTIS赵雨凡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/10/20261010_ent_f1_cortis_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>CORTIS狮城F1舞台火力全开 Martin挥汗如雨，James笑称瘦了4kg！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F10%2F20261010_ent_f1_cortis_01.jpeg%3Fitok%3DdcpeUzLo&q=75"></div><p align="center"><em>CORTIS狮城F1舞台火力全开 Martin挥汗如雨，James笑称瘦了4kg！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/25/20260925_ent_cortis_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CORTIS来新为F1大奖赛开唱，快闪店10月先跑！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_cortis_01.jpg%3Fitok%3DJDJHIjgD&q=75"></div><p align="center"><em>CORTIS来新为F1大奖赛开唱，快闪店10月先跑！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/25/20260725_ent_cortis.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>太离谱！网上买到地址，CORTIS宿舍遭私生饭闯入！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F25%2F20260725_ent_cortis.jpg%3Fitok%3DFO7ragCS&q=75"></div><p align="center"><em>太离谱！网上买到地址，CORTIS宿舍遭私生饭闯入！</em></p>
 
 ---
 
@@ -2580,7 +2722,7 @@ BIGHIT MUSIC发声明指出，医疗团队建议严成玹在康复期间避免�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_mandy-ma.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_mandy-ma.jpg%3Fitok%3DvAQITNV8&q=75"></div>
 
 （综合讯）马筱梅与汪小菲在2024年5月注册结婚，今年2月23日迎来儿子“汪宝宝”，一家人的生活点滴备受外界关注。马筱梅近日趁工作准备妆发的空档开直播与网民互动，被问及“家婆张兰怎么不帮忙带孩子”？面对这道容易引发婆媳争议的问题，她大方回应，展现对长辈的体谅，一番高EQ发言赢得不少网民赞赏。
 
@@ -2600,13 +2742,13 @@ BIGHIT MUSIC发声明指出，医疗团队建议严成玹在康复期间避免�
 
 马筱梅这段直播内容曝光后，引起网民热议。不少人欣赏她没有将照顾孩子视为家婆理所当然的责任，反而懂得体谅长辈，也不忘让祖孙享受天伦之乐，纷纷大赞她谈吐得体、情商高，懂得拿捏婆媳相处的分寸。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/04/20261004_ent_wang-xiaofei-mandy-ma_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>好友通风报信汪小菲带“辣妹”打球，马筱梅直播揭真相！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F04%2F20261004_ent_wang-xiaofei-mandy-ma_01.jpg%3Fitok%3D-wNDytdD&q=75"></div><p align="center"><em>好友通风报信汪小菲带“辣妹”打球，马筱梅直播揭真相！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/11/20260711_ent_wang-xiao-fei-mandy-ma_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大S子女教育掀争议，汪小菲直播力挺妻子马筱梅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F11%2F20260711_ent_wang-xiao-fei-mandy-ma_01.jpg%3Fitok%3DKYgZtxw5&q=75"></div><p align="center"><em>大S子女教育掀争议，汪小菲直播力挺妻子马筱梅</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/20260710_ent_mandy_ma_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马筱梅产后出现严重耳鸣，专家提醒“这状况”应及时就医</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F10%2F20260710_ent_mandy_ma_01.jpg%3Fitok%3D_EFa5Ktf&q=75"></div><p align="center"><em>马筱梅产后出现严重耳鸣，专家提醒“这状况”应及时就医</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/23/20260623_ent_mandy-ma-wang-xiaofei_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>被传不让大S女儿到北京上学，马筱梅直播正面回应</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F23%2F20260623_ent_mandy-ma-wang-xiaofei_01.jpg%3Fitok%3DNtkF5KPd&q=75"></div><p align="center"><em>被传不让大S女儿到北京上学，马筱梅直播正面回应</em></p>
 
 ---
 
@@ -2638,7 +2780,7 @@ Fantagio回应称，这只是基于车银优服兵役及收益预估作出的会
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_cha-eun-woo.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_cha-eun-woo.jpg%3Fitok%3D9GuuqpdZ&q=75"></div>
 
 （综合讯）人气韩星 车银优 即将于2027年1月27日退伍，没想到回归演艺圈前却掀起合约风波！其所属经纪公司Fantagio近日被曝将他约24亿韩元（约210万新元）的专属合约金剩余账面价值全数列为减值损失，引发粉丝揣测公司是否有意放弃这名人气艺人。
 
@@ -2686,7 +2828,7 @@ Fantagio回应称，这只是基于车银优服兵役及收益预估作出的会
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -2704,13 +2846,13 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 学生时期，她曾与几位好友趁暑假到台中游玩，当时大家反复播放的正是这首歌，也成为她对五月天最早的音乐记忆。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_sunshine-womens-choir-new-ending2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending2.png%3Fitok%3DgAu3pJwY&q=75"></div><p align="center"><em>《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mayday-ashin-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五月天阿信3年唱了200场，不喊累还越唱越上瘾 传2027年2月展开个人巡演</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mayday-ashin-1.jpg%3Fitok%3DPUjgsD4V&q=75"></div><p align="center"><em>五月天阿信3年唱了200场，不喊累还越唱越上瘾 传2027年2月展开个人巡演</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/20261126_ent_ashin.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_ashin.jpg%3Fitok%3D7rjpD0y9&q=75"></div><p align="center"><em>五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/18/20261118_ent_ashin_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>五月天休团中，主唱阿信发布个人新歌《棠棣赋》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75"></div><p align="center"><em>五月天休团中，主唱阿信发布个人新歌《棠棣赋》</em></p>
 
 ---
 
@@ -2742,13 +2884,13 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_chow-yun-fat-niece.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_chow-yun-fat-niece.jpg%3Fitok%3Dxg3looR3&q=75"></div>
 
 （综合讯）香港影帝 周润发 的新加坡亲戚卧虎藏龙！嫁给周润发40年的新加坡籍“发嫂”陈荟莲向来低调，其侄女陈丽玲（Cassandra Tan）近日在日本冲浪赛事中夺冠，引起香港媒体关注，连带她今年4月与新加坡国家游泳队前队长王凯羿（Russell Ong）结婚的婚照也再度成为话题。
 
 陈丽玲是陈荟莲弟弟的女儿，不仅是本地美妆品牌创办人，据港媒报道，更是目前亚洲排名第一的女子急流冲浪（Rapid Surfing）选手。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_cassandra-tan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_cassandra-tan.jpg%3Fitok%3DnFkLkZkf&q=75"></div>
 
 周润发侄女陈丽玲是本地急流冲浪选手。（图：互联网）
 
@@ -2756,7 +2898,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 早前曝光的婚礼照片可见，身穿白色长袖蕾丝婚纱的陈丽玲，与姑姑陈荟莲并肩合照，两人笑容灿烂，画面温馨。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/chow_yun_fat_niece_cassandra_tan_surfer_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fchow_yun_fat_niece_cassandra_tan_surfer_2.jpg%3Fitok%3DtTdz-hA0&q=75"></div>
 
 陈丽玲于2017年创立本地美妆品牌byCaxs，主打彩色隐形眼镜及假睫毛，同时积极投身冲浪运动，近年在国内外赛事中屡创佳绩。
 
@@ -2768,7 +2910,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 婚后，陈荟莲移居香港，身兼丈夫的经纪人、私人助理及英文老师。周润发进军好莱坞期间，她也负责合约谈判，为丈夫争取片酬及工作待遇。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_chow-yun-fat-jasmine-tan.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_chow-yun-fat-jasmine-tan.png%3Fitok%3DLg7aL-HZ&q=75"></div>
 
 据港媒报道，陈荟莲自1990年代起投资香港房地产，夫妻俩身家累积至数十亿港元。周润发也曾透露，家中财政大权全交由太太掌管，自己每个月向太太领取零用钱。
 
@@ -2780,13 +2922,13 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 他更形容：“婚姻就像生意，要有商有量。有个能陪伴我一生的爱人，有份自己喜欢的事业，找到能让自己开心的爱好，交往几个可以深交的朋友，锻炼好健康的身体，人生如此，夫复何求？”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ent_chow-yun-fat-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周润发叹港片艰难 心疼古天乐拍一部赔一部：他撑得了多久？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_chow-yun-fat-1.jpg%3Fitok%3D-RQPcr8-&q=75"></div><p align="center"><em>周润发叹港片艰难 心疼古天乐拍一部赔一部：他撑得了多久？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/20261121_ent_bigbang_gdragon_chowyunfat.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周润发看BIGBANG演唱会获GD点名感谢！曝后台selfie规定严格</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2F20261121_ent_bigbang_gdragon_chowyunfat.jpg%3Fitok%3D4hSGQLLN&q=75"></div><p align="center"><em>周润发看BIGBANG演唱会获GD点名感谢！曝后台selfie规定严格</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/28/20261028_ent_chow-yun-fat-michael-miu_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>71岁周润发同框68岁苗侨伟！熟男魅力辗压后辈男星</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F28%2F20261028_ent_chow-yun-fat-michael-miu_01.jpg%3Fitok%3DQpGqfTJJ&q=75"></div><p align="center"><em>71岁周润发同框68岁苗侨伟！熟男魅力辗压后辈男星</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/21/20260421_ent_chow-yun-fat_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周润发出售持有逾30年房子，翻倍赚近60万新元！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F21%2F20260421_ent_chow-yun-fat_01.jpg%3Fitok%3Dre6x3XSS&q=75"></div><p align="center"><em>周润发出售持有逾30年房子，翻倍赚近60万新元！</em></p>
 
 ---
 
@@ -2801,116 +2943,6 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：周润发、Chow Yun Fat、Cassandra Tan、Jasmine Tan、陈荟莲
-
-
----
-### 半年前才温馨同框，台湾歌仔戏大师叶青宣布与狄莺划清界线！师徒闹翻原因曝光
-
-*2026-12-23 10:23｜vibes by 8world*
-
-（综合讯）台湾电视歌仔戏黄金年代的经典师徒档叶青、狄莺惊传闹翻！79岁的叶青前天（21日）通过剧团官方FB发出声明，要求狄莺即日起不得再以“叶青徒弟”、“叶青门下”等名义进行剧团宣传及商业活动，正式与昔日爱徒划清界线。叶青与狄莺曾是台湾电视歌仔戏的经典荧幕搭档，携手演出多部脍炙人口的作品。狄莺过去也曾自嘲是“半路出家”，将自己的演艺成就归功于叶青当年的严格教导。不过，叶青歌仔戏团近日发声明指出，狄莺早已离开剧团36年，双方在剧团经营、演出及艺术发展方面各自独立，并强调：“过去的师徒情分，属于历史；今日各自发展，则是现实。”突如其来的切割声明，让不少戏迷感到错愕。今年5月，叶青获颁第67届荣誉中国文艺奖章戏剧类终身成就奖时，狄莺还亲自推着坐轮椅的叶青，陪伴恩师领奖。师徒同框的温馨画面历历在目，没想到短短数月后，两人的关系竟出现裂痕。叶青之后接受台湾媒体访问透露，过去36年来，师徒两人其实鲜少联系。狄莺当年跟随她近10年，除了向她学习歌仔戏，每当狄莺遇到困难，她也曾伸出援手。叶青心寒地说：“这30几年来，她没把我当一回事，我生病近2年，她也从没探望。”叶青透露，狄莺此前曾到她家拜访，她原以为对方是来关心自己的病情，没想到狄莺却是来告知她准备成立个人歌仔戏团，并已与中国大陆的户外戏台演出业者谈妥合作。叶青强调，自己并非看不起户外戏台演出，而是狄莺当年跟随她学习歌仔戏后，已成功跨足黄金时段电视剧及主持领域，如今却选择回头演出户外歌仔戏，让她难以认同。她直言：“人总不能走回头路，她要赚钱，我不阻挡，但我必须切割。”
-
-摘要：叶青21日通过剧团官方FB声明，要求狄莺即日起不得再以“叶青徒弟”、“叶青门下”等名义宣传或进行商业活动，正式切割昔日师徒关系。
-
-叶青与狄莺曾是台湾电视歌仔戏经典搭档，但狄莺已离开剧团36年，双方长期少有联系。叶青称自己病近2年未获探望，感到心寒。
-
-叶青透露，狄莺近日到访主要是告知将成立个人歌仔戏团，并已谈妥中国大陆户外戏台合作。叶青因此表明各自发展，不再沿用师徒名义。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_ye-qing.png%3Fitok%3Dw9yM7f_m&q=75"></div>
-
-（综合讯）台湾电视歌仔戏黄金年代的经典师徒档叶青、狄莺惊传闹翻！
-
-79岁的 叶青 前天（21日）通过剧团官方FB发出声明，要求 狄莺 即日起不得再以“叶青徒弟”、“叶青门下”等名义进行剧团宣传及商业活动，正式与昔日爱徒划清界线。
-
-叶青与狄莺曾是台湾电视歌仔戏的经典荧幕搭档，携手演出多部脍炙人口的作品。狄莺过去也曾自嘲是“半路出家”，将自己的演艺成就归功于叶青当年的严格教导。
-
-不过，叶青歌仔戏团近日发声明指出，狄莺早已离开剧团36年，双方在剧团经营、演出及艺术发展方面各自独立，并强调：“过去的师徒情分，属于历史；今日各自发展，则是现实。”
-
-突如其来的切割声明，让不少戏迷感到错愕。今年5月，叶青获颁第67届荣誉中国文艺奖章戏剧类终身成就奖时， 狄莺还亲自推着坐轮椅的叶青 ，陪伴恩师领奖。师徒同框的温馨画面历历在目，没想到短短数月后，两人的关系竟出现裂痕。
-
-叶青之后接受台湾媒体访问透露，过去36年来，师徒两人其实鲜少联系。狄莺当年跟随她近10年，除了向她学习歌仔戏，每当狄莺遇到困难，她也曾伸出援手。
-
-叶青心寒地说：“这30几年来，她没把我当一回事，我生病近2年，她也从没探望。”
-
-叶青透露，狄莺此前曾到她家拜访，她原以为对方是来关心自己的病情，没想到狄莺却是来告知她准备成立个人歌仔戏团，并已与中国大陆的户外戏台演出业者谈妥合作。
-
-叶青强调，自己并非看不起户外戏台演出，而是狄莺当年跟随她学习歌仔戏后，已成功跨足黄金时段电视剧及主持领域，如今却选择回头演出户外歌仔戏，让她难以认同。
-
-她直言：“人总不能走回头路，她要赚钱，我不阻挡，但我必须切割。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F20260505_ent_e-news_cameron-ye-qing_01_0.png%3Fitok%3D9-iQAHNH&q=75"></div><p align="center"><em>叶青坐轮椅上台领奖，狄莺全程暖心陪伴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F20%2F20260520_ent_e-news_sun-peng-and-di-ying.png%3Fitok%3D2XmHbhCU&q=75"></div><p align="center"><em>网爆夫妻分房、不沟通！孙鹏泪崩护狄莺</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：狄莺、叶青、Ye Qing、Di Ying
-
-
----
-### 郑雪儿52岁生日进驻小红书，预告分享冻龄秘诀！
-
-*2026-12-23 09:34｜vibes by 8world*
-
-摘要：淡出荧幕后，郑雪儿因2025年电影版《寻秦记》友情客串“赵倩公主”再度受关注，还在12月12日52岁生日之际正式进驻小红书。
-
-郑雪儿首发视频回顾《爆裂刑警》、《创世纪II之天地有情》、《寻秦记》、《流星花园2》等作品，并表示未来会分享生活与保持状态的心得。
-
-郑雪儿1997年凭广告出道，后来活跃于香港、台湾演艺圈；婚后逐渐淡出，近年则偶尔参演《杀破狼·贪狼》、《飞虎之潜行极战》、《青春小鸟》等作品。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_michelle-saram.jpg%3Fitok%3DvljbM0W2&q=75"></div>
-
-（综合讯）淡出荧幕多年的本地艺人 郑雪儿 （Michelle Saram），2025年在电影版《 寻秦记 》以原班人马身份友情客串出演“赵倩公主”，再度走入大众视野。她不仅惊喜现身宣传活动，还难得与“项少龙”古天乐同框，勾起不少剧迷的集体回忆。12月12日迎来52岁生日的她，更为自己解锁新身份，正式进驻中国社媒平台小红书。
-
-郑雪儿日前在小红书献上首帖，向网民打招呼：“嗨，我是郑雪儿，正式和大家见面啦！”她在自我介绍视频开场说：“你可能没听过我的名字，但也许你看过我演的戏。”
-
-视频随后播出一连串经典荧幕画面，从 郭富城 《爱的呼唤》MV、电影《爆裂刑警》，到电视剧《创世纪II之天地有情》、《寻秦记》及《流星花园2》等，瞬间唤醒观众的青春记忆！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_michelle-saram2.jpg%3Fitok%3D8vXGLvL4&q=75"></div>
-
-郑雪儿也预告：“这一次很开心来到这里和大家分享我的生活。对我来说，好的状态是值得长期投资的，我也想把保持好状态的秘诀分享给你们，未来希望你们能持续关注我，和我一起养出好状态。”
-
-镜头前的她肌肤白里透红，气色红润，丝毫看不出已年过半百，冻龄美貌也让网民纷纷点赞。
-
-拥有印度及华人血统的郑雪儿，1997年凭与天王 郭富城 合拍的香港电讯广告崭露头角，清新甜美的外形令人印象深刻，两人更一度传出绯闻。
-
-她后来与古天乐、吴镇宇合作电影《爆裂刑警》，并获古天乐引荐加入TVB，凭《创世纪II之天地有情》、《 寻秦记 》等作品打开知名度。
-
-郑雪儿随后转战台湾演艺圈，曾在偶像剧《流星花园2》中饰演“叶莎”，成为道明寺（言承旭饰）与杉菜（大S饰）之间的第三者。不过，她却选择在事业如日中天之际步入婚姻，在嫁给GHM酒店集团大股东Zecha的儿子Ajai Zecha后，逐渐淡出演艺圈。
-
-近年来，郑雪儿偶尔也会“出山”过戏瘾，先后参演香港电影《杀破狼·贪狼》、邵氏剧集《飞虎之潜行极战》以及本地英语电影“Sunday”和电视剧 《青春小鸟》 ，不时为观众送上惊喜。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：郑雪儿、Michelle Saram
 
 
 ---
@@ -3626,118 +3658,6 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 
 ---
-### 除了鲍鱼面，阿南总店还藏着一桌私房菜！
-
-*2026-12-22 16:17｜高明*
-
-摘要：“阿南鲍鱼面”不只卖经典面食，叶永南自1975年经营至今，把30多年老店做出招牌鲍鱼面、肉骨茶小碗面、鲜虾面等熟客口碑。
-
-叶永南（南哥）坚持云吞现煮、汤头慢熬，不靠人工调味，连辣椒、香醋、猪油渣等细节也讲究，体现数十年如一日的出品标准。
-
-店内另设预订制私房菜，至少提前一天预约，由叶永南亲自采购掌勺，主打鳄鱼尾汤、泡参炖本地小生鱼汤、南澳紫菜焗三鲜等。
-
-如今分店交由儿子打理，半退休的叶永南夫妇仍守着老店；他认为做餐饮最重要是用心，长期维持水准比扩张更珍贵。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_09.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿南鲍鱼面名噪一时。（摄影：高明）</em></p>
-
-提起“阿南鲍鱼面”，大多数人脑海中浮现的，依然是那一碗吃了数十年、叫人念念不忘的经典面食。但若有幸走近细品，你会发现这里早已超越了一家传统面店的范畴。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_11.jpeg?w=800&ssl=1&quality=25"></div>
-
-老板叶永南（人称阿南、南哥）自1975年起便在餐饮业奋战至今50载，从年轻时与哥哥推着三轮车、每晚10pm在街头摆摊卖宵夜起家，一路走到今天。一碗面是他扎根半世纪的根，而如今，他将半生攒下的烹饪功力，悄然精炼成一桌只为熟客、朋友和懂吃之人准备的私房菜。
-
-这枝从老根上抽出的新芽，不仅让老店焕发生机，更藏着一个餐饮老将几十年的岁月故事与真功夫。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_03.jpeg?w=800&ssl=1&quality=30"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_02.jpeg?w=800&ssl=1&quality=75"></div>
-
-除了鲍鱼面，鲜虾面也深受食客欢迎。（摄影：高明）
-
-扎根于跑马埔路（Race Course Road） 现址30多年的阿南总店，挂着“阿南老面家”金字招牌，那碗老招牌鲍鱼面——有弹牙的鲍鱼、手打肉圆、鲜美肉碎，构成了这碗面几十年不变的底色。南哥常说，除了讲究的汤头，真正让人魂牵梦绕的，是店里独家调配的辣椒、香醋，以及每天新鲜炸制、香气逼人的猪油与猪油渣。说到猪油渣，我就心动了。这里的猪油渣豪气地摆在桌上任客人自取。这份不计较的豪爽，恰是南哥做生意几十年的通达。
-
-而在他的面食版图里，还处处透着丰富的江湖经验与生活温情。
-
-先说肉骨茶小碗面，跳脱出市面上常见的浓重黑胡椒风味，南哥借鉴了海南籍太太Helen的家常手艺，将海南胡椒与海鸥胡椒拼配使用。入口辛香温润、汤色透亮，却丝毫没有寡辣感，将肉骨茶的底蕴温柔地融进面汤里。
-
-鲜虾面源自年轻时爱四处寻访好吃虾面的执念。如今自己掌勺，靠的是几十年熬汤的硬底子，汤底纯用海虾与骨汤慢炖，鲜甜自然，绝不靠人工调味料堆砌假浓郁。
-
-坚持“现烫”的云吞面，南哥对此近乎执拗——绝不能为了图快而提前把云吞烫好晾着。吹风变干的云吞就失去了灵魂，必须客人到了才下锅，面与云吞同煮并严控熟度。新鲜与用心，是他绝不妥协的底线。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_10.jpeg?w=800&ssl=1&quality=50"></div><p align="center"><em>阿南私房菜只在总店推出。（摄影：高明）</em></p>
-
-阿南的私房佳肴不在总店的常规菜单上，不能随到随点，必须提前至少一天预订。接单后。南哥清晨就会亲自采买顶级食材，从火候到调味，全凭数十年攒下的手感拿捏。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_07.jpeg?w=800&ssl=1&quality=75"></div>
-
-瓦罐煨南非鲍鱼鳄鱼尾汤（左）和红烧凤爪鲍鱼鳄鱼尾。（摄影：高明）
-
-初次造访，南哥就准备了瓦罐煨南非鲍鱼鳄鱼尾汤待客。自带丰富胶质的鳄鱼尾，搭配老母鸡、鸡脚、干贝与螺头，不加一粒味精，足足慢火清炖4个小时。汤色清亮，入口却是层层叠叠的鲜甜，醇厚不腻。喝完这碗汤，才算真正读懂南哥熬汤的内涵。而后，又有幸品尝了另一道红烧凤爪鲍鱼鳄鱼尾。尝过先前清汤的鲜润，再试这个红烧版本，便能体会同一种食材的另一面性格。鳄鱼尾先与鲍鱼、鸡脚熬出浓郁胶质，再转入红烧，汤汁浓厚绵密，酱香里透着海味鲜甜，极度下饭。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_08.jpeg?w=800&ssl=1&quality=75"></div>
-
-每天清晨5am，南哥都会亲自去市场挑选约300g的新鲜小生鱼，一锅汤必须用足三条，加上螺头与生姜慢火熬至汤汁如牛奶般乳白。这道汤对南哥而言，更有一段温情记忆——当年太太动手术，他便是日日炖这锅汤为她调理身体。除了熬汤，南哥还会现场精细片出鲜嫩的生鱼片。没有任何花哨的腌制，全凭极致的新鲜撑场，入口肉质紧实弹牙、甘甜无腥，只蘸少许酱油姜丝，便是最纯粹的食材本味。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_05.jpeg?w=800&ssl=1&quality=75"></div>
-
-创意与火候的完美融合——选用不带沙的特级紫菜，先用猪油在平底锅中煎出香气，再铺上微腌的大虾、鲜嫩鱿鱼与肥美鲜蚝。不急着大火翻炒，而是盖锅利用余温与蒸气慢焗6、7分钟。海鲜释放的丰沛汁水被紫菜尽数吸附，吃起来外层酥脆油香，内里爆汁鲜甜。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_13_0.jpeg?w=800&ssl=1&quality=60"></div>
-
-这道菜肴看似家常平实，实则极其考验火候。南哥用大铁锅干蒸，锅内不加一滴水，纯靠循环蒸气与排骨自身的水分将其慢慢蒸熟。排骨精准切成易熟小块，还巧妙搭上鲜嫩爽滑的粉肠。出锅后肉香纯粹、嫩滑带汁，价格亲民，却尽显几十年控温的真功夫。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_06.jpeg?w=800&ssl=1&quality=70"></div>
-
-南哥对汤品搭配向来有独到见解。选用无法人工养殖的顶级野生墨西哥响螺，切片保留脆嫩鲜甜；汤底却出人意料地放弃常规鸡鸭肉，改配自家烤制的烧肉。烧肉适度的烘烤香气与油脂融进汤里，非但没有抢戏，反而像沉稳的托底，将响螺的野生鲜香彻底“提”了出来，汤头层次丰富、香气四溢。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_12.jpeg?w=800&ssl=1&quality=40"></div>
-
-金姐金银姬品尝了阿南盐焗鸡之后，连声赞好。（摄影：高明）
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_04.jpeg?w=800&ssl=1&quality=75"></div>
-
-阿南盐焗鸡一定要手撕才更好吃。（摄影：高明）
-
-除了私房菜系列，阿南还有南哥引以为傲的阿南盐焗鸡。配方由南哥、太太与儿子一家三口历时数月研发，至今严格保密。鲜鸡洗净后以盐水浸泡、彻底逼出血水并风干，再涂上秘制盐粉与香料腌制入味，最后包裹严实，用澳洲海盐精确焗烤45分钟。上桌时，南哥特别强调必须“手撕”——戴上手套顺着肌肉纹理撕开，能最大程度锁住肉汁与紧实口感。咸香深入骨髓，皮脆肉嫩，令人吮指回味。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_food_lams-since-1975_01.jpeg?w=800&ssl=1&quality=1"></div>
-
-南哥和南嫂Helen相濡以沫，携手守业，数十年来丝毫不敢懈怠。（摄影：高明）
-
-如今，阿南的其他分店已交由儿子打理，半退休的南哥夫妇依然选择守在面对着马路、坐看车辆熙来攘往的老店。不过，他现在每个月都会抽空与家人出国度假，日子虽然过得从容自在，心底却始终舍不得这间承载半生记忆的老铺。
-
-“老的苦、老的味道，都留在这里。”对他而言，扩充版图早已不再重要，老顾客带着下一代推门回来的那份温情，才是岁月赐予最珍贵的财富。
-
-“做餐饮，最重要的就是用心，绝对不能偷工减料。做一天两天容易，几十年都保持同一个标准，才难。”
-
-今天走进阿南，你当然还是可以只吃一碗充满烟火气的鲍鱼面，寻回熟悉的记忆，或点一只家传手撕盐焗鸡；但若提前一天预订，让一桌凝聚了数小时高汤、现切生鱼片、创意紫菜煎三鲜的私房菜摆上桌，你一定会透过唇齿间的鲜香，彻底读懂一个餐饮老将50年的执着、深情与真功夫。
-
-地址： 460 Race Course Road, Singapore 218700 营业时间： 9am-8pm（星期一休息） 电话： 6398 1154
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/02/20261202_ls_food_tan-hock-yong-vows-to-keep-the-61-year-old-kims-palace-seafood-restaurant-alive_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>老字号相继结业敲响警钟，陈福荣誓守61年“金记”招牌！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：阿南、阿南鲍鱼面、老字号、本地美食、新加坡美食、Lam's Kitchen
-
-
----
 ### 你是固定菜色派，还是尝鲜派？吃杂菜饭看出你的本性！
 
 *2026-12-22 14:05｜高明*
@@ -3754,7 +3674,7 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
 
 站在杂菜饭档口前，有些人会用眼睛扫过整排菜色，最后还是点回那几样最熟悉、最爱吃的；有些人却喜欢每天换花样，什么都想试一试，吃饭也要寻求新鲜感。
 
@@ -3776,13 +3696,13 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 你的优点是灵活、好奇、适应力强，容易从生活中的小变化找到乐趣。不过，有时也可能因为选择太多而犹豫，甚至为了尝鲜而忽略了自己真正喜欢的东西。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一盘海南鸡饭，测出你的处事风格和生活节奏！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png%3Fitok%3Dwy3UpopA&q=75"></div><p align="center"><em>一盘海南鸡饭，测出你的处事风格和生活节奏！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75"></div><p align="center"><em>从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/20261117_ls_lifetips_one-meal-is-all-it-takes-to-reveal-whether-your-guest-sees-you-as-a-walking-atm_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一顿饭，测出你所请的人是不是把你当“冤大头”！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ls_lifetips_one-meal-is-all-it-takes-to-reveal-whether-your-guest-sees-you-as-a-walking-atm_01.png%3Fitok%3DNUIwCgcl&q=75"></div><p align="center"><em>一顿饭，测出你所请的人是不是把你当“冤大头”！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
 
 ---
 
@@ -3816,7 +3736,7 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_marks-and-spencer_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
 
 （综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
 
@@ -3866,7 +3786,7 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_lifetips_every-phone-number-deserves-privacy-and-respect_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_lifetips_every-phone-number-deserves-privacy-and-respect_01.jpg%3Fitok%3D4VtG-USC&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 每当有人向你索取朋友的电话号码时，你会先问当事人：“某某想找你，方便把号码给他吗？”得到同意后，才会转交吗？
 
@@ -3874,7 +3794,7 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 
 以前，号码只是用来通话和发短信；如今，它关联着WhatsApp、银行账户、身份验证等整个数字生活。把一个号码随手交出去，本质上是把别人的私人资料转交给第三方。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_lifetips_every-phone-number-deserves-privacy-and-respect_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_lifetips_every-phone-number-deserves-privacy-and-respect_02.jpg%3Fitok%3DMITzrlac&q=75"></div>
 
 只要知道一个号码，就能直接拨打、加好友，甚至通过平台推荐摸到对方的社交账号。这意味着，你交出去的不只是一个联络方式，还可能暴露对方原本不想对陌生人开放的生活空间。
 
@@ -3898,13 +3818,13 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 
 一个号码看似不起眼，背后是一个人的私人空间，也是他对你的信任。多一句询问，少一分冒犯——这不是多余的客套，而是人与人之间最基本的尊重。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_lifetips_how-would-you-respond-to-unwanted-criticism_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>满心欢喜出门，却遇上一场形象批斗会 最聪明的应对，你会吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_lifetips_how-would-you-respond-to-unwanted-criticism_01.png%3Fitok%3DlpNQM_5i&q=75"></div><p align="center"><em>满心欢喜出门，却遇上一场形象批斗会 最聪明的应对，你会吗？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>别人请你到他家吃饭，先想好这5件事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ls_lifetips_5-things-to-consider-before-accepting_-a-home-dinner-invitation_01.jpg%3Fitok%3DWVJWjk-C&q=75"></div><p align="center"><em>别人请你到他家吃饭，先想好这5件事</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/20261123_ls_lifetips_phone-with-speaker-on-while-taking-to-someone.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>打电话开免提，是方便自己，还是不尊重对方？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ls_lifetips_phone-with-speaker-on-while-taking-to-someone.jpg%3Fitok%3Dkjoeyjif&q=75"></div><p align="center"><em>打电话开免提，是方便自己，还是不尊重对方？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/15/20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F15%2F20261115_ls_lifetips_emotional-and-social-vampires_01.jpeg%3Fitok%3DBJU5OKSR&q=75"></div><p align="center"><em>碰到“社交吸血鬼”，请赶快筑一道“社交防火墙”！</em></p>
 
 ---
 

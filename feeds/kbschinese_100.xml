@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-23T14:54:28+00:00</updated>
+  <updated>2026-12-23T16:04:50+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91649]]></id>
+    <title>首尔市政府将明年综合照护预算增至262亿韩元 扩大支援对象</title>
+    <updated>2026-12-23T16:04:50+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道： 首尔市政府将明年的综合照护预算增至262亿韩元，超过今年的两倍，并扩大服务对象范围。 首尔市政府23日在市厅举行“2026年综合照护绩效分享会议”，宣布扩大该项目计划，以消除自治区之间照护服务的不均问题。 市政府表示，明年的综合照护预算将从今年的1 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91649"/>
+    <summary>韩国国际广播电台报道： 首尔市政府将明年的综合照护预算增至262亿韩元，超过今年的两倍，并扩大服务对象范围。 首尔市政府23日在市厅举行“2026年综合照护绩效分享会议”，宣布扩大该项目计划，以消除自治区之间照护服务的不均问题。 市政府表示，明年的综合照护预算将从今年的1 ...</summary>
+    <published>2026-12-23T16:04:50+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91648]]></id>
+    <title>韩央行：家庭贷款增势再次扩大 首都圈房价上涨预期犹存</title>
+    <updated>2026-12-23T15:38:19+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国银行（央行）评估认为，国内金融体系基本保持稳定，但家庭贷款增速再次加快，且首都圈房价上涨预期仍处于较高水平。 韩国银行在23日发布的《2026年下半年金融稳定报告》中作出了上述评估。韩国银行评价称，尽管全球人工智能（AI）投资、主要国家货币和财政政策的不 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91648"/>
+    <summary>韩国国际广播电台报道：韩国银行（央行）评估认为，国内金融体系基本保持稳定，但家庭贷款增速再次加快，且首都圈房价上涨预期仍处于较高水平。 韩国银行在23日发布的《2026年下半年金融稳定报告》中作出了上述评估。韩国银行评价称，尽管全球人工智能（AI）投资、主要国家货币和财政政策的不 ...</summary>
+    <published>2026-12-23T15:38:19+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91647]]></id>
     <title>韩国朝野就“大学生游行”展开激烈对峙</title>
@@ -147,40 +181,6 @@
     <published>2026-12-23T10:25:29+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91639]]></id>
-    <title>韩国五所高校学生总会通过谴责弹劾大法院院长曹喜大的决议</title>
-    <updated>2026-12-23T09:41:50+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：继高丽大学、中央大学、釜山大学和延世大学之后，首尔大学、西江大学、庆熙大学、檀国大学和梨花女子大学也召开学生总会，表决通过了谴责国会弹劾大法院院长曹喜大的决议。23日凌晨0时2分许，首尔大学在2410名学生参与的学生总会上，以2310票赞成、31票反对、50 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91639"/>
-    <summary>韩国国际广播电台报道：继高丽大学、中央大学、釜山大学和延世大学之后，首尔大学、西江大学、庆熙大学、檀国大学和梨花女子大学也召开学生总会，表决通过了谴责国会弹劾大法院院长曹喜大的决议。23日凌晨0时2分许，首尔大学在2410名学生参与的学生总会上，以2310票赞成、31票反对、50 ...</summary>
-    <published>2026-12-23T09:41:50+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91638]]></id>
-    <title>韩国忠南舒川发生3.6级地震 政府启动一级应急响应</title>
-    <updated>2026-12-23T09:21:45+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91638"/>
-    <summary>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...</summary>
-    <published>2026-12-23T09:21:45+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91600]]></id>
     <title>民调：李在明支持率降至31% 三周内下滑10个百分点</title>
     <updated>2026-12-21T13:25:13.521218+00:00</updated>
@@ -230,5 +230,22 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91585"/>
     <summary>韩国国际广播电台报道：结束二十国集团（G20）领导人第二十一次峰会行程的韩国总统李在明离开迈阿密后，于17日开始对秘鲁进行正式访问。李在明在利马出席韩国侨胞恳谈会时表示，将尽最大努力推动修改相关法律，使海外韩国公民在下次选举前能够更便利地行使投票权。李在明定于18日同秘鲁 ...</summary>
     <published>2026-12-17T12:27:06+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91638]]></id>
+    <title>韩国忠南舒川发生3.6级地震 政府启动一级应急响应</title>
+    <updated>2026-12-23T09:21:45+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91638"/>
+    <summary>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...</summary>
+    <published>2026-12-23T09:21:45+00:00</published>
   </entry>
 </feed>

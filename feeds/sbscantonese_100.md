@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 23 日)
+
+*2026-12-23 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲擴大試種台灣荔枝品種 冀延長產季拓展市場
 
 *2026-12-23 13:50*
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 15:34*
 
 最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS 廣東話【大眾論壇】請來李偉才博士，與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間能否取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 政府大削NDIS及基建工程 冀四年慳132億元
-
-*2026-12-11 13:34*
-
-聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese

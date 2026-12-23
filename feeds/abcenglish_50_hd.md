@@ -1,4 +1,34 @@
-### Theft of rare birds devastates daughter of sanctuary founder
+### 13yo accused of carjacking bailed to facility in another town
+
+*2026-12-23 07:54｜James Elton*
+
+A judge has today granted bail to a 13-year-old boy accused of carjacking an elderly pensioner in an NT town. At a mention of the case last week, about a dozen people attended the court in what they described as a "protest".
+
+標籤：Youth Crime
+
+
+---
+### Airbnb, Sportsbet donated to Victorian Labor ahead of disastrous election
+
+*2026-12-23 07:34｜Alex Sinnott*
+
+Billionaires, unions and big business have all been revealed as donors to Victoria's major political parties in a fresh disclosure of political donation annual returns.
+
+標籤：Government and Politics、State and Territory Elections
+
+
+---
+### Passenger rail for Mount Barker 'pie in the sky', says transport minister
+
+*2026-12-23 07:26｜Matthew Ward Agius*
+
+Citing a "$30 billion plus" price tag, SA Transport Minister Joe Szakacs has ruled out an extension of the metropolitan rail network to Mount Barker.
+
+標籤：Rail Transport Industry、State and Territory Government、Urban Development and Planning、Road Transport Industry
+
+
+---
+### Theft of endangered parrots devastates daughter of sanctuary founder
 
 *2026-12-23 06:25｜Sandy Powell*
 
@@ -215,33 +245,3 @@ Online platform ARTEX was built to test cyber defences but criminals are using i
 There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.
 
 標籤：Karate
-
-
----
-### Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96
-
-*2026-12-23 02:01*
-
-Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.
-
-標籤：Actors、Movies、Arts, Culture and Entertainment
-
-
----
-### No warning before forced power outages on high fire risk day, publican says
-
-*2026-12-23 01:54｜Eva Blandis*
-
-Regional residents say they were not warned before power was cut to thousands of homes and businesses, but SA Power Networks has defended its decision.
-
-標籤：Electricity Production and Distribution、Weather、Extreme Weather Events、Utilities、Heatwaves
-
-
----
-### Two men charged over alleged kidnapping involving $1m cryptocurrency ransom
-
-*2026-12-23 01:36*
-
-Police allege a 16-year-old girl freed herself and called Triple Zero from a public telephone after being held hostage at different addresses.
-
-標籤：Crime、Courts

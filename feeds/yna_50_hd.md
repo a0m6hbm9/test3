@@ -1,3 +1,57 @@
+### 韩国三养食品首座海外工厂在浙江嘉兴建成
+
+*2026-12-23 16:20｜刘羽安*
+
+韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
+
+三养食品斥资2072亿韩元（约合人民币10.4亿元），在占地约5.5万平方米的厂区内建成8条方便面生产线。8条生产线全部投产后，年方便面产能最高可达11亿份，三养食品整体年产能预计将达到40亿份。今后，三养食品计划以嘉兴工厂为中心满足中国市场需求，同时将韩国工厂作为面向美国、欧洲等市场的出口基地。
+
+数据显示，三养食品中国分公司销售额从2024年的4110亿韩元增至去年的5804亿韩元。今年前三个季度累计销售额达5563亿韩元，较去年同期增长28.7%。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+三养食品嘉兴工厂 三养食品供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223005500038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首尔</em></p>
+
+
+---
+### 首尔中央地方法院开全体法官会议讨论曹喜大弹劾案
+
+*2026-12-23 16:05｜朴慧润*
+
+韩联社首尔12月23日电 据韩国法律界23日消息，国内最大规模地方法院——首尔中央地方法院当天下午3时许举行全体法官会议，就大法院（最高法院）院长曹喜大弹劾案及审判独立相关议题进行讨论。
+
+这是自曹喜大弹劾案于本月10日在国会全会上获得通过后，首尔中央地方法院首次召开全体法官会议。
+
+此前，首尔中央地方法院独任法官和部长法官于7日分别举行会议并发表联合立场文件称，坚决反对不当弹劾等政治企图动摇审判独立的根基。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612130001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+资料图片：位于首尔市瑞草洞的首尔中央地方法院 韩联社
+
+首尔中央地方法院法官集体反对弹劾最高院院长
+
+详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+韩最高院长弹劾案审理下周启动 一线法官会否表态引关注
+
+韩执政党党首：倾听大学生对弹劾最高院长的意见
+
+韩大学生团体今晚将游行至国会 反对弹劾最高院长
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223005500038_P1.jpg?w=1200&ssl=1&quality=75"></div>
+
+韩公布公共机构地方迁移计划 174家机构将迁出首尔
+
+首尔中央地方法院开全体法官会议讨论曹喜大弹劾案
+
+
+---
 ### 调查：今年弃朝投韩劳动者月均收入同比增3.9%
 
 *2026-12-23 15:41｜朴慧润*
@@ -154,7 +208,7 @@ SKZ成员Lee Know下月推首张个人专辑
 ---
 ### 韩美或在战权移交完成后更新作战计划
 
-*2026-12-23 11:00｜全寅庆*
+*2026-12-23 11:00*
 
 韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。
 
@@ -176,7 +230,7 @@ SKZ成员Lee Know下月推首张个人专辑
 ---
 ### 韩大学生团体今晚将游行至国会 反对弹劾最高院长
 
-*2026-12-23 10:25｜刘羽安*
+*2026-12-23 10:25*
 
 韩联社首尔12月23日电 韩国反对国会弹劾大法院（最高法院）院长曹喜大的大学生团体将于23日下午在首尔新村举行，并游行前往国会。
 
@@ -394,7 +448,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 据悉，数据中心容量将达1至5兆瓦（MW），SK海力士计划使用英伟达、AMD等多家合作公司的AI芯片平台进行测试。测试目的在于，提高SK海力士存储芯片在实际AI数据中心的环境下与AI芯片搭配使用时的性能。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808710006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808710006100_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
 
 三星电子和SK海力士全球HBM市场份额差距大幅缩小
 
@@ -424,35 +478,15 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223005500038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首尔</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
----
-### 韩国5000名大学生明将集会反对弹劾最高院长
-
-*2026-12-22 19:29｜李政芸*
-
-韩联社首尔12月22日电 韩国多所高校学生会将于23日在首尔新村联合举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。警方将对新村和汝矣岛部分路段实施交通管制。
-
-据主办方22日介绍，集会将于当天下午5时在新村步行街举行。晚8时起，参加者将从新村出发，经西江大桥游行至汝矣岛国会议事堂站，预计晚9时30分结束。目前预计有来自全国23所高校的约5000名学生参加。
-
-首尔警察厅表示，23日下午2时至晚9时，将禁止车辆通行延世路新村十字路口至延世大学三岔路口路段。游行期间，参加者将占用两个车道，警方将引导车辆从同向内侧车道通行。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122218580001300_P4.jpg&q=75"></div>
-
-12月22日，在庆熙大学门前，庆熙大学、首尔市立大学、韩国外国语大学的学生举行集会谴责弹劾大法院院长。 韩联社
-
-lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223005500038_P1.jpg?w=1200&ssl=1&quality=75"></div>
-
-韩公布公共机构地方迁移计划 174家机构将迁出首尔
-
-韩国5000名大学生明将集会反对弹劾最高院长
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明视察前沿哨所</em></p>
 
 
 ---
@@ -470,7 +504,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -494,7 +528,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -522,7 +556,7 @@ lizhengyun@yna.co.kr
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -546,7 +580,7 @@ lizhengyun@yna.co.kr
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -570,7 +604,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -600,7 +634,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -630,7 +664,7 @@ lizhengyun@yna.co.kr
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -658,7 +692,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -684,7 +718,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -710,7 +744,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -760,7 +794,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -786,7 +820,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -812,7 +846,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 特朗普强调韩美同盟关系的重要性，并表示愿与韩方在包括美国对韩贸易逆差、驻韩美军经费等在内的所有问题上紧密合作，推动同盟关系在军事上、经济上朝着更加互惠互利的方向发展。魏圣洛说，美方重点介绍贸易逆差逐渐扩大的情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902230001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 就特朗普在现场直播环节提到驻韩美军撤军可能性一事，青瓦台负责人表示，特朗普的发言主要涉及贸易逆差问题，而非地区局势或安全相关内容，不宜对相关言论进行过度解读。
 
@@ -866,7 +900,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -894,7 +928,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩美元首将实现近一年半四度会晤 或主谈安全
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -922,7 +956,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -954,7 +988,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -982,7 +1016,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1002,7 +1036,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1026,7 +1060,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1042,7 +1076,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1056,7 +1090,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1070,7 +1104,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1098,7 +1132,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1122,7 +1156,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1136,7 +1170,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1150,7 +1184,7 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 
@@ -1164,21 +1198,7 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明视察前沿哨所</em></p>
-
-
----
-### 股市收盘:KOSPI▲139.86
-
-*2026-12-21 15:31｜中文新闻组*
-
-KOSPI收盘报5290.34点，较前一交易日上升139.86点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122318920088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122313000088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027韩国购物季开幕</em></p>
 

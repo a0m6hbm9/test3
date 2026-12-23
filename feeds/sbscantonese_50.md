@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 23 日)
+
+*2026-12-23 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲擴大試種台灣荔枝品種 冀延長產季拓展市場
 
 *2026-12-23 13:50*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 14:06*
 
 統計局公布最新就業數據，失業率較上月微跌 0.1%。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 2026年維州VCE學校排名 私校及女校稱霸
-
-*2026-12-17 13:16*
-
-維州 VCE 考試成績已放榜，今年哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese

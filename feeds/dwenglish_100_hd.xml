@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T06:32:00+00:00</updated>
+  <updated>2026-12-23T07:57:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf</id>
+    <title>Hollywood monument Clint Eastwood has died</title>
+    <updated>2026-12-23T07:57:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A spaghetti western star whose "Dirty Harry" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.
+</p>]]></content>
+    <link href="https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A spaghetti western star whose "Dirty Harry" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.</summary>
+    <category term="World"/>
+    <published>2026-12-23T07:57:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf</id>
     <title>Kenya: Ebola outbreak over, says Health Ministry</title>
@@ -58,10 +69,10 @@
     <id>https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf</id>
     <title>Clint Eastwood, Oscar-winning director and actor, dies at 96</title>
     <updated>2026-12-23T04:01:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. The actor and filmmaker has died at 96.
+    <content type="html"><![CDATA[<p>From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.
 </p>]]></content>
     <link href="https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf"/>
-    <summary>From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. The actor and filmmaker has died at 96.</summary>
+    <summary>From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.</summary>
     <category term="News"/>
     <published>2026-12-23T04:01:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?</summary>
     <category term="World"/>
     <published>2026-12-22T14:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: Two arrested over plot to attack weapons factory</title>
-    <updated>2026-12-22T10:55:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.</summary>
-    <category term="News"/>
-    <published>2026-12-22T10:55:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>

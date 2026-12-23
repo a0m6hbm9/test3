@@ -6,9 +6,9 @@ After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety 
 
 
 ---
-### Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
+### Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
 
-*2026-12-23 03:54*
+*2026-12-23 07:21*
 
 In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
 
@@ -54,11 +54,11 @@ In his first meeting with the US president, the new Israeli prime minister descr
 
 
 ---
-### Teenager found with fatal stab wounds after crash
+### UK renews calls for release of Jimmy Lai following reports of hospitalisation
 
-*2026-12-22 17:14*
+*2026-12-23 02:01*
 
-Police were called to reports of a crash and found a 17-year-old with stab wounds.
+Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
 
 
 ---
@@ -70,11 +70,11 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 
 ---
-### UK renews calls for release of Jimmy Lai following reports of hospitalisation
+### Girl, 12, finds 700,000-year-old mammoth tooth
 
-*2026-12-23 02:01*
+*2026-12-23 05:57*
 
-Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
+University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
 
 
 ---
@@ -182,11 +182,11 @@ The Grammy Award winner, 51, says the non-violent offences still posed "very rea
 
 
 ---
-### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
+### Teenager found with fatal stab wounds after crash
 
-*2026-12-22 20:27*
+*2026-12-22 17:14*
 
-She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
+Police were called to reports of a crash and found a 17-year-old with stab wounds.
 
 
 ---
@@ -246,19 +246,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### 'What happened to us can happen today' - Man Utd's relegation warning
+
+*2026-12-23 06:57*
+
+Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
+
+
+---
 ### Anderson celebrates birthday with win over Smith
 
 *2026-12-22 22:59*
 
 Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
-
-
----
-### Man Utd consider move for England striker Toney
-
-*2026-12-22 19:46*
-
-England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.
 
 
 ---
@@ -270,11 +270,11 @@ Former world champion Kell Brook comes out of retirement to face fellow Briton C
 
 
 ---
-### It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?
+### Ipswich close to appointing England assistant Barry
 
-*2026-12-22 15:33*
+*2026-12-22 20:19*
 
-The 2022 World Cup was different to those that went before - but what can we expect in 2034?
+Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.
 
 
 ---
@@ -283,14 +283,6 @@ The 2022 World Cup was different to those that went before - but what can we exp
 *2026-12-22 17:44*
 
 The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
-
-
----
-### Ipswich close to appointing England assistant Barry
-
-*2026-12-22 20:19*
-
-Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.
 
 
 ---

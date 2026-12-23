@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T06:25:51+00:00</updated>
+  <updated>2026-12-23T07:54:03+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,54 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/nt-youth-court-13yo-bailed-attack-on-grandma/107532558</id>
+    <title>13yo accused of carjacking bailed to facility in another town</title>
+    <updated>2026-12-23T07:54:03+00:00</updated>
+    <author>
+      <name>James Elton</name>
+    </author>
+    <content type="html"><![CDATA[<p>A judge has today granted bail to a 13-year-old boy accused of carjacking an elderly pensioner in an NT town. At a mention of the case last week, about a dozen people attended the court in what they described as a "protest".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/nt-youth-court-13yo-bailed-attack-on-grandma/107532558"/>
+    <summary>A judge has today granted bail to a 13-year-old boy accused of carjacking an elderly pensioner in an NT town. At a mention of the case last week, about a dozen people attended the court in what they described as a "protest".</summary>
+    <category term="Youth Crime"/>
+    <published>2026-12-23T07:54:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/billionaires-unions-business-donate-victoria-political-parties/107530984</id>
+    <title>Airbnb, Sportsbet donated to Victorian Labor ahead of disastrous election</title>
+    <updated>2026-12-23T07:34:20+00:00</updated>
+    <author>
+      <name>Alex Sinnott</name>
+    </author>
+    <content type="html"><![CDATA[<p>Billionaires, unions and big business have all been revealed as donors to Victoria's major political parties in a fresh disclosure of political donation annual returns.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/billionaires-unions-business-donate-victoria-political-parties/107530984"/>
+    <summary>Billionaires, unions and big business have all been revealed as donors to Victoria's major political parties in a fresh disclosure of political donation annual returns.</summary>
+    <category term="Government and Politics"/>
+    <category term="State and Territory Elections"/>
+    <published>2026-12-23T07:34:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034</id>
+    <title>Passenger rail for Mount Barker 'pie in the sky', says transport minister</title>
+    <updated>2026-12-23T07:26:13+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>Citing a "$30 billion plus" price tag, SA Transport Minister Joe Szakacs has ruled out an extension of the metropolitan rail network to Mount Barker.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034"/>
+    <summary>Citing a "$30 billion plus" price tag, SA Transport Minister Joe Szakacs has ruled out an extension of the metropolitan rail network to Mount Barker.</summary>
+    <category term="Rail Transport Industry"/>
+    <category term="State and Territory Government"/>
+    <category term="Urban Development and Planning"/>
+    <category term="Road Transport Industry"/>
+    <published>2026-12-23T07:26:13+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-23/critically-endangered-swift-parrots-stolen-tasmania/107532668</id>
-    <title>Theft of rare birds devastates daughter of sanctuary founder</title>
+    <title>Theft of endangered parrots devastates daughter of sanctuary founder</title>
     <updated>2026-12-23T06:25:51+00:00</updated>
     <author>
       <name>Sandy Powell</name>
@@ -339,48 +385,5 @@
     <summary>There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.</summary>
     <category term="Karate"/>
     <published>2026-12-23T02:07:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980</id>
-    <title>Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96</title>
-    <updated>2026-12-23T02:01:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980"/>
-    <summary>Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.</summary>
-    <category term="Actors"/>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-23T02:01:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822</id>
-    <title>No warning before forced power outages on high fire risk day, publican says</title>
-    <updated>2026-12-23T01:54:07+00:00</updated>
-    <author>
-      <name>Eva Blandis</name>
-    </author>
-    <content type="html"><![CDATA[<p>Regional residents say they were not warned before power was cut to thousands of homes and businesses, but SA Power Networks has defended its decision.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822"/>
-    <summary>Regional residents say they were not warned before power was cut to thousands of homes and businesses, but SA Power Networks has defended its decision.</summary>
-    <category term="Electricity Production and Distribution"/>
-    <category term="Weather"/>
-    <category term="Extreme Weather Events"/>
-    <category term="Utilities"/>
-    <category term="Heatwaves"/>
-    <published>2026-12-23T01:54:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/victoria-teen-kidnapping-cryprocurrency-ransom-cardinia/107531436</id>
-    <title>Two men charged over alleged kidnapping involving $1m cryptocurrency ransom</title>
-    <updated>2026-12-23T01:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Police allege a 16-year-old girl freed herself and called Triple Zero from a public telephone after being held hostage at different addresses.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/victoria-teen-kidnapping-cryprocurrency-ransom-cardinia/107531436"/>
-    <summary>Police allege a 16-year-old girl freed herself and called Triple Zero from a public telephone after being held hostage at different addresses.</summary>
-    <category term="Crime"/>
-    <category term="Courts"/>
-    <published>2026-12-23T01:36:00+00:00</published>
   </entry>
 </feed>

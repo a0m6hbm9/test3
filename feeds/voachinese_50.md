@@ -4,13 +4,13 @@
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。请看报道。
 
 联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
@@ -38,7 +38,7 @@
 
 *2026-12-23 03:52｜利平*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4d09812b-6e99-446f-921b-4e5ee9e7e49d_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在棕榈滩的海湖庄园会见以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d09812b-6e99-446f-921b-4e5ee9e7e49d_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在棕榈滩的海湖庄园会见以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)在佛罗里达州的住所与以色列新任总理加迪·艾森科特(Gadi Eisenkot)举行了首次会晤。特朗普表示，他和艾森科特目前“暂无计划”针对共同对手伊朗政权采取行动。
 
@@ -96,15 +96,15 @@
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国总统特朗普星期二在佛罗里达州会晤以色列新任总理艾森科特。双方预计将讨论伊朗核问题，以及美国主导的加沙停火计划。这也是艾森科特上任以来首次与特朗普总统会面。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4d09812b-6e99-446f-921b-4e5ee9e7e49d_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d09812b-6e99-446f-921b-4e5ee9e7e49d_w33_r1.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
 
 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
@@ -134,15 +134,15 @@
 
 美国国会通过芯片出口管制法案 加强限制中国获取先进技术
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
@@ -668,9 +668,9 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 美国植物园（United States Botanic Garden）再次以一场精彩纷呈的节日展览，迎接节日的到来。展览灵感源自美国最具代表性的国家公园、历史遗迹和地标建筑。本次展览由美国植物园与美国国家公园管理局（National Park Service）携手呈现，旨在颂扬那些见证并讲述美国历史的自然奇观与历史瑰宝，也为该植物园的“美国250周年”（America250）庆祝活动画上了圆满的句号。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普总统会晤以色列新总理 伊朗与加沙成重点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>特朗普总统会晤以色列新总理 伊朗与加沙成重点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>美国国会通过芯片出口管制法案 加强限制中国获取先进技术</em></p>
 
@@ -700,11 +700,11 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
@@ -1312,11 +1312,11 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 

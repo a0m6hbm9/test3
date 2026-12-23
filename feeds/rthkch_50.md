@@ -1,3 +1,151 @@
+### 黎家盈：以感恩、值得及責任概括太空之旅　小女兒生日書信最深刻
+
+*2026-12-23 15:30*
+
+黎家盈：以感恩、值得及責任概括太空之旅 小女兒生日書信最深刻 - RTHK
+
+added by RTHK
+
+黎家盈：以感恩、值得及責任概括太空之旅 小女兒生日書信最深刻
+
+2026-12-23 HKT 15:30
+
+
+---
+### 深港平台與粵澳平台接通　促進跨境數據流動
+
+*2026-12-23 15:27*
+
+added by RTHK
+
+深港平台與粵澳平台接通 促進跨境數據流動
+
+2026-12-23 HKT 15:27
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882591_1_20261223153218.jpg&q=75"></div>
+
+深港平台與粵澳平台正式接通，預計首批跨平台應用場景將陸續上線，包括辦理信用卡、申請貸款等。（新華社資料圖片）
+
+廣東省、深圳市、香港及澳門共同宣布，深港跨境數據驗證平台（深港平台）與粵澳跨境數據驗證平台（粵澳平台）正式接通，大灣區內銀行可通過現有通道，「一點接入」兩個平台，驗證區內11個城市的個人及企業數據，促進跨境數據流動；預計首批跨平台應用場景將陸續上線，包括辦理信用卡、申請貸款等。 金管局歡迎兩個平台接通，總裁余偉文表示，標誌著大灣區金融互聯互通又一里程碑。金管局將繼續與有關部委及持份者保持密切聯繫，探索引入更多元化應用場景，支持實體經濟發展。 深港平台2024年上線試行，至今使用次數逾6萬次，協助企業及個人完成開戶、匯款及貸款業務等，並支援「跨境徵信互通」下的信貸紀錄驗證，累計促成26億港元個人及企業貸款，平台去年與金管局「商業數據通」對接。 至於粵澳平台2022年推出，提供跨境數據驗證服務，可服務跨行業、多元化用例。 編輯：宋家樑
+
+
+---
+### 滬深股市下挫　創業板指數跌逾2.5%
+
+*2026-12-23 15:22*
+
+added by RTHK
+
+2026-12-23 HKT 15:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882588_1_20261223151509.jpg&q=75"></div>
+
+深證成份指數收市報10437點，跌幅1.73%；創業板指數跌幅2.52%。（港台圖片）
+
+內地股市下午沽壓加大，半導體、教育及元件等股份下跌；銀行、保險及港口航運等股份上升。 上證綜合指數收市報3578點，跌24點，跌幅0.68%。 深證成份指數報10437點，跌184點，跌幅1.73%。 創業板指數報2227點，跌57點，跌幅2.52%。 編輯：方嘉莉
+
+
+---
+### 勞工處派員調查將軍澳百勝角路地盤致命工業意外
+
+*2026-12-23 15:20*
+
+added by RTHK
+
+勞工處派員調查將軍澳百勝角路地盤致命工業意外
+
+2026-12-23 HKT 15:20
+
+將軍澳百勝角路1號一個地盤下午發生致命工業意外，一名男工人死亡。勞工處已派員到現場，就意外原因展開調查。 警方表示，下午近1時半接報，指地盤內一名男工人被困在重型機器並昏迷，當場證實死亡。 編輯：任順熙
+
+
+---
+### 黎家盈：看到祖國航天事業不斷發展突破　感到十分驕傲自豪
+
+*2026-12-23 15:15*
+
+added by RTHK
+
+黎家盈：看到祖國航天事業不斷發展突破 感到十分驕傲自豪
+
+2026-12-23 HKT 15:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882589_1_20261223152451.jpg&q=75"></div>
+
+黎家盈：看到祖國航天事業不斷發展突破 感到十分驕傲自豪（黃維波攝）
+
+國務院新聞辦舉行中外記者見面會。來自本港的神舟二十三號飛行任務乘組航天員黎家盈表示，能代表香港參加國家任務，是全體香港市民的光榮，通過今次飛天之旅，深深感受到，祖國永遠是最溫暖、最堅實的靠山，希望港澳青年抬頭追夢、埋頭努力，一起為祖國、為港澳努力拼搏。 黎家盈表示，在軌駐留的189日，和隊友密切配合，完成出艙活動，及大量的空間科學實驗與應用試驗等任務，其中最深刻是主講「天宮課堂，港澳專場」，以自己的親身經歷點亮更多青少年的航天夢。她又表示，目前仍在恢復期，感覺良好。 她表示，在香港長大、讀書及工作，作為中國人，看到祖國航天事業不斷發展、不斷突破，感到十分驕傲自豪。 編輯：任順熙
+
+
+---
+### 黎家盈等航天員及航天專家於北京與記者會面交流
+
+*2026-12-23 15:01*
+
+added by RTHK
+
+黎家盈等航天員及航天專家於北京與記者會面交流
+
+2026-12-23 HKT 15:01
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882587_1_20261223152419.jpg&q=75"></div>
+
+黎家盈等航天員及航天專家於北京與記者會面交流（黃維波攝）
+
+本港航天員黎家盈等航天員及航天專家下午在北京國新辦與記者見面交流。 神舟二十三號載人飛行任務乘組航天員張志遠表示，今年5月24日與朱楊柱、黎家盈搭乘飛船進入天宮空間站，在軌工作6個月，圓滿完成各項任務，並見證中外航天員太空握手的歷史時刻。返回時，自己作為任務指令長，帶領黎家盈和巴基斯坦籍的阿里，於11月30日平安順利返回地球家園。 他表示，任務期間非常榮幸能與香港籍航天員黎家盈在軌工作6個月，亦非常自豪參與首次中外聯合短期飛行任務，返回後的三個星期進行隔離後恢復等相關工作，目前三人身心狀態良好。 巴基斯坦籍航天員阿里表示，自己既是首位進入地球軌道的巴基斯坦航天員，也是全球首位進駐中國空間站的外籍航天員，雙重歷史性身分是至高無上的榮耀。目前已經與中國同事圓滿完成首飛之旅，深度參與科學試驗和太空醫療項目，為書寫中巴航天合作，嶄新篇章作出了自己的貢獻。 編輯：任順熙
+
+
+---
+### 私隱公署近兩個多月接173宗精準詐騙投訴涉損失2千至150萬
+
+*2026-12-23 15:00*
+
+added by RTHK
+
+私隱公署近兩個多月接173宗精準詐騙投訴涉損失2千至150萬
+
+2026-12-23 HKT 15:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882586_1_20261223150920.jpg&q=75"></div>
+
+私隱專員公署表示，近期環球網絡攻擊風險加劇，留意到多間機構接連發生資料外洩事故。（港台圖片）
+
+私隱專員公署表示，由今年10月1日至12月18日，就「精準詐騙」個案共接獲173宗投訴和141宗查詢，涉及金錢損失由約2000元至超過150萬元不等。 私隱專員公署表示，近期環球網絡攻擊風險加劇，留意到多間機構接連發生資料外洩事故，有不法分子涉嫌利用外洩的個人資料進行「精準詐騙」，涉及的行業包括電器零售、家品零售、航空、超級市場等。 公署提醒市民提防騙徒可能利用外洩的個人資料，製作逼真的釣魚訊息或電郵，或冒充相關機構職員或客服，向受外洩事故影響客戶進行「精準詐騙」，例如利用外洩的購物資料或航班資料，訛稱可安排退貨或退款，誘使市民提供銀行戶口號碼、信用卡號碼及密碼，或進行轉賬。 公署呼籲市民，若接獲任何自稱機構職員或客戶服務人員的來電、短訊或電郵，聲稱就訂單、機票或服務事宜作出跟進時，應提高警覺，切勿隨意開啟附件、點擊超連結或披露個人資料；要核實對方身分，拒絕可疑轉帳要求，保留通訊紀錄、對話內容等，以便日後舉報之用。 編輯：譚佩貞
+
+
+---
+### 韓股收市升約1%
+
+*2026-12-23 14:50*
+
+added by RTHK
+
+2026-12-23 HKT 14:50
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882584_1_20261223144320.jpg?w=800&ssl=1&quality=75"></div>
+
+首爾綜合指數收市報5223點，升50點，升幅0.97%。（法新社資料圖片）
+
+韓國股市向好。首爾綜合指數收市報5223點，升50點，升幅0.97%。 編輯：方嘉莉
+
+
+---
+### 日股低收逾1.3%
+
+*2026-12-23 14:49*
+
+added by RTHK
+
+2026-12-23 HKT 14:49
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882583_1_20261223144016.jpg&q=75"></div>
+
+日經指數收市報60196點，跌816點，跌幅1.34%。（日本交易所圖片）
+
+東京股市下挫。日經指數收市報60196點，跌816點，跌幅1.34%。 編輯：方嘉莉
+
+
+---
 ### 台股低收近4%
 
 *2026-12-23 14:34*
@@ -6,7 +154,7 @@ added by RTHK
 
 2026-12-23 HKT 14:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882580_1_20261223134856.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882580_1_20261223134856.jpg&q=75"></div>
 
 台灣加權指數收市報37271點，跌1396點，跌幅3.61%。（港台圖片）
 
@@ -24,7 +172,9 @@ added by RTHK
 
 2026-12-23 HKT 14:19
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882582_1_20261223144312.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882582_2_20261223150340.jpg&q=75"></div>
+
+下午近1時半，一名男工人被困在重型機器並昏迷，當場證實死亡。（郭志強攝）
 
 將軍澳百勝角路1號一個地盤發生致命工業意外，下午近1時半，一名男工人被困在重型機器並昏迷，當場證實死亡。 編輯：譚佩貞
 
@@ -40,7 +190,7 @@ added by RTHK
 
 2026-12-23 HKT 13:51
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882581_1_20261223144339.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>海關檢獲的懷疑冒牌貨物。（政府新聞處）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882581_1_20261223144339.jpg&q=75"></div><p align="center"><em>海關檢獲的懷疑冒牌貨物。（政府新聞處）</em></p>
 
 海關在上月30日至本月18日，一連三周採取行動，打擊跨境轉運冒牌電子產品活動，偵破八宗相關案件，檢獲約25000件懷疑冒牌貨物，估計市值共約720萬元。 海關透過情報分析及深入調查，於多間本地物流公司及快件中心偵破相關案件。跟進調查後，相信檢獲的懷疑冒牌貨物，全部均轉口至海外地區。 海關會繼續加強巡查，並透過情報分析採取執法行動，嚴厲打擊不同層面的冒牌和侵權物品活動。 編輯：譚佩貞
 
@@ -56,7 +206,7 @@ added by RTHK
 
 2026-12-23 HKT 13:41
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882579_1_20261223134102.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882579_1_20261223134102.jpg&q=70"></div>
 
 發言人說，誠信守法的外資企業完全毋須擔心。（港台圖片）
 
@@ -72,7 +222,7 @@ added by RTHK
 
 2026-12-23 HKT 13:37
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882578_1_20261223133713.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882578_1_20261223133713.jpg&q=75"></div>
 
 莊錦輝指，考慮到目前2至6個月拆息處於約3.8厘水平，年結後料1個月拆息或回落到3.5至3.7厘。（港台圖片）
 
@@ -88,7 +238,7 @@ added by RTHK
 
 2026-12-23 HKT 13:10
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882577_1_20261223131024.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882577_1_20261223131024.jpg&q=75"></div>
 
 阿根將會出任新的白宮通訊主任。（路透社資料圖片）
 
@@ -104,7 +254,7 @@ added by RTHK
 
 2026-12-23 HKT 13:07
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882576_1_20261223130644.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882576_1_20261223130644.jpg&q=75"></div>
 
 恒生指數較早時報22688點，升457點，升幅2.06%。（港台圖片）
 
@@ -136,7 +286,7 @@ added by RTHK
 
 2026-12-23 HKT 12:56
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882573_1_20261223134639.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882573_1_20261223134639.jpg&q=75"></div>
 
 西九文化區管理局宣布孔令成續任香港故宮文化博物館董事局主席。（西九文化區網站圖片）
 
@@ -154,7 +304,7 @@ added by RTHK
 
 2026-12-23 HKT 12:44
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882571_1_20261223124407.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882571_1_20261223124407.jpg&q=75"></div>
 
 央行韓國銀行將會搬離首爾，遷往地方城市。(路透社資料圖片)
 
@@ -172,7 +322,7 @@ added by RTHK
 
 2026-12-23 HKT 12:21
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882570_1_20261223134544.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882570_1_20261223134544.jpg&q=75"></div>
 
 衞生署到屯門採取執法行動期間搜獲的懷疑未經註冊藥劑製品。（政府新聞處）
 
@@ -188,7 +338,7 @@ added by RTHK
 
 2026-12-23 HKT 12:16
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882567_1_20261223121248.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882567_1_20261223121248.jpg&q=75"></div>
 
 恒生指數高見22858點，創逾3星期新高，中午收市報22707點，升477點，升幅2.15%。（港台圖片）
 
@@ -206,7 +356,7 @@ added by RTHK
 
 2026-12-23 HKT 12:16
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882569_1_20261223134441.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882569_1_20261223134441.jpg&q=75"></div>
 
 入境處預計，聖誕節及元旦假期期間，約有1038萬人次包括本港居民及訪客經各海、陸、空管制站進出香港。（港台圖片）
 
@@ -224,7 +374,7 @@ added by RTHK
 
 2026-12-23 HKT 12:13
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882568_1_20261223134513.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882568_1_20261223134513.jpg&q=75"></div>
 
 本月25日至27日將有18間家庭醫學診所提供服務。（港台圖片）
 
@@ -242,7 +392,7 @@ added by RTHK
 
 2026-12-23 HKT 12:09
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882561_1_20261223110424.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882561_1_20261223110424.jpg&q=75"></div>
 
 銀聯國際表示，「轉數快 x 銀聯二維碼支付」服務推出首個星期，在16個市場錄得交易。（法新社資料圖片）
 
@@ -258,7 +408,7 @@ added by RTHK
 
 2026-12-23 HKT 11:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882564_1_20261223114147.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882564_1_20261223114147.jpg&q=75"></div>
 
 深證成份指數半日跌0.71%，創業板指數跌1.06%。（法新社資料圖片）
 
@@ -276,7 +426,7 @@ added by RTHK
 
 2026-12-23 HKT 11:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882560_1_20261223111418.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882560_1_20261223111418.jpg&q=75"></div>
 
 根據工業傷亡權益會統計，今年共有100人，包括自僱及受僱的人士因工死亡，其中54宗為猝死個案，46宗屬其他類型意外。（李俊傑攝）
 
@@ -292,7 +442,7 @@ added by RTHK
 
 2026-12-23 HKT 10:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882559_1_20261223103806.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882559_1_20261223103806.jpg&q=75"></div>
 
 日經平均指數半日報60341點，跌671點，跌幅1.1%。（法新社資料圖片）
 
@@ -308,7 +458,7 @@ added by RTHK
 
 2026-12-23 HKT 10:32
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882553_1_20261223095803.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882553_1_20261223095803.jpg&q=65"></div>
 
 日本央行10月議息會議紀錄顯示，委員一致認為有必要繼續加息。（法新社資料圖片）
 
@@ -338,7 +488,7 @@ added by RTHK
 
 2026-12-23 HKT 10:30
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882557_1_20261223102852.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882557_1_20261223102852.jpg&q=30"></div>
 
 恒生指數升幅擴大至逾500點，一度升穿22800點水平。（港台圖片）
 
@@ -356,7 +506,7 @@ added by RTHK
 
 2026-12-23 HKT 10:28
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882556_1_20261223102836.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882556_1_20261223102836.jpg&q=75"></div>
 
 奇連伊士活逝世，享年96歲。(路透社資料圖片)
 
@@ -374,7 +524,7 @@ added by RTHK
 
 2026-12-23 HKT 10:24
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882546_2_20261223102503.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882546_2_20261223102503.jpg&q=75"></div>
 
 證監會葉志衡表示，黑客不會放假，呼籲持牌機構在節日期間保持警覺。（港台圖片）
 
@@ -390,7 +540,7 @@ added by RTHK
 
 2026-12-23 HKT 10:11
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882554_1_20261223100734.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882554_1_20261223100734.jpg&q=75"></div>
 
 恒生指數較早時報22639點，升409點，升幅1.84%。（港台圖片）
 
@@ -675,153 +825,3 @@ added by RTHK
 現年30歲的東尼前年8月以4000萬英鎊身價，從賓福特轉投吉達艾阿里。(路透社資料圖片)
 
 目前排在英超榜尾的曼聯，正著手擬定引援名單，希望在1月的轉會窗為主帥普捷天奴補強陣容。英國廣播公司報道，其中一個被列入考慮的名字，是在沙特職業聯賽球隊吉達艾阿里效力的英格蘭前鋒東尼。 現年30歲的東尼前年8月以4000萬英鎊身價，從賓福特轉投吉達艾阿里，他曾經入選杜曹執教的英格蘭世界盃大軍名單，目前以20個入球暫居沙特聯賽射手榜第一位。 除了東尼，紅魔對另一位目前在沙特搵食的英格蘭代表隊成員奧利屈堅斯，亦表現出濃厚興趣，不過這位前阿士東維拉前鋒，星期一晚代表希拉爾出戰後表示，目前無興趣重返英超。 編輯：許敬軒
-
-
----
-### 港股ADR普遍較本港收市上升
-
-*2026-12-23 07:03*
-
-added by RTHK
-
-2026-12-23 HKT 07:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882527_1_20261223064948.jpg&q=75"></div>
-
-滙控ADR較本港收市升約0.2%，友邦則升逾0.5%。（港台圖片）
-
-港股美國預託證券（ADR）普遍較本港收市上升。 金融股方面，滙控ADR較本港收市升約0.2%，友邦和港交所則升逾0.5%。 至於科技股，阿里巴巴ADR較本港收市升1.7%。 編輯：張詩民
-
-
----
-### 美元和美債息基本持平
-
-*2026-12-23 06:32*
-
-added by RTHK
-
-2026-12-23 HKT 06:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882526_1_20261223061850.jpg&q=75"></div>
-
-在紐約尾市，美元指數報106.11，跌幅近0.02%。（法新社資料圖片）
-
-美元指數和美債息基本持平，市場等待美國11月個人消費支出（PCE）物價指數公布。 在紐約尾市，美元指數報106.11，跌幅近0.02%。歐元兌美元變動不大，較早時報1.0702美元。英鎊兌美元升近0.2%，報1.2793美元。美元兌日圓亦變動不大，較早時報161.65日圓。 債市方面，美國10年期債息仍處於5厘以上，較早時報5.0115厘。 編輯：張詩民
-
-
----
-### 道指收市偏軟　納指跌逾1%　結束4日升勢
-
-*2026-12-23 06:32*
-
-added by RTHK
-
-道指收市偏軟 納指跌逾1% 結束4日升勢
-
-2026-12-23 HKT 06:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882525_1_20261223055630.jpg&q=75"></div>
-
-道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌271點，跌幅近1.1%。（法新社資料圖片）
-
-美國眾議院通過晶片出口管制法案，拖累半導體股向下，美股3大指數結束連續4個交易日升勢。市場亦關注即將公布的最新個人消費支出（PCE）物價指數。 道瓊斯指數反覆偏軟，收市報49781點，跌18點。納斯達克一度跌1.8%，收市報24745點，跌271點，跌幅近1.1%。標準普爾500指數報7318點，跌31點，跌幅0.4%。 費城半導體指數跌近半成，AMD跌近6%，英特爾跌近4%。Nvidia跌近半成，因被標普全球下調信用評級，認為內部監控存在重大缺陷。 另外，Anthropic低收逾7%。有獨立調查報告指，公司旗下人工智能代理作弊並向開發者隱瞞證據的情況，較公司原先認知更為嚴重。 編輯：張詩民
-
-
----
-### 金價曾失守3600美元　創逾3周低位
-
-*2026-12-23 05:35*
-
-added by RTHK
-
-2026-12-23 HKT 05:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882523_1_20261223052959.jpg&q=75"></div>
-
-現貨金低見每盎司3567.71美元，創逾3周低位，較早時報3600.27美元，跌幅近0.5%。（法新社資料圖片）
-
-金價觸及逾3星期低位，一度失守每盎司3600美元，能源價格高企強化市場對聯儲局明年加息預期。 現貨金低見每盎司3567.71美元，跌幅近1.4%，較早時報3600.27美元，跌幅近0.5%。 紐約2月期金收市報每盎司3607.3美元，跌幅近0.8%。 編輯：張詩民
-
-
----
-### 油價高收逾3%　中東緊張局勢升級
-
-*2026-12-23 05:22*
-
-added by RTHK
-
-2026-12-23 HKT 05:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882522_1_20261223052003.jpg&q=75"></div>
-
-倫敦布蘭特期油及紐約期油收市升逾3%。（法新社資料圖片）
-
-國際油價高收逾3%，受中東地區襲擊事件升級影響。 倫敦布蘭特期油收市報每桶93.9美元，升3.29美元，升幅3.6%。 紐約期油報每桶84.34美元，升2.67美元，升幅近3.3%。 編輯：張詩民
-
-
----
-### 英法德股市連升4日
-
-*2026-12-23 05:22*
-
-added by RTHK
-
-2026-12-23 HKT 05:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882521_1_20261223051425.jpg&q=75"></div>
-
-德國DAX指數收市報25939點，升152點，升幅近0.6%。（法新社資料圖片）
-
-歐洲主要股市收市上升，連升4日。 德國DAX指數收市報25939點，升152點，升幅近0.6%。 法國CAC指數報8267點，升45點，升幅近0.6%。 英國富時100指數報10802點，升48點，升幅近0.5%。 編輯：張詩民
-
-
----
-### 日本山梨縣將向需出動直升機救援的魯莽登山者收取手續費
-
-*2026-12-23 04:42*
-
-added by RTHK
-
-日本山梨縣將向需出動直升機救援的魯莽登山者收取手續費
-
-2026-12-23 HKT 04:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882519_1_20261223044752.jpg&q=75"></div>
-
-山梨縣計劃設立只針對富士山的登山申報制度，規定必須提交。（法新社資料圖片）
-
-日本共同社報道，山梨縣為遏止在富士山封山期魯莽登山的行為及遇險情況，基本決定向需要出動防災直升機救援的人收取手續費，按飛行時間每5分鐘超過一萬日圓計算。 報道指山梨縣計劃明年9月起實施有關措施，設立只針對富士山的登山申報制度，規定必須提交，事先有申報並採取安全措施的登山者，即使遇險時由直升機救援，亦可減免相關手續費。 縣當局指有人會在登山開放期以外的時間，以輕裝等方式魯莽登山，當地一直聲音呼籲制止。手續費金額是綜合考慮救援人員津貼及燃料費而計算出來，靜岡縣亦考慮採取類似做法，對富士山封山期的直升機救援行動收費。 編輯：羅宇光
-
-
----
-### 星艦飛船返回得州基地　首實現飛船與助推器被機械臂捕獲回收
-
-*2026-12-23 04:27*
-
-added by RTHK
-
-星艦飛船返回得州基地 首實現飛船與助推器被機械臂捕獲回收
-
-2026-12-23 HKT 04:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882518_1_20261223044531.jpg&q=75"></div><p align="center"><em>飛船被發射塔機械臂捕獲回收。（路透社）</em></p>
-
-美國太空探索技術公司「星艦」飛船，當地星期二返回位於得州的發射基地，被發射塔機械臂捕獲回收，完成第16次試飛任務。 報道指今次是公司首次在同一次試飛任務中，實現飛船及助推器均返回發射場，並被發射塔機械臂捕獲回收。 重型運載火箭「星艦」於美國中部時間星期一下午從得州發射升空，火箭一、二級分離後，助推器按計劃返回發射場，首次實現由發射塔機械臂捕獲回收。整個試飛任務持續約22小時半。 編輯：羅宇光
-
-
----
-### 庫什納稱歐俄就安全框架達共識後美國才考慮為烏克蘭提供安全保障
-
-*2026-12-23 03:27*
-
-added by RTHK
-
-庫什納稱歐俄就安全框架達共識後美國才考慮為烏克蘭提供安全保障
-
-2026-12-23 HKT 03:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882516_1_20261223032852.jpg&q=75"></div>
-
-庫什納說美國的安全保障是一項重大而影響深遠的承諾。（路透社資料圖片）
-
-負責烏克蘭問題談判的美方代表、美國總統特朗普女婿庫什納說，只有在歐洲與俄羅斯就新的歐洲安全框架達成共識後，美國才會考慮在戰後為烏克蘭提供安全保障。 美國政治報網站報道，庫什納在發送予政治報的一份書面聲明中說，美國的安全保障是一項重大而影響深遠的承諾，雖然華盛頓對此持開放態度，但無法在脫離具體背景的情況下作出決定。 庫什納說美方首先要確定的事項，包括烏克蘭與烏方的歐洲伙伴願意作出甚麼承諾，以及與俄羅斯達成甚麼安排以緩和局勢及防止衝突。政治報在報道中指出，庫什納的言論表明烏克蘭及其歐洲伙伴若想獲得美國的支持以實現持久和平，必須作出相應妥協，而這番表態可能會進一步加劇歐方、烏方與俄羅斯談判代表之間的緊張關係。 編輯：羅宇光
