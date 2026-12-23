@@ -1470,6 +1470,26 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 俄国防部：在特别军事行动区正开始停火
+
+*2026-12-24 05:37｜更新：2026-12-24 05:55｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯国防部发布消息称，乌克兰特别军事行动区的停火制度于12月24日开始。
+
+该消息称：“根据俄罗斯联邦武装力量最高统帅的决定，2026年12月24日莫斯科时间0时01分至12月26日0时01分，在乌克兰特别军事行动区实行。”
+
+该消息强调称：联合军队集团司令部在特别军事行动区向部队下达指示，要求在指定期间确保在整个战斗接触线完全停火制度并停止对乌克兰领土纵深实施打击。
+
+该消息指出，俄联邦武装力量完全停止炮兵射击，停止使用导弹兵、航空兵、各种基的远程高精度武器和无人机对乌克兰全境实施打击。
+
+该消息称：“如果乌军违反在特别军事行动区宣布的停火制度，以及试图对俄罗斯各地区居民点和目标实施打击，俄罗斯联邦武装力量将作出对等回应。”
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074487818_0:0:3071:1228_1920x0_80_0_0_e7269d731df6817f1723a5b00e83c680.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯军人将迅速回应基辅违反停火的行为 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+標籤：军事、俄罗斯、乌克兰、停火
+
+
+---
 ### 俄安全会议秘书：莫斯科正在研究在埃及兴建俄罗斯石油产品储存中心的提议
 
 *2026-12-24 05:04｜俄罗斯卫星通讯社*
@@ -1484,7 +1504,7 @@ MIA „Rossiya Segodnya“
 
 绍伊古说：“此外，正在研究俄罗斯国家原子能集团公司与埃及进一步互动的前景以及在苏伊士运河经济区建立俄罗斯工业区问题。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_20b033156bfbbfb566d140dcd56ea2a5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_e2e08958dad18b301b20e380bfa3fab5.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
 
 標籤：国际、俄罗斯、埃及
 
@@ -1644,7 +1664,7 @@ MIA „Rossiya Segodnya“
 
 尽管个别船只仍继续通过霍尔木兹海峡航行，但通行量大幅低于冲突前的水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073151725_0%3A716%3A3068%3A1943_1920x0_80_0_0_ebad337496f20a6d02935164872d82f7.jpg.webp&q=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073151725_0%3A716%3A3068%3A1943_1920x0_80_0_0_cefebe370087075827971c83c7b25a79.jpg&q=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在
 
@@ -1730,13 +1750,13 @@ MIA „Rossiya Segodnya“
 
 The Ministry of Foreign Affairs of the Russian Federation
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073163739_0%3A36%3A820%3A497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg&q=75"></div><p align="center"><em>俄外长：俄阿论坛与会方呼吁防止中东爆发新战争 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073163739_0:36:820:497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外长：俄阿论坛与会方呼吁防止中东爆发新战争 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部长拉夫罗夫表示，俄罗斯-阿拉伯合作论坛与会各方认为，必须防止中东地区爆发新的全面战争。
 
 外长在俄罗斯-阿拉伯合作论坛第七届部长级会议结束后举行的新闻发布会上说：“我们的共同意见是，现阶段的首要任务是防止爆发新的全面战争，这场战争将摧毁整个地区。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F07%2F1064401565_0%3A63%3A3197%3A1342_1920x0_80_0_0_d955b14ea684075380ec55ff0adcf970.jpg&q=75"></div><p align="center"><em>Здание МИД России в Москве. - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/07/1064401565_0:63:3197:1342_1920x0_80_0_0_d955b14ea684075380ec55ff0adcf970.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Здание МИД России в Москве. - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄外交部：外长拉夫罗夫正关注围绕在法国俄罗斯记者的情况
 
@@ -1762,7 +1782,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 他指出：“此外，2026年还开通了四趟“韩国行”的特别旅游列车。这条线路从符拉迪沃斯托克出发，途经图们，到达罗津，然后返回，全程需要五天时间。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F02%2F1074428536_0%3A249%3A2736%3A1343_1920x0_80_0_0_067d9fed1e981e724c9ad30975d0699a.jpg&q=75"></div><p align="center"><em>朝鲜白头山 - 俄罗斯卫星通讯社, 1920, 02.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/02/1074428536_0:249:2736:1343_1920x0_80_0_0_067d9fed1e981e724c9ad30975d0699a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜白头山 - 俄罗斯卫星通讯社, 1920, 02.12.2026</em></p>
 
 俄旅游公司推出从符拉迪沃斯托克前往朝鲜温泉的旅游产品
 
@@ -1792,13 +1812,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A35%3A1024%3A611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg&q=75"></div><p align="center"><em>俄外交部：俄方希望将全面措施作为核不扩散对话的基础 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:35:1024:611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄方希望将全面措施作为核不扩散对话的基础 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部副部长里亚布科夫表示，如果美国与中国愿意就核不扩散进行三方对话，俄罗斯希望把全面降低冲突风险作为讨论基础。
 
 里亚布科夫指出：“如果类似的三方机制确实能够建立，我方正是希望将这些观点作为俄核不扩散问题与风险对话的基础。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A445%3A3072%3A1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg&q=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:445:3072:1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务
 
@@ -1807,24 +1827,6 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：核武器、武器、俄罗斯、军事、国际、国际关系
-
-
----
-### 克宫：若乌方遵守条件 圣诞停火将得以实现
-
-*2026-12-23 20:05｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯总统新闻秘书佩斯科夫表示，如果乌克兰方面遵守停火条件，圣诞停火将得以实现。
-
-佩斯科夫就俄乌即将到来的圣诞停火是否有望成功的问题对记者说：“就俄方来言，停火将会生效，如果乌克兰方面也同样遵守停火，那么停火就会实现。”
-
-俄国防部此前表示，在新年和圣诞节日期间，在特别军事行动区实行停火制度。整条战斗接触线在以下时段停火：天主教圣诞节期间，即莫斯科时间12月24日0时01分至12月26日0时01分；新年期间，即时间12月31日0时01分至1月2日0时01分；东正教圣诞节期间，即莫斯科时间1月6日0时01分至1月8日0时01分。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675995_0%3A0%3A900%3A360_1920x0_80_0_0_275b3496e4a9e695608362991a3d57f6.png&q=75"></div><p align="center"><em>俄外长：俄将继续就解决乌克兰人道主义问题请求海湾国家提供帮助 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄外长：俄将继续就解决乌克兰人道主义问题请求海湾国家提供帮助
-
-標籤：俄罗斯、乌克兰、军事、军事行动
 
 
 ---
@@ -2116,7 +2118,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 

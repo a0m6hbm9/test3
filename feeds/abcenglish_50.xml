@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T21:01:19+00:00</updated>
+  <updated>2026-12-23T21:36:11+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730</id>
+    <title>Man jailed for running over elderly woman twice while drunk</title>
+    <updated>2026-12-23T21:36:11+00:00</updated>
+    <author>
+      <name>Jackson Byrne</name>
+    </author>
+    <content type="html"><![CDATA[<p>The 38-year-old had a blood-alcohol reading of 0.284 when he reversed his vehicle over the woman, before driving away and crashing into a school.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730"/>
+    <summary>The 38-year-old had a blood-alcohol reading of 0.284 when he reversed his vehicle over the woman, before driving away and crashing into a school.</summary>
+    <category term="Courts"/>
+    <category term="Traffic Offences"/>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-23T21:36:11+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434</id>
     <title>Thousands injured in NSW road crashes each year face years of pain</title>
@@ -74,7 +90,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/nhulunbuy-east-arnhem-woolworths-exit-food-supply-gap-farms/107478858</id>
-    <title>As food security concerns spike in East Arnhem, local farms look to fill gaps</title>
+    <title>Remote NT town rallies to secure food supply as supermarket prepares to exit</title>
     <updated>2026-12-23T20:36:04+00:00</updated>
     <author>
       <name>Tilda Colling</name>
@@ -116,7 +132,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832</id>
-    <title>Letters from Australia's first convicts reunite families with their past</title>
+    <title>Letters seized at sea reveal the voices of Australia's early convicts</title>
     <updated>2026-12-23T20:02:28+00:00</updated>
     <author>
       <name>Clancy Balen</name>
@@ -209,10 +225,10 @@
     <author>
       <name>Jason Dasey</name>
     </author>
-    <content type="html"><![CDATA[<p>Hazardous surf conditions threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.
+    <content type="html"><![CDATA[<p>Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052"/>
-    <summary>Hazardous surf conditions threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.</summary>
+    <summary>Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.</summary>
     <category term="Weather Forecasts"/>
     <category term="Christmas"/>
     <published>2026-12-23T19:36:34+00:00</published>
@@ -355,22 +371,5 @@
     <summary>Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.</summary>
     <category term="Bushfires"/>
     <published>2026-12-23T18:36:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630</id>
-    <title>Renters' personal information at risk of being hackers' paradise</title>
-    <updated>2026-12-23T18:34:58+00:00</updated>
-    <author>
-      <name>Rudi Maxwell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Applying for a rental property means providing a host of personal information, which is risky in the current climate of frequent data breaches.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630"/>
-    <summary>Applying for a rental property means providing a host of personal information, which is risky in the current climate of frequent data breaches.</summary>
-    <category term="Consumer Protection"/>
-    <category term="Rental Housing"/>
-    <category term="Technology"/>
-    <category term="Data Privacy"/>
-    <published>2026-12-23T18:34:58+00:00</published>
   </entry>
 </feed>

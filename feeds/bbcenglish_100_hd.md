@@ -1,6 +1,6 @@
-### Ukraine and Russia two-day Christmas ceasefire period begins
+### Two-day Christmas ceasefire between Ukraine and Russia begins
 
-*2026-12-23 21:02*
+*2026-12-23 21:27*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -302,11 +302,11 @@ Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals a
 
 
 ---
-### Will Tour's super grand depart spark new golden era in UK?
+### Woods to use career money exemption to play on 2027 Tour
 
-*2026-12-23 12:07*
+*2026-12-23 21:25*
 
-A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?
+Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
 
 
 ---

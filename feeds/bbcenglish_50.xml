@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T21:08:04+00:00</updated>
+  <updated>2026-12-23T21:27:09+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228j70d4go</id>
-    <title>Ukraine and Russia two-day Christmas ceasefire period begins</title>
-    <updated>2026-12-23T21:02:40+00:00</updated>
+    <title>Two-day Christmas ceasefire between Ukraine and Russia begins</title>
+    <updated>2026-12-23T21:27:09+00:00</updated>
     <content type="html"><![CDATA[<p>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"/>
     <summary>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.</summary>
-    <published>2026-12-23T21:02:40+00:00</published>
+    <published>2026-12-23T21:27:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
@@ -391,14 +391,14 @@
     <published>2026-12-23T19:20:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko</id>
-    <title>Will Tour's super grand depart spark new golden era in UK?</title>
-    <updated>2026-12-23T12:07:40+00:00</updated>
-    <content type="html"><![CDATA[<p>A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?
+    <id>https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo</id>
+    <title>Woods to use career money exemption to play on 2027 Tour</title>
+    <updated>2026-12-23T21:25:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko"/>
-    <summary>A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?</summary>
-    <published>2026-12-23T12:07:40+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo"/>
+    <summary>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.</summary>
+    <published>2026-12-23T21:25:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o</id>

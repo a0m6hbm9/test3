@@ -2328,11 +2328,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3fAEkTI0JuENgfjYVWas5PKNtENCKQ4a4uVO6kRc6ybg%2Fty-gia-1179.jpg.webp&q=75"></div>
 
-2026年12月04日星期五 09:08
+2026年12月07日星期一 20:28
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月7日越南证券市场数据一览 【图表新闻】
 
-2026年12月4日上午，越南国家银行所公布的越盾对美元的中心汇率为25700。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.80点和226.51点。
 
 標籤：越南外汇、黄金市场、越盾、美元、越南国家银行、中心汇率、'越南外汇、中心汇率'
 

@@ -518,7 +518,7 @@ _戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192538im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192538im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
 
 標籤：工傷
 

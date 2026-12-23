@@ -58,6 +58,68 @@
 
 
 ---
+### 川普暗示短期不再打擊伊朗　國際油價下跌
+
+*2026-12-24 05:24｜陳正健*
+
+（中央社紐約23日綜合外電報導）美國總統川普暗示，短期內沒有恢復打擊伊朗的計畫，緩解了市場對石油供應受阻的擔憂，國際油價今天下跌。
+
+紐約商品交易所西德州中級原油2月交割價下滑3.6%，收每桶81.29美元。
+
+倫敦北海布倫特原油2月交割價下跌3.5%，收每桶90.65美元。（編譯：）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：倫敦北海布倫特原油、西德州中級原油、伊朗、國際油價、紐約商品交易所、倫敦、川普
+
+
+---
+### 美第3季GDP成長率維持4.3%　創3年來最快增速
+
+*2026-12-24 05:11｜陳正健*
+
+（中央社華盛頓23日綜合外電報導）美國政府今天確認，第3季經濟成長大幅加速，國內生產毛額（GDP）成長率維持在4.3%，但隨著年底將至，經濟成長動能似乎有所放緩。
+
+美國商務部經濟分析局（BEA）公布第3季GDP第3次估值指出，上季國內生產毛額（GDP）以年率計算成長4.3%，維持原先公布的數字，創3年來最快增速。路透社訪調的經濟學家預期，這項數據不會修正。
+
+美國經濟第2季成長率為2.2%，目前經濟動能來自持續強勁的消費支出，以及企業大舉投資人工智慧（AI）。
+
+對美國第4季GDP成長率的預估，從年率1.5%到2.4%不等。經濟學家預期，在連續兩季強勁成長後，消費支出將放緩。
+
+這部分是因為今年稍早豐厚退稅的助益逐漸消退、科技股領跌的股市賣壓，以及家庭需要提高儲蓄。（編譯： 陳正健 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：第3季、國內生產毛額、人工智慧、美國
+
+
+---
 ### 特斯拉首交私人Cybercab　仍待監管機關合規調查
 
 *2026-12-24 04:35｜屈享平*
@@ -253,72 +315,6 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：葛林、美國、古巴、習近平、台灣、川普、中國
-
-
----
-### 美通膨升溫增添升息疑慮　歐股仍收高
-
-*2026-12-24 01:31｜陳正健*
-
-（中央社倫敦23日綜合外電報導）投資人關注美國晶片管制措施，以及高於預期的通膨數據。這項數據提高美國聯邦準備理事會（Fed）明年1月升息的可能性，但歐洲主要股市今天收高。
-
-倫敦FTSE 100指數上漲105.10點或0.97%，收報10907.42點。
-
-法蘭克福DAX指數上揚365.69點或1.41%，收在26305.62點。
-
-巴黎CAC 40指數挺升88.59點或1.07%，收8355.68點。（編譯：）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國聯邦準備理事會、法蘭克福DAX
-
-
----
-### 紐時：SpaceX明年預計採購2500億美元輝達晶片
-
-*2026-12-24 00:48｜陳正健*
-
-紐時：SpaceX明年預計採購2500億美元輝達晶片
-
-（中央社洛杉磯23日綜合外電報導）紐約時報報導，美國億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）預計2027年將採購價值約2500億美元的輝達晶片，金額占輝達預估全年銷售額逾1/3。
-
-根據紐約時報（The New York Times），在馬斯克擴大人工智慧（AI）基礎設施之際，SpaceX已成為輝達（Nvidia）最大客戶。
-
-SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，其資料中心使用約200萬顆輝達先進晶片。（編譯：）1151224
-
-黃仁勳與輝達面臨多少法律風險？彭博解析6大關卡
-
-中國科技公司宣布買2萬顆輝達GPU 被指誤導市場遭罰2千萬
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、晶片、輝達、馬斯克、紐約時報、太空探索科技公司
 
 
 ---
@@ -662,6 +658,40 @@ SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，
 
 
 ---
+### 紐時：SpaceX明年預計採購2500億美元輝達晶片
+
+*2026-12-24 00:48｜陳正健*
+
+紐時：SpaceX明年預計採購2500億美元輝達晶片
+
+（中央社洛杉磯23日綜合外電報導）紐約時報報導，美國億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）預計2027年將採購價值約2500億美元的輝達晶片，金額占輝達預估全年銷售額逾1/3。
+
+根據紐約時報（The New York Times），在馬斯克擴大人工智慧（AI）基礎設施之際，SpaceX已成為輝達（Nvidia）最大客戶。
+
+SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，其資料中心使用約200萬顆輝達先進晶片。（編譯：）1151224
+
+黃仁勳與輝達面臨多少法律風險？彭博解析6大關卡
+
+中國科技公司宣布買2萬顆輝達GPU 被指誤導市場遭罰2千萬
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、晶片、輝達、馬斯克、紐約時報、太空探索科技公司
+
+
+---
 ### AI熱潮帶旺半導體設備商　美對中管制恐衝擊營收
 
 *2026-12-24 00:12｜楊昭彥*
@@ -756,7 +786,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 *2026-12-23 22:22｜更新：2026-12-23 22:27｜陳鎧妤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260717%2F2000x1333_wmkn_316626741395_0.jpg&q=75"></div><p align="center"><em>日本政府宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。日媒報導說，此次演練是以「台灣有事」為前提。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260717/2000x1333_wmkn_316626741395_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本政府宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。日媒報導說，此次演練是以「台灣有事」為前提。（圖取自Unsplash圖庫）</em></p>
 
 （中央社台北23日電）日本政府今天宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。演練是假設「某國與日本關係惡化」，判斷「該國對沖繩縣部分地區持續發動武力攻擊的可能性升高」，並認定已進入「武力攻擊預測事態」。日媒報導說，此次演練是以「台灣有事」為前提。
 
@@ -774,7 +804,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 2025年，日本政府首度公布因應「台灣有事」等情況的計畫，包括在約6天內撤離沖繩、先島群島約12萬名居民及觀光客，安排前往九州及山口縣共32個市町安置。（編輯： 陳鎧妤 /楊昇儒）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1500_wmkn_52286405520396_0.jpg&q=75"></div><p align="center"><em>（圖取自日本防災廳網頁bousai.go.jp/index.html）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1500_wmkn_52286405520396_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖取自日本防災廳網頁bousai.go.jp/index.html）</em></p>
 
 ---
 
@@ -793,50 +823,6 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣有事、防衛省、沖繩縣、日本政府
-
-
----
-### 美國第3季GDP成長率終值4.3%　未修正符合市場預期
-
-*2026-12-23 22:19｜更新：2026-12-23 22:54｜陳彥鈞*
-
-美國第3季GDP成長率終值4.3% 未修正符合市場預期
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F899x600_wmkn_160815541297_0.jpg&q=75"></div><p align="center"><em>美國商務部經濟分析局23日公布數據顯示，第3季國內生產毛額（GDP）年化季增率終值為4.3%，與第2次估值、市場預期都相同。（路透社）</em></p>
-
-（中央社華盛頓23日綜合外電報導）美國商務部經濟分析局（Bureau of Economic Analysis）今天公布數據顯示，第3季國內生產毛額（GDP）年化季增率終值為4.3%，與第2次估值、市場預期都相同。
-
-美國商務部經濟分析局指出，第3季實質GDP成長主要來自投資、消費支出和政府支出的增加，但這些增幅被出口減少部分抵銷。
-
-彭博（Bloomberg News）訪問51位經濟學家，針對美國第3季GDP成長率給出的預估中位數同樣是4.3%。
-
-美國商務部經濟分析局的資料還提到，第2季實質GDP則成長2.2%。（編譯：）1151223
-
-投資人評估最新通膨數據 美國股市開盤走勢分歧
-
-美初領失業救濟金人數持平 網攻干擾數據判讀
-
-美國11月PCE年增率3.8%高於預期 為聯準會添升息壓力
-
-美聯準會官員估2027年將再次升息 因應高通膨
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國內生產毛額、彭博
 
 
 ---
@@ -1458,48 +1444,6 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 
 ---
-### 科學園區審議會通過8投資案　合通先進13億元進駐中科
-
-*2026-12-23 20:47｜趙敏雅*
-
-（中央社記者 趙敏雅 台北23日電）國科會科學園區審議會今天通過8件投資案，投資總額新台幣26.33億元，其中，合通先進股份有限公司中科分公司投資13億元，規劃於中科建置高密度AI資料中心（AI Data Center）與繪圖處理器（GPU）算力基礎設施示範場域，並設立AI應用與算力技術研發團隊。
-
-國家科學及技術委員會科學園區審議會第38次會議今天召開，會中通過8件投資案，其中1件不公開，投資總額計26.33億元，此外尚有7件增資案，合計增資3179.35億元。
-
-國科會指出，公開的核准投資案，包括積體電路產業的矽格股份有限公司竹科分公司；電腦及周邊產業的雷泰光電股份有限公司宜蘭分公司、合通先進股份有限公司中科分公司；精密機械產業的儀兆科技有限公司；生物技術產業的高登璐米生物科技股份有限公司、偉德股份有限公司；園區事業的台灣杰斯特半導體設備技術股份有限公司。
-
-公開的7件核准投資案中，合通先進股份有限公司中科分公司為投資金額最大者、達13億元，設立於中部科學園區虎尾園區。國科會表示，此案規劃建置高密度AI Data Center與GPU算力基礎設施示範場域，並同步設立AI應用與算力技術研發團隊，建構「AI算力基礎設施＋軟體平台＋模型推論＋產業應用」完整創新架構。
-
-國科會指出，合通集團掌握預製模組化資料中心（PMDC）與GPU資源策略，並結合AI調度管理平台、模型推論及Token營運，建構完整的AI算力價值鏈，憑藉高度跨領域技術整合、軟硬體共同設計及標準化複製能力，可就近支援智慧製造、半導體、自駕車、機器人及Edge AI等多元應用場域，強化國內AI算力基礎設施與產業數位轉型的競爭力。
-
-矽格股份有限公司竹科分公司投資10億元，進駐新竹科學園區新竹園區，作為先進半導體測試及自主測試設備研發基地。國科會表示，此案將建置AI特殊應用晶片（ASIC）晶圓測試、CoWoS先進封裝晶片成品測試、系統級測試及高功率預燒（Burn-in）等先進測試服務，並將相關高階測試技術延伸用於高速網通、射頻、電源管理及車用IC等領域。
-
-雷泰光電股份有限公司宜蘭分公司，設立於新竹科學園區宜蘭園區。國科會指出，此案公司為日本Lasertec Corporation在台子公司，進駐園區後，將結合台灣既有研發團隊與集團設備應用經驗，建置高效能運算及軟體驗證環境，深化大規模檢測資料處理與系統整合能力，加速技術開發、效能驗證及客戶應用導入，同時持續培育軟體、人工智慧與高效能運算人才，推動研發成果產品化。
-
-高登璐米生物科技股份有限公司投資1億元，設立於南部科學園區橋頭園區。國科會表示，此案進駐園區後，將打造兼具研發轉譯與高階醫材製造的營運平台，提升國產醫材的自主開發能力與產業競爭力。
-
-偉德股份有限公司投資0.35億元，設立於南部科學園區台南園區，主要研發手術機器人系統與電腦輔助術前計劃系統及相關衍生醫材輔具。國科會指出，公司進駐園區後，將承接國內外合作夥伴的委託開發暨製造需求，提升台灣手術機器人產業整體製造技術及量能。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：科技股、人工智慧
-
-
----
 ### 醫療機器人廠長聯科技24日登興櫃　拚2028年損平
 
 *2026-12-23 18:16｜更新：2026-12-23 18:31｜何秀玲*
@@ -1539,6 +1483,38 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國、新加坡、阮聖彰、中國醫藥大學
+
+
+---
+### 美通膨升溫增添升息疑慮　歐股仍收高
+
+*2026-12-24 01:31｜陳正健*
+
+（中央社倫敦23日綜合外電報導）投資人關注美國晶片管制措施，以及高於預期的通膨數據。這項數據提高美國聯邦準備理事會（Fed）明年1月升息的可能性，但歐洲主要股市今天收高。
+
+倫敦FTSE 100指數上漲105.10點或0.97%，收報10907.42點。
+
+法蘭克福DAX指數上揚365.69點或1.41%，收在26305.62點。
+
+巴黎CAC 40指數挺升88.59點或1.07%，收8355.68點。（編譯：）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國聯邦準備理事會、法蘭克福DAX
 
 
 ---
@@ -1984,7 +1960,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F440x440_876548254971.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_06007850266.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

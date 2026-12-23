@@ -68,8 +68,6 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -93,8 +91,6 @@
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
 
 中文编译：英淑萍 (IM SOPHEAP)
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -221,8 +217,6 @@
 过去很长一段时间，“Made in Cambodia”多是缝在衣服内侧的一个标签。这一年，它出现在国内超市的货架上，出现在发往中国、菲律宾、欧美的集装箱里，也出现在本地组装下线的汽车上。2029年，柬埔寨将告别最不发达国家身份，“柬埔寨制造”正在成为这个国家新的名片。
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -474,8 +468,6 @@ Single Featured Post
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
@@ -511,8 +503,6 @@ Single Featured Post
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 

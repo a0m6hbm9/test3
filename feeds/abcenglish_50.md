@@ -1,3 +1,13 @@
+### Man jailed for running over elderly woman twice while drunk
+
+*2026-12-23 21:36｜Jackson Byrne*
+
+The 38-year-old had a blood-alcohol reading of 0.284 when he reversed his vehicle over the woman, before driving away and crashing into a school.
+
+標籤：Courts、Traffic Offences、Road Accidents and Incidents
+
+
+---
 ### Thousands injured in NSW road crashes each year face years of pain
 
 *2026-12-23 21:01｜Catherine James and Kim Goldsmith*
@@ -38,7 +48,7 @@ Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al 
 
 
 ---
-### As food security concerns spike in East Arnhem, local farms look to fill gaps
+### Remote NT town rallies to secure food supply as supermarket prepares to exit
 
 *2026-12-23 20:36｜Tilda Colling*
 
@@ -68,7 +78,7 @@ Raymond Smith's unlikely run at the PDC World Darts Championship has ended after
 
 
 ---
-### Letters from Australia's first convicts reunite families with their past
+### Letters seized at sea reveal the voices of Australia's early convicts
 
 *2026-12-23 20:02｜Clancy Balen*
 
@@ -132,7 +142,7 @@ The bodies of two lovers were discovered in Brisbane on Christmas Eve in 1926. A
 
 *2026-12-23 19:36｜Jason Dasey*
 
-Hazardous surf conditions threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.
+Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.
 
 標籤：Weather Forecasts、Christmas
 
@@ -235,13 +245,3 @@ As numbers of young people behind bars — the majority unsentenced — soar acr
 Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.
 
 標籤：Bushfires
-
-
----
-### Renters' personal information at risk of being hackers' paradise
-
-*2026-12-23 18:34｜Rudi Maxwell*
-
-Applying for a rental property means providing a host of personal information, which is risky in the current climate of frequent data breaches.
-
-標籤：Consumer Protection、Rental Housing、Technology、Data Privacy

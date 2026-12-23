@@ -1,3 +1,13 @@
+### Ukraine: Christmas holiday ceasefire goes into effect
+
+*2026-12-23 21:24*
+
+A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital Kyiv.
+
+標籤：News
+
+
+---
 ### El Nino fueled mudslides kill dozens in Peru
 
 *2026-12-23 20:33*
@@ -183,16 +193,6 @@ The IMF approved another $1.6 billion for Kyiv but warned that public debt could
 *2026-12-23 04:01*
 
 From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.
-
-標籤：News
-
-
----
-### 'No immediate plan' for Iran strikes, Trump says after Eisenkot talks
-
-*2026-12-22 22:22*
-
-US President Donald Trump played down the likelihood of fresh attacks against Iran after holding his first meeting with new Israeli Prime Minister Gadi Eisenkot. The two also discussed Gaza and Syria.
 
 標籤：News
 
