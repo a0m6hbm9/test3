@@ -34,19 +34,13 @@
 
 - 10月21日在德国柏林詹姆斯·西蒙画廊开幕的“成吉思汗与蒙古人的世界” 国际特展持续至2027年4月18日。
 
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
-
 
 ---
 ### 英泰斯国际事务所年度专属客户会议圆满举行
 
 *2026-12-18 13:28｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FWjCHgPWejDiHb1wms888g939740160_122249868908108374_7469585666467002814_n.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 专门为在蒙古国经营的外国投资者，特别是中国投资者及企业提供税务、财务、会计及法律专业咨询和综合服务的“英泰斯国际事务所 ”公司，今天在乌兰巴托市“Polaris”综合大楼召开年度工作总结会议。
 
@@ -134,7 +128,7 @@
 
 蒙通社乌兰巴托12月23日电，据蒙通社驻东戈壁省记者报道，大戈壁保护区管理局于12月21日在边境地区开展了野生动物监测工作。监测结果显示，由于大戈壁保护区“B区”今年冬季气候条件较为温和，在限制区和保...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ff9MCPQtQXZq8x56vA&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fp6g4pbhNPPPz4ENEg&q=75"></div>
 
 东戈壁省：在大戈壁保护区开展野生动物监测工作
 
@@ -176,7 +170,7 @@
 
 *2026-12-23 07:57｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FciFbAKw5onPWd4jdR&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fp6g4pbhNPPPz4ENEg&q=75"></div>
 
 双方就“绿色长城”项目未来合作事宜交换意见
 
@@ -198,7 +192,7 @@
 
 *2026-12-23 06:46｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F54EJHNQxvJYvjPXv9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
 
 蒙通社乌兰巴托12月23日电， 蒙古国国家大呼拉尔主席桑·宾巴朝格特格上周会见了即将结束任期的日本驻蒙古国大使井川原贤。会见伊始，国家大呼拉尔主席桑·宾巴朝格特格指出，蒙日两国合作关系正在各个领域积极发展，双方关系已提升至“促进和平与繁荣的特别战略伙伴关系”水平。
 
@@ -220,7 +214,7 @@
 
 *2026-12-23 04:10｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FgfvYnyK5xA6cvLf5n&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FWKsg8uNmGBh8rKLhT&q=75"></div>
 
 蒙通社驻南戈壁省记者报道， 在“发展中的南戈壁”计划框架下，南戈壁省正分阶段实施公路网络扩建工程，包括通过建设硬化路面公路连接各县与省中心，以及改善地方公路和基础设施。
 
@@ -248,7 +242,7 @@
 
 蒙通社乌兰巴托12月22日电，12月18日，蒙古国外交部国务秘书拉·孟赫图希格会见了由中国内蒙古自治区发展和改革委员会副主任黄文川率领的代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FTvg7tTAfgBQZDMvAC&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fp6g4pbhNPPPz4ENEg&q=75"></div>
 
 外交部国务秘书会见中国内蒙古自治区发展和改革委员会副主任
 
@@ -292,9 +286,11 @@
 
 *2026-12-22 07:40｜lkhavgadulam*
 
+蒙通社乌兰巴托12月22日电，蒙古国第三中央医院今年共实施了1,361例心脏及血管相关手术。 其中，心脏手术超过500例，先天性心脏病手术231例、冠状动脉手术172例、心脏瓣膜手术61例、主动脉手术...
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
 
-蒙通社乌兰巴托12月22日电， 蒙古国第三中央医院今年共实施了1,361例心脏及血管相关手术。
+蒙古国第三中央医院今年共实施了1,361例心脏及血管相关手术。
 
 其中，心脏手术超过500例，先天性心脏病手术231例、冠状动脉手术172例、心脏瓣膜手术61例、主动脉手术38例以及外周血管手术559例。
 
@@ -303,12 +299,6 @@
 同时，在国际合作框架下，该院与卢森堡、法国、中国台湾地区、韩国及中国的医疗机构开展合作，在提升医生及专业人员知识水平和医疗技术能力的同时，已将19项心脏外科手术技术引进蒙古国。
 
 今后，该院将继续扩大相关业务，进一步发展国内心血管专科医疗服务，引进和推广国际先进医疗技术，提高面向民众的医疗服务可及性和质量。
-
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
 
 
 ---
@@ -362,7 +352,7 @@
 
 *2026-12-21 09:52｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FaefW6rS6ypov4w2yF&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 据首都行政长官办公厅新闻办消息，首都行政长官办公厅、乌兰巴托投资与管理证券公司以及香港海通国际证券集团有限公司共同签署了三方投资与合作协议。
 
@@ -404,7 +394,7 @@
 
 *2026-12-21 08:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 蒙古国科学院国际研究所与俄罗斯联邦驻蒙古国大使馆合作，在蒙古国科学院下设立了俄罗斯研究中心。
 
@@ -438,7 +428,7 @@
 
 *2026-12-21 08:18｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 我叫米·巴特额尔等，现就读于蒙古国乌布苏省阿尔拜赫雷县“Merged”实验学校五年级。
 
@@ -464,7 +454,7 @@
 
 蒙通社乌兰巴托12月21日电，据外交部新闻办消息，蒙古国外长巴·巴特策策格于12月18日会见了土耳其合作与协调署（TİKA）驻乌兰巴托项目协调员阿里·库尔特。 会见中，巴·巴特策策格外长对TİKA为推动蒙土友好合作关系不断深化所作...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
 
@@ -508,7 +498,7 @@
 
 *2026-12-11 10:53｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月11日电， 12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
@@ -524,7 +514,7 @@
 
 *2026-12-01 12:12｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -558,7 +548,7 @@
 
 *2026-12-14 10:01｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
 
@@ -578,7 +568,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
@@ -666,12 +656,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F5b4f6e4e60b8bbb2d01fe4c4f319260c.png&q=75"></div>
 
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
-
 
 ---
 ### 段伟利：科技与区域合作是推动蒙古国荒漠化治理的关键
@@ -724,7 +708,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -846,12 +830,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fae03add2aafbbc77dcece0bfd76d92b2.png&q=75"></div>
 
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
-
 
 ---
 ### COP 17 时装秀
@@ -885,12 +863,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe1a499bc3ae7358b11a9a27ef0e9dffd.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2Fe3dd38fd8dca2441185b92bd58903433.png&q=75"></div>
-
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
 
 
 ---
@@ -976,10 +948,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F2f8260e39b4455bc4f1edbd1f8a64d0a.png&q=75"></div>
 
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
 南戈壁省：今年共实施76.85公里公路建设工程
 
 
@@ -1036,6 +1004,8 @@
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
 
 ---
 ### 蒙古国正加大跨境口岸铁路建设工程
@@ -1054,19 +1024,13 @@
 
 珠恩嘎达布其口岸铁路建设工程进程及其所面临的问题进行商讨。
 
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
-
 
 ---
 ### “中国味道”美食活动在乌兰巴托举行
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -1078,13 +1042,15 @@
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
+“传统擀毡技艺”被列入联合国教科文组织非物质文化遗产名录
+
 
 ---
 ### “传统擀毡技艺”被列入联合国教科文组织非物质文化遗产名录
 
 *2026-12-03 09:58｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国与阿塞拜疆、吉尔吉斯斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土耳其和乌兹别克斯坦等国家共同申报的“传统擀毡技艺”被列入联合国教科文组织《人类非物质文化遗产代表作名录》。
 
@@ -1152,7 +1118,7 @@
 
 蒙通社乌兰巴托11月29日电，“Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 “草原之少女”舞蹈团第三次夺得世界冠军
 
@@ -1267,6 +1233,10 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Fuploads%2Fcontent%2F1463b1740d73c200ad004c8c2fdfed50.png&q=75"></div>
 
 外交部国务秘书会见中国内蒙古自治区发展和改革委员会副主任
+
+外长会见土耳其合作与协调署驻乌兰巴托项目协调员
+
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
 
 ---
@@ -1420,13 +1390,15 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
 
 ---
 ### 蒙日将继续实施人力资源开发奖学金项目
 
 *2026-12-21 06:28｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 由日本政府资助实施的“人力资源开发奖学金项目”下一阶段将于2027-2030年继续实施。蒙古国财政部国务秘书米·桑贾道尔吉、蒙古国政府办公厅副主任乌·宾巴苏伦及日本国际协力机构驻蒙代表处副主任井上祐贵共同签署了项目筹备研究会议纪要。
 
@@ -1448,7 +1420,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-20 10:33｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月20日电， 由联合国秘书长于2026年9月24日任命的“内陆发展中国家过境运输自由”高级别专家组首次会议于本月17日至18日在美国纽约举行。
 
@@ -1522,7 +1494,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-18 02:47｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月18日电 ，12月16日，蒙古国与俄罗斯政府间经贸科技合作委员会第28次会议在莫斯科举行。
 
@@ -1535,6 +1507,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 外交部国务秘书会见中国内蒙古自治区发展和改革委员会副主任
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
+
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
 
 ---
@@ -1556,11 +1530,13 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 2026年10月15日，蒙古国“第三热电站”国有股份公司与俄罗斯“Inter RAO Export”公司签署了基本设计编制合同。双方强调，下一步需要进一步加快合同实施进度，并共同推动解决项目所需资金问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252Fjrfl7tLOd2v4vqOwSgChWUntitled.png&q=45"></div><p align="center"><em>1_02.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FdSVXREeQP1NnuJCQXrZhSmedia%2520%281%29.jpg&q=75"></div><p align="center"><em>1_02.jpg</em></p>
 
 外交部国务秘书会见中国内蒙古自治区发展和改革委员会副主任
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
+
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
 
 ---
@@ -1568,7 +1544,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-17 06:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月17日电， 12月16日召开的政府例会上 总理签发关于支持纳税人的行政指令。
 
@@ -1588,11 +1564,9 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-16 08:36｜lkhavgadulam*
 
-蒙通社乌兰巴托12月16日电，据政府新闻办消息，蒙古国总理尼·乌其日勒会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫。 会见中，蒙古国总理尼·乌其日勒指出，蒙俄能源合作为蒙古国能源产业发展作...
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
-
-据政府新闻办消息，蒙古国总理尼·乌其日勒会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫。
+蒙通社乌兰巴托12月16日电， 据政府新闻办消息，蒙古国总理尼·乌其日勒会见了俄罗斯联邦能源部长谢尔盖·叶夫根耶维奇·齐维廖夫。
 
 会见中，蒙古国总理尼·乌其日勒指出，蒙俄能源合作为蒙古国能源产业发展作出了重要贡献，并在扩大和深化两国传统友好关系方面发挥了重要作用。
 
@@ -1605,6 +1579,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 外交部国务秘书会见中国内蒙古自治区发展和改革委员会副主任
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
+
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
 
 ---
@@ -1624,11 +1600,13 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 据了解，蒙古国能源部和工业与矿产资源部国务秘书嘎·恩赫图布辛、巴·达希普日布，以及俄罗斯驻蒙古国大使叶夫西科夫等官员出席了此次会晤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252Fjrfl7tLOd2v4vqOwSgChWUntitled.png&q=45"></div><p align="center"><em>Screenshot 2026-12-16 151012.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FdSVXREeQP1NnuJCQXrZhSmedia%2520%281%29.jpg&q=75"></div><p align="center"><em>Screenshot 2026-12-16 151012.png</em></p>
 
 外交部国务秘书会见中国内蒙古自治区发展和改革委员会副主任
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
+
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
 
 ---
@@ -1636,7 +1614,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-15 09:45｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 国际劳工组织负责蒙古国和中国事务的局长米哈伊尔·普什金于12月15日向蒙古国外长巴·巴特策策格递交国书，并正式履新。
 
@@ -1652,13 +1630,15 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
 
 ---
 ### 蒙古国总理会见日本驻蒙古国大使
 
 *2026-12-15 09:27｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙古国总理尼·乌其日勒于本月15日会见了即将离任的日本驻蒙古国大使井川原贤。
 
@@ -1682,7 +1662,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月15日电，蒙古国国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。 最后，议员们提出了以下建议：
 
@@ -1696,13 +1676,15 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
 
 ---
 ### 蒙古国代表团出席联合国国际移民组织第117届理事会会议
 
 *2026-12-14 06:51｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙古国代表团出席联合国国际移民组织第117届理事会会议
 
@@ -1716,7 +1698,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-11 05:25｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月11日电， 在12月10日召开的国家大呼拉尔会议上，蒙古国总理尼·乌其日勒介绍《关于批准国有企业所有权政策》国家大呼拉尔决议案并发表讲话。
 
@@ -1744,7 +1726,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-11 03:21｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月11日电， 根据蒙古国总理第233号令，成立了负责巴彦660兆瓦电站项目投资谈判的工作组，由第一副总理扎·恩赫巴亚尔牵头开展工作。
 
@@ -1760,6 +1742,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
 
 ---
 ### 绍伊古：俄方愿接受蒙古国以优惠价格购买燃料的提议
@@ -1768,7 +1752,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月11日电，据塔斯社报道，俄罗斯联邦安全会议秘书长谢尔盖·绍伊古日前表示，发展对蒙关系是俄罗斯亚洲外交政策的优先方向，俄方愿意接受蒙古国提出的以优惠价格购买燃料的提议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 绍伊古：俄方愿接受蒙古国以优惠价格购买燃料的提议
 
@@ -1784,13 +1768,15 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
 
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
+
 
 ---
 ### 蒙古国总理尼·乌其日勒荣获全球水资源领域领导力奖
 
 *2026-12-10 09:32｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月10日电， 在联合国水事会议期间，蒙古国总理尼·乌其日勒荣获全球水资源领域领导力奖。
 
@@ -1814,7 +1800,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月9日电，12月7日，“战时人道主义”国际高级别会议在约旦哈希姆王国举行。蒙古国驻阿拉伯联合酋长国大使、兼驻约旦哈希姆王国大使丹·比扬巴道尔日代表蒙古国出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙古国出席“战时人道主义”国际高级别会议
 
@@ -1836,7 +1822,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月9日电，政府会议批准了《安全——生活保障》2026-2028年跨部门综合行动计划，旨在提高公民安全生活环境标准，完善风险管理体系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 关于改善公民安全生活环境标准和风险管理的行动计划获批
 
@@ -1858,11 +1844,9 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-10 03:18｜Munkhtuul Banzragch*
 
-蒙通社乌兰巴托12月10日电，首届蒙中地方合作协商会议日前在乌兰巴托举行。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
-
-首届蒙中地方合作协商会议日前在乌兰巴托举行。
+蒙通社乌兰巴托12月10日电， 首届蒙中地方合作协商会议日前在乌兰巴托举行。
 
 双方对首次召开蒙中地方合作协商会议表示满意，并就进一步拓展两国地方间合作与交流、推动各项合作共识落地落实深入交换意见。双方还就今后定期举行两国外交部门间协商会议达成共识，以进一步提升边境地区及地方间合作的实效。
 
@@ -1873,6 +1857,8 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 外交部国务秘书会见中国内蒙古自治区发展和改革委员会副主任
 
 外长会见土耳其合作与协调署驻乌兰巴托项目协调员
+
+蒙方代表介绍蒙古国过境运输面临的困难及解决方案
 
 
 ---
@@ -1918,9 +1904,9 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 国际货币基金组织：为缓解通胀压力，蒙央行有必要进一步收紧货币政策
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6434b052e3681.jpeg&q=75"></div><p align="center"><em>蒙古国设立宣传与信息委员会</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6434b052e3681.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>蒙古国设立宣传与信息委员会</em></p>
 
 
 ---
@@ -2102,7 +2088,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
 
 ---
@@ -2202,7 +2188,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
 
 ---
@@ -2226,7 +2212,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
 
 ---
@@ -2270,7 +2256,7 @@ Vmine.io体积估算：可以加入日常在矿山作业中使用的无人机测
 
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
 
 ---
@@ -2288,7 +2274,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
 
 ---
@@ -2306,6 +2292,8 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 国际货币基金组织：为缓解通胀压力，蒙央行有必要进一步收紧货币政策
 
+冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
+
 
 ---
 ### 民众储存美元的意愿下降
@@ -2322,7 +2310,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fpub-38c3182f197f4f78a0820a5b7e65c467.r2.dev%2Fmontsame-legacy%2Ffiles%2F6929868b66a70.jpeg&q=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
+<div align="center"><img src="https://i0.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/files/6929868b66a70.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>投资方案制定培训及投资者座谈会举办</em></p>
 
 
 ---
@@ -2330,7 +2318,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-18 08:43｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月18日电， 蒙古国国家创伤与骨科中心领导人和专家代表近日赴中国天津市，到访天津医院和天津彭瑞利医院，并与两家医院签署了国际医疗服务合作备忘录。
 
@@ -2358,7 +2346,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-17 09:42｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社巴彦乌尔特12月16日电, 蒙古国计划将“温都尔汗”机场扩建为符合4C级标准的国际机场。
 
@@ -2384,7 +2372,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 蒙通社乌兰巴托12月17日电，为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 诺姆勒格自然保护区发现约600只马鹿等野生动物
 
@@ -2394,31 +2382,23 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 诺姆勒格自然保护区管理局呼吁公众，不要为了拍摄野生动物的照片或视频而驾驶车辆或使用机械设备惊扰野生动物，以免给它们造成不必要的干扰和威胁。
 
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
-
 
 ---
 ### 东方省：致力于扩大交通物流领域区域合作
 
 *2026-12-17 07:59｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+蒙通社乌兰巴托12月17日电，据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
 
-蒙通社乌兰巴托12月17日电 ， 据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
+
+据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
 
 会议期间，东方省政府行政办公室区域及地方投资、政策规划司司长纳·格日勒策策格以“蒙古国东部地区及东方省交通物流发展与潜力”为题发表了演讲。她介绍了蒙古国东部地区的发展方向、交通物流领域的现状及未来发展机遇，并向国际代表就今后机遇做了介绍。
 
 “大图们倡议”旨在扩大东北亚地区的区域合作，推动经贸、交通及物流等领域交流与合作。
 
 本次会议有来自蒙古国、中国、韩国和俄罗斯的代表出席。此外，蒙古国东方、苏赫巴特尔和色楞格等省代表也出席会议。与会者就扩大区域合作、促进贸易发展以及加快交通物流领域发展等问题深入交换了意见。
-
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
 
 南戈壁省：今年共实施76.85公里公路建设工程
 
@@ -2428,7 +2408,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-16 09:02｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 蒙古国卫生部长恩·巴特舒格尔于本月16日会见了联合国儿童基金会驻蒙古国代表贝特·达斯特尔，就在医疗卫生领域开展的合作成果以及未来合作方向深入交换了意见。
 
@@ -2454,19 +2434,13 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 蒙通社乌兰巴托12月16日电，据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。蒙古国国防部行政管理局局长米·巴特呼亚格率团以及韩国国防部国际政策局副局长柳润相（音译）率团共同出席本次磋商会议。
 
 双方就地区安全问题深入交换了意见，并围绕进一步拓展两国国防领域合作关系、推动双边合作迈上新台阶的机遇及具体方向进行了讨论。
 
 双方还强调了加强国防领域合作关系的重要性，并表示致力于增进相互理解与信任，并就部分问题达成了共识。
-
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
 
 
 ---
@@ -2476,19 +2450,13 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 蒙通社乌兰巴托12月15日电，j据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
-蒙通社乌兰巴托12月15日电， 据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
+据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
 蒙古国国家认可中心评估组依据MNS ISO/IEC 17025:2018标准，对实验室的工作环境与设施条件、人力资源、工作人员技能、检测分析方法及质量管理体系进行了评估。评估结果经国家认可中心环境技术委员会会议审议后，决定将环境监测实验室纳入统一认可体系。
 
 会议决定，将相关实验室的认可有效期定为4年。这将有助于提升实验室的技术能力，扩大检测范围，增加检测指标数量，确保检测结果的准确性和可靠性，并进一步完善质量管理体系。
-
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
 
 
 ---
@@ -2496,7 +2464,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-15 03:40｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月15日电， 蒙韩联合考古队日前在蒙古国东北部肯特省的杜尔利格纳尔斯遗址发现了一座距今约2000年的匈奴贵族墓葬，并出土了413件文物。
 
@@ -2510,19 +2478,13 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 蒙韩考古队认为，上述考古物是重要的证据，体现着在大约2000年前匈奴帝国与包括罗马帝国、汉朝和朝鲜半岛在内的众多国家和地区间有着贸易往来和文化联系。
 
-东戈壁省：在大戈壁保护区开展野生动物监测工作
-
-双方就“绿色长城”项目未来合作事宜交换意见
-
-南戈壁省：今年共实施76.85公里公路建设工程
-
 
 ---
 ### 提议禁止在自由贸易区销售酒精饮料
 
 *2026-12-14 10:22｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FsCXceJYQZ9qmrHZoo&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F8WThgGLfiYgxKQ2cx&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 据蒙古国海关总署消息，蒙古国已将公民从自由贸易区免税购买酒精饮料并携带入境的频次，从每月5次调整为每月1次。此举旨在遏制酒精饮料的倒卖行为和非法经营活动。此外，相关部门提议，应在相关法律修正案中明确规定，今后禁止在自由贸易区销售酒精饮料。
 

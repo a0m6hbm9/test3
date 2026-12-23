@@ -1772,15 +1772,15 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 

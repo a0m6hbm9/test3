@@ -612,8 +612,6 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P2.jpg&q=75"></div><p align="center"><em>大学生集会反对弹劾最高院院长</em></p>
-
 
 ---
 ### 韩总统府对最高院长遭弹劾引发舆情表示严重关切

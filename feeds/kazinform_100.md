@@ -102,7 +102,7 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -334,7 +334,7 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -380,7 +380,7 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -412,7 +412,7 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -526,7 +526,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -556,7 +556,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -628,7 +628,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -690,7 +690,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -722,7 +722,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -750,7 +750,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -779,6 +779,42 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 哈萨克斯坦还与欧洲农业机械制造商Dewulf NV和Väderstad Group签署了总额达5亿欧元的合作协议，计划依托位于库斯塔奈市和突厥斯坦市的AgromashHolding KZ公司生产中心，实现马铃薯收获机械和土壤耕作机械的本地化生产。
 
 哈萨克斯坦外交部指出，上述投资项目的实施将有助于推动农产品深加工产业发展，拓宽本土生产企业的产品销售渠道，促进技术转移和专业人才培养，并为各地区创造稳定的就业岗位。
+
+
+---
+### 美国国会批准芯片出口限制新法案 英伟达股价下跌4.6%
+
+*2026-12-23 11:43*
+
+中文
+
+* 分析
+
+11:43, 23 12月 2026
+
+（哈萨克国际通讯社讯）据路透社报道，受美国国会批准新的芯片出口限制法案以及公司信用评级遭下调等因素影响，美国芯片制造商英伟达（Nvidia）股价22日下跌4.6%。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-11-24/57d488d8-9ae9-4ecc-a2ba-110934509ea6.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Nvidia басшысы оралған соң АҚШ-та акциялар күрт өсті</em></p>
+
+Фото: Report
+
+美国国会众议院日前通过一项旨在限制中国获取美国先进芯片及相关生产设备的法案。该法案以331票赞成、零票反对的结果获得通过。
+
+此前，美国国会参议院已批准该法案。目前，法案尚待美国总统唐纳德·特朗普签署。
+
+与此同时，国际信用评级机构标普全球评级（S&P Global Ratings）鉴于英伟达正面临的相关调查，决定将该公司的信用评级下调至AA-级，进一步加剧了其股价面临的下行压力。
+
+截至22日收盘，英伟达股价下跌4.6%。
+
+其他半导体企业股价也出现不同程度下跌。其中，超威半导体（AMD）股价下跌5.8%，博通（Broadcom）股价下跌2.7%，半导体行业指数整体下跌4.6%。
+
+受科技股走弱影响，美国股市结束此前连续四个交易日的上涨行情。标普500指数下跌0.4%，纳斯达克综合指数下跌1.1%，道琼斯工业平均指数下跌18点。
+
+此前，受美国现行出口管制措施影响，英伟达于12月16日暂停向中国供应数款此前获准对华销售的人工智能芯片。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -834,7 +870,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 托卡耶夫总统表示，哈萨克斯坦与欧亚经济联盟成员国之间的外贸总额增长了7%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2F1bf5bb98-3940-4863-93de-537e2884b8b5.webp&q=75"></div><p align="center"><em>Image 1: ң</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/1bf5bb98-3940-4863-93de-537e2884b8b5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: ң</em></p>
 
 Фото: Ақорда
 
@@ -848,7 +884,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 > - 得益于各成员国的建设性参与以及欧亚经济委员会的系统性工作，我们在上述各个领域都取得了显著成就。在诸多成果中，我想特别指出我们在数字化和人工智能领域所制定的解决方案。5月在阿斯塔纳举行的欧亚经济论坛上，我们通过了《关于负责任地发展人工智能的联合声明》——这是一项由哈萨克斯坦提出的倡议。该倡议对于当前这一领域的发展具有高度现实意义。通过这一举措，我们明确了应用先进技术的核心路径，确保其能够服务于我们经济联盟的利益。此外，近期还通过了一项关于审查和实施数字化倡议及项目的新程序，这将进一步充实我们在该领域合作的务实内涵。欧亚经济联盟内部电子商务协议的签署，标志着我们在发展数字经济方面迈出了重要一步。通过引入统一规则，我们旨在帮助中小企业更顺畅地进入联盟各成员国市场，同时进一步加强对消费者的保护。-他说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2F7cb3dd67-51b4-478d-9f54-58f84c6f5613.webp&q=75"></div><p align="center"><em>Image 2: у</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/7cb3dd67-51b4-478d-9f54-58f84c6f5613.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: у</em></p>
 
 国家元首指出，在担任主席国期间，哈萨克斯坦特别强调了要提升欧亚经济联盟内部市场的效率。此外，他还强调了交通与物流领域所取得的成就。具体来说，有关在欧亚经济联盟成员国境内统一车辆参数的各项协议，以及涉及第三方的统一海关过境制度，均已正式生效。在这些协议的框架下，启用了导航封条。截至今年11月中旬，已累计完成超过25万批次的货物运输。
 
@@ -860,7 +896,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 > - 迄今为止，其中69项障碍已得到消除。令人欣慰的是，欧亚经济联盟市场内部的障碍往往能够通过调解程序得到解决。今年，我们通过这种方式减少了在税收政策、公共采购和海关监管方面不必要的障碍。委员会必须保持这一工作节奏。此外，相关决策已经出台，旨在维护公平竞争并加强监管，以确保产品符合既定要求。-总统说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2F7b505db5-4f2d-4325-9198-469b920d3e21.webp&q=75"></div><p align="center"><em>Image 3: Президент Казахстана пригласил компании стран ЕАЭС к участию в проекте «Народная стройка»</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/7b505db5-4f2d-4325-9198-469b920d3e21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Президент Казахстана пригласил компании стран ЕАЭС к участию в проекте «Народная стройка»</em></p>
 
 Фото: Акорда
 
@@ -872,7 +908,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 > - 我们必须开展系统性的联合行动，巩固欧亚经济联盟作为欧亚大陆重要交通枢纽的地位。首要任务是协调推进各国边境口岸及其配套基础设施的建设与现代化改造。实现货物顺畅流通并缩短过境时间，将有助于促进相互贸易的复苏与发展。欧亚经济委员会已着手制定2027年至2030年期间边境口岸协同发展规划。加快这一进程至关重要，具有特殊意义。我国计划在明年年底前完成本国边境口岸的现代化改造。-总统说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2Fb1c38566-6ef2-4617-9695-09e929817c5c.webp&q=75"></div><p align="center"><em>Image 4: Токаев</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/b1c38566-6ef2-4617-9695-09e929817c5c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Токаев</em></p>
 
 国家元首指出，将各国优越的地理位置转化为实实在在的竞争优势，是一项共同任务。他同时强调，在推进基础设施建设的同时，必须特别重视数字化以及人工智能在跨境运输领域的融合应用。
 
@@ -882,7 +918,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 > - 当前，粮食可及性与供应链稳定问题至关重要。我们各国在这一领域拥有巨大潜力。哈萨克斯坦正积极发展农业，重点在于农产品加工及开拓新市场。过去五年间，哈萨克斯坦的农产品出口额翻了一番，超过70亿美元；其中，与欧亚经济联盟成员国之间的贸易额便超过了10亿美元。我们完全有能力振兴生产，向联盟市场供应小麦和肉类，并进一步扩大出口版图。鉴于有关“厄尔尼诺”现象的研究指出，未来几年全球气温的急剧上升可能会导致许多地区和国家陷入饥荒，这一点显得尤为紧迫。因此，我们各国必须采取主动措施，探索提升农业产量的方法。最重要的是，我们应充分利用人工智能技术，为农产品出口国际市场创造更多机遇。我认为，应特别重视建立农产品深加工合资企业。结合新的金融支持机制，建议在未来一年内筛选出一批具有发展前景的项目。此外，还应广泛应用数字技术来预测粮食需求，并提高生产与消费环节的效率。在此过程中，确保各国间农产品运输畅通无阻，并及时解决兽医检疫及植物检疫领域可能出现的问题，至关重要。-他说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2F864a0279-fb83-4f0f-9a2c-9e06569be07f.webp&q=75"></div><p align="center"><em>Image 5: у</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/864a0279-fb83-4f0f-9a2c-9e06569be07f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: у</em></p>
 
 讲话中，哈萨克斯坦总统呼吁发展合作链。他指出，必须充分利用欧亚经济联盟市场的巨大潜力，以推动产业和技术进步。
 
@@ -894,13 +930,13 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 最后，托卡耶夫总统祝贺吉尔吉斯斯坦接任欧亚经济联盟轮值主席国职务，并祝愿萨德尔·扎帕罗夫工作顺利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2F9fbb9b20-53ea-4850-a51f-a85d853e1312.webp&q=75"></div><p align="center"><em>Image 6: Садыр Жапаров</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/9fbb9b20-53ea-4850-a51f-a85d853e1312.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Садыр Жапаров</em></p>
 
 俄罗斯总统弗拉基米尔·普京、亚美尼亚总理尼科尔·帕希尼扬、白俄罗斯总统亚历山大·卢卡申科、吉尔吉斯斯坦总统萨德尔·扎帕罗夫、乌兹别克斯坦总统沙夫卡特·米尔济约耶夫，以及来自伊朗、古巴、缅甸和尼加拉瓜的代表出席了会议。
 
 根据会议结果，与会者签署了一系列重要文件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2F880ea9af-a087-40e0-944f-3a9bc2aa1e47.webp&q=75"></div><p align="center"><em>Image 7: Тоқаев</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/880ea9af-a087-40e0-944f-3a9bc2aa1e47.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Тоқаев</em></p>
 
 
 ---
@@ -1046,7 +1082,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1111,6 +1147,42 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 该集团选择阿拉木图作为总部所在地并非偶然。这座城市汇聚了实施大型项目所需的专业人才，同时具备与国际合作伙伴建立联系的便利条件，且毗邻集团多个重点项目所在地。
 
 > “我们的业务涵盖物流与航空运输、酒店业与旅游业、城市建设以及跨境投资项目。”阿兰·胡韦里说。
+
+
+---
+### 战略研究所欧美研究部主任：托卡耶夫访问美国为哈萨克斯坦带来了哪些机遇？
+
+*2026-12-18 22:19*
+
+22:19, 18 12月 2026
+
+（哈萨克国际通讯社讯）国家元首哈斯穆-卓玛尔特·托卡耶夫此次访问美国，将哈萨克斯坦与美国之间的战略伙伴关系提升至新高度，不仅为扩大双方在经济和技术领域的合作创造了机遇，还有助于巩固哈萨克斯坦在国际舞台上的地位。
+
+哈萨克斯坦共和国总统直属哈萨克斯坦战略研究所欧美研究部主任艾莎·穆卡舍娃（Aisha Mukasheva）在接受哈通社记者采访时做出了上述表示。
+
+专家表示，托卡耶夫总统出席在迈阿密举行的G20峰会，是哈萨克斯坦与美国关系发展中的一个重要里程碑。尽管哈萨克斯坦并非二十国集团成员国，但此次受邀参会，充分体现了华盛顿方面深化与阿斯塔纳合作的意愿。
+
+> - 正如总统新闻秘书阿依别克·斯玛迪亚尔沃夫所指出的，此次访问的主要成果在于将双方的“扩大战略伙伴关系”提升到了前所未有的高度。这一点已由访问所取得的具体成果得到印证：双方宣布达成的协议及投资项目总额约为428亿美元。由此可见，此次访问通过一系列切实的经济与技术合作协议，进一步巩固了两国之间的战略伙伴关系。-她说。
+
+上述协议与倡议涵盖了能源、航空、数字技术与人工智能、医疗、农工综合体、金融、航天、交通及体育等领域。
+
+专家指出，关键矿产和铀是双边合作潜力巨大的领域。哈萨克斯坦的铀产量约占全球总产量的40%。到2025年，该国将供应美国核能领域所需铀的28%。
+
+> - 该领域仍然是双边合作的关键领域之一。在这方面，TRIPP项目尤为重要。对于哈萨克斯坦这个没有直接通往世界海洋的国家而言，实现向美国供应包括铀在内的能源资源的运输通道多元化是一项战略目标。-穆卡舍娃说。
+
+据她介绍，除了传统的原材料领域外，在引进先进技术、推进数字化以及发展人工智能方面的合作也日益重要。这一点在国家元首与OpenAI首席执行官萨姆·奥尔特曼（Sam Altman）的会晤中得到了体现——双方讨论了在“Alem.ai”国际人工智能中心内建立“OpenAI实验室”的可能性。
+
+> - 在医疗保健领域，也涌现出了一些前景广阔的举措。哈萨克斯坦正致力于建立药品和医疗设备生产体系——通过与辉瑞（Pfizer）和通用医疗（GE HealthCare）等企业开展合作——并与克利夫兰医学中心（Cleveland Clinic）在数字医疗领域建立协作关系。此外，哈萨克斯坦加入《阿尔忒弥斯协定》（Artemis Accords），也为其参与旨在探索月球及深空的国际项目铺平了道路。未来，甚至有可能在月球表面安置一台哈萨克斯坦的天文望远镜。-她说。
+
+战略研究所欧美研究部主任表示，国家元首此次访美，对于巩固哈萨克斯坦作为“负责任的中等强国”的地位也具有重要意义。
+
+穆卡舍娃表示，德国国际与安全事务研究所 (SWP) 2024 年的一项研究将哈萨克斯坦列为世界 12 个“中等强国”之一。此后，“中等强国”一词被广泛用于指代哈萨克斯坦。
+
+> - 中等强国是有能力实行独立政策、对地区和全球稳定负责并与主要国家建立建设性关系的国家。总统在《国会山报》发表的文章中，哈萨克斯坦就是这样一个国家。我国作为特邀参加G20峰会的17个国家之一，并与世界主要国家进行建设性对话，就印证了这一地位。-专家说。
+
+据她介绍，除了两国间的政治互信外，哈萨克斯坦的地理位置也具有重要意义。美国将哈萨克斯坦视为区域性的交通与物流枢纽。近期，这一构想已开始通过具体项目逐步落实。关于发展“跨里海国际运输路线”（TRIPP）相关声明的签署，将有助于巩固哈萨克斯坦作为欧亚大陆关键交通与物流枢纽的地位。
+
+> - 哈萨克斯坦正日益被视为不仅仅是原材料供应国，而是一个能够保障过境安全并开展联合生产的成熟合作伙伴。这种合作性质的转变，对于加强哈萨克斯坦在国际舞台上的独立地位具有长期意义。-她说。
 
 
 ---
@@ -1187,6 +1259,76 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 <div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-22/cb04f4bf-2dd7-4a8f-a708-a17b3157d0cd.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: жақсы адамдар</em></p>
 
 “年度好人”（Жақсы адам）特别奖创办于2022年，由哈萨克斯坦总统广播电视综合体旗下Jibek Joly电视台发起，源于该台《Жақсы адамдарым》电视节目的年终特别项目。该奖项每年在新年前夕颁发，旨在表彰以善行义举、英勇行为、敬业精神及突出社会贡献为公众树立榜样的人士。今年已是该奖项连续第五年举办，获奖者均获颁纪念奖杯及100万坚戈奖金。
+
+
+---
+### 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布
+
+*2026-12-16 17:11*
+
+17:11, 16 12月 2026
+
+（哈萨克国际通讯社讯）免费公用电话、首批哈萨克斯坦公民护照以及本国货币是如何逐步走入民众生活的？哈萨克国际通讯社记者实地走访库斯塔奈州国家档案馆与地方历史博物馆，通过珍贵档案文献与馆藏实物，回顾哈萨克斯坦独立初期社会生活的点滴变迁。
+
+库斯塔奈州国家档案馆高级档案员安娜·卡尔普希纳介绍，馆藏最早一批官方文件之一，是哈萨克斯坦宣布独立仅三天后——1991年12月19日召开的一次地方工作会议纪要。纪要详细记录了当时审议的各项议题，反映出尽管国家正经历历史性转折，地方管理部门依然有条不紊地推进日常民生事务。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/302df54f-5abb-4465-8ec6-59eb81bbbd2f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+Фото: Дарья Аверченко /Kazinform
+
+纪要决议事项包括：为第二次世界大战老兵配发汽车、将部分设施移交住房公用事业部门管理、组织中小学及职业技术学校学生寒假活动，以及开展1975年出生青少年的兵役登记准备工作等。
+
+至1992年1月，地方议事日程进一步拓展，纳入了促进就业规划、组织有偿公共工程，以及组建州、市、区三级公有财产体系等重要议题。
+
+记录20世纪90年代初民众日常生活的档案尤为珍贵。其中一份是1992年11月5日市长签署的《关于免费使用公用投币电话的决定》。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/a36b6108-3820-45b2-b200-e7849dd6687c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+文件指出，当时市内公用电话频频损坏，内部零件遭盗窃情况增多；加之备件短缺、维修资金不足以及小额硬币流通紧缺，导致公用电话运营收入下滑，市民投诉不断。决定要求市电话局于11月20日前完成全部公用电话修复工作，并将其改造为无需投币即可免费拨打的设备。在今天看来或许有些特别，但在90年代初，保障公用电话正常使用是亟需市政层面拍板解决的民生实事。
+
+档案资料也生动还原了独立初期城市节日活动的组织方式。馆藏保存着1992年12月库斯塔奈市迎接新年筹备方案，内容事无巨细——从运送安装中心圣诞树、制作雪雕、修建冰场，到节日广场每日清扫保洁，均作出周密安排。建筑企业、公用事业公司、家具厂、艺术工作室等地方单位共同参与建设，每项任务均明确了具体责任人与完工时限。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/d886106c-34dc-46f5-84cd-c295fe356adf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+1992年市政当局发布的一系列价格与服务规范，反映出当时地方政府对日常服务领域的细致管理。例如，1992年10月21日，时任库斯塔奈市市长瓦西里·科尔涅夫（1988—1998年在任）签署命令，核准租赁家具商店有偿服务价目表，对面向居民的家具配送及安装收费标准作出明确规定，包括按实际完成工作量比例核算服务费用的具体办法。
+
+发行彩票也是那个年代的鲜明印记。档案馆保存着1993年7月2日由时任库斯塔奈州州长肯热别克·乌金（1992—1993年在任）签署的《关于组织开展“垦荒-93”体育彩票活动的命令》。相关细则明确规定了兑奖办法：中得实物或财产奖项者不得要求折现；彩票销售人员可获得总销售额5%的提成；开奖程序须经专门委员会审核批准。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/6e5e557f-97d2-46c7-b7dd-960cd592472c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+独立最初几年同样是地方工业企业深刻转型的时期。馆藏1993—1994年档案中，完整保存了库斯塔奈钢筋混凝土联合工厂改制为股份公司的全套审批文件，记录了现代企业制度在地方落地的早期实践。
+
+社会文化与宗教生活的变化同样留存在档案之中。馆藏有一份1992年12月9日库斯塔奈市市长签署的决议，正式批准注册市穆斯林宗教社团章程，文件上至今清晰保留着该社团的印章。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/fa0f0e3c-4061-4aa2-8dc1-fb3fc4fda7e4.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+随后几年，保护历史文化遗产、纪念民族杰出人物及举办纪念活动逐步成为工作重点。1994年纪念作家别伊姆别特·迈林诞辰100周年活动方案便是典型例证——方案不仅规划了作家故乡的基础设施改善（如新建住宅、修缮道路），还向州戏剧院下达了于1994年5月1日前排演作家代表作剧目的任务。此外，馆藏还保存有纪念江布尔·贾巴耶夫诞辰150周年、保护历史古迹及设立州级历史文化遗产基金的相关文件。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/d08c24d5-c79e-411f-ba2c-9900cfb65a78.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+对普通民众而言，最具标志意义的事件之一，是领取证明独立国家公民身份的法定证件。
+
+档案记录了向居民换发新证件、将苏联时期护照替换为哈萨克斯坦共和国证件的全过程。根据1994年7月18日库斯塔奈市市长命令，全市正式部署向公民发放哈萨克斯坦共和国护照和身份证的组织工作，明确换发周期为1994年7月1日至1996年12月31日。由于办理体量庞大，文件要求员工人数超过30人的企事业单位负责人于1994年8月1日前指定专人负责证件办理统筹，内务部门与住房管理机构共同参与协同推进。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/263ee302-54f9-4b7d-b7dd-fd7db49993fb.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+Фото: Kazinform
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/f043bfea-e37a-4343-96b5-17402726791c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+档案文献也见证了独立初期对外交往的起步。当时地方已开始探讨选派青年赴土耳其留学、开展国际代表团互访及建立专业领域合作等议题。1996年，来自库斯塔奈、鲁德内和利萨科夫斯克的三市六名教育交流项目优胜学生获派赴美国交流学习一年。
+
+此外，馆藏还保存着1999年10月13日奥地利 IP Consult 公司发来的一封邀请函，邀请库斯塔奈州代表赴德国参加新一代凯斯（Case）联合收割机与康科德（Concord）播种机推介会，并参观农业收获机械专业培训中心。
+
+独立哈萨克斯坦国家建设的另一重要见证，是首批本国货币样本。目前，这批实物珍藏于库斯塔奈州历史地志博物馆。博物馆部室主任达梅莉·阿济尔哈诺娃介绍，馆藏涵盖纸质与金属“提因”（辅币）、各版次坚戈纸币以及纪念币和收藏币，均由国家银行州分行移交入藏。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/c43a051e-204c-4279-ad54-2d18fecc8cf1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
+
+首批坚戈纸币在艺术设计上独具匠心：正面印有哈萨克斯坦杰出历史人物肖像，背面展现壮美的自然风光。馆藏展品中还包括1996年为纪念江布尔·贾巴耶夫诞辰150周年发行的20坚戈纪念硬币。
+
+三十五年弹指一挥间，这一份份官方决议、档案手稿与早期货币实物，共同拼贴出独立哈萨克斯坦走过的发展足迹，记录下奠定今日国家面貌与民生基础的历史起点。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/fffd2bf5-4ef8-4088-b0e7-172d2c6d96c5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: 独立初期的档案记忆：从免费公用电话到首批公民证件的颁布</em></p>
 
 
 ---
@@ -1714,7 +1856,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1742,7 +1884,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2190,7 +2332,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2256,7 +2398,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2290,7 +2432,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2556,7 +2698,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2600,7 +2742,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2670,7 +2812,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2728,7 +2870,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2808,7 +2950,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2838,7 +2980,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2870,7 +3012,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2898,7 +3040,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2924,7 +3066,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2984,7 +3126,75 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+### 制造业增速加快：国民经济今年将如何收官
+
+*2026-12-22 21:44*
+
+21:44, 22 12月 2026
+
+（哈萨克国际通讯社讯）2026年，我国不仅实现了经济增长步伐的加快，经济结构也发生了显著变化。尽管采矿业的产量有所下降，但制造业却创下了过去16年来的最高增长率。生产基础的扩大、新产品的引入以及工业合作的发展，创造了新的机遇，为国民经济的增长提供了额外的动力。
+
+制造业为经济增长提供动力
+
+根据哈萨克斯坦国家统计局的数据，2026年1月至11月期间，哈萨克斯坦实际GDP增长率达到4.7%。经济增长速度也在逐步加快：前九个月的增长率为4.2%，前十个月达到4.5%。
+
+值得一提的是，哪些行业对这一结果做出了贡献。非原材料行业对国内生产总值（GDP）增长贡献最大。初步估计显示，该行业的增长率达到5.7%。建筑业、交通运输业和贸易业也出现了较高的增长率。然而，从长远发展的角度来看，工业部门内部正在发生的转变尤为重要。
+
+根据前11个月的统计结果，制造业产量增长了9.9%，这一增速是整个工业部门平均增速的两倍多。与此同时，采矿业同期产量下降了2.9%。
+
+对于哈萨克斯坦而言，这种平衡至关重要。非原材料行业占比的提升，使得国家即便在矿业部门出现不利趋势时，仍能保持经济增长。这表明其经济发展模式正在发生渐进式转变——旨在降低对原材料的依赖，同时增强制造业的作用。
+
+经济多元化一直是哈萨克斯坦的首要任务。国家元首哈斯穆-卓玛尔特·托卡耶夫提出的目标——发展国内工业、深化原材料加工、提升哈萨克斯坦企业的竞争力——目前已体现在经济增长速度和国内生产总值（GDP）结构的变化中。
+
+制造业在经济中的占比正在增长
+
+制造业增长速度的加快，并非仅限于单一年份的表现。该行业的产值在2022年增长了3.6%，2025年增长了7.1%；而在2026年的前11个月里，这一增速达到了9.9%。
+
+这种动态也体现在国民经济结构中。根据2026年前九个月的数据，制造业占GDP的比重达到12.9%，比采矿业高出1.5个百分点。
+
+这两个行业的产值规模已趋于相当。1月至11月期间，制造业企业的产值为30.06万亿坚戈，而采矿业的产值则为29.98万亿坚戈。
+
+值得注意的是，多个行业的工业增长同时实现。机械制造业产量增长21.2%，化学工业增长27%，金属制品制造​​业增长35.2%，食品制造业增长12.5%。
+
+这些行业的发展也会在经济的其他领域产生乘数效应。与单纯增加原材料开采量不同，制造业的扩张能为材料和零部件供应商、运输公司，以及工程和服务型企业创造出更多的市场需求。
+
+因此，工业增长正成为推动经济其他领域发展的动力因素。
+
+生产链正在扩张
+
+2026年的重要成果之一，是国内工业产品种类的日益丰富。哈萨克斯坦正逐步掌握生产链中此前由国外负责的特定环节。
+
+机械制造业在这方面就是一个鲜明的例子。该行业的发展不仅意味着成品机械产量的增加，还意味着零部件和子组件制造技术的精进。这为提高生产本地化水平奠定了基础，从而使最终产品的大部分附加值能够在国内创造。
+
+类似的进程也在化学工业中推进。硫酸和矿物肥料产量的扩大，增强了冶金、农业等其他行业所需的原材料基础。
+
+与此同时，食品工业的发展增加了对农产品原料的国内需求，并通过销售深加工产品，为拓展农业部门的潜力铺平了道路。
+
+这些变革的经济本质在于如何利用现有资源创造更大的附加值。对于拥有丰富矿产、原材料和农业资源的哈萨克斯坦而言，这代表着一条提升经济效率的充满希望的途径。
+
+工业投资创造了新的就业岗位
+
+截至12月中旬，哈萨克斯坦已启动190个工业项目，总价值达1.6万亿坚戈。这些企业一旦达到设计产能，预计将创造13700个就业岗位。
+
+这些投资的意义远不止于其对国内生产总值（GDP）的直接贡献。在建设阶段，它们会带动对建筑材料、设备和承包商服务的需求。一旦投入运营，这些企业将成为经济循环的长期参与者，促进新就业岗位的创造，并为相关工业部门带来订单。
+
+工业部门进一步发展的必要条件之一，是为企业确保长期的销售市场。2026年，各方与哈萨克斯坦本土制造商签署了990份长期合同，总金额达2万亿坚戈。
+
+可预期的需求使企业能够制定多年期投资计划、筹集资金、进行设备升级改造，并扩大产品种类。对于那些正在探索新生产领域的哈萨克斯坦企业而言，这一机制尤为重要。
+
+因此，国内市场正在发生转变——它不再仅仅是消费需求的来源，而已成为推动工业发展的重要工具。
+
+工业发展的下一个阶段会是什么样？
+
+2026年的初步结果显示，哈萨克斯坦的工业多元化进程已开始在各项经济指标中得到清晰体现。这一进程已不再局限于个别企业的投产，而是一个更广泛的发展过程——它涵盖了制造业规模的扩大、产业关联的深化，以及为各类企业创造新的发展机遇。
+
+在下一阶段，关键在于巩固既有增长成果，具体措施包括：提高劳动生产率、深化生产本地化，并扩大制成品的出口。
+
+2026年经济发展的关键成果之一，是在保持资源潜力的同时，扩大哈萨克斯坦的工业能力。随着更多的加工和生产环节在国内集聚，国民经济将能够依托现有资源，创造出更多的收入、就业岗位及投资机会。
 
 
 ---
@@ -3014,7 +3224,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -3048,7 +3258,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -3110,7 +3320,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3176,7 +3386,7 @@ Photo credit: Anadolu Agency
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3242,7 +3452,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3344,7 +3554,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3460,7 +3670,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3586,7 +3796,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3614,4 +3824,4 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

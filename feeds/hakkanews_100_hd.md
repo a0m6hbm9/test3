@@ -2154,7 +2154,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 文／梁芸齊 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590-jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E7%AE%97%E7%9B%A4%E5%AD%90-jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這次浪漫台三線藝術季的實驗廚房菜單裡。
 
@@ -2162,11 +2162,11 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 雖然葉曼青的母親是雲南人、父親是山東人，但自小跟著是客家人，亦是醫生的姨丈在新竹縣新埔鎮長大，姨丈經常帶她吃許多酒家菜與客家菜。葉曼青表示，當時的「酒家」指高級飯店，亦是文人雅士聚會的場所，嘗試多元料理的兒時經驗，也培養出她對於味覺的敏銳度，以及勇於將客家菜與現代飲食習慣結合，去改良客家菜「鹹、油、香」的傳統印象中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590%25E9%2580%2599%25E9%2581%2593%25E6%2596%2599%25E7%2590%2586%25E6%2598%25AF%25E4%25BB%25A5%25E8%258A%258B%25E9%25A0%25AD%25E6%2590%2593%25E6%2588%2590%25E7%259A%2584%25E7%2590%2583%25E7%258B%2580%25E5%25BD%25A2%25E5%25A6%2582%25E7%25AE%2597%25E7%259B%25A4%25E4%25B8%258A%25E7%259A%2584%25E5%25AD%2590%25E6%2589%2580%25E5%2591%25BD%25E5%2590%258D%25E7%259A%2584%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75"></div><p align="center"><em>《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E7%AE%97%E7%9B%A4%E5%AD%90%E9%80%99%E9%81%93%E6%96%99%E7%90%86%E6%98%AF%E4%BB%A5%E8%8A%8B%E9%A0%AD%E6%90%93%E6%88%90%E7%9A%84%E7%90%83%E7%8B%80%E5%BD%A2%E5%A6%82%E7%AE%97%E7%9B%A4%E4%B8%8A%E7%9A%84%E5%AD%90%E6%89%80%E5%91%BD%E5%90%8D%E7%9A%84%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E8%2580%2581%25E9%2597%2586%25E9%25BB%2583%25E5%25AE%2588%25E4%25BB%2581%25E8%2588%2587%25E4%25BE%2586%25E7%2594%25A8%25E9%25A4%2590%25E7%259A%2584%25E8%2591%2589%25E6%259B%25BC%25E9%259D%2592%25EF%25BC%258C%25E7%2590%2586%25E5%25BF%25B5%25E5%25A5%2591%25E5%2590%2588%25EF%25BC%258C%25E6%2588%2590%25E7%2582%25BA%25E5%25BE%258C%25E7%25BA%258C%25E9%2596%258B%25E7%2599%25BC%25E6%2596%2599%25E7%2590%2586%25E7%259A%2584%25E5%25A5%25BD%25E5%25A4%25A5%25E4%25BC%25B4%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75"></div><p align="center"><em>老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E8%80%81%E9%97%86%E9%BB%83%E5%AE%88%E4%BB%81%E8%88%87%E4%BE%86%E7%94%A8%E9%A4%90%E7%9A%84%E8%91%89%E6%9B%BC%E9%9D%92%EF%BC%8C%E7%90%86%E5%BF%B5%E5%A5%91%E5%90%88%EF%BC%8C%E6%88%90%E7%82%BA%E5%BE%8C%E7%BA%8C%E9%96%8B%E7%99%BC%E6%96%99%E7%90%86%E7%9A%84%E5%A5%BD%E5%A4%A5%E4%BC%B4%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E9%2580%258F%25E9%2581%258E%25E5%25BA%2597%25E5%2585%25A7%25E7%259A%2584%25E7%25AA%2597%25E6%2588%25B6%25E5%25BE%2580%25E5%25A4%2596%25E6%259C%259B%25E5%258E%25BB%25E6%2598%25AF%25E4%25B8%2580%25E7%2589%2587%25E8%258D%2589%25E5%259C%25B0%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75"></div><p align="center"><em>透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E9%80%8F%E9%81%8E%E5%BA%97%E5%85%A7%E7%9A%84%E7%AA%97%E6%88%B6%E5%BE%80%E5%A4%96%E6%9C%9B%E5%8E%BB%E6%98%AF%E4%B8%80%E7%89%87%E8%8D%89%E5%9C%B0%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供</em></p>
 
 「料理其實是一個方程式接一個方程式，解開就不難了。」葉曼青充滿自信地說。她強調客家菜的「香、滑順」，才有了這道養身的《算盤子》。現在她也運用冷鏈技術製作半成品，協助社區做老人共餐的料理。
 
@@ -2182,7 +2182,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2024-09-05 14:43｜范修語*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 【宋佩遙、范修語／苗栗報導】出爐嘍！苗栗市幸福餅店第二代的黃家豪（Marcus）端著一盤剛出爐的「小肚臍一口凸」，現場眾人直接被排列整齊的小肚臍餅可愛爆擊，能一口吃下的大小，讓人不自覺地一口接一口。國外返鄉的Marcus，傳承爸爸40多年好手藝，讓苗栗這份經典伴手禮繼續溫暖每一位顧客的心。
 
@@ -2192,25 +2192,25 @@ Marcus提到十幾年前，苗栗縣文化局認證肚臍餅為苗栗縣伴手�
 
 原本在南苗市場內的幸福城烘焙屋，是苗栗人從小吃到大的餅店，因為創始人黃阿四中風倒下，這兩年由原先在國外工作的兒子Marcus返鄉接手，目前店址也搬到苗栗市中正路上。鑽研歐式麵包的Marcus，長年在國外奔波當烘焙顧問，在國外打拚15年，很少返家。2019年底，Covid19疫情爆發，打亂了Marcus所有美好夢想——在澳洲伯斯開設連鎖烘焙坊。他表示，澳洲封城讓他規劃好的四、五家店，一夕之間成為泡沫，甚至連人都被困住無法離開。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-40_260919.jpg&q=75"></div><p align="center"><em>餅店二代黃家豪（Marcus），在國外打拼15年，返鄉接手40年餅店。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-40_260919.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>餅店二代黃家豪（Marcus），在國外打拼15年，返鄉接手40年餅店。范修語攝</em></p>
 
 Marcus說他在國外擔任烘焙顧問，幾乎每年都會到不同國家協助企業成立烘焙品牌，從研發、裝潢、培訓團隊等等，有一群一起朝著夢想前進的夥伴。無奈新冠疫情爆發、澳洲封城，一年的時間，什麼事情都無法推進，房租、生活費持續燒，直到2021年返鄉，接手爸爸經營40多年的老餅店。雖然爸爸黃阿四不曾強迫他或弟弟接手家業，Marcus還是決定讓經營40多年的「幸福城烘焙屋」延續下去。
 
 新冠疫情期間是Marcus的人生低谷，事業賠了很多錢，崩潰好幾年。接手家業後，他成立餅店的Line群組，許多可愛的「群友」加油鼓勵他，也會在群組內許願想要吃什麼麵包、甜點，讓他找回做烘焙的熱情。Marcus說，群友會提醒他要照顧自己身體，知道他整天待在店內還特地購買其他地方的甜點麵包送給他參考，讓他很暖心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-38_017831-jpg.webp&q=75"></div><p align="center"><em>「小肚臍一口凸」是苗栗縣認證的苗栗伴手禮。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-38_017831-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「小肚臍一口凸」是苗栗縣認證的苗栗伴手禮。范修語攝</em></p>
 
 Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪在他身邊共同打拚。Marcus坦言「壓力是很大的。」當年曾在雲南開店，卻在半年間關門倒閉；也曾在台北開過連鎖甜點店，風光一時。隨著歲數增長，遇到太太後，才讓自己平靜下來，資金運用更加謹慎。
 
 對於未來，Marcus期望能夠提升餅店的產量，解決物流、保存問題，機會在高速公路休息站佈局，一關一關的解決問題。烘焙業工作時數非常長，Marcus不敢想太多，他表示先著重眼前，中秋檔期訂單完成後，會先休息一陣子，好好充電後，再帶來更多美味的麵包、甜點、小肚臍餅給所有支持「幸福城」的粉絲們。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-28_156282-jpg.webp&q=75"></div><p align="center"><em>剛出爐的小肚臍一口凸，排列整齊非常療癒。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-28_156282-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>剛出爐的小肚臍一口凸，排列整齊非常療癒。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-51_404862-jpg.webp&q=75"></div><p align="center"><em>中秋節檔期訂單已經額滿，要購買的鄉親還是可以去店內看看有沒有現貨。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-51_404862-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中秋節檔期訂單已經額滿，要購買的鄉親還是可以去店內看看有沒有現貨。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-53_953833-jpg.webp&q=75"></div><p align="center"><em>一口蛋黃酥，中秋節最熱銷的品項，紅豆泥與蛋黃的黃金比例組合，讓人一口接一口。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-53_953833-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一口蛋黃酥，中秋節最熱銷的品項，紅豆泥與蛋黃的黃金比例組合，讓人一口接一口。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-26-00_688022-jpg.webp&q=75"></div><p align="center"><em>原本位在南苗市場裡面的幸福城烘焙屋，因二代老闆返鄉，而搬到中正路上。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-26-00_688022-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>原本位在南苗市場裡面的幸福城烘焙屋，因二代老闆返鄉，而搬到中正路上。范修語攝</em></p>
 
 最客家中秋味！百年呂順興餅舖 月光餅不藏私大公開
 
@@ -3612,7 +3612,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 【簡琬真／綜合報導】 客語家庭 在哪裡？客家委員會新一年度的客語家庭表揚活動開跑，只要是經審查符合資格的客語家庭成員，皆能上台獲得公開表揚，每人還可領到1000元 客家幣 ，報名至7月31日止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-03-20.webp&q=75"></div><p align="center"><em>客家幣2.0全台招商延至8/31 滿足3要件店家快搶商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-03-20.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣2.0全台招商延至8/31 滿足3要件店家快搶商機</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F12%2F2025-12-01-1-2.webp&q=75"></div><p align="center"><em>客語家庭影片投稿破2萬支 記錄客語真實生命力奪萬元大獎</em></p>
 

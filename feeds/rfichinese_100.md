@@ -234,7 +234,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 *2026-12-23 15:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 缅甸诈骗园区中国苏姓主嫌 日本将他引渡至美国受审
 
@@ -258,7 +258,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 *2026-12-23 14:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 巴基斯坦：打击阿富汗东部2处塔利班据点 19人丧生
 
@@ -278,7 +278,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 *2026-12-23 14:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 （法新社首尔23日电） 韩国政府今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，此举引发央行员工强烈反弹，宣布对政府「全面开战」。
 
@@ -304,7 +304,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 *2026-12-23 10:04｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 （法新社与那国岛23日电） 随着日本政府加强防御，因应来自中国的潜在威胁，邻近台湾的日本与那国岛近年军事部署迅速扩大，这座人口约1600人的偏远岛屿战略地位重要。
 
@@ -334,7 +334,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 *2026-12-23 10:04｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
 
 （法新社香港23日电） 随着美国总统川普对国会本周一致通过的晶片出口管制法案表达疑虑，并表示仍在考虑是否否决法案，投资人正评估美国晶片出口管制法案发展，亚洲股市今天多收高。
 
@@ -654,7 +654,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 *2026-12-23 14:21｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 23/12/2026 - 15:21
 
@@ -704,13 +704,13 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 *2026-12-23 14:17｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 第二次播音 2026年12月23日 北京时间19点-20点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ace10f80-2170-11ea-a76b-005056a98db9/w:1024/p:16x9/micro_studio_issy_0_7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
 
 Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
@@ -732,13 +732,13 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-22 23:11｜更新：2026-12-22 23:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月23日第一次播音 北京时间6点至7点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/914f6a8c-4506-11ea-bf0b-005056a917b9/w:1024/p:16x9/di_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 RFI
 
@@ -760,7 +760,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-22 21:39｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 22:39
 
@@ -798,7 +798,7 @@ Mistral：欧洲不能依赖中国开源模型
 
 *2026-12-22 19:38｜肖曼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 20:38
 
@@ -1766,7 +1766,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 22:06 更改时间： 21/12/2026 - 22:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F17c5c3e4-0fe8-11ea-b56b-005056a99247%2Fw%3A1024%2Fp%3A16x9%2FSingapore-MAE.JPG&q=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/17c5c3e4-0fe8-11ea-b56b-005056a99247/w:1024/p:16x9/Singapore-MAE.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡内政部长 K. Shanmugam</em></p>
 
 新加坡内政部长 K. Shanmugam Reuters
 
@@ -1798,7 +1798,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 *2026-12-22 15:24｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 16:24
 
@@ -1858,13 +1858,13 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 *2026-12-22 14:59｜更新：2026-12-22 14:59｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 第二次播音 2026年12月22日 北京时间19点-20点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ace10f80-2170-11ea-a76b-005056a98db9/w:1024/p:16x9/micro_studio_issy_0_7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
 
 Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
@@ -1886,7 +1886,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-21 21:00｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 21/12/2026 - 22:00
 
@@ -1950,7 +1950,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 21/12/2026 - 15:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff695c08-fd4b-11f1-b926-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F21-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E5%2588%2586%25E5%2588%25AB%25E6%258E%25A5%25E8%25A7%2581%25E8%25B5%25B4%25E4%25BA%25AC%25E8%25BF%25B0%25E8%2581%258C%25E7%259A%2584%25E9%25A6%2599%25E6%25B8%25AF%25E7%2589%25B9%25E9%25A6%2596%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585-%25E5%259B%25BE%25E5%25B7%25A6-%25E5%2592%258C%25E6%25BE%25B3%25E9%2597%25A8%25E7%2589%25B9%25E9%25A6%2596%25E5%25B2%2591%25E6%25B5%25A9%25E8%25BE%2589-%25E6%259D%258E%25E5%25AE%25B6%25E8%25B6%2585%25E8%2584%25B8%25E4%25B9%25A6%25E5%259B%25BE%25E7%2589%2587%25E5%2592%258C%25E6%25BE%25B3%25E5%25B9%25BF%25E8%25A7%2586%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ff695c08-fd4b-11f1-b926-dda51d11c6f2/w:1024/p:16x9/21-12-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%88%86%E5%88%AB%E6%8E%A5%E8%A7%81%E8%B5%B4%E4%BA%AC%E8%BF%B0%E8%81%8C%E7%9A%84%E9%A6%99%E6%B8%AF%E7%89%B9%E9%A6%96%E6%9D%8E%E5%AE%B6%E8%B6%85-%E5%9B%BE%E5%B7%A6-%E5%92%8C%E6%BE%B3%E9%97%A8%E7%89%B9%E9%A6%96%E5%B2%91%E6%B5%A9%E8%BE%89-%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%84%B8%E4%B9%A6%E5%9B%BE%E7%89%87%E5%92%8C%E6%BE%B3%E5%B9%BF%E8%A7%86%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。</em></p>
 
 中国国家主席习近平分别接见赴京述职的香港特首李家超(图左)和澳门特首岑浩辉。 © 李家超脸书图片和澳广视片段截图
 
@@ -1986,7 +1986,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 21/12/2026 - 11:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
 
 2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
 
@@ -2040,7 +2040,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 21/12/2026 - 09:55 更改时间： 21/12/2026 - 09:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50c9182a-fd1c-11f1-8ed9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25036347886932.jpg&q=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/50c9182a-fd1c-11f1-8ed9-c96e65c7c051/w:1024/p:16x9/AP25036347886932.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年2月5日星期三，人们从北京外交部办公楼前走过。</em></p>
 
 2025年2月5日星期三，人们从北京外交部办公楼前走过。 © Andy Wong, AP
 
@@ -2064,7 +2064,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 21/12/2026 - 09:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70c3e63a-fd19-11f1-8b24-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg&q=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70c3e63a-fd19-11f1-8b24-216aed18483f/w:1024/p:16x9/2026-12-19T111826Z-252563456-RC2YAPAA0WRP-RTRMADP-3-CHINA-FILM-REGULATION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。</em></p>
 
 2026年12月19日，中国北京一家电影院外，一名男子坐在一块正在播放电影《沙丘：第三部》预告片的屏幕旁。 © Tingshu Wang, Reuters
 
@@ -2092,7 +2092,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 21/12/2026 - 09:26 更改时间： 21/12/2026 - 09:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ccf2a8e-fd18-11f1-875c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg&q=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ccf2a8e-fd18-11f1-875c-93f4f5b28d02/w:1024/p:16x9/2026-12-18T114104Z-1844510821-RC2AAPARIICK-RTRMADP-3-CHRISTMAS-SEASON-CHINA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月18日，上海圣诞集市。</em></p>
 
 2026年12月18日，上海圣诞集市。 © REUTERS - Go Nakamura摄影
 
@@ -2586,7 +2586,7 @@ Chine © 网络
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 

@@ -30,19 +30,19 @@ The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential
 
 
 ---
+### Medals stolen from ex armed forces minister's home
+
+*2026-12-23 16:05*
+
+Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
+
+
+---
 ### Joanne Young praised for 'remarkable' volunteering during court case
 
 *2026-12-23 12:48*
 
 Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
-
-
----
-### Medals stolen from ex armed forces minister's home
-
-*2026-12-23 15:59*
-
-Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 
 
 ---
@@ -270,11 +270,11 @@ Republic of Ireland's William O'Connor was among the players to complain followi
 
 
 ---
-### Maresca happy with Donnarumma despite mistakes
+### Arsenal must 'minimise risk' to Saka - Arteta
 
-*2026-12-23 13:06*
+*2026-12-23 15:59*
 
-Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.
+Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.
 
 
 ---
@@ -294,8 +294,8 @@ A momentous ‘super grand depart’ will bring the Tour de France back to the U
 
 
 ---
-### Ekitike, Bradley recovery 'slower than expected' - Iraola
+### Maresca happy with Donnarumma despite mistakes
 
-*2026-12-23 15:34*
+*2026-12-23 13:06*
 
-Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.
+Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.

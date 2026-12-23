@@ -1,22 +1,42 @@
-### 年節將至　鄭麗君：明年1月擴大聯合稽查大型百貨及美食街
+### 韓國大學生寒冬上街發聲　盼成為不畏任何權力的世代
 
-*2026-12-23 22:46｜更新：2026-12-23 23:02｜賴于榛*
+*2026-12-24 00:07｜更新：2026-12-24 00:21｜楊啟芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_532158405093_202607110098000000.jpg&q=75"></div><p align="center"><em>圖為百貨商場美食街。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000001.jpg&q=75"></div><p align="center"><em>韓國國會通過憲政史上首例大法院院長彈劾案，引發反彈。來自各地的大學生23日走上街頭，手舉標語高喊「反對因不服判決、出於政治報復而提出的彈劾，譴責破壞憲政秩序的執政勢力」。中央社記者楊啟芳首爾攝 115年12月23日</em></p>
 
-（中央社記者 賴于榛 台北23日電）行政院日前針對百貨公司或大型賣場美食街等進行聯合查核，共查核13家百貨公司、3間賣場與31家餐廳，結果衛生、建築、消防等3項安全管理缺失者皆逾半；行政院副院長鄭麗君今天主持行政院消保會議時，除指示限期改善、依法查處，也因年節將至，要求明年1月擴大聯合稽查大型百貨及美食街。
+（中央社記者 楊啟芳 首爾23日專電）韓國國會通過憲政史上首例大法院院長彈劾案，引發反彈。來自各地的大學生今天走上街頭，冒著寒風從首爾新村遊行至國會，「希望我們這個世代，是在任何權力面前，都能以相同標準提出質疑的世代」。
 
-行政院晚間透過新聞稿指出，鄭麗君今天主持行政院消費者保護會第102次會議，聽取「市售行動電源品質檢測及標示查核」及「百貨公司及賣場美食街聯合查核」等報告，並通過經濟部研擬的「中古汽車買賣定型化契約應記載及不得記載事項」修正草案。
+韓國國會10日以169票贊成通過大法院（最高法院）院長曹喜大彈劾案，創下韓國憲政史首例，引發司法界及大學校園反彈。
 
-行政院指出，消保處今年10月底至11月間，會同新北市、桃園市、台中市、嘉義市、宜蘭縣、台南市、高雄市及台東縣政府的衛生、建管及消防主管機關進行聯合查核，共計查核16家百貨公司或賣場，其中建築安全管理計10家不符合規定、消防安全管理12家不符合規定，衛生安全管理部分查核31家餐廳，其中17家餐廳不符合規定。
+由韓國各大學學生會組成的「全國大學學生會共同行動」，今天傍晚在首爾新村舉行大規模集會，有上千學生及民眾一同參與。學生們於晚間8時許從新村出發，經由西江大橋跨越漢江，前往國會議事堂前，並由各大學學生代表陸續上台發表演說。
 
-鄭麗君聽取報告後指示，請各主管機關儘速責成地方政府，就此次稽查發現的不合格業者要求限期改善，並依法查處，衛福部也應督導地方政府提高衛生安全稽查頻率，要求業者落實安全管理法遵，並投保產品責任險；內政部則要督導地方政府要求業者提升建築及消防安全管理，就此次所查獲違規建築與消防部分應立即拆除或改善，並持續追蹤管理等。
+中央社記者也親自全程採訪這次集會遊行，大學生們身穿各自學校的棒球外套，井然有序地席地而坐，道路兩側的民眾也表達支持，現場並未有衝突。在學生們從新村走到國會議事堂的過程中，路上民眾也高喊「加油」、「謝謝你們」等。
 
-此外，由於年節將至，鄭麗君要求消保處會同相關主管機關及地方政府，自明年1月起，擴大辦理各縣市大型百貨公司或賣場美食街的聯合稽查，以維護消費者安全及權益。
+現場甚至有許多攤販提供免費魚板湯等食物，讓學生們在寒冷的冬天也能果腹。除了提供免費食物，攤販們也在餐車上寫上應援標語，如「加油！學生們！」、「給在寒冷冬天辛苦的青春們」。
 
-近年行動電源自燃案件頻傳，消保處6月間購樣20件，由經濟部標準檢驗局進行檢測，發現購樣項目安全全數符合規定，但在額定電容量、重要零組件比對、標示查核等計有12件不符規定。
+學生們高喊口號，「捍衛岌岌可危的三權分立與憲政秩序，停止對司法施壓，尊重法律與良知，反對因不服判決、出於政治報復而提出的彈劾，譴責破壞憲政秩序的執政勢力」。
 
-鄭麗君指示，經濟部應持續加強行動電源檢驗，且要洽請有關的公會、協會及地方政府加強宣導強化業者法遵意識，並要強化源頭管理及邊境檢驗措施，以及進行後市場稽查，確保符合法規。（編輯：林克倫）1151223
+學生們發布共同宣言時表示，「這不是在維護曹喜大個人，司法部同樣應在權力分立的原則下受到適當制衡，而國會的彈劾訴追權也是憲法與法律所保障的制衡司法部門機制」。
+
+不過學生們也強調，如果對個別審判的進行過程與結果造成政治上不滿，就成為彈劾法官的動機，影響的將不僅止於大法院長一人，「這將會演變成一種壓力，任何做出不符合執政勢力立場判決的法官，都有可能成為彈劾對象」。
+
+在2年前的此時，學生們也因為前總統尹錫悅宣布緊急戒嚴而選擇站上街頭，他們表示，「濫用權力的歷史，請不要重演，現在的國會依然看不見寬容與克制，也看不見對話與妥協，請不要將制衡權力的工具，當作擴張權力的手段」。
+
+一名弘益大學學生表示，現在是大學生們應該專注於期末考學業、結束這一年並回到珍貴的人身邊的時期，「這樣的大學生們，今天聚集在這個寒冷的地方，是什麼讓我們從教室裡、從圖書館裡、從各自的家中來到這裡呢？」
+
+她表示，「國會的彈劾訴追權是為了守護憲政秩序，不應該淪為政爭對象或使司法部門從屬的手段」。她也高喊，「大韓民國的政治人物們，請聽聽大學生們的聲音吧，我希望我們這個世代，是在任何權力面前都能以相同標準提出質疑的世代」。
+
+參與這次集會的不僅有首爾地區的大學生，來自韓國各地的大學生皆齊聚，一名釜山大學的學生就表示，釜山大學學生總會昨天深夜緊急搭了巴士北上。
+
+而近期因為出眾外型爆紅的釜山大學學生會長崔然祐（音譯）則表示，「對於對學生們聲音充耳不聞的政府與執政黨，我表達深切的遺憾之意」。他也強調，儘管天氣寒冷，學生們依然持續著的吶喊，「這無關乎左右陣營，而是大韓民國想要向前邁進的渴望」。（編輯：楊昭彥）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1173x900_wmky_0_C20261224000002.jpg&q=75"></div><p align="center"><em>韓國國會通過憲政史上首例大法院院長彈劾案，引發反彈。來自各地的大學生23日走上街頭，先在新村集結、舉行大規模集會。中央社記者楊啟芳首爾攝 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F900x1200_wmky_0_C20261224000003.jpg&q=75"></div><p align="center"><em>為了抗議大法院院長曹喜大彈劾案，來自各地的大學生23日走上街頭，從集結地點新村出發後，經由西江大橋跨越漢江，前往國會議事堂前。中央社記者楊啟芳首爾攝 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000004.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000005.jpg&q=65"></div><p align="center"><em>由韓國各大學學生會組成的「全國大學學生會共同行動」，23日上街集會，抗議大法院院長曹喜大彈劾案，最後在國會議事堂前，大學生們身穿各自學校的棒球外套，井然有序地席地而坐。中央社記者楊啟芳首爾攝 115年12月23日</em></p>
 
 ---
 
@@ -34,7 +54,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：鄭麗君、行動電源、行政院消費者保護會、行政院、消保處
+標籤：曹喜大、韓國國會、首爾、尹錫悅
 
 
 ---
@@ -142,6 +162,46 @@
 
 
 ---
+### 年節將至　鄭麗君：明年1月擴大聯合稽查大型百貨及美食街
+
+*2026-12-23 22:46｜更新：2026-12-23 23:02｜賴于榛*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_532158405093_202607110098000000.jpg&q=75"></div><p align="center"><em>圖為百貨商場美食街。（中央社檔案照片）</em></p>
+
+（中央社記者 賴于榛 台北23日電）行政院日前針對百貨公司或大型賣場美食街等進行聯合查核，共查核13家百貨公司、3間賣場與31家餐廳，結果衛生、建築、消防等3項安全管理缺失者皆逾半；行政院副院長鄭麗君今天主持行政院消保會議時，除指示限期改善、依法查處，也因年節將至，要求明年1月擴大聯合稽查大型百貨及美食街。
+
+行政院晚間透過新聞稿指出，鄭麗君今天主持行政院消費者保護會第102次會議，聽取「市售行動電源品質檢測及標示查核」及「百貨公司及賣場美食街聯合查核」等報告，並通過經濟部研擬的「中古汽車買賣定型化契約應記載及不得記載事項」修正草案。
+
+行政院指出，消保處今年10月底至11月間，會同新北市、桃園市、台中市、嘉義市、宜蘭縣、台南市、高雄市及台東縣政府的衛生、建管及消防主管機關進行聯合查核，共計查核16家百貨公司或賣場，其中建築安全管理計10家不符合規定、消防安全管理12家不符合規定，衛生安全管理部分查核31家餐廳，其中17家餐廳不符合規定。
+
+鄭麗君聽取報告後指示，請各主管機關儘速責成地方政府，就此次稽查發現的不合格業者要求限期改善，並依法查處，衛福部也應督導地方政府提高衛生安全稽查頻率，要求業者落實安全管理法遵，並投保產品責任險；內政部則要督導地方政府要求業者提升建築及消防安全管理，就此次所查獲違規建築與消防部分應立即拆除或改善，並持續追蹤管理等。
+
+此外，由於年節將至，鄭麗君要求消保處會同相關主管機關及地方政府，自明年1月起，擴大辦理各縣市大型百貨公司或賣場美食街的聯合稽查，以維護消費者安全及權益。
+
+近年行動電源自燃案件頻傳，消保處6月間購樣20件，由經濟部標準檢驗局進行檢測，發現購樣項目安全全數符合規定，但在額定電容量、重要零組件比對、標示查核等計有12件不符規定。
+
+鄭麗君指示，經濟部應持續加強行動電源檢驗，且要洽請有關的公會、協會及地方政府加強宣導強化業者法遵意識，並要強化源頭管理及邊境檢驗措施，以及進行後市場稽查，確保符合法規。（編輯：林克倫）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：鄭麗君、行動電源、行政院消費者保護會、行政院、消保處
+
+
+---
 ### 中華電每名員工將發3萬元激勵金　歷年新高
 
 *2026-12-23 22:46｜江明晏*
@@ -241,42 +301,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：長榮航空、波音
-
-
----
-### 消保會議通過　修正泡水車分級定義、增電動車規範
-
-*2026-12-23 22:32｜賴于榛*
-
-（中央社記者 賴于榛 台北23日電）行政院副院長鄭麗君今天主持行政院消費者保護會議，會中通過「中古汽車買賣定型化契約應記載及不得記載事項」修正草案，除增訂電動汽車相關資訊揭露義務，也修正汽車泡水事故分級定義，改以是否超過機油尺、引擎蓋等作為分級標準。
-
-行政院晚間發布新聞稿指出，鄭麗君今天主持行政院消費者保護會第102次會議，聽取「市售行動電源品質檢測及標示查核」及「百貨公司及賣場美食街聯合查核」等報告，並通過經濟部研擬的「中古汽車買賣定型化契約應記載及不得記載事項」修正草案。
-
-在中古汽車買賣定型化契約應記載及不得記載事項修正草案部分，此次修正增訂電動汽車相關資訊揭露義務，包括汽車的能源種類及馬力等，且為強化保固責任的明確性，也規定業者應與消費者約定是否提供保固，如雙方約定提供保固，應記載保固期間或保固里程範圍及保固項目，如約定未提供保固，應於契約中具體敘明未提供保固的理由。
-
-草案也規範，業者若有轉介貸款的情形，應告知消費者貸款機構相關資訊及貸款契約內容等重要資訊；草案同時將現行規定定金不得超過價金10%，修正調降為5%；另為避免業者制約消費者僅能與業者合作的保險公司或貸款機構辦理保險、貸款，草案也明定不得記載排除或限制消費者自由投保保險或貸款的權利。
-
-現行規定就泡水車分類為全部泡水車、一半泡水車、浸水車，由於分類用詞與相對水位高度的說明不易理解，因此草案參酌實務狀況修正汽車泡水事故分級，將汽車發生泡水事故分為3級，第一級，水位超過腳踏墊，未超過車座椅或機油尺；第2級，水位超過車座椅或機油尺，未超過引擎蓋；第3級則為水位超過引擎蓋。此外，泡水車若為電動車，若水位超過動力電池組件，也應揭露資訊。
-
-鄭麗君指示，請經濟部依法公告新規範，以多元方式加強宣導新制相關內容，並適時辦理契約查核，以維護消費者權益。（編輯：林克倫）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：電動汽車、美食街、消費者、鄭麗君、電動車、行動電源、行政院、經濟部
 
 
 ---
@@ -935,40 +959,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：晶片出口管制法案、人工智慧、稀土、美國、國際能源總署、艾司摩爾、中國商務部
-
-
----
-### 緬甸詐騙園區中國蘇姓主嫌　日本引渡至美國受審
-
-*2026-12-23 20:23｜高照芬*
-
-（中央社曼谷23日綜合外電報導）華府方面指出，日本已經將一名遭美國通緝的中國籍蘇姓男子引渡赴美。他涉嫌在東南亞經營網路詐騙中心，相關犯罪組織從美國民眾手中騙取數以十億美元。
-
-法新社報導，美國檢方表示，37歲的蘇元淼（Su Yuanmiao，音譯）在緬甸境內多個園區主導加密貨幣投資詐騙；據報這些園區內有超過1萬人從事詐騙相關工作。
-
-美國哥倫比亞特區聯邦檢察官辦公室昨天發布聲明稱，來自中國福建省的蘇元淼被控共謀電信詐欺和共謀洗錢等罪名，他已於21日引渡至美國。
-
-美國檢方辦公室提及，另有2名共同被告也遭控共謀電信詐欺罪，目前拘押於泰國。
-
-日本法務省今天透過聲明指出，在美國要求下，蘇元淼今年10月於東京被逮捕。（譯者： 高照芬 /核稿：陳彥鈞）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國、法務省、加密貨幣、日本
 
 
 ---
@@ -1982,7 +1972,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F650x650_309631672192.jpg&q=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F500x497_590465964710.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
@@ -2003,3 +1993,57 @@ Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：AI代理、Anthropic、金融時報、OpenAI
+
+
+---
+### 美國會通過晶片出口管制法案　東京威力科創、尼康恐受波及
+
+*2026-12-22 17:05｜更新：2026-12-22 17:25｜戴雅真*
+
+（中央社記者 戴雅真 東京22日專電）美國參眾兩院通過晶片出口管制法案，除了防堵先進晶片經由第三國流入中國，也要求日本、荷蘭等盟國配合美國加強半導體製造設備出口管制。若相關國家的管制措施未能達到美方要求，美國將直接介入，日本半導體設備大廠東京威力科創、尼康等企業恐受到波及。
+
+日本經濟新聞報導，「現代化出口管制法案」（Export Controls Modernization Act）已先後獲美國參眾兩院通過，接下來只待美國總統川普簽署即可成立。由於參眾兩院的贊成票均超過三分之二，即使川普行使否決權，國會仍有足夠票數推翻否決。
+
+美國輝達（NVIDIA）生產的先進晶片先前被揭發經由東南亞走私至中國，促使美國國會加快腳步，試圖堵住現行出口管制的漏洞。
+
+整合的3部法案分別是要求業者在晶片出貨後仍須掌握產品流向，確認是否遭到非法轉用的「晶片安全法案」（Chip Security Act）；要求政府在批准先進晶片出口中國前，必須事先通知國會的「人工智慧監督法案」（AI Overwatch Act）；以及要求盟國加強半導體製造設備出口管制的「硬體技術管制多邊協調法案」（MATCH Act）。
+
+其中，MATCH法案對日本半導體產業的影響尤其受到關注。
+
+全球半導體製造設備市場目前主要由美國、日本及荷蘭少數企業掌握，美國不僅要進一步限制設備出口中國，就連已安裝在中國部分半導體工廠的設備，日後提供維修及保養服務也須取得許可。
+
+MATCH法案成立後將設有150天的緩衝期，期間將進行外交協商。若協商未能取得成果，且日本的因應措施被認定不夠充分，屆時日本出口至中國等受關切國家的相關設備，也將受到美國出口管制規範約束。
+
+具體執行細則仍有待制定，但違規者可能適用美國「出口管制改革法」（ECRA）的罰則。現行制度下，行政處罰可對違規企業處以交易金額2倍或30萬美元的罰款，以金額較高者為準。
+
+若法案正式成立，罰款將提高至「交易金額4倍或120萬美元，以金額較高者為準」。若屬故意違規，也將面臨刑事處罰，包括最高100萬美元罰金，個人還可能被判處最長20年的監禁。
+
+日本半導體設備大廠東京威力科創（Tokyo Electron）生產的薄膜沉積設備就在管制範圍內。
+
+該公司2025會計年度（截至2026年3月）來自中國市場的營收占整體34%，是最大的區域市場。由於美國有意加強限制中國尚無法自行生產替代品的關鍵設備，若管制範圍進一步擴大，恐對東京威力科創的業績造成影響。
+
+一家日本薄膜沉積設備製造商高層指出，最終影響如何，仍要看日美兩國政府的協商結果。
+
+除了薄膜沉積設備，日本尼康（Nikon）生產的浸潤式深紫外光（DUV）微影設備，也被列入原則上不允許出口中國的管制對象。這意味著美國不僅要限制荷蘭艾司摩爾（ASML）生產的最先進極紫外光（EUV）微影設備出口中國，也要進一步收緊對較舊世代設備的管制。
+
+歐洲方面已對法案表達不滿。歐盟執委會主席范德賴恩（Ursula von der Leyen）21日發表聲明，對這項法案表示反對，要求在MATCH法案生效前，由歐美主管機關展開協商，以避免歐洲企業受到影響。
+
+中國目前已利用浸潤式DUV微影設備，掌握7奈米晶片製造技術。美國認為，若日本、歐洲與美國的出口管制標準存在落差，可能讓中國有機會繞過限制取得關鍵設備，因此希望盟國與美國採取一致步調，堵住對中出口管制的漏洞。（編輯：陳承功）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：現代化出口管制法案、硬體技術管制多邊協調法案、東京威力科創、美國、日本、中國、人工智慧

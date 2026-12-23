@@ -204,13 +204,13 @@
 
 （本报讯）12月18日，越南广宁市边防部队指挥部代表团与中国广西出入境边防检查总站代表团在芒街一坊举行会谈，就如何协同推进越南芒街与中国东兴智慧国际口岸建设交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou%2F1.jpg.avif&q=75"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou/1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou/3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>3.jpg</em></p>
 
 会谈中，广宁市边防部队代表建议双方就自助通道查验机制达成一致，并依据有关法律规定，结合生物识别数据和电子身份信息，明确外国人出入境条件。广宁方面还建议双方通过热线电话、往来公函和会谈等渠道，定期或根据需要随时互通信息，内容包括智慧口岸建设进展、打击犯罪和追捕犯罪嫌疑人、经口岸接收和移交人员，以及出入境和进出口政策等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdPxk4AwgpfTZbPsy0qkWGfbjySqY5FAHn46h2KyO4Ou%2F6.jpg.avif&q=75"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdPxk4AwgpfTZbPsy0qkWGfbjySqY5FAHn46h2KyO4Ou/6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>6.jpg</em></p>
 
 会谈结束后，双方代表合影留念。
 
@@ -226,7 +226,7 @@
 
 (本报讯）12月18日下午，捷克政府办公厅主任图恩德·巴尔塔（Tünde Bartha）在捷克政府总部会见了正在捷克访问的由越共中央委员、广宁市委书记、市国会代表团团长管明强率领的广宁市工作代表团。越南驻捷克特命全权大使杨怀南参加了会见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R0IphoDLgGVJNOaVrAD8BkT%2F3-1637-11zon.jpg.avif&q=75"></div><p align="center"><em>3-1637-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R0IphoDLgGVJNOaVrAD8BkT/3-1637-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>3-1637-11zon.jpg</em></p>
 
 捷克政府办公厅主任图恩德·巴尔塔会见越共中央委员、广宁市委书记、市国会代表团团长管明强一行。
 
@@ -234,7 +234,7 @@
 
 管明强在会见中介绍了广宁市在海港、口岸经济、物流、工业和旅游等领域的发展潜力与优势，并介绍了下龙湾和安子—永严—昆山、劫泊遗迹与名胜群这两处世界遗产的突出价值。他表示，这些优势为广宁拓展同捷克各地及企业的合作奠定了良好基础，尤其有利于双方在各有所长、优势互补的领域开展合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXRGkOiU2-R0zpxZnqKfCyp6ohGDsWFnyJv4nukVs9xRcLKJ1UwZ51YRLbo8t0Pu2gw%2Ftiep-xa-giao-11zon.jpg.avif&q=75"></div><p align="center"><em>tiep-xa-giao-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRGkOiU2-R0zpxZnqKfCyp6ohGDsWFnyJv4nukVs9xRcLKJ1UwZ51YRLbo8t0Pu2gw/tiep-xa-giao-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>tiep-xa-giao-11zon.jpg</em></p>
 
 捷克政府办公厅主任巴尔塔与广宁市委书记管明强及广宁市工作代表团成员合影留念。
 
@@ -250,27 +250,27 @@
 
 （本报讯）12月19日，2026年下龙国际帆船赛（Halong Sailing Festival 2026）进入第三个比赛日，各支船队在下龙湾展开激烈角逐。冠军归属直到最后一轮才见分晓，夺冠热门之一的印度Bharat Hello队凭借出色表现后来居上，一举夺冠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-R4ETEZxyrM05tEa3UBHews%2F33.jpg.avif&q=75"></div><p align="center"><em>33.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-R4ETEZxyrM05tEa3UBHews/33.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>33.jpg</em></p>
 
 12月19日上午，各支船队迎来最后一个比赛日，争夺本届赛事总冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12%2F32.jpg.avif&q=75"></div><p align="center"><em>32.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12/32.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>32.jpg</em></p>
 
 良好的天气条件为各队施展操船技艺创造了有利条件。选手们灵活调整帆面角度，在赛道上展开战术较量。
 
 凭借在最后一个比赛日的出色表现，Bharat Hello队反超马来西亚UMT帆船队（UMT Sailing Team），跃居总成绩榜首。根据赛事组委会公布的最终排名，经过9轮角逐，印度Bharat Hello队以15分夺得总冠军，马来西亚UMT帆船队以19分获得亚军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-RzXseyo5EixEQqWyqbLc3s%2F31.jpg.avif&q=75"></div><p align="center"><em>31.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-RzXseyo5EixEQqWyqbLc3s/31.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>31.jpg</em></p>
 
 各支帆船队在下龙湾海面上首尾相接，加速竞逐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZabKRoXUncxrIvGn8aETmZdH%2F5999.jpg.avif&q=75"></div><p align="center"><em>5999.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZabKRoXUncxrIvGn8aETmZdH/5999.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>5999.jpg</em></p>
 
 组委会为在最后一个比赛日（12月19日）表现出色的船队颁奖。
 
 在参赛的3支越南船队中，VietYacht Club队成绩最好，以66分位列第八。巡洲队和VPS队同积73分，并列第九。Seanata RU队以80分位列第十一。本届赛事为越南选手积累比赛经验、提升帆船运动技能、加强与国际船队交流提供了良好机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZaavDnYBUrfGuEcdWa_OPaCG%2F58.jpg.avif&q=75"></div><p align="center"><em>58.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZaavDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>58.jpg</em></p>
 
 组委会向印度Bharat Hello队颁发总冠军奖杯。该队经过9轮比赛，以15分的成绩夺得冠军。
 
@@ -328,7 +328,7 @@
 
 武氏梅英还简要介绍了广宁的发展潜力、优势和今后发展方向，希望代表团成员借此访获得更多实地考察的机会，深入了解广宁的风土人情和发展成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3syRR577T1PYVX3v3S9I-CG%2Fimg-7303.jpg.avif&q=75"></div><p align="center"><em>img-7303.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbdMuCFahbxhd9qKa7gNX3syRR577T1PYVX3v3S9I-CG/img-7303.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-7303.jpg</em></p>
 
 广宁市人民委员会副主席武氏梅英向莱迪丝·玛丽亚·拉布拉多·埃雷拉赠送纪念品。
 
@@ -344,9 +344,9 @@
 
 （本报讯）继续在德国开展工作访问期间，12月15日下午，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在黑森州政府办公厅与黑森州政府举行工作会谈，就两地发展经验及进一步拓展合作的机遇交换意见。黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒（Karin Müller）会见了代表团并出席会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA%2Fanh-hessen-6465.jpg.avif&q=75"></div><p align="center"><em>anh-hessen-6465.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh-hessen-6465.jpg</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu%2Fdc-bt.jpg.avif&q=75"></div><p align="center"><em>dc-bt.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dc-bt.jpg</em></p>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
 
@@ -356,7 +356,7 @@
 
 黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA%2Ftang-qua-hessen.jpg.avif&q=75"></div><p align="center"><em>tang-qua-hessen.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>tang-qua-hessen.jpg</em></p>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
 
@@ -674,13 +674,13 @@
 
 （本报讯）12月15日，越南广宁市边防部队同文边防哨所与中国防城边防部队会晤会谈站在北仑河开展联合巡逻执法活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJzXseyo5EixEQqWyqbLc3s%2Fa1.jpg.avif&q=75"></div><p align="center"><em>a1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJzXseyo5EixEQqWyqbLc3s/a1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>a1.jpg</em></p>
 
 双方巡逻人员在北仑河口水域开展检查。
 
 在实地巡逻中，双方执行了从1374号界碑至1377号界碑的巡逻任务，依法查处在北仑河口水域活动的“三无”船舶（无船名船号、无船舶证书、无船籍港）；严厉打击非法出入境、走私以及非法跨境运输货物等违法犯罪活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews%2Fa3.jpg.avif&q=75"></div><p align="center"><em>a3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews/a3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>a3.jpg</em></p>
 
 巡逻人员在1377号界碑处进行检查。
 
@@ -700,13 +700,13 @@
 
 作为2026—2027年越中旅游合作年框架下的一项活动，本次演出是推动落实广宁与广西合作内容的具体举措。预计将有约1000名代表、艺术家和观众参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPqJaZ2nOv5EntiL6xzX4_tw%2Fscreenshot-14-12-2026.jpg.avif&q=75"></div><p align="center"><em>screenshot-14-12-2026.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPqJaZ2nOv5EntiL6xzX4_tw/screenshot-14-12-2026.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>screenshot-14-12-2026.jpg</em></p>
 
 该活动在“2026—2027越中旅游合作年”框架内举办，旨在将越南广宁与中国广西壮族自治区之间的各项合作内容落到实处。
 
 整场演出时长约100分钟，分为“两地风韵”“友谊之桥”和“携手同行，共同发展”三个篇章。除参加文艺演出外，广西艺术团还将前往广宁博物馆、下龙湾和安子山，开展交流、参观和体验等活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPyJrJf7ddjvH1gOKk2f_rVw%2Fscreenshot-14-12-5252.jpg.avif&q=75"></div><p align="center"><em>screenshot-14-12-5252.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVi9UXaV9wRL_yNdCu_HaTVKfG6g4dYevsQoLGV9Q0OPyJrJf7ddjvH1gOKk2f_rVw/screenshot-14-12-5252.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>screenshot-14-12-5252.jpg</em></p>
 
 “广宁—广西：欢聚一堂，共放光彩”文艺演出将在广宁市规划会展宫举行。
 
@@ -1678,7 +1678,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 12月7日，在广宁市第十五届人民议会第二次会议（2026年年终例会）上，市人民委员会主席裴文康作了关于2026年经济社会发展情况及市人民委员会2026年指挥调度工作的报告，并提交了2027年经济社会发展计划。据此，广宁市完成了绝大多数主要指标，经济增长率创历史新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHG2lw_cQzOgP2b9_fhzE8Iaw6m7K8UBdf5Qj8JIPOPaw%2Fdh-a-khang-20261208.jpg.avif&q=75"></div><p align="center"><em>dh-a-khang-20261208.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHG2lw_cQzOgP2b9_fhzE8Iaw6m7K8UBdf5Qj8JIPOPaw/dh-a-khang-20261208.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dh-a-khang-20261208.jpg</em></p>
 
 广宁市委副书记、市人民委员会主席裴文康在会议上发表讲话。
 
@@ -1730,7 +1730,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）2026年，越南广宁市财政预算收入总额达103.3万亿越南盾，首次突破100万亿越南盾大关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfSRupA76E-jZvsos8Tqxs989tpfT0saSe3SacbuEq-XeaaS-CD57hzpEaCQybdNTEWyF9D1dpYqonMMQoOLgMA%2F2024-03-13-10-29-img-0428-11zon.jpg.avif&q=75"></div><p align="center"><em>2024-03-13-10-29-img-0428-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfSRupA76E-jZvsos8Tqxs989tpfT0saSe3SacbuEq-XeaaS-CD57hzpEaCQybdNTEWyF9D1dpYqonMMQoOLgMA/2024-03-13-10-29-img-0428-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024-03-13-10-29-img-0428-11zon.jpg</em></p>
 
 在光荣陶瓷有限公司的陶瓷生产工作。
 
@@ -1886,7 +1886,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 广宁市领导与永旺集团、永旺梦乐城有限公司领导代表参观下龙永旺梦乐城内的店铺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz4Narz58mUg3E1hSCg2Nv1DUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQ2AVViYXVxdc5WkoQ0wxcZhsBybta2BQC7rgsuzD_2yyGzdvkHPBxcTRzt_NX2WkU%2F1794626503772-1566474188422426802-7842395203681690074-5fb028b768732f4a8c2298e88cc3b6c7-11zon.jpg.avif&q=75"></div><p align="center"><em>1794626503772-1566474188422426802-7842395203681690074-5fb028b768732f4a8c2298e88cc3b6c7-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz4Narz58mUg3E1hSCg2Nv1DUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQ2AVViYXVxdc5WkoQ0wxcZhsBybta2BQC7rgsuzD_2yyGzdvkHPBxcTRzt_NX2WkU/1794626503772-1566474188422426802-7842395203681690074-5fb028b768732f4a8c2298e88cc3b6c7-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1794626503772-1566474188422426802-7842395203681690074-5fb028b768732f4a8c2298e88cc3b6c7-11zon.jpg</em></p>
 
 代表们参观下龙永旺梦乐城内的日式餐饮店铺。
 
@@ -2026,7 +2026,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 广宁市人民委员会副主席、工作代表团团长黎文映同志在会上表示，欢迎釜山企业赴广宁考察，寻找投资合作机会。立足釜山的产业优势和广宁的发展方向，广宁希望双方进一步加强在出口、水产品加工、海港、物流、贸易、市场拓展及环保技术等领域的合作。同时，积极推动企业对接，加强经验交流和技术转让，促进完整供应链体系建设。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEwNdSgbp8efBJ4mIlJ-YSURecTiu4mFV4_cgITw3Q_IDw%2Fduc-7167-11zon.jpg.avif&q=75"></div><p align="center"><em>duc-7167-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEwNdSgbp8efBJ4mIlJ-YSURecTiu4mFV4_cgITw3Q_IDw/duc-7167-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>duc-7167-11zon.jpg</em></p>
 
 越南代表与釜山企业代表在会上合影留念。
 
@@ -2168,29 +2168,29 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 广宁博物馆2026年第100万名游客是老挝人民民主共和国琅勃拉邦省人民检察院检察长Khampasong Dithyavong。值此之际，广宁市文化体育和旅游厅领导代表向这位特别的游客赠送鲜花和纪念品，表示热烈欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2cLlvCwJAkF1KZnWtpiX6bTecTiu4mFV4_cgITw3Q_IDw%2Fimg-9362-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9362-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2cLlvCwJAkF1KZnWtpiX6bTecTiu4mFV4_cgITw3Q_IDw/img-9362-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-9362-11zon.jpg</em></p>
 
 广宁市文化体育和旅游厅领导向广宁博物馆2026年第100万名游客Khampasong Dithyavong赠送纪念品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP%2F1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif&q=75"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP/1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
 
 广宁博物馆—图书馆馆长杜决进向游客赠送纪念品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2f663HTJ71MUFeM80AGTxrqecTiu4mFV4_cgITw3Q_IDw%2Fimg-9424-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9424-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2f663HTJ71MUFeM80AGTxrqecTiu4mFV4_cgITw3Q_IDw/img-9424-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-9424-11zon.jpg</em></p>
 
 旅游团参观煤炭行业展区，了解露天采煤和井下采煤模型。
 
 广宁市博物馆—图书馆是广宁重要的公共文化设施，被越南文化体育和旅游部评定为一级博物馆。2026年，广宁博物馆接收了由各组织和个人捐赠的近300件珍贵实物和历史照片，并联合举办了11场专题陈列和展览。参观门票收入预计超过305亿越南盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fKfL-o52X-sKB_SqCPnxi7ecTiu4mFV4_cgITw3Q_IDw%2Fimg-9443-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9443-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fKfL-o52X-sKB_SqCPnxi7ecTiu4mFV4_cgITw3Q_IDw/img-9443-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-9443-11zon.jpg</em></p>
 
 旅游团参观广宁各民族文化展区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fFfj0tA-atPO_ciD6LsayaecTiu4mFV4_cgITw3Q_IDw%2Fimg-9446-11zon.jpg.avif&q=75"></div><p align="center"><em>img-9446-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTlAWYXWWLP_nxwOHHyBc2fFfj0tA-atPO_ciD6LsayaecTiu4mFV4_cgITw3Q_IDw/img-9446-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>img-9446-11zon.jpg</em></p>
 
 旅游团参观“胡志明主席与广宁”专题展区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVL3RPoPJISfOySUZW2KGTTEBsB4AemjdPm-KtNbGHrbB26yLRMEtpl9k05SjMak8nwB9RbFQu0_N5UB12U3S9p2v5CBviVYdf1DDUHViore%2F939705345-1510919374476840-7625767678750942667-n-11zon.jpg.avif&q=75"></div><p align="center"><em>939705345-1510919374476840-7625767678750942667-n-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVL3RPoPJISfOySUZW2KGTTEBsB4AemjdPm-KtNbGHrbB26yLRMEtpl9k05SjMak8nwB9RbFQu0_N5UB12U3S9p2v5CBviVYdf1DDUHViore/939705345-1510919374476840-7625767678750942667-n-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>939705345-1510919374476840-7625767678750942667-n-11zon.jpg</em></p>
 
 广宁博物馆讲解员向2026年越南小姐大赛的佳丽们介绍馆内各展区。
 
@@ -2204,7 +2204,7 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 （本报讯）不再局限于单纯的观光游览，广宁海岛旅游正朝着纵深化方向发展，重点开发高端度假产品、联线旅游线路以及独具特色的体验项目。通过丰富产品种类、提升产品品质，进一步挖掘旅游资源价值，吸引消费能力较强的游客群体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSAbeuuoXSWfZzml4g-6FS22i-F2qSB1C8mtjkMZKnTT34OoP7f39G7y5AdE2v5wsdzNWURO5B2Pv0EiV1cmFljc1MYAxfVrslS8d__8h-Am%2F886764433-122231266940789368-2703196969049173955-n-11zon.jpg.avif&q=75"></div><p align="center"><em>886764433-122231266940789368-2703196969049173955-n-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSAbeuuoXSWfZzml4g-6FS22i-F2qSB1C8mtjkMZKnTT34OoP7f39G7y5AdE2v5wsdzNWURO5B2Pv0EiV1cmFljc1MYAxfVrslS8d__8h-Am/886764433-122231266940789368-2703196969049173955-n-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>886764433-122231266940789368-2703196969049173955-n-11zon.jpg</em></p>
 
 下龙湾观光游船提供丰富多样的服务，为游客带来难忘的游览体验。
 
@@ -2212,7 +2212,7 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 规模庞大的游船船队是广宁海岛旅游的一大优势，目前约有500艘游船投入运营。广宁正逐步打造现代化、配套完善的高端游船船队，瞄准高消费客群。仅在2026年，就有约3至5艘高品质游船投入运营，每艘投资额达2000亿至3000亿越南盾。这些游船不仅满足游客交通运输和观光游览需求，还融合了休闲度假、康养、体育等多种功能，配备餐厅、按摩浴池及现代化娱乐空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSAbeuuoXSWfZzml4g-6FS0Vx8og08k5Gk9wnyDa28vsfRiztJXfz64XJhaxJQ30SKMo3eR5fUrYws_tFyY01JveLWUxXMBqbrmYe3jojosj%2F825353069-1508964621278244-499806473021872833-n-11zon.jpg.avif&q=75"></div><p align="center"><em>825353069-1508964621278244-499806473021872833-n-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSAbeuuoXSWfZzml4g-6FS0Vx8og08k5Gk9wnyDa28vsfRiztJXfz64XJhaxJQ30SKMo3eR5fUrYws_tFyY01JveLWUxXMBqbrmYe3jojosj/825353069-1508964621278244-499806473021872833-n-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>825353069-1508964621278244-499806473021872833-n-11zon.jpg</em></p>
 
 下龙国际客运港配套设施完善，为游客出行提供了便利。
 
@@ -2234,13 +2234,13 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 将于12月19日举行的新米宴比赛是本届油茶花节的一大亮点。活动期间，各村将展示新米宴菜品，并介绍新米宴的文化内涵，让游客领略当地各族群众独具特色的饮食文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXe9Z7_C07_dz6D3UqA1rudNtIJRShWxltnOuIkOKXdWP%2F555.jpg.avif&q=75"></div><p align="center"><em>555.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXe9Z7_C07_dz6D3UqA1rudNtIJRShWxltnOuIkOKXdWP/555.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>555.jpg</em></p>
 
 每到年末，油茶林里白花盛开，吸引众多游客前来观赏游览。
 
 本届油茶花节期间，游客可在展区参观“一乡一品”（OCOP）产品、地方特产、手工艺品和摄影作品，还可通过美食展位了解新米宴和五色糯米饭，观看传统糍粑的舂制过程，感受当地饮食文化。此外，各学校还将参加展位布置和现场讲解比赛，向游客介绍陆魂的文化遗产、历史文化、自然风光、旅游资源以及当地人文风情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXQKFOhdL81wNik5uBymSaLYGONDIU-5RUoOl4jGxGZ9xfuAxKF1061XVFoGoJyOWt0CNlloT2vcl9Rq7IkEpl-o%2F39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg.avif&q=75"></div><p align="center"><em>39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQKFOhdL81wNik5uBymSaLYGONDIU-5RUoOl4jGxGZ9xfuAxKF1061XVFoGoJyOWt0CNlloT2vcl9Rq7IkEpl-o/39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>39ba20d8-c1f0-486e-8e12-93c21bf76889.jpg</em></p>
 
 漫山遍野洁白盛开的油茶花与丰富多彩的节庆活动，有望吸引众多游客前来观光。
 
@@ -2256,7 +2256,7 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 （本报讯）值此越南陈仁宗佛皇圆寂718周年纪念之际，为方便各地佛教信众和民众前往祖庭进香礼佛，卧云禅村推出免费乘坐缆车上山活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdbbTtrlf1ix_J061gPH3SYynGFAsh-SYFTRtWeslKCI6BhxPV6-cflkUzeXsWtfyVoHlJymLi0ardVanzq7XcQVsuRSWola2fCCU6bkJfAU%2F928200015-1683873840416918-4256711938826772675-n.jpg.avif&q=75"></div><p align="center"><em>928200015-1683873840416918-4256711938826772675-n.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdbbTtrlf1ix_J061gPH3SYynGFAsh-SYFTRtWeslKCI6BhxPV6-cflkUzeXsWtfyVoHlJymLi0ardVanzq7XcQVsuRSWola2fCCU6bkJfAU/928200015-1683873840416918-4256711938826772675-n.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>928200015-1683873840416918-4256711938826772675-n.jpg</em></p>
 
 佛教信众和游客在卧云敬烧香香，缅怀陈仁宗佛皇。
 
@@ -2272,11 +2272,11 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 （本报讯）在努力实现游客接待量增长目标的同时，广宁市着力提升旅游目的地质量，开发具有国际竞争力的旅游产品。近年来，广宁多个旅游品牌接连荣获国际权威奖项，充分彰显了广宁旅游目的地的品质和地位，同时为广宁旅游品牌在国际市场上的推广创造了更多优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Vue-81oY9ZXFWSp3UW7b2248kqmORQB5-OodisjuDrg%2Fgrand-pionees.jpg.avif&q=75"></div><p align="center"><em>grand-pionees.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Vue-81oY9ZXFWSp3UW7b2248kqmORQB5-OodisjuDrg/grand-pionees.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>grand-pionees.jpg</em></p>
 
 Grand Pioneers在高端游轮市场上巩固领先地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9EVPUXcinjbGxsSkevyECi%2Flegacy.jpg.avif&q=75"></div><p align="center"><em>legacy.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9EVPUXcinjbGxsSkevyECi/legacy.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>legacy.jpg</em></p>
 
 Legacy安子度假区也荣获《米其林指南》授予的“米其林一星钥”殊荣，成为广宁唯一获此荣誉的住宿单位。
 
@@ -2292,7 +2292,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 在11月25日至27日于宣光省举行的2026年首届北部美食精华节上，广宁旅游协会凭借《九层海鲜火锅》作品荣获特等奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_aSd9e7njDJCCKtAQKxMs_SbinrjG8e2z2Dns3QvhmpQ%2Fdsc03434-20261129.jpg.avif&q=75"></div><p align="center"><em>dsc03434-20261129.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_aSd9e7njDJCCKtAQKxMs_SbinrjG8e2z2Dns3QvhmpQ/dsc03434-20261129.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dsc03434-20261129.jpg</em></p>
 
 《九层海鲜火锅》作品
 
@@ -2308,7 +2308,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 据广宁市人民委员会报告显示，2026年前11个月，广宁市共接待游客近2200万人次，同比增长10.44%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9ASrsnN_KIvOK38uaEkAne%2Fmc1.jpg.avif&q=75"></div><p align="center"><em>mc1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9ASrsnN_KIvOK38uaEkAne/mc1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>mc1.jpg</em></p>
 
 游客在芒街一坊沙尾角参观留影。
 
@@ -2316,7 +2316,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 值得注意的是，旅游收入增速高达游客量增速的2.5倍以上。这一数据充分彰显了广宁旅游向高质量发展迈出的积极步伐：游客不仅数量增多，停留时间也更长，在体验类服务上的消费意愿和支出水平显著提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9KDGZ0D905OPBHJDvJLeE6%2Fmc2.jpg.avif&q=75"></div><p align="center"><em>mc2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9KDGZ0D905OPBHJDvJLeE6/mc2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>mc2.jpg</em></p>
 
 外国游客在下龙湾饶有兴致地体验传统三板船。
 
@@ -2334,7 +2334,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 11月24日至25日，广宁市旅游协会组织开展旅游踩线活动，吸引了来自全国各地的90余家旅行社代表参加。此次活动旨在推介特色旅游产品与精品目的地、搭建企业对接合作桥梁，全力拓展岁末广宁旅游客源市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9nH086onNF8vdKJmwbXkCd%2F901.jpg.avif&q=75"></div><p align="center"><em>901.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9nH086onNF8vdKJmwbXkCd/901.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>901.jpg</em></p>
 
 踩线团在下龙国际客运港合影留念。
 
@@ -2342,7 +2342,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 重点推介并联动开发下龙湾4号观光线路，旨在进一步丰富世界遗产游览行程、实现客流科学分流，有效缓解1号和2号传统线路的接待压力。在实地踩线的同时，各旅行社还与当地餐饮、酒店及旅游服务供应商深入对接，携手推出多项富含优惠政策的一站式旅游套餐产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--IcXQJprj5v5mU-b_Iqgfc%2F902.jpg.avif&q=75"></div><p align="center"><em>902.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--IcXQJprj5v5mU-b_Iqgfc/902.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>902.jpg</em></p>
 
 旅行社代表考察下龙湾4号观光线路上的天宫溶洞。
 
@@ -2358,7 +2358,7 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 在广宁市继续开展旅游产品考察行程之际，11月25日，由俄罗斯乌拉尔旅游协会及俄罗斯旅行社组成的踩线团赴云屯特区和光亨坊开展旅游考察活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9YPAn9tOZEeE3kyvtU7_KL%2Fvd1.jpg.avif&q=75"></div><p align="center"><em>vd1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9YPAn9tOZEeE3kyvtU7_KL/vd1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vd1.jpg</em></p>
 
 广宁经济区管理委员会、云屯特区及东方都市建设投资股份公司领导接待了踩线团一行。
 
@@ -2366,13 +2366,13 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 与此同时，代表团还赴云屯国际机场考察并举行工作座谈，了解相关优惠政策、航空交通连接能力以及吸引俄罗斯游客的相关举措；并实地了解了光亨希尔顿温泉酒店的住宿及康养服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_8AR22UCbRsSG52JnZ78NX%2Fvd2.jpg.avif&q=75"></div><p align="center"><em>vd2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_8AR22UCbRsSG52JnZ78NX/vd2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vd2.jpg</em></p>
 
 俄罗斯踩线团在云屯国际机场合影留念。
 
 此次考察为俄罗斯旅行社、投资者及新闻媒体深入了解云屯旅游产品、服务质量和交通连接能力提供了机会。通过此次活动，广宁当地旅游企业和相关单位进一步加强了与俄方合作伙伴的交流对接，为开发符合俄罗斯市场需求的特色旅游产品创造了条件。同时，各方还将加强合作，共同制作宣传推广内容，进一步加大广宁旅游目的地的宣传力度，推动俄罗斯客源市场开发，吸引更多俄罗斯游客前来旅游。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8r5yq3wATj72_EvqAwCZJp%2Fvd3.jpg.avif&q=75"></div><p align="center"><em>vd3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8r5yq3wATj72_EvqAwCZJp/vd3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vd3.jpg</em></p>
 
 俄罗斯踩线团与云屯国际机场代表举行工作座谈现场。
 
@@ -2392,25 +2392,25 @@ Legacy安子度假区也荣获《米其林指南》授予的“米其林一星�
 
 在广宁博物馆，踩线团认真参观了海洋文化、矿业文化、各民族文化以及“胡伯伯与广宁”等专题展厅。一幅幅珍贵图片、文献资料和历史文物，让俄罗斯代表们对这片世界遗产之滨的历史脉络、社会生活与文化特色有了更加全面深入的认识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9xoZyAHPnOhJQmIw1Ql6YI%2Fftn1.jpg.avif&q=75"></div><p align="center"><em>ftn1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9xoZyAHPnOhJQmIw1Ql6YI/ftn1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ftn1.jpg</em></p>
 
 踩线团参观广宁博物馆各民族文化展区。
 
 乌拉尔旅游协会执行董事克谢尼娅•弗多维娜表示：“广宁博物馆的建筑风格、场馆规模以及直观生动、内容丰富的陈列体系令人印象深刻。广宁素以自然风光旖旎而闻名，尤其是下龙湾，在此次行程中给我们留下了极为深刻的印象。然而更令人着迷的，是能够深入了解当地民众的日常生活与传统文化。而广宁博物馆正是我们深入探寻这片土地文化内涵的最佳起点。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Hj7F-Q46YwrEOT0ETZkE3%2Fftn2.jpg.avif&q=75"></div><p align="center"><em>ftn2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9Hj7F-Q46YwrEOT0ETZkE3/ftn2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ftn2.jpg</em></p>
 
 游客参观广宁博物馆矿井模拟体验区。
 
 此前，在考察行程中，俄罗斯旅游专家及各大旅行社代表还探访了世界文化遗产——安子山，深入了解与竹林禅派紧密相连的历史文化价值。代表团先后参观了古塔园、华安寺、一檐寺及铜寺，并在圣山之上亲身体验了静心打坐禅修。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-83o-mi4ycACfRqrcSz8fwu%2Fftn3.jpg.avif&q=75"></div><p align="center"><em>ftn3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-83o-mi4ycACfRqrcSz8fwu/ftn3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ftn3.jpg</em></p>
 
 踩线团在安子山体验静心禅修。
 
 ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充满了感动。这里宛如一块强大的心灵磁石，带来一种截然不同的宁静体验，让人只想停下脚步、静坐禅修，尽情享受内心世界的平和与安宁。独处的片刻让我得以深入审视自我、思考人生以及过去、现在与未来。我深刻体会到，唯有勇敢向自己提出深刻的问题，才能从内心深处寻得最真实的答案。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8KhiSywvA9ap0ZZ7U7xOF-%2Fftn4.jpg.avif&q=75"></div><p align="center"><em>ftn4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8KhiSywvA9ap0ZZ7U7xOF-/ftn4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ftn4.jpg</em></p>
 
 踩线团绕行惠光金塔体验行禅。
 
@@ -2426,17 +2426,17 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 12月6日，广宁市安子坊将在安子历史遗迹及名胜区举办“铜寺之巅迎曙光”活动，届时将开展越南吉尼斯纪录认证活动，预计参与人数超过1万人。值此之际，松林发展股份公司推出索道票价五折优惠，为民众和游客参与活动提供便利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9g9p2tG4SE6PnWghhndCQQ%2Fyt11.jpg.avif&q=75"></div><p align="center"><em>yt11.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9g9p2tG4SE6PnWghhndCQQ/yt11.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt11.jpg</em></p>
 
 9月2日国庆节期间，游客在铜寺之巅举行升旗仪式。
 
 “铜寺之巅迎曙光”活动将于12月6日5时30分至7时30分举行，活动内容包括登山、在安子圣山之巅举行升旗仪式及齐唱越南国歌。这是一项具有特殊意义的活动，有助于弘扬爱国主义精神，增强民族自豪感，同时向广大民众和游客宣传安子这一佛教圣地的形象，展现其深厚的历史文化价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_DkMhfCTiQ-1NkqhFdCjSK%2Fyt12.jpg.avif&q=75"></div><p align="center"><em>yt12.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_DkMhfCTiQ-1NkqhFdCjSK/yt12.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt12.jpg</em></p>
 
 为配合活动举办，松林发展股份公司将于12月6日凌晨3时30分起开放索道区域，供游客体验和打卡留念，并在当天实行索道票价五折优惠。具体而言，目前，二号索道线路往返票价为39万越盾，优惠后为19.5万越盾，包含惠光金塔、华安寺、一檐寺、安期生像、佛皇宝像、铜寺等景点的参观及电瓶车票。一号索道往返票价为32万越盾，优惠后为16万越盾，包含惠光金塔、华安寺、一檐寺的参观及电瓶车票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8GMzYf1LApz8kLd9dImH40%2Fyt13.jpg.avif&q=75"></div><p align="center"><em>yt13.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8GMzYf1LApz8kLd9dImH40/yt13.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt13.jpg</em></p>
 
 值得一提的是，从2026年起至2028年12月31日，民众和游客可免费参观安子历史遗迹及名胜区。这些优惠政策体现了广宁市政府的关怀，以及企业积极参与和支持相关活动的责任担当，旨在向民众、游客和佛教信众表达谢意，同时为更多人创造机会，让他们能够走近安子，深入了解并亲身感受这一遗产的独特价值。
 
@@ -2450,7 +2450,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 在锚定游客量增长目标的同时，广宁市正着力提升目的地品质，大力培育具备国际竞争力的旅游产品。市内多个旅游品牌接连斩获国际权威大奖，不仅有力印证了目的地的卓越品质与行业地位，更为拓展广宁旅游在国际市场上的宣传推介及品牌知名度增添了重要砝码。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8-UsPw1CsaF1oBTVRrk7uncMhNnkOm8ERmlMCPZWJUOw%2Fgrand-pionees-20261126.jpg.avif&q=75"></div><p align="center"><em>grand-pionees-20261126.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8-UsPw1CsaF1oBTVRrk7uncMhNnkOm8ERmlMCPZWJUOw/grand-pionees-20261126.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>grand-pionees-20261126.jpg</em></p>
 
 2024—2026年，“宏伟先锋号”连续三年在世界邮轮大奖评选中荣膺殊荣。
 
@@ -2460,7 +2460,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 2026年的另一大亮点，是安子美憬阁精选遗产度假村荣获《米其林指南》授予的“米其林一星钥”殊荣，成为今年广宁唯一上榜的住宿机构。该奖项旨在表彰全球范围内在住宿体验品质、建筑风格、艺术设计及独特文化内涵方面表现卓越的酒店与度假村。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_vBcENLOeqMxOt53UPJ5Jeh-k53yqADYt3XQZYODGnhg%2Flegacy-20261126.jpg.avif&q=75"></div><p align="center"><em>legacy-20261126.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_vBcENLOeqMxOt53UPJ5Jeh-k53yqADYt3XQZYODGnhg/legacy-20261126.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>legacy-20261126.jpg</em></p>
 
 2026年，安子美憬阁精选遗产度假村成为广宁市唯一获颁“米其林一星钥”的住宿机构。
 
@@ -2486,7 +2486,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 据安子坊统计，截至11月24日12时，前往安子山的游客约有2万人次。其中，不少人从午夜时分便启程，只为赶在这个特殊的日子前来礼佛。在索道站区域，民众和游客排起长队，耐心等候乘坐索道；通往铜寺的登山路上，人流络绎不绝，在拥挤路段缓慢前行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8v2mQ6TSftr5gyY96Qd3k7%2Fyt1.jpg.avif&q=75"></div><p align="center"><em>yt1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8v2mQ6TSftr5gyY96Qd3k7/yt1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt1.jpg</em></p>
 
 清晨，数千名游客便前往铜寺朝圣。
 
@@ -2496,27 +2496,27 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 特别是11月24日当天，安子坊在娘村（Làng Nương）亭组织了多项文化活动，营造了热闹的社区文化氛围。现场还开展了民间游戏和“一乡一品”（OCOP）产品展示活动，让游客有机会了解当地文化特色、风俗习惯和遗产地居民的日常生活。这些活动进一步拉近了传统文化与公众的距离，也为安子之行增添了新的亮点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8bV8BcTqJHsJVt_WrhKWiP%2Fyt2.jpg.avif&q=75"></div><p align="center"><em>yt2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8bV8BcTqJHsJVt_WrhKWiP/yt2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt2.jpg</em></p>
 
 上午10时，游客仍排着长队等候乘坐索道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X%2Fyt3.jpg.avif&q=75"></div><p align="center"><em>yt3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X/yt3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt3.jpg</em></p>
 
 游客在安子山花安寺礼佛。
 
 安子之行不仅是一次观光、礼佛之旅，更是一次探寻文化根源、历史底蕴和竹林禅派佛教思想的精神之旅。竹林禅派思想与佛皇陈仁宗密切相关。历经数个世纪，安子山始终是民众信仰生活的重要汇聚地，崇尚向善、入世精神以及佛教与世俗生活和谐相融的理念在这里得到传承，并代代延续。因此，广大民众选择在“越南文化日”前往安子山，不仅体现了这一旅游目的地的吸引力，也反映出当今人们了解、践行和体验传统文化价值的需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_sqR1qUoPw0uuG2uCEXb3E%2Fyt4.jpg.avif&q=75"></div><p align="center"><em>yt4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_sqR1qUoPw0uuG2uCEXb3E/yt4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt4.jpg</em></p>
 
 民众和游客兴高采烈地在安子山娘村参加民间游戏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_S659gSrtnqlY7iUsI461m%2Fyt5.jpg.avif&q=75"></div><p align="center"><em>yt5.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_S659gSrtnqlY7iUsI461m/yt5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt5.jpg</em></p>
 
 外国游客饶有兴致地在安子山体验越南民间游戏。
 
 2026年前10个月，安子坊累计接待游客约220万人次，同比增长33.8%，完成年度计划的95.6%。其中，接待国际游客30963人次，过夜游客325998人次；旅游收入预计超过4.4万亿越盾。这些数据表明，安子旅游目的地的吸引力日益增强，也反映出当地在丰富旅游产品、挖掘文化和宗教旅游价值，以及推动住宿和体验服务融合发展方面取得了初步成效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_dLxSX74zfjsBIoGfsuWJr%2Fyt6.jpg.avif&q=75"></div><p align="center"><em>yt6.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_dLxSX74zfjsBIoGfsuWJr/yt6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>yt6.jpg</em></p>
 
 传统文艺和音乐节目持续上演，为游客带来精彩演出。
 
@@ -2534,47 +2534,47 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 进入年末，广宁迎来大批前来观光、度假和体验的旅游团，旅游市场一片火热。丰富的旅游产品、优质的服务质量以及深度的文化体验，不断提升着广宁旅游的竞争力。截至目前，广宁已接待国际游客超500万人次。这一积极信号彰显了广宁在拓展客源市场、提升产品品质方面取得的显著成效，为实现2026年全年接待600万人次国际游客的目标奠定了坚实基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9-0QeSsH6B9xjUmGV64sEw%2Fhk1.jpg.avif&q=75"></div><p align="center"><em>hk1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9-0QeSsH6B9xjUmGV64sEw/hk1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk1.jpg</em></p>
 
 下龙湾是国际游客心仪且不容错过的热门目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9JRr6ZcRv9OY0FC-AxcAUE%2Fhk2.jpg.avif&q=75"></div><p align="center"><em>hk2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9JRr6ZcRv9OY0FC-AxcAUE/hk2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk2.jpg</em></p>
 
 下龙湾游船上丰富多样的配套服务，为游客带来了难忘的旅行体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--Ej4KPFpsP1X3QbVwDghJN%2Fhk3.jpg.avif&q=75"></div><p align="center"><em>hk3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--Ej4KPFpsP1X3QbVwDghJN/hk3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk3.jpg</em></p>
 
 下龙湾游船上独具特色的多元美食，为游客提供了丰富的味蕾选择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--Ta-nZSLh2qfUjwI6m9-7s%2Fhk4.jpg.avif&q=75"></div><p align="center"><em>hk4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--Ta-nZSLh2qfUjwI6m9-7s/hk4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk4.jpg</em></p>
 
 游客兴致勃勃地在下龙湾体验传统“三板帆船”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--AYuFMSpAgfiEma0056Sn2%2Fhk5.jpg.avif&q=75"></div><p align="center"><em>hk5.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--AYuFMSpAgfiEma0056Sn2/hk5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk5.jpg</em></p>
 
 年末也是广宁迎来韩国、日本、中国等国际市场高尔夫球客群及国内游客的黄金时期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4yssgonCS28o9WeZyFZjwAb8wvFL3vO7f_k9a0MMbGiMxWy5FJaiVrZ8IJTpuQl8BQ%2Fbqn_tr_dsc07270-jpg-20261031.jpg.avif&q=75"></div><p align="center"><em>bqn_tr_dsc07270-jpg-20261031.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACZyjS8_UyNuyfpOj2AuRU4yssgonCS28o9WeZyFZjwAb8wvFL3vO7f_k9a0MMbGiMxWy5FJaiVrZ8IJTpuQl8BQ/bqn_tr_dsc07270-jpg-20261031.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>bqn_tr_dsc07270-jpg-20261031.jpg</em></p>
 
 位于光亨坊的希尔顿光亨Yoko Onsen温泉度假村，吸引了众多高尔夫球爱好者前来休闲体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9gTRuyncJ4Mbz3n0kRYFheRM2eTUyzQnKCTnjueOZgFA%2Fdsc07758-20261122.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9gTRuyncJ4Mbz3n0kRYFheRM2eTUyzQnKCTnjueOZgFA/dsc07758-20261122.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 各类文化探索与民俗体验活动尤其受到国际游客的青睐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--CsMaOmk-E_r21nQN3_o8H%2Fhk7.jpg.avif&q=75"></div><p align="center"><em>hk7.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--CsMaOmk-E_r21nQN3_o8H/hk7.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk7.jpg</em></p>
 
 在黄桂坊安德乡村开展的体验活动，不仅让游客领略到当地淳朴的文化魅力、风土人情、特色美食与日常生活，更为他们留下了关于广宁风土人情的真切感受与美好回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9mdFHaGFuLG5sX3Mg3DfnRRM2eTUyzQnKCTnjueOZgFA%2Fdsc06832-20261122.jpg.avif&q=75"></div><p align="center"><em>dsc06832-20261122.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9mdFHaGFuLG5sX3Mg3DfnRRM2eTUyzQnKCTnjueOZgFA/dsc06832-20261122.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>dsc06832-20261122.jpg</em></p>
 
 在芒街国际口岸，大批中国游客正有序办理入境手续，开启探索广宁的精彩旅程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_F1tspKRW1Wb8O5OKcoOlq%2Fhk8.jpg.avif&q=75"></div><p align="center"><em>hk8.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_F1tspKRW1Wb8O5OKcoOlq/hk8.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk8.jpg</em></p>
 
 广宁隆重举行2026年第500万名国际游客欢迎仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8GUZzeF5eF98k05n0xhpbr%2Fhk9.jpg.avif&q=75"></div><p align="center"><em>hk9.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8GUZzeF5eF98k05n0xhpbr/hk9.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>hk9.jpg</em></p>
 
 广大游客对广宁丰富多元的旅游产品、周到细致的服务以及高端品质体验赞不绝口。
 
@@ -2588,17 +2588,17 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 11月21日至28日，广宁迎来俄罗斯旅游考察团。考察团由41名代表组成，成员来自俄罗斯联邦各大旅游协会、旅行社及主流媒体机构，此行旨在实地考察广宁的旅游产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_NoefmvsH4CknsbdKvwePaFA-tUhFlh5LWr5BFryQPLkEPecRfljwFLfIgFX7SgY6kKELpudPxiQg6IqtRX_vkxSno6bXJ3o-FNf3guHc3mQ%2F41-dai-bieu-dai-dien-cho-32-doanh-nghiep-du-lich-20261122.jpg.avif&q=75"></div><p align="center"><em>41-dai-bieu-dai-dien-cho-32-doanh-nghiep-du-lich-20261122.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_NoefmvsH4CknsbdKvwePaFA-tUhFlh5LWr5BFryQPLkEPecRfljwFLfIgFX7SgY6kKELpudPxiQg6IqtRX_vkxSno6bXJ3o-FNf3guHc3mQ/41-dai-bieu-dai-dien-cho-32-doanh-nghiep-du-lich-20261122.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>41-dai-bieu-dai-dien-cho-32-doanh-nghiep-du-lich-20261122.jpg</em></p>
 
 俄罗斯联邦旅游考察团由41名代表组成，分别代表来自俄罗斯联邦9个省市的32家旅游企业、媒体机构及投资商。
 
 在为期7天的考察行程中，俄罗斯企业代表团重点考察了下龙湾、巡洲、安子、云屯特区及拜子龙湾的高端度假旅游产品。昨天，代表团前往巡洲，实地考察了巡洲客运港以及当地由酒店、海水浴场、高尔夫球场和金刚主题公园等组成的旅游产品体系。此外，代表团还在下龙国际客运港考察了日间和夜间高端游船旅游产品，并体验了游船餐厅。今天，代表团将继续考察拜斋地区的住宿设施，并前往安子体验文化旅游及高端旅游项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--NxpGG0JZ89nmdo9ChV8zPy8NjEkL8znL49qaRi2NQ7EWyF9D1dpYqonMMQoOLgMA%2Fcong-vien-kingkong-20261122.jpg.avif&q=75"></div><p align="center"><em>cong-vien-kingkong-20261122.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--NxpGG0JZ89nmdo9ChV8zPy8NjEkL8znL49qaRi2NQ7EWyF9D1dpYqonMMQoOLgMA/cong-vien-kingkong-20261122.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>cong-vien-kingkong-20261122.jpg</em></p>
 
 旅游考察团实地调研并体验巡洲旅游区的观光及休闲娱乐产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9wdGJSk6Z1rAzkRxhxjuDs-DVYtOhUifWQAbcnv5Yc3rp66rgIyTYO-wx64Q96vJU%2Ftham-tau-tham-quan-tren-vinh-20261122.jpg.avif&q=75"></div><p align="center"><em>tham-tau-tham-quan-tren-vinh-20261122.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9wdGJSk6Z1rAzkRxhxjuDs-DVYtOhUifWQAbcnv5Yc3rp66rgIyTYO-wx64Q96vJU/tham-tau-tham-quan-tren-vinh-20261122.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>tham-tau-tham-quan-tren-vinh-20261122.jpg</em></p>
 
 旅游考察团体验游轮并考察下龙湾旅游服务。
 

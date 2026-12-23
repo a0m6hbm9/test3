@@ -154,30 +154,6 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 
 ---
-### Hanifah sumbang 200 bakul makanan bernilai RM60,000 kepada asnaf
-
-*2026-12-23 00:52｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-8.33.17-AM.jpeg&q=75"></div>
-
-MUKAH, 23 Dis: Seramai 200 keluarga golongan asnaf di kawasan Parlimen Mukah menerima sumbangan bakul makanan bernilai keseluruhan RM60,000 menerusi inisiatif kebajikan Ahli Parlimen Mukah, Dato Hanifah Hajar Taib.
-
-Sumbangan itu meliputi kawasan Mukah, Balingian, Oya dan Dalat dengan setiap bakul makanan bernilai RM300 bagi membantu meringankan beban penerima dalam memenuhi keperluan asas harian keluarga.
-
-Inisiatif berkenaan dilaksanakan dengan kerjasama Pertubuhan Islam Gabungan Amal Bahagian Mukah, PERKIM Mukah, PPKS serta beberapa agensi dan pertubuhan bukan kerajaan (NGO) di Bahagian Mukah.
-
-Kerjasama pelbagai pihak itu mencerminkan komitmen bersama dalam memastikan kebajikan golongan yang memerlukan terus mendapat perhatian dan pembelaan.
-
-Turut terlibat dalam program berkenaan ialah wakil Jawatankuasa Kemajuan dan Keselamatan Kampung (JKKK) Sungai Alo, Kampung Bunut, Tutus Ulu dan Kampung Tanjung.
-
-Penglibatan pemimpin masyarakat setempat turut membantu memastikan penyampaian sumbangan dapat dilaksanakan dengan lebih tersusun kepada golongan sasaran.
-
-Sumbangan tersebut mencerminkan keprihatinan berterusan Hanifah terhadap kebajikan masyarakat, khususnya golongan asnaf yang memerlukan bantuan dalam menghadapi kos sara hidup.
-
-Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga penerima, selain mengeratkan kerjasama antara agensi, NGO dan kepimpinan masyarakat dalam melaksanakan program kebajikan di kawasan Parlimen Mukah.-TVS
-
-
----
 ### 砂政府24日起暂停电子付款 系统升级加强网络安全
 
 *2026-12-23 08:37｜更新：2026-12-23 10:13｜Siaw Yan*
@@ -199,6 +175,30 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 至于电子付款服务的恢复时间，砂政府将通过官方渠道、砂服务平台及相关政府机构，适时公布最新消息。
 
 砂政府感谢民众在系统升级期间给予的耐心、体谅与配合，并强调将继续致力于提供高效、安全及可靠的公共服务，以保障人民的利益与福祉。
+
+
+---
+### Hanifah sumbang 200 bakul makanan bernilai RM60,000 kepada asnaf
+
+*2026-12-23 00:52｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-8.33.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+MUKAH, 23 Dis: Seramai 200 keluarga golongan asnaf di kawasan Parlimen Mukah menerima sumbangan bakul makanan bernilai keseluruhan RM60,000 menerusi inisiatif kebajikan Ahli Parlimen Mukah, Dato Hanifah Hajar Taib.
+
+Sumbangan itu meliputi kawasan Mukah, Balingian, Oya dan Dalat dengan setiap bakul makanan bernilai RM300 bagi membantu meringankan beban penerima dalam memenuhi keperluan asas harian keluarga.
+
+Inisiatif berkenaan dilaksanakan dengan kerjasama Pertubuhan Islam Gabungan Amal Bahagian Mukah, PERKIM Mukah, PPKS serta beberapa agensi dan pertubuhan bukan kerajaan (NGO) di Bahagian Mukah.
+
+Kerjasama pelbagai pihak itu mencerminkan komitmen bersama dalam memastikan kebajikan golongan yang memerlukan terus mendapat perhatian dan pembelaan.
+
+Turut terlibat dalam program berkenaan ialah wakil Jawatankuasa Kemajuan dan Keselamatan Kampung (JKKK) Sungai Alo, Kampung Bunut, Tutus Ulu dan Kampung Tanjung.
+
+Penglibatan pemimpin masyarakat setempat turut membantu memastikan penyampaian sumbangan dapat dilaksanakan dengan lebih tersusun kepada golongan sasaran.
+
+Sumbangan tersebut mencerminkan keprihatinan berterusan Hanifah terhadap kebajikan masyarakat, khususnya golongan asnaf yang memerlukan bantuan dalam menghadapi kos sara hidup.
+
+Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga penerima, selain mengeratkan kerjasama antara agensi, NGO dan kepimpinan masyarakat dalam melaksanakan program kebajikan di kawasan Parlimen Mukah.-TVS
 
 
 ---

@@ -228,6 +228,10 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261221105239-73ee6f38c97bb7a4423913724180b9b9-desktop.png&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222153720-de339d41620ef6185ad5522639c48146-w400.png&q=75"></div><p align="center"><em>吹響應援之聲-cover-desktop</em></p>
+
+從簡陋球場時代的喊聲、汽笛激情草根應援，到如今曲風華麗、多元、甚至組織化年代，每一首應援歌曲與口號，都是台灣人對棒球唱出的情歌。跟著漫畫，走進這些音符、口號背後最動人的「人情」故事。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261019192820-f479c8dd28ddc4cf47834a5c84e6b6dc-w400.jpg&q=75"></div><p align="center"><em>理工男逆擊的棒球夢：用進階數據掀起台灣野球革命新浪潮</em></p>
 
 「有一次我們被某一支職業球隊找去開數據會議，當我們兩個踏進球團會議室時，坐在台下的是一、二軍所有的教練團成員，全部都要聽我們兩個講解進階數據。那一刻突然有點想哭，我們這種非科班也能成為『棒球人』。」
@@ -247,10 +251,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260304091450-60b3139579e8cc90af1b557d32d56d42-w400.png&q=75"></div><p align="center"><em>大數據揭開全壘打的祕密</em></p>
 
 台灣12強「冠軍之路」，可說是靠著全壘打打下。借助運科儀器設備的檢測，在2026 WBC開打前，《報導者》以科學數據與多媒體呈現，揭開全壘打「揮擊配方」的祕密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png&q=75"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
-
-被球迷封為「心靈捕手」的林家正，球場上示範在MLB掀起浪潮的單膝跪地姿勢，引起不少人好奇。我們採訪林家正、蔣少宏與吉力吉撈・鞏冠（Giljegiljaw Kungkuan），解析從雙腳蹲到跪姿的現代捕手蹲捕革命。
 
 ---
 
@@ -1501,6 +1501,142 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220406145218-d3877631ab28d8dc87e6806f28dc7c6a-w400.jpeg&q=75"></div><p align="center"><em>阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？</em></p>
 
 《少年法庭》表面上透過少年刑事法庭的審判，與沈恩錫對少年犯的「厭惡」，傳達一種「應報主義」的觀點；實際上，所有案件卻也清楚呈現這個意旨：法庭上站的是少年，但該受審判的是他們身邊的大人，乃至於這個社會。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
+
+在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
+
+你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
+
+這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
+
+邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
+
+這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
+
+台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
+
+衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
+
+
+---
+### 【漫畫】吹響應援之聲：唱出台灣人對棒球的情歌──出自《報導者事件簿006》
+
+*2026-12-23 16:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222153755-d01043884dee4b24fabebdadd487f731-mobile.png&q=45"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222153720-de339d41620ef6185ad5522639c48146-mobile.png&q=75"></div>
+
+台北大巨蛋一壘觀眾席上，小號手用手掌的體溫加熱吹嘴、鼓手調整麥克風的收音位置，指揮隨著戰況和上場選手不斷變換「暗號」：
+
+左右手垂直來回舞動，代表〈台灣尚勇〉，單手擺出爪子形狀是〈兄弟戰歌〉；至於兩隻手在胸前劃出一個不能被印上球衣的名字，象徵〈Team Taiwan〉⋯⋯
+
+這些台灣應援團的演奏者，泰半由音樂科班出身，有人甚至是專業的管弦樂團成員，既會演奏、又懂棒球、還會編寫應援曲，平常是中職6隊後援會成員、重要國際賽後就合體成軍組成「國家應援團」。但以「國家」之名，實則是自發性無償支援，自掏腰包隨隊出國應援。這群「影子國手」對棒球應援的堅持和態度，就像《鐵達尼號》上的演奏者，「不管發生任何事，音樂絕對不能停」。
+
+從簡陋球場時代的喊聲、汽笛激情草根應援，到如今曲風華麗、多元、甚至組織化年代，每一首應援歌曲與口號，都是台灣人對棒球唱出的情歌。跟著漫畫，走進這些音符、口號背後最動人的「人情」故事。
+
+（漫畫內應援歌詞與口號引用自中華職棒各球團）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222153952-76ff9f448ec6fd488f48293535417fa7-mobile.jpg&q=35"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154001-7481bf467dfd6b36637d6a50411eae54-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154009-0858fd9209c98c8a0f044c105e8d1f53-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154018-0fa3fd29fe234f4a8c1b7c9eee77e7e8-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154026-4870457dd79821b4e68256ae21ab915b-mobile.jpg&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154036-d4c33ccfbb8a4d9d37d9159799165b2d-mobile.jpg&q=55"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154051-f6d76969acca170387c25d7477b11dc9-mobile.jpg&q=50"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154059-2dc51cfdb0ccf610f9bac966fcd5730c-mobile.jpg&q=40"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154107-137c67eb2acf9cabe4b499d1e2143a06-mobile.jpg&q=55"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154116-5f94f638ee1f2927177a2284a2811a8b-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154132-d3d55a49428436b89964f1cd951c0ec7-mobile.jpg&q=55"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154142-45240e032f0eaa8b9343cddf6a1cac43-mobile.jpg&q=50"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154151-aeeef8c2eeb4f897cd57c5fb2d226884-mobile.jpg&q=60"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154159-5fc354ac59ebd0718a33ecf5c60f8d62-mobile.jpg&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154208-ced2407e2a4e78fa0c54c65eda01ac44-mobile.jpg&q=55"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154217-de239f678afb6bbbbeeca2cf2558c70c-mobile.jpg&q=50"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154224-dbacd16d35580901e90c90bf3d47f667-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154232-729fd7c455b7ab05a678b79ff06382b1-mobile.jpg&q=40"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154241-f6334d0829a9c4a540fd894d67e26258-mobile.jpg&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154248-e965bb0d72256e1d8cf2ec915369badc-mobile.jpg&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154256-fc3da7829e2ebb340509c7d998cd81b1-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154303-397bd7e7112a664815b3fbe65696dc9c-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154311-713d41bb8dc1d516f387dc5a07a7ee51-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154320-76debb8acbe6db8779e13d26100c147e-mobile.jpg&q=50"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154329-febf091e685fbf67834af10d25b14c8a-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154338-5e857e5c65e1ebabc8b6401355f36912-mobile.jpg&q=70"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154345-dc3a97666d875953a31297f1c7cab795-mobile.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154352-d2be93337a6db06a889ab7af1f16ca24-mobile.jpg&q=55"></div>
+
+來自於嘉義梅山的茶農之家。目前在台北從事漫畫及插畫等創作工作。
+
+2006年以《帶我去球場》系列漫畫發表出道。2013年至2023年出版《異人茶跡》系列，共5集完結，並以此系列分別獲得金漫獎漫畫新人獎、第15屆日本國際漫畫大賞入賞（銅賞）及金漫獎年度漫畫獎。2023年集結出道連載作品出版短篇集《帶我去球場》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215164507-59919ca821d772cccdc0af3c32e63340-w400.jpg&q=75"></div><p align="center"><em>直到閃閃發光的那天到來為止</em></p>
+
+《報導者事件簿006》出版的心意，想呈現台灣棒球場上的球迷眾生相，他們、或許也包括你我，是台灣棒球文化和歷史共同的書寫者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png&q=75"></div><p align="center"><em>從Team Taiwan「聽台灣」：以世界音樂資料庫鑑定台灣棒球音樂DNA</em></p>
+
+「來到棒球場上，我們總是希望自己支持的球隊和別人不同，逐漸發展出各隊特色，接著又希望自己的國家隊和別人不同，所以我們會引用台灣的既有元素，或者從零開始建立台灣的模樣。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg&q=75"></div><p align="center"><em>台式應援文化如何煉成？從激情棒球迷的汽笛、喊聲，到專業音樂人的Team Taiwan</em></p>
+
+在〈台灣尚勇〉成為全民金曲的當下，我們採訪多位塑造球場聲響的關鍵人物，討論寶島如何在美日韓影響下，從「便當便當」吼唱出Team Taiwan的台式棒球應援之路⋯⋯
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260304091450-60b3139579e8cc90af1b557d32d56d42-w400.png&q=75"></div><p align="center"><em>大數據揭開全壘打的祕密</em></p>
+
+台灣12強「冠軍之路」，可說是靠著全壘打打下。借助運科儀器設備的檢測，在2026 WBC開打前，《報導者》以科學數據與多媒體呈現，揭開全壘打「揮擊配方」的祕密。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png&q=75"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
+
+被球迷封為「心靈捕手」的林家正，球場上示範在MLB掀起浪潮的單膝跪地姿勢，引起不少人好奇。我們採訪林家正、蔣少宏與吉力吉撈・鞏冠（Giljegiljaw Kungkuan），解析從雙腳蹲到跪姿的現代捕手蹲捕革命。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260309182503-270be8b49d4fa311c35a4a2f58ff26f2-w400.jpg&q=75"></div><p align="center"><em>跌倒，再戰，台灣隊超越勝負的純粹瞬間</em></p>
+
+從跌落深淵、奮力爬起再戰，靠自己拒絕被淘汰，台灣隊直到最後一刻才扼腕失去晉級機會，無法繼2013年之後再次打進八強。不過，本屆台韓之戰打破20年來無法在WBC贏韓國的困局，為台灣國家隊寫下新的篇章，也開啟對未來棒球世代的想像。
 
 ---
 

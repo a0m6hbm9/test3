@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T16:02:19+00:00</updated>
+  <updated>2026-12-23T16:05:40+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,6 +51,16 @@
     <published>2026-12-23T14:08:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
+    <title>Medals stolen from ex armed forces minister's home</title>
+    <updated>2026-12-23T16:05:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
+    <summary>Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
+    <published>2026-12-23T16:05:40+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqy00g67lxndo</id>
     <title>Joanne Young praised for 'remarkable' volunteering during court case</title>
     <updated>2026-12-23T12:48:59+00:00</updated>
@@ -59,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqy00g67lxndo"/>
     <summary>Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.</summary>
     <published>2026-12-23T12:48:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
-    <title>Medals stolen from ex armed forces minister's home</title>
-    <updated>2026-12-23T15:59:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
-    <summary>Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
-    <published>2026-12-23T15:59:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
@@ -351,14 +351,14 @@
     <published>2026-12-23T14:04:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo</id>
-    <title>Maresca happy with Donnarumma despite mistakes</title>
-    <updated>2026-12-23T13:06:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o</id>
+    <title>Arsenal must 'minimise risk' to Saka - Arteta</title>
+    <updated>2026-12-23T15:59:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo"/>
-    <summary>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.</summary>
-    <published>2026-12-23T13:06:21+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o"/>
+    <summary>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.</summary>
+    <published>2026-12-23T15:59:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
@@ -381,13 +381,13 @@
     <published>2026-12-23T12:07:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o</id>
-    <title>Ekitike, Bradley recovery 'slower than expected' - Iraola</title>
-    <updated>2026-12-23T15:34:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo</id>
+    <title>Maresca happy with Donnarumma despite mistakes</title>
+    <updated>2026-12-23T13:06:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o"/>
-    <summary>Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.</summary>
-    <published>2026-12-23T15:34:40+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo"/>
+    <summary>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.</summary>
+    <published>2026-12-23T13:06:21+00:00</published>
   </entry>
 </feed>

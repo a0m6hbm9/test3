@@ -1,19 +1,3 @@
-### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
-
-*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
-
-平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223155558im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：圖輯
-
-
----
 ### 資料外洩｜外洩「無止境」　勞力士影響逾 15 萬人　民政署「人為錯誤」洩 1800 人電郵
 
 *2026-12-23 21:19｜更新：2026-12-23 21:38｜集誌社記者*
@@ -124,7 +108,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
 
 標籤：膳心小館、食環查月餅
 
@@ -315,46 +299,6 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 <div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223065532im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：機場投票造假、機管局、香港國際機場
-
-
----
-### 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟　戶戶送申剔除　法官拒絕：應在審訊探討
-
-*2026-12-23 09:00｜更新：2026-12-23 09:30｜集誌社記者*
-
-2022 年底，前戶戶送外賣員駱思俊（阿俊）騎著電動滑板車取外賣途中撞上燈柱，右邊頭部重傷，頭骨被撞凹，其後入稟區域法院提出僱員補償訴訟。戶戶送早前申請剔除案件，法官羅麗萍周二（22 日）頒下判詞拒絕申請，認為僱傭關係爭議應在審訊中處理。戶戶送須支付外賣員一方就剔除案件申請的訟費。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223013655im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3427.jpeg?w=800&quality=75"></div><p align="center"><em>戶戶送外賣員駱思俊（中）及太太（右），今年十月到區域法院，出席戶戶送申請剔除案件的訴訟。（資料圖片）</em></p>
-
-法官判詞中指，申請人駱思俊的訴狀所提出的僱員補償請求，足夠且清晰地陳述是基於「受僱於戶戶送期間，因工作發生意外而受人身傷害」的事實，並就受顧性質列出四頁具體細節。
-
-內容明顯足以支持一項合理訴訟理由（reasonable cause of action），且至少具備勝訴之可能性。官拒納答辯方戶戶送指《供應商協議》本身足以否定僱傭關係存在，不認同申請人簽署協議即足以否定其主張有合理訴訟理由，即僱傭關係。
-
-法官亦不認同戶戶送一方主張申請人提出訴訟構成醜聞、瑣碎無理或無理纏訟，指兩者是否存在僱傭關係，實在沒有簡單答案，外賣員一方提出，在時間壓力下工作、受戶戶送所訂規則的約束、受戶戶送嚴密監控工作等重大爭議，視乎具體事實而定，應在審訊中檢視證據和充分探討。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223013655im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07564.jpeg?w=800&quality=75"></div>
-
-對於戶戶送一方引用另一戶戶送外賣員 Gurung 一案及英國戶戶送外賣員的案例，法官認為兩案只聚焦總體合約（umbrella contract）。官續指，Gurung 案並未充分考慮或者分別外賣員遇到意外時正在履行的外賣合約或僱傭工作，抑或可能會引致臨時性僱傭（casual employment）的特定外賣合約。官因此不跟從 Gurung 案的裁決。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223013655im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07408.jpeg?w=800&quality=75"></div>
-
-戶戶送一方指，申請人曾以非僱員身份提出「團體個人意外保險」賠償，申請獲賠 90,433.82 元，再提出訴訟構成濫用法院程序（abuse of the process of the court）。法官認為，戶戶送未成功舉證本案顯而易見地（plain and obvious）不存在僱傭關係。官認同外賣員一方提出，假如戶戶送是僱主，該「團體個人意外保險」等同減輕或減免戶戶送根據《僱員補償條例》應負擔的補償責任，是無效且為條例所禁止。
-
-官拒絕申請，戶戶送須支付外賣員一方就剔除案件申請的訟費。
-
-申請人駱思俊在 2024 年提出僱員補償訴訟，指 Deliveroo Hong Kong Limited 是他的僱主，而他在 2022 年 12 月 29 日傍晚騎著電動滑板車並作為送遞員工作，期間遇上意外，因此頭部受傷。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223013655im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3415.jpeg?w=800&quality=75"></div><p align="center"><em>戶戶送代表律師較早前出席法庭聆訊。（資料圖片）</em></p>
-
-相關報道： 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟 戶戶送指車手非僱員申剔除 官六個月內裁決是否剔除 戶戶送工傷｜撞凹頭骨 記憶變差 資方視自僱 外送員爭賠償碰壁
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223013655im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：戶戶送工傷
 
 
 ---

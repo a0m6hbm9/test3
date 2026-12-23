@@ -4,7 +4,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb71ec4b7a19618da34a87e43aab772971108a246f7ceade5cfcd77acb3d96b4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警方出动大批警车、交警电单车甚至镇暴车尾随，巴士却仍像脱缰野马般继续向前冲撞。眼看可能殃及更多无辜民众，警方情急之下连开数枪，巴士才在司机中枪之后停在万礼立交桥（Mandai Flyover）附近。 （海峡时报）</em></p>
 
-快速公路秒变“碰碰车游乐场”！一名有 精神病 史的司机驾驶巴士疑为躲避大队警车的尾追，在快速公路上横冲直撞，接连追撞超过20辆车子，造成20多人受伤。
+一名有 精神病 史的司机驾驶巴士疑为躲避大队警车的尾追，在快速公路上横冲直撞，接连追撞超过20辆车子，造成20多人受伤。
 
 警方出动大批警车、交警电单车甚至镇暴车尾随， 巴士 却仍像脱缰野马般继续向前冲撞。眼看可能殃及更多无辜民众，警方情急之下连开数枪，巴士才在司机中枪之后停在万礼立交桥（Mandai Flyover）附近。
 
@@ -818,7 +818,7 @@
 
 韩国国会12月10日在共同民主党及四个进步派政党的主导下，通过曹喜大弹劾案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b0d3fd08ebf1011b98f9b70e5eee1651dcddb1f8c1ec55d7a8c9823a687b1b7&q=75"></div><p align="center"><em>韩国大法院院长律师促宪法法院驳回弹劾案</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b0d3fd08ebf1011b98f9b70e5eee1651dcddb1f8c1ec55d7a8c9823a687b1b7?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大法院院长律师促宪法法院驳回弹劾案</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd472ff4e2f005e2be207a45a2478b2c24b4bc117a7fa3493326287c31b59b5e&q=75"></div><p align="center"><em>韩国最高法院院长遭弹劾 多所高校学生会发起抗议</em></p>
 
