@@ -1,3 +1,13 @@
+### Steinmeier: German democracy 'stronger than some believe'
+
+*2026-12-23 23:04*
+
+In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
+
+標籤：News
+
+
+---
 ### Ukraine: Christmas holiday ceasefire goes into effect
 
 *2026-12-23 21:24*
@@ -183,16 +193,6 @@ At least two people were killed in Kyiv, and Russian attacks on the southern Ukr
 *2026-12-23 04:04*
 
 The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year.
-
-標籤：News
-
-
----
-### Clint Eastwood, Oscar-winning director and actor, dies at 96
-
-*2026-12-23 04:01*
-
-From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.
 
 標籤：News
 

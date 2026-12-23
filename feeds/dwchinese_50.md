@@ -918,7 +918,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 德國駐華商會前主席伍德克在《焦點》雜誌發表客座評論指出，儘管房地產危機、巨額債務以及日益嚴峻的人口老齡化問題，確實給中國經濟帶來了重重挑戰。但如果因此而認為中國已進入不可逆轉的衰退進程，那將是戰略性的誤判：
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75102015_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75102015_605.jpg&q=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
 
 焦點周刊：不應誤判中國經濟 圖片來源： Jiang Qiming/VCG/IMAGO
 

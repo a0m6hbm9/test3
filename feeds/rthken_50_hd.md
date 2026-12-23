@@ -1,3 +1,193 @@
+### Ronaldo scores 992nd goal as Al-Nassr claim Super Cup
+
+*2026-12-24 07:41*
+
+Al Nassr's Cristiano Ronaldo converted a penalty as his side beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesd...
+
+added by RTHK
+
+Ronaldo scores 992nd goal as Al-Nassr claim Super Cup
+
+2026-12-24 HKT 07:41
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882659_1_20261224061741.jpg&q=75"></div>
+
+Cristiano Ronaldo is now just eight goals shy of 1,000 career goals. Photo: Reuters
+
+Al Nassr's Cristiano Ronaldo converted a penalty as his side beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday at Jaber Al-Ahmad International Stadium. Rakan Al Ghamdi opened the scoring for Al Nassr after Joao Felix set him up in the ninth minute. England striker Ivan Toney levelled for Al Ahli from the penalty spot just before the hour mark after the decision was confirmed by VAR. The 41-year-old Ronaldo won a penalty after being fouled by Saeed Baattia and he dispatched the spot-kick to put Al Nassr ahead in the 72nd minute. The former Real Madrid and Manchester United forward is now eight short of reaching 1,000 career goals. Senegal's Sadio Mane, who hit the post in the first half, sealed the win with a close-range finish in the 88th minute. Al Nassr claimed their third Saudi Super Cup title, surpassing the record of Al Ahli, who beat the Riyadh-based club in last year's final. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Death toll now 54 in Peru mudslide linked to El Nino
+
+*2026-12-24 07:38*
+
+added by RTHK
+
+Death toll now 54 in Peru mudslide linked to El Nino
+
+2026-12-24 HKT 07:38
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882648_1_20261224034057.jpg&q=75"></div>
+
+Two buses were struck by an avalanche of rocks and mud in southeastern Peru. Photo: Reuters
+
+The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 54 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 54 confirmed deaths and 60 people missing, John Ccama, head of the Regional Emergency Operations Center in Puno, told television station Canal N. Crushed vehicles lay overturned in a riverbed filled with rocks and mud, while relatives of the missing assisted in search efforts using picks and shovels, AFP reporters witnessed. "The situation is very critical. Several rescue units are being mobilised," Ccama said. "We have information that bodies have been swept away by the river." According to the National Institute of Civil Defense, the vehicles struck by the avalanche included two buses carrying dozens of passengers. The disaster, about 1,400 km southeast of Lima, knocked out a two-kilometre stretch of highway and destroyed 19 homes. Juan Vasquez, a 54-year-old vendor, was aboard one of the affected buses. "I jumped out a window into the mud and started looking for a place to take cover," he told AFP at a medical center in San Gaban, where he was being treated for facial injuries. "Everything was dark. I didn't have a flashlight or a cell phone," he added. "All I need is to be reunited with my family. My family is far away." Gabriela Pari Gomez, a 39-year-old shopkeeper, was searching for three relatives who were going to spend Christmas in a nearby town. "This isn't a minor accident. It's a story for the world because there are so many people missing," she said through tears. Some of the injured, covered in mud and suffering broken limbs, remain hospitalised in San Gaban. More than 50 military personnel have been deployed to reinforce the search operations, according to the defense ministry. Peruvian President Keiko Fujimori said she was scrapping a scheduled trip to the United States on December 29 to address the crisis. "Unfortunately, the emergency situation our country is facing as a result of the El Nino phenomenon... requires me to remain in Peru to directly lead the response and relief efforts for our people," she wrote in a letter to US President Donald Trump posted on X. Parts of Peru are experiencing the usual rainy season, which runs from November to April. But others have been battered by the most intense El Nino on record, which has caused deadly floods. Monday night's incident came five days after a landslide buried dozens of homes on a hillside in the central city of Huancavelica, killing 25 people. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Myanmar leader declares two-day Christmas ceasefire
+
+*2026-12-24 07:32*
+
+Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the country's military will stop all...
+
+added by RTHK
+
+Myanmar leader declares two-day Christmas ceasefire
+
+2026-12-24 HKT 07:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882647_1_20261224031927.jpg&q=75"></div>
+
+Min Aung Hlaing said the truce would allow Christian communities to "celebrate joyfully with peace of mind and body." Photo: Reuters
+
+Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the country's military will stop all offensive operations in its civil war with a range of rebel groups for two days starting on December 24. The halt in offensives will last from December 24 to 26 to allow Christian ethnic groups to celebrate Christmas, he said, adding that the truce would not include actions of "self-defence". "May all concerned be able to celebrate the Christmas festival in peace and happiness during this period," Min Aung Hlaing said in a televised speech on state media. Christmas is not a widely observed holiday in Myanmar, a predominantly Buddhist country, though several of the major groups that the military is battling have Christian members. Myanmar's civil war intensified after the military overthrew the elected government in February 2021 by arresting Nobel laureate Aung San Suu Kyi. The military is battling groups including long-established ethnic armies and anti-junta outfits formed since the coup. The military-backed government has announced that it plans to hold a peace conference from February 5 to 9 in the capital, Naypyidaw. The conflict has killed over 100,000 people and displaced 3.8 million, prompting Asean and neighbouring countries to call for an immediate ceasefire. Previous attempts to broker peace have had limited success. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Ukraine truce starts after day of Russian attacks
+
+*2026-12-24 07:27*
+
+added by RTHK
+
+Ukraine truce starts after day of Russian attacks
+
+2026-12-24 HKT 07:27
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882665_1_20261224072745.jpg&q=75"></div>
+
+Russia had launched missiles and drones against Ukraine targets hours before the Christmas ceasefire began. Photo: Reuters
+
+A rare and fragile Christmas truce between Russia and Ukraine took hold late on Wednesday, following almost 24 hours of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The first of three 48-hour ceasefires over the next two weeks, the pause came into effect at 23.01 Kyiv time and will run until the end of Friday, December 25. Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement. On the streets of both capitals, expectations were low as to whether the two days would pass without incident. Ukrainian President Volodymyr Zelensky had earlier called Russia "evil" with a "desire to destroy lives" after a barrage of more than 80 missiles and 200 drones. Six people were killed in Kyiv, four in the southern city of Zaporizhzhia – including a mother and her two daughters, aged 11 and 13, in their apartment – and two people in Dnipro. The Russian strikes set the Kyiv headquarters of the International Committee of the Red Cross (ICRC) ablaze, damaged a building housing Canadian diplomats and cut power to hundreds of thousands of families as temperatures hovered around freezing. "I don't believe in anything anymore... only in God," Ukrainian pensioner Sergiy Alchynsky told AFP, laughing when asked if he believed the truce would hold. In Moscow, Kremlin spokesman Dmitry Peskov threatened a "massive" and "immediate" response should Kyiv violate the agreement. Zelensky pledged Ukraine would "respond in kind if there are any violations by Russia." Previous deals to halt fighting have had mixed success. Short ceasefires around Orthodox Easter have seen a pause in long-range attacks but allegations by both sides of hundreds of violations at the front line. Ukrainian officials have this time urged families with children to take the opportunity of a pause to leave frontline towns. Despite the agreements for three festive truces, there has been no progress in US-led negotiations on bringing about a permanent end to Europe's worst conflict since World War II. Hundreds of thousands have been killed since Russia launched a full-scale assault in February 2022. Millions more have been forced from their homes in eastern and southern Ukraine, which has been decimated by the fighting. Putin has lately doubled down on his demands for sweeping territorial and political concessions from Ukraine. Asked during an end-of-year TV conference earlier in December when the war would end, he did not say. Kyiv has called for the truces to be rolled over into a lasting ceasefire. It pointed to Russia's attack on Wednesday as evidence that Moscow does not want an end to the fighting. The European Union's top diplomat said the "world will be watching how Russia respects" the agreement. "The Kremlin's brutality is on full display, even on the eve of Christmas," Kaja Kallas said on X. "There must be no impunity for Russia's crimes." On the streets of Moscow, some Russians who spoke to AFP did not want their army to let up attacking Ukraine. Alexei, 68, hoped "the war will end in 2027 as Ukraine's human and financial reserves will run out". But Viktor was more subdued. "The conditions that our country is putting forward are, I fear, unacceptable to Ukraine. This means that agreements are unlikely," said the 67-year-old. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### SpaceX says Ukraine's Starlink slowed over drone use
+
+*2026-12-24 07:20*
+
+Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's...
+
+added by RTHK
+
+SpaceX says Ukraine's Starlink slowed over drone use
+
+2026-12-24 HKT 07:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882652_2_20261224072010.jpg&q=75"></div>
+
+SpaceX said Ukraine had misused its commercial internet service for unauthorised drone warfare. File photo: Reuters
+
+Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. The company said it took action after learning that satellite connections supplied under a US Air Force contract for Ukraine were being used for drone warfare, an activity it said was not authorised under the agreement. Ukrainian officials have said the restrictions disrupted military operations against Russia. Until now, neither Musk nor US President Donald Trump's administration had acknowledged responsibility for the slowdown, which sparked a dispute involving Ukrainian President Volodymyr Zelensky, the White House and Musk. Both Musk and Trump previously said only the other could have imposed the slowdown. Musk faces growing scrutiny over Starlink from Democratic lawmakers, who will control both chambers of Congress starting in January and have signalled they may investigate disruptions to the service in Ukraine. SpaceX said it had fully briefed lawmakers in both chambers and relevant congressional committees on a bipartisan basis. Starlink has transformed modern warfare since its deployment in Ukraine following Russia's launched a full-scale war in 2022, providing communications that are resistant to Russian jamming and allowing Ukrainian forces to remotely guide drones against enemy targets. At the heart of the confusion is the distinction between Starlink, SpaceX's commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield, a military service provided to the US government. SpaceX's latest statement outlined how the two services overlap. While a separate US government-owned satellite network called the Space Data Network (SDN), built around Starshield satellites, is being finished, SpaceX said it had allowed the US government to use Starlink for military purposes "in discrete, limited cases" through a service called Starshield Roaming. The US Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said. "To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph, Ukraine's highest road speed limit," the company said. SpaceX said the US Air Force had confirmed the restrictions were consistent with its contract and that they did not affect the separate government-controlled SDN. "Following these changes, SpaceX discovered that unauthorised drone use on the lines had been extensive," the company said. Much of that activity involved commercial Starlink "mini" terminals purchased at retail stores rather than military terminals authorised under the Air Force contract, it said. SpaceX said it subsequently lifted the 80-mph restriction on the contracted connections in Ukrainian-controlled territory to protect civilians, despite having no contractual obligation to support drone operations. The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it said. The company did not specify when it lifted the restrictions or whether they had subsequently been reinstated in Ukrainian-controlled territory. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### Bangladesh ex-PM Hasina to return home on Saturday
+
+*2026-12-24 07:00*
+
+added by RTHK
+
+Bangladesh ex-PM Hasina to return home on Saturday
+
+2026-12-24 HKT 07:00
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882645_1_20261224014011.jpg&q=75"></div>
+
+Sheikh Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on students during an uprising in 2024. File photo: Reuters
+
+Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, according to her political aide. Despite facing a death sentence, Hasina has "expressed her determination and outlined plans" for a "homecoming" via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, said on Wednesday. "This time, we are prepared, and we believe that at least 20 million people will come forward to welcome her home," he said. "We have the organisational strength and capacity to mobilise such a historic reception." Hasina, 79, was sentenced to death in absentia for crimes against humanity over a crackdown on protesters during a student-led uprising in 2024 that ousted her. Tensions have mounted in the South Asian nation since Hasina vowed to return from neighbouring India, her old ally where she has been living in exile since August 2024. Former Bangladesh home minister Asaduzzaman Khan Kamal and former lawmaker Md Saiful Islam have booked tickets to fly to Dhaka from Kolkata on Sunday with Indian budget carrier IndiGo. Indian media have reported that more than 100 members of Hasina's Awami League party, including former ministers, are preparing to travel to Bangladesh during the same period. The prospect of her return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes between rival political factions since November, according to police and rights groups. Hasina fled to India by helicopter in August 2024 as protesters stormed her palace, ending her 15-year rule. "The world will soon witness just how extraordinary and historic her homecoming can be," Arin said. "The magic of her return is something that words alone cannot describe." Hasina was sentenced to death by a Bangladeshi tribunal for crimes against humanity, including incitement, ordering killings and failing to prevent atrocities during the uprising. The United Nations estimates that up to 1,400 people were killed in the crackdown on protesters. Hasina has rejected the charges, dismissing her trial as a "jurisprudential joke." Her latest pledge to return is likely to present a fresh challenge for Bangladesh's government, which has urged the former premier to seek extradition from India if she is serious about coming home. Rashed Khan, political assistant to Bangladesh Prime Minister Tarique Rahman, said on Wednesday it was "not possible" for Hasina to return without valid travel documents. "Because a fugitive facing conviction cannot obtain such documents, it is not possible for her to enter Bangladesh between December 25 and 27 or at any time," Khan said in a statement, according to the NDTV news network. Thousands of Awami League members have been jailed since Hasina's overthrow, deepening political divisions in a country with a long history of bitter rivalries and political vendettas. While many Bangladeshis want Hasina to face the death penalty, others fear her return could rally her supporters and trigger a fresh confrontation between rival political camps. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### French presidential election brought forward a week
+
+*2026-12-24 06:57*
+
+added by RTHK
+
+French presidential election brought forward a week
+
+2026-12-24 HKT 06:57
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882644_1_20261224005627.jpg&q=75"></div>
+
+The two-round election will take place on April 11 and 25, to avoid clashing with the May 1 Labour Day holiday. File photo: Reuters
+
+France will hold its presidential election a week earlier than planned, the Elysee said on Wednesday, after concerns that the run-off vote should not be held a day after the May 1 Labour Day public holiday. President Emmanuel Macron's office announced the election will now be held on April 11 and April 25. The May 1 holiday typically sees large-scale trade union-led street marches in France's biggest cities. After an autumn of social unrest, including some of the worst urban violence in the country for decades, there had been concerns, notably among right-wing politicians, about holding the vote so close to a day of protest. After convening political parties earlier this month, Interior Minister Laurent Nunez said a majority supported changing the calendar. Even so, some of Macron's opponents were swift to take aim at the government after the announcement. "This change illustrates once again the government's chronic failure to plan ahead," the Socialist Party said. "Rather than ensuring stability and clarity in the democratic process, the presidency improvises and passes the consequences of its lack of preparation on to citizens." Hard-left presidential candidate Jean-Luc Melenchon, who had opposed changing the timetable, described the situation as "intolerable." Raphael Glucksmann, a European lawmaker running on the centre-left ticket, said he now wanted "the campaign and the organisation of the vote to take place in the best possible conditions of calm and transparency." The race to succeed President Emmanuel Macron is fragmented, with more than 30 candidates seeking to replace him. Far-right National Rally (RN) leader Marine Le Pen is leading in the polls for the first round, with France Unbowed leader Melenchon and free-marketeer David Lisnard her closest challengers. The unrest this autumn began with a wave of student protests but morphed into a broader revolt over the cost of living and underfunded public services. France's extremely strained public finances left the government with precious little room for measures to address protesters' anger ahead of the elections. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### US Fed's preferred inflation gauge remains elevated
+
+*2026-12-24 06:52*
+
+The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official dat...
+
+added by RTHK
+
+US Fed's preferred inflation gauge remains elevated
+
+2026-12-24 HKT 06:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882637_1_20261223234435.jpg&q=75"></div>
+
+The US Federal Reserve's rate-hiking cycle looks set to continue, with inflation still way above its two percent target. File photo: Reuters
+
+The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official data showed on Wednesday, with the world's largest economy grappling with persistently high prices. Personal Consumption Expenditures (PCE) Price Index inflation came in at 3.8 percent year-on-year in November, the Bureau of Economic Analysis said. Core inflation, which strips out volatile energy and food prices, was at a three-year high of 3.4 percent, suggesting that price increases are broader than the energy price spike seen since the Iran war. The reading was slightly higher than market expectations, and comes as the US central bank is in an interest-rate hiking cycle to tame the runaway prices. The Fed has a long-term target of two-percent for PCE inflation, but it has missed that goal for almost six years. PCE inflation has fallen from its pandemic-era peak of 7.2 percent, but has quickened again since US President Donald Trump took office, fuelled by his tariff policies and the war on Iran, which has sent global energy prices skyrocketing. Inflation has also been fuelled by the boom in investments in artificial intelligence technology, which has driven up the prices of computer hardware, software and construction as companies race to build the infrastructure needed to run AI. Earlier this month, the Fed voted to raise interest rates by 0.25 percentage-points to a target range between 4.00 and 4.25 percent. The central bank has a dual mandate to keep inflation to its long-term target while also ensuring maximum employment. Its main tool to achieve those goals is setting interest rates – raising rates tends to cool prices and economic activity, while lowering them can spur growth but also fuel higher inflation. Trump has often clashed with the Fed since coming to power for his second term, demanding that the central bank lower rates despite the persistent inflation. Overall, US consumer prices are up by more than 30 percent compared to just before the pandemic, according to official data. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### US stocks rise, stoking 'Santa Claus rally' hopes
+
+*2026-12-24 06:48*
+
+Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market...
+
+added by RTHK
+
+US stocks rise, stoking 'Santa Claus rally' hopes
+
+2026-12-24 HKT 06:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882656_2_20261224064824.jpg&q=75"></div>
+
+All three major indices on Wall Street gained on Wednesday, as hopes rose for a year-end rally. File photo: Reuters
+
+Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was choppy as the latest inflation reading reinforced bets that the US Federal Reserve will tighten monetary policy further next year. Tech stocks on the S&P 500 rose 1.4 percent after bearing the brunt of the previous session's selloff. Nvidia climbed 4.4 percent and Broadcom gained 2.8 percent, pushing the broader chips index 1.7 percent higher. Nvidia's gains came a day after S&P Global Ratings downgraded its long-term issuer credit rating by a notch to "AA-". While Nvidia shares surged, the other megacaps were steady to lower. Apple rose 0.3 percent, while Meta and Alphabet ended lower. "The uncertainty remains. All we know is that AI is obviously growing exponentially here and we don't know whether it's going to be good or bad for the stock market. The biggest worry is cybersecurity attacks. All those just equal choppiness," said Dennis Dick, chief strategist at Stock Trader Network. Dick also noted that liquidity generally drops as markets head into the holidays, which can amplify stock moves. The S&P 500 gained 60.37 points, or 0.8 percent, to 7,378.44 points and the Nasdaq Composite gained 282.98 points, or 1.1 percent, to 25,028.96. The Dow Jones Industrial Average rose 325.23 points, or 0.7 percent, to 50,106.46. On Tuesday, Wall Street fell after a four-session rally that had marked the S&P 500's biggest such gain since April 2025. AI trade jitters returned after the US House of Representatives passed chip export-control legislation. US President Donald Trump told the Wall Street Journal the US should curb sales to China only of Nvidia's Blackwell and future elite chips. The tech sector had already been under pressure due to mounting concerns over debt-funded AI infrastructure investments, rising interest rates and uncertainty surrounding chip exports. Still, markets are betting on a "Santa Claus rally," in which the S&P 500 has often posted gains in the last five trading days of the year and the first two in January, according to the Stock Trader's Almanac. Healthcare and industrials also helped boost the benchmark index. A 1.5 percent rise in Amgen lifted the Dow. Banking stocks also climbed, with Wells Fargo rising 1.4 percent. "We remain neutral on the tech sector and favourable on healthcare, financials, industrials, and energy – a combination that provides exposure to cyclicals and defensives, rather than relying overwhelmingly on one investment theme," said Kevin Gordon, head of macro research and strategy at Schwab Center for Financial Research. "Healthcare offers relatively defensive characteristics and opportunities tied to longer-term AI demand trends, while financials and industrials provide exposure to an economy that we expect to continue expanding." Meanwhile, monthly US inflation slowed in November amid lower energy costs, but underlying price pressures persisted. Separately, data showed the US economy grew 4.3 percent in the third quarter, matching expectations. The reports together reinforced the view that the economy remained resilient despite persistent inflation, with traders adding slightly to rate-hike bets. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### US says trade truce with China extended until July
 
 *2026-12-24 06:35*
@@ -807,185 +997,3 @@ Looming US tech curbs weigh on HK, regional markets
 The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
 
 Chinese mainland stocks fell on Tuesday after the US House advanced legislation to tighten restrictions on Chinese tech companies' access to AI chips. In Hong Kong, the benchmark Hang Seng Index ended trading for the day by edging up 15 points, or 0.1 percent, to 22,230 turnover of HK$169.87 billion. The tech index dropped 97 points, or 2.7 percent, to 3,545 while the China Enterprises Index fell 22 points, or 0.3 percent, to 7,581. On the mainland, the Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on turnover of 644.18 billion yuan. The Shenzhen Component Index lost 211 points, or 1.95 percent, to end at 10,621 on turnover of 789.82 billion yuan while the ChiNext Index fell 80 points, or 3.4 percent, to 2,284 on turnover of 363.55 billion yuan. Shanghai's tech-focused Star50 index dropped around 3.5 percent. Leading the losses were 5G communication companies, with a sub-index tracking the sector tumbling 6.1 percent. AI and semiconductor shares also posted sizeable losses, with their respective sub-indexes plunging about four percent each. Meanwhile, China's securities regulator vowed to increase efforts to mitigate risks posed by AI to fairness and system security in capital markets, the China Securities Journal reported on Tuesday. Intel has won major purchase commitments for its new AI chips in China, sources told Reuters, seizing an opening in the world's second-largest economy created by rival Nvidia's deepening troubles. In Tokyo, the Nikkei ended 425 points, or 0.69 percent, lower at 61,013, reversing early gains amid more than three percent losses for chip-testing equipment makers Advantest and Tokyo Electron as well as a negative turn for SoftBank Group as OpenAI's potential IPO valuation fuel concerns. The broader Topix rose 11 points, or 0.3 percent, to 3,921. In Seoul, the Kospi fell 116 points, or 2.21 percent, to 5,173 as US chip-export curbs were telling in falls of 3.61 percent for Samsung Electronics and 5.21 percent for SK hynix. (Agencies)
-
-
----
-### New snub for Anwar as deputy PM move fails to pay off
-
-*2026-12-22 15:51*
-
-Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a f...
-
-added by RTHK
-
-New snub for Anwar as deputy PM move fails to pay off
-
-2026-12-22 HKT 15:51
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882454_1_20261222135650.jpg&q=75"></div>
-
-Anwar Ibrahim leaves the National Palace in Kuala Lumpur after the swearing-in. Photo: Reuters
-
-Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to the embattled leader a day after a key political coalition withdrew its support for his government. Mohamed Khaled Nordin did not attend the ceremony televised live from the Istana national palace, after his party, the United Malays National Organisation (UMNO), decided to reject any government appointments following its withdrawal of support. UMNO and the broader Barisan Nasional coalition it leads said on Monday they had lost confidence in Anwar, 79, accusing him of violating an agreement that led to the formation of the unity government that brought him to power in 2022 following a hung parliament. They said all members holding cabinet posts – including Khaled as defence minister – were deemed to have resigned and urged Anwar to dissolve parliament and call for early elections. Anwar, however, said he still commanded a "comfortable majority" in parliament. He announced a cabinet reshuffle, including naming Khaled as deputy premier to replace Ahmad Zahid Hamidi, the UMNO president and Barisan Nasional chairman who led the withdrawal. But after a meeting late into Monday night, UMNO decided to reject any offer for cabinet posts. Khaled is an UMNO vice president, and the party said Anwar's move to pick him as his deputy "was merely a ploy to divide the party's top leadership and undermine... internal unity". "The reality is that the term 'Unity Government' is no longer relevant," UMNO said in a statement late Monday. Khaled's skipping the swearing-in ceremony suggests that Anwar may have underestimated Zahid's influence over UMNO, said Asrul Sani, associate vice-president at strategic advisory firm The Asia Group. "Anwar's attempt to retain UMNO's representation in government while moving beyond Zahid has not worked as intended," Asrul said. "At this point, the king may be the only figure capable of bringing UMNO back to the negotiating table with Anwar." Anwar's government now controls a diminished majority of around 126 seats – down from 156 – in the 222-seat parliament. Beyond finishing its term, "the bigger question is whether Anwar's coalition can remain electorally competitive" ahead of the next general elections which must be called by February 2028, Asrul said. Anwar's coalition failed to secure enough seats to form a government in Malaysia's 2022 general elections, prompting him to form an alliance with former political rivals Barisan Nasional with the king's blessing. (AFP)
-
-
----
-### Chinese express deliveries pass 200b a year in a first
-
-*2026-12-22 15:47｜Robert Yeap*
-
-The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the St...
-
-added by RTHK
-
-Chinese express deliveries pass 200b a year in a first
-
-2026-12-22 HKT 15:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882452_1_20261222132708.jpg&q=75"></div>
-
-The expansion of delivery services reflects the dawn of a growth driver for the economy. File photo: Reuters
-
-The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the State Post Bureau showed on Tuesday. The country's 200 billionth parcel of the year, a shipment of computing servers handled by SF Express, was dispatched on Monday from Hangzhou, Zhejiang, to Ulanqab in the northern Inner Mongolia Autonomous Region. This milestone comes just five years after China's annual express delivery volume first surpassed 100 billion parcels. The continued expansion and steady improvements in the quality of China's postal and express delivery services reflect sustained economic growth, emerging growth drivers and an increasingly optimised economic structure, analysts said. The shipment highlights the growing role of the nation's courier industry in supporting the real economy. In recent years, Chinese courier companies have become increasingly embedded in advanced manufacturing supply chains, expanding beyond parcel delivery to provide integrated logistics and supply chain services. In Fujian, courier companies have developed tailored logistics solutions for battery giant CATL, integrating warehousing and distribution services into its production bases by sharing transport capacity and maximising vehicle loads on both outbound and return trips. In neighbouring Anhui province, logistics services for automaker Chery cover the entire process, from inbound logistics and finished vehicle distribution to after-sales services. Behind the increasingly efficient movement of parcels across regions is a denser and more geographically balanced delivery network. In the first 11 months of 2026, central and western China accounted for 20.9 percent and 10.5 percent of the country's total express delivery volume, respectively, up 1.1 percentage points and one percentage point from 2025, according to the bureau. (Xinhua)
-
-
----
-### China vows countermoves if US chip curbs take effect
-
-*2026-12-22 15:45｜Robert Yeap*
-
-added by RTHK
-
-China vows countermoves if US chip curbs take effect
-
-2026-12-22 HKT 15:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882460_1_20261222144824.jpg&q=75"></div>
-
-The Commerce Ministry says the US bill places domestic law above international rules and undermines the sovereignty of other countries. File photo: Xinhua
-
-China said on Tuesday that new chip export restrictions approved by US lawmakers were "egregious in nature" and vowed to take countermeasures. US lawmakers unanimously passed legislation on Monday aimed at tightening restrictions on semiconductor chips, following a scandal at AI giant Nvidia after its chief executive had an affair with a woman alleged to have ties to Chinese intelligence who circumvented existing export bans. Beijing denies the allegations that the woman is an intelligence asset. The legislation has also raised concerns among Washington's allies who could be affected by the proposed restrictions. Beijing said the new bill "overstretches the concept of 'national security' and seriously undermines the international economic and trade order". "The US actions disregard international rules and are egregious in nature," a Commerce Ministry spokesperson said in a statement. The new measures from Washington "forcibly rewrite the consensus reached by multiple parties and place US domestic law above international economic and trade rules, seriously undermining the sovereignty of other countries", the spokesperson added. The push for tighter restrictions on advanced chips, backed by many Democratic and Republican lawmakers, runs counter to US President Donald Trump's position. Trump – who could veto the new legislation – has cast himself as a staunch defender of Nvidia and its boss Jensen Huang, who has long advocated opening up chip exports to China. Beijing's Commerce Ministry warned Washington that it will "resolutely take countermeasures" if "the United States insists on going its own way". (AFP)
-
-Edited by Altis Wong
-
-
----
-### 'New privacy law penalties will be fairly levied'
-
-*2026-12-22 15:37*
-
-added by RTHK
-
-'New privacy law penalties will be fairly levied'
-
-2026-12-22 HKT 15:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882446_1_20261223210927.jpg&q=75"></div>
-
-Ada Chung says the fines will depend on the scale of the data breach, the number of people affected, how much data was leaked and its nature. Photo: RTHK
-
-Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a proposed overhaul of Hong Kong's privacy law would not be applied across the board, but would instead be decided by weighing a basket of factors. According to the amendment bill, institutions that violate the mandatory reporting mechanism may be fined up to HK$8 million or, for institutions whose local annual turnover in the previous fiscal year was higher than HK$80 million, up to 10 percent of that turnover. "In setting an administrative fine, we will consider a basket of factors, including the scale of the data breach, the number of people affected, how much data was leaked and its nature," Chung said on an RTHK programme. "We will also consider the size of the organisation – whether it is a large enterprise or an SME – and the measures it had taken previously." Chung stressed that a data breach does not automatically amount to a violation or mean a fine will be levied. The ordinance requires organisations to take practicable measures, and "if everyone has done their best to safeguard their information security, this may not constitute a breach of the Privacy Ordinance" even if hackers still got in, she said. But where genuine negligence is found and the responsibility is heavy, that will be reflected in the fine, Chung stressed. Asked why there is only a maximum penalty and no minimum, she said the commissioner will judge each case on its merits – in some cases there may be no breach at all, while in others "a fine of a few thousand dollars" may be imposed, as happens in some other places. Chung stressed the process will be fair: the commission will first issue a notice of intended administrative fine, giving the organisation a chance to make representations, before a final notice confirming the penalty is issued. The proposed amendments also cover a 48-hour mandatory breach notification period. "The idea behind 48 hours is to protect the data subject as soon as possible and reduce their losses," Chung said, adding that it also lets the privacy watchdog know quickly so it can help the organisation cut its losses and stop the scope of the leak from expanding further. She said the proposal was necessary as Hong Kong has already seen cases of "targeted fraud". "Victims who have just shopped online basically receive scam calls the same day, or the next day they get a call saying their flight has been cancelled," she pointed out. Chung said the clock starts when an organisation becomes aware of a breach or has a reasonable suspicion of one. If a company's customer or staff databases are suspected to have been hacked, or records have been accessed, she stressed, that should trigger reporting. The commission, Chung said, will issue comprehensive guidelines and provide support including seminars, a hotline and a dedicated website to help small and medium enterprises comply with the proposed requirements.
-
-
----
-### Party calls for all-out effort in quake-hit Gansu
-
-*2026-12-22 15:32｜Robert Yeap*
-
-added by RTHK
-
-Party calls for all-out effort in quake-hit Gansu
-
-2026-12-22 HKT 15:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882463_1_20261222150450.jpg&q=75"></div>
-
-Xi Jinping chaired a meeting on quake relief for Gansu. File photo: Xinhua
-
-Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing Committee of the Political Bureau of the CPC Central Committee to discuss and plan earthquake relief efforts in northwest Gansu Province. The meeting called for all-out efforts to treat every injured person and ensure the adequate supply of urgently needed medicines, medical equipment and other medical resources. Every effort must be made to minimise deaths and disabilities resulting from injuries, it said. The meeting urged proper arrangements for those affected by the earthquake and the delivery of sufficient relief supplies to meet their basic needs. It also called for special care for the elderly and children to ensure that all those affected stay safe and warm through the winter. A 5.8-magnitude earthquake struck Huining county in Gansu on December 14, leaving 62 people dead. (Xinhua)
-
-Edited by Altis Wong
-
-
----
-### Winter solstice warms up business at wet market
-
-*2026-12-22 15:01*
-
-added by RTHK
-
-Winter solstice warms up business at wet market
-
-2026-12-22 HKT 15:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
-
-Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
-
-Chris Chung speaks to Wallis Wang
-
-Wet-market stalls have seen an uptick in business with people shopping around for family meals to celebrate the winter solstice. At Kowloon City Market, a person managing a vegetable stall said vegetable prices had risen due to the recent cold. She said business was up by 10 to 20 percent on Tuesday but not as good as the winter solstice in previous years. More people, she added, were opting to dine out instead of cooking by themselves. A person in charge of a poultry stall also said she noticed that business had risen slightly by 10 percent. “Things are different now – fewer people are ordering chicken,” she said. “With Christmas approaching, people are taking their children out to play and take photos," she added. "It’s completely different now.” Some people are set on hot pot at home for the family meal even though things have warmed up since the big chill on Monday. One such person said he planned to spend around HK$1,000 on hot-pot ingredients for a family meal of around 10 people. Another, a woman, said she spent more than HK$3,000, buying beef and seafood for her gathering. The first vice chairman of the Institute of Dining Professionals, Chris Chung, said the catering sector saw a slight business bump of one to two percent, which was similar to last year. However, he noted people were more willing to dine out this year. Chung added he expects a five to eight percent rise in business on New Year’s Eve. _____________________________
-
-Last updated: 2026-12-22 HKT 17:23
-
-Edited by Altis Wong
-
-
----
-### Moonshot AI chips in with home run as US curbs deepen
-
-*2026-12-22 12:31｜Robert Yeap*
-
-added by RTHK
-
-Moonshot AI chips in with home run as US curbs deepen
-
-2026-12-22 HKT 12:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
-
-Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
-
-Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chips, just as US lawmakers seek to further restrict the country's access to semiconductors. Moonshot AI said "Kimi K3.2 Flash" is designed for everyday use with a "focus on speed and cost efficiency". Large language models underpin chatbots and other AI tools by crunching digital data. "Kimi K3.2 Flash has been adapted and optimised on a variety of chips," so it can be powered by data centres using advanced silicon made by the likes of Chinese giants Huawei and Alibaba, the company said in a statement. The United States, citing national security concerns, restricts sales to China of its industry-leading chips used to train and run AI. Moonshot AI said its new model can "fully leverage" select domestic chips' computing capacity to run efficiently, "without any loss in model quality". The Beijing-based startup rattled the US tech industry in the summer with the much-hyped release of "Kimi K3". That bigger, more powerful model sparked fresh discussion over the China-US rivalry to dominate the sensitive field of artificial intelligence. US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductors crucial to AI technology, with Beijing vowing to take "resolute measures" if the legislation becomes law. It comes in the wake of a scandal at AI chip giant Nvidia, after its chief executive had an affair with a woman who is alleged to have ties to Chinese intelligence and circumvented existing export bans. Beijing denies the allegations that she is an intelligence asset. Lawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race. Before the scandal erupted, Nvidia boss Jensen Huang had lobbied US President Donald Trump to allow advanced chip sales to China – warning that the restrictions were fuelling the rise of competitive homegrown alternatives. (AFP)
-
-Edited by Nazvi Careem
-
-
----
-### Chill 'brings hot-pot boon in solstice feasts'
-
-*2026-12-22 12:17*
-
-added by RTHK
-
-Chill 'brings hot-pot boon in solstice feasts'
-
-2026-12-22 HKT 12:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
-
-Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
-
-A catering-sector representative said on Tuesday more people are opting for hot pot to celebrate the winter solstice amid the bite of cold weather. Speaking on an RTHK programme, Winston Yeung, president of the Hong Kong Federation of Restaurants and Related Trades, said businesses did well over the past weekend, while bookings for Tuesday – which is when the winter solstice falls this year – are turning out to be lower than before. "With the cold weather, some in the catering sector are saying their hot-pot business has improved in recent days," he said. "There are many all-you-can-eat restaurants and they are doing well. "As for traditional Chinese restaurants, I heard their business is just average, with Sunday being their best day." Yeung said some Chinese restaurants would only see one round of business on Tuesday night. Restaurants located in districts with residential estates may, however, see better business, he added. Reservations by companies, he pointed out, were also far lower than in the past. Restaurants have, he stressed, been rolling out discounts and adjusted prices to attract diners. A Chinese restaurant in Lok Fu is faring better though as it will be seeing two rounds of diners on Tuesday. A person in charge of the restaurant said diners were willing to spend more to celebrate the winter solstice. "Winter solstice is a major festival for Chinese, so people are generous in spending and they are ordering more expensive dishes, with more of them opting for seafood," he said.
-
-Edited by Nazvi Careem
-
-
----
-### Major transport push to meet Christmas festive rush
-
-*2026-12-22 11:26*
-
-added by RTHK
-
-Major transport push to meet Christmas festive rush
-
-2026-12-22 HKT 11:26
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
-
-Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
-
-MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the interdepartmental working group on festival arrangements announcing extra capacity across land transport links ahead of the holiday. The working group, led by Chief Secretary Eric Chan, said the Transport Department has been steering local and cross-boundary public transport operators to step up services before and after the Christmas holiday. That includes extra East Rail line trips between Admiralty and Lo Wu/Lok Ma Chau stations at different times based on passenger demand, and additional daily short-haul trips on the Guangzhou-Shenzhen-Hong Kong Express Rail Link between West Kowloon and Futian stations. Other cross-boundary links are also being boosted, it said. The frequency of the Hong Kong-Zhuhai-Macao Bridge shuttle bus, known as the Gold Bus, will be increased to an average of about one minute during peak hours. Cross-boundary coach services will be strengthened, and the frequency of local franchised bus B routes connecting land boundary control points will be raised beyond the normal weekend level. Operators will arrange additional vehicles and manpower to meet demand, the government said. Authorities said passenger and vehicle traffic at land control points will rise significantly before and after the holiday, especially with an inbound peak expected on Sunday afternoon and evening, when waiting times for public transport will be longer. Travellers are urged to plan their trips early, allow sufficient travelling time, avoid peak hours as far as possible, and choose suitable control points according to their needs. Motorists were also warned that the temporary link bridge connecting the HZMB Zhuhai port and Qinglu South Road has been closed to all traffic while traffic at the Zhuhai crossing and nearby roads has become very busy during holiday peaks, so they should use public transport where possible. Special traffic arrangements may be implemented at Shenzhen Bay port and Huanggang port subject to actual conditions, and cross-boundary cars may face longer waits, authorities said.
-
-Edited by Nazvi Careem

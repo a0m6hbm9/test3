@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T22:16:20+00:00</updated>
+  <updated>2026-12-23T23:38:51+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228j70d4go</id>
     <title>Two-day Christmas ceasefire between Ukraine and Russia begins</title>
-    <updated>2026-12-23T21:51:27+00:00</updated>
+    <updated>2026-12-23T23:27:13+00:00</updated>
     <content type="html"><![CDATA[<p>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"/>
     <summary>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.</summary>
-    <published>2026-12-23T21:51:27+00:00</published>
+    <published>2026-12-23T23:27:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
@@ -41,24 +41,24 @@
     <published>2026-12-23T16:02:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o</id>
-    <title>'Camera captures a lot if you allow it': Eastwood on being an introvert</title>
-    <updated>2026-12-23T15:16:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
+    <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
+    <title>The complicated politics of Clint Eastwood</title>
+    <updated>2026-12-23T22:56:45+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o"/>
-    <summary>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.</summary>
-    <published>2026-12-23T15:16:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"/>
+    <summary>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.</summary>
+    <published>2026-12-23T22:56:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckgjj77x61neo</id>
-    <title>Severe weather sweeps across US on busiest travel day before Christmas</title>
-    <updated>2026-12-23T22:16:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+    <id>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o</id>
+    <title>US-China trade truce extended by six months, Bessent says</title>
+    <updated>2026-12-23T23:38:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo"/>
-    <summary>Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.</summary>
-    <published>2026-12-23T22:16:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"/>
+    <summary>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</summary>
+    <published>2026-12-23T23:38:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
@@ -91,6 +91,16 @@
     <published>2026-12-23T16:06:58+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckgjj77x61neo</id>
+    <title>Severe weather sweeps across US on busiest travel day before Christmas</title>
+    <updated>2026-12-23T23:35:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo"/>
+    <summary>Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.</summary>
+    <published>2026-12-23T23:35:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw200m0pekdro</id>
     <title>Finland says unmanned object shot down after crossing eastern border with Russia</title>
     <updated>2026-12-23T16:54:36+00:00</updated>
@@ -121,16 +131,6 @@
     <published>2026-12-23T20:17:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crd66qdx25e7o</id>
-    <title>Mother of Henry Nowak's killer refused major deportation appeal</title>
-    <updated>2026-12-23T13:38:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crd66qdx25e7o"/>
-    <summary>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.</summary>
-    <published>2026-12-23T13:38:37+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
     <title>The Man With No Name who became a giant of American cinema</title>
     <updated>2026-12-23T02:27:39+00:00</updated>
@@ -139,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o"/>
     <summary>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.</summary>
     <published>2026-12-23T02:27:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o</id>
+    <title>'Camera captures a lot if you allow it': Eastwood on being an introvert</title>
+    <updated>2026-12-23T15:16:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o"/>
+    <summary>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.</summary>
+    <published>2026-12-23T15:16:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3177l7el8peo</id>
@@ -211,14 +221,14 @@
     <published>2026-12-23T06:08:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo</id>
-    <title>Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world</title>
-    <updated>2026-12-22T21:55:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
+    <id>https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno</id>
+    <title>Fried chicken, strawberry cake and a date: Christmas, Japanese style</title>
+    <updated>2026-12-23T23:00:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Japan has its version of Christmas - with lights, cake and, often, a date
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"/>
-    <summary>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.</summary>
-    <published>2026-12-22T21:55:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno"/>
+    <summary>Japan has its version of Christmas - with lights, cake and, often, a date</summary>
+    <published>2026-12-23T23:00:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm200p74pq3eo</id>

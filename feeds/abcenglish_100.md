@@ -1,3 +1,33 @@
+### AI toy for kids divulges chemical weapons recipe
+
+*2026-12-23 23:39｜Cam Wilson*
+
+Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.
+
+標籤：AI、Christmas、Children
+
+
+---
+### Tiger Brennan Drive shut as police work to identify victim of fatal crash
+
+*2026-12-23 23:13｜Gemma Ferguson*
+
+A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.
+
+標籤：Road Accidents and Incidents、Police
+
+
+---
+### Men's shed that saved lives could close due to lack of funding
+
+*2026-12-23 23:03｜Nethma Dandeniya*
+
+If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves wouldn't be here. Now, the future of that men's shed is in limbo with its funding set to expire in 2027.
+
+標籤：Mental Health、Men's Health、Suicide、Men、Depression
+
+
+---
 ### Clint Eastwood's biggest hits and where to watch them
 
 *2026-12-23 22:38｜Fergus Gregg, Eden  Regan, and Anna Cox*
@@ -68,11 +98,11 @@ Victoria's new government is set to privatise Melbourne's sewerage network to pa
 
 
 ---
-### Live: ASX set to rise after strong results on Wall Street
+### Live: ASX rises after strong results on Wall Street
 
 *2026-12-23 20:42｜Adelaide Miller*
 
-The Aussie share market is set to open higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+The Aussie share market opens higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 
 標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency
 
@@ -108,11 +138,11 @@ Pakistan Super League franchise Multan Sultans have announced the retention of A
 
 
 ---
-### Aussie who stunned former darts champ knocked out of world titles
+### Final Aussies knocked out of PDC World Darts Championship
 
 *2026-12-23 20:03*
 
-Raymond Smith's unlikely run at the PDC World Darts Championship has ended after a gripping five-set match with Scotsman Alan Soutar.
+There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.
 
 標籤：Darts、Sport
 
@@ -215,33 +245,3 @@ One resident praises the efforts of CFA crews that helped save his home from a f
 If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.
 
 標籤：Food Safety
-
-
----
-### 'Horrible' champagne a price worth paying, says rising Aussie kart racer
-
-*2026-12-23 19:09｜Michael Doyle*
-
-Melbourne teenager William Calleja is showing plenty of promise as a motor racer, after winning the FIA European Karting Championship in Sweden.
-
-標籤：Motor Racing、Sport
-
-
----
-### Consumers rank seafood ahead of presents and crackers this Christmas
-
-*2026-12-23 19:04｜Elsie Adamo and Brooke Neindorf*
-
-Australians may be cutting back this Christmas, but seafood remains a festive favourite.
-
-標籤：Fishing and Aquaculture Industry、Christmas
-
-
----
-### 'Beautiful' Christmas gift for tenants on Sydney social housing wait list
-
-*2026-12-23 18:57｜Miriah Davis*
-
-Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
-
-標籤：Social Housing

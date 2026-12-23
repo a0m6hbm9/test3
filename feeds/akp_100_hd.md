@@ -68,8 +68,6 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -190,8 +188,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -306,8 +302,6 @@ Single Featured Post
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
@@ -401,8 +395,6 @@ Single Featured Post
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
@@ -543,8 +535,6 @@ Single Featured Post
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 

@@ -1,56 +1,88 @@
-### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
-
-*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
-
-平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223155558im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：圖輯
-
-
----
 ### 資料外洩｜外洩「無止境」　勞力士影響逾 15 萬人　民政署「人為錯誤」洩 1800 人電郵
 
-*2026-12-23 21:19｜更新：2026-12-23 23:06｜集誌社記者*
+*2026-12-23 21:19*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-12-23 * 9:19 pm * 集誌社記者
+
+分享：
 
 香港人個人資料似是「無止境」外洩，由十月漏料漏到臨近聖誕，最新是勞力士香港通報個人資料私隱專員公署，可能有逾 15.7 萬人的個人資料外洩，包括財務資料。民政署也因「人為錯誤」，在招聘過程中，或外洩了 1800 人的電郵地址。
 
+勞力士香港資料外洩事故通報
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/R1-819x1024.jpg"></div><p align="center"><em>Image 6</em></p>
+
 這陣子，香港人為擔心資料外洩，「曾付出幾多心跳」？到底自己的資料有否被出賣，恐怕「連自己亦都分析不了」。當你「多買一隻錶」，「秒速捉得緊了」，個人資料卻可能「偷偷鬆了」，往日後的每一分秒，或要小心提防「精準騙案」。個人資料私隱專員公署表示，本月 16 日，接獲勞力士香港的資料外洩事故通報，指一名身分不明人士，未經授權，存取託管多個應用程式的 Microsoft Azure 雲端資料。
+
+財務、僱傭資料或外洩
 
 公署指出，初初步資料顯示，可能有約157,050名人士受影響。他們的個人資料，可能包括姓名、香港身份證、護照號碼、相片、出生日期、地址、電郵、電話、財務資料、僱傭資料、社交媒體帳戶資料、性別及國籍等。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/DSC09648.jpeg?w=800&quality=75"></div>
+民政署通報「人為錯誤」漏電郵
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/DSC09648-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
 
 政府擬立法對洩漏資料機構罰款，對象包括政府部門，言猶在耳，即有部門洩漏資料。私隱專員公署表示，昨日（22日）接獲民政署通報，因為「人為錯誤」，約 1800名人士的電郵地址可能受影響。
 
 民政署已通知受影響人士，也有採取預防措施，包括減少在「招聘群」發電郵的收件人數目，實施雙人覆核機制，提醒員工妥善處理個人資料。有市民昨在網上透露，民政事務總署發送的招聘確認電郵，顯示了其他收件人的電郵。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 12</em></p>
+
+* 個人資料外洩
+
+Prev Previous 奪命工傷｜船工疑遭船東自製鐵勾擊中亡 資深船長質疑涉事鐵勾是否合法
+
+Next 平安夜前夕 裝甲車進駐銅鑼灣 市民報佳音 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：個人資料外洩
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
 
 
 ---
 ### 奪命工傷｜船工疑遭船東自製鐵勾擊中亡　資深船長質疑涉事鐵勾是否合法
 
-*2026-12-23 19:27｜更新：2026-12-23 19:58｜集誌社記者*
+*2026-12-23 19:27*
 
 上月有船工疑遭船東自製、帶鐵勾的纜繩擊中身亡，船工朋友、資深拖船船長布先生聯同船工家屬（23 日）在工業傷亡權益會陪同下今見記者。布先生強調自己從未見過用涉事鐵勾進行工作，懷疑涉事船的船長操作不當，又質疑該船長未盡責通知船員退到安全區域。
 
 布先生有 33 年在拖船工作的經驗，他表示從未見過會使用涉事款式的鐵勾，更不會用於勾起鋼纜。他表示，通常會用拖船船尾的拖勾，勾起躉船船錨鋼纜，向前駛拖行，同時由躉船配合收起船錨。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-23-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+質疑使用涉事鐵勾是否合法
+
 另一個方法是用纜索，將有合格證書的勾，繫在拖船正前方，用該勾勾起鋼纜，拖船向後駛拖行，布先生質疑，使用涉事鐵勾是否合法，「嗰個過程都唔應該係用嗰種，佢哋公司唔應該畀人用嗰種。」
 
+繫於左前舷 質疑涉事船長操作不當
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
 船工長子郭先生早前引述船東，指涉事鐵勾事發時繫於左前舷，布先生指他從未試過將帶勾纜繩繫於這個位置，「一係（繫於）船頭正中間嘅位，唔係側邊嗰啲位，個力學都唔同啦！」他和郭先生都懷疑，涉事船長將鐵勾繫於左前舷之餘，更操作不當，向拖駛拖行，才導致纜繩索回彈發生意外。
+
+感憤怒 「根本唔可以接受」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-22-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 布先生又強調，船長有責任在拖錨時通知船員避向纜繩的相反方向，例如繫於船頭，則要求船員到船尾躲避，然後才啟動船隻，「問題上船長有冇做咗呢樣嘢呢？未做你自己私下開車（船），就係一個適當嘅問題嚟。」
 
@@ -58,45 +90,25 @@
 
 工權會總幹事蕭倩文再促請海事處作公平公正調查，還完事件真相。
 
-相關報道： 奪命工傷｜最少 101宗因工死亡過半猝死 八宗意外涉政府工程 工權會：工程外判不等於責任外判 奪命工傷｜船工疑遭船東自製工具擊碎頭骨亡 遺屬要求海事處查真相 工權會批事件匪而所思
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-15-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192422im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：奪命工傷
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 5</em></p>
 
 
 ---
 ### 膳心月餅案｜官指包裝須持食物廠牌　供應子公司屬批發須存紀錄　母公司兩罪成罰 1.2 萬考慮上訴
 
-*2026-12-23 19:13*
+*2026-12-23 19:13｜更新：2026-12-23 19:14｜集誌社記者*
 
 社企「膳心小館」2024 年被食環署查封及檢走大批月餅，母公司否認「無牌食物製造廠」等兩罪受審。案件今（23 日）於九龍城法院裁決，暫委裁判官莊保兒指火，考慮環境證據整體累積，壓倒性指向現場正進行包裝工序，非辯方所言純粹貨倉用途，加上公司逾期未提交備存紀錄，裁定兩項罪名成立，共罰款 1.2 萬元。公司義務顧問表示，對結果感無奈荒謬，會考慮上訴。
 
-遭票控「無牌食物製造廠」等兩罪
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-13.46.12-1-1024x768.jpeg"></div><p align="center"><em>Image 1</em></p>
-
 膳心小館母公司「香港文網有限公司」，否認「沒按獲授權人員要求提供備存紀錄以供查閱」及「無牌食物製造廠」兩罪，指在 2024 年 8 月 30 日，未有提供 2024 年 5 月 23 日至 8 月 22 日期間，所有本地獲取或進口月餅、批發的紀錄；及於 2024 年 8 月 22 日，在九龍灣臨興街 19 號同力工業中心 B 座 5 樓 15 室，並非根據和按照署長所批出的牌照而經營食物製造廠。
-
-官：壓倒性指向現場包裝
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/image-7-1024x768.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 就「無牌食物製造廠」罪，裁判官接納控方證人證供，指涉案處所內有大批不同口味散裝月餅，雖已放入透明膠袋密封，但缺乏完整食物標籤，根據法例僅屬半製成品，須裝入有食物標籤的盒才可作商業零售用途；而現場存有大量印有營養標籤及對應口味的月餅盒，有工人集中及大量地將紙卡摺成月餅盒。
 
-包裝工序須持食物製造廠牌照
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/PHOTO-2025-09-18-05-24-15.jpg"></div><p align="center"><em>Image 3</em></p>
-
 裁判官續指，雖然食環人員無親眼目睹工人將月餅入盒，但考慮環境證供整體累積，包括現場放有無標籤的散裝月餅、印有標籤的月餅盒、多名工人摺盒、附近有隨手可觸及的散裝月餅、有已入盒的月餅、有月餅送貨發票及疑似團購紀錄、同日在石硤尾「膳心小館」有標示價錢的同款月餅出售等，均壓倒性指向現場正進行包裝工序，將半製成品裝入有法定營養標籤的月餅盒。裁判官指，配製食物售給他人、包括包裝工序，須持食物製造廠牌照，不論有無爐具或封口機，凡將食品包裝或重新包裝，該處即屬食物製造廠。
 
-處所非純粹貨倉用途
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/0N5A8803-1024x768.jpeg"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https://thecollectivehk.com/wp-content/uploads/2026/06/0N5A8803-1024x768.jpeg?w=800&quality=75"></div>
 
 就辯方稱處所僅用作「貨倉」，裁判官指據膳心小館商業登記，涉案處所業務性質為包裝工場和批發中心，指不論控方證人觀察、客觀環境相片或公司自述，均明顯一致指出，處所非如辯方所言純粹貨倉用途，相關抗辯理由不成立。
 
@@ -106,47 +118,41 @@
 
 就辯方稱涉案月餅是「自己賣畀自己」、並非分銷商，裁判官不同意，指法律上膳心小館的母公司及餐飲牌照持有公司是完全獨立實體，即使實質控制人相同也不能混為一談；而母公司將月餅供應予另一公司，已構成以批發方式供應，被告作為供應或分銷商須有相關完整紀錄。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.22-1024x768.jpeg"></div><p align="center"><em>Image 5</em></p>
-
 裁判官指，食環署發出通知書有法律效力，但被告逾期未提交，又指公司有責任尋求獨立法律意見了解，不能推給執法人員，因其無責任充當法律顧問。而辯方指負責人已回覆月餅來自萬昌製造廠等，亦完全不符條例要求，相關辯解不成立。
 
-公司無作供 無證據過萬月餅屬免費派發
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.24-1024x768.jpeg"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.24.jpeg?w=800&quality=75"></div>
 
 裁判官續指，被告公司沒作供，無證據處所多達 2349 盒月餅及 9222 個散裝月餅，均屬免費派發用途，亦無證據解釋為何安排工人在處所批量摺疊月餅紙盒，法庭不能在缺乏事實基礎下憑空推測。
 
 就兩名辯方證人供稱，膳心小館過往免費派月餅，處所內月餅非供出售。裁判官接納兩人誠實、但認為對本案無實質幫助，因兩人均非處所管理人員或現場接洽工人，對月餅來源去向沒有認知。
 
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1158.jpeg?w=800&quality=75"></div>
+
 裁判官指，即使過往有慈善派月餅活動，但不能排除同時有商業銷售活動，而控方環境證據指向月餅作商業用途；又指如涉案月餅純粹慈善派發，無必要耗費人力摺疊有完整標籤的零售紙盒。就辯方稱因負責人曾向食環發律師信，因此遭針對，官認為純粹揣測，亦不能改變本案客觀事實和環境證供，裁定兩罪罪成。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1158-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-求情指實體食肆已結業、經營困難
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1174-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1174.jpeg?w=800&quality=75"></div>
 
 控方申請充公涉案逾萬個月餅產品，辯方無反對。辯方求情指，被告為社企，原本經營的食肆「膳心小館」已因種種原因結業，現時無任何實體營運。公司服務對象為弱屬社群，包括長者、單親媽媽、甚至流浪貓，昨晚冬至仍招待 240 個貧病長者過冬，當中九個為末期病患者，並曾獲香港社會服務聯會頒發證書，嘉許關懷社區，今日（23 日）亦獲發證書指其關懷社會文化九年。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223114909im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F06%2F0N5A8812-2.jpeg&q=75"></div>
+
 辯方指，公司為良心社企，大部分開支用於社會服務，如派飯、派月餅，每月盈利僅一萬多元，經營困難。加上本案不涉食物安全問題，望法庭體諒公司財政狀況和案件背景，亦非「落手落腳」製造月餅，判處較少罰款。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/06/0N5A8812-2-1024x768.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-判罰款 1.2 萬元
 
 裁判官表示，考慮公司屬初犯、結業前是社企，過往曾舉辦慈善性質活動，但本案乃經審訊定罪，考慮整體情況，判每張傳票罰款 6,500 元，兩張傳票合共 12,000 元，須 14 天內提交。
 
-公司義務顧問：無奈荒謬、考慮上訴
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1150-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223114909im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F07%2FDSCF1150.jpeg&q=75"></div>
 
 公司董事張子煒，及前區議員陳榮泰今到場旁聽。陳榮泰表示自己是公司的義務顧問，他對判決感無奈及荒謬，指大部分以環境證供入罪，會考慮上訴。他又指膳心小館一直派月餅、服務街坊，昨晚自己亦以義工身分與逾 200 名長者吃冬至飯，「今日裁決嘅時候，仲會收到社聯有一個獎頒畀佢哋，呢個係咪一個好荒謬嘅情況？」。但他認為，法官或接納膳心小館屬良心組織，因此罰款相較同類案件不算太重。
+
+相關報道： 膳心月餅｜申訴月餅被檢走 董事作供指食環要求開玻璃門 否則「叫警察上來爆開佢」 膳心小館｜遭食環檢走大批月餅 官裁民事申訴有效、由膳心舉證 押後 8.8 再訊
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：膳心小館、食環查月餅
 
 
 ---
@@ -301,6 +307,46 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 <div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：機場投票造假、機管局、香港國際機場
+
+
+---
+### 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟　戶戶送申剔除　法官拒絕：應在審訊探討
+
+*2026-12-23 09:00｜更新：2026-12-23 09:30｜集誌社記者*
+
+2022 年底，前戶戶送外賣員駱思俊（阿俊）騎著電動滑板車取外賣途中撞上燈柱，右邊頭部重傷，頭骨被撞凹，其後入稟區域法院提出僱員補償訴訟。戶戶送早前申請剔除案件，法官羅麗萍周二（22 日）頒下判詞拒絕申請，認為僱傭關係爭議應在審訊中處理。戶戶送須支付外賣員一方就剔除案件申請的訟費。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3427.jpeg?w=800&quality=75"></div><p align="center"><em>戶戶送外賣員駱思俊（中）及太太（右），今年十月到區域法院，出席戶戶送申請剔除案件的訴訟。（資料圖片）</em></p>
+
+法官判詞中指，申請人駱思俊的訴狀所提出的僱員補償請求，足夠且清晰地陳述是基於「受僱於戶戶送期間，因工作發生意外而受人身傷害」的事實，並就受顧性質列出四頁具體細節。
+
+內容明顯足以支持一項合理訴訟理由（reasonable cause of action），且至少具備勝訴之可能性。官拒納答辯方戶戶送指《供應商協議》本身足以否定僱傭關係存在，不認同申請人簽署協議即足以否定其主張有合理訴訟理由，即僱傭關係。
+
+法官亦不認同戶戶送一方主張申請人提出訴訟構成醜聞、瑣碎無理或無理纏訟，指兩者是否存在僱傭關係，實在沒有簡單答案，外賣員一方提出，在時間壓力下工作、受戶戶送所訂規則的約束、受戶戶送嚴密監控工作等重大爭議，視乎具體事實而定，應在審訊中檢視證據和充分探討。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07564.jpeg?w=800&quality=75"></div>
+
+對於戶戶送一方引用另一戶戶送外賣員 Gurung 一案及英國戶戶送外賣員的案例，法官認為兩案只聚焦總體合約（umbrella contract）。官續指，Gurung 案並未充分考慮或者分別外賣員遇到意外時正在履行的外賣合約或僱傭工作，抑或可能會引致臨時性僱傭（casual employment）的特定外賣合約。官因此不跟從 Gurung 案的裁決。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07408.jpeg?w=800&quality=75"></div>
+
+戶戶送一方指，申請人曾以非僱員身份提出「團體個人意外保險」賠償，申請獲賠 90,433.82 元，再提出訴訟構成濫用法院程序（abuse of the process of the court）。法官認為，戶戶送未成功舉證本案顯而易見地（plain and obvious）不存在僱傭關係。官認同外賣員一方提出，假如戶戶送是僱主，該「團體個人意外保險」等同減輕或減免戶戶送根據《僱員補償條例》應負擔的補償責任，是無效且為條例所禁止。
+
+官拒絕申請，戶戶送須支付外賣員一方就剔除案件申請的訟費。
+
+申請人駱思俊在 2024 年提出僱員補償訴訟，指 Deliveroo Hong Kong Limited 是他的僱主，而他在 2022 年 12 月 29 日傍晚騎著電動滑板車並作為送遞員工作，期間遇上意外，因此頭部受傷。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3415.jpeg?w=800&quality=75"></div><p align="center"><em>戶戶送代表律師較早前出席法庭聆訊。（資料圖片）</em></p>
+
+相關報道： 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟 戶戶送指車手非僱員申剔除 官六個月內裁決是否剔除 戶戶送工傷｜撞凹頭骨 記憶變差 資方視自僱 外送員爭賠償碰壁
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：戶戶送工傷
 
 
 ---

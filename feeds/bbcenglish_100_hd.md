@@ -1,6 +1,6 @@
 ### Two-day Christmas ceasefire between Ukraine and Russia begins
 
-*2026-12-23 21:51*
+*2026-12-23 23:27*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -22,19 +22,19 @@ Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor a
 
 
 ---
-### 'Camera captures a lot if you allow it': Eastwood on being an introvert
+### The complicated politics of Clint Eastwood
 
-*2026-12-23 15:16*
+*2026-12-23 22:56*
 
-Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
+The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
 
 
 ---
-### Severe weather sweeps across US on busiest travel day before Christmas
+### US-China trade truce extended by six months, Bessent says
 
-*2026-12-23 22:16*
+*2026-12-23 23:38*
 
-Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 
 
 ---
@@ -62,6 +62,14 @@ Georgiev controlled the woman's life, even telling her how much shampoo to use, 
 
 
 ---
+### Severe weather sweeps across US on busiest travel day before Christmas
+
+*2026-12-23 23:35*
+
+Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+
+
+---
 ### Finland says unmanned object shot down after crossing eastern border with Russia
 
 *2026-12-23 16:54*
@@ -86,19 +94,19 @@ The broadcaster says journalists working for its Persian service and their famil
 
 
 ---
-### Mother of Henry Nowak's killer refused major deportation appeal
-
-*2026-12-23 13:38*
-
-Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-
-
----
 ### The Man With No Name who became a giant of American cinema
 
 *2026-12-23 02:27*
 
 Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
+
+
+---
+### 'Camera captures a lot if you allow it': Eastwood on being an introvert
+
+*2026-12-23 15:16*
+
+Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
 
 
 ---
@@ -158,11 +166,11 @@ With Republicans losing control of Congress in January, Trump is hoping that a k
 
 
 ---
-### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
+### Fried chicken, strawberry cake and a date: Christmas, Japanese style
 
-*2026-12-22 21:55*
+*2026-12-23 23:00*
 
-Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
+Japan has its version of Christmas - with lights, cake and, often, a date
 
 
 ---

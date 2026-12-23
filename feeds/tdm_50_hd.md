@@ -152,15 +152,35 @@
 
 
 ---
+### 波拉德獲任命聯合國代理秘書長
+
+*2026-12-24 07:18｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f550fbf6b28e647c32041aaaefb8ce81.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c0c83259aa553faab0c6b4df0d23b041.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/62121c18f6a9af957ee14d42e6af693f.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 聯合國大會通過安理會的建議，批准任命副秘書長波拉德為聯合國代理秘書長，任期自明年 (2027年)元旦開始，為期 2個月。
+
+現年 66歲的波拉德在聯合國主管管理戰略、政策及合規事務，她在任命獲通過後隨即宣誓就職並發表講話，指出自己的職責是保障聯合國的有效運作，不受干擾地繼續開展在和平與安全、發展和人權方面的工作，希望維持組織運作暢順至下屆秘書長接任。
+
+聯合國秘書長古特雷斯的任期將於年底屆滿，但安理會對候選人分歧嚴重，經過多輪投票仍未確定接班人。古特雷斯亦有出席波拉德的就職儀式，並稱讚她熟悉聯合國運作，工作表現出色。(曾雪菲 鄭家賜)
+
+
+---
 ### 晉運城化工廠爆炸至今2死
 
 *2026-12-24 06:39｜澳廣視 TDM（澳門廣播電視）*
 
 <div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/523bd1876b8ad5cf38b7a3a608d6a2ab.jpg?w=1200&ssl=1&quality=75"></div>
 
-(澳門電台消息) 山西省運城市新絳縣化工廠發生爆炸，至今 2人死亡，現場救援工作持續。
+(澳門電台消息) 山西省運城市新絳縣化工廠發生爆炸，至今 2人死亡，1人受輕傷，另有5人失蹤，現場救援工作持續。
 
-事發於週三 (23日)晚，新絳縣經濟技術開發區的德鑫化工公司發生爆炸，伴隨較大火勢與濃煙，周圍多個建築受波及，窗戶被震碎，當地消防應急部門隨即調集周邊救援力量趕赴現場增援。(曾雪菲 鄭家賜)
+事發於週三 (23日)晚，新絳縣經濟技術開發區的德鑫化工公司發生爆炸，伴隨較大火勢與濃煙，周圍多個建築受波及，窗戶被震碎，省、市領導亦連夜趕赴現場指導救援工作，事故原因正進一步調查。(曾雪菲 鄭家賜)
+
+註: 此稿於 07:07增加內容
 
 
 ---
@@ -192,7 +212,7 @@
 
 *2026-12-23 23:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7dea5d9bc0ab721398d1938e2df0497.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7dea5d9bc0ab721398d1938e2df0497.jpg&q=75"></div>
 
 (澳門電台消息) 央視報道，山西省運城市新絳縣有廠區發生爆炸，當地消防應急部門調集周邊救援力量趕赴現場增援。
 
@@ -204,13 +224,13 @@
 
 *2026-12-23 23:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8867570a26f6ff0f81fead34426ed6a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8867570a26f6ff0f81fead34426ed6a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa10b32fb307d1165742386e71984f6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa10b32fb307d1165742386e71984f6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57e82520758499a19f39f3ebacea11d1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57e82520758499a19f39f3ebacea11d1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2be625cde42267f349faf0633a29e43.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2be625cde42267f349faf0633a29e43.jpg&q=75"></div>
 
 (澳門電台消息) 治安警察局表示，將於節假日期間針對酒駕違法行為，在主幹道、口岸周邊等地隨機設置路障截查車輛，以及對駕駛者展開呼氣酒精測試，加強打擊及阻嚇酒後駕駛行為。
 
@@ -222,7 +242,7 @@
 
 *2026-12-23 23:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e30d9c71101eee017d9d79905871fee5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe30d9c71101eee017d9d79905871fee5.jpg&q=75"></div>
 
 (澳門電台消息) 日本政府 2027財年預算案料將再創新高，一般會計支出總額預計達到破紀錄的 151.7萬億日元。預算案將於週五 (25日)經日本內閣會議正式敲定，如獲通過，日本新財年一般會計支出規模將連續 3年刷新歷史最高紀錄，同時，新財年防衛預算規模亦將創下歷史新高。
 
@@ -318,7 +338,7 @@
 
 *2026-12-23 21:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b2537efcb4b77121af1182307411e05f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2537efcb4b77121af1182307411e05f.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯在節日停火前夕，對烏克蘭多地實施大規模襲擊，並擊落逾 1,000架烏方無人機。
 
@@ -584,7 +604,7 @@ SpaceX創辦人馬斯克在社交平台表示，回收的飛船與助推器均�
 
 *2026-12-23 17:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9110da6ca351e9b5bbb850f55b6dcc4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9110da6ca351e9b5bbb850f55b6dcc4.jpg&q=75"></div>
 
 (澳門電台消息) 國新辦舉行中外記者見面會，航天員張志遠、黎家盈、齊尚阿里返回地球後首次公開亮相。首位香港載荷專家黎家盈受訪時以“感恩、值得、責任”概括太空之旅，她感恩祖國給予機會，帶著香港市民的夢想飛上太空，並完成了祖國和人民賦予的使命。
 
@@ -711,15 +731,3 @@ NBA在官方網站發布消息，聯盟理事會投票一致通過擴軍方案�
 (澳門電台消息) 34歲內地女子涉嫌在娛樂場不法直播賭局，被司警拘捕，移送檢察院處理。
 
 司警上週六 (19日)接報懷疑有人在新口岸區娛樂場，涉及俗稱“電投”的不法直播賭局活動，到場截獲涉案女子，她涉嫌利用經改裝的上衣掩飾，暗藏手機和佩戴藍牙耳機，嫌疑人供稱收取 500港元直播賭局，司警並在她身上搜出 2部手機、1件經改裝上衣、1套藍牙耳機、1張娛樂場會員卡、1張面值 1.28萬港元的娛樂場現金券和 4.3萬港元現金。(陳依琳 林智文)
-
-
----
-### 特朗普:晶片管制法案或損美晶片產業
-
-*2026-12-23 16:04｜澳廣視 TDM（澳門廣播電視）*
-
-美國參眾兩院先後通過收緊管制晶片出口法案，待總統特朗普在今屆國會會期屆滿前簽署，才會正式生效；不過，特朗普未有表明會否簽署法案。
-
-美國總統特朗普：“（總統先生，你會簽署國會通過的晶片法案嗎？）我們會看看，我才剛收到，正在檢視法案。”
-
-特朗普周二向《華爾街日報》表示，如果法案正式成法，可能損害美國晶片產業，令晶片企業的股價大幅下跌，對美國不利。外界關注特朗普會否利用“口袋否決權”，不主動簽署法案，令法案隨著下月3日國會換屆後失效。

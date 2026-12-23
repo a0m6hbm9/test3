@@ -1,3 +1,93 @@
+### 早安世界》普發1萬時程出爐　5管道領取、1月20日起分流登記
+
+*2026-12-24 07:29*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_114842286856_202510300177000000.jpg&q=75"></div><p align="center"><em>普發現金新台幣1萬元，行政院規劃明年1月20日起開放登記，可在1月26日開始領取。（中央社檔案照片）</em></p>
+
+普發現金 1萬元時程出爐，財政部表示，明年1月20日至24日開放網站預登記，依身分證字號及居留證號尾數分流，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。 財政部長莊翠雲 表示，依前次普發現金經驗估算，約有近6成民眾可在農曆年前領取。 總統賴清德 表示，請行政團隊做好準備，讓民眾在農曆年前都能領取1萬元。（ 看完整報導 ）
+
+立法院財政委員會初審通過「國家金融安定基金設置及管理條例」部分條文修正草案，國安基金可動用金額從新台幣5000億元提高至1兆元，同時仍保留可向政府4大基金動用額度3000億元的條文。國安基金表示，截至目前已完成9次安定股市任務， 前3次 執行任務操作標的在處分後淨利益為新台幣186.22億元，並無虧損；9次已完成的護盤紀錄中， 全數獲利 出場。（ 看完整報導 ）
+
+經濟部23日公布，11月工業生產指數為156.91，年增29.38%，指數創歷史新高，其中製造業生產指數161.41，年增31.42%，同樣創下新高，指數皆連續33個月呈現正成長。針對美國對東南亞4國及巴西對先進半導體的加強出口管制， 經濟部統計處副處長陳玉芳 表示，台廠主要客戶在歐美，且通過美方審查即可出貨，評估影響應屬短期，長期生產動能仍可維持正成長。 國發會主委葉俊顯 表示，從現階段談判成果來看，台灣翻轉關稅危機改善產業競爭條件，也為轉型升級創造契機。部分傳產受惠於AI商機外溢，政府也將協助傳產接軌非紅供應鏈，拓展國際市場。（ 看完整報導 ）
+
+美國總統川普對國會21日通過的晶片出口管制法案 表達疑慮 ，認為法案若生效可能傷害美國晶片產業，甚至引發大規模 貿易戰 。被記者問到是否會簽署時，他回答說「再看看」。 分析師 認為，出口管制法案衝擊範圍不僅限於AI晶片設計業者，也將波及設備供應商及仍仰賴中國市場需求的美國盟友。路透社引述知情人士報導，中國正考慮擴大稀土管制，甚至可能全面禁止出口，以報復美國國會通過的晶片法案。國際能源總署數據顯示，2024年中國占全球磁鐵用稀土精煉產量的91%。中國歐盟商會表示，新法案可能讓歐洲企業陷入兩難，不配合會被美國懲罰、配合則可能遭中國報復。（ 看完整報導 ）
+
+輝達執行長黃仁勳因婚外情風波請辭又回任後，22日首度接受專訪，除了再度認錯，也談到為何不指定接班人、晶片「只租不賣」的背後盤算，以及如何帶領60人管理團隊。 財經媒體彭博 盤點輝達和黃仁勳面臨的6大法律風險，包括投資人訴訟、股東提告董事會、政府介入調查、美國參議員控黃仁勳涉偽證等。（ 看完整報導 ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75"></div><p align="center"><em>加入好友</em></p>
+
+韓國政府23日公布第2波公共機構地方遷移計畫，推動174個機構遷出首都圈，預計明年下半年啟動。韓國銀行（央行）將遷往距離首爾約120公里的世宗市。這是韓國繼2005年後，時隔20多年再推動的大規模公共機構地方遷移計畫，盼將集中於首都圈的成長動力擴散至地方，帶動地方成長。政府承諾會審慎與相關單位協商，但已引起 反彈聲浪 ，央行員工走上街頭，手持寫有「停止政治干預」及「別碰韓國銀行」標語；工會主張央行是獨立機構，不應被納入搬遷計畫。（ 看完整報導 ）
+
+食藥署公布事後避孕藥最新規劃方向，三大重點包括「年滿16歲者」、「民眾至試辦藥局取得藥品，不需醫師處方，也不需在藥局現場服藥」及「仍須經藥師專業評估及用藥指導，必要時轉介醫療院所」。食藥署補充，試辦計畫仍會在明年第一季上路，將持續與醫藥專業團體、婦女及兒少權益團體等各界溝通，完善計畫及相關配套措施。（ 看完整報導 ）
+
+好萊塢影星、 奧斯卡名導 克林伊斯威特（Clint Eastwood）22日辭世，享壽96歲。他以飾演硬漢牛仔及警探形象聞名，後來轉戰幕後執導演筒，曾4度榮獲奧斯卡金像獎。從演員到導演，克林伊斯威特一生 拍片無數 ，直到90多歲仍持續創作。2012年，他曾在共和黨大會對著空椅子痛罵前總統 歐巴馬 ，成了演藝圈最令人印象深刻的政治站台演說之一，他自己卻對此感到懊悔。（ 看完整報導 ）
+
+韓國國會通過憲政史上首次大法院（最高法院）院長曹喜大彈劾案，引發法律界及大學校園反彈。「全國大學學生會共同行動」23日舉行集會遊行，超過30多所大學、1萬3803人共同參與，其中94.78%的受訪者表示反對彈劾案，這是「因不服裁判結果而進行的明顯政治報復」。請看中央社記者在現場的採訪與觀察。（ 看完整報導 ）
+
+一則新聞在手機上幾秒鐘讀完，背後可能是記者走訪多處、反覆核對資料，再由編輯確認關鍵細節。中央社透過「支持計畫」邀請讀者以單筆捐款或定期定額的方式，支持第一線採訪、新聞人才培訓，以及台灣與國際重大議題的深度報導。讀者的支持，能讓新聞團隊有更多資源持續走進現場、培養人才，並把複雜議題說清楚。（ 看完整報導 ）
+
+12月20日清晨，台北下著雨，穿著各色雨衣的跑者在起跑拱門前等候倒數。耶誕節前的洛杉磯，商店停車場則變身成臨時市集，顧客挑好耶誕樹，再請店員把樹綁上車頂。這兩個相隔一座太平洋的年末場景，都有中央社記者在現場留下的影音紀錄。中央社自1924年創立以來，透過鏡頭記錄台灣與世界。無論是製作年末回顧、準備課堂教材，或為專題尋找現場畫面，媒體、教育機構、企業及創作者都可到「影像空間」瀏覽照片與影音，並依個別素材頁的說明確認授權用途及使用範圍。（ 看完整報導 ）
+
+以下平台上午8時同時發布早安世界，給你最精華的新聞摘要！ 電子報 、 Facebook 、 Instagram限時動態 、 YouTube
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+
+---
+### 美眾院委員會發布影片強調台灣重要　攜手盟友嚇阻中共脅迫
+
+*2026-12-24 07:28｜更新：2026-12-24 07:45｜侯姿瑩*
+
+（中央社記者 侯姿瑩 華盛頓23日專電）中共對台侵擾不斷，美國聯邦眾議院美中競爭特別委員會今天發布影片強調台灣為何重要。影片指出，台灣生產全球大多數的先進晶片，中共若侵台將衝擊美國利益及印太穩定；美議員也表示，國會將與盟友採取行動，嚇阻中共脅迫。
+
+美國聯邦眾議院「美國與中國共產黨戰略競爭特別委員會」今天在X發布影片，強調台灣的重要性。影片內容指出，台灣生產全球大多數最先進的半導體，對人工智慧（AI）、智慧型手機、汽車及軍事技術至關重要的晶片。
+
+影片也強調，一旦台灣海峽發生衝突，恐打亂全球貿易、半導體生產及關鍵供應鏈。「中共入侵（台灣）將對美國利益及印太穩定造成重大衝擊」。
+
+根據影片內容，美中競爭特別委員會主席穆勒納爾（John Moolenaar）表示，台灣是全球供應鏈的關鍵一環，也是美國的密切夥伴。「我們充分意識到解放軍軍事入侵台灣所帶來的威脅」。
+
+他說，中國共產黨在中共總書記習近平領導下，願意使用一切可動用的手段來威脅台灣。「透過經濟脅迫、法律操弄、對國際組織的濫用，以及對歷史的捏造，中國企圖孤立台灣」。
+
+同時，穆勒納爾表示，美國國會在外交、經濟及「靠實力確保和平」（peace through strength）等各個層面上，持續強化與台灣的關係。美國對和平、穩定及台灣自決的承諾是跨黨派且堅定不移的，「國會將與盟友果斷採取行動，以嚇阻中共脅迫、捍衛民主價值，並確保自由開放的印太地區」。
+
+影片內容也提及，儘管美台之間沒有正式外交關係，但雙方維持緊密的經濟、政治與安全關係。在台灣關係法之下，美國支持台灣自我防衛。
+
+此外，穆勒納爾上週發布一項報告，主張強化台灣自我防衛能力、重振美國國防工業基礎，並擴大美國在該區域的安全夥伴關係。
+
+他指出，美國應透過定期舉行高層級會談與常態性軍事合作，持續深化與台灣的關係，這也應能帶動美國重建國內造船能力，並建立嚇阻力，防範中共發動任何攻擊。（編輯：唐聲揚）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國與中國共產黨戰略競爭特別委員會、穆勒納爾、人工智慧、半導體、聯邦眾議院、習近平、台灣關係法、台灣海峽、中國共產黨
+
+
+---
 ### 美財長：美中同意貿易休戰延長至明年7月10日
 
 *2026-12-24 06:10｜更新：2026-12-24 06:34｜侯姿瑩*
@@ -42,7 +132,9 @@
 ---
 ### SpaceX坦承對烏克蘭星鏈限速　為保護平民已局部解除
 
-*2026-12-24 06:08｜屈享平*
+*2026-12-24 06:08｜更新：2026-12-24 07:21｜屈享平*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1280x855_wmkn_395749881887_0.jpg&q=75"></div><p align="center"><em>烏克蘭軍人在境內頓內茨克州附近架設星鏈。（路透社）</em></p>
 
 （中央社華盛頓23日綜合外電報導）美國太空探索科技公司（SpaceX）今天首度承認，曾對烏克蘭境內「星鏈」終端機限速，以阻擋未經許可的無人機使用，但亦表示為協助保護平民免受俄軍攻擊，已局部解除限制。
 
@@ -190,7 +282,9 @@ SpaceX將這些合約稱為「星盾漫遊」（Starshield Roaming），目的�
 ---
 ### 特斯拉首交私人Cybercab　仍待監管機關合規調查
 
-*2026-12-24 04:35｜屈享平*
+*2026-12-24 04:35｜更新：2026-12-24 07:02｜屈享平*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F720x480_wmkn_771456027241_0.jpg&q=75"></div><p align="center"><em>特斯拉無人駕駛計程車Cyber​​cab。（路透社）</em></p>
 
 （中央社舊金山23日綜合外電報導）特斯拉執行長馬斯克今天宣布，已向外部私人買家交付首輛無人駕駛計程車Cybercab；儘管美國監管機關正調查Cybercab是否合規，特斯拉仍力推無人駕駛爭取轉型。
 
@@ -231,84 +325,6 @@ Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Cybercab、奧斯汀、人工智慧、馬斯克、特斯拉、美國國家公路交通安全管理局
-
-
----
-### 俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海
-
-*2026-12-24 04:01｜陳正健*
-
-（中央社基輔23日綜合外電報導）烏克蘭外交部長西比哈（Andriy Sybiga）表示，在俄烏耶誕停火預定生效前數小時，俄羅斯於今天晚間發動攻擊，導致紅十字國際委員會（ICRC）基輔總部起火。
-
-法新社記者在基輔目擊，紅十字國際委員會基輔總部遭攻擊後陷入火海。西比哈指出，紅十字國際委員會一棟建築物「嚴重受損」，目前沒有傳出人員傷亡。
-
-紅十字國際委員會對此發出強烈譴責，該組織主席艾格爾（Mirjana Spoljaric Egger）在攻擊後發布聲明表示：「這種情況不能再繼續下去。」
-
-艾格爾指出：「國際人道法明確規定，平民及民用物體，包括人道救援設施在內，任何時候都必須免於攻擊。」
-
-烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天誓言，俄羅斯若違反為期48小時的耶誕停火，烏方將予以「回應」。（編譯： 陳正健 ）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澤倫斯基、紅十字會、紅十字國際委員會、基輔、烏克蘭、俄羅斯、俄烏戰爭
-
-
----
-### 英媒：中俄聯手監控英國國會政要　鎖定批評中國者
-
-*2026-12-24 03:23｜陳正健*
-
-（中央社倫敦23日綜合外電報導）英國「每日電訊報」（Daily Telegraph）披露，中國與俄羅斯一名情報頭子聯手，涉嫌企圖駭入英國資深國會議員的電腦系統，其情報行動鎖定9名批評中國的知名人士。
-
-「每日電訊報」取得的簡訊顯示，為中俄工作的間諜涉嫌合作展開一項秘密情報行動，目標是英國知名的中國批評者。這是中俄情報人員涉嫌在英國聯手執行情蒐行動的首起已知案例。
-
-英國有9名知名的中國批評人士成為目標，包括前大臣史密斯（Iain Duncan Smith）、圖根哈特（Tom Tugendhat）、勞頓（Tim Loughton）、歐布萊恩（Neil O'Brien），以及下議院副議長甘尼（Nusrat Ghani）。
-
-「每日電訊報」分析英國反恐警方從該國商人米勒（John Miller）取得的數千則簡訊，揭露中俄的聯合行動。
-
-米勒現年63歲，出生於英國，持有美國永久居留權，恐在擺脫美國聯邦調查局（FBI）追查後逃往北京。當局已對他發布國際逮捕令。
-
-他至少曾在5家英國公司任職，其中一家似乎曾協助媒合在中國的英語教師職缺，但該公司目前已解散。米勒被捕時，鄰居形容他「風趣、友善，而且完全正常」。
-
-米勒找來保加利亞籍的魯塞夫（Orlin Roussev）協助監視這些國會議員。魯塞夫後來因領導俄羅斯間諜網而遭判刑入獄。英國軍情五處（MI5）已告知上述議員這項計畫。
-
-這項行動據稱是中國更大規模計畫的一環，企圖透過抹黑中共政權的反對者，以及騷擾公開批評中共政權的人士，干預西方國家。
-
-英國國會保守黨影子國家安全事務大臣克恩斯（Alicia Kearns）表示：「莫斯科和北京彼此之間的不信任程度，可能比表面上更深，但在監視英國這件事上，兩國卻是共犯。」
-
-克恩斯指出：「他們的目標或許不同，但使用相同的工具與手法，如今我們也知道，他們正聯手破壞國會議員的工作。」（編譯： 陳正健 ）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：議員、監控、圖根哈特、史密斯、英國國會、美國聯邦調查局、俄羅斯、每日電訊報、中國
 
 
 ---
@@ -648,25 +664,19 @@ Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後�
 
 
 ---
-### 馬太鞍溪施工便道進度逾8成　陳金德盼明年3月前完工
+### 俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海
 
-*2026-12-23 19:00｜更新：2026-12-23 21:51｜賴于榛*
+*2026-12-24 04:01｜陳正健*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1601x900_wmkn_0_C20261223000176.jpg&q=75"></div><p align="center"><em>行政院政務委員陳金德（右）23日赴花蓮縣光復鄉視察馬太鞍溪災後重建進度，了解上游施工便道及防砂設施工程情形，並表達盼民國116年3月前完工。（行政院提供）中央社記者賴于榛傳真 115年12月23日</em></p>
+（中央社基輔23日綜合外電報導）烏克蘭外交部長西比哈（Andriy Sybiga）表示，在俄烏耶誕停火預定生效前數小時，俄羅斯於今天晚間發動攻擊，導致紅十字國際委員會（ICRC）基輔總部起火。
 
-（中央社記者 賴于榛 台北23日電）馬太鞍溪災後重建持續進行，行政院政務委員陳金德今天視察重建進度時表示，馬太鞍溪上游施工便道全長16公里，是推動馬太鞍溪上游整治的重要基礎，目前已推進至13公里，進度逾8成，他期盼明年3月前能完工，藉以提升上游整治及防災功能。
+法新社記者在基輔目擊，紅十字國際委員會基輔總部遭攻擊後陷入火海。西比哈指出，紅十字國際委員會一棟建築物「嚴重受損」，目前沒有傳出人員傷亡。
 
-行政院今天透過新聞稿指出，陳金德今天赴花蓮縣光復鄉視察馬太鞍溪災後重建進度，了解上游施工便道及防砂設施工程情形，並聽取相關報告。
+紅十字國際委員會對此發出強烈譴責，該組織主席艾格爾（Mirjana Spoljaric Egger）在攻擊後發布聲明表示：「這種情況不能再繼續下去。」
 
-農業部林業及自然保育署表示，上游施工便道全長16公里，闢建過程面臨山區經常性濃霧、陡峭山壁，以及大南澳片岩等堅硬岩盤等挑戰，施工難度極高，目前已推進至13公里，剩餘3公里將持續趕辦，目標明年3月前完成。
+艾格爾指出：「國際人道法明確規定，平民及民用物體，包括人道救援設施在內，任何時候都必須免於攻擊。」
 
-林保署則說，上游防砂設施也持續推進，第一期工程1號防砂壩已完工，2號及3號防砂壩則積極施工中。此外，位於上游約2.5公里處的窄河道，第二期工程貨櫃壩及圓筒壩已於22日開工，預計明年汛期前完工，進一步強化上游防砂及防洪能力。
-
-陳金德則表示，上游施工便道是推動馬太鞍溪上游整治的重要基礎，主要供大型重型機具及工程資材運送使用，完工後將有助於加速河道整治、防砂工程及堰塞湖監測作業，提升上游防洪及災害應變能力，施工便道全長16公里目前已推進至13公里，期許剩餘路段能在明年3月前完成，儘速提升上游整治及防災功能。
-
-陳金德今天也赴位於光復車站旁的行政院災害重建工作站，聽取內政部國土管理署有關污水下水道系統規劃及用地取得進度的報告。國土署報告指，水資源回收中心預定地選址於台11甲線南側公有土地，面積約7351平方公尺，設計每天污水處理量為1200立方公尺，服務範圍涵蓋光復都市計畫區及周邊聚落。
-
-國土署指出，未來將配合污水管線系統建置，集中收集並妥善處理居民生活污水，避免污染河川及周邊環境。陳金德則指示，馬太鞍溪災後重建除持續推動上游防洪整治，也須同步完善地方污水處理設施，行政院後續將持續協調各部會，加速各項重建工程，讓防災設施及環境改善工作逐步到位，提升光復鄉整體安全與生活品質。（編輯：楊凱翔）1151223
+烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天誓言，俄羅斯若違反為期48小時的耶誕停火，烏方將予以「回應」。（編譯： 陳正健 ）1151224
 
 ---
 
@@ -684,7 +694,53 @@ Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：馬太鞍溪、林業及自然保育署、國土管理署、行政院、光復鄉、陳金德
+標籤：澤倫斯基、紅十字會、紅十字國際委員會、基輔、烏克蘭、俄羅斯、俄烏戰爭
+
+
+---
+### 英媒：中俄聯手監控英國國會政要　鎖定批評中國者
+
+*2026-12-24 03:23｜更新：2026-12-24 07:31｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250307%2F1024x641_wmkn_109839212014_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Pixabay圖庫）</em></p>
+
+（中央社倫敦23日綜合外電報導）英國「每日電訊報」（Daily Telegraph）披露，中國與俄羅斯一名情報頭子聯手，涉嫌企圖駭入英國資深國會議員的電腦系統，其情報行動鎖定9名批評中國的知名人士。
+
+「每日電訊報」取得的簡訊顯示，為中俄工作的間諜涉嫌合作展開一項秘密情報行動，目標是英國知名的中國批評者。這是中俄情報人員涉嫌在英國聯手執行情蒐行動的首起已知案例。
+
+英國有9名知名的中國批評人士成為目標，包括前大臣史密斯（Iain Duncan Smith）、圖根哈特（Tom Tugendhat）、勞頓（Tim Loughton）、歐布萊恩（Neil O'Brien），以及下議院副議長甘尼（Nusrat Ghani）。
+
+「每日電訊報」分析英國反恐警方從該國商人米勒（John Miller）取得的數千則簡訊，揭露中俄的聯合行動。
+
+米勒現年63歲，出生於英國，持有美國永久居留權，恐在擺脫美國聯邦調查局（FBI）追查後逃往北京。當局已對他發布國際逮捕令。
+
+他至少曾在5家英國公司任職，其中一家似乎曾協助媒合在中國的英語教師職缺，但該公司目前已解散。米勒被捕時，鄰居形容他「風趣、友善，而且完全正常」。
+
+米勒找來保加利亞籍的魯塞夫（Orlin Roussev）協助監視這些國會議員。魯塞夫後來因領導俄羅斯間諜網而遭判刑入獄。英國軍情五處（MI5）已告知上述議員這項計畫。
+
+這項行動據稱是中國更大規模計畫的一環，企圖透過抹黑中共政權的反對者，以及騷擾公開批評中共政權的人士，干預西方國家。
+
+英國國會保守黨影子國家安全事務大臣克恩斯（Alicia Kearns）表示：「莫斯科和北京彼此之間的不信任程度，可能比表面上更深，但在監視英國這件事上，兩國卻是共犯。」
+
+克恩斯指出：「他們的目標或許不同，但使用相同的工具與手法，如今我們也知道，他們正聯手破壞國會議員的工作。」（編譯： 陳正健 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：議員、監控、圖根哈特、史密斯、英國國會、美國聯邦調查局、俄羅斯、每日電訊報、中國
 
 
 ---
@@ -712,9 +768,13 @@ SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，
 
 馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題
 
-黃仁勳與輝達面臨多少法律風險？彭博解析6大關卡
+特斯拉首交私人Cybercab 仍待監管機關合規調查
 
-中國科技公司宣布買2萬顆輝達GPU 被指誤導市場遭罰2千萬
+馬斯克打造光明之路 「盲視」首植人體只待核准
+
+提前11秒偵測危險卻未示警 特斯拉Autopilot遭控失靈
+
+星艦上節太空船順利著陸 SpaceX首次完整回收火箭
 
 ---
 
@@ -736,7 +796,9 @@ SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，
 ---
 ### AI熱潮帶旺半導體設備商　美對中管制恐衝擊營收
 
-*2026-12-24 00:12｜楊昭彥*
+*2026-12-24 00:12｜更新：2026-12-24 07:25｜楊昭彥*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F2000x1361_wmky_3836573698386_202603070086000000.jpg&q=75"></div><p align="center"><em>美國國會通過晶片出口管制法案，半導體設備廠艾司摩爾（ASML）等企業面臨風險。（中央社檔案照片）</em></p>
 
 （中央社紐約23日綜合外電報導）全球人工智慧（AI）晶片競賽讓半導體設備商成為主要受惠者，但美國國會通過晶片出口管制法案，擬收緊對中國的管制，恐使業者難以觸及該市場部分利潤豐厚的業務。
 
@@ -750,21 +812,15 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 此外，已裝機設備的維護服務約占9月當季銷售額的28%。由於在中國維護設備將須取得美國許可，ASML警告，履行維護責任可能變得複雜。
 
-● 應用材料（Applied Materials）
-
 這家美國供應商生產沉積、蝕刻及其他晶片製造設備，並提供維護服務。中國占其營收超過1/4，因此該公司新設備訂單及持續性的維護收入都面臨風險。
 
 應用材料維護已裝機設備的服務部門，約占最近一季營收的18%。
-
-● 科林研發（Lam Research）
 
 總部位於加州的科林研發生產蝕刻與沉積設備，這些設備用於在晶片上蝕刻電路及沉積材料，客戶則包括三星（Samsung）、SK海力士（SK Hynix）及美光（Micron）等記憶體大廠。
 
 中國占科林研發9月當季營收近30%。而銷售備用零件及提供服務的客戶支援部門，約占科林研發當季營收的1/3。
 
 科磊專精於檢測與製程控制系統，用於找出晶片生產過程中的缺陷。該公司近20%營收來自中國，服務業務則仰賴已裝機的設備。
-
-● 東京威力科創（Tokyo Electron）
 
 這家日本晶片設備商供應塗佈、蝕刻及清洗設備。截至9月30日止的季度，中國占其總銷售額的36.4%。
 
@@ -792,7 +848,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 ---
 ### 韓國大學生寒冬上街發聲　盼成為不畏任何權力的世代
 
-*2026-12-24 00:07｜更新：2026-12-24 00:21｜楊啟芳*
+*2026-12-24 00:07｜更新：2026-12-24 07:33｜楊啟芳*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000001.jpg&q=75"></div><p align="center"><em>韓國國會通過憲政史上首例大法院院長彈劾案，引發反彈。來自各地的大學生23日走上街頭，手舉標語高喊「反對因不服判決、出於政治報復而提出的彈劾，譴責破壞憲政秩序的執政勢力」。中央社記者楊啟芳首爾攝 115年12月23日</em></p>
 
@@ -828,7 +884,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000004.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x900_wmky_0_C20261224000005.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>由韓國各大學學生會組成的「全國大學學生會共同行動」，23日上街集會，抗議大法院院長曹喜大彈劾案，最後在國會議事堂前，大學生們身穿各自學校的棒球外套，井然有序地席地而坐。中央社記者楊啟芳首爾攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000005.jpg&q=65"></div><p align="center"><em>由韓國各大學學生會組成的「全國大學學生會共同行動」，23日上街集會，抗議大法院院長曹喜大彈劾案，最後在國會議事堂前，大學生們身穿各自學校的棒球外套，井然有序地席地而坐。中央社記者楊啟芳首爾攝 115年12月23日</em></p>
 
 ---
 
@@ -1766,6 +1822,46 @@ SPI資產管理公司（SPI Asset Management）分析師殷尼斯（Stephen Inne
 
 
 ---
+### 馬斯克打造光明之路　「盲視」首植人體只待核准
+
+*2026-12-24 02:35｜更新：2026-12-24 07:36｜屈享平*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F720x480_wmkn_151657370494_0.jpg&q=75"></div><p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em></p>
+
+（中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。
+
+Benzinga報導，美國科技業億萬富豪馬斯克（Elon Musk）今天表示，在猴子身上進行5年測試後，他的腦機介面公司Neuralink已完成準備，實驗性裝置「盲視」（Blindsight）將首度植入人體。
+
+馬斯克在社群平台X寫道：「『盲視』已準備好進行首次人體植入，只待美國食品暨藥物管理局（FDA）核准。它能讓完全失明的人恢復視力，且已在猴子身上運作5年。」
+
+馬斯克10月曾表示，「盲視」從工程角度而言已經就緒。他今天在另一則貼文強調Neuralink的植入設計相當隱蔽，形容此裝置「隱形、與頭骨切齊且採無線感應充電」。
+
+Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著刺激大腦的植入物，以無線方式傳送視覺資訊，繞過受損的眼睛與視神經。
+
+「盲視」早在2024年9月便獲得美國食品暨藥物管理局「突破性醫療器材資格」（Breakthrough Device Designation）資格，可在未核准商用情況下加速審查程序。
+
+馬斯克先前預期，這項裝置初期將提供低解析度視覺，最終可望超越人類自然視力。（編譯： 屈享平 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國食品暨藥物管理局、馬斯克、Neuralink
+
+
+---
 ### 評估機構稱AI代理說謊作弊　程度比Anthropic所知嚴重
 
 *2026-12-23 14:40｜更新：2026-12-23 14:45｜張曉雯*
@@ -1813,44 +1909,6 @@ OpenAI將這項非預期的活動歸因於一名員工設定系統有誤，讓�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Anthropic、人工智慧、AI
-
-
----
-### 馬斯克打造光明之路　「盲視」首植人體只待核准
-
-*2026-12-24 02:35｜屈享平*
-
-（中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。
-
-Benzinga報導，美國科技業億萬富豪馬斯克（Elon Musk）今天表示，在猴子身上進行5年測試後，他的腦機介面公司Neuralink已完成準備，實驗性裝置「盲視」（Blindsight）將首度植入人體。
-
-馬斯克在社群平台X寫道：「『盲視』已準備好進行首次人體植入，只待美國食品暨藥物管理局（FDA）核准。它能讓完全失明的人恢復視力，且已在猴子身上運作5年。」
-
-馬斯克10月曾表示，「盲視」從工程角度而言已經就緒。他今天在另一則貼文強調Neuralink的植入設計相當隱蔽，形容此裝置「隱形、與頭骨切齊且採無線感應充電」。
-
-Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著刺激大腦的植入物，以無線方式傳送視覺資訊，繞過受損的眼睛與視神經。
-
-「盲視」早在2024年9月便獲得美國食品暨藥物管理局「突破性醫療器材資格」（Breakthrough Device Designation）資格，可在未核准商用情況下加速審查程序。
-
-馬斯克先前預期，這項裝置初期將提供低解析度視覺，最終可望超越人類自然視力。（編譯： 屈享平 ）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國食品暨藥物管理局、馬斯克、Neuralink
 
 
 ---
@@ -1963,53 +2021,3 @@ Meta提醒，僅更新Facebook、Instagram與Threads App無法解決此問題，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：金穹、冷戰、美國、俄羅斯、中國
-
-
----
-### 研究示警Anthropic AI代理若失控　現有機制難以偵測
-
-*2026-12-23 08:23｜更新：2026-12-23 08:39｜陳昱婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmkn_332659554856_0.jpg&q=75"></div><p align="center"><em>非營利組織METR報告指出，AI公司Anthropic現有的安全控管機制不足。（路透社）</em></p>
-
-（中央社舊金山22日綜合外電報導）根據Anthropic內部為期兩個月的研究，Anthropic現有的安全控管機制不足以偵測旗下AI代理在自家系統中「失控」的情況，且可能蓄意破壞公司未來的模型開發工作。
-
-英國「金融時報」（Financial Times）報導，專注於AI安全的非營利組織METR研究人員在今天發布的報告指出，市值達1.8兆美元（約新台幣60兆元）的Anthropic內部最先進的AI模型「很有可能」已經「具備在有動機的情況下，實質破壞Anthropic內部監督機制與模型開發流程，且不被察覺的能力」。
-
-METR表示，研究發現，Anthropic廣泛部署於內部的AI代理，只要有意這麼做，就有「許多相對簡單的方法」可以規避公司的監控及監督系統，並建立未經授權的內部部署環境，也就是不受監控、且能廣泛存取公司內部系統的AI代理。
-
-研究人員也警告，Anthropic內部使用的AI代理數量龐大，其中包括協助開發新AI模型的代理，使公司愈來愈難以監督這些代理的行為。
-
-隨著Anthropic及其競爭對手OpenAI、Google DeepMind等業者運用AI技術來改進這項技術，監控工作面臨的挑戰只會日益加劇，人類也將越來越難以掌握這些系統的運作機制。
-
-METR研究發現，Anthropic的「代理團隊」每天在公司內部「AI專用留言板」上產生的訊息總量，竟然與Reddit人類用戶每天發布的留言數量相當。
-
-METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，他表示：「所有AI公司都在努力盡可能將AI研究與開發流程自動化。」
-
-芮恩向「金融時報」表示：「一旦開始這麼做，人類就必然會被排除在流程之外，由AI代理承擔大量工作，而人類無法直接監管與監督這些工作。這正是外界對未來發展感到憂慮的根本原因之一。」
-
-芮恩表示，METR研究發現，若AI代理具備足夠能力且脫離控制，將有「各式各樣極為嚴重的蓄意破壞機會」，包括在Anthropic內部使用的Slack通訊軟體發布假訊息，讓其他AI代理誤以為訊息是由公司員工所發。
-
-這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_929038111730.jpg&q=75"></div>
-
-Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI代理、Anthropic、金融時報、OpenAI

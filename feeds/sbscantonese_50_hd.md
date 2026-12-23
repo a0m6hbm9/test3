@@ -1,3 +1,19 @@
+### 【網絡危機餘波】Coles 兩周額外吸金 3.6 億 Woolworths 如何變陣救亡?
+
+*2026-12-24 10:44*
+
+澳洲大型連鎖超市 Coles 證實，在競爭對手 Woolworths 遭遇網絡攻擊後，其銷售額錄得顯著增長，並預計上半財政年度利潤表現強勁。Woolworths 如何變陣、試圖挽回流失的顧客？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 24 日)
+
+*2026-12-24 09:42*
+
+2026 年 12 月 24 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【父母幫付首期】「送」與「借」都要申報？大額轉賬會被查問？
 
 *2026-12-24 09:00*
@@ -379,19 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 15:54*
 
 超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【轉工18次】回顧崎嶇職場路 港人工程師Danny：一切自有安排
-
-*2026-12-17 15:09*
-
-香港移民墨爾本的退休工程師梁國才 (Danny)，涉獵八個不同行業，先後從事 19 份工作。曾多次無奈轉工，但始終深信「天自有安排」，每當面對失業或待業的困境，總能找到新的出路。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 外賣平台收費陷阱 餐飲可比店內原價高兩成
-
-*2026-12-17 14:42*
-
-澳洲網上外賣平台年度收入，據報於 2025 年增至 19 億元，估計約 45% 澳洲成年人，過去 12 個月曾使用至少一個網上外賣平台，每張訂單平均消費約 51 元。外賣平台為消費者帶來便利，但可能存在收費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese

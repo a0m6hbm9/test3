@@ -1,3 +1,19 @@
+### 【網絡危機餘波】Coles 兩周額外吸金 3.6 億 Woolworths 如何變陣救亡?
+
+*2026-12-24 10:44*
+
+澳洲大型連鎖超市 Coles 證實，在競爭對手 Woolworths 遭遇網絡攻擊後，其銷售額錄得顯著增長，並預計上半財政年度利潤表現強勁。Woolworths 如何變陣、試圖挽回流失的顧客？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 24 日)
+
+*2026-12-24 09:42*
+
+2026 年 12 月 24 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【父母幫付首期】「送」與「借」都要申報？大額轉賬會被查問？
 
 *2026-12-24 09:00*
@@ -779,19 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-11 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
-
-*2026-12-11 17:41*
-
-From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 從提供食物援助，到照顧兒童心理創傷，澳洲各個社區在邦迪恐襲發生後的一年間，攜手同行、守望相助。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
-
-
----
-### 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
-
-*2026-12-11 15:54*
-
-政府上月底宣布，澳洲境內申請特定簽證，包括 485 畢業生簽證，須額外繳付境內申請費。有移民中介指，485 簽證不能境外申請，實質變相加價。有準備申請簽證的港人預料，一家三口申請費將近 1.5 萬元。 #sbsaudiopodcast #sbscantonese #cantonese

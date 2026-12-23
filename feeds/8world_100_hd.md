@@ -1,3 +1,71 @@
+### 中国山西化工厂爆炸起火 至少两人死亡
+
+*2026-12-24 07:26｜8world*
+
+中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。《新华社》报道，爆炸事故发生在昨晚（23日）10点10分左右。出事的德鑫化工厂位于运城市新绛县的经济技术开发区。报道说，爆炸引发大火，浓烟直冲云霄。附近建筑的窗户也被爆炸震碎。紧急部门从附近城镇派遣额外人员前往救援。网民在社交媒体抖音上发布视频说，他们在数十公里外的地方也感受到震动。根据网传的视频显示，一颗火球照亮了夜空，房间内散落着碎玻璃。不过，法新社无法证实这些视频的真伪。
+
+摘要：中国山西运城新绛县德鑫化工厂昨晚（23日）发生爆炸并引发大火，至少两人死亡。
+
+爆炸造成浓烟冲天，附近建筑窗户被震碎；紧急部门从附近城镇增派人员救援。
+
+网传视频称数十公里外也有震感，但法新社无法证实相关视频真伪。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_072652.png%3Fitok%3Dxvq8EQIm&q=75"></div>
+
+中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。（图：新华社）
+
+中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。
+
+《新华社》报道，爆炸事故发生在昨晚（23日）10点10分左右。出事的德鑫化工厂位于运城市新绛县的经济技术开发区。
+
+报道说，爆炸引发大火，浓烟直冲云霄。附近建筑的窗户也被爆炸震碎。
+
+紧急部门从附近城镇派遣额外人员前往救援。
+
+网民在社交媒体抖音上发布视频说，他们在数十公里外的地方也感受到震动。
+
+根据网传的视频显示，一颗火球照亮了夜空，房间内散落着碎玻璃。
+
+標籤：大爆炸、explosion、大火、死亡、china 中国
+
+
+---
+### 美中同意延长贸易休战期半年 至明年7月10日
+
+*2026-12-24 07:15｜8world*
+
+摘要：美国财政部长贝森特宣布，美中同意把贸易休战期延长多半年至明年7月10日。
+
+原本下月10日到期的休战协议获延长，双方称可避免经济受不必要干扰。
+
+美方表示将继续同中方建立贸易关系，同时推动生产回流美国并维护国家安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-08t150725z_2133149924_rc2q3palmsnu_rtrmadp_3_iran-crisis-usa-sanctions.jpg%3Fitok%3DpRtwIlu5&q=75"></div>
+
+美国财政部长贝森特宣布，美国和中国同意将两国的贸易休战期延长多半年。（图：路透社）
+
+美国财政部长贝森特宣布，美国和中国同意将两国的贸易休战期延长多半年，直到明年7月10日。
+
+贝森特在X社交平台发表同美国贸易代表格里尔的联合声明，宣布这个消息。
+
+声明说，美国总统特朗普和中国国家主席习近平今年内举行四次会晤，美中关系达到了有史以来最牢固的水平。
+
+在此进展的基础上，美中两国已同意延长下个月10日到期的贸易休战协议，避免对经济造成不必要的干扰，同时让双方能够加大力度，重振关键产业。
+
+声明强调，美方将继续同中方合作，建立既能让更多生产活动回流美国，又能维护美国国家安全的贸易关系。
+
+標籤：中美贸易休战协议、trade agreement、贸易战、美国、China
+
+
+---
 ### CTE巴士撞多车 警现场开多枪 40岁司机身亡
 
 *2026-12-24 00:46｜8world*
@@ -308,66 +376,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 
 ---
-### 巫统总秘书：国阵所有内阁成员已提辞呈
-
-*2026-12-23 22:19｜8world*
-
-摘要：巫统总秘书阿斯拉夫证实，国阵所有内阁成员已提呈辞职信，阿末扎希23日也完成辞职程序。
-
-巫统副主席卡立诺丁已呈辞国防部长职，预计24日正式卸任。
-
-部分消息称仍有数名内阁成员未辞职；天然资源及环境永续部长亚瑟古律是否呈辞仍待确认。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3DUSjuikA9&q=75"></div>
-
-巫统总秘书阿斯拉夫。（图：UMNO Online）
-
-马来西亚巫统总秘书阿斯拉夫证实，国阵所有内阁成员已提呈辞职信，巫统主席阿末扎希也已完成辞职程序。 马国《当今大马》报道，阿斯拉夫今天（23日）受询时说，阿末扎希的辞职信已于今天提呈，所有国阵内阁成员的辞职程序已经完成。 针对巫统副主席卡立诺丁辞去国防部长职务一事，阿斯拉夫也证实，已收到卡立诺丁志期为今天的辞职信。 卡立诺丁较早前已宣布，将于明天（24日）正式卸下国防部长职务。 不过，尽管阿斯拉夫声称所有国阵内阁成员已提呈辞职信，部分消息人士此前却透露，仍有数名内阁成员尚未辞职，引起外界关注。
-
-其中，天然资源及环境永续部长亚瑟古律（Arthur Joseph Kurup）的辞职情况仍有待确认。 亚瑟古律较早前在社媒Facebook透露，自己正在越南代表马国出席研讨会，并强调对国家的责任与承诺不变。 媒体已联系亚瑟确认是否已提呈辞职信。 随着国阵主席阿末扎希宣布撤回对首相安华领导的团结政府的支持，国阵内阁成员纷纷辞职。 据早前报道，巫统最高理事会已指示国阵国会议员辞去内阁职务，并提醒他们，若选择继续留在安华领导的政府，可能面对党纪处分，甚至法律行动。
-
-標籤：马国国阵退出团结政府、巫统、辞职、阿末扎希、安华
-
-
----
-### 涉在缅甸经营诈骗园区 中国男子被日本引渡赴美面控
-
-*2026-12-23 22:20｜8world*
-
-摘要：中国籍男子苏元淼涉嫌在东南亚经营网络诈骗园区，骗取美国公民数十亿美元，被日本引渡到美国受审。
-
-美国检方指37岁的苏元淼在缅甸园区管理加密货币投资诈骗，园区据报有逾1万名诈骗人员。
-
-苏元淼被控串谋实施电信诈骗和洗钱；另外两名涉案男子目前被扣押在泰国。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-一名中国籍男子涉嫌在东南亚经营网络诈骗园区，骗取美国公民数十亿美元的款项，被日本引渡到美国面对提控。
-
-《法新社》报道，美国哥伦比亚特区联邦检察官办公室发表声明说，37岁的苏元淼来自中国福建省，涉嫌在缅甸诈骗园区管理加密货币投资诈骗活动。据报，有关园区内有超过一万名诈骗人员。
-
-苏元淼被控串谋实施电信诈骗和洗钱，他已经在星期一（21日）抵达美国。
-
-日本法务省表示，日本当局是在今年10月应美国要求逮捕苏元淼。
-
-另外两名黄姓和江姓男子也被控串谋实施电信诈骗，目前被扣押在泰国。两人涉嫌在苏元淼手下担任缅甸顺达园区和KK园区的管理人员。
-
-美国联邦检察官表示，苏元淼涉嫌领导一个中国犯罪集团，经营诈骗园区，骗取美国公民的积蓄，并虐待人口贩运的受害者。
-
-近年来，东南亚诈骗集团每年从全球网民手中骗取数百亿美元。随着缅甸和柬埔寨加大打击诈骗活动的力度，部分犯罪集团已转移到规模较小的据点，继续从事诈骗活动。
-
-標籤：诈骗园区、scam centre、缅甸
-
-
----
 ### 巴士在中央快速公路接连撞上多辆车 警方已截停巴士
 
 *2026-12-23 21:40｜8world*
@@ -641,6 +649,32 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 当局将继续严厉打击非法持有和使用注销车辆的行为。公众若掌握有关非法活动的资料，可通过OneMotoring网站向陆交局举报。
 
 標籤：已注销车辆、deregistered vehicle、陆路交通管理局、Land Transport Authority、新加坡警察部队、Singapore Police Force
+
+
+---
+### 巫统总秘书：国阵所有内阁成员已提辞呈
+
+*2026-12-23 22:19｜8world*
+
+摘要：巫统总秘书阿斯拉夫证实，国阵所有内阁成员已提呈辞职信，阿末扎希23日也完成辞职程序。
+
+巫统副主席卡立诺丁已呈辞国防部长职，预计24日正式卸任。
+
+部分消息称仍有数名内阁成员未辞职；天然资源及环境永续部长亚瑟古律是否呈辞仍待确认。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3DUSjuikA9&q=75"></div>
+
+巫统总秘书阿斯拉夫。（图：UMNO Online）
+
+马来西亚巫统总秘书阿斯拉夫证实，国阵所有内阁成员已提呈辞职信，巫统主席阿末扎希也已完成辞职程序。 马国《当今大马》报道，阿斯拉夫今天（23日）受询时说，阿末扎希的辞职信已于今天提呈，所有国阵内阁成员的辞职程序已经完成。 针对巫统副主席卡立诺丁辞去国防部长职务一事，阿斯拉夫也证实，已收到卡立诺丁志期为今天的辞职信。 卡立诺丁较早前已宣布，将于明天（24日）正式卸下国防部长职务。 不过，尽管阿斯拉夫声称所有国阵内阁成员已提呈辞职信，部分消息人士此前却透露，仍有数名内阁成员尚未辞职，引起外界关注。
+
+其中，天然资源及环境永续部长亚瑟古律（Arthur Joseph Kurup）的辞职情况仍有待确认。 亚瑟古律较早前在社媒Facebook透露，自己正在越南代表马国出席研讨会，并强调对国家的责任与承诺不变。 媒体已联系亚瑟确认是否已提呈辞职信。 随着国阵主席阿末扎希宣布撤回对首相安华领导的团结政府的支持，国阵内阁成员纷纷辞职。 据早前报道，巫统最高理事会已指示国阵国会议员辞去内阁职务，并提醒他们，若选择继续留在安华领导的政府，可能面对党纪处分，甚至法律行动。
+
+標籤：马国国阵退出团结政府、巫统、辞职、阿末扎希、安华
 
 
 ---
@@ -1012,6 +1046,40 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 
 ---
+### 涉在缅甸经营诈骗园区 中国男子被日本引渡赴美面控
+
+*2026-12-23 22:20｜8world*
+
+摘要：中国籍男子苏元淼涉嫌在东南亚经营网络诈骗园区，骗取美国公民数十亿美元，被日本引渡到美国受审。
+
+美国检方指37岁的苏元淼在缅甸园区管理加密货币投资诈骗，园区据报有逾1万名诈骗人员。
+
+苏元淼被控串谋实施电信诈骗和洗钱；另外两名涉案男子目前被扣押在泰国。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+一名中国籍男子涉嫌在东南亚经营网络诈骗园区，骗取美国公民数十亿美元的款项，被日本引渡到美国面对提控。
+
+《法新社》报道，美国哥伦比亚特区联邦检察官办公室发表声明说，37岁的苏元淼来自中国福建省，涉嫌在缅甸诈骗园区管理加密货币投资诈骗活动。据报，有关园区内有超过一万名诈骗人员。
+
+苏元淼被控串谋实施电信诈骗和洗钱，他已经在星期一（21日）抵达美国。
+
+日本法务省表示，日本当局是在今年10月应美国要求逮捕苏元淼。
+
+另外两名黄姓和江姓男子也被控串谋实施电信诈骗，目前被扣押在泰国。两人涉嫌在苏元淼手下担任缅甸顺达园区和KK园区的管理人员。
+
+美国联邦检察官表示，苏元淼涉嫌领导一个中国犯罪集团，经营诈骗园区，骗取美国公民的积蓄，并虐待人口贩运的受害者。
+
+近年来，东南亚诈骗集团每年从全球网民手中骗取数百亿美元。随着缅甸和柬埔寨加大打击诈骗活动的力度，部分犯罪集团已转移到规模较小的据点，继续从事诈骗活动。
+
+標籤：诈骗园区、scam centre、缅甸
+
+
+---
 ### 芬兰领空发生涉嫌侵犯领空事件 相关部门展开调查
 
 *2026-12-23 21:56｜8world*
@@ -1277,34 +1345,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
 
 標籤：特斯拉、tesla、United States、美国
-
-
----
-### 韩国拟将27个政府机构迁往世宗市 央行表态反对
-
-*2026-12-23 10:47｜8world*
-
-摘要：韩国计划将27个政府机构从首尔迁往世宗市，包括中央银行。
-
-计划旨在缓解地区发展不均，预计带动3万5000名公务员外迁。
-
-韩国央行反对迁址，称可能削弱国际社会对央行体系的信心并影响国家信誉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-韩国公布计划，将27个政府机构从首都首尔外迁到世宗市，其中包括中央银行。但韩国央行已表明反对有关计划。
-
-在计划下，主管金融政策、国际交流、行政支援及广播媒体的机构将外迁到世宗市，以解决地区发展不均的问题。这项计划预料将促使3万5000名公务员外移。
-
-韩国总理韩圣淑说，确保国家发展均衡，也就是更广泛地使用国家领土，事不宜迟。
-
-韩圣淑指出，由于全国发展不均，韩国超过一半的人口都集中在首尔都会区，然而首尔都会区只占全国土地面积的12%。
-
-不过，韩国央行行长申铉松上星期表示，政府迁移央行总部的计划将削弱国际社会对中央银行体系的信心，并对韩国的国际信誉造成负面影响。
-
-標籤：Bank of Korea、South Korea、韩国、韩国央行
 
 
 ---
@@ -1643,36 +1683,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
 
 標籤：榴梿、durian
-
-
----
-### 美众议院通过新出口管制法案 中国指责破坏规则并警告反制
-
-*2026-12-22 17:23｜8world*
-
-美国国会众议院通过全面加强出口管制法案，进一步限制中国获取美国敏感技术。对此，中国指责美国破坏国际规则，并警告将采取反制措施。《路透社》报道，中国商务部发言人今天（22日）表示，新法案泛化国家安全概念，严重破坏国际经贸秩序。发言人表示，如果美方执意一意孤行，中方将坚决采取反制措施，坚定维护国家主权、安全和发展利益，维护全球产业链供应链的安全和韧性，并保护中国企业的合法权益。较早前，美国众议院在当地时间昨天（21日）以331票赞成、零票反对，通过法案。参议院早前也一致通过有关法案。法案将交由总统特朗普签署生效。法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
-
-摘要：美国众议院21日通过加强出口管制法案，进一步限制中国获取美国敏感技术。
-
-法案赋予国会监管先进晶片出口权力，并要求追踪晶片流向、推动盟友限制对华出售晶片制造设备。
-
-中国商务部批评法案破坏国际经贸秩序，警告若美方执意推进将采取反制措施。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-，进一步限制中国获取美国敏感技术。对此，中国指责美国破坏国际规则，并警告将采取反制措施。
-
-《路透社》报道，中国商务部发言人今天（22日）表示，新法案泛化国家安全概念，严重破坏国际经贸秩序。
-
-发言人表示，如果美方执意一意孤行，中方将坚决采取反制措施，坚定维护国家主权、安全和发展利益，维护全球产业链供应链的安全和韧性，并保护中国企业的合法权益。
-
-较早前，美国众议院在当地时间昨天（21日）以331票赞成、零票反对，通过法案。参议院早前也一致通过有关法案。
-
-法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
-
-標籤：出口管制法案、反制措施、国际规则
 
 
 ---
@@ -2414,6 +2424,8 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F07%2F20240307_ls_warabimochi-kamakura_02.jpg%3Fitok%3Del3Cerqv&q=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -2886,6 +2898,10 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_dior-beauty-jeanette-aw-chantalle-ng-carrie-wong_0.jpg%3Fitok%3DbRHGfqHa&q=75"></div><p align="center"><em>Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -2949,6 +2965,10 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 自带蓬松感与故事感的自然卷，正是别人求之不得的时尚利器！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ls_fashion_why-faye-wongs-bun-looks-so-good_01.jpeg%3Fitok%3DrevfMoVk&q=75"></div><p align="center"><em>也想梳个王菲式丸子头？你要先具备这些条件！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 ---
 
@@ -3148,13 +3168,15 @@ HBO全新“Harry Potter”剧集将改编自系列首部小说“Harry Potter a
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_e-news_tom-felton-and-daniel_radcliffe_02.jpg%3Fitok%3DJx_jHA82&q=75"></div><p align="center"><em>魔法不散！“Harry Potter”和“Draco Malfoy”后台上演世纪大拥抱</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_christmas-kid-friendly-activities-cover.gif?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！</em></p>
+
 ---
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3207,6 +3229,8 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75"></div><p align="center"><em>买单时，你会看一眼总额就付钱，还是仔细核对明细？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 ---
 
@@ -3412,6 +3436,10 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_mcdonalds-gdragon_01.jpg%3Fitok%3DdBPeIHTZ&q=75"></div><p align="center"><em>麦当劳 × G-DRAGON破天荒联名，小雏菊风暴正式席卷狮城！</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -3476,7 +3504,7 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/24/vibes_mailing_graphic_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>订阅电邮简报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
@@ -3547,6 +3575,10 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F02%2F20250902_ent_kopitiamdays.jpg%3Fitok%3DEo4E7Urd&q=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F23%2F20250523_ent_taypinghui_01.jpg%3Fitok%3DhLSrZElK&q=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 ---
 
@@ -3664,6 +3696,10 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -3726,6 +3762,10 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 12月26日，星期六，Disney+上线。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -3784,6 +3824,10 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75"></div><p align="center"><em>五月天休团中，主唱阿信发布个人新歌《棠棣赋》</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -3833,6 +3877,10 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_kang-ho-dong-great-escape_01.jpg%3Fitok%3D9fnOhyOv&q=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F28%2F20260728_ent_seventeen-dk-vernon-1.jpg%3Fitok%3DOKEHOumh&q=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 ---
 
@@ -3932,6 +3980,10 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -3973,6 +4025,10 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F18%2F20250618-_ls_food_pork-ribs-king-recipe.jpg%3Fitok%3D3aE5gz49&q=75"></div><p align="center"><em>食谱：排骨王</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F12%2F20240812_ls_food_pepper-salt-pork-ribs.jpg%3Fitok%3DFtfPzcsq&q=75"></div><p align="center"><em>食谱：椒盐排骨</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 ---
 
@@ -4036,6 +4092,10 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -4086,6 +4146,10 @@ Marks & Spencer自1986年莱佛士城购物中心正式开幕以来便进驻该�
 
 Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Parade、经营超过20年的分店已于2025年2月结束营业。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -4131,6 +4195,10 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
 
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
 
@@ -4426,6 +4494,10 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 有意参加收费派对或享用跨年晚宴的公众，建议提前订票或预订座位，以免向隅。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -4504,6 +4576,10 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 跨年期间还有长达14天的户外市集（5pm-12am），超过80个餐饮摊位，各种美食和饮料可以慢慢逛、慢慢吃。这里也是新山最大型的倒数市集，期间有Live Band、街头小丑、街舞比赛、火焰表演，以及 DJ Otak-otak 演出。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
+
 ---
 
 ---
@@ -4581,6 +4657,10 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F30%2F20241030_ent_ivy-lee-1.jpg%3Fitok%3D1V6_q_7P&q=75"></div><p align="center"><em>艾薇台上滑倒摔破头</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F11%2F20240911_ent_e-news_ivy-lee.jpg%3Fitok%3DvWFGxiOS&q=75"></div><p align="center"><em>阿公过世 马国歌手艾薇悲痛不舍</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_bts-the-city_thumbnail_0.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/lunch-gogogo-indent_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 ---
 

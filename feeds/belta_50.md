@@ -72,7 +72,7 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
 
 noindex /noindex /noindex
 
@@ -246,7 +246,7 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798034648_50521_medium.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798030284_50513_medium.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798030284_50513_medium.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798026626_50510_medium.jpg&q=75"></div>
 
@@ -636,7 +636,7 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798034648_50521_medium.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798030284_50513_medium.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798030284_50513_medium.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798026626_50510_medium.jpg&q=75"></div>
 
@@ -730,7 +730,7 @@ Wednesday, 23 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_small.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
 
 noindex /noindex /noindex
 
@@ -802,75 +802,27 @@ noindex /noindex /noindex
 ---
 ### 来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
 
-*2026-12-23 17:00｜更新：2026-12-23 17:07*
+*2026-12-23 17:00*
 
-Wednesday, 23 December 2026
-
-白俄罗斯国家军工委员会加强与俄罗斯伙伴在航空技术维护方面的合作
-
-国家银行：“克罗克”二维码支付服务将在贸易和服务领域分阶段推行
-
-欧亚经济委员会介绍关于建立欧亚经济联盟天然气和石油共同市场的决定
-
-欧亚经济委员会：缅甸和尼加拉瓜获得观察员地位证明欧亚经济联盟吸引力
-
-卢卡申科签署命令，批准162人加入白俄罗斯国籍
-
-白俄罗斯对沙特阿拉伯农工综合体产品出口前10个月增长超过3倍
-
-滑雪运动员帕尔菲奥诺娃赢得东欧杯分站赛青年组集体出发冠军
-
-西韦茨：没有媒体参与就无法开展法律启蒙工作
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
-
-佳琴科：白俄罗斯优先保持宗教间和平与和谐
-
-图尔钦主持开发银行监事会会议：投资项目的融资与出口均实现增长
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-正畸医生详解：牙套与隐形矫治器该如何选择
-
-雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
-
-“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
-
-最高法院介绍全白俄罗斯人民大会选举的新法官
-
-卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
-
-白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
-
-莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
-
-波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
-
-俄白联盟国家最高国务委员会会议计划于1月26日举行
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798033754_50520_big.png?w=800&ssl=1&quality=75"></div>
-
-10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作视察。国家元首了解了肉牛养殖领域的现代项目，之后与当地居民交流。会晤期间，他请他们品尝“总统”系列中的“给我们孩子”牛奶巧克力。亚历山大·卢卡申科8月也用同样的甜蜜礼物让维列伊卡区居民高兴。这款不同寻常的美食是如何创造的，糕点师使用哪些原料，巧克力在进入包装之前经历了什么？为了回答这些问题，我们走访了“共产国际”糕点厂车间。详情见白通社项目《事后：特别报道》新一期。
+_10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作视察。国家元首了解了肉牛养殖领域的现代项目，之后与当地居民交流。会晤期间，他请他们品尝“总统”系列中的“给我们孩子”牛奶巧克力。亚历山大·卢卡申科8月也用同样的甜蜜礼物让维列伊卡区居民高兴。这款不同寻常的美食是如何创造的，糕点师使用哪些原料，巧克力在进入包装之前经历了什么？为了回答这些问题，我们走访了“共产国际”糕点厂车间。详情见白通社项目《事后：特别报道》新一期。_
 
 “给我们孩子”巧克力有自己的历史。它是根据国家元首指示专门为儿童研发的。配方研发用了约两年半：糕点师测试了26种方案。成分包括委内瑞拉可可液块、白俄罗斯乳制品原料，含糖量比普通牛奶巧克力低15%。项目还有慈善一面：部分巧克力销售收入用于帮助儿童院。甚至包装设计也不是专业设计师完成的，而是孩子们，以他们的画作为基础。
 
 对儿童巧克力来说，质量控制尤为重要。因此在生产开始前就仔细检查主要原料，即可可豆。实验室不仅评估其味道和香气，还评估外观。专家取样检查是否有发霉、发酵不足或受损的豆子、昆虫痕迹和杂质。只有符合规定要求的原料才允许进一步加工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FSnimok-ekrana-497.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FSnimok-ekrana-497.png&q=75"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-482.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-482.png&q=75"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-483.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-483.png&q=75"></div><p align="center"><em>Image 3</em></p>
 
 “共产国际”糕点厂巧克力车间主任工艺工程师罗曼·切尔诺夫介绍配方说：“我们使用糖、可可脂、26%奶粉、1.5%脱脂奶粉，添加炼乳。还有精选可可，即来自委内瑞拉的可可液块。香草香精和卵磷脂。乳脂来自牛乳。正是它赋予巧克力这种明亮浓郁的味道。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-487.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-487.png&q=75"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-494.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-494.png&q=75"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-496.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-496.png&q=75"></div><p align="center"><em>Image 6</em></p>
 
 但这款巧克力中有一种原料需要糕点师特殊处理，即炼乳。
 
@@ -880,7 +832,7 @@ Wednesday, 23 December 2026
 
 主要巧克力原料也受到特别关注。配方选择了委内瑞拉可可液块。为获得所需味道和香气，可可豆按特殊技术烘烤，能够展现特有的花香坚果调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FSnimok-ekrana-501.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FSnimok-ekrana-501.png&q=75"></div><p align="center"><em>Image 7</em></p>
 
 配方成分混合后，成品巧克力浆过滤并调温，达到29至32度工作温度。然后开始浇模。
 
@@ -890,61 +842,35 @@ Wednesday, 23 December 2026
 
 巧克力块外表简单背后是复杂的自动化流程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FSnimok-ekrana-518.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FSnimok-ekrana-518.png&q=75"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-2026-12-23-115755.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-2026-12-23-115755.png&q=75"></div><p align="center"><em>Image 9</em></p>
 
 罗曼·切尔诺夫指出：“我们每条生产线都有操作员。这是现代生产，但需要操作员控制和调节温度。他是流程中的主角，监视一切。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FSnimok-ekrana-512.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FSnimok-ekrana-512.png&q=75"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-495.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-495.png&q=75"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-535.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-535.png&q=75"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-520.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-520.png&q=75"></div><p align="center"><em>Image 13</em></p>
 
 从原料混合到包装约需12小时。成品块送实验室检验。专家甚至评估巧克力的脆响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-528.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-528.png&q=75"></div><p align="center"><em>Image 14</em></p>
 
 “共产国际”糕点厂实验室工程师安东尼娜·列维亚科解释说：“成品巧克力块当然也要检查感官指标：味道、气味、颜色、形状，确保不融化变形，确保有人们喜欢说的那种脆响。当然还有理化指标：检查巧克力水分质量分数、巧克力细度和脂肪含量。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-499.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-499.png&q=75"></div><p align="center"><em>Image 15</em></p>
 
 特别关注标签形象的创作。工厂向儿童院学生求助，最终设计以他们的画作为基础。巧克力名称则呼应年度共和国新年慈善行动“我们的孩子”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-502-kopija.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FSnimok-ekrana-502-kopija.png&q=75"></div><p align="center"><em>Image 16</em></p>
 
 节日已成为白俄罗斯文化的一部分，在这些新年前夕的日子里举行。全国数百场见面会、早会和礼物，让每个孩子都不被忽视、都有新年心情。因为真正的魔法正是从这样的善事开始的。
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798049597_50525_medium.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032527_50518_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032377_50517_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798031912_50516_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
-
-noindex /noindex /noindex
-
-卢卡申科指出世界对欧亚经济联盟的兴趣在增长
-
-卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
-
-卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
-
-卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
-
-普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
-
-卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+订阅我们：
 
 
 ---
@@ -1088,9 +1014,55 @@ noindex /noindex /noindex
 ---
 ### 克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
-*2026-12-23 15:31*
+*2026-12-23 15:31｜更新：2026-12-23 15:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_big.jpg&q=75"></div><p align="center"><em>Image 14</em></p>
+Wednesday, 23 December 2026
+
+白俄罗斯国家军工委员会加强与俄罗斯伙伴在航空技术维护方面的合作
+
+国家银行：“克罗克”二维码支付服务将在贸易和服务领域分阶段推行
+
+欧亚经济委员会介绍关于建立欧亚经济联盟天然气和石油共同市场的决定
+
+欧亚经济委员会：缅甸和尼加拉瓜获得观察员地位证明欧亚经济联盟吸引力
+
+卢卡申科签署命令，批准162人加入白俄罗斯国籍
+
+白俄罗斯对沙特阿拉伯农工综合体产品出口前10个月增长超过3倍
+
+滑雪运动员帕尔菲奥诺娃赢得东欧杯分站赛青年组集体出发冠军
+
+西韦茨：没有媒体参与就无法开展法律启蒙工作
+
+来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
+
+佳琴科：白俄罗斯优先保持宗教间和平与和谐
+
+图尔钦主持开发银行监事会会议：投资项目的融资与出口均实现增长
+
+克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
+
+白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
+
+正畸医生详解：牙套与隐形矫治器该如何选择
+
+雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
+
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798027091_50512_big.jpg&q=75"></div>
 
 白通社别雷尼奇12月23日电 白通社记者报道，在共和国新年慈善行动“我们的孩子”框架内，白俄罗斯总统办公厅主任德米特里·克鲁托伊带着礼物来到别雷尼奇特殊寄宿学校参加新年早会。
 
@@ -1098,31 +1070,57 @@ noindex /noindex /noindex
 
 寄宿学校学生与教师一起准备了现代版童话《狼和七只小山羊》、舞蹈、圆圈舞，并与严寒老人和雪姑娘见面。他们与嘉宾一起唱歌、跳圆圈舞、点燃枞树彩灯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5443_result.jpg&q=75"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5443_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5460_result.jpg&q=75"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5460_result.jpg&q=75"></div>
 
 德米特里·克鲁托伊祝贺孩子们时说，来他们这里做客总是很大的快乐。他说：“演出一年比一年精彩。这是你们和老师们的功劳。新年对任何孩子来说都是最奇妙的节日。成年人的任务就是一定要让它成为这样的节日。我想祝你们明年有有趣的发现。也许有些事情你们不会一次就做成，但你们要记住，导师就在你们身边。”
 
 总统办公厅主任还感谢教育机构团队的工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5931_result-1.jpg&q=75"></div><p align="center"><em>Image 17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5931_result-1.jpg&q=75"></div>
 
 早会童话的主角是孩子们，八年级学生亚历山大·基谢列夫扮演狼。这位少年说：“今天一切都很棒，所有人都得到了好心情！我喜欢新年，总是期待它。因为这是梦想成真的节日。我梦想所有亲人和所有人永远健康。我还梦想进入学院学习焊工。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5312_result.jpg&q=75"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5312_result.jpg&q=75"></div>
 
 童话中的小山羊角色由更小的孩子扮演，其中包括马克西姆·克雷先科夫。这个男孩喜欢跳圆圈舞和跳舞，还会唱歌。这名学生分享感受说：“我们来了这么多客人！我们欢迎所有人。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5492_result.jpg&q=75"></div><p align="center"><em>Image 19</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FOFOI5492_result.jpg&q=75"></div>
 
 十年级学生基拉·佩夫兹纳计划报考莫吉廖夫国立经济工业技术学院。目前她享受节日和不仅作为观众而且作为早会积极参与者的机会。她分享说：“每年都有客人来参加我们的早会，带来自己的演出。我们总是欢迎客人，他们也总是喜欢我们这里。新年前夕我总是充满情绪，因为似乎魔法真的存在，所有愿望一定会实现。我梦想所有人永远健康，世界和平。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5839_result.jpg&q=75"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F5839_result.jpg&q=75"></div>
 
 寄宿学校目前有113名4至17岁的儿童，今天没有一个人被忽视。孩子们收到了甜点礼物，寄宿学校获得了改善物质技术基础的证书和带投影仪的互动地板，将用于教学和儿童康复。
 
-订阅我们：
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798049597_50525_medium.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032527_50518_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798032377_50517_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798033754_50520_medium.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798031912_50516_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798026850_50511_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_small.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
 
 
 ---
@@ -1800,7 +1798,7 @@ noindex /noindex /noindex
 
 *2026-12-21 13:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797849467_50443_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797849467_50443_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月21日电 白通社从白俄罗斯领导人新闻处获悉。白俄罗斯总统亚历山大·卢卡申科12月21日签署命令，落实第七届全白俄罗斯人民大会第三次会议关于宪法法院和最高法院组成的人事决定。
 

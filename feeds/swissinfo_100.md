@@ -1,3 +1,71 @@
+### 川普悼克林伊斯威特　盛赞保守政治立场
+
+*2026-12-23 22:20｜更新：2026-12-23 22:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591253.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社巴黎23日电） 美国总统川普今天发文悼念影星克林伊斯威特（Clint Eastwood），盛赞他勇于在好莱坞为保守派思想发声，实在「棒透了」。
+
+好莱坞巨星克林伊斯威特以96岁高龄辞世后，川普今天盛赞这位演员兼导演「棒透了」，尤其推崇他的保守政治立场。
+
+川普在自家「真实社群」（Truth Social）平台发文表示：「克林伊斯威特棒透了！『黄昏三镖客』（The Good, the Bad, and the Ugly）是我毕生最爱电影之一。他有着独一无二的风格，在所有人当中最酷！」
+
+川普补充说：「我从许多不同面向观察克林伊斯威特，包括政治层面，在好莱坞，他是少数有勇气站出来大谈保守派思想的人物之一。」
+
+以政治口号「让美国再次伟大」（Make America Great Again）行销自己的川普表示：「他是独一无二的典范，许多人会跟随。最重要的是，克林伊斯威特热爱美国，希望看到美国再次伟大，而他如愿以偿了！」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 俄罗斯耶诞停火前发动攻击　红十字会基辅总部陷火海
+
+*2026-12-23 21:50｜更新：2026-12-23 22:05｜SWI swissinfo.ch*
+
+俄罗斯耶诞停火前发动攻击 红十字会基辅总部陷火海
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591200.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅23日电） 乌克兰外交部长西比哈（Andriy Sybiga）表示，在俄乌耶诞停火预定生效前数小时，俄罗斯于今天晚间发动攻击，导致红十字国际委员会（ICRC）基辅总部起火。
+
+法新社记者在基辅目击，红十字国际委员会基辅总部遭攻击后陷入火海。西比哈指出，红十字国际委员会一栋建筑物「严重受损」，目前没有传出人员伤亡。
+
+红十字国际委员会对此发出强烈谴责，该组织主席艾格尔（Mirjana Spoljaric Egger）在攻击后发布声明表示：「这种情况不能再继续下去。」
+
+艾格尔指出：「国际人道法明确规定，平民及民用物体，包括人道救援设施在内，任何时候都必须免于攻击。」
+
+乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天誓言，俄罗斯若违反为期48小时的耶诞停火，乌方将予以「回应」。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 缅甸诈骗园区中国苏姓主嫌　日本将他引渡至美国受审
+
+*2026-12-23 15:20｜更新：2026-12-23 15:35｜SWI swissinfo.ch*
+
+缅甸诈骗园区中国苏姓主嫌 日本将他引渡至美国受审
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92590223.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社曼谷23日电） 华府方面指出，日本已经将一名遭美国通缉的中国籍苏姓男子引渡赴美。他涉嫌在东南亚经营网路诈骗中心，相关犯罪组织从美国民众手中骗取数以十亿美元。
+
+法新社报导，美国检方表示，37岁的苏元淼（Su Yuanmiao，音译）在缅甸境内多个园区主导加密货币投资诈骗；据报这些园区内有超过1万人从事诈骗相关工作。
+
+美国哥伦比亚特区联邦检察官办公室昨天发布声明称，来自中国福建省的苏元淼被控共谋电信诈欺和共谋洗钱等罪名，他已于21日引渡至美国。
+
+美国检方办公室提及，另有2名共同被告也遭控共谋电信诈欺罪，目前拘押于泰国。
+
+日本法务省今天透过声明指出，在美国要求下，苏元淼今年10月于东京被逮捕。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 巴基斯坦：打击阿富汗东部2处塔利班据点　19人丧生
 
 *2026-12-23 14:20｜更新：2026-12-23 14:35｜SWI swissinfo.ch*
@@ -22,7 +90,7 @@
 
 *2026-12-23 13:50｜更新：2026-12-23 14:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589440.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92589440.jpg%3Fver%3D4eba7eb1&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 韩国政府今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，此举引发央行员工强烈反弹，宣布对政府「全面开战」。
 
@@ -48,7 +116,7 @@
 
 *2026-12-23 09:50｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92588135.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92588135.jpg%3Fver%3Dd0a0c8bd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社与那国岛23日电） 随着日本政府加强防御，因应来自中国的潜在威胁，邻近台湾的日本与那国岛近年军事部署迅速扩大，这座人口约1600人的偏远岛屿战略地位重要。
 
@@ -78,7 +146,7 @@
 
 *2026-12-23 09:20｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92588107.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92588107.jpg%3Fver%3Df7dbf674&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 俄罗斯夜间接连朝乌克兰发射多波弹道飞弹，造成多栋公寓大楼起火，首都基辅超过33万人无电可用。这波攻击发生时，距离耶诞节停火生效只剩下数个小时。
 
@@ -159,6 +227,36 @@
 逾三分之二的涉酒交通事故由汽车驾驶者造成。然而在造成人员伤亡的事故中，情况有所不同：机动车驾驶者造成的事故占比略低于41%。相比之下，近49%的此类严重事故由自行车、电动自行车、电动滑板车和轻便摩托车骑行者造成。
 
 好消息是，瑞士全国涉及酒驾的致命交通事故死亡人数几乎减半。2024年有33人死于此类事故，而2025年降至17人。其中沃州死亡人数最多，为5人；其次是阿尔高州3人，弗里堡州2人。伯尔尼州、巴塞尔乡村州、圣加仑州、索洛图恩州、提契诺州、瓦莱州和苏黎世州各发生了1起致命事故。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
+
+相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
+
+您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
+
+请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+
+---
+### 多数瑞士大型企业未公开在各国纳税情况
+
+*2026-12-23 08:30｜更新：2026-12-23 16:03｜SWI swissinfo.ch*
+
+瑞士 投资机构Ethos基金会调研发现，多数瑞士大型上市公司未按国家披露纳税情况，使投资者难以全面评估企业的税务风险。随着欧盟新规实施，多家瑞士大型企业将在年底前首次公布国别税务报告。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/ec1717975118cccb9a9ffa66a795c6e52866f83f-92570718.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>72%的大型企业税务信息披露不完整。</em></p>
+
+72%的大型企业税务信息披露不完整。 Keystone-SDA
+
+在接受评估的46家企业中，近四分之三的企业在这一指标上被Ethos基金会评为零分。
+
+按国家分别披露纳税信息，有助于投资者更准确地评估企业的税务行为及相关风险，例如可能面临的补缴税款和罚款等。
+
+Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index)成分企业公开披露的信息进行了评估。目前，只有人力资源服务公司德科(Adecco)自愿披露其在各国的纳税情况。
+
+欧盟的新规定有望提高企业的税务透明度。根据相关要求，许多瑞士大型企业必须在今年年底前首次公布按国家划分的税务报告。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
 
@@ -1325,41 +1423,3 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 根据澳洲网路安全公司IronSights汇整的名单，12月已有超过90个澳洲组织遭遇网路事件。1151222
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 秘书长人选出炉 波拉德有望暂时带领联合国
-
-*2026-12-21 22:20｜更新：2026-12-21 22:36｜SWI swissinfo.ch*
-
-秘书长人选出炉 波拉德有望暂时带领联合国
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581208.jpg%3Fver%3D71a63a2e&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社联合国总部21日电） 在联合国秘书长即将卸任之际，联合国安全理事会今天票选出盖亚那籍联合国高阶官员波拉德（Catherine Pollard）出任代理秘书长。
-
-现任秘书长古特瑞斯（Antonio Guterres）任职将满10年，一周后即将卸任。
-
-波拉德的任期从2027年1月1日到2月28日，为期两个月，不过她必须经过联合国大会批准才能接替古特瑞斯。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 以色列新总理将访美　与川普商讨伊朗议题
-
-*2026-12-21 22:20｜更新：2026-12-21 22:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581194.jpg%3Fver%3Dccfe9d9a&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷21日电） 以色列新任总理艾森科特即将造访美国并首度以总理之姿会见美国总统川普（Donald Trump）。他今天就此预告，伊朗将是主要议题。
-
-艾森科特（Gadi Eisenkot）昨天先在以色列内阁会议预告，他跟川普的会晤将「非常简短且聚焦重点」。
-
-艾森科特表示：「在充满风险却也蕴藏机遇之时期，我们将以负责任态度，推进以色列的国家及安全利益。」
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。

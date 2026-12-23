@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T22:38:37+00:00</updated>
+  <updated>2026-12-23T23:39:20+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,55 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202</id>
+    <title>AI toy for kids divulges chemical weapons recipe</title>
+    <updated>2026-12-23T23:39:20+00:00</updated>
+    <author>
+      <name>Cam Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"/>
+    <summary>Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.</summary>
+    <category term="AI"/>
+    <category term="Christmas"/>
+    <category term="Children"/>
+    <published>2026-12-23T23:39:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224</id>
+    <title>Tiger Brennan Drive shut as police work to identify victim of fatal crash</title>
+    <updated>2026-12-23T23:13:54+00:00</updated>
+    <author>
+      <name>Gemma Ferguson</name>
+    </author>
+    <content type="html"><![CDATA[<p>A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224"/>
+    <summary>A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Police"/>
+    <published>2026-12-23T23:13:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/funding-needed-for-stawell-mens-shed-future/107505468</id>
+    <title>Men's shed that saved lives could close due to lack of funding</title>
+    <updated>2026-12-23T23:03:36+00:00</updated>
+    <author>
+      <name>Nethma Dandeniya</name>
+    </author>
+    <content type="html"><![CDATA[<p>If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves wouldn't be here. Now, the future of that men's shed is in limbo with its funding set to expire in 2027.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/funding-needed-for-stawell-mens-shed-future/107505468"/>
+    <summary>If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves wouldn't be here. Now, the future of that men's shed is in limbo with its funding set to expire in 2027.</summary>
+    <category term="Mental Health"/>
+    <category term="Men's Health"/>
+    <category term="Suicide"/>
+    <category term="Men"/>
+    <category term="Depression"/>
+    <published>2026-12-23T23:03:36+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210</id>
     <title>Clint Eastwood's biggest hits and where to watch them</title>
@@ -120,15 +169,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058</id>
-    <title>Live: ASX set to rise after strong results on Wall Street</title>
+    <title>Live: ASX rises after strong results on Wall Street</title>
     <updated>2026-12-23T20:42:37+00:00</updated>
     <author>
       <name>Adelaide Miller</name>
     </author>
-    <content type="html"><![CDATA[<p>The Aussie share market is set to open higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+    <content type="html"><![CDATA[<p>The Aussie share market opens higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"/>
-    <summary>The Aussie share market is set to open higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <summary>The Aussie share market opens higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
     <category term="Currency"/>
@@ -181,13 +230,13 @@
     <published>2026-12-23T20:26:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/raymond-smith-knocked-out-of-pdc-world-darts-championship/107534012</id>
-    <title>Aussie who stunned former darts champ knocked out of world titles</title>
+    <id>https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012</id>
+    <title>Final Aussies knocked out of PDC World Darts Championship</title>
     <updated>2026-12-23T20:03:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Raymond Smith's unlikely run at the PDC World Darts Championship has ended after a gripping five-set match with Scotsman Alan Soutar.
+    <content type="html"><![CDATA[<p>There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/raymond-smith-knocked-out-of-pdc-world-darts-championship/107534012"/>
-    <summary>Raymond Smith's unlikely run at the PDC World Darts Championship has ended after a gripping five-set match with Scotsman Alan Soutar.</summary>
+    <link href="https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012"/>
+    <summary>There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.</summary>
     <category term="Darts"/>
     <category term="Sport"/>
     <published>2026-12-23T20:03:13+00:00</published>
@@ -334,49 +383,5 @@
     <summary>If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.</summary>
     <category term="Food Safety"/>
     <published>2026-12-23T19:22:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/teenage-kart-racer-australian-william-calleja-in-europe/107455500</id>
-    <title>'Horrible' champagne a price worth paying, says rising Aussie kart racer</title>
-    <updated>2026-12-23T19:09:56+00:00</updated>
-    <author>
-      <name>Michael Doyle</name>
-    </author>
-    <content type="html"><![CDATA[<p>Melbourne teenager William Calleja is showing plenty of promise as a motor racer, after winning the FIA European Karting Championship in Sweden.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/teenage-kart-racer-australian-william-calleja-in-europe/107455500"/>
-    <summary>Melbourne teenager William Calleja is showing plenty of promise as a motor racer, after winning the FIA European Karting Championship in Sweden.</summary>
-    <category term="Motor Racing"/>
-    <category term="Sport"/>
-    <published>2026-12-23T19:09:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/christmas-prawns-popular-despite-cost-of-living/107526984</id>
-    <title>Consumers rank seafood ahead of presents and crackers this Christmas</title>
-    <updated>2026-12-23T19:04:18+00:00</updated>
-    <author>
-      <name>Elsie Adamo and Brooke Neindorf</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australians may be cutting back this Christmas, but seafood remains a festive favourite.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/christmas-prawns-popular-despite-cost-of-living/107526984"/>
-    <summary>Australians may be cutting back this Christmas, but seafood remains a festive favourite.</summary>
-    <category term="Fishing and Aquaculture Industry"/>
-    <category term="Christmas"/>
-    <published>2026-12-23T19:04:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096</id>
-    <title>'Beautiful' Christmas gift for tenants on Sydney social housing wait list</title>
-    <updated>2026-12-23T18:57:52+00:00</updated>
-    <author>
-      <name>Miriah Davis</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"/>
-    <summary>Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.</summary>
-    <category term="Social Housing"/>
-    <published>2026-12-23T18:57:52+00:00</published>
   </entry>
 </feed>
