@@ -728,6 +728,26 @@
 
 
 ---
+### 美国太空探索技术公司表示乌克兰境内存在大规模未经授权使用“星链”的情况
+
+*2026-12-24 03:00｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿12月23日电 美国太空探索技术公司（SpaceX）表示，乌克兰当局获得的“星链”卫星通信线路遭到大规模未经授权的使用，被用于在乌克兰操控无人机。
+
+美国太空探索技术公司在声明中表示：“SpaceX发现，利用（提供给基辅方面的）通信线路进行未经授权的无人机操控，其规模相当大。在许多情况下，使用的是从零售商店购买的商用Starlink Mini终端，而不是经公司CSCO批准的军用终端，这同样违反了合同条款。”
+
+美国太空探索技术公司进一步表示，2026年10月中旬，SpaceX获悉，乌克兰集团资费计划下的通信线路可能被用于操控作战无人机。
+
+与此同时，和美国政府均未购买用于军事航空领域的星链服务，SpaceX公司本身也未同意将其用于这一用途。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/01/1058751438_0:128:2185:1002_1920x0_80_0_0_7726e9cc849d6315457fce59b3e2969f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马斯克与SpaceX赠股惠及美国儿童，总值或超200亿美元 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+马斯克与SpaceX赠股惠及美国儿童，总值或超200亿美元
+
+標籤：美国、乌克兰、军事、军事行动、俄罗斯、太空探索技术公司
+
+
+---
 ### 俄副外长：乌克兰问题新一轮谈判的时间近期不会明确
 
 *2026-12-23 21:45｜更新：2026-12-23 22:16｜俄罗斯卫星通讯社*
@@ -740,7 +760,7 @@
 
 此前，俄总统新闻秘书佩斯科夫表示，俄方希望下一轮谈判将在新年假期结束后举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A126%3A1025%3A536_1920x0_80_0_0_6a005552d545f7c47b485fd0c01288c6.jpg.webp&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:126:1025:536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄罗斯希望新年后继续进行乌问题三方谈判
 
@@ -754,7 +774,7 @@
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -778,7 +798,7 @@ MIA „Rossiya Segodnya“
 
 克宫：俄罗斯邀请过欧洲方面来莫斯科阐明立场 他们不愿来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F03%2F1068694408_0%3A51%3A1024%3A627_1920x0_80_0_0_7e2ac77db2ec431b3dde09592e903941.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯邀请过欧洲方面来莫斯科阐明立场 他们不愿来 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/03/1068694408_0:51:1024:627_1920x0_80_0_0_7e2ac77db2ec431b3dde09592e903941.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯邀请过欧洲方面来莫斯科阐明立场 他们不愿来 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯曾邀请欧洲方面来莫斯科说明调解立场，但对方目前不愿意来。
 
@@ -788,7 +808,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫最后说：“当然，我们希望随着时间推移，方面能以某种方式转向更具建设性的立场。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F1b%2F1074385572_0%3A213%3A3064%3A1438_1920x0_80_0_0_d96ac5cd246e9b7415957c6a0d53b93e.jpg&q=75"></div><p align="center"><em>媒体：布鲁塞尔拟在欧盟实施有害食品管控规则 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/1b/1074385572_0:213:3064:1438_1920x0_80_0_0_d96ac5cd246e9b7415957c6a0d53b93e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>媒体：布鲁塞尔拟在欧盟实施有害食品管控规则 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 媒体：布鲁塞尔拟在欧盟实施有害食品管控规则
 
@@ -797,24 +817,6 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：俄罗斯、乌克兰、军事、军事行动、欧洲、欧盟、谈判
-
-
----
-### 克宫：若乌方遵守条件 圣诞停火将得以实现
-
-*2026-12-23 20:05｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯总统新闻秘书佩斯科夫表示，如果乌克兰方面遵守停火条件，圣诞停火将得以实现。
-
-佩斯科夫就俄乌即将到来的圣诞停火是否有望成功的问题对记者说：“就俄方来言，停火将会生效，如果乌克兰方面也同样遵守停火，那么停火就会实现。”
-
-俄国防部此前表示，在新年和圣诞节日期间，在特别军事行动区实行停火制度。整条战斗接触线在以下时段停火：天主教圣诞节期间，即莫斯科时间12月24日0时01分至12月26日0时01分；新年期间，即时间12月31日0时01分至1月2日0时01分；东正教圣诞节期间，即莫斯科时间1月6日0时01分至1月8日0时01分。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675995_0%3A0%3A900%3A360_1920x0_80_0_0_275b3496e4a9e695608362991a3d57f6.png&q=75"></div><p align="center"><em>俄外长：俄将继续就解决乌克兰人道主义问题请求海湾国家提供帮助 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄外长：俄将继续就解决乌克兰人道主义问题请求海湾国家提供帮助
-
-標籤：俄罗斯、乌克兰、军事、军事行动
 
 
 ---
@@ -1488,6 +1490,48 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 俄外交部：俄副外长与伊朗大使讨论双边合作发展问题
+
+*2026-12-24 02:27｜更新：2026-12-24 02:28｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+俄外交部：俄副外长与伊朗大使讨论双边合作发展问题
+
+俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部表示，俄罗斯副外长鲁登科与伊朗大使贾拉利讨论了双边合作发展以及危机问题。 2026年12月24日, 俄罗斯卫星通讯社
+
+2026-12-24T02:27+0800
+
+2026-12-24T02:28+0800
+
+12月23日，俄罗斯副外长鲁登科会见了伊朗驻俄大使贾拉利。 俄罗斯外交部指出，双方讨论了“危机问题相关局势”。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+© Depositphotos.com / Aaelboeollosy
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/02/1040441039_0:56:2000:1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄副外长与伊朗大使讨论双边合作发展问题 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部表示，俄罗斯副外长鲁登科与伊朗大使贾拉利讨论了双边合作发展以及危机问题。
+
+12月23日，俄罗斯副外长鲁登科会见了伊朗驻俄大使贾拉利。
+
+俄罗斯外交部在官网发布消息说：“双方在详细讨论俄伊多领域合作现实问题的同时指出，在即将结束的2026年，两国合作发展取得积极成果。双方重申愿进一步扩大双边联系，重点推动落实相关协议。”
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:118:1024:528_1920x0_80_0_0_a94b5ae21de104250472582cb5921b59.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：俄罗斯、伊朗、国际、国际关系
+
+
+---
 ### 摩尔多瓦前总统：桑杜断绝与俄罗斯关系的政策违背摩尔多瓦利益
 
 *2026-12-24 00:11｜俄罗斯卫星通讯社*
@@ -1524,7 +1568,7 @@ MIA „Rossiya Segodnya“
 
 尽管个别船只仍继续通过霍尔木兹海峡航行，但通行量大幅低于冲突前的水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073151725_0%3A716%3A3068%3A1943_1920x0_80_0_0_ebad337496f20a6d02935164872d82f7.jpg.webp&q=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073151725_0%3A716%3A3068%3A1943_1920x0_80_0_0_cefebe370087075827971c83c7b25a79.jpg&q=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在
 
@@ -1610,7 +1654,7 @@ MIA „Rossiya Segodnya“
 
 The Ministry of Foreign Affairs of the Russian Federation
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073163739_0%3A36%3A820%3A497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg&q=75"></div><p align="center"><em>俄外长：俄阿论坛与会方呼吁防止中东爆发新战争 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073163739_0:36:820:497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外长：俄阿论坛与会方呼吁防止中东爆发新战争 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部长拉夫罗夫表示，俄罗斯-阿拉伯合作论坛与会各方认为，必须防止中东地区爆发新的全面战争。
 
@@ -1642,7 +1686,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 他指出：“此外，2026年还开通了四趟“韩国行”的特别旅游列车。这条线路从符拉迪沃斯托克出发，途经图们，到达罗津，然后返回，全程需要五天时间。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F02%2F1074428536_0%3A249%3A2736%3A1343_1920x0_80_0_0_067d9fed1e981e724c9ad30975d0699a.jpg&q=75"></div><p align="center"><em>朝鲜白头山 - 俄罗斯卫星通讯社, 1920, 02.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/02/1074428536_0:249:2736:1343_1920x0_80_0_0_067d9fed1e981e724c9ad30975d0699a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜白头山 - 俄罗斯卫星通讯社, 1920, 02.12.2026</em></p>
 
 俄旅游公司推出从符拉迪沃斯托克前往朝鲜温泉的旅游产品
 
@@ -1672,13 +1716,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A35%3A1024%3A611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg&q=75"></div><p align="center"><em>俄外交部：俄方希望将全面措施作为核不扩散对话的基础 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:35:1024:611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄方希望将全面措施作为核不扩散对话的基础 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部副部长里亚布科夫表示，如果美国与中国愿意就核不扩散进行三方对话，俄罗斯希望把全面降低冲突风险作为讨论基础。
 
 里亚布科夫指出：“如果类似的三方机制确实能够建立，我方正是希望将这些观点作为俄核不扩散问题与风险对话的基础。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A445%3A3072%3A1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg&q=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:445:3072:1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务
 
@@ -1687,6 +1731,24 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：核武器、武器、俄罗斯、军事、国际、国际关系
+
+
+---
+### 克宫：若乌方遵守条件 圣诞停火将得以实现
+
+*2026-12-23 20:05｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯总统新闻秘书佩斯科夫表示，如果乌克兰方面遵守停火条件，圣诞停火将得以实现。
+
+佩斯科夫就俄乌即将到来的圣诞停火是否有望成功的问题对记者说：“就俄方来言，停火将会生效，如果乌克兰方面也同样遵守停火，那么停火就会实现。”
+
+俄国防部此前表示，在新年和圣诞节日期间，在特别军事行动区实行停火制度。整条战斗接触线在以下时段停火：天主教圣诞节期间，即莫斯科时间12月24日0时01分至12月26日0时01分；新年期间，即时间12月31日0时01分至1月2日0时01分；东正教圣诞节期间，即莫斯科时间1月6日0时01分至1月8日0时01分。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675995_0%3A0%3A900%3A360_1920x0_80_0_0_275b3496e4a9e695608362991a3d57f6.png&q=75"></div><p align="center"><em>俄外长：俄将继续就解决乌克兰人道主义问题请求海湾国家提供帮助 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄外长：俄将继续就解决乌克兰人道主义问题请求海湾国家提供帮助
+
+標籤：俄罗斯、乌克兰、军事、军事行动
 
 
 ---
@@ -1702,7 +1764,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫向记者表示：“毫无疑问，华盛顿方面的斡旋作用永远不会是多余的，因为华盛顿方面确实积极地在俄乌谈判中发挥着斡旋作用。我们知道，欧洲自己未必能够有权竞争某种斡旋角色，因为许多欧盟成员国积极地在一方涉入战争。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F17%2F1068512922_0%3A326%3A2998%3A1525_1920x0_80_0_0_9f35119d9a5e3fdb2584c32a1859ef5a.jpg&q=75"></div><p align="center"><em>乌反对派人士：丹麦、挪威、瑞典在为乌军打造通信与反导系统 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/17/1068512922_0:326:2998:1525_1920x0_80_0_0_9f35119d9a5e3fdb2584c32a1859ef5a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌反对派人士：丹麦、挪威、瑞典在为乌军打造通信与反导系统 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 乌反对派人士：丹麦、挪威、瑞典在为乌军打造通信与反导系统
 
@@ -1724,7 +1786,7 @@ MIA „Rossiya Segodnya“
 
 此前乌克兰暂停了在德涅斯特河沿岸维和行动中的军事观察员活动，“5+2”模式的工作也因俄罗斯和乌克兰之间的冲突而暂停。蒂拉斯波尔和多次呼吁基希讷乌恢复建设性互动，停止单方面限制的做法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F15%2F1071440523_0%3A817%3A3072%3A2046_1920x0_80_0_0_e5793470832fecc71431804c4adf2676.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/15/1071440523_0:817:3072:2046_1920x0_80_0_0_e5793470832fecc71431804c4adf2676.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄外交部：乌军在德涅斯特河沿岸附近集结引发担忧
 
@@ -1746,7 +1808,7 @@ MIA „Rossiya Segodnya“
 
 成员国除俄罗斯外还包括挪威、芬兰、瑞典、冰岛、丹麦、加拿大和美国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F05%2F1070062406_0%3A63%3A768%3A370_1920x0_80_0_0_39187aef3f20758d559d1e39300ed0f9.png.webp&q=75"></div><p align="center"><em>俄外交部：北约继续推行加强北极地区军事化方针 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/05/1070062406_0:63:768:370_1920x0_80_0_0_983093a9314ec0bd169748eef7c48531.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：北约继续推行加强北极地区军事化方针 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄外交部：北约继续推行加强北极地区军事化方针
 
@@ -1766,95 +1828,11 @@ MIA „Rossiya Segodnya“
 
 强调：“在此我想尤其指出卡塔尔、阿联酋和我们在该地区的其他同行发挥的作用。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F07%2F1064401565_0%3A63%3A3197%3A1342_1920x0_80_0_0_ffc7766e3ce24f6b603eab17f466cdf2.jpg.webp&q=75"></div><p align="center"><em>Здание МИД России в Москве. - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F07%2F1064401565_0%3A63%3A3197%3A1342_1920x0_80_0_0_d955b14ea684075380ec55ff0adcf970.jpg&q=75"></div><p align="center"><em>Здание МИД России в Москве. - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄外交部：外长拉夫罗夫正关注围绕在法国俄罗斯记者的情况
 
 標籤：俄罗斯、乌克兰、人道主义危机、海湾国家
-
-
----
-### 俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机
-
-*2026-12-23 19:10｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
-
-俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
-
-俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯国防部表示，自特别军事行动展开以来，俄军累计击落超过32万架乌克兰无人机。 2026年12月23日, 俄罗斯卫星通讯社
-
-2026-12-23T19:10+0800
-
-俄国防部发布消息说：“自特别军事行动展开以来，累计摧毁：飞机674架、直升机284架、无人机320797架、防空导弹673具、坦克及其他乌军战斗装甲车辆32132辆。” 消息指出，此外，累计摧毁乌军火箭炮1807门、野战炮和迫击炮37136门、特种军用车辆80031辆。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-无人机, 俄罗斯, 反无人机, 军事, 军事行动, 乌克兰
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F01%2F1073891432_0%3A50%3A1000%3A613_1920x0_80_0_0_be0c4c37a32d155b68b1e81bde33a812.jpg.webp&q=75"></div><p align="center"><em>俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯国防部表示，自特别军事行动展开以来，俄军累计击落超过32万架乌克兰无人机。
-
-俄国防部发布消息说：“自特别军事行动展开以来，累计摧毁：飞机674架、直升机284架、无人机320797架、防空导弹673具、坦克及其他乌军战斗装甲车辆32132辆。”
-
-消息指出，此外，累计摧毁火箭炮1807门、野战炮和迫击炮37136门、特种军用车辆80031辆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F01%2F1069159948_0%3A290%3A2151%3A1150_1920x0_80_0_0_c5fec1870181fec4c579ec7175033f51.jpg.webp&q=75"></div><p align="center"><em>俄防空系统过去一昼夜击落1242架乌军无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄防空系统过去一昼夜击落1242架乌军无人机
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：无人机、俄罗斯、反无人机、军事、军事行动、乌克兰
-
-
----
-### 俄赫尔松州州长：乌军袭击造成一名五个孩子的母亲死亡
-
-*2026-12-23 19:08｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
-
-俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
-
-俄赫尔松州州长：乌军袭击造成一名五个孩子的母亲死亡
-
-俄罗斯卫星通讯社辛菲罗波尔12月23日电 俄罗斯赫尔松州州长萨利多表示，该州一辆汽车遭乌军无人机袭击，一名五个孩子的母亲丧生，她是区政府工作人员。 2026年12月23日, 俄罗斯卫星通讯社
-
-2026-12-23T19:08+0800
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-乌军, 无人机, 军事, 军事行动, 乌克兰, 俄罗斯
-
-© Sputnik / Taisija Voroncova
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F01%2F1f%2F1056779554_0%3A136%3A3156%3A1911_1920x0_80_0_0_76d1e4eefc8f284df548a3a6a84cf27f.jpg&q=75"></div><p align="center"><em>俄赫尔松州州长：乌军袭击造成一名五个孩子的母亲死亡 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄罗斯卫星通讯社辛菲罗波尔12月23日电 俄罗斯赫尔松州州长萨利多表示，该州一辆汽车遭乌军无人机袭击，一名五个孩子的母亲丧生，她是区政府工作人员。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F02%2F1059488650_0%3A414%3A3052%3A1635_1920x0_80_0_0_ccc83157ae5544733151abb4ad3daf60.jpg&q=75"></div><p align="center"><em>俄军击中基辅FP-9、“火烈鸟”导弹及无人机的生产企业 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄军击中基辅FP-9、“火烈鸟”导弹及无人机的生产企业
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：乌军、无人机、军事、军事行动、乌克兰、俄罗斯
 
 
 ---

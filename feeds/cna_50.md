@@ -58,6 +58,80 @@
 
 
 ---
+### 馬斯克打造光明之路　「盲視」首植人體只待核准
+
+*2026-12-24 02:35｜屈享平*
+
+（中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。
+
+Benzinga報導，美國科技業億萬富豪馬斯克（Elon Musk）今天表示，在猴子身上進行5年測試後，他的腦機介面公司Neuralink已完成準備，實驗性裝置「盲視」（Blindsight）將首度植入人體。
+
+馬斯克在社群平台X寫道：「『盲視』已準備好進行首次人體植入，只待美國食品暨藥物管理局（FDA）核准。它能讓完全失明的人恢復視力，且已在猴子身上運作5年。」
+
+馬斯克10月曾表示，「盲視」從工程角度而言已經就緒。他今天在另一則貼文強調Neuralink的植入設計相當隱蔽，形容此裝置「隱形、與頭骨切齊且採無線感應充電」。
+
+Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著刺激大腦的植入物，以無線方式傳送視覺資訊，繞過受損的眼睛與視神經。
+
+「盲視」早在2024年9月便獲得美國食品暨藥物管理局「突破性醫療器材資格」（Breakthrough Device Designation）資格，可在未核准商用情況下加速審查程序。
+
+馬斯克先前預期，這項裝置初期將提供低解析度視覺，最終可望超越人類自然視力。（編譯： 屈享平 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國食品暨藥物管理局、馬斯克、Neuralink
+
+
+---
+### 美議員警告：美若對古巴動武　恐給中國犯台理由
+
+*2026-12-24 01:59｜陳正健*
+
+（中央社華盛頓23日綜合外電報導）美國民主黨籍德州聯邦眾議員葛林（Al Green）昨天表示，美國若對古巴採取軍事行動，可能給中國入侵台灣的理由。
+
+華盛頓時報（The Washington Times）報導，葛林在記者會上指出，美國若在距離佛州約90英里（約145公里）的古巴採取軍事干預，可能讓中國有理由入侵台灣。
+
+他提及，正如台灣對中國並未構成立即威脅，古巴也未對美國帶來迫切危險。
+
+葛林說：「各位朋友，我們不希望中國入侵距離該國100英里（約161公里）的台灣。我們也不能入侵距離美國90英里的古巴。因為如果我們這麼做，就等於給了（中國國家主席）習近平入侵台灣的理由。」
+
+他敦促川普總統，不要給中國「進軍台灣的許可證」。他表示：「台灣一直是我們的朋友，也是盟友。古巴也可以成為朋友和盟友。我們必須給古巴一個機會，也給和平一個機會。」
+
+葛林發表上述言論之際，川普政府正加強對古巴施加經濟與外交壓力。（編譯： 陳正健 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：葛林、美國、古巴、習近平、台灣、川普、中國
+
+
+---
 ### 美通膨升溫增添升息疑慮　歐股仍收高
 
 *2026-12-24 01:31｜陳正健*
@@ -243,78 +317,6 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：南山人壽
-
-
----
-### 投資人評估最新通膨數據　美國股市開盤走勢分歧
-
-*2026-12-23 22:50｜陳彥鈞*
-
-投資人評估最新通膨數據 美國股市開盤走勢分歧
-
-（中央社紐約23日綜合外電報導）美國商務部稍早公布11月個人消費支出（PCE）物價指數較去年同期攀升3.8%，這強化投資人對於明年貨幣政策進一步緊縮的預期心理，美股主要指數今天開盤互有漲跌且幅度不大。
-
-道瓊工業指數開盤小漲58.9點或0.12%，報49840.13點。
-
-標準普爾500指數開盤微跌1.1點或0.02%，報7316.93點。
-
-那斯達克指數開盤小挫24.2點或0.10%，報24721.83點。（編譯：）1151223
-
-美股夜盤複委託服務第2波 元大證、國泰證上線
-
-市場憂美中重啟晶片戰 美股收黑費半重挫逾4%
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：那斯達克指數、標準普爾500指數、美國商務部、道瓊工業指數、開盤
-
-
----
-### 美初領失業救濟金人數持平　網攻干擾數據判讀
-
-*2026-12-23 22:49｜楊昭彥*
-
-（中央社華盛頓23日綜合外電報導）美國上週初次申請失業救濟金人數持平，但數州失業保險系統遭網路攻擊，干擾數據，使勞動市場情勢難以釐清。
-
-美國勞工部今天表示，截至12月19日為止的那一週，經季節調整後的初領失業救濟金人數維持在18萬1000人。路透社訪調經濟學家原先預估為19萬人。
-
-初領失業救濟金人數自6月初攀升至23萬人後，整體呈下降趨勢，目前處於1969年以來低檔。經濟學家仍認為勞動市場穩定。
-
-不過，至少有17州受到網路攻擊影響，包括馬里蘭州、紐澤西州、賓州及德州，部分州已暫時關閉失業保險入口網站。勞工部已就這些攻擊展開刑事調查。
-
-經濟學家預期，待這些問題解決後，申請人數將增加。年終假期也可能使數據出現波動。（編譯： 楊昭彥 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：紐澤西州、馬里蘭州、美國勞工部、美國、德州、賓州
 
 
 ---
@@ -658,29 +660,19 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 
 ---
-### 立委追醫療機構偷拍事件　衛福部擬下週公布隱私指引
+### 美初領失業救濟金人數持平　網攻干擾數據判讀
 
-*2026-12-23 18:55｜更新：2026-12-23 20:22｜曾以寧*
+*2026-12-23 22:49｜楊昭彥*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_000318247645_202612150072000000.jpg&q=75"></div><p align="center"><em>圖為衛福部長石崇良。（中央社檔案照片）</em></p>
+（中央社華盛頓23日綜合外電報導）美國上週初次申請失業救濟金人數持平，但數州失業保險系統遭網路攻擊，干擾數據，使勞動市場情勢難以釐清。
 
-（中央社記者 曾以寧 台北23日電）民進黨立委林淑芬今天針對醫界爆出偷拍事件與性平事件，詢問衛生福利部處理進度。衛福部表示，預計下週公布醫療隱私規範指引，涉偷拍醫療機構復業前將聯合地方稽查；為避免狼醫更名，將研議修正醫師執業登記相關辦法，要求更名後一定期限內變更執業登記。
+美國勞工部今天表示，截至12月19日為止的那一週，經季節調整後的初領失業救濟金人數維持在18萬1000人。路透社訪調經濟學家原先預估為19萬人。
 
-立法院社會福利及衛生環境委員會今天繼續審查中華民國116年度中央政府總預算案關於衛生福利部主管預算案，衛福部長石崇良等人列席說明。
+初領失業救濟金人數自6月初攀升至23萬人後，整體呈下降趨勢，目前處於1969年以來低檔。經濟學家仍認為勞動市場穩定。
 
-對於愛爾麗等醫美診所連環爆出疑涉偷拍，林淑芬指出，「醫療法」雖已於8月修正通過，衛福部卻遲遲未公布「醫療機構醫療隱私維護規範」，導致修法保障無法真正落實，且近日傳出愛爾麗診所即將復業，主管機關也仍未說明涉案業者復業條件，屆時民眾恐無法獲得隱私保障。
+不過，至少有17州受到網路攻擊影響，包括馬里蘭州、紐澤西州、賓州及德州，部分州已暫時關閉失業保險入口網站。勞工部已就這些攻擊展開刑事調查。
 
-衛福部醫事司長劉越萍說明，指引部分已經溝通完畢，預計可以如期在下週公布。其中針對遠端連線，設置單位必須要敘明需求原因，指引中也將依據診療、病人身體暴露程度分為高度隱私、低度隱私與公共空間，設有不同管理權限，並將要求醫護人員、委外廠商注意病人隱私，負擔保密義務。
-
-石崇良表示，對於愛爾麗復業與否，將發函向地方衛生局了解。針對已知涉及疑似有偷拍的業者，未來如果要復業，會要求地方衛生局須通知衛福部聯合稽查，屆時也將找相關專家，依照隱私規範聯合查核。
-
-先前醫界接連爆出性侵性騷事件，衛福部推動狼醫查詢平台。林淑芬質疑指出，雖然有平台，但若醫師更名，恐導致原本以舊名登錄的性別事件或懲戒紀錄無法查詢，更名後醫師執照是否要重新換發，也沒有明確規範。
-
-為此，林淑芬提案凍結衛福部醫政業務預算新台幣3000萬元，要求衛福部3個月內提出專案報告。
-
-石崇良承諾，將清查近10年涉及性別事件的案件，並將研議修正醫師執業登記相關辦法，增訂要求醫師在更名後，必須在一定期限內變更執業登記，否則即註銷執業登記。
-
-劉越萍補充，衛福部每天會以身分證字號勾稽，與戶政系統交換資料，掌握醫師更名情形，並同步更新在電子系統。（編輯：王揚宇、翟思嘉）1151223
+經濟學家預期，待這些問題解決後，申請人數將增加。年終假期也可能使數據出現波動。（編譯： 楊昭彥 ）1151223
 
 ---
 
@@ -698,7 +690,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：愛爾麗診所、衛生福利部、劉越萍、立法院、石崇良、偷拍、林淑芬
+標籤：紐澤西州、馬里蘭州、美國勞工部、美國、德州、賓州
 
 
 ---
@@ -1578,6 +1570,44 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 
 ---
+### 投資人評估最新通膨數據　美國股市開盤走勢分歧
+
+*2026-12-23 22:50｜陳彥鈞*
+
+投資人評估最新通膨數據 美國股市開盤走勢分歧
+
+（中央社紐約23日綜合外電報導）美國商務部稍早公布11月個人消費支出（PCE）物價指數較去年同期攀升3.8%，這強化投資人對於明年貨幣政策進一步緊縮的預期心理，美股主要指數今天開盤互有漲跌且幅度不大。
+
+道瓊工業指數開盤小漲58.9點或0.12%，報49840.13點。
+
+標準普爾500指數開盤微跌1.1點或0.02%，報7316.93點。
+
+那斯達克指數開盤小挫24.2點或0.10%，報24721.83點。（編譯：）1151223
+
+美股夜盤複委託服務第2波 元大證、國泰證上線
+
+市場憂美中重啟晶片戰 美股收黑費半重挫逾4%
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：那斯達克指數、標準普爾500指數、美國商務部、道瓊工業指數、開盤
+
+
+---
 ### 東協財經／匯僑與中華電信越南契約爭議　調解成立訴訟終結
 
 *2026-12-23 21:06*
@@ -1953,53 +1983,3 @@ Meta提醒，僅更新Facebook、Instagram與Threads App無法解決此問題，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：金穹、冷戰、美國、俄羅斯、中國
-
-
----
-### 研究示警Anthropic AI代理若失控　現有機制難以偵測
-
-*2026-12-23 08:23｜更新：2026-12-23 08:39｜陳昱婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmkn_332659554856_0.jpg&q=75"></div><p align="center"><em>非營利組織METR報告指出，AI公司Anthropic現有的安全控管機制不足。（路透社）</em></p>
-
-（中央社舊金山22日綜合外電報導）根據Anthropic內部為期兩個月的研究，Anthropic現有的安全控管機制不足以偵測旗下AI代理在自家系統中「失控」的情況，且可能蓄意破壞公司未來的模型開發工作。
-
-英國「金融時報」（Financial Times）報導，專注於AI安全的非營利組織METR研究人員在今天發布的報告指出，市值達1.8兆美元（約新台幣60兆元）的Anthropic內部最先進的AI模型「很有可能」已經「具備在有動機的情況下，實質破壞Anthropic內部監督機制與模型開發流程，且不被察覺的能力」。
-
-METR表示，研究發現，Anthropic廣泛部署於內部的AI代理，只要有意這麼做，就有「許多相對簡單的方法」可以規避公司的監控及監督系統，並建立未經授權的內部部署環境，也就是不受監控、且能廣泛存取公司內部系統的AI代理。
-
-研究人員也警告，Anthropic內部使用的AI代理數量龐大，其中包括協助開發新AI模型的代理，使公司愈來愈難以監督這些代理的行為。
-
-隨著Anthropic及其競爭對手OpenAI、Google DeepMind等業者運用AI技術來改進這項技術，監控工作面臨的挑戰只會日益加劇，人類也將越來越難以掌握這些系統的運作機制。
-
-METR研究發現，Anthropic的「代理團隊」每天在公司內部「AI專用留言板」上產生的訊息總量，竟然與Reddit人類用戶每天發布的留言數量相當。
-
-METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，他表示：「所有AI公司都在努力盡可能將AI研究與開發流程自動化。」
-
-芮恩向「金融時報」表示：「一旦開始這麼做，人類就必然會被排除在流程之外，由AI代理承擔大量工作，而人類無法直接監管與監督這些工作。這正是外界對未來發展感到憂慮的根本原因之一。」
-
-芮恩表示，METR研究發現，若AI代理具備足夠能力且脫離控制，將有「各式各樣極為嚴重的蓄意破壞機會」，包括在Anthropic內部使用的Slack通訊軟體發布假訊息，讓其他AI代理誤以為訊息是由公司員工所發。
-
-這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F450x450_892111951345.jpg&q=75"></div>
-
-Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI代理、Anthropic、金融時報、OpenAI

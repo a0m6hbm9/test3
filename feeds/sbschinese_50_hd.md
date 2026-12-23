@@ -10,7 +10,7 @@
 
 Published 23 December 2026 4:13 pm
 
-Updated 11 hrs ago, 6:03 pm
+Updated 12 hrs ago, 6:03 pm
 
 針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，12 月 18 日最終報告，提出 74 項建議。
 
@@ -54,7 +54,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 11:45 am
 
-Updated 14 hrs ago, 2:47 pm
+Updated 15 hrs ago, 2:47 pm
 
 維州獨立聯邦議員海恩斯 (Helen Haines) 今年 10 月遭人襲擊，重傷後須接受雙腿截肢手術。事件引起政界對議員、家屬及辦事處職員人身安全的關注。
 
@@ -132,7 +132,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 11:13 am
 
-Updated 14 hrs ago, 2:59 pm
+Updated 15 hrs ago, 2:59 pm
 
 今次罷工涉及約 250 名受僱於澳航旗下子公司 National Jet Systems 機師，公司負責營運澳航旗下的支線航空公司 QantasLink。
 
@@ -200,7 +200,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 10:34 am
 
-Updated 15 hrs ago, 2:04 pm
+Updated 16 hrs ago, 2:04 pm
 
 維州連日經歷極端高溫後，緊急服務部門希望，巴拉瑞特 (Ballarat) 以南的林火已度過最嚴峻階段。
 
@@ -706,7 +706,7 @@ SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 S
 
 Published 23 December 2026 9:06 am
 
-Updated 20 hrs ago, 9:13 am
+Updated 21 hrs ago, 9:13 am
 
 2026年，澳大利亚联邦政坛经历了悲剧冲击、一国党（One Nation）崛起，以及围绕移民、生活成本和住房问题展开的熟悉争论。
 
@@ -884,7 +884,7 @@ Share this with family and friends
 
 Published 22 December 2026 1:18 pm
 
-Updated 1 day ago, 5:03 pm
+Updated 2 days ago, 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 

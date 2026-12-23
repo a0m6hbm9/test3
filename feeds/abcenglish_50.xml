@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T18:00:00+00:00</updated>
+  <updated>2026-12-23T18:44:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,93 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/tas-illicit-tobacco-store-closures/107533376</id>
+    <title>Illicit tobacco shutdown powers used for first time in Tasmania</title>
+    <updated>2026-12-23T18:44:52+00:00</updated>
+    <content type="html"><![CDATA[<p>In July, Tasmania's Health Department was given the power to shut down stores that were found to be selling illicit tobacco products. Those powers have now been used against six stores.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/tas-illicit-tobacco-store-closures/107533376"/>
+    <summary>In July, Tasmania's Health Department was given the power to shut down stores that were found to be selling illicit tobacco products. Those powers have now been used against six stores.</summary>
+    <category term="Public Health"/>
+    <category term="Health Policy"/>
+    <category term="Nicotine"/>
+    <published>2026-12-23T18:44:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058</id>
+    <title>These maps show Putin may be wrong about Russia winning Ukraine war</title>
+    <updated>2026-12-23T18:42:37+00:00</updated>
+    <author>
+      <name>Luke Cooper</name>
+    </author>
+    <content type="html"><![CDATA[<p>On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058"/>
+    <summary>On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-23T18:42:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272</id>
+    <title>As youth detention surges, hundreds spending Christmas behind bars</title>
+    <updated>2026-12-23T18:41:10+00:00</updated>
+    <author>
+      <name>Dana Morse and Kirstie Wellauer</name>
+    </author>
+    <content type="html"><![CDATA[<p>As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272"/>
+    <summary>As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.</summary>
+    <category term="Justice System"/>
+    <category term="Young People"/>
+    <category term="Indigenous Australians"/>
+    <published>2026-12-23T18:41:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/flinders-island-fire-escape-containment-summer/107532318</id>
+    <title>The bushfire that refuses to be extinguished just came back to life</title>
+    <updated>2026-12-23T18:36:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/flinders-island-fire-escape-containment-summer/107532318"/>
+    <summary>Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-23T18:36:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630</id>
+    <title>Renters' personal information at risk of being hackers' paradise</title>
+    <updated>2026-12-23T18:34:58+00:00</updated>
+    <author>
+      <name>Rudi Maxwell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630"/>
+    <summary>Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.</summary>
+    <category term="Consumer Protection"/>
+    <category term="Rental Housing"/>
+    <category term="Technology"/>
+    <category term="Data Privacy"/>
+    <published>2026-12-23T18:34:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/abc-classic-christmas-carols-quiz/107473756</id>
+    <title>Who wrote Silent Night and where was Good King Wenceslas from?</title>
+    <updated>2026-12-23T18:30:00+00:00</updated>
+    <author>
+      <name>Ria Andriani</name>
+    </author>
+    <content type="html"><![CDATA[<p>From Silent Night to We Wish You a Merry Christmas, how well do you know the lyrics and stories behind these festive favourites? Take our quiz and find out.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/abc-classic-christmas-carols-quiz/107473756"/>
+    <summary>From Silent Night to We Wish You a Merry Christmas, how well do you know the lyrics and stories behind these festive favourites? Take our quiz and find out.</summary>
+    <category term="Classical Music"/>
+    <category term="Choral Music"/>
+    <category term="Christmas"/>
+    <published>2026-12-23T18:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/science/2026-12-24/what-does-supermoon-excitement-tell-us-about-moon-culture/107453494</id>
     <title>'Supermoon' set to decorate Christmas Eve sky</title>
@@ -74,7 +161,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644</id>
-    <title>Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire</title>
+    <title>Russia pounds Ukraine and hits Red Cross building ahead of Christmas truce</title>
     <updated>2026-12-23T14:09:49+00:00</updated>
     <content type="html"><![CDATA[<p>Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.
 </p>]]></content>
@@ -289,95 +376,5 @@
     <summary>Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.</summary>
     <category term="Pollution"/>
     <published>2026-12-23T04:29:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608</id>
-    <title>Backlash sparked as NSW rejects calls for moratorium on waste incinerators</title>
-    <updated>2026-12-23T04:21:34+00:00</updated>
-    <author>
-      <name>Hamish Cole</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NSW government rejects a parliamentary inquiry's recommendation for a moratorium on waste-to-energy technology as it looks for ways to deal with red-bin rubbish.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608"/>
-    <summary>The NSW government rejects a parliamentary inquiry's recommendation for a moratorium on waste-to-energy technology as it looks for ways to deal with red-bin rubbish.</summary>
-    <category term="Recycling and Waste Management"/>
-    <category term="Energy Policy"/>
-    <published>2026-12-23T04:21:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528</id>
-    <title>Man flown to Australia as baby for transplant reconnects with lifesaving surgeon</title>
-    <updated>2026-12-23T04:02:08+00:00</updated>
-    <author>
-      <name>Ned Hammond</name>
-    </author>
-    <content type="html"><![CDATA[<p>Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"/>
-    <summary>Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.</summary>
-    <category term="Medical Procedures"/>
-    <published>2026-12-23T04:02:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722</id>
-    <title>ASIC goes offline over Christmas to avoid risk of cyber attack</title>
-    <updated>2026-12-23T04:01:44+00:00</updated>
-    <author>
-      <name>Courtney Gould and Holly Tregenza</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"/>
-    <summary>Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="Federal Government"/>
-    <category term="Business and Industry Regulation"/>
-    <published>2026-12-23T04:01:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896</id>
-    <title>Adelaide MotoGP works paused after security guard's death in parklands</title>
-    <updated>2026-12-23T03:39:36+00:00</updated>
-    <author>
-      <name>Olivia Mason</name>
-    </author>
-    <content type="html"><![CDATA[<p>The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896"/>
-    <summary>The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.</summary>
-    <category term="Workplace Accidents and Incidents"/>
-    <category term="Police"/>
-    <category term="Disaster and Emergency Response"/>
-    <published>2026-12-23T03:39:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918</id>
-    <title>Picklum says spot at surfing's pinnacle 'indisputable' after latest title</title>
-    <updated>2026-12-23T03:10:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Molly Picklum reflects on her legacy after downing two giants of surfing to claim her latest world championship.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918"/>
-    <summary>Molly Picklum reflects on her legacy after downing two giants of surfing to claim her latest world championship.</summary>
-    <category term="Surfing"/>
-    <category term="Sport"/>
-    <published>2026-12-23T03:10:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920</id>
-    <title>Queensland Origin forward signs with Cowboys after release from Dolphins</title>
-    <updated>2026-12-23T03:05:47+00:00</updated>
-    <author>
-      <name>Michael Doyle</name>
-    </author>
-    <content type="html"><![CDATA[<p>Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920"/>
-    <summary>Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.</summary>
-    <category term="NRL"/>
-    <category term="Rugby League"/>
-    <category term="Sport"/>
-    <published>2026-12-23T03:05:47+00:00</published>
   </entry>
 </feed>

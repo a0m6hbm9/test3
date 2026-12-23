@@ -1,3 +1,63 @@
+### Illicit tobacco shutdown powers used for first time in Tasmania
+
+*2026-12-23 18:44*
+
+In July, Tasmania's Health Department was given the power to shut down stores that were found to be selling illicit tobacco products. Those powers have now been used against six stores.
+
+標籤：Public Health、Health Policy、Nicotine
+
+
+---
+### These maps show Putin may be wrong about Russia winning Ukraine war
+
+*2026-12-23 18:42｜Luke Cooper*
+
+On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.
+
+標籤：Unrest, Conflict and War
+
+
+---
+### As youth detention surges, hundreds spending Christmas behind bars
+
+*2026-12-23 18:41｜Dana Morse and Kirstie Wellauer*
+
+As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.
+
+標籤：Justice System、Young People、Indigenous Australians
+
+
+---
+### The bushfire that refuses to be extinguished just came back to life
+
+*2026-12-23 18:36*
+
+Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.
+
+標籤：Bushfires
+
+
+---
+### Renters' personal information at risk of being hackers' paradise
+
+*2026-12-23 18:34｜Rudi Maxwell*
+
+Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.
+
+標籤：Consumer Protection、Rental Housing、Technology、Data Privacy
+
+
+---
+### Who wrote Silent Night and where was Good King Wenceslas from?
+
+*2026-12-23 18:30｜Ria Andriani*
+
+From Silent Night to We Wish You a Merry Christmas, how well do you know the lyrics and stories behind these festive favourites? Take our quiz and find out.
+
+標籤：Classical Music、Choral Music、Christmas
+
+
+---
 ### 'Supermoon' set to decorate Christmas Eve sky
 
 *2026-12-23 18:00｜Ellen Phiddian*
@@ -38,7 +98,7 @@ Retailers are bringing Boxing Day sales forward as the changing economic landsca
 
 
 ---
-### Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire
+### Russia pounds Ukraine and hits Red Cross building ahead of Christmas truce
 
 *2026-12-23 14:09*
 
@@ -185,63 +245,3 @@ Supermarket giant Coles says its sales have risen since the debilitating cyber-a
 Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.
 
 標籤：Pollution
-
-
----
-### Backlash sparked as NSW rejects calls for moratorium on waste incinerators
-
-*2026-12-23 04:21｜Hamish Cole*
-
-The NSW government rejects a parliamentary inquiry's recommendation for a moratorium on waste-to-energy technology as it looks for ways to deal with red-bin rubbish.
-
-標籤：Recycling and Waste Management、Energy Policy
-
-
----
-### Man flown to Australia as baby for transplant reconnects with lifesaving surgeon
-
-*2026-12-23 04:02｜Ned Hammond*
-
-Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.
-
-標籤：Medical Procedures
-
-
----
-### ASIC goes offline over Christmas to avoid risk of cyber attack
-
-*2026-12-23 04:01｜Courtney Gould and Holly Tregenza*
-
-Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.
-
-標籤：Cyber Security、Cyber Crime、Federal Government、Business and Industry Regulation
-
-
----
-### Adelaide MotoGP works paused after security guard's death in parklands
-
-*2026-12-23 03:39｜Olivia Mason*
-
-The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.
-
-標籤：Workplace Accidents and Incidents、Police、Disaster and Emergency Response
-
-
----
-### Picklum says spot at surfing's pinnacle 'indisputable' after latest title
-
-*2026-12-23 03:10*
-
-Molly Picklum reflects on her legacy after downing two giants of surfing to claim her latest world championship.
-
-標籤：Surfing、Sport
-
-
----
-### Queensland Origin forward signs with Cowboys after release from Dolphins
-
-*2026-12-23 03:05｜Michael Doyle*
-
-Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.
-
-標籤：NRL、Rugby League、Sport

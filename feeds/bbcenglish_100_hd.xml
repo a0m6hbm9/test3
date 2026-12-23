@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T17:53:47+00:00</updated>
+  <updated>2026-12-23T18:43:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqgkk722013zo</id>
     <title>Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</title>
-    <updated>2026-12-23T13:37:26+00:00</updated>
+    <updated>2026-12-23T18:43:15+00:00</updated>
     <content type="html"><![CDATA[<p>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqgkk722013zo"/>
     <summary>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.</summary>
-    <published>2026-12-23T13:37:26+00:00</published>
+    <published>2026-12-23T18:43:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
@@ -131,14 +131,14 @@
     <published>2026-12-23T02:27:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cly2nxk1dxgo</id>
-    <title>In pictures: Legendary actor and director's life on screen and off</title>
-    <updated>2026-12-23T02:35:21+00:00</updated>
-    <content type="html"><![CDATA[<p>See images from his most famous films and a life that took him from the Oscars to the White House.
+    <id>https://www.bbc.co.uk/news/articles/c64ggdnn21peo</id>
+    <title>Five of Clint Eastwood's essential films and how to watch them</title>
+    <updated>2026-12-23T17:53:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cly2nxk1dxgo"/>
-    <summary>See images from his most famous films and a life that took him from the Oscars to the White House.</summary>
-    <published>2026-12-23T02:35:21+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c64ggdnn21peo"/>
+    <summary>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.</summary>
+    <published>2026-12-23T17:53:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego</id>
@@ -149,6 +149,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego"/>
     <summary>After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.</summary>
     <published>2026-12-23T05:21:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cly2nxk1dxgo</id>
+    <title>In pictures: Legendary actor and director's life on screen and off</title>
+    <updated>2026-12-23T02:35:21+00:00</updated>
+    <content type="html"><![CDATA[<p>See images from his most famous films and a life that took him from the Oscars to the White House.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cly2nxk1dxgo"/>
+    <summary>See images from his most famous films and a life that took him from the Oscars to the White House.</summary>
+    <published>2026-12-23T02:35:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/crly5zexykv0o</id>
@@ -251,6 +261,16 @@
     <published>2026-12-23T16:56:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck622rypgmezo</id>
+    <title>Greek PM's nephew briefly detained over refusal to testify in wiretap scandal</title>
+    <updated>2026-12-23T18:27:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck622rypgmezo"/>
+    <summary>Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.</summary>
+    <published>2026-12-23T18:27:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c935ry5zke5o</id>
     <title>Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say</title>
     <updated>2026-12-23T04:11:17+00:00</updated>
@@ -269,16 +289,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c8933yvgg9wgo"/>
     <summary>Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.</summary>
     <published>2026-12-23T13:18:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqpvv2wezz1po</id>
-    <title>Charli XCX denies 'hurtful' claims she ripped off another artist</title>
-    <updated>2026-12-23T16:36:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqpvv2wezz1po"/>
-    <summary>Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.</summary>
-    <published>2026-12-23T16:36:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn88je29wv5o</id>
@@ -341,16 +351,6 @@
     <published>2026-12-23T17:45:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo</id>
-    <title><![CDATA[Firefighter & guide-dog raiser Soutar battles through]]></title>
-    <updated>2026-12-23T17:24:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo"/>
-    <summary>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.</summary>
-    <published>2026-12-23T17:24:29+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo</id>
     <title>Doumbe charges Paul at chaotic weigh-in</title>
     <updated>2026-12-23T17:53:47+00:00</updated>
@@ -369,6 +369,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o"/>
     <summary>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.</summary>
     <published>2026-12-23T15:59:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo</id>
+    <title><![CDATA[Firefighter & guide-dog raiser Soutar battles through]]></title>
+    <updated>2026-12-23T17:24:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo"/>
+    <summary>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.</summary>
+    <published>2026-12-23T17:24:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o</id>

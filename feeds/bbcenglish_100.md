@@ -1,6 +1,6 @@
 ### Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
 
-*2026-12-23 13:37*
+*2026-12-23 18:43*
 
 Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 
@@ -94,11 +94,11 @@ Eastwood led the revival of the western genre and proved himself just as success
 
 
 ---
-### In pictures: Legendary actor and director's life on screen and off
+### Five of Clint Eastwood's essential films and how to watch them
 
-*2026-12-23 02:35*
+*2026-12-23 17:53*
 
-See images from his most famous films and a life that took him from the Oscars to the White House.
+Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
 
 
 ---
@@ -107,6 +107,14 @@ See images from his most famous films and a life that took him from the Oscars t
 *2026-12-23 05:21*
 
 After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
+
+
+---
+### In pictures: Legendary actor and director's life on screen and off
+
+*2026-12-23 02:35*
+
+See images from his most famous films and a life that took him from the Oscars to the White House.
 
 
 ---
@@ -190,6 +198,14 @@ Protesters in Beirut block roads, disrupting access to the city's airport, as de
 
 
 ---
+### Greek PM's nephew briefly detained over refusal to testify in wiretap scandal
+
+*2026-12-23 18:27*
+
+Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.
+
+
+---
 ### Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say
 
 *2026-12-23 04:11*
@@ -203,14 +219,6 @@ Former staff from a chain of cat cafes have accused the business of mistreating 
 *2026-12-23 13:18*
 
 Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
-
-
----
-### Charli XCX denies 'hurtful' claims she ripped off another artist
-
-*2026-12-23 16:36*
-
-Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.
 
 
 ---
@@ -262,14 +270,6 @@ We are only halfway through the season but some are wondering who might be in th
 
 
 ---
-### Firefighter & guide-dog raiser Soutar battles through
-
-*2026-12-23 17:24*
-
-Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.
-
-
----
 ### Doumbe charges Paul at chaotic weigh-in
 
 *2026-12-23 17:53*
@@ -283,6 +283,14 @@ Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserwei
 *2026-12-23 15:59*
 
 Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.
+
+
+---
+### Firefighter & guide-dog raiser Soutar battles through
+
+*2026-12-23 17:24*
+
+Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.
 
 
 ---
