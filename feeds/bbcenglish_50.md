@@ -22,14 +22,6 @@ Critics say the $25m price tag is a fraction of the value of the Red Cross headq
 
 
 ---
-### Inside Trump's $25m deal to buy American Red Cross building
-
-*2026-12-22 23:17*
-
-The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.
-
-
----
 ### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
 
 *2026-12-23 00:36*
@@ -118,6 +110,14 @@ As of early December, organising surrogacy or recruiting surrogates in Georgia i
 
 
 ---
+### Inside Trump's $25m deal to buy American Red Cross building
+
+*2026-12-22 23:17*
+
+The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.
+
+
+---
 ### Things we learned (and some we didn't) in The Legend of Zelda movie trailer
 
 *2026-12-22 17:18*
@@ -139,14 +139,6 @@ A series of economic sanctions and Trump's escalating threats of military action
 *2026-12-22 01:03*
 
 From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
-
-
----
-### Inside the benefits hotspot where young people are fighting to escape joblessness
-
-*2026-12-22 06:00*
-
-As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
 
 
 ---

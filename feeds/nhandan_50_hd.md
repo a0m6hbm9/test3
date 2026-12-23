@@ -82,7 +82,7 @@
 
 *2026-12-22 23:49｜更新：2026-12-23 05:04｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hF9kgu1qM-dmVLMExYdEoiHkO3i02eaoDnB-9VyY4dbg/2212hoicho.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hF9kgu1qM-dmVLMExYdEoiHkO3i02eaoDnB-9VyY4dbg/2212hoicho.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 日前，宣光省举行2026年典型农村工业产品展销会开幕式。
 

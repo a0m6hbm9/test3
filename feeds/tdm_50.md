@@ -1,22 +1,16 @@
-### 岑浩輝在京與澳生交流 鼓勵未來回澳貢獻所長
+### 網攻因AI應用趨自動化 本澳日均受網攻逾萬次
 
-*2026-12-23 00:11｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-23 09:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5478e19078faaf9f655ede56fac6c41.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/456d9b497b953b850807f6785f2f2e7e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdfe42cf7cf99477c1d37c6e1e266fac.jpg&q=75"></div>
+(澳門電台消息) 本台時事節目《澳門講場》探討網絡安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4278265d507271a37db5c4c7a9f7b9a4.jpg&q=75"></div>
+司警網絡安全處顧問法證高級技術員何永堅表示，今年 (2026年) 1至 3季針對本澳關鍵基礎設施營運者的網絡攻擊和刺探，日均達 6,250次，至 10月份日均逾萬次，升幅達 6成，主因是 10月起有大型開源 AI攻擊平台發布，黑客爭相使用，系統漏洞由人手找出轉變為 AI自動定位，網安防範目標已轉為 24小時不限時運作的 AI攻擊武器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b8fe2268f3ca2b32054dbea0f4e1f61.jpg&q=75"></div>
+司警反詐騙協調中心負責人張遠鴻稱，近年電訊網絡詐騙自 2023年高位後連續下跌且受控。今年1-3季，當局共開立 385宗相關案件，按年下降 3成 6，損失金額約 2億元，按年減 6.7%，反詐工作漸見成效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ca7eb0d723c9255b7b3f6fe1b03b10.jpg&q=75"></div>
-
-(澳門電台消息) 行政長官岑浩輝在北京與 20名在京升學的澳門學生社團代表交流，瞭解他們的學習與生活情況，鼓勵青年學子珍惜學習機會，不斷裝備自己，未來回澳貢獻所長。目前在北京求學的澳門學生約有 1,300人。
-
-岑浩輝完成述職行程後，週二 (22日) 前往北京大學教師之家交流。他指出，澳門發展充滿機遇和挑戰，鼓勵同學主動瞭解國家發展形勢，拓寬視野，增強使命擔當，並歡迎他們畢業後回澳發展，善用所學，把握大灣區與橫琴深合區建設的重大機遇，積極參與澳門產業升級與社會事務，以青年力量助力澳門長遠繁榮穩定，共同建設美好的澳門。
-
-岑浩輝又稱，在冬至回到母校並與澳門學生見面，感到非常高興。他並一同品嚐湯圓，共度佳節。 (梁婉琦 潘幸暉)
+澳門網絡及數據安全學會高級技術顧問陳輝民稱，AI網絡攻擊變得高度自動化及“精準化”，香港亦有多間證券商疑被入侵、出現未經授權交易，攻擊已升級為“騎劫交易通道及帳戶權限”，希望市民及中小企建立“做得起、用得著”的防線，推動網安變成生活態度。(袁錦揚 黃秀英)
 
 
 ---
@@ -56,7 +50,7 @@
 
 (澳門電台消息) 日本東京有列車出軌，造成 5人受傷，押上線全線列車服務暫停。
 
-事發於當地早上 8時許，1列普通列車在押上站至京成曳舟站之間出軌。日本放送協會的片段所見，涉事列車其中 1節車廂偏移，車輪脫離路軌。京成電鐵公司表示，已就事故開展調查。(曾雪菲 何嘉敏)
+事發於當地早上 8時許，1列普通列車在押上站至京成曳舟站之間出軌。日本放送協會的片段所見，涉事列車有車廂偏移，車輪脫離路軌。京成電鐵公司表示，已就事故開展調查。(曾雪菲 何嘉敏)
 
 
 ---
@@ -158,6 +152,28 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 
 ---
+### 岑浩輝在京與澳生交流 鼓勵未來回澳貢獻所長
+
+*2026-12-23 00:11｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5478e19078faaf9f655ede56fac6c41.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdfe42cf7cf99477c1d37c6e1e266fac.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4278265d507271a37db5c4c7a9f7b9a4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b8fe2268f3ca2b32054dbea0f4e1f61.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ca7eb0d723c9255b7b3f6fe1b03b10.jpg&q=75"></div>
+
+(澳門電台消息) 行政長官岑浩輝在北京與 20名在京升學的澳門學生社團代表交流，瞭解他們的學習與生活情況，鼓勵青年學子珍惜學習機會，不斷裝備自己，未來回澳貢獻所長。目前在北京求學的澳門學生約有 1,300人。
+
+岑浩輝完成述職行程後，週二 (22日) 前往北京大學教師之家交流。他指出，澳門發展充滿機遇和挑戰，鼓勵同學主動瞭解國家發展形勢，拓寬視野，增強使命擔當，並歡迎他們畢業後回澳發展，善用所學，把握大灣區與橫琴深合區建設的重大機遇，積極參與澳門產業升級與社會事務，以青年力量助力澳門長遠繁榮穩定，共同建設美好的澳門。
+
+岑浩輝又稱，在冬至回到母校並與澳門學生見面，感到非常高興。他並一同品嚐湯圓，共度佳節。 (梁婉琦 潘幸暉)
+
+
+---
 ### 大馬總理安華宣布暫緩再改組內閣
 
 *2026-12-23 00:02｜澳廣視 TDM（澳門廣播電視）*
@@ -190,7 +206,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 23:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb000c76d27b5c09728738b207ef26f23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b000c76d27b5c09728738b207ef26f23.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家發改委等 8部門聯合印發關於完善民營企業參與國家重大項目建設長效機制的實施方案，鼓勵民企參與國家重大項目建設。
 
@@ -204,7 +220,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 22:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09ca371470139e44cd6f2e75d69de4fd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/09ca371470139e44cd6f2e75d69de4fd.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中共中央政治局委員、外長王毅應約同歐盟外交與安全政策高級代表卡拉斯通電話。
 
@@ -218,7 +234,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 22:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd49482b7e3cae234b56a110430c13e57.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d49482b7e3cae234b56a110430c13e57.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 馬來西亞總理安華發聲明稱，在來自國民陣線的部長和副部長辭職事宜進一步明確前，將暫緩調整內閣人事安排。
 
@@ -232,7 +248,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 21:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F03dbe29af5913a86361c91ed90541e7f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/03dbe29af5913a86361c91ed90541e7f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日 (22日) 冬至，治安警公布，截至晚上 9時，本澳各口岸錄得 52.2萬人次出入境，當中入境 26.6萬人次，出境 25.5萬人次。
 
@@ -244,7 +260,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22015288927ebdf2701f1aade52fff53.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/22015288927ebdf2701f1aade52fff53.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 湖南瀏陽華盛煙花公司爆炸事故調查報告公布，3名中管幹部被問責，事故相關責任人被嚴肅查處，公安機關並立案偵查 37名涉案人員，紀檢監察機關嚴肅問責 73名公職人員。
 
@@ -258,7 +274,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 20:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F651d7f0fcc173a72735951f73544504f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/651d7f0fcc173a72735951f73544504f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 韓國國防部稱，韓美兩國國防部門已就戰時作戰指揮權移交目標年份形成共識，計劃在明年 (2027年) 初舉行的第 58次韓美安保會議上正式公布具體時間。
 
@@ -270,7 +286,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1efa12d7d09df4a0bcb715d3d0f479b1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1efa12d7d09df4a0bcb715d3d0f479b1.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 內地快遞業年業務量首次突破 2,000億件。國家郵政局稱，將奮力構建與中國式現代化相適應的物流體系。請點擊收聽鄭婉英報導。
 
@@ -280,13 +296,13 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 20:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40b08bc3cfbc25efcbfed51e4c336ca7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/40b08bc3cfbc25efcbfed51e4c336ca7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4955f394b6241e350f36711975df219a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4955f394b6241e350f36711975df219a.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce6227bdd693fd8467b1a6b1ac786bb3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ce6227bdd693fd8467b1a6b1ac786bb3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cb2a0bcbf65ff3bf856d4294ac2bbce.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4cb2a0bcbf65ff3bf856d4294ac2bbce.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 有團體舉辦結合寵物經濟、環保創新及動物公益的慈善活動暨電商節嘉年華，並為救助流浪動物籌款，同場亦舉行創業決賽頒獎典禮。
 
@@ -302,9 +318,9 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 19:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F230c46cdf6a2640102d63558caa39a5e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/230c46cdf6a2640102d63558caa39a5e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09acbae1b8040fbcb12764fd0337e54b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/09acbae1b8040fbcb12764fd0337e54b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 廈金大橋廈門段項目海上主橋完成交工驗收，具備通車運營條件。項目通車後，廈門本島至翔安大嶝島通行時間將進一步縮短，通行至翔安國際機場效率亦大幅提升。
 
@@ -707,23 +723,3 @@ NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫
 王毅表示，明年將迎來中國與中亞國家建交35周年，適逢中國—中亞命運共同體提出5周年，要以“中國—中亞精神”為引領，攜手開創中國—中亞命運共同體更加美好的明天。他提出要堅守團結初心，深化務實合作、拉緊人文紐帶、共護和平安寧，並加強國際協作。
 
 與會中亞國家外長充分肯定中國—中亞機制，為促進地區和平與發展發揮的重要作用，表示中亞國家堅定恪守一個中國原則，願同中方鞏固戰略互信，堅定相互支持，加強共建“一帶一路”倡議對接，深化貿易、投資等領域合作，合作打擊“三股勢力”和跨國犯罪。會議發表了聯合聲明，會後王毅聯同與會中亞國家外長共同見記者，總結成果與共識。
-
-
----
-### 聯合國安理會推薦波拉德為代理秘書長
-
-*2026-12-22 13:31｜澳廣視 TDM（澳門廣播電視）*
-
-聯合國安理會通過決議，建議聯合國大會任命副秘書長波拉德為代理秘書長，為期兩個月。中方指將全力支持波拉德，又指期待與聯合國加強合作。
-
-聯合國安理會當地周一在閉門會議上通過決議，決議建議聯合國大會任命副秘書長波拉德為代理秘書長，任期由明年1月1日至2月28日，為期兩個月。決議也明確指出，代理秘書長不會被考慮為下一任秘書長人選，因此在波拉德擔任代理秘書長期間，安理會將繼續推進秘書長遴選工作。有報道指，這次是自1961年以來首次未能及時選出新任秘書長。
-
-中國常駐聯合國代表傅聰受訪時表示，波拉德有長時間在聯合國工作的經驗，中方將全力支持她作為代理秘書長的工作，同時中方也期待與聯合國進一步加強合作。
-
-現年66歲的波拉德來自南美洲國家圭亞那，1989年加入聯合國，2019年起擔任聯合國主管管理戰略政策和合規事務的副秘書長至今。
-
-現任聯合國秘書長古特雷斯任期在本月31日結束，根據《聯合國憲章》，聯合國秘書長由安理會推薦，聯合國大會任命。遴選程序上年11月已正式啟動，但截至目前，安理會舉行11輪意向性投票中，仍然未有候選人達推薦門檻。
-
-據了解，目前有七位候選人角逐聯合國秘書長一職，其中呼聲最高的是哥斯達黎加前副總統、現任聯合國貿易和發展會議秘書長麗貝卡‧格林斯潘，但她在第六輪及最近三輪投票中，獲安理會五個常任理事國中兩張“不鼓勵”票，因此未能勝出。分析指，投“不鼓勵”票的可能是美國和俄羅斯。
-
-根據規定，要擔任聯合國秘書長，候選人需要獲得15個成員國中至少九張“鼓勵”票，且不能獲得五個常任理事國中任何一張“不鼓勵”票。

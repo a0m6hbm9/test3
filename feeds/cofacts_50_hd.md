@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/r/1QMmoxgqQy/
+
+*2026-12-23 01:50｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1QMmoxgqQy/
+
+
+---
 ### https://www.threads.com/share/IpOFA606j
 
 *2026-12-23 01:26｜Cofacts 真的假的（社群查核資料）*
@@ -1041,15 +1049,3 @@ Apple Store 購物商城 敬上
 *2026-12-22 09:05｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/JoDZszu14Jo?si=7PfIaqgVkokrKQg5
-
-
----
-### 政府帶頭打擊毛豆產業！屏東縣府為開發產業園區，竟然要求台糖不再與毛豆農續約部分農地。
-
-*2026-12-22 09:02｜Cofacts 真的假的（社群查核資料）*
-
-政府帶頭打擊毛豆產業！屏東縣府為開發產業園區，竟然要求台糖不再與毛豆農續約部分農地。
-
-一年為台灣賺進 24 億元外匯的毛豆國家隊，花了數十年努力才有競爭力，如今日本客戶的訂單還在手上，農民卻不知道明年還有沒有地可種，半世紀累積的外銷信譽也面臨考驗。
-
-閱讀全文：

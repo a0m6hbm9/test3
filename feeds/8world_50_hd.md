@@ -532,10 +532,6 @@
 
 今年底学校假期期间，兀兰和大士关卡的单日过境人次最高超过57万。新柔地铁开通后，将为跨境旅客提供多一个交通选项，繁忙时段每小时每个方向最多可载送1万名乘客。它将如何改变现有的跨境交通格局,值得关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Frts_bridge.png%3Fitok%3DZdjECITB&q=75"></div><p align="center"><em>新柔地铁票价公布 单程车资分别为9新元和9令吉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_101921.png%3Fitok%3DUFyxRVdA&q=75"></div><p align="center"><em>新柔地铁通车在即 柔佛持续完善巴士网络增停车转乘设施</em></p>
-
 標籤：新柔地铁、RTS Link、票价
 
 

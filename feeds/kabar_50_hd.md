@@ -202,11 +202,49 @@
 
 
 ---
+### 吉尔吉斯斯坦与克罗地亚贸易额一年增长32.4%
+
+*2026-12-23 08:10*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__AllGzkV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+吉尔吉斯斯坦与克罗地亚贸易额一年增长32.4%
+
+据吉尔吉斯斯坦经济和商务部消息，该部副部长伊斯肯德尔·阿瑟尔库洛夫会见了克罗地亚大使雷菲克·沙巴诺维奇。
+
+（比什凯克，12月22日，卡巴尔通讯社）
+
+据该部数据，双方讨论了此前达成协议的执行情况和扩大双边贸易经济合作前景。
+
+此外，与会者审议了联合文件草案的筹备和协调问题。
+
+会谈成果是双方确定了进一步研究讨论问题的后续步骤，并表示愿继续互动以深化吉克合作。
+
+在10月14日举行的上次会晤中，双方讨论了扩大投资互动前景、筹备避免双重征税协定草案谈判以及签署政府间经济合作协定的可能性。
+
+需要指出的是，2021至2025年，吉尔吉斯斯坦与克罗地亚贸易额增长4.1倍。2026年1月至7月，相互贸易额为140万美元，较2025年同期增长32.4%。
+
+
+---
+### 吉哈边境附近发生地震
+
+*2026-12-23 08:07*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__gPt0BHX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+据吉尔吉斯斯坦国家科学院地震研究所消息，吉哈边境附近发生3.5级地震。地震于12月22日当地时间15:11记录到。
+
+（比什凯克，12月22日，卡巴尔通讯社）
+
+据该研究所消息，震源位于哈萨克斯坦境内，卡尔卡拉村东北18公里、克孜勒-贾尔村38公里、卡拉科尔市88公里处。
+
+
+---
 ### 吉尔吉斯斯坦经济保持增长：哪些行业将成为2027年增长引擎
 
 *2026-12-22 17:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦经济在年末继续呈现稳定增长。2026年前11个月，国内生产总值增长10.2%，关键发展指标已连续四年保持两位数增长。
 
@@ -240,7 +278,7 @@
 
 *2026-12-22 17:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__aRAQiB3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__aRAQiB3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦自然资源、生态和技术监督部消息，在塔拉斯州塔拉斯区和巴凯-阿塔区，作为调节野生动物数量措施的一部分，射杀了13只豺。
 
@@ -258,7 +296,7 @@
 
 *2026-12-22 17:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__bw3BPY1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__bw3BPY1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫参加了茹苏普·巴拉萨贡吉尔吉斯国立大学新16层综合体启用仪式。
 
@@ -290,7 +328,7 @@
 
 *2026-12-22 17:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ZHWYAGG.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ZHWYAGG.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦教育部向卡巴尔通讯社消息，吉尔吉斯斯坦中小学生寒假将持续至2027年1月10日（含），1月11日开始上课。
 
@@ -308,7 +346,7 @@
 
 *2026-12-22 17:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__aBGLvK0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__aBGLvK0.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，12月22日，茹苏普·巴拉萨贡吉尔吉斯国立民族大学16层多功能大楼启用仪式举行。
 
@@ -328,29 +366,11 @@
 
 
 ---
-### 12月22日汇率
-
-*2026-12-22 09:06*
-
-吉尔吉斯共和国国家银行公布了12月22日外币对索姆的官方汇率。 根据数据，汇率为： 美元（USD）——87.44索姆；欧元（EUR）——93.45索姆；卢布（RUB）——1.05索姆；坚戈（KZT）——0.18索姆；人民币（CNY）——13.03索姆。 商业银行美元平均买入价为87.39索姆，卖出价为87.80索姆。卢布买入价为0.98索姆，卖出价为1.06索姆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__bJYC2it.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-吉尔吉斯共和国国家银行公布了12月22日外币对索姆的官方汇率。
-
-（比什凯克，12月22日，卡巴尔通讯社）
-
-美元（USD）——87.44索姆；欧元（EUR）——93.45索姆；卢布（RUB）——1.05索姆；坚戈（KZT）——0.18索姆；人民币（CNY）——13.03索姆。
-
-商业银行美元平均买入价为87.39索姆，卖出价为87.80索姆。卢布买入价为0.98索姆，卖出价为1.06索姆。
-
-
----
 ### 扎帕罗夫：卡拉-克钦火电厂将保障吉尔吉斯斯坦能源独立
 
 *2026-12-14 15:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4v0Mz9G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__4v0Mz9G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月14日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫12月14日在纳伦州工作视察期间，参加了卡拉-克钦火电厂建设奠基胶囊安放仪式。
 
@@ -468,7 +488,7 @@
 
 *2026-12-14 15:33*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
 
@@ -490,7 +510,7 @@
 
 *2026-12-17 08:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据吉尔吉斯斯坦交通和通信部消息，吉尔吉斯斯坦与巴基斯坦拟发展交通物流合作，包括增加货运量和扩大巴基斯坦海港的使用。
 
@@ -510,7 +530,7 @@
 
 *2026-12-17 08:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 巴雷克奇—马克马尔铁路计划2032年前完工
 
@@ -568,7 +588,7 @@
 
 *2026-12-18 15:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SQ5joTq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__SQ5joTq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月18日，卡巴尔通讯社） 据吉尔吉斯斯坦国家海关总署消息，自2027年1月1日起，欧亚经济联盟国家计划实施网购商品海关手续新规。海关总署回答了买家将面临哪些变化、购物如何办理等问题。
 
@@ -592,7 +612,7 @@
 
 *2026-12-22 08:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BQc3xdq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__BQc3xdq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月21日抵达俄罗斯进行工作访问，参加最高欧亚经济理事会会议和独联体成员国非正式会晤。
 
@@ -609,36 +629,6 @@
 吉总理阿德尔别克·卡瑟马利耶夫抵达莫斯科进行工作访问
 
 吉总理的卡西马利耶夫抵达圣彼得堡进行工作访问
-
-
----
-### 吉总理卡瑟马利耶夫：卫星技术将有助于防止土地分配纠纷
-
-*2026-12-18 15:27*
-
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__nQIEu4K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
-
-（比什凯克，12月18日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在第五届人民库鲁尔台大会上表示，卫星技术将能够跟踪农业用地和牧场状况、评估干旱风险并监控地块变化。此外，引入地籍规划将有助于排除同一地块被分配给不同人的情况。
-
-据他介绍，航天技术对监测、自然资源合理利用和农业发展具有重要意义。
-
-卡瑟马利耶夫指出，卫星数据能够获取关于受干旱风险影响区域、土壤水分保持水平和牧场状况的准确信息。
-
-此外，卫星图像能够比较地块过去和现在的状况并确定发生的变化。
-
-内阁总理指出：“地籍规划已投入使用，现在不可能对同一地块作出两项不同决议。”
-
-他还强调卫星技术在保障生态安全和工程规划方面的意义。
-
-卡瑟马利耶夫提醒，自2026年10月1日起开始实施2027至2031年航天行业发展国家计划。他称其为该国技术发展的重要步骤，并建议代表们了解基于卫星数据编制的视频材料。
-
-发言最后，内阁总理强调，吉尔吉斯斯坦的未来取决于人民的知识潜力。
-
-据他介绍，政府将继续落实至2030年国家发展计划规定的任务以及总统萨德尔·扎帕罗夫提出的方向。
-
-阿德尔别克·卡瑟马利耶夫指出，经济增长应伴随社会精神和道德发展。他呼吁公民将国家财产和国家利益视为共同责任。
-
-他说：“对祖国的爱始于我们的小小举动。这是最重要的价值。”
 
 
 ---
@@ -664,29 +654,61 @@
 
 
 ---
-### 吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
+### 欧亚经济联盟农工综合体合作项目或获额外财政支持
 
-*2026-12-03 12:21*
+*2026-12-11 13:30*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__D4dCnRF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-（比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
+欧亚经济联盟农工综合体合作项目或获额外财政支持
 
-双方讨论了双边和多边关系发展，包括扩大集安组织框架内合作。
+据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的欧亚政府间理事会例行会议上表示，欧亚经济联盟正在研究将合作项目财政支持机制扩展至农工综合体的可能性。
 
-弗拉基米尔·普京指出，吉尔吉斯斯坦总统萨德尔·扎帕罗夫特别重视数字化问题以及国家在该方向开展的工作。
+（比什凯克，12月11日，卡巴尔通讯社）
 
-马尔伦·马马塔利耶夫则强调，最高层和高层接触为双边合作发展提供重要动力。
+据他介绍，有效利用金融工具对发展伙伴关系和落实联盟国家联合倡议十分必要。
 
-他说：“按照两国元首设定的节奏，议会间关系已达到全新水平。我想强调，我作为议长的首次正式访问正是对俄罗斯联邦进行的。”
+卡瑟马利耶夫指出：“我们将支持合作项目机制扩展至农工综合体并为此修改相关规定视为重要步骤之一。”
 
-对此，议长指出俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金为发展和加强两国议会间联系作出重大贡献。
+此外，卡瑟马利耶夫通报，欧亚经济联盟正在积极筹备启动共同电力市场。
 
-此外，马尔伦·马马塔利耶夫强调集安组织议会大会理事会会议框架内的工作富有成效，指出就现实问题和大会进一步发展前景交换意见十分重要。
+他强调，联盟国家的联合决定不仅应作出，还应在实践中有效落实，确保其经济可持续发展。
 
-他表示相信，讨论中提出的方法和建议将为加强组织成员国之间的伙伴关系和同盟关系提供动力。
+吉议会委员会批准修改欧亚经济联盟协议以支持农业合作
 
-会见结束时，马尔伦·马马塔利耶夫感谢弗拉基米尔·普京在传统友好和建设性氛围中进行的富有内容和成效的交谈。
+吉尔吉斯斯坦与欧亚经济联盟国家相互贸易增长1.3%
+
+
+---
+### 塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
+
+*2026-12-02 15:17*
+
+<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__qMMTZuU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+
+塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
+
+吉尔吉斯斯坦最高议会议员塔兰特·马梅托夫在项目一期开业仪式上向卡巴尔通讯社表示，山地滑雪场“阿拉套度假区”将成为吸引外国游客、推广吉尔吉斯斯坦旅游潜力和发展国家经济的重要动力。
+
+据他介绍，该综合体主要特点之一是规模大且能够四季运营。
+
+该议员表示：“‘阿拉套度假区’这样的旅游中心开业，我们深感自豪。我们坚信，未来它将吸引大量游客到吉尔吉斯斯坦，并在全世界推广我国。”
+
+他强调，综合体滑雪道总长将达到250公里。同时，度假区不仅面向冬季休闲，还将在春、夏、秋三季接待游客。
+
+马梅托夫认为，这将增加全年旅游客流，让外国宾客了解吉尔吉斯斯坦自然风光，并为旅游业发展创造额外机会。
+
+该议员还指出，旅游业是国家关键经济潜力之一，项目实施将对经济发展作出重要贡献。
+
+他最后说：“我相信，正在建设的‘阿拉套度假区’将达到国际标准和世界水平。祝贺大家这一盛事，祝愿项目取得成功！”
+
+朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
+
+“阿拉套度假区”开业活动将由3000名内务部人员保障安全
+
+“阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道
+
+比什凯克设立观看著名“阿拉套度假区”开业直播区
 
 
 ---
@@ -1385,19 +1407,3 @@
 将特别重视山地、生态和可持续旅游，酒店餐饮业，旅游目的地管理，国际营销和数字化等方向的人才培养。还规定为旅游业工作者、企业家和地方当局代表提供培训和进修机会。
 
 此外，双方计划在三个月内制定联合活动路线图。
-
-
----
-### 阿扎玛特·卡德拉利耶夫被免去总统办公厅副主任职务
-
-*2026-12-08 08:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__574RW1l.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-阿扎玛特·卡德拉利耶夫被免去总统办公厅副主任职务
-
-​ 吉尔吉斯斯坦总统萨德尔·扎帕罗夫签署命令，根据本人申请，免去阿扎玛特·卡德拉利耶夫总统办公厅副主任兼总统和内阁决议准备局局长职务。
-
-根据该文件，卡德拉利耶夫·阿扎马特·萨克坦别科维奇依据吉尔吉斯共和国宪法第71条被免去现任职务。
-
-阿·卡德拉利耶夫：收购 Beeline 是吉尔吉斯斯坦数字化转型的历史性一步

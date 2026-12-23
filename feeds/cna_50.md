@@ -1,30 +1,32 @@
-### 台積電跌30元　台股早盤挫逾400點力守38200點
+### 國防部研擬精進教召優待作法　降低個人與企業影響
 
-*2026-12-23 09:19｜更新：2026-12-23 09:24｜鍾榮峰*
+*2026-12-23 09:47｜更新：2026-12-23 09:53｜吳書緯*
 
-台積電跌30元 台股早盤挫逾400點力守38200點
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20240606%2F2000x1333_wmky_500323144464_0.jpg&q=75"></div><p align="center"><em>示意圖。（中央社檔案照片）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_715562882790_202503190054000000.jpg&q=75"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+（中央社記者 吳書緯 台北23日電）國軍教召明年起調整為「1年1次、每次14天」，國防部表示，將檢討現行優待措施及研擬精進作法，降低對個人與企業的影響，包括後備軍人教召期間支領戰鬥部隊加給、洗滌費逐年檢討、交通費實報實銷等。
 
-（中央社記者台北23日電）美國國會通過晶片出口管制法案，人工智慧AI晶片大廠輝達（NVIDIA）遭降評，美股費半指數挫跌，日本股市下挫、韓股勁揚，台股今天開低走跌，早盤最低38205.43點，下跌462.06點，權王台積電最低達2115元，下跌30元，跌幅1.4%。
+立法院外交及國防委員會24日邀請國防部長顧立雄報告「後備軍人教育召集相關法規及機制」，並備質詢。國防部已將書面報告送抵立委國會研究室。
 
-其他電子權值股聯發科、台達電跌幅在1%內，鴻海守平盤225.5元，日月光投控跌近2%。
+針對教召優待措施未來可研擬精進作法，國防部指出，第1，為提升後備軍人召集期間津貼，依「軍人待遇條例」第14條授權，研修「後備軍人依法召集服現役期間給與表」，使後備軍人召集期間依召訓部隊類型支領戰鬥部隊加給。
 
-證券法人指出，美國AI晶片出口管制升級、輝達遭降評，台股AI族群承壓，外資台指期空單仍超過10萬口，預期台股短線行情震盪，觀察成交量能以及美國將公布的個人消費支出（PCE）報告。（編輯：林家嫻）1151223
+第2，國防部說明，每年均編列召員洗滌費，並依部隊需求及物價波動逐年調整，民國114年以前每人新台幣150元，至115年每人調增為300元，後續依實際需求逐年檢討。
 
-標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失
+第3，國防部表示，現行召員參加教召報到及解召，可以眷居地或工作地與召訓地點之間距離，依所提供台鐵及客（船）運乘車票證，擇一免費換票搭乘，餘路程採公車實際里程票價補助；另外（離）島地區提供本島工作地證明，在召訓期間往返可選擇搭乘客輪或民航機，依規定核給交通費；現將研議比照現役軍人差旅費結報方式，依召員所選擇的交通工具實報實銷。
 
-彭博：墨西哥擬調整台灣晶片貨值申報方式 縮減對美貿易順差
+第4則是不同職業型態所得補償，國防部提到，自營業者、自由工作者、業務人員及日薪制人員等，因接受召集影響家庭生計，符合相關核免規定者，得申請免除本次召集；有關受召期間可能收入減損，未必能由現行公假薪資照給制度完整涵蓋，國防部將研修「後備軍人召集優待條例」，待完成法制作業後，訂定補助標準及依法編列預算。
 
-路透：英特爾AI晶片獲中國大額採購承諾 趁輝達受挫搶攻市場
+第5為育兒及長期照顧，國防部說明，現行核免認定標準已就後備軍人養育未滿2歲子女、2名以上未滿7歲子女、3名以上子女且其中1名以上未滿7歲，或符合特定家庭照顧情形者，訂有免除本次召集的規定。
 
-台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
+國防部表示，考量部分召員於應召期間，單親及雙薪家庭可能面臨原有托育、課後照顧安排不足，以及確有長輩或失能家屬需要照顧等問題，將研修「後備軍人召集優待條例」，完成法制作業後，訂定補助標準及依法編列預算。（編輯：謝佳珍）1151223
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -34,7 +36,147 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：晶片出口管制法案、AI晶片、美國國會、台積電、台股、輝達、早盤
+標籤：軍人待遇條例、國防部、立法院、顧立雄、教召
+
+
+---
+### 墨西哥擬轉嫁台廠AI晶片順差　經部：恐不符美原產地認定
+
+*2026-12-23 09:45｜更新：2026-12-23 09:53｜曾筠庭*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261201%2F2000x1333_wmkn_27245558114133_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+
+（中央社記者 曾筠庭 台北23日電）針對外媒報導，墨西哥政府希望爭取將台灣廠商在墨西哥生產的產品納入台灣對美貿易數據，經濟部今天表示，依國際貿易實務，貨物原產地應依生產、製造或加工情形認定，並非以貨物存放地或出口地為準，墨方提出的作法未必符合美國原產地認定標準，仍應以美方官方資訊為準。
+
+彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
+
+經濟部強調，貨物原產地認定須依其實際生產、製造或加工情形判斷，並非單純依據貨物存放地或出口地決定。
+
+經濟部進一步說明，美國原產地主要由美國海關暨邊境保護局（CBP）依個案或特定規則認定，依照美國自由貿易區（FTZ）及相關原產地認定規定，墨方所提出的作法未必符合美方標準，相關認定仍應以美國政府官方資訊為準。
+
+經濟部也提醒國內業者，應確實遵循相關原產地及進出口規定，避免因申報不實而衍生違規風險。（編輯：潘羿菁）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國海關暨邊境保護局、AI晶片、墨西哥、經濟部
+
+
+---
+### 育兒減工時不減薪　公教團體籲修性別平等工作法
+
+*2026-12-23 09:44｜陳至中*
+
+（中央社記者 陳至中 台北23日電）行政院長卓榮泰22日表態，勞工育兒減工時不減薪的政策，公教人員應一體適用。13個公教團體今天發布聯合聲明，呼籲修改「性別平等工作法」，讓權利回歸法律而非獎勵補助。
+
+台灣教育產業工會（台教產）、台灣公務革新力量聯盟（公革力）等13個公教團體今天發布聲明，呼籲行政院不要只口頭宣示而不修法、不給期程。
+
+聲明指出，「性別平等工作法」第19條第1項規定，撫育未滿3歲子女者得請求每天減少工作時間1小時，但明文「減少之工作時間，不得請求報酬」。勞動部規劃的補助措施，對象僅限事業單位，公立學校、政府機關與國營事業並不適用。民間勞工減工時有政府埋單、薪資照領；公教人員減工時，卻只能被扣薪。
+
+台教產理事長郭彥成表示，勞動部一邊用預算補助企業照常給薪，一邊卻不修正「性工法」。卓榮泰雖點出「一體適用」的方向，但公教人員仍被這條規定牢牢綁住，銓敘部與人事總處若沒有明確法源與期程，行政機關即使有心比照，也於法無據。
+
+公革力理事長洪瑞壕也提到，初任公務員受轉調限制多年，許多育兒家庭被迫異地分隔，照顧與工作難以兼顧；在檢討整體公教與公務人員育兒支持時，也應一併正視這類結構性困境，檢討初任轉調年限並放寬限制。
+
+公教團體呼籲立即修正「性工法」第19條，刪除「減少之工作時間，不得請求報酬」的規定，讓權利回歸法律，而非靠獎勵補助施捨。育兒減工時不減薪措施，應一體適用公教人員，由政府編列預算支應。
+
+另外，公教團體也呼籲將適用年齡應比照勞工，放寬到12歲以下子女，讓公教與勞工被同等對待。（編輯：林恕暉）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣教育產業工會、育兒、性別平等工作法、勞動部、卓榮泰、銓敘部
+
+
+---
+### 紐時：伊朗無人機驚見輝達晶片　美國出口管制受考驗
+
+*2026-12-23 09:36｜更新：2026-12-23 10:02｜劉文瑜*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x640_wmkn_486240458924_0.jpg&q=75"></div><p align="center"><em>美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片。圖為示意圖。（路透社）</em></p>
+
+（中央社華盛頓22日綜合外電報導）美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片，國防官員指出，這些晶片是透過東南亞和中國中間商走私至伊朗，並用於攻擊美軍據點，凸顯晶片走私問題日益嚴峻。
+
+「紐約時報」報導，美國早在1995年就已禁止向伊朗出口晶片。美國國防官員和其盟友追查後發現，中間商網絡透過東南亞與中國，將晶片轉運至伊朗。
+
+他們表示，伊朗取得的是輝達（Nvidia）的Jetson Orin與Jetson Thor晶片，這兩款晶片分別於2022年和2025年問世，可用於驅動機器人和自主運作機器。由於未獲授權公開討論敏感技術，這些官員匿名接受訪問。
+
+國防官員另指出，俄羅斯和中國也透過東南亞和其他地區，取得美國晶片製造商超微（AMD）的晶片。
+
+這項發現也讓全球晶片走私問題更加受到關注。近幾週來，輝達及其執行長黃仁勳面臨外界檢視，焦點在於輝達極具價值的人工智慧（AI）晶片是如何違反美國貿易法規流入中國。
+
+紐時報導，這些晶片進入中國後，還可能繼續流向伊朗等受到更嚴格貿易限制的國家。根據紐時取得的情報評估，這些零組件有時會被用來驅動針對美軍的軍事系統。
+
+國防官員表示，伊朗今年在中東地區針對美軍據點發動無人機攻擊，將其取得的美國晶片用於對付美軍和其盟友。
+
+近幾週來，美國國會議員接連向黃仁勳提出嚴厲質詢，要求他說明輝達如何監管旗下晶片流向，全球晶片走私規模也愈發受到關注。黃仁勳承認晶片走私與轉運情況確實存在，對於輝達晶片銷往海外一事，他本應「更加謹慎」。
+
+美國商務部長盧特尼克（Howard Lutnick）上週出席國會聽證會時，也被問到輝達晶片究竟是如何流入中國。盧特尼克當時坦言，走私難以完全根除。
+
+美國科技業諮詢公司Futurum Group執行長紐曼（Daniel Newman）表示：「只要有這些晶片，走私活動就一直存在。」他補充說，隨著這類技術如今能夠應用於更多領域，走私帶來的後果也變得更加嚴重。
+
+紐曼說，晶片在全球分銷過程中，往往會經過許多國家，使企業或政府更難掌控其最終流向。他說：「各國對晶片出口或交易設有不同法規與執法標準，為跨國轉運提供了灰色地帶。」
+
+輝達近期提出多項措施，包括推動「只租不賣」、「由售轉租」新商業模式，以遏止晶片非法轉運。
+
+針對伊朗無人機內發現輝達晶片一事，輝達發言人黎卓（John Rizzo）表示：「我們反對任何敵對軍事勢力使用我們的產品，並支持打擊技術轉運及不當使用的相關措施。」
+
+超微也在聲明中表示，公司「致力維護美國國家安全，並強烈譴責任何未經授權使用其技術的行為」。超微強調，公司對出口管制規定一向嚴肅以待。
+
+美國國家情報總監辦公室（ODNI）和中央情報局（CIA）均拒絕置評，伊朗外交部則未回應置評要求。
+
+曾任以色列軍事情報部門高階官員、現任無人機技術供應商Elsight策略主管的霍威茲（Or Horvitz）說，各國之所以重視AI晶片，是因為這類技術具有「改變遊戲規則」的能力，包括讓無人機能夠在執行複雜任務時自主運作。
+
+一名國防官員透露，過去6個月來，伊朗製無人機已被用於中東地區針對美軍的攻擊行動。這名官員說，美國情報機構8月檢視這些遭攔截後未爆炸的無人機，在其內部發現輝達Jetson系列晶片。
+
+國防官員表示，這些晶片經由多個不同管道進入伊朗。相關人士透露，其中大多數是經由馬來西亞等國取得，另有一些透過東南亞鄰國轉運。
+
+國防官員指出，伊朗有能力取得這些晶片，顯示相關零組件必須被視為敏感的軍規管制項目。
+
+美國總統川普本月在20國集團（G20）峰會期間，將晶片形容為「現代武器」，還說「今天的晶片就像現代的機關槍」。（編譯： 劉文瑜 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、晶片、伊朗、輝達、黃仁勳、中國、20國集團
 
 
 ---
@@ -77,6 +219,46 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：韶山、抖音、毛澤東、公安局
+
+
+---
+### 台積電跌30元　台股早盤挫逾400點力守38200點
+
+*2026-12-23 09:19｜更新：2026-12-23 09:24｜鍾榮峰*
+
+台積電跌30元 台股早盤挫逾400點力守38200點
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_715562882790_202503190054000000.jpg&q=75"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者台北23日電）美國國會通過晶片出口管制法案，人工智慧AI晶片大廠輝達（NVIDIA）遭降評，美股費半指數挫跌，日本股市下挫、韓股勁揚，台股今天開低走跌，早盤最低38205.43點，下跌462.06點，權王台積電最低達2115元，下跌30元，跌幅1.4%。
+
+其他電子權值股聯發科、台達電跌幅在1%內，鴻海守平盤225.5元，日月光投控跌近2%。
+
+證券法人指出，美國AI晶片出口管制升級、輝達遭降評，台股AI族群承壓，外資台指期空單仍超過10萬口，預期台股短線行情震盪，觀察成交量能以及美國將公布的個人消費支出（PCE）報告。（編輯：林家嫻）1151223
+
+標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失
+
+彭博：墨西哥擬調整台灣晶片貨值申報方式 縮減對美貿易順差
+
+路透：英特爾AI晶片獲中國大額採購承諾 趁輝達受挫搶攻市場
+
+台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：晶片出口管制法案、AI晶片、美國國會、台積電、台股、輝達、早盤
 
 
 ---
@@ -125,250 +307,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：亞利桑那、崇越科技、李長榮化工、鳳凰城、長春集團、台積電
-
-
----
-### 新台幣開盤升2分　為33.1元
-
-*2026-12-23 09:04*
-
-（中央社台北23日電）台北外匯市場新台幣兌美元匯率今天以33.1元開盤，升2分。1151223
-
-美晶片出口管制添AI疑慮 股匯齊挫新台幣終止連2升
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新台幣兌美元、美元、新台幣匯率、開盤、升值、台北外匯市場
-
-
----
-### 台股開盤跌9點
-
-*2026-12-23 09:04*
-
-（中央社台北23日電）台北股市今天開盤跌9點，加權股價指數為38658.49點，成交金額新台幣51.33億元。1151223
-
-台積電跌30元 台股早盤挫逾400點力守38200點
-
-台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
-
-外資連2買後轉賣158億元 減碼主動式ETF
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：加權股價指數、台北股市、開盤
-
-
----
-### 川普憂晶片出口管制法案傷害產業　是否簽署「再看看」
-
-*2026-12-23 08:48｜更新：2026-12-23 09:04｜盧映孜*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1024x682_wmkn_253742189260_0.jpg&q=75"></div><p align="center"><em>美國國會參眾兩院本週順利通過晶片出口管制法案，總統川普表達疑慮，22日被問到是否會簽署時回說「再看看」。（美聯社）</em></p>
-
-（中央社華盛頓22日綜合外電報導）美國總統川普對國會本週一致通過的晶片出口管制法案表達疑慮，認為這套將限制先進晶片與製造設備出口至中國等對手國家的法案若生效可能傷害美國晶片產業。
-
-「華爾街日報」（WSJ）報導，這套法案將限制先進晶片與製造設備出口至中國等對手國家，川普今天被記者問到是否會簽署時回說「再看看」，並說法案才剛送到他的辦公桌上。
-
-川普表示，法案若生效可能傷害美國晶片產業。
-
-他說：「晶片法案還有另一個問題，就是可能導致這些股票大幅下跌，這對我們不是好事，因為我們正在製造晶片。」法案通過後，科技股22日走跌。
-
-川普今天被詢及是否會簽署法案時回答「再看看」，被進一步追問想法時表示他不太想多談，並將話鋒轉到他與中國國家主席習近平的私交。川普談到本月稍早20國集團（G20）峰會結束時與習近平共進晚餐表示：「我們吃了3個小時的晚餐，或許更久」。他還說：「我們與中國的關係一直很強健。」
-
-美國國會參眾兩院本週順利通過這套出口管制法案，這種情況實屬罕見，被視為國會對政府監督美國最關鍵技術的做法表達不滿。
-
-這項立法獲得兩黨議員支持，包括川普的政治盟友。聯邦參議院在20日清晨的議事中一致通過，隨後聯邦眾議院在21日以331票贊成、0票反對的表決結果通過。
-
-這套法案包含一系列措施，將加強對先進人工智慧（AI）晶片的管制，並施壓美國盟邦配合美方對晶片製造設備的出口管制。當中也要求美國商務部制定更嚴格規定，防止晶片轉運至對手國家，並提高違反美國出口管制規定的罰則。
-
-如果川普否決法案，國會議員可在明年1月返回華府後、新一屆國會開始前投票推翻總統否決。推翻總統否決需要2/3的絕對多數票支持。
-
-川普對商務部長盧特尼克（Howard Lutnick）表達信心。盧特尼克面臨民主、共和兩黨議員批評，認為他未能採取更多措施阻止AI晶片銷往中國。
-
-川普被問到對盧特尼克上週在國會作證一事時表示：「我認為市場已經表態，股市上漲2000點。他們稱之為『盧特尼克反彈』（Lutnick bounce）。」他還說：「當時有很多敵意。我認為他應對得很好。」
-
-記者詢問川普是否已對盧特尼克失去信心，川普回答：「沒有。」他接著指出盧特尼克去年協助促成一項協議，讓聯邦政府取得晶片製造商英特爾（Intel）10%股權。
-
-川普表示：「他在很多方面都做得很好。看看英特爾這件事，我們靠英特爾進帳一大筆。」
-
-川普預期美國很快將在晶片製造領域占據主導地位。
-
-川普表示：「有件大事沒有人談論，那就是因為關稅，我們在很短的時間內可能會生產全球50%的晶片。」他指出台灣積體電路製造股份有限公司（TSMC）計劃在美國擴廠，「他們現在正在亞利桑那州興建全球最大的晶片廠」。（編譯： 盧映孜 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：晶片出口管制法案、盧特尼克、人工智慧、英特爾、美國國會、台積電、習近平、川普、中國、20國集團
-
-
----
-### 吳德榮：25日氣溫驟降持續偏冷至28日　竹苗平地探6度
-
-*2026-12-23 08:41｜更新：2026-12-23 08:49｜張雄風*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1473_wmky_44661913875990_202101020050000000.jpg&q=75"></div><p align="center"><em>圖為台北市街頭民眾。（中央社檔案照片）</em></p>
-
-（中央社記者 張雄風 台北23日電）氣象專家吳德榮表示，今明2天各地白天舒適、早晚偏涼，25日上午鋒面挾冷空氣南下，氣溫驟降，持續偏冷至28日，預估台南以北平地最低氣溫降至10度以下、竹苗平地降至6度以下。
-
-中央氣象署表示，今天凌晨平地最低溫為新竹縣關西鎮攝氏12.4度、苗栗縣西湖鄉13.7度。
-
-中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，今天起冷空氣減弱，南方有水氣北移，各地多雲時晴、中南部近山區及東半部偶有局部零星飄雨；各地白天舒適微熱、早晚涼。
-
-吳德榮表示，明天西半部晴朗穩定，中南部晨間易起霧，東半部偶有局部零星降雨；各地白天舒適微熱、早晚涼。
-
-吳德榮說，最新歐洲模式模擬顯示，25日耶誕節上午鋒面挾強冷空氣南下，北部、東半部地區及中南部山區先後轉局部雨，各地氣溫驟降、越晚越冷；26日氣溫續降，由北而南漸轉乾、平地雨後多雲，山區仍有局部短暫雨；27日至28日清晨乾冷空氣盤踞，轉晴冷。
-
-吳德榮指出，這波冷空氣模擬強度比前波略強，台北氣象站低溫下探12度，將為入冬首波「強烈大陸冷氣團」，不排除因輻射冷卻影響，有短暫觸及「寒流」的機會，台南以北縣市平地最低氣溫降至10度以下，竹苗平地最低氣溫降至6度以下，將創入冬低溫紀錄。
-
-吳德榮提到，最新模式模擬顯示，28日白天起至29日冷空氣減弱、氣溫回升；30日至明年元旦東北季風影響，迎風面有局部短暫降雨，氣溫略降。模式末期的模擬不確定性較大，需再觀察模式調整。（編輯：李錫璋）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中央氣象署、輻射冷卻、寒流、吳德榮、低溫、鋒面、強烈大陸冷氣團、竹苗、台北氣象站
-
-
----
-### 回任後首受訪　黃仁勳︰輝達組臨時營運團隊防範突發危機
-
-*2026-12-23 08:38｜更新：2026-12-23 09:23｜李佩珊*
-
-輝達（Nvidia）執行長黃仁勳今天表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
-
-（中央社紐約22日綜合外電報導）輝達（Nvidia）執行長黃仁勳回任後首度接受專訪表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_92464652978142_202605270048000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
-
-路透社報導，黃仁勳在今天播出的科技播客（Podcast）節目No Priors上說，這個團隊集結財務長以及負責晶片與系統的銷售和供應鏈主管，確保公司能「連一拍都不漏掉」地達成每季營運目標。
-
-這是黃仁勳先前傳出多起婚外情引發短暫請辭，並招致華府放大檢視以來，首度接受媒體專訪，為輝達的公司治理與內控辯護。就在這集播客播出前一天，美國國會剛通過更嚴格的晶片出口管制法案。
-
-黃仁勳說，輝達先前缺乏因應突發狀況的臨時架構，並拋出「萬一我被公車撞了怎麼辦」的假設。他補充表示，公司的應變方式經過了「壓力測試」，確實有待改進。
-
-他表示，最近已向管理團隊與董事會分享書面接班計畫，未來將持續完善。黃仁勳指出，這麼做的目標是讓管理層擁有充足的內部專業人才可供選擇，同時保留考慮外部人選的空間；理想情況是在他卸任前一年通知董事會。
-
-黃仁勳也詳述獲得董事會支持的合規改革，包括聘請前美國情報官員進駐內部，以及將部分人工智慧（AI）晶片改採出租而非出售，以遏止出口「漏洞」。不過，新設合規長擬同時向黃仁勳與董事會匯報的安排，引發外界對公司治理的疑慮。
-
-輝達在11月12日宣布黃仁勳請辭，先前黃仁勳坦承與新加坡公司Megaspeed前高層黃樂（Alice Huang）發生婚外情。美國與新加坡當局正在調查Megaspeed涉嫌非法向中國運送晶片的案件。
-
-路透社先前報導，在川普政府官員向輝達董事會保證黃仁勳不構成國安風險後，董事會已在11月23日讓他復職。
-
-另外，彭博（Bloomberg News）與「商業內幕」（Business Insider）報導，黃仁勳也在專訪中談及為何不提前指定接班人。他補充說：「最終，當那一刻來臨時，現在沒有人能決定數年甚至幾年後，誰才是最適合在未來10年、20年帶領公司前進的執行長。」
-
-黃仁勳說：「指定接班人的問題在於，你一選出來，就會打擊士氣。你並沒有提拔一個人，你實際上是把另外59個人全都降了一級。」（編譯： 李佩珊 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃樂、Megaspeed、人工智慧、輝達、黃仁勳、彭博
-
-
----
-### 副總統盼中央地方共推均衡發展　讓全民共享經濟紅利
-
-*2026-12-22 22:14｜更新：2026-12-22 22:21｜陳俊華*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1376x900_wmkn_0_C20261222000159.jpg&q=75"></div><p align="center"><em>副總統蕭美琴（中）22日在高雄市長當選人賴瑞隆（右2）等人陪同下，出席「高雄市寶珠溝文化藝術發展協會第七屆第一次會員大會及餐會」。（總統府提供）中央社記者陳俊華傳真 115年12月22日</em></p>
-
-（中央社記者 陳俊華 台北22日電）副總統蕭美琴今天說，中小微型企業及傳產在轉型過程中遇到各種挑戰，相信只要中央與地方一條心，一定能讓台灣各地、各產業均衡發展，政府也會持續推動「均衡台灣」，讓全民共享AI及科技產業成長帶來的紅利。
-
-總統府透過新聞稿表示，蕭副總統晚間在高雄市長當選人賴瑞隆，以及民進黨立委李昆澤、邱議瑩、許智傑、李柏毅、林岱樺等人陪同下，出席「高雄市寶珠溝文化藝術發展協會第七屆第一次會員大會及餐會」。
-
-蕭副總統致詞時表示，高雄從城市建設到產業發展，處處展現熱情與活力，發展演唱會經濟的同時，也沒有忘記最根本的傳統文化。日前總統賴清德頒授國寶級歌仔戲藝師楊麗花「一等景星勳章」，代表國家致上崇高敬意，也期盼大家支持歌仔戲、傳承台灣文化。
-
-蕭副總統說，感謝協會多年來投入公益不落人後，無論是急難救助、提供弱勢學生獎學金，或關懷地方上有需要的民眾，總在第一時間伸出援手。政府的社會安全網即使再綿密，仍有照顧不到的地方，需要大家一起努力。
-
-蕭副總統表示，她稍早詢問賴瑞隆上任後要做的第一件大事，賴瑞隆特別提到高雄的傳統產業，這與賴總統推動「均衡台灣」的理念不謀而合。期待未來由賴瑞隆接棒，在既有基礎上帶領高雄持續進步、超越過去。
-
-蕭副總統指出，傳統產業與科技產業要均衡發展，中小微型企業也要和跨國大企業一樣，有發展的機會。無論半導體科技大廠，或經營餐飲、販售珍珠奶茶的店家，都要有機會拓展海外市場，讓世界看到台灣的實力。
-
-蕭副總統表示，中小微型企業及傳統產業在轉型過程中，面臨地緣政治局勢變化、AI科技發展及人口結構改變等挑戰，也承受來自對岸產能過剩及內捲壓力。相信只要中央與地方一條心，百工百業一起打拚，一定能讓台灣各地、各產業均衡發展。
-
-談及經濟表現，蕭副總統指出，行政院主計總處預測今年經濟成長率，從年初的近8%不斷上修，目前更預估可達13%左右，這樣的成長幅度在已開發工業國家中相當罕見。今年稅收也超出預期，賴總統希望讓全民共享AI及科技產業成長帶來的紅利。
-
-蕭副總統表示，期盼立法院能順利通過中央政府總預算案，讓政府有更多資源照顧弱勢族群及長輩，並挹注健保。AI紅利是全體台灣人民共同打拚的成果，大家要在此基礎上繼續努力，共同開創未來。（編輯：王揚宇）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：總統府、蕭美琴、許智傑、立法院、賴瑞隆、賴清德、高雄、邱議瑩、林岱樺、李柏毅
 
 
 ---
@@ -441,6 +379,50 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國防部、徐巧芯、空軍司令部
+
+
+---
+### 副總統盼中央地方共推均衡發展　讓全民共享經濟紅利
+
+*2026-12-22 22:14｜更新：2026-12-22 22:21｜陳俊華*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1376x900_wmkn_0_C20261222000159.jpg&q=75"></div><p align="center"><em>副總統蕭美琴（中）22日在高雄市長當選人賴瑞隆（右2）等人陪同下，出席「高雄市寶珠溝文化藝術發展協會第七屆第一次會員大會及餐會」。（總統府提供）中央社記者陳俊華傳真 115年12月22日</em></p>
+
+（中央社記者 陳俊華 台北22日電）副總統蕭美琴今天說，中小微型企業及傳產在轉型過程中遇到各種挑戰，相信只要中央與地方一條心，一定能讓台灣各地、各產業均衡發展，政府也會持續推動「均衡台灣」，讓全民共享AI及科技產業成長帶來的紅利。
+
+總統府透過新聞稿表示，蕭副總統晚間在高雄市長當選人賴瑞隆，以及民進黨立委李昆澤、邱議瑩、許智傑、李柏毅、林岱樺等人陪同下，出席「高雄市寶珠溝文化藝術發展協會第七屆第一次會員大會及餐會」。
+
+蕭副總統致詞時表示，高雄從城市建設到產業發展，處處展現熱情與活力，發展演唱會經濟的同時，也沒有忘記最根本的傳統文化。日前總統賴清德頒授國寶級歌仔戲藝師楊麗花「一等景星勳章」，代表國家致上崇高敬意，也期盼大家支持歌仔戲、傳承台灣文化。
+
+蕭副總統說，感謝協會多年來投入公益不落人後，無論是急難救助、提供弱勢學生獎學金，或關懷地方上有需要的民眾，總在第一時間伸出援手。政府的社會安全網即使再綿密，仍有照顧不到的地方，需要大家一起努力。
+
+蕭副總統表示，她稍早詢問賴瑞隆上任後要做的第一件大事，賴瑞隆特別提到高雄的傳統產業，這與賴總統推動「均衡台灣」的理念不謀而合。期待未來由賴瑞隆接棒，在既有基礎上帶領高雄持續進步、超越過去。
+
+蕭副總統指出，傳統產業與科技產業要均衡發展，中小微型企業也要和跨國大企業一樣，有發展的機會。無論半導體科技大廠，或經營餐飲、販售珍珠奶茶的店家，都要有機會拓展海外市場，讓世界看到台灣的實力。
+
+蕭副總統表示，中小微型企業及傳統產業在轉型過程中，面臨地緣政治局勢變化、AI科技發展及人口結構改變等挑戰，也承受來自對岸產能過剩及內捲壓力。相信只要中央與地方一條心，百工百業一起打拚，一定能讓台灣各地、各產業均衡發展。
+
+談及經濟表現，蕭副總統指出，行政院主計總處預測今年經濟成長率，從年初的近8%不斷上修，目前更預估可達13%左右，這樣的成長幅度在已開發工業國家中相當罕見。今年稅收也超出預期，賴總統希望讓全民共享AI及科技產業成長帶來的紅利。
+
+蕭副總統表示，期盼立法院能順利通過中央政府總預算案，讓政府有更多資源照顧弱勢族群及長輩，並挹注健保。AI紅利是全體台灣人民共同打拚的成果，大家要在此基礎上繼續努力，共同開創未來。（編輯：王揚宇）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：總統府、蕭美琴、許智傑、立法院、賴瑞隆、賴清德、高雄、邱議瑩、林岱樺、李柏毅
 
 
 ---
@@ -652,31 +634,41 @@
 
 
 ---
-### 亞洲台商大阪盛會逾千人出席　李逸洋籲扮演「民間外交官」
+### 川普憂晶片出口管制法案傷害產業　是否簽署「再看看」
 
-*2026-12-22 19:29｜更新：2026-12-22 21:31｜戴雅真*
+*2026-12-23 08:48｜更新：2026-12-23 09:04｜盧映孜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x900_wmky_568366419021_202611020110000000.jpg&q=75"></div><p align="center"><em>圖為駐日代表李逸洋。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1024x682_wmkn_253742189260_0.jpg&q=75"></div><p align="center"><em>美國國會參眾兩院本週順利通過晶片出口管制法案，總統川普表達疑慮，22日被問到是否會簽署時回說「再看看」。（美聯社）</em></p>
 
-（中央社記者 戴雅真 東京22日專電）亞洲台灣商會聯合總會（亞總）第34屆第2次理監事聯席會議外交部歡迎晚宴，昨晚在日本大阪舉行，來自亞洲及世界各地的台商、僑領及貴賓共約1100人與會。駐日代表李逸洋表示，這是近年來在日本舉辦規模最大的台灣晚宴活動，充分展現亞總的組織力與號召力。
+（中央社華盛頓22日綜合外電報導）美國總統川普對國會本週一致通過的晶片出口管制法案表達疑慮，認為這套將限制先進晶片與製造設備出口至中國等對手國家的法案若生效可能傷害美國晶片產業。
 
-李逸洋今天在臉書發文指出，昨晚出席晚宴的亞洲各國總會理監事就有近700人，加上立法委員、海基會董事長蘇嘉全率領的數十名專家、日本各地僑領及來自世界各國的台商會代表，參加人數達1100人。
+「華爾街日報」（WSJ）報導，這套法案將限制先進晶片與製造設備出口至中國等對手國家，川普今天被記者問到是否會簽署時回說「再看看」，並說法案才剛送到他的辦公桌上。
 
-外交部長林佳龍透過影片致詞，強調將透過公私協力幫助台商，深化台灣與日本及亞洲各國的經貿夥伴關係。亞總總會長俞秀霞表示，自接任半年以來，已走訪12個國家，這次會議是台商之間重要的交流活動，也希望藉此促進台商跨國合作。
+川普表示，法案若生效可能傷害美國晶片產業。
 
-李逸洋致詞表示，亞總串聯亞洲20個國家及地區的台商組織，是凝聚亞洲台商力量、促進跨國交流合作的重要平台。
+他說：「晶片法案還有另一個問題，就是可能導致這些股票大幅下跌，這對我們不是好事，因為我們正在製造晶片。」法案通過後，科技股22日走跌。
 
-李逸洋指出，2018年美中貿易戰開打後，台灣對外投資結構產生重大變化，台灣「脫離中國」非常徹底。2010年台灣對外投資中，對中國投資占比高達84%，今年前11個月，對中投資占比已降至僅剩1.28%。
+川普今天被詢及是否會簽署法案時回答「再看看」，被進一步追問想法時表示他不太想多談，並將話鋒轉到他與中國國家主席習近平的私交。川普談到本月稍早20國集團（G20）峰會結束時與習近平共進晚餐表示：「我們吃了3個小時的晚餐，或許更久」。他還說：「我們與中國的關係一直很強健。」
 
-他分析，台商兵分兩路，一部分前往亞洲各國發展，深耕各國市場，同時協助台灣拓展對外貿易，為台灣經濟成長做出貢獻；另一部分則回流台灣，科技產業努力升級，如今台灣已成為全球人工智慧（AI）及半導體產業硬體製造最重要的生產基地。
+美國國會參眾兩院本週順利通過這套出口管制法案，這種情況實屬罕見，被視為國會對政府監督美國最關鍵技術的做法表達不滿。
 
-李逸洋表示，主計總處預估今年台灣經濟成長率達13.28%，先進國家除非前一年基期偏低，否則如此高的經濟成長率史上未有。
+這項立法獲得兩黨議員支持，包括川普的政治盟友。聯邦參議院在20日清晨的議事中一致通過，隨後聯邦眾議院在21日以331票贊成、0票反對的表決結果通過。
 
-李逸洋說，全世界找不到像台灣這樣經濟及科技進步如此快速的國家，並向在場台商表示，「台灣的成就是不是非常值得我們驕傲？」全場報以熱烈掌聲回應。
+這套法案包含一系列措施，將加強對先進人工智慧（AI）晶片的管制，並施壓美國盟邦配合美方對晶片製造設備的出口管制。當中也要求美國商務部制定更嚴格規定，防止晶片轉運至對手國家，並提高違反美國出口管制規定的罰則。
 
-李逸洋提到，面對中國以軍事威脅、灰色地帶作戰及內部滲透企圖顛覆台灣，希望台商扮演「民間外交官」角色，爭取所在地民主國家及國際社會支持台灣，讓台灣民主自由、繁榮進步得以延續，台海永保和平穩定。
+如果川普否決法案，國會議員可在明年1月返回華府後、新一屆國會開始前投票推翻總統否決。推翻總統否決需要2/3的絕對多數票支持。
 
-蘇嘉全帶領全場乾杯時表示，這次海基會與亞總攜手，邀請國內知名總體經濟及國際關係專家與會，舉辦「場邊論壇」，包括中央研究院院士朱敬一、國內重要智庫學者及日本教授均將參與座談。（編輯：張芷瑄）1151222
+川普對商務部長盧特尼克（Howard Lutnick）表達信心。盧特尼克面臨民主、共和兩黨議員批評，認為他未能採取更多措施阻止AI晶片銷往中國。
+
+川普被問到對盧特尼克上週在國會作證一事時表示：「我認為市場已經表態，股市上漲2000點。他們稱之為『盧特尼克反彈』（Lutnick bounce）。」他還說：「當時有很多敵意。我認為他應對得很好。」
+
+記者詢問川普是否已對盧特尼克失去信心，川普回答：「沒有。」他接著指出盧特尼克去年協助促成一項協議，讓聯邦政府取得晶片製造商英特爾（Intel）10%股權。
+
+川普表示：「他在很多方面都做得很好。看看英特爾這件事，我們靠英特爾進帳一大筆。」
+
+川普預期美國很快將在晶片製造領域占據主導地位。
+
+川普表示：「有件大事沒有人談論，那就是因為關稅，我們在很短的時間內可能會生產全球50%的晶片。」他指出台灣積體電路製造股份有限公司（TSMC）計劃在美國擴廠，「他們現在正在亞利桑那州興建全球最大的晶片廠」。（編譯： 盧映孜 ）1151223
 
 ---
 
@@ -684,7 +676,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -694,7 +686,55 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：人工智慧、李逸洋、蘇嘉全、林佳龍、美中貿易戰、亞洲台灣商會聯合總會、朱敬一、台商、大阪
+標籤：晶片出口管制法案、盧特尼克、人工智慧、英特爾、美國國會、台積電、習近平、川普、中國、20國集團
+
+
+---
+### 回任後首受訪　黃仁勳︰輝達組臨時營運團隊防範突發危機
+
+*2026-12-23 08:38｜更新：2026-12-23 09:23｜李佩珊*
+
+輝達（Nvidia）執行長黃仁勳今天表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
+
+（中央社紐約22日綜合外電報導）輝達（Nvidia）執行長黃仁勳回任後首度接受專訪表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_92464652978142_202605270048000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
+
+路透社報導，黃仁勳在今天播出的科技播客（Podcast）節目No Priors上說，這個團隊集結財務長以及負責晶片與系統的銷售和供應鏈主管，確保公司能「連一拍都不漏掉」地達成每季營運目標。
+
+這是黃仁勳先前傳出多起婚外情引發短暫請辭，並招致華府放大檢視以來，首度接受媒體專訪，為輝達的公司治理與內控辯護。就在這集播客播出前一天，美國國會剛通過更嚴格的晶片出口管制法案。
+
+黃仁勳說，輝達先前缺乏因應突發狀況的臨時架構，並拋出「萬一我被公車撞了怎麼辦」的假設。他補充表示，公司的應變方式經過了「壓力測試」，確實有待改進。
+
+他表示，最近已向管理團隊與董事會分享書面接班計畫，未來將持續完善。黃仁勳指出，這麼做的目標是讓管理層擁有充足的內部專業人才可供選擇，同時保留考慮外部人選的空間；理想情況是在他卸任前一年通知董事會。
+
+黃仁勳也詳述獲得董事會支持的合規改革，包括聘請前美國情報官員進駐內部，以及將部分人工智慧（AI）晶片改採出租而非出售，以遏止出口「漏洞」。不過，新設合規長擬同時向黃仁勳與董事會匯報的安排，引發外界對公司治理的疑慮。
+
+輝達在11月12日宣布黃仁勳請辭，先前黃仁勳坦承與新加坡公司Megaspeed前高層黃樂（Alice Huang）發生婚外情。美國與新加坡當局正在調查Megaspeed涉嫌非法向中國運送晶片的案件。
+
+路透社先前報導，在川普政府官員向輝達董事會保證黃仁勳不構成國安風險後，董事會已在11月23日讓他復職。
+
+另外，彭博（Bloomberg News）與「商業內幕」（Business Insider）報導，黃仁勳也在專訪中談及為何不提前指定接班人。他補充說：「最終，當那一刻來臨時，現在沒有人能決定數年甚至幾年後，誰才是最適合在未來10年、20年帶領公司前進的執行長。」
+
+黃仁勳說：「指定接班人的問題在於，你一選出來，就會打擊士氣。你並沒有提拔一個人，你實際上是把另外59個人全都降了一級。」（編譯： 李佩珊 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、人工智慧、輝達、黃仁勳、彭博
 
 
 ---
@@ -960,45 +1000,11 @@
 
 
 ---
-### 美參院委員會1月傳喚防長赫格塞斯　就伊朗戰爭議題作證
-
-*2026-12-23 05:23｜更新：2026-12-23 06:16｜張正芊*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x640_wmkn_798414437209_0.jpg&q=75"></div><p align="center"><em>美國國防部長赫格塞斯將出席1月12日舉行的聽證會。（路透社）</em></p>
-
-（中央社華盛頓22日綜合外電報導）即將出任美國聯邦參議院軍事委員會主席的民主黨籍參議員利德（Jack Reed）今天宣布，委員會已傳喚美國國防部長赫格塞斯出席1月12日舉行的聽證會，就伊朗戰爭議題作證。
-
-法新社報導，參院軍事委員會（Armed Services Committee）在傳喚赫格塞斯（Pete Hegseth）的信中寫道，這場聽證會的目的是要聽取有關「一開始的空襲、7月戰事再起、在荷莫茲海峽（Strait of Hormuz）的封鎖及時至今日的護航行動」相關證詞。
-
-利德在聲明中說，美方與伊朗交戰已進入第10個月，美國國會卻未曾就這場戰爭的理由、代價、行為或預期結果舉行過任何公開聽證會，委員會將以全面、嚴格方式檢視這些事務。
-
-傳喚信還提醒赫格塞斯「應準備說明，為何美國國防部未能針對一系列廣泛的可預期狀況擬定應變計畫，包括伊朗對荷莫茲海峽的封鎖，及對美國和盟邦與夥伴的設施採取報復」。（編譯：張正芊）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：伊朗戰爭、赫格塞斯、荷莫茲海峽、參議院、美國國防部
-
-
----
 ### 美國會通過最嚴晶片管制法案　學者：中國AI發展恐放緩
 
 *2026-12-22 22:57｜更新：2026-12-23 07:23｜廖文綺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F800x600_wmkn_902628202929_0.jpg&q=75"></div><p align="center"><em>示意圖。（shutterstock圖庫）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/800x600_wmkn_902628202929_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意圖。（shutterstock圖庫）</em></p>
 
 （中央社記者 廖文綺 台北22日電）美國國會通過晶片出口管制法案，將使中國更難獲取晶片與高階算力，學者認為，這將使中國人工智慧（AI）發展放緩，可能拖慢2至3年，但在中國國產晶片仍無法滿足需求的情況下，仍會想辦法走私，並將精力放在研發國產設備上，以避免日後遭到圍堵。
 
@@ -1198,7 +1204,7 @@
 ---
 ### 甘肅地震後蘭州官方宣揚醫護影片　疑盜熊本地震畫面
 
-*2026-12-22 19:13｜馮昭*
+*2026-12-22 19:13｜更新：2026-12-23 09:57｜馮昭*
 
 （中央社台北22日電）中國甘肅會寧發生規模5.8地震後，甘肅省蘭州市醫療保障局在官方微信影音號發布「地震中的醫護人員」影片，並標註「原創」，卻被網友抓包疑盜用日本熊本地震時當地醫院的監視器畫面。
 
@@ -1307,6 +1313,32 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：習近平、地震、中共政治局常委會、中共中央政治局
+
+
+---
+### 新台幣開盤升2分　為33.1元
+
+*2026-12-23 09:04*
+
+（中央社台北23日電）台北外匯市場新台幣兌美元匯率今天以33.1元開盤，升2分。1151223
+
+美晶片出口管制添AI疑慮 股匯齊挫新台幣終止連2升
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新台幣兌美元、美元、新台幣匯率、開盤、升值、台北外匯市場
 
 
 ---
@@ -1534,27 +1566,23 @@ AI應用與資料中心業者漲跌互見，Anthropic跌7.17%、SpaceX跌0.94%�
 
 
 ---
-### 保瑞售地予大統益　估2027年底認列利益
+### 台股開盤跌9點
 
-*2026-12-22 19:57｜何秀玲*
+*2026-12-23 09:04*
 
-（中央社記者 何秀玲 台北22日電）保瑞今天公告，以新台幣4億元出售台南市官田區約2913.68坪閒置土地予大統益，預計處分利益約2.7億元。保瑞向中央社記者表示，預計2027年年底認列利益；大統益公告，購入土地將供擴建廠房使用。
+（中央社台北23日電）台北股市今天開盤跌9點，加權股價指數為38658.49點，成交金額新台幣51.33億元。1151223
 
-保瑞與大統益今天分別發布重大訊息，公告這筆土地交易。標的位於台南市官田區二鎮段二鎮小段，面積共9632平方公尺。
+台積電跌30元 台股早盤挫逾400點力守38200點
 
-保瑞表示，董事會今天通過處分閒置土地案，出售目的為活化資產，交易總金額4億元，預計處分利益約2.7億元，實際處分損益將依會計師查核或核閱數為準。
+台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
 
-至於土地現況及利益認列時程，保瑞向中央社記者說明，此次出售土地為閒置空地，預計2027年年底認列處分利益。
-
-大統益公告，購地案經12月8日董事會通過，交易採議價方式，參考專業鑑價機構的鑑價報告及市場行情決定價格，取得土地用途為擴建廠房。（編輯：楊凱翔）1151222
+外資連2買後轉賣158億元 減碼主動式ETF
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1564,7 +1592,7 @@ AI應用與資料中心業者漲跌互見，Anthropic跌7.17%、SpaceX跌0.94%�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：保瑞、大統益
+標籤：加權股價指數、台北股市、開盤
 
 
 ---
@@ -1854,7 +1882,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_506217955133.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_06007850266.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

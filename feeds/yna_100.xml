@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-23T10:25:55+09:00</updated>
+  <updated>2026-12-23T11:00:10+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -11,9 +11,40 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261223000800881</id>
+    <title>韩美或在战权移交完成后更新作战计划</title>
+    <updated>2026-12-23T11:00:10+09:00</updated>
+    <author>
+      <name>全寅庆</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。
+</p>
+<p>韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000800881_01_i_P4.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。 韩联社
+</p>
+<p>这是姜信哲就任以来第一次公开提及战权移交后更新作战计划的必要性。“联合作战计划”是假设韩半岛生战情况制定的绝密军事行动计划。通常先由两国防长批准“战略规划指导”（SPG），在此基础上由两国总参谋长敲定“战略规划指令”（SPD），之后双方对作战计划进行调整。
+</p>
+<p>据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em>
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261223000800881"/>
+    <summary>韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更...</summary>
+    <published>2026-12-23T11:00:10+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223000700881</id>
     <title>韩大学生团体今晚将游行至国会 反对弹劾最高院长</title>
-    <updated>2026-12-23T10:25:55+09:00</updated>
+    <updated>2026-12-23T01:25:55+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -52,7 +83,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223000600881</id>
     <title>韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王</title>
-    <updated>2026-12-23T10:16:15+09:00</updated>
+    <updated>2026-12-23T01:16:15+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -89,7 +120,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223000200881</id>
     <title>韩国西部忠南舒川郡昨夜发生3.6级地震</title>
-    <updated>2026-12-23T09:10:53+09:00</updated>
+    <updated>2026-12-23T00:10:53+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -584,26 +615,9 @@
     <published>2026-12-22T15:33:13+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261222001900881</id>
-    <title>股市收盘:KOSPI▼116.93</title>
-    <updated>2026-12-23T01:15:38.531073+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em>
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261222001900881"/>
-    <summary>KOSPI收盘报5173.41点，较前一交易日下跌116.93点。</summary>
-    <published>2026-12-22T15:31:50+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001600881?section=politics/index</id>
     <title>韩美就战权移交年份达成共识 明年初正式公布</title>
-    <updated>2026-12-22T15:12:15+09:00</updated>
+    <updated>2026-12-22T06:12:15+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -653,7 +667,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221003300881?section=politics/index</id>
     <title>韩执政党最高委员崔民熙被中止党员权利两年</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -663,7 +677,7 @@
 </p>
 <p>伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 </p>
@@ -680,7 +694,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221003100881?section=politics/index</id>
     <title>韩外长：争取落实韩美元首共识不受美对韩逆差影响</title>
-    <updated>2026-12-22T13:47:12.855881+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -690,7 +704,7 @@
 </p>
 <p>任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 </p>
@@ -698,7 +712,7 @@
 </p>
 <p>对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221003100881?section=politics/index"/>
     <summary>韩联社首尔12月21日电 韩国新任外交部长官任雄淳21日表示，将致力于韩美落实领导人共识不受美国对韩贸易逆差问题影响。任雄淳当天首次到位于首尔钟路区的外交部大楼上班，并在上班路上接...</summary>
@@ -707,7 +721,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221001700881?section=politics/index</id>
     <title>韩总统府对最高院长遭弹劾引发舆情表示严重关切</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -719,7 +733,7 @@
 </p>
 <p>对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 </p>
@@ -740,13 +754,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221001600881?section=politics/index</id>
     <title>韩国防部：韩美国防部门从未讨论驻韩美军撤离或裁员</title>
-    <updated>2026-12-22T13:47:12.855881+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 </p>
@@ -756,7 +770,7 @@
 </p>
 <p>被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>资料图片：郑缤娜 韩联社</em>
 </p>]]></content>
@@ -767,7 +781,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221000600881?section=politics/index</id>
     <title>民调：李在明施政好评率首次跌破30%</title>
-    <updated>2026-12-22T12:48:35.042723+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -781,7 +795,7 @@
 </p>
 <p>施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 </p>]]></content>
@@ -792,7 +806,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220001300881?section=politics/index</id>
     <title>李在明结束出访回国 内政外交任重道远</title>
-    <updated>2026-12-22T12:48:35.042723+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -806,7 +820,7 @@
 </p>
 <p>此外，李在明还需要寻找扭转支持率下滑趋势的办法。有观点担忧，若支持率持续下滑，李在明政府执政第三年的施政动力恐受到影响。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001300881_02_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001300881_02_i_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 </p>]]></content>
@@ -817,7 +831,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220001000881?section=politics/index</id>
     <title>韩执政党党首：倾听大学生对弹劾最高院长的意见</title>
-    <updated>2026-12-22T13:47:12.855881+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -825,7 +839,7 @@
 </p>
 <p>金民锡当天在国会与媒体记者座谈时作如上表述。他说，党方面正了解学生们发表的声明内容，总结他们反映的问题及原因。弹劾大法院长立足于大韩民国宪法秩序与三权分立。若民主党有考虑不周的地方，希望民众尽管指出来，我们会倾听有关意见和建议。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001000881_02_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001000881_02_i_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>12月20日，在国会，金民锡与媒体记者座谈。 韩联社
 </p>
@@ -842,7 +856,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220000300881?section=politics/index</id>
     <title>李在明结束美国、秘鲁之行启程回国</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -852,7 +866,7 @@
 </p>
 <p>16日，李在明前往秘鲁进行正式访问，并与秘鲁总统藤森庆子举行会谈，商讨军工、造船合作方案。17日，李在明应美国总统特朗普的邀请再次访问迈阿密，在海湖庄园与其举行会谈，双方就安全、造船合作等多项议题深入交换意见。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002430001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002430001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 </p>
@@ -867,7 +881,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220000400881?section=politics/index</id>
     <title>李在明批准国情院院长、统一部长任命案</title>
-    <updated>2026-12-23T01:15:38.531073+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -875,7 +889,7 @@
 </p>
 <p>此前，由于国会未能在两人的人事听证期限15日前通过人事听证报告，李在明16日再次要求国会于18日前提交人事听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告，若国会逾期仍未提交，总统可直接任命相关人选。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F19%2F01%2FPCM20261219000001990_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>康锦实（左）、洪翼杓 韩联社</em>
 </p>
@@ -896,10 +910,10 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220000100881?section=politics/index</id>
     <title>韩美元首商定推动安全磋商提速</title>
-    <updated>2026-12-22T12:48:35.042723+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fap%2F2026%2F12%2F19%2FPAP20261219062101009_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间12月18日，在美国佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）和美国总统特朗普举行会谈。 韩联社
 </p>
@@ -919,7 +933,7 @@
 </p>
 <p>魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902200001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261220000100881?section=politics/index"/>
     <summary>韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。据韩国总统府青瓦台国家安保...</summary>
@@ -928,13 +942,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261219000300881?section=politics/index</id>
     <title>详讯：韩美元首会晤 就安全问题各抒己见</title>
-    <updated>2026-12-22T13:47:12.855881+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社华盛顿、棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈，双方就重要安全问题之一的战时作战指挥权（战权）及驻韩美军问题交换意见。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fetc%2Faf%2F2026%2F12%2F19%2FPAF20261219077001009_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/etc/af/2026/12/19/PAF20261219077001009_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 </p>
@@ -944,7 +958,7 @@
 </p>
 <p>李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902220001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902220001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>被问及“如何才能更加巩固韩美同盟关系”时，特朗普表示，长期以来，韩方免费享受美方提供的军事援助，却给美方带来巨大的贸易逆差。虽然美韩维持良好关系，但美方始终是输的一方。美国对韩贸易逆差达到900亿美元，甚至军队也由美方来照看。他说，“我们必须解决该问题，否则美方不能（与韩方）做交易。我们不傻，所以不能与造成贸易逆差且军队也要由我们来照顾的国家做生意。”
 </p>
@@ -952,7 +966,7 @@
 </p>
 <p>驻韩美军兵力规模为2.85万人，特朗普在进行发言时多次说错，将兵力规模夸大为“4.5万人”。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902190001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902190001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>双方还谈及韩朝对话和朝美对话问题。特朗普表示，我与朝鲜相处得非常好，我想我和朝鲜领导人金正恩明年会安排会面。
 </p>
@@ -971,7 +985,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261219000100881?section=politics/index</id>
     <title>韩美领导人在海湖庄园举行会谈</title>
-    <updated>2026-12-23T01:15:38.531073+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -981,7 +995,7 @@
 </p>
 <p>李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121901320001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121901320001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 </p>
@@ -991,7 +1005,9 @@
 </p>
 <p>韩美元首将实现近一年半四度会晤 或主谈安全
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261219000100881?section=politics/index"/>
     <summary>韩联社棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈。两位领导人在现场接受媒体记者采访。被问及“是否会在此次会谈上与特朗普总...</summary>
@@ -1000,13 +1016,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261218003800881?section=politics/index</id>
     <title>韩青瓦台：韩美元首暂无计划借会谈之机打高球</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社迈阿密12月18日电 韩国总统府青瓦台18日表示，韩美元首暂无计划借双边会谈之机一起打高尔夫球。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间9月22日，在纽约一家酒店，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 </p>
@@ -1035,13 +1051,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261218003700881?section=politics/index</id>
     <title>李在明抵美 将与特朗普举行首脑会谈</title>
-    <updated>2026-12-22T12:48:35.042723+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社迈阿密12月18日电 韩国总统李在明18日结束对秘鲁的正式访问后，再次飞抵美国佛罗里达州迈阿密，并将同美国总统特朗普举行会谈。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817290001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817290001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间12月18日，在迈阿密国际机场，李在明（左）飞抵后走出“空军一号”总统专机。 韩联社
 </p>
@@ -1051,7 +1067,7 @@
 </p>
 <p>预计，此次两国领导人有望就韩方建造核动力潜艇、获得铀浓缩及乏燃料后处理权限等问题，以及韩方收回战时作战指挥权问题等交换意见。韩国对美投资、参与阿拉斯加液化天然气（LNG）项目等也可能成为会谈议题。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817190001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817190001300_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>当地时间12月18日，在迈阿密国际机场，康京和（左一）和任雄淳（左二）为李在明接机。 韩联社
 </p>
@@ -1060,29 +1076,6 @@
     <link href="https://cn.yna.co.kr/view/ACK20261218003700881?section=politics/index"/>
     <summary>韩联社迈阿密12月18日电 韩国总统李在明18日结束对秘鲁的正式访问后，再次飞抵美国佛罗里达州迈阿密，并将同美国总统特朗普举行会谈。李在明和夫人金惠景当天凌晨4时38分许抵达迈阿密...</summary>
     <published>2026-12-18T20:38:13+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261218003600881?section=politics/index</id>
-    <title>韩外交部：日本安全政策应遵守和平宪法</title>
-    <updated>2026-12-22T12:48:35.042723+00:00</updated>
-    <author>
-      <name>朴慧润</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩联社首尔12月18日电 韩国外交部18日就日本政府当天通过新版“安保三文件”表示，日本应该秉持和平宪法精神，朝向有利于地区和平与稳定的方向、透明地推进国家安全政策。
-</p>
-<p>外交部还表示，政府将严密分析日本政府此举将给地区和平以及安全环境带来的影响，并采取应对措施。
-</p>
-<p>据悉，日本政府通过新版“安保三文件”，提出将增加防卫费支出、考虑建造核动力潜艇、积极利用无人机等。而三文件之一的《国家安全保障战略》中再次出现“日本固有领土竹岛”（日本对独岛的称呼）的表述，提出对独岛主权的不当主张。
-</p>
-<p>外交部随即以发言人名义发表评论就此表示强烈抗议，并敦促日方立即撤回相关不当主张。外交部重申，无论从历史、地理还是国际法角度来看，独岛属于韩国固有领土，这一点毋庸置疑。日本政府提出的不当主张不会给韩国对独岛的主权造成任何影响，外交部将坚决应对针对独岛的任何挑衅。外交部当天召见日本驻韩大使馆总括公使中条一夫表示抗议。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"/>
-</p>
-<p>12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261218003600881?section=politics/index"/>
-    <summary>韩联社首尔12月18日电 韩国外交部18日就日本政府当天通过新版“安保三文件”表示，日本应该秉持和平宪法精神，朝向有利于地区和平与稳定的方向、透明地推进国家安全政策。外交部还表示，...</summary>
-    <published>2026-12-18T20:36:48+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222000200881?section=nk/index</id>
@@ -1168,9 +1161,24 @@
     <published>2026-12-22T10:47:58+09:00</published>
   </entry>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261222001900881?section=economy/index</id>
+    <title>股市收盘:KOSPI▼116.93</title>
+    <updated>2026-12-22T15:31:50+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
+</p>
+<p>首尔大学学生大会通过谴责弹劾最高院长决议
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261222001900881?section=economy/index"/>
+    <summary>KOSPI收盘报5173.41点，较前一交易日下跌116.93点。</summary>
+    <published>2026-12-22T15:31:50+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001800881?section=economy/index</id>
     <title>15：30外汇汇率:1美元=1339.3韩元</title>
-    <updated>2026-12-22T15:31:40+09:00</updated>
+    <updated>2026-12-22T06:31:40+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -1187,7 +1195,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001500881?section=economy/index</id>
     <title>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</title>
-    <updated>2026-12-22T14:51:12+09:00</updated>
+    <updated>2026-12-22T05:51:12+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社世宗12月22日电 韩国政府22日预测，明年国内生产总值（GDP）增幅将达3.9%，并计划重点发展半导体和人工智能（AI）等核心产业。
 </p>
 <p>副总理兼财政经济部长官李炯日当天在总统府青瓦台出席国务会议，向总统李在明汇报包含上述内容的“2027年度经济政策方向”等。
@@ -1539,7 +1547,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221003500881?section=society/index</id>
     <title>韩国襄阳至上海定期航线首航仪式举行</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -1555,7 +1563,9 @@
 </p>
 <p>lizhengyun@yna.co.kr
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221003500881?section=society/index"/>
     <summary>韩联社襄阳12月21日电 韩国江原特别自治道21日在襄阳国际机场举行襄阳至上海定期航线首航仪式。这是该机场时隔约3年零7个月恢复运营国际定期航班。该航线由韩国PARATA航空（前身...</summary>
@@ -1595,7 +1605,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221003200881?section=society/index</id>
     <title>韩宪院法官会议讨论最高院长弹劾案辩方意见</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -1610,6 +1620,10 @@
 <p>据千才玹介绍，当天会议还对法官回避、中止大法院长停职效力等问题进行了讨论。她说，一旦被申请人申请法官回避，援用《民事诉讼法》相关规定，相关诉讼程序被叫停，当事人不能不接受相关决定。截至目前，韩国弹劾审判案件中未曾有法官回避申请获批的案例，但有过法官自行回避的案例。
 </p>
 <p>当天稍早前， 曹喜大的代理人团向宪院提交答辩状 ，主张弹劾违宪、无效，且国会滥权发起弹劾，并请求宪院驳回弹劾申诉。代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力，并主张有必要中止曹喜大停职效力。（完）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221003200881?section=society/index"/>
     <summary>韩联社首尔12月21日电 韩国宪法裁判所（宪法法院）21日就大法院（最高法院）院长曹喜大弹劾案举行法官会议，会上就被申请人（曹喜大）方面提交的答辩状内容，以及定于下周二（29日）举...</summary>
@@ -1649,7 +1663,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221003000881?section=society/index</id>
     <title>韩全国法官代表就最高院长被弹劾停职表遗憾</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -1670,6 +1684,10 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024240001300_P4.jpg&q=75"/>
 </p>
 <p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221003000881?section=society/index"/>
     <summary>韩联社高阳12月21日电 韩国全国法官代表大会21日举行临时会议，就大法院（最高法院）院长曹喜大遭弹劾并被停职深表忧虑和遗憾。全国法官代表大会是全国各级别法官参与的协商机制。当天有...</summary>
@@ -1794,7 +1812,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261218001200881?section=culture-sports/index</id>
     <title>一周韩娱：《可能的爱》横扫北美影评 SKZ携新辑回归</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -1841,6 +1859,10 @@
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_02_i_P4.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>资料图片：朴宝剑 韩联社</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261218001200881?section=culture-sports/index"/>
     <summary>韩联社首尔12月19日电 【要闻回顾】韩片《可能的爱》狂揽北美两大影评人协会奖项；Stray Kids发布新数字专辑；BIGBANG世巡东京站演出圆满落幕；演员朴宝剑连续两年被评选...</summary>
@@ -1911,7 +1933,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261217002300881?section=culture-sports/index</id>
     <title>Stray Kids发布新数字专辑</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社首尔12月17日电 据经纪公司JYP娱乐17日消息，旗下人气男团Stray Kids当天发布新数字专辑《SKZ-REPLAY 2026 Pt.2》。
 </p>
 <p>新专辑共收录21首歌曲，包括主打歌《Irreplaceable》、日本正规二辑收录曲《Christmas Love》韩文版、《副作用》（音乐节版）、《13》《Maybe》以及曾公开的自创歌曲。成员方灿、彰彬和铉辰参与了《Irreplaceable》词曲创作。
@@ -1928,7 +1950,9 @@
 </p>
 <p>Stray Kids釜山游宣传视频播放量破千万
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261217002300881?section=culture-sports/index"/>
     <summary>韩联社首尔12月17日电 据经纪公司JYP娱乐17日消息，旗下人气男团Stray Kids当天发布新数字专辑《SKZ-REPLAY 2026 Pt.2》。新专辑共收录21首歌曲，包...</summary>
@@ -1968,7 +1992,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261216003100881?section=culture-sports/index</id>
     <title>BTS智旻向韩国地方教育厅捐款1亿韩元</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社洪城12月16日电 韩国男团防弹少年团（BTS）成员智旻（朴智旻）向忠清南道教育厅捐赠1亿韩元（约合人民币50万元）奖学金，用于资助当地经济困难的学生。
 </p>
 <p>忠清南道教育厅16日表示，得益于这笔捐款，其所属的教育爱心奖学基金会计划将明年从幼儿园到高中各学段的受助学生人数从今年的334人增至433人，增幅达29.6%。教育厅方面已致信智旻表示感谢。（完）
@@ -1979,7 +2003,9 @@
 </p>
 <p>lizhengyun@yna.co.kr
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261216003100881?section=culture-sports/index"/>
     <summary>韩联社洪城12月16日电 韩国男团防弹少年团（BTS）成员智旻（朴智旻）向忠清南道教育厅捐赠1亿韩元（约合人民币50万元）奖学金，用于资助当地经济困难的学生。忠清南道教育厅16日表...</summary>
@@ -2013,7 +2039,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261216001000881?section=culture-sports/index</id>
     <title>韩片《可能的爱》入围奥斯卡最佳国际影片短名单</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -2035,7 +2061,9 @@
 </p>
 <p>详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>
 <p>韩片《可能的爱》入围奥斯卡最佳国际影片短名单
 </p>]]></content>
@@ -2077,7 +2105,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261215001600881?section=culture-sports/index</id>
     <title>NewJeans《Ditto》Spotify播放量破10亿</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -2097,7 +2125,9 @@
 </p>
 <p>NewJeans《Super Shy》Spotify播放量破9亿
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>
 <p>NewJeans《Ditto》Spotify播放量破10亿
 </p>]]></content>
@@ -2156,7 +2186,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261214003200881?section=culture-sports/index</id>
     <title>BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -2172,7 +2202,9 @@
 </p>
 <p>防弹少年团成为2026年Melon音乐奖六冠王
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>
 <p>BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 </p>]]></content>
@@ -2183,7 +2215,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261214001600881?section=culture-sports/index</id>
     <title>男团威神V上海站巡演圆满落幕</title>
-    <updated>2026-12-23T01:48:34.680404+00:00</updated>
+    <updated>2026-12-23T02:07:18.948960+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -2199,7 +2231,9 @@
 </p>
 <p>lizhengyun@yna.co.kr
 </p>
-<p>首尔大学学生大会通过谴责弹劾最高院长决议
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞出游迎高峰</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261214001600881?section=culture-sports/index"/>
     <summary>韩联社首尔12月14日电 据经纪公司SM娱乐14日消息，旗下男团威神V（WayV）12日在梅赛德斯－奔驰文化中心举行第三次巡回演唱会《BORN THIS Way》上海站演出。这是威...</summary>

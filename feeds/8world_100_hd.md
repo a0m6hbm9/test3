@@ -532,10 +532,6 @@
 
 今年底学校假期期间，兀兰和大士关卡的单日过境人次最高超过57万。新柔地铁开通后，将为跨境旅客提供多一个交通选项，繁忙时段每小时每个方向最多可载送1万名乘客。它将如何改变现有的跨境交通格局,值得关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Frts_bridge.png%3Fitok%3DZdjECITB&q=75"></div><p align="center"><em>新柔地铁票价公布 单程车资分别为9新元和9令吉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_101921.png%3Fitok%3DUFyxRVdA&q=75"></div><p align="center"><em>新柔地铁通车在即 柔佛持续完善巴士网络增停车转乘设施</em></p>
-
 標籤：新柔地铁、RTS Link、票价
 
 
@@ -2354,6 +2350,130 @@ English Premier League
 
 
 ---
+### 曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
+
+*2026-12-23 08:26｜vibes by 8world*
+
+摘要：日本人气蕨饼专卖店Warabimochi Kamakura进军新加坡后，岛内4家分店已陆续停业，品牌尚未在官方IG公布结业消息。
+
+品牌于2024年2月在One Holland Village开出本地首店，曾掀起排队潮；Jem分店已于12月10日被收回，Takashimaya与Waterway Point等店也已关闭。
+
+记者22日走访时，One Holland Village仍短暂营业，但店员表示当天是最后营业日。Warabimochi Kamakura创立于2019年，在日本约有50家分店。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
+（图：Warabimochi Kamakura）
+
+曾掀起排队热潮的日本人气蕨饼专卖店 Warabimochi Kamakura （镰仓蕨饼），进军新加坡不到3年，全岛4家分店相继结束营业。
+
+Warabimochi Kamakura是在2024年2月于One Holland Village开设本地首家分店，开业时吸引大批食客排队尝鲜。招牌蕨饼软糯Q弹、入口即化，搭配黄豆粉或抹茶粉及冲绳黑糖浆，虏获大批本地吃货的味蕾。
+
+社媒专页Singapore Atrium Sale于12月20日分享照片，显示品牌Jem分店已于12月10日被收回。
+
+8days.sg 记者昨天（22日）走访Takashimaya分店，发现店铺已关闭，并被围板遮挡。One Holland Village分店当时仍在营业，但招牌蕨饼已售罄，店员透露昨天是该分店的最后一个营业日。
+
+店员透露，包括Waterway Point在内的其他分店均已关闭，但不清楚结业原因。品牌还未在官方IG宣布结业消息，最后一则帖文已是一个月前在11月底发布。
+
+Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有约50家分店。除了招牌蕨饼，加入蕨饼小颗粒的Strawberry Yoghurt、抹茶及咖啡牛奶等甜品饮料，也深受食客喜爱。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura3.jpg?w=1200&ssl=1&quality=75"></div>
+
+（图：Warabimochi Kamakura）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/17/20241017_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/07/20240307_ls_warabimochi-kamakura_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Warabimochi Kamakura、镰仓蕨饼
+
+
+---
+### 孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
+
+*2026-12-23 08:51｜vibes by 8world*
+
+摘要：刘德华近日在香港红磡体育馆举行“About Life”演唱会，第2场除了多位艺人现身，华为副董事长孟晚舟也与丈夫刘晓棕到场支持，并在现场隔空互动。
+
+演唱会结束后，朱丽蒨亲自陪同孟晚舟夫妇离场；据报道，孟晚舟一向欣赏刘德华，2024年深圳演唱会时也曾现身捧场。
+
+刘德华与华为近年合作频密，自2023年起担任“ULTIMATE DESIGN非凡大师”等品牌相关代言与宣传角色，今年9月再出任Mate XT 2非凡大师品牌大使。
+
+这次红馆演唱会从12月18日唱至明年1月10日，共20场，郑秀文、梁朝伟、刘嘉玲、陈法拉和林家谦等圈中好友先后到场助阵。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
+（综合讯）天王 刘德华 近日在香港红磡体育馆举行“About Life”演唱会，吸引梁咏琪、陈慧琳、梁朝伟夫妇等圈中艺人到场支持，现场星光熠熠。来到第2场演出，更惊见华为副董事长孟晚舟与丈夫刘晓棕现身，孟晚舟还透过现场大屏幕向刘德华比心！
+
+据港媒报道，演唱会结束后，刘德华的妻子朱丽蒨亲自送孟晚舟夫妇离场。只见朱丽蒨挽着孟晚舟的手，两人一路有说有笑，互动自然又亲切。身穿酒红色大衣的刘晓棕则默默陪伴在旁。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert2.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert3.png?w=1200&ssl=1&quality=75"></div>
+
+据报道，孟晚舟是刘德华的忠实歌迷。2024年刘德华于深圳开唱时，她也现身捧场。当时刘德华在台上向歌迷比心，孟晚舟也在台下隔空回应，画面十分温馨。
+
+刘德华与华为也颇有渊源。2023年，华为推出旗下超高端品牌“ULTIMATE DESIGN非凡大师”，并邀刘德华担任全球代言人。华为常务董事余承东当时更直言，刘德华就是他心目中的“非凡大师”。
+
+双方随后多次携手合作，刘德华先后担任Mate XT三折叠手机及后续系列产品的品牌大使，并于2025年底献唱品牌主题曲《非凡》。今年9月，华为再度宣布由刘德华出任新一代Mate XT 2非凡大师品牌大使。
+
+刘德华 此次红馆演唱会于12月18日揭开序幕，一连举行20场，陪歌迷欢度圣诞及元旦，唱至明年1月10日。
+
+首场演出邀来郑秀文担任嘉宾，两人同台献唱，互动逗趣。刘德华也在台上难得分享家庭点滴，感性感谢家人的陪伴，让不少歌迷动容。
+
+第2场演出同样惊喜连连，梁朝伟、刘嘉玲、陈法拉等圈中好友纷纷到场支持。当刘德华唱起《无间道》时，镜头捕捉到台下的梁朝伟，他随即腼腆挥手，两位昔日拍档隔空互动，瞬间勾起满满的回忆杀！当晚担任演出嘉宾的林家谦也与刘德华趣味互动，为演唱会增添不少欢乐气氛。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ent_andy_lau_o1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华香港开唱，14岁女儿刘向蕙罕露正脸！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_andy-lau.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/10/20251110_ent_andy-lau_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/20261117_ent_andy-lau_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一次做好一件事！刘德华暂别影坛，全力筹备新一轮巡回演唱会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：刘德华、Andy Lau、朱丽蒨、孟晚舟
+
+
+---
 ### BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
 
 *2026-12-22 20:35｜吴淑慧*
@@ -2368,13 +2488,19 @@ English Premier League
 
 ---
 
+曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div>
+
+孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div>
+
 BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
 
-新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-郑斌辉参演网络短剧大反派，理财投资只信自己
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_bts-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 韩国天团BTS（防弹少年团）今晚（22日）迎来最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！
 
@@ -2424,136 +2550,6 @@ ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻
 
 
 ---
-### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-*2026-12-22 17:54｜吴淑慧*
-
-摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
-
-车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
-
-RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
-
-新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-郑斌辉参演网络短剧大反派，理财投资只信自己
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
-
-RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
-
-RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：新柔地铁、RTS Link
-
-
----
-### 郑斌辉参演网络短剧大反派，理财投资只信自己
-
-*2026-12-22 08:18｜陈祎婷*
-
-摘要：Viu与金刚媒体联合推出30集华语短剧《遗产》（The Inheritance），由Rurusama、David黄豪主演，郑斌辉、许美珍、陈建彬及金银姬加盟。
-
-剧情围绕一笔遗产展开，结合家族斗争、悬疑与超自然元素；Ruru饰演“智恩”，黄豪饰演返林家查父亲冤屈的“子明”。
-
-受访时，Ruru称与郑斌辉对戏压力不大，黄豪则因多场激烈戏份感到紧张；郑斌辉赞两位新人准备充足，也会私下给建议。
-
-谈到理财，Ruru和郑斌辉都更相信自己，黄豪则倾向交给有经验的人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
-
-Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance），邀来角色扮演者（ Cosplayer ） Rurusama ，以及出生于柬埔寨、从小在本地长大的 David 黄豪担纲主演。资深阿哥 郑斌辉 、许美珍、陈建彬及金银姬等也加盟演出。
-
-该剧融合家族恩怨、悬疑与超自然元素，讲述由 Ruru 饰演的女主角 “ 智恩 ” ，因意外获得一笔遗产，逐步揭开家族深埋多年的秘密。
-
-郑斌辉饰演智恩的父亲 “ 国强 ” ，也是林氏商业帝国的继承人。他将控制视为责任，将胁迫包装成保护，深信为了维护家族利益，不惜付出任何代价，甚至杀人灭口以保住自己的地位，沉着的外表下隐藏着暴戾的本性。
-
-黄豪饰演的 “ 子明 ” 是林家前任司机的儿子，他以庄园安保主管的身份重返林家，誓要为父亲洗刷冤屈。
-
-3 人日前一同接受 vibes 专访，不约而同地表示，剧中角色与现实中的自己大相径庭！观看访问视频。
-
-谈及首次与资深演员 郑斌辉 正式合作， Ruru 表示，拍摄过程其实相当轻松，并没有太大的压力，尽管两人在剧中有不少争吵的对手戏。
-
-相较之下，黄豪坦言，与阿哥合作让他倍感紧张，尤其剧中有不少需要对着前辈大声斥责、指着对方，甚至直视对方双眼的戏份，让他在镜头外仍难掩紧张情绪。所幸郑斌辉不时给予鼓励和安抚。 Ruru 也笑称，郑斌辉在拍摄时还不断要求他们骂得更大声。
-
-对于两位演艺新人的表现，郑斌辉赞赏他们拍戏态度认真，事前也做足功课，具备演员应有的专业态度。
-
-不过，他笑言，两位后辈对自己的尊重既是好事，也是坏事，因为他们入戏时仍会将他视为前辈郑斌辉，难免产生压迫感。他认为，演员在演戏时应该抛开现实中的身份和辈分，以角色的身份与对手交流。他也看好两人的发展，直言他们 “ 前途无量 ” 。
-
-郑斌辉也分享，现阶段除了做好演员的本分，他更希望能带动身边的演员，让大家的表现更上一层楼。当年轻演员感到压力时，他会适时安抚，给予他们信心，尤其黄豪以华语演戏并不容易。
-
-若发现 Ruru 在表演节奏上有进步空间，他也会私下给予提点。 “ 毕竟我不是导演，只是小声地给点建议。 ”
-
-如果要从《遗产》卡士中选出一位最值得信赖的理财顾问，黄豪毫不犹豫地选择 郑斌辉 ，而他最信不过自己。 “ 我都选择将钱存入定期存款户头，避免随意动用储蓄，理财方面则更愿意相信有经验的人。 ” 郑斌辉幽默笑回： “ 别把你的钱交给我！ ”
-
-近期刚购入四房公寓的 Ruru 则选择许美珍，认为她为人稳重，第二人选则是自己，还透露平时会用 Excel 做好财务管理。
-
-郑斌辉则表示，理财最相信的还是自己。他认为，个人储蓄和投资应该掌握在自己手中，无论赚钱或亏钱，都由自己承担，这才是最好的方式。他还开玩笑称，自己连银行都信不过。
-
-事实上，郑斌辉多年前就曾透露，自大学时期起，他便对经济、金融、哲学及政治有浓厚兴趣。冠病疫情期间，他也趁居家抗疫的时间，多阅读与经济相关的书籍，丰富自己的知识。
-
-3 位演员自认从父母身上遗传哪些特质？观看访问视频！
-
-《遗产》（ The Inheritance ）已经在 viu 及金刚媒体平台上线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_tay_pinghui_01.png%3Fitok%3DDcP1Y4R0&q=75"></div><p align="center"><em>短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F13%2F20260813_ent_taypinghui.jpg%3Fitok%3D9G6rKRJn&q=75"></div><p align="center"><em>“她用尽所有力量与病魔搏斗”……郑斌辉悲曝母亲癌逝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F02%2F20250902_ent_kopitiamdays.jpg%3Fitok%3DEo4E7Urd&q=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F23%2F20250523_ent_taypinghui_01.jpg%3Fitok%3DhLSrZElK&q=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：郑斌辉、Tay Ping Hui、David Eung Hao、黄豪、Rurusama
-
-
----
 ### 澳门猪扒包变新加坡味！Cloudfields携手Champion Bolo Bun， 咖啡排骨夹菠萝包2027年1月11日开卖
 
 *2026-12-22 09:41｜吴淑慧*
@@ -2569,6 +2565,10 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2629,6 +2629,10 @@ BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2691,6 +2695,10 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2758,6 +2766,10 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_michelle-saram.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）淡出荧幕多年的本地艺人 郑雪儿 （Michelle Saram），2025年在电影版《 寻秦记 》以原班人马身份友情客串出演“赵倩公主”，再度走入大众视野。她不仅惊喜现身宣传活动，还难得与“项少龙”古天乐同框，勾起不少剧迷的集体回忆。12月12日迎来52岁生日的她，更为自己解锁新身份，正式进驻中国社媒平台小红书。
@@ -2798,126 +2810,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 
 ---
-### 孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
-
-*2026-12-23 08:51｜vibes by 8world*
-
-摘要：刘德华近日在香港红磡体育馆举行“About Life”演唱会，第2场除了多位艺人现身，华为副董事长孟晚舟也与丈夫刘晓棕到场支持，并在现场隔空互动。
-
-演唱会结束后，朱丽蒨亲自陪同孟晚舟夫妇离场；据报道，孟晚舟一向欣赏刘德华，2024年深圳演唱会时也曾现身捧场。
-
-刘德华与华为近年合作频密，自2023年起担任“ULTIMATE DESIGN非凡大师”等品牌相关代言与宣传角色，今年9月再出任Mate XT 2非凡大师品牌大使。
-
-这次红馆演唱会从12月18日唱至明年1月10日，共20场，郑秀文、梁朝伟、刘嘉玲、陈法拉和林家谦等圈中好友先后到场助阵。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div>
-
-（综合讯）天王 刘德华 近日在香港红磡体育馆举行“About Life”演唱会，吸引梁咏琪、陈慧琳、梁朝伟夫妇等圈中艺人到场支持，现场星光熠熠。来到第2场演出，更惊见华为副董事长孟晚舟与丈夫刘晓棕现身，孟晚舟还透过现场大屏幕向刘德华比心！
-
-据港媒报道，演唱会结束后，刘德华的妻子朱丽蒨亲自送孟晚舟夫妇离场。只见朱丽蒨挽着孟晚舟的手，两人一路有说有笑，互动自然又亲切。身穿酒红色大衣的刘晓棕则默默陪伴在旁。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert2.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert3.png?w=1200&ssl=1&quality=75"></div>
-
-据报道，孟晚舟是刘德华的忠实歌迷。2024年刘德华于深圳开唱时，她也现身捧场。当时刘德华在台上向歌迷比心，孟晚舟也在台下隔空回应，画面十分温馨。
-
-刘德华与华为也颇有渊源。2023年，华为推出旗下超高端品牌“ULTIMATE DESIGN非凡大师”，并邀刘德华担任全球代言人。华为常务董事余承东当时更直言，刘德华就是他心目中的“非凡大师”。
-
-双方随后多次携手合作，刘德华先后担任Mate XT三折叠手机及后续系列产品的品牌大使，并于2025年底献唱品牌主题曲《非凡》。今年9月，华为再度宣布由刘德华出任新一代Mate XT 2非凡大师品牌大使。
-
-刘德华 此次红馆演唱会于12月18日揭开序幕，一连举行20场，陪歌迷欢度圣诞及元旦，唱至明年1月10日。
-
-首场演出邀来郑秀文担任嘉宾，两人同台献唱，互动逗趣。刘德华也在台上难得分享家庭点滴，感性感谢家人的陪伴，让不少歌迷动容。
-
-第2场演出同样惊喜连连，梁朝伟、刘嘉玲、陈法拉等圈中好友纷纷到场支持。当刘德华唱起《无间道》时，镜头捕捉到台下的梁朝伟，他随即腼腆挥手，两位昔日拍档隔空互动，瞬间勾起满满的回忆杀！当晚担任演出嘉宾的林家谦也与刘德华趣味互动，为演唱会增添不少欢乐气氛。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ent_andy_lau_o1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华香港开唱，14岁女儿刘向蕙罕露正脸！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_andy-lau.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/10/20251110_ent_andy-lau_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/20261117_ent_andy-lau_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一次做好一件事！刘德华暂别影坛，全力筹备新一轮巡回演唱会</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：刘德华、Andy Lau、朱丽蒨、孟晚舟
-
-
----
-### 曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
-
-*2026-12-23 08:26｜vibes by 8world*
-
-摘要：日本人气蕨饼专卖店Warabimochi Kamakura进军新加坡后，岛内4家分店已陆续停业，品牌尚未在官方IG公布结业消息。
-
-品牌于2024年2月在One Holland Village开出本地首店，曾掀起排队潮；Jem分店已于12月10日被收回，Takashimaya与Waterway Point等店也已关闭。
-
-记者22日走访时，One Holland Village仍短暂营业，但店员表示当天是最后营业日。Warabimochi Kamakura创立于2019年，在日本约有50家分店。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div>
-
-（图：Warabimochi Kamakura）
-
-曾掀起排队热潮的日本人气蕨饼专卖店 Warabimochi Kamakura （镰仓蕨饼），进军新加坡不到3年，全岛4家分店相继结束营业。
-
-Warabimochi Kamakura是在2024年2月于One Holland Village开设本地首家分店，开业时吸引大批食客排队尝鲜。招牌蕨饼软糯Q弹、入口即化，搭配黄豆粉或抹茶粉及冲绳黑糖浆，虏获大批本地吃货的味蕾。
-
-社媒专页Singapore Atrium Sale于12月20日分享照片，显示品牌Jem分店已于12月10日被收回。
-
-8days.sg 记者昨天（22日）走访Takashimaya分店，发现店铺已关闭，并被围板遮挡。One Holland Village分店当时仍在营业，但招牌蕨饼已售罄，店员透露昨天是该分店的最后一个营业日。
-
-店员透露，包括Waterway Point在内的其他分店均已关闭，但不清楚结业原因。品牌还未在官方IG宣布结业消息，最后一则帖文已是一个月前在11月底发布。
-
-Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有约50家分店。除了招牌蕨饼，加入蕨饼小颗粒的Strawberry Yoghurt、抹茶及咖啡牛奶等甜品饮料，也深受食客喜爱。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura3.jpg?w=1200&ssl=1&quality=75"></div>
-
-（图：Warabimochi Kamakura）
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/17/20241017_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/07/20240307_ls_warabimochi-kamakura_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Warabimochi Kamakura、镰仓蕨饼
-
-
----
 ### 郑各评母亲突然离世 郑凯介悲痛悼念：这一生能当您的孙子很幸运
 
 *2026-12-22 19:32｜吴淑慧*
@@ -2932,9 +2824,13 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_zheng-ge-ping-calvert-tay-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_zheng-ge-ping-calvert-tay-1.jpg%3Fitok%3DUkq3fgVC&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 本地艺人郑各评今天（22日）在IG发文透露，母亲突然离世，并以长文悼念挚爱的母亲。郑各评的儿子郑凯介也发文追忆奶奶生前的点滴，字里行间流露浓浓的不舍。
 
@@ -2954,13 +2850,13 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 
 郑凯介感性写道：“你对我们无条件的爱永远住在我们心里。这一生能当您的孙子，真的很幸运。奶奶，一路走好。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/28/20260328_ent_tayying.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑颖峇厘岛欢庆30岁生日，郑各评亲情告白父爱满溢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_tayying.jpg%3Fitok%3D4EVSW4tw&q=75"></div><p align="center"><em>郑颖峇厘岛欢庆30岁生日，郑各评亲情告白父爱满溢</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/01/10/20230110_ent_the-reunion-tofu-street-ep-2-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>何永芳莅临《豆腐街》 发现自己不是郑各评唯一的“老婆”？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F01%2F10%2F20230110_ent_the-reunion-tofu-street-ep-2-1.jpg%3Fitok%3DI8jqWIWw&q=75"></div><p align="center"><em>何永芳莅临《豆腐街》 发现自己不是郑各评唯一的“老婆”？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/17/20251117_ent_edmund-tay.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑各评获总统颁发公共服务奖章，携洪慧芳观礼同庆！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F17%2F20251117_ent_edmund-tay.jpg%3Fitok%3Deo6MiVoa&q=75"></div><p align="center"><em>郑各评获总统颁发公共服务奖章，携洪慧芳观礼同庆！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/11/20250811_ent_zheng-geping.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>为兀兰社区服务15年，郑各评获颁公共服务奖章，认从没想过会有这一天！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F11%2F20250811_ent_zheng-geping.jpg%3Fitok%3DgReKHK84&q=75"></div><p align="center"><em>为兀兰社区服务15年，郑各评获颁公共服务奖章，认从没想过会有这一天！</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
 
@@ -2996,9 +2892,13 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/202612222_ls_lumu-cafe-cover.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：LUMU Café）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F202612222_ls_lumu-cafe-cover.jpg%3Fitok%3DG9sfSNCC&q=75"></div><p align="center"><em>（图：LUMU Café）</em></p>
 
 担担面的灵感跃上意大利面餐盘，孜然牛肉与意式面疙瘩擦出火花，就连经典提拉米苏也飘起桂花香。
 
@@ -3012,25 +2912,25 @@ LUMU Café的菜单不设风味疆界。主厨将过去在高级餐饮厨房累�
 
 但别担心，他坚信中西合璧并非为了标新立异，而是让不同饮食文化的食材与风味相互成就。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-oriental-bolognaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-oriental-bolognaise.jpg%3Fitok%3D2hqKc2pP&q=75"></div>
 
 LUMU Oriental Bolognaise（图：LUMU Café）
 
 LUMU Oriental Bolognaise（$28）从中式担担面汲取灵感，以猪肉酱搭配意大利面，佐以羽衣甘蓝及油封鸡蛋。戳破蛋黄，让金黄色的蛋液与肉酱一同裹上面条，为这道带有东方色彩的意式料理增添丰润口感。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-cumin-beef-gnocchi.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-cumin-beef-gnocchi.jpg%3Fitok%3DNRVy4_rb&q=75"></div>
 
 Cumin Beef Gnocchi（图：LUMU Café）
 
 另一道同样不按传统套路出牌的Cumin Beef Gnocchi（$28），则让意式面疙瘩遇上亚洲人熟悉的孜然牛肉。香煎面疙瘩搭配自制孜然牛肉及芳香辣椒油，以孜然的独特香气为意大利经典料理添上一抹奔放的东方色彩。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-crabby-capellini.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-crabby-capellini.jpg%3Fitok%3D22S-PJm-&q=75"></div>
 
 Crabby Capellini（图：LUMU Café）
 
 偏爱清新风味的话，不妨尝尝Crabby Capellini（$28.90）。纤细的天使面搭配蟹肉、牛油果、羽衣甘蓝、飞鱼卵及青苹果，借由水果的清脆酸甜与海鲜的鲜味，营造丰富的味觉层次。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_salmon-giardino.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_salmon-giardino.jpg%3Fitok%3DthjqI6qW&q=75"></div>
 
 Salmon Giardino（图：LUMU Café）
 
@@ -3040,7 +2940,7 @@ Parmamia（$28.90）同样采用黑米基底，汇聚松露杂菌、意大利帕
 
 就连看似简单的沙拉，也藏着主厨的小巧思。Green Harvest with Burrata（$24.50）将多种绿色蔬菜与布拉塔芝士结合，亮点在于加入焦香辣椒的青酱，为芝士柔和的奶香增添另一层风味。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-osmanthus-tiramusu-over-coffee-earth.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-osmanthus-tiramusu-over-coffee-earth.jpg%3Fitok%3DaplSZrOZ&q=75"></div>
 
 Osmanthus Tiramisu over Coffee Earth（图：LUMU Café）
 
@@ -3050,7 +2950,7 @@ Osmanthus Tiramisu over Coffee Earth（图：LUMU Café）
 
 细碎的咖啡碎屑犹如泥土散落盘中，搭配鲜艳果实，宛如一座微型甜点花园。桂花的清雅、山楂的酸甜、咖啡的醇香与坚果的酥脆都值得细细品尝，让这道经典甜点多了几分东方情调。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-lychee-encounter.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-lychee-encounter.jpg%3Fitok%3DU6itx1aw&q=75"></div>
 
 Lychee Encounter（图：LUMU Café）
 
@@ -3060,7 +2960,7 @@ LUMU Café的另一大亮点，是名为SOE Project的单一产地咖啡品鉴�
 
 每组咖啡品鉴组合包括3杯饮品，依序为美式咖啡、拿铁及创意水果冷萃咖啡。从咖啡豆本身的纯粹滋味，到牛奶衬托下的柔和醇香，最后以花果香气交织的创意特调带来惊喜，层层递进，犹如一场从经典走向创新的味蕾探索。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-tangy_apricot.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-tangy_apricot.jpg%3Fitok%3DxvmqPuNw&q=75"></div>
 
 Tangy Apricot（图：LUMU Café）
 
@@ -3112,9 +3012,13 @@ LUMU Café 地址：391 Orchard Road, Takashimaya Shopping Centre #03-09 & #03-1
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_01.jpg%3Fitok%3DC08UYDJK&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mall，将传统小贩摊位和餐厅搬进同一个空间。想吃现做手工意大利面、韩式炸鸡、铁板烧，或来一份鱼圆面或鸡饭？这里全都吃得到！
 
@@ -3126,23 +3030,23 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 喜欢简单经典款的食客，也可尝尝这里独家限定的Aglio Olio。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_beef_cheek_ragu.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_beef_cheek_ragu.jpg%3Fitok%3DTsEVu9gQ&q=75"></div>
 
 2. Myung Ga by Lucky Vicky 这个人气韩式餐厅，除了有韩式冷面和外酥内嫩的韩式炸鸡，店家还特地呈献3款独家限定料理，包括紫苏油腌三文鱼荞麦面、韩式糖醋肉（Tangsuyuk）和更浓郁酱香、甜度较低的韩式干炸酱面（Gan Jajang）。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_jjam-ja_tangsukyuk_set.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_jjam-ja_tangsukyuk_set.jpg%3Fitok%3DyJWqhMNi&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_gan_jjajang_set.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_gan_jjajang_set.jpg%3Fitok%3DHoLOMqh2&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_myung_ga_fried_chicken.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_myung_ga_fried_chicken.jpg%3Fitok%3DnuGVNKYE&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_salmon_buckwheat_noodles_with_perilla_oil.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_salmon_buckwheat_noodles_with_perilla_oil.jpg%3Fitok%3DGrYHGiSN&q=75"></div>
 
 3. 袁记云饺（Yuen Kee Dumpling） 来自中国广州的人气云饺品牌，在全球拥有超过5000家门店，主打每天手工制作的广式云吞和饺子。
 
 想一餐吃得满足，不妨锁定这里的招牌鲜虾蟹籽猪肉云吞面套餐（Shrimp & Tobiko Pork Wanton Noodle Set Meal），饱满的馅料搭配有嚼劲的云吞皮，一口尽享不同口感。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_shrimp_tobiko_pork_wanton_noodle_set_meal.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_shrimp_tobiko_pork_wanton_noodle_set_meal.jpg%3Fitok%3DKxbtQ5VR&q=75"></div>
 
 4. 赫牛铁板烧（Heniu Teppanyaki） 坐在铁板烧吧台前，近距离欣赏厨师现点现煎牛肉、鸡肉及海鲜，搭配牛油、鲜切蒜片，搭配熬煮5小时的招牌黑胡椒酱。
 
@@ -3154,29 +3058,29 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 餐厅料理固然吸引人，但熟悉的小贩美食同样有看头，更有几款在其他分店吃不到的独家限定美食！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_li_xin_s_fishball_noodle_drysoup.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_fishball_noodle_drysoup.jpg%3Fitok%3DC5EvL96m&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_five_treasure_noodle_drysoup.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_five_treasure_noodle_drysoup.jpg%3Fitok%3DB3cpB8et&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_li_xin_s_signature_noodle_drysoup.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_signature_noodle_drysoup.jpg%3Fitok%3DeM-aYTlv&q=75"></div>
 
 1. 立兴潮州鱼圆面（LiXin Teochew Fishball Noodle） 从2022年至2026年连续获得米其林必比登推荐的立兴潮州鱼圆面，沿用始于1968年的家传食谱，每天两次以100%黄尾鱼肉手工制作鱼圆。
 
 喜欢干捞面食的食客，可搭配自制辣椒酱和香脆猪油渣，更想喝一碗热腾腾汤面的话，也可品尝清甜汤头以及鱼圆的鲜甜滋味。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_bali_bali_signature_grilled_chicken_set.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_bali_bali_signature_grilled_chicken_set.jpg%3Fitok%3DwzUokE3b&q=75"></div><p align="center"><em>（图：商家提供)</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_tumpeng_set_4_pax.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_tumpeng_set_4_pax.jpg%3Fitok%3DflwECJH7&q=75"></div>
 
 2. Bali Bali Indonesian BBQ by Java Kitchen 传承4代的家族食谱，采用从印尼进口的姜黄、姜及石栗等香料，自制印尼香料酱（Bumbu），搭配现烤肉类及传统巴东风味酱汁。
 
 除了招牌烤鸡腿饭，还有这里独家限定的龙目岛风味烤鸡（Ayam Bakar Taliwang）及印尼锥形饭套餐（Tumpeng Set）。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_master_wang_xiao_long_bao.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_master_wang_xiao_long_bao.jpg%3Fitok%3DB5lbxott&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
 
 3. 王师傅拉面小笼包（Master Wang La Mian Xiao Long Bao） 创立于2009年的王师傅拉面小笼包，主打上海式小笼包及手工拉面。除了招牌小笼包和炸酱面，新店还推出独家限定的佛跳墙面及龙虾面，让平日熟悉的一碗面食也能走奢华路线！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_hainanese_chicken_rice_set_meal_steamedroasted.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_hainanese_chicken_rice_set_meal_steamedroasted.jpg%3Fitok%3DqTrp0-JR&q=75"></div>
 
 4. Fitra海南鸡饭（Fitra Hainanese Chicken Rice） 自1998年经营至今，这个Halal认证海南鸡饭摊位，供应白斩鸡和烧鸡饭，还有招牌三宝饭（Three Treasure Rice），满足想一次吃遍本地经典美食的食客。
 
@@ -3204,6 +3108,64 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 
 ---
+### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
+
+*2026-12-22 17:54｜吴淑慧*
+
+摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
+
+车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
+
+RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div>
+
+孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div>
+
+BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
+
+新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
+
+RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
+
+RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
+
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：新柔地铁、RTS Link
+
+
+---
 ### SEVENTEEN文俊辉把6张投票卡全投给它！新马5人共创《吞吞吐吐爱》登中国综艺《音乐缘计划》
 
 *2026-12-22 17:19｜vibes by 8world*
@@ -3220,7 +3182,11 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
 
@@ -3230,13 +3196,13 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 A post shared by 江苏卫视官方频道 (@jstv_official)
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_seventeen-hoshi_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>军中“十字韧带完全断裂”，SEVENTEEN Hoshi提前退伍！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_seventeen-hoshi_01.jpg%3Fitok%3DZ5f-zfHK&q=75"></div><p align="center"><em>军中“十字韧带完全断裂”，SEVENTEEN Hoshi提前退伍！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/10/20260810_ent_seventeen-dino-seungkwan-mingyu_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SEVENTEEN再有成员确定入伍！胜宽、Dino同日进军乐队</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_seventeen-dino-seungkwan-mingyu_01.jpg%3Fitok%3DBP4RxHeT&q=75"></div><p align="center"><em>SEVENTEEN再有成员确定入伍！胜宽、Dino同日进军乐队</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/05/20260805_ent_kang-ho-dong-great-escape_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_kang-ho-dong-great-escape_01.jpg%3Fitok%3D9fnOhyOv&q=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/28/20260728_ent_seventeen-dk-vernon-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F28%2F20260728_ent_seventeen-dk-vernon-1.jpg%3Fitok%3DOKEHOumh&q=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
 
@@ -3272,9 +3238,13 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-7.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -3282,13 +3252,13 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 这次不只经典鸡肉及牛肉福气汉堡，还多了一款全新的“Bountiful Prosperity”系列，汉堡里加入鲜嫩蘑菇，让黑胡椒香气更有层次。配合新菜单，还有百香果气泡饮（Passionfruit McFizz）、伯爵薰衣草甜点，以及 McDonaldland 盲盒和“福”字装饰，年味直接拉满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-1.png%3Fitok%3D_kQbYU5y&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-1.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 先说大家最关心的汉堡。经典福气鸡肉堡（Prosperity Chicken Burger）和福气牛肉堡（Prosperity Beef Burger）从2026年12月28日起开卖，鸡肉嫩滑、牛肉多汁，淋上招牌黑胡椒酱再夹洋葱，夹在松软芝麻面包里，无论是单层还是双层，一口下去就是熟悉的年味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-2.jpg%3Fitok%3D-AoXyM3O&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -3296,23 +3266,23 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 配餐方面，升级扭扭薯条（Prosperity Twister Fries）只要$1，金黄酥脆、内里松软，很适合新年分享。升级百香果气泡饮（Passionfruit McFizz）只要$0.70，酸甜清爽，解腻一流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-3.jpg%3Fitok%3Dwq3gfh30&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 2027年1月7日起，颇受欢迎的Sweet 'N Sour酱和辣味鸡块（Spicy Chicken McNuggets）也回来了，另外还有一款神秘新酱料会在之后揭晓，麦当劳卖关子说“先不剧透”。甜点则是全新的伯爵薰衣草系列，从$1.50起，有甜筒、圣代和McFlurry，伯爵茶香配淡淡薰衣草，吃完汉堡来一份刚刚好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-4.png%3Fitok%3D1qdtRg7u&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-4.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 想在家办聚餐的话，2027年1月21日起有Prosperity Huat Bundle，从$38.80起，里面有6块McCrispy炸鸡、大份扭扭薯条、两盒coleslaw、6块鸡块和4个McWings，一大盘足够一家人“围炉”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-5.png%3Fitok%3D9erpC-SF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-5.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-6.png%3Fitok%3DfV7Q-jfA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-6.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -3320,13 +3290,13 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 更暖的是，今年每卖出一份福气汉堡套餐，麦当劳就会捐出1角钱给Ronald McDonald House Singapore，用于支持那些需要帮助的家庭。这个传统已经连续第2年进行，你也可以在自助点餐机把零钱凑整捐出，或用MyMcDonald's奖励积分捐款。吃汉堡之余还能做善事，这个新年过得更有意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ls_mcdonalds-cover.jpg%3Fitok%3DXuHegRNn&q=75"></div><p align="center"><em>麦乐鸡蘸四川风味酱！枫糖烧烤汉堡、樱花汽水也来了，麦当劳带你展开舌尖上的环球旅行</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/19/20261119_ls_mcdonalds-cover.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>麦乐鸡蘸四川风味酱！枫糖烧烤汉堡、樱花汽水也来了，麦当劳带你展开舌尖上的环球旅行</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F02%2F20261102_ls_germany-mcd_01.png%3Fitok%3DB7c0JLBk&q=75"></div><p align="center"><em>30秒回到青春！德国麦当劳迷你收音机真的会唱歌</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/02/20261102_ls_germany-mcd_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>30秒回到青春！德国麦当劳迷你收音机真的会唱歌</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2F20260929_ls_lifetips_quiz-choice_between-macdonalds-and-kfc_01.jpeg%3Fitok%3DR7KDUhnc&q=75"></div><p align="center"><em>麦当劳还是KFC？一个选择，测出你的性格倾向！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/29/20260929_ls_lifetips_quiz-choice_between-macdonalds-and-kfc_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>麦当劳还是KFC？一个选择，测出你的性格倾向！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_mcdonalds-gdragon_01.jpg%3Fitok%3DdBPeIHTZ&q=75"></div><p align="center"><em>麦当劳 × G-DRAGON破天荒联名，小雏菊风暴正式席卷狮城！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/24/20260924_ls_mcdonalds-gdragon_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>麦当劳 × G-DRAGON破天荒联名，小雏菊风暴正式席卷狮城！</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
 
@@ -3346,6 +3316,142 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 
 ---
+### 抖音出手整顿“大胃王” 吃播 5网红视频被清空，粉丝合计超2460万
+
+*2026-12-22 16:01｜vibes by 8world*
+
+摘要：抖音今天（22日）大规模整顿“大胃王”吃播，至少5名百万粉丝网红被禁言，账号内吃播视频也已被清空。
+
+受影响者包括“吴半饱”、“猪猪七分饱”、“鲨鲨又馋了”、“邓炫疯”和“爱吃炸鸡的Terry波仔”，粉丝总数超过2460万，部分小红书同名账号也遭处置。
+
+相关账号长期以夸张食量、猎奇吃法吸引流量，屡陷假吃、催吐及浪费食物争议；“邓炫疯”近期疑似吐食后道歉，也被视为整顿升温背景之一。
+
+抖音客服表示，处置多涉及违反《抖音社区自律公约》；外界则认为，这显示平台进一步加强整治暴饮暴食类不良内容。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_dou-yin-cracks-down-on-mukbang-1.jpg%3Fitok%3Dd75Ss74o&q=75"></div>
+
+（综合讯）一个主打“全网唯一真吃”的人，被粉丝拍到在实体店家拍吃播时，疑似 把咀嚼过的食物吐掉 。画面曝光后，“邓炫疯”发布视频公开道歉。外界认为，这起事件可能就是抖音这波集中整顿大胃王吃播的导火线之一。今天（22日），抖音大规模整顿“大胃王”吃播账号，至少5名拥有百万粉丝的知名网红遭到禁言，账号内的吃播视频也已被清空。
+
+中国媒体报道，目前遭禁言的知名吃播网红包括“吴半饱”（808万粉丝）、“猪猪七分饱”（827万粉丝）、“鲨鲨又馋了”（305万粉丝）、“邓炫疯”（269万粉丝），以及“爱吃炸鸡的Terry波仔”（255万粉丝）等人，5人粉丝数合计超过2460万，部分网红在小红书的同名账号也遭到处置。
+
+上述网红过去多以惊人食量作为卖点，透过挑战大量食物、特殊吃法的内容吸引流量。不过，部分网红明明在镜头前展现异于常人的食量，身材却始终相当纤瘦，长期遭网民质疑是否透过假吃、视频剪辑，甚至私下催吐的方式营造大胃王形象，也多次引发浪费食物的争议。
+
+事实上，中国之前已实施《反食品浪费法》，明文禁止制作、发布及传播宣扬大量进食、暴饮暴食这些浪费食物的节目及影音内容。此次多名百万级吃播网红接连遭到禁言，也被外界视为平台进一步加强整顿暴饮暴食、猎奇吃法不良吃播内容的讯号。
+
+对于多名知名网红账号遭禁言、视频被清空一事，抖音官方客服表示，相关处置大多涉及违反《抖音社区自律公约》，至于各个网红究竟涉及哪些违规行为、禁言期限多长，以及未来是否能恢复更新，目前有待平台进一步说明。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_dengxuanfeng_food_chinese_blogger.jpg%3Fitok%3DRxM8l3NA&q=75"></div><p align="center"><em>食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：邓炫疯、抖音、Dou Yin
+
+
+---
+### 郑斌辉参演网络短剧大反派，理财投资只信自己
+
+*2026-12-22 08:18｜陈祎婷*
+
+摘要：Viu与金刚媒体联合推出30集华语短剧《遗产》（The Inheritance），由Rurusama、David黄豪主演，郑斌辉、许美珍、陈建彬及金银姬加盟。
+
+剧情围绕一笔遗产展开，结合家族斗争、悬疑与超自然元素；Ruru饰演“智恩”，黄豪饰演返林家查父亲冤屈的“子明”。
+
+受访时，Ruru称与郑斌辉对戏压力不大，黄豪则因多场激烈戏份感到紧张；郑斌辉赞两位新人准备充足，也会私下给建议。
+
+谈到理财，Ruru和郑斌辉都更相信自己，黄豪则倾向交给有经验的人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_david_eunghao_taypinghui_rurusama.jpg%3Fitok%3DoP6P9ktL&q=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
+
+Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance），邀来角色扮演者（ Cosplayer ） Rurusama ，以及出生于柬埔寨、从小在本地长大的 David 黄豪担纲主演。资深阿哥 郑斌辉 、许美珍、陈建彬及金银姬等也加盟演出。
+
+该剧融合家族恩怨、悬疑与超自然元素，讲述由 Ruru 饰演的女主角 “ 智恩 ” ，因意外获得一笔遗产，逐步揭开家族深埋多年的秘密。
+
+郑斌辉饰演智恩的父亲 “ 国强 ” ，也是林氏商业帝国的继承人。他将控制视为责任，将胁迫包装成保护，深信为了维护家族利益，不惜付出任何代价，甚至杀人灭口以保住自己的地位，沉着的外表下隐藏着暴戾的本性。
+
+黄豪饰演的 “ 子明 ” 是林家前任司机的儿子，他以庄园安保主管的身份重返林家，誓要为父亲洗刷冤屈。
+
+3 人日前一同接受 vibes 专访，不约而同地表示，剧中角色与现实中的自己大相径庭！观看访问视频。
+
+谈及首次与资深演员 郑斌辉 正式合作， Ruru 表示，拍摄过程其实相当轻松，并没有太大的压力，尽管两人在剧中有不少争吵的对手戏。
+
+相较之下，黄豪坦言，与阿哥合作让他倍感紧张，尤其剧中有不少需要对着前辈大声斥责、指着对方，甚至直视对方双眼的戏份，让他在镜头外仍难掩紧张情绪。所幸郑斌辉不时给予鼓励和安抚。 Ruru 也笑称，郑斌辉在拍摄时还不断要求他们骂得更大声。
+
+对于两位演艺新人的表现，郑斌辉赞赏他们拍戏态度认真，事前也做足功课，具备演员应有的专业态度。
+
+不过，他笑言，两位后辈对自己的尊重既是好事，也是坏事，因为他们入戏时仍会将他视为前辈郑斌辉，难免产生压迫感。他认为，演员在演戏时应该抛开现实中的身份和辈分，以角色的身份与对手交流。他也看好两人的发展，直言他们 “ 前途无量 ” 。
+
+郑斌辉也分享，现阶段除了做好演员的本分，他更希望能带动身边的演员，让大家的表现更上一层楼。当年轻演员感到压力时，他会适时安抚，给予他们信心，尤其黄豪以华语演戏并不容易。
+
+若发现 Ruru 在表演节奏上有进步空间，他也会私下给予提点。 “ 毕竟我不是导演，只是小声地给点建议。 ”
+
+如果要从《遗产》卡士中选出一位最值得信赖的理财顾问，黄豪毫不犹豫地选择 郑斌辉 ，而他最信不过自己。 “ 我都选择将钱存入定期存款户头，避免随意动用储蓄，理财方面则更愿意相信有经验的人。 ” 郑斌辉幽默笑回： “ 别把你的钱交给我！ ”
+
+近期刚购入四房公寓的 Ruru 则选择许美珍，认为她为人稳重，第二人选则是自己，还透露平时会用 Excel 做好财务管理。
+
+郑斌辉则表示，理财最相信的还是自己。他认为，个人储蓄和投资应该掌握在自己手中，无论赚钱或亏钱，都由自己承担，这才是最好的方式。他还开玩笑称，自己连银行都信不过。
+
+事实上，郑斌辉多年前就曾透露，自大学时期起，他便对经济、金融、哲学及政治有浓厚兴趣。冠病疫情期间，他也趁居家抗疫的时间，多阅读与经济相关的书籍，丰富自己的知识。
+
+3 位演员自认从父母身上遗传哪些特质？观看访问视频！
+
+《遗产》（ The Inheritance ）已经在 viu 及金刚媒体平台上线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_tay_pinghui_01.png%3Fitok%3DDcP1Y4R0&q=75"></div><p align="center"><em>短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F13%2F20260813_ent_taypinghui.jpg%3Fitok%3D9G6rKRJn&q=75"></div><p align="center"><em>“她用尽所有力量与病魔搏斗”……郑斌辉悲曝母亲癌逝</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F02%2F20250902_ent_kopitiamdays.jpg%3Fitok%3DEo4E7Urd&q=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F23%2F20250523_ent_taypinghui_01.jpg%3Fitok%3DhLSrZElK&q=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：郑斌辉、Tay Ping Hui、David Eung Hao、黄豪、Rurusama
+
+
+---
 ### 岛的岁月，故人的情谊 梁文福和许南盛再续新谣情缘
 
 *2026-12-18 08:54｜高明*
@@ -3361,6 +3467,10 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3470,6 +3580,10 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
@@ -3528,66 +3642,6 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 
 ---
-### 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-*2026-12-17 10:20｜vibes by 8world*
-
-“麻瓜们”，准备好一起重返魔法世界了吗？HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每逢星期一9am上线。
-
-摘要：HBO原创剧集“Harry Potter and the Philosopher's Stone”定于12月25日圣诞节全球首播，最新预告同步曝光，新版魔法“铁三角”正式亮相。
-
-Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potter”、“Hermione Granger”与“Ron Weasley”，3人互动自然，引发关注。
-
-新系列共8集，每集约1小时，HBO Max将于圣诞当天4pm上线两集，后续从2027年1月4日至2月8日每周日9am更新一集。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-“麻瓜们”，准备好一起重返魔法世界了吗？
-
-HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
-
-改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。
-
-新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。
-
-新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。
-
-其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。
-
-剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每逢星期一9am上线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F26%2F20260326_ent_harry-potter3.jpg%3Fitok%3DMCDIAN0y&q=75"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F10%2F20260310_ent_harry-potter-series.jpg%3Fitok%3DppT7le9r&q=75"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_harrypotter_01.jpg%3Fitok%3D03deniVr&q=75"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Harry Potter、哈利波特、HBO、Harry Potter and the Philosopher's Stone、圣诞2026
-
-
----
 ### 理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
 
 *2026-12-19 10:50｜林家豪*
@@ -3601,6 +3655,10 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3704,6 +3762,10 @@ BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DctAZ-34X&q=75"></div><p align="center"><em>1000107330</em></p>
@@ -3754,6 +3816,124 @@ BTS的知名度，早已不限于K-pop圈。
 
 
 ---
+### 除了鲍鱼面，阿南总店还藏着一桌私房菜！
+
+*2026-12-22 16:17｜高明*
+
+摘要：“阿南鲍鱼面”不只卖经典面食，叶永南自1975年经营至今，把30多年老店做出招牌鲍鱼面、肉骨茶小碗面、鲜虾面等熟客口碑。
+
+叶永南（南哥）坚持云吞现煮、汤头慢熬，不靠人工调味，连辣椒、香醋、猪油渣等细节也讲究，体现数十年如一日的出品标准。
+
+店内另设预订制私房菜，至少提前一天预约，由叶永南亲自采购掌勺，主打鳄鱼尾汤、泡参炖本地小生鱼汤、南澳紫菜焗三鲜等。
+
+如今分店交由儿子打理，半退休的叶永南夫妇仍守着老店；他认为做餐饮最重要是用心，长期维持水准比扩张更珍贵。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_09.jpeg%3Fitok%3D-_1uvpIM&q=75"></div><p align="center"><em>阿南鲍鱼面名噪一时。（摄影：高明）</em></p>
+
+提起“阿南鲍鱼面”，大多数人脑海中浮现的，依然是那一碗吃了数十年、叫人念念不忘的经典面食。但若有幸走近细品，你会发现这里早已超越了一家传统面店的范畴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_11.jpeg%3Fitok%3DhrNl8Bns&q=75"></div>
+
+老板叶永南（人称阿南、南哥）自1975年起便在餐饮业奋战至今50载，从年轻时与哥哥推着三轮车、每晚10pm在街头摆摊卖宵夜起家，一路走到今天。一碗面是他扎根半世纪的根，而如今，他将半生攒下的烹饪功力，悄然精炼成一桌只为熟客、朋友和懂吃之人准备的私房菜。
+
+这枝从老根上抽出的新芽，不仅让老店焕发生机，更藏着一个餐饮老将几十年的岁月故事与真功夫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_03.jpeg%3Fitok%3DrqPxfFy9&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_02.jpeg%3Fitok%3DZ5y79EAW&q=75"></div>
+
+除了鲍鱼面，鲜虾面也深受食客欢迎。（摄影：高明）
+
+扎根于跑马埔路（Race Course Road） 现址30多年的阿南总店，挂着“阿南老面家”金字招牌，那碗老招牌鲍鱼面——有弹牙的鲍鱼、手打肉圆、鲜美肉碎，构成了这碗面几十年不变的底色。南哥常说，除了讲究的汤头，真正让人魂牵梦绕的，是店里独家调配的辣椒、香醋，以及每天新鲜炸制、香气逼人的猪油与猪油渣。说到猪油渣，我就心动了。这里的猪油渣豪气地摆在桌上任客人自取。这份不计较的豪爽，恰是南哥做生意几十年的通达。
+
+而在他的面食版图里，还处处透着丰富的江湖经验与生活温情。
+
+先说肉骨茶小碗面，跳脱出市面上常见的浓重黑胡椒风味，南哥借鉴了海南籍太太Helen的家常手艺，将海南胡椒与海鸥胡椒拼配使用。入口辛香温润、汤色透亮，却丝毫没有寡辣感，将肉骨茶的底蕴温柔地融进面汤里。
+
+鲜虾面源自年轻时爱四处寻访好吃虾面的执念。如今自己掌勺，靠的是几十年熬汤的硬底子，汤底纯用海虾与骨汤慢炖，鲜甜自然，绝不靠人工调味料堆砌假浓郁。
+
+坚持“现烫”的云吞面，南哥对此近乎执拗——绝不能为了图快而提前把云吞烫好晾着。吹风变干的云吞就失去了灵魂，必须客人到了才下锅，面与云吞同煮并严控熟度。新鲜与用心，是他绝不妥协的底线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_10.jpeg%3Fitok%3D5dSsTDon&q=75"></div><p align="center"><em>阿南私房菜只在总店推出。（摄影：高明）</em></p>
+
+阿南的私房佳肴不在总店的常规菜单上，不能随到随点，必须提前至少一天预订。接单后。南哥清晨就会亲自采买顶级食材，从火候到调味，全凭数十年攒下的手感拿捏。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_07.jpeg%3Fitok%3DW3AOIYaX&q=75"></div>
+
+瓦罐煨南非鲍鱼鳄鱼尾汤（左）和红烧凤爪鲍鱼鳄鱼尾。（摄影：高明）
+
+初次造访，南哥就准备了瓦罐煨南非鲍鱼鳄鱼尾汤待客。自带丰富胶质的鳄鱼尾，搭配老母鸡、鸡脚、干贝与螺头，不加一粒味精，足足慢火清炖4个小时。汤色清亮，入口却是层层叠叠的鲜甜，醇厚不腻。喝完这碗汤，才算真正读懂南哥熬汤的内涵。而后，又有幸品尝了另一道红烧凤爪鲍鱼鳄鱼尾。尝过先前清汤的鲜润，再试这个红烧版本，便能体会同一种食材的另一面性格。鳄鱼尾先与鲍鱼、鸡脚熬出浓郁胶质，再转入红烧，汤汁浓厚绵密，酱香里透着海味鲜甜，极度下饭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_08.jpeg%3Fitok%3DmVRKbCDY&q=75"></div>
+
+每天清晨5am，南哥都会亲自去市场挑选约300g的新鲜小生鱼，一锅汤必须用足三条，加上螺头与生姜慢火熬至汤汁如牛奶般乳白。这道汤对南哥而言，更有一段温情记忆——当年太太动手术，他便是日日炖这锅汤为她调理身体。除了熬汤，南哥还会现场精细片出鲜嫩的生鱼片。没有任何花哨的腌制，全凭极致的新鲜撑场，入口肉质紧实弹牙、甘甜无腥，只蘸少许酱油姜丝，便是最纯粹的食材本味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_05.jpeg%3Fitok%3Dxnz3CdRQ&q=75"></div>
+
+创意与火候的完美融合——选用不带沙的特级紫菜，先用猪油在平底锅中煎出香气，再铺上微腌的大虾、鲜嫩鱿鱼与肥美鲜蚝。不急着大火翻炒，而是盖锅利用余温与蒸气慢焗6、7分钟。海鲜释放的丰沛汁水被紫菜尽数吸附，吃起来外层酥脆油香，内里爆汁鲜甜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_13_0.jpeg%3Fitok%3DZujZImcO&q=75"></div>
+
+这道菜肴看似家常平实，实则极其考验火候。南哥用大铁锅干蒸，锅内不加一滴水，纯靠循环蒸气与排骨自身的水分将其慢慢蒸熟。排骨精准切成易熟小块，还巧妙搭上鲜嫩爽滑的粉肠。出锅后肉香纯粹、嫩滑带汁，价格亲民，却尽显几十年控温的真功夫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_06.jpeg%3Fitok%3D50kfk3Pa&q=75"></div>
+
+南哥对汤品搭配向来有独到见解。选用无法人工养殖的顶级野生墨西哥响螺，切片保留脆嫩鲜甜；汤底却出人意料地放弃常规鸡鸭肉，改配自家烤制的烧肉。烧肉适度的烘烤香气与油脂融进汤里，非但没有抢戏，反而像沉稳的托底，将响螺的野生鲜香彻底“提”了出来，汤头层次丰富、香气四溢。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_12.jpeg%3Fitok%3D7C0VvWKv&q=75"></div>
+
+金姐金银姬品尝了阿南盐焗鸡之后，连声赞好。（摄影：高明）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_04.jpeg%3Fitok%3D1id5dS15&q=75"></div>
+
+阿南盐焗鸡一定要手撕才更好吃。（摄影：高明）
+
+除了私房菜系列，阿南还有南哥引以为傲的阿南盐焗鸡。配方由南哥、太太与儿子一家三口历时数月研发，至今严格保密。鲜鸡洗净后以盐水浸泡、彻底逼出血水并风干，再涂上秘制盐粉与香料腌制入味，最后包裹严实，用澳洲海盐精确焗烤45分钟。上桌时，南哥特别强调必须“手撕”——戴上手套顺着肌肉纹理撕开，能最大程度锁住肉汁与紧实口感。咸香深入骨髓，皮脆肉嫩，令人吮指回味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_01.jpeg%3Fitok%3DDjE5jgeu&q=75"></div>
+
+南哥和南嫂Helen相濡以沫，携手守业，数十年来丝毫不敢懈怠。（摄影：高明）
+
+如今，阿南的其他分店已交由儿子打理，半退休的南哥夫妇依然选择守在面对着马路、坐看车辆熙来攘往的老店。不过，他现在每个月都会抽空与家人出国度假，日子虽然过得从容自在，心底却始终舍不得这间承载半生记忆的老铺。
+
+“老的苦、老的味道，都留在这里。”对他而言，扩充版图早已不再重要，老顾客带着下一代推门回来的那份温情，才是岁月赐予最珍贵的财富。
+
+“做餐饮，最重要的就是用心，绝对不能偷工减料。做一天两天容易，几十年都保持同一个标准，才难。”
+
+今天走进阿南，你当然还是可以只吃一碗充满烟火气的鲍鱼面，寻回熟悉的记忆，或点一只家传手撕盐焗鸡；但若提前一天预订，让一桌凝聚了数小时高汤、现切生鱼片、创意紫菜煎三鲜的私房菜摆上桌，你一定会透过唇齿间的鲜香，彻底读懂一个餐饮老将50年的执着、深情与真功夫。
+
+地址： 460 Race Course Road, Singapore 218700 营业时间： 9am-8pm（星期一休息） 电话： 6398 1154
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ls_food_tan-hock-yong-vows-to-keep-the-61-year-old-kims-palace-seafood-restaurant-alive_01.jpeg%3Fitok%3DHvFw8GYL&q=75"></div><p align="center"><em>老字号相继结业敲响警钟，陈福荣誓守61年“金记”招牌！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：阿南、阿南鲍鱼面、老字号、本地美食、新加坡美食、Lam's Kitchen
+
+
+---
 ### 你是固定菜色派，还是尝鲜派？吃杂菜饭看出你的本性！
 
 *2026-12-22 14:05｜高明*
@@ -3767,6 +3947,10 @@ BTS的知名度，早已不限于K-pop圈。
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3834,6 +4018,10 @@ BTS的知名度，早已不限于K-pop圈。
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
 
 （综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
@@ -3883,6 +4071,10 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3959,6 +4151,10 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
@@ -4248,6 +4444,10 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera01.jpg%3Fitok%3DFJ_-0h1j&q=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera04.jpg%3Fitok%3DYLDG3v91&q=75"></div><p align="center"><em>体验雪地活动，小朋友最喜欢铲雪（图：李宛纹）</em></p>
@@ -4314,146 +4514,6 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 
 ---
-### 初访阿拉木图：从传统市集到现代艺术
-
-*2026-12-20 13:28｜黄匡宁*
-
-摘要：阿拉木图是哈萨克斯坦重要交通枢纽，城市融合传统市集、历史建筑与现代新区，展现旧城与新城并存的独特面貌。
-
-Green Bazaar历史可追溯到1868年，是认识当地饮食、食材与市井生活的重要地标，也汇集纪念品与日常商店。
-
-28 Panfilov Guardsmen Park内有荣耀纪念碑、升天主教座堂和民俗乐器博物馆，集中呈现阿拉木图的战争记忆、宗教建筑与民族音乐文化。
-
-新区的Almaty Museum of Arts主打现当代艺术，Kok Tobe则是俯瞰市景的热门去处，不过作者到访时因缆车维修和天气不佳，未能看到全景。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_01_1.jpg%3Fitok%3D-l3ThjAQ&q=75"></div><p align="center"><em>Green Bazaar传统市集（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_02_1.jpg%3Fitok%3DdjlM0LAs&q=75"></div><p align="center"><em>摊主高高地站在摊位后面，招呼客人（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_04_1.jpg%3Fitok%3DNQnVYlnH&q=75"></div><p align="center"><em>马肉摊位（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_03_1.jpg%3Fitok%3DiLpos2i4&q=75"></div><p align="center"><em>色彩缤纷的摊位（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_05_1.jpg%3Fitok%3DJ3fn5REw&q=75"></div><p align="center"><em>蜂蜜摊位（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_06_1.jpg%3Fitok%3D0kr4DUjI&q=75"></div><p align="center"><em>甜点摊位（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_07_1.jpg%3Fitok%3DeC7Lobls&q=75"></div><p align="center"><em>服装店（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_08_1.jpg%3Fitok%3DA8X_o7eD&q=75"></div><p align="center"><em>礼品店（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_09_1.jpg%3Fitok%3Dq0NctJD6&q=75"></div><p align="center"><em>市集周边的小店面（图：黄匡宁）</em></p>
-
-第一次踏足哈萨克斯坦，阿拉木图（Almaty）是最佳起点。这里曾经是哈萨克斯坦首都，至今仍是全国最大城市，也是重要的航空交通枢纽。阿拉木图坐落在天山山脉北麓，地名本身就带着几分异国色彩。到访前对这个陌生的地方充满想象，真正走进市区后，发现这里既有历史悠久的传统市集、充满特色的建筑，也有现代化的艺术空间与商业新区。街道开阔，市容干净，传统与现代交织出独特的城市风貌。
-
-传统市集是认识一个城市的最佳起点。市区里的Green Bazaar（绿市集）是阿拉木图历史最悠久的传统市集之一，历史可追溯到1868年。当时已是商人聚集、买卖交易的地方，1875年更建成商业建筑群Gostiny Dvor，吸引来自中亚各地的商人前来交易。历经地震、重建和时代变迁，传统市场延续至今，成为阿拉木图重要的市井文化地标。
-
-今天走进市场，映入眼帘的是色彩缤纷的摊位和琳琅满目的商品，充满热闹的生活气息。摊主垫高站在摊位后方，热情地招呼客人，买卖声此起彼落，呈现出传统巴刹特有的热闹景象。市集分成好几个区域，摆满各种香料、香草、茶叶、蜂蜜、水果、肉品和海鲜，还有哈萨克传统马肉香肠、奶酪和当地糕点，以及许多叫不出名称的在地食材，逛起来充满趣味。
-
-市场不只有食品摊位，中间还有几家设在二楼的咖啡座，逛累了可以上楼坐下来休息。除了摊位也有不少店面，包括小咖啡馆、小超市，甚至还有中国超市。再往里走，则是服装和旅游纪念品区域，满足当地人的日常所需，也吸引游客前来寻宝。
-
-走一圈下来，这里不只是购买伴手礼、认识当地食材的好地方，也让人看到阿拉木图寻常的市井生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_11.jpg%3Fitok%3Df2BU7qfW&q=75"></div><p align="center"><em>长明火在寒冷的空气中静静燃烧（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_10.jpg%3Fitok%3DSlvfJl8M&q=75"></div><p align="center"><em>荣耀纪念碑（图：黄匡宁）</em></p>
-
-从绿市集走不远，便来到28 Panfilov Guardsmen Park（28名潘菲洛夫近卫军公园），市中心一座历史悠久的公园，名称源自第二次世界大战时期的潘菲洛夫将军及其部队。潘菲洛夫曾率领第316步兵师参与莫斯科保卫战，部队中28名士兵英勇抵抗德军进攻的故事广为流传，公园因此以“28名潘菲洛夫近卫军”命名纪念。
-
-公园内的荣耀纪念碑（Memorial of Glory）于1975年建成，前方设有长明火，纪念战争中的牺牲者。冬天下午天暗得早，来到纪念碑前已经昏暗，火焰在寒冷的空气中静静燃烧，照亮着纪念碑前的一方空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_12.jpg%3Fitok%3DHZw7i5tK&q=75"></div><p align="center"><em>升天主教座堂（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_13.jpg%3Fitok%3DF-t_3b0e&q=75"></div><p align="center"><em>教堂入口（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_14.jpg%3Fitok%3D4vEoUXOi&q=75"></div><p align="center"><em>建筑模型（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_15.jpg%3Fitok%3D1l3z23Hx&q=75"></div><p align="center"><em>室内装饰精致（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_16.jpg%3Fitok%3DNTcnnJV4&q=75"></div><p align="center"><em>镀金圣像壁（图：黄匡宁）</em></p>
-
-公园里最吸引人的是升天主教座堂（Ascension Cathedral），建于1904至1907年，是阿拉木图最具代表性的历史建筑之一。整座教堂主要以木材建造，采用鲜艳的色彩和多层塔楼设计，外观相当醒目。1911年当地发生强烈地震，教堂却奇迹般地屹立下来，也成为这座建筑广为人知的历史故事。
-
-教堂内部也开放参观，室内装饰精致，虽然光线昏暗，但绚丽壁画与镀金圣像壁格外吸睛。到访时正好遇上礼拜仪式，参观者不宜随意走动拍照，只能静静驻足，用眼睛记下各个细节，伴着回荡在空间里的诵唱与祈祷声，感受宗教场所特有的肃穆氛围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_21.jpg%3Fitok%3DOY68NQeR&q=75"></div><p align="center"><em>难得一见的图瓦乐器（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_17.jpg%3Fitok%3DAVjzhUer&q=75"></div><p align="center"><em>民俗乐器博物馆（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_18.jpg%3Fitok%3DwOS1CSEr&q=75"></div><p align="center"><em>形形色色的哈萨克传统乐器（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_19.jpg%3Fitok%3D3kgjmB92&q=75"></div><p align="center"><em>知名音乐家用过的冬不拉（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_20.jpg%3Fitok%3DFbnp30QE&q=75"></div><p align="center"><em>俄罗斯乐器（图：黄匡宁）</em></p>
-
-公园里还有一座民俗乐器博物馆（Ykhlas Museum of Folk Musical Instruments），成立于1981年，最初设于一位民间音乐与民俗乐器爱好者的住所，1983年迁入现址。这座木造建筑建于1908年，原为中亚军区军官之家，建筑采用俄罗斯新式风格，同时融入哈萨克传统装饰纹样，外观宛如一座童话中的塔楼。
-
-博物馆以哈萨克著名作曲家及库布孜演奏家Ykhlas Dukenuly命名，主要收藏和展示哈萨克民族音乐及传统乐器。展馆分两大部分，首先介绍哈萨克斯坦的传统乐器。除了最为人熟悉的冬不拉，还有各种吹管乐器、打击乐器，以及与萨满文化有关的乐器，许多是历史悠久的古老乐器，部分展区收藏了当地知名音乐家使用过的乐器。
-
-另一部分则展示世界各地的乐器，从中亚地区的图瓦、吉尔吉斯斯坦和俄罗斯，到非洲、日本、中国、印尼等地，种类相当丰富。展品数量不少，可惜只有乐器陈列，没有现场演奏，但是能够近距离观赏到许多平时难得一见的乐器，仍然很值得花时间细看。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_27.jpg%3Fitok%3Da4WQAhBf&q=75"></div><p align="center"><em>草间弥生的奇幻镜面空间（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_22.jpg%3Fitok%3DmJgpu_xp&q=75"></div><p align="center"><em>白色少女头像雕塑Nades（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_23.jpg%3Fitok%3DIee4lvua&q=75"></div><p align="center"><em>建筑本身也极具辨识度（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_24.jpg%3Fitok%3DeWXIqOtD&q=75"></div><p align="center"><em>室内空间开阔（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_25.jpg%3Fitok%3DGm2RJzxn&q=75"></div><p align="center"><em>哈萨克斯坦雕塑展（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_26.jpg%3Fitok%3DCXPm5qXU&q=75"></div><p align="center"><em>Junction，可以走进去的雕塑（图：黄匡宁）</em></p>
-
-从旧区来到新区，阿拉木图艺术博物馆（Almaty Museum of Arts）位于明快宽敞的Al-Farabi Avenue大街，周边是现代玻璃办公楼和商业综合新区，展现新颖现代的都市风貌。
-
-别致的建筑屹立在繁忙的十字路口，入口一座12米高白色少女头像雕塑“Nades”是醒目地标。建筑本身也极具辨识度，由英国建筑事务所Chapman Taylor设计，灵感来自阿拉木图周边的山脉与城市景观，以两组L形建筑体分别象征山脉和城市，呈现现代简约的风格。
-
-艺术博物馆于2025年9月正式开幕，是阿拉木图近年新兴的文化地标，也是中亚首座私人现当代艺术博物馆。户外设置多件大型雕塑，让艺术从展厅延伸到公共空间。室内设有多个展厅，展品形式包括绘画、雕塑、装置艺术及影像作品，涵盖哈萨克斯坦现代艺术、中亚地区及国际艺术家的作品。
-
-到访时，馆内正在举行哈萨克斯坦雕塑展 Müsinder: Sculpture in Kazakhstan from the 1950s to the Present Day，展出1950年代至今不同世代当地艺术家的作品，呈现哈萨克斯坦雕塑艺术的发展与变化。
-
-馆内还有几位国际知名艺术家的专题展厅，印象较深的是美国雕塑家Richard Serra的“Junction”（2011）。作品由八片耐候钢板组成，每片高度超过四米，总重量达155吨。钢板以弧形排列，形成可以走入其中的空间，观赏者不只是从外面观看，也能亲身感受雕塑与空间之间的关系。
-
-2楼还有日本艺术家 草间弥生 的“LOVE IS CALLING”（2013），观展时走入一间封闭的镜面空间，布满彩色圆点的软雕塑从地面和天花板延伸出来，配合灯光与镜面反射，创造奇幻的视觉体验。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_28.jpg%3Fitok%3DzxkfJMJ4&q=75"></div><p align="center"><em>山顶上的摩天轮（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_29.jpg%3Fitok%3DDbIVCQGA&q=75"></div><p align="center"><em>山顶的游乐设施（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_31.jpg%3Fitok%3D6YUbkKH_&q=75"></div><p align="center"><em>观景台上俯瞰市容，本日视线不佳（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_30.jpg%3Fitok%3DvmZeQzML&q=75"></div><p align="center"><em>披头四雕像（图：黄匡宁）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_almaty_32.jpg%3Fitok%3DDtxDjkSG&q=75"></div><p align="center"><em>景观餐厅（图：黄匡宁）</em></p>
-
-Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的一座山，也是当地著名的观光休闲景点。山顶设有观景平台和休闲公园，可以俯瞰阿拉木图市区，天气晴朗时还能远眺天山山脉。
-
-山顶有几处地标，包括阿拉木图电视塔、摩天轮，以及一组披头四（The Beatles）乐队成员的雕像，成为游客拍照留念的热门地点。山顶还有各种游乐设施和餐饮场所，是当地居民和游客休闲游玩的去处。
-
-前往山顶通常是乘坐缆车，从市区一路欣赏沿途景色。不过，我们到访时正好遇上缆车维修，只能改乘巴士上山。当天云雾笼罩，观景台上的视野不佳，原本期待的城市全景也看不清楚。山顶的游乐设施同样冷冷清清，几乎没有人在玩，过山车也停止运行。也许是天气太冷，偌大的游乐园不见欢笑声，反而显得格外寂寥。原本应该热闹的观光景点，在冬日阴沉的天气下，呈现出另一番景象。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Kazakhstan、Almaty、阿拉木图、哈萨克斯坦
-
-
----
 ### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
 
 *2026-12-18 10:46｜林家豪*
@@ -4469,6 +4529,10 @@ Kok Tobe（科克托别，意为“绿色山丘”）是阿拉木图市区里的
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -4550,6 +4614,10 @@ Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
@@ -4627,6 +4695,10 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=1200&ssl=1&quality=75"></div>
 

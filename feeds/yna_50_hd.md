@@ -1,3 +1,25 @@
+### 韩美或在战权移交完成后更新作战计划
+
+*2026-12-23 11:00｜全寅庆*
+
+韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。
+
+韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000800881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。 韩联社
+
+这是姜信哲就任以来第一次公开提及战权移交后更新作战计划的必要性。“联合作战计划”是假设韩半岛生战情况制定的绝密军事行动计划。通常先由两国防长批准“战略规划指导”（SPG），在此基础上由两国总参谋长敲定“战略规划指令”（SPD），之后双方对作战计划进行调整。
+
+据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+
+
+---
 ### 韩大学生团体今晚将游行至国会 反对弹劾最高院长
 
 *2026-12-23 10:25｜刘羽安*
@@ -434,16 +456,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 
 ---
-### 股市收盘:KOSPI▼116.93
-
-*2026-12-22 15:31｜中文新闻组*
-
-KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
-
-
----
 ### 韩美就战权移交年份达成共识 明年初正式公布
 
 *2026-12-22 15:12｜刘羽安*
@@ -506,7 +518,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
@@ -534,7 +546,7 @@ lizhengyun@yna.co.kr
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -542,7 +554,7 @@ lizhengyun@yna.co.kr
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
 
@@ -564,7 +576,7 @@ lizhengyun@yna.co.kr
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -592,7 +604,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -602,7 +614,7 @@ lizhengyun@yna.co.kr
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
 
@@ -626,7 +638,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
@@ -652,7 +664,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 此外，李在明还需要寻找扭转支持率下滑趋势的办法。有观点担忧，若支持率持续下滑，李在明政府执政第三年的施政动力恐受到影响。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
@@ -672,7 +684,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡当天在国会与媒体记者座谈时作如上表述。他说，党方面正了解学生们发表的声明内容，总结他们反映的问题及原因。弹劾大法院长立足于大韩民国宪法秩序与三权分立。若民主党有考虑不周的地方，希望民众尽管指出来，我们会倾听有关意见和建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001000881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001000881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月20日，在国会，金民锡与媒体记者座谈。 韩联社
 
@@ -700,7 +712,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 16日，李在明前往秘鲁进行正式访问，并与秘鲁总统藤森庆子举行会谈，商讨军工、造船合作方案。17日，李在明应美国总统特朗普的邀请再次访问迈阿密，在海湖庄园与其举行会谈，双方就安全、造船合作等多项议题深入交换意见。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002430001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002430001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
@@ -724,7 +736,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 此前，由于国会未能在两人的人事听证期限15日前通过人事听证报告，李在明16日再次要求国会于18日前提交人事听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告，若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F19%2F01%2FPCM20261219000001990_P4.jpg&q=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/19/01/PCM20261219000001990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>康锦实（左）、洪翼杓 韩联社</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -750,7 +762,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fap%2F2026%2F12%2F19%2FPAP20261219062101009_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在美国佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）和美国总统特朗普举行会谈。 韩联社
 
@@ -770,7 +782,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902200001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
 
@@ -786,7 +798,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社华盛顿、棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈，双方就重要安全问题之一的战时作战指挥权（战权）及驻韩美军问题交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fetc%2Faf%2F2026%2F12%2F19%2FPAF20261219077001009_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/etc/af/2026/12/19/PAF20261219077001009_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -796,7 +808,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902220001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902220001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 被问及“如何才能更加巩固韩美同盟关系”时，特朗普表示，长期以来，韩方免费享受美方提供的军事援助，却给美方带来巨大的贸易逆差。虽然美韩维持良好关系，但美方始终是输的一方。美国对韩贸易逆差达到900亿美元，甚至军队也由美方来照看。他说，“我们必须解决该问题，否则美方不能（与韩方）做交易。我们不傻，所以不能与造成贸易逆差且军队也要由我们来照顾的国家做生意。”
 
@@ -804,7 +816,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 驻韩美军兵力规模为2.85万人，特朗普在进行发言时多次说错，将兵力规模夸大为“4.5万人”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 双方还谈及韩朝对话和朝美对话问题。特朗普表示，我与朝鲜相处得非常好，我想我和朝鲜领导人金正恩明年会安排会面。
 
@@ -834,7 +846,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明指出，所有国家都应实现自主防卫。韩国经济实力已大幅提升，防卫费支出也达到相当水平。按照特朗普总统提出的要求，韩方在防卫费支出占国内生产总值3.5%的目标下不断提升防卫费支出。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121901320001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121901320001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在位于佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）与美国总统特朗普举行会谈。 韩联社
 
@@ -844,11 +856,9 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩美元首将实现近一年半四度会晤 或主谈安全
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122307240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞出游迎高峰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
-
-首尔大学学生大会通过谴责弹劾最高院长决议
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
@@ -860,7 +870,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月18日电 韩国总统府青瓦台18日表示，韩美元首暂无计划借双边会谈之机一起打高尔夫球。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间9月22日，在纽约一家酒店，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -896,7 +906,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩联社迈阿密12月18日电 韩国总统李在明18日结束对秘鲁的正式访问后，再次飞抵美国佛罗里达州迈阿密，并将同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817290001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817290001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，李在明（左）飞抵后走出“空军一号”总统专机。 韩联社
 
@@ -906,35 +916,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 预计，此次两国领导人有望就韩方建造核动力潜艇、获得铀浓缩及乏燃料后处理权限等问题，以及韩方收回战时作战指挥权问题等交换意见。韩国对美投资、参与阿拉斯加液化天然气（LNG）项目等也可能成为会谈议题。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121817190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121817190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月18日，在迈阿密国际机场，康京和（左一）和任雄淳（左二）为李在明接机。 韩联社
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
-
-
----
-### 韩外交部：日本安全政策应遵守和平宪法
-
-*2026-12-18 20:36｜朴慧润*
-
-韩联社首尔12月18日电 韩国外交部18日就日本政府当天通过新版“安保三文件”表示，日本应该秉持和平宪法精神，朝向有利于地区和平与稳定的方向、透明地推进国家安全政策。
-
-外交部还表示，政府将严密分析日本政府此举将给地区和平以及安全环境带来的影响，并采取应对措施。
-
-据悉，日本政府通过新版“安保三文件”，提出将增加防卫费支出、考虑建造核动力潜艇、积极利用无人机等。而三文件之一的《国家安全保障战略》中再次出现“日本固有领土竹岛”（日本对独岛的称呼）的表述，提出对独岛主权的不当主张。
-
-外交部随即以发言人名义发表评论就此表示强烈抗议，并敦促日方立即撤回相关不当主张。外交部重申，无论从历史、地理还是国际法角度来看，独岛属于韩国固有领土，这一点毋庸置疑。日本政府提出的不当主张不会给韩国对独岛的主权造成任何影响，外交部将坚决应对针对独岛的任何挑衅。外交部当天召见日本驻韩大使馆总括公使中条一夫表示抗议。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"></div>
-
-12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
 
@@ -1025,6 +1011,22 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 韩国高粱酒进口额创26年新高 价格走高成主因
+
+
+---
+### 股市收盘:KOSPI▼116.93
+
+*2026-12-22 15:31｜中文新闻组*
+
+KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---

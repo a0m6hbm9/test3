@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-23T01:26:30.872000+00:00</updated>
+  <updated>2026-12-23T01:50:57.151000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/xiu9bw1711rs</id>
+    <title>https://www.facebook.com/share/r/1QMmoxgqQy/</title>
+    <updated>2026-12-23T01:50:57.151000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1QMmoxgqQy/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/xiu9bw1711rs"/>
+    <summary>https://www.facebook.com/share/r/1QMmoxgqQy/</summary>
+    <published>2026-12-23T01:50:57.151000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/hi91oc2mn65g</id>
     <title>https://www.threads.com/share/IpOFA606j</title>
@@ -1304,22 +1317,5 @@
     <link href="https://cofacts.tw/article/39csaebob0lc"/>
     <summary>https://youtube.com/shorts/JoDZszu14Jo?si=7PfIaqgVkokrKQg5</summary>
     <published>2026-12-22T09:05:38.813000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2q3qlvbc4pcvf</id>
-    <title>政府帶頭打擊毛豆產業！屏東縣府為開發產業園區，竟然要求台糖不再與毛豆農續約部分農地。</title>
-    <updated>2026-12-22T09:02:14.431000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>政府帶頭打擊毛豆產業！屏東縣府為開發產業園區，竟然要求台糖不再與毛豆農續約部分農地。
-</p>
-<p>一年為台灣賺進 24 億元外匯的毛豆國家隊，花了數十年努力才有競爭力，如今日本客戶的訂單還在手上，農民卻不知道明年還有沒有地可種，半世紀累積的外銷信譽也面臨考驗。
-</p>
-<p>閱讀全文：
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2q3qlvbc4pcvf"/>
-    <summary>政府帶頭打擊毛豆產業！屏東縣府為開發產業園區，竟然要求台糖不再與毛豆農續約部分農地。</summary>
-    <published>2026-12-22T09:02:14.431000+00:00</published>
   </entry>
 </feed>

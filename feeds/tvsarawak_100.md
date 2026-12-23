@@ -174,19 +174,33 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 
 ---
-### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
+### Gas metana dikesan di tapak penggerudian di Sebuyau
 
-*2026-12-22 03:18｜Bong Yi Sien*
+*2026-12-22 13:08｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T103141.990.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T195212.800.jpg?w=800&ssl=1&quality=75"></div>
 
-（吉隆坡22日讯）雪兰莪州务大臣拿督斯里阿米鲁丁及财政部秘书长丹斯里佐汉，今早10时在国家王宫面向国家元首苏丹依布拉欣宣誓就任部长。
+SEBUYAU, 22 Dis: Pasukan Hazmat Jabatan Bomba dan Penyelamat Malaysia (JBPM) mengesahkan kehadiran gas mudah terbakar, berkemungkinan besar gas metana, di sebuah tapak kerja penggerudian bagi siasatan geoteknikal (Geotechnical Site Investigation – GIS) di Sebuyau, hari ini.
 
-阿米鲁丁受委为首相署部长，佐汉则出任财政部长。宣誓仪式也有多名内阁部长出席，包括首相拿督斯里安华。
+Pengesanan itu dilakukan menerusi operasi penilaian risiko kejadian pelepasan gas asli yang dijalankan Pasukan Hazmat Zon Kuching dengan bantuan anggota Balai Bomba dan Penyelamat (BBP) Simunjan.
 
-另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
+Pemantauan di lokasi dijalankan menggunakan peralatan khas termasuk GfG Multi-Gas Detector, Serstech Raman Spectrometer dan kertas pH bagi mengenal pasti kandungan gas serta tahap risiko keselamatan di kawasan berkenaan.
 
-在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, dalam pemantauan pertama pada jam 12.20 tengah hari, alat pengesan gas GfG merekodkan bacaan Lower Explosive Limit (LEL) sebanyak 48 peratus, manakala bacaan oksigen berada pada paras 20.9 peratus. Tiada kehadiran hidrogen sulfida (H2S) dan karbon monoksida (CO) dikesan.
+
+“Bagaimanapun, pemantauan kedua pada jam 1.30 tengah hari menunjukkan bacaan LEL melebihi julat pengukuran alat pengesan berkenaan, manakala bacaan oksigen kekal pada 20.9 peratus dan tiada bacaan dikesan bagi H2S serta CO.
+
+“Pemeriksaan menggunakan dron yang dilengkapi kamera termal pula menunjukkan keadaan normal dalam kedua-dua pemantauan, sementara ujian menggunakan kertas pH tidak menunjukkan sebarang bacaan,” kata kenyataan itu.
+
+Analisis sampel menggunakan Serstech Raman Spectrometer turut menunjukkan beberapa padanan bahan kimia, termasuk 6-(3-Thienyl)pyridine-2-carboxaldehyde pada sampel mendapan putih di sekitar kawasan penggerudian.
+
+Sementara itu, sampel dari lubang penggerudian menunjukkan padanan 46 peratus kepada Carbon Tetrachloride dalam pemantauan kedua.
+
+Berdasarkan keseluruhan hasil pemantauan, Pasukan Hazmat membuat kesimpulan bahawa terdapat kebarangkalian tinggi kehadiran gas metana (CH4), iaitu gas tidak berwarna dan tidak berbau yang mempunyai sifat mudah terbakar.
+
+Sehubungan itu, pasukan berkenaan mengesyorkan supaya semua kerja penggerudian dihentikan serta kawasan lubang penggerudian tidak diganggu bagi membolehkan proses pelepasan gas berlaku tanpa sebarang gangguan.
+
+Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) dan seorang wakil kontraktor.-TVS
 
 
 ---
@@ -306,36 +320,6 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 
 ---
-### Gas metana dikesan di tapak penggerudian di Sebuyau
-
-*2026-12-22 13:08｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T195212.800.jpg?w=800&ssl=1&quality=75"></div>
-
-SEBUYAU, 22 Dis: Pasukan Hazmat Jabatan Bomba dan Penyelamat Malaysia (JBPM) mengesahkan kehadiran gas mudah terbakar, berkemungkinan besar gas metana, di sebuah tapak kerja penggerudian bagi siasatan geoteknikal (Geotechnical Site Investigation – GIS) di Sebuyau, hari ini.
-
-Pengesanan itu dilakukan menerusi operasi penilaian risiko kejadian pelepasan gas asli yang dijalankan Pasukan Hazmat Zon Kuching dengan bantuan anggota Balai Bomba dan Penyelamat (BBP) Simunjan.
-
-Pemantauan di lokasi dijalankan menggunakan peralatan khas termasuk GfG Multi-Gas Detector, Serstech Raman Spectrometer dan kertas pH bagi mengenal pasti kandungan gas serta tahap risiko keselamatan di kawasan berkenaan.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, dalam pemantauan pertama pada jam 12.20 tengah hari, alat pengesan gas GfG merekodkan bacaan Lower Explosive Limit (LEL) sebanyak 48 peratus, manakala bacaan oksigen berada pada paras 20.9 peratus. Tiada kehadiran hidrogen sulfida (H2S) dan karbon monoksida (CO) dikesan.
-
-“Bagaimanapun, pemantauan kedua pada jam 1.30 tengah hari menunjukkan bacaan LEL melebihi julat pengukuran alat pengesan berkenaan, manakala bacaan oksigen kekal pada 20.9 peratus dan tiada bacaan dikesan bagi H2S serta CO.
-
-“Pemeriksaan menggunakan dron yang dilengkapi kamera termal pula menunjukkan keadaan normal dalam kedua-dua pemantauan, sementara ujian menggunakan kertas pH tidak menunjukkan sebarang bacaan,” kata kenyataan itu.
-
-Analisis sampel menggunakan Serstech Raman Spectrometer turut menunjukkan beberapa padanan bahan kimia, termasuk 6-(3-Thienyl)pyridine-2-carboxaldehyde pada sampel mendapan putih di sekitar kawasan penggerudian.
-
-Sementara itu, sampel dari lubang penggerudian menunjukkan padanan 46 peratus kepada Carbon Tetrachloride dalam pemantauan kedua.
-
-Berdasarkan keseluruhan hasil pemantauan, Pasukan Hazmat membuat kesimpulan bahawa terdapat kebarangkalian tinggi kehadiran gas metana (CH4), iaitu gas tidak berwarna dan tidak berbau yang mempunyai sifat mudah terbakar.
-
-Sehubungan itu, pasukan berkenaan mengesyorkan supaya semua kerja penggerudian dihentikan serta kawasan lubang penggerudian tidak diganggu bagi membolehkan proses pelepasan gas berlaku tanpa sebarang gangguan.
-
-Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) dan seorang wakil kontraktor.-TVS
-
-
----
 ### 砂盟支持昌明政府续执政至国会解散
 
 *2026-12-22 03:31｜更新：2026-12-22 03:54｜Siaw Yan*
@@ -355,6 +339,22 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 国阵主席拿督斯里阿末扎希哈米迪表示，有关决定是根据巫统最高理事会所赋予的授权，以及国阵成员党领袖达成的共识而作出。
 
 不过，安华强调，联邦政府目前仍获得来自半岛、沙巴及砂拉越国会议员的支持，在国会掌握稳固多数议席，因此能够继续执政，直至本届任期届满。
+
+
+---
+### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
+
+*2026-12-22 03:18｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T103141.990.png&q=75"></div>
+
+（吉隆坡22日讯）雪兰莪州务大臣拿督斯里阿米鲁丁及财政部秘书长丹斯里佐汉，今早10时在国家王宫面向国家元首苏丹依布拉欣宣誓就任部长。
+
+阿米鲁丁受委为首相署部长，佐汉则出任财政部长。宣誓仪式也有多名内阁部长出席，包括首相拿督斯里安华。
+
+另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
+
+在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
 
 
 ---

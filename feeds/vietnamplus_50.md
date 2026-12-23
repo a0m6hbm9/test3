@@ -116,19 +116,41 @@
 
 
 ---
+### ☀️ 越通社早安咖啡（2026.12.23）
+
+*2026-12-23 08:34｜更新：2026-12-23 08:51｜Vietnam+ (VietnamPlus)*
+
+越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzbH0_ixaupCuWhHaevOECRRkspKcHHsHWUL5dl3sR9C0f16V__xD2liIBOtvF_yPK2OrrVmUoJ4MGssOJh8JF7FB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam-2026-9239425.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam-2026-9239425.jpg</em></p>
+
+越共中央总书记、国家主席、中央军委书记苏林与军队优秀青年代表合影。图自越通社
+
+越通社河内——·值此越南人民军建军82周年暨全民国防日37周年之际，12月22日下午，越共中央总书记、国家主席、中央军委书记苏林在河内会见了2026年军队优秀青年代表。 更多 ·12月22日下午，越南政府总理黎明兴出席监察部门2026年工作总结及2027年任务部署会议。会议以线上线下相结合方式举行，主会场设在政府监察总署，分会场连接全国各省市。 更多 ·12月22日下午，越南国会主席陈青敏在国会大厦会见前来履新拜会的丹麦王国驻越南特命全权大使莉娜·甘德勒瑟·汉森（Lina Gandløse Hansen）。 更多 ·12月22日下午，越南国会主席陈青敏在国会大厦会见了前来辞行拜会的白俄罗斯驻越南特命全权大使弗拉基米尔·巴拉维科夫（Uladzimir Baravikou）。 更多 ·12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。 更多
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgwZO6DMrD70DNfT6RHbQEPL84FOkzSl5arNDCi6At82armmIQ1fRExi-sxrUlLJ-5W_t1C1t8ajOw8K3GsmUG6cQoKcPJEd2lkKBikOkrx7nNpPycVxYpEN96oGIGwm7mfXBPUc5G3T5R-GZy427qp/vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239532.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239532.jpg</em></p>
+
+越通社领导、广东省委宣传部和南方传媒集团代表共同举行“从深圳到富国”APEC媒体传播合作计划启动仪式。图自越通社
+
+·12月22日下午，越共中央党机关党委常务委员、越南通讯社党委书记、社长、中央宣教部副部长武越庄在国家通讯中心（河内李常杰街5号）与由广东省委常委、省委宣传部部长胡劲军率领的广东省委宣传部和中国南方传媒集团代表团举行工作会谈。 更多 ·据越通社驻老挝记者报道，越共中央委员、越南国会民族委员会主席林文敏率领越南国会民族委员会工作代表团在12月21日至24日对老挝进行工作访问期间，于12月22日礼节性拜会了老挝人民革命党中央政治局委员、国会主席宋赛·西潘敦（Sonexay Siphandone）。 更多 ·12月15日，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署了关于结束越南与美国《互惠、公平与平衡贸易协定》（ART）谈判的联合声明。日本东京大学高级研究员兼亚洲开发银行研究所（ADBI）研究员西泽敏郎（Toshiro Nishizawa）评价称，越南能够进一步发挥自身优势，提升在全球价值链中的地位。 更多 ·为提升旅游服务质量并保障海上通信畅通，广宁市正积极落实解决方案，消除下龙湾各游览路线和景点的移动通信信号“盲区”。 更多 ·据统计，在越南重点合作开发会奖旅游（MICE）的客源市场中，俄罗斯是发展潜力巨大的市场。2026年前11个月，越南接待俄罗斯游客约137万人次，较2025年同期增长131%。 ·自2027年1月1日起，河内市在还剑坊和南门坊扩大低排放区。使用化石燃料的摩托车用于应用程序运输经营的，不得在适用区域内通行。 ·凭借今年前11个月出口额达近5650亿美元，越南2026年实现6000亿美元出口目标有望成为现实。订单量增加、年底进口需求提升，以及企业努力提高产能、满足国际标准，正为最后阶段的出口冲刺注入更多动力。（完）
+
+標籤：越通社、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
 *2026-12-22 22:37｜更新：2026-12-23 08:39｜Vietnam+ (VietnamPlus)*
 
 越通社河内——12月22日下午，越共中央党机关党委常务委员、越南通讯社党委书记、社长、中央宣教部副部长武越庄在国家通讯中心（河内李常杰街5号）与由广东省委常委、省委宣传部部长胡劲军率领的广东省委宣传部和中国南方传媒集团代表团举行工作会谈。 在赴中国出席2026年APEC领导人会议周并开展双边活动期间，越共中央总书记、国家主席苏林会见中共中央政治局委员、广东省委书记黄坤明，建议双方继续有效发挥广东省与越南各部委和地方之间的合作机制。越通社社长武越庄表示，此次工作会谈是落实越共中央总书记、国家主席苏林指示的一项举措；此次越通社与广东省委宣传部的工作会谈，以及越通社与南方传媒集团建立合作关系，将有助于加强宣传推广两国的发展潜力和优势。 特别是在广东省深圳市刚刚成功举办2026年APEC领导人非正式会议周、越南将担任2027年APEC东道主的背景下，越通社社长武越庄高度评价建立“从深圳到富国”APEC媒体传播合作计划框架的建议。这不仅是两个APEC举办地之间的旅程，也是落实各成员经济体共同承诺的旅程。 会谈中，双方就今后的媒体合作方向和内容进行了交流，重点围绕分享APEC信息组织工作经验、加强对越南举办的2027年APEC相关活动及各举办地的宣传推广等方面展开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgwZO6DMrD70DNfT6RHbQEPL84FOkzSl5arNDCi6At82armmIQ1fRExi-sxrUlLJ-5W_t1C1t8ajOw8K3GsmUG6cQoKcPJEd2lkKBikOkrx7tvGt8eny-KLmUBqyXQvBRGfXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgwZO6DMrD70DNfT6RHbQEPL84FOkzSl5arNDCi6At82armmIQ1fRExi-sxrUlLJ-5W_t1C1t8ajOw8K3GsmUG6cQoKcPJEd2lkKBikOkrx7tvGt8eny-KLmUBqyXQvBRGfXBPUc5G3T5R-GZy427qp/vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg</em></p>
 
 越通社编辑秘书与对外关系部代表和南方国际传播中心代表签署合作协议。图自越通社
 
 值此机会，越通社领导、广东省委宣传部和南方传媒集团代表共同举行“从深圳到富国”APEC媒体传播合作计划启动仪式。越通社编辑秘书与对外关系部代表和南方国际传播中心代表签署了合作协议。 在越南宣传推广广东文化和旅游 同日下午，2026年广东文化旅游推广活动在河内中国文化中心举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXiRgbU_yIVL7ZiJSja4HZ-BUPkNxL-WpMKG2-imgGktHjswqsIP_LEp82kUO0APDQUSDqSf9HjZ75vd0ZdB7mjTVAiBO1TqADKoo1SgT8mrr6FwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXiRgbU_yIVL7ZiJSja4HZ-BUPkNxL-WpMKG2-imgGktHjswqsIP_LEp82kUO0APDQUSDqSf9HjZ75vd0ZdB7mjTVAiBO1TqADKoo1SgT8mrr6FwXBnJYLgzc2pvtOMH7yc/vnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg</em></p>
 
 双方企业在2026年广东文化旅游推广活动框架内签署合作协议。图自越通社
 
@@ -144,7 +166,7 @@
 
 越通社万象——据越通社驻老挝记者报道，越共中央委员、越南国会民族委员会主席林文敏率领越南国会民族委员会工作代表团在12月21日至24日对老挝进行工作访问期间，于12月22日礼节性拜会了老挝人民革命党中央政治局委员、国会主席宋赛·西潘敦（Sonexay Siphandone）。 老挝国会主席宋赛·西潘敦在会见越南代表团时强调，老挝国会始终重视培育和发展老越伟大友谊、特殊团结、全面合作和战略对接关系；同时为两国国会专门机构加强协调、监督政策落实、分享经验以及支持各地方，特别是边境地区和少数民族聚居区创造便利条件。 林文敏向老挝国会主席汇报了越南国会民族委员会与老挝国会文化、社会和民族委员会会谈的成果。他表示，会谈取得圆满成功，双方就民族工作、教育、医疗卫生、可持续减贫、保障社会民生以及保护和弘扬各民族文化特色等内容进行了广泛交流与分享；双方一致同意继续加强两机构之间的合作关系，进一步深化在立法、监督以及落实经济社会发展政策方面的经验分享与交流。 林文敏表示，希望老挝国会主席继续支持并为两国国会专门机构加强全面合作创造有利条件，为培育和发展越老两党、两国和两国人民之间伟大友谊、特殊团结、全面合作和战略对接关系世代相传、历久弥坚作出贡献。 此前，越南国会民族委员会工作代表团与由老挝人民革命党中央委员、老挝国会文化、社会和民族委员会主任安派冯·隆本蓬（Amphayvone Lombounpheng）率领的老挝国会文化、社会和民族委员会举行了会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2-bogAWWXlsndjwitK6yAZ_nn0rHTSbegUnU7CR_nhVasMZNLGJb79-_nUH-vuCrgaoYyvKKa_9c2cXdciTSVP6-NGDhg7RMhQCS8Efl_pOjWHHuKywWEJs_lHSvq2r-bkQ30j4bw1T_f1M2FlPSmpJ9BbIdNd5j8XxRNSjSgG-dPdUZ8NIp9grjKXccc_YGVphHnu9JrDXeEJwjxFXkFeM%2Fvnanet_potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc-9239557.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc-9239557.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2-bogAWWXlsndjwitK6yAZ_nn0rHTSbegUnU7CR_nhVasMZNLGJb79-_nUH-vuCrgaoYyvKKa_9c2cXdciTSVP6-NGDhg7RMhQCS8Efl_pOjWHHuKywWEJs_lHSvq2r-bkQ30j4bw1T_f1M2FlPSmpJ9BbIdNd5j8XxRNSjSgG-dPdUZ8NIp9grjKXccc_YGVphHnu9JrDXeEJwjxFXkFeM/vnanet_potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc-9239557.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc-9239557.jpg</em></p>
 
 会谈场景。图自越通社
 
@@ -158,7 +180,7 @@
 
 *2026-12-22 20:37｜更新：2026-12-22 20:47｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1RyHtSplnW7ZOeDCcEMwnEMTSyBBhMnuAcEv_F3kYnEKUdAyZ3ZjOtHilmCLoNYZjqPXSQvYjWiMhycGSkosnSwJqn3rjJfC5yGYRIbQhEBiTnwQfVzRfyTwO28h9pdRszhc-Hi03Arc1hBALl7jhc%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220458.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1RyHtSplnW7ZOeDCcEMwnEMTSyBBhMnuAcEv_F3kYnEKUdAyZ3ZjOtHilmCLoNYZjqPXSQvYjWiMhycGSkosnSwJqn3rjJfC5yGYRIbQhEBiTnwQfVzRfyTwO28h9pdRszhc-Hi03Arc1hBALl7jhc/vnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220458.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社东京——12月15日，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署了关于结束越南与美国《互惠、公平与平衡贸易协定》（ART）谈判的联合声明。东京大学高级研究员兼亚洲开发银行研究所（ADBI）研究员西泽敏郎（Toshiro Nishizawa）评价称，越南能够进一步发挥自身优势，提升在全球价值链中的地位。 西泽敏郎在接受越通社驻东京记者采访时认为，此次达成协议反映了越南近年来取得的重大成就，特别是出口规模大幅扩大。 西泽敏郎表示，越南吸引了高质量的外国投资，同时充分发挥勤劳、积极进取的人力资源优势，从而提升制造业竞争力。与此同时，供应链也不断拓展，推动了国际贸易的发展。其结果是越南对美出口实现了非常强劲的增长。 此外，促成这些成功的另一大因素在于越南始终重视与多个国家建立友好关系的对外政策。西泽敏郎指出，这一外交路线和方式对于越南与世界多国构建供应链合作关系具有极其重要的意义，同时为越南供应链的发展与多元化奠定了坚实基础。 谈及将越美《互惠、公平与平衡贸易协定》带来的机遇转化为可持续增长基础的可能性时，西泽敏郎认为，要让该协定真正成为推动可持续增长的动力，就不能仅仅从贸易平衡的角度看待对美贸易关系，而应更深入地审视这一关系的质量层面。 具体而言，美国目前在双边服务贸易中处于顺差地位，而越南从美国进口教育、商业、金融和运输等服务。西泽敏郎指出，服务业发挥着极其重要的作用，其中就包括通过留学开展的教育与培训。如果越南能够充分利用好这些服务，将有助于提高劳动生产率和越南企业的实力，为发展更高水平的经济活动奠定基础，从而提升越南在全球价值链中的地位。 西泽敏郎强调，这些益处不仅局限于企业界，还将有助于提高民众的生活水平和福祉。他认为，服务业是美国具备竞争力的领域。如果今后能将美国的服务业优势与越南的发展需求有效结合起来，两国仍可共同享有切实利益。 西泽敏郎再次强调了两国经贸关系中质量层面的重要性，认为这一思路有助于越南和美国朝着公平、平衡、互利共赢的双边贸易关系方向迈进。（完）
 
@@ -170,23 +192,11 @@
 
 *2026-12-22 19:12｜更新：2026-12-22 20:47｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1RyHtSplnW7ZOeDCcEMwnE-jHgFxfqcpL2C10IDhbukn6ikivPvw5TCztlECYbOomz5kh-bGTWnWgQHPlwH_VS66WZOmw9sfZQ7nb2yZUVPUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-quang-ninh-xoa-diem-lom-song-di-dong-tren-vinh-ha-long-9237681.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1RyHtSplnW7ZOeDCcEMwnE-jHgFxfqcpL2C10IDhbukn6ikivPvw5TCztlECYbOomz5kh-bGTWnWgQHPlwH_VS66WZOmw9sfZQ7nb2yZUVPUJ2noTfQma-QYJD08hmWcE/vnanet_potal-quang-ninh-xoa-diem-lom-song-di-dong-tren-vinh-ha-long-9237681.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社广宁——为提升旅游服务质量并保障海上通信畅通，广宁市正积极落实解决方案，消除下龙湾各游览路线和景点的移动通信信号“盲区”。 下龙湾石灰岩岛屿众多，部分区域受岩石山体遮挡，导致移动信号时有中断，不仅影响游客通信，也对游船管理及海上搜救工作造成一定阻碍。 据下龙湾—安子世界遗产管理委员会副主任丁士元介绍，自2026年初以来，该单位已排查确定10处属于信号盲区的旅游景点，并与越南军队工业与电信集团（Viettel）广宁分公司协同安装覆盖设备。截至2026年12月初，运营商已完成5处景点的信号覆盖，包括：穿洞（Hang Luồn）、吉兰（Cát Lán）、三洞（Ba Hang）、草洞（Hang Cỏ）和松深（Tùng Sâu）。 Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027年该单位力争基本实现下龙湾各旅游路线和景点的移动信号全覆盖。届时，游客在下龙湾上也能享受到与陆地上一样稳定的通信网络服务。 为保护自然景观，广宁市人民委员会已指示在各游览线路、候船室及游船停泊区开展信号测试。在无法架设大型天线塔的区域，将优先部署伪装基站（BTS）或采用太阳能供电的小型基站。同时，广宁市积极推动各电信运营商共享基础设施，以节约成本并最大限度减少对环境的影响。 印度游客弗里德希·萨哈（Wriddhi Saha）表示，在游览下龙湾期间，她使用eSIM上网，发现绝大多数游览地点的网络连接都很稳定，包括一些较为偏远的区域，为游览和体验活动提供了很大便利。 消除移动信号“盲区”不仅有助于提升旅游品质，还将为通过GPS监控船只、发布气象预警以及开展海上搜救工作提供有力支撑。（完）
 
 標籤：广宁市、下龙湾、信号盲区、Nghị quyết 57、NQ 57
-
-
----
-### 越南批准《至2035年国家水资源战略和2075年展望》
-
-*2026-12-22 16:19｜更新：2026-12-22 17:00｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9TW31OjQmZZufmZsPBDTwvyh6_qrshqU3II6jvTctUW256EWQ9O_TdmaaZ58Fn_zE_5o4-1CQy3ktGR4_t8ONbJmogGHg1gtnELxm5aPYYvN1S_tSFmHYKPcr5mEdAHTc%2Fvnanet_potal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551.jpg.webp&q=75"></div>
-
-越通社河内——越南政府副总理胡国勇近日签署第2495/QĐ-TTg号决定，批准《至2035年国家水资源战略和2075年展望》。 战略提出，到2035年，越南将实现主要流域水资源规划全覆盖，建立以数字技术为基础的智能化水资源管理体系，主动调配跨省流域水资源，加强水源保护和供水基础设施建设，全面提升国家水资源安全保障能力。 根据战略，到2035年，越南所有主要流域均须制定水资源规划，所有跨省流域水资源将依据水源情景、决策支持工具和实时数据进行主动调配。国家水资源信息系统和数据库将实现统一、互联互通、安全运行，确保数据准确、完整、动态更新和共享。 在水资源保护和防灾方面，越南将加强森林保护和水源涵养，恢复退化、枯竭及受污染水源，严格管理已列入禁止填埋名录的湖泊、池塘和湿地，重点防范河内、岘港、胡志明市和芹苴等城市内涝。同时，加强干旱、缺水、海水入侵、洪涝、河岸侵蚀和地面沉降等灾害防治，保护河流行洪空间。 在基础设施建设方面，越南将提高水库蓄水能力，优化现有水利工程运行，研究建设多目标蓄水和调节工程。优先加大对城市供水设施，特别是九龙江三角洲、河内、胡志明市，以及北部山区、中南部沿海和西原等经常发生干旱、缺水和海水入侵的地区的投资和升级改造力度。同时，加强乡镇、跨乡和农村供水设施建设，重点保障少数民族地区、山区和特别困难村庄的生活用水。 战略还强调以数字技术推动水资源治理现代化，应用大数据、人工智能（AI）、物联网（IoT）和数字孪生技术，加强水资源监测、预测、预警和调配，实现实时监管和数据共享。越南将完善国家水资源数据库，推动水资源开发利用申报和登记数字化，并加强基础调查，重点寻找特困地区、缺水地区、受气候变化影响严重地区及有人居住岛屿的生活水源。 展望2075年，越南力争建成先进、现代、高效的水资源治理体系，全面运用数字孪生技术开展水资源调配，完善从水源到用水主体的统一管理法律体系，使国家水资源安全指数跻身全球水资源安全保障水平较高的国家行列。（完）
-
-標籤：越南水资源、国家水资源战略、水资源安全、水资源管理、水资源规划、数字化转型、数字孪生、人工智能、水资源数据库、跨省流域
 
 
 ---
@@ -314,6 +324,18 @@
 
 
 ---
+### 越南批准《至2035年国家水资源战略和2075年展望》
+
+*2026-12-22 16:19｜更新：2026-12-22 17:00｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9TW31OjQmZZufmZsPBDTwvyh6_qrshqU3II6jvTctUW256EWQ9O_TdmaaZ58Fn_zE_5o4-1CQy3ktGR4_t8ONbJmogGHg1gtnELxm5aPYYvN1S_tSFmHYKPcr5mEdAHTc/vnanet_potal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社河内——越南政府副总理胡国勇近日签署第2495/QĐ-TTg号决定，批准《至2035年国家水资源战略和2075年展望》。 战略提出，到2035年，越南将实现主要流域水资源规划全覆盖，建立以数字技术为基础的智能化水资源管理体系，主动调配跨省流域水资源，加强水源保护和供水基础设施建设，全面提升国家水资源安全保障能力。 根据战略，到2035年，越南所有主要流域均须制定水资源规划，所有跨省流域水资源将依据水源情景、决策支持工具和实时数据进行主动调配。国家水资源信息系统和数据库将实现统一、互联互通、安全运行，确保数据准确、完整、动态更新和共享。 在水资源保护和防灾方面，越南将加强森林保护和水源涵养，恢复退化、枯竭及受污染水源，严格管理已列入禁止填埋名录的湖泊、池塘和湿地，重点防范河内、岘港、胡志明市和芹苴等城市内涝。同时，加强干旱、缺水、海水入侵、洪涝、河岸侵蚀和地面沉降等灾害防治，保护河流行洪空间。 在基础设施建设方面，越南将提高水库蓄水能力，优化现有水利工程运行，研究建设多目标蓄水和调节工程。优先加大对城市供水设施，特别是九龙江三角洲、河内、胡志明市，以及北部山区、中南部沿海和西原等经常发生干旱、缺水和海水入侵的地区的投资和升级改造力度。同时，加强乡镇、跨乡和农村供水设施建设，重点保障少数民族地区、山区和特别困难村庄的生活用水。 战略还强调以数字技术推动水资源治理现代化，应用大数据、人工智能（AI）、物联网（IoT）和数字孪生技术，加强水资源监测、预测、预警和调配，实现实时监管和数据共享。越南将完善国家水资源数据库，推动水资源开发利用申报和登记数字化，并加强基础调查，重点寻找特困地区、缺水地区、受气候变化影响严重地区及有人居住岛屿的生活水源。 展望2075年，越南力争建成先进、现代、高效的水资源治理体系，全面运用数字孪生技术开展水资源调配，完善从水源到用水主体的统一管理法律体系，使国家水资源安全指数跻身全球水资源安全保障水平较高的国家行列。（完）
+
+標籤：越南水资源、国家水资源战略、水资源安全、水资源管理、水资源规划、数字化转型、数字孪生、人工智能、水资源数据库、跨省流域
+
+
+---
 ### ☕️ 越通社新闻下午茶（2026.12.22）
 
 *2026-12-22 16:10｜更新：2026-12-22 16:31｜Vietnam+ (VietnamPlus)*
@@ -378,7 +400,7 @@
 
 *2026-12-23 01:00｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gmUZ9stzQQysNMnjm-vUUJyuuAaDF3rekIuxMONciCxOMnnJS9TAdz0DWcY9E9mC6XwUWfLM4eIv03-VsL4hemSnxWikRZI5uYNXY2FcErqGzoVQ-_P30DIrVf2jjyf4U/vnanet_potal-dong-nai-xay-dung-thuong-hieu-ho-tieu-sach-huu-co-tu-nong-ho-8649397.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gmUZ9stzQQysNMnjm-vUUJyuuAaDF3rekIuxMONciCxOMnnJS9TAdz0DWcY9E9mC6XwUWfLM4eIv03-VsL4hemSnxWikRZI5uYNXY2FcErqGzoVQ-_P30DIrVf2jjyf4U%2Fvnanet_potal-dong-nai-xay-dung-thuong-hieu-ho-tieu-sach-huu-co-tu-nong-ho-8649397.jpg.webp&q=75"></div>
 
 越通社河内——2026年越南胡椒和香料出口额预计达近23亿美元，同比增长7.2%；出口量达45.796万吨，同比增长9.7%。其中，胡椒出口额就达18亿美元，创历史新高，越南胡椒和香料产业继续巩固其在全球市场上的地位。然而，面对国内供应趋减、投入成本上升以及质量要求日益严苛等挑战，该行业需着力发展原料产区、推进精深加工并提升竞争力。 这是近日在胡志明市举行的越南胡椒和香料协会（VPSA）第八届代表大会（2026—2031年任期）上重点强调的发展方向。 据越南胡椒和香料协会介绍，2021—2026年期间，该行业受到全球市场多重波动的影响，同时进口市场对农药残留、重金属、微生物指标以及环境与社会责任方面的规定日益严格。 值得注意的是，越南国内胡椒供应呈下降趋势。2026年，越南胡椒产量预计达19万吨，较2025年下降2.6%，占9个主要生产国总产量的32.1%。主要原因是气候变化、病虫害、投入成本上升，以及咖啡、榴莲等经济效益更高作物的竞争。与此同时，2026年全球胡椒产量预计达59.2435万吨，同比增长8.9%，主要得益于巴西和印度的产量恢复。
 
@@ -418,25 +440,13 @@
 
 *2026-12-23 05:00｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9lSoI73n5Pv21_8A6cT7cug7eJ65IGDAH2ig3zTuFFW8SSWMUTWv_2MmLXZwYyshgLnLk2fZTqF3TMHjJqqIJrHmPLmkFQsqns6z7ig2dFCA/vnanet_potal-quang-tri-nang-cao-chat-luong-cay-giong-lam-nghiep-8699793.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9lSoI73n5Pv21_8A6cT7cug7eJ65IGDAH2ig3zTuFFW8SSWMUTWv_2MmLXZwYyshgLnLk2fZTqF3TMHjJqqIJrHmPLmkFQsqns6z7ig2dFCA%2Fvnanet_potal-quang-tri-nang-cao-chat-luong-cay-giong-lam-nghiep-8699793.jpg.webp&q=75"></div>
 
 越通社河内——2026年，越南林产品出口额预计达195亿美元，同比增长8.7%，贸易顺差约158.5亿美元。其中，前11个月出口额约180.7亿美元。面对国际市场波动和绿色贸易标准日趋严格的形势，越南林业部门将2027年工作重点放在推动出口增长、提高森林质量和促进可持续发展上。 12月18日，越南农业与环境部在河内召开林业与护林、自然保护和生物多样性领域2026年工作总结暨2027年任务部署会议。会上，农业与环境部副部长阮国治要求各单位集中落实经济增长、公共投资、法律文件制定、林产品出口、森林覆盖率以及落实党的各项指示和决议等六大重点任务。 据林业与护林局副局长范鸿良介绍，2026年林业领域8项指标中有7项完成或超额完成。全国森林覆盖率保持在42.03%，造林面积近27万公顷，同比增长2.8%；人工林木材采伐量约2550万立方米，为木材加工产业提供了原料保障。 此外，全年新增可持续森林经营认证面积超过27.3万公顷，全国获得认证的森林总面积约97万公顷。森林环境服务费收入超过4.04万亿越盾，超额完成年度计划15.5%。 2027年，林业部门力争将森林覆盖率保持在42%，林业生产总值增长4.5%至5%，集中造林25万至30万公顷，新增可持续森林经营认证面积约12万公顷，人工林木材采伐量约2500万立方米，森林环境服务费收入达3.5万亿越盾。 在数字化转型方面，林业数据库建设自2013年启动，目前已收录约100万名森林所有者和700万个林地地块的信息。林业与护林局还公布了1.0版森林边界地图，以满足欧盟《零毁林法案》（EUDR）的相关要求，并推动北中部、西原和南中部地区减排付费协议的实施与谈判。 在自然保护和生物多样性领域，2026年，春连、八沙、Ea Sô和芒涅4个自然保护区升级为国家公园，使全国国家公园总数增至38个。
 
 2027年，越南将继续完善《生物多样性法》（修订草案），扩大海洋和沿海保护区，加强外来入侵物种管控，提高国家公园和自然保护区管理效能，力争使海洋保护区面积达到全国海域面积的至少6%。
 
 標籤：南林产品出口、林业发展、出口额、贸易顺差、森林覆盖率、可持续森林经营、木材加工、绿色贸易、欧盟零毁林法案、生物多样性
-
-
----
-### 中国全国政协主席王沪宁离开河内 结束访越行程
-
-*2026-12-22 11:30｜更新：2026-12-22 11:33｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYWqQa7vKtUz3MOiNGwd848t7HEmJ4M1SBANzcGqFtzyilbtj8gxZX33anYILPK7zzeBfk3doOWFUbpRNnT84EEO9rUa2mrjl2jwKUenbBCRXbDaFGRtmrjAmpB2IPKnm_sLc4EDYAfvYkNyWK28n8A%2Fvnanet_potal-chu-tich-chinh-hiep-toan-quoc-trung-quoc-du-hoa-nhac-huu-nghi-viet-nam-trung-quoc-9237311.jpg.webp&q=75"></div>
-
-越通社河内——12月22日上午，中共中央政治局常委、中国全国政协主席王沪宁率领中国共产党代表团离开河内，圆满结束2026年12月20日至22日对越南进行的工作访问。王沪宁同志此次访越是应越共中央委员会邀请进行的。 访越期间，王沪宁同志和中国共产党代表团前往胡志明主席陵敬献花圈并瞻仰胡志明主席遗容。 越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏以及中央书记处常务书记陈锦绣分别会见了中共中央政治局常委、全国政协主席王沪宁同志。越南祖国阵线中央委员会主席裴氏明怀同中国全国政协主席王沪宁举行会谈。 在各场会见和会谈中，越南领导人高度评价王沪宁同志此次访问的意义，此访标志着中共二十大召开以来中国所有高层领导人均已访越，体现了中方对越中关系的高度重视与优先方向。 为继续深化两党两国关系，越南领导人建议双方保持高层常态化战略沟通，提升理论与实践研究合作水平，分享党建与治国理政经验，提高干部培训合作成效；继续拓展各渠道、各层级及两国地方间的交流与合作；保持沟通，妥善处理分歧。其中，越南领导人建议中国政协与越南祖国阵线进一步发挥重要作用，夯实社会民意基础，推动两国关系及两国人民往来朝着更加可持续、互信与友好的方向发展。 越南领导人希望双方加强发展战略对接；建议双方推动更平衡、更可持续的经贸合作，中方为双边货物贸易，尤其是越南农产品提供更多便利，加快推进连接两国的大型战略基础设施项目；推动科技创新合作与高素质人才培养。越南领导人还建议中方继续支持、分享经验并与越方密切配合，共同办好2027 APEC会议年。 中国全国政协主席王沪宁强调中国党和国家始终重视发扬两党两国“同志加兄弟”的传统友谊，始终将发展对越关系放在优先位置。王沪宁同志表示，中方愿同越方一道，有效落实两党两国最高领导人达成的重要共识，巩固政治互信，深化理论合作以提升党的执政能力，推进各领域务实合作走深走实，加强两国战略基础设施互联互通——特别是铁路合作，并深化文化、教育、旅游及人文交流等领域合作。 双方还就共同关心的国际和地区问题交换了意见。 21日晚，中共中央政治局常委、全国政协主席王沪宁和中国共产党代表团、中国驻越南大使何炜出席了《山水同鸣》中越友好音乐会。越南领导代表一同参加。（完）
-
-標籤：王沪宁访越、中共高层全访、战略基础设施、铁路合作、农产品贸易、2027 APEC、祖国阵线与政协、CPTPP、NQ 59、HNNG 33_2
 
 
 ---

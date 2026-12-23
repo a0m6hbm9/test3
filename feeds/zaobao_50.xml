@@ -566,7 +566,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10194282</id>
     <title>深圳一公立中学被指管控教师着装发型 区教育局：落实整改</title>
-    <updated>2026-12-23T09:32:23+08:00</updated>
+    <updated>2026-12-23T01:32:23+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -593,7 +593,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10194263</id>
     <title>中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器</title>
-    <updated>2026-12-23T09:26:35+08:00</updated>
+    <updated>2026-12-23T01:26:35+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1018,7 +1018,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261223-10194323</id>
     <title>美军在古巴附近举行军演 美古紧张局势升温</title>
-    <updated>2026-12-23T09:44:45+08:00</updated>
+    <updated>2026-12-23T01:44:45+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1062,18 +1062,20 @@
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261223-10194212</id>
-    <title>日媒：东京一列车发生脱轨事故 多人受伤</title>
-    <updated>2026-12-23T09:14:39+08:00</updated>
+    <title>日媒：东京一列车发生脱轨事故 五人受伤</title>
+    <updated>2026-12-23T02:07:23.983496+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
     <content type="html"><![CDATA[<p>日本首都东京星期三（12月23日）发生列车脱轨事故，据报有多人受伤，往返东京市区与成田机场的列车服务受到影响。
 </p>
-<p>据日本共同社报道，日本紧急救援部门说，京成电铁押上线（Oshiage Line）一列列车当天早上在东京墨田区（Sumida Ward）的京成曳舟站（Hikifune）附近脱轨。
+<p>据日本共同社报道，日本紧急救援部门说，京成电铁押上线（Oshiage Line）一列列车当天早上在东京墨田区（Sumida）的京成曳舟站（Hikifune）附近脱轨，造成五人受伤。
+</p>
+<p>日本放送协会（NHK）播出的航拍画面显示，一列红色列车脱轨，救援人员协助乘客从车厢撤离。
+</p>
+<p>东京消防厅发言人告诉法新社，当局目前正集中力量展开救援工作。据悉，列车上的乘客已完成疏散。
 </p>
 <p>京成电铁说，受事故影响，京成上野站与成田机场站之间的列车服务出现延误。
-</p>
-<p>目前尚未有关于具体伤者人数及事故原因的报告。
 </p>
 <p>清理铁轨杂草时遭火车撞击 日本四名工人遇难
 </p>
@@ -1084,6 +1086,8 @@
 <p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/557a3fdcfe2b6460e407ecee0421180af37452f7203ad42a96071795e86db6f7?w=800&ssl=1&quality=75"/>
 </p>
 <p>美国晶片出口管制冲击扩大 设备供应商及盟友恐首当其冲
+</p>
+<p>美军在古巴附近举行军演 美古紧张局势升温
 </p>]]></content>
     <link href="https://www.zaobao.com.sg/news/world/story20261223-10194212"/>
     <summary>日本首都东京星期三（12月23日）发生列车脱轨事故，据报有多人受伤，往返东京市区与成田机场的列车服务受到影响。</summary>
@@ -1462,7 +1466,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261223-10191635</id>
     <title>三只银行股走高 海指连三个交易日开盘上涨</title>
-    <updated>2026-12-23T09:21:22+08:00</updated>
+    <updated>2026-12-23T01:21:22+00:00</updated>
     <author>
       <name>萧梓卉</name>
     </author>

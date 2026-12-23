@@ -42,7 +42,7 @@
 
 在讲话的最后，她表示，通过对话、机构合作和民间交流加强巴中友谊是两国的共同责任。她重申，巴基斯坦和中国之间历久弥新的友谊仍然是地区稳定和经济合作的坚实支柱，并在讲话结束时强调了这一点。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -75,6 +75,8 @@
 与会者围绕经济特区、私营部门投资、区域互联互通、数字基础设施、人工智能、自动化以及青年创业等议题展开讨论。
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -158,6 +160,8 @@
 
 他表示，截至本月，中国已与50多个国家和国际组织签署了200多项航天合作协议。随着中巴宇航员成功执行联合航天任务，习主席 再次强调，中国愿同包括巴基斯坦在内的世界各国一道，高举和平利用外层空间的旗帜，深化空间探索国际合作，完善外层空间全球治理，确保空间探索成果更好地造福全人类。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
+
 
 ---
 ### 巴基斯坦驻华大使：中巴航天合作将拓展至科技新领域
@@ -194,7 +198,7 @@
 
 他鼓励学习汉语的学生坚持学习，并指出汉语在国际科学合作和太空探索中具有了新的意义。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -219,6 +223,8 @@
 “中巴经济走廊不仅在改变巴基斯坦，也在改变我们彼此互动与联通的方式。这一点已得到广泛认可与赞赏，”大使说道。
 
 中巴双方一致同意，当前务实合作的重点是推进中巴经济走廊高质量发展，打造“中巴经济走廊2.0”版本，将其建设成为增长、民生、创新、绿色和开放的走廊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -263,6 +269,8 @@
 阿赫桑·伊克巴尔表示，中巴经济走廊正迈入一个更具雄心的新阶段。他指出，中巴经济走廊2.0版标志着从基础设施建设向产业伙伴关系的转变，从主要由政府主导的项目向企业间合作的转变，以及从双边互联互通向融入区域及全球价值链的转变。
 
 中巴经济走廊2.0版并非从零起步，其第一阶段已取得了丰硕成果。总价值约250亿美元的43个项目已顺利完工。其中，17个能源项目为巴基斯坦新增了约8900兆瓦的发电能力，此外还包括两个煤矿项目以及具有里程碑意义的默蒂亚里-拉合尔（Matiari-Lahore）高压输电线路。重大交通基础设施项目改善了互联互通状况，同时为巴基斯坦创造了约20万个直接就业岗位。部长指出，对于2013年当时面临严重电力短缺和基础设施匮乏困境的国家而言，中国挺身而出，展现了真诚友谊。电力供应保障了工厂的正常运转，而交通网络的贯通则为投资开辟了新的机遇。 这一新阶段的显著特征在于“中巴经济走廊2.0版”（CPEC 2.0）与“URAAN Pakistan”（意为“崛起巴基斯坦”）的深度融合。后者是我们国家的转型发展框架，其优先事项与中巴经济走廊的五大发展方向——即增长、创新、绿色发展、民生改善以及开放与区域互联互通——高度契合。 中巴经济走廊2.0版为加速推进“URAAN Pakistan”提供了国际合作平台，而“URAAN”则赋予了走廊项目明确的国家发展目标。这两大框架的结合，将注入技能提升、企业发展、创新驱动及高效体制机制等“软件”要素，从而实现协同增效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -312,6 +320,8 @@
 
 他指出，中方将进一步加强与巴方在卫生、教育、气候变化等领域的合作，并扩大高校、智库、青年及妇女间的交流。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
+
 
 ---
 ### 中巴联合公益行动惠及萨戈达学生
@@ -321,6 +331,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FChina-Pakistan-Joint-Welfare-Initiative-Benefits-Students-in-Sargodha.jpg&q=75"></div>
 
 巴通社北京9月28日电山东同善儿童福利与公益发展中心、中巴医学会（CPMA）与巴基斯坦希法医疗集团（Shifa Healthcare Group）联合在巴基斯坦旁遮普省萨戈达市的一所公立女子高中和一所公立小学举办了两场学生公益活动，向100名学生捐赠了教育和体育用品。 的物资包括书包、填色画册、记号笔、绘图工具盒、足球及其他学习用品。活动还赠送了由中国儿童创作的画作，为此次公益行动增添了文化交流与民心相通的色彩。 据中国经济网（CEN）报道，项目不仅旨在提供切实的物资支持，更致力于鼓励学生满怀信心与决心追求学业，特别是在那些学习资源相对匮乏的社区。 活动期间，学生们表演了展现两国友谊的精彩节目，营造了喜庆的氛围，也彰显了对来访主办方的热烈欢迎。 此外，希法医疗集团首席执行官拉纳·奥马尔·法鲁克（Rana Umar Farooq）宣布，将对Chak No. 91 NB公立女子高中的计算机实验室进行升级改造，为学生提升数字与信息技术技能创造更好的条件。此举有望帮助缩小数字鸿沟，并让学生为适应技术驱动型经济做好更充分的准备。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -342,7 +354,7 @@
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -357,6 +369,8 @@
 ### 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
 *2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 巴通社阿斯塔纳12月17日电据哈通社援引卡巴尔通讯社报道，六位来自吉尔吉斯斯坦大学和研究机构的科学家入选2026年全球顶尖2%科学家榜单。该榜单每年根据科学家的研究影响力及其论文在特定年度的引用频率进行排名。
 
@@ -398,7 +412,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他表示，在Erdogan总统访问其所称的“第二故乡”时，对方提出了在阿扎德克什米尔再建一所学校的构想。他还感谢当地政府及行政部门为该项目提供支持和便利。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -426,6 +440,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
+
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
@@ -452,7 +468,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -475,6 +491,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -506,6 +524,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他强调，此类懦弱的恐怖主义行径不会动摇巴基斯坦追求和平、稳定与经济发展的决心，尤其是在俾路支省。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
@@ -527,6 +547,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -580,6 +602,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 巴基斯坦特使指出，流离失所问题严重，资金严重短缺，他支持救援物资进入该地区的呼吁，并要求解除胡塞武装对塔伊兹的封锁。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 总统对土耳其地震表示哀悼
@@ -595,6 +619,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -624,6 +650,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他还指示制定一项针对小型出口商的专项财政援助计划，帮助他们根据全球标准，从国际认可的机构获得产品检测、认证和认可。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
 
@@ -650,7 +678,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他指出，大学需要适应技术进步，并使学生和研究人员具备在日益数字化和知识驱动的全球环境中竞争所需的技能。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -685,6 +713,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -739,6 +769,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -801,6 +833,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
@@ -866,6 +900,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
@@ -911,6 +947,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 他呼吁巴基斯坦的发展方针进行五项根本性转变，包括综合发展规划、面向未来的基础设施设计、前瞻性的气候行动、将政策承诺转化为可融资的项目以及确保基于结果的问责制。
 
 戈希尔强调，为应对巴基斯坦日益严峻的气候挑战，必须加强联邦与省级之间的协调，采用创新的气候融资方式，推进技术本土化和科学驱动的治理。
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
@@ -975,6 +1013,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 这一产业生态体系所带来的优势最终体现在消费者身上，使他们能够以更实惠的价格购买到配置更加丰富、技术更加先进的汽车。
 
 一名参观京津冀国际汽车展的观众笑着说道：“几乎每隔几天就有新的电动汽车车型推出。我现在甚至很难判断哪一款才是最好的。”
+
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---

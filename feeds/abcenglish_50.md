@@ -1,3 +1,23 @@
+### Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96
+
+*2026-12-23 02:01*
+
+Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.
+
+標籤：Actors、Arts, Culture and Entertainment、Movies
+
+
+---
+### SA Power Networks defends decision to cut power to thousands on fire risk day
+
+*2026-12-23 01:54｜Eva Blandis*
+
+Thousands on the Yorke and Eyre peninsulas experienced outages during catastrophic fire conditions that had been described as the worst since the 2019 Black Summer bushfires.
+
+標籤：Electricity Production and Distribution、Weather、Extreme Weather Events、Utilities、Heatwaves
+
+
+---
 ### Two men charged over alleged kidnapping involving $1m cryptocurrency ransom
 
 *2026-12-23 01:36*
@@ -48,7 +68,7 @@ Police say the man, who was wanted on a warrant, was armed with a machete when t
 
 
 ---
-### Breaking: Man dies after allegedly turning police taser on officer during arrest
+### Man dies after allegedly turning police taser on officer during arrest
 
 *2026-12-23 00:43*
 
@@ -225,23 +245,3 @@ Locals are weighing jobs and investment with potential environmental damage afte
 Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.
 
 標籤：Fires
-
-
----
-### Spanish court upholds Rubiales conviction for non-consensual World Cup kiss
-
-*2026-12-22 21:34*
-
-Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.
-
-標籤：Courts、Soccer、Sport
-
-
----
-### Australian detection dog sniffs out tiny tree-killing pest in world first
-
-*2026-12-22 21:28｜Lauren Smith*
-
-As experts try to find new ways of containing the shot-hole borer, man's best friend has been called up to slow the spread of the tiny invasive beetle.
-
-標籤：Pests, Diseases and Control Methods、Pests - Horticulture、Trees

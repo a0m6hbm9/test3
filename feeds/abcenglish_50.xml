@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T01:36:00+00:00</updated>
+  <updated>2026-12-23T02:01:18+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,37 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980</id>
+    <title>Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96</title>
+    <updated>2026-12-23T02:01:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980"/>
+    <summary>Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.</summary>
+    <category term="Actors"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Movies"/>
+    <published>2026-12-23T02:01:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822</id>
+    <title>SA Power Networks defends decision to cut power to thousands on fire risk day</title>
+    <updated>2026-12-23T01:54:07+00:00</updated>
+    <author>
+      <name>Eva Blandis</name>
+    </author>
+    <content type="html"><![CDATA[<p>Thousands on the Yorke and Eyre peninsulas experienced outages during catastrophic fire conditions that had been described as the worst since the 2019 Black Summer bushfires.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822"/>
+    <summary>Thousands on the Yorke and Eyre peninsulas experienced outages during catastrophic fire conditions that had been described as the worst since the 2019 Black Summer bushfires.</summary>
+    <category term="Electricity Production and Distribution"/>
+    <category term="Weather"/>
+    <category term="Extreme Weather Events"/>
+    <category term="Utilities"/>
+    <category term="Heatwaves"/>
+    <published>2026-12-23T01:54:07+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/victoria-teen-kidnapping-cryprocurrency-ransom-cardinia/107531436</id>
     <title>Two men charged over alleged kidnapping involving $1m cryptocurrency ransom</title>
@@ -86,7 +117,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/man-dies-after-newman-taser-stolen-car-incident/107531282</id>
-    <title>Breaking: Man dies after allegedly turning police taser on officer during arrest</title>
+    <title>Man dies after allegedly turning police taser on officer during arrest</title>
     <updated>2026-12-23T00:43:52+00:00</updated>
     <content type="html"><![CDATA[<p>A suspect dies in the aftermath of a violent arrest in WA's north after allegedly striking an officer with a stolen car and firing a police taser at another officer several times.
 </p>]]></content>
@@ -332,34 +363,5 @@
     <summary>Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.</summary>
     <category term="Fires"/>
     <published>2026-12-22T21:38:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660</id>
-    <title>Spanish court upholds Rubiales conviction for non-consensual World Cup kiss</title>
-    <updated>2026-12-22T21:34:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660"/>
-    <summary>Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.</summary>
-    <category term="Courts"/>
-    <category term="Soccer"/>
-    <category term="Sport"/>
-    <published>2026-12-22T21:34:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610</id>
-    <title>Australian detection dog sniffs out tiny tree-killing pest in world first</title>
-    <updated>2026-12-22T21:28:04+00:00</updated>
-    <author>
-      <name>Lauren Smith</name>
-    </author>
-    <content type="html"><![CDATA[<p>As experts try to find new ways of containing the shot-hole borer, man's best friend has been called up to slow the spread of the tiny invasive beetle.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610"/>
-    <summary>As experts try to find new ways of containing the shot-hole borer, man's best friend has been called up to slow the spread of the tiny invasive beetle.</summary>
-    <category term="Pests, Diseases and Control Methods"/>
-    <category term="Pests - Horticulture"/>
-    <category term="Trees"/>
-    <published>2026-12-22T21:28:04+00:00</published>
   </entry>
 </feed>

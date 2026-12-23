@@ -154,11 +154,59 @@ _戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
 
 
 ---
-### Robot Challenge Screen
+### 47人案｜11 被告申終極上訴許可　終院 12.24 頒決定
 
-*2026-12-22 07:46*
+*2026-12-22 15:46*
 
-Checking the site connection security
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-12-22 * 3:46 pm * 集誌社記者
+
+分享：
+
+47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，司法機構資料顯示，終審法院將於本周四 12 月 24 日平安夜當天早上 10 時宣布決定，預計需時 5 分鐘。當日除法官霍兆剛外，其餘兩名法官李義及林文瀚均正在休假。
+
+_11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-1024x538.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+11 名提上訴被告為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。 案件本月初聆訊 ，法官李義當天表示，就五項上訴庭批出證明書的法律議題，傾向就其中四項法律議題批出上訴許可。另有 8 名被告爭議案件涉實質及嚴重不公。
+
+該四項法律議題為：（一）按《國安法》第22條之正確詮釋，何謂「其他非法手段」，是否只限於「使用武力或威脅使用武力」及刑事行為；（二）涉案「謀劃」是否構成「非法手段」；（三）涉案「連串行為」是否構成「被禁行為」；及（五）若被告意圖觸發《基本法》第 50 至 52 條所訂機制及帶來的後果，是否懷有特定顛覆意圖。
+
+至於第四項議題，即不干預原則在本案是否適用，李義指要聽取陳詞後再決定。另除何啟明、梁國雄及余慧明外，其餘 8 人皆就案件涉實質及嚴重不公提上訴，包括指法律不明確、以政黨立場推論有罪、以傳聞證供裁有罪、無證據下斷言政府必不會接受五大訴求、未考慮被告真誠誤信不違法及相信「35+」不可能等。
+
+相關報道： 47人案｜11 名被告申終極上訴許可 法庭押後頒決定 官：傾向就四法律議題批出許可
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1-500x354.jpg"></div><p align="center"><em>Image 12</em></p>
+
+Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
+
+Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小童群益會否認欺凌 或追究不實指控 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
 
 
 ---
@@ -190,11 +238,43 @@ Checking the site connection security
 
 
 ---
-### Robot Challenge Screen
+### 李家超述職｜習近平：充分肯定工作　回應連任　特首：多謝關心
 
-*2026-12-21 10:39*
+*2026-12-21 18:39*
 
-Checking the site connection security
+行政長官李家超今日（21日）下午，在中南海向國家主席習近平等中央領導人述職，是今屆政府任期內的最後一次述職。國家主席習近平一如過往四年，「充分肯定」李家超和特區政府的工作，指李家超認真履責、進一步鞏固香港由治及興的良好局面。習近平又提到李家超和政府「還要」保持香港大局穩定，有記者問特首是否意味連任？李家超沒正面回應，指目前正聚精會神處理落實五年規劃、回歸 30 年的工作，表示「多謝關心」。
+
+_特首李家超赴京述職，除國家主席習近平外，三名中共中央政治局常委，包括國務院總理李強、中央辦公廳主任蔡奇和副總理丁薛祥，兩名政治局委員，統戰部部長李干杰和政法委書記陳文清亦有出席。（新華社相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee1.jpg"></div><p align="center"><em>Image 1</em></p>
+
+國家主席習近平表示，李家超一年來認真履行職責，帶領特區政府全面準確貫徹一國兩制方針，堅定維護國家主權、安全和發展利益，堅持和完善行政主導，提升依法治理效能，舉行選舉委員會選舉，編制發布香港首個《五年發展規劃》，著力破解經濟民生難題，不斷增強香港國際競爭力，「香港由治及興的良好局面進一步鞏固」。他又指前段時間，李家超帶團參加了亞太經合組織會議，香港亦承辦了亞太經合組織財長會，「中央對你和特別行政區政府的工作是充分肯定的」。
+
+習近平又提到，李家超和特區政府「還要堅持愛國者治港原則，更好統籌發展和安全，保持香港大局穩定，落實好《五年發展規劃》」，鞏固提升傳統優勢，增強發展新動能，為中國式現代化、全面推進中華民族偉大復興作出新貢獻。
+
+李家超帶同施政報告述職，他表示感謝習近平與中央政府對香港的關愛和支持，指過去一年帶領特區管治團隊，堅定不移貫徹一國兩制方針，堅定和完成行政主導，落實愛國者治港原則，堅定維護國家安全，全力拼經濟、謀發展、促改革、為民生，推動香港從由亂到治，走向由治及興，穩步向前邁進。他又說，特區政府已制定和公布首個五年規劃，主動對接國家十五五規劃，更好融入國家發展大局，把發展機遇轉化為具體部署，「確保一張藍圖繪到底」。
+
+_李家超任內最後一次述職，外界關注他會否連任特首。（新華社相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221jacklee2.jpg"></div><p align="center"><em>Image 2</em></p>
+
+習近平稱「還要保持大局穩定」意味連任？ 特首：多謝關心
+
+李家超晚上在駐京辦會見傳媒時表示，向習近平匯報了政府工作的六大重點，包括制定《首個五年規劃》、推動經濟持續發展、全力建設四中心一高地、提升民生福祉、落實宏福苑大火善後工作以及統籌發展和安全。他又指明年是香港回歸祖國、特區成立 30 周年，是歷史性的重要時刻，他已向主席匯報相關準備工作，確保辦好慶祝活動、藉機說好一國兩制的成功實踐故事。
+
+有記者問到習近平認為何永賢請辭的人事安排是否最妥當的處理方式？李家超只重申其中一項匯報的重點工作，正是宏福苑的善後工作，包括政府會繼續支援災民的經濟和生活需要、已推出長遠住宿安排，會認真追責推出系統性改革，又提到在宏福苑大火中汲收經驗，要排查各類風險隱患，做好治理工作，強調「追究責任，我哋亦認真公布了一系列措施，主席要求我哋做好落實工作」。
+
+記者亦問到習近平提到李家超和特區政府「還要」保持大局穩定，是否意味他將連任以確保政策長遠落實？李家超未有正面回應，指衷心感謝主席對他和政府過去一年工作的充分肯定，又指「香港正處於由治及興的良好態勢以及關鍵折點」，政府會集中精力拼經濟謀發展，促改革為民生，全面落實好第一個五年規劃工作。他又重申明年是香港回歸祖國 30 周年，特區政府正密鑼緊鼓進行大量籌備工作，他和團隊必將全力以赴辦好意義重大的盛事，最後說「呢啲大量工作都係我目前盡精會神嘅事情，多謝關心」。
+
+翻查資料，李家超去年在宏福苑大火後往北京述職，習近平發言時指李家超帶領特區政府「勇於擔當、積極進取」，香港「由治及興」邁出新步伐，「充分肯定」他和政府的工作，又提到大埔重大火災令人痛心，對遇難者和殉職消防員表示哀悼，慰問遇難者家屬。而在 2022 年至 2024 年，習近平在發言中談及「全力支持」行政長官和特別行政區政府。
+
+相關報道： 李家超述職｜習近平「充分肯定」工作 是否獲支持連任？ 特首：將來工作將來想
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
 
 
 ---
@@ -270,10 +350,80 @@ Checking the site connection security
 
 Checking the site connection security
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
+
 
 ---
-### Robot Challenge Screen
+### 圖輯｜oh christmas tree
 
-*2026-12-19 15:48*
+*2026-12-19 23:48*
 
-Checking the site connection security
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-12-19 * 11:48 pm * 集誌社記者
+
+分享：
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00199-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00432-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09617-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09666-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09731-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS04965-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05032-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05587-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS05741-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08419-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 19</em></p>
+
+Prev Previous 友邦嘉年華｜周二如期開幕 機動遊戲牌照未能同日批出 主辦方：適時公布遊戲開放安排
+
+Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 20</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+
+---
+### 友邦嘉年華｜周二如期開幕　機動遊戲牌照未能同日批出　主辦方：適時公布遊戲開放安排
+
+*2026-12-19 23:30｜集誌社記者*
+
+友邦嘉年華的機動遊戲組裝，臨陣「甩轆」，機電工程署昨（18日）表示，組件前日（17日）才運抵現場， 在開幕（22日）前全數完成審批，技術上不可行。友邦嘉年華今（19日）表示，會如期在 22 日（周二）開幕，至於機動遊戲能否如期「有得玩」？主辦方指，會適時公布各機動遊戲設施開放安排」，並表明原定於 22日、23日、24日使用的入場門票，將自動延長適用日期，至2月21日。
+
+政府發言人昨表示，機電署本月初接獲主辦方通知，因船期延誤，機動遊戲機組件延遲抵港。機動遊戲機組裝、測試後，機電署會按《機動遊戲機（安全）條例》檢查及發許可證，在開幕前完成全數審批，「技術上並不可行」。
+
+友邦嘉年華今表示，按進度，預期嘉年華會如期在 22 日（周二）開幕。記者今日現場觀察，工作人員在細雨寒風下，進行組裝工作。
+
+友邦嘉年華說，部分機動遊戲設施組件，較原定時間遲了抵港，遲來的原因，是「受全球船期延誤影響」。翻查資料，十月已有「全球船期延誤」的消息，當時已有指全球約 12% 貨櫃船運力，受港口擠塞影響，創四年新高。
+
+友邦嘉年華又指，在世界各地，調派額外技術人員來港，場內組裝工作，目前進展良好，會全力完成餘下組裝及測試，及與機電工程署保持緊密合作。友邦嘉年華表示，「衷心感謝」機電工程署及相關政府部門「提供專業協助」，強調安全是首要考慮，尊重並配合既定檢查及審批程序。
