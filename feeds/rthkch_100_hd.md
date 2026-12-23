@@ -8,7 +8,7 @@ added by RTHK
 
 2026-12-23 HKT 07:37
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882534_1_20261223073741.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882534_1_20261223073741.jpg&q=75"></div>
 
 特朗普在佛羅里達州海湖莊園迎接艾森科特。（路透社）
 
@@ -26,7 +26,7 @@ added by RTHK
 
 2026-12-23 HKT 07:21
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882531_1_20261223072137.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882531_1_20261223072137.jpg&q=75"></div>
 
 OpenAI日前叫停一項內部實驗。(路透社資料圖片)
 
@@ -44,7 +44,7 @@ added by RTHK
 
 2026-12-23 HKT 07:18
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882528_1_20261223065432.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882528_1_20261223065432.jpg&q=75"></div>
 
 現年30歲的東尼前年8月以4000萬英鎊身價，從賓福特轉投吉達艾阿里。(路透社資料圖片)
 
@@ -60,7 +60,7 @@ added by RTHK
 
 2026-12-23 HKT 07:03
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882527_1_20261223064948.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882527_1_20261223064948.jpg&q=75"></div>
 
 滙控ADR較本港收市升約0.2%，友邦則升逾0.5%。（港台圖片）
 

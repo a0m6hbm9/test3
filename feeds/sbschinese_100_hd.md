@@ -10,7 +10,7 @@
 
 Published 23 December 2026 10:34 am
 
-Updated 2 min ago, 10:48 am
+Updated 23 min ago, 10:48 am
 
 維州連日經歷了極端高溫後，緊急服務部門希望，巴拉瑞特 (Ballarat) 以南的林火已度過最嚴峻階段。
 

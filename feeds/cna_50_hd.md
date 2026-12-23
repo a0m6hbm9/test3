@@ -1,10 +1,136 @@
+### 台積電ADR挫3%台指期夜盤跌334點　台股關注AI權值股
+
+*2026-12-23 07:51｜更新：2026-12-23 07:55｜鍾榮峰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_747963717141_202409090069000000.jpg&q=75"></div><p align="center"><em>台股示意圖。(中央社檔案照片)</em></p>
+
+（中央社記者 鍾榮峰 台北23日電）美國國會通過晶片出口管制法案，美股費城半導體指數挫跌4.5%，台積電ADR跌3%，台指期夜盤收38592點下跌334點，台積電期貨夜盤收2140點下跌15點，美股期指電子盤早盤翻揚。
+
+證券法人指出，美國AI晶片出口管制升級，壓抑投資風險偏好，台股進入年底法人作帳行情，短線盤面走勢震盪，留意AI權值股和高價股動向，以及指數能否重返月線約39033點，反彈力道觀察量能表現。
+
+在台指期淨部位，三大法人22日淨空單減少193口至8189口，其中外資淨空單減少2322口至10萬5166口。
+
+市場擔憂美國會通過晶片出口管制法案後美中重啟晶片戰，美AI晶片股下挫，其中費城半導體指數挫跌462.98點或4.57%，收9662.64點，那斯達克指數滑落271.30點或1.08%，收24745.98點。
+
+道瓊工業指數微跌18.6點或0.04%，收49781.23點，標普500指數下挫31.09點或0.42%，收7318.07點。
+
+國際信用評級機構標準普爾將人工智慧AI晶片大廠輝達（NVIDIA）長期信用評等下調1級，由AA降至AA-，且展望負面，輝達股價收盤下挫4.6%，盤後走勢回升。
+
+台積電美國存託憑證（ADR）收盤下跌3.06%，盤後走穩，超微（AMD）跌5.8%，美光（Micron）下跌3.26%，SK海力士ADR挫跌4.59%，日月光投控ADR下跌4.58%。
+
+彭博（Bloomberg）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
+
+知情人士向路透社透露，英特爾已獲中國客戶對其AI晶片大額採購承諾，可能趁輝達在中國市場面臨困境之際，取得切入機會。
+
+台股22日高低震盪989.04點，終場下跌853.2點收38667.49點，失守月線，股匯同步下挫，新台幣兌美元收盤收33.12元，貶值8.8分，終止連2升。（編輯：張均懋）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：費城半導體指數、台積電、台股、輝達、英特爾
+
+
+---
+### 白宮尚未回應晶片管制法案　市場觀望川普後續動作
+
+*2026-12-23 07:54｜更新：2026-12-23 07:57｜廖漢原*
+
+（中央社記者 廖漢原 華盛頓22日專電）美國國會兩院通過晶片出口管制法案，白宮至今尚未表態，主要AI晶片類股今天走低，AI應用與大數據業者漲跌互見。市場關注總統川普是否簽署法案與行政部門如何執行禁令，觀望氣氛濃厚。
+
+美國國會參眾兩院陸續在年底休會前，通過嚴格的晶片及技術輸出限制法案「現代化出口管制法案」（Export Controls Modernization Act），白宮與商務部22日均未回應，各界關注總統川普（Donald Trump）的態度。
+
+法案除了嚴格管制美國晶片輸出，也限制外國業者透過美國技術製造的晶片機具與服務，銷售至特定敵對國家；未經許可盜用或大規模複製美國AI模型，蒸餾訓練自家模型，也將面臨罰款等。
+
+國會全面通過晶片管制包裹法案直接衝擊晶片與AI業者股價，那斯達克與費城半導體指數22日分別下跌1.08%、4.57%。
+
+主要AI晶片類股全面走低，被信用評級機構調降評等的輝達（Nvidia）跌4.60%、英特爾（Intel）跌3.94%、超微（AMD）跌5.80%、美光（Micron）跌3.26%、SK海力士（SK Hynix）ADR跌4.59%、台積電ADR跌3.06%。
+
+AI應用與資料中心業者漲跌互見，Anthropic跌7.17%、SpaceX跌0.94%，Meta漲1.32%、亞馬遜（Amazon）漲1.19%、微軟（Microsoft）漲0.03%。
+
+華爾街金融評論公司Vital Knowledge創辦人克里沙傅利（Adam Crisafulli）在CNBC頻道指出，晶片立法可能會導致美國資料中心業者潛在市場規模縮小，資料中心被迫與中國的客戶關係中斷，加劇與美中經貿緊張情勢。（編輯：田瑞華）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：現代化出口管制法案、費城半導體指數、美國國會、白宮、台積電、輝達、川普
+
+
+---
+### 美國推動晶片出口管制　歐盟重申溝通並捍衛正當利益
+
+*2026-12-23 07:46｜更新：2026-12-23 07:53｜吳柏緯*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250212%2F2000x1667_wmkn_43332851672952_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+
+（中央社記者 吳柏緯 布魯塞爾22日專電）美國國會通過「硬體技術管制多邊協調法案」引發歐洲盟友不滿。歐盟今天重申，將持續與美國溝通，同時做好採取必要措施的準備，以捍衛自身的正當利益。
+
+美國國會通過多個攸關晶片出口管制的法案，其中包含敦促美國盟友對中國實施更多晶片製造設備出口限制的「硬體技術管制多邊協調法案」（MATCH Act）。
+
+歐盟執委會發言人吉爾（Olof Gill）在22日的例行記者會中再次說明歐盟對美國通過這項出口管制法案的立場。
+
+吉爾表示，歐盟持續密切關注「MATCH法案」的立法進度，同時與各成員國保持密切諮商，並持續在各個層級與美方進行溝通。歐盟與美國擁有共同的目標，也就是防止先進技術遭到濫用。
+
+他強調，歐盟擁有全球最健全的出口管制體系之一，而且仍在持續強化這套體系，特別是在半導體技術領域。
+
+吉爾重申，盟友之間在出口管制上的協調，必須透過協商達成共識，而不是透過域外管轄措施強加於人。
+
+他說，目前的首要任務是溝通與對話。歐盟將持續與美國行政部門接觸，也會與美國國會對話。歐盟政治高層將會積極參與，並在必要時前往美國。目標是避免相關法規損害歐盟與美國之間的貿易關係。
+
+在推動溝通與對話的同時，吉爾也強調歐盟已做好採取必要措施的準備，並保留所有選項，以捍衛歐盟的正當利益。（編輯：韋樞）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：硬體技術管制多邊協調法案、歐盟、美國國會、美國、中國
+
+
+---
 ### 早安世界》今年全年外銷訂單有望首破1.2兆美元　年增逾6成
 
 *2026-12-23 07:07*
 
 經濟部公布11月外銷訂單達1309.8億美元，創歷史新高，年增79.4%。立法院通過證交稅條例修正案，延長公司債等證交稅停徵至2036年底。美國參眾兩院通過「現代化出口管制法案」，禁止向中俄等國出口先進AI晶片。氣象署預測耶誕節強烈冷氣團南下，氣溫驟降。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1271_wmky_77646259891045_202610080202000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>經濟部22日公布11月外銷訂單為1309.8億美元，創歷年單月新高。圖為高雄港區碼頭內貨櫃堆疊。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1271_wmky_77646259891045_202610080202000000.jpg&q=75"></div><p align="center"><em>經濟部22日公布11月外銷訂單為1309.8億美元，創歷年單月新高。圖為高雄港區碼頭內貨櫃堆疊。（中央社檔案照片）</em></p>
 
 AI需求強勁，經濟部公布11月外銷訂單金額達1309.8億美元，創單月歷史新高，年增79.4%亦寫單月最大增幅、連22紅；累計1至11月訂單總額達1兆740億美元。主因客戶自研晶片訂單快速成長及整櫃伺服器出貨增加，帶動電子產品與資通信接單分別年增104.9%與85.1%，對美接單亦創新高。經濟部預估全年外銷訂單有望衝破1.2兆美元大關。（ 看完整報導 ）
 
@@ -14,7 +140,7 @@ AI需求強勁，經濟部公布11月外銷訂單金額達1309.8億美元，創�
 
 主計總處發布11月失業率為3.31%，月減0.04個百分點，連續3個月下滑，並創下26年來同月最低水準。主計總處國勢普查處副處長譚文玲表示，失業人數、失業率都下降，整體勞動市場維持穩定。展望12月，譚文玲表示，今年失業率走勢仍符合季節性變化，依往年經驗，隨著耶誕節、元旦連假來臨，緊接著又是農曆春節，將進入消費旺季，若沒有其他意外，預期12月失業率還會下降。（ 看完整報導 ）
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入好友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75"></div><p align="center"><em>加入好友</em></p>
 
 美國參眾兩院通過整合3部法案的「現代化出口管制法案」，禁止向中、俄、伊朗、北韓等對手國出口最先進AI晶片至少18個月，並要求加裝位置追蹤裝置防範走私。法案將送交總統 川普 簽署，川普過去曾反對這類限制措施，可能動用否決權。對於這項立法， 歐盟 抨擊美方侵犯主權， 荷蘭 擔憂重創 艾司摩爾 等企業， 日本 也擔憂可能損害其他國家自主決定出口管制的權利， 中國 外交部與商務部則揚言反制。 經濟部 表示，台廠主要負責代工與零組件，將配合客戶法遵並提供輔導。（ 看完整報導 ）
 
@@ -88,7 +214,7 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 *2026-12-23 07:00*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_999755842032_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>由伊甸殘障福利基金會推出的「行無礙」計程車公益服務，12家車行的120輛計程車，在台北國父紀念館前廣場舉行誓師大會。中央社記者郭日曉攝 82年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F800x600_wmkn_999755842032_0.jpg&q=75"></div><p align="center"><em>由伊甸殘障福利基金會推出的「行無礙」計程車公益服務，12家車行的120輛計程車，在台北國父紀念館前廣場舉行誓師大會。中央社記者郭日曉攝 82年12月23日</em></p>
 
 （中央社網站）33年前的今天，台北國父紀念館前廣場聚集了來自12家車行的120輛計程車，舉辦「行無礙」計程車公益服務誓師大會。這項由伊甸殘障福利基金會（現為伊甸社會福利基金會）推動的服務，自隔年（民國83年）元旦起擴大實施，讓更多身障者享有乘車優惠。
 
@@ -102,9 +228,9 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 想看更多行無礙活動的照片，立即到 中央社影像空間 。1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_207759185359_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多個身障福利團體到立法院陳情，以「一一九拉警報、快伸手救殘胞」為身障同胞爭取權益。中央社記者熊力學攝 78年1月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F800x600_wmkn_207759185359_0.jpg&q=75"></div><p align="center"><em>多個身障福利團體到立法院陳情，以「一一九拉警報、快伸手救殘胞」為身障同胞爭取權益。中央社記者熊力學攝 78年1月19日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_559323521697_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>身障者們到立法院陳情，在大門集結表達心聲。中央社記者熊力學攝 78年1月19日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F800x600_wmkn_559323521697_0.jpg&q=75"></div><p align="center"><em>身障者們到立法院陳情，在大門集結表達心聲。中央社記者熊力學攝 78年1月19日</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_48116824931_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>身障者們因彩券發行辦法未定、輔導轉業未見成效，為爭取生存空間而走上街頭。中央社記者熊力學攝 78年1月19日</em></p>
 
@@ -138,7 +264,7 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 市場憂美中重啟晶片戰 美股收黑費半重挫逾4%
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1333_wmky_23963446706331_202308080001000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為紐約證券交易所外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_23963446706331_202308080001000000.jpg&q=75"></div><p align="center"><em>圖為紐約證券交易所外觀。（中央社檔案照片）</em></p>
 
 （中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，限制中國取得晶片與高階算力後，北京揚言採取報復行動，引發外界擔心美中重啟晶片戰，科技股應聲下跌。美股今天多收低，其中費半重摔超過4%。
 
@@ -186,7 +312,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 荷莫茲海峽附近再傳油輪遇襲 油價勁揚逾3%
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260510/1280x720_wmkn_333021211421_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260510%2F1280x720_wmkn_333021211421_0.jpg&q=75"></div><p align="center"><em>石油生產示意圖。（圖取自Pixabay圖庫）</em></p>
 
 （中央社紐約22日綜合外電報導）荷莫茲海峽（Strait of Hormuz）附近油輪遇襲情勢加劇，伊朗今天聲稱又有4艘油輪起火；加上耶誕節假期即將到來，金融市場交易清淡，國際油價今天應聲勁揚3%多。
 
@@ -209,126 +335,6 @@ Anthropic納入那指100首日 早盤股價大跌11%
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：倫敦北海布倫特原油、油輪、荷莫茲海峽、西德州中級原油、伊朗、國際油價、紐約商品交易所
-
-
----
-### 星艦上節太空船順利著陸　SpaceX首次完整回收火箭
-
-*2026-12-23 05:35｜更新：2026-12-23 06:16｜洪啓原*
-
-（中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）繼昨天在德州發射塔回收「星艦」（Starship）火箭下節助推器後，今天成功回收上節太空船，朝完全可重複使用的軌道火箭邁進一大步。
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1125_wmkn_60083326941353_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>星艦火箭穩穩停靠在發射塔的機械臂中。（圖取自x.com/SpaceX）</em></p>
-
-法新社報導，SpaceX直播畫面顯示，這艘龐大的星艦火箭緩緩下降，穩穩停靠在發射塔的機械臂中。就在不到一天前，火箭下節助推器已順利返回發射塔。
-
-億萬富豪馬斯克（Elon Musk）今天在社群媒體X平台發文，祝賀旗下SpaceX的員工在單次任務中讓星艦上節太空船與下節助推器雙雙順利著陸，稱這是邁向殖民火星的關鍵一步。
-
-他指出，要讓人們在多個星球生活，「可重複使用性」是一大突破，「就實際層面而言，靠一次性火箭無法辦到。」
-
-路透社報導，星艦火箭結束長達22小時的軌道航程後衝入地球大氣層，飛越德州南部墨西哥灣沿岸，在半空中翻轉成直立姿態，藉由引擎推力緩緩下降，垂直懸停於發射台上方，並落入發射塔機械臂中。
-
-這項創舉進一步推進馬斯克的目標，即利用專為完全可重複使用設計的火箭，大幅降低衛星發射成本，從而鞏固SpaceX在發射產業的主導地位。
-
-多年以來，使用一次性及部分重複使用的火箭是這個產業的常態。（編譯： 洪啓原 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：星艦、墨西哥灣、德州、馬斯克、太空探索科技公司、SpaceX
-
-
----
-### 美參院委員會1月傳喚防長赫格塞斯　就伊朗戰爭議題作證
-
-*2026-12-23 05:23｜更新：2026-12-23 06:16｜張正芊*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/960x640_wmkn_798414437209_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國國防部長赫格塞斯將出席1月12日舉行的聽證會。（路透社）</em></p>
-
-（中央社華盛頓22日綜合外電報導）即將出任美國聯邦參議院軍事委員會主席的民主黨籍參議員利德（Jack Reed）今天宣布，委員會已傳喚美國國防部長赫格塞斯出席1月12日舉行的聽證會，就伊朗戰爭議題作證。
-
-法新社報導，參院軍事委員會（Armed Services Committee）在傳喚赫格塞斯（Pete Hegseth）的信中寫道，這場聽證會的目的是要聽取有關「一開始的空襲、7月戰事再起、在荷莫茲海峽（Strait of Hormuz）的封鎖及時至今日的護航行動」相關證詞。
-
-利德在聲明中說，美方與伊朗交戰已進入第10個月，美國國會卻未曾就這場戰爭的理由、代價、行為或預期結果舉行過任何公開聽證會，委員會將以全面、嚴格方式檢視這些事務。
-
-傳喚信還提醒赫格塞斯「應準備說明，為何美國國防部未能針對一系列廣泛的可預期狀況擬定應變計畫，包括伊朗對荷莫茲海峽的封鎖，及對美國和盟邦與夥伴的設施採取報復」。（編譯：張正芊）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：伊朗戰爭、赫格塞斯、荷莫茲海峽、參議院、美國國防部
-
-
----
-### 彭博：墨西哥擬調整台灣晶片貨值申報方式　縮減對美貿易順差
-
-*2026-12-23 04:19｜更新：2026-12-23 06:16*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1359_wmkn_54256707162398_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>墨西哥提議調整AI晶片等貨運申報方式，使貨值不計入墨西哥對美國的貿易順差。（示意圖／圖取自pixabay圖庫）</em></p>
-
-（中央社台北23日綜合外電報導）彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
-
-消息人士透露，台灣電子製造商將在墨西哥使用的大部分零組件運往美國加州長堤港，以過境運輸方式進入美國，不計入美國進口額。隨後，這些零組件透過卡車跨境運往墨西哥，組裝成伺服器後再運回美國，整台伺服器的貨值均計入墨西哥出口額。
-
-人工智慧（AI）資料中心對伺服器的需求激增，帶動這個跨境供應鏈迅速擴張，從而加劇美墨兩國之間的貿易失衡。
-
-美國人口調查與統計局（U.S. Census Bureau）資料顯示，今年頭10個月，美國對墨西哥商品的貿易逆差超過2000億美元，僅電腦和伺服器所屬的商品類別就占10月逆差的約3/4。
-
-根據墨西哥的提議，即使台灣零組件是在墨西哥組裝成伺服器後運往美國，其貨值仍將計入美國對台灣的進口額。如此一來，伺服器成品貨值將只有一小部分計入墨西哥對美出口額。
-
-這項調整將使美國對墨西哥的部分貿易逆差轉移至台灣。台灣10月對美貿易順差達到創紀錄的276億美元（約新台幣9143億元），較去年同期增加近60%。
-
-台灣官員向彭博證實收到這個提議，但對其可行性存疑。經濟部提醒，墨西哥尋求的調整可能不符合美國有關商品原產地認定的規定。
-
-經濟部在發給彭博的聲明中表示，「此案仍應以美國政府官方訊息為準」，稱已提醒台灣企業恪守貿易法規，「避免因不實申報產生違規風險」。
-
-其中一名知情人士說，墨西哥認為這個提議已獲得華府支持。然而，台灣方面了解到的情況是，美國已拒絕這一請求。
-
-美國貿易代表辦公室和美國商務部均未回應彭博置評請求；商務部是人口調查與統計局的上級機關。（編輯：洪啓原）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：貿易順差、人工智慧、AI晶片、墨西哥、美國、經濟部、彭博、伺服器、台灣
 
 
 ---
@@ -702,11 +708,131 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 
 ---
+### 星艦上節太空船順利著陸　SpaceX首次完整回收火箭
+
+*2026-12-23 05:35｜更新：2026-12-23 06:16｜洪啓原*
+
+（中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）繼昨天在德州發射塔回收「星艦」（Starship）火箭下節助推器後，今天成功回收上節太空船，朝完全可重複使用的軌道火箭邁進一大步。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmkn_60083326941353_0.jpg&q=75"></div><p align="center"><em>星艦火箭穩穩停靠在發射塔的機械臂中。（圖取自x.com/SpaceX）</em></p>
+
+法新社報導，SpaceX直播畫面顯示，這艘龐大的星艦火箭緩緩下降，穩穩停靠在發射塔的機械臂中。就在不到一天前，火箭下節助推器已順利返回發射塔。
+
+億萬富豪馬斯克（Elon Musk）今天在社群媒體X平台發文，祝賀旗下SpaceX的員工在單次任務中讓星艦上節太空船與下節助推器雙雙順利著陸，稱這是邁向殖民火星的關鍵一步。
+
+他指出，要讓人們在多個星球生活，「可重複使用性」是一大突破，「就實際層面而言，靠一次性火箭無法辦到。」
+
+路透社報導，星艦火箭結束長達22小時的軌道航程後衝入地球大氣層，飛越德州南部墨西哥灣沿岸，在半空中翻轉成直立姿態，藉由引擎推力緩緩下降，垂直懸停於發射台上方，並落入發射塔機械臂中。
+
+這項創舉進一步推進馬斯克的目標，即利用專為完全可重複使用設計的火箭，大幅降低衛星發射成本，從而鞏固SpaceX在發射產業的主導地位。
+
+多年以來，使用一次性及部分重複使用的火箭是這個產業的常態。（編譯： 洪啓原 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：星艦、墨西哥灣、德州、馬斯克、太空探索科技公司、SpaceX
+
+
+---
+### 美參院委員會1月傳喚防長赫格塞斯　就伊朗戰爭議題作證
+
+*2026-12-23 05:23｜更新：2026-12-23 06:16｜張正芊*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x640_wmkn_798414437209_0.jpg&q=75"></div><p align="center"><em>美國國防部長赫格塞斯將出席1月12日舉行的聽證會。（路透社）</em></p>
+
+（中央社華盛頓22日綜合外電報導）即將出任美國聯邦參議院軍事委員會主席的民主黨籍參議員利德（Jack Reed）今天宣布，委員會已傳喚美國國防部長赫格塞斯出席1月12日舉行的聽證會，就伊朗戰爭議題作證。
+
+法新社報導，參院軍事委員會（Armed Services Committee）在傳喚赫格塞斯（Pete Hegseth）的信中寫道，這場聽證會的目的是要聽取有關「一開始的空襲、7月戰事再起、在荷莫茲海峽（Strait of Hormuz）的封鎖及時至今日的護航行動」相關證詞。
+
+利德在聲明中說，美方與伊朗交戰已進入第10個月，美國國會卻未曾就這場戰爭的理由、代價、行為或預期結果舉行過任何公開聽證會，委員會將以全面、嚴格方式檢視這些事務。
+
+傳喚信還提醒赫格塞斯「應準備說明，為何美國國防部未能針對一系列廣泛的可預期狀況擬定應變計畫，包括伊朗對荷莫茲海峽的封鎖，及對美國和盟邦與夥伴的設施採取報復」。（編譯：張正芊）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：伊朗戰爭、赫格塞斯、荷莫茲海峽、參議院、美國國防部
+
+
+---
+### 彭博：墨西哥擬調整台灣晶片貨值申報方式　縮減對美貿易順差
+
+*2026-12-23 04:19｜更新：2026-12-23 06:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1359_wmkn_54256707162398_0.jpg&q=75"></div><p align="center"><em>墨西哥提議調整AI晶片等貨運申報方式，使貨值不計入墨西哥對美國的貿易順差。（示意圖／圖取自pixabay圖庫）</em></p>
+
+（中央社台北23日綜合外電報導）彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
+
+消息人士透露，台灣電子製造商將在墨西哥使用的大部分零組件運往美國加州長堤港，以過境運輸方式進入美國，不計入美國進口額。隨後，這些零組件透過卡車跨境運往墨西哥，組裝成伺服器後再運回美國，整台伺服器的貨值均計入墨西哥出口額。
+
+人工智慧（AI）資料中心對伺服器的需求激增，帶動這個跨境供應鏈迅速擴張，從而加劇美墨兩國之間的貿易失衡。
+
+美國人口調查與統計局（U.S. Census Bureau）資料顯示，今年頭10個月，美國對墨西哥商品的貿易逆差超過2000億美元，僅電腦和伺服器所屬的商品類別就占10月逆差的約3/4。
+
+根據墨西哥的提議，即使台灣零組件是在墨西哥組裝成伺服器後運往美國，其貨值仍將計入美國對台灣的進口額。如此一來，伺服器成品貨值將只有一小部分計入墨西哥對美出口額。
+
+這項調整將使美國對墨西哥的部分貿易逆差轉移至台灣。台灣10月對美貿易順差達到創紀錄的276億美元（約新台幣9143億元），較去年同期增加近60%。
+
+台灣官員向彭博證實收到這個提議，但對其可行性存疑。經濟部提醒，墨西哥尋求的調整可能不符合美國有關商品原產地認定的規定。
+
+經濟部在發給彭博的聲明中表示，「此案仍應以美國政府官方訊息為準」，稱已提醒台灣企業恪守貿易法規，「避免因不實申報產生違規風險」。
+
+其中一名知情人士說，墨西哥認為這個提議已獲得華府支持。然而，台灣方面了解到的情況是，美國已拒絕這一請求。
+
+美國貿易代表辦公室和美國商務部均未回應彭博置評請求；商務部是人口調查與統計局的上級機關。（編輯：洪啓原）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：貿易順差、人工智慧、AI晶片、墨西哥、美國、經濟部、彭博、伺服器、台灣
+
+
+---
 ### 標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失
 
 *2026-12-23 03:31｜更新：2026-12-23 06:52｜張正芊*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1024x768_wmky_521266782188_c20260118000034.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>標準普爾點名輝達的監督與治理缺失。圖為輝達台北內湖辦公室。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1024x768_wmky_521266782188_c20260118000034.jpg&q=75"></div><p align="center"><em>標準普爾點名輝達的監督與治理缺失。圖為輝達台北內湖辦公室。（中央社檔案照片）</em></p>
 
 （中央社紐約22日綜合外電報導）國際信用評級機構標準普爾今天將美國人工智慧（AI）晶片大廠輝達（Nvidia）的長期信用評等下調1級，由AA降至AA-，且展望負面，理由是與執行長黃仁勳有關的治理缺失。
 
@@ -742,7 +868,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 *2026-12-23 02:04｜更新：2026-12-23 06:09｜洪啓原*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1236_wmkn_92121738859241_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭總統澤倫斯基發布一段FP-7彈道飛彈擊中目標的影片，（圖取自x.com/ZelenskyyUa）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1236_wmkn_92121738859241_0.jpg&q=75"></div><p align="center"><em>烏克蘭總統澤倫斯基發布一段FP-7彈道飛彈擊中目標的影片，（圖取自x.com/ZelenskyyUa）</em></p>
 
 （中央社基輔22日綜合外電報導）烏克蘭總統澤倫斯基說，基輔已使用新型國產FP-7彈道飛彈首度成功打擊一個俄羅斯軍事目標。他另與美國總統川普通話，隨後發文說基輔將在不久的未來收到新一批關鍵防空彈藥。
 
@@ -760,7 +886,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 他說：「謝謝美方針對防空做的決定…攔截飛彈的供應又有新進展，預計很快就會送達。」（編譯： 洪啓原 ）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261002/2000x2000_wmkn_66373254337542_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭已首度在實戰中部署FP-7戰術彈道飛彈。（中央社製圖）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261002%2F2000x2000_wmkn_66373254337542_0.jpg&q=75"></div><p align="center"><em>烏克蘭已首度在實戰中部署FP-7戰術彈道飛彈。（中央社製圖）</em></p>
 
 ---
 
@@ -786,7 +912,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-23 01:52｜更新：2026-12-23 07:19｜張正芊*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/960x640_wmkn_62144515831_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭總統澤倫斯基。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x640_wmkn_62144515831_0.jpg&q=75"></div><p align="center"><em>烏克蘭總統澤倫斯基。（路透社）</em></p>
 
 （中央社基輔22日綜合外電報導）烏克蘭總統澤倫斯基今天宣布外交人事大變動，將派駐美國、英國和法國等10多國大使更新。其中8月懸缺至今的正式駐美大使由現任駐挪威大使哈夫里許（Oleksii Havrysh）出任。
 
@@ -822,7 +948,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 23:44｜更新：2026-12-23 06:46｜楊昭彥*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1024x682_wmkn_439120000986_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列新任總理艾森科特（左）22日訪美，在美國總統川普（左2）的海湖俱樂部莊園與川普會面。（美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1024x682_wmkn_439120000986_0.jpg&q=75"></div><p align="center"><em>以色列新任總理艾森科特（左）22日訪美，在美國總統川普（左2）的海湖俱樂部莊園與川普會面。（美聯社）</em></p>
 
 （中央社佛州棕櫚灘22日綜合外電報導）以色列新任總理艾森科特今天展開短暫訪美行程，希望挽回日益下滑的支持度，並與美國總統川普建立友誼。川普與備受爭議的以色列前總理尼坦雅胡關係密切。
 
@@ -900,51 +1026,11 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
-### 富士山封山期救援將收費　山梨縣直升機5分鐘2100元
-
-*2026-12-22 22:12｜高照芬*
-
-（中央社東京22日綜合外電報導）對於在富士山封山期間「魯莽」攀登、最後需要出動直升機救援的登山客，日本山梨縣將收取每5分鐘飛行時間1萬300日圓（約新台幣2100元）的費用，並計畫自明年9月起實施。
-
-綜合法新社、共同社報導，這項收費措施是山梨縣為遏止「魯莽」攀登富士山行為所採取的行動之一。富士山高3776公尺，山形對稱，是日本最高峰，也是一座活火山，全年大部分時間都被積雪覆蓋。
-
-富士山登山步道僅於7月初至9月初開放，由於山區環境可能迅速變得險惡，當局不鼓勵民眾在夏季以外的時間登山。
-
-山梨縣知事長崎幸太郎（Kotaro Nagasaki）今天告訴記者：「我們已決定封山期攀登富士山、最後需要直升機救援的登山客，將須支付費用。」
-
-山梨縣表示，直升機每5分鐘飛行時間收取1萬300日圓。據當地媒體報導，一次救援行動通常耗時約1小時。
-
-長崎幸太郎說，此舉主要是「優化救援行動的成本，並確保登山客安全」。
-
-他說，若登山客在富士山封山期間登山，事先向相關當局妥善申報，並採取充分安全防護措施，將收取較少的費用。
-
-靜岡縣最近也宣布將對富士山封山期「魯莽登山」、需要直升機救援的人收取類似費用，每5分鐘飛行時間收取1萬1800日圓（約新台幣2400元）費用。（譯者： 高照芬 /核稿：劉淑琴）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：靜岡縣、富士山、山梨縣
-
-
----
 ### 美國會通過最嚴晶片管制法案　學者：中國AI發展恐放緩
 
 *2026-12-22 22:57｜更新：2026-12-23 07:23｜廖文綺*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/800x600_wmkn_902628202929_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意圖。（shutterstock圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F800x600_wmkn_902628202929_0.jpg&q=75"></div><p align="center"><em>示意圖。（shutterstock圖庫）</em></p>
 
 （中央社記者 廖文綺 台北22日電）美國國會通過晶片出口管制法案，將使中國更難獲取晶片與高階算力，學者認為，這將使中國人工智慧（AI）發展放緩，可能拖慢2至3年，但在中國國產晶片仍無法滿足需求的情況下，仍會想辦法走私，並將精力放在研發國產設備上，以避免日後遭到圍堵。
 
@@ -1372,7 +1458,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 21:21｜更新：2026-12-22 21:58｜蘇思云*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20231226/2000x1335_wmkn_78864062873003_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20231226%2F2000x1335_wmkn_78864062873003_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
 
 （中央社記者 蘇思云 台北22日電）金管會今天預告修正「保險商品銷售前程序作業準則」，考量醫療技術不斷進步，業者依精算原則提出數據，新保單可不受過去需看3到5年經驗資料的限制，保單定價將更具彈性，所有產壽險保單皆適用，預期醫療險影響最大，最快明年3月底上路。
 
@@ -1484,7 +1570,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 19:31｜更新：2026-12-22 20:15｜潘姿羽*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250619/2000x1500_wmky_05594168717314_202505050128000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行大樓外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250619%2F2000x1500_wmky_05594168717314_202505050128000000.jpg&q=75"></div><p align="center"><em>央行大樓外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 潘姿羽 台北22日電）學者批評央行長期壓抑新台幣匯率，將惡化所得與財富分配，並質疑央行恐成為政府成立主權基金的阻力。央行今天發布新聞稿強調上述觀點與事實不符，並重申匯率由外匯市場供需決定，長期呈現走升。
 
@@ -1564,48 +1650,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 
 ---
-### 青安2.0撥款潮落幕　11月新增房貸量縮、利率近18年新高
-
-*2026-12-22 19:02｜更新：2026-12-22 19:20｜潘姿羽*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261027%2F2000x1333_wmky_12885401322642_202507030134000000.jpg&q=75"></div><p align="center"><em>圖為北士科公宅「軟橋裕花園」與周邊建案。（中央社檔案照片）</em></p>
-
-（中央社記者 潘姿羽 台北22日電）中央銀行今天公布11月5大銀行新承做房貸為新台幣525.67億元，較10月大減202.22億元，並下探半年新低。央行官員說明，10月因青安2.0末班車集中撥款效應帶動，新增房貸走揚，11月房貸量能則明顯回落。
-
-央行統計，11月5大銀行（台銀、合庫銀、一銀、華銀及土銀）新承做放款加權平均利率為2.223%，月減0.031個百分點，主因是週轉金貸款利率下降所致。
-
-細看各類貸款，11月5大銀行新承做房貸降至525.67億元，月減202.22億元，下探6月以來最低水準。利率則升至2.357%，月增0.045個百分點，創2009年1月以來、近18年新高。
-
-央行經研處行務委員劉淑敏說明，由於青安2.0撥款期限於10月屆期，帶動房貸撥款需求集中於10月釋放，推升當月新增房貸創逾1年半新高；隨著這波集中撥款效應消退，加上青安3.0貸款條件收緊，11月新增房貸金額明顯下滑。
-
-青安貸款比重下降，也牽動整體房貸利率表現。央行統計顯示，11月青安貸款占新承做房貸比重自10月的45.32%驟降至34.05%，寫下114年1月以來、近2年新低。劉淑敏指出，由於利率相對較低的青安貸款占比下降，新承做房貸利率也隨之走揚。
-
-媒體詢問，央行12月理監事會鬆綁選擇性信用管制，是否有助提振房市。劉淑敏則表示，從民眾看屋、成交到銀行撥款，存在時間差，因此央行12月調整房市管制的政策效果，得拉長時間觀察。
-
-而5大銀行新承做資本支出貸款自10月的1148.42億元，月減463.1億元，降至685.32億元。劉淑敏表示，觀察近幾個月數據，8月、10月資本支出貸款金額均處於相對高檔；由於企業資本支出具有週期性，資金需求不會每月維持高水準，因此11月貸款金額回落，仍屬合理波動。
-
-至於週轉金貸款，11月再次突破兆元大關，達1兆1914.32億元，為逾3年半新高。劉淑敏說明，主因是政府機關借款增加所致。（編輯：楊凱翔）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：青安貸款、央行、中央銀行
-
-
----
 ### 美祭出口管制重燃晶片戰疑慮　歐股收高不受影響
 
 *2026-12-23 01:50｜洪啓原*
@@ -1644,7 +1688,7 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 
 *2026-12-22 22:49｜更新：2026-12-22 23:16｜楊昭彥*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmky_785752444368_202402140015000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為華爾街路標。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmky_785752444368_202402140015000000.jpg&q=75"></div><p align="center"><em>圖為華爾街路標。（中央社檔案照片）</em></p>
 
 （中央社紐約22日綜合外電報導）美國國會通過晶片出口管制法案，以限制中國取得先進科技，再度引發市場對人工智慧（AI）相關投資的疑慮，美股主要指數今天開低。
 
@@ -1847,42 +1891,6 @@ Fire Point是2022年俄國全面入侵烏國後成立的民間企業，現為烏
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國會、輝達、標普500、那斯達克、川普、中國
-
-
----
-### 興勤：明年業績成長可期　樂觀看AI電源散熱應用
-
-*2026-12-22 17:51｜鍾榮峰*
-
-（中央社記者 鍾榮峰 台北22日電）保護元件廠興勤電子今天預期，2027年業績成長可期，持續布局電源和工業相關保護元件應用，對人工智慧（AI）電源和散熱應用前景持續抱持樂觀態度。
-
-興勤下午受邀參加券商舉行法人說明會，展望2027年訂單和營運，興勤指出，儘管有長短料和供應鏈交期調整因素，市場需求持續看佳，明年預期業績成長可期，主要布局電源和工業相關保護元件應用。法人評估，興勤明年業績目標成長5%至10%。
-
-在人工智慧（AI）伺服器電源和散熱應用布局，興勤指出，主要與幾家散熱大廠合作，進度持續正向推展，相關業績占比相對較低，效益持續發酵。
-
-興勤指出，深度布局電源電池應用，在AI領域與許多大廠同步成長，興勤對於AI應用前景抱持樂觀態度。
-
-在產能布局，興勤指出，中國大陸中山建廠2期規劃2027年第3季開出產能，視訂單調配設備進駐時間，此外江西景德持續建廠，預計2027年至2028年興建，除了建廠外，興勤也改良原有設備增加產能。
-
-根據資料，資訊和通訊應用占興勤整體業績比重約39%，家電和照明占比約17%，工業和車用占比各約16%，醫療和其他占比12%。（編輯：楊蘭軒）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、興勤電子、中山
 
 
 ---

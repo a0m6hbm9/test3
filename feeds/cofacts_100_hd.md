@@ -1,3 +1,19 @@
+### https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg
+
+*2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg-
+
+
+---
+### https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
+
+*2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
+
+
+---
 ### sodapowder2810小時
 
 *2026-12-22 23:44｜Cofacts 真的假的（社群查核資料）*
@@ -2285,35 +2301,3 @@ https://www.reddit.com/r/Taiwanese/s/dr7Zyg2tn5
 每天量血壓、看健康影片、挑戰腦力，一起健康生活！
 
 點我加入：https://hl-hpa.vercel.app/r/share?ref=bnBQnXGOLa
-
-
----
-### 請問這是詐騙嗎？
-
-*2026-12-21 13:11｜Cofacts 真的假的（社群查核資料）*
-
-請問這是詐騙嗎？
-
-這張截圖來自台灣事實查核網站 MyGoPen 麥擱騙，內容所提到的 LINE 帳號清理政策也已獲得官方證實。
-
-政策重點說明
-
-• 受影響對象。 只有「僅連結 Facebook（臉書）」且「完全沒有設定電話號碼」的 LINE 帳號會被刪除；一般用手機門號註冊的用戶完全不受影響。
-
-• 刪除期限。 符合上述條件的帳號若未在 2026 年 12 月 31 日 23:59 前補綁電話號碼，帳號內的貼圖、代幣、購買項目及聊天紀錄都會被系統永久刪除且無法復原（詳見 LINE 台灣官方 BLOG 公告）。
-
-30 秒檢查與防詐提醒
-
-• 直接在 App 內檢查。 打開手機版 LINE，依序點選「主頁」＞右上角齒輪「設定」＞「我的帳號」，查看「電話號碼」欄位是否有顯示門號。
-
-• 切勿點擊外部連結。 補綁手機號碼一律直接在 LINE App 內操作即可；若收到任何簡訊或訊息附帶網址要求「網頁認證」，請直接忽略，那才是詐騙集團趁機發送的釣魚連結。
-
-• 注意門號不可重複。 一支手機門號只能綁定一個 LINE 帳號，若輸入已經綁定在其他帳號的門號，原本的舊帳號將會被覆蓋並消失。
-
-
----
-### 不菸不酒還吃素！父子先後得大腸癌　營養師揭「3大地雷」 | 三立新聞網 | LINE TODAY
-
-*2026-12-21 12:37｜Cofacts 真的假的（社群查核資料）*
-
-不菸不酒還吃素！父子先後得大腸癌 營養師揭「3大地雷」 | 三立新聞網 | LINE TODAY

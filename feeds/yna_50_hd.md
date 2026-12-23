@@ -1,3 +1,27 @@
+### 股市开盘:KOSPI▲27.23
+
+*2026-12-23 09:01｜中文新闻组*
+
+KOSPI开盘报5200.64点，较前一交易日上升27.23点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
+
+韩美就战权移交年份达成共识 明年初正式公布
+
+
+---
+### 股市开盘:KOSDAQ▲1.38
+
+*2026-12-23 09:01｜中文新闻组*
+
+KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
+
+韩美就战权移交年份达成共识 明年初正式公布
+
+
+---
 ### 2026年12月23日韩国主要报纸头条新闻
 
 *2026-12-23 08:45｜尹洪京*
@@ -104,7 +128,7 @@
 
 据悉，数据中心容量将达1至5兆瓦（MW），SK海力士计划使用英伟达、AMD等多家合作公司的AI芯片平台进行测试。测试目的在于，提高SK海力士存储芯片在实际AI数据中心的环境下与AI芯片搭配使用时的性能。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808710006100_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808710006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
 
 三星电子和SK海力士全球HBM市场份额差距大幅缩小
 
@@ -134,7 +158,7 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
@@ -152,7 +176,7 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 首尔警察厅表示，23日下午2时至晚9时，将禁止车辆通行延世路新村十字路口至延世大学三岔路口路段。游行期间，参加者将占用两个车道，警方将引导车辆从同向内侧车道通行。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218580001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122218580001300_P4.jpg&q=75"></div>
 
 12月22日，在庆熙大学门前，庆熙大学、首尔市立大学、韩国外国语大学的学生举行集会谴责弹劾大法院院长。 韩联社
 
@@ -178,7 +202,7 @@ lizhengyun@yna.co.kr
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
@@ -194,7 +218,7 @@ lizhengyun@yna.co.kr
 
 据国际在线报道，王毅于18日向任雄淳致贺电。王毅在贺电中表示，中韩是友好近邻和战略合作伙伴。过去一年多来，中国国家主席习近平同韩国总统李在明多次会晤，为两国关系发展指明了重要战略方向。愿同任雄淳建立良好工作关系，落实好两国元首共识，以明年中韩建交35周年为契机，推动中韩战略合作伙伴关系进一步深化发展。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/20/PYH2026082000910088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F20%2FPYH2026082000910088100_P4.jpg&q=75"></div>
 
 资料图片：中共中央政治局委员、外交部长王毅 韩联社/联合采访团
 
@@ -228,7 +252,7 @@ lizhengyun@yna.co.kr
 
 据朝中社22日报道，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行。朝鲜国务委员会委员长金正恩在会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222002400881_01_i_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -242,7 +266,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月22日电 韩国大法院（最高法院）院长曹喜大方面22日向负责审理弹劾案的宪法裁判所（宪法法院）提交弹劾案举证计划，主张不应将大法院法官及大法院审判研究员列为证人。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222002300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222002300881_01_i_P4.jpg&q=75"></div>
 
 资料图片：大法院院长曹喜大 韩联社/联合采访团
 
@@ -274,7 +298,7 @@ lizhengyun@yna.co.kr
 
 被告人的律师在庭上表示，被告人承认罪行，并深刻反省。考虑到他在被羁押期间接受过手术，希望法院能酌情从轻处罚。被告人在最后陈述环节承认自己犯下的错误，并表示很后悔。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/17/09/PCM20261217000109061_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F17%2F09%2FPCM20261217000109061_P4.jpg&q=75"></div>
 
 资料图片：水原地方法院平泽分院 韩联社（图片严禁转载复制）
 
@@ -292,7 +316,7 @@ lizhengyun@yna.co.kr
 
 贷款方面，青年群体贷款余额中位数同比减少2%，为3591万韩元。中老年人群体贷款余额中位数同比增加2.7%，为6472万韩元，为青年群体的两倍。此外，老年群体贷款余额中位数与一年前持平，为3500万韩元。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612750001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612750001300_P4.jpg&q=75"></div>
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
@@ -314,7 +338,7 @@ lizhengyun@yna.co.kr
 
 名义GNI为48.5万亿韩元，为韩国（2717.1万亿韩元）的五十六分之一水平。朝鲜人均GNI同比增长9%，为187.3万韩元，与韩国（5257万韩元）相差27.1倍。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714240004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121714240004200_P4.jpg&q=75"></div>
 
 资料图片：12月16日，朝鲜平安北道宣川郡的轻工业工厂和综合服务中心竣工。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -372,7 +396,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公布具体时间。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700040001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700040001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -382,7 +406,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 对于外界有关战权移交后将采取“平行式指挥结构”以及韩美联军司令部可能解散的猜测，该官员予以否认。他说，有关联军司令部解散或平行式指挥结构已成定局的说法完全不属实。双方从未以采取平行式指挥结构为前提，讨论过解散司令部的问题。他同时表示，从近期战争史和未来战争形态来看，现在正是需要推动联合指挥结构适应新威胁、实现演进或变革的时期，但这一切的基础和起点都应是联军司令部体制。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700030001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -404,29 +428,9 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122214600001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
-
-
----
-### 韩产业部长：力求阿拉斯加LNG项目具备商业合理性
-
-*2026-12-22 13:59｜刘羽安*
-
-韩联社世宗12月22日电 韩国产业通商部长官金正官表示，针对美国要求韩国参与投资的阿拉斯加液化天然气（LNG）项目，韩方正与美方协商，力求确保项目符合商业合理性。
-
-金正官21日晚在记者会上表示，韩方的基本方针是，只有燃气联合循环电站、核电站和阿拉斯加LNG三个项目具备商业合理性，才会参与投资。对于外界猜测称，总统李在明上周与美国总统特朗普会晤时，美方曾要求韩方改变有关阿拉斯加项目“商业合理性”的立场，金正官回应说，总统当时的表述应该并非意在改变这一原则，而是表示将根据商业合理性对项目进行审查。
-
-金正官还表示，阿拉斯加项目似乎正处于一种新旧因素交织的状态，既有长期以来一直参与相关事务的人士，也有一些新变化。这一说法被解读为，随着美国中期选举结果出炉，民主党掌握参众两院主导权，相关谈判环境出现变化。
-
-对于美国政府可能将对韩关税税率上调至25%的可能性，金正官表示，这令人忐忑不安，正谨慎关注与美国的相关进展。根据两国此前达成的贸易协议，对韩关税税率上限定为15%。但美国贸易代表办公室（USTR）上月25日公布有关产能过剩问题的《1974年贸易法》第301条调查结果时，为将关税税率上调至25%保留了空间。
-
-对于如果美国不遵守15%的关税税率承诺，韩国是否可能撤回或重新审议对美投资的问题，金正官回答说，根据去年发布的“联合情况说明”（韩美领导人2025年会谈成果文件），双方已经约定按照相关内容推进，因此我认为承诺会得到履行，不愿作其他设想。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008390001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
@@ -444,11 +448,9 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。之后，各大高校学生会纷纷召开学生大会，就谴责曹喜大遭弹劾的决议案进行讨论。继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会当天连夜通过决议，谴责国会通过曹喜大弹劾案。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
 
 ---
@@ -862,6 +864,24 @@ zhanglili456@yna.co.kr
 
 
 ---
+### 韩产业部长：力求阿拉斯加LNG项目具备商业合理性
+
+*2026-12-22 13:59｜刘羽安*
+
+韩联社世宗12月22日电 韩国产业通商部长官金正官表示，针对美国要求韩国参与投资的阿拉斯加液化天然气（LNG）项目，韩方正与美方协商，力求确保项目符合商业合理性。
+
+金正官21日晚在记者会上表示，韩方的基本方针是，只有燃气联合循环电站、核电站和阿拉斯加LNG三个项目具备商业合理性，才会参与投资。对于外界猜测称，总统李在明上周与美国总统特朗普会晤时，美方曾要求韩方改变有关阿拉斯加项目“商业合理性”的立场，金正官回应说，总统当时的表述应该并非意在改变这一原则，而是表示将根据商业合理性对项目进行审查。
+
+金正官还表示，阿拉斯加项目似乎正处于一种新旧因素交织的状态，既有长期以来一直参与相关事务的人士，也有一些新变化。这一说法被解读为，随着美国中期选举结果出炉，民主党掌握参众两院主导权，相关谈判环境出现变化。
+
+对于美国政府可能将对韩关税税率上调至25%的可能性，金正官表示，这令人忐忑不安，正谨慎关注与美国的相关进展。根据两国此前达成的贸易协议，对韩关税税率上限定为15%。但美国贸易代表办公室（USTR）上月25日公布有关产能过剩问题的《1974年贸易法》第301条调查结果时，为将关税税率上调至25%保留了空间。
+
+对于如果美国不遵守15%的关税税率承诺，韩国是否可能撤回或重新审议对美投资的问题，金正官回答说，根据去年发布的“联合情况说明”（韩美领导人2025年会谈成果文件），双方已经约定按照相关内容推进，因此我认为承诺会得到履行，不愿作其他设想。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
+
+
+---
 ### 股市开盘:KOSPI▼28.71
 
 *2026-12-22 09:02｜中文新闻组*
@@ -914,7 +934,7 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 这是韩电从2022年第三季度起连续19个季度适用“+5韩元”的燃料费调整单价。由于燃料费调整单价不变，且目前尚无上调基本电费、电度电费和气候环境费的相关公告，因此明年第一季度电价将保持不变。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122005340001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
 
 ---
@@ -946,7 +966,7 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220000900881_01_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
 
 韩国PARATA航空开通襄阳至上海浦东航线
 
@@ -964,20 +984,4 @@ KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
-
-
----
-### 股市收盘：KOSPI▼3.18
-
-*2026-12-18 15:33｜中文新闻组*
-
-KOSPI收盘报5150.48点，较前一交易日下跌3.18点。
-
-
----
-### 股市收盘：KOSDAQ▲3.46
-
-*2026-12-18 15:32｜中文新闻组*
-
-KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>

@@ -1,3 +1,63 @@
+### US airports brace for major holiday storm
+
+*2026-12-23 07:52*
+
+added by RTHK
+
+US airports brace for major holiday storm
+
+2026-12-23 HKT 07:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
+
+US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
+
+US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter storm expected to hit much of the country. Delta's website described its action as a response to "severe weather in Southeast and Midwest Regions," while American Airlines cited severe weather at its Dallas hub and throughout the North-east. United Airlines' online post referenced severe weather on the East Coast and thunderstorms in the South-eastern United States. Forecasters have outlined a rough weather stretch beginning on Tuesday, when there will be a band of snow through the Central Plains area. A current advisory from the US National Weather Service forecasts heavy snow over the upper Midwest on Wednesday and excessive rainfall in the Gulf Coast through Wednesday morning leading to localised flooding. Rain will move into the North-east and South-east by Wednesday night, leading to "excessive rainfall" over parts of the North-east and mid-Atlantic on Thursday, the NWS said. The agency has faced questions after being caught off guard this week in the Pacific North-west where it had predicted only a one percent chance of snow in Seattle. Instead, the city saw an accumulation of about three inches of snow as part of a storm that also led to nearly 500 flight cancellations on Sunday and Monday and resulted in power outages affecting nearly 150,000 customers, according to local media. A Christmas storm would mark the second straight US holiday disrupted by weather after a bad winter storm led to the postponement of New York's Macy's parade for the first time in history. The Thanksgiving storm led to the cancellation of some 400 flights and downed power for more than 900,000 homes and businesses. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Spanish Supreme Court confirms conviction of Rubiales
+
+*2026-12-23 07:48*
+
+added by RTHK
+
+Spanish Supreme Court confirms conviction of Rubiales
+
+2026-12-23 HKT 07:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
+
+Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
+
+The Spanish Supreme Court confirmed on Tuesday the conviction of former head of the football federation (RFEF) Luis Rubiales for sexual assault for kissing Jenni Hermoso on the mouth without her consent during the 2023 World Cup final medal ceremony. Rubiales stepped down from his position, following a global outcry, for kissing Hermoso after Spain beat England in the final and was fined 10,800 euros in the initial court case. He also lost the appeal before taking it to the Supreme Court. "To kiss Hermoso on the mouth" constitutes "a gesture which objectively, belongs in the sphere of sexual intimacy," the Supreme Court judges ruled. "A woman is not obliged to accept, even if the other person is in a good mood, those who have friendly relations with them to kiss them on the mouth without their consent." Rubiales insisted all along the kiss was consensual as he told television show El Chiringuito in November last year. "As president, I should have behaved more coolly, more institutionally. But no, I do not apologise to Jenni Hermoso because I asked her if I could kiss her, and she said 'okay,'" said Rubiales. Spain's penal code dictates a non-consensual kiss can be considered sexual assault, a legal category encompassing all types of sexual violence. Aside from the fine imposed by the court the 49-year-old was banned by Fifa in October 2023 from all football-related activity for three years. The disgraced former president wrote a book to highlight the "public assassination" he claims to have been a victim of, titled "Killing Rubiales". He claimed he was the victim of a "sudden far-left movement" that created a "parallel reality" to capitalise on this case, saying the focus on his actions was a "smokescreen" created to protect then Spanish prime minister Pedro Sanchez. However, he did not even enjoy the support of all of his family. A man who Rubiales said was his uncle threw three eggs at him at the book launch in November, 2025. The affair made Hermoso, the all-time top scorer for the national women's team, an icon of the fight against sexism and macho culture in sport. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### NBA approves Las Vegas expansion franchise
+
+*2026-12-23 07:45*
+
+added by RTHK
+
+NBA approves Las Vegas expansion franchise
+
+2026-12-23 HKT 07:45
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882529_1_20261223070942.jpg&q=75"></div>
+
+NBA commissioner Adam Silver praised the Lauries' ties to Las Vegas and their commitment to building a basketball-specific arena. File photo: Reuters
+
+NBA owners on Tuesday accepted a reported US$13 billion bid from a group led by Walmart heiress Nancy Laurie and her husband, Bill Laurie, to bring a new franchise to Las Vegas. The basketball league's 31st team will tip off in 2029 in the American gambling mecca, where the Lauries will build a new state-of-the-art arena, the NBA said. "Las Vegas is one of the world's most dynamic sports and entertainment markets, and we are thrilled to bring an NBA franchise to the city," NBA Commissioner Adam Silver said in a statement. "Nancy and Bill Laurie bring valuable experience as team owners and have deep ties to the Las Vegas community, which they have called home for two decades. "They share our commitment to building a first-class organisation and delivering an exceptional experience for fans in a new arena designed specifically for NBA basketball." The NBA board of governors voted unanimously to approve the Lauries' bid. The league's statement did not give a figure, but it has been reported that the group will pay a US$10.5 billion fee, with the cost of the new arena to push the final total to US$13 billion. The bidding group also includes Mark Davis, majority owner of the NFL's Las Vegas Raiders and WNBA Aces. Creation of the Vegas team will mark the first NBA expansion since the league awarded a team to Charlotte, North Carolina, in 2002, which began play as the Bobcats in 2004. The NBA is expected to add another expansion franchise in Seattle, although a vote on ownership is not expected until 2027. Tuesday's vote confirms Las Vegas' transformation into a sports capital barely a decade after the first major team – the NHL's Golden Knights – ventured to a city long shunned by professional leagues because of its gambling associations. "Bringing an NBA franchise to Las Vegas is a tremendous honour," the Lauries said in a statement. "Las Vegas is one of the world's premier sports destinations, and we look forward to building an organisation that reflects the energy, passion and spirit of this incredible community." Nancy Walton Laurie is the daughter of Walmart co-founder James "Bud" Walton. Bill Laurie is a former owner of the NHL's St. Louis Blues and made unsuccessful bids to acquire the NBA's Denver Nuggets, Vancouver Grizzlies and Charlotte Hornets. The couple have a home in suburban Henderson, Nevada. Steve Hill, chief executive of the Las Vegas Convention and Visitors Authority, called the arrival of an NBA franchise "a crowning achievement in our evolution as the Sports and Entertainment Capital. "This is a huge win for Southern Nevada and for basketball fans across the country who will soon have a new favourite away game," he said. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### Trump says Red Cross HQ to be sold to his foundation
 
 *2026-12-23 07:43*
@@ -8,7 +68,7 @@ Trump says Red Cross HQ to be sold to his foundation
 
 2026-12-23 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882535_1_20261223074344.jpg&q=75"></div>
 
 Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
 
@@ -28,7 +88,7 @@ At least 23 dead in Peru mudslide linked to El Nino
 
 2026-12-23 HKT 07:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=800&ssl=1&quality=20"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882533_1_20261223073431.jpg&q=15"></div>
 
 A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
 
@@ -50,7 +110,7 @@ Japan could become target over military buildup: DPRK
 
 2026-12-23 HKT 07:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882532_1_20261223072222.jpg&q=75"></div>
 
 The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
 
@@ -70,7 +130,7 @@ SpaceX's Starship lands in first 'double-catch'
 
 2026-12-23 HKT 07:09
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882520_1_20261223045806.jpg&q=75"></div>
 
 The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
 
@@ -1905,65 +1965,5 @@ Kai Tak transit 'may stop during extreme weather'
 An artist's impression of the Kai Tak Smart and Green Mass Transit System. Image courtesy of Information Services Dept
 
 Operations at the planned Kai Tak Smart and Green Mass Transit System may be suspended during extreme weather to ensure passenger safety. That's according to a project manager at the government department overseeing the project. The 3.5-kilometre system will feature six elevated stops linking the cruise terminal and Kai Tak MTR station, with operations expected to begin in 2031. Speaking on a television programme, Michael Leung of the Civil Engineering and Development Department said that while the system is designed to withstand severe weather, safety considerations will dictate whether services run. "The structural design has no issue running during a Black Rainstorm Warning or a No. 10 Typhoon Signal," he said. "But we have to consider the safety of passengers. "Usually, when a No. 8 typhoon signal or higher is in effect, viaduct sections have to suspend services. "The arrangement is similar to that of the MTR. Services will be suspended about two to three hours after a No. 8 signal is raised." The operator of the system, Smart and Green Transit, has set the estimated cost of a single journey at around HK$6, regardless of how far a traveller goes. Leung said it's reasonable not to have sectional fares since the full trip takes only 10 minutes, though he stressed that future fares will follow arrangements similar to the MTR's fare adjustment mechanism. He added that there will also be discounts for the elderly and schoolchildren.
-
-Edited by Robert Kemp
-
-
----
-### John Lee to head to Beijing on Sunday for duty visit
-
-*2026-12-19 12:25*
-
-added by RTHK
-
-John Lee to head to Beijing on Sunday for duty visit
-
-2026-12-19 HKT 12:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882138_1_20261219150703.jpg&q=75"></div>
-
-The chief executive will spend three days in the capital. File photo: RTHK
-
-Chief Executive John Lee will travel to Beijing on Sunday for his annual duty visit to meet senior officials. During his three-day stay in the capital, Lee will "brief state leaders on the latest developments in various aspects of Hong Kong", the government said in a statement on Saturday. The director of the Chief Executive's Office Carol Yip will also join the visit. Chief Secretary Eric Chan will be acting chief executive during Lee's absence.
-
-Edited by Robert Kemp
-
-
----
-### Trump makes pullout threat as he flags Kim meeting
-
-*2026-12-19 12:11*
-
-added by RTHK
-
-Trump makes pullout threat as he flags Kim meeting
-
-2026-12-19 HKT 12:11
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882124_1_20261219100144.jpg&q=75"></div>
-
-South Korean President Lee Jae-myung sits alongside US President Donald Trump as he warns of a US troop pullout. Photo: Reuters
-
-US President Donald Trump said he expected to meet Democratic People's Republic of Korea leader Kim Jong-un next year even as he warned South Korea's visiting leader about a possible US troop pullout. Trump made the comments as he sat alongside South Korean President Lee Jae-myung during talks at the US leader's Mar-a-Lago home in Florida. "I have a very good relationship with Kim Jong-un, and it's a very good thing. It's a very positive thing, and I guess a meeting is going to be scheduled sometime next year, myself and Kim Jong-un," he said. Trump said "I don't know" where the meeting with Kim would be held. In November, Trump said he expected to meet Kim at the Apec summit in Shenzhen but no meeting took place. Kim visited China for talks with President Xi Jinping shortly afterwards. He then doubled down on his repeated threats to reduce the American military presence in South Korea, a US ally since the 1950-53 Korean War that split the peninsula. "I mean, the Korean War goes, and 10 years, 15, 20 years later, at some point they should have been paying for their own military," Trump said as Lee sat quietly beside him. "We can't allow them to have a US$90 billion trade deficit, and in addition to that, we pay for their military. And hopefully, we can work something out. And if we can't, we'll have to leave." Trump said the United States had "45,000 troops that they get for nothing" in South Korea, but he has repeatedly falsely inflated the figure in the past. The actual number is 28,500, the Congressional Research Service said in September. One of Trump's core policies in both terms in office has been to threaten to reduce the US military presence on the territory of key allies, even as he reaches out to Russia and China. (AFP)
-
-Edited by Robert Kemp
-
-
----
-### Man arrested over Yau Ma Tei stabbing
-
-*2026-12-19 10:10*
-
-added by RTHK
-
-Man arrested over Yau Ma Tei stabbing
-
-2026-12-19 HKT 10:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882121_1_20261219150955.jpg&q=75"></div>
-
-Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
-
-A 62-year-old man has been arrested on suspicion of wounding after allegedly stabbing his flatmate in the early hours of Saturday. Police said they received a report about the incident at around 1 am. Preliminary investigations indicate the two men shared a flat on Pitt Street in Yau Ma Tei and got into a dispute over noise. Officers said a 46-year-old man suffered leg injuries after allegedly being attacked with a 33-centimetre fruit knife. Both the injured man and the suspect were taken to Kwong Wah Hospital.
 
 Edited by Robert Kemp

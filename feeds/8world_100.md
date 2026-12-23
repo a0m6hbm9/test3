@@ -1,3 +1,35 @@
+### 朝鲜抨击日本新安全战略 警告日本列岛恐成打击目标
+
+*2026-12-23 07:54｜8world*
+
+摘要：朝鲜抨击日本新安全战略是“鲁莽”的军事扩张，警告日本可能成为朝鲜打击目标。
+
+日本较早前全面调整国家安全战略，并以“强烈危机感”为由，大幅增加国防预算。
+
+日本计划提升应对长期冲突的作战能力，并将在2028年3月前决定是否采购核动力潜艇。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage.png%3Fitok%3DvwNNrT0W&q=75"></div>
+
+11月29日，朝鲜领导人金正恩视察导弹总局属下的一所武器系统学校，朝鲜士兵在现场站岗。具体地点不详。（图：韩联社）
+
+朝鲜抨击日本的新安全战略是“鲁莽”的军事扩张，并警告日本可能因此成为朝鲜的打击目标。
+
+《朝鲜中央通讯社》引述外交部发言人的话说，如果日本这个战犯国家无视客观现实和已经变化的局势，执意实现不合时宜的幻想，并不断加剧地区军事紧张，那么整个日本列岛不可避免地将成为朝鲜的打击目标。
+
+较早前，日本宣布全面调整国家安全战略，并以具有“强烈危机感”为由，批准大幅增加国防预算。
+
+这项计划旨在区域紧张局势日益加剧之际，提升日本应对长期冲突的作战能力。
+
+日本也承诺考虑采购核动力潜艇，预计将在2028年3月前作出决定。
+
+標籤：North Korea、Japan、朝鲜、日本、军事
+
+
+---
 ### 美国冬季风暴扰乱圣诞出行 逾千趟航班延误或取消
 
 *2026-12-23 07:40｜8world*
@@ -12,7 +44,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t194347z_832586143_rc20dpa28yo7_rtrmadp_3_christmas-season-usa-travel.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t194347z_832586143_rc20dpa28yo7_rtrmadp_3_christmas-season-usa-travel.jpg%3Fitok%3D3oen09GG&q=75"></div>
 
 2026年12月22日，美国科罗拉多州博尔德市迎来降雪，一名男子在印有复古可口可乐广告的旧杂货店外铲雪。（图：路透社）
 
@@ -46,7 +78,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/0712nvidia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
 
 纽约州检察长将对英伟达展开调查。（图：法新社）
 
@@ -80,7 +112,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3DB3uK2Vp4&q=75"></div>
 
 2026年12月22日，美国总统特朗普在佛罗里达州海湖庄园迎接以色列总理艾森科特。（图：路透社）
 
@@ -110,7 +142,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
 
 2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
 
@@ -146,7 +178,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/06/000_36lr2jv.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F06%2F000_36lr2jv.jpg%3Fitok%3DbpPMsIY4&q=75"></div>
 
 乌克兰总统泽连斯基、美国候任总统特朗普。（图：法新社）
 
@@ -178,7 +210,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 法国负责发放官方记者证的机构遭到网络攻击，全国3万5000名注册记者的个人资料被盗。
 
@@ -206,7 +238,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/12/27/istock-1200606858_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F27%2Fistock-1200606858_0.jpg%3Fitok%3Dsx0cR45a&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 美国科技巨头苹果公司发现一个安全漏洞，可能已被用来针对特定用户，发动高度复杂的网络攻击。
 
@@ -234,7 +266,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t114450z_157408363_up1emcm0wmpk9_rtrmadp_3_argentina-maradona-court.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t114450z_157408363_up1emcm0wmpk9_rtrmadp_3_argentina-maradona-court.jpg%3Fitok%3DlAin-i5Z&q=75"></div>
 
 阿根廷已故球王马拉多纳（Diego Maradona）。（图：路透社）
 
@@ -528,6 +560,10 @@ SpaceX老板、美国富商马斯克在X社交平台发文宣告，这是人类�
 
 今年底学校假期期间，兀兰和大士关卡的单日过境人次最高超过57万。新柔地铁开通后，将为跨境旅客提供多一个交通选项，繁忙时段每小时每个方向最多可载送1万名乘客。它将如何改变现有的跨境交通格局,值得关注。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Frts_bridge.png%3Fitok%3DZdjECITB&q=75"></div><p align="center"><em>新柔地铁票价公布 单程车资分别为9新元和9令吉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fscreenshot_2026-12-20_101921.png%3Fitok%3DUFyxRVdA&q=75"></div><p align="center"><em>新柔地铁通车在即 柔佛持续完善巴士网络增停车转乘设施</em></p>
+
 標籤：新柔地铁、RTS Link、票价
 
 
@@ -714,7 +750,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_boxer_attack_shiba.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_boxer_attack_shiba.jpg%3Fitok%3DXYNn8N3N&q=75"></div>
 
 夜间遛狗遭两只未系牵引绳拳师犬攻击。（图：Instagram/sgfollowsall）
 
@@ -740,7 +776,7 @@ CapitaStar暂未公布服务中断的原因及预计恢复服务的时间。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_capitastar_apps.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_capitastar_apps.jpg%3Fitok%3D8NZnLp-m&q=75"></div>
 
 CapitaStar应用程序及相关服务暂无法使用。
 
@@ -822,7 +858,7 @@ Lim Chong Kin表示，数据外泄事件发生后，机构需要时间控制事�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/28/istock-2151356729.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
 
@@ -844,7 +880,7 @@ Lim Chong Kin表示，数据外泄事件发生后，机构需要时间控制事�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_223937.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3DD1jHNAXP&q=75"></div>
 
 巫统的正副部长召开最高理事会议后召开记者会。（图：CNA/Salim Hanafiah）
 
@@ -859,10 +895,6 @@ Lim Chong Kin表示，数据外泄事件发生后，机构需要时间控制事�
 BN Withdraws Support For Unity Government
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
@@ -890,7 +922,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_214443.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_214443.png%3Fitok%3DJxXL41c9&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 泰国一名男子涉嫌以高薪利诱民众为俄罗斯参战，遭当局逮捕和提控。他招募的其中一人已证实在俄乌战争中丧命，另有两人失联超过三个月。
 
@@ -924,7 +956,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_212146.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3D1Sawjdm1&q=75"></div>
 
 马来西亚国家元首苏丹依布拉欣。（图：Facebook/Sultan Ibrahim Sultan Iskandar）
 
@@ -969,8 +1001,6 @@ BN Withdraws Support For Unity Government
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
@@ -1024,6 +1054,10 @@ BN Withdraws Support For Unity Government
 
 他说，党员过去曾遵从阿末扎希参与组建团结政府的决定，如今也应按照主席的指示行事。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div><p align="center"><em>消息：所有巫统正副部长均同意辞职 辞职信已呈交安华</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div><p align="center"><em>元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王</em></p>
+
 標籤：马国国阵退出团结政府、阿末扎希、卡立诺丁
 
 
@@ -1074,7 +1108,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/web_9.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2Fweb_9.png%3Fitok%3Dk7lAo4sO&q=75"></div>
 
 马来西亚首相安华与交通部长陆兆福。（图：CNA/Zamzahuri Abas）
 
@@ -1093,8 +1127,6 @@ BN Withdraws Support For Unity Government
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
@@ -1122,7 +1154,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_at_4.41.54_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_at_4.41.54_pm.png%3Fitok%3DcqbZrD0A&q=75"></div>
 
 学者表示婉拒入阁曾有先例，也并非是对国家元首不忠。（图：东方日报）
 
@@ -1166,7 +1198,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/screenshot_2026-12-22_180911.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马国首相安华。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_180911.png%3Fitok%3Da-LTCDDb&q=75"></div><p align="center"><em>马国首相安华。（图：路透社）</em></p>
 
 马来西亚首相安华斥责国民阵线违背当初共同组建团结政府时、支持政府完成五年任期的承诺。
 
@@ -1187,8 +1219,6 @@ BN Withdraws Support For Unity Government
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
@@ -1216,7 +1246,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_anwar_visits_bangkok.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_anwar_visits_bangkok.jpg%3Fitok%3DumkYOANR&q=75"></div>
 
 马来西亚首相安华在泰国曼谷总理府出席签署仪式及记者会。（图：路透社）
 
@@ -1362,40 +1392,6 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 美古关系趋紧 美军证实在古巴附近展开军事训练
-
-*2026-12-22 22:56｜8world*
-
-摘要：美国军方证实，近期在加勒比地区，包括古巴及关塔那摩湾附近，进行一系列军事训练。
-
-训练包括海上拦截、人员救援和伤员撤离，旨在提升美军应对各类威胁的能力；具体部队和人数未公布。
-
-训练正值美古关系紧张；CNN此前报道称，美国高层正规划可能针对古巴的军事行动，五角大楼拒评假设性未来行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F01%2Fphoto1719789172_0.jpeg%3Fitok%3DMMKMNCQb&q=75"></div><p align="center"><em>美国士兵。（图：法新社）</em></p>
-
-美国军方证实，美军近期在加勒比地区，包括古巴及关塔那摩湾附近，进行一系列军事训练。
-
-美国有线电视新闻网（CNN）报道，美国南方司令部发言人（US Southern Command）表示，美军正在加勒比地区，包括古巴及关塔那摩湾附近，展开一系列训练活动。训练内容包括海上拦截、人员救援和伤员撤离，旨在提升美军应对各类威胁的能力。
-
-此次训练正值美古关系高度紧张。美国总统特朗普上周曾表示，“未来两年内古巴可能会发生一些事情。”
-
-CNN此前援引多名美国官员报道称，美方高层正进行可能针对古巴的军事行动规划。
-
-消息人士称，美方曾考虑在关塔那摩举行军演，作为施压手段。
-
-五角大楼官员回应称，出于行动安全考虑，不会对假设性情境或未来行动作出评论。
-
-关塔那摩湾美国海军基地（Naval Station Guantanamo Bay）去年11月曾举行美军陆战队的实弹和机动训练。南方司令部社交媒体当时发布了相关信息。
-
-標籤：美军、军事训练、US military、military training
-
-
----
 ### 美众议院通过新出口管制法案 中国指责破坏规则并警告反制
 
 *2026-12-22 17:23｜8world*
@@ -1440,7 +1436,7 @@ CNN此前援引多名美国官员报道称，美方高层正进行可能针对�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/14/2026-02-14_17h51_38.png?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F14%2F2026-02-14_17h51_38.png%3Fitok%3Dci5fDzNA&q=75"></div><p align="center"><em>黎智英。（图：路透社）</em></p>
 
 据报道，在监狱服刑的社运分子——香港壹传媒创办人黎智英，因病入院接受治疗，情况稳定。
 
@@ -1892,7 +1888,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/28/istock-1218420840.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2Fistock-1218420840.jpg%3Fitok%3DS78nMDjv&q=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
 
 马来西亚国民阵线表示对首相安华失去信任，宣布将退出团结政府，令吉兑美元汇率应声下跌，触及一年多来的最低水平。
 
@@ -1920,7 +1916,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/12/istock-1451753827.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
 美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
 
@@ -1948,7 +1944,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/08/screenshot_2026-10-08_230848.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75"></div>
 
 本地三大银行 。（图：CNA/Jeremy Long）
 
@@ -1992,7 +1988,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_185645.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_185645.png%3Fitok%3DYEfg7x-Q&q=75"></div>
 
 位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）
 
@@ -2026,7 +2022,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/istock-2300345891.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fistock-2300345891.jpg%3Fitok%3DrRW1897L&q=55"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
@@ -2104,7 +2100,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/istock-502642453.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
 
@@ -2128,7 +2124,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_093859.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093859.png%3Fitok%3DhekqokRi&q=75"></div>
 
 尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）
 

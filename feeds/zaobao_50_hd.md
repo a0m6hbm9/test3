@@ -402,11 +402,47 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 
 
 ---
+### 央视披露辽宁舰远海训练细节 歼-15T多次起飞驱离外军飞机
+
+*2026-12-23 07:51｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb49cdd4baefc810d648120ede512cf30165d0ce3b85a76faa21370036d69ba4?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海军辽宁舰编队在为期两个多月的远海训练期间，频繁遭遇外军舰机抵近侦察和跟踪监视，歼-15T舰载战斗机多次起飞执行警戒驱离任务。图为远海训练期间，多架舰载战斗机停放在辽宁舰飞行甲板上。 （中新社）</em></p>
+
+中国官媒披露，中国首艘航空母舰辽宁舰编队在为期两个多月的远海训练期间，频繁遭遇外军舰机抵近侦察和跟踪监视，舰载歼-15T战斗机也出动执行警戒驱离任务。
+
+据中国央视新闻星期二（12月22日）报道，辽宁舰编队此次远海训练期间，坚持“立足复杂条件实战实训、拿敌练兵”。
+
+报道披露，辽宁舰航空联队飞行员多次执行战斗起飞、空域驱离和战术对抗任务，“在实战对抗环境和外军舰机干扰态势下”，完成机动规避、锁定目标和警戒驱离等任务。
+
+报道没有透露抵近侦察的外军舰机来自哪些国家，也未说明双方接触的具体时间和地点。
+
+央视公布的视频显示，辽宁舰此次远航搭载了歼-15T舰载战斗机。报道称，弹射型舰载机部署在采用滑跃起飞方式的航母上，意味着“辽宁舰的航空战力已经提升到新的高度”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f49518adba31bf6fabd1b10e93d68f61fa799b06e64eb61a83d42f67e5808db5?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本派舰机跟监返航驶经宫古岛海域辽宁舰编队</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc93dcfa0bf7a38787922ff10175d1cfc9593581e91c862bb511b69717746d87d&q=75"></div><p align="center"><em>【视频】辽宁舰编队完成两个多月远海实战化训练 创海上部署纪录</em></p>
+
+中国目前服役的三艘航母中，辽宁舰和山东舰采用滑跃起飞方式，福建舰则配备电磁弹射系统。中国海军去年9月宣布，歼-15T、歼-35和空警-600三型舰载机已完成在福建舰上首次弹射起飞和着舰训练。
+
+中国军事评论员傅前哨指出，歼-15T是一款新型重型舰载战斗机，与歼-15相比，最大特点是“弹滑一体”，即既能弹射起飞，也能滑跃起飞。
+
+他说，歼-15T换装有源相控阵雷达后，探测距离更远，同时发现、跟踪和攻击多个目标的能力大幅提升，抗干扰能力也更强，即使在复杂电磁环境下，仍能准确捕捉目标并实施精准攻击。
+
+傅前哨认为，歼-15T此次能在复杂环境下有效跟踪和驱离外军飞机，从侧面反映出这款战机机动性能良好、作战半径大。
+
+辽宁舰编队星期一（12月21日）完成历时两个多月的远海实战化训练，返回山东青岛母港，创下长周期海上部署纪录。
+
+编队此次全程没有靠港，先后在南中国海、苏禄海、苏拉威西海和西太平洋等海域开展训练，完成制空防空、对海突击、联合火力打击和远海综合救援等30项演练科目。
+
+標籤：中国、中国海军、中国海军军舰、辽宁号航母、中国军舰
+
+
+---
 ### 彭博：美收紧英伟达晶片管制 中企加速转用国产晶片
 
 *2026-12-23 07:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F221a0365ddf5f52a230039e6335c534b8fddebc63df80a99b6d4a5e94f62f5ea%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着美国进一步收紧对英伟达先进晶片的出口管制，中国人工智能企业正加速转用国产晶片，并通过优化模型设计等方式突破算力瓶颈。图为11月18日拍摄的示意图，电脑主板上摆放着英伟达标志和中国国旗。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/221a0365ddf5f52a230039e6335c534b8fddebc63df80a99b6d4a5e94f62f5ea?w=1200&ssl=1&quality=75"></div><p align="center"><em>随着美国进一步收紧对英伟达先进晶片的出口管制，中国人工智能企业正加速转用国产晶片，并通过优化模型设计等方式突破算力瓶颈。图为11月18日拍摄的示意图，电脑主板上摆放着英伟达标志和中国国旗。 （路透社档案照）</em></p>
 
 随着美国进一步收紧对英伟达先进晶片的出口管制，中国人工智能（AI）企业正加速转用国产晶片，并通过优化模型设计、开拓优质训练数据来源等方式，力求缩小与美国同行的技术差距。
 
@@ -456,7 +492,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 对中国而言，从走近世界舞台到站在舞台中央，面对的挑战会随之增多，不仅可能招来反制，也意味着被置身于聚光灯下，一举一动都被放大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F986a19b0a2a3f25ed3bccb6fb571cbf548943eba052c8c88aaed6da63fc29295%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/986a19b0a2a3f25ed3bccb6fb571cbf548943eba052c8c88aaed6da63fc29295?w=1200&ssl=1&quality=75"></div>
 
 今年11月中国借深圳APEC峰会，促成中美俄元首历史性会晤。这是俄罗斯总统普京（左起）、中国国家主席习近平、美国总统特朗普11月19日抵达三方会谈现场麒麟山庄。 （路透社）
 
@@ -486,9 +522,9 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 王毅还表示，中欧作为世界两大重要力量，应加强战略沟通，共同应对全球性挑战，为促进世界和平稳定发挥积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F835111b3df7a1c595d02f7a43a1434963a307bab0077947c9f54d4a6322047d7&q=75"></div><p align="center"><em>习近平会马克龙：中欧应就双边关系作出“正确选择”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/835111b3df7a1c595d02f7a43a1434963a307bab0077947c9f54d4a6322047d7?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平会马克龙：中欧应就双边关系作出“正确选择”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303?w=1200&ssl=1&quality=75"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
 
 据报道，双方也就黑海局势、乌克兰危机等交换了意见。
 
@@ -502,7 +538,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 *2026-12-22 22:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国会通过进一步收紧对华先进晶片及半导体制造设备出口管制的法案，中国商务部警告，若美国一意孤行，中国必将坚决采取措施反制。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会通过进一步收紧对华先进晶片及半导体制造设备出口管制的法案，中国商务部警告，若美国一意孤行，中国必将坚决采取措施反制。 （路透社档案照片）</em></p>
 
 （北京／伦敦／华盛顿综合讯） 美国国会通过旨在限制中国获取先进晶片 的大规模管制措施后，中国商务部严词批评美国此举“性质恶劣”，并警告必将采取反制措施。
 
@@ -514,7 +550,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 美国国会当地时间星期一（21日）通过《2026年出口管制现代化法案》，将交由美国总统特朗普签署后生效。这项法案旨在进一步限制对中国销售先进AI晶片及半导体制造设备，包括荷兰光刻机巨头阿斯麦在内的多国企业对华销售也将受到冲击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59a7cbc2c477b9154aba57bdfdc322801719106f20e5e0fbb98f52d6d62219ec&q=75"></div><p align="center"><em>美国收紧晶片出口管制 中国人工智能产业面临哪些冲击？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/59a7cbc2c477b9154aba57bdfdc322801719106f20e5e0fbb98f52d6d62219ec?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国收紧晶片出口管制 中国人工智能产业面临哪些冲击？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c5adeffd6ad3ca7bbf0fe9d1b08ea4f261ae83090546731e926a902408f6a38&q=75"></div><p align="center"><em>美国国会通过人工智能晶片出口管制法案</em></p>
 
@@ -540,7 +576,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 *2026-12-22 21:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45db0fd6689354d1039ba722ebc4ba0d49d6e959b6bff73cff05186764faa501%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>当地时间12月15日晚，中国国家主席习近平和美国总统特朗普抵达佛罗里达州迈阿密的多拉尔庄园，出席双边晚宴。图为特朗普将左手搭在习近平背上，两人并肩前行。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/45db0fd6689354d1039ba722ebc4ba0d49d6e959b6bff73cff05186764faa501?w=1200&ssl=1&quality=75"></div><p align="center"><em>当地时间12月15日晚，中国国家主席习近平和美国总统特朗普抵达佛罗里达州迈阿密的多拉尔庄园，出席双边晚宴。图为特朗普将左手搭在习近平背上，两人并肩前行。 （法新社）</em></p>
 
 （香港综合讯）美国总统特朗普与中国国家主席习近平在迈阿密会晤过去六天后，白宫仍未发布官方通报。美国前官员和分析人士批评，这是外交上的失职，让北京主导了有关这次会晤的叙事。
 
@@ -552,9 +588,9 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 他说，将这一主导权拱手让给北京，中国领导人就能按照自己的意愿呈现会谈内容，并被视为主导中美关系叙事和走向的一方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cb9fcb5c749b363d750419fa17f695461540018ba2ed539cc73c81bb17ab91a&q=75"></div><p align="center"><em>美国务院：北京引述特朗普涉台言论不准确</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8cb9fcb5c749b363d750419fa17f695461540018ba2ed539cc73c81bb17ab91a?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国务院：北京引述特朗普涉台言论不准确</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb82fa70df97dbe39762653766c7b19b6b791e9322631574f72acc323685abcbf&q=75"></div><p align="center"><em>特朗普称台湾晶片为“中国制造” 台外交部指说法有误</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b82fa70df97dbe39762653766c7b19b6b791e9322631574f72acc323685abcbf?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称台湾晶片为“中国制造” 台外交部指说法有误</em></p>
 
 美国前驻印度临时代办、塔夫茨大学高级研究员赫夫林（Donald Heflin）也批评，这是最糟糕的外行外交，“像中国那样迅速发表声明，或者双方商定发表联合声明，都更具公信力”。
 
@@ -576,7 +612,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 *2026-12-22 20:33｜察客*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f337e3483ac1fdf32653a434e6df2b30c875d0ee8b8d1bc09be8bf9d73c6bdb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f337e3483ac1fdf32653a434e6df2b30c875d0ee8b8d1bc09be8bf9d73c6bdb?w=1200&ssl=1&quality=75"></div>
 
 透过玻璃拍摄的上海陆家嘴金融区行人天桥，与桥边展现股市指数的电子显示屏。图摄于3月2日。 （路透社档案照）
 
@@ -598,7 +634,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 *2026-12-22 20:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F305c9652381d1f49331fb1e0baa1a640568dc04838fd58ff4ff7331bf9fc8423%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>江苏镇江警方近日捣破一个新型网络暴力涉恶团伙，团队成员提供“帮人报复”服务，在网络接单后进行线上“代客”攻击，甚至上门当众羞辱。 （互联网示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/305c9652381d1f49331fb1e0baa1a640568dc04838fd58ff4ff7331bf9fc8423?w=1200&ssl=1&quality=75"></div><p align="center"><em>江苏镇江警方近日捣破一个新型网络暴力涉恶团伙，团队成员提供“帮人报复”服务，在网络接单后进行线上“代客”攻击，甚至上门当众羞辱。 （互联网示意图）</em></p>
 
 （南京/西安综合讯）江苏镇江警方近日捣破一个新型网络暴力涉恶团伙，团队成员提供“帮人报复”服务，在网络接单后进行线上“代客”攻击，甚至上门当众羞辱，以逼迫受害者社会性死亡。
 
@@ -610,7 +646,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 上述案件中，一名“客户”因与受害者存在生活琐事矛盾，花费了1万多元人民币（逾1900新元），购买了“线下拉横幅+线上短视频网暴”的全套报复服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0bbba3a99796ff0626977e3a5933031aaba7abbbb8a5566b7d599098e66d77f&q=75"></div><p align="center"><em>预防惩治网络暴力 中国公开新法草稿征求意见</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0bbba3a99796ff0626977e3a5933031aaba7abbbb8a5566b7d599098e66d77f?w=1200&ssl=1&quality=75"></div><p align="center"><em>预防惩治网络暴力 中国公开新法草稿征求意见</em></p>
 
 丹阳市公安局刑侦大队副大队长蔡强称，相关团伙已形成完整黑恶链条：网络接单—线下施压—线上网暴—隐私泄露。
 
@@ -626,7 +662,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 卸任台中市长前会晤AIT处长 卢秀燕：持续推动台美友好关系
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93ceb5637ae5df74c0a9b32e912c0ebb894225366b5705e05a01f7faedd1d562%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93ceb5637ae5df74c0a9b32e912c0ebb894225366b5705e05a01f7faedd1d562?w=1200&ssl=1&quality=75"></div>
 
 即将卸任的国民党籍台中市长卢秀燕（右四）与美国在台协会处长谷立言（左三）星期一（12月21日）在台中会面。 （台中市政府官网）
 
@@ -640,7 +676,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 卢秀燕卸任后是否会代表国民党角逐2028年台湾总统大选，一直是台湾舆论关注的焦点。谷立言此时到访台中，也使这场会面备受瞩目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c310b5e0b1bde47c2fb48302b9c1e4850084b95c8d6e79e0cb87ee631d7eb25&q=75"></div><p align="center"><em>韩咏红：中国国民党的“倒郑”浪潮</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c310b5e0b1bde47c2fb48302b9c1e4850084b95c8d6e79e0cb87ee631d7eb25?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩咏红：中国国民党的“倒郑”浪潮</em></p>
 
 郑丽文：国民党有完整制度 不是一人说了算
 
@@ -668,9 +704,9 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 张亚中说，不要再迷信“造王者”那套说法，谁赢得初选谁当王，让王有完整兵权才能胜选。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c&q=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c?w=1200&ssl=1&quality=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=1200&ssl=1&quality=75"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
 
 在不分区立委提名方面，张亚中提出“5+3”机制，由总统候选人、现任党主席、最近一任党主席、立法院代表及行政部门代表组成五人提名委员会，广泛征询党内外意见后，提出30名不分区立委候选人名单及排名，再由党代表、立委和各县市议员三类人员最终决定名单及排名。
 
@@ -682,37 +718,37 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 
 ---
-### 湖南浏阳烟花厂爆炸事故 三名中管干部被问责
+### 美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗
 
-*2026-12-22 18:20｜联合早报*
+*2026-12-23 08:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56c204bba37308ed7279cbaa55906d3706cc22da4dbb00ef45db64bc7291775f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>湖南长沙浏阳市华盛烟花制造燃放有限公司车间今年5月4日下午4时43分左右发生爆炸，造成38人死亡、62人受伤。图为无人机5月5日凌晨拍摄救援队伍在湖南长沙浏阳市官渡镇事故现场救援的航拍图。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b995142a19f3d929a4ff6c0d146491eb052323ccf054360949365c770dd2747?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普尚未表明是否会签署国会通过的收紧先进人工智能（AI）晶片出口管制法案，但警告法案一旦生效，可能损害美国晶片业。 （法新社）</em></p>
 
-湖南长沙浏阳市华盛烟花制造燃放有限公司车间今年5月4日发生爆炸，造成38人死亡、62人受伤，直接经济损失8560.98万元人民币（1660.06万新元）。官方调查报告星期二（12月22日）出炉，有三名中管干部被问责。
+美国总统特朗普尚未表明是否会签署国会通过的 收紧先进人工智能（AI）晶片出口管制法案 ，但警告法案一旦生效，可能损害美国晶片业。市场对晶片出口管制的忧虑升温，美国晶片股应声下挫。
 
-综合新华社和央视新闻客户端报道，中国国务院常务会议日前审议通过了上述爆炸事故调查报告。经国务院事故调查组调查认定，这是一起因企业超人员、超药量、超许可范围、擅自改变工库房用途等严重违法违规组织生产，中介机构弄虚作假，地方党委和政府及其有关部门对企业长期存在的违法违规行为放任失管，有关监管执法人员失职渎职，造成重大事故隐患长期未得到整改而导致的生产安全责任事故。
+路透社报道，特朗普星期二（12月22日）被问及是否会签署这项法案时回应：“我们等着看。我正在研究这项法案，刚刚收到。”
 
-经中共中央日前批准，中央纪委对湖南省人大常委会党组书记、副主任吴桂英（曾任湖南省委常委、长沙市委书记），新疆维吾尔自治区党委副书记，自治区政府党组副书记、副主席张迎春（曾任湖南省委常委，省政府党组副书记、副省长），湖南省委常委，省政府党组副书记、副省长王道席在上述事故中的失职失责问题进行了立案审查。
+特朗普当天也接受《华尔街日报》采访，指法案一旦生效，可能损害美国晶片业。
 
-报道称，吴桂英作为时任长沙市委主要负责人，是长沙市安全生产第一责任人，部署落实长沙市年度安全生产重点任务严重滞后，督促浏阳市落实压减烟花爆竹生产企业数量任务不力，整治烟花爆竹行业突出问题不到位，对烟花爆竹生产企业建筑工程建设监管缺位、浏阳市党委和政府及长沙市有关部门履职不到位等问题失察。
+他说：“这项晶片法案还有另一个问题，就是它可能导致这些股票大幅下跌。这对我们不利，因为我们正在生产晶片。”
 
-张迎春作为事故发生前长期负责安全生产工作和分管应急管理部门的湖南省委、省政府领导，推动烟花爆竹行业安全专项整治行动不力，未有效治理烟花爆竹行业长期存在的重大事故隐患，对湖南省应急管理厅履职不到位、地方党委政府及应急管理部门有关整治行动流于形式等问题失管失察。
+美国参议院星期天（20日）凌晨一致通过这项法案，众议院隔天也以331票赞成、零票反对通过法案，并将法案呈交特朗普签署。这是民主党明年1月接掌国会参众两院前，现届国会通过的最后几项法案之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9877da4d61415a9f8045ee10d4e7c81cf22456fa31ee8a41b0bc7a5bff1dc18a&q=75"></div><p align="center"><em>湖南浏阳烟花爆炸涉事企业为外贸厂商 爆炸时可能正赶工海外订单</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2d0f4a639885a1f5dceba76b937c6db1770762e96d6a17b8cb5929119f581ea?w=1200&ssl=1&quality=75"></div><p align="center"><em>彭博：美收紧英伟达晶片管制 中企加速转用国产晶片</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4313769987deee71ae06783324b8edafc6c8ed4ca7505ea4d78a9a1ff9223b8c&q=75"></div><p align="center"><em>湖南严打烟花爆竹非法生产 “保护伞”一律免职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59a7cbc2c477b9154aba57bdfdc322801719106f20e5e0fbb98f52d6d62219ec&q=75"></div><p align="center"><em>美国收紧晶片出口管制 中国人工智能产业面临哪些冲击？</em></p>
 
-王道席作为负责安全生产工作和分管应急管理部门的湖南省委、省政府领导，对2025年度中央安全生产考核巡查反馈的“三超一改”等问题推动整改不力，排查整治烟花爆竹行业存在的重大事故隐患不力，对湖南省应急管理厅监管烟花爆竹行业履职不到位等问题失管失察。
+法案旨在扩大国会对先进晶片出口的监管权，禁止向中国出售最先进的人工智能晶片，并要求企业采取晶片追踪措施，以防止走私活动。
 
-经中央纪委常委会会议研究并报中共中央批准，决定依规定给予吴桂英党内严重警告处分，给予张迎春、王道席党内警告处分。
+法案也要求荷兰和日本等美国盟友进一步收紧对华晶片制造设备出口管制，否则美国将对这些国家的相关设备实施单方面限制，包括荷兰光刻机巨头阿斯麦（ASML）用于半导体制造的浸没式深紫外光刻设备。
 
-此外，浏阳市华盛烟花制造燃放有限公司实际控制人胡淼、DING BEI（丁蓓，外籍华人），法定代表人胡正平，股东李定才等37人涉嫌组织他人违章冒险作业罪等犯罪，被公安机关立案侦查并依法采取刑事强制措施。
+欧盟、中国及日本均已对这项法案提出批评。
 
-湖南省应急管理厅原党委书记、厅长李大剑，浏阳市委原常委、市人民政府原党组成员、副市长李翔，湖南省应急管理厅烟花爆竹安全监督管理处原处长姜洲，湖南省安全生产应急救援指挥中心原副主任雷敏，长沙市应急管理局一级调研员钟才发，浏阳市应急管理局原党委副书记、局长杨海，浏阳市官渡镇平安法治与应急管理办公室原副主任刘永祺等七名公职人员因涉嫌严重违纪违法和职务犯罪，接受纪律审查和监察调查，其中李翔、姜洲、雷敏、钟才发、杨海、刘永祺已移送检察机关依法审查起诉。
+美国国会通过法案，再度引发市场对人工智能领域贸易限制的忧虑，半导体股承压。美国标准普尔500指数及以科技股为主的纳斯达克指数星期二双双收低，结束连续四个交易日的涨势。
 
-同时，对事故中存在失职失责问题的长沙市、浏阳市、官渡镇党委政府，湖南省应急管理厅，长沙市和浏阳市应急管理、市场监督、自然资源、林业以及星沙海关等部门66名公职人员进行了严肃处理。
+其中，人工智能晶片巨头英伟达股价下跌4.6%，超微半导体（AMD）和博通（Broadcom）分别下跌5.8%及2.7%，半导体板块指数整体下跌4.6%。
 
-標籤：湖南、烟花
+標籤：美国、晶片、特朗普
 
 
 ---
@@ -724,17 +760,21 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 以色列新任总理艾森科特首次与美国总统特朗普举行会晤，伊朗核问题是两国领导人会谈的首要议题。
 
-法新社报道，特朗普星期二（12月22日）在佛罗里达州海湖庄园迎接艾森科特。他与艾森科特握手时告诉记者：“在我看来，他是个不错的人。我听说他的作风也相当强硬。”
+综合法新社和路透社的报道，特朗普星期二（12月22日）在佛罗里达州海湖庄园迎接艾森科特。他与艾森科特握手时告诉记者：“在我看来，他是个不错的人。我听说他的作风也相当强硬。”
 
-这是曾任以色列军方参谋长的艾森科特本月10日取代长期执政的内坦亚胡出任总理后，首次访问外国。他将在结束这次短暂访问后，于当天返回以色列。
+这是曾任以色列军方参谋长的艾森科特本月10日取代长期执政的 内坦亚胡 出任总理后，首次访问外国。他将在结束这次短暂访问后，于当天返回以色列。
+
+特朗普在与艾森科特举行首次会晤后说：“我们且看事态如何发展。目前没有立即采取行动的计划，我们也不急于采取任何行动。伊朗目前的处境非常糟糕。”
 
 艾森科特此次带给特朗普的礼物是一件镶有加沙石块的雕塑，石块取自他儿子2023年在加沙参与营救人质的军事行动中阵亡的地区。
-
-根据以色列总理办公室的声明，艾森科特将告诉特朗普：“我的儿子加尔和以色列国防军士兵开启了一项使命，而你完成了这项使命。”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe47e771af893936633a7cabbde5705f147985bc313cfebecff91a422b8f24ee&q=75"></div><p align="center"><em>以色列新总理将首晤特朗普 伊朗问题成首要议题</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>内坦亚胡称新政府取消对伊朗袭击计划 遭驳斥</em></p>
+
+根据以色列总理办公室的声明，艾森科特将告诉特朗普：“我的儿子加尔和以色列国防军士兵开启了一项使命，而你完成了这项使命。”
+
+特朗普则说，如何处置哈马斯将由艾森科特决定，但若有必要采取军事行动解除哈马斯的武装，他将支持艾森科特的决定。
 
 艾森科特在竞选期间承诺弥合国内分歧，打破以色列在国际上遭孤立的局面。他与内坦亚胡的国家安全立场大致相同，但采取的策略不尽相同。
 
@@ -780,7 +820,9 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+
+以色列新总理首晤特朗普 伊朗核问题成焦点
 
 標籤：泽连斯基、乌克兰、特朗普、俄乌战争、俄罗斯、俄乌冲突、美国
 
@@ -832,7 +874,7 @@ Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1773d1b70fec942d317f14d470c8b39452adf7b52ac07d349af207e84f8a9364?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌军称在东部再收复100平方公里领土</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌军公布菲律宾志愿兵受训照片 参军人数未明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e&q=75"></div><p align="center"><em>乌军公布菲律宾志愿兵受训照片 参军人数未明</em></p>
 
 不过，乌克兰的弹道导弹作战能力始终无法与俄罗斯匹敌。俄罗斯的弹道导弹能以数倍音速从高空俯冲而下，在几分钟内击中数百公里外的目标。
 
@@ -922,7 +964,7 @@ Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大
 
 以色列国防军电台引述多名官员报道，内坦亚胡明知自己很可能在数天内下台，仍指示军方在这段时间内做好发动袭击的准备。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3a584f69b75f09cf8bb21d2ccb1ffb846452e1a319e1cc92e57212379039d7c&q=75"></div><p align="center"><em>以军袭击加沙致六人死亡 联合国援助中心遭炮击</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe47e771af893936633a7cabbde5705f147985bc313cfebecff91a422b8f24ee&q=75"></div><p align="center"><em>以色列新总理将首晤特朗普 伊朗问题成首要议题</em></p>
 
@@ -1006,43 +1048,35 @@ Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大
 
 
 ---
-### 两卡车逾2亿新元晶片遭劫 美AI设备失窃案激增34%
+### 胜科工业为亚狮达旗下能源公司Aster Power供应天然气
 
-*2026-12-22 19:53｜陈婕洺*
+*2026-12-23 08:02｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6622718ce12d7a9d96d871a321e8ad78e691f3730159944ea6ba14c8a39fd34?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月9日，美国加州警方在洛杉矶附近一辆拖挂式卡车上，发现了一批失窃的英伟达晶片。 （美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01d4d43d173671f2ae852cf40eb941500a697ca12a130892390590984ba9df11?w=1200&ssl=1&quality=75"></div><p align="center"><em>胜科工业持有Aster Power20%股权，是这家公司唯一的天然气供应商。图为胜科工业位于裕廊岛、装机容量600兆瓦的发电厂。 （胜科工业提供）</em></p>
 
-（洛杉矶美联电）美国 人工智能 产业蓬勃发展，价值不菲的先进晶片和数据中心设备随之成为有组织犯罪集团的盗窃目标。大批失窃晶片和设备流向海外黑市，不仅暴露人工智能供应链的安全漏洞，也凸显美国对先进技术出口执行管制的难度。
+胜科工业（Sembcorp Industries）子公司将向亚狮达（Aster）旗下位于新加坡的能源公司Aster Power供应天然气。
 
-美国南加利福尼亚州本月发生一起特大晶片盗窃案 ，两名印度公民涉嫌盗走两卡车总值2亿美元（约2亿6000万新元）的 英伟达 超级晶片，是迄今涉案金额最高的同类案件之一。
+集团星期三（12月23日）开市前宣布，子公司Sembcorp Fuels已和Aster Power签署一份天然气销售协议。
 
-供应链风险管理公司Overhaul今年10月报告，自2024年以来，美国数据中心设备货物盗窃案激增34%。犯罪集团的锁定目标包括服务器、先进晶片和铜线等高价值设备，往往在这些货物还没运到数据中心，便从仓库或运输车辆劫走。
+胜科工业通过子公司持有Aster Power 20%股权 ，而且是公司唯一的天然气供应商。
 
-美国西南运输安全委员会主席考夫林说：“这不是随机的盗窃，而是针对特定货物的预谋作案。”
+根据协议，集团将在2027年至2031年间向对方提供天然气，合同总价值约为6亿6000万元。这有助提升集团的盈利，预计不会对截至今年底的每股收益和每股净有形资产产生重大影响。
 
-Overhaul情报与应对部门主管拉蒙指出，越来越多涉及案件的是有充足资源、众多人手，且与全球黑市网络挂钩的有组织犯罪集团。
+此外，胜科工业旗下子公司胜科热电厂（Sembcorp Cogen）也将向Aster Port & Terminals（简称APT）采购部分发电厂营运所需的燃油储存服务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ec9646b131a8618bbb0bb9be95f1a15ef4fe4b322fe5e39e3282b1f07655bc2?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄仁勋认错力稳军心 股东促降低董事罢免门槛</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/91189797e6eff7499aafdac1112cde2510dee0d497f94cbae7d5b39c17e06f0e?w=1200&ssl=1&quality=75"></div><p align="center"><em>胜科工业总裁黄锦贤获54万股奖励股票 价值约345万元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1ba0c7b1a271f30318c9f95b5d19c98668a3fa1ea4bcc29e6038947e23e9755?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：英伟达疑借合规变通 向涉华算力客户供货</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae440022a3668ce20e2c2ce5b7ba8a23066025887d8b355386c57bae4c3edb53?w=1200&ssl=1&quality=75"></div><p align="center"><em>胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务</em></p>
 
-Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货物最终运往海外。制造商通过追踪服务器和晶片首次启用的地点，发现部分失窃设备流入了中国等地。美国目前禁止向中国直接出口某些先进晶片。
+APT在新加坡经营综合能源基础设施平台，拥有超过430万立方米的储油容量，并提供码头及海事服务。
 
-拉蒙指出，美国的出口限制无意间推高了黑市需求，这类晶片在非法市场的售价估计可达合法市场价格的两三倍。
+胜科工业指出，这些合作体现集团与亚狮达各自的互补优势，为双方开拓新合作机会，并支持亚狮达在电力、蒸汽及可再生能源业务方面的发展。
 
-加州有美国最繁忙的港口与密集的仓储物流设施，全美约37%的货物盗窃案发生在这个州属。
+在华侨银行（OCBC）担任唯一受托牵头安排行、承销商及簿记行的情况下，Aster Power成功完成超额认购的银团融资，将为公司下一阶段发展提供资金支持。
 
-今年8月，一批价值1140万美元的英伟达电脑硬件从北加州运出后失踪；圣何塞附近一座仓库也有价值700万美元的英伟达晶片失窃。
+胜科工业股价星期二（22日）上涨0.63%，闭市报6.42元。
 
-犯罪集团甚至动用AI技术策划盗窃行动，包括伪造可以假乱真的货运文件，令物流企业更难核实运输人员身份和货物交接手续。
-
-为遏制高端货物被窃，美国联邦调查局正在建立实时信息共享网络，促进私营安保企业与各州地方执法机构的合作。
-
-美国货物防盗与追踪网络CargoNet运营副总裁刘易斯认为，随着大量资金涌入AI基建，美国除了加强对晶片的销售监管，也须加大对供应链基本安保的投入。
-
-“我们不能只盯着那些光鲜亮丽的技术，而应着重保障供应链安全。”
-
-標籤：人工智能、AI、供应链、偷窃、晶片
+標籤：胜科工业、天然气
 
 
 ---
@@ -1050,7 +1084,7 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 *2026-12-22 22:59｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe10baef3affca41b2c7545262a6adc0a49fa85edfffa1a693c1fd3713ca14ab0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>翡翠餐饮集团旗下的其他子公司也陷入困境。图为裕廊坊（Jurong Point）分店，自今年9月18日起停止营业。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e10baef3affca41b2c7545262a6adc0a49fa85edfffa1a693c1fd3713ca14ab0?w=1200&ssl=1&quality=75"></div><p align="center"><em>翡翠餐饮集团旗下的其他子公司也陷入困境。图为裕廊坊（Jurong Point）分店，自今年9月18日起停止营业。 （档案照片）</em></p>
 
 翡翠餐饮集团 （Crystal Jade）旗下子公司翡翠精致餐饮（Crystal Jade Fine Dining）因未提交2025估税年度的完整 所得税 申报表，于星期二（12月22日）被 罚款 1250元。
 
@@ -1062,9 +1096,9 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 翡翠精致餐饮公司首席执行官苏伊凡（译音，Ivan Swa）于10月27日出庭，代表公司面对税务指控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8980ebb3bf077b615a6e281fb439bb12190ccbbfff04af01884226038460b4c1&q=75"></div><p align="center"><em>翡翠餐饮被接管等于关店吗？一文看懂接管是什么</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8980ebb3bf077b615a6e281fb439bb12190ccbbfff04af01884226038460b4c1?w=1200&ssl=1&quality=75"></div><p align="center"><em>翡翠餐饮被接管等于关店吗？一文看懂接管是什么</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35c6f559c2361c11cb5bec7fc52fd20efc8744e0cf91dcdb59dcb1b1ecfa4ed4&q=75"></div><p align="center"><em>翡翠餐饮集团重组关闭四家分店 120个工作岗位受影响</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35c6f559c2361c11cb5bec7fc52fd20efc8744e0cf91dcdb59dcb1b1ecfa4ed4?w=1200&ssl=1&quality=75"></div><p align="center"><em>翡翠餐饮集团重组关闭四家分店 120个工作岗位受影响</em></p>
 
 这家翡翠餐饮集团的子公司于5月首次在《所得税法》下，被指控未能在2025年11月30日之前提交完整的2025估税年所得税申报表。
 
@@ -1080,7 +1114,7 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 *2026-12-22 22:39｜李蕙心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ecc1584b08e918ea1693f8466483bf1fa6bf993eab4fe39b374612b73872997%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>大华继显已确认更多与开户服务相关的受影响客户，可能受网络攻击影响的客户人数，从约8万5000人增加至约9万5000人。 （王彦燕摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ecc1584b08e918ea1693f8466483bf1fa6bf993eab4fe39b374612b73872997?w=1200&ssl=1&quality=75"></div><p align="center"><em>大华继显已确认更多与开户服务相关的受影响客户，可能受网络攻击影响的客户人数，从约8万5000人增加至约9万5000人。 （王彦燕摄）</em></p>
 
 遭遇 网络攻击 的证券行 大华继显 初步调查发现，可能受影响的客户约9万5000人，比早前确认的人数多出约1万。
 
@@ -1092,9 +1126,9 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 此外，用于管理客户账户、持仓和交易活动的系统，与受影响的环境保持隔离，并继续正常运行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06823302a2443388bbe76d5b5b9ee32b1a27b038f4fbaacce475ac08f265c94b&q=75"></div><p align="center"><em>大华继显与Azalea相继遭网络攻击 金管局：客户资产仍安全</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06823302a2443388bbe76d5b5b9ee32b1a27b038f4fbaacce475ac08f265c94b?w=1200&ssl=1&quality=75"></div><p align="center"><em>大华继显与Azalea相继遭网络攻击 金管局：客户资产仍安全</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb28e5e981e245a5c36ea62a7e962b992dbda79e78ddedca7c1caf69c9f3cedc&q=75"></div><p align="center"><em>Azalea投资管理遭网安事故 约8.7万用户资料受影响</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb28e5e981e245a5c36ea62a7e962b992dbda79e78ddedca7c1caf69c9f3cedc?w=1200&ssl=1&quality=75"></div><p align="center"><em>Azalea投资管理遭网安事故 约8.7万用户资料受影响</em></p>
 
 公司提醒客户对钓鱼邮件、短信和电话保持警惕，切勿向任何人透露密码、一次性密码或账户凭证。
 
@@ -1128,9 +1162,9 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 雀巢去年曾起诉陈保焜及儿子陈钢（Chalermchai Mahagitsiri），索赔5亿7700万泰铢，指这个家族的相关行为导致雀巢咖啡在泰国停售了八天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6d9d698e8bc61f4b5a469b6c54a3d8f9e84d9a1c34246f80b55bf2eca98c981&q=75"></div><p align="center"><em>雀巢投资230亿泰铢 在泰国建新厂</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6d9d698e8bc61f4b5a469b6c54a3d8f9e84d9a1c34246f80b55bf2eca98c981?w=1200&ssl=1&quality=75"></div><p align="center"><em>雀巢投资230亿泰铢 在泰国建新厂</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ce4262b719a3e324e11e9311aeaca66a3438765f388b959cc68c50f2d29ef4d&q=75"></div><p align="center"><em>遭雀巢拒买后股价暴跌8% 益资源否认指控并称对销量影响不大</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ce4262b719a3e324e11e9311aeaca66a3438765f388b959cc68c50f2d29ef4d?w=1200&ssl=1&quality=75"></div><p align="center"><em>遭雀巢拒买后股价暴跌8% 益资源否认指控并称对销量影响不大</em></p>
 
 彭博社未能立即联系到陈氏家族置评。雀巢公司也没有立即回应彭博社的置评请求。
 
@@ -1144,7 +1178,7 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F967c41fdf073a0cd901f6c8b28c3692d8efb6709aaa81a2fa999e131336aa16a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/967c41fdf073a0cd901f6c8b28c3692d8efb6709aaa81a2fa999e131336aa16a?w=1200&ssl=1&quality=75"></div>
 
 本地香米售价平稳，因为进口商有存粮维持价格稳定。糯米价格因为市场供应减少，近期则上涨5%至10%。 （唐家鸿摄）
 
@@ -1166,7 +1200,7 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 *2026-12-22 22:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35966e1284ca61de99cbac83f5b0905ad3d865f026a57948b918d726a799a614%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2026年首10个月，巴西向中国以外的目的地出口了创纪录的3200万吨大豆，同比增长47%。与此同时，在2025年贸易中断之后，美国出口商恢复对中国销售大豆。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35966e1284ca61de99cbac83f5b0905ad3d865f026a57948b918d726a799a614?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年首10个月，巴西向中国以外的目的地出口了创纪录的3200万吨大豆，同比增长47%。与此同时，在2025年贸易中断之后，美国出口商恢复对中国销售大豆。 （路透社）</em></p>
 
 2026年，全球谷物和油籽的收成规模仅反映了 农业 供应状况的一部分。战争、贸易紧张局势以及不断扩大的生物燃料强制掺混要求，共同影响了这些物资的供应情况。与此同时，美国谷物市场还经历了创纪录的投机押注潮起潮落。
 
@@ -1176,9 +1210,9 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 美国农业部目前预计，全球玉米产量将出现33年来最大的短缺。同时，预计小麦产量仅能勉强满足消费需求。 俄乌战争 已严重阻碍了黑海地区的粮食运输。预计到2026／27年末，这两个国家的小麦库存量将达到创纪录的2940万吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15efbfdc00059736b90083c8111dde11c79cac459f9affb58b186696c6aa358e&q=75"></div><p align="center"><em>美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15efbfdc00059736b90083c8111dde11c79cac459f9affb58b186696c6aa358e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68b353d59c4b56aacfc01797533c34fb0a0b95f0c60f867dac207a12a990468e&q=75"></div><p align="center"><em>全球饥饿危机恶化 联合国警告五国面临最严峻威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68b353d59c4b56aacfc01797533c34fb0a0b95f0c60f867dac207a12a990468e?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球饥饿危机恶化 联合国警告五国面临最严峻威胁</em></p>
 
 巴西是全球最大的大豆出口国，这个主导地位与中国有很大的关系。不过，根据官方贸易数据，2026年首10个月，巴西向中国以外的目的地出口了创纪录的3200万吨大豆，同比增长47%。与此同时，在2025年贸易中断之后，美国出口商恢复对中国销售大豆。
 
@@ -1202,7 +1236,7 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 *2026-12-22 21:38｜李蕙心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88b8cdb6069496d00498d2a7e48d39dbaf45da3bcbb75e2bfbc01c5d416e8170%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>印多福农业资源是涉嫌违反《2014年跨境烟霾污染法令》而被环境局调查的七家新加坡交易所挂牌公司之一。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88b8cdb6069496d00498d2a7e48d39dbaf45da3bcbb75e2bfbc01c5d416e8170?w=1200&ssl=1&quality=75"></div><p align="center"><em>印多福农业资源是涉嫌违反《2014年跨境烟霾污染法令》而被环境局调查的七家新加坡交易所挂牌公司之一。 （档案照片）</em></p>
 
 涉嫌违反跨境 烟霾 污染法令的印多福农业资源（Indofood Agri Resources）说，已应 国家环境局 要求，提交相关文件及资料。
 
@@ -1214,9 +1248,9 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 另有至少四家被调查的公司，包括布米达马农业（Bumitama Agri）、益资源（First Resources）、金光农业资源（Golden Agri-Resources）和丰益国际（Wilmar International），已向环境局提交相关文件和资料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30&q=75"></div><p align="center"><em>涉违反烟霾污染法被调查 益资源已向环境局提交文件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉违反烟霾污染法被调查 益资源已向环境局提交文件</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac94c526a6fdda788ce7dbc8858476b3e26ff87d762729a60fc68555e4254cb8&q=75"></div><p align="center"><em>印多福接环境局后续通知 涉印尼法律限制文件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac94c526a6fdda788ce7dbc8858476b3e26ff87d762729a60fc68555e4254cb8?w=1200&ssl=1&quality=75"></div><p align="center"><em>印多福接环境局后续通知 涉印尼法律限制文件</em></p>
 
 印多福农业资源股价星期二收报0.325元，无变动。
 
@@ -1228,7 +1262,7 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 *2026-12-22 21:18｜李蕙心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F394bd1467fd164bb79e436116fc4913bd6b5d9cc1d7af1215cb37aeab809620f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在明年出任丰益国际副营运总监的郭孟原，从2024年2月起兼任郭孔丰的助理，并协助拓展集团区域业务。 （取自丰益国际公司网站）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/394bd1467fd164bb79e436116fc4913bd6b5d9cc1d7af1215cb37aeab809620f?w=1200&ssl=1&quality=75"></div><p align="center"><em>在明年出任丰益国际副营运总监的郭孟原，从2024年2月起兼任郭孔丰的助理，并协助拓展集团区域业务。 （取自丰益国际公司网站）</em></p>
 
 丰益国际 （Wilmar International）出现人事变动，集团主席兼总裁郭孔丰的儿子郭孟原，受委为丰益国际副营运总监。
 
@@ -1240,9 +1274,9 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 潘锡源同时也是丰益国际的联号公司鹏瑞利集团（Perennial Holdings）的主席兼总裁。他将专注于经营鹏瑞利的房地产和医疗业务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb53f86c7c5e81cec5329a1c316349299b54ae9f4782686a6bffe0b9ec3c7cd04&q=75"></div><p align="center"><em>丰益国际中国子公司旗下益海广州粮油工业破产重整申请获法院受理</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b53f86c7c5e81cec5329a1c316349299b54ae9f4782686a6bffe0b9ec3c7cd04?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰益国际中国子公司旗下益海广州粮油工业破产重整申请获法院受理</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa5c75a5824b4d28ea282fc78dd82492893df2a5e8c03d2621a659fbd12e54da&q=75"></div><p align="center"><em>丰益国际须向环境局补交烟霾调查资料 称原以为评估机构会转交</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa5c75a5824b4d28ea282fc78dd82492893df2a5e8c03d2621a659fbd12e54da?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰益国际须向环境局补交烟霾调查资料 称原以为评估机构会转交</em></p>
 
 卢朝亮自2024年2月起担任丰益国际的副营运总监。他在明年升任营运总监后，将负责统筹和推行集团策略和计划，同时也协助郭孔丰管理业务，包括开发新业务。待聘得合适人选后，他将卸下财务总监职务。
 
@@ -1345,32 +1379,6 @@ VERAXA首席执行官安茨（Christoph Antz）说，这项合作将让公司以
 尽管经济担忧日益加剧，发展商仍普遍预计新私宅项目价格会保持稳定。
 
 標籤：房地产、私宅、新加坡经济、通胀
-
-
----
-### AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
-
-*2026-12-22 19:16｜李蕙心*
-
-AI驱动财富涌入 2026年新加坡豪宅销量料创五年新高
-
-交易价1000万元或以上的有地住宅和非有地私宅，在今年1月至11月16日间共有263个单位售出，高于2025年全年的258个单位。今年迄今交易价最高的有地住宅单位，是那森路（Nassim Road）34C号优质洋房，交易价6490万元，尺价4550元。非有地私宅方面，交易价最高的是The Marq on Paterson Hill一单位，以3700万元转手，尺价5937元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6fa73d94add923710e1fd999f9a7fb54edca7116a9fc6d7e88f623a118a8df5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-今年交易价最高的非有地私宅是The Marq on Paterson Hill一个单位。这个高楼单位在今年1月以3700万元转手，尺价5937元，是这个项目尺价第二高的交易。 （档案照片）
-
-新加坡豪宅市场今年保持稳定，首11个月的豪宅销量较去年全年增加约2%至263个单位，创下五年新高。
-
-由人工智能（AI）科技驱动的财富和资本涌入新加坡，楼市分析师指出，这能继续支撑豪宅市场，但利率上升可能会让买家在选购时更加谨慎。
-
-根据博纳产业（PropNex）统计数据，交易价1000万元或以上的有地住宅和非有地私宅，在今年1月至11月16日之间共有263个单位售出，高于2025年全年的258个单位。交易总额则较去年全年下降4.5%，达42亿元。
-
-评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景
-
-忧通胀利率与经济放缓 房地产业者看淡下来半年市场
-
-標籤：豪宅、房地产、回顾与展望、优质洋房、私宅、人工智能、楼市
 
 
 ---

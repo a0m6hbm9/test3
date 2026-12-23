@@ -1,3 +1,19 @@
+### https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg
+
+*2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg-
+
+
+---
+### https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
+
+*2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
+
+
+---
 ### sodapowder2810小時
 
 *2026-12-22 23:44｜Cofacts 真的假的（社群查核資料）*
@@ -1337,27 +1353,3 @@ Apple Store客服中心 LINE ID ：@846nygvd
 守住『四根』
 
 守住晚年的『尊嚴』！
-
-
----
-### 12月20日，台灣照顧勞動產業工會將在台北車站舉行集會，要求提高移工薪資及保障休假權益。
-
-*2026-12-22 06:58｜Cofacts 真的假的（社群查核資料）*
-
-12月20日，台灣照顧勞動產業工會將在台北車站舉行集會，要求提高移工薪資及保障休假權益。
-
-有政治人物在社群平台發文表示，外籍移工來台灣的目的是工作，因此即使參加經過合法申請的集會遊行，仍然與原本取得工作簽證的目的不符，涉嫌違反移民法。
-
-該貼文也宣稱，民眾可以向警方及移民署檢舉參加抗議活動的外籍移工，要求相關主管機關依法處理，並將參與集會的移工驅逐出境。
-
-
----
-### 林內
-
-*2026-12-22 06:53｜Cofacts 真的假的（社群查核資料）*
-
-林內
-
-【林內 Rinnai】限量100份！為感謝您一路相伴，提供年末老朋友專屬驚喜，立即透過專屬連結加入林內LINE OA，即可獲得「會員專屬加碼遊戲券」乙張，有機會獲得LINE POINTS 50點！
-
-https://s.rinnai.com.tw (分享無效)

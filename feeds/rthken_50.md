@@ -1,3 +1,63 @@
+### US airports brace for major holiday storm
+
+*2026-12-23 07:52*
+
+added by RTHK
+
+US airports brace for major holiday storm
+
+2026-12-23 HKT 07:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
+
+US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
+
+US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter storm expected to hit much of the country. Delta's website described its action as a response to "severe weather in Southeast and Midwest Regions," while American Airlines cited severe weather at its Dallas hub and throughout the North-east. United Airlines' online post referenced severe weather on the East Coast and thunderstorms in the South-eastern United States. Forecasters have outlined a rough weather stretch beginning on Tuesday, when there will be a band of snow through the Central Plains area. A current advisory from the US National Weather Service forecasts heavy snow over the upper Midwest on Wednesday and excessive rainfall in the Gulf Coast through Wednesday morning leading to localised flooding. Rain will move into the North-east and South-east by Wednesday night, leading to "excessive rainfall" over parts of the North-east and mid-Atlantic on Thursday, the NWS said. The agency has faced questions after being caught off guard this week in the Pacific North-west where it had predicted only a one percent chance of snow in Seattle. Instead, the city saw an accumulation of about three inches of snow as part of a storm that also led to nearly 500 flight cancellations on Sunday and Monday and resulted in power outages affecting nearly 150,000 customers, according to local media. A Christmas storm would mark the second straight US holiday disrupted by weather after a bad winter storm led to the postponement of New York's Macy's parade for the first time in history. The Thanksgiving storm led to the cancellation of some 400 flights and downed power for more than 900,000 homes and businesses. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Spanish Supreme Court confirms conviction of Rubiales
+
+*2026-12-23 07:48*
+
+added by RTHK
+
+Spanish Supreme Court confirms conviction of Rubiales
+
+2026-12-23 HKT 07:48
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
+
+Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
+
+The Spanish Supreme Court confirmed on Tuesday the conviction of former head of the football federation (RFEF) Luis Rubiales for sexual assault for kissing Jenni Hermoso on the mouth without her consent during the 2023 World Cup final medal ceremony. Rubiales stepped down from his position, following a global outcry, for kissing Hermoso after Spain beat England in the final and was fined 10,800 euros in the initial court case. He also lost the appeal before taking it to the Supreme Court. "To kiss Hermoso on the mouth" constitutes "a gesture which objectively, belongs in the sphere of sexual intimacy," the Supreme Court judges ruled. "A woman is not obliged to accept, even if the other person is in a good mood, those who have friendly relations with them to kiss them on the mouth without their consent." Rubiales insisted all along the kiss was consensual as he told television show El Chiringuito in November last year. "As president, I should have behaved more coolly, more institutionally. But no, I do not apologise to Jenni Hermoso because I asked her if I could kiss her, and she said 'okay,'" said Rubiales. Spain's penal code dictates a non-consensual kiss can be considered sexual assault, a legal category encompassing all types of sexual violence. Aside from the fine imposed by the court the 49-year-old was banned by Fifa in October 2023 from all football-related activity for three years. The disgraced former president wrote a book to highlight the "public assassination" he claims to have been a victim of, titled "Killing Rubiales". He claimed he was the victim of a "sudden far-left movement" that created a "parallel reality" to capitalise on this case, saying the focus on his actions was a "smokescreen" created to protect then Spanish prime minister Pedro Sanchez. However, he did not even enjoy the support of all of his family. A man who Rubiales said was his uncle threw three eggs at him at the book launch in November, 2025. The affair made Hermoso, the all-time top scorer for the national women's team, an icon of the fight against sexism and macho culture in sport. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### NBA approves Las Vegas expansion franchise
+
+*2026-12-23 07:45*
+
+added by RTHK
+
+NBA approves Las Vegas expansion franchise
+
+2026-12-23 HKT 07:45
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882529_1_20261223070942.jpg&q=75"></div>
+
+NBA commissioner Adam Silver praised the Lauries' ties to Las Vegas and their commitment to building a basketball-specific arena. File photo: Reuters
+
+NBA owners on Tuesday accepted a reported US$13 billion bid from a group led by Walmart heiress Nancy Laurie and her husband, Bill Laurie, to bring a new franchise to Las Vegas. The basketball league's 31st team will tip off in 2029 in the American gambling mecca, where the Lauries will build a new state-of-the-art arena, the NBA said. "Las Vegas is one of the world's most dynamic sports and entertainment markets, and we are thrilled to bring an NBA franchise to the city," NBA Commissioner Adam Silver said in a statement. "Nancy and Bill Laurie bring valuable experience as team owners and have deep ties to the Las Vegas community, which they have called home for two decades. "They share our commitment to building a first-class organisation and delivering an exceptional experience for fans in a new arena designed specifically for NBA basketball." The NBA board of governors voted unanimously to approve the Lauries' bid. The league's statement did not give a figure, but it has been reported that the group will pay a US$10.5 billion fee, with the cost of the new arena to push the final total to US$13 billion. The bidding group also includes Mark Davis, majority owner of the NFL's Las Vegas Raiders and WNBA Aces. Creation of the Vegas team will mark the first NBA expansion since the league awarded a team to Charlotte, North Carolina, in 2002, which began play as the Bobcats in 2004. The NBA is expected to add another expansion franchise in Seattle, although a vote on ownership is not expected until 2027. Tuesday's vote confirms Las Vegas' transformation into a sports capital barely a decade after the first major team – the NHL's Golden Knights – ventured to a city long shunned by professional leagues because of its gambling associations. "Bringing an NBA franchise to Las Vegas is a tremendous honour," the Lauries said in a statement. "Las Vegas is one of the world's premier sports destinations, and we look forward to building an organisation that reflects the energy, passion and spirit of this incredible community." Nancy Walton Laurie is the daughter of Walmart co-founder James "Bud" Walton. Bill Laurie is a former owner of the NHL's St. Louis Blues and made unsuccessful bids to acquire the NBA's Denver Nuggets, Vancouver Grizzlies and Charlotte Hornets. The couple have a home in suburban Henderson, Nevada. Steve Hill, chief executive of the Las Vegas Convention and Visitors Authority, called the arrival of an NBA franchise "a crowning achievement in our evolution as the Sports and Entertainment Capital. "This is a huge win for Southern Nevada and for basketball fans across the country who will soon have a new favourite away game," he said. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### Trump says Red Cross HQ to be sold to his foundation
 
 *2026-12-23 07:43*
@@ -8,7 +68,7 @@ Trump says Red Cross HQ to be sold to his foundation
 
 2026-12-23 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882535_1_20261223074344.jpg&q=75"></div>
 
 Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
 
@@ -28,7 +88,7 @@ At least 23 dead in Peru mudslide linked to El Nino
 
 2026-12-23 HKT 07:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=800&ssl=1&quality=20"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882533_1_20261223073431.jpg&q=15"></div>
 
 A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
 
@@ -50,7 +110,7 @@ Japan could become target over military buildup: DPRK
 
 2026-12-23 HKT 07:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882532_1_20261223072222.jpg&q=75"></div>
 
 The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
 
@@ -70,7 +130,7 @@ SpaceX's Starship lands in first 'double-catch'
 
 2026-12-23 HKT 07:09
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882520_1_20261223045806.jpg&q=75"></div>
 
 The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
 
@@ -911,65 +971,5 @@ Inflation holds steady in November
 For the first 11 months of 2026, the composite CPI rose 1.8 percent year on year. File photo: RTHK
 
 Hong Kong’s consumer price inflation stayed moderate in November while underlying inflation edged up slightly, the Census and Statistics Department said on Monday. The composite consumer price index rose 2.2 percent year on year in November, the same rate as the month before that. Netting out the effects of all government one-off relief measures, the underlying inflation rate was 2.1 percent, slightly higher than the two percent recorded in October. On a seasonally adjusted basis, the average monthly increase in the composite CPI over the three months ending November was 0.3 percent, unchanged from the previous three-month period ending in October. Within the composite CPI, the largest increase was recorded for electricity, gas and water at 14.5 percent year on year, followed by miscellaneous services at five percent and transport at 4.8 percent. Smaller rises were seen in housing at 1.4 percent, durable goods at 1.3 percent and meals out and takeaway food at one percent. By contrast, alcoholic drinks and tobacco fell one percent and basic food declined 0.8 percent, while clothing and footwear remained unchanged. A government spokesman described inflation as moderate in November, saying that although fuel-related items had risen and remained elevated, price growth in other components was largely contained. Looking ahead, overall inflation is expected to remain moderate, although earlier rises in international oil prices would continue to feed through to local fuel-related consumer prices in the near term. Authorities said the impact of international energy prices would continue to be monitored amid geopolitical tensions. For the first 11 months of 2026, the composite CPI rose 1.8 percent.
-
-Edited by Tony Sabine
-
-
----
-### Hang Seng Index rises as Beijing keeps rates on hold
-
-*2026-12-21 17:03*
-
-added by RTHK
-
-Hang Seng Index rises as Beijing keeps rates on hold
-
-2026-12-21 HKT 17:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882331_1_20261221164603.jpg&q=75"></div>
-
-The Hang Seng Index ended trading for the day 208 points, or 0.9 percent, up at 22,214 in Hong Kong on Monday. File photo: RTHK
-
-Hong Kong and mainland stocks rose on Monday after Beijing kept benchmark lending rates on hold, joining other markets in the region that tracked Wall Street higher. The benchmark Hang Seng Index ended trading for the day 208 points, or 0.9 percent, up at 22,214 on turnover of HK$179.61 billion. The tech index climbed 90 points, or 2.5 percent, up to 3,642 while the China enterprises index was 88 points, or 1.2 percent, higher at 7,603. On the mainland, the Shanghai Composite Index inched four points, or 0.12 percent, higher to close at 3,624 on turnover of 616.42 billion yuan. The Shenzhen Component Index rose 110 points, or 1.03 percent, to 10,833 on turnover of 743.46 billion yuan while the ChiNext Index was 26 points, or 1.15 percent, up at 2,365 on turnover of 342.67 billion yuan. The AI sector added 0.8 percent while the defence sector gained 3.9 percent. Shares in the region inched higher to track gains on Wall Street, despite lingering concerns over the AI boom. The US senate also passed new export-control legislation to restrict the export of advanced chips to China, prompting Beijing to warn of "resolute measures". "Trading turnover has contracted to a recent low, reflecting strong wait-and-see sentiment, while sector rotation has accelerated in a market dominated by existing capital," analysts at Nanhua Futures said in a note. The key factor will be how this week's US personal consumption expenditure data affects overseas interest-rate-hike expectations, and the market is expected to remain range-bound and volatile, they added. China held its benchmark lending rates steady on Monday for the 19th successive month, in line with market expectations. The steady rate decision underscored that monetary tightening in major overseas economies has limited Beijing's room to ease policy, although policymakers have signalled easing next year to revive weak domestic demand. In Japan, the Nikkei closed 956 points, or 1.58 percent, higher at 61,438, with AI- and chip-related shares such as SoftBank Group surging 6.88 percent and adding 235 points to the benchmark and Advantest advancing 2.36 percent as well as defence stocks rallying on government plans for a major military buildup. The broader Topix climbed 65 points, or 1.7 percent, to 3,909. In Seoul, the Kospi closed up 139 points, or 2.72 percent, at 5,290 underpinned by gains for chipmakers such as 4.21 percent for Samsung Electronics and 1.8 percent for SK Hynix following strong export data and as authorities confirmed the activation of a stock market stabilisation fund. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### 60-year-old driver dies as car hits Castle Peak kerb
-
-*2026-12-21 16:40*
-
-added by RTHK
-
-60-year-old driver dies as car hits Castle Peak kerb
-
-2026-12-21 HKT 16:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882330_1_20261221161638.jpg&q=65"></div>
-
-The special investigation team of traffic in New Territories South is looking into the accident. File photo: RTHK
-
-Police said a man died after losing control of his vehicle in Castle Peak on Monday morning. The 60-year-old was driving a car along Tuen Mun Road headed towards Kowloon at around 6.20am when the vehicle appeared to lose control and struck a kerb. He was rushed to Tuen Mun Hospital unconscious and declared dead a few hours later. The special investigation team of traffic in New Territories South is investigating the accident. Police are urging anyone who witnessed the incident to contact the investigating team at 3661-1446.
-
-Edited by Tony Sabine
-
-
----
-### Man arrested over jewellery shop knife robbery
-
-*2026-12-21 16:23*
-
-added by RTHK
-
-Man arrested over jewellery shop knife robbery
-
-2026-12-21 HKT 16:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882326_1_20261221153054.jpg&q=75"></div>
-
-Police say the man was armed with a knife and took a gold chain before being subdued. File photo: RTHK
-
-A man has been arrested on suspicion of involvement in the robbery of a jewellery shop in Sham Shui Po in which a knife was used on Monday afternoon. Police were called at 2.27pm after a man in his sixties entered Kai Wui Jewellery at 71 Tai Po Road on the ground floor of Hip Fook Building. According to police, the man was armed with a knife and took a gold chain before being subdued by officers. Two employees were hurt – a man in the hand and a woman in the knee.
 
 Edited by Tony Sabine

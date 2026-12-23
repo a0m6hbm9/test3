@@ -660,7 +660,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，太原省委常委会委员、省人委会副省长阮氏鸾已与由日-越经济交流中心经理上田义明教授为团长的工作团，就茶叶及其产品的生产、加工和发展领域的合作机会主持了工作会谈。出席此会谈的有本省一些有关部门单位的领导人、茶叶企业及合作社的代表，等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2F1_20260617120441_copy_20260617124914_20260619142922.webp&q=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/1_20260617120441_copy_20260617124914_20260619142922.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2Fthai-nguyen_20260328172521_20260610172644.webp&q=75"></div><p align="center"><em>与企业联结，太原推动增长</em></p>
 

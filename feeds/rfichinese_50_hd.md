@@ -302,7 +302,7 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 *2026-12-22 18:08｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社伦敦22日电） 美国国会通过严格的晶片出口管制法案，将使中国更难获取晶片与高阶算力，拖累美国科技股盘中应声下挫，欧股主要指数因科技股占比较低、不受影响，今天终场收红。
 

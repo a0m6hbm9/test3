@@ -64,7 +64,7 @@ Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicte
 ---
 ### Severe weather threatens busy US holiday travel
 
-*2026-12-22 21:24*
+*2026-12-23 00:07*
 
 Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
 

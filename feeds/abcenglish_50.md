@@ -1,3 +1,23 @@
+### Woodside ships first gas from Scarborough project
+
+*2026-12-23 00:02｜Kimberley Putland*
+
+Woodside's controversial Scarborough project sends its first shipment of liquefied natural gas to Japan.
+
+標籤：Oil and Gas、Energy Industry
+
+
+---
+### NBA set for expansion with new Las Vegas team
+
+*2026-12-23 00:01*
+
+The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.
+
+標籤：Basketball、Sport
+
+
+---
 ### Bruce Lehrmann discontinues Federal Court case against the NACC
 
 *2026-12-22 23:30｜Jade Stanham*
@@ -30,7 +50,7 @@ Whether it's helping to chop firewood, caring for wildlife, or volunteering with
 ---
 ### Jess Wilson's government faces battle to pass laws before Christmas
 
-*2026-12-22 23:29*
+*2026-12-22 23:29｜Rachel Eddie*
 
 The Victorian Coalition has promised to make people feel safer in their homes and help families and businesses with the cost of living as it introduced six bills into state parliament on Monday night.
 
@@ -138,7 +158,7 @@ Spain's Supreme Court upholds a sexual assault conviction against former Spanish
 
 
 ---
-### Dallas the detection dog targets tree-killing pest in world first
+### Tiny tree-killing pest sniffed out by detection dog in world first
 
 *2026-12-22 21:28｜Lauren Smith*
 
@@ -148,7 +168,7 @@ As experts try to find new ways of containing the shot-hole borer, man's best fr
 
 
 ---
-### WA economy is sailing smoothly but global storms could rock the boat
+### Western Australians aren't sharing the government's economic optimism
 
 *2026-12-22 21:18｜Keane Bourke*
 
@@ -225,23 +245,3 @@ The wilderness area was under threat from logging and grazing until an architect
 The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.
 
 標籤：Space、Science and Technology
-
-
----
-### Former junior Aussie tennis hopeful cops seven-year doping ban
-
-*2026-12-22 20:25*
-
-Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport's prosecutors for doping offences.
-
-標籤：Tennis、Sport
-
-
----
-### Historic 112-room governors' residence set for royal refurbishment
-
-*2026-12-22 20:01｜Justin Huntsdale and Brooke Chandler*
-
-Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is set for a royal makeover courtesy of The King's Foundation Australia.
-
-標籤：Monument and Heritage Site、Royalty、History

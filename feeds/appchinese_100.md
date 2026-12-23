@@ -316,8 +316,6 @@
 
 他指出，中方将进一步加强与巴方在卫生、教育、气候变化等领域的合作，并扩大高校、智库、青年及妇女间的交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
 
 ---
 ### 中巴联合公益行动惠及萨戈达学生
@@ -407,8 +405,6 @@ Shehbaz Sharif表示，位于比姆贝尔和巴格的Daanish Schools预计将于
 Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的兄弟”，同时向Maarif Foundation表示感谢。他指出，这可能是该基金会在巴基斯坦建立的第26所学校。
 
 他表示，在Erdogan总统访问其所称的“第二故乡”时，对方提出了在阿扎德克什米尔再建一所学校的构想。他还感谢当地政府及行政部门为该项目提供支持和便利。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---

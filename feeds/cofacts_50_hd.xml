@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-22T23:44:47.981000+00:00</updated>
+  <updated>2026-12-23T00:05:56.569000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/mlpx5d7gcsuc</id>
+    <title>https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg</title>
+    <updated>2026-12-23T00:05:56.569000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg-
+</p>]]></content>
+    <link href="https://cofacts.tw/article/mlpx5d7gcsuc"/>
+    <summary>https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg-</summary>
+    <published>2026-12-23T00:05:56.569000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/24500evfw3il6</id>
+    <title>https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr</title>
+    <updated>2026-12-23T00:05:37.846000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
+</p>]]></content>
+    <link href="https://cofacts.tw/article/24500evfw3il6"/>
+    <summary>https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr</summary>
+    <published>2026-12-23T00:05:37.846000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/MDkkoKIBEY7yIwhprfp4</id>
     <title>sodapowder2810小時</title>
@@ -1595,39 +1621,5 @@
     <link href="https://cofacts.tw/article/nodw1hgp1ifd"/>
     <summary>人到晚年一定要懂</summary>
     <published>2026-12-22T07:05:37.936000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/26cwum3zj6a03</id>
-    <title>12月20日，台灣照顧勞動產業工會將在台北車站舉行集會，要求提高移工薪資及保障休假權益。</title>
-    <updated>2026-12-22T06:58:11.904000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>12月20日，台灣照顧勞動產業工會將在台北車站舉行集會，要求提高移工薪資及保障休假權益。
-</p>
-<p>有政治人物在社群平台發文表示，外籍移工來台灣的目的是工作，因此即使參加經過合法申請的集會遊行，仍然與原本取得工作簽證的目的不符，涉嫌違反移民法。
-</p>
-<p>該貼文也宣稱，民眾可以向警方及移民署檢舉參加抗議活動的外籍移工，要求相關主管機關依法處理，並將參與集會的移工驅逐出境。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/26cwum3zj6a03"/>
-    <summary>12月20日，台灣照顧勞動產業工會將在台北車站舉行集會，要求提高移工薪資及保障休假權益。</summary>
-    <published>2026-12-22T06:58:11.904000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/eoluqwureenc</id>
-    <title>林內</title>
-    <updated>2026-12-22T06:53:38.529000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>林內
-</p>
-<p>【林內 Rinnai】限量100份！為感謝您一路相伴，提供年末老朋友專屬驚喜，立即透過專屬連結加入林內LINE OA，即可獲得「會員專屬加碼遊戲券」乙張，有機會獲得LINE POINTS 50點！
-</p>
-<p>https://s.rinnai.com.tw (分享無效)
-</p>]]></content>
-    <link href="https://cofacts.tw/article/eoluqwureenc"/>
-    <summary>林內</summary>
-    <published>2026-12-22T06:53:38.529000+00:00</published>
   </entry>
 </feed>
