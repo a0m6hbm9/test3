@@ -32,7 +32,7 @@
 
 12月22日，越共中央委员、越南国会民族委员会主席林文敏率领越南国会民族委员会工作代表团在老挝礼节性拜会老挝人民革命党中央政治局委员、国会主席宋赛·西潘敦。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc/vnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc/vnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社驻老挝记者报道，老挝国会主席宋赛·西潘敦在会见中强调，老挝国会始终重视培育和发展老越伟大友谊、特殊团结、全面合作和战略对接关系；同时为两国国会专门机构加强协调、监督政策落实、分享经验以及支持各地方，特别是边境地区和少数民族聚居区创造便利条件。
 
@@ -82,7 +82,7 @@
 
 *2026-12-22 23:49｜更新：2026-12-23 05:04｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hF9kgu1qM-dmVLMExYdEoiHkO3i02eaoDnB-9VyY4dbg/2212hoicho.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hF9kgu1qM-dmVLMExYdEoiHkO3i02eaoDnB-9VyY4dbg/2212hoicho.jpg.webp"></div>
 
 日前，宣光省举行2026年典型农村工业产品展销会开幕式。
 
@@ -106,7 +106,7 @@
 
 *2026-12-22 23:46｜更新：2026-12-23 05:04｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iT-ahl8t1uiSv8S9iX98I78J-EiPuD2kk4_qeYTS7rkw/2212man.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iT-ahl8t1uiSv8S9iX98I78J-EiPuD2kk4_qeYTS7rkw/2212man.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月20日晚，林同省政府在大叻市春香坊林园广场举行第十一届大叻花卉节开幕式。越南国会主席陈青敏出席开幕式并发表讲话。
 
@@ -200,7 +200,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIN8E5tRSv0sa78L1tsySlG8J-EiPuD2kk4_qeYTS7rkw/20261222-bnd.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见了白俄罗斯驻越南大使弗拉基米尔·巴拉维科夫。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIOdcF_EvFZY1-7G6x32ilp0jTKMoDlWnai0X4K9wQymw/20261222-bnd-7598.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>出席会见的越南代表。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIOdcF_EvFZY1-7G6x32ilp0jTKMoDlWnai0X4K9wQymw/20261222-bnd-7598.jpg.avif"></div><p align="center"><em>出席会见的越南代表。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTJpcljv_HA0TMrosltmkZwlZ71XW9Z46lgC4HE9dsOh8Q/20261222-bnd-1158.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在会见中发表讲话。</em></p>
 

@@ -1152,7 +1152,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP51-291126PM-Islamabad-768x569-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP51-291126PM-Islamabad-768x569-1.jpg?w=800&ssl=1&quality=75"></div>
 
 在对俄罗斯进行为期四天访问期间，总理在莫斯科会见了来自俄罗斯多所大学的巴基斯坦学生。他表示，2023年6月本届政府上任时，外界普遍担忧巴基斯坦即将面临经济违约。
 

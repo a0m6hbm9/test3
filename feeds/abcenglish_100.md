@@ -1,3 +1,43 @@
+### Two men charged over alleged kidnapping involving $1m cryptocurrency ransom
+
+*2026-12-23 01:36*
+
+Police allege a 16-year-old girl freed herself and called Triple Zero from a public telephone after being held hostage at different addresses.
+
+標籤：Crime、Courts
+
+
+---
+### What is MERS virus detected in China and is there cause for concern?
+
+*2026-12-23 01:25｜Claire Campbell*
+
+Cases of the virus have popped up in China for the first time in 11 years, prompting health authorities to investigate.
+
+標籤：Viruses、Public Health、Diseases and Disorders、Infectious Diseases、Respiratory Diseases
+
+
+---
+### Trump says 'no immediate plan' for Iran after meeting Israel's new PM
+
+*2026-12-23 01:16｜Brad Ryan*
+
+The US president also doubts a claim, made by ousted leader Benjamin Netanyahu, that Israel had planned unilateral strikes on Iran before Mr Eisenkot took office and cancelled them.
+
+標籤：World Politics、War
+
+
+---
+### Two men arrested over deadly Sydney pub shooting
+
+*2026-12-23 01:15｜Ethan Rix*
+
+Police have arrested two teenagers over a fatal daylight shooting at a Sydney pub.
+
+標籤：Shootings、Homicide
+
+
+---
 ### Queensland police shoot man armed with machete
 
 *2026-12-23 01:09｜Rosanne Maloney*
@@ -205,43 +245,3 @@ Spain's Supreme Court upholds a sexual assault conviction against former Spanish
 As experts try to find new ways of containing the shot-hole borer, man's best friend has been called up to slow the spread of the tiny invasive beetle.
 
 標籤：Pests, Diseases and Control Methods、Pests - Horticulture、Trees
-
-
----
-### Western Australians aren't sharing the government's economic optimism
-
-*2026-12-22 21:18｜Keane Bourke*
-
-Should global economic conditions wreak havoc on the WA economy, a state government used to excellent books could soon be scrimping and saving like the rest of us.
-
-標籤：Economy、State and Territory Government、State and Territory Parliament、Government and Politics
-
-
----
-### Beirut blast indictment accuses ex-prime minister, 50 officials of murder
-
-*2026-12-22 21:06*
-
-An indictment over the 2020 Port of Beirut blast ‌has accused more than 50 former officials of murder, including the ‌country's former prime ‌minister.
-
-標籤：World Politics
-
-
----
-### What a Gold Coast murder trial revealed about coercive control
-
-*2026-12-22 21:02｜Charmayne Allison*
-
-Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepfather was dead and he was charged with his murder.
-
-標籤：Domestic Violence、Courts
-
-
----
-### BOM watches possible Christmas Day cyclone in far north Qld
-
-*2026-12-22 21:00｜Emily Anderson*
-
-A cold front will bring severe storms with large hail to southern parts of Queensland, while the far north is bracing for a possible cyclone.
-
-標籤：Weather

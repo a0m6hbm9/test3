@@ -78,7 +78,7 @@
 
 *2026-12-22 03:05｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ff9MCPQtQXZq8x56vA&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026年，蒙古国国家队共有216名运动员，在51名教练员的指导下，参加冬季、夏季及残疾人体育项目等26个运动项目的训练和备战工作。全年，国家队运动员参加了包括世界锦标赛、亚洲锦标赛、亚运会、大满贯赛、大奖赛等在内的54项国际赛事，共获得165枚奖牌。
 
@@ -162,7 +162,7 @@
 
 *2026-12-22 07:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FcpgWsHnDr5NotEzY6&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdxQ5CPKum44ePnDMC&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 据经济发展部消息，蒙古国第一副总理兼经济发展部长扎·恩赫巴雅尔在俄罗斯访问期间，于圣彼得堡市会见了俄罗斯天然气工业股份公司管理委员会主席阿列克谢·鲍里索维奇·米勒，双方就天然气领域合作及重大项目进展情况交换了意见。
 
@@ -184,7 +184,7 @@
 
 *2026-12-22 03:21｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FcpgWsHnDr5NotEzY6&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FNpSM3exf2FJkQFeC9&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026汕头马拉松比赛于12月20日在中国广东省汕头市举行，来自全球各地近两万名参赛选手相聚汕头。蒙古国田径运动员、国际大师丹·甘图勒嘎参加本次比赛半程马拉松，以1小时09分02秒成绩夺冠。
 
@@ -246,7 +246,7 @@
 
 *2026-12-21 08:25｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F9f9j2qWB9eBzWQQX9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 蒙古国科学院国际研究所与俄罗斯联邦驻蒙古国大使馆合作，在蒙古国科学院下设立了俄罗斯研究中心。
 
@@ -993,8 +993,6 @@
 他表示，蒙古国将与相关传承人、群体、社区及利益相关方密切合作，有效落实保护和传承这一文化遗产的政策与措施，确保这一传统知识得以延续。
 
 随着“兽医传统民间疗法”成功列入名录，蒙古国被列入联合国教科文组织非物质文化遗产代表作名录及急需保护的非物质文化遗产名录的项目总数达到18项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.xos.erxes.io%2Fcore%2Fv1%2Fread-file%3Fkey%3Derxes-saas%252FdSVXREeQP1NnuJCQXrZhSmedia%2520%281%29.jpg&q=75"></div><p align="center"><em>read-file.webp</em></p>
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 

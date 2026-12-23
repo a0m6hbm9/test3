@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T01:08:35+00:00</updated>
+  <updated>2026-12-23T01:39:26+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,6 +51,16 @@
     <published>2026-12-22T23:17:10+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
+    <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
+    <updated>2026-12-23T00:36:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
+    <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
+    <published>2026-12-23T00:36:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn00er4ddzzo</id>
     <title>Teenager found with fatal stab wounds after crash</title>
     <updated>2026-12-22T17:14:37+00:00</updated>
@@ -71,14 +81,14 @@
     <published>2026-12-22T22:17:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
-    <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
-    <updated>2026-12-23T00:36:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
+    <id>https://www.bbc.co.uk/weather/articles/ck300l8rm0reo</id>
+    <title>Exceptionally mild weather could break Christmas temperature records</title>
+    <updated>2026-12-23T01:32:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
-    <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
-    <published>2026-12-23T00:36:26+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/ck300l8rm0reo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-23T01:32:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo</id>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"/>
     <summary>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.</summary>
     <published>2026-12-22T21:55:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crn88j3z3w00o</id>
-    <title>Severe weather threatens busy US holiday travel</title>
-    <updated>2026-12-23T00:07:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crn88j3z3w00o"/>
-    <summary>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.</summary>
-    <published>2026-12-23T00:07:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
@@ -141,6 +141,26 @@
     <published>2026-12-23T00:44:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo</id>
+    <title>The night of football violence outside Villa Park that took three years to unpick</title>
+    <updated>2026-12-23T01:39:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Officers relive the violence outside Villa Park and explain the three-year investigation.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo"/>
+    <summary>Officers relive the violence outside Villa Park and explain the three-year investigation.</summary>
+    <published>2026-12-23T01:39:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw7727lxj6v6o</id>
+    <title>Surrogacy ban in Georgia leaves couples racing to save their embryos</title>
+    <updated>2026-12-23T00:24:28+00:00</updated>
+    <content type="html"><![CDATA[<p>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"/>
+    <summary>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.</summary>
+    <published>2026-12-23T00:24:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo</id>
     <title>Things we learned (and some we didn't) in The Legend of Zelda movie trailer</title>
     <updated>2026-12-22T17:18:30+00:00</updated>
@@ -171,16 +191,6 @@
     <published>2026-12-22T01:03:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8n500k4694wo</id>
-    <title>'I even got into his van': How I spotted the signs of a scam before handing over any cash</title>
-    <updated>2026-12-22T07:28:17+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8n500k4694wo"/>
-    <summary>BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.</summary>
-    <published>2026-12-22T07:28:17+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n83ddjxj3po</id>
     <title>Inside the benefits hotspot where young people are fighting to escape joblessness</title>
     <updated>2026-12-22T06:00:13+00:00</updated>
@@ -189,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n83ddjxj3po"/>
     <summary>As the government considers benefit reforms, we meet young people trying to overcome barriers to work.</summary>
     <published>2026-12-22T06:00:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo</id>
-    <title>Iranians tell of escalating torture and executions</title>
-    <updated>2026-12-22T06:00:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo"/>
-    <summary>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.</summary>
-    <published>2026-12-22T06:00:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo</id>
@@ -261,6 +261,16 @@
     <published>2026-12-22T21:32:03+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crn88j3z3w00o</id>
+    <title>Severe weather threatens busy US holiday travel</title>
+    <updated>2026-12-23T00:07:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crn88j3z3w00o"/>
+    <summary>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.</summary>
+    <published>2026-12-23T00:07:08+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwy7780gjj2do</id>
     <title>Avengers: Doomsday post-credits scene added to all screenings after outcry</title>
     <updated>2026-12-22T12:51:13+00:00</updated>
@@ -299,16 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm2006njw6vjo"/>
     <summary>Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.</summary>
     <published>2026-12-22T17:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjn55ze74y5vo</id>
-    <title>Source of Mers virus cases in China remains unexplained</title>
-    <updated>2026-12-22T18:28:47+00:00</updated>
-    <content type="html"><![CDATA[<p>No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"/>
-    <summary>No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.</summary>
-    <published>2026-12-22T18:28:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

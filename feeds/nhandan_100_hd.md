@@ -32,7 +32,7 @@
 
 12月22日，越共中央委员、越南国会民族委员会主席林文敏率领越南国会民族委员会工作代表团在老挝礼节性拜会老挝人民革命党中央政治局委员、国会主席宋赛·西潘敦。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc/vnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc/vnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社驻老挝记者报道，老挝国会主席宋赛·西潘敦在会见中强调，老挝国会始终重视培育和发展老越伟大友谊、特殊团结、全面合作和战略对接关系；同时为两国国会专门机构加强协调、监督政策落实、分享经验以及支持各地方，特别是边境地区和少数民族聚居区创造便利条件。
 
@@ -82,7 +82,7 @@
 
 *2026-12-22 23:49｜更新：2026-12-23 05:04｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hF9kgu1qM-dmVLMExYdEoiHkO3i02eaoDnB-9VyY4dbg/2212hoicho.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hF9kgu1qM-dmVLMExYdEoiHkO3i02eaoDnB-9VyY4dbg/2212hoicho.jpg.webp"></div>
 
 日前，宣光省举行2026年典型农村工业产品展销会开幕式。
 
@@ -106,7 +106,7 @@
 
 *2026-12-22 23:46｜更新：2026-12-23 05:04｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iT-ahl8t1uiSv8S9iX98I78J-EiPuD2kk4_qeYTS7rkw/2212man.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iT-ahl8t1uiSv8S9iX98I78J-EiPuD2kk4_qeYTS7rkw/2212man.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月20日晚，林同省政府在大叻市春香坊林园广场举行第十一届大叻花卉节开幕式。越南国会主席陈青敏出席开幕式并发表讲话。
 
@@ -200,7 +200,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIN8E5tRSv0sa78L1tsySlG8J-EiPuD2kk4_qeYTS7rkw/20261222-bnd.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见了白俄罗斯驻越南大使弗拉基米尔·巴拉维科夫。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIOdcF_EvFZY1-7G6x32ilp0jTKMoDlWnai0X4K9wQymw/20261222-bnd-7598.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>出席会见的越南代表。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIOdcF_EvFZY1-7G6x32ilp0jTKMoDlWnai0X4K9wQymw/20261222-bnd-7598.jpg.avif"></div><p align="center"><em>出席会见的越南代表。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTJpcljv_HA0TMrosltmkZwlZ71XW9Z46lgC4HE9dsOh8Q/20261222-bnd-1158.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在会见中发表讲话。</em></p>
 
@@ -2186,28 +2186,6 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 
 ---
-### 中国全国政协主席王沪宁抵达河内 开始对越南进行访问
-
-*2026-12-20 20:53｜Nhan Dan Online*
-
-中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率中国共产党代表团12月20日中午抵达河内，开始应越南共产党中央委员会邀请，对越南进行为期3天的工作访问。
-
-据越通社报道，到机场迎接王沪宁一行的有越共中央政治局委员、越南外交部长黎怀忠，越共中央委员、越南祖国阵线中央委员会副主席兼秘书长何氏娥，越共中央委员、河内市委副书记、市人民委员会主席武大胜，越南驻中国大使范清平。
-
-中国驻越南大使何炜以及中方有关部门负责人到机场迎接。
-
-陪同王沪宁访越的有中国全国政协副主席兼秘书长王东峰，中共中央对外联络部部长刘海星，中共中央委员、外交部党委书记齐玉等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1zGwYJfFwSMIPJkoYNaV31W%2F261220a03.png.avif&q=75"></div><p align="center"><em>261220a03.png</em></p>
-
-中国全国政协主席王沪宁抵达河内，开始对越南进行访问。（图片来源：越通社）
-
-王沪宁，1955年10月生于山东省莱州市，汉族，1984年4月加入中国共产党，是第十六届、十七届中央委员，第十七届中央书记处书记（2007—2012），第十八届中央政治局委员（2012年起）并兼任中央全面深化改革委员会办公室主任（2014—2022），2017—2022年担任第十九届中央政治局常委、中央书记处书记。自2022年10月起，是第二十届中央政治局常委，自2023年3月起担任中国人民政治协商会议全国委员会主席。（完）
-
-標籤：''
-
-
----
 ### 中国全国政协主席王沪宁离开河内 结束访越行程
 
 *2026-12-22 11:40｜更新：2026-12-22 13:33｜Nhan Dan Online*
@@ -2236,13 +2214,35 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 
 ---
+### 中国全国政协主席王沪宁抵达河内 开始对越南进行访问
+
+*2026-12-20 20:53｜Nhan Dan Online*
+
+中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率中国共产党代表团12月20日中午抵达河内，开始应越南共产党中央委员会邀请，对越南进行为期3天的工作访问。
+
+据越通社报道，到机场迎接王沪宁一行的有越共中央政治局委员、越南外交部长黎怀忠，越共中央委员、越南祖国阵线中央委员会副主席兼秘书长何氏娥，越共中央委员、河内市委副书记、市人民委员会主席武大胜，越南驻中国大使范清平。
+
+中国驻越南大使何炜以及中方有关部门负责人到机场迎接。
+
+陪同王沪宁访越的有中国全国政协副主席兼秘书长王东峰，中共中央对外联络部部长刘海星，中共中央委员、外交部党委书记齐玉等。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zNTbM0mAB5pVaSftvbaHH1zGwYJfFwSMIPJkoYNaV31W/261220a03.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261220a03.png</em></p>
+
+中国全国政协主席王沪宁抵达河内，开始对越南进行访问。（图片来源：越通社）
+
+王沪宁，1955年10月生于山东省莱州市，汉族，1984年4月加入中国共产党，是第十六届、十七届中央委员，第十七届中央书记处书记（2007—2012），第十八届中央政治局委员（2012年起）并兼任中央全面深化改革委员会办公室主任（2014—2022），2017—2022年担任第十九届中央政治局常委、中央书记处书记。自2022年10月起，是第二十届中央政治局常委，自2023年3月起担任中国人民政治协商会议全国委员会主席。（完）
+
+標籤：''
+
+
+---
 ### 越南国会主席陈青敏与越共十四届中央候补委员就创新立法思维进行交流
 
 *2026-12-22 17:04｜更新：2026-12-22 19:19｜Nhan Dan Online*
 
 12月22日上午，越南国会主席陈青敏在胡志明国家政治学院就“以创新发展为导向创新体制与立法思维，将体制转化为国家竞争优势和执行能力”专题与越共十四届中央候补委员进行交流。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTo7KOvMH-nEbXOh8b9AgWek2Sh8P5pqrprnpdjGo13oWg/dsc3409.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTo7KOvMH-nEbXOh8b9AgWek2Sh8P5pqrprnpdjGo13oWg/dsc3409.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，国会主席陈青敏就国会、国会常务委员会、民族委员会及国会各机构运作过程中的核心内容和创新举措；党和国家关于创新立法思维的新主张及近期取得的突出成果；当前立法与执法工作中存在的局限、不足和下一阶段的任务与解决方案进行交流。
 
@@ -2270,7 +2270,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 12月22日上午，越南新闻工作者协会第十二次全国代表大会（2026—2031年任期）在河内举行第一次会议。各级协会、新闻机构及全国新闻工作者共540名正式代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpDwOx3gB-POd0JSkg0TICyH4--8VLqVgFDndEQNOwQDyQKhFOZeJR3lL1b0D62OVA/20262212-dai-hoi-hoi-nb.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpDwOx3gB-POd0JSkg0TICyH4--8VLqVgFDndEQNOwQDyQKhFOZeJR3lL1b0D62OVA/20262212-dai-hoi-hoi-nb.jpg.webp"></div>
 
 据越通社报道，越南新闻工作者协会主席黎国明在会议开幕致辞中强调，第十二次全国代表大会是全国新闻界重要的政治、社会与职业盛会，旨在全面评估十一大决议的执行成果，审核第十一届委员会、常务委员会和检查委员会的工作情况；同时确定2026—2031年任期的方向、目标、任务与解决方案。
 

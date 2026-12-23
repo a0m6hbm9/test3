@@ -1,8 +1,50 @@
+### 美参院传唤防长赫格塞斯就伊朗战争作证
+
+*2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586362.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿22日电） 即将出任美国联邦参议院军事委员会主席的民主党籍参议员利德（Jack Reed）今天宣布，委员会已传唤美国国防部长赫格塞斯出席1月12日举行的听证会，就伊朗战争议题作证。
+
+参院军事委员会（Armed Services Committee）在传唤赫格塞斯（Pete Hegseth）的信中写道，这场听证会的目的是要听取有关「一开始的空袭、7月战事再起、在荷莫兹海峡（Strait of Hormuz）的封锁及时至今日的护航行动」相关证词。
+
+利德在声明中说，美方与伊朗交战已进入第10个月，美国国会却未曾就这场战争的理由、代价、行为或预期结果举行过任何公开听证会，委员会将以全面、严格方式检视这些事务。
+
+传唤信还提醒赫格塞斯「应准备说明，为何美国国防部未能针对一系列广泛的可预期状况拟定应变计画，包括伊朗对荷莫兹海峡的封锁，及对美国和盟邦与伙伴的设施采取报复」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### SpaceX顺利回收星舰上节太空船
+
+*2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586376.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社德州22日电） 美国太空探索科技公司（SpaceX）继昨天在德州发射塔回收「星舰」（Starship）火箭下节助推器后，今天成功回收上节太空船，朝完全可重复使用的轨道火箭迈进一大步。
+
+SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停靠在发射塔的机械臂中。就在不到一天前，火箭下节助推器已顺利返回发射塔。
+
+亿万富豪马斯克（Elon Musk）今天在社群媒体X平台发文，祝贺旗下SpaceX的员工在单次任务中让星舰上节太空船与下节助推器双双顺利着陆，称这是迈向殖民火星的关键一步。
+
+他指出，要让人们在多个星球生活，「可重复使用性」是一大突破，「就实际层面而言，靠一次性火箭无法办到。」
+
+星舰火箭结束长达22小时的轨道航程后冲入地球大气层，飞越德州南部墨西哥湾沿岸，在半空中翻转成直立姿态，藉由引擎推力缓缓下降，垂直悬停于发射台上方，并落入发射塔机械臂中。
+
+这项创举进一步推进马斯克的目标，即利用专为完全可重复使用设计的火箭，大幅降低卫星发射成本，从而巩固SpaceX在发射产业的主导地位。
+
+多年以来，使用一次性及部分重复使用的火箭是这个产业的常态。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 以色列新总理艾森科特访美　寻求与川普交好并挽回支持度
 
 *2026-12-22 15:50｜更新：2026-12-22 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585214.jpg%3Fver%3Dee904d32&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585214.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 以色列新任总理艾森科特今天展开短暂访美行程，希望挽回日益下滑的支持度，并与美国总统川普建立友谊。川普与备受争议的以色列前总理尼坦雅胡关系密切。
 
@@ -26,7 +68,7 @@
 
 *2026-12-22 15:05｜更新：2026-12-22 15:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585070.jpg%3Fver%3D69f332cb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585070.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒22日电） 塞尔维亚首都贝尔格勒附近一座炸药工厂日前发生爆炸，内政部长今天表示，死亡人数增加到至少20人。纽时报导，美方情报指俄罗斯军事情报局是幕后主使者，遭俄方驳斥。
 
@@ -1419,51 +1461,3 @@ Arctic Wolf表示，这些工具目前主要用于加快资深骇客的工作流
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 战火加剧天然气短缺 伊朗宣布22日政府停摆一天
-
-*2026-12-20 18:50｜更新：2026-12-20 19:21｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575370.jpg%3Fver%3Db14205d5&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社德黑兰20日电） 伊朗国营媒体报导，为节约燃料、缓解天然气短缺问题，伊朗宣布22日停办政府机关业务一天。
-
-伊朗国营电视台报导，内阁决议为节约能源，全国政府机关及国营机构22日一律停止办公，但部分银行照常营业，大学课程则改采线上授课。
-
-然而，根据国营电视台报导，其他各级学校仍将停课，也不会改采线上授课。
-
-伊朗拥有全球数一数二丰富的天然气储量，但近年来一直面临能源短缺问题，冬季尤其严重，数百万民众为了取暖而增加能源消耗。
-
-过去几年冬季，伊朗也曾在天气严寒时宣布实施类似停摆措施，尤其是在北部及西部地区。伊朗几乎所有发电厂及供暖系统都仰赖天然气运作。
-
-然而，自2月底中东战争爆发以来，伊朗天然气危机进一步恶化。战事期间，伊朗能源基础设施遭到攻击，其中包括天然气设施。
-
-近几周，伊朗政府已经宣布放假两天，以节约能源。目前，各级学校及大学目前已停课，直到3月学期结束，期间改采线上教学。 伊朗当局经常呼吁全国8500多万民众调低暖气温度，改穿保暖衣物御寒。
-
-近年来，由于天然气及燃料短缺，发电厂运作所需能源不足，伊朗也被迫实施限电措施。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 美参院通过晶片出口管制法案　辉达丑闻恐再掀美中贸易摩擦
-
-*2026-12-20 18:35｜更新：2026-12-20 19:20｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575356.jpg%3Fver%3Dbdb6d3e5&q=50"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿20日电） 在辉达（Nvidia）丑闻发生后，美国参议员今天通过3项旨在加强晶片出口管制的法案，此举恐遭中国报复，让美中之间的贸易紧张关系再次升温。
-
-这项立法也引发华府盟友的疑虑，因为部分盟国可能受到拟议限制措施的影响。
-
-这些法案接下来必须获得美国联邦众议院通过，才能正式成为法律，预计明天进行表决，但能否过关仍有变数。 议员可采取行动的时间所剩不多，本届国会会期将于本周耶诞假期前结束。 如果联邦众议院未能在此之前通过这3项法案，11月期中选举后新当选的议员明年1月初上任时，参议院将必须重新开始立法程序。
-
-这些拟议措施将收紧晶片出口管制，势必会激怒北京当局。
-
-美国联邦参议院此次表决，起因于辉达执行长黄仁勋卷入一桩婚外情丑闻，事件后续延烧，演变成一起疑似间谍案，也引发外界对晶片可能转运至中国的疑虑。
-
-这项收紧出口限制的倡议获得许多民主党与共和党议员支持，但与美国总统川普的立场背道而驰。川普一直将自己定位为美国晶片巨擘辉达及执行长黄仁勋的坚定捍卫者，而黄仁勋长期主张对中国开放晶片出口。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

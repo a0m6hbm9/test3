@@ -344,9 +344,9 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -412,11 +412,11 @@
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -468,9 +468,9 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -518,9 +518,9 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -708,9 +708,9 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -770,11 +770,11 @@
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -828,9 +828,9 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -882,9 +882,9 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -946,11 +946,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1024,7 +1024,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1080,7 +1080,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -1150,11 +1150,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1238,11 +1238,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1292,9 +1292,9 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1338,9 +1338,9 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1388,9 +1388,9 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1466,11 +1466,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -2138,21 +2138,21 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 在不断完善政策体系的同时，还需注重开展线上经营技能培训，普及法律、税务、支付及消费者权益保护等相关知识。广大消费者也应逐步养成选择来源清晰商品、核实卖家信息并在信誉良好的正规平台上进行交易的消费习惯。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-22-55-0.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-22-55-0.png&q=75"></div>
 
 2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
 
 2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-7-53-51.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-53-51.png&q=75"></div>
 
 越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/114-22-19-54.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F114-22-19-54.png&q=75"></div>
 
 弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/113-13-8-18.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-13-8-18.png&q=75"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F28-8-10-40.png&q=75"></div>
 
@@ -2218,9 +2218,9 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=800&ssl=1&quality=75"></div><p align="center"><em>在华越南侨胞愿贡献智慧、汇聚资源助力国家发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div><p align="center"><em>在华越南侨胞愿贡献智慧、汇聚资源助力国家发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/11-7-41-6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越中鲜果供应链对接论坛为双方企业创造洽谈平台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75"></div><p align="center"><em>越中鲜果供应链对接论坛为双方企业创造洽谈平台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fpotal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png&q=75"></div><p align="center"><em>越中海警携手建设和平、稳定、尊重法律的海域</em></p>
 
@@ -2256,11 +2256,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/11-7-41-6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75"></div>
 
 越中鲜果供应链对接论坛为双方企业创造洽谈平台
 
@@ -2310,17 +2310,17 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-10-12-8.png&q=75"></div><p align="center"><em>越中智慧城市合作的潜力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-22-25-20.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/11-7-41-6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75"></div>
 
 越中鲜果供应链对接论坛为双方企业创造洽谈平台
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/27/potal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fpotal-canh-sat-bien-viet-nam-va-trung-quoc-cung-xay-dung-mot-vung-bien-hoa-binh-on-dinh-ton-trong-phap-luat-918173827-21-5-56.png&q=75"></div>
 
 越中海警携手建设和平、稳定、尊重法律的海域
 
@@ -2432,11 +2432,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/11-7-41-6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75"></div>
 
 越中鲜果供应链对接论坛为双方企业创造洽谈平台
 
@@ -2484,9 +2484,9 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2538,11 +2538,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -2618,11 +2618,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -2824,11 +2824,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 

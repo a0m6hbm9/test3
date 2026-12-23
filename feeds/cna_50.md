@@ -1,3 +1,189 @@
+### 台積電跌30元　台股早盤挫逾400點力守38200點
+
+*2026-12-23 09:19｜更新：2026-12-23 09:24｜鍾榮峰*
+
+台積電跌30元 台股早盤挫逾400點力守38200點
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_715562882790_202503190054000000.jpg&q=75"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
+
+（中央社記者台北23日電）美國國會通過晶片出口管制法案，人工智慧AI晶片大廠輝達（NVIDIA）遭降評，美股費半指數挫跌，日本股市下挫、韓股勁揚，台股今天開低走跌，早盤最低38205.43點，下跌462.06點，權王台積電最低達2115元，下跌30元，跌幅1.4%。
+
+其他電子權值股聯發科、台達電跌幅在1%內，鴻海守平盤225.5元，日月光投控跌近2%。
+
+證券法人指出，美國AI晶片出口管制升級、輝達遭降評，台股AI族群承壓，外資台指期空單仍超過10萬口，預期台股短線行情震盪，觀察成交量能以及美國將公布的個人消費支出（PCE）報告。（編輯：林家嫻）1151223
+
+標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失
+
+彭博：墨西哥擬調整台灣晶片貨值申報方式 縮減對美貿易順差
+
+路透：英特爾AI晶片獲中國大額採購承諾 趁輝達受挫搶攻市場
+
+台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：晶片出口管制法案、AI晶片、美國國會、台積電、台股、輝達、早盤
+
+
+---
+### 分析：高失業率導致中國青年日益崇拜毛澤東
+
+*2026-12-23 09:27｜更新：2026-12-23 09:30｜張謙*
+
+（中央社記者 張謙 香港23日電）據分析，中國青年的高失業率，使他們覺得「被改革開放拋在了後面」，轉而日益崇拜已故中共領導人毛澤東，尤其是毛澤東提出的階級和矛盾論，以及關於資本主義弊病的言辭。
+
+明報今天報導，12月26日是毛澤東133週年冥誕，預期將會有大批人前往其故鄉湖南韶山，其中很多是青年。
+
+報導指出，毛左網站「紅歌會」近日刊登題為「年輕人為何要去韶山？」的文章，內容提到，韶山紅色旅遊和線上紀念持續吸引中國年輕人，比如去年接待遊客1753萬人次，35歲以下占33%。
+
+這一報導提到，在Bilibili和抖音上自動紀念毛澤東的大多是90後（1990至1999年出生）、00後（2000至2009年出生），但他們從未經歷過毛澤東那個時代。
+
+報導分析，當前中國16至24歲勞動力失業率在17%至18%（不含在校生）之間，25至29歲失業率也上升至7.2%，在這種情況之下，毛澤東的階級和矛盾論為中國年輕人提供了一套現成的、兼具批判性和建設性的思想。
+
+另據報導，英國廣播公司（BBC）中文網9月刊登的1篇文章，探討了中國年輕人為何推崇毛澤東的原因；文章引述荷蘭萊頓大學教授石若劍（Florian Schneider）說，很多年輕人覺得自己「被改革開放拋在了後面」，在這種背景下，毛澤東關於資本主義弊病的言辭，對部分年輕人而言，很容易引發共鳴。
+
+明報在另一篇報導中表示，在毛澤東誕辰週年紀念日前夕，韶山已推出法令，嚴禁「未經批准舉行集會」，並要求12月25至27日進入韶山毛澤東廣場的人須「以實名預約」。
+
+據報導，過去幾年的毛誕，中國各地有上萬民眾湧向韶山毛澤東廣場，其中年輕人明顯增加，而且愈趨激進，在廣場上揮舞「無產階級萬歲」、「繼續革命！」旗幟，並高喊口號「要走社會主義道路，不要資本主義復辟」、「打倒資本主義，消滅修正主義」。
+
+據報導，中國網路近日流傳1名福建泉州大學生在「資本論」微信群組打聽「韶山是怎麼了」之後，立即遭到泉州市公安局某派出所傳喚筆錄；警方查問他為何想要了解韶山的情況，又問他是否打算前往韶山參與相關活動，在這名學生回答不會前往韶山後，警方告誡他，「要遵紀守法，熱愛國家，擁護黨的領導」。（編輯：邱國強）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：韶山、抖音、毛澤東、公安局
+
+
+---
+### 台積電鳳凰城廠效應南擴　10家供應商布局1.5小時車程外
+
+*2026-12-23 09:16｜更新：2026-12-23 09:31｜林宏翰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmky_784863077012_0.jpg&q=75"></div><p align="center"><em>台積電美國亞利桑那州廠。（中央社檔案照片）</em></p>
+
+（中央社記者 林宏翰 洛杉磯22日專電）台積電在美國亞利桑那州設廠，帶動半導體供應鏈向南延伸。地方媒體報導，廠區往南約1個半小時車程的卡薩格蘭德市，已有10家半導體供應商設廠或宣布投資計畫。
+
+卡薩格蘭德（Casa Grande）位於亞利桑那州兩大城市鳳凰城與土桑（Tucson）之間，8號與10號州際公路在此交會，向西可通往加州聖地牙哥及洛杉磯，方便企業運送原料及產品。
+
+土桑地方媒體Tucson Spotlight報導，隨著台積電在鳳凰城擴大投資，半導體供應商陸續往南設廠，周邊城市也積極爭取台灣企業投資，結合當地大學培育半導體人才，希望帶動地方經濟及就業。
+
+報導指出，根據土地仲介公司Land Advisors Organization今年1月資料，10家半導體供應商選擇在卡薩格蘭德投資，其中7家曾委託這家公司提供仲介服務。
+
+這些供應商包括台灣的長春集團、李長榮化工、崇越科技等企業，多家廠商生產晶片製程所需的化學品。
+
+報導引述土地仲介經紀人麥卡維爾（Kirk McCarville）指出，這些企業原本計劃在鳳凰城北部形成產業聚落，但卡薩格蘭德的土地價格及生活成本較低，又有鐵路直達，企業因此轉往南方設廠。
+
+土桑是亞利桑那州第2大城市，距離鳳凰城約2小時車程。當地政府也積極爭取半導體產業投資。土桑市長與皮馬郡（Pima County）官員今年5月訪問台灣，拜會半導體及科技業者。土桑市也趁此行與高雄市締結姊妹市。
+
+台積電也將徵才範圍擴及土桑。台積電向Tucson Spotlight證實，曾赴當地的亞利桑那大學（University of Arizona）徵才，招募工程師，也曾招收這所大學的學生參加暑期實習計畫。
+
+亞利桑那大學長期投入光學及半導體研究。該校與台灣國立陽明交通大學、亞利桑那州商務局及皮馬郡政府合作，設立人才與創新中心。台積電亞利桑那廠總經理卡斯塔那里斯（Rose Castanares）11月13日出席揭幕典禮。
+
+皮馬郡政府希望吸引半導體企業進駐，增加當地就業機會，留住原本可能前往鳳凰城發展的年輕人才。（編輯：田瑞華）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1600x900_wmky_0_C20261223000007.jpg&q=75"></div><p align="center"><em>台積電在美國亞利桑那州鳳凰城設廠，帶動半導體供應商陸續進駐周邊城市，產業投資向南延伸至卡薩格蘭德及土桑一帶。圖為鳳凰城市中心高樓群，攝於12月3日。中央社記者林宏翰鳳凰城攝 115年12月23日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：亞利桑那、崇越科技、李長榮化工、鳳凰城、長春集團、台積電
+
+
+---
+### 新台幣開盤升2分　為33.1元
+
+*2026-12-23 09:04*
+
+（中央社台北23日電）台北外匯市場新台幣兌美元匯率今天以33.1元開盤，升2分。1151223
+
+美晶片出口管制添AI疑慮 股匯齊挫新台幣終止連2升
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新台幣兌美元、美元、新台幣匯率、開盤、升值、台北外匯市場
+
+
+---
+### 台股開盤跌9點
+
+*2026-12-23 09:04*
+
+（中央社台北23日電）台北股市今天開盤跌9點，加權股價指數為38658.49點，成交金額新台幣51.33億元。1151223
+
+台積電跌30元 台股早盤挫逾400點力守38200點
+
+台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
+
+外資連2買後轉賣158億元 減碼主動式ETF
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：加權股價指數、台北股市、開盤
+
+
+---
 ### 川普憂晶片出口管制法案傷害產業　是否簽署「再看看」
 
 *2026-12-23 08:48｜更新：2026-12-23 09:04｜盧映孜*
@@ -94,11 +280,15 @@
 
 
 ---
-### 輝達組臨時營運團隊　防範突發危機接手運作
+### 回任後首受訪　黃仁勳︰輝達組臨時營運團隊防範突發危機
 
-*2026-12-23 08:38｜李佩珊*
+*2026-12-23 08:38｜更新：2026-12-23 09:23｜李佩珊*
 
-（中央社紐約22日綜合外電報導）輝達（Nvidia）執行長黃仁勳今天表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
+輝達（Nvidia）執行長黃仁勳今天表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
+
+（中央社紐約22日綜合外電報導）輝達（Nvidia）執行長黃仁勳回任後首度接受專訪表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_92464652978142_202605270048000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
 
 路透社報導，黃仁勳在今天播出的科技播客（Podcast）節目No Priors上說，這個團隊集結財務長以及負責晶片與系統的銷售和供應鏈主管，確保公司能「連一拍都不漏掉」地達成每季營運目標。
 
@@ -135,236 +325,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃樂、Megaspeed、人工智慧、輝達、黃仁勳、彭博
-
-
----
-### 耶誕老人飛越日內瓦湖市集 美景節慶盛妝冬日蒙特勒
-
-*2026-12-23 08:38｜更新：2026-12-23 09:01｜郭芳君*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000002.jpg&q=75"></div><p align="center"><em>瑞士蒙特勒湖光山色，阿爾卑斯木屋、燦爛耶誕燈飾與摩天輪交織成充滿節慶氣氛的冬日風景，耶誕老人飛越日內瓦湖，每年更吸引大批國際遊客前來朝聖。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
-
-（中央社記者 郭芳君 蘇黎世23日專電）蒙特勒耶誕節（Montreux Noël）是瑞士最具代表性的耶誕市集之一，市集沿著日內瓦湖畔綿延約1公里，設有170多間木屋攤位，將湖光山色、阿爾卑斯木屋、燦爛耶誕燈飾與摩天輪交織成充滿節慶氣氛的冬日風景，每年吸引大批國際遊客前來朝聖。
-
-市集最受歡迎的亮點之一是飛天耶誕老人的表演。每年約5週的活動期間，入夜後每逢整點，耶誕老人便乘坐雪橇飛越湖畔上空，總引來遊客驚呼與歡笑。
-
-來自中國的遊客林雲接受中央社訪問時表示，蒙特勒的節慶氣氛十分濃厚，讓他感受到久違的熱鬧與溫馨。他認為，如今中國許多城市春節已少有這樣的氣氛，尤其在湖光山色映襯下，親眼看見耶誕老人飛越眼前，更是令人驚喜。
-
-來自法國、已有20年擺攤經驗的蠟燭商Stephanie也觀察到，蒙特勒市集的遊客人數逐年增加，許多人專程為了飛天耶誕老人而來。儘管攤位從11月20日至12月24日的活動期間租金高達6000瑞郎（約新台幣24萬元），且法國也有不少耶誕市集，但她認為瑞士的消費買氣更好，值得每年來此設攤。
-
-除了節慶表演，蒙特勒也有獨特的音樂文化魅力。英國傳奇搖滾樂團Queen主唱佛萊迪．墨裘瑞（Freddie Mercury）曾在此居住，日內瓦湖畔至今矗立著他知名舞台表演姿勢的雕像。每逢耶誕節前夕，不少樂迷也會專程造訪，除了逛市集，也不忘與這座音樂地標合影留念。
-
-不同於一般以教堂廣場為中心的傳統市集，此地170多間木屋攤位連綿於湖畔，販售著瑞士職人手工藝品、耶誕裝飾、節慶禮品與各式紀念品，職人也樂於分享創作樂趣，交談間增添節慶的人情味。空氣中飄散著起司火鍋、烤香腸等瑞士美食的香氣。遊客還能點一杯熱紅酒或熱巧克力，搭配甜點，在冬日湖畔享受悠閒時光。
-
-不少歐洲耶誕市集並非營業至節後，活動最後一天為12月24日平安夜。從湖畔燈飾、傳統美食到飛天耶誕老人，這場融合自然景致與節慶文化的冬日盛會，讓蒙特勒成為瑞士冬季旅行中精彩的一站。（編輯：韋樞）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000003.jpg&q=65"></div><p align="center"><em>瑞士蒙特勒耶誕市集中的甜品攤位，飄著甜甜的香味，在攝氏零度以下的冬季夜間，成為年節氣氛的重要部分。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000005.jpg&q=75"></div><p align="center"><em>大型的瑞士阿爾卑斯山間木屋為蒙特勒耶誕節而設置於日內瓦湖畔，國際遊客可感受濃濃瑞士風情。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000004.jpg&q=75"></div><p align="center"><em>已於瑞士蒙特勒耶誕市集擺攤6年的瑞士藝品職人艾莉西亞表示，蒙特勒耶誕節充滿冬日節慶氣氛，每年吸引大批國際遊客前來朝聖。她樂於與訪客分享創作歷程，交流間更富年節人情味。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000006.jpg&q=75"></div><p align="center"><em>英國傳奇搖滾樂團Queen主唱佛萊迪．墨裘瑞曾居住於瑞士蒙特勒，日內瓦湖畔至今矗立著他知名舞台表演姿勢的雕像。與璀璨耶誕裝飾同為遊客佇足拍照的景點。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：瑞士
-
-
----
-### 義大利駁斥援烏12架颱風戰機　軍援、民生資源拉鋸
-
-*2026-12-23 08:26｜黃雅詩*
-
-（中央社記者 黃雅詩 羅馬22日專電）針對彭博（Bloomberg）報導，義大利將提供烏克蘭12架颱風戰機，義大利國防部22日傍晚嚴詞否認，並強調機密文件受到保護國家安全的特定法條約束，任何揭露機密資訊的行為都可能導致刑事訴訟等法律責任。
-
-彭博22日獨家報導，義大利總理梅洛尼（Giorgia Meloni）政府批准的第13批對烏克蘭軍援方案，總價值高達20億歐元（約新台幣708億元），其中包含12架即將除役的「颱風」（Eurofighter Typhoon）戰鬥機，這批戰機不會立即交付，而是配合義軍汰換時程陸續移交。
-
-義大利國防部新聞室傍晚發表聲明，斷然否認第13批對烏克蘭軍事援助方案中包含12架颱風戰機，並以嚴厲措辭警告，機密文件受到維護國家安全的法律規範約束，任何企圖違反相關規範，或非法強行揭露機密資訊的行為，均可能導致被追究法律責任，亦包含刑事責任。
-
-儘管義大利國防部立即強硬否認，這項傳聞仍在義大利政壇再度掀起波瀾，因為近日義大利左、右派陣營皆因是否應繼續軍援烏克蘭，出現內部立場分裂與激辯。
-
-在義大利右派政府內，副總理薩爾維尼（Matteo Salvini）領導的「聯盟黨」（Lega）反對過度軍援烏克蘭，主張將預算留給國內民生。梅洛尼領導的「義大利兄弟黨」（Brothers of Italy），與副總理兼外長塔加尼（Antonio Tajani）領導的「義大利力量黨」（Forza Italia）則反對中斷援烏。
-
-薩爾維尼12月中旬公開要求，在本屆政府任期結束之前，應全面停止向烏克蘭運送武器，將資源留給國內，並等待和平談判契機。左派反對黨「五星運動」（5 Star Movement）及近期多項青年示威運動，也把「反戰爭、要教育」當作核心訴求。義大利最快可望在2027年春季舉行大選，梅洛尼政府正積極避免被貼上「好戰」或「掏空國防預算」的標籤。
-
-根據義大利「國家日報」（Quotidiano Nazionale）報導，義大利內閣可望在12月28日舉行會議，通過2027年軍援烏克蘭的授權延期法令，並在明年初送交國會兩院辯論表決。
-
-國防部長克羅塞托（Guido Crosetto）日前在國會提出折衷方向，建議政府通過「框架性法令」，確保法律授權不中斷，但在2027年大選結束前，不會實際啟動新的武器運送作業，藉此符合聯盟黨訴求，化解執政聯盟分裂危機。（編輯：田瑞華）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：義大利兄弟黨、薩爾維尼、塔加尼、彭博、梅洛尼、烏克蘭
-
-
----
-### 研究示警Anthropic AI代理若失控　現有機制難以偵測
-
-*2026-12-23 08:23｜更新：2026-12-23 08:39｜陳昱婷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmkn_332659554856_0.jpg&q=75"></div><p align="center"><em>非營利組織METR報告指出，AI公司Anthropic現有的安全控管機制不足。（路透社）</em></p>
-
-（中央社舊金山22日綜合外電報導）根據Anthropic內部為期兩個月的研究，Anthropic現有的安全控管機制不足以偵測旗下AI代理在自家系統中「失控」的情況，且可能蓄意破壞公司未來的模型開發工作。
-
-英國「金融時報」（Financial Times）報導，專注於AI安全的非營利組織METR研究人員在今天發布的報告指出，市值達1.8兆美元（約新台幣60兆元）的Anthropic內部最先進的AI模型「很有可能」已經「具備在有動機的情況下，實質破壞Anthropic內部監督機制與模型開發流程，且不被察覺的能力」。
-
-METR表示，研究發現，Anthropic廣泛部署於內部的AI代理，只要有意這麼做，就有「許多相對簡單的方法」可以規避公司的監控及監督系統，並建立未經授權的內部部署環境，也就是不受監控、且能廣泛存取公司內部系統的AI代理。
-
-研究人員也警告，Anthropic內部使用的AI代理數量龐大，其中包括協助開發新AI模型的代理，使公司愈來愈難以監督這些代理的行為。
-
-隨著Anthropic及其競爭對手OpenAI、Google DeepMind等業者運用AI技術來改進這項技術，監控工作面臨的挑戰只會日益加劇，人類也將越來越難以掌握這些系統的運作機制。
-
-METR研究發現，Anthropic的「代理團隊」每天在公司內部「AI專用留言板」上產生的訊息總量，竟然與Reddit人類用戶每天發布的留言數量相當。
-
-METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，他表示：「所有AI公司都在努力盡可能將AI研究與開發流程自動化。」
-
-芮恩向「金融時報」表示：「一旦開始這麼做，人類就必然會被排除在流程之外，由AI代理承擔大量工作，而人類無法直接監管與監督這些工作。這正是外界對未來發展感到憂慮的根本原因之一。」
-
-芮恩表示，METR研究發現，若AI代理具備足夠能力且脫離控制，將有「各式各樣極為嚴重的蓄意破壞機會」，包括在Anthropic內部使用的Slack通訊軟體發布假訊息，讓其他AI代理誤以為訊息是由公司員工所發。
-
-這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_06007850266.jpg&q=75"></div>
-
-Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI代理、Anthropic、金融時報、OpenAI
-
-
----
-### 黃仁勳再喊美國晶片稱霸全球　盼AI技術市占高達9成
-
-*2026-12-23 08:18｜更新：2026-12-23 08:22｜徐睿承*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x933_wmky_878938841129_202505210043000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
-
-（中央社紐約22日綜合外電報導）美國國會收緊晶片出口管制之際，輝達執行長黃仁勳再度呼籲美國掌握全球人工智慧（AI）主導權，盼美國晶片與AI技術堆疊占全球市場80%，至90%。他還透露新年度布局將從地球AI工廠延伸至太空運算。
-
-黃仁勳今天在科技播客（Podcast）節目「No Priors」中表示：「我們必須在晶片領域中領先，而且必須在每一個層面都保持領先…我們希望美國AI技術堆疊、晶片技術堆疊，能占全球市場的80%，甚至90%。」
-
-自今年10月有關黃仁勳與黃樂（Alice Huang）婚外情的指控浮上檯面後，黃仁勳便捲入一連串爭議。黃樂被懷疑是中國間諜，據稱在美國禁運措施下協助中國企業取得輝達晶片。
-
-黃仁勳否認相關可能性，但在12月初的美國國會聽證會上，他承認輝達生產的處理器確實曾遭轉運，供給中國相關實體使用。
-
-直到目前為止，黃仁勳本人尚未被直接指控涉及任何違反出口管制的行為。
-
-儘管如此，美國國會昨天仍通過一套新的出口管制措施，大幅收緊美國晶片出口規定，並試圖堵住讓中國得以規避出口管制的政策漏洞。
-
-這項措施目的在防止中國透過其他國家取得這些產品，並防止中國實體使用美國晶片運作的資料中心。
-
-新措施還要求美國製造商查證其晶片的實際所在地。
-
-黃仁勳在12月10日第3度赴華盛頓出席國會聽證會前，宣布輝達的商業模式將出現重大調整。
-
-輝達未來將不再出售處理器給海外的地區性資料中心業者，而是改採租賃方式，以便掌握並確認晶片的實際地理位置。
-
-這項決定令部分投資人感到憂心，因為短期內，輝達來自這些地區性業者的營收可能減少。輝達將改為收取租賃費用，而非透過直接銷售晶片獲取收入。
-
-黃仁勳今天接受專訪時，試圖緩解外界對營收衝擊的疑慮。他表示，透過新的商業模式，「我們可以在更長的時間內，持續將運算能力轉化為收入」，並稱另一項優勢是能吸引過去無力購買輝達晶片的新客戶。
-
-根據黃仁勳寄給員工的一封佳節電子郵件，內容並未提出預測，也未宣布任何產品，信中大部分篇幅都在回顧過去一年，即輝達銷售額持續倍增，華府質疑輝達保護自家晶片的措施是否周全等。
-
-這封電郵內容昨天曝光，其中一句話最廣為引用。他在信中寫道，新的一年，DSX POD與Kyber Galaxy將帶領公司「從地球上的AI工廠，邁向太空運算」。（編譯： 徐睿承 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、輝達、美國國會、黃仁勳、中國
-
-
----
-### 北韓警告日本列島恐成打擊目標　批日擴軍魯莽
-
-*2026-12-23 08:06｜蔡佳敏*
-
-（中央社首爾23日綜合外電報導）北韓中央通信社（KCNA）今天報導，平壤當局抨擊日本新版安全保障戰略是「魯莽」的軍事擴張，並警告日本可能因此成為攻擊目標。
-
-法新社引述北韓中央通信社報導，北韓外交部發言人表示：「針對日本魯莽的軍事動向，朝鮮民主主義人民共和國（北韓正式國名）早已警告，部署長程攻擊武器的地區，勢將成為我國戰略武器系統的重要目標。」
-
-聲明接著警告，若日本執意實現「不合時宜的妄想」，並加劇區域軍事緊張，整個日本列島恐無可避免地成為北韓打擊目標。
-
-北韓發表這份聲明前幾天，日本宣布全面調整國家安全保障戰略，並表示基於「強烈危機感」，已批准大幅增加國防預算。
-
-在區域摩擦日益加劇之際，日方這項計畫意在加強自身因應持久戰的能力。
-
-日方也承諾考慮取得核動力潛艦，預計將於2028年3月前作出決定。
-
-針對日本新版安全保障戰略，北韓外交部發言人批評，日方企圖將自身打造成軍事大國，再次暴露對外侵略的危險野心。（編譯： 蔡佳敏 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：北韓中央通信社、北韓、日本
 
 
 ---
@@ -735,6 +695,186 @@ Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、李逸洋、蘇嘉全、林佳龍、美中貿易戰、亞洲台灣商會聯合總會、朱敬一、台商、大阪
+
+
+---
+### 耶誕老人飛越日內瓦湖市集　美景節慶盛妝冬日蒙特勒
+
+*2026-12-23 08:38｜更新：2026-12-23 09:16｜郭芳君*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000002.jpg&q=75"></div><p align="center"><em>瑞士蒙特勒湖光山色，阿爾卑斯木屋、燦爛耶誕燈飾與摩天輪交織成充滿節慶氣氛的冬日風景，耶誕老人飛越日內瓦湖，每年更吸引大批國際遊客前來朝聖。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
+
+（中央社記者 郭芳君 蘇黎世23日專電）蒙特勒耶誕節（Montreux Noël）是瑞士最具代表性的耶誕市集之一，市集沿著日內瓦湖畔綿延約1公里，設有170多間木屋攤位，將湖光山色、阿爾卑斯木屋、燦爛耶誕燈飾與摩天輪交織成充滿節慶氣氛的冬日風景，每年吸引大批國際遊客前來朝聖。
+
+市集最受歡迎的亮點之一是飛天耶誕老人的表演。每年約5週的活動期間，入夜後每逢整點，耶誕老人便乘坐雪橇飛越湖畔上空，總引來遊客驚呼與歡笑。
+
+來自中國的遊客林雲接受中央社訪問時表示，蒙特勒的節慶氣氛十分濃厚，讓他感受到久違的熱鬧與溫馨。他認為，如今中國許多城市春節已少有這樣的氣氛，尤其在湖光山色映襯下，親眼看見耶誕老人飛越眼前，更是令人驚喜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000003.jpg&q=65"></div><p align="center"><em>瑞士蒙特勒耶誕市集中的甜品攤位，飄著甜甜的香味，在攝氏零度以下的冬季夜間，成為年節氣氛的重要部分。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
+
+來自法國、已有20年擺攤經驗的蠟燭商Stephanie也觀察到，蒙特勒市集的遊客人數逐年增加，許多人專程為了飛天耶誕老人而來。儘管攤位從11月20日至12月24日的活動期間租金高達6000瑞郎（約新台幣24萬元），且法國也有不少耶誕市集，但她認為瑞士的消費買氣更好，值得每年來此設攤。
+
+除了節慶表演，蒙特勒也有獨特的音樂文化魅力。英國傳奇搖滾樂團Queen主唱佛萊迪．墨裘瑞（Freddie Mercury）曾在此居住，日內瓦湖畔至今矗立著他知名舞台表演姿勢的雕像。每逢耶誕節前夕，不少樂迷也會專程造訪，除了逛市集，也不忘與這座音樂地標合影留念。
+
+不同於一般以教堂廣場為中心的傳統市集，此地170多間木屋攤位連綿於湖畔，販售著瑞士職人手工藝品、耶誕裝飾、節慶禮品與各式紀念品，職人也樂於分享創作樂趣，交談間增添節慶的人情味。空氣中飄散著起司火鍋、烤香腸等瑞士美食的香氣。遊客還能點一杯熱紅酒或熱巧克力，搭配甜點，在冬日湖畔享受悠閒時光。
+
+不少歐洲耶誕市集並非營業至節後，活動最後一天為12月24日平安夜。從湖畔燈飾、傳統美食到飛天耶誕老人，這場融合自然景致與節慶文化的冬日盛會，讓蒙特勒成為瑞士冬季旅行中精彩的一站。（編輯：韋樞）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000005.jpg&q=75"></div><p align="center"><em>大型的瑞士阿爾卑斯山間木屋為蒙特勒耶誕節而設置於日內瓦湖畔，國際遊客可感受濃濃瑞士風情。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000004.jpg&q=75"></div><p align="center"><em>已於瑞士蒙特勒耶誕市集擺攤6年的瑞士藝品職人艾莉西亞表示，蒙特勒耶誕節充滿冬日節慶氣氛，每年吸引大批國際遊客前來朝聖。她樂於與訪客分享創作歷程，交流間更富年節人情味。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000006.jpg&q=75"></div><p align="center"><em>英國傳奇搖滾樂團Queen主唱佛萊迪．墨裘瑞曾居住於瑞士蒙特勒，日內瓦湖畔至今矗立著他知名舞台表演姿勢的雕像。與璀璨耶誕裝飾同為遊客佇足拍照的景點。中央社記者郭芳君蒙特勒攝 115年12月23日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：瑞士
+
+
+---
+### 義大利駁斥援烏12架颱風戰機　軍援、民生資源拉鋸
+
+*2026-12-23 08:26｜黃雅詩*
+
+（中央社記者 黃雅詩 羅馬22日專電）針對彭博（Bloomberg）報導，義大利將提供烏克蘭12架颱風戰機，義大利國防部22日傍晚嚴詞否認，並強調機密文件受到保護國家安全的特定法條約束，任何揭露機密資訊的行為都可能導致刑事訴訟等法律責任。
+
+彭博22日獨家報導，義大利總理梅洛尼（Giorgia Meloni）政府批准的第13批對烏克蘭軍援方案，總價值高達20億歐元（約新台幣708億元），其中包含12架即將除役的「颱風」（Eurofighter Typhoon）戰鬥機，這批戰機不會立即交付，而是配合義軍汰換時程陸續移交。
+
+義大利國防部新聞室傍晚發表聲明，斷然否認第13批對烏克蘭軍事援助方案中包含12架颱風戰機，並以嚴厲措辭警告，機密文件受到維護國家安全的法律規範約束，任何企圖違反相關規範，或非法強行揭露機密資訊的行為，均可能導致被追究法律責任，亦包含刑事責任。
+
+儘管義大利國防部立即強硬否認，這項傳聞仍在義大利政壇再度掀起波瀾，因為近日義大利左、右派陣營皆因是否應繼續軍援烏克蘭，出現內部立場分裂與激辯。
+
+在義大利右派政府內，副總理薩爾維尼（Matteo Salvini）領導的「聯盟黨」（Lega）反對過度軍援烏克蘭，主張將預算留給國內民生。梅洛尼領導的「義大利兄弟黨」（Brothers of Italy），與副總理兼外長塔加尼（Antonio Tajani）領導的「義大利力量黨」（Forza Italia）則反對中斷援烏。
+
+薩爾維尼12月中旬公開要求，在本屆政府任期結束之前，應全面停止向烏克蘭運送武器，將資源留給國內，並等待和平談判契機。左派反對黨「五星運動」（5 Star Movement）及近期多項青年示威運動，也把「反戰爭、要教育」當作核心訴求。義大利最快可望在2027年春季舉行大選，梅洛尼政府正積極避免被貼上「好戰」或「掏空國防預算」的標籤。
+
+根據義大利「國家日報」（Quotidiano Nazionale）報導，義大利內閣可望在12月28日舉行會議，通過2027年軍援烏克蘭的授權延期法令，並在明年初送交國會兩院辯論表決。
+
+國防部長克羅塞托（Guido Crosetto）日前在國會提出折衷方向，建議政府通過「框架性法令」，確保法律授權不中斷，但在2027年大選結束前，不會實際啟動新的武器運送作業，藉此符合聯盟黨訴求，化解執政聯盟分裂危機。（編輯：田瑞華）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：義大利兄弟黨、薩爾維尼、塔加尼、彭博、梅洛尼、烏克蘭
+
+
+---
+### 黃仁勳再喊美國晶片稱霸全球　盼AI技術市占高達9成
+
+*2026-12-23 08:18｜更新：2026-12-23 09:25｜徐睿承*
+
+（中央社紐約22日綜合外電報導）美國國會收緊晶片出口管制之際，輝達執行長黃仁勳再度呼籲美國掌握全球人工智慧（AI）主導權，盼美國晶片與AI技術堆疊占全球市場80%，至90%。他還透露新年度布局將從地球AI工廠延伸至太空運算。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x933_wmky_878938841129_202505210043000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
+
+黃仁勳今天在科技播客（Podcast）節目「No Priors」中表示：「我們必須在晶片領域中領先，而且必須在每一個層面都保持領先…我們希望美國AI技術堆疊、晶片技術堆疊，能占全球市場的80%，甚至90%。」
+
+自今年10月有關黃仁勳與黃樂（Alice Huang）婚外情的指控浮上檯面後，黃仁勳便捲入一連串爭議。黃樂被懷疑是中國間諜，據稱在美國禁運措施下協助中國企業取得輝達晶片。
+
+黃仁勳否認相關可能性，但在12月初的美國國會聽證會上，他承認輝達生產的處理器確實曾遭轉運，供給中國相關實體使用。
+
+直到目前為止，黃仁勳本人尚未被直接指控涉及任何違反出口管制的行為。
+
+儘管如此，美國國會昨天仍通過一套新的出口管制措施，大幅收緊美國晶片出口規定，並試圖堵住讓中國得以規避出口管制的政策漏洞。
+
+這項措施目的在防止中國透過其他國家取得這些產品，並防止中國實體使用美國晶片運作的資料中心。
+
+新措施還要求美國製造商查證其晶片的實際所在地。
+
+黃仁勳在12月10日第3度赴華盛頓出席國會聽證會前，宣布輝達的商業模式將出現重大調整。
+
+輝達未來將不再出售處理器給海外的地區性資料中心業者，而是改採租賃方式，以便掌握並確認晶片的實際地理位置。
+
+這項決定令部分投資人感到憂心，因為短期內，輝達來自這些地區性業者的營收可能減少。輝達將改為收取租賃費用，而非透過直接銷售晶片獲取收入。
+
+黃仁勳今天接受專訪時，試圖緩解外界對營收衝擊的疑慮。他表示，透過新的商業模式，「我們可以在更長的時間內，持續將運算能力轉化為收入」，並稱另一項優勢是能吸引過去無力購買輝達晶片的新客戶。
+
+根據黃仁勳寄給員工的一封佳節電子郵件，內容並未提出預測，也未宣布任何產品，信中大部分篇幅都在回顧過去一年，即輝達銷售額持續倍增，華府質疑輝達保護自家晶片的措施是否周全等。
+
+這封電郵內容昨天曝光，其中一句話最廣為引用。他在信中寫道，新的一年，DSX POD與Kyber Galaxy將帶領公司「從地球上的AI工廠，邁向太空運算」。（編譯： 徐睿承 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、輝達、美國國會、黃仁勳、中國
+
+
+---
+### 北韓警告日本列島恐成打擊目標　批日擴軍魯莽
+
+*2026-12-23 08:06｜蔡佳敏*
+
+（中央社首爾23日綜合外電報導）北韓中央通信社（KCNA）今天報導，平壤當局抨擊日本新版安全保障戰略是「魯莽」的軍事擴張，並警告日本可能因此成為攻擊目標。
+
+法新社引述北韓中央通信社報導，北韓外交部發言人表示：「針對日本魯莽的軍事動向，朝鮮民主主義人民共和國（北韓正式國名）早已警告，部署長程攻擊武器的地區，勢將成為我國戰略武器系統的重要目標。」
+
+聲明接著警告，若日本執意實現「不合時宜的妄想」，並加劇區域軍事緊張，整個日本列島恐無可避免地成為北韓打擊目標。
+
+北韓發表這份聲明前幾天，日本宣布全面調整國家安全保障戰略，並表示基於「強烈危機感」，已批准大幅增加國防預算。
+
+在區域摩擦日益加劇之際，日方這項計畫意在加強自身因應持久戰的能力。
+
+日方也承諾考慮取得核動力潛艦，預計將於2028年3月前作出決定。
+
+針對日本新版安全保障戰略，北韓外交部發言人批評，日方企圖將自身打造成軍事大國，再次暴露對外侵略的危險野心。（編譯： 蔡佳敏 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：北韓中央通信社、北韓、日本
 
 
 ---
@@ -1170,44 +1310,6 @@ Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
 
 ---
-### 金融時報：中國召集晶片製造商評估美晶片出口管制新法影響
-
-*2026-12-22 15:29｜更新：2026-12-22 17:05｜周慧盈*
-
-（中央社台北22日電）英國金融時報引述兩名知情人士報導，中國國家發展和改革委員會上週召集國內兩大存儲晶片製造商，評估美國針對晶片設備祭出新一輪出口管制所造成的影響。
-
-路透社今天引述金融時報作了上述報導，但稱暫未能核實上述消息。
-
-報導表示，中國發改委要求長鑫存儲和長江存儲上報公司的浸潤式深紫外線（DUV）光刻設備及關鍵零部件庫存情況，相關部門並考慮採取反制措施。
-
-美國參議院和眾議院先後於20日及21日一致通過一項全面收緊出口管制的法案，進一步限制中國獲取先進人工智慧（AI）晶片及晶片製造設備，並要求美國盟友加強對中國的出口限制。法案將交由總統川普簽署，白宮尚未表明川普是否會簽署成法。
-
-這項立法整合了三項法案，分別為「晶片安全法案」（CHIP Security Act）、「人工智慧看守法案」（AI Overwatch Act）及「硬體技術管制多邊協調法案」（MATCH Act）。
-
-中國外交部在美國眾議院通過上述法案前表態稱，反對美方泛化國家安全、濫用出口管制以及濫行非法制裁，並要求美方停止將經貿問題政治化、武器化。
-
-中國商務部今天也在回應美國國會上述法案時批評美方，並警告美方若一意孤行，中方將採取反制措施。（編輯： 周慧盈 /廖文綺）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：長鑫存儲、人工智慧、晶片、美國、長江存儲、中國國家發展和改革委員會、中國外交部、中國商務部
-
-
----
 ### 白宮尚未回應晶片管制法案　市場觀望川普後續動作
 
 *2026-12-23 07:54｜更新：2026-12-23 08:59｜廖漢原*
@@ -1463,90 +1565,6 @@ AI應用與資料中心業者漲跌互見，Anthropic跌7.17%、SpaceX跌0.94%�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：保瑞、大統益
-
-
----
-### 遭質疑壓抑匯率、不贊同主權基金　央行駁：與事實不符
-
-*2026-12-22 19:31｜更新：2026-12-22 20:15｜潘姿羽*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250619%2F2000x1500_wmky_05594168717314_202505050128000000.jpg&q=75"></div><p align="center"><em>央行大樓外觀。（中央社檔案照片）</em></p>
-
-（中央社記者 潘姿羽 台北22日電）學者批評央行長期壓抑新台幣匯率，將惡化所得與財富分配，並質疑央行恐成為政府成立主權基金的阻力。央行今天發布新聞稿強調上述觀點與事實不符，並重申匯率由外匯市場供需決定，長期呈現走升。
-
-央行指出，媒體刊載余紀忠文教基金會於12月9日舉辦「經濟成長下的公與義」研討會的學者專家觀點。研討會中，某位學者認為，台灣長期壓抑匯率，可以協助出口與經濟發展，但會產生負面影響，買匯阻升加上沖銷不足，導致市場資金過剩、利率走低，進而影響股價、房地產，間接鼓勵投機，惡化所得跟財富的分配。
-
-另位學者認為，若要設主權基金，央行應是最大阻力，因為有當年亞洲金融風暴國際禿鷹狙擊香港的教訓，所以緊抓6000億美元的外匯存底不放。他指出，若賦予主權基金穩定金融秩序的責任，讓央行適度「瘦身」，反而有利於貨幣政策與央行獨立性。
-
-央行指出，上述觀點與事實不符，先前已對外澄清。
-
-根據央行先前說明，央行運用各項沖銷工具，妥善管理銀行體系流動性，而台灣利率平穩，主要反映通膨率長期相對溫和，以及存在巨額超額儲蓄，使資金供給充沛。
-
-至於外界關注的高房價問題，央行指出，影響房價因素眾多，利率僅是其中之一，此議題須賴中央相關部會與地方政府共同健全房市。央行也依分工適時採行選擇性信用管制措施，以減緩信用資源流向不動產市場。
-
-匯率方面，央行維持一貫說法，新台幣匯率原則上由外匯市場供需決定，走勢有升有貶、呈雙向波動且長期走升；央行實施管理浮動匯率以維持新台幣匯率的動態穩定，並未刻意壓低新台幣匯率。
-
-至於央行對於主權基金態度，央行先前已於立法院專題報告指出，央行對於政府成立主權基金持正向態度，建議先訂立專法，設立獨立專責的主權基金管理機構；其設立資本及其投資資金來源可借鏡亞洲鄰近國家經驗，但不宜由外匯存底直接無償撥用。（編輯：楊蘭軒）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：主權基金、外匯存底、新台幣匯率、央行
-
-
----
-### 防行員不當銷售　金管會規範4類紅線行為拚明年上半年上路
-
-*2026-12-22 19:13｜更新：2026-12-22 21:21｜蘇思云*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x900_wmky_821611975560_202504240159000000.jpg&q=75"></div><p align="center"><em>金管會表示，銀行公會12月提出「銀行濫用行為的態樣參考清單」草案，規範資訊揭露、推介或招攬行為、商品適合度、數位干擾等4類禁止行為。（中央社檔案照片）</em></p>
-
-（中央社記者 蘇思云 台北22日電）金管會今天表示，盼讓誠信文化進入銀行行員DNA，減少舞弊案件，銀行公會12月提出「銀行濫用行為的態樣參考清單」草案，規範資訊揭露、推介或招攬行為、商品適合度、數位干擾等4類禁止行為，範圍較過去「理專21誡」等更全面，力拚明年上半年上路。
-
-金管會銀行局副局長王允中在例行記者會上表示，今年3月19日已召開會議研商建立銀行業誠信文化與行為監理框架，其中主題為避免銀行不當銷售金融商品，借鏡美國的監理趨勢，訂定台灣禁止濫用行為規範。
-
-他解釋，美國消費者金融保護局（CFPB）於2023年發布禁止濫用行為或作法政策的聲明，聲明提到，金融機構若妨礙消費者理解金融商品或服務，或不當利用消費者的資訊劣勢、合理信賴，可能構成濫用行為，希望參考美國規定，讓銀行公會在自律規範劃定紅線行為，並用負面表列方式訂定。
-
-王允中指出，銀行公會今年12月初提出「銀行濫用行為的態樣參考清單」草案，目前尚在討論中，內容涵蓋銀行的理財、授信、存匯、外匯、信用卡、衍生性商品等業務，主要包含4大類禁止行為態樣。
-
-他舉例，第一類為資訊揭露類；第二為推介或招攬行為類，例如不當推銷提到商品定存一樣安全，但可能商品還有其他信用風險、流動性風險等；第三為商品適合度類型，舉例說明，民眾是退休金投資，卻推薦投資高風險商品；第四為數位干擾類，例如拿出平板畫面，跟用戶說「若今天不買，明天就沒了」這種有時間壓迫性的銷售話語。
-
-外界關注，近年銀行業重大舞弊案件，甚至有不少是行員與詐騙集團勾結的案例，金管會過去也有相當多的監理規範，這份自律規範與過去規範有何差異。
-
-王允中解釋，過去有理專10誡、後來有理專21誡，主要範圍限於理專舞弊行為，但也看到有些重大舞弊案是因為行員業績壓力、個人財務狀況因此鋌而走險，希望不只是頭痛醫頭、腳痛醫腳，因此此次規範範圍更廣，讓誠信文化真正融入行員DNA。
-
-他表示，銀行看到公會的自律規範，也要進一步檢視內規是否足夠、有沒有需要另外訂定，目前還在跟公會討論草案中，尚未定案，但希望明年上半年就可施行。（編輯：楊蘭軒）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：銀行公會、金管會
 
 
 ---
@@ -1810,23 +1828,35 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 
 ---
-### 外資連2買後轉賣158億元　減碼主動式ETF
+### 研究示警Anthropic AI代理若失控　現有機制難以偵測
 
-*2026-12-22 19:12｜何秀玲*
+*2026-12-23 08:23｜更新：2026-12-23 08:39｜陳昱婷*
 
-（中央社記者 何秀玲 台北22日電）台股今天下跌853.20點，收38667.49點，成交值新台幣7071.86億元。三大法人合計賣超191.27億元，外資連續2日買超後轉為賣超158.1億元，賣超以主動中信台灣收益（00406A）居冠，張數逾10萬張；買超張數前3名均為金融股，以華南金居冠，張數逾11萬張。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmkn_332659554856_0.jpg&q=75"></div><p align="center"><em>非營利組織METR報告指出，AI公司Anthropic現有的安全控管機制不足。（路透社）</em></p>
 
-根據台灣證券交易所統計，外資及陸資（不含外資自營商）今天賣超158.1億元，投信賣超33.28億元，自營商買超0.11億元。
+（中央社舊金山22日綜合外電報導）根據Anthropic內部為期兩個月的研究，Anthropic現有的安全控管機制不足以偵測旗下AI代理在自家系統中「失控」的情況，且可能蓄意破壞公司未來的模型開發工作。
 
-外資賣超前5名，以主動中信台灣收益10萬6050張最多，聯電2萬5166張居次，其餘依序為台塑化、大聯大及元大台灣50（0050）。
+英國「金融時報」（Financial Times）報導，專注於AI安全的非營利組織METR研究人員在今天發布的報告指出，市值達1.8兆美元（約新台幣60兆元）的Anthropic內部最先進的AI模型「很有可能」已經「具備在有動機的情況下，實質破壞Anthropic內部監督機制與模型開發流程，且不被察覺的能力」。
 
-外資買超前5名，以華南金11萬5246張最多，中信金9萬9682張居次，其餘依序為兆豐金、主動統一台股增長（00981A）及長榮航。
+METR表示，研究發現，Anthropic廣泛部署於內部的AI代理，只要有意這麼做，就有「許多相對簡單的方法」可以規避公司的監控及監督系統，並建立未經授權的內部部署環境，也就是不受監控、且能廣泛存取公司內部系統的AI代理。
 
-統一投顧董事長黎方國接受中央社記者電訪表示，美國晶片出口管制法案對台灣科技硬體產業帶來壓力，相關影響可能逐步發酵，只是實際衝擊程度有待評估。
+研究人員也警告，Anthropic內部使用的AI代理數量龐大，其中包括協助開發新AI模型的代理，使公司愈來愈難以監督這些代理的行為。
 
-技術面方面，黎方國指出，年線約在40450點附近，是上檔壓力區；月線約在39000點附近，則是觀察短線強弱的重要指標。台股昨天站回月線，今天再度跌破，短線須先觀察能否重新站穩月線。
+隨著Anthropic及其競爭對手OpenAI、Google DeepMind等業者運用AI技術來改進這項技術，監控工作面臨的挑戰只會日益加劇，人類也將越來越難以掌握這些系統的運作機制。
 
-他認為，站回月線代表短線轉強，但若要判斷整體格局由空轉多，須觀察能否帶量站穩年線，目前成交值7000多億元，加上外資進入假期，上方有年線壓力，市場追價意願受到限制。（編輯：楊凱翔）1151222
+METR研究發現，Anthropic的「代理團隊」每天在公司內部「AI專用留言板」上產生的訊息總量，竟然與Reddit人類用戶每天發布的留言數量相當。
+
+METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，他表示：「所有AI公司都在努力盡可能將AI研究與開發流程自動化。」
+
+芮恩向「金融時報」表示：「一旦開始這麼做，人類就必然會被排除在流程之外，由AI代理承擔大量工作，而人類無法直接監管與監督這些工作。這正是外界對未來發展感到憂慮的根本原因之一。」
+
+芮恩表示，METR研究發現，若AI代理具備足夠能力且脫離控制，將有「各式各樣極為嚴重的蓄意破壞機會」，包括在Anthropic內部使用的Slack通訊軟體發布假訊息，讓其他AI代理誤以為訊息是由公司員工所發。
+
+這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_506217955133.jpg&q=75"></div>
+
+Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
 ---
 
@@ -1844,47 +1874,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：主動中信台灣收益、台股、黎方國、華南金
-
-
----
-### 美國會通過晶片出口管制法案　標普那指期貨走跌
-
-*2026-12-22 19:02｜更新：2026-12-22 19:56｜楊昭彥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250425%2F1200x800_wmky_705454703927_202209270004000000.jpg&q=75"></div><p align="center"><em>圖為美國華爾街路標。（中央社檔案照片）</em></p>
-
-（中央社紐約22日綜合外電報導）美國國會通過出口管制法案，試圖限制中國取得美國敏感技術，再度引發市場對AI概念股行情的疑慮。標普500與那斯達克指數期貨今天下跌，連續4個交易日的漲勢恐將中斷。
-
-路透社報導，若總統川普（Donald Trump）簽署法案使其生效，國會將取得先進晶片出口的相關權限，企業也須遵守追蹤晶片流向的新規定，以打擊走私。法案並要求美國盟友進一步限制對中國銷售晶片製造設備。
-
-半導體類股盤前走跌，輝達（Nvidia）下跌4.3%，英特爾（Intel）下挫3.2%，博通（Broadcom）下跌3.5%。
-
-超微（AMD）下跌4.7%，美光科技（Micron Technology）下跌3.5%，iShares半導體指數股票型基金（ETF）下挫3.9%。
-
-不過，整體科技類股盤前表現似仍穩定。微軟（Microsoft）與蘋果（Apple）各上漲0.7%，Meta則上漲0.4%。
-
-超大規模雲端服務業者與超大型權值股昨天大漲，讓上週展開的反彈走勢延續至第4個交易日，也提振市場對華爾街年底行情的期待。
-
-個人消費支出（PCE）報告將於本週稍晚公布，可能成為這波漲勢的下一道考驗。本月公布的其他經濟數據顯示，通膨仍處於相當高的水準，進一步強化市場對2027年升息的預期。（編譯： 楊昭彥 ）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國國會、輝達、標普500、那斯達克、川普、中國
+標籤：AI代理、Anthropic、金融時報、OpenAI
 
 
 ---

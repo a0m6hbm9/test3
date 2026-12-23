@@ -30,6 +30,14 @@ The Trump administration has agreed to sell the historic American Red Cross head
 
 
 ---
+### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
+
+*2026-12-23 00:36*
+
+The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+
+
+---
 ### Teenager found with fatal stab wounds after crash
 
 *2026-12-22 17:14*
@@ -46,11 +54,11 @@ Israel's new prime minister flies to Florida on a trip which will set the tone o
 
 
 ---
-### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
+### Exceptionally mild weather could break Christmas temperature records
 
-*2026-12-23 00:36*
+*2026-12-23 01:32*
 
-The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -67,14 +75,6 @@ Look back at some of the most striking photographs sent in by BBC Weather Watche
 *2026-12-22 21:55*
 
 Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
-
-
----
-### Severe weather threatens busy US holiday travel
-
-*2026-12-23 00:07*
-
-Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
 
 
 ---
@@ -102,6 +102,22 @@ Psychologists and board game experts share their tips for keeping the peace at C
 
 
 ---
+### The night of football violence outside Villa Park that took three years to unpick
+
+*2026-12-23 01:39*
+
+Officers relive the violence outside Villa Park and explain the three-year investigation.
+
+
+---
+### Surrogacy ban in Georgia leaves couples racing to save their embryos
+
+*2026-12-23 00:24*
+
+As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
+
+
+---
 ### Things we learned (and some we didn't) in The Legend of Zelda movie trailer
 
 *2026-12-22 17:18*
@@ -126,27 +142,11 @@ From tiny particles to ancient shipwrecks, the year has given us plenty of disco
 
 
 ---
-### 'I even got into his van': How I spotted the signs of a scam before handing over any cash
-
-*2026-12-22 07:28*
-
-BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.
-
-
----
 ### Inside the benefits hotspot where young people are fighting to escape joblessness
 
 *2026-12-22 06:00*
 
 As the government considers benefit reforms, we meet young people trying to overcome barriers to work.
-
-
----
-### Iranians tell of escalating torture and executions
-
-*2026-12-22 06:00*
-
-Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
 
 
 ---
@@ -198,6 +198,14 @@ The strikes on bridges come as Ukraine says it has successfully launched a new d
 
 
 ---
+### Severe weather threatens busy US holiday travel
+
+*2026-12-23 00:07*
+
+Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+
+
+---
 ### Avengers: Doomsday post-credits scene added to all screenings after outcry
 
 *2026-12-22 12:51*
@@ -227,14 +235,6 @@ Maradona died while recovering at home from brain surgery to remove a blood clot
 *2026-12-22 17:59*
 
 Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.
-
-
----
-### Source of Mers virus cases in China remains unexplained
-
-*2026-12-22 18:28*
-
-No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.
 
 
 ---

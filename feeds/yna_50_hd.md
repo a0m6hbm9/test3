@@ -1,3 +1,89 @@
+### 韩大学生团体今晚将游行至国会 反对弹劾最高院长
+
+*2026-12-23 10:25｜刘羽安*
+
+韩联社首尔12月23日电 韩国反对国会弹劾大法院（最高法院）院长曹喜大的大学生团体将于23日下午在首尔新村举行，并游行前往国会。
+
+全国大学总学生会联合组织“捍卫民主宪政秩序全国大学总学生会联合行动”（下称“联合行动”）将于当天下午5时在首尔新村延世路举行大规模集会。目前已有22所大学确定参与，主办方预计当天将有约5000人参加集会。
+
+联合行动计划于当晚8时至9时30分从新村出发，经西江大桥，游行至汝矣岛国会议事堂站。届时，若有毕业生和普通市民加入，游行规模可能进一步扩大。警方将于当天下午2时至晚9时对新村延世路实施交通管制，禁止车辆通行。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122300190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+资料图片：12月23日，在首尔大学，学生大会表决通过关于谴责国会弹劾大法院院长曹喜大的决议，学生们欢呼庆祝。 韩联社
+
+韩五所高校学生大会通过谴责弹劾最高院长决议
+
+韩国国会向宪院提交最高院长弹劾案举证计划
+
+韩国5000名大学生明将集会反对弹劾最高院长
+
+韩最高院长就弹劾案证人范围向宪院提出异议
+
+韩执政党党首：将同大学生就最高院长弹劾案进行沟通
+
+韩又有多所高校学生会通过决议谴责最高院长被弹劾
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+
+韩大学生团体今晚将游行至国会 反对弹劾最高院长
+
+
+---
+### 韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
+
+*2026-12-23 10:16｜全寅庆*
+
+韩联社洛杉矶12月22日电 据美国新墨西哥影评人协会22日在社交平台发布的消息，韩国电影《可能的爱》在第十一届新墨西哥影评人协会奖评选中，斩获最佳影片、最佳女主角、最佳外语片和最佳配乐奖，成为四冠王。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000600881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+《可能的爱》剧照 奈飞供图（图片严禁转载复制）
+
+在此之前，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，并夺得美国多项影评人协会奖。若该片获得明年1月揭晓的美国国家影评人协会奖（NSFC），将成功把美国三大影评人协会奖收入囊中。
+
+《可能的爱》能否拿下奥斯卡，也备受关注。美国影视奖项预测网站Gold Derby前一天发表一则文章称，得益于《可能的爱》接连获得多项影评人协会奖，其奥斯卡最佳影片奖提名概率提升22个百分点至66%，超过《沙丘3》和《我演洛奇》。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000600881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+韩片《可能的爱》入围奥斯卡最佳国际影片短名单
+
+韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
+
+韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
+
+韩片《可能的爱》获波士顿影评人协会外语片奖
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+
+韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
+
+
+---
+### 韩国西部忠南舒川郡昨夜发生3.6级地震
+
+*2026-12-23 09:10｜刘羽安*
+
+韩联社首尔、大田12月23日电 据韩国气象厅消息，22日晚11时58分左右，忠清南道舒川郡以东9公里处发生3.6级地震。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/23/02/PCM20261223000002990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+资料图片：图为忠清南道舒川郡韩山面，图文无关。 韩联社
+
+震中位于北纬36.09度、东经126.79度，按行政区划属于舒川郡韩山面。截至23日零时5分，忠清南道消防部门共接到9起有关震感的报告，尚无人员伤亡或财产损失报告，大田消防部门也接到3起震感报告。
+
+据估计，震中所在的舒川郡震感达到仪器烈度5度，在该烈度下，几乎所有人都能感受到震动，部分情况下可能出现碗碟、窗户破碎的现象。忠清南道扶余郡以及全北特别自治道群山市、金堤市、益山市等地的仪器烈度为4度，室内多数人能够感受到震动，夜间可能有人从睡梦中惊醒，碗碟和窗户出现晃动。
+
+此次地震与上月17日发生在庆尚北道尚州市西北22公里处的地震震级相同，均为今年韩半岛及周边海域发生的最高震级地震。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000200881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+震中位置示意图 气象厅供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+
+
+---
 ### 股市开盘:KOSPI▲27.23
 
 *2026-12-23 09:01｜中文新闻组*
@@ -358,25 +444,13 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 
 ---
-### 15：30外汇汇率:1美元=1339.3韩元
-
-*2026-12-22 15:31｜中文新闻组*
-
-韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
-
-15：30外汇汇率:1美元=1339.3韩元
-
-
----
 ### 韩美就战权移交年份达成共识 明年初正式公布
 
 *2026-12-22 15:12｜刘羽安*
 
 韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公布具体时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700040001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700040001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -386,33 +460,15 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 对于外界有关战权移交后将采取“平行式指挥结构”以及韩美联军司令部可能解散的猜测，该官员予以否认。他说，有关联军司令部解散或平行式指挥结构已成定局的说法完全不属实。双方从未以采取平行式指挥结构为前提，讨论过解散司令部的问题。他同时表示，从近期战争史和未来战争形态来看，现在正是需要推动联合指挥结构适应新威胁、实现演进或变革的时期，但这一切的基础和起点都应是联军司令部体制。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700030001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
 
----
-### 韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
-
-*2026-12-22 14:51*
-
-韩联社世宗12月22日电 韩国政府22日预测，明年国内生产总值（GDP）增幅将达3.9%，并计划重点发展半导体和人工智能（AI）等核心产业。
-
-副总理兼财政经济部长官李炯日当天在总统府青瓦台出席国务会议，向总统李在明汇报包含上述内容的“2027年度经济政策方向”等。
-
-财政部预测，今明两年的实际GDP增速将分别为3.8%和3.9%。得益于出口、投资势头良好和内需改善等，明年经济增速将同比上升0.1个百分点。若预测成为现实，明年经济增速将是自2021年（4.7%）以来的最高值。
-
-出口方面，考虑到韩国今年前11个月累计出口额突破1万亿美元大关，预计韩国今年有望赶超荷兰，成为继中国、美国和德国之后的全球第四大出口国。政府同时预测，今年人均国民总收入（GNI）有望达到4.5万美元左右。
-
-财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
-
-12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -432,6 +488,12 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 韩执政党最高委员崔民熙被中止党员权利两年
@@ -449,6 +511,14 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 韩执政党最高委员崔民熙被中止党员权利两年
 
@@ -504,6 +574,14 @@ lizhengyun@yna.co.kr
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
 
@@ -526,6 +604,12 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -545,6 +629,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -566,6 +656,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 韩执政党党首：倾听大学生对弹劾最高院长的意见
@@ -586,6 +682,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 李在明结束美国、秘鲁之行启程回国
@@ -603,6 +705,14 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -661,6 +771,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -762,6 +878,14 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
 
 
@@ -844,6 +968,12 @@ zhanglili456@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 朝鲜劳动党九届三中全会实施党政军高层人事调整
@@ -865,6 +995,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2024%2F01%2F01%2F16%2FPCM20240101000016990_P4.jpg&q=75"></div>
 
 资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -892,6 +1028,50 @@ zhanglili456@yna.co.kr
 
 
 ---
+### 15：30外汇汇率:1美元=1339.3韩元
+
+*2026-12-22 15:31｜中文新闻组*
+
+韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
+15：30外汇汇率:1美元=1339.3韩元
+
+
+---
+### 韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
+
+*2026-12-22 14:51*
+
+韩联社世宗12月22日电 韩国政府22日预测，明年国内生产总值（GDP）增幅将达3.9%，并计划重点发展半导体和人工智能（AI）等核心产业。
+
+副总理兼财政经济部长官李炯日当天在总统府青瓦台出席国务会议，向总统李在明汇报包含上述内容的“2027年度经济政策方向”等。
+
+财政部预测，今明两年的实际GDP增速将分别为3.8%和3.9%。得益于出口、投资势头良好和内需改善等，明年经济增速将同比上升0.1个百分点。若预测成为现实，明年经济增速将是自2021年（4.7%）以来的最高值。
+
+出口方面，考虑到韩国今年前11个月累计出口额突破1万亿美元大关，预计韩国今年有望赶超荷兰，成为继中国、美国和德国之后的全球第四大出口国。政府同时预测，今年人均国民总收入（GNI）有望达到4.5万美元左右。
+
+财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
+
+12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
+
+---
 ### 韩产业部长：力求阿拉斯加LNG项目具备商业合理性
 
 *2026-12-22 13:59｜刘羽安*
@@ -908,6 +1088,12 @@ zhanglili456@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▼28.71
@@ -916,6 +1102,14 @@ zhanglili456@yna.co.kr
 
 KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲0.37
@@ -923,6 +1117,14 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 *2026-12-22 09:01｜中文新闻组*
 
 KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -948,6 +1150,14 @@ KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
 KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1332.4韩元
@@ -955,6 +1165,14 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 *2026-12-21 15:31｜中文新闻组*
 
 韩元对美元汇率报1332.4，较前一交易日上升5.7韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 15：30外汇汇率:1美元=1332.4韩元
 
@@ -972,6 +1190,14 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005340001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：电表 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲62.46
@@ -987,45 +1213,3 @@ KOSPI开盘报5212.94点，较前一交易日上升62.46点。
 首尔大学学生大会通过谴责弹劾最高院长决议
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
-
-
----
-### 股市开盘:KOSDAQ▲9.97
-
-*2026-12-21 09:02｜中文新闻组*
-
-KOSDAQ开盘报756.89点，较前一交易日上升9.97点。
-
-
----
-### 韩国PARATA航空开通襄阳至上海浦东航线
-
-*2026-12-20 13:44｜刘羽安*
-
-韩联社首尔12月20日电 韩国江原道襄阳国际机场国际定期航班时隔3年7个月恢复运营，开通上海航线。
-
-据韩国国土交通部20日消息，低成本航空公司PARATA航空（前身为江原航空）将于21日开通襄阳至中国上海浦东航线，每周运营两班（周一、周五），使用载客量为174人的空客A320客机执飞。航班晚间11时45分从襄阳机场起飞，次日凌晨2时抵达上海；后于凌晨3时从上海起飞，早晨6时15分抵达襄阳。
-
-自2023年5月江原航空进入企业重整程序后，襄阳机场的国际定期航班一直处于停航状态。目前，该机场仅有PARATA航空运营襄阳至济州的国内定期航线。
-
-为增加地方机场与中国主要机场之间的国际航线，国土交通部一直在争取并分配地方机场专用航权。本月以来，釜山航空已开通釜山至广州航线，易斯达航空则分别开通釜山至杭州、清州至厦门航线。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220000900881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：PARATA航空客机 韩联社</em></p>
-
-韩国PARATA航空开通襄阳至上海浦东航线
-
-
----
-### 中国自韩进口额近十年增近8% 半导体激增60%
-
-*2026-12-18 16:21｜朴慧润*
-
-韩联社北京12月18日电 近10年来，中国自韩国进口额增长7.7%，其中半导体进口额大增60.4%，这显示中国自韩进口重点正转向高新技术产业所需的核心材料和零部件。
-
-大韩贸易投资振兴公社（KOTRA）18日发布一份报告，介绍对2015年至2025年中国自韩国进口结构变化的分析结果。据报告，中国自韩进口额从2015年的1703.5亿美元增至2025年的1833.9亿美元，增幅为7.7%（130.4亿美元）。
-
-分产业看，中国自韩半导体进口额从626.6亿美元激增至1004.8亿美元，增幅高达60.4%。同期，电池进口额从15亿美元增至38亿美元，铜产品则从19亿美元增至34.9亿美元。相反，电机电子（253亿美元→223亿美元）、石化（275亿美元→221亿美元）、显示器（191亿美元→75亿美元）的进口额减少。
-
-另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>

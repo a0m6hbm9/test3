@@ -1130,15 +1130,19 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 
 ---
-### VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
+### VOA今日焦点 (2026年12月22日) 特朗普总统会晤以色列新总理艾森科特
 
-*2026-12-21 22:23｜美国之音*
+*2026-12-23 01:08｜美国之音*
+
+VOA今日焦点 (2026年12月22日) 特朗普总统会晤以色列新总理艾森科特
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbd6d6449-ae84-4968-eafd-08df5c48ddaa_w250_r1.jpg&q=75"></div>
+
+2026年12月21日《VOA今日焦点》重点新闻内容包括： 特朗普总统会晤以色列新总理，伊朗与加沙成重点；美国国会通过芯片出口管制法案，加强限制中国获取先进技术：新任联合国秘书长遴选陷僵局，安理会推荐过渡时期负责人 ；美国司法部：中国籍研究生因接收儿童色情材料被判10年以上监禁 ；美国会通过法案，扩大与台湾太空合作 ；泽连斯基：乌克兰首次成功使用国产弹道导弹打击俄罗斯军事目标。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb2bb64c1-3064-42ad-fdac-08df5c4820b1_w33_r1.jpg&q=75"></div>
 
 VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb2bb64c1-3064-42ad-fdac-08df5c4820b1_w250_r1.jpg&q=75"></div>
-
-2026年12月21日《VOA今日焦点》重点新闻内容包括： 特朗普要求延长对中国干预美国大选调查，更多细节披露 ；参院民主党领导舒默列举民主党2027年首要任务：智能体优先追求自身目标，OpenAI暂停实验模型 ；罗伯托·马丁内斯将出任美国男足国家队主教练 ；华盛顿冬季文化节汇聚世界各国文化 ；美国植物园节日展览致敬美国国家公园与历史遗迹。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F664e40f8-c470-4bb3-8547-08df5c4514b2_w33_r1.jpg&q=75"></div>
 
@@ -1157,10 +1161,6 @@ VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员�
 G20特别报道：特朗普总统记者会与美中元首峰会
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb55e2935-9cd9-4492-e6e4-08df3f2283ee_w33_r1.jpg&q=75"></div><p align="center"><em>G20峰会特别报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg&q=75"></div>
-
-VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤
 
 標籤：VOA今日焦点
 

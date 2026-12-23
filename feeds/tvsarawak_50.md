@@ -306,6 +306,36 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 
 ---
+### Gas metana dikesan di tapak penggerudian di Sebuyau
+
+*2026-12-22 13:08｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T195212.800.jpg?w=800&ssl=1&quality=75"></div>
+
+SEBUYAU, 22 Dis: Pasukan Hazmat Jabatan Bomba dan Penyelamat Malaysia (JBPM) mengesahkan kehadiran gas mudah terbakar, berkemungkinan besar gas metana, di sebuah tapak kerja penggerudian bagi siasatan geoteknikal (Geotechnical Site Investigation – GIS) di Sebuyau, hari ini.
+
+Pengesanan itu dilakukan menerusi operasi penilaian risiko kejadian pelepasan gas asli yang dijalankan Pasukan Hazmat Zon Kuching dengan bantuan anggota Balai Bomba dan Penyelamat (BBP) Simunjan.
+
+Pemantauan di lokasi dijalankan menggunakan peralatan khas termasuk GfG Multi-Gas Detector, Serstech Raman Spectrometer dan kertas pH bagi mengenal pasti kandungan gas serta tahap risiko keselamatan di kawasan berkenaan.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, dalam pemantauan pertama pada jam 12.20 tengah hari, alat pengesan gas GfG merekodkan bacaan Lower Explosive Limit (LEL) sebanyak 48 peratus, manakala bacaan oksigen berada pada paras 20.9 peratus. Tiada kehadiran hidrogen sulfida (H2S) dan karbon monoksida (CO) dikesan.
+
+“Bagaimanapun, pemantauan kedua pada jam 1.30 tengah hari menunjukkan bacaan LEL melebihi julat pengukuran alat pengesan berkenaan, manakala bacaan oksigen kekal pada 20.9 peratus dan tiada bacaan dikesan bagi H2S serta CO.
+
+“Pemeriksaan menggunakan dron yang dilengkapi kamera termal pula menunjukkan keadaan normal dalam kedua-dua pemantauan, sementara ujian menggunakan kertas pH tidak menunjukkan sebarang bacaan,” kata kenyataan itu.
+
+Analisis sampel menggunakan Serstech Raman Spectrometer turut menunjukkan beberapa padanan bahan kimia, termasuk 6-(3-Thienyl)pyridine-2-carboxaldehyde pada sampel mendapan putih di sekitar kawasan penggerudian.
+
+Sementara itu, sampel dari lubang penggerudian menunjukkan padanan 46 peratus kepada Carbon Tetrachloride dalam pemantauan kedua.
+
+Berdasarkan keseluruhan hasil pemantauan, Pasukan Hazmat membuat kesimpulan bahawa terdapat kebarangkalian tinggi kehadiran gas metana (CH4), iaitu gas tidak berwarna dan tidak berbau yang mempunyai sifat mudah terbakar.
+
+Sehubungan itu, pasukan berkenaan mengesyorkan supaya semua kerja penggerudian dihentikan serta kawasan lubang penggerudian tidak diganggu bagi membolehkan proses pelepasan gas berlaku tanpa sebarang gangguan.
+
+Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) dan seorang wakil kontraktor.-TVS
+
+
+---
 ### 砂盟支持昌明政府续执政至国会解散
 
 *2026-12-22 03:31｜更新：2026-12-22 03:54｜Siaw Yan*

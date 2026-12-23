@@ -1496,8 +1496,6 @@ SpaceX老板、美国富商马斯克在X社交平台发文宣告，这是人类�
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_7.02.15_pm.jpeg%3Fitok%3D5-A1wyoV&q=75"></div><p align="center"><em>闯红灯撞死人判监十个多月 新乌敏海鲜创办人上诉被驳</em></p>
-
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -2746,6 +2744,60 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 
 ---
+### 郑雪儿52岁生日进驻小红书，预告分享冻龄秘诀！
+
+*2026-12-23 09:34｜vibes by 8world*
+
+摘要：淡出荧幕后，郑雪儿因2025年电影版《寻秦记》友情客串“赵倩公主”再度受关注，还在12月12日52岁生日之际正式进驻小红书。
+
+郑雪儿首发视频回顾《爆裂刑警》、《创世纪II之天地有情》、《寻秦记》、《流星花园2》等作品，并表示未来会分享生活与保持状态的心得。
+
+郑雪儿1997年凭广告出道，后来活跃于香港、台湾演艺圈；婚后逐渐淡出，近年则偶尔参演《杀破狼·贪狼》、《飞虎之潜行极战》、《青春小鸟》等作品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_michelle-saram.jpg?w=1200&ssl=1&quality=75"></div>
+
+（综合讯）淡出荧幕多年的本地艺人 郑雪儿 （Michelle Saram），2025年在电影版《 寻秦记 》以原班人马身份友情客串出演“赵倩公主”，再度走入大众视野。她不仅惊喜现身宣传活动，还难得与“项少龙”古天乐同框，勾起不少剧迷的集体回忆。12月12日迎来52岁生日的她，更为自己解锁新身份，正式进驻中国社媒平台小红书。
+
+郑雪儿日前在小红书献上首帖，向网民打招呼：“嗨，我是郑雪儿，正式和大家见面啦！”她在自我介绍视频开场说：“你可能没听过我的名字，但也许你看过我演的戏。”
+
+视频随后播出一连串经典荧幕画面，从 郭富城 《爱的呼唤》MV、电影《爆裂刑警》，到电视剧《创世纪II之天地有情》、《寻秦记》及《流星花园2》等，瞬间唤醒观众的青春记忆！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_michelle-saram2.jpg?w=1200&ssl=1&quality=75"></div>
+
+郑雪儿也预告：“这一次很开心来到这里和大家分享我的生活。对我来说，好的状态是值得长期投资的，我也想把保持好状态的秘诀分享给你们，未来希望你们能持续关注我，和我一起养出好状态。”
+
+镜头前的她肌肤白里透红，气色红润，丝毫看不出已年过半百，冻龄美貌也让网民纷纷点赞。
+
+拥有印度及华人血统的郑雪儿，1997年凭与天王 郭富城 合拍的香港电讯广告崭露头角，清新甜美的外形令人印象深刻，两人更一度传出绯闻。
+
+她后来与古天乐、吴镇宇合作电影《爆裂刑警》，并获古天乐引荐加入TVB，凭《创世纪II之天地有情》、《 寻秦记 》等作品打开知名度。
+
+郑雪儿随后转战台湾演艺圈，曾在偶像剧《流星花园2》中饰演“叶莎”，成为道明寺（言承旭饰）与杉菜（大S饰）之间的第三者。不过，她却选择在事业如日中天之际步入婚姻，在嫁给GHM酒店集团大股东Zecha的儿子Ajai Zecha后，逐渐淡出演艺圈。
+
+近年来，郑雪儿偶尔也会“出山”过戏瘾，先后参演香港电影《杀破狼·贪狼》、邵氏剧集《飞虎之潜行极战》以及本地英语电影“Sunday”和电视剧 《青春小鸟》 ，不时为观众送上惊喜。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：郑雪儿、Michelle Saram
+
+
+---
 ### 孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
 
 *2026-12-23 08:51｜vibes by 8world*
@@ -2882,7 +2934,7 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_zheng-ge-ping-calvert-tay-1.jpg%3Fitok%3DUkq3fgVC&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_zheng-ge-ping-calvert-tay-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 本地艺人郑各评今天（22日）在IG发文透露，母亲突然离世，并以长文悼念挚爱的母亲。郑各评的儿子郑凯介也发文追忆奶奶生前的点滴，字里行间流露浓浓的不舍。
 
@@ -2902,13 +2954,13 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 
 郑凯介感性写道：“你对我们无条件的爱永远住在我们心里。这一生能当您的孙子，真的很幸运。奶奶，一路走好。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_tayying.jpg%3Fitok%3D4EVSW4tw&q=75"></div><p align="center"><em>郑颖峇厘岛欢庆30岁生日，郑各评亲情告白父爱满溢</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/28/20260328_ent_tayying.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑颖峇厘岛欢庆30岁生日，郑各评亲情告白父爱满溢</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F01%2F10%2F20230110_ent_the-reunion-tofu-street-ep-2-1.jpg%3Fitok%3DI8jqWIWw&q=75"></div><p align="center"><em>何永芳莅临《豆腐街》 发现自己不是郑各评唯一的“老婆”？</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/01/10/20230110_ent_the-reunion-tofu-street-ep-2-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>何永芳莅临《豆腐街》 发现自己不是郑各评唯一的“老婆”？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F17%2F20251117_ent_edmund-tay.jpg%3Fitok%3Deo6MiVoa&q=75"></div><p align="center"><em>郑各评获总统颁发公共服务奖章，携洪慧芳观礼同庆！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/17/20251117_ent_edmund-tay.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑各评获总统颁发公共服务奖章，携洪慧芳观礼同庆！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F11%2F20250811_ent_zheng-geping.jpg%3Fitok%3DgReKHK84&q=75"></div><p align="center"><em>为兀兰社区服务15年，郑各评获颁公共服务奖章，认从没想过会有这一天！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/11/20250811_ent_zheng-geping.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>为兀兰社区服务15年，郑各评获颁公共服务奖章，认从没想过会有这一天！</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
 
@@ -2944,9 +2996,9 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F202612222_ls_lumu-cafe-cover.jpg%3Fitok%3DG9sfSNCC&q=75"></div><p align="center"><em>（图：LUMU Café）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/202612222_ls_lumu-cafe-cover.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：LUMU Café）</em></p>
 
 担担面的灵感跃上意大利面餐盘，孜然牛肉与意式面疙瘩擦出火花，就连经典提拉米苏也飘起桂花香。
 
@@ -2960,25 +3012,25 @@ LUMU Café的菜单不设风味疆界。主厨将过去在高级餐饮厨房累�
 
 但别担心，他坚信中西合璧并非为了标新立异，而是让不同饮食文化的食材与风味相互成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-oriental-bolognaise.jpg%3Fitok%3D2hqKc2pP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-oriental-bolognaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 LUMU Oriental Bolognaise（图：LUMU Café）
 
 LUMU Oriental Bolognaise（$28）从中式担担面汲取灵感，以猪肉酱搭配意大利面，佐以羽衣甘蓝及油封鸡蛋。戳破蛋黄，让金黄色的蛋液与肉酱一同裹上面条，为这道带有东方色彩的意式料理增添丰润口感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-cumin-beef-gnocchi.jpg%3Fitok%3DNRVy4_rb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-cumin-beef-gnocchi.jpg?w=1200&ssl=1&quality=75"></div>
 
 Cumin Beef Gnocchi（图：LUMU Café）
 
 另一道同样不按传统套路出牌的Cumin Beef Gnocchi（$28），则让意式面疙瘩遇上亚洲人熟悉的孜然牛肉。香煎面疙瘩搭配自制孜然牛肉及芳香辣椒油，以孜然的独特香气为意大利经典料理添上一抹奔放的东方色彩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-crabby-capellini.jpg%3Fitok%3D22S-PJm-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-crabby-capellini.jpg?w=1200&ssl=1&quality=75"></div>
 
 Crabby Capellini（图：LUMU Café）
 
 偏爱清新风味的话，不妨尝尝Crabby Capellini（$28.90）。纤细的天使面搭配蟹肉、牛油果、羽衣甘蓝、飞鱼卵及青苹果，借由水果的清脆酸甜与海鲜的鲜味，营造丰富的味觉层次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_salmon-giardino.jpg%3Fitok%3DthjqI6qW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_salmon-giardino.jpg?w=1200&ssl=1&quality=75"></div>
 
 Salmon Giardino（图：LUMU Café）
 
@@ -2988,7 +3040,7 @@ Parmamia（$28.90）同样采用黑米基底，汇聚松露杂菌、意大利帕
 
 就连看似简单的沙拉，也藏着主厨的小巧思。Green Harvest with Burrata（$24.50）将多种绿色蔬菜与布拉塔芝士结合，亮点在于加入焦香辣椒的青酱，为芝士柔和的奶香增添另一层风味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-osmanthus-tiramusu-over-coffee-earth.jpg%3Fitok%3DaplSZrOZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-osmanthus-tiramusu-over-coffee-earth.jpg?w=1200&ssl=1&quality=75"></div>
 
 Osmanthus Tiramisu over Coffee Earth（图：LUMU Café）
 
@@ -2998,7 +3050,7 @@ Osmanthus Tiramisu over Coffee Earth（图：LUMU Café）
 
 细碎的咖啡碎屑犹如泥土散落盘中，搭配鲜艳果实，宛如一座微型甜点花园。桂花的清雅、山楂的酸甜、咖啡的醇香与坚果的酥脆都值得细细品尝，让这道经典甜点多了几分东方情调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-lychee-encounter.jpg%3Fitok%3DU6itx1aw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-lychee-encounter.jpg?w=1200&ssl=1&quality=75"></div>
 
 Lychee Encounter（图：LUMU Café）
 
@@ -3008,7 +3060,7 @@ LUMU Café的另一大亮点，是名为SOE Project的单一产地咖啡品鉴�
 
 每组咖啡品鉴组合包括3杯饮品，依序为美式咖啡、拿铁及创意水果冷萃咖啡。从咖啡豆本身的纯粹滋味，到牛奶衬托下的柔和醇香，最后以花果香气交织的创意特调带来惊喜，层层递进，犹如一场从经典走向创新的味蕾探索。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lumu-tangy_apricot.jpg%3Fitok%3DxvmqPuNw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lumu-tangy_apricot.jpg?w=1200&ssl=1&quality=75"></div>
 
 Tangy Apricot（图：LUMU Café）
 
@@ -3060,9 +3112,9 @@ LUMU Café 地址：391 Orchard Road, Takashimaya Shopping Centre #03-09 & #03-1
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_01.jpg%3Fitok%3DC08UYDJK&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mall，将传统小贩摊位和餐厅搬进同一个空间。想吃现做手工意大利面、韩式炸鸡、铁板烧，或来一份鱼圆面或鸡饭？这里全都吃得到！
 
@@ -3074,23 +3126,23 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 喜欢简单经典款的食客，也可尝尝这里独家限定的Aglio Olio。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_beef_cheek_ragu.jpg%3Fitok%3DTsEVu9gQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_beef_cheek_ragu.jpg?w=1200&ssl=1&quality=75"></div>
 
 2. Myung Ga by Lucky Vicky 这个人气韩式餐厅，除了有韩式冷面和外酥内嫩的韩式炸鸡，店家还特地呈献3款独家限定料理，包括紫苏油腌三文鱼荞麦面、韩式糖醋肉（Tangsuyuk）和更浓郁酱香、甜度较低的韩式干炸酱面（Gan Jajang）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_jjam-ja_tangsukyuk_set.jpg%3Fitok%3DyJWqhMNi&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_jjam-ja_tangsukyuk_set.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_gan_jjajang_set.jpg%3Fitok%3DHoLOMqh2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_gan_jjajang_set.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_myung_ga_fried_chicken.jpg%3Fitok%3DnuGVNKYE&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_myung_ga_fried_chicken.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_salmon_buckwheat_noodles_with_perilla_oil.jpg%3Fitok%3DGrYHGiSN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_salmon_buckwheat_noodles_with_perilla_oil.jpg?w=1200&ssl=1&quality=75"></div>
 
 3. 袁记云饺（Yuen Kee Dumpling） 来自中国广州的人气云饺品牌，在全球拥有超过5000家门店，主打每天手工制作的广式云吞和饺子。
 
 想一餐吃得满足，不妨锁定这里的招牌鲜虾蟹籽猪肉云吞面套餐（Shrimp & Tobiko Pork Wanton Noodle Set Meal），饱满的馅料搭配有嚼劲的云吞皮，一口尽享不同口感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_shrimp_tobiko_pork_wanton_noodle_set_meal.jpg%3Fitok%3DKxbtQ5VR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_shrimp_tobiko_pork_wanton_noodle_set_meal.jpg?w=1200&ssl=1&quality=75"></div>
 
 4. 赫牛铁板烧（Heniu Teppanyaki） 坐在铁板烧吧台前，近距离欣赏厨师现点现煎牛肉、鸡肉及海鲜，搭配牛油、鲜切蒜片，搭配熬煮5小时的招牌黑胡椒酱。
 
@@ -3102,29 +3154,29 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 餐厅料理固然吸引人，但熟悉的小贩美食同样有看头，更有几款在其他分店吃不到的独家限定美食！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_fishball_noodle_drysoup.jpg%3Fitok%3DC5EvL96m&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_li_xin_s_fishball_noodle_drysoup.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_five_treasure_noodle_drysoup.jpg%3Fitok%3DB3cpB8et&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_five_treasure_noodle_drysoup.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_signature_noodle_drysoup.jpg%3Fitok%3DeM-aYTlv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_li_xin_s_signature_noodle_drysoup.jpg?w=1200&ssl=1&quality=75"></div>
 
 1. 立兴潮州鱼圆面（LiXin Teochew Fishball Noodle） 从2022年至2026年连续获得米其林必比登推荐的立兴潮州鱼圆面，沿用始于1968年的家传食谱，每天两次以100%黄尾鱼肉手工制作鱼圆。
 
 喜欢干捞面食的食客，可搭配自制辣椒酱和香脆猪油渣，更想喝一碗热腾腾汤面的话，也可品尝清甜汤头以及鱼圆的鲜甜滋味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_bali_bali_signature_grilled_chicken_set.jpg%3Fitok%3DwzUokE3b&q=75"></div><p align="center"><em>（图：商家提供)</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_bali_bali_signature_grilled_chicken_set.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供)</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_tumpeng_set_4_pax.jpg%3Fitok%3DflwECJH7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_tumpeng_set_4_pax.jpg?w=1200&ssl=1&quality=75"></div>
 
 2. Bali Bali Indonesian BBQ by Java Kitchen 传承4代的家族食谱，采用从印尼进口的姜黄、姜及石栗等香料，自制印尼香料酱（Bumbu），搭配现烤肉类及传统巴东风味酱汁。
 
 除了招牌烤鸡腿饭，还有这里独家限定的龙目岛风味烤鸡（Ayam Bakar Taliwang）及印尼锥形饭套餐（Tumpeng Set）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_master_wang_xiao_long_bao.jpg%3Fitok%3DB5lbxott&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_master_wang_xiao_long_bao.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
 
 3. 王师傅拉面小笼包（Master Wang La Mian Xiao Long Bao） 创立于2009年的王师傅拉面小笼包，主打上海式小笼包及手工拉面。除了招牌小笼包和炸酱面，新店还推出独家限定的佛跳墙面及龙虾面，让平日熟悉的一碗面食也能走奢华路线！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_hainanese_chicken_rice_set_meal_steamedroasted.jpg%3Fitok%3DqTrp0-JR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_the_food_place_tanglin_mall_hainanese_chicken_rice_set_meal_steamedroasted.jpg?w=1200&ssl=1&quality=75"></div>
 
 4. Fitra海南鸡饭（Fitra Hainanese Chicken Rice） 自1998年经营至今，这个Halal认证海南鸡饭摊位，供应白斩鸡和烧鸡饭，还有招牌三宝饭（Three Treasure Rice），满足想一次吃遍本地经典美食的食客。
 
@@ -3168,7 +3220,7 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
 
@@ -3178,13 +3230,13 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 A post shared by 江苏卫视官方频道 (@jstv_official)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_seventeen-hoshi_01.jpg%3Fitok%3DZ5f-zfHK&q=75"></div><p align="center"><em>军中“十字韧带完全断裂”，SEVENTEEN Hoshi提前退伍！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_seventeen-hoshi_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>军中“十字韧带完全断裂”，SEVENTEEN Hoshi提前退伍！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_seventeen-dino-seungkwan-mingyu_01.jpg%3Fitok%3DBP4RxHeT&q=75"></div><p align="center"><em>SEVENTEEN再有成员确定入伍！胜宽、Dino同日进军乐队</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/10/20260810_ent_seventeen-dino-seungkwan-mingyu_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SEVENTEEN再有成员确定入伍！胜宽、Dino同日进军乐队</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_kang-ho-dong-great-escape_01.jpg%3Fitok%3D9fnOhyOv&q=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/05/20260805_ent_kang-ho-dong-great-escape_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F28%2F20260728_ent_seventeen-dk-vernon-1.jpg%3Fitok%3DOKEHOumh&q=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/28/20260728_ent_seventeen-dk-vernon-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
 
@@ -3201,120 +3253,6 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：SEVENTEEN、文俊辉、音乐缘计划、Melody Journey、Whylucas
-
-
----
-### 除了鲍鱼面，阿南总店还藏着一桌私房菜！
-
-*2026-12-22 16:17｜高明*
-
-摘要：“阿南鲍鱼面”不只卖经典面食，叶永南自1975年经营至今，把30多年老店做出招牌鲍鱼面、肉骨茶小碗面、鲜虾面等熟客口碑。
-
-叶永南（南哥）坚持云吞现煮、汤头慢熬，不靠人工调味，连辣椒、香醋、猪油渣等细节也讲究，体现数十年如一日的出品标准。
-
-店内另设预订制私房菜，至少提前一天预约，由叶永南亲自采购掌勺，主打鳄鱼尾汤、泡参炖本地小生鱼汤、南澳紫菜焗三鲜等。
-
-如今分店交由儿子打理，半退休的叶永南夫妇仍守着老店；他认为做餐饮最重要是用心，长期维持水准比扩张更珍贵。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_09.jpeg%3Fitok%3D-_1uvpIM&q=75"></div><p align="center"><em>阿南鲍鱼面名噪一时。（摄影：高明）</em></p>
-
-提起“阿南鲍鱼面”，大多数人脑海中浮现的，依然是那一碗吃了数十年、叫人念念不忘的经典面食。但若有幸走近细品，你会发现这里早已超越了一家传统面店的范畴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_11.jpeg%3Fitok%3DhrNl8Bns&q=75"></div>
-
-老板叶永南（人称阿南、南哥）自1975年起便在餐饮业奋战至今50载，从年轻时与哥哥推着三轮车、每晚10pm在街头摆摊卖宵夜起家，一路走到今天。一碗面是他扎根半世纪的根，而如今，他将半生攒下的烹饪功力，悄然精炼成一桌只为熟客、朋友和懂吃之人准备的私房菜。
-
-这枝从老根上抽出的新芽，不仅让老店焕发生机，更藏着一个餐饮老将几十年的岁月故事与真功夫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_03.jpeg%3Fitok%3DrqPxfFy9&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_02.jpeg%3Fitok%3DZ5y79EAW&q=75"></div>
-
-除了鲍鱼面，鲜虾面也深受食客欢迎。（摄影：高明）
-
-扎根于跑马埔路（Race Course Road） 现址30多年的阿南总店，挂着“阿南老面家”金字招牌，那碗老招牌鲍鱼面——有弹牙的鲍鱼、手打肉圆、鲜美肉碎，构成了这碗面几十年不变的底色。南哥常说，除了讲究的汤头，真正让人魂牵梦绕的，是店里独家调配的辣椒、香醋，以及每天新鲜炸制、香气逼人的猪油与猪油渣。说到猪油渣，我就心动了。这里的猪油渣豪气地摆在桌上任客人自取。这份不计较的豪爽，恰是南哥做生意几十年的通达。
-
-而在他的面食版图里，还处处透着丰富的江湖经验与生活温情。
-
-先说肉骨茶小碗面，跳脱出市面上常见的浓重黑胡椒风味，南哥借鉴了海南籍太太Helen的家常手艺，将海南胡椒与海鸥胡椒拼配使用。入口辛香温润、汤色透亮，却丝毫没有寡辣感，将肉骨茶的底蕴温柔地融进面汤里。
-
-鲜虾面源自年轻时爱四处寻访好吃虾面的执念。如今自己掌勺，靠的是几十年熬汤的硬底子，汤底纯用海虾与骨汤慢炖，鲜甜自然，绝不靠人工调味料堆砌假浓郁。
-
-坚持“现烫”的云吞面，南哥对此近乎执拗——绝不能为了图快而提前把云吞烫好晾着。吹风变干的云吞就失去了灵魂，必须客人到了才下锅，面与云吞同煮并严控熟度。新鲜与用心，是他绝不妥协的底线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_10.jpeg%3Fitok%3D5dSsTDon&q=75"></div><p align="center"><em>阿南私房菜只在总店推出。（摄影：高明）</em></p>
-
-阿南的私房佳肴不在总店的常规菜单上，不能随到随点，必须提前至少一天预订。接单后。南哥清晨就会亲自采买顶级食材，从火候到调味，全凭数十年攒下的手感拿捏。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_07.jpeg%3Fitok%3DW3AOIYaX&q=75"></div>
-
-瓦罐煨南非鲍鱼鳄鱼尾汤（左）和红烧凤爪鲍鱼鳄鱼尾。（摄影：高明）
-
-初次造访，南哥就准备了瓦罐煨南非鲍鱼鳄鱼尾汤待客。自带丰富胶质的鳄鱼尾，搭配老母鸡、鸡脚、干贝与螺头，不加一粒味精，足足慢火清炖4个小时。汤色清亮，入口却是层层叠叠的鲜甜，醇厚不腻。喝完这碗汤，才算真正读懂南哥熬汤的内涵。而后，又有幸品尝了另一道红烧凤爪鲍鱼鳄鱼尾。尝过先前清汤的鲜润，再试这个红烧版本，便能体会同一种食材的另一面性格。鳄鱼尾先与鲍鱼、鸡脚熬出浓郁胶质，再转入红烧，汤汁浓厚绵密，酱香里透着海味鲜甜，极度下饭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_08.jpeg%3Fitok%3DmVRKbCDY&q=75"></div>
-
-每天清晨5am，南哥都会亲自去市场挑选约300g的新鲜小生鱼，一锅汤必须用足三条，加上螺头与生姜慢火熬至汤汁如牛奶般乳白。这道汤对南哥而言，更有一段温情记忆——当年太太动手术，他便是日日炖这锅汤为她调理身体。除了熬汤，南哥还会现场精细片出鲜嫩的生鱼片。没有任何花哨的腌制，全凭极致的新鲜撑场，入口肉质紧实弹牙、甘甜无腥，只蘸少许酱油姜丝，便是最纯粹的食材本味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_05.jpeg%3Fitok%3Dxnz3CdRQ&q=75"></div>
-
-创意与火候的完美融合——选用不带沙的特级紫菜，先用猪油在平底锅中煎出香气，再铺上微腌的大虾、鲜嫩鱿鱼与肥美鲜蚝。不急着大火翻炒，而是盖锅利用余温与蒸气慢焗6、7分钟。海鲜释放的丰沛汁水被紫菜尽数吸附，吃起来外层酥脆油香，内里爆汁鲜甜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_13_0.jpeg%3Fitok%3DZujZImcO&q=75"></div>
-
-这道菜肴看似家常平实，实则极其考验火候。南哥用大铁锅干蒸，锅内不加一滴水，纯靠循环蒸气与排骨自身的水分将其慢慢蒸熟。排骨精准切成易熟小块，还巧妙搭上鲜嫩爽滑的粉肠。出锅后肉香纯粹、嫩滑带汁，价格亲民，却尽显几十年控温的真功夫。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_06.jpeg%3Fitok%3D50kfk3Pa&q=75"></div>
-
-南哥对汤品搭配向来有独到见解。选用无法人工养殖的顶级野生墨西哥响螺，切片保留脆嫩鲜甜；汤底却出人意料地放弃常规鸡鸭肉，改配自家烤制的烧肉。烧肉适度的烘烤香气与油脂融进汤里，非但没有抢戏，反而像沉稳的托底，将响螺的野生鲜香彻底“提”了出来，汤头层次丰富、香气四溢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_12.jpeg%3Fitok%3D7C0VvWKv&q=75"></div>
-
-金姐金银姬品尝了阿南盐焗鸡之后，连声赞好。（摄影：高明）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_04.jpeg%3Fitok%3D1id5dS15&q=75"></div>
-
-阿南盐焗鸡一定要手撕才更好吃。（摄影：高明）
-
-除了私房菜系列，阿南还有南哥引以为傲的阿南盐焗鸡。配方由南哥、太太与儿子一家三口历时数月研发，至今严格保密。鲜鸡洗净后以盐水浸泡、彻底逼出血水并风干，再涂上秘制盐粉与香料腌制入味，最后包裹严实，用澳洲海盐精确焗烤45分钟。上桌时，南哥特别强调必须“手撕”——戴上手套顺着肌肉纹理撕开，能最大程度锁住肉汁与紧实口感。咸香深入骨髓，皮脆肉嫩，令人吮指回味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_food_lams-since-1975_01.jpeg%3Fitok%3DDjE5jgeu&q=75"></div>
-
-南哥和南嫂Helen相濡以沫，携手守业，数十年来丝毫不敢懈怠。（摄影：高明）
-
-如今，阿南的其他分店已交由儿子打理，半退休的南哥夫妇依然选择守在面对着马路、坐看车辆熙来攘往的老店。不过，他现在每个月都会抽空与家人出国度假，日子虽然过得从容自在，心底却始终舍不得这间承载半生记忆的老铺。
-
-“老的苦、老的味道，都留在这里。”对他而言，扩充版图早已不再重要，老顾客带着下一代推门回来的那份温情，才是岁月赐予最珍贵的财富。
-
-“做餐饮，最重要的就是用心，绝对不能偷工减料。做一天两天容易，几十年都保持同一个标准，才难。”
-
-今天走进阿南，你当然还是可以只吃一碗充满烟火气的鲍鱼面，寻回熟悉的记忆，或点一只家传手撕盐焗鸡；但若提前一天预订，让一桌凝聚了数小时高汤、现切生鱼片、创意紫菜煎三鲜的私房菜摆上桌，你一定会透过唇齿间的鲜香，彻底读懂一个餐饮老将50年的执着、深情与真功夫。
-
-地址： 460 Race Course Road, Singapore 218700 营业时间： 9am-8pm（星期一休息） 电话： 6398 1154
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2F20261202_ls_food_tan-hock-yong-vows-to-keep-the-61-year-old-kims-palace-seafood-restaurant-alive_01.jpeg%3Fitok%3DHvFw8GYL&q=75"></div><p align="center"><em>老字号相继结业敲响警钟，陈福荣誓守61年“金记”招牌！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：阿南、阿南鲍鱼面、老字号、本地美食、新加坡美食、Lam's Kitchen
 
 
 ---
@@ -3405,54 +3343,6 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
-
-
----
-### 抖音出手整顿“大胃王” 吃播 5网红视频被清空，粉丝合计超2460万
-
-*2026-12-22 16:01｜vibes by 8world*
-
-摘要：抖音今天（22日）大规模整顿“大胃王”吃播，至少5名百万粉丝网红被禁言，账号内吃播视频也已被清空。
-
-受影响者包括“吴半饱”、“猪猪七分饱”、“鲨鲨又馋了”、“邓炫疯”和“爱吃炸鸡的Terry波仔”，粉丝总数超过2460万，部分小红书同名账号也遭处置。
-
-相关账号长期以夸张食量、猎奇吃法吸引流量，屡陷假吃、催吐及浪费食物争议；“邓炫疯”近期疑似吐食后道歉，也被视为整顿升温背景之一。
-
-抖音客服表示，处置多涉及违反《抖音社区自律公约》；外界则认为，这显示平台进一步加强整治暴饮暴食类不良内容。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_dou-yin-cracks-down-on-mukbang-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-（综合讯）一个主打“全网唯一真吃”的人，被粉丝拍到在实体店家拍吃播时，疑似 把咀嚼过的食物吐掉 。画面曝光后，“邓炫疯”发布视频公开道歉。外界认为，这起事件可能就是抖音这波集中整顿大胃王吃播的导火线之一。今天（22日），抖音大规模整顿“大胃王”吃播账号，至少5名拥有百万粉丝的知名网红遭到禁言，账号内的吃播视频也已被清空。
-
-中国媒体报道，目前遭禁言的知名吃播网红包括“吴半饱”（808万粉丝）、“猪猪七分饱”（827万粉丝）、“鲨鲨又馋了”（305万粉丝）、“邓炫疯”（269万粉丝），以及“爱吃炸鸡的Terry波仔”（255万粉丝）等人，5人粉丝数合计超过2460万，部分网红在小红书的同名账号也遭到处置。
-
-上述网红过去多以惊人食量作为卖点，透过挑战大量食物、特殊吃法的内容吸引流量。不过，部分网红明明在镜头前展现异于常人的食量，身材却始终相当纤瘦，长期遭网民质疑是否透过假吃、视频剪辑，甚至私下催吐的方式营造大胃王形象，也多次引发浪费食物的争议。
-
-事实上，中国之前已实施《反食品浪费法》，明文禁止制作、发布及传播宣扬大量进食、暴饮暴食这些浪费食物的节目及影音内容。此次多名百万级吃播网红接连遭到禁言，也被外界视为平台进一步加强整顿暴饮暴食、猎奇吃法不良吃播内容的讯号。
-
-对于多名知名网红账号遭禁言、视频被清空一事，抖音官方客服表示，相关处置大多涉及违反《抖音社区自律公约》，至于各个网红究竟涉及哪些违规行为、禁言期限多长，以及未来是否能恢复更新，目前有待平台进一步说明。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_dengxuanfeng_food_chinese_blogger.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：邓炫疯、抖音、Dou Yin
 
 
 ---
@@ -3756,7 +3646,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
 
 （图：CK Star Entertainment ）
 
@@ -3816,7 +3706,7 @@ BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1000107330.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1000107330</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DctAZ-34X&q=75"></div><p align="center"><em>1000107330</em></p>
 
 （图：BTS IG）
 
@@ -3824,7 +3714,7 @@ BTS的知名度，早已不限于K-pop圈。
 
 2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1000107328.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107328.jpg%3Fitok%3D6JIiEwmd&q=75"></div>
 
 “12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。
 
@@ -3832,7 +3722,7 @@ BTS的知名度，早已不限于K-pop圈。
 
 成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1000107329.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107329.jpg%3Fitok%3DrcNxzfRb&q=75"></div>
 
 在收获全球性的成功之后，如何不忘初衷，始终认真对待每一次舞台，是每一位歌手的必修课。而BTS当晚的表现，让我感受到，即便已跻身当代最具影响力的男团之列，他们的底色依然是对音乐怀有纯粹热爱的人。功成名就并未消磨这份热爱，反而让他们与音乐、与粉丝之间的联结愈发深厚。这一点，尤其令人动容。
 
@@ -3842,7 +3732,7 @@ BTS的知名度，早已不限于K-pop圈。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
@@ -4719,3 +4609,171 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Game On、Dreamers!、G.O.D、Akairi
+
+
+---
+### 骆思卫、刘佳慧专访 听光影背后的新生代音符
+
+*2026-12-07 20:50｜潘雪忆*
+
+摘要：本地影视配乐受到更多关注，Sulwyn骆思卫和Jazreel刘佳慧分享入行经历，分别从童年启蒙与钢琴学习走上作曲路。
+
+两人都曾在理想与生计间挣扎，后来逐步转向专注创作，并携手创办iki music co.，互相支持发展事业。
+
+他们指出，影视配乐不只是写旋律，还需紧扣导演意图、画面节奏与制作条件，为故事建立情感层次。
+
+面对AI生成音乐兴起，两人认为技术可作辅助，但原创性、知识产权，以及人对叙事和情感的理解仍难被取代。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_se.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
+
+从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
+
+而在影视光影背后，也正跳动着新一代作曲配乐家的梦想和音符。
+
+32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75"></div><p align="center"><em>（图：受访者提供）</em></p>
+
+回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
+
+“那时候我就告诉父母，长大后想当和尚。后来才发现，其实我想成为的是音乐家，只是当时年纪太小，根本不知道有音乐家这个职业！”
+
+中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75"></div>
+
+骆思卫（右）和华乐团演奏家（图：受访者IG）
+
+后来，就读于新加坡国立大学杨秀桃音乐学院开设的录音艺术与科学（Recording Arts and Science）的他在求学过程中逐渐认清自己对创作的热爱。
+
+“比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75"></div>
+
+Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
+
+然而，当兴趣成为职业，现实远比想象中复杂。
+
+“学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75"></div><p align="center"><em>（图：受访者IG）</em></p>
+
+毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
+
+直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75"></div>
+
+骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
+
+刚从杨秀桃音乐学院毕业时，Sulwyn为了维持生计及探索兴趣，身兼乐团、音乐制作和录音等多项工作，却发现留给作曲的时间与精力越来越少。
+
+为了专注创作，他从2019年前后开始调整事业方向，将工作重心放在作曲上，后来更获得奖学金，赴纽约大学（NYU）修读影视配乐，并在当地生活和学习约3年。
+
+随着事业逐渐发展，如何兼顾音乐事业与家庭生活，也成了他面对的另一项课题。由于影视配乐涉及录音、排练等工作，熬夜甚至牺牲周末都是常有的事，Sulwyn也开始尝试主动和客户沟通，尽量将工作安排在平日的办公时段。
+
+“刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75"></div><p align="center"><em>骆思卫（中）参与录音（图：受访者提供）</em></p>
+
+Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
+
+“很难得遇到一个真正的知音，对故事、对配乐这门技艺有着同样的尊重。在新加坡，像我们这样专注影视配乐的人并不多，既然理念相近，为什么不一起合作？”
+
+两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75"></div>
+
+两人相识于奥地利音乐工作坊（图：受访者提供）
+
+除了创作理念契合，两人在事业上也能互相扶持，甚至有了为彼此争取权益的底气。“作为自由工作者，我不太擅长为自己争取权益，但如果是为了别人，我反而能够站出来。”
+
+他们也透露，创办iki music co.的初期成本主要用于网站、行政及营运开销，4位数便能起步，但两人过去在音乐制作软件、虚拟乐器及音源库上的投入，估计已达数万元。而这些年各自累积的创作经验与人脉，更是无法单以金钱衡量的资产。
+
+Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel的获奖作品“Pulau”做了一个有趣的实验。他先将纪录片开头约一分钟的声音完全关掉，让学生单看画面，猜测故事的发展、人物的处境，以及画面带给他们的感受，再打开声音，让大家重新观看同一段影片。
+
+明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75"></div>
+
+骆思卫（右）录制演奏家音乐（图：受访者提供）
+
+“画面可能看起来很开心，但导演希望观众感受到的，未必只是快乐，也可能是一种很复杂的情绪，甚至让人怀疑眼前的快乐是否真实。配乐师要思考的是，如何透过音乐，让观众体验到导演想传达的感受。”
+
+因此，在真正动手作曲前，两人往往得花不少时间和导演沟通，从对方为何想拍这部电影、希望表达什么，到人物的情绪、故事的节奏，甚至导演本身的成长背景和世界观，都可能成为音乐创作的依据。
+
+进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75"></div>
+
+刘佳慧（左）和乐团演奏家（图：受访者IG）
+
+Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过程。
+
+“导演、制片人、摄影师、剪辑师，都是各自领域的专业人士。当这些拥有不同专长的人聚在一起创作，最后完成的作品，能够超越任何一个人单独创作所能达到的成果。这是我觉得电影制作特别有意义的地方。”
+
+还记得年初数码发展及新闻部（MDDI）所推出的农历新年短片《顺风顺水》吗？这个作品是iki music co.的作品之一，原来幕后竟有个鲜为人知的小插曲。
+
+当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75"></div>
+
+从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
+
+“短片播出后，有朋友和亲戚一看到我，就直接唱里面的旋律给我听！”
+
+Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75"></div>
+
+骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
+
+而Jazreel最满意的作品，则是动画短片《戏罗刹》（The Mask）。她将西洋管弦乐、华乐与古筝结合，并邀请古筝演奏家参与实际录音，让不同音乐元素共同构筑动画里的声音世界。
+
+另一部令她难忘的纪录短片“Last Time”，则采用了截然不同的音乐处理方式。她写下一段简短的钢琴旋律，加入混响后再将声音倒放，营造出空灵的听觉效果，仿佛时间正在缓缓倒流。
+
+从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75"></div>
+
+刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
+
+当AI短短几秒就能生成一段音乐，两人是否担心自己的专业有一天会被取代？
+
+Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业配乐。她也曾尝试利用AI探索不同音乐风格的可能性，但对于作品的原创性及知识产权，仍有所顾虑。
+
+“作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=75"></div>
+
+骆思卫（左）回到母校录音（图：受访者提供）
+
+Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难以取代的部分。
+
+“你可以让AI生成一段悲伤的钢琴曲，但悲伤有很多层次，究竟是哪一种悲伤？情绪的出发点又是什么？”
+
+在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
+
+这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：骆思卫、Sulwyn Lok、刘佳慧、Jazreel Low

@@ -1496,8 +1496,6 @@ SpaceX老板、美国富商马斯克在X社交平台发文宣告，这是人类�
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_7.02.15_pm.jpeg%3Fitok%3D5-A1wyoV&q=75"></div><p align="center"><em>闯红灯撞死人判监十个多月 新乌敏海鲜创办人上诉被驳</em></p>
-
 標籤：china 中国、好友、爬山、坟墓、女子
 
 

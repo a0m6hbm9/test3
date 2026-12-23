@@ -752,78 +752,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 
 ---
-### 防先進AI晶片流中國　美國會通過最嚴出口管制法 - 國際
-
-*2026-12-22 19:50｜華視新聞網*
-
-防先進AI晶片流中國 美國會通過最嚴出口管制法
-
-美國國會通過最新「晶片出口管制法」，全案將送交總統川普簽署。這項新法，不只嚴禁向中國等對手國出口最先進AI晶片，值得注意的是，條文還約束晶片產能順序和總量供應，不得排擠到美國客戶的訂單，代表連台積電的產能怎麼用都要管。而法案通過後，中國商務部今天對此回應，譴責美方「長臂管轄」，表示將反制。
-
-台積電董事長魏哲家(12.04)說：「(繼去年投資1650億美元後)今天我在這裡宣布，台積電再另外投資(美國)1千億美元。」4日和美國總統川普在亞利桑那州風光舉行，第5期工程的動土典禮。
-
-台積電董事長魏哲家，還宣布對美投資再加碼1千億美元，對美國政府展現最大誠意，只是沒想到，台積電如今可能面臨美國國會的緊箍咒。共和黨眾議員惠曾佳說：「表決結果是，贊成331票，反對0票。」
-
-繼20日美國參議院無異議通過後，眾議院21日以331票對零票，再「全數」通過最新的「晶片出口管制法」，新法一旦生效，代表美國將以法律約束，輝達等業者能賣多少AI晶片給中國，甚至可能影響到，台積電等晶圓代工廠的產能供應順序和總量。
-
-這項「晶片出口管制法」，最值得注意的，就是第1758 A條底下的B項、C項、以及D項，其中B項，業者須證明供應中國市場，不會延誤美國客戶現有訂單，代表如果當台積電等代工廠，先進製程產能吃緊，輝達等業者即使拿到中國訂單，也得先確保不會排擠美國客戶的產能。
-
-另外，C項要求，用在美國客戶生產同等，或更先進製程晶片的「全球晶圓代工產能」，「不會被轉移」用在生產於中國客戶的產品，D項則針對核准出口到中國和澳門的總量，不得超過同款晶片供給美國市場總量的「50%」。
-
-由於全球超過「九成」高階晶片代工，全都來自於台灣，別說輝達等業者供應受影響，新法既限制供應順序也限制供應總量，也就代表可能衝擊代工的台積電等大廠的獲利。
-
-共和黨金融服務委員會眾議員Zach Nunn說：「我們不能讓中國在人工智慧競賽中超越美國。」美國智庫分析，新法的確能產生寒蟬效應，有助遏止晶片走私和非法轉運，但要「徹底杜絕」晶片走私仍然難上加難，甚至有學者認為，這反而激勵中國在技術上加速追趕美國，新法成效還要打個問號。
-
-標籤：美國、國會、台積電、晶片、川普
-
-
----
-### 水氣稍增加　東半部局部雨　其他地區有零星降雨機率 - 氣象
-
-*2026-12-22 18:35｜華視新聞網*
-
-水氣稍增加 東半部局部雨 其他地區有零星降雨機率
-
-明(23)日水氣稍增加，迎風面的基隆北海岸、東半部地區及恆春半島有局部短暫雨，其他地區為多雲，受中層水氣移入影響，有零星降雨機率，外出建議攜帶雨具備用；氣溫方面，東半部高溫約24、25度，西半部則約26至28注意保暖，其他地區低溫則大約在18至20度；入夜後在中南部地區容易有局部霧或低雲影響能見度，行車請注意安全。
-
-離島天氣：澎湖多雲短暫雨，19至21度；金門晴時多雲，15至22度；馬祖晴時多雲，14至17度。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
-
-今「冬至」冷氣團續影響 白天回溫迎風面有雨
-
-連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
-
-強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
-
-今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
-
-今晨鋒面通過 中部以北大雨特報 午後雨緩
-
-冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
-
-今北部.宜蘭整日冷 中部以北.宜花低溫12度
-
-入冬首波大陸冷氣團報到！ 台北清晨探13.7度低溫
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114745.jpg&q=75"></div>
-
-客控900元買到草「霉」 賣家：下雨影響願退100元
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114743.jpg&q=75"></div>
-
-塔吊司機疑中風受困13樓 消防高空爬梯搶命
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114742.jpg&q=75"></div>
-
-換季潮走私中仿冒品 精品也殃侵權市值破千萬
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
 ### 藍委籲普發石油津貼1萬　主計長：油價凍漲優先 - 綜合
 
 *2026-04-14 08:45｜華視新聞網*
@@ -860,15 +788,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 柯文哲遭控收1500萬賄款 北院：自白須有補強證據
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -890,9 +818,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F55%2Fe1%2Fcc%2Fc1%2F55e1ccc17a54374693b66aa4f67af4ea.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F55%2Fe1%2Fcc%2Fc1%2F55e1ccc17a54374693b66aa4f67af4ea.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114622.jpg&q=75"></div>
 
