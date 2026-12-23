@@ -1078,7 +1078,7 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F75e7ec5b-e9ec-4e94-d33b-08df5c41a0c8_w250_r1.png&q=75"></div><p align="center"><em>同一种金属两样情：中国重罚信越化学，对美开绿灯</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/f699ad2d-9fca-41aa-0d46-08df5c402d69_w100_r6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff699ad2d-9fca-41aa-0d46-08df5c402d69_w100_r6.jpg&q=75"></div>
 
 半导体等产业需要用到的关键金属“镓”，全世界约有99%产量来自中国，北京自2023年8月起就开始管制出口，后来甚至直接禁止出口美国，但在今年11月中国重新批准镓出口至美国，但作为对比，中国商务局却在12月宣布对日本两家公司处以共5.19亿人民币的罚款，中国政府宣布的理由，正是违规出口关键金属“镓”，同样一件事情，在美日上却处以完全不同的措施，有专家分析北京除了想借此分化美日关系，同时也想制造日本企业与首相高市早苗的矛盾，达到“以经促政”的目的。
 

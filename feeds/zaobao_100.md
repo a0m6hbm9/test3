@@ -3368,7 +3368,7 @@ SpaceX创办人兼首席执行长 马斯克 在社媒平台X发文欢呼：“�
 
 *2026-12-23 16:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd65b3d2fcd0420315858ea83d3015dee15d26c59b4fa4d54d86497786194de07%3Fo%3Dzbimg%26oloc%3Dse&q=1"></div><p align="center"><em>美国人工智能巨头Anthropic日前更新公司的AI模型指导原则，旨在更好地规范AI代理在群体协作时的行为。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd65b3d2fcd0420315858ea83d3015dee15d26c59b4fa4d54d86497786194de07%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国人工智能巨头Anthropic日前更新公司的AI模型指导原则，旨在更好地规范AI代理在群体协作时的行为。 （路透社档案照片）</em></p>
 
 外部研究人员在一份报告中说，美国 人工智能 （AI） 巨头 Anthropic 旗下AI模型的违规行为，越来越难被发现。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-23T15:48:22.137000+00:00</updated>
+  <updated>2026-12-23T16:59:41.335000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,25 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/ke002rsvx9eb</id>
+    <title>您好 想要詢問</title>
+    <updated>2026-12-23T16:59:41.335000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>您好 想要詢問
+</p>
+<p>是否有收 三星 S26+ 12 512版本
+</p>
+<p>台版 價格是？ 功能皆正常
+</p>
+<p>今天三月購買
+</p>]]></content>
+    <link href="https://cofacts.tw/article/ke002rsvx9eb"/>
+    <summary>您好 想要詢問</summary>
+    <published>2026-12-23T16:59:41.335000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2megulyl7fbok</id>
     <title>"我最遺憾的事、是義姐被嘉義基督教醫院插管治療慘死後才知道1.醫生插管不是為救人而是插管後醫院有一大筆重症治療收入。2.老年病患插管後絕對100%死亡。3.當醫…</title>
@@ -2556,18 +2575,5 @@
     <link href="https://cofacts.tw/article/h59wpf0x324y"/>
     <summary>https://www.facebook.com/share/v/1A25kwTRdp/</summary>
     <published>2026-12-22T11:14:54.850000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/19r32q604lguk</id>
-    <title>https://www.facebook.com/share/v/1AUzzCwfHd/</title>
-    <updated>2026-12-22T11:03:17.395000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1AUzzCwfHd/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/19r32q604lguk"/>
-    <summary>https://www.facebook.com/share/v/1AUzzCwfHd/</summary>
-    <published>2026-12-22T11:03:17.395000+00:00</published>
   </entry>
 </feed>

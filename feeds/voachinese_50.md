@@ -1024,7 +1024,7 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 *2026-12-23 16:23｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4774fda5-8878-4f34-a532-3cba1434c046_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：日本外务省外景。(2021年9月17日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4774fda5-8878-4f34-a532-3cba1434c046_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：日本外务省外景。(2021年9月17日)</em></p>
 
 日本外务省星期三(12月23日)解密的外交档案显示，1995年11月大阪举办亚太经合组织(APEC)非正式领导人会议前，中国政府为了阻止当时的台湾总统李登辉与会，曾经对日本政府施加强大的政治压力，甚至直接威胁东京，如果李登辉或其他台湾高层政治领袖与会，时任中国国家主席的江泽民有可能缺席这一会议。
 

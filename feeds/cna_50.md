@@ -58,6 +58,74 @@
 
 
 ---
+### 紐時：SpaceX明年預計採購2500億美元輝達晶片
+
+*2026-12-24 00:48｜陳正健*
+
+紐時：SpaceX明年預計採購2500億美元輝達晶片
+
+（中央社洛杉磯23日綜合外電報導）紐約時報報導，美國億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）預計2027年將採購價值約2500億美元的輝達晶片，金額占輝達預估全年銷售額逾1/3。
+
+根據紐約時報（The New York Times），在馬斯克擴大人工智慧（AI）基礎設施之際，SpaceX已成為輝達（Nvidia）最大客戶。
+
+SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，其資料中心使用約200萬顆輝達先進晶片。（編譯：）1151224
+
+黃仁勳與輝達面臨多少法律風險？彭博解析6大關卡
+
+中國科技公司宣布買2萬顆輝達GPU 被指誤導市場遭罰2千萬
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、晶片、輝達、馬斯克、紐約時報、太空探索科技公司
+
+
+---
+### 川普悼銀幕牛仔克林伊斯威特　盛讚為保守派思想發聲
+
+*2026-12-24 00:46｜屈享平*
+
+（中央社西棕櫚灘23日綜合外電報導）美國總統川普今天發文悼念已故影星克林伊斯威特（Clint Eastwood），盛讚他作風獨樹一幟，勇於在好萊塢為保守派思想發聲。
+
+法新社報導，好萊塢長青巨星，同時也是奧斯卡名導的克林伊斯威特以96歲高齡辭世後，川普今天盛讚這位演員兼導演「棒透了」，尤其推崇他的保守政治立場。
+
+川普在自家「真實社群」（Truth Social）平台發文表示：「克林伊斯威特棒透了！『黃昏三鏢客』（The Good, the Bad, and the Ugly）是我畢生最愛電影之一。他有著獨一無二的風格，在所有人當中最酷！」
+
+川普補充說：「我從許多不同面向觀察克林伊斯威特，包括政治層面，在好萊塢，他是少數有勇氣站出來大談保守派思想的人物之一。」
+
+以政治口號「讓美國再次偉大」（Make America Great Again）行銷自己的川普表示：「他是獨一無二的典範，許多人會跟隨。最重要的是，克林伊斯威特熱愛美國，希望看到美國再次偉大，而他如願以償了！」（編譯： 屈享平 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：真實社群、奧斯卡、克林伊斯威特、好萊塢、川普
+
+
+---
 ### AI熱潮帶旺半導體設備商　美對中管制恐衝擊營收
 
 *2026-12-24 00:12｜楊昭彥*
@@ -255,76 +323,6 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：鄭麗君、行動電源、行政院消費者保護會、行政院、消保處
-
-
----
-### 中華電每名員工將發3萬元激勵金　歷年新高
-
-*2026-12-23 22:46｜江明晏*
-
-中華電每名員工將發3萬元激勵金 歷年新高
-
-（中央社記者台北23日電）中華電信2026年營收與獲利雙雙持續成長，市值突破新台幣兆元大關，中華電今天召開董事會，通過發放每名員工3萬元一次性激勵金，為歷年最高。
-
-中華電近年來業績與股價均節節攀升，持續在年終為員工爭取激勵獎金。中華電表示，今天召開臨時董事會，通過發放每人3萬元一次性激勵金，創歷年新高，將經營成果與全體員工共享。過往中華電曾發放每名員工2萬元激勵金。
-
-中華電表示，2026年營收與獲利雙雙持續成長，市值突破兆元大關且穩健攀升。中華電近期盤中股價突破174.5元，刷新歷史新高，穩坐台灣上市公司市值排行第9名。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中華電信
-
-
----
-### 中共高官接連被雙開 私看有嚴重政治問題書籍引熱議
-
-*2026-12-23 22:33｜張淑伶*
-
-（中央社記者 張淑伶 北京23日電）最近幾天，前中共浙江省委書記易煉紅、前重慶市長胡衡華都被「雙開」（開除黨籍和公職），且皆被指「私自閱看有嚴重政治問題的書籍」，引發熱議。有中國媒體人分析，這些書籍可能和汙衊國家領導人及醜化國家形象等有關。
-
-中共中央紀委、國家監委網站今天發布，對前重慶市委副書記、前市長胡衡華嚴重違紀違法問題進行了立案審查調查。經查，他的政績觀扭曲錯位，盲目引進項目，私自閱看有嚴重政治問題的書籍；組織觀念缺失，漠視民主集中制；廉潔底線失守，搞家族式腐敗等。
-
-胡衡華遭指構成嚴重職務違法並涉嫌受賄、濫用職權犯罪，決定予以開除黨籍和開除公職處分；終止其中共20大代表資格；收繳其違紀違法所得；將其涉嫌犯罪問題移送檢察機關依法審查起訴。
-
-胡衡華是在今年3月被帶走調查，他與2月落馬的易煉紅曾搭檔主政湖南長沙市近3年。易煉紅在兩天之前的21日被宣布雙開，無獨有偶，兩人諸多被查出的問題中，都有「私自閱看有嚴重政治問題的書籍」。
-
-儘管「私自閱看有嚴重政治問題的書籍」並非新鮮的指控，但最近的通報再度引發網友關注：他們看的究竟是什麼書？
-
-曾是「南方週末」記者的獨立媒體人褚朝新今天在其微信公眾號發文，從「中國共產黨紀律處分條例」來看，「有嚴重政治問題」的內容包括：違背、歪曲中共的改革開放決策，妄議黨中央大政方針，破壞黨的集中統一，醜化黨和國家形象，或者詆毀、汙衊黨和國家領導人、英雄模範，或者歪曲中共歷史、中華人民共和國歷史、人民軍隊歷史等。
-
-此外，「私自閱看」意味著可能是被抄家、抄辦公室時被查出這些書籍。
-
-他並整理，2026年1月至今，已有超過10名官員被通報存在類似的問題。（編輯：廖文綺）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：胡衡華、易煉紅、省委、國家監委、中共中央紀委
 
 
 ---
@@ -878,46 +876,6 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 
 ---
-### 韓國174個公共機構將遷往地方　央行員工走上街頭抗議
-
-*2026-12-23 21:39｜高照芬*
-
-（中央社首爾23日綜合外電報導）韓國政府今天公布計畫，將包括中央銀行在內的174個機構遷出首爾，以縮小區域發展差距，此舉引發央行員工強烈反彈，宣布對政府「全面開戰」。
-
-法新社報導，韓國長期面臨區域發展失衡問題，全國5100萬人口中，約有半數集中在首爾首都圈，以尋求工作及教育機會。
-
-韓國中央銀行韓國銀行（Bank of Korea）反對搬遷計畫，計畫公布後，央行員工走上街頭，手持寫有「停止政治干預！」及「別碰韓國銀行！」的標語牌。
-
-韓國銀行工會在給法新社的聲明中說：「面對行事倉促、違法又耍弄卑劣手段的政府，我們宣布全面開戰。」
-
-這個代表央行57%員工的工會，主張中央銀行是獨立機構，不應被納入這次搬遷計畫。
-
-韓國銀行總裁申鉉松上週表示，政府遷移央行總部的計畫「將損害國際社會對韓國中央銀行體系的信心，並對國家的對外信譽造成不利影響」。
-
-韓國銀行也表示：「政府推動區域均衡發展的政策，不應損害韓國銀行的獨立性、國家的金融與經濟穩定，或韓國成為全球金融中心的目標。」
-
-韓國總統李在明則駁斥央行的反對意見。他在社群平台X發文表示：「韓國銀行長期以來主張，公共及行政機構有必要遷出首都圈，但如今若說『除了我以外，其他機構都該搬』，民眾恐怕會覺得奇怪。」（譯者： 高照芬 /核稿：劉淑琴）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：李在明、首爾
-
-
----
 ### 台青冰雪季活動北京登場　聚焦「首來族」
 
 *2026-12-23 20:23｜更新：2026-12-23 20:36｜張淑伶*
@@ -961,6 +919,46 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：連勝武、國台辦、中國國民黨
+
+
+---
+### 中共高官接連被雙開 私看有嚴重政治問題書籍引熱議
+
+*2026-12-23 22:33｜張淑伶*
+
+（中央社記者 張淑伶 北京23日電）最近幾天，前中共浙江省委書記易煉紅、前重慶市長胡衡華都被「雙開」（開除黨籍和公職），且皆被指「私自閱看有嚴重政治問題的書籍」，引發熱議。有中國媒體人分析，這些書籍可能和汙衊國家領導人及醜化國家形象等有關。
+
+中共中央紀委、國家監委網站今天發布，對前重慶市委副書記、前市長胡衡華嚴重違紀違法問題進行了立案審查調查。經查，他的政績觀扭曲錯位，盲目引進項目，私自閱看有嚴重政治問題的書籍；組織觀念缺失，漠視民主集中制；廉潔底線失守，搞家族式腐敗等。
+
+胡衡華遭指構成嚴重職務違法並涉嫌受賄、濫用職權犯罪，決定予以開除黨籍和開除公職處分；終止其中共20大代表資格；收繳其違紀違法所得；將其涉嫌犯罪問題移送檢察機關依法審查起訴。
+
+胡衡華是在今年3月被帶走調查，他與2月落馬的易煉紅曾搭檔主政湖南長沙市近3年。易煉紅在兩天之前的21日被宣布雙開，無獨有偶，兩人諸多被查出的問題中，都有「私自閱看有嚴重政治問題的書籍」。
+
+儘管「私自閱看有嚴重政治問題的書籍」並非新鮮的指控，但最近的通報再度引發網友關注：他們看的究竟是什麼書？
+
+曾是「南方週末」記者的獨立媒體人褚朝新今天在其微信公眾號發文，從「中國共產黨紀律處分條例」來看，「有嚴重政治問題」的內容包括：違背、歪曲中共的改革開放決策，妄議黨中央大政方針，破壞黨的集中統一，醜化黨和國家形象，或者詆毀、汙衊黨和國家領導人、英雄模範，或者歪曲中共歷史、中華人民共和國歷史、人民軍隊歷史等。
+
+此外，「私自閱看」意味著可能是被抄家、抄辦公室時被查出這些書籍。
+
+他並整理，2026年1月至今，已有超過10名官員被通報存在類似的問題。（編輯：廖文綺）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：胡衡華、易煉紅、省委、國家監委、中共中央紀委
 
 
 ---
@@ -1255,6 +1253,36 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣金融服務業聯合總會、林衍茂、壽險公會、國泰金、國泰人壽、彭金隆、產險公會、金管會、李長庚
+
+
+---
+### 中華電每名員工將發3萬元激勵金　歷年新高
+
+*2026-12-23 22:46｜江明晏*
+
+中華電每名員工將發3萬元激勵金 歷年新高
+
+（中央社記者台北23日電）中華電信2026年營收與獲利雙雙持續成長，市值突破新台幣兆元大關，中華電今天召開董事會，通過發放每名員工3萬元一次性激勵金，為歷年最高。
+
+中華電近年來業績與股價均節節攀升，持續在年終為員工爭取激勵獎金。中華電表示，今天召開臨時董事會，通過發放每人3萬元一次性激勵金，創歷年新高，將經營成果與全體員工共享。過往中華電曾發放每名員工2萬元激勵金。
+
+中華電表示，2026年營收與獲利雙雙持續成長，市值突破兆元大關且穩健攀升。中華電近期盤中股價突破174.5元，刷新歷史新高，穩坐台灣上市公司市值排行第9名。（編輯：楊蘭軒）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中華電信
 
 
 ---
@@ -1960,7 +1988,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_278419641867.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_038233395304.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
@@ -1981,57 +2009,3 @@ Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：AI代理、Anthropic、金融時報、OpenAI
-
-
----
-### 美國會通過晶片出口管制法案　東京威力科創、尼康恐受波及
-
-*2026-12-22 17:05｜更新：2026-12-22 17:25｜戴雅真*
-
-（中央社記者 戴雅真 東京22日專電）美國參眾兩院通過晶片出口管制法案，除了防堵先進晶片經由第三國流入中國，也要求日本、荷蘭等盟國配合美國加強半導體製造設備出口管制。若相關國家的管制措施未能達到美方要求，美國將直接介入，日本半導體設備大廠東京威力科創、尼康等企業恐受到波及。
-
-日本經濟新聞報導，「現代化出口管制法案」（Export Controls Modernization Act）已先後獲美國參眾兩院通過，接下來只待美國總統川普簽署即可成立。由於參眾兩院的贊成票均超過三分之二，即使川普行使否決權，國會仍有足夠票數推翻否決。
-
-美國輝達（NVIDIA）生產的先進晶片先前被揭發經由東南亞走私至中國，促使美國國會加快腳步，試圖堵住現行出口管制的漏洞。
-
-整合的3部法案分別是要求業者在晶片出貨後仍須掌握產品流向，確認是否遭到非法轉用的「晶片安全法案」（Chip Security Act）；要求政府在批准先進晶片出口中國前，必須事先通知國會的「人工智慧監督法案」（AI Overwatch Act）；以及要求盟國加強半導體製造設備出口管制的「硬體技術管制多邊協調法案」（MATCH Act）。
-
-其中，MATCH法案對日本半導體產業的影響尤其受到關注。
-
-全球半導體製造設備市場目前主要由美國、日本及荷蘭少數企業掌握，美國不僅要進一步限制設備出口中國，就連已安裝在中國部分半導體工廠的設備，日後提供維修及保養服務也須取得許可。
-
-MATCH法案成立後將設有150天的緩衝期，期間將進行外交協商。若協商未能取得成果，且日本的因應措施被認定不夠充分，屆時日本出口至中國等受關切國家的相關設備，也將受到美國出口管制規範約束。
-
-具體執行細則仍有待制定，但違規者可能適用美國「出口管制改革法」（ECRA）的罰則。現行制度下，行政處罰可對違規企業處以交易金額2倍或30萬美元的罰款，以金額較高者為準。
-
-若法案正式成立，罰款將提高至「交易金額4倍或120萬美元，以金額較高者為準」。若屬故意違規，也將面臨刑事處罰，包括最高100萬美元罰金，個人還可能被判處最長20年的監禁。
-
-日本半導體設備大廠東京威力科創（Tokyo Electron）生產的薄膜沉積設備就在管制範圍內。
-
-該公司2025會計年度（截至2026年3月）來自中國市場的營收占整體34%，是最大的區域市場。由於美國有意加強限制中國尚無法自行生產替代品的關鍵設備，若管制範圍進一步擴大，恐對東京威力科創的業績造成影響。
-
-一家日本薄膜沉積設備製造商高層指出，最終影響如何，仍要看日美兩國政府的協商結果。
-
-除了薄膜沉積設備，日本尼康（Nikon）生產的浸潤式深紫外光（DUV）微影設備，也被列入原則上不允許出口中國的管制對象。這意味著美國不僅要限制荷蘭艾司摩爾（ASML）生產的最先進極紫外光（EUV）微影設備出口中國，也要進一步收緊對較舊世代設備的管制。
-
-歐洲方面已對法案表達不滿。歐盟執委會主席范德賴恩（Ursula von der Leyen）21日發表聲明，對這項法案表示反對，要求在MATCH法案生效前，由歐美主管機關展開協商，以避免歐洲企業受到影響。
-
-中國目前已利用浸潤式DUV微影設備，掌握7奈米晶片製造技術。美國認為，若日本、歐洲與美國的出口管制標準存在落差，可能讓中國有機會繞過限制取得關鍵設備，因此希望盟國與美國採取一致步調，堵住對中出口管制的漏洞。（編輯：陳承功）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：現代化出口管制法案、硬體技術管制多邊協調法案、東京威力科創、美國、日本、中國、人工智慧

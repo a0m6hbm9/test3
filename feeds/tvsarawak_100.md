@@ -134,26 +134,6 @@
 
 
 ---
-### Pesara guru rugi RM619,040 diperdaya pelaburan saham tidak wujud
-
-*2026-12-23 00:46｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F06%2FWATERMARK-TVS-DO-NOT-DELETE-28-1.png&q=75"></div>
-
-KUCHING, 23 Dis: Seorang pesara guru wanita berusia 62 tahun mengalami kerugian RM619,040 selepas terpedaya dengan tawaran pelaburan saham tidak wujud yang dipromosikan menerusi aplikasi dalam talian.
-
-Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa menerima mesej WhatsApp daripada nombor tidak dikenali yang menawarkan pelaburan perniagaan Jinsha International menerusi aplikasi SANDS kira-kira jam 9.05 malam pada 18 September 2026.
-
-“Mangsa kemudian berurusan dengan individu terbabit sebelum mempercayai tawaran pelaburan berkenaan dan bersetuju membuat beberapa pemindahan wang.
-
-“Bermula 27 November hingga 19 Disember 2026, mangsa melakukan 14 transaksi pemindahan wang ke enam akaun bank berbeza dengan jumlah keseluruhan RM619,040,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan wang pelaburan berserta keuntungan yang dijanjikan, malah masih diminta membuat bayaran tambahan bagi tujuan berkenaan.
-
-“Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
-
-
----
 ### 砂政府24日起暂停电子付款 系统升级加强网络安全
 
 *2026-12-23 08:37｜更新：2026-12-23 10:13｜Siaw Yan*
@@ -175,6 +155,26 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 至于电子付款服务的恢复时间，砂政府将通过官方渠道、砂服务平台及相关政府机构，适时公布最新消息。
 
 砂政府感谢民众在系统升级期间给予的耐心、体谅与配合，并强调将继续致力于提供高效、安全及可靠的公共服务，以保障人民的利益与福祉。
+
+
+---
+### Pesara guru rugi RM619,040 diperdaya pelaburan saham tidak wujud
+
+*2026-12-23 00:46｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F06%2FWATERMARK-TVS-DO-NOT-DELETE-28-1.png&q=75"></div>
+
+KUCHING, 23 Dis: Seorang pesara guru wanita berusia 62 tahun mengalami kerugian RM619,040 selepas terpedaya dengan tawaran pelaburan saham tidak wujud yang dipromosikan menerusi aplikasi dalam talian.
+
+Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa menerima mesej WhatsApp daripada nombor tidak dikenali yang menawarkan pelaburan perniagaan Jinsha International menerusi aplikasi SANDS kira-kira jam 9.05 malam pada 18 September 2026.
+
+“Mangsa kemudian berurusan dengan individu terbabit sebelum mempercayai tawaran pelaburan berkenaan dan bersetuju membuat beberapa pemindahan wang.
+
+“Bermula 27 November hingga 19 Disember 2026, mangsa melakukan 14 transaksi pemindahan wang ke enam akaun bank berbeza dengan jumlah keseluruhan RM619,040,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan wang pelaburan berserta keuntungan yang dijanjikan, malah masih diminta membuat bayaran tambahan bagi tujuan berkenaan.
+
+“Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
 
 
 ---

@@ -44,6 +44,8 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_capitastar_apps.jpg%3Fitok%3DBmfcH2JA&q=75"></div><p align="center"><em>CapitaStar应用程序及相关服务暂无法使用 恢复后将补发积分</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：凯德集团、CapitaLand、capitastar
 
 
@@ -71,6 +73,8 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 根据警方调查，三重警分局于当天晚上11点50分左右接获通报，指中兴桥附近有五六人发生打架纠纷，随即调派警员前往支援。 警员到场后发现，事件涉及一名54岁吴姓男子与46岁黄姓女友发生争吵。一名18岁蔡姓男子路过时上前劝阻，双方发生口角及推挤。 当时，二重派出所詹姓警员听见无线电通报后，立即驾驶警车鸣笛赶往现场，不料途中发生致命车祸。 三重警分局长黄国政星期三（23日）亲自前往相验现场向死者家属致歉。他表示，涉案警员因一时心急，未能停等并留意左右车辆，导致悲剧发生。 他也说，事故发生后涉案警员非常懊悔，也承认自身疏失，并表示会承担责任。
 
 根据台湾《道路交通安全规则》，警备车执行紧急任务时，若同时开启警示灯及警鸣器，可不受交通标志、标线及号志指示限制。 不过，享有优先通行权并不代表可以免除交通安全责任。即使执行紧急任务，警员经过红灯路口时，仍须减速慢行、注意左右来车及其他道路使用者的安全。 据报道，若警员通过路口时未充分减速，或未留意横向来车情况，仍可能须为事故承担过失责任。 新北地检署指出，詹姓警员已被移送地检署接受讯问，检警将调查事故经过及厘清责任。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：致命车祸、不治身亡、警车
 
@@ -104,11 +108,13 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 消防车旁的地面上铺着类似地毯的物品，至少有两人坐在上面，但暂不清楚他们是否受伤。
 
-据了解，现场有人听到枪声，至于司机目前情况不详。
+据了解，涉事巴士是 YYX Transport公司的私人巴士， 现场还有人听到枪声，至于司机目前情况不详， 。
 
 警方晚上10点20分左右也在Facebook发文表示，受这起事件影响，中央快速公路往实里达快速公路方向、过了摩绵路出口的路段，以及武吉知马快速公路往实里达快速公路方向、万礼路出口前的路段，交通严重拥堵。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：accident、严重车祸、连环车祸
 
@@ -137,6 +143,8 @@ Lazada表示，受物流服务调整影响的商家将从本月29日起改用Laz
 Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这起事件，并对商家所经历的不便表示遗憾。 随着Ninja Van停止个人对个人的配送、取件和投递服务，Lazada正在调整物流安排，并已在本月16日通知受影响的商家，他们的物流服务供应商将从本月29日起更换为Lazada Logistics。 平台正同物流合作伙伴紧密合作，尽可能减少过渡期间的服务中断。 发言人表示，遇到问题的商家可通过客户经理、业务发展代表或商家客服渠道寻求协助，包括要求平台重新评估物流服务供应商的分配安排。 针对这起事件，发言人承认有关商家未能联系上客服人员，并表示平台正积极检讨和改善客服流程，确保商家能够及时获得协助。
 
 发言人也表示，如果订单由买家或系统取消，受影响的商家不会因此受到取消订单的处罚。 如果商家的订单履行表现因物流延误而受到影响，也可通过商家客服渠道寻求协助，并在适用的情况下申请豁免。 发言人表示，平台将继续为商家提供支持，并尽可能减少对商家业务运作的影响。 《8视界新闻网》已联系Ninja Van，以了解更多详情。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：物流公司、Ninja Van、Lazada、网购平台
 
@@ -170,6 +178,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 爱知县警方认为这是一起街头抢劫案，相信有三名嫌犯乘坐白色休旅车逃离现场，目前正追查他们的下落。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：日本、Japan、街头抢劫、robbery
 
 
@@ -198,6 +208,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 一名泡菜研究所的专家指出，韩国泡菜必须以品质取胜，突出保健价值。韩国泡菜去年的出口额创下1亿6400万美元的新高。亲手腌制泡菜的韩国人越来越少，这道国民美食却在现成泡菜助推下，继续风靡国际。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：韩国、泡菜、South Korea、Kimchi
 
 
@@ -219,6 +231,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75"></div><p align="center"><em>示意图。（图：TODAY）</em></p>
 
 文庆路上段一个住宅单位发生破门行窃案，警方在接获报案后三小时内，逮捕一名涉嫌干案的60岁男子。警方今天（23日）发表文告说，昨天中午12点左右接获报案，指文庆路上段一个住宅单位发生破门行窃案。勿洛警署的警员展开后续调查，并借助警方电眼和闭路电视拍下的画面，确认男子的身份，在接获报案后三小时内将他逮捕。男子将在明天（24日）被控上法庭。他涉嫌触犯《刑事法典》第451条文，即破门入屋以干下可判监禁的罪行。一旦罪成，可被判坐牢最长十年及罚款。警方提醒公众，即使只是短暂外出，也应确保门窗和其他出入口锁好，同时避免在屋内存放大量现金和贵重物品。公众也可在出入口安装防盗警报器、感应灯或闭路电视，并定期检查，确保设备运作正常。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：housebreaking、破门行窃、文庆路
 
@@ -249,6 +263,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。 受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。
 
 生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：马来西亚、柔佛州、Malaysia、Johor
 
@@ -310,6 +326,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 近年来，东南亚诈骗集团每年从全球网民手中骗取数百亿美元。随着缅甸和柬埔寨加大打击诈骗活动的力度，部分犯罪集团已转移到规模较小的据点，继续从事诈骗活动。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：诈骗园区、scam centre、缅甸
 
 
@@ -339,6 +357,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 芬兰军方较早前表示，正在西海岸展开反无人机行动，但拒绝透露被击落的飞行器是否从西面进入芬兰领空。
 
 今年以来，多架军用无人机从东面误入芬兰、爱沙尼亚、拉脱维亚和立陶宛领空，其中大部分来自乌克兰，引发外界担忧俄乌战争可能蔓延到同俄罗斯接壤的北大西洋公约组织成员国。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：芬兰、Finland、侵犯领空、airspace
 
@@ -378,6 +398,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 根据她所提供的视频，路边停着多辆遭撞毁的汽车与货车，有些车身严重受损，路上还散落着车子的残骸，可见情况相当严重。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：accident、交通意外
 
 
@@ -408,6 +430,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 针对个人资料保护委员会建议，无法充分保护个人资料的机构应将相关数据库转为离线状态，或减少持有的个人资料，龚君文认为，这些做法切实可行，不意味着数码化发展倒退。 他说，不少企业仍保存着多年前的顾客记录、未获录取的求职者资料，以及用于系统测试的资料副本。这些已经不再使用的资料，继续存放在网上，只会增加风险。 企业可以先将资料分类，日常营运所需的资料继续保留在线上，但加强保护；不常使用但仍须保存的资料可转为离线存档，超过保存期限的资料则应删除。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：网络攻击、网安事故、网络安全、个人资料保护、中小企业
 
 
@@ -429,6 +453,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 我国网安进入高度戒备状态，受访专家呼吁企业和机构立即行动，将网络安全列为首要任务。专家建议商家减少暴露在网上的资料，并主动、定期检查系统弱点，比攻击者先行一步解决疏漏，才能有效提高防护。
 
 新加坡科技设计大学信息系统科技与设计实务副教授龚君文表示：“不只是新加坡，我们的邻国马来西亚、印度、印尼、日本过去几个星期也先后提高了警戒那个成效就需要（商家）把那个网络安全看成必要，因为很多公司都能省就省，也有的企业买了很多防护工具，却没有足够的人手跟预算去设置和管理，一定要双双管齐下。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：网络安全、cybersecurity
 
@@ -481,6 +507,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 我国和马来西亚交通部也早前宣布， 从今年11月16日起 ，新马两地持照跨境德士的配额，分别从原有的300辆增至500辆。
 
 阿都阿兹指出，适逢年底学校假期及佳节，跨境交通需求有所增加。随着跨境德士配额扩大，协会目前也正在为新加入的司机处理相关行政事宜。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：新柔地铁系统、RTS
 
@@ -557,6 +585,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 面对激烈的市场竞争，罗如億只把巧克力蛋糕的售价每公斤调高三到五元，涨幅仍不足以抵消增加的成本。至于为圣诞节推出的树桐蛋糕，则维持去年的售价。
 
 “消费者对价格较为敏感，如果商品涨价，就可能减少购买，所以我们宁可薄利多销，也要留住顾客。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：Christmas、logcakes、树桐蛋糕、圣诞蛋糕
 
@@ -660,6 +690,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 上个月公寓转售未计贷款杠杆的资本回报率中位数为32.9%。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：私人公寓转售价、私人公寓交易量、房地产市场交易网SRX、房地产网站99.co、condo
 
 
@@ -694,6 +726,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 另一方面，受东北季候风影响，泰国湾南部海域的浪高介于两到三米，雷雨地区的浪高可能超过三米。当局提醒沿海居民提防巨浪，并吁请小型船只暂时不要出海。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：曼谷、Bangkok、降温
 
 
@@ -727,6 +761,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 马国永久居民、长期准证持有者，以及外交人员可豁免提交数码入境卡，但仍需提交健康申报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_101219.png%3Fitok%3DPuJpOOBT&q=75"></div><p align="center"><em>马国明年起启用新版数码入境卡 外国旅客须申报健康资料</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：马来西亚、入境卡、Malaysia、arrival card
 
@@ -778,6 +814,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 不过，一旦入境准证收费调高、每年十天免费入境优惠取消，他认为继续在平日开车入境已不符经济效益，因此将考虑改搭新柔地铁或巴士。 他也和其他受访的乘客一样，愿意花9令吉搭地铁过来狮城，回程若不赶时间或关卡交通不太拥堵，则将选择乘搭巴士。 他认为，新柔地铁开跑将能改善关卡拥堵的问题，乘客可在出发站完成两国的通关手续，无须像搭巴士一样，在两国关卡分别下车再重新排队等候巴士，能省下不少时间。 不过，若要携带行李前往机场，或购买较多生活必需品带到新加坡，他认为开车始终比较方便。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia
 
 
@@ -805,6 +843,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 警方早前表示，有视频显示，在致命袭击发生前，同一批人曾经对西尔瓦施暴。 据印尼媒体报道，西尔瓦长期遭受霸凌，四名被告也曾虐待其他儿童。 这起案件上个月在玛琅市引发连续数日的骚乱。示威者闯入一名嫌犯居住的住宅区，与警方发生冲突，并纵火焚烧两辆汽车。 为保护未成年被告的身份，星期二的聆讯闭门进行，并特地安排在另一座城市举行，以避免再次引发骚乱。 西尔瓦的一些家属出席聆讯，母亲米斯蒂亚妮（Mistiani）在法庭外接受媒体访问说，得知女儿临死前的遭遇，她感到非常悲痛。 她说：“我的孩子当时已经奄奄一息，却仍然遭虐待。” 四名被告的律师哈里扬托（Hariyanto）表示，其四名当事人已向死者家属表达歉意。 他说：“我们将密切关注整个审讯过程，确保司法程序能够真正伸张正义。” 法院预计于明年1月7日就这起案件作出裁决。
 
 警方目前也在调查另外四名年龄介于15岁至19岁的涉案者，怀疑他们事发时也在场目睹袭击过程，却没有出手制止。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：霸凌、控谋杀罪、致死、青少年、东爪哇省
 
@@ -839,6 +879,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 为应对厄尔尼诺现象带来的影响，印尼政府今年已加大国内白米采购力度。不过，截至本月中旬，印尼国家粮食物流管理局的白米库存已从今年7月的525万吨，下降到410万吨。
 
 白米供应紧张可能导致米价居高不下，加剧食品通胀，并加重民众的生活负担。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：印度尼西亚、Indonesia、白米、rice、El Niño、厄尔尼诺
 
@@ -878,6 +920,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：马国国阵退出团结政府、马来西亚、malaysia、卡立诺丁、Khaled Nordin
 
 
@@ -915,6 +959,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 据网民@hariharanzzz_发布在Threads平台上的照片，可见厚厚的云层中出现疑似龙卷风的现象，空气涡旋呈漏斗状，自云底延伸至地面。
 
 网民@azrinaem也分享了同样的现象画面，并且在帖文中表示，希望这场龙卷风不要著陆。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：马来西亚、Malaysia、砂拉越、Sarawak
 
@@ -966,6 +1012,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 “有了这个便利，我们只能说一定是利多于弊的。对双边的经济也好，对双边的发展也好，肯定是利多于弊的。”
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia、新加坡、Singapore、赖君杰、Jeffrey Lai、票价、Ticket prices
 
 
@@ -1000,6 +1048,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 国家元首已御准阿末扎希辞职，并委任卡立诺丁接任
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：马来西亚、Malaysia、卡立诺丁、Khaled Nordin、马国国阵退出团结政府
 
 
@@ -1027,6 +1077,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。
 
 ，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：菲律宾、Philippines、Vicente Sotto
 
@@ -1063,6 +1115,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 俄罗斯国防部则表示，俄军袭击了基辅、扎波罗热、敖德萨等地的军事、能源和港口设施。
 
 俄乌双方都否认蓄意攻击平民。根据双方达成的协议，第一轮为期48小时的圣诞节停火，将在新加坡时间明天（24日）清晨5点生效。双方都承诺遵守停火安排。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：俄罗斯、Russia、Ukraine、乌克兰
 
@@ -1126,6 +1180,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
 
 
@@ -1168,6 +1224,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：职场、老板、boss、人工智能、Artificial Intelligence
 
 
@@ -1206,6 +1264,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 秘鲁气象部门已发布预警，预计中部和南部高原地区将持续出现中到大雨，直到星期三（23日）。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：秘鲁、Peru、泥石流、avalanche
 
 
@@ -1235,6 +1295,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 有关会议显示，霹雳州政府的日常行政工作仍在进行。
 
 目前，霹雳州议会是否会正式解散，仍有待进一步消息。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
 
 標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
 
@@ -1266,6 +1328,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：特斯拉、tesla、United States、美国
 
 
@@ -1293,6 +1357,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 韩圣淑指出，由于全国发展不均，韩国超过一半的人口都集中在首尔都会区，然而首尔都会区只占全国土地面积的12%。
 
 不过，韩国央行行长申铉松上星期表示，政府迁移央行总部的计划将削弱国际社会对中央银行体系的信心，并对韩国的国际信誉造成负面影响。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：Bank of Korea、South Korea、韩国、韩国央行
 
@@ -1323,6 +1389,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 此外，截至昨天（22日），香港本流感季共通报了1126起重症或死亡病例，当中超过八成是年长者，大部分患有长期疾病。
 
 在儿童方面，又有一名三岁女童感染甲型流感后并发急性坏死性脑病变，目前情况危急。这也是香港今年第32起儿童流感重症病例。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：香港、Hong Kong、流感、influenza
 
@@ -1360,6 +1428,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 暂停期限将在明年1月10日届满，两国目前正商讨延长安排。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：中美关系、中国、China、稀土
 
 
@@ -1381,10 +1451,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 中东呼吸综合征于2012年首次在沙特阿拉伯及约旦被发现，与冠病毒病（COVID-19）一样，属于冠状病毒家族。 不过，昆士兰大学医学院教授保罗·格里芬（Paul Griffin）指出，中东呼吸综合征虽然可能引发更严重的疾病，但传播能力远低于冠病。 他说，中东呼吸综合征被发现至今超过十年，全球累计确诊病例仍只有2649例。 世卫组织数据显示，全球至今累计通报超过2600例经实验室确诊的中东呼吸综合征病例，其中约84%来自阿拉伯半岛。 中东呼吸综合征主要通过接触受感染的骆驼传播，也可能在人与人之间传播，尤其是在密切接触的情况下。 感染者可能出现发烧、咳嗽及呼吸急促等症状，严重时可引发肺炎及多重器官衰竭。
 
 目前尚无专门针对中东呼吸综合征的疫苗或特效药物。世卫组织建议民众接触动物及其产品前后应彻底洗手，并避免接触生病的骆驼，也不应饮用未经消毒的生驼奶或食用未彻底煮熟的驼肉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1798023348-image.jpg%3Fitok%3D4Jyp6SVS&q=75"></div><p align="center"><em>中国时隔11年再现MERS病例 我国加强入境筛查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3Dm9LxmByc&q=75"></div><p align="center"><em>新疆出现中东呼吸综合征病例 传染病管理局：加强边境防疫</em></p>
 
 標籤：中东呼吸综合征、MERS、中国新疆、病源、传播途径
 
@@ -1426,6 +1492,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 有关协会强调，商家在提供宠物友好服务时，也应兼顾其他消费者的权益。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：中国、China、宠物、pet dog
 
 
@@ -1455,6 +1523,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 氯霉素是一种抗生素，中国禁止将它用于食用动物养殖。人体摄入残留在食品中的氯霉素，可能损害造血功能，并增加细菌产生耐药性的风险。
 
 此外，当局也发现多种食品不符合食品安全标准，包括鸡肉、长豆角、辣椒、香蕉、带子、海虾和海鱼，涉及农兽药残留和重金属超标等问题。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国、China、chinese sausage、腊肠
 
@@ -1500,6 +1570,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 受访律师指出，若楼下住户能证明渗漏造成财产损失，可依法要求赔偿维修、清洁及房屋贬值等损失。不过，要求对方强制置换或购买房屋，获得法院支持的可能性较低。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：独居老人、elderly man、湖南、China、中国
 
 
@@ -1533,6 +1605,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 《新城广播》报道，中国外交部发言人郭嘉昆在例行记者会上，没有证实黎智英住院，但指出，香港特区政府对所有在囚人员一视同仁，严格按照法律规定，确保羁押环境安全、人道和健康，并提供适当和及时的医疗照顾。
 
 79岁的黎智英今年2月因涉及勾结外国势力和发布煽动刊物，被判坐牢20年，是香港国安法实施以来最重的刑罚。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：Jimmy Lai、黎智英、Hong Kong、香港
 
@@ -1570,6 +1644,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 根据《中华人民共和国消费者权益保护法》，鲜花等容易腐坏的商品，一般不适用于七日无理由退货规定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：中国、China、长春、玫瑰
 
 
@@ -1602,6 +1678,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 当局也将加强研究及规范AI技术在短视频中的应用，以维护公众利益，并改善网络环境。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
+
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
 
@@ -1632,6 +1710,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：榴梿、durian
 
 
@@ -1661,6 +1741,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 较早前，美国众议院在当地时间昨天（21日）以331票赞成、零票反对，通过法案。参议院早前也一致通过有关法案。
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：出口管制法案、反制措施、国际规则
 
@@ -1698,6 +1780,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
 
@@ -1723,5 +1807,7 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
 
 交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_235136.png?w=1200&ssl=1&quality=75"></div>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国

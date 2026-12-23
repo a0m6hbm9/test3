@@ -1218,6 +1218,26 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 欧盟统计局：中国占欧盟进口玩具数量的近80%
+
+*2026-12-24 01:21｜俄罗斯卫星通讯社*
+
+根据欧盟统计局周三公布的数据显示，中国仍旧是玩具的主要供应国，欧洲人作为圣诞节和新年礼物给孩子们购买玩具，中国占欧盟玩具进口总量的近80%。
+
+欧盟统计局表示：“2025年欧盟是玩具净进口国：从第三国进口的玩具总额为76亿欧元，较之2024年增加了3亿欧元，出口额达到27亿欧元。”
+
+数据显示，中国占欧洲玩具进口总额的79%，总计60亿欧元。断层式紧随其后的是越南（6%）和英国（3%）。欧盟国家中最大的玩具进口国是荷兰（18%）、德国（17%）和法国（13%）。
+
+与此同时，英国是欧盟玩具出口的最大买家，以10亿欧元占欧盟玩具出口总额的37%。紧随其后为瑞士（12%）和美国（8%）。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/1d/1071573126_0:50:1280:562_1920x0_80_0_0_0442c20d0b15b37b86ebf0f4df874284.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“苏菲长颈鹿”玩具 - 俄罗斯卫星通讯社, 1920, 29.05.2026</em></p>
+
+法国标志性玩具“苏菲长颈鹿”因涉嫌中国制造遭到搜查
+
+標籤：欧盟、中国、玩具、进口
+
+
+---
 ### 美媒：美国对华资源限制，令欧洲进入美国防务市场遇阻
 
 *2026-12-23 23:40｜更新：2026-12-24 00:50｜俄罗斯卫星通讯社*
@@ -1230,7 +1250,7 @@ MIA „Rossiya Segodnya“
 
 彭博社在报道中指出，企业很快将面临一项紧迫任务：必须在相关限制措施正式生效前，完成向美国军方出售含中国资源成分产品的交易。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101579%2F21%2F1015792178_0%3A469%3A3516%3A1875_1920x0_80_0_0_d44b0a4d2c1fd7af31ee18ec5db9c48d.jpg&q=75"></div><p align="center"><em>美中正在把半导体重新提上务实合作的议程？ - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101579/21/1015792178_0:469:3516:1875_1920x0_80_0_0_d44b0a4d2c1fd7af31ee18ec5db9c48d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美中正在把半导体重新提上务实合作的议程？ - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 美中正在把半导体重新提上务实合作的议程？
 
@@ -1252,7 +1272,7 @@ MIA „Rossiya Segodnya“
 
 美国国会此前已批准了加强向中国和其他一些国家出口先进人工智能芯片管制的硬件技术控制多边协同法案（《MATCH法案》）。《MATCH法案》授权国会控制走私芯片的行为并严格某些国家向中国供应芯片制造设备的限制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F02%2F1a%2F1064259766_0%3A209%3A1606%3A851_1920x0_80_0_0_bafaf43e1eae625ef93b9e59470e9c5c.png&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量创2025年初以来新高 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/02/1a/1064259766_0:209:1606:851_1920x0_80_0_0_bafaf43e1eae625ef93b9e59470e9c5c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中国11月对美稀土磁体出口量创2025年初以来新高 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 中国11月对美稀土磁体出口量创2025年初以来新高
 
@@ -1272,7 +1292,7 @@ MIA „Rossiya Segodnya“
 
 她还称，中国拥有自己的长期北极战略、拥有自己的地区国际治理愿景以及自己在北极的全球经济利益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F09%2F1040586576_0%3A89%3A1000%3A489_1920x0_80_0_0_63de8b5d08cf775d17e1aed0e7270e3c.jpg&q=75"></div><p align="center"><em>国家支持使俄罗斯北极地区吸引了766个投资项目，投资总额达1.75万亿卢布 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/09/1040586576_0:89:1000:489_1920x0_80_0_0_63de8b5d08cf775d17e1aed0e7270e3c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>国家支持使俄罗斯北极地区吸引了766个投资项目，投资总额达1.75万亿卢布 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄远东和北极发展集团：中国企业积极投资俄远东和北极地区
 
@@ -1296,7 +1316,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101460%2F92%2F1014609279_0%3A105%3A1024%3A681_1920x0_80_0_0_e3903a14125dec40cf5e67bf5e6c73dd.jpg&q=75"></div><p align="center"><em>中国网民规模达11.34亿人 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101460/92/1014609279_0:105:1024:681_1920x0_80_0_0_f9a47f8d9af4a132871533c6c2aa35cf.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中国网民规模达11.34亿人 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 据新华社报道，12月23日，中国互联网络信息中心在北京发布第58次《中国互联网络发展状况统计报告》。报告显示，截至2026年9月，中国网民规模达11.34亿人，较2025年12月增长836万人。
 
@@ -1304,7 +1324,7 @@ MIA „Rossiya Segodnya“
 
 报告称，2026年是“十五五”开局之年，中国基础资源根基不断夯实，信息惠民不断深化，数字乡村建设纵深推进，互联网领域有序开放，为加快建设网络强国、数字中国奠定了坚实基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102644%2F67%2F1026446736_0%3A334%3A2500%3A1334_1920x0_80_0_0_d519387d4f073b3e7f8af30630605171.jpg&q=75"></div><p align="center"><em>中国网民规模达11.25亿人，互联网普及率突破80% - 俄罗斯卫星通讯社, 1920, 05.02.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102644/67/1026446736_0:334:2500:1334_1920x0_80_0_0_4f77ad581b5c0c06c7b45d0d77f940fe.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中国网民规模达11.25亿人，互联网普及率突破80% - 俄罗斯卫星通讯社, 1920, 05.02.2026</em></p>
 
 中国网民规模达11.25亿人，互联网普及率突破80%
 
@@ -1334,7 +1354,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F02%2F1a%2F1064259766_0%3A79%3A1606%3A982_1920x0_80_0_0_49b76225f87e85d81416133beb5ea68d.png.webp&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量创2025年初以来新高 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/02/1a/1064259766_0:79:1606:982_1920x0_80_0_0_2d386bde4924074a2c1e42320ddb7ffa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中国11月对美稀土磁体出口量创2025年初以来新高 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 据彭博社援引中国海关数据显示，中国11月对美稀土磁体出口量环比增长20%，至678吨，创下美国总统特朗普2025年1月重返白宫以来的新高。
 
@@ -1342,7 +1362,7 @@ MIA „Rossiya Segodnya“
 
 美国总统特朗普和中国国家主席习近平上周在迈阿密附近举行的二十国集团（G20）峰会期间会晤。中国商务部表示，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F02%2F1a%2F1064259766_0%3A209%3A1606%3A851_1920x0_80_0_0_895d4ad71c95c4b8801826a5b5093b54.png.webp&q=75"></div><p align="center"><em>稀土金属 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/02/1a/1064259766_0:209:1606:851_1920x0_80_0_0_bafaf43e1eae625ef93b9e59470e9c5c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>稀土金属 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1364,7 +1384,7 @@ MIA „Rossiya Segodnya“
 
 张晗强调：“我们敦促日方切实恪守《开罗宣言》《波茨坦公告》等一系列制度性、法律性安排以及日方宪法规定，恪守一个中国原则和中日四个政治文件精神，深刻反省历史，切实反思纠错，停止在台湾问题上挑衅滋事。“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F07%2F1073518153_0%3A107%3A800%3A427_1920x0_80_0_0_6c7e2d284d71499bdf363b420a0a93b2.png&q=75"></div><p align="center"><em>台媒：从美国购买的首架双座F-16V抵达台湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/07/1073518153_0:107:800:427_1920x0_80_0_0_6c7e2d284d71499bdf363b420a0a93b2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>台媒：从美国购买的首架双座F-16V抵达台湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 台媒：从美国购买的首架双座F-16V抵达台湾
 
@@ -1384,7 +1404,7 @@ MIA „Rossiya Segodnya“
 
 1942年出土的长沙子弹库战国帛书1946年流失美国，中方学者经数十年溯源研究形成完整证据链，2025年5月《五行令》《攻守占》结束79年漂泊归国，10月入藏湖南省博物馆。回归后红外扫描新发现墨迹字样四十余个，中美双方将拓展帛书保护修复、楚文化文物研究与展览交流等合作，文物回归成为国际合作的起点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F1c%2F1060120262_0%3A189%3A1080%3A621_1920x0_80_0_0_c3adf3fca006058c0ed85a05f1ea0f18.jpg&q=75"></div><p align="center"><em>法博物馆长：若馆藏中国文物被证实为掠夺所得，将即刻归还 - 俄罗斯卫星通讯社, 1920, 02.07.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/06/1c/1060120262_0:189:1080:621_1920x0_80_0_0_c3adf3fca006058c0ed85a05f1ea0f18.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法博物馆长：若馆藏中国文物被证实为掠夺所得，将即刻归还 - 俄罗斯卫星通讯社, 1920, 02.07.2026</em></p>
 
 法博物馆长：若馆藏中国文物被证实为掠夺所得，将即刻归还
 
@@ -1406,7 +1426,7 @@ MIA „Rossiya Segodnya“
 
 双方就黑海局势、乌克兰危机等交换了意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A367%3A2759%3A1471_1920x0_80_0_0_9cf5c38ba92d0279965c69654200eb94.jpg&q=75"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/12/1074178642_0:367:2759:1471_1920x0_80_0_0_9cf5c38ba92d0279965c69654200eb94.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 標籤：中国、欧盟、王毅
 
@@ -1436,13 +1456,13 @@ MIA „Rossiya Segodnya“
 
 俄气工业股份公司：预计到2050年，中国天然气消费量将出现最显著的增长
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103153%2F27%2F1031532787_0%3A160%3A3073%3A1888_1920x0_80_0_0_75914ddf7791420bd1804c950b18c98c.jpg&q=75"></div><p align="center"><em>俄气工业股份公司：预计到2050年，中国天然气消费量将出现最显著的增长 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103153/27/1031532787_0:160:3073:1888_1920x0_80_0_0_75914ddf7791420bd1804c950b18c98c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄气工业股份公司：预计到2050年，中国天然气消费量将出现最显著的增长 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 俄罗斯天然气工业股份公司（Gazprom）报告预计，到2050年中国天然气消费量将最为显著，俄罗斯正在增加对中华天然气供应。
 
 报告指出：“俄罗斯天然气工业股份公司正持续加强与全球南方国家的合作；到2050年，这些国家预计将占全球天然气需求的约70%。预计中国消费量将出现最显著的增长。俄罗斯对中国的管道天然气供应量正在逐年增加。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F18%2F1040251727_0%3A478%3A2730%3A1570_1920x0_80_0_0_45f06e24ef831a9230cd6495df5d9bb5.jpg&q=75"></div><p align="center"><em>欧盟天然气库存不到两周减少逾 8% - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/03/18/1040251727_0:478:2730:1570_1920x0_80_0_0_45f06e24ef831a9230cd6495df5d9bb5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟天然气库存不到两周减少逾 8% - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1470,7 +1490,7 @@ MIA „Rossiya Segodnya“
 
 与此同时，国际分析师预计经济动能将有所放缓：2027年增速降至4.3%，2028年降至4.2%。主要原因包括出口增速回落、房地产市场持续结构性调整。世界银行评估认为，居民消费支出增长总体将保持稳定，中国政府推出的各项额外社会保障政策仍将持续发挥作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F06%2F09%2F1065895827_0%3A388%3A3186%3A1662_1920x0_80_0_0_f2fcf37631b8d7768a58fc9d1fa91045.jpg&q=75"></div><p align="center"><em>金砖国家 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/06/09/1065895827_0:388:3186:1662_1920x0_80_0_0_f2fcf37631b8d7768a58fc9d1fa91045.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金砖国家 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 专家：2027年担任金砖国家轮值主席国的中国将重点关注具体项目和安全问题
 
@@ -1492,7 +1512,7 @@ MIA „Rossiya Segodnya“
 
 王文还表示， 2027年将是一个转折点，标志着金砖国家第二个黄金十年的开始。金砖国家成员国将在此期间建立在政治、安全、金融和人文交流等领域的合作框架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F17%2F1039528358_0%3A383%3A2875%3A1533_1920x0_80_0_0_331bcd03eebb1071d0b4583c44b41646.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/17/1039528358_0:383:2875:1533_1920x0_80_0_0_331bcd03eebb1071d0b4583c44b41646.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄外交部：金砖国家2027年将聚焦维护和平和援助发展中国家
 
@@ -1522,33 +1542,11 @@ MIA „Rossiya Segodnya“
 
 美国英特尔公司成立于1968年，主要生产包括微处理器在内的各类电子设备和计算机零部件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F1d%2F1069527380_0%3A410%3A3071%3A1638_1920x0_80_0_0_c7fb45cb5665ef47ee261fac5509ef97.jpg&q=75"></div><p align="center"><em>芯片 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/1d/1069527380_0:410:3071:1638_1920x0_80_0_0_c7fb45cb5665ef47ee261fac5509ef97.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芯片 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 中国商务部：美方严重阻碍科技普惠发展与良性竞争
 
 標籤：美国、英特尔、中国、芯片、订单
-
-
----
-### 中国专家：俄中民办高校联盟为两国教育合作注入新动能
-
-*2026-12-22 18:04｜更新：2026-12-23 10:50｜俄罗斯卫星通讯社*
-
-早前，俄中两国民办高校成立了联盟。该联盟将联合两国民办高校，助力两国高校建立稳固联系、拓展合作、深化学术交流与人文往来，并推动合作项目落地实施。
-
-在“今日俄罗斯”国际媒体集团举行的新闻发布会上表示：“中俄民办高校联盟的成立，将分散的校企交流互动升级为制度化、平台化、规模化和多边协同机制。为办学经验互鉴互学搭建新平台，开拓数字教育协同创新新路径，架起两国青年深入交流的新桥梁，为中俄注入新动能。”
-
-他指出：民办高校是中俄高等教育体系中极具活力的重要组成部分，双方都具有机制灵活、贴近产业、快速响应市场需求的鲜明优势。
-
-俄中民办高校联盟的成立，标志着中俄民办高校多边合作平台正式建立。这是落实中俄人文交流共识的务实之举，该联盟的成立‌填补了中俄高等教育合作在民办高校领域的空白，具有特殊而重要的时代价值。
-
-根据俄中两国领导人的决定，2026至2027年被宣布为俄中教育年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F05%2F10%2F1059088944_0%3A361%3A3114%3A1607_1920x0_80_0_0_ce3eeeaa56a3662f96bb00bd42182344.jpg&q=75"></div><p align="center"><em>中俄关系是国际稳定的一个支撑结构 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
-
-中国外交部：中俄友谊历久弥坚，两国合作前景广阔
-
-標籤：俄罗斯、中国、俄中关系、国际、教育、合作
 
 
 ---

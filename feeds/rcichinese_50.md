@@ -1,8 +1,72 @@
+### 俄羅斯無人機擊中加拿大駐基輔外交人員住所
+
+*2026-12-23 17:12*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/guerre-ukraine-frappe-drone.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
+
+俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。 照片：afp via getty images / SERHII DILIN
+
+俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。
+
+照片：afp via getty images / SERHII DILIN
+
+阿南德譴責俄羅斯的襲擊 令人發指 ，并稱 任何針對外交使團及駐外人員的威脅皆無可辯解 。目前加拿大正傳喚俄羅斯駐加拿大大使以明確傳達立場。
+
+她周三在社交媒體上表示： 我想親自感謝我們在基輔一線團隊的持續奉獻與服務。在俄羅斯持續不斷的襲擊下，他們在極其艱難的環境中日復一日地開展重要工作。
+
+目前并沒有消息證實該大樓內居住的是加拿大公民還是為加拿大政府工作的當地烏克蘭人。
+
+事發在圣誕停火協議即將生效前，俄羅斯向基輔及其他主要城市發射了導彈和無人機。在周二至周三夜的猛烈襲擊中，已有至少19人死亡、數十人受傷。
+
+在靠近戰爭前線、近幾周遭遇愈發猛烈襲擊的烏克蘭東南部城市扎波羅熱（Zaporizhzhia），襲擊已造成9人死亡。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/russian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png?w=800&ssl=1&quality=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
+
+烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。 照片：(Thomas Peter/Reuters)
+
+烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。
+
+照片：(Thomas Peter/Reuters)
+
+烏克蘭總統澤連斯基（Volodymyr Zelenskyy）表示，俄羅斯在夜間襲擊中發射了76枚導彈（包括36枚彈道導彈）和240架無人機。他說，俄羅斯周三又發射了一波飛向烏克蘭的巡航導彈，并稱俄方襲擊的目標，是能源和物流設施以及烏克蘭城市的日常生活。
+
+烏克蘭官員稱俄軍在最新襲擊中打擊了能源、供水、供熱和物流設施。
+
+外交部長西比哈（Andrii Sybiha）指責俄羅斯試圖破壞基輔水電站大壩，給平民帶來了不可接受的人道主義風險，屬戰爭罪行。
+
+數千名基輔居民在地下地鐵站過夜，躲避俄羅斯的空襲。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/russian-drone-strike-hit-canadian-diplomatic-housing.png?w=800&ssl=1&quality=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
+
+在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。 照片： (Valentyn Ogirenko/Reuters)
+
+在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。
+
+照片： (Valentyn Ogirenko/Reuters)
+
+澤連斯基在X平臺上表示： 在已商定的圣誕停火即將到來之際，俄羅斯暴露了其無理的邪惡以及摧毀生命的企圖。 他敦促烏克蘭的外國伙伴表達支持。
+
+雙方商定的停火共三次，首個48小時節日停火將于美東時間周三下午四時生效。
+
+總理卡尼周三在X平臺譴責俄羅斯的最新襲擊，并誓言加拿大將繼續與盟友合作，支持烏克蘭的防御，并提供援助以及 在和平到來時維護和平的安全保障 。
+
+卡尼寫道： 在圣誕停火前夕的這種殘暴行徑令人發指。它既不會削弱烏克蘭人民的決心，也不會動搖其盟友的支持。
+
+對于即將到來的停火有否變數，克里姆林宮發言人佩斯科夫（Dmitry Peskov）表示，只要烏克蘭遵守即將到來的停火協議，俄羅斯也會遵守。
+
+俄羅斯國防部周三表示，已在俄羅斯西部多個地區以及克里米亞上空攔截了852架烏克蘭無人機。
+
+烏克蘭和俄羅斯雙方均否認在軍事行動中以平民為目標。
+
+Benjamin Lopez Steven de CBC News, avec les informations de Reuters. adaptation en chinois par Donna Chan.
+
+
+---
 ### Clint Eastwood逝世 ：享年96歲，作品逾百
 
 *2026-12-23 16:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div>
 
 Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。 照片：Capture d'écran
 
@@ -16,7 +80,7 @@ Clint Eastwood演戲言簡意賅，執導無數，一生參與了超過一百部
 
 除了多年來制作無間外，這位好萊塢元老從無道德制約的西部牛仔、到哲學寓言、再到歷史史詩，始終以美國的暴力歷史為背景，不斷審視和拷問 美國英雄 的形象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-mort-oscars.JPG&q=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-mort-oscars.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
 
 2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。 照片：Reuters / Gary Hershorn
 
@@ -34,7 +98,7 @@ Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后�
 
 20世紀60年代，他在導演萊昂內（Sergio Leone）的經典鏢客三部曲（亦稱獨行俠三部曲）中聲名鵲起：《荒野大鏢客》（或譯 獨行俠連環奪命槍, A Fistful of Dollars） 《黃昏雙鏢客》（或譯 獨行俠江湖伏霸, For a Few Dollars More） 和《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-cannes-cinema-presse.jpg&q=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-cannes-cinema-presse.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
 
 1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。 照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
 
@@ -48,7 +112,7 @@ Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后�
 
 Clint Eastwood的作品總是圍繞他所珍視的主題：個體對抗集體的孤獨、碾碎人性的體制、忠誠、謊言與真相。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-deces-cinema-hollywood.jpg&q=75"></div><p align="center"><em>Clint Eastwood。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-deces-cinema-hollywood.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood。</em></p>
 
 Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。 照片：Getty Images / ROBYN BECK
 
@@ -98,11 +162,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
 有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -110,7 +170,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 *2026-12-22 19:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmanif-autochtone-c-39.JPG&q=75"></div><p align="center"><em>示威者游行。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
 
 12月8日，示威者在渥太華游行，要求聯邦政府放棄C-39法案。惟法案最終獲得參眾兩院通過。 照片：La Presse canadienne / Justin Tang
 
@@ -124,7 +184,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 今年10月26日，渥太華舉行了一場罕見第一民族峰會。總理卡尼、各省及地區省長，以及近200名第一民族酋長與領袖聚集，討論原住民參與大型經濟項目、財政收益共享，以及可能設立原住民主權基金等議題。會議還宣布政府承諾投入資金用于應急管理及警務服務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-cindy-woodhouse-nepinak-7486.JPG&q=75"></div><p align="center"><em>總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-cindy-woodhouse-nepinak-7486.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak）。</em></p>
 
 總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak），連周各省及地區領導人與第一民族酋長，今年10月在渥太華舉行第一民族峰會。 照片：La Presse canadienne / Justin Tang
 
@@ -140,7 +200,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 2025年，聯邦政府提出S-2法案，旨在糾正歷史上《印第安人法》的不公現象，例如強制脫離原住民身份或已婚女性被迫變更部族隸屬關系的后果。然而，參議院大幅擴大了法案的適用范圍，引發激烈辯論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcertificat-statut-indien-canada-certificat-statut-autochtone-cpac-64307.jpg&q=75"></div><p align="center"><em>一張印第安人身份證明書。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/certificat-statut-indien-canada-certificat-statut-autochtone-cpac-64307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一張印第安人身份證明書。</em></p>
 
 一張印第安人身份證明書。 照片：Radio-Canada
 
@@ -152,7 +212,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 今年12月10日，古爾-馬斯蒂宣布即將提出新的獨立法案，以承認第一民族毋須在聯邦干預下，擁有決定自身公民身份和社區成員資格的專屬管轄權。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmani-c39-attawapiskat.png&q=75"></div><p align="center"><em>原住民示威反對C-39法案。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mani-c39-attawapiskat.png?w=800&ssl=1&quality=75"></div><p align="center"><em>原住民示威反對C-39法案。</em></p>
 
 內斯坎塔加（Neskantaga）與阿塔瓦皮斯卡特（Attawapiskat）的原住民代表在渥太華示威，反對C-39法案。 照片：Radio-Canada / Dominique Degré
 
@@ -182,7 +242,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 即使在投票日，部分票站在籌備上出現失誤甚至選票不足，第一民族的動員亦起到決定性作用。最終， 分離主義選項遭到74.9%的選民壓倒性否決 。原住民發出了一個明確無誤的信號：沒有他們的參與，任何人都無法決定艾伯塔省的未來。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrevor-mercredi-alberta.jpg&q=1"></div><p align="center"><em>一群人聚集在艾伯塔省議會前。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trevor-mercredi-alberta.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一群人聚集在艾伯塔省議會前。</em></p>
 
 艾伯塔省第一民族的多名代表在省議會大廈前舉行示威，要求省長叫停獨立請愿運動“保持自由艾伯塔”（Stay Free Alberta）的簽名收集活動。 照片：La Presse canadienne / Jason Franson
 
@@ -196,7 +256,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 十月大選后， 魁人黨（Parti québécois, PQ）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）上臺 。他表示希望翻過過去幾年緊張局勢的一頁，倡導尊重、對話與共同建設的原則。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fsoiree-electorale-avec-les-partisans-du-parti-quebecois-le-chef-du-parti-quebecois-paul-saint-pierre-plamondon-sest-adresse-aux-partisans-du-parti-en-fin-de-soiree-sur-la-photo-arrivee-de-paul-s-99307.jpg&q=75"></div><p align="center"><em>魁人黨（Parti québécois, PQ）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/soiree-electorale-avec-les-partisans-du-parti-quebecois-le-chef-du-parti-quebecois-paul-saint-pierre-plamondon-sest-adresse-aux-partisans-du-parti-en-fin-de-soiree-sur-la-photo-arrivee-de-paul-s-99307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁人黨（Parti québécois, PQ）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）。</em></p>
 
 10月5日，魁人黨（Parti québécois）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）與支持者一同慶祝勝選。 照片：Radio-Canada / Ivanoh Demers
 
@@ -218,7 +278,7 @@ Ahmed Kouaou et Espaces autochtones de Radio-Canada, avec les informations de la
 
 *2026-12-22 17:13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fsalle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg&q=75"></div><p align="center"><em>急診室。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
 魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。 照片：Radio-Canada / Ivanoh Demers
 
@@ -236,7 +296,7 @@ Ahmed Kouaou et Espaces autochtones de Radio-Canada, avec les informations de la
 
 魁北克衛生局提醒市民除急診室外，還可利用其他醫療服務，包括811健康與社會咨詢熱線（Info-Santé et Info-Social）、藥劑師，以及面向無家庭醫生人士的初級醫療服務入口 （Guichet d’accès à la première ligne, GAP）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fvaccination-grippe-influenza-covid-19-conference-de-presse-sante-publique-img2937.jpeg&q=75"></div><p align="center"><em>接種疫苗</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/vaccination-grippe-influenza-covid-19-conference-de-presse-sante-publique-img2937.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>接種疫苗</em></p>
 
 省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，接種疫苗仍是降低脆弱人群并發癥和住院風險最有效的方法。 照片：Radio-Canada / Jean-Luc Blanchet
 
@@ -248,7 +308,7 @@ Ahmed Kouaou et Espaces autochtones de Radio-Canada, avec les informations de la
 
 郭-清預測病癥高峰期會在節日期間到來，她提醒大眾，若發燒應留在家中休息；若出現呼吸道癥狀且需與他人接觸，應佩戴口罩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fphoto-radio-canada-ivanoh-demers-cp-du-directeur-national-de-sante-publique-par-interim-luc-boileau-accompagne-de-la-conseillere-medicale-strategique-senior-de-la-direction-generale-de-la-sante-publiq-91234.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-cp-du-directeur-national-de-sante-publique-par-interim-luc-boileau-accompagne-de-la-conseillere-medicale-strategique-senior-de-la-direction-generale-de-la-sante-publiq-91234.jpg?w=800&ssl=1&quality=75"></div>
 
 魁北克省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）。 照片：Radio-Canada / Ivanoh Demers
 
@@ -274,7 +334,7 @@ La Presse canadienne, adaptation en chinois par Donna Chan. Nicholas Frew de CBC
 
 *2026-12-22 16:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-22271.png?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英。</em></p>
 
 在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
 
@@ -320,7 +380,7 @@ Agence France-presse, adaptation en chinois par Donna Chan.
 
 有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
 
@@ -344,7 +404,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ursula-von-der-leyen.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
 
 總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
 
@@ -374,7 +434,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/mark-carney-danielle-smith-pipeline-alberta.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
 
 艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -390,7 +450,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/angine-de-poitrine-vancouver-89772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
 
 出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
 
@@ -405,46 +465,6 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 其他被提及的人物，包括由魁北克媒體成員提及的新任魁省省長圣皮埃爾-普拉蒙東（Paul St-Pierre Plamondon）。英語媒體提及的人物，包括太空員漢森（Jeremy Hansen），曼尼托巴省省長基紐（Wab Kinew）和艾伯塔省省長戴思敏（Danielle Smith）等。
 
 La Presse canadienne, adaptation en chinois par Donna Chan.
-
-
----
-### 四大機場工人抗議加拿大機場私有化
-
-*2026-12-21 20:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-tele%2F16x9%2Fprivatisation-aeroports-gouvernement-manifestations.png&q=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
-
-聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。 照片：Radio-Canada
-
-聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。
-
-蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。
-
-加拿大最大私營公司工會加拿大聯合工會（Unifor）表示，機場工人及社區組織將在多倫多皮爾遜國際機場（Pearson International Airport）、蒙特利爾特魯多國際機場（Montreal-Trudeau International Airport）、卡爾加里國際機場（Calgary International Airport）和溫哥華國際機場（Vancouver International Airport）舉行示威。
-
-工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
-
-總理卡尼早前表示， 希望將機場日常管理權以40至50年租期租予私人投資者 ，聯邦政府只保留監管權和所有權。
-
-工會認為，此舉將推高加拿大人的出行成本，加大工人工作壓力，并導致小型支線機場之間的航班被削減。
-
-工會表示，示威雖適逢繁忙的假日出行季節，但行動 非蓄意干擾旅客出行 。
-
-加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
-
-蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
-
-照片：Radio-Canada / Sarah Tomlinson
-
-不過，卡尼在九月稱引入私人投資，可 釋放機場的真正價值 ，渥太華可從獲授予特許經營的私人機構取得數百億元收入，以用于投資支線機場和基礎設施項目。
-
-加拿大勞工大會（Canadian Labour Congress）的報告估計，機場需要增加15%至20%的收入，才能為私人投資者提供足夠回報。
-
-根據一個研究澳大利亞機場私有化影響的委員會的報告，雖然旅客面臨成本上升，但大多數主要機場在旅客滿意度調查中，仍保持 良好 評級。
-
-The Canadian Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -587,12 +607,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
 
 ---
@@ -905,8 +919,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -2276,10 +2288,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2690,12 +2698,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
-
 
 ---
 ### 以哈戰事
@@ -3082,10 +3084,6 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
 
 ---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
@@ -3202,8 +3200,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3304,10 +3300,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3393,8 +3385,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -3484,7 +3474,9 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
+
+有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
 
 
 ---
@@ -3562,8 +3554,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
 
 ---
 ### 情報局長稱中國威脅持續，卡尼：兩國建伙伴關系，有助對中國擁有“談判籌碼”
@@ -3610,47 +3600,43 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 
 ---
-### 網絡攻擊金融機構風險致人心惶惶，財長派定心丸
+### 四大機場工人抗議加拿大機場私有化
 
-*2026-12-21 16:50*
+*2026-12-21 20:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-tele%2F16x9%2Fprivatisation-aeroports-gouvernement-manifestations.png&q=75"></div><p align="center"><em>示威者揮舞著工會旗幟和紅色標語牌抗議。</em></p>
 
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
+聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。 照片：Radio-Canada
 
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。
+聚集在機場前的示威者揮舞著加拿大聯合工會（Unifor）的旗幟和紅色標語牌，抗議加拿大機場私有化。
 
-照片：La Presse canadienne / Adrian Wyld
+蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。
 
-上周聯邦政府發布應對網絡攻擊的應急清單后，有人對銀行存款安全感憂慮。加拿大財長為穩定民心，公開稱贊國家金融機構“值得信賴”。
+加拿大最大私營公司工會加拿大聯合工會（Unifor）表示，機場工人及社區組織將在多倫多皮爾遜國際機場（Pearson International Airport）、蒙特利爾特魯多國際機場（Montreal-Trudeau International Airport）、卡爾加里國際機場（Calgary International Airport）和溫哥華國際機場（Vancouver International Airport）舉行示威。
 
-財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱： 我們的金融機構和監管機構是世界上最值得信賴的機構之一。
+工會主席佩恩（Lana Payne）表示，此次行動日是要傳達一個信息：加拿大的機場是非賣品，機場應優先服務公眾和工人，而非為投資者謀利。
 
-此前，加拿大存款保險公司（Canada Deposit Insurance Corporation, CDIC）一則帖文在網絡上廣傳，引起網民恐慌。該帖文表示其存款保險不承保因欺詐、詐騙、盜竊、網絡攻擊或任何其他欺詐活動造成的損失，僅適用于其成員機構倒閉的情況。
+總理卡尼早前表示， 希望將機場日常管理權以40至50年租期租予私人投資者 ，聯邦政府只保留監管權和所有權。
 
-加拿大存款保險公司總裁伯恩（Gina Byrne）周日晚作出澄清，指若金融機構成為網絡攻擊目標，CDIC將保護市民的資金。
+工會認為，此舉將推高加拿大人的出行成本，加大工人工作壓力，并導致小型支線機場之間的航班被削減。
 
-伯恩又提到，CDIC將與政府和銀行合作，密切關注風險演變，并繼續加強保護加拿大人。
+工會表示，示威雖適逢繁忙的假日出行季節，但行動 非蓄意干擾旅客出行 。
 
-在機構倒閉的情況下，CDIC承保加元存款、擔保投資證和外幣存款，每個受保類別的賠付上限為10萬元。保障范圍不涵蓋股票、債券、共同基金、交易所交易基金或加密貨幣等投資，也不涵蓋由欺詐、盜竊或網絡攻擊造成的損失。
+加拿大的商業機場 一向由政府擁有，并由負責租賃和監管運營的非營利機構管理。據加拿大機場委員會（Canadian Airports Council）的數據，去年這些管理機構向渥太華支付了5.56億元的租金。
 
-加拿大銀行家協會（Canadian Bankers Association）主席兼首席執行官奧斯特勒（Anthony G. Ostler）隨后也在X上轉發商鵬飛的貼文，并重申： 加拿大銀行非常認真地對待自己作為加拿大人資金托管人的責任。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Faeroport-pearson-accident-mardi.jpeg&q=75"></div><p align="center"><em>多倫多皮爾遜國際機場（Pearson International Airport）。</em></p>
 
-奧斯特勒補充說，各家銀行在網絡安全方面投入巨資，并已采取嚴格的保護措施，以保障金融體系、客戶信息以及受托資產的安全。
+蒙特利爾、多倫多、卡爾加里和溫哥華機場周一舉行抗議，反對可能由私人投資者接管機場運營的聯邦計劃。 照片：Radio-Canada / Sarah Tomlinson
 
-聯邦政府于12月15日發布了一份應對潛在網絡攻擊的 應急清單 。上周商鵬飛接受采訪時，強調近期在人工智能普及下，網絡攻擊日增，各方需要作更充分準備。
+照片：Radio-Canada / Sarah Tomlinson
 
-他補充說，過去一年半以來，他一直在與加拿大各金融機構的總裁討論這些網絡攻擊案例。
+不過，卡尼在九月稱引入私人投資，可 釋放機場的真正價值 ，渥太華可從獲授予特許經營的私人機構取得數百億元收入，以用于投資支線機場和基礎設施項目。
 
-面對我們所看到的情況，沒有人能夠獨善其身……當這與地緣政治交織在一起時……就需要更高程度的警惕。
+加拿大勞工大會（Canadian Labour Congress）的報告估計，機場需要增加15%至20%的收入，才能為私人投資者提供足夠回報。
 
-12月15日，加拿大網絡安全中心（Canadian Centre for Cyber Security）發表報告，指加拿大的對手，特別是中國和俄羅斯，正準備在發生沖突時開展網絡進攻行動。
+根據一個研究澳大利亞機場私有化影響的委員會的報告，雖然旅客面臨成本上升，但大多數主要機場在旅客滿意度調查中，仍保持 良好 評級。
 
-翌日，總理卡尼 將矛頭指向俄羅斯、伊朗和朝鮮 ，稱其為加拿大在網絡安全方面面臨的主要威脅。
-
-國防部長麥堅迪（David McGuinty）表示： 我們在銀行業已經做好了準備。我們在許多大型關鍵基礎設施（如水電）方面也做好了準備，但我們仍在不斷改進。
-
-Benjamin Lopez Steven de CBC News, avec les informations d’Alec Castonguay et de La Presse canadienne. Adaptation en chinois par Donna Chan.
+The Canadian Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -3835,8 +3821,6 @@ Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du Ne
 康涅狄格州總檢察長湯偉麟（William Tong）亦到場發表講話。作為一名父母在唐人街餐館打工的華裔移民之子，童年就在中國餐館長大的他指，自己的父親如同梁杰財，而他就如同梁杰財的兒子。
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
-
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -4474,8 +4458,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
 
 ---
 ### 美國限制先進芯片出口中國，中國誓言堅決回應
@@ -4740,11 +4722,55 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
+### 網絡攻擊金融機構風險致人心惶惶，財長派定心丸
+
+*2026-12-21 16:50*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+
+財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
+
+財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。
+
+照片：La Presse canadienne / Adrian Wyld
+
+上周聯邦政府發布應對網絡攻擊的應急清單后，有人對銀行存款安全感憂慮。加拿大財長為穩定民心，公開稱贊國家金融機構“值得信賴”。
+
+財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱： 我們的金融機構和監管機構是世界上最值得信賴的機構之一。
+
+此前，加拿大存款保險公司（Canada Deposit Insurance Corporation, CDIC）一則帖文在網絡上廣傳，引起網民恐慌。該帖文表示其存款保險不承保因欺詐、詐騙、盜竊、網絡攻擊或任何其他欺詐活動造成的損失，僅適用于其成員機構倒閉的情況。
+
+加拿大存款保險公司總裁伯恩（Gina Byrne）周日晚作出澄清，指若金融機構成為網絡攻擊目標，CDIC將保護市民的資金。
+
+伯恩又提到，CDIC將與政府和銀行合作，密切關注風險演變，并繼續加強保護加拿大人。
+
+在機構倒閉的情況下，CDIC承保加元存款、擔保投資證和外幣存款，每個受保類別的賠付上限為10萬元。保障范圍不涵蓋股票、債券、共同基金、交易所交易基金或加密貨幣等投資，也不涵蓋由欺詐、盜竊或網絡攻擊造成的損失。
+
+加拿大銀行家協會（Canadian Bankers Association）主席兼首席執行官奧斯特勒（Anthony G. Ostler）隨后也在X上轉發商鵬飛的貼文，并重申： 加拿大銀行非常認真地對待自己作為加拿大人資金托管人的責任。
+
+奧斯特勒補充說，各家銀行在網絡安全方面投入巨資，并已采取嚴格的保護措施，以保障金融體系、客戶信息以及受托資產的安全。
+
+聯邦政府于12月15日發布了一份應對潛在網絡攻擊的 應急清單 。上周商鵬飛接受采訪時，強調近期在人工智能普及下，網絡攻擊日增，各方需要作更充分準備。
+
+他補充說，過去一年半以來，他一直在與加拿大各金融機構的總裁討論這些網絡攻擊案例。
+
+面對我們所看到的情況，沒有人能夠獨善其身……當這與地緣政治交織在一起時……就需要更高程度的警惕。
+
+12月15日，加拿大網絡安全中心（Canadian Centre for Cyber Security）發表報告，指加拿大的對手，特別是中國和俄羅斯，正準備在發生沖突時開展網絡進攻行動。
+
+翌日，總理卡尼 將矛頭指向俄羅斯、伊朗和朝鮮 ，稱其為加拿大在網絡安全方面面臨的主要威脅。
+
+國防部長麥堅迪（David McGuinty）表示： 我們在銀行業已經做好了準備。我們在許多大型關鍵基礎設施（如水電）方面也做好了準備，但我們仍在不斷改進。
+
+Benjamin Lopez Steven de CBC News, avec les informations d’Alec Castonguay et de La Presse canadienne. Adaptation en chinois par Donna Chan.
+
+
+---
 ### 《沙丘3》涉達賴喇嘛言論，中國官方首映禮取消
 
 *2026-12-19 15:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg&q=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
 
 《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。 照片：Warner Bros.
 
@@ -4756,7 +4782,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 據電影雜志《好萊塢報道》（The Hollywood Reporter）報道，中國當局已于周五晚間下令取消多場原定本周末舉行的提前點映，理由是觸碰了紅線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdune-denis-villeneuve-20761.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/dune-denis-villeneuve-20761.jpg?w=800&ssl=1&quality=75"></div>
 
 《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。 照片：Getty Images / Andreas Rentz
 
@@ -4768,7 +4794,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 韋斯特在《W雜志》（W Magazine）12月11日刊發的采訪中說：這件長袍的靈感來自我見過達賴喇嘛穿過的一款服飾，但它在意大利手工織成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>達賴喇嘛。</em></p>
 
 現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。 照片：Reuters
 
@@ -4836,7 +4862,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
 
 英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
 
@@ -4953,64 +4979,6 @@ C-39號法案還修訂了《加拿大勞工法》，以限制勞資糾紛。如�
 參議院委員會于周五和周一對法案進行了逐條審議，盡管部分參議員極力主張重新引入五年日落條款（即使法案有效期限定為五年，期滿后須重新提交議會表決），但委員會最終仍未經修正通過了該法案。
 
 Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par Donna Chan.
-
-
----
-### 大型網絡攻擊危機日增，聯邦政府推出應急清單
-
-*2026-12-16 19:43*
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/gouvernement-federal-drapeau-canada-fonctionnaires.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大國旗。</em></p>
-
-聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。 照片：La Presse canadienne / Sean Kilpatrick
-
-聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
-
-照片：La Presse canadienne / Sean Kilpatrick
-
-隨著人工智能（AI）驅動的網絡攻擊日益頻繁，聯邦政府發布了旨在保護政府網絡和關鍵基礎設施的新版網絡行動計劃，并同步推出應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
-
-應急清單幫助各家庭應對銀行、通信、公用事業及其他基本服務可能出現的中斷：
-
-就 應急現金 的金額是多少，財務專家指數字各人不同。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/finances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>手上拿著紙幣。</em></p>
-
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。 照片：Radio-Canada / Jean-François Fortier
-
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。
-
-照片：Radio-Canada / Jean-François Fortier
-
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力，直到管理個人財務的關鍵系統恢復正常，因此每人皆不盡相同。
-
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
-
-滑鐵盧大學（University of Waterloo）政治學教授亨斯特拉（Daniel Henstra）表示： 政府發布這項建議的原因，是因為政府沒有能力在第一時間迅速觸達每個人，因此三天是在外部援助到達前的最短自持時間。
-
-亨斯特拉建議在家里存放最高100元的現金以備不時之需： 即便我說的只是100元……但在生活成本高企的危機之中，這對部分家庭來說，與額外囤積食物都會有些吃力。
-
-更重要的建議是，務必確保這些現金都是小面額的。因為你得設想一下去本地商店買東西的場景：當時商家正試圖改用現金交易，他們手頭不會有太多現鈔來為你找零大面額紙幣。
-
-利維表示，最新的指引引發了廣泛擔憂，但如果這種擔憂能讓民眾變得更加謹慎、為這類突發狀況做好準備，這并不是一件壞事。
-
-除了實用指引外，政府還于周二發布計劃，旨在加強聯邦網絡防御、保護關鍵基礎設施、促進全國范圍內的協作，并幫助加拿大民眾提升應對數字服務中斷的能力。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/gary-anandasangaree-nathalie-provost.JPG?w=800&ssl=1&quality=75"></div>
-
-公共安全部長阿南達桑加里（Gary Anandasangaree）。 照片：La Presse canadienne / Adrian Wyld
-
-公共安全部長阿南達桑加里（Gary Anandasangaree）。
-
-照片：La Presse canadienne / Adrian Wyld
-
-公共安全部長阿南達桑加里（Gary Anandasangaree）周二介紹政府網絡防御計劃時表示： 我們今天要告訴加拿大民眾的是，這些威脅不僅針對加拿大，也正席卷世界許多其他地區。
-
-他補充說： 這些威脅正在不斷演變，且十分復雜。 他還指出，政府多年來一直在努力加強對此類威脅的防御。
-
-就在幾周前， 加拿大全球事務部的在線出口管制系統遭到入侵 ，約4600名個人和機構以及約12.5萬份文件受到影響。政府表示此次攻擊是其在聯邦系統中偵測到的更廣泛未經授權活動的一部分，這些入侵行為似乎是由使用 AI 輔助工具的惡意行為者所為。
-
-The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5134,8 +5102,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5225,8 +5191,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
-
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -5340,8 +5304,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5421,8 +5383,6 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -5514,10 +5474,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5552,7 +5508,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5605,10 +5561,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
 
 
 ---
@@ -5722,12 +5674,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
-
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
-
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5821,8 +5767,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 
 ---
@@ -6060,8 +6004,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6144,8 +6086,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
-
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6227,7 +6167,3 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div><p align="center"><em>Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。</em></p>
-
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。

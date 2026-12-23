@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-23T15:48:22.137000+00:00</updated>
+  <updated>2026-12-23T16:59:41.335000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,25 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/ke002rsvx9eb</id>
+    <title>您好 想要詢問</title>
+    <updated>2026-12-23T16:59:41.335000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>您好 想要詢問
+</p>
+<p>是否有收 三星 S26+ 12 512版本
+</p>
+<p>台版 價格是？ 功能皆正常
+</p>
+<p>今天三月購買
+</p>]]></content>
+    <link href="https://cofacts.tw/article/ke002rsvx9eb"/>
+    <summary>您好 想要詢問</summary>
+    <published>2026-12-23T16:59:41.335000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2megulyl7fbok</id>
     <title>"我最遺憾的事、是義姐被嘉義基督教醫院插管治療慘死後才知道1.醫生插管不是為救人而是插管後醫院有一大筆重症治療收入。2.老年病患插管後絕對100%死亡。3.當醫…</title>
@@ -1231,34 +1250,5 @@
     <link href="https://cofacts.tw/article/187gu36qhthjd"/>
     <summary><![CDATA[https://twudeservit.online/?product_id=735&media_type=image&utm_placement=Facebook_Mobile_Reels&ad_id=120256531279290140&adset_id=120256531278500140&socname=CL26/1222-29&ad_name=735&utm_campaign=TW+WL]]></summary>
     <published>2026-12-23T05:05:03.201000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3k84m25ex881s</id>
-    <title>@All恭喜今日完成企劃：奇奇の小天地同學</title>
-    <updated>2026-12-23T04:55:14.276000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>@All恭喜今日完成企劃：奇奇の小天地同學
-</p>
-<p>善行年末企劃最新進度：
-</p>
-<p>✨ 已達成同學：119位
-</p>
-<p>✨ 成功搶先卡位：6位
-</p>
-<p>✨ 最後名額：僅剩 5位
-</p>
-<p>企劃名額截止為 130位，🔥
-</p>
-<p>企劃名額截止日至12/31止
-</p>
-<p>企劃內容歡迎翻閱群組記事本
-</p>
-<p>歡迎想報名企劃或了解企劃的同學歡迎私訊執行長我，點擊下方添加執行長LINE好友報名卡位：
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3k84m25ex881s"/>
-    <summary>@All恭喜今日完成企劃：奇奇の小天地同學</summary>
-    <published>2026-12-23T04:55:14.276000+00:00</published>
   </entry>
 </feed>

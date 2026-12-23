@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T16:57:04+00:00</updated>
+  <updated>2026-12-23T17:24:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,26 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmeww1742pv7o</id>
-    <title>Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96</title>
-    <updated>2026-12-23T16:02:19+00:00</updated>
-    <content type="html"><![CDATA[<p>Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmeww1742pv7o"/>
-    <summary>Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.</summary>
-    <published>2026-12-23T16:02:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o</id>
-    <title>'Camera captures a lot if you allow it': Eastwood on being an introvert</title>
-    <updated>2026-12-23T15:16:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o"/>
-    <summary>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.</summary>
-    <published>2026-12-23T15:16:52+00:00</published>
-  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqgkk722013zo</id>
     <title>Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</title>
@@ -51,8 +31,28 @@
     <published>2026-12-23T14:08:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmeww1742pv7o</id>
+    <title>Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96</title>
+    <updated>2026-12-23T16:02:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmeww1742pv7o"/>
+    <summary>Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.</summary>
+    <published>2026-12-23T16:02:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o</id>
+    <title>'Camera captures a lot if you allow it': Eastwood on being an introvert</title>
+    <updated>2026-12-23T15:16:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o"/>
+    <summary>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.</summary>
+    <published>2026-12-23T15:16:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
-    <title>Medals stolen from ex armed forces minister's home</title>
+    <title>Medals stolen from ex armed forces minister</title>
     <updated>2026-12-23T16:57:04+00:00</updated>
     <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 </p>]]></content>
@@ -71,14 +71,14 @@
     <published>2026-12-23T16:06:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
-    <title>Farage to receive state-funded armed security after increase in threats</title>
-    <updated>2026-12-23T16:53:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
+    <id>https://www.bbc.co.uk/news/articles/cw200m0pekdro</id>
+    <title>Finland says unmanned object shot down after crossing eastern border with Russia</title>
+    <updated>2026-12-23T16:54:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"/>
-    <summary>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.</summary>
-    <published>2026-12-23T16:53:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw200m0pekdro"/>
+    <summary>Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.</summary>
+    <published>2026-12-23T16:54:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
@@ -89,6 +89,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
     <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
     <published>2026-12-23T00:36:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
+    <title>Farage to receive state-funded armed security after increase in threats</title>
+    <updated>2026-12-23T16:53:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"/>
+    <summary>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.</summary>
+    <published>2026-12-23T16:53:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqy00g67lxndo</id>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crd66qdx25e7o"/>
     <summary>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.</summary>
     <published>2026-12-23T13:38:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
-    <title>Girl, 12, finds 700,000-year-old mammoth tooth</title>
-    <updated>2026-12-23T05:57:57+00:00</updated>
-    <content type="html"><![CDATA[<p>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m228z88rgdo"/>
-    <summary>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.</summary>
-    <published>2026-12-23T05:57:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
@@ -161,16 +161,6 @@
     <published>2026-12-23T09:18:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo</id>
-    <title>Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world</title>
-    <updated>2026-12-22T21:55:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"/>
-    <summary>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.</summary>
-    <published>2026-12-22T21:55:49+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c61wr217njx2o</id>
     <title>How to enjoy playing family games at Christmas (no arguments necessary)</title>
     <updated>2026-12-23T00:44:43+00:00</updated>
@@ -179,36 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c61wr217njx2o"/>
     <summary>Psychologists and board game experts share their tips for keeping the peace at Christmas.</summary>
     <published>2026-12-23T00:44:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm200p74pq3eo</id>
-    <title>Why new US chip controls will be all but impossible to enforce</title>
-    <updated>2026-12-23T09:57:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm200p74pq3eo"/>
-    <summary>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</summary>
-    <published>2026-12-23T09:57:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkg3pj5157o</id>
-    <title>Lily Collins hints Emily in Paris could return after final series</title>
-    <updated>2026-12-23T04:06:40+00:00</updated>
-    <content type="html"><![CDATA[<p>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkg3pj5157o"/>
-    <summary>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.</summary>
-    <published>2026-12-23T04:06:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw7727lxj6v6o</id>
-    <title>Surrogacy ban in Georgia leaves couples racing to save their embryos</title>
-    <updated>2026-12-23T00:24:28+00:00</updated>
-    <content type="html"><![CDATA[<p>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"/>
-    <summary>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.</summary>
-    <published>2026-12-23T00:24:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1j6j01yn0po</id>
@@ -221,14 +181,54 @@
     <published>2026-12-23T06:08:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c935ry5zke5o</id>
-    <title>Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say</title>
-    <updated>2026-12-23T04:11:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Former staff from a chain of cat cafes have accused the business of mistreating the animals.
+    <id>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo</id>
+    <title>Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world</title>
+    <updated>2026-12-22T21:55:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c935ry5zke5o"/>
-    <summary>Former staff from a chain of cat cafes have accused the business of mistreating the animals.</summary>
-    <published>2026-12-23T04:11:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"/>
+    <summary>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.</summary>
+    <published>2026-12-22T21:55:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm200p74pq3eo</id>
+    <title>Why new US chip controls will be all but impossible to enforce</title>
+    <updated>2026-12-23T09:57:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm200p74pq3eo"/>
+    <summary>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</summary>
+    <published>2026-12-23T09:57:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw7727lxj6v6o</id>
+    <title>Surrogacy ban in Georgia leaves couples racing to save their embryos</title>
+    <updated>2026-12-23T00:24:28+00:00</updated>
+    <content type="html"><![CDATA[<p>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"/>
+    <summary>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.</summary>
+    <published>2026-12-23T00:24:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrkg3pj5157o</id>
+    <title>Lily Collins hints Emily in Paris could return after final series</title>
+    <updated>2026-12-23T04:06:40+00:00</updated>
+    <content type="html"><![CDATA[<p>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkg3pj5157o"/>
+    <summary>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.</summary>
+    <published>2026-12-23T04:06:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
+    <title>Girl, 12, finds 700,000-year-old mammoth tooth</title>
+    <updated>2026-12-23T05:57:57+00:00</updated>
+    <content type="html"><![CDATA[<p>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9m228z88rgdo"/>
+    <summary>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.</summary>
+    <published>2026-12-23T05:57:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq622mjrxxrdo</id>
@@ -251,6 +251,16 @@
     <published>2026-12-23T16:56:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c935ry5zke5o</id>
+    <title>Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say</title>
+    <updated>2026-12-23T04:11:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Former staff from a chain of cat cafes have accused the business of mistreating the animals.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c935ry5zke5o"/>
+    <summary>Former staff from a chain of cat cafes have accused the business of mistreating the animals.</summary>
+    <published>2026-12-23T04:11:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c8933yvgg9wgo</id>
     <title>Ex-officer from same Met unit as Sarah Everard's killer jailed for rape</title>
     <updated>2026-12-23T13:18:40+00:00</updated>
@@ -269,16 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqpvv2wezz1po"/>
     <summary>Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.</summary>
     <published>2026-12-23T16:36:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmdxx93wrx37o</id>
-    <title>Bolton Wanderers footballer charged with rape</title>
-    <updated>2026-12-23T12:40:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmdxx93wrx37o"/>
-    <summary>Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.</summary>
-    <published>2026-12-23T12:40:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn88je29wv5o</id>
@@ -341,14 +341,14 @@
     <published>2026-12-23T08:45:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o</id>
-    <title>Why are players complaining of an Ally Pally draught?</title>
-    <updated>2026-12-23T14:04:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
+    <id>https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo</id>
+    <title><![CDATA[Firefighter & guide-dog raiser Soutar battles through]]></title>
+    <updated>2026-12-23T17:24:29+00:00</updated>
+    <content type="html"><![CDATA[<p>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o"/>
-    <summary>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.</summary>
-    <published>2026-12-23T14:04:10+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo"/>
+    <summary>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.</summary>
+    <published>2026-12-23T17:24:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o</id>
@@ -371,6 +371,16 @@
     <published>2026-12-23T07:28:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o</id>
+    <title>Why are players complaining of an Ally Pally draught?</title>
+    <updated>2026-12-23T14:04:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o"/>
+    <summary>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.</summary>
+    <published>2026-12-23T14:04:10+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko</id>
     <title>Will Tour's super grand depart spark new golden era in UK?</title>
     <updated>2026-12-23T12:07:40+00:00</updated>
@@ -379,15 +389,5 @@
     <link href="https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko"/>
     <summary>A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?</summary>
     <published>2026-12-23T12:07:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo</id>
-    <title>Maresca happy with Donnarumma despite mistakes</title>
-    <updated>2026-12-23T13:06:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo"/>
-    <summary>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.</summary>
-    <published>2026-12-23T13:06:21+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,17 @@
+### 您好 想要詢問
+
+*2026-12-23 16:59｜Cofacts 真的假的（社群查核資料）*
+
+您好 想要詢問
+
+是否有收 三星 S26+ 12 512版本
+
+台版 價格是？ 功能皆正常
+
+今天三月購買
+
+
+---
 ### "我最遺憾的事、是義姐被嘉義基督教醫院插管治療慘死後才知道1.醫生插管不是為救人而是插管後醫院有一大筆重症治療收入。2.老年病患插管後絕對100%死亡。3.當醫…
 
 *2026-12-23 15:48｜Cofacts 真的假的（社群查核資料）*
@@ -2065,11 +2079,3 @@ https://www.facebook.com/share/r/1CZugpqTTz/
 *2026-12-22 11:14｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1A25kwTRdp/
-
-
----
-### https://www.facebook.com/share/v/1AUzzCwfHd/
-
-*2026-12-22 11:03｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1AUzzCwfHd/
