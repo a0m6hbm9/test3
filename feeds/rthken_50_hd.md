@@ -1,3 +1,43 @@
+### Society should come together in combating scams
+
+*2026-12-23 08:24*
+
+added by RTHK
+
+Society should come together in combating scams
+
+2026-12-23 HKT 08:24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882474_1_20261222165621.jpg&q=75"></div>
+
+Hong Kong Anti-Fraud Alliance would launch a cybersecurity support scheme for NGOs in the upcoming holiday season to prepare for increased cybersecurity risks. Photo: RTHK.
+
+Lawmaker Johnny Ng speaks to Bobo Ho
+
+The government, business sector and people should work together to combat data breaches and scams, lawmaker Johnny Ng said on Tuesday,. He made the call after a spate of recent data leakages in Hong Kong led to to "precision-fraud" cases. One such case involves Lai, a Hong Kong Youtuber also known as Chan 22 who shared his trauma of falling victim. The scammers who targeted him, he said, were able to cite accurate details of his recent purchase of a piece of furniture when they called to say the company had mistakenly sent him an on-display item. Promising to process a refund to his bank account, the scammers caused him to lose a total of HK$1.5 million. Hong Kong Anti-Fraud Alliance member and barrister Andy Chan said such fraud victims can, under the Personal Data (Privacy) Ordinance, file a civil claim in regards to losses that occurred as a consequence of data breaches. The Personal Commissioner for Personal Data, he said, can also provide legal support. Chan said the alliance is currently helping Lai to seek compensation for his losses through legal proceedings under the ordinance. Another alliance member, cybersecurity consultant Steve Pang, said recent AI developments have increased online risks that are likely to be further exacerbated during the upcoming holiday season. He said the alliance would launch a cybersecurity scan and surveillance support scheme to provide support for non-governmental organisations, offering free scans and assessments, as well as 24-hour surveillance for the coming three months. In regards to a 48-hour mandatory breach notification period proposed as part of amendments to the Personal Data (Privacy) Ordinance, Johnny Ng said he supported the updates. "I think it's natural and reasonable in order to let the organisation or company to have a reasonable time frame to investigate the case and report the potential leakage, as well as letting the citizens know the possible risks, in order to minimise the potential loss," he said. Ng, who is also a convenor of the alliance, emphasized that the responsibility for combating scams and data breaches should be borne by all stakeholders and that society should be prepared for more "precision fraud" attempts during the holidays.
+
+
+---
+### No new Iran plan, Trump says after meeting Eisenkot
+
+*2026-12-23 08:15*
+
+added by RTHK
+
+No new Iran plan, Trump says after meeting Eisenkot
+
+2026-12-23 HKT 08:15
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
+
+Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
+
+US President Donald Trump said Tuesday after meeting Israel's new prime minister Gadi Eisenkot that they had "no immediate plan" for dealing with Iran following their joint offensive earlier this year. "We'll see what happens. There's no immediate plan. we're not looking for anything immediate. Iran is doing very poorly," Trump told reporters after meeting Eisenkot for the first time at his Mar-a-Lago resort. Trump said Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after longtime Israeli Prime Minister Benjamin Netanyahu, who was replaced by Eisenkot, earlier on Tuesday called for new strikes on Iran. Speaking on Gaza, Trump said it'll be up to Eisenkot to decide how to handle Hamas, but that he would support his decision to go in to disarm the Palestinian militant group if it came to that. On Syria, Trump said he expected the new Israeli leader to have good relations with Damascus. "We dropped the (US) sanctions, and that gave them a chance to breathe, and Syria is doing very well right now. Yeah, they would like to see Israel get off their land," Trump told reporters. The US leader also said he expected protests drummed up by Netanyahu against Eisenkot to "settle down." "We discussed it (the protests) for a minute and I don't think the prime minister felt very strongly about it. Look, he had a race, a very powerful race. Bibi is a respected man. And I would imagine that would all settle down," Trump said. Eisenkot in turn hailed Trump as Israel's "best friend" following the talks. "It is a true honour to be here with President Trump, the best friend of Israel. I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting," Eisenkot told reporters. Eisenkot, who took office this month, is the first Israeli prime minister Trump has worked with other than Netanyahu. Trump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters the new Israeli leader "looks like a nice man to me." "I hear he's plenty tough, too," Trump added of the former Israeli military chief. For Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump's peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues. Americans' favourable views of Israel have fallen significantly in recent years, with 42 percent expressing a favourable view in May, down from 66 percent in mid-2018, according to Reuters/Ipsos polling. Eisenkot will face the challenge of reversing that trend, said Jonathan Rynhold, a political scientist at Bar-Ilan University in greater Tel Aviv. "Netanyahu was extremely unpopular with the American public, including the American Jewish public. Eisenkot is an unknown quantity," Rynhold said. "And so he will start in a better place than Netanyahu, but he will still have to work hard to improve Israel's standing." (Agencies)
+
+Edited by Cecil Wong
+
+
+---
 ### US airports brace for major holiday storm
 
 *2026-12-23 07:52*
@@ -154,6 +194,8 @@ Maradona doctors get jail terms of up to 10 years
 
 Maradona's neurosurgeon Leopoldo Luque (centre) was given the longest prison sentence of 10 years. Photo: Reuters
 
+Jamie Clarke reports
+
 An Argentine court on Tuesday held Diego Maradona's medical team criminally responsible for the star's 2020 death and sentenced them to up to 10 years in prison. The larger-than-life football legend died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home following minor brain surgery. All six medical professionals on trial for negligence causing his death were convicted, triggering rejoicing among fans gathered outside the courthouse and tears from the icon's family. Speaking to reporters, Dalma Maradona said the sentences allowed her father "to rest in peace" and allowed the family "to try to live without the heavy burden we've carried until today of seeking justice for him." Her sister Gianinna Maradona said she had "mixed feelings, because nothing can bring him back." All six defendants announced plans to appeal. Maradona died two weeks after being discharged from the hospital following successful surgery for a blood clot. His 2020 death plunged Argentina into mourning during the Covid pandemic, with tens of thousands defying social distancing rules to pay tribute to the man revered as "D10S," a play on the Spanish word for God and his number 10 jersey. Prosecutors argued during the six-month trial that his medical team ignored signs his health was rapidly deteriorating. The sentences issued were slightly lower than those sought by the state. Maradona's personal physician Leopoldo Luque, 45, psychiatrist Agustina Cosachov, 41, and medical coordinator Nancy Forlini, 57, were convicted of homicide with conditional intent, meaning they acted or failed to act, despite knowing their decisions could lead to Maradona's death. Luque was sentenced to 10 years in prison, Cosachov to nine and Forlini to eight. All three were banned from exercising medicine for a period equivalent to their sentences. Three other defendants were convicted on the lesser charge of involuntary manslaughter. Psychologist Carlos Diaz, an addiction expert who helped wean Maradona off alcohol and prescription drugs, was sentenced to four years' imprisonment. Nursing supervisor Mariano Perroni and night nurse Ricardo Almiron were given three-year suspended terms. Maradona's five children burst into tears as the verdicts were pronounced by the court in the Buenos Aires suburb of San Isidro, near the house where Maradona was found dead in bed. "We are very satisfied by the judgment," Patricio Ferrari told the press, adding that the evidence against the accused was "overwhelming." Maradona's eldest son, 40-year-old Diego Junior, flew in from his home in Italy for the verdicts and the former player's ex-wife Claudia Villafane was also present in court. The six defendants listened to the sentences impassively, with the exception of Diaz, who shook his head in disbelief. The four given custodial sentences will not be imprisoned until they have exhausted the appeals process. Emotions ran high throughout the trial, which examined the conditions in which Maradona was left to recover from surgery in a rented house. "It should have been like a hospital ward set up inside a home," prosecutor Patricio Ferrari said in his closing arguments. Instead, he said, the star was left to recuperate in "the most inadequate and reckless arrangement for medical care ever." Maradona's daughters told the court that doctors promised "therapeutic support staff, an ambulance, and medical equipment to be provided by the private health insurance company." But "none of that ever happened," Dalma, his eldest daughter, testified. The defendants blamed one another for shortcomings in Maradona's care and made clear that the former Naples and Argentina star was not an easy patient. A first trial was annulled in 2025 after it emerged that one of the judges had participated in a racy unauthorized documentary about the case. A seventh defendant, doctor Pedro Di Spagna, was acquitted after the charges against him were dropped, while an eighth, a nurse, will face a separate jury trial. (AFP)
 
 Edited by Cecil Wong
@@ -214,6 +256,8 @@ US holds military drills near Cuba as tensions grow
 
 US sanctions and a fuel blockade have caused most ordinary Cubans to go hungry and endure constant blackouts since the start of 2026. File photo: Reuters
 
+Jamie Clarke reports
+
 American forces are carrying out exercises near Cuba, the US military said on Tuesday, as Washington ramps up pressure on Havana and pushes for its government to leave power. The "maritime and amphibious training" is being conducted in the Caribbean, "including in the vicinity of US Naval Station Guantanamo Bay, Cuba," a spokesperson for US Southern Command said in a statement, without specifying the number of personnel involved. "The training includes maritime interdiction, personnel recovery, casualty evacuation, among other activities that strengthen the ability of US forces to operate across a range of maritime and amphibious operations against all hemispheric threats to include narco-terrorists," the spokesperson added. The Guantanamo base is on land that has been in US hands since 1898, though the Cuban government demands its return. US President Donald Trump and his administration have piled pressure on Cuba this year, leading to speculation that the United States may launch a military operation against the island's leaders. Trump on Friday predicted that "something very dramatic and positive" will happen in Cuba in the next two years. "It may go faster than that," Trump told reporters in Florida when asked about the possibility of overthrowing Cuba's leaders. The following day, Cuban President Miguel Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana had prepared "the theatre of operations" so that it would be "hell on Earth for any invader." Some Democratic lawmakers have slammed the idea of an invasion, including Senator Jack Reed, who told the BBC on Monday that "there is no immediate threat from Cuba militarily to the United States which could justify a presidential decision." "This is an invitation to a disaster, and I hope the president doesn't take it," said Reed, the incoming chairman of the Senate Armed Services Committee. Speculation about a potential military operation is fuelling disinformation on social media, as well as a growing narrative about alleged internal uprisings against the Diaz-Canel government, according to findings by AFP's digital verification team. Videos taken out of context – and images generated by artificial intelligence, such as one featuring a fake Cuban general calling to "overthrow the current government and restore constitutional order" – have garnered more than 8 million views. Trump has taken an increasingly interventionist role in the Caribbean and Latin America since returning to the White House for a second term. In January 2026, US forces invaded Venezuela in a lightning operation that captured then-president Nicolas Maduro, with Washington backing his deputy Delcy Rodriguez to succeed him and taking control of the country's oil exports. The same month, Washington cut off Venezuelan fuel shipments to Cuba, claiming that the island posed an "extraordinary threat" to US national security. The United States then imposed sanctions on most dealings with the Cuban state a few months later, starving it of almost all revenue. These measures have brought Cuba's economy to the brink of collapse, paralysing vital sectors of the economy, including tourism and mining, and causing people to go hungry and endure constant blackouts. Trump has also vocally backed far-right populist candidates in a slew of Latin American elections, and has repeatedly threatened to seize control of the Panama Canal. And he has launched a campaign of air strikes targeting alleged drug trafficking boats in the Caribbean and eastern Pacific that has killed more than 250 people since it began in September 2025. Trump's administration has not provided definitive evidence that the vessels it has been attacking are involved in drug trafficking. (AFP)
 
 Edited by Cecil Wong
@@ -269,6 +313,8 @@ Trump and Eisenkot to discuss Iran, Gaza, and Syria
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882499_1_20261222222547.jpg&q=75"></div>
 
 Gadi Eisenkot, who leads the centre-right Yashar party, says he expects the meeting with Donald Trump to be short and focused. File photo: Reuters
+
+Jamie Clarke reports
 
 US President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza , Syria and Lebanon when the leaders meet face to face for the first time on Tuesday. Eisenkot, who took office on December 10, is looking to get on solid footing with Trump during the sit-down at the president's Mar-a-Lago residence. The US leader had endorsed former Prime Minister Benjamin Netanyahu in Israel's October election but has said he's on the “same wavelength” with Eisenkot when it comes to their approach to Iran. Eisenkot, who leads the centre-right Yashar party, said he expected Tuesday's meeting to be short and focused. “We will discuss aspects of Israel’s national security, regional relations, and the significance of joint action by the United States and Israel in order to advance our shared interests and strengthen the security of the State of Israel,” Eisenkot said before boarding the plane for Florida. The prime minister has signaled a less hard-line tone than Netanyahu, a longtime ally of Trump who nevertheless at times frustrated the Republican president. Still, Trump plans to use the moment to get a better understanding of Eisenkot's vision – particularly on preventing Iran from obtaining a nuclear weapon – and to gauge the new Israeli government's willingness to accept Trump’s 20-point peace plan for Gaza, according to a White House official familiar with the administration's planning for the meeting. Netanyahu had delayed for months decisions on establishing a new governance mechanism in Gaza. Trump will also look to press Eisenkot on how he'll follow through on campaign promises to stabilize the Israeli-occupied West Bank, which has been on edge due to surging Israeli settler violence targeting Palestinians, said the White House official, who was not authorised to comment publicly and spoke on the condition of anonymity. “I think the optics will be good,” said David Schenker, a senior State Department official during Trump’s first term who is now with the Washington Institute for Near East Policy. “Trump is looking for a strong working relationship with Eisenkot and vice versa.” (AP)
 
@@ -471,6 +517,8 @@ Winter solstice warms up business at wet market
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882449_1_20261222130819.jpg&q=75"></div>
 
 Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RTHK
+
+Chris Chung speaks to Wallis Wang
 
 Last updated: 2026-12-22 HKT 17:23
 
@@ -933,43 +981,3 @@ Evening News on TV32 - Dec 21
 - President Xi Jinping says the central government fully affirms the work of Chief Executive John Lee and his administration. - A cold snap triggers concerns about a potential surge in seasonal flu infections. - Hong Kong Exchanges and Clearing says it's aware of a suspected cybersecurity incident.
 
 Top stories for Monday, Dec 21, 2026
-
-
----
-### President Xi fully affirms Hong Kong's work
-
-*2026-12-21 17:47*
-
-added by RTHK
-
-President Xi fully affirms Hong Kong's work
-
-2026-12-21 HKT 17:47
-
-President Xi Jinping on Monday said the central government fully affirmed the work of Chief Executive John Lee and his administration, including hosting the Apec Finance Ministers' Meeting in October. Xi met Lee in Beijing during the CE's annual duty visit to the capital. At the meeting, the president called on Lee and the SAR government to continue to uphold the principle of patriots administering Hong Kong to better coordinate security and development, ensure the city’s stability and implement its five-year plan. He urged the SAR to consolidate its traditional advantages and enhance new development momentum to contribute to the great rejuvenation of the Chinese nation. Xi also said Lee had been leading the SAR government in implementing the “One Country, Two Systems” principle, safeguarding the nation’s sovereignty, security, and development interests, and upholding the executive-led governance system. The SAR had held the Election Committee election, formulated the city’s first five-year plan, made efforts to resolve issues concerning the economy and people’s livelihoods and continuously improved its international competitiveness, he noted. Lee, for his part, thanked Xi and the central government for supporting the SAR. He said the SAR authorities had been upholding the “One Country, Two Systems” principle, the executive-led governance system and the principle of patriots administering Hong Kong. The government also safeguarded national security while boosting economic development and reforms to improve people’s livelihoods, Lee said. The CE added that Hong Kong formulated its first five-year blueprint in September to proactively align with the national 15th Five-Year Plan and turn development opportunities into concrete plans. The meeting at the central government's headquarters in Zhongnanhai was also attended by Premier Li Qiang, director of the General Office of the CPC Central Committee Cai Qi and Vice Premier Ding Xuexiang. Also in attendance were the Hong Kong and Macao Affairs Office’s director Xia Baolong and executive deputy director Xu Qifang, director of Beijing's liaison office in Hong Kong Zhou Ji, as well as the director of the Chief Executive's Office Carol Yip. _____________________________
-
-Last updated: 2026-12-21 HKT 18:48
-
-Edited by Tony Sabine
-
-
----
-### Inflation holds steady in November
-
-*2026-12-21 17:15*
-
-Hong Kong’s consumer price inflation stayed moderate in November while underlying inflation edged up slightly, the...
-
-added by RTHK
-
-Inflation holds steady in November
-
-2026-12-21 HKT 17:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882335_1_20261221165200.jpg&q=75"></div>
-
-For the first 11 months of 2026, the composite CPI rose 1.8 percent year on year. File photo: RTHK
-
-Hong Kong’s consumer price inflation stayed moderate in November while underlying inflation edged up slightly, the Census and Statistics Department said on Monday. The composite consumer price index rose 2.2 percent year on year in November, the same rate as the month before that. Netting out the effects of all government one-off relief measures, the underlying inflation rate was 2.1 percent, slightly higher than the two percent recorded in October. On a seasonally adjusted basis, the average monthly increase in the composite CPI over the three months ending November was 0.3 percent, unchanged from the previous three-month period ending in October. Within the composite CPI, the largest increase was recorded for electricity, gas and water at 14.5 percent year on year, followed by miscellaneous services at five percent and transport at 4.8 percent. Smaller rises were seen in housing at 1.4 percent, durable goods at 1.3 percent and meals out and takeaway food at one percent. By contrast, alcoholic drinks and tobacco fell one percent and basic food declined 0.8 percent, while clothing and footwear remained unchanged. A government spokesman described inflation as moderate in November, saying that although fuel-related items had risen and remained elevated, price growth in other components was largely contained. Looking ahead, overall inflation is expected to remain moderate, although earlier rises in international oil prices would continue to feed through to local fuel-related consumer prices in the near term. Authorities said the impact of international energy prices would continue to be monitored amid geopolitical tensions. For the first 11 months of 2026, the composite CPI rose 1.8 percent.
-
-Edited by Tony Sabine

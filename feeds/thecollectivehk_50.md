@@ -1,3 +1,59 @@
+### 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟　戶戶送指不屬僱員申剔除被拒
+
+*2026-12-23 09:00*
+
+2022 年底，前戶戶送外賣員駱思俊（阿俊）騎著電動滑板車取外賣途中撞上燈柱，右邊頭部重傷，頭骨被撞凹，其後入稟區域法院提出僱員補償訴訟。戶戶送早前申請剔除案件，法官羅麗萍周二（22 日）頒下判詞拒絕申請，認為僱傭關係爭議應在審訊中處理。戶戶送須支付外賣員一方就剔除案件申請的訟費。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3427-1024x782.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+_戶戶送外賣員駱思俊（中）及太太（右），今年十月到區域法院，出席戶戶送申請剔除案件的訴訟。（資料圖片）_
+
+外賣員清晰陳述受僱期間工傷事實
+
+法官判詞中指，申請人駱思俊的訴狀所提出的僱員補償請求，足夠且清晰地陳述是基於「受僱於戶戶送期間，因工作發生意外而受人身傷害」的事實，並就受顧性質列出四頁具體細節。
+
+內容足以支持合理訴訟理由
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3462-1024x761.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+內容明顯足以支持一項合理訴訟理由（reasonable cause of action），且至少具備勝訴之可能性。官拒納答辯方戶戶送指《供應商協議》本身足以否定僱傭關係存在，不認同申請人簽署協議即足以否定其主張有合理訴訟理由，即僱傭關係。
+
+不認同戶戶送指提出訴訟構成無理纏訟
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/482223807_10160970555473342_939610570970273161_n-1024x657.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+法官亦不認同戶戶送一方主張申請人提出訴訟構成醜聞、瑣碎無理或無理纏訟，指兩者是否存在僱傭關係，實在沒有簡單答案，外賣員一方提出，在時間壓力下工作、受戶戶送所訂規則的約束、受戶戶送嚴密監控工作等重大爭議，視乎具體事實而定，應在審訊中檢視證據和充分探討。
+
+對於戶戶送一方引用另一戶戶送外賣員 Gurung 一案及英國戶戶送外賣員的案例，法官認為兩案只聚焦總體合約（umbrella contract）。官續指，Gurung 案並未充分考慮或者分別外賣員遇到意外時正在履行的外賣合約或僱傭工作，抑或可能會引致臨時性僱傭（casual employment）的特定外賣合約。官因此不跟從 Gurung 案的裁決。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/01/DVS07564-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+「意外保」等同減輕《僱員條例》補償責任
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/01/DVS07408-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+戶戶送一方指，申請人曾以非僱員身份提出「團體個人意外保險」賠償，申請獲賠 90,433.82 元，再提出訴訟構成濫用法院程序（abuse of the process of the court）。法官認為，戶戶送未成功舉證本案顯而易見地（plain and obvious）不存在僱傭關係。官認同外賣員一方提出，假如戶戶送是僱主，該「團體個人意外保險」等同減輕或減免戶戶送根據《僱員補償條例》應負擔的補償責任，是無效且為條例所禁止。
+
+戶戶送須付外賣員一方訟費
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/01/DVS04887-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+官拒絕申請，戶戶送須支付外賣員一方就剔除案件申請的訟費。
+
+申請人駱思俊在 2024 年提出僱員補償訴訟，指 Deliveroo Hong Kong Limited 是他的僱主，而他在 2022 年 12 月 29 日傍晚騎著電動滑板車並作為送遞員工作，期間遇上意外，因此頭部受傷。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3415-1024x820.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+_戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+
+
+---
 ### 工傷後遺｜清潔工病假紙被質疑　總監召見觸發情緒病　小童群益會否認欺凌　或追究不實指控
 
 *2026-12-23 01:30*
@@ -94,7 +150,7 @@
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-4-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 14</em></p>
 
 
 ---
@@ -150,7 +206,7 @@ Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
 
 
 ---
@@ -176,7 +232,7 @@ Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261222192437im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：黎智英
 
@@ -218,17 +274,49 @@ _李家超任內最後一次述職，外界關注他會否連任特首。（新�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
 
 
 ---
-### Robot Challenge Screen
+### 資料外洩｜限 48 小時內通報　最高罰 800 萬　政府部門違規可照罰錢　邵家輝指罰款過高
 
-*2026-12-21 10:13*
+*2026-12-21 18:13*
 
-Checking the site connection security
+近月超過 40 間機構爆出大型資料外洩事故，政府擬修例訂立 48 小時強制通報機制、不通報最高可處 800 萬元罰款等。立法會政制事務委員會今午（21日）討論修訂，多名議員關注罰款金額與 48 小時限期。政制與內地事務局局長謝小華指，新修訂涵蓋政府部門在內的所有機構，強調 800 萬屬罰則上限，實際情況，要視乎外洩規模、資料具體程度等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
+最長四個月後才通報 有機構不通報
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-43-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+委員會今就修訂《個人資料(私隱)條例》討論，局方提交文件揭今年 10 月至 11 月，私隱專員公署接獲 128 宗資料外洩通報，佔全年 345 宗的 37%。私隱專員鍾麗玲指，現時通報屬自願性質，出現機構在外洩事件發生後幾日，甚至最長四個月後才通報，有機構因影響聲譽而不通報，因此政府擬設立強制性個人資料外洩通報機制。
+
+新修例同時擬引入行政罰款制度，違反強制性通報要求最高可罰款 800 萬，或機構上一年財政年度本地年營業額高於 8000 萬，最高罰款為營業額10%；而違保障資料原則同樣可罰800 萬。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-10-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+新例將涵蓋政府部門
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-25-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+近日多個部門、機構通報資料外洩，包括康文署、醫務衞生局、水務署、環保署，先後於上月底、本月初通報旗下服務出現資料外洩，料至少影響十萬人。經民聯梁美芬關注如何處罰政府部門，以及再加重大型機構罰則。
+
+部門被罰款後會撥入公共收入
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-24-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+謝小華接受質詢時表明，新例將涵蓋政府部門、公營機構、私人企業。她指 800 萬是懲罰沒通報機構，她強調通報機制原意是並非要懲罰，而是希望機構投放適當資源保障資料，罰款視乎外洩資料性質、洩漏嚴重程度、數量規模等，屆時會有指引。政制及內地事務局首席助理秘書長戚瑜暉補充指，部門被罰款後會撥入公共收入，如涉惡意或魯莽、蓄意洩漏資料，新例亦不排除負上刑事責任。
+
+邵家輝指罰款過高
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-18-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+早前稱市民只要不配合不協作，騙徒「咩都做唔到」的邵家輝，今關注 48 小時需通報的可行性，以及罰款過高。
+
+謝小華回應指，800萬罰則非全球最高，她指新加坡、內地罰款更高，且罰則要視不通報原因，以及機構知悉外洩後是否盡快通報。鍾麗玲指，內地、加拿大分別需要即時、在可行情況下盡快通報，如資料未齊全後續可作補充。鍾又指，現時已有個案出現精準詐騙，甚至「嗰頭買嘢，嗰一日已經收到詐騙電話，或者第二日已經收到詐騙電話」，因此需要在 48 小時內通報，減少受害者損失風險。
+
+謝小華指，如機構有合理懷疑資料外洩後已可即時通報，用意是盡快讓受影響市民知道，以及保障市民私隱。她冀明年上半年提交修例草案，但有部分修例仍需時研究；如涉及境外第三方管理機構，涉及域外司法管轄等「非常複雜法律問題」，現階段暫未考慮。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261221_PhoneScam_Legco-07-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 
 ---
@@ -280,7 +368,7 @@ Checking the site connection security
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_6671-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
 
 
 ---
@@ -322,7 +410,7 @@ Search
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09777-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 15</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 16</em></p>
 
@@ -341,59 +429,3 @@ Next 寒冷天氣警告｜早上 10.3 度 入冬以來最低温 寵物也保暖 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
 * 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
-
----
-### 友邦嘉年華｜周二如期開幕　機動遊戲牌照未能同日批出　主辦方：適時公布遊戲開放安排
-
-*2026-12-19 23:30｜集誌社記者*
-
-友邦嘉年華的機動遊戲組裝，臨陣「甩轆」，機電工程署昨（18日）表示，組件前日（17日）才運抵現場， 在開幕（22日）前全數完成審批，技術上不可行。友邦嘉年華今（19日）表示，會如期在 22 日（周二）開幕，至於機動遊戲能否如期「有得玩」？主辦方指，會適時公布各機動遊戲設施開放安排」，並表明原定於 22日、23日、24日使用的入場門票，將自動延長適用日期，至2月21日。
-
-政府發言人昨表示，機電署本月初接獲主辦方通知，因船期延誤，機動遊戲機組件延遲抵港。機動遊戲機組裝、測試後，機電署會按《機動遊戲機（安全）條例》檢查及發許可證，在開幕前完成全數審批，「技術上並不可行」。
-
-友邦嘉年華今表示，按進度，預期嘉年華會如期在 22 日（周二）開幕。記者今日現場觀察，工作人員在細雨寒風下，進行組裝工作。
-
-友邦嘉年華說，部分機動遊戲設施組件，較原定時間遲了抵港，遲來的原因，是「受全球船期延誤影響」。翻查資料，十月已有「全球船期延誤」的消息，當時已有指全球約 12% 貨櫃船運力，受港口擠塞影響，創四年新高。
-
-友邦嘉年華又指，在世界各地，調派額外技術人員來港，場內組裝工作，目前進展良好，會全力完成餘下組裝及測試，及與機電工程署保持緊密合作。友邦嘉年華表示，「衷心感謝」機電工程署及相關政府部門「提供專業協助」，強調安全是首要考慮，尊重並配合既定檢查及審批程序。
-
-
----
-### 圖輯｜又到聖誕
-
-*2026-12-19 17:13*
-
-又到聖誕，又到聖誕⋯⋯普天同慶的聖誕節，聖誕老人偷偷爬入學校、鹿車「闖進」文化中心、外星人「佔領」了聖誕樹、街舖的聖誕裝飾熱賣，冬日的街頭，可有感受到聖誕氣氛？
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9501-20261218yik-YIK_9400_3-1024x654.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9502-20261218yik-YIK_9456_2-1024x684.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9504-20261215yik-YIK_8808_2-1024x666.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9505-20261214yik-YIK_8348_2-1024x695.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9503-20261215yik-YIK_8640_2-1024x684.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9506-20261214yik-YIK_8035_2-1024x695.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9507-20261214yik-YIK_8057_2-1024x714.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9508-20261214yik-YIK_8381_2-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9509-20261214yik-YIK_8410_2-1024x708.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9510-20261215yik-YIK_8672_2-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9511-20261215yik-YIK_8749_2-1024x681.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9512-20261215yik-YIK_8820_2-1024x701.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9513-20261218yik-YIK_9240_2-1024x687.jpeg"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9514-20261218yik-YIK_9331_2-1024x695.jpeg"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/%E8%81%96%E8%AA%9515-20261218yik-YIK_9472_2-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 16</em></p>

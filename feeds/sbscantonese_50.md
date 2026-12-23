@@ -1,3 +1,19 @@
+### 【園藝趣談】如何種植日本紅楓樹?
+
+*2026-12-23 11:55*
+
+聖誕節臨近，雖然大家都可能會買一些聖誕花來做聖誕點綴，但其實紅色葉的日本紅楓， 近年亦受到大眾喜愛。 #sbsaudiopodcast
+
+
+---
+### SBS廣東話新聞 (2026 年 12 月 23 日)
+
+*2026-12-23 11:11*
+
+2026 年 12 月 23 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲情報官員揭露近期網絡攻擊幕後黑手究竟是誰？
 
 *2026-12-23 10:13*
@@ -379,19 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 10:31*
 
 Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年才能恢復。另外，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 最大單一股東，引發市場對國家能源安全的擔憂。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 東京車站兩隻山羊返工兩個月「提早退休」 澳洲鐵路工程也請過羊？
-
-*2026-12-17 09:56*
-
-食草食到提早「退休」？東京車站兩隻山羊返工未夠兩個月，就可以收工。原來雪梨地鐵工程都請過山羊？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 17 日)
-
-*2026-12-17 09:32*
-
-2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

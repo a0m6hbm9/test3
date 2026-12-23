@@ -1,6 +1,6 @@
-### 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+### 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
-*2026-12-22 17:51｜BERNAMA*
+*2026-12-23 09:09｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18&q=75"></div>
 
@@ -26,15 +26,15 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium&q=75"></div>
 
-標籤：陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一、news malaysia
+標籤：陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】、news malaysia
 
 
 ---
-### 部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
+### 部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】
 
-*2026-12-22 15:57｜BERNAMA*
+*2026-12-23 09:09｜BERNAMA*
 
-部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈
+部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584&q=75"></div>
 
@@ -60,9 +60,9 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
-標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈、news malaysia
+標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】、news malaysia
 
 
 ---
@@ -194,7 +194,7 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
 
@@ -226,7 +226,7 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
 
@@ -350,7 +350,7 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium&q=75"></div>
 
@@ -560,7 +560,7 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -924,7 +924,7 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -950,7 +950,7 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1186,7 +1186,7 @@ RelatedNews Recommended
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一
+陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

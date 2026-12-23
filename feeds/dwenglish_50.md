@@ -1,8 +1,8 @@
-### US: Trump meets new Israeli PM Eisenkot for first time
+### Trump meets new Israeli PM Eisenkot for first time
 
 *2026-12-22 22:22*
 
-The two leaders meet for the first time since Eisenkot took over as Israel's leader.
+The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that "there's no immediate plan" for a new attack on Iran.
 
 標籤：News
 

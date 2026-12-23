@@ -1,3 +1,51 @@
+### https://www.facebook.com/share/v/1MMfUTEHBG/
+
+*2026-12-23 00:51｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1MMfUTEHBG/
+
+
+---
+### https://youtube.com/shorts/18ojsbHwdPc?si=0u_7g2Df1ksg7vCz
+
+*2026-12-23 00:48｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/18ojsbHwdPc?si=0u_7g2Df1ksg7vCz
+
+
+---
+### https://www.facebook.com/share/1HMGdpXzSm/
+
+*2026-12-23 00:43｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/1HMGdpXzSm/
+
+
+---
+### https://www.facebook.com/share/v/1FVfuXPYX5/
+
+*2026-12-23 00:38｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1FVfuXPYX5/
+
+
+---
+### https://allnewsspotter.com/search?chid=79825&click_id=default&pb=0&sid=599884657…
+
+*2026-12-23 00:29｜Cofacts 真的假的（社群查核資料）*
+
+https://allnewsspotter.com/search?chid=79825&click_id=default&pb=0&sid=5998846576&pixel_id=1017227290063993&from_block=1&ref_article_title=%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8%E5%B0%
+
+
+---
+### https://allnewsspotter.com/ak-twzh-1b2c0d32512c4a4199fd6f946c289b73-950da584?cam…
+
+*2026-12-23 00:29｜Cofacts 真的假的（社群查核資料）*
+
+https://allnewsspotter.com/ak-twzh-1b2c0d32512c4a4199fd6f946c289b73-950da584?campaign_id=120248011940240088&adset_id=120248011940860088&ad_id=120248011945340088&campaign_name=AK-flw-TW-29040-guoli-kon
+
+
+---
 ### https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg
 
 *2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
@@ -2207,97 +2255,3 @@ NT$105,000
 山海田園執行長紀景堯已被內政部通報為詐騙。
 
 這個團夥偽裝成公益團體，在取得你的信任後，會推出「可以做公益，又能賺錢」的投資詐騙方案(例如「綠循育善計畫」)，並搭配暗樁虛假的賺錢見證，誘騙民眾投錢進去，然後坑殺民眾。
-
-
----
-### 實在令人擔心，馬來西亞與台灣多家主流媒體（如星洲日報、TVBS、鏡週刊等）均有報導此起跨國失聯事件。
-
-*2026-12-21 14:13｜Cofacts 真的假的（社群查核資料）*
-
-實在令人擔心，馬來西亞與台灣多家主流媒體（如星洲日報、TVBS、鏡週刊等）均有報導此起跨國失聯事件。
-
-事件經過：失聯者為馬來西亞柔佛州居鑾的19歲華裔少女黃鑫匯（居鑾縣女籃球員）。她於2026年12月6日向家人聲稱要前往吉隆坡受訓，隨後卻在父親追問下坦承自己人在台灣，疑似誤入網路求職詐騙陷阱。她原定12月17日返馬，但自16日起便與家人及雇主徹底失聯。
-
-
----
-### https://www.facebook.com/share/v/1CEvLatFeC/
-
-*2026-12-21 14:05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1CEvLatFeC/
-
-
----
-### 晚上9:27
-
-*2026-12-21 13:29｜Cofacts 真的假的（社群查核資料）*
-
-晚上9:27
-
-+8613422148875
-
-意訂購產品態度惡劣,如未
-
-在4小時內取貨聯絡減重師
-
-處理將追究你的一切責任,
-
-這邊是國際減重中心的代理
-
-律師事務中心收到瘦身單
-
-位提供照片資料以及對話記
-
-錄,進行政府協助實名制認
-
-證備案,請求網路監管部門
-
-監測你賬號ID正常在使用,
-
-但你本人惡意損害他人口碑
-
-造成經濟損失,今日內沒有
-
-及時回復處理好,直接按照
-
-義務責任進行調查到公所申
-
-訴,通過一切手段定位ID上
-
-門處理,凍結名下所有戶
-
-頭,限制出行及消費,並通
-
-告你親戚家屬,違法記錄公
-
-佈全網,如需協商請盡快聯
-
-絡減重單位撤案,否則一切
-
-後果自行承擔。
-
-5G
-
-+
-
-簡訊
-
-
----
-### https://www.reddit.com/r/Taiwanese/s/dr7Zyg2tn5
-
-*2026-12-21 13:25｜Cofacts 真的假的（社群查核資料）*
-
-https://www.reddit.com/r/Taiwanese/s/dr7Zyg2tn5
-
-
----
-### 📤 邀請你來「長者量六力」！
-
-*2026-12-21 13:17｜Cofacts 真的假的（社群查核資料）*
-
-📤 邀請你來「長者量六力」！
-
-每天量血壓、看健康影片、挑戰腦力，一起健康生活！
-
-點我加入：https://hl-hpa.vercel.app/r/share?ref=bnBQnXGOLa

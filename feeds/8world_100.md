@@ -1,3 +1,101 @@
+### 新捷运11辆新电动巴士投入服务 车尾设电子显示屏
+
+*2026-12-23 08:51｜8world*
+
+摘要：新捷运近期新增11辆单层和双层电动巴士，为86号、87号和107号巴士路线提供服务。
+
+新巴士车尾配有电子显示屏，除了显示巴士号码，也能提醒其他道路使用者巴士正在倒退，或正使用供轮椅使用者上下车的斜坡板。
+
+新捷运表示，电子显示屏能让其他道路使用者更清楚地了解巴士的动向，有助于提高道路安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fsbs_new_electric_bus.jpg%3Fitok%3DUgqds514&q=75"></div>
+
+新捷运新增11辆电动巴士，巴士车尾也设有电子显示屏。（图：Facebook/新捷运）
+
+新捷运近期新增11辆单层和双层电动巴士。巴士车尾也增设电子显示屏，以提高道路安全。
+
+新捷运昨天（22日）在Facebook发文表示，这11辆新巴士为86号、87号和107号巴士路线提供服务。
+
+贴文附上的照片也显示，新巴士车尾配有电子显示屏。除了显示巴士路线号码，电子显示屏也可显示巴士倒退、轮椅斜坡板使用中等提示。
+
+新捷运表示，这将让其他道路使用者更清楚地了解巴士的动向，有助于提高道路安全。
+
+標籤：公共巴士、电动巴士、新捷运、SBS
+
+
+---
+### 特朗普对晶片管制法案持保留态度 担忧冲击美国晶片业
+
+*2026-12-23 08:23｜8world*
+
+摘要：特朗普对美国国会两院一致通过的晶片管制法案持保留态度，称仍在检视。
+
+他认为法案若生效，可能损害美国晶片领域，并导致相关股票大幅下跌。
+
+若特朗普否决法案，国会议员可在明年1月新国会开始前投票推翻，须获三分之二绝对多数支持。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fea777d6e-7e43-4bd2-acca-da60004a82c4.png%3Fitok%3DhC4PrBdu&q=75"></div>
+
+美国国会吁对中国实施更严格AI晶片出口限制。（图：法新社）
+
+美国总统特朗普对国会参众两院一致通过的晶片管制法案持保留态度，认为可能会损害美国的晶片领域。
+
+特朗普接受《华尔街日报》访问时表示，法案如果生效也可能导致相关股票大幅下跌，这并非好事。
+
+当被问及会否签署法案时，特朗普未正面回应，只表示刚收到法案，正进行检视。
+
+如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
+
+標籤：特朗普、Donald Trump、晶片、chips、United States、美国
+
+
+---
+### 涉49次使用注销车辆 63岁男子昨天认罪
+
+*2026-12-23 08:04｜8world*
+
+摘要：一名63岁本地男子在2024年到2025年间，49次驾驶挂有假车牌、没有有效路税和汽车保险的已注销车辆上路，并于昨天（22日）认罪。
+
+男子承认将原有车辆报废后，在马来西亚向网上卖家购买另一辆同品牌、同型号的汽车，并亲手装上印有原有车辆注册号码的车牌。
+
+当局提醒，非法持有或使用未注册或已注销的车辆，违例者可被判罚款最高2万元、监禁最长两年，或两者兼施；重犯面对的刑罚将加倍。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DMlTa2Gw1&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+一名63岁本地男子在2024年到2025年期间，49次驾驶挂有假车牌的已注销车辆。男子昨天（22日）认罪。
+
+陆路交通管理局昨天在Facebook发文表示，涉案男子Mohd Amin Bin Ungku Ismail所驾驶的车辆没有有效的路税和汽车保险。
+
+调查显示，男子承认将原有的车辆报废后，在马来西亚向一名网上卖家购买另一辆同品牌、同型号的汽车，并将印有原有车辆注册号码的车牌装在这辆车上。
+
+当局提醒，非法持有或使用未注册或已注销的车辆，最高可被判2万元罚款、两年监禁，或两者兼施。重犯面对的刑罚将加倍。
+
+使用没有有效路税的车辆，最高可被判2000元罚款。使用假车牌则最高可被判5000元罚款、一年监禁，或两者兼施。
+
+驾驶没有投保的车辆，最高可被判1000元罚款、三个月监禁，或两者兼施。
+
+陆路交通管理局表示，将继续对已注销车辆展开执法行动，以确保道路安全。
+
+当局九天扣押126辆已注销车辆 一男子涉49次使用注销车辆被控
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DFDmyEUaa&q=75"></div>
+
+標籤：陆路交通管理局、车辆、假车牌、已注销车辆
+
+
+---
 ### 朝鲜抨击日本新安全战略 警告日本列岛恐成打击目标
 
 *2026-12-23 07:54｜8world*
@@ -249,132 +347,6 @@
 近几个月来接连发生的黑客攻击事件，加上先进的人工智能模型能够识别软件漏洞，引发外界对隐私和网络安全的担忧。
 
 標籤：苹果iPhone、美国苹果公司、Apple、cyberattack、cybersecurity、安全漏洞
-
-
----
-### 马拉多纳死亡案六名医护人员过失杀人罪成 最高判监十年
-
-*2026-12-23 07:09｜8world*
-
-摘要：马拉多纳死亡案6名医护人员被裁定过失杀人罪成，神经外科医生卢克被判监10年。
-
-其余5名被告判监3年至9年；他们暂不收监，待上诉程序结束、刑期最终确定。
-
-检方指医疗团队在马拉多纳健康恶化时未提供适当护理；被告否认不当行为，卢克律师将上诉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t114450z_157408363_up1emcm0wmpk9_rtrmadp_3_argentina-maradona-court.jpg%3Fitok%3DlAin-i5Z&q=75"></div>
-
-阿根廷已故球王马拉多纳（Diego Maradona）。（图：路透社）
-
-涉及阿根廷已故球王马拉多纳（Diego Maradona）死亡案的六名医护人员被裁定过失杀人罪成，其中，神经外科医生卢克（Leopoldo Luque）被判坐牢十年，刑期最长。
-
-其余五名被告，包括精神科医生、心理医生、居家看护协调人和护士，被判坐牢三年到九年不等。
-
-当地媒体报道，六人暂时不会被收监，直到所有上诉程序结束、刑期最终确定为止。到时，只有剩余刑期超过三年的人才须入狱服刑。
-
-马拉多纳2020年11月25日去世，终年60岁。他是在接受脑部手术后，在家中休养期间因心脏衰竭离世。
-
-检方指马拉多纳的医疗团队在他的健康状况恶化时，没有提供适当的护理。所有被告都否认有任何不当行为。卢克的律师表示将提出上诉。
-
-案件原本在去年3月开审，但由于一名法官违反司法规定，参与拍摄有关案件审讯的纪录片，导致审讯结果作废。
-
-案件在今年4月重新开审，超过70名证人出庭供证，包括马拉多纳的亲属、医生和医疗专家。
-
-標籤：阿根廷、Argentina、马拉多纳、Diego Maradona
-
-
----
-### SpaceX创历史 首次成功完整回收星舰飞船及助推器
-
-*2026-12-23 06:56｜8world*
-
-摘要：SpaceX首次成功完整回收星舰飞船和助推器，朝可完全重复使用火箭系统迈出重要一步。
-
-星舰21日从得州升空展开第16次试飞，入轨后部署24颗星链卫星，22日返回发射基地并由发射塔机械臂接住。
-
-马斯克称这是人类首次完整回收轨道火箭系统；飞船和助推器状态良好，将再次执行任务。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t205402z_1_lop716922122026rp1_rtrmadp_baseimage-960x540_spacex-starship-update.jpg%3Fitok%3DiiBsRQxQ&q=75"></div>
-
-美国太空探索科技公司SpaceX首次成功完整回收星舰飞船和助推器。（图：路透社）
-
-美国太空探索科技公司SpaceX首次成功完整回收星舰（Starship）飞船和助推器，为打造可完全重复使用的火箭系统，迈出重要的一步。
-
-星舰在当地时间前天（21日）下午从得克萨斯州发射升空，。飞船进入轨道后，部署了24颗星链（Starlink）卫星，并在昨天（22日）返回发射基地，成功落在发射塔的机械臂。在此之前，助推器也在同一个地点成功着陆。、
-
-SpaceX老板、美国富商马斯克在X社交平台发文宣告，这是人类史上首次完整回收轨道火箭系统。飞船和助推器的状态都很好，将再次执行飞行任务。
-
-实现火箭完全重复使用将大幅降低每次发射的成本，是马斯克长期追求的目标。他认为，要实现人类在火星上建造殖民地的愿景，这项技术不可或缺。
-
-標籤：SpaceX、starship、Starlink、美国、United States
-
-
----
-### 特朗普拟将红十字会总部大楼售予旗下基金会 引发争议
-
-*2026-12-23 06:50｜8world*
-
-摘要：特朗普宣布美国政府将把美国红十字会总部大楼售予其总统图书馆基金会，用于白宫扩建。
-
-《华盛顿邮报》报道售价为2500万美元，仅为估值四分之一，引发以权谋私争议。
-
-红十字会称未获征询且交易无法律依据；民主党人杰弗里斯誓言阻止交易。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t183510z_4_lynxmpembl1g5_rtroptp_4_usa-trump-red-cross.jpg%3Fitok%3DdjKMrp1y&q=75"></div>
-
-2026年12月22日，美国华盛顿，艾米·佩克·亚伯拉罕抗议美国红十字会总部出售给特朗普总统图书馆基金会。有关建筑群据报以2500万美元（约3200万新元）成交。（图：路透社）
-
-美国总统特朗普宣布，美国政府将把美国红十字会总部大楼出售给他的总统图书馆基金会，作为白宫扩建的一部分。有关交易引发争议，民主党人指责特朗普以权谋私，并誓言阻止交易。
-
-特朗普在自家社交平台发文说，基金会已经签署购买协议。他指出，白宫西翼的办公空间非常有限，迫切需要扩建。他还声称，这么做对美国纳税人有利。
-
-不过，根据《华盛顿邮报》的报道，大楼的售价为2500万美元，只有估值的四分之一。
-
-美国红十字会会长霍尔茨（Cliff Holtz）表示，政府没有就出售大楼一事征询红十字会的意见，而红十字会也认为交易没有法律依据。目前，红十字会正安排同白宫和负责管理联邦政府房地产的部门会面。
-
-预计下个月出任众议院议长的民主党人杰弗里斯（Hakeem Jeffries）指责有关交易是典型的假公济私，表示不会让交易得逞。
-
-特朗普则为交易辩护说，大楼需要大量维修，管理成本高昂，却没有带来任何租金收入，给政府和纳税人造成沉重负担。
-
-標籤：特朗普、Donald Trump、红十字会、Red Cross
-
-
----
-### 美股结束四连涨 华尔街三大股指全面下滑
-
-*2026-12-23 06:44｜8world*
-
-美国华尔街股市在连涨四天后下滑。道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-摘要：美国华尔街股市连涨4天后回落。
-
-道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
-
-交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
-
-交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国
 
 
 ---
@@ -759,88 +731,6 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 国家公园局执法与调查署署长郭瑞菁回复《8视界新闻网》询问时说，当局知悉涉及两只未系牵引绳狗儿的疑似咬伤事件，并严正看待这类事件。目前调查仍在进行中，当局也已联系相关人士。 她指出，根据《2024年动物与飞禽（猫狗执照与管制）条例》第22条，狗儿在公共场所必须系上牵引绳，并由负责看管狗儿的人妥善管控，以确保公众和宠物的安全。 如果狗儿被发现四处游荡，或狗主人没有确保狗儿在公共场所系上牵引绳，并受到妥善管控，狗主人一旦罪成，可被判罚款最高5000元。
 
 標籤：国家公园局、NParks、拳师犬、柴犬、攻击
-
-
----
-### CapitaStar应用程序及相关服务暂无法使用 恢复后将补发积分
-
-*2026-12-22 21:03｜8world*
-
-摘要：CapitaStar手机应用程序及相关服务暂时无法使用，团队正努力尽快恢复服务。
-
-会员通过已绑定的付款方式进行的符合条件的交易，将在服务恢复后获补发相应积分。
-
-CapitaStar暂未公布服务中断的原因及预计恢复服务的时间。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_capitastar_apps.jpg%3Fitok%3D8NZnLp-m&q=75"></div>
-
-CapitaStar应用程序及相关服务暂无法使用。
-
-凯德集团旗下的会员奖励计划CapitaStar手机应用程序及相关服务暂时无法使用，团队正努力尽快恢复服务。CapitaStar在官方网站发布通知说，会员通过已绑定的付款方式进行的符合条件的交易，将在服务恢复后获补发相应积分。会员可查阅常见问题解答，以了解更多详情。CapitaStar也就服务中断造成的不便致歉，并感谢会员的耐心等候和体谅。《8视界新闻网》已联系凯德集团了解进一步详情。
-
-標籤：凯德集团、CapitaLand、capitastar
-
-
----
-### 数据外泄事件频发 为何有些机构迟迟才公布消息？
-
-*2026-12-22 20:15｜8world*
-
-摘要：我国近期数据外泄事件频发，有的机构两天内就公布消息，有些事件却时隔半年，甚至超过三年才曝光。
-
-个人资料保护法令一般不要求机构向公众公布数据外泄事件，但符合特定条件的事件须向当局及受影响人士通报。
-
-专家指出，过早或过迟公布消息都有风险，建议机构在掌握可靠信息后发出初步通报，并适时更新调查进展。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_154846.png%3Fitok%3DvcRSJXzx&q=75"></div>
-
-我国近几个月接连发生多起数据外泄事件，专家指出，尽管机构一般没有法律义务向公众公布数据外泄事件，但太迟公布消息可能让受影响人士蒙受损失，也会损害公众对机构的信任。（图：路透社）
-
-我国近几个月接连发生多起数据外泄事件，有的机构两天内就公布消息，有些事件却时隔半年，甚至超过三年才曝光。专家指出，尽管机构一般没有法律义务向公众公布数据外泄事件，但太迟公布消息可能让受影响人士蒙受损失，也会损害公众对机构的信任。
-
-据亚洲新闻台CNA报道，食阁经营商口福今年5月发现旗下EAT应用程序的旧客户资料外泄，涉及姓名、电邮地址和手机号码等，却在超过半年后的12月13日才通知受影响的客户。
-
-新加坡基督教青年会（YMCA）则在首次接获网络安全事故通报33天后的11月21日公布消息，超过1万3000人可能受到影响。
-
-此外，立杰律师事务所（Rajah & Tann Singapore）在2023年7月发生数据外泄事件，14万3756人可能受到影响，事件似乎直到三年多后的今年11月25日，个人资料保护委员会（PDPC）公布对律师事务所的罚款决定后，才为公众所知.
-
-律师事务所表示，此前已通知较敏感个人资料遭泄露的人士。
-
-根据新加坡网络安全局的数据，今年9月至11月中旬，每月平均接获的网络安全事故通报数量，是今年首八个月平均值的三倍。
-
-根据个人资料保护法令（PDPA），机构一般没有义务向公众公布数据外泄事件。
-
-如果外泄资料可能对个人造成重大损害，企机构就须通知个人资料保护委员会及受影响人士。涉及500人或以上的数据外泄事件，也须向委员会通报。
-
-德尊律师事务所（Drew & Napier LLC)数据保护、隐私和网络安全业务联合主管林宗钦指出，上市公司还须考虑新加坡交易所的规定，及时披露可能影响投资者交易决定或证券价格的重大信息。
-
-科技与风险咨询公司Benhke SGS的管理顾问Bryan Tan表示，根据个人资料保护委员会的指引，机构一般应在有可信依据相信发生数据外泄事件后的30天内完成评估，并在确定事件属于必须通报的情况后，最迟在三个日历日内通知委员会。
-
-至于通知受影响人士，法令并未规定具体期限，但机构须在实际可行的情况下尽快通知他们。
-
-Lim Chong Kin表示，数据外泄事件发生后，机构需要时间控制事态、修复安全漏洞、核实外泄资料的范围，以及确认受影响人士的身份。
-
-近期网络安全事故频发，不少网络安全服务公司应接不暇，也可能导致调查工作延误。
-
-不过，个人资料保护委员会指出，机构在确认受影响人士身份的过程中，也可以选择主动通知所有客户或通过媒体公布消息。
-
-专家指出，尽早公布消息，有助于受影响人士及时更改密码、留意账户活动及防范诈骗。如果消费者在获知资料外泄前已蒙受损失，机构的声誉也可能受损。
-
-公关公司APRW的管理合伙人朱珮琳指出，过早发布未经核实的消息，也可能损害公众信任。在系统漏洞尚未修复前公开事件，更可能招致其他网络攻击。
-
-专家建议，机构在掌握足够可靠的信息后发出初步通报，并随着调查进展适时提供最新消息。
-
-数码发展及新闻部高级政务部长陈杰豪也指出，随着人工智能技术的发展，网络攻击日益复杂，但这不能成为机构安全措施不足或缺乏问责的借口。机构必须尽力保护个人资料，并在事故发生后迅速采取行动。
-
-標籤：个人资料保护委员会、PDPC、个人资料保护法令、PDPA、数据外泄、data breach
 
 
 ---
@@ -1328,6 +1218,106 @@ BN Withdraws Support For Unity Government
 
 
 ---
+### 马拉多纳死亡案六名医护人员过失杀人罪成 最高判监十年
+
+*2026-12-23 07:09｜8world*
+
+摘要：马拉多纳死亡案6名医护人员被裁定过失杀人罪成，神经外科医生卢克被判监10年。
+
+其余5名被告判监3年至9年；他们暂不收监，待上诉程序结束、刑期最终确定。
+
+检方指医疗团队在马拉多纳健康恶化时未提供适当护理；被告否认不当行为，卢克律师将上诉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t114450z_157408363_up1emcm0wmpk9_rtrmadp_3_argentina-maradona-court.jpg%3Fitok%3DlAin-i5Z&q=75"></div>
+
+阿根廷已故球王马拉多纳（Diego Maradona）。（图：路透社）
+
+涉及阿根廷已故球王马拉多纳（Diego Maradona）死亡案的六名医护人员被裁定过失杀人罪成，其中，神经外科医生卢克（Leopoldo Luque）被判坐牢十年，刑期最长。
+
+其余五名被告，包括精神科医生、心理医生、居家看护协调人和护士，被判坐牢三年到九年不等。
+
+当地媒体报道，六人暂时不会被收监，直到所有上诉程序结束、刑期最终确定为止。到时，只有剩余刑期超过三年的人才须入狱服刑。
+
+马拉多纳2020年11月25日去世，终年60岁。他是在接受脑部手术后，在家中休养期间因心脏衰竭离世。
+
+检方指马拉多纳的医疗团队在他的健康状况恶化时，没有提供适当的护理。所有被告都否认有任何不当行为。卢克的律师表示将提出上诉。
+
+案件原本在去年3月开审，但由于一名法官违反司法规定，参与拍摄有关案件审讯的纪录片，导致审讯结果作废。
+
+案件在今年4月重新开审，超过70名证人出庭供证，包括马拉多纳的亲属、医生和医疗专家。
+
+標籤：阿根廷、Argentina、马拉多纳、Diego Maradona
+
+
+---
+### SpaceX创历史 首次成功完整回收星舰飞船及助推器
+
+*2026-12-23 06:56｜8world*
+
+摘要：SpaceX首次成功完整回收星舰飞船和助推器，朝可完全重复使用火箭系统迈出重要一步。
+
+星舰21日从得州升空展开第16次试飞，入轨后部署24颗星链卫星，22日返回发射基地并由发射塔机械臂接住。
+
+马斯克称这是人类首次完整回收轨道火箭系统；飞船和助推器状态良好，将再次执行任务。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t205402z_1_lop716922122026rp1_rtrmadp_baseimage-960x540_spacex-starship-update.jpg%3Fitok%3DiiBsRQxQ&q=75"></div>
+
+美国太空探索科技公司SpaceX首次成功完整回收星舰飞船和助推器。（图：路透社）
+
+美国太空探索科技公司SpaceX首次成功完整回收星舰（Starship）飞船和助推器，为打造可完全重复使用的火箭系统，迈出重要的一步。
+
+星舰在当地时间前天（21日）下午从得克萨斯州发射升空，。飞船进入轨道后，部署了24颗星链（Starlink）卫星，并在昨天（22日）返回发射基地，成功落在发射塔的机械臂。在此之前，助推器也在同一个地点成功着陆。、
+
+SpaceX老板、美国富商马斯克在X社交平台发文宣告，这是人类史上首次完整回收轨道火箭系统。飞船和助推器的状态都很好，将再次执行飞行任务。
+
+实现火箭完全重复使用将大幅降低每次发射的成本，是马斯克长期追求的目标。他认为，要实现人类在火星上建造殖民地的愿景，这项技术不可或缺。
+
+標籤：SpaceX、starship、Starlink、美国、United States
+
+
+---
+### 特朗普拟将红十字会总部大楼售予旗下基金会 引发争议
+
+*2026-12-23 06:50｜8world*
+
+摘要：特朗普宣布美国政府将把美国红十字会总部大楼售予其总统图书馆基金会，用于白宫扩建。
+
+《华盛顿邮报》报道售价为2500万美元，仅为估值四分之一，引发以权谋私争议。
+
+红十字会称未获征询且交易无法律依据；民主党人杰弗里斯誓言阻止交易。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t183510z_4_lynxmpembl1g5_rtroptp_4_usa-trump-red-cross.jpg%3Fitok%3DdjKMrp1y&q=75"></div>
+
+2026年12月22日，美国华盛顿，艾米·佩克·亚伯拉罕抗议美国红十字会总部出售给特朗普总统图书馆基金会。有关建筑群据报以2500万美元（约3200万新元）成交。（图：路透社）
+
+美国总统特朗普宣布，美国政府将把美国红十字会总部大楼出售给他的总统图书馆基金会，作为白宫扩建的一部分。有关交易引发争议，民主党人指责特朗普以权谋私，并誓言阻止交易。
+
+特朗普在自家社交平台发文说，基金会已经签署购买协议。他指出，白宫西翼的办公空间非常有限，迫切需要扩建。他还声称，这么做对美国纳税人有利。
+
+不过，根据《华盛顿邮报》的报道，大楼的售价为2500万美元，只有估值的四分之一。
+
+美国红十字会会长霍尔茨（Cliff Holtz）表示，政府没有就出售大楼一事征询红十字会的意见，而红十字会也认为交易没有法律依据。目前，红十字会正安排同白宫和负责管理联邦政府房地产的部门会面。
+
+预计下个月出任众议院议长的民主党人杰弗里斯（Hakeem Jeffries）指责有关交易是典型的假公济私，表示不会让交易得逞。
+
+特朗普则为交易辩护说，大楼需要大量维修，管理成本高昂，却没有带来任何租金收入，给政府和纳税人造成沉重负担。
+
+標籤：特朗普、Donald Trump、红十字会、Red Cross
+
+
+---
 ### 世界气象组织：厄尔尼诺预计下月达峰 未来三个月维持强劲
 
 *2026-12-22 23:06｜8world*
@@ -1357,38 +1347,6 @@ BN Withdraws Support For Unity Government
 厄尔尼诺现象通常每两到七年出现一次，持续约九到12个月。这种现象会导致赤道太平洋中部和东部的海水表面温度上升，进而影响全球气温和降雨模式，加剧气候变化带来的影响。
 
 標籤：世界气象组织、厄尔尼诺、El Niño、极端天气
-
-
----
-### 韩国大白菜丰收价格大跌 当地不少餐馆仍选用中国进口泡菜
-
-*2026-12-22 23:02｜林妍叔*
-
-摘要：韩国大白菜今年丰收、价格大跌，但不少餐馆仍使用中国进口泡菜。
-
-2024年韩国供应大白菜泡菜的餐馆中，逾四成使用进口泡菜；中国泡菜价格约比本土便宜35%。
-
-泡菜多免费供应，餐馆难转嫁成本；人手短缺和腌制工序繁琐也促使业者购买进口泡菜。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-泡菜是韩国人餐桌上不可或缺的配菜。尽管今年大白菜丰收，价格大跌，但当地不少餐馆为顾客准备的是从中国进口的泡菜，而不是采用本土生产的泡菜。
-
-在首尔的这家餐馆，业者按照法规，在墙上张贴告示注明食材原产地。餐馆制作泡菜使用的大白菜产自韩国。
-
-餐馆营运总监说，过去中国生产的泡菜曾引发食品安全和卫生方面的担忧，为了让顾客能吃得安心，餐馆就选用韩国食材自己腌制泡菜。
-
-不过也有些餐馆用的泡菜和大白菜都来自中国。当地一项调查显示，在2024年，韩国供应大白菜泡菜的餐馆中，有超过四成使用进口泡菜。
-
-韩国餐饮业研究院研究员说，中国生产的泡菜价格比韩国本土生产的便宜约35%，在价格上占有明显优势。另外,泡菜一般是免费供应的小菜，因此就算泡菜的成本上涨，业者很难通过调高餐点价格把部分成本转嫁给消费者。
-
-腌制泡菜的工序繁琐对一些面临人手短缺困境的业者来说，自制泡菜只会加重员工负担。
-
-韩国去年进口的泡菜达33万6000公吨，创下历来最多，其中几乎全部来自中国。尽管不少韩国民众仍偏爱本土生产的泡菜，但在经营成本的压力下，餐饮业者还是会选择购买价格较具竞争力的中国泡菜。
-
-標籤：泡菜、Kimchi、大白菜、进口
 
 
 ---
@@ -1537,6 +1495,8 @@ BN Withdraws Support For Unity Government
 当地村民也证实，当地确实有只有男性才能上山送葬的习俗，三人也确实是从小一起长大的同学。
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_7.02.15_pm.jpeg%3Fitok%3D5-A1wyoV&q=75"></div><p align="center"><em>闯红灯撞死人判监十个多月 新乌敏海鲜创办人上诉被驳</em></p>
 
 標籤：china 中国、好友、爬山、坟墓、女子
 
@@ -1849,6 +1809,32 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
 
 標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
+
+
+---
+### 美股结束四连涨 华尔街三大股指全面下滑
+
+*2026-12-23 06:44｜8world*
+
+美国华尔街股市在连涨四天后下滑。道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+摘要：美国华尔街股市连涨4天后回落。
+
+道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
+
+交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
+
+交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国
 
 
 ---
@@ -2748,6 +2734,122 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 
 ---
+### 孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
+
+*2026-12-23 08:51｜vibes by 8world*
+
+摘要：刘德华近日在香港红磡体育馆举行“About Life”演唱会，第2场除了多位艺人现身，华为副董事长孟晚舟也与丈夫刘晓棕到场支持，并在现场隔空互动。
+
+演唱会结束后，朱丽蒨亲自陪同孟晚舟夫妇离场；据报道，孟晚舟一向欣赏刘德华，2024年深圳演唱会时也曾现身捧场。
+
+刘德华与华为近年合作频密，自2023年起担任“ULTIMATE DESIGN非凡大师”等品牌相关代言与宣传角色，今年9月再出任Mate XT 2非凡大师品牌大使。
+
+这次红馆演唱会从12月18日唱至明年1月10日，共20场，郑秀文、梁朝伟、刘嘉玲、陈法拉和林家谦等圈中好友先后到场助阵。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=800&ssl=1&quality=75"></div>
+
+（综合讯）天王 刘德华 近日在香港红磡体育馆举行“About Life”演唱会，吸引梁咏琪、陈慧琳、梁朝伟夫妇等圈中艺人到场支持，现场星光熠熠。来到第2场演出，更惊见华为副董事长孟晚舟与丈夫刘晓棕现身，孟晚舟还透过现场大屏幕向刘德华比心！
+
+据港媒报道，演唱会结束后，刘德华的妻子朱丽蒨亲自送孟晚舟夫妇离场。只见朱丽蒨挽着孟晚舟的手，两人一路有说有笑，互动自然又亲切。身穿酒红色大衣的刘晓棕则默默陪伴在旁。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert2.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert3.png?w=800&ssl=1&quality=75"></div>
+
+据报道，孟晚舟是刘德华的忠实歌迷。2024年刘德华于深圳开唱时，她也现身捧场。当时刘德华在台上向歌迷比心，孟晚舟也在台下隔空回应，画面十分温馨。
+
+刘德华与华为也颇有渊源。2023年，华为推出旗下超高端品牌“ULTIMATE DESIGN非凡大师”，并邀刘德华担任全球代言人。华为常务董事余承东当时更直言，刘德华就是他心目中的“非凡大师”。
+
+双方随后多次携手合作，刘德华先后担任Mate XT三折叠手机及后续系列产品的品牌大使，并于2025年底献唱品牌主题曲《非凡》。今年9月，华为再度宣布由刘德华出任新一代Mate XT 2非凡大师品牌大使。
+
+刘德华 此次红馆演唱会于12月18日揭开序幕，一连举行20场，陪歌迷欢度圣诞及元旦，唱至明年1月10日。
+
+首场演出邀来郑秀文担任嘉宾，两人同台献唱，互动逗趣。刘德华也在台上难得分享家庭点滴，感性感谢家人的陪伴，让不少歌迷动容。
+
+第2场演出同样惊喜连连，梁朝伟、刘嘉玲、陈法拉等圈中好友纷纷到场支持。当刘德华唱起《无间道》时，镜头捕捉到台下的梁朝伟，他随即腼腆挥手，两位昔日拍档隔空互动，瞬间勾起满满的回忆杀！当晚担任演出嘉宾的林家谦也与刘德华趣味互动，为演唱会增添不少欢乐气氛。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ent_andy_lau_o1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>刘德华香港开唱，14岁女儿刘向蕙罕露正脸！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_andy-lau.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/10/20251110_ent_andy-lau_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/20261117_ent_andy-lau_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一次做好一件事！刘德华暂别影坛，全力筹备新一轮巡回演唱会</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：刘德华、Andy Lau、朱丽蒨、孟晚舟
+
+
+---
+### 曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
+
+*2026-12-23 08:26｜vibes by 8world*
+
+摘要：日本人气蕨饼专卖店Warabimochi Kamakura进军新加坡后，岛内4家分店已陆续停业，品牌尚未在官方IG公布结业消息。
+
+品牌于2024年2月在One Holland Village开出本地首店，曾掀起排队潮；Jem分店已于12月10日被收回，Takashimaya与Waterway Point等店也已关闭。
+
+记者22日走访时，One Holland Village仍短暂营业，但店员表示当天是最后营业日。Warabimochi Kamakura创立于2019年，在日本约有50家分店。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=800&ssl=1&quality=75"></div>
+
+（图：Warabimochi Kamakura）
+
+曾掀起排队热潮的日本人气蕨饼专卖店 Warabimochi Kamakura （镰仓蕨饼），进军新加坡不到3年，全岛4家分店相继结束营业。
+
+Warabimochi Kamakura是在2024年2月于One Holland Village开设本地首家分店，开业时吸引大批食客排队尝鲜。招牌蕨饼软糯Q弹、入口即化，搭配黄豆粉或抹茶粉及冲绳黑糖浆，虏获大批本地吃货的味蕾。
+
+社媒专页Singapore Atrium Sale于12月20日分享照片，显示品牌Jem分店已于12月10日被收回。
+
+8days.sg 记者昨天（22日）走访Takashimaya分店，发现店铺已关闭，并被围板遮挡。One Holland Village分店当时仍在营业，但招牌蕨饼已售罄，店员透露昨天是该分店的最后一个营业日。
+
+店员透露，包括Waterway Point在内的其他分店均已关闭，但不清楚结业原因。品牌还未在官方IG宣布结业消息，最后一则帖文已是一个月前在11月底发布。
+
+Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有约50家分店。除了招牌蕨饼，加入蕨饼小颗粒的Strawberry Yoghurt、抹茶及咖啡牛奶等甜品饮料，也深受食客喜爱。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura3.jpg?w=800&ssl=1&quality=75"></div>
+
+（图：Warabimochi Kamakura）
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/17/20241017_ls_warabimochi-kamakura.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/07/20240307_ls_warabimochi-kamakura_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Warabimochi Kamakura、镰仓蕨饼
+
+
+---
 ### 郑各评母亲突然离世 郑凯介悲痛悼念：这一生能当您的孙子很幸运
 
 *2026-12-22 19:32｜吴淑慧*
@@ -3190,118 +3292,6 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 
 ---
-### 抖音出手整顿“大胃王” 吃播 5网红视频被清空，粉丝合计超2460万
-
-*2026-12-22 16:01｜vibes by 8world*
-
-摘要：抖音今天（22日）大规模整顿“大胃王”吃播，至少5名百万粉丝网红被禁言，账号内吃播视频也已被清空。
-
-受影响者包括“吴半饱”、“猪猪七分饱”、“鲨鲨又馋了”、“邓炫疯”和“爱吃炸鸡的Terry波仔”，粉丝总数超过2460万，部分小红书同名账号也遭处置。
-
-相关账号长期以夸张食量、猎奇吃法吸引流量，屡陷假吃、催吐及浪费食物争议；“邓炫疯”近期疑似吐食后道歉，也被视为整顿升温背景之一。
-
-抖音客服表示，处置多涉及违反《抖音社区自律公约》；外界则认为，这显示平台进一步加强整治暴饮暴食类不良内容。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_dou-yin-cracks-down-on-mukbang-1.jpg%3Fitok%3Dd75Ss74o&q=75"></div>
-
-（综合讯）一个主打“全网唯一真吃”的人，被粉丝拍到在实体店家拍吃播时，疑似 把咀嚼过的食物吐掉 。画面曝光后，“邓炫疯”发布视频公开道歉。外界认为，这起事件可能就是抖音这波集中整顿大胃王吃播的导火线之一。今天（22日），抖音大规模整顿“大胃王”吃播账号，至少5名拥有百万粉丝的知名网红遭到禁言，账号内的吃播视频也已被清空。
-
-中国媒体报道，目前遭禁言的知名吃播网红包括“吴半饱”（808万粉丝）、“猪猪七分饱”（827万粉丝）、“鲨鲨又馋了”（305万粉丝）、“邓炫疯”（269万粉丝），以及“爱吃炸鸡的Terry波仔”（255万粉丝）等人，5人粉丝数合计超过2460万，部分网红在小红书的同名账号也遭到处置。
-
-上述网红过去多以惊人食量作为卖点，透过挑战大量食物、特殊吃法的内容吸引流量。不过，部分网红明明在镜头前展现异于常人的食量，身材却始终相当纤瘦，长期遭网民质疑是否透过假吃、视频剪辑，甚至私下催吐的方式营造大胃王形象，也多次引发浪费食物的争议。
-
-事实上，中国之前已实施《反食品浪费法》，明文禁止制作、发布及传播宣扬大量进食、暴饮暴食这些浪费食物的节目及影音内容。此次多名百万级吃播网红接连遭到禁言，也被外界视为平台进一步加强整顿暴饮暴食、猎奇吃法不良吃播内容的讯号。
-
-对于多名知名网红账号遭禁言、视频被清空一事，抖音官方客服表示，相关处置大多涉及违反《抖音社区自律公约》，至于各个网红究竟涉及哪些违规行为、禁言期限多长，以及未来是否能恢复更新，目前有待平台进一步说明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_dengxuanfeng_food_chinese_blogger.jpg%3Fitok%3DRxM8l3NA&q=75"></div><p align="center"><em>食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：邓炫疯、抖音、Dou Yin
-
-
----
-### 贾玲现身上海录制《王牌对王牌》？疑仅任飞行嘉宾，非回归常驻
-
-*2026-12-22 14:45｜vibes by 8world*
-
-摘要：贾玲现身上海录制《王牌对王牌》第10季，“贾玲回归录制王牌对王牌”登上微博话题榜，引发关注。
-
-网传贾玲这次仅以飞行嘉宾身份参与单期节目，并非回归《王牌对王牌》常驻“王牌家族”。
-
-贾玲曾参加第3至第7季，久违露面让不少网友期待她与沈腾同框。
-
-贾玲执导的第3部作品《转念花开》聚焦反传销题材，预计2025年8月完成拍摄，上映消息仍待确认。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
-
-新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-郑斌辉参演网络短剧大反派，理财投资只信自己
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_jia-ling-2.jpg%3Fitok%3DuLmcOyin&q=75"></div>
-
-（综合讯）昨天（21日）下午，“贾玲回归录制王牌对王牌”词条登上微博话题榜。网上传出一张路透图，贾玲被拍到在上海录制《王牌对王牌》第10季，有指她此次仅担任飞行嘉宾参与单期录制，并非回归常驻嘉宾阵容。
-
-贾玲曾是第3至第7季《王牌对王牌》的“王牌家族”成员，近年来她逐渐淡出大众目光前，社交媒体鲜少更新，把专注力都摆放在导演工作上。这回她现身录制现场，瞬间吸引大批网友直呼：“爷青回”、“我要哭了，我全家人都想看这个贾小玲”、“这一期我要看”，大伙儿都期待看见贾玲和沈腾同框。
-
-此外，盛传贾玲执导的第3部导演作品《转念花开》，故事聚焦反传销题材，电影将在2025年8月完成拍摄，目前尚未定档，网传贾玲新作将在大年初一上映，但该消息尚未获得片方证实，一切有待确认。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_jia-ling-1.jpg%3Fitok%3D4lC7XI5_&q=75"></div>
-
-朱孝天直播惊爆已删贾玲微信！工作人员急捂嘴拦不住爆料
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F08%2F20250808_ent_ken-chu-jia-ling-1.jpg%3Fitok%3DFv29tcTY&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F12%2F20250712_ent_jia-ling-1.jpg%3Fitok%3DeaivQ-L2&q=75"></div><p align="center"><em>黑粉闭嘴！贾玲晒跳绳视频打脸“反弹说”</em></p>
-
-贾玲凭《热辣滚烫》登中国年度导演票房冠军！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F08%2F20240508_ent_yolo_01.jpg%3Fitok%3D8Ssn6BA0&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F18%2F20241218_ent_jialing.jpg%3Fitok%3DVKdlok8g&q=75"></div><p align="center"><em>贾玲坦言，自己瘦了以后，观众缘也少了</em></p>
-
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：贾玲、Jia Ling、王牌对王牌、Ace vs Ace
-
-
----
 ### 麦当劳福气汉堡回归！伯爵薰衣草甜点、McDonaldland盲盒、福字门贴……哪天开卖看这里！
 
 *2026-12-21 15:44｜吴淑慧*
@@ -3387,6 +3377,52 @@ BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
+
+
+---
+### 抖音出手整顿“大胃王” 吃播 5网红视频被清空，粉丝合计超2460万
+
+*2026-12-22 16:01｜vibes by 8world*
+
+摘要：抖音今天（22日）大规模整顿“大胃王”吃播，至少5名百万粉丝网红被禁言，账号内吃播视频也已被清空。
+
+受影响者包括“吴半饱”、“猪猪七分饱”、“鲨鲨又馋了”、“邓炫疯”和“爱吃炸鸡的Terry波仔”，粉丝总数超过2460万，部分小红书同名账号也遭处置。
+
+相关账号长期以夸张食量、猎奇吃法吸引流量，屡陷假吃、催吐及浪费食物争议；“邓炫疯”近期疑似吐食后道歉，也被视为整顿升温背景之一。
+
+抖音客服表示，处置多涉及违反《抖音社区自律公约》；外界则认为，这显示平台进一步加强整治暴饮暴食类不良内容。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_dou-yin-cracks-down-on-mukbang-1.jpg?w=800&ssl=1&quality=75"></div>
+
+（综合讯）一个主打“全网唯一真吃”的人，被粉丝拍到在实体店家拍吃播时，疑似 把咀嚼过的食物吐掉 。画面曝光后，“邓炫疯”发布视频公开道歉。外界认为，这起事件可能就是抖音这波集中整顿大胃王吃播的导火线之一。今天（22日），抖音大规模整顿“大胃王”吃播账号，至少5名拥有百万粉丝的知名网红遭到禁言，账号内的吃播视频也已被清空。
+
+中国媒体报道，目前遭禁言的知名吃播网红包括“吴半饱”（808万粉丝）、“猪猪七分饱”（827万粉丝）、“鲨鲨又馋了”（305万粉丝）、“邓炫疯”（269万粉丝），以及“爱吃炸鸡的Terry波仔”（255万粉丝）等人，5人粉丝数合计超过2460万，部分网红在小红书的同名账号也遭到处置。
+
+上述网红过去多以惊人食量作为卖点，透过挑战大量食物、特殊吃法的内容吸引流量。不过，部分网红明明在镜头前展现异于常人的食量，身材却始终相当纤瘦，长期遭网民质疑是否透过假吃、视频剪辑，甚至私下催吐的方式营造大胃王形象，也多次引发浪费食物的争议。
+
+事实上，中国之前已实施《反食品浪费法》，明文禁止制作、发布及传播宣扬大量进食、暴饮暴食这些浪费食物的节目及影音内容。此次多名百万级吃播网红接连遭到禁言，也被外界视为平台进一步加强整顿暴饮暴食、猎奇吃法不良吃播内容的讯号。
+
+对于多名知名网红账号遭禁言、视频被清空一事，抖音官方客服表示，相关处置大多涉及违反《抖音社区自律公约》，至于各个网红究竟涉及哪些违规行为、禁言期限多长，以及未来是否能恢复更新，目前有待平台进一步说明。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ent_dengxuanfeng_food_chinese_blogger.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>食物塞进嘴里又吐出，中国大胃王网红邓炫疯回应“假吃”争议</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：邓炫疯、抖音、Dou Yin
 
 
 ---
@@ -3742,7 +3778,7 @@ BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DctAZ-34X&q=75"></div><p align="center"><em>1000107330</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1000107330.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1000107330</em></p>
 
 （图：BTS IG）
 
@@ -3750,7 +3786,7 @@ BTS的知名度，早已不限于K-pop圈。
 
 2013年出道，从韩国出发，从唱出青春的迷茫与热血，到逐渐累积人气，音乐作品也愈发成熟、更具厚度，一路走来，BTS早已在美国乃至全球乐坛占有一席之地。如今，他们终于带着“ARIRANG”世界巡演来到新加坡，怎能不令人期待与兴奋？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107328.jpg%3Fitok%3D6JIiEwmd&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1000107328.jpg?w=800&ssl=1&quality=75"></div>
 
 “12月是BTS的”，这句话在朋友之间俨然已成为一种共识。BTS的影响力在这个月展露无遗，而这场演唱会，更是将这股狂热推向了高潮。场内座无虚席，万千目光汇聚于同一个舞台。
 
@@ -3758,7 +3794,7 @@ BTS的知名度，早已不限于K-pop圈。
 
 成员们也不忘“入乡随俗”，聊天环节多次加入Singlish，逗得粉丝们哈哈大笑。最难忘的是在演唱“IDOL”时，7人绕场一周，身后跟随着一众高举BTS旗帜的舞者，场面甚是气派，也让不同区域的粉丝有机会近距离感受偶像的魅力。粉丝们从四面八方奔赴而来，偶像也主动迈步向他们靠近，这场双向奔赴，在这一刻有了具象的呈现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107329.jpg%3Fitok%3DrcNxzfRb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/1000107329.jpg?w=800&ssl=1&quality=75"></div>
 
 在收获全球性的成功之后，如何不忘初衷，始终认真对待每一次舞台，是每一位歌手的必修课。而BTS当晚的表现，让我感受到，即便已跻身当代最具影响力的男团之列，他们的底色依然是对音乐怀有纯粹热爱的人。功成名就并未消磨这份热爱，反而让他们与音乐、与粉丝之间的联结愈发深厚。这一点，尤其令人动容。
 
@@ -3768,7 +3804,7 @@ BTS的知名度，早已不限于K-pop圈。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3DlN9Edz0Q&q=75"></div><p align="center"><em>开唱前化身观光客！BTS狮城趴趴走，你遇到了吗？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
@@ -4627,169 +4663,3 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Game On、Dreamers!、G.O.D、Akairi
-
-
----
-### 骆思卫、刘佳慧专访 听光影背后的新生代音符
-
-*2026-12-07 20:50｜潘雪忆*
-
-摘要：本地影视配乐受到更多关注，Sulwyn骆思卫和Jazreel刘佳慧分享入行经历，分别从童年启蒙与钢琴学习走上作曲路。
-
-两人都曾在理想与生计间挣扎，后来逐步转向专注创作，并携手创办iki music co.，互相支持发展事业。
-
-他们指出，影视配乐不只是写旋律，还需紧扣导演意图、画面节奏与制作条件，为故事建立情感层次。
-
-面对AI生成音乐兴起，两人认为技术可作辅助，但原创性、知识产权，以及人对叙事和情感的理解仍难被取代。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_01.jpg%3Fitok%3D2A-YEjnk&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
-
-从本地动画长片《 沧海琴声 》摘下法国安纳西国际动画电影节“SACEM最佳原创长片音乐奖”，到《 我们不是陌生人 》荣获第63届金马奖“最佳原创电影音乐”，本地影视配乐人才接连在国际舞台上绽放光芒，也让这个鲜少受到关注的幕后创作领域走进大众视野。
-
-而在影视光影背后，也正跳动着新一代作曲配乐家的梦想和音符。
-
-32岁的本地音乐人Sulwyn骆思卫和29岁的Jazreel刘佳慧，便是其中两位值得关注的新生代影视配乐师。两人接受vibes专访，畅谈各自走上音乐之路的契机，以及如何在理想与现实之间找到平衡，谱写属于自己的人生乐章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_06_.png%3Fitok%3DK0NY1A1J&q=75"></div><p align="center"><em>（图：受访者提供）</em></p>
-
-回溯音乐启蒙时，Sulwyn回忆自己3、4岁时参加祖父的丧礼，被和尚诵经的声音深深吸引，趁着休息时段，他还好奇地摆弄木鱼、钟、锣等法器。
-
-“那时候我就告诉父母，长大后想当和尚。后来才发现，其实我想成为的是音乐家，只是当时年纪太小，根本不知道有音乐家这个职业！”
-
-中学时期接触华乐的Sulwyn，升上初级学院后修读物理、化学和数学，原本有望朝工程或金融领域发展，却在面临升学抉择时，开始思考自己真正想过怎样的人生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sco.jpg%3Fitok%3D0wzqOyjq&q=75"></div>
-
-骆思卫（右）和华乐团演奏家（图：受访者IG）
-
-后来，就读于新加坡国立大学杨秀桃音乐学院开设的录音艺术与科学（Recording Arts and Science）的他在求学过程中逐渐认清自己对创作的热爱。
-
-“比起技术性的工作，我更喜欢创意工作。原本以为毕业后只有一条路可走，后来才发现，人生其实有许多不同的道路，只是未必都是大家熟悉的康庄大道。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_04.jpg%3Fitok%3D8TCeFfZd&q=75"></div>
-
-Jazreel从4岁开始学钢琴，中学加入管乐团后，逐渐发现自己对音乐创作的热爱。尽管升上初级学院后修读的是数学、科学等学科，她最终仍选择追随内心的向往，毅然申请修读拉萨尔艺术学院的作曲课程。
-
-然而，当兴趣成为职业，现实远比想象中复杂。
-
-“学校启发我们的创意，让我们对未来充满憧憬，但真正踏入社会后，我才发现自己甚至不知道合约条款是否合理、公平。我们懂得如何成为艺术家，却不懂得如何经营事业。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_02.jpg%3Fitok%3D3c9eTo07&q=75"></div><p align="center"><em>（图：受访者IG）</em></p>
-
-毕业时适逢冠病疫情，Jazreel曾靠教钢琴维持生计，后来虽找到收入稳定的全职工作，却因忙于协助他人创作，近2年没有为自己写过音乐，甚至一度陷入自我怀疑：“明明很想创作，却一点力气都没有，这是不是意味着我是个糟糕的作曲家？”
-
-直到导师提醒她，日常工作本身已在消耗创作精力，她才重新审视自己的处境，下定决心专注于真正热爱的作曲事业。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_sul_with_dick_lee.jpg%3Fitok%3DuUWYoK0L&q=75"></div>
-
-骆思卫和本地音乐人Dick Lee合影（图：受访者提供）
-
-刚从杨秀桃音乐学院毕业时，Sulwyn为了维持生计及探索兴趣，身兼乐团、音乐制作和录音等多项工作，却发现留给作曲的时间与精力越来越少。
-
-为了专注创作，他从2019年前后开始调整事业方向，将工作重心放在作曲上，后来更获得奖学金，赴纽约大学（NYU）修读影视配乐，并在当地生活和学习约3年。
-
-随着事业逐渐发展，如何兼顾音乐事业与家庭生活，也成了他面对的另一项课题。由于影视配乐涉及录音、排练等工作，熬夜甚至牺牲周末都是常有的事，Sulwyn也开始尝试主动和客户沟通，尽量将工作安排在平日的办公时段。
-
-“刚开始也会担心，提出这样的要求，会不会显得自己很大牌？后来才发现，客户其实愿意理解和配合，这个过程也让我慢慢认识到自己的价值。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_in_recording.jpg%3Fitok%3DKfLz6G_S&q=75"></div><p align="center"><em>骆思卫（中）参与录音（图：受访者提供）</em></p>
-
-Sulwyn和Jazreel近期携手创办iki music co.，但两人的缘分早在2022年便已结下。当时他们分别前往奥地利参加为期1个月的音乐工作坊，后来Sulwyn从纽约回到新加坡，两人重新联系，交流影视配乐的工作经验，渐渐发现彼此虽有不同的音乐背景和创作方式，却有着相近的理念。
-
-“很难得遇到一个真正的知音，对故事、对配乐这门技艺有着同样的尊重。在新加坡，像我们这样专注影视配乐的人并不多，既然理念相近，为什么不一起合作？”
-
-两人也恰好都曾获得全国青年电影奖（National Youth Film Awards，现为Singapore Youth Film Festival）“最佳原创音乐”奖。Sulwyn于2019年凭“Bodhi”获奖，同年共有3部由他配乐的作品入围，其中“ADAM”更入选戛纳电影节Cinéfondation单元；Jazreel则于2023年凭纪录短片“Pulau”获奖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_austria_01.jpeg%3Fitok%3DJk7y_U0-&q=75"></div>
-
-两人相识于奥地利音乐工作坊（图：受访者提供）
-
-除了创作理念契合，两人在事业上也能互相扶持，甚至有了为彼此争取权益的底气。“作为自由工作者，我不太擅长为自己争取权益，但如果是为了别人，我反而能够站出来。”
-
-他们也透露，创办iki music co.的初期成本主要用于网站、行政及营运开销，4位数便能起步，但两人过去在音乐制作软件、虚拟乐器及音源库上的投入，估计已达数万元。而这些年各自累积的创作经验与人脉，更是无法单以金钱衡量的资产。
-
-Sulwyn曾在杨秀桃音乐学院教授影视配乐工作坊时，利用Jazreel的获奖作品“Pulau”做了一个有趣的实验。他先将纪录片开头约一分钟的声音完全关掉，让学生单看画面，猜测故事的发展、人物的处境，以及画面带给他们的感受，再打开声音，让大家重新观看同一段影片。
-
-明明是完全相同的画面，但音乐出现前后，却让学生对故事和人物的理解有了明显的变化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_sul_working_with_musicians_recording_session5.png%3Fitok%3DCL2NF24i&q=75"></div>
-
-骆思卫（右）录制演奏家音乐（图：受访者提供）
-
-“画面可能看起来很开心，但导演希望观众感受到的，未必只是快乐，也可能是一种很复杂的情绪，甚至让人怀疑眼前的快乐是否真实。配乐师要思考的是，如何透过音乐，让观众体验到导演想传达的感受。”
-
-因此，在真正动手作曲前，两人往往得花不少时间和导演沟通，从对方为何想拍这部电影、希望表达什么，到人物的情绪、故事的节奏，甚至导演本身的成长背景和世界观，都可能成为音乐创作的依据。
-
-进入制作阶段后，还得考量预算、乐器配置、录音和混音等实际操作问题。有时画面只改动了几秒，音乐便得重新调整速度或拍子，才能让情绪和画面精准衔接。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_03.jpg%3Fitok%3DVXACmg9g&q=75"></div>
-
-刘佳慧（左）和乐团演奏家（图：受访者IG）
-
-Jazreel认为，影视配乐最吸引她的，正是这种跨领域的合作过程。
-
-“导演、制片人、摄影师、剪辑师，都是各自领域的专业人士。当这些拥有不同专长的人聚在一起创作，最后完成的作品，能够超越任何一个人单独创作所能达到的成果。这是我觉得电影制作特别有意义的地方。”
-
-还记得年初数码发展及新闻部（MDDI）所推出的农历新年短片《顺风顺水》吗？这个作品是iki music co.的作品之一，原来幕后竟有个鲜为人知的小插曲。
-
-当时制作团队原本希望使用经典贺岁歌曲《恭喜恭喜》，却因制作时间紧迫，难以及时处理版权授权，Sulwyn索性提议：“不然我写一首新的给你们？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_burst_of_luck_cny.jpeg%3Fitok%3DUhTh90CO&q=75"></div>
-
-从作曲、编曲到录音，他在短时间内完成一首原创贺岁歌曲，还亲自叠录了好几层人声。原本只是为了解决几秒钟画面的音乐需求，没想到这段旋律后来被反复运用在社交媒体的宣传短片中，意外成了影片的音乐记忆点。
-
-“短片播出后，有朋友和亲戚一看到我，就直接唱里面的旋律给我听！”
-
-Sulwyn另一部让自己颇为满意的作品，则是由Noah Yap主演、2025年在纽约亚洲电影节世界首映的本地电影《We Can Save the World!!!》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_we_can_save_the_world_pdn_team.jpg%3Fitok%3DBUIrpalZ&q=75"></div>
-
-骆思卫（中）和“We Can Save The World!!!”制作团队（图：受访者提供）
-
-而Jazreel最满意的作品，则是动画短片《戏罗刹》（The Mask）。她将西洋管弦乐、华乐与古筝结合，并邀请古筝演奏家参与实际录音，让不同音乐元素共同构筑动画里的声音世界。
-
-另一部令她难忘的纪录短片“Last Time”，则采用了截然不同的音乐处理方式。她写下一段简短的钢琴旋律，加入混响后再将声音倒放，营造出空灵的听觉效果，仿佛时间正在缓缓倒流。
-
-从夸张荒谬的喜剧配乐，到细腻而克制的纪录片音乐，对两人而言，创作的重点从来不是展示自己能写出多少种风格，而是为故事编出最有意境的声音。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_jazreel_jaz_working_with_musicians_recording_session4_with_guzheng_player_sim_kee_.png%3Fitok%3DUe82LmUe&q=75"></div>
-
-刘佳慧（左）为《戏罗刹》配乐，录制古筝演奏家弹奏曲目（图：受访者提供）
-
-当AI短短几秒就能生成一段音乐，两人是否担心自己的专业有一天会被取代？
-
-Jazreel不否认AI对行业带来的冲击，尤其是较为制式化的商业配乐。她也曾尝试利用AI探索不同音乐风格的可能性，但对于作品的原创性及知识产权，仍有所顾虑。
-
-“作为艺术家，如果在作品上署名，你真的会为它感到骄傲吗？对客户而言，这段音乐是否具有原创性，又能否拥有相关知识产权？这些都是必须考虑的问题。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261208_ent_sulwyn_nus_in_studio_2026.jpg%3Fitok%3DwOfSosQ0&q=65"></div>
-
-骆思卫（左）回到母校录音（图：受访者提供）
-
-Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难以取代的部分。
-
-“你可以让AI生成一段悲伤的钢琴曲，但悲伤有很多层次，究竟是哪一种悲伤？情绪的出发点又是什么？”
-
-在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
-
-这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：骆思卫、Sulwyn Lok、刘佳慧、Jazreel Low

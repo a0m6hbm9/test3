@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-22T16:16:23+00:00</updated>
+  <updated>2026-12-23T09:41:50+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91639]]></id>
+    <title>韩国五所高校学生总会通过谴责弹劾大法院院长曹喜大的决议</title>
+    <updated>2026-12-23T09:41:50+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：继高丽大学、中央大学、釜山大学和延世大学之后，首尔大学、西江大学、庆熙大学、檀国大学和梨花女子大学也召开学生总会，表决通过了谴责国会弹劾大法院院长曹喜大的决议。23日凌晨0时2分许，首尔大学在2410名学生参与的学生总会上，以2310票赞成、31票反对、50 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91639"/>
+    <summary>韩国国际广播电台报道：继高丽大学、中央大学、釜山大学和延世大学之后，首尔大学、西江大学、庆熙大学、檀国大学和梨花女子大学也召开学生总会，表决通过了谴责国会弹劾大法院院长曹喜大的决议。23日凌晨0时2分许，首尔大学在2410名学生参与的学生总会上，以2310票赞成、31票反对、50 ...</summary>
+    <published>2026-12-23T09:41:50+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91638]]></id>
+    <title>韩国忠南舒川发生3.6级地震 政府启动一级应急响应</title>
+    <updated>2026-12-23T09:21:45+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91638"/>
+    <summary>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...</summary>
+    <published>2026-12-23T09:21:45+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91637]]></id>
     <title>韩国国防部：韩美就战时作战指挥权移交目标年份达成共识 将于明年初安保会议上公布</title>
@@ -145,40 +179,6 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91630"/>
     <summary>韩国国际广播电台报道：随着韩国高校谴责弹劾大法院院长曹喜大的声浪不断扩大，执政党共同民主党（简称“民主党”）提议与大学生对话。最大在野党国民力量党则要求撤回弹劾案，并批评执政党的态度。民主党党首金民锡表示，接受有关弹劾提请过程中沟通不足的批评，愿随时随地与学生见面交流。对于党内部 ...</summary>
     <published>2026-12-22T13:35:47+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91629]]></id>
-    <title>韩国政府预计明年经济增长3.9% 投入50万亿韩元改善民生</title>
-    <updated>2026-12-22T13:05:04+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国政府展望明年经济增长率为3.9%，并发布大规模财政投入计划，以培育半导体、人工智能等核心产业，稳定民生。韩国政府预计，明年实际国内生产总值增长率将达3.9%，较今年提高0.1个百分点，为2021年以来6年间的最高水平。政府期待，潜在增长率达到3%、出口跻 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91629"/>
-    <summary>韩国国际广播电台报道：韩国政府展望明年经济增长率为3.9%，并发布大规模财政投入计划，以培育半导体、人工智能等核心产业，稳定民生。韩国政府预计，明年实际国内生产总值增长率将达3.9%，较今年提高0.1个百分点，为2021年以来6年间的最高水平。政府期待，潜在增长率达到3%、出口跻 ...</summary>
-    <published>2026-12-22T13:05:04+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91628]]></id>
-    <title>李在明：全力改善民生 对外交纷争借题攻击不符合国家利益</title>
-    <updated>2026-12-22T12:25:35+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国总统李在明结束对美国和秘鲁巡访回国后，首场公开日程即主持召开国务会议，表示将全面转向以民生为中心的国政运营模式。李在明结束为期9天的美国和秘鲁巡访回国后，首次主持召开国务会议。他没有先谈出访成果，而是首先聚焦民生议题。他表示，将全面调整国政基调，使今年的 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91628"/>
-    <summary>韩国国际广播电台报道：韩国总统李在明结束对美国和秘鲁巡访回国后，首场公开日程即主持召开国务会议，表示将全面转向以民生为中心的国政运营模式。李在明结束为期9天的美国和秘鲁巡访回国后，首次主持召开国务会议。他没有先谈出访成果，而是首先聚焦民生议题。他表示，将全面调整国政基调，使今年的 ...</summary>
-    <published>2026-12-22T12:25:35+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91600]]></id>

@@ -1,3 +1,43 @@
+### Queensland police shoot man armed with machete
+
+*2026-12-23 01:09｜Rosanne Maloney*
+
+Police say the man, who was wanted on a warrant, was armed with a machete when they arrived on scene.
+
+標籤：Police
+
+
+---
+### Breaking: Man dies after allegedly turning police taser on officer during arrest
+
+*2026-12-23 00:43*
+
+A suspect dies in the aftermath of a violent arrest in WA's north after allegedly striking an officer with a stolen car and firing a police taser at another officer several times.
+
+標籤：Crime、Accidents and Emergency Incidents
+
+
+---
+### Weather hampers search for plane that disappeared from flight tracker
+
+*2026-12-23 00:41｜Elly Bradfield*
+
+Searchers are negotiating wet, muddy and dense bushland after a pilot did not reach his destination on Queensland's Southern Downs.
+
+標籤：Air Incidents
+
+
+---
+### Police find 120kg of cannabis hidden in mattresses in Qld drug bust
+
+*2026-12-23 00:23｜Joshua McIntosh*
+
+During the eight-month operation, officers seized 26 kilograms of cocaine and 293 kilograms of cannabis.
+
+標籤：Drug Offences、Police
+
+
+---
 ### Woodside ships first gas from Scarborough project
 
 *2026-12-23 00:02｜Kimberley Putland*
@@ -28,7 +68,7 @@ Former Liberal staffer Bruce Lehrmann has discontinued his fight to be reimburse
 
 
 ---
-### Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great
+### Spectacular pebble mosaic unearthed at ancient Macedonian royal complex
 
 *2026-12-22 23:30*
 
@@ -48,7 +88,7 @@ Whether it's helping to chop firewood, caring for wildlife, or volunteering with
 
 
 ---
-### Jess Wilson's government faces battle to pass laws before Christmas
+### Liberals accuse One Nation of siding with Greens, Labor in Vic parliament
 
 *2026-12-22 23:29｜Rachel Eddie*
 
@@ -138,7 +178,7 @@ Locals are weighing jobs and investment with potential environmental damage afte
 
 
 ---
-### Launceston historic mill damaged in overnight bushfire emergency
+### Launceston historic mill damaged in bushfire emergency
 
 *2026-12-22 21:38｜Emily Smith*
 
@@ -158,7 +198,7 @@ Spain's Supreme Court upholds a sexual assault conviction against former Spanish
 
 
 ---
-### Tiny tree-killing pest sniffed out by detection dog in world first
+### Australian detection dog sniffs out tiny tree-killing pest in world first
 
 *2026-12-22 21:28｜Lauren Smith*
 
@@ -205,43 +245,3 @@ Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to 
 A cold front will bring severe storms with large hail to southern parts of Queensland, while the far north is bracing for a possible cyclone.
 
 標籤：Weather
-
-
----
-### Remote NT's limited access to drug, alcohol treatment labelled 'bizarre'
-
-*2026-12-22 20:39｜Courtney Barrett Peters*
-
-A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.
-
-標籤：Rural and Remote Communities、Men's Health、Men、Rehabilitation、Support Services、Community Organisations、Domestic Violence、Substance Abuse Treatment、Indigenous Australians
-
-
----
-### Live: ASX jumps despite Wall Street retreat, oil price surges
-
-*2026-12-22 20:36｜Stephen Letts*
-
-The ASX has opened strongly despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
-
-標籤：Business, Economics and Finance、Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
-
-
----
-### UNESCO recognises maps with 'personality' that saved Blue Mountains
-
-*2026-12-22 20:31｜Lani Oataway*
-
-The wilderness area was under threat from logging and grazing until an architect put pen to paper.
-
-標籤：National Parks、History
-
-
----
-### SpaceX lands first fully reusable rocket in Texas
-
-*2026-12-22 20:29*
-
-The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.
-
-標籤：Space、Science and Technology

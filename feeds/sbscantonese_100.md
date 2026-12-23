@@ -1,3 +1,19 @@
+### 【園藝趣談】如何種植日本紅楓樹?
+
+*2026-12-23 11:55*
+
+聖誕節臨近，雖然大家都可能會買一些聖誕花來做聖誕點綴，但其實紅色葉的日本紅楓， 近年亦受到大眾喜愛。 #sbsaudiopodcast
+
+
+---
+### SBS廣東話新聞 (2026 年 12 月 23 日)
+
+*2026-12-23 11:11*
+
+2026 年 12 月 23 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 澳洲情報官員揭露近期網絡攻擊幕後黑手究竟是誰？
 
 *2026-12-23 10:13*
@@ -779,19 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 12:16*
 
 除了聖誕市集、音樂、舞蹈表演外，墨爾本一年一度 Koorie Krismas 為大家帶來一個富有原住民特色的聖誕。慶祝活動已有超過十年歷史，透過熟悉節日，加強原住民與多元文化社群的連繫？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？
-
-*2026-12-11 12:14*
-
-兩大投資基金 Shield Master Fund 與 First Guardian 先後清盤倒閉，觸發逾千宗索償，餘波持續發酵，導致個人財務資詢業共同承擔逾億賠償，澳洲人日後是否要付天價諮詢費？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 11 日)
-
-*2026-12-11 11:07*
-
-2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

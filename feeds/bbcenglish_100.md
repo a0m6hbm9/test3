@@ -14,9 +14,9 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 
 ---
-### Trump confirms deal to sell historic building near White House to his library foundation
+### Trump confirms deal to sell historic property near White House to his library foundation
 
-*2026-12-22 23:41*
+*2026-12-23 01:08*
 
 Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 
@@ -46,11 +46,19 @@ Israel's new prime minister flies to Florida on a trip which will set the tone o
 
 
 ---
-### Festive 1p supermarket veg sale causes farmer fury
+### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
 
-*2026-12-22 15:02*
+*2026-12-23 00:36*
 
-Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.
+The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+
+
+---
+### Meteor showers and a double rainbow - your most stunning weather photos of 2026
+
+*2026-12-23 00:10*
+
+Look back at some of the most striking photographs sent in by BBC Weather Watchers.
 
 
 ---
@@ -70,14 +78,6 @@ Powerful winter storms are hitting much of the US this week, bringing heavy rain
 
 
 ---
-### Pair jailed for stealing cars worth £2.6m to ship to UAE
-
-*2026-12-22 17:41*
-
-Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
-
-
----
 ### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
 
 *2026-12-22 20:27*
@@ -91,6 +91,14 @@ She says the PM's plan proposes abolishing the Lords but does not explain how de
 *2026-12-22 20:13*
 
 The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+
+
+---
+### How to enjoy playing family games at Christmas (no arguments necessary)
+
+*2026-12-23 00:44*
+
+Psychologists and board game experts share their tips for keeping the peace at Christmas.
 
 
 ---
@@ -142,11 +150,11 @@ Rights groups say Iran has intensified its use of torture against detainees sinc
 
 
 ---
-### Watch: Winter solstice sunrise celebrations at Stonehenge
+### Festive 1p supermarket veg sale causes farmer fury
 
-*2026-12-22 10:03*
+*2026-12-22 15:02*
 
-There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
+Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.
 
 
 ---
@@ -171,14 +179,6 @@ From angels to peacocks, the story of Regent Street's Christmas lights over seve
 *2026-12-19 15:32*
 
 From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
-### 'I used to dread Christmas' - an athlete's experience of festive challenges
-
-*2026-12-22 06:31*
-
-Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.
 
 
 ---

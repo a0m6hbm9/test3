@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T00:02:38+00:00</updated>
+  <updated>2026-12-23T01:09:15+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,61 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/queensland-police-shoot-man-armed-with-machete/107531330</id>
+    <title>Queensland police shoot man armed with machete</title>
+    <updated>2026-12-23T01:09:15+00:00</updated>
+    <author>
+      <name>Rosanne Maloney</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police say the man, who was wanted on a warrant, was armed with a machete when they arrived on scene.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/queensland-police-shoot-man-armed-with-machete/107531330"/>
+    <summary>Police say the man, who was wanted on a warrant, was armed with a machete when they arrived on scene.</summary>
+    <category term="Police"/>
+    <published>2026-12-23T01:09:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/man-dies-after-newman-taser-stolen-car-incident/107531282</id>
+    <title>Breaking: Man dies after allegedly turning police taser on officer during arrest</title>
+    <updated>2026-12-23T00:43:52+00:00</updated>
+    <content type="html"><![CDATA[<p>A suspect dies in the aftermath of a violent arrest in WA's north after allegedly striking an officer with a stolen car and firing a police taser at another officer several times.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/man-dies-after-newman-taser-stolen-car-incident/107531282"/>
+    <summary>A suspect dies in the aftermath of a violent arrest in WA's north after allegedly striking an officer with a stolen car and firing a police taser at another officer several times.</summary>
+    <category term="Crime"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-23T00:43:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826</id>
+    <title>Weather hampers search for plane that disappeared from flight tracker</title>
+    <updated>2026-12-23T00:41:02+00:00</updated>
+    <author>
+      <name>Elly Bradfield</name>
+    </author>
+    <content type="html"><![CDATA[<p>Searchers are negotiating wet, muddy and dense bushland after a pilot did not reach his destination on Queensland's Southern Downs.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826"/>
+    <summary>Searchers are negotiating wet, muddy and dense bushland after a pilot did not reach his destination on Queensland's Southern Downs.</summary>
+    <category term="Air Incidents"/>
+    <published>2026-12-23T00:41:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/qld-ipswich-drug-bust-operation/107531102</id>
+    <title>Police find 120kg of cannabis hidden in mattresses in Qld drug bust</title>
+    <updated>2026-12-23T00:23:27+00:00</updated>
+    <author>
+      <name>Joshua McIntosh</name>
+    </author>
+    <content type="html"><![CDATA[<p>During the eight-month operation, officers seized 26 kilograms of cocaine and 293 kilograms of cannabis.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/qld-ipswich-drug-bust-operation/107531102"/>
+    <summary>During the eight-month operation, officers seized 26 kilograms of cocaine and 293 kilograms of cannabis.</summary>
+    <category term="Drug Offences"/>
+    <category term="Police"/>
+    <published>2026-12-23T00:23:27+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588</id>
     <title>Woodside ships first gas from Scarborough project</title>
@@ -54,7 +109,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780</id>
-    <title>Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great</title>
+    <title>Spectacular pebble mosaic unearthed at ancient Macedonian royal complex</title>
     <updated>2026-12-22T23:30:05+00:00</updated>
     <content type="html"><![CDATA[<p>Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.
 </p>]]></content>
@@ -82,7 +137,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018</id>
-    <title>Jess Wilson's government faces battle to pass laws before Christmas</title>
+    <title>Liberals accuse One Nation of siding with Greens, Labor in Vic parliament</title>
     <updated>2026-12-22T23:29:45+00:00</updated>
     <author>
       <name>Rachel Eddie</name>
@@ -206,7 +261,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484</id>
-    <title>Launceston historic mill damaged in overnight bushfire emergency</title>
+    <title>Launceston historic mill damaged in bushfire emergency</title>
     <updated>2026-12-22T21:38:58+00:00</updated>
     <author>
       <name>Emily Smith</name>
@@ -233,7 +288,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610</id>
-    <title>Tiny tree-killing pest sniffed out by detection dog in world first</title>
+    <title>Australian detection dog sniffs out tiny tree-killing pest in world first</title>
     <updated>2026-12-22T21:28:04+00:00</updated>
     <author>
       <name>Lauren Smith</name>
@@ -303,74 +358,5 @@
     <summary>A cold front will bring severe storms with large hail to southern parts of Queensland, while the far north is bracing for a possible cyclone.</summary>
     <category term="Weather"/>
     <published>2026-12-22T21:00:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274</id>
-    <title>Remote NT's limited access to drug, alcohol treatment labelled 'bizarre'</title>
-    <updated>2026-12-22T20:39:22+00:00</updated>
-    <author>
-      <name>Courtney Barrett Peters</name>
-    </author>
-    <content type="html"><![CDATA[<p>A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274"/>
-    <summary>A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect.</summary>
-    <category term="Rural and Remote Communities"/>
-    <category term="Men's Health"/>
-    <category term="Men"/>
-    <category term="Rehabilitation"/>
-    <category term="Support Services"/>
-    <category term="Community Organisations"/>
-    <category term="Domestic Violence"/>
-    <category term="Substance Abuse Treatment"/>
-    <category term="Indigenous Australians"/>
-    <published>2026-12-22T20:39:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044</id>
-    <title>Live: ASX jumps despite Wall Street retreat, oil price surges</title>
-    <updated>2026-12-22T20:36:05+00:00</updated>
-    <author>
-      <name>Stephen Letts</name>
-    </author>
-    <content type="html"><![CDATA[<p>The ASX has opened strongly despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"/>
-    <summary>The ASX has opened strongly despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
-    <category term="Business, Economics and Finance"/>
-    <category term="Stock Market"/>
-    <category term="Financial Markets"/>
-    <category term="Currency"/>
-    <category term="Cryptocurrency"/>
-    <category term="Economy"/>
-    <category term="Company News"/>
-    <published>2026-12-22T20:36:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/unesco-recognises-myles-dunphy-blue-mountains-maps/107515132</id>
-    <title>UNESCO recognises maps with 'personality' that saved Blue Mountains</title>
-    <updated>2026-12-22T20:31:24+00:00</updated>
-    <author>
-      <name>Lani Oataway</name>
-    </author>
-    <content type="html"><![CDATA[<p>The wilderness area was under threat from logging and grazing until an architect put pen to paper.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/unesco-recognises-myles-dunphy-blue-mountains-maps/107515132"/>
-    <summary>The wilderness area was under threat from logging and grazing until an architect put pen to paper.</summary>
-    <category term="National Parks"/>
-    <category term="History"/>
-    <published>2026-12-22T20:31:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442</id>
-    <title>SpaceX lands first fully reusable rocket in Texas</title>
-    <updated>2026-12-22T20:29:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442"/>
-    <summary>The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.</summary>
-    <category term="Space"/>
-    <category term="Science and Technology"/>
-    <published>2026-12-22T20:29:41+00:00</published>
   </entry>
 </feed>

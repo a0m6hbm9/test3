@@ -1,3 +1,31 @@
+### 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
+
+*2026-12-22 22:06｜更新：2026-12-22 22:17｜Vietnam+ (VietnamPlus)*
+
+越通社河内——12月22日下午，越南政府总理黎明兴出席监察部门2026年工作总结及2027年任务部署会议。会议以线上线下相结合方式举行，主会场设在政府监察总署，分会场连接全国各省市。 为严明纪律规矩作出突出贡献 据会议报告显示，2026年，监察部门朝着突出重点、聚焦关键的方向创新工作方式，集中力量排查易滋生腐败、浪费和消极现象的领域。单次监察平均时长缩短约80%，从平均492天降至100天以内。通过加强督促落实监察结论，共追回资金并以其他方式处理涉款合计6.613万亿越盾。共有340359人申报财产和收入，其中5519人接受核查。政府监察总署还参谋制定并推动越共中央政治局颁布关于创新监察工作的第32-NQ/TW号决议；完成监察部门约98%档案文件的数字化工作，并将数字数据平台投入试运行。 2027年，监察部门将集中力量贯彻落实第32-NQ/TW号决议，清理积压的监察结论，提高违法资产追缴率；从基层及时化解申诉控告，减少复杂、久拖不决及越级上访案件的发生；同时继续完善体制机制，推进《监察法（修正案）》立法工作；大力推进数字化转型，完善国家申诉控告数据库，并切实提升监察干部队伍整体素质。 黎明兴总理在会上发表讲话时对监察部门在严明纪律、查处违纪违法、纾困解难、释放资源活力、维护民众合法权益及巩固社会信心方面作出的贡献给予表扬。他强调，监察工作必须紧扣党在各个阶段的方针主张和国家发展要求，对阻碍发展、引发群众不满的问题优先开展监察；选准重点并一抓到底，只有彻底纠正违规行为、追回资产并处理违规人员，监察工作才真正取得成效。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2-bogAWWXlsndjwitK6yAZ-hhtpI7kt911UYDkeH9hxzckO_6gTs7nD1GSMEDBZ5y0Urs22oVNtu9o0BFsheLq9kONhv-0-vYmPQqM2KFWMJbeqAYYZJ0HYD0VxKpFhMb5UVQ-8l5EvH1mIXgKIsuHafXBPUc5G3T5R-GZy427qp/vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg</em></p>
+
+黎明兴总理同与会代表合影。图自越通社
+
+黎明兴总理表示，中央和政治局确定，2027年是加速推进、实现突破、积蓄势头、营造态势、凝聚力量，以实现整个任期发展目标的一年。因此，当前迫切需要高效动员并利用一切资源，彻底厉行节约，同时严明纪律规矩，确保投资与营商环境透明公平，其中监察部门发挥着至关重要的作用。 不仅要查处违规违纪，更要主动预防和预警风险 黎明兴总理强调，要实现快速发展，机构必须清正、干部必须廉洁、公务活动必须严明纪律。他指出，监察工作不仅在于发现并处理违规行为，更要注重未雨绸缪、从基层开展预防、预警和风险管控；特别是要识别法律制度中的不足与空白并提出完善建议，助力打通堵点瓶颈、释放发展资源，从而妥善处理好严格管控与促进发展之间的关系。 本着这一精神，黎明兴总理要求政府监察总署党委、监察部门以及各地方在贯彻落实第32-NQ/TW号决议和第118-KL/TW号结论时必须明确责任、进度与成效。关于落实《监察法》修订主张，他要求必须与司法部、政府办公厅及有关机关密切配合，抓紧起草完善，确保按期将法律草案提请政府审议，预计时间在2027年第一季度。 黎明兴总理同时要求组织架构必须精简、统一、专业、畅通，契合两级地方政府体制并紧贴基层实际。监察项目的选定与实施需以数据分析和风险评估为依据，聚焦民众和企业关切的问题；避免面面俱到、重复检查和职能交叉，绝不给守法单位增添负担。监察结论须做到客观、准确、及时、可行；处理建议须明确具体执行机关、责任人及完成时限。 黎明兴总理还指出，要进一步加强党的建设和整顿工作；严明纪律、强化权力制约、严肃查处公务违法行为，努力打造一支廉洁、有担当、专业、现代化的监察队伍。监察干部需不断提升专业素养，秉持公正之心，坚决督促落实各项监察建议。纪律必须通过行动来彰显，责任必须用实效来证明。（完）
+
+標籤：越南政府总理、黎明兴、监察队伍、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
+
+
+---
+### 越南国会主席陈青敏会见白俄罗斯驻越南大使弗拉基米尔·巴拉维科夫
+
+*2026-12-22 20:20｜更新：2026-12-22 20:41｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEWqQa7vKtUz3MOiNGwd8489rty2xqnHjhijRT-HS3IOLlfB_1gAgDXi6zqPYtKjh4MOZbFVuBVqBx9C-cM1O24H_R1dDr6d1pAKVEi2FfwL4KWSInNRN0uRS74b12RTL2uCpFBg6xt4XYSoPO4CmSk/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-cong-hoa-belarus-tai-viet-nam-9238782.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社河内——12月22日下午，越南国会主席陈青敏在国会大厦会见了前来辞行拜会的白俄罗斯驻越南特命全权大使弗拉基米尔·巴拉维科夫（Uladzimir Baravikou）。 国会主席陈青敏在会见中强调，越南始终珍视与白俄罗斯的传统友好关系和战略伙伴关系，高度评价两国关系取得的良好发展，特别是双方于2025年5月建立战略伙伴关系以来双边关系取得的进展。 国会主席陈青敏建议双方协调落实两国高层领导人达成的共识和协议，为2027年两国建立外交关系35周年纪念活动作出切实贡献。 关于议会合作，国会主席陈青敏希望保持两国议会各级代表团互访和接触，以分享立法、政策制定以及监督双边合作协议落实方面的经验。 白俄罗斯大使弗拉基米尔·巴拉维科夫表示，白俄罗斯高层领导人始终高度重视越南，并将越南视为白俄罗斯在东南亚最重要的合作伙伴之一。他强调，白俄罗斯希望在尤其是贸易、投资、工业和航空运输等领域进一步深化与越南的关系，。 巴拉维科夫大使表示决心发挥桥梁作用，推动越白合作关系全面、务实、高效发展；并透露，白俄罗斯驻越南大使馆计划举办多项活动，庆祝两国建立外交关系35周年（1992—2027年）。 值此机会，巴拉维科夫大使向国会主席陈青敏转达了白俄罗斯高层领导人的问候，并转达了白俄罗斯高层领导人邀请国会主席陈青敏于适当时间尽早访问白俄罗斯的口信。（完）
+
+標籤：越南国会主席陈青敏、白俄罗斯驻越南大使、弗拉基米尔·巴拉维科夫、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
 *2026-12-22 20:04｜更新：2026-12-22 20:12｜Vietnam+ (VietnamPlus)*
@@ -14,35 +42,65 @@
 
 
 ---
-### 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
+### 顺化清全瓦桥：古迹中的宁静乡村
 
-*2026-12-22 19:39｜更新：2026-12-22 19:47｜Vietnam+ (VietnamPlus)*
+*2026-12-23 08:00｜Vietnam+ (VietnamPlus)*
 
-越通社河内——12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。 会上，与会代表听取了关于健全指导委员会的决定。该委员会由17名成员组成，陈锦秀同志担任主任；中央组织部部长阮维玉担任常务副主任。会议通过了工作条例，并听取了关于2027—2031年阶段工作岗位设置和编制完善工作成果的报告。 陈锦秀同志在会议总结时要求指导委员会成员和中央组织部严格落实政治局的各项结论，以及2026年12月初苏林总书记、国家主席在全国视频会议总结讲话中提出的五项要求。该会议主题为完善政治体系工作岗位设置体系，将其与干部队伍建设和编制管理相结合。 五项要求重点包括：在机构调整后重新组织工作，明确各工作岗位的责任；以工作要求为依据选拔、安排、考核和培养干部；解决职责分工、分级和分权方面存在的问题；根据发展要求和服务人民的实际任务，合理分配2027—2031年阶段的编制；强化负责人对数据质量和人员配置方案的责任。
+在现代生活节奏中，位于顺化市清水坊清水正村的国家级建筑艺术遗迹清全瓦桥依然保留着一份原始而温柔的静谧。来到这里，游客不仅能欣赏国家级建筑艺术遗迹，还能感受古都顺化宁静而深沉的乡村气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgpQ15M3PdOFhv6axo3YAp_CuE1gm_d4cZuSIvVXgJdqLsTSNyukMjlAVgGFQ7KgnKcd8EC7nRiJ_vgGcIemTzXX5pesXfYueID3FgVkzNAkOi6pcjH22lYLVaDdpmc_vI%2Fvnanet_potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
 
-中央书记处常务书记陈锦秀发表总结讲话。图自越通社
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
-陈锦秀同志强调，各级党委书记和机关负责人必须直接领导、指导相关工作，并对其管理范围内的数据质量、工作岗位目录和编制方案负责。对于进度滞后或未达到要求的情况，必须查明原因，明确责任人并确定整改期限。 关于下一阶段的任务，陈锦秀同志要求加快完善工作岗位数据库和2027—2031年阶段编制方案，解决体制机制方面的障碍，继续精简组织机构，特别是事业单位。中央和地方各机关必须按照计划完善相关文件体系，确保各项工作顺畅落实到乡级。 陈锦秀同志表示，要继续精简政治体系内约5%—10%的编制。精简编制不能在各单位之间平均分配，而应在人员富余的单位实施，以便将人力资源留给真正需要的地方。申请增加编制的单位必须说明其重新安排工作和人员队伍的情况。 会上，中央书记处常务书记分配了各项任务，并要求指导委员会成员努力在2027年第一季度完成各项任务。（完）
-
-標籤：越共中央书记处常务书记、陈锦秀、中央工作岗位设置和编制管理指导委员会、精简编制、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66、12月22日下午、越共中央政治局委员
+標籤：清全瓦桥、顺化旅游、建筑艺术遗迹、顺化乡村、越南文化遗产、古都顺化、乡村体验
 
 
 ---
-### 越共中央总书记、国家主席苏林会见越南天主教会代表
+### 加入联合国教科文组织创意城市网络：弘扬顺化美食价值的良机
 
-*2026-12-22 16:42｜更新：2026-12-22 18:01｜Vietnam+ (VietnamPlus)*
+*2026-12-15 14:24｜更新：2026-12-15 14:41｜Vietnam+ (VietnamPlus)*
 
-越通社河内——12月22日下午，越共中央总书记、国家主席苏林在河内会见越南天主教会代表。苏林强调，党和国家始终尊重并保障人民的宗教信仰自由，高度评价天主教同胞为民族解放、国家统一以及建设和保卫祖国作出的贡献，希望越南天主教会继续弘扬“敬主爱国”精神，为国家发展和全民大团结作出积极贡献。 苏林总书记、国家主席表示，为落实越共第十四次全国代表大会决议，越南将制定《至2035年全民大团结战略，展望2045年》，并建议越南主教团、神职人员、修士及国内外天主教同胞积极参与建言献策。他要求越南祖国阵线中央委员会组织征求意见，认真研究、吸收采纳，并及时反馈；国家主席办公厅负责跟踪相关建议的办理情况。 苏林强调，巩固民族团结和宗教团结，必须充分发挥人民当家作主的作用。党和国家要真正信任人民，倾听并尊重民意，各级领导要与天主教同胞保持经常性交流，听取他们对家乡发展、党的建设和政府工作的意见，充分信任和使用有能力、有热忱的人才。 关于宗教信仰自由，苏林重申，每个人都有信教或不信教的权利，各宗教在法律面前一律平等。《信仰宗教法》将于2027年1月1日起施行，各级政府要为民众依法开展宗教活动提供便利，不得增设法律规定之外的条件和手续，并保障新迁入居民平等开展宗教活动的权利。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZW5WWlf_FUW2xKyhH3RHgvuGoJzWHHosPN0qIrgXyjrRKnD0SVi9HJ5ULRYsORPk0KTuf1gaNGCoiUgt-sphc4Xiyqgw1D4a8QNaCQjqUoswHlV6UDsVS1Klvkd7lveHWkczI_kk8fCu8FJFSTLiJrjczK81sGuqBxTeObHWQEnw%2Fvnanet_potal-hue-xay-dung-ho-so-gia-nhap-mang-luoi-cac-thanh-pho-sang-tao-unesco-linh-vuc-am-thuc-anh-de-nghi-bo-9221294.jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzfxvelfvuUnnFSiGuFxn-SeoBQ2jZEKyFsBcN7PRcK4EsFkavee6lXUbqZGgNgTo7e39uGah8ath8wHhpCPPcDM%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-9239322.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-9239322.jpg</em></p>
+越通社顺化——12月15日，顺化市文化体育与旅游局同越南文化、艺术、体育与旅游研究院共同举办了“关于编研顺化市加入联合国教科文组织创意城市网络（美食领域）申报材料的咨询”国际研讨会。 饮食文化是一种活态遗产，自然地融入了顺化故都民众日常生活之中。目前，越南全国共有约3000道菜肴，其中顺化拥有超过1700道菜（占比高达65%以上），这些菜肴历经世代传承，形成了三大主导流派，即华贵典雅的宫廷美食、质朴醇厚的民间美食以及清净淡雅的素食料理。 顺化市已成功打造“顺化——美食之都”证明商标，常年举办“顺化牛肉粉日”、“顺化国际美食节”、“素食美食节”等特色活动；同时充分发挥饮食文化协会、顺化厨师协会以及面向困难青年的公益烹饪职业培训模式的重要作用。这些举措为顺化充满信心地选择美食作为创意核心领域、正式申报加入联合国教科文组织“创意城市网络”（美食之都）奠定了坚实基础。 顺化市人民委员会副主席陈友垂江在活动上发表讲话时强调，美食领域加入联合国教科文组织（UNESCO）“创意城市网络”将为顺化开辟新的增长动能。2026年，文化产业对该市地区生产总值（GRDP）的贡献率约为3.62%，力争到2030年达到10%。这一称号将有效提升顺化作为旅游目的地的品牌影响力，吸引游客延长停留时间并增加消费；同时进一步拓宽农产品、水产品、“一乡一品”（OCOP）产品及传统手工艺村的销路，助力顺化可持续地保持两位数经济增长势头。
 
-苏林总书记、国家主席指出，尊重彼此信仰、邻里和睦相处、在困难时相互帮助，既是越南民族的传统美德，也是增进不同宗教信仰群体以及信教与不信教群众团结的重要基础。图自越通社
+联合国教科文组织“创意城市网络”最大的优势之一，在于能够将各个城市连接起来，促进彼此之间的知识交流、经验互鉴以及联合倡议的落地实施。
 
-苏林指出，尊重彼此信仰、邻里和睦相处、在困难时相互帮助，既是越南民族的传统美德，也是增进不同宗教信仰群体以及信教与不信教群众团结的重要基础。天主教同胞敬主爱国的情怀和与国家同心同行的传统，是全民大团结的宝贵财富。他相信，越南天主教会将继续践行“在民族大家庭中传扬福音”的宗旨，为新时期国家发展作出积极贡献。 苏林同时表示，越南与梵蒂冈教廷的关系正不断向更好、更务实的方向发展，双方将继续在相互尊重独立、主权和领土完整、互不干涉内政的基础上加强关系，为世界和平、合作与发展作出积极贡献。 会见中，越南主教团主席、胡志明市总教区总主教阮能及天主教代表感谢党和国家对天主教团体信仰生活和宗教活动的关心与支持，表示将继续弘扬“敬主爱国”精神，为国家发展作出贡献，并希望各级政府为教会依法开展活动提供便利。 越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，中央委员、政府和国会领导人以及中央各部委、机关领导等一同出席。 （完）
+联合国教科文组织驻越南办事处首席代表乔纳森·贝克（Jonathan Baker）
 
-標籤：苏林、越南天主教会、宗教信仰自由、全民大团结、越南主教团、敬主爱国、全民大团结战略、越南祖国阵线、梵蒂冈教廷、越南宗教政策
+乔纳森·贝克指出，来自澳大利亚、日本、泰国和韩国的相关经验，将为顺化的申创征程提供宝贵的视角与务实的参考价值。顺化市加入联合国教科文组织“创意城市网络”的愿景，是延续这些发展动能的充满前景的契机，同时也将进一步深化越南各创意城市之间的合作。联合国教科文组织将继续在这一全过程中与顺化市及各方合作伙伴携手同行，推动知识交流与经验共享，助力将文化与创意深度融入可持续发展进程。（完）
+
+標籤：顺化美食之都、创意城市网络申报、联合国教科文组织、顺化饮食文化传承、文化产业经济增长、宫廷与民间美食、国际交流与经验互鉴、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 琉璃瓦：顺化宫廷建筑的灵魂
+
+*2026-12-12 08:15｜更新：2026-12-12 08:22｜Vietnam+ (VietnamPlus)*
+
+琉璃瓦是一种具有鲜明特色的彩釉瓦，以其庄严华美的外观和历久弥新的独特魅力，成为阮朝时期顺化宫廷建筑的灵魂。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
+
+全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
+
+標籤：顺化、皇城、大内
+
+
+---
+### 河内：多项优惠扶持政策助力基层文化体育设施发展
+
+*2026-12-23 07:30｜Vietnam+ (VietnamPlus)*
+
+为落实2026年6月15日颁布的第02/2026/QH16号《首都法》，河内市人民议会颁布了第31/2026/NQ-HĐND号决议，规定了一系列鼓励和调动社会资源、利用国家预算资金保护和发展文化体育事业的政策，以及多项优惠扶持政策，以支持河内市文化体育设施的发展。该决议自2026年7月1日起生效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
+
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
+
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
+
+標籤：优惠扶持政策、文化体育设施、首都法、国家预算资金、文化体育事业
 
 
 ---
@@ -55,66 +113,6 @@
 越通社河内——12月22日下午，越南国会主席陈青敏在国会大厦会见前来履新拜会的丹麦王国驻越南特命全权大使莉娜·甘德勒瑟·汉森（Lina Gandløse Hansen）。 会见中，国会主席陈青敏重申，越南始终重视同丹麦的关系。丹麦是最早同越南建立外交关系的西欧国家之一。国会主席陈青敏对越丹两国在友谊和政治互信日益巩固的基础上，双方合作不断丰富、深入和务实感到高兴。双方经贸和投资合作继续成为一大亮点。2026年前10个月双边贸易额达约6.72亿美元。目前丹麦在越南共有注册资本总额约24.8亿美元的180个投资项目，。 国会主席陈青敏高度评价越共中央总书记、国家主席苏林于2026年10月对丹麦进行国事访问所取得的成果，并强调两国将双边关系提升为全面战略伙伴关系是一座历史性里程碑，为双边合作开辟了新空间、注入了新动力。当前的核心任务是切实具体化并高效落实两国高层领导人达成的共识、承诺和协议。 莉娜·甘德勒瑟·汉森大使表示，新的关系框架为双方在绿色转型、能源、应对气候变化、经贸、投资、医疗卫生、教育、农业、食品、创新创意、数字化转型以及国防安全等领域开辟了广阔的合作空间。 莉娜·甘德勒瑟·汉森大使强调议会合作是两国关系的重要支柱，希望双方加强议会领导人、议员以及两国议会专门机构之间的团组互访与交流；分享立法经验，发挥议会在落实双边协议中的监督作用；在多边议会论坛上保持磋商、协调与相互支持。她同时建议，积极推动越丹两国在能源、农业、医疗卫生、教育和统计等领域的战略性行业合作项目与越南国会各专门机构实现有效对接。 国会主席陈青敏赞同莉娜·甘德勒瑟·汉森大使的各项建议，重申越南国会将与丹麦议会密切配合，进一步深化议会合作，充分发挥立法和监督职能，为两国政府间各项承诺与协议的高效落地创造有利条件。（完）
 
 標籤：越南国会主席、陈青敏、丹麦驻越南大使、莉娜·甘德勒瑟·汉森、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 兴安省迎来丹麦高科技工业项目
-
-*2026-10-30 16:07｜更新：2026-10-30 16:14｜Vietnam+ (VietnamPlus)*
-
-越通社兴安——丹麦Spectre集团Spectre兴安2号制衣厂竣工仪式30日上午在兴安省茶江工业园举行。丹麦驻越南大使莉娜·甘德勒瑟·汉森（Lina Gandløse Hansen），越共中央委员、兴安省委书记范光玉，Spectre集团代表、当地政府和兴安省企业代表出席仪式。 Spectre兴安2号制衣厂是Spectre集团在越南的第四家工厂，也是其在兴安省的第二家工厂。该厂获得LEED金级认证。LEED是建筑节能和环境友好型设计领域的领先标准。得益于太阳能的使用和现代化设计，与规模相当的普通工厂相比，该工厂预计每年可减少约1600吨二氧化碳排放。 在竣工仪式上，丹麦驻越南大使莉娜·甘德勒瑟·汉森高度评价Spectre集团继续在越南投资，体现了丹麦与越南合作发展的潜力。 她相信凭借战略性地理位置和强劲的发展潜力，兴安省将继续吸引更多投资资金。下一阶段，丹麦驻越南大使馆将继续向在兴安乃至越南投资的丹麦企业提供支持，同时与越南合作伙伴密切配合，改善营商环境，创造更多互利合作机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tLqtG4OwatWxJhf912wBIHGSGigEqFdOsZOdmiuv-CrM9nVoEHncHhWFUiHwns548e0ZlXjOYMvMFYDNOTjKc19KPlBfmJ01_SkbzmYvP3jr9nlzu3TLPpQyn7zMSqkpsrQ1Jf3WK4i8jILQdeplB-w%2Fvnanet-potal-tap-doan-spectre-mo-rong-dau-tu-thuc-day-san-xuat-xanh-tai-hung-yen-9122001.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-tap-doan-spectre-mo-rong-dau-tu-thuc-day-san-xuat-xanh-tai-hung-yen-9122001.jpg</em></p>
-
-制衣厂的生产链。图自越通社
-
-兴安省人民委员会副主席黎光和表示，目前丹麦投资者在兴安省共有2个项目，注册资本总额为1930万美元。其中， Spectre兴安2号制衣厂项目占地面积5公顷，总投资额为4770亿越盾（约合1719万美元）。该项目投入运营后，预计年营业收入约8000亿越盾（约合3076万美元），可创造约2000个就业岗位，每年向国家财政缴纳超过1000亿越盾（约合384万美元）。该项目具有重要意义，助力推动兴安省工业发展，为当地劳动者创造就业机会，同时进一步巩固外交关系，扩大越丹的投资合作。 他强调，兴安省承诺制定与完善统一、优化的机制和政策，建设配套的社会基础设施、住房、医疗和教育设施，为投资者、专家和劳动者提供优质的投资生产经营及生活环境，与企业和投资者同行，及时解决他们面临的困难和障碍。 Spectre集团共同所有人兼业务发展总监杰瑟·克劳森（Jesper Klausen）表示，自2010年在越南设立首个生产基地以来，Spectre不断扩大在越业务。目前，公司在宁平、安江和兴安三省设有4家工厂，员工总数近6000人。（完）
-
-標籤：Spectre兴安2号制衣厂、丹麦、兴安省、投资、民营经济、第68号决议、融入国际、Kinh tế tư nhân、NQ 68
-
-
----
-### 越南与丹麦拓展高新技术医疗领域合作
-
-*2026-11-05 20:04｜更新：2026-11-05 20:20｜Vietnam+ (VietnamPlus)*
-
-越通社哥本哈根——越南驻丹麦大使馆同奥尔堡大学医院及在丹麦越南专家与知识分子协会近日联合举办了以“智慧医院、数字医疗与生物医学创新”为主题的2026年越南与丹麦医疗合作会议。 本次会议在越南领导人对丹麦进行国事访问后紧接着举行，旨在具体化两国将关系提升为全面战略伙伴关系后的各项协议，为医疗、科技和创新等领域的合作开辟新机遇。 活动汇聚了来自越南国内各医疗机构、研究院所、高等院校的50多名领导、医生和专家代表；丹麦方面则有奥尔堡大学及医院的领导层、教授和医生，以及美国哈佛大学威斯研究所、瑞典卡罗林斯卡学院、丹麦诺和诺德公司和法英合资施耐德电气/AVEVA等国际机构和企业的代表。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tAEiciKS4sPtKdbBLV6N46spVrQ6C5V-wltIQaHrB2CV%2Fvnanet-denmark4.jpg.avif&q=75"></div><p align="center"><em>vnanet-denmark4.jpg</em></p>
-
-越南与丹麦代表合影。图自越通社
-
-会上，越南驻丹麦大使阮黎清强调，建立全面战略伙伴关系为两国扩大高知识含量和高新技术领域的合作创造了新框架与新动力，同时建议各合作伙伴促进研究、培训、知识转让及技术实际应用等项目。奥尔堡大学医院代表强调，愿同越方在智慧医院管理、数字化转型、人工智能（AI）、临床研究、精准医学和医疗人力资源培训等领域推行长期合作。 在活动框架下，与会代表就人工智能、大数据、远程医疗、精准医学、癌症治疗应用及医学教育创新等经验进行了交流；讨论了研究合作、人才培训和先进医疗技术转让的优先领域及对接机制。此外，越南代表团还实地参观了奥尔堡大学医院新院区，了解其管理模式、科研系统及医学模拟实训。 此前，在越共中央总书记、国家主席苏林对丹麦进行国事访问期间，越南8·19医院与丹麦奥尔堡大学医院在两国领导人的共同见证下，建立了合作关系并交换了合作谅解备忘录。（完）
-
-標籤：越南、丹麦、高新技术、医疗、科技、数字化、第57号决议、健康越南、第72号决议、Nghị quyết 57
-
-
----
-### 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
-
-*2026-12-22 22:06｜更新：2026-12-22 22:17｜Vietnam+ (VietnamPlus)*
-
-越通社河内——12月22日下午，越南政府总理黎明兴出席监察部门2026年工作总结及2027年任务部署会议。会议以线上线下相结合方式举行，主会场设在政府监察总署，分会场连接全国各省市。 为严明纪律规矩作出突出贡献 据会议报告显示，2026年，监察部门朝着突出重点、聚焦关键的方向创新工作方式，集中力量排查易滋生腐败、浪费和消极现象的领域。单次监察平均时长缩短约80%，从平均492天降至100天以内。通过加强督促落实监察结论，共追回资金并以其他方式处理涉款合计6.613万亿越盾。共有340359人申报财产和收入，其中5519人接受核查。政府监察总署还参谋制定并推动越共中央政治局颁布关于创新监察工作的第32-NQ/TW号决议；完成监察部门约98%档案文件的数字化工作，并将数字数据平台投入试运行。 2027年，监察部门将集中力量贯彻落实第32-NQ/TW号决议，清理积压的监察结论，提高违法资产追缴率；从基层及时化解申诉控告，减少复杂、久拖不决及越级上访案件的发生；同时继续完善体制机制，推进《监察法（修正案）》立法工作；大力推进数字化转型，完善国家申诉控告数据库，并切实提升监察干部队伍整体素质。 黎明兴总理在会上发表讲话时对监察部门在严明纪律、查处违纪违法、纾困解难、释放资源活力、维护民众合法权益及巩固社会信心方面作出的贡献给予表扬。他强调，监察工作必须紧扣党在各个阶段的方针主张和国家发展要求，对阻碍发展、引发群众不满的问题优先开展监察；选准重点并一抓到底，只有彻底纠正违规行为、追回资产并处理违规人员，监察工作才真正取得成效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2-bogAWWXlsndjwitK6yAZ-hhtpI7kt911UYDkeH9hxzckO_6gTs7nD1GSMEDBZ5y0Urs22oVNtu9o0BFsheLq9kONhv-0-vYmPQqM2KFWMJbeqAYYZJ0HYD0VxKpFhMb5UVQ-8l5EvH1mIXgKIsuHafXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg</em></p>
-
-黎明兴总理同与会代表合影。图自越通社
-
-黎明兴总理表示，中央和政治局确定，2027年是加速推进、实现突破、积蓄势头、营造态势、凝聚力量，以实现整个任期发展目标的一年。因此，当前迫切需要高效动员并利用一切资源，彻底厉行节约，同时严明纪律规矩，确保投资与营商环境透明公平，其中监察部门发挥着至关重要的作用。 不仅要查处违规违纪，更要主动预防和预警风险 黎明兴总理强调，要实现快速发展，机构必须清正、干部必须廉洁、公务活动必须严明纪律。他指出，监察工作不仅在于发现并处理违规行为，更要注重未雨绸缪、从基层开展预防、预警和风险管控；特别是要识别法律制度中的不足与空白并提出完善建议，助力打通堵点瓶颈、释放发展资源，从而妥善处理好严格管控与促进发展之间的关系。 本着这一精神，黎明兴总理要求政府监察总署党委、监察部门以及各地方在贯彻落实第32-NQ/TW号决议和第118-KL/TW号结论时必须明确责任、进度与成效。关于落实《监察法》修订主张，他要求必须与司法部、政府办公厅及有关机关密切配合，抓紧起草完善，确保按期将法律草案提请政府审议，预计时间在2027年第一季度。 黎明兴总理同时要求组织架构必须精简、统一、专业、畅通，契合两级地方政府体制并紧贴基层实际。监察项目的选定与实施需以数据分析和风险评估为依据，聚焦民众和企业关切的问题；避免面面俱到、重复检查和职能交叉，绝不给守法单位增添负担。监察结论须做到客观、准确、及时、可行；处理建议须明确具体执行机关、责任人及完成时限。 黎明兴总理还指出，要进一步加强党的建设和整顿工作；严明纪律、强化权力制约、严肃查处公务违法行为，努力打造一支廉洁、有担当、专业、现代化的监察队伍。监察干部需不断提升专业素养，秉持公正之心，坚决督促落实各项监察建议。纪律必须通过行动来彰显，责任必须用实效来证明。（完）
-
-標籤：越南政府总理、黎明兴、监察队伍、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
-
-
----
-### 越南国会主席陈青敏会见白俄罗斯驻越南大使弗拉基米尔·巴拉维科夫
-
-*2026-12-22 20:20｜更新：2026-12-22 20:41｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEWqQa7vKtUz3MOiNGwd8489rty2xqnHjhijRT-HS3IOLlfB_1gAgDXi6zqPYtKjh4MOZbFVuBVqBx9C-cM1O24H_R1dDr6d1pAKVEi2FfwL4KWSInNRN0uRS74b12RTL2uCpFBg6xt4XYSoPO4CmSk%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-cong-hoa-belarus-tai-viet-nam-9238782.jpg.webp&q=75"></div>
-
-越通社河内——12月22日下午，越南国会主席陈青敏在国会大厦会见了前来辞行拜会的白俄罗斯驻越南特命全权大使弗拉基米尔·巴拉维科夫（Uladzimir Baravikou）。 国会主席陈青敏在会见中强调，越南始终珍视与白俄罗斯的传统友好关系和战略伙伴关系，高度评价两国关系取得的良好发展，特别是双方于2025年5月建立战略伙伴关系以来双边关系取得的进展。 国会主席陈青敏建议双方协调落实两国高层领导人达成的共识和协议，为2027年两国建立外交关系35周年纪念活动作出切实贡献。 关于议会合作，国会主席陈青敏希望保持两国议会各级代表团互访和接触，以分享立法、政策制定以及监督双边合作协议落实方面的经验。 白俄罗斯大使弗拉基米尔·巴拉维科夫表示，白俄罗斯高层领导人始终高度重视越南，并将越南视为白俄罗斯在东南亚最重要的合作伙伴之一。他强调，白俄罗斯希望在尤其是贸易、投资、工业和航空运输等领域进一步深化与越南的关系，。 巴拉维科夫大使表示决心发挥桥梁作用，推动越白合作关系全面、务实、高效发展；并透露，白俄罗斯驻越南大使馆计划举办多项活动，庆祝两国建立外交关系35周年（1992—2027年）。 值此机会，巴拉维科夫大使向国会主席陈青敏转达了白俄罗斯高层领导人的问候，并转达了白俄罗斯高层领导人邀请国会主席陈青敏于适当时间尽早访问白俄罗斯的口信。（完）
-
-標籤：越南国会主席陈青敏、白俄罗斯驻越南大使、弗拉基米尔·巴拉维科夫、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -258,22 +256,6 @@
 
 
 ---
-### 实施2026年《首都法》：文化、体育、旅游及文化产业发展相关决议实施成效
-
-*2026-12-22 07:30｜Vietnam+ (VietnamPlus)*
-
-为落实《2026年首都法》，河内市人民议会出台了一系列关于文化、体育、旅游及文化产业发展的政策。这些决议着重于保护和弘扬文化价值与遗产的机制；调动社会资源；发展文化体育机构；规范广告宣传；以及发展夜间经济。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
-
-《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
-
-展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
-
-標籤：首都法、实施成效、文化产业、夜间经济
-
-
----
 ### 越南同奈省圣诞装饰品生产迎来旺季
 
 *2026-12-22 10:42｜Vietnam+ (VietnamPlus)*
@@ -396,7 +378,7 @@
 
 *2026-12-23 01:00｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gmUZ9stzQQysNMnjm-vUUJyuuAaDF3rekIuxMONciCxOMnnJS9TAdz0DWcY9E9mC6XwUWfLM4eIv03-VsL4hemSnxWikRZI5uYNXY2FcErqGzoVQ-_P30DIrVf2jjyf4U%2Fvnanet_potal-dong-nai-xay-dung-thuong-hieu-ho-tieu-sach-huu-co-tu-nong-ho-8649397.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gmUZ9stzQQysNMnjm-vUUJyuuAaDF3rekIuxMONciCxOMnnJS9TAdz0DWcY9E9mC6XwUWfLM4eIv03-VsL4hemSnxWikRZI5uYNXY2FcErqGzoVQ-_P30DIrVf2jjyf4U/vnanet_potal-dong-nai-xay-dung-thuong-hieu-ho-tieu-sach-huu-co-tu-nong-ho-8649397.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——2026年越南胡椒和香料出口额预计达近23亿美元，同比增长7.2%；出口量达45.796万吨，同比增长9.7%。其中，胡椒出口额就达18亿美元，创历史新高，越南胡椒和香料产业继续巩固其在全球市场上的地位。然而，面对国内供应趋减、投入成本上升以及质量要求日益严苛等挑战，该行业需着力发展原料产区、推进精深加工并提升竞争力。 这是近日在胡志明市举行的越南胡椒和香料协会（VPSA）第八届代表大会（2026—2031年任期）上重点强调的发展方向。 据越南胡椒和香料协会介绍，2021—2026年期间，该行业受到全球市场多重波动的影响，同时进口市场对农药残留、重金属、微生物指标以及环境与社会责任方面的规定日益严格。 值得注意的是，越南国内胡椒供应呈下降趋势。2026年，越南胡椒产量预计达19万吨，较2025年下降2.6%，占9个主要生产国总产量的32.1%。主要原因是气候变化、病虫害、投入成本上升，以及咖啡、榴莲等经济效益更高作物的竞争。与此同时，2026年全球胡椒产量预计达59.2435万吨，同比增长8.9%，主要得益于巴西和印度的产量恢复。
 
@@ -436,7 +418,7 @@
 
 *2026-12-23 05:00｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9lSoI73n5Pv21_8A6cT7cug7eJ65IGDAH2ig3zTuFFW8SSWMUTWv_2MmLXZwYyshgLnLk2fZTqF3TMHjJqqIJrHmPLmkFQsqns6z7ig2dFCA%2Fvnanet_potal-quang-tri-nang-cao-chat-luong-cay-giong-lam-nghiep-8699793.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9lSoI73n5Pv21_8A6cT7cug7eJ65IGDAH2ig3zTuFFW8SSWMUTWv_2MmLXZwYyshgLnLk2fZTqF3TMHjJqqIJrHmPLmkFQsqns6z7ig2dFCA/vnanet_potal-quang-tri-nang-cao-chat-luong-cay-giong-lam-nghiep-8699793.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——2026年，越南林产品出口额预计达195亿美元，同比增长8.7%，贸易顺差约158.5亿美元。其中，前11个月出口额约180.7亿美元。面对国际市场波动和绿色贸易标准日趋严格的形势，越南林业部门将2027年工作重点放在推动出口增长、提高森林质量和促进可持续发展上。 12月18日，越南农业与环境部在河内召开林业与护林、自然保护和生物多样性领域2026年工作总结暨2027年任务部署会议。会上，农业与环境部副部长阮国治要求各单位集中落实经济增长、公共投资、法律文件制定、林产品出口、森林覆盖率以及落实党的各项指示和决议等六大重点任务。 据林业与护林局副局长范鸿良介绍，2026年林业领域8项指标中有7项完成或超额完成。全国森林覆盖率保持在42.03%，造林面积近27万公顷，同比增长2.8%；人工林木材采伐量约2550万立方米，为木材加工产业提供了原料保障。 此外，全年新增可持续森林经营认证面积超过27.3万公顷，全国获得认证的森林总面积约97万公顷。森林环境服务费收入超过4.04万亿越盾，超额完成年度计划15.5%。 2027年，林业部门力争将森林覆盖率保持在42%，林业生产总值增长4.5%至5%，集中造林25万至30万公顷，新增可持续森林经营认证面积约12万公顷，人工林木材采伐量约2500万立方米，森林环境服务费收入达3.5万亿越盾。 在数字化转型方面，林业数据库建设自2013年启动，目前已收录约100万名森林所有者和700万个林地地块的信息。林业与护林局还公布了1.0版森林边界地图，以满足欧盟《零毁林法案》（EUDR）的相关要求，并推动北中部、西原和南中部地区减排付费协议的实施与谈判。 在自然保护和生物多样性领域，2026年，春连、八沙、Ea Sô和芒涅4个自然保护区升级为国家公园，使全国国家公园总数增至38个。
 
@@ -608,7 +590,7 @@
 
 *2026-12-22 16:10｜更新：2026-12-22 16:14｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9wao6i9JWsB8yn7f5T9hs2bKMXJA4O4IFzMlAub_NpEoxRG9ck1uUf5pQf316qkfBhR74MKhJ_fyxeiVZSPn2ZAI4CRbTAhF-UGMa4OXtlxZ9cE9RzkbdPlH4ZnLjbuqk%2Fvnanet-potal-viet-nam-du-kien-xuat-khau-hon-77-trieu-tan-gao-nam-2026-8547747.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9wao6i9JWsB8yn7f5T9hs2bKMXJA4O4IFzMlAub_NpEoxRG9ck1uUf5pQf316qkfBhR74MKhJ_fyxeiVZSPn2ZAI4CRbTAhF-UGMa4OXtlxZ9cE9RzkbdPlH4ZnLjbuqk/vnanet-potal-viet-nam-du-kien-xuat-khau-hon-77-trieu-tan-gao-nam-2026-8547747.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——越南农业与环境部预计，2027年越南在满足国内消费需求后，可供出口的商品大米约为822.9万吨，其中优质大米和香米占75%。出口供应主要集中在2027年2月、3月、8月和9月。该部建议有关部门提前做好稻米收购、加工和销售衔接，根据供应能力和市场需求灵活调控出口。 这是越南农业与环境部近日致工贸部的一份关于2027年商品稻谷、大米供需平衡情况的文件内容。 据测算，2027年九龙江三角洲地区预计水稻收获面积近395万公顷，总产量达2533.9万吨。扣除约888万吨国内消费需求后，预计剩余商品稻谷1645.9万吨，折合822.9万吨大米，可供出口。该地区是越南出口大米的主要供应来源，其他地区的稻米产量主要用于国内消费。
 
@@ -677,20 +659,6 @@
 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
 
 標籤：奠边省、旅游、山区
-
-
----
-### 全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-
-*2026-12-19 08:30｜Vietnam+ (VietnamPlus)*
-
-1946年12月19日是越南历史上的重要里程碑，标志着越南人民抗击法国殖民侵略、捍卫民族独立的长期抗战。响应胡志明主席发出的《全民抗战号召》，全国军民团结一心，以“决死让祖国决生”的坚定信念，毅然投身抗战。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75"></div>
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-標籤：越南革命、国家发展、全国抗战
 
 
 ---
@@ -766,7 +734,7 @@
 
 越通社河内——12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。 老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg</em></p>
 
 颁奖典礼。图自越通社
 
@@ -785,3 +753,27 @@
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
 標籤：宁平省、体育舞蹈、亚洲世界级赛事、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
+
+*2026-12-11 15:40｜更新：2026-12-11 15:46｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
+
+越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
+
+標籤：运动员、报名参加、两国一赛道、河口、国际自行车赛、越中、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 越南车手在国际拉力短道赛中表现亮眼
+
+*2026-12-07 11:25｜更新：2026-12-07 11:39｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"></div>
+
+越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
+
+標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72

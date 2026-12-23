@@ -148,27 +148,11 @@ Dalam pada itu, beliau menasihatkan orang ramai yang merancang pulang bercuti su
 
 
 ---
-### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
-
-*2026-12-22 03:18｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T103141.990.png&q=75"></div>
-
-（吉隆坡22日讯）雪兰莪州务大臣拿督斯里阿米鲁丁及财政部秘书长丹斯里佐汉，今早10时在国家王宫面向国家元首苏丹依布拉欣宣誓就任部长。
-
-阿米鲁丁受委为首相署部长，佐汉则出任财政部长。宣誓仪式也有多名内阁部长出席，包括首相拿督斯里安华。
-
-另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
-
-在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
-
-
----
 ### Isu perparitan Kampung Bintawa diberi perhatian
 
 *2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T191341.541.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
 
@@ -187,6 +171,22 @@ Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama sem
 “Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
 
 Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
+
+
+---
+### 阿米鲁丁佐汉宣誓就任部长 卡立缺席副首相宣誓仪式
+
+*2026-12-22 03:18｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T103141.990.png&q=75"></div>
+
+（吉隆坡22日讯）雪兰莪州务大臣拿督斯里阿米鲁丁及财政部秘书长丹斯里佐汉，今早10时在国家王宫面向国家元首苏丹依布拉欣宣誓就任部长。
+
+阿米鲁丁受委为首相署部长，佐汉则出任财政部长。宣誓仪式也有多名内阁部长出席，包括首相拿督斯里安华。
+
+另一方面，巫统主席拿督斯里阿末扎希昨晚在最高理事会会议后表示，该党维持退出团结政府的立场，并强调首相安华所宣布的新内阁阵容与国阵无关，因此谢绝任何内阁职位委任。
+
+在此情况下，原受委为副首相的国防部长拿督斯里莫哈末卡立诺丁，并未前往国家王宫宣誓就任。
 
 
 ---

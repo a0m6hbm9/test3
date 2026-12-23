@@ -4,9 +4,7 @@
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -16,9 +14,7 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -48,9 +44,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 2026年12月17日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 2026年12月23日韩国主要报纸头条新闻
 
@@ -76,7 +70,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 12月22日，首尔大学学生会召开学生大会，讨论大法院院长弹劾事态。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -114,7 +108,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 2025年 韩国太空新创公司INNOSPACE研制的运载火箭“韩光-NANO”号正常发射升空，但因箭体异常而坠落。这是韩国民营企业首次执行商业发射任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -140,9 +134,7 @@ SK海力士在美举行HBM先进封装厂动工仪式
 
 SK海力士二季度营业利润同比增557.2%再创新高
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -162,7 +154,7 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -182,9 +174,7 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 韩国5000名大学生明将集会反对弹劾最高院长
 
@@ -204,7 +194,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -224,9 +214,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -256,7 +244,7 @@ lizhengyun@yna.co.kr
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -278,7 +266,7 @@ lizhengyun@yna.co.kr
 
 另针对国会弹劾方所提六项弹劾理由之一的“长期未行使法官提名权及拒绝再次提名”，律师团表示，已向总统府和大法院法院行政处申请调取相关文件。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -302,7 +290,7 @@ lizhengyun@yna.co.kr
 
 资料图片：水原地方法院平泽分院 韩联社（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -320,9 +308,7 @@ lizhengyun@yna.co.kr
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 韩青年年均收入近16万元 约为中老年人群体七成
 
@@ -348,7 +334,7 @@ lizhengyun@yna.co.kr
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -358,9 +344,7 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -370,9 +354,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -382,9 +364,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 15：30外汇汇率:1美元=1339.3韩元
 
@@ -410,7 +390,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -432,7 +412,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
 
 
 ---
@@ -493,6 +473,12 @@ lizhengyun@yna.co.kr
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -638,6 +624,14 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 韩美元首商定推动安全磋商提速
@@ -706,6 +700,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 韩美领导人在海湖庄园举行会谈
@@ -727,6 +727,14 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 李在明结束秘鲁访问行程 将再赴美会晤特朗普
 
 韩美元首将实现近一年半四度会晤 或主谈安全
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -780,6 +788,12 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 韩外交部：日本安全政策应遵守和平宪法
@@ -797,6 +811,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816820001300_P4.jpg&q=75"></div>
 
 12月18日，韩国外交部召见中条一夫，就日本政府再次提出对独岛主权的不当主张表示抗议。图为中条一夫进入外交部办公楼。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔大学学生大会通过谴责弹劾最高院长决议</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
@@ -860,6 +880,14 @@ zhanglili456@yna.co.kr
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 韩国高粱酒进口额创26年新高 价格走高成主因
 
 
@@ -904,6 +932,14 @@ KOSDAQ开盘报759.56点，较前一交易日上升0.37点。
 
 KOSDAQ收盘报759.19点，较前一交易日上升12.27点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲139.86
@@ -943,6 +979,14 @@ KOSPI收盘报5290.34点，较前一交易日上升139.86点。
 *2026-12-21 09:02｜中文新闻组*
 
 KOSPI开盘报5212.94点，较前一交易日上升62.46点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303640088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>央行职员反对迁址</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122303180088100_P2.jpg?w=1200&ssl=1&quality=75"></div>
+
+首尔大学学生大会通过谴责弹劾最高院长决议
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302490088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乐天世界大厦变身圣诞树</em></p>
 
 
 ---
