@@ -114,21 +114,21 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 芬兰政治家：芬兰需与俄开展外交而非加入北约反导系统
+### 芬兰政治家：芬兰应与俄开展外交对话，而非加入北约反导系统
 
-*2026-12-23 17:20｜俄罗斯卫星通讯社*
+*2026-12-23 17:20｜更新：2026-12-23 23:56｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社莫斯科12月23日电 芬兰政党“自由联盟”成员、芬兰政治家阿曼多·梅马向卫星通讯社表示，芬兰不应加入‌北约一体化防空反导系统，而应与俄罗斯开展外交并回归中立。
+俄罗斯卫星通讯社莫斯科12月23日电 芬兰政党“自由联盟”成员、芬兰政治家阿曼多·梅马向卫星通讯社表示，芬兰不应加入‌北约一体化防空反导系统，而应与俄罗斯开展外交对话并回归中立。
 
 12月22日，芬兰国防部表示，芬兰将于2027年初加入‌北约一体化防空反导系统。
 
-梅马称：“尽管国防部对这些项目大加称赞，但现实是，与俄罗斯开展外交并回归中立，对芬兰而言是更好的选择。”
+梅马称：“尽管国防部对这些项目大加称赞，但现实是，与俄罗斯开展外交对话、回归中立，对芬兰而言是更好的选择。”
 
-梅马补充说，芬兰向乌克兰提供军事支持，正在对俄奉行侵略性政策。
+梅马补充说：芬兰向乌克兰提供军事支持，正在对俄奉行侵略性政策。
 
-梅马认为：“如今芬兰担心因其行为遭到反制，于是不断扩充防空系统。”
+梅马认为：“如今芬兰担心自身行为遭到反制，因而不断扩充防空系统。”
 
-近年来，俄罗斯多次指出，北约在俄西部边界进行“前所未有”的活动，不断扩大倡议并称之为“遏制俄罗斯的侵略”。莫斯科也曾多次对北约在扩充力量表示过担忧。
+近年来，俄罗斯多次指出，北约在俄西部边界进行“前所未有”的活动，不断扩大军事部署，并称其为“遏制俄罗斯的侵略”。莫斯科也曾多次对北约在扩充力量表示担忧。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F03%2F1068694541_0%3A153%3A1024%3A563_1920x0_80_0_0_a2e999b37d29d60c99b1cc5dcfb9abd6.jpg&q=75"></div><p align="center"><em>专家：除俄罗斯外，中国也将成为北约的目标 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
@@ -860,6 +860,24 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 英国首相：英国缺乏中国式政治规划
+
+*2026-12-23 08:09｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月23日电 英国首相安迪·伯纳姆表示，英国缺乏中国那样的政治规划水平。
+
+伯纳姆在英国喜剧播客节目《育儿地狱》（Parenting Hell）中说：“我认为他们（中国）确实有某种清晰方针，不是吗？整个国家都知道：‘好，就这样，这就是我们在做的事。’我认为我们缺少这一点。”
+
+伯纳姆在播客中讲述，他在G20峰会期间与中国国家主席习近平会面。交谈中，习近平告诉伯纳姆，中国正在完成第十五个五年发展规划。首相则向中国国家主席表示，英国正开始实施一项十年发展计划，并“试图赶上”中国。
+
+周四（12月17日），伯纳姆提出了英国十年发展计划。首相指出，计划措施包括保障英国人体面住房，加强国家对供水公司的监管，降低公共交通票价以及发展能源基础设施。此外，伯纳姆承诺努力恢复工业潜力、改革社会保障体系并实行权力下放。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101676/14/1016761431_0:477:2738:1572_1920x0_80_0_0_b32a4673c172b819eca70b7860796057.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国前首相：孤立中国注定不会成功 - 俄罗斯卫星通讯社, 1920, 24.06.2025</em></p>
+
+標籤：国际、英国、规划、中国、双边关系
+
+
+---
 ### 特朗普：新的芯片限制措施可能损害美国利益
 
 *2026-12-23 08:02｜俄罗斯卫星通讯社*
@@ -878,29 +896,11 @@ MIA „Rossiya Segodnya“
 
 不过，他同时表达了对美国很快将主导芯片市场的信心。他说：“在很短的时间内，全球生产的芯片中，可能将有50%产自美国。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F1a%2F1070975551_0%3A0%3A1274%3A510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png&q=75"></div><p align="center"><em>特朗普称芯片在中国台湾制造：美国算盘与“弃台”信号 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称芯片在中国台湾制造：美国算盘与“弃台”信号 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 特朗普称芯片在中国台湾制造：美国算盘与“弃台”信号
 
 標籤：国际、美国、芯片、限制
-
-
----
-### 英国首相：英国缺乏中国式政治规划
-
-*2026-12-23 08:09｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月23日电 英国首相安迪·伯纳姆表示，英国缺乏中国那样的政治规划水平。
-
-伯纳姆在英国喜剧播客节目《育儿地狱》（Parenting Hell）中说：“我认为他们（中国）确实有某种清晰方针，不是吗？整个国家都知道：‘好，就这样，这就是我们在做的事。’我认为我们缺少这一点。”
-
-伯纳姆在播客中讲述，他在G20峰会期间与中国国家主席习近平会面。交谈中，习近平告诉伯纳姆，中国正在完成第十五个五年发展规划。首相则向中国国家主席表示，英国正开始实施一项十年发展计划，并“试图赶上”中国。
-
-周四（12月17日），伯纳姆提出了英国十年发展计划。首相指出，计划措施包括保障英国人体面住房，加强国家对供水公司的监管，降低公共交通票价以及发展能源基础设施。此外，伯纳姆承诺努力恢复工业潜力、改革社会保障体系并实行权力下放。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101676%2F14%2F1016761431_0%3A477%3A2738%3A1572_1920x0_80_0_0_b32a4673c172b819eca70b7860796057.jpg.webp&q=75"></div><p align="center"><em>英国前首相：孤立中国注定不会成功 - 俄罗斯卫星通讯社, 1920, 24.06.2025</em></p>
-
-標籤：国际、英国、规划、中国、双边关系
 
 
 ---
@@ -1006,7 +1006,7 @@ MIA „Rossiya Segodnya“
 
 苏霍列特院长强调：“今天有许多东西把我们联系在一起，而通过创意产业来实现这一点，是一种普遍的沟通方式。‘创意产业’这一概念包括科学、文化、教育、经济、社会领域——在人类生活中，找不到任何一个没有创意产业的领域。”她还补充说，这是一个绝对民主的概念。在她看来，任何学习过程都通过对人、人的理智和情感产生影响来进行，而且没有任何一个项目不包含创意产业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074767524_0%3A449%3A2560%3A1473_1920x0_80_0_0_03aece9281c49995e0f96d147c48b43c.jpg&q=75"></div><p align="center"><em>专家：俄中民办高校联盟为两国整体教育合作注入新动能 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074767524_0:449:2560:1473_1920x0_80_0_0_03aece9281c49995e0f96d147c48b43c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：俄中民办高校联盟为两国整体教育合作注入新动能 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 中国专家：俄中民办高校联盟为两国教育合作注入新动能
 
@@ -1030,7 +1030,7 @@ MIA „Rossiya Segodnya“
 
 俄副总理兼财政部长西卢安诺夫完成5次出访，其中1次到中国，他当时陪同俄总统出访。负责数字化、教育、科学和青年政策的副总理切尔内申科完成4次外访，其中2次到中国，均作为俄总统代表团成员。俄国防部长别洛乌索夫完成3次出访，其中1次到。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074767524_0%3A449%3A2560%3A1473_1920x0_80_0_0_03aece9281c49995e0f96d147c48b43c.jpg&q=75"></div><p align="center"><em>专家：俄中民办高校联盟为两国整体教育合作注入新动能 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074767524_0:449:2560:1473_1920x0_80_0_0_03aece9281c49995e0f96d147c48b43c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：俄中民办高校联盟为两国整体教育合作注入新动能 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 中国专家：俄中民办高校联盟为两国教育合作注入新动能
 
@@ -1552,6 +1552,28 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 摩尔多瓦前总统：桑杜断绝与俄罗斯关系的政策违背摩尔多瓦利益
+
+*2026-12-24 00:11｜俄罗斯卫星通讯社*
+
+摩尔多瓦前总统、反对党社会领导人伊戈尔·多东表示，摩尔多瓦现任领导层断绝与俄罗斯关系并退出独联体的政策违背了国家利益和相当一部分公民的意愿。
+
+多东在Telegram自己的频道上写道：“大多数摩尔多瓦公民赞同与俄罗斯和其他独联体国家保持良好、友好和互利的关系。但是现任的领导层却选择了完全另外的政策——断绝与俄罗斯的关系，退出独联体，并终止长期以来的合作。这个政策违背了摩尔多瓦的国家利益和相当一部分公民的意愿。”
+
+多东表示，社会党赞同与俄罗斯和独联体国家保持联系。
+
+他强调：“我们始终倡导对话、伙伴关系和维护传统关系。”
+
+在2020年底亲西方政治家玛雅·桑杜在总统选举获胜后俄罗斯与摩尔多瓦之间的关系显著恶化。摩尔多瓦官员多次表示希望与独联体机构保持距离，暂停了独联体合作协议，封锁了俄罗斯的电视广播并减少了俄罗斯驻摩尔多瓦大使馆的人员数量。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/15/1074749366_0:72:1350:612_1920x0_80_0_0_56cba77ecc3f8539922b07a1549d7089.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>摩尔多瓦副总理兼外交部长米哈伊·波普绍 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+
+摩尔多瓦外交部：摩在加入欧盟后将对俄罗斯公民实施签证制度
+
+標籤：摩尔多瓦、前总统、俄罗斯、关系、断绝、桑杜
+
+
+---
 ### 俄副外长：俄罗斯认为所有天然海峡应保持自由通行
 
 *2026-12-23 23:33｜俄罗斯卫星通讯社*
@@ -1566,7 +1588,7 @@ MIA „Rossiya Segodnya“
 
 尽管个别船只仍继续通过霍尔木兹海峡航行，但通行量大幅低于冲突前的水平。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073151725_0:716:3068:1943_1920x0_80_0_0_ebad337496f20a6d02935164872d82f7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073151725_0:716:3068:1943_1920x0_80_0_0_cefebe370087075827971c83c7b25a79.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在
 
@@ -1618,7 +1640,7 @@ MIA „Rossiya Segodnya“
 
 他补充说，必须解决向提供各类援助，包括人道主义援助的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F1a%2F1070975551_0%3A0%3A1274%3A510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png&q=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 特朗普：古巴境内的军事行动将取决于当地武器生产情况
 
@@ -1640,7 +1662,7 @@ MIA „Rossiya Segodnya“
 
 此前，美国总统特朗普表示，两年内或更短时间内，古巴将发生“非常重大的事情”，古巴领导层将“别无选择，只能垮台”。国家主席迪亚斯-卡内尔承诺，任何企图攻击古巴的人都将面临“人间地狱”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_d61c25960530987730b258f8599136fd.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 特朗普：古巴境内的军事行动将取决于当地武器生产情况
 
@@ -1660,7 +1682,7 @@ MIA „Rossiya Segodnya“
 
 拉夫罗夫表示，首先应当依靠地区国家间的对话以及自身力量来解决问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101611%2F36%2F1016113691_0%3A262%3A1936%3A1036_1920x0_80_0_0_443d13fc3bc944265180231e29bda64f.jpg&q=75"></div><p align="center"><em>美国航空母舰乔治•华盛顿号 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101611/36/1016113691_0:262:1936:1036_1920x0_80_0_0_443d13fc3bc944265180231e29bda64f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国航空母舰乔治•华盛顿号 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 媒体：在波斯湾的三艘美国航母中的一艘已离开该地区
 
@@ -1758,7 +1780,7 @@ MIA „Rossiya Segodnya“
 
 里亚布科夫指出：“如果类似的三方机制确实能够建立，我方正是希望将这些观点作为俄核不扩散问题与风险对话的基础。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A445%3A3072%3A1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg&q=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:445:3072:1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务
 
@@ -1822,7 +1844,7 @@ MIA „Rossiya Segodnya“
 
 此前乌克兰暂停了在德涅斯特河沿岸维和行动中的军事观察员活动，“5+2”模式的工作也因俄罗斯和乌克兰之间的冲突而暂停。蒂拉斯波尔和多次呼吁基希讷乌恢复建设性互动，停止单方面限制的做法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F15%2F1071440523_0%3A817%3A3072%3A2046_1920x0_80_0_0_e5793470832fecc71431804c4adf2676.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/15/1071440523_0:817:3072:2046_1920x0_80_0_0_e5793470832fecc71431804c4adf2676.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄外交部：乌军在德涅斯特河沿岸附近集结引发担忧
 
@@ -1844,7 +1866,7 @@ MIA „Rossiya Segodnya“
 
 成员国除俄罗斯外还包括挪威、芬兰、瑞典、冰岛、丹麦、加拿大和美国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F05%2F1070062406_0%3A63%3A768%3A370_1920x0_80_0_0_983093a9314ec0bd169748eef7c48531.png&q=75"></div><p align="center"><em>俄外交部：北约继续推行加强北极地区军事化方针 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/05/1070062406_0:63:768:370_1920x0_80_0_0_39187aef3f20758d559d1e39300ed0f9.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：北约继续推行加强北极地区军事化方针 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄外交部：北约继续推行加强北极地区军事化方针
 
@@ -1864,7 +1886,7 @@ MIA „Rossiya Segodnya“
 
 强调：“在此我想尤其指出卡塔尔、阿联酋和我们在该地区的其他同行发挥的作用。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F07%2F1064401565_0%3A63%3A3197%3A1342_1920x0_80_0_0_d955b14ea684075380ec55ff0adcf970.jpg&q=75"></div><p align="center"><em>Здание МИД России в Москве. - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/07/1064401565_0:63:3197:1342_1920x0_80_0_0_ffc7766e3ce24f6b603eab17f466cdf2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Здание МИД России в Москве. - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄外交部：外长拉夫罗夫正关注围绕在法国俄罗斯记者的情况
 
@@ -1878,7 +1900,7 @@ MIA „Rossiya Segodnya“
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1896,7 +1918,7 @@ MIA „Rossiya Segodnya“
 
 无人机, 俄罗斯, 反无人机, 军事, 军事行动, 乌克兰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F01%2F1073891432_0%3A50%3A1000%3A613_1920x0_80_0_0_42fe33fde00378c5d5b9aa7eaec256cb.jpg&q=75"></div><p align="center"><em>俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/01/1073891432_0:50:1000:613_1920x0_80_0_0_be0c4c37a32d155b68b1e81bde33a812.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯国防部表示，自特别军事行动展开以来，俄军累计击落超过32万架乌克兰无人机。
 
@@ -1904,7 +1926,7 @@ MIA „Rossiya Segodnya“
 
 消息指出，此外，累计摧毁火箭炮1807门、野战炮和迫击炮37136门、特种军用车辆80031辆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F01%2F01%2F1069159948_0%3A290%3A2151%3A1150_1920x0_80_0_0_284a504ab175284f05675efb28c0a869.jpg&q=75"></div><p align="center"><em>俄防空系统过去一昼夜击落1242架乌军无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/01/1069159948_0:290:2151:1150_1920x0_80_0_0_c5fec1870181fec4c579ec7175033f51.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄防空系统过去一昼夜击落1242架乌军无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄防空系统过去一昼夜击落1242架乌军无人机
 
@@ -1922,7 +1944,7 @@ MIA „Rossiya Segodnya“
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1940,11 +1962,11 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Taisija Voroncova
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/01/1f/1056779554_0:136:3156:1911_1920x0_80_0_0_da1c18878f48eb42c6a52bc4ae0a0629.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄赫尔松州州长：乌军袭击造成一名五个孩子的母亲死亡 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/01/1f/1056779554_0:136:3156:1911_1920x0_80_0_0_76d1e4eefc8f284df548a3a6a84cf27f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄赫尔松州州长：乌军袭击造成一名五个孩子的母亲死亡 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社辛菲罗波尔12月23日电 俄罗斯赫尔松州州长萨利多表示，该州一辆汽车遭乌军无人机袭击，一名五个孩子的母亲丧生，她是区政府工作人员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F02%2F1059488650_0%3A414%3A3052%3A1635_1920x0_80_0_0_58eca6ba4df78b3068457b7c5b021c2c.jpg.webp&q=75"></div><p align="center"><em>俄军击中基辅FP-9、“火烈鸟”导弹及无人机的生产企业 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/06/02/1059488650_0:414:3052:1635_1920x0_80_0_0_ccc83157ae5544733151abb4ad3daf60.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军击中基辅FP-9、“火烈鸟”导弹及无人机的生产企业 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄军击中基辅FP-9、“火烈鸟”导弹及无人机的生产企业
 
@@ -2022,7 +2044,7 @@ MIA „Rossiya Segodnya“
 
 © Depositphotos.com / Alexshyripa
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/03/1038641865_0:160:3073:1888_1920x0_80_0_0_aa6fe77a7bdef1dc15fbaa80c7b0ca6f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯从中国进口的土豆增长四分之一 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F03%2F1038641865_0%3A160%3A3073%3A1888_1920x0_80_0_0_aa6fe77a7bdef1dc15fbaa80c7b0ca6f.jpg&q=75"></div><p align="center"><em>11月俄罗斯从中国进口的土豆增长四分之一 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月俄罗斯从中国进口的土豆同比增长四分之一，达到120万美元。
 
@@ -2030,7 +2052,7 @@ MIA „Rossiya Segodnya“
 
 11月，俄罗斯跻身中国土豆进口国前五名。泰国是最大的进口国，进口额达1070万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/03/1f/1033386343_0:409:3076:1639_1920x0_80_0_0_5e141b5d9b6ef8f50d15a10912bd5e73.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯2026年1-11月对华石油供应量增长17.5% - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F03%2F1f%2F1033386343_0%3A409%3A3076%3A1639_1920x0_80_0_0_5e141b5d9b6ef8f50d15a10912bd5e73.jpg&q=75"></div><p align="center"><em>俄罗斯2026年1-11月对华石油供应量增长17.5% - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯2026年1-11月对华石油供应量增长17.5%
 
@@ -2060,7 +2082,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Ng Han Guan
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074476581_0:0:2501:1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074476581_0%3A0%3A2501%3A1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg&q=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月份俄罗斯继续减少中国啤酒进口，进口额较10月份下降25%，至403万美元。
 
@@ -2068,7 +2090,7 @@ MIA „Rossiya Segodnya“
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2096,7 +2118,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaly Timkiv
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101995/52/1019955232_0:330:2872:1945_1920x0_80_0_0_cb0965c5152dcd3760ad279411d89849.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101995%2F52%2F1019955232_0%3A330%3A2872%3A1945_1920x0_80_0_0_cb0965c5152dcd3760ad279411d89849.jpg&q=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，11月份俄罗斯对华大麦出口额达到创纪录的4590万美元。
 
@@ -2132,7 +2154,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/02/1064316669_0:160:3072:1888_1920x0_80_0_0_9b31986389eb2ad12993ecbadb67d911.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A160%3A3072%3A1888_1920x0_80_0_0_9b31986389eb2ad12993ecbadb67d911.jpg&q=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，11月俄罗斯的中国卡车进口较去年同期增加一倍，达到1.505亿美元。
 
@@ -2140,7 +2162,7 @@ MIA „Rossiya Segodnya“
 
 11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2170,7 +2192,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexey Malgavko
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:151:3103:1896_1920x0_80_0_0_afa840dbb40d860f2ab0f280ffb12722.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A151%3A3103%3A1896_1920x0_80_0_0_afa840dbb40d860f2ab0f280ffb12722.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，按月计算，11月俄罗斯对华猪肉出口额增长两倍，达到750万美元。
 
@@ -2180,7 +2202,7 @@ MIA „Rossiya Segodnya“
 
 牛及其他非禽类动物副产品出口额增长了五分之一，达到840万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103155/94/1031559412_0:410:3072:1639_1920x0_80_0_0_2a08f8572987c8b58903fafd726577f8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄农产品出口发展中心：俄罗斯对华猪肉出口量增长64% - 俄罗斯卫星通讯社, 1920, 26.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103155%2F94%2F1031559412_0%3A410%3A3072%3A1639_1920x0_80_0_0_2a08f8572987c8b58903fafd726577f8.jpg&q=75"></div><p align="center"><em>俄农产品出口发展中心：俄罗斯对华猪肉出口量增长64% - 俄罗斯卫星通讯社, 1920, 26.10.2026</em></p>
 
 俄农产品出口发展中心：俄罗斯对华猪肉出口量增长64%
 
@@ -2204,7 +2226,7 @@ MIA „Rossiya Segodnya“
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2222,7 +2244,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2244,7 +2266,7 @@ MIA „Rossiya Segodnya“
 
 火灾导致热解装置数台设备受损。维修需要时间，加之冬季调试难度较大，因此决定明年一次性启动所有装置。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053634863_0:591:3072:1820_1920x0_80_0_0_1513ae1e4950d5e26d3e1794f076bcda.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯阿穆尔州州长瓦西里·奥尔洛夫 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053634863_0%3A591%3A3072%3A1820_1920x0_80_0_0_1513ae1e4950d5e26d3e1794f076bcda.jpg&q=75"></div><p align="center"><em>俄罗斯阿穆尔州州长瓦西里·奥尔洛夫 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
 
 俄州长：2027年后天然气产业集群将大大改变阿穆尔州宏观经济指标
 
@@ -2266,7 +2288,7 @@ MIA „Rossiya Segodnya“
 
 刘慈欣的其他作品也已被翻译成俄文，包括长篇小说《黑暗森林》《死神永生》《球状闪电》《超新星纪元》，以及短篇小说集《流浪地球》和《朝闻道》。这些作品大部分是从英文版转译而来的。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/0c/1074090891_0:72:1280:584_1920x0_80_0_0_ea24fcf75c68c67ef19b6bfc6d271ce5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国著名导演牟森 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0c%2F1074090891_0%3A72%3A1280%3A584_1920x0_80_0_0_ea24fcf75c68c67ef19b6bfc6d271ce5.jpg&q=75"></div><p align="center"><em>中国著名导演牟森 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
 
 中国导演牟森： 话剧《静静的顿河》一定会到中国巡演 希望能将契诃夫作品搬上舞台
 
@@ -2290,7 +2312,7 @@ MIA „Rossiya Segodnya“
 
 米努林娜表示，最大外资投资者-中国海尔集团已在鞑靼斯坦建成有六座工厂，并正继续扩大对当地的投资。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102854/77/1028547725_0:405:3072:1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102854%2F77%2F1028547725_0%3A405%3A3072%3A1634_1920x0_80_0_0_4e41c27fa7aed5cdd753e2f91410e480.jpg&q=75"></div><p align="center"><em>俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 俄亚洲工业家与企业家联合会主席：俄罗斯需要借鉴中国扶持中小企业的经验
 
@@ -2314,7 +2336,7 @@ MIA „Rossiya Segodnya“
 
 中国海关总署12月8日发布的统计数据显示，2026年1月至11月，中俄贸易总额达2717.96亿美元，同比增长33.4%。其中，前11个月，中国对俄罗斯出口1215.38亿美元，同比增长32.5%；中国自俄罗斯进口1502.58亿美元，同比增长34.2%。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/08/09/1052371017_0:397:3138:1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F08%2F09%2F1052371017_0%3A397%3A3138%3A1652_1920x0_80_0_0_a6fb30480585dacf9005866c1acec90a.png&q=75"></div><p align="center"><em>俄罗斯建筑师考察中国成都城市规划实践经验 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 俄罗斯建筑师考察中国成都城市规划实践经验
 
@@ -2338,7 +2360,7 @@ MIA „Rossiya Segodnya“
 
 首届全俄国际学术与实践会议“太极拳——人类非物质文化遗产•中华文明瑰宝”于2025年12月12日在莫斯科举行。此前中国传统太极拳研究会依托俄罗斯科学院中国与现代亚洲研究所开展活动。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069758814_0:410:3072:1639_1920x0_80_0_0_529f0adfe82026bd3c1f600b58bdc343.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069758814_0%3A410%3A3072%3A1639_1920x0_80_0_0_529f0adfe82026bd3c1f600b58bdc343.jpg&q=75"></div><p align="center"><em>中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 中国驻俄大使馆：中国新春联欢节将于2027年1月30日至2月12日在莫斯科举行
 
@@ -2358,7 +2380,7 @@ MIA „Rossiya Segodnya“
 
 第二届全俄国际学术与实践会议“太极拳——人类非物质文化遗产•中华文明瑰宝”于2026年12月18日在莫斯科举行。本次国际学术会议由俄罗斯科学院中国与现代亚洲研究所、俄中友好协会与中国传统太极拳研究会共同主办。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/11/1069809779_0:43:3072:1272_1920x0_80_0_0_765f85e590d91d4dc75ee6ceff285549.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部发言人：俄罗斯人喜欢中国春节 - 俄罗斯卫星通讯社, 1920, 17.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F11%2F1069809779_0%3A43%3A3072%3A1272_1920x0_80_0_0_765f85e590d91d4dc75ee6ceff285549.jpg&q=75"></div><p align="center"><em>俄外交部发言人：俄罗斯人喜欢中国春节 - 俄罗斯卫星通讯社, 1920, 17.02.2026</em></p>
 
 標籤：俄中关系、文化、国际
 
@@ -2380,9 +2402,53 @@ MIA „Rossiya Segodnya“
 
 发言人表示，中俄友谊历久弥坚，两国合作前景广阔。展望2027年，相信在两国元首领航掌舵下，中俄双方将牢牢把握新时代发展机遇，夯实永久睦邻友好，深化全面战略协作，提升互利合作水平，不断推动两国各自发展振兴，完善全球治理。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/14/1071414383_0:140:1024:550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F14%2F1071414383_0%3A140%3A1024%3A550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg&q=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
 
 標籤：中国、俄罗斯、俄中关系、合作、友谊
+
+
+---
+### 俄副外长解释联合国安理会尚未选出秘书长候选人的原因
+
+*2026-12-24 00:06｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+俄副外长解释联合国安理会尚未选出秘书长候选人的原因
+
+俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯副外长亚历山大•阿利莫夫告诉卫星通讯社，联合国安理会成员国未能选出共同认可的秘书长候选人，反映出各国之间存在分歧和缺乏信任。 2026年12月24日, 俄罗斯卫星通讯社
+
+2026-12-24T00:06+0800
+
+此前，他告诉卫星通讯社，对即将卸任的秘书长安东尼奥•古特雷斯的继任者的遴选工作在意向投票阶段陷入僵局。 与此同时，他强调，安理会内部达成协议的能力经常被西方成员国不具建设性的立场破坏。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+国际, 国际关系, 联合国, 联合国秘书长, 联合国安理会
+
+© AP Photo / Bebeto Matthews
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103148/85/1031488561_8:0:3649:2048_1920x0_80_0_0_6aa28192c734e95faff95f6c66f273fa.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长解释联合国安理会尚未选出秘书长候选人的原因 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯副外长亚历山大•阿利莫夫告诉卫星通讯社，联合国安理会成员国未能选出共同认可的秘书长候选人，反映出各国之间存在分歧和缺乏信任。
+
+此前，他告诉卫星通讯社，对即将卸任的秘书长安东尼奥•古特雷斯的继任者的遴选工作在意向投票阶段陷入僵局。
+
+阿利莫夫说：“未能达成共识或许令人遗憾，但这正是当前地缘政治格局日益复杂的反映，包括各国之间存在尖锐分歧和严重缺乏信任。”
+
+与此同时，他强调，内部达成协议的能力经常被西方成员国不具建设性的立场破坏。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/1b/1070480741_0:171:1280:683_1920x0_80_0_0_9173ab80b4483cdad6d7971fb89ccc35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、国际关系、联合国、联合国秘书长、联合国安理会
 
 
 ---
@@ -2502,7 +2568,7 @@ MIA „Rossiya Segodnya“
 
 里亚布科夫强调：“如果不考虑的欧洲盟友的潜力，尤其是在他们朝着‘延伸威慑’的方向推动其学说的情况下，我方甚至不会考虑任何进程。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0a/1069705858_0:438:3192:1714_1920x0_80_0_0_c5520610837b7038e1d37461ae8b736a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：核军控对话近期不会重启 - 俄罗斯卫星通讯社, 1920, 20.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0a/1069705858_0:438:3192:1714_1920x0_80_0_0_0dbb83fb57b0ea0a659ea5c4f93f9e8b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：核军控对话近期不会重启 - 俄罗斯卫星通讯社, 1920, 20.11.2026</em></p>
 
 標籤：核武器、核技术、军事、国际、军控
 
@@ -2528,7 +2594,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Susan Walsh
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/01/1058751621_0:0:3072:1728_1920x0_80_0_0_890a82d51460d6fed0d16be04cfd31ea.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马斯克：由于人工智能的发展 2027年将会非常奇特 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/01/1058751621_0:0:3072:1728_1920x0_80_0_0_e449cd9f5b7211f983d18e6eded5f30e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>马斯克：由于人工智能的发展 2027年将会非常奇特 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月23日电 美国企业家马斯克认为，在人工智能技术大发展之际，2027年将会变得“非常奇特”。
 
@@ -2536,7 +2602,7 @@ MIA „Rossiya Segodnya“
 
 这篇帖子说，Anthropic公司的大部分工作均由相互协作的AI智能体完成，员工不再自己编写程序代码，而是直接与进行沟通。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101344/92/1013449297_0:401:3109:1645_1920x0_80_0_0_c484f2372cc8c23a6966e160f08187e9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白宫 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101344/92/1013449297_0:401:3109:1645_1920x0_80_0_0_d8a62473403f3d25b231411e6f6e22d4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>白宫 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 白宫责成美国各部门加强对人工智能相关威胁的应对
 
@@ -2629,23 +2695,3 @@ MIA „Rossiya Segodnya“
 古巴总统称美国对古巴的政策是对古巴人民的集体惩罚
 
 標籤：国际、美国、古巴、特朗普
-
-
----
-### 媒体：立陶宛议会禁俄白公民在重要设施附近购房
-
-*2026-12-23 11:13｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月23日电 立陶宛国家广播电视台（LRT）报道，立陶宛议会周二批准相关修正案，禁止俄罗斯和白俄罗斯公民在具有重要战略意义的设施和军事建筑物附近购买房地产。共有88名议员投票赞成，4人弃权，无人反对。
-
-12月初，立陶宛议会已批准限制俄罗斯人在国家安全设施附近购买房地产的倡议，此次议员们决定扩大措施范围。在总统吉塔纳斯·瑙塞达签署该文件的情况下，相关限制措施将从2027年1月1日起实施。
-
-此前，议会也通过了限制俄罗斯和白俄罗斯公民购买房地产的法律，同样将于2027年1月1日生效。
-
-波罗的海国家居住着大量讲俄语的民众，其中包括俄罗斯公民。俄罗斯外交部此前曾表示，拉脱维亚、立陶宛和爱沙尼亚因"思想异见"迫害讲俄语人群、打压讲俄语政党、进行政治动机的拘捕和逮捕、炮制刑事案子、驱逐俄罗斯公民，以及推行仇俄情绪和日常歧视，这些已成为这些国家的惯常做法。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102184/32/1021843207_0:691:5184:2765_1920x0_80_0_0_c6678cc26ca83e1de2cb6bb8758a81a7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 05.05.2026</em></p>
-
-俄外交部：欧盟和立陶宛试图推动加里宁格勒陷入生活保障困境
-
-標籤：国际、立陶宛、房地产、俄罗斯、白俄罗斯、限制

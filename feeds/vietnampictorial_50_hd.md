@@ -340,7 +340,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -404,7 +404,7 @@
 
 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div>
 
 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
@@ -464,7 +464,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -514,7 +514,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -702,7 +702,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -750,7 +750,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -798,7 +798,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-20-0-25.png&q=75"></div><p align="center"><em>企业加速冲刺，越南2026年出口额有望达到6000亿美元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -896,7 +896,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-20-0-33.png&q=75"></div><p align="center"><em>越老边界合作：深化务实合作 维护边境稳定</em></p>
 
@@ -956,7 +956,7 @@
 
 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div>
 
 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
@@ -1012,7 +1012,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -1060,7 +1060,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -1126,7 +1126,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -1174,7 +1174,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -1234,7 +1234,7 @@
 
 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div>
 
 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
@@ -1294,7 +1294,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -1368,7 +1368,7 @@
 
 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div>
 
 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
@@ -2324,7 +2324,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-20-0-21.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div><p align="center"><em>黎明兴总理：提升政府治理能力 推动实现两位数增长</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-20-0-29.png&q=75"></div><p align="center"><em>2026年胡志明市国际音乐节启幕 预计吸引逾20万人次</em></p>
 
@@ -2374,7 +2374,7 @@
 
 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div>
 
 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
@@ -2454,7 +2454,7 @@
 
 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div>
 
 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
@@ -2526,7 +2526,7 @@
 
 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-20-0-31.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-20-0-31.png&q=75"></div>
 
 黎明兴总理：提升政府治理能力 推动实现两位数增长
 

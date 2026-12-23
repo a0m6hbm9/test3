@@ -1,8 +1,18 @@
+### Myanmar military announces Christmas ceasefire
+
+*2026-12-23 15:46*
+
+The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.
+
+標籤：News
+
+
+---
 ### Pakistan's mineral ambitions hampered by division, violence
 
 *2026-12-23 14:15*
 
-A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
+A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
 
 標籤：World
 
@@ -82,7 +92,7 @@ Being lonely is never easy, but it can be especially painful at Christmas. DW ha
 
 *2026-12-23 08:25*
 
-Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.
+Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.
 
 標籤：News
 
@@ -188,16 +198,6 @@ Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in 
 
 
 ---
-### Ukraine claims first successful use of its own ballistic missile
-
-*2026-12-22 19:58*
-
-Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.
-
-標籤：News
-
-
----
 ### Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
 
 *2026-12-22 09:55*
@@ -248,11 +248,11 @@ Warming waters could make it harder to keep farmed salmon healthy. What does tha
 
 
 ---
-### Germany: Resistance is mounting against the far-right AfD's measures
+### Germany: Resistance mounts against far-right AfD
 
 *2026-12-21 20:00*
 
-For the first time, the far-right AfD party has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
+For the first time, Germany's far-right AfD party has taken control of a state government. Now, independent media, churches and grassroots groups are joining forces to push back against its authoritarian policies.
 
 標籤：Germany
 

@@ -492,63 +492,29 @@
 
 
 ---
-### 萨德尔·扎帕罗夫与弗拉基米尔·普京讨论2027年合作
+### 吉尔吉斯斯坦总理卡瑟马利耶夫向国家安全委员会工作人员致节日贺词
 
-*2026-12-22 08:58*
+*2026-12-21 08:48*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1jqAi3p.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__S2AOvH3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-萨德尔·扎帕罗夫与弗拉基米尔·普京讨论2027年合作
+（比什凯克，12月19日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫向国家安全机关工作人员祝贺职业节日。
 
-据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫12月21日在独联体国家元首非正式会晤期间，在圣彼得堡与俄罗斯联邦总统弗拉基米尔·普京举行了会晤。
+衷心祝贺你们迎来今天的职业节日——吉尔吉斯共和国国家安全机关工作者日！
 
-（比什凯克，12月21日，卡巴尔通讯社）
+国家的存续只取决于具有高度爱国主义和智慧的人，这是他们的神圣职责。保障国家安全、维护宪法秩序、国家主权和领土完整、维持社会政治稳定，是一项崇高义务，需要特别的责任感、高度的专业精神和爱国主义。
 
-两国元首讨论了吉俄合作现实问题和进一步加强战略伙伴与同盟关系的前景。
+当前世界复杂的地缘政治形势、国际恐怖主义、极端主义、跨国有组织犯罪、网络威胁等挑战的加剧，对国家安全机关提出了新的要求。在此条件下，你们面临的任务具有特殊意义，我满意地指出，你们正不懈努力解决这些任务。
 
-特别关注了此前达成协议的执行、扩大贸易经济和投资联系、推进能源、工业、交通和文化人文领域联合项目。
+在此，我深切感谢每一位认真履行职责、为国家和平与稳定作出贡献的工作人员。
 
-双方还讨论了过去一年双边合作成果和2027年互动优先方向。
+我国经济的显著发展为加强执法机关包括吉尔吉斯共和国国家安全委员会的物质技术基础以及为工作人员提供社会支持创造了有利条件。自今年7月1日起，所有工作人员工资得到提高，328名工作人员在比什凯克市和奥什市获得了住房。此外，全国各地区建成了符合现代要求的新行政楼，并投用了56套公务住房。
 
-两国元首确认有意进一步深化多领域合作，造福两国人民。
+你们将毕生精力和劳动奉献给了加强国家安全体系，无疑在安全机关工作人员队伍中占有特殊地位。你们丰富的经验将作为安全领域职业传统和报效祖国服务的典范，成为后代的宝贵遗产。
 
-萨德尔·扎帕罗夫与弗拉基米尔·普京举行扩大会谈
+借此机会，今天我想向在执行公务中牺牲的工作人员的光辉记忆致敬。他们的勇气和对祖国的忠诚将永远留在我国人民的记忆中。
 
-萨德尔·扎帕罗夫与弗拉基米尔·普京在和谐宫正式会晤
-
-萨德尔·扎帕罗夫与弗拉基米尔·普京举通电话
-
-萨德尔·扎帕罗夫同弗拉基米尔·普京通电话
-
-
----
-### 吉总理卡瑟马利耶夫：卫星技术将有助于防止土地分配纠纷
-
-*2026-12-18 15:27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nQIEu4K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月18日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在第五届人民库鲁尔台大会上表示，卫星技术将能够跟踪农业用地和牧场状况、评估干旱风险并监控地块变化。此外，引入地籍规划将有助于排除同一地块被分配给不同人的情况。
-
-据他介绍，航天技术对监测、自然资源合理利用和农业发展具有重要意义。
-
-卡瑟马利耶夫指出，卫星数据能够获取关于受干旱风险影响区域、土壤水分保持水平和牧场状况的准确信息。
-
-此外，卫星图像能够比较地块过去和现在的状况并确定发生的变化。
-
-内阁总理指出：“地籍规划已投入使用，现在不可能对同一地块作出两项不同决议。”
-
-他还强调卫星技术在保障生态安全和工程规划方面的意义。
-
-卡瑟马利耶夫提醒，自2026年10月1日起开始实施2027至2031年航天行业发展国家计划。他称其为该国技术发展的重要步骤，并建议代表们了解基于卫星数据编制的视频材料。
-
-发言最后，内阁总理强调，吉尔吉斯斯坦的未来取决于人民的知识潜力。
-
-据他介绍，政府将继续落实至2030年国家发展计划规定的任务以及总统萨德尔·扎帕罗夫提出的方向。
-
-阿德尔别克·卡瑟马利耶夫指出，经济增长应伴随社会精神和道德发展。他呼吁公民将国家财产和国家利益视为共同责任。
-
-他说：“对祖国的爱始于我们的小小举动。这是最重要的价值。”
+祝愿你们身体健康、幸福安康、家庭幸福，并在你们责任重大的工作中取得新成就。
 
 
 ---
@@ -606,11 +572,61 @@
 
 
 ---
+### 吉尔吉斯斯坦最高议会议员在广州会见同胞和律师
+
+*2026-11-27 12:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__INgeutN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，11月27日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻处消息，最高议会国际事务、国防、安全和移民委员会议员在赴华工作访问期间，会见了广东金桥百信律师事务所代表以及居住在吉尔吉斯斯坦驻广州总领事馆领区的同胞。
+
+11月26日，吉尔吉斯斯坦代表团与所长莫哲率领的律师事务所代表会晤，了解了该所主要业务方向、组织结构和法律服务经验。
+
+委员会主席埃尔维拉·苏拉巴尔迪耶娃指出，加强吉中战略伙伴关系、发展经贸联系、吸引投资和为企业创造有利条件十分重要。
+
+她还强调，必须完善投资立法、确保国家程序透明度、加强对本国和外国投资者的法律保障。
+
+双方特别关注保护在华吉尔吉斯斯坦公民的权利，讨论了中国法律组织与吉尔吉斯斯坦外交代表机构合作，为同胞提供专业法律帮助和咨询的可能性。
+
+在第二场会见中，议员们与居住在吉尔吉斯斯坦驻广州总领事馆领区的吉尔吉斯斯坦公民交流。与会者讨论了海外公民权利保护、劳动移民、领事服务和遵守中国移民法等问题。
+
+同胞们还提出了教育、就业、劳动移民家庭成员在华居留、医疗服务可及性和国家创业支持等问题。
+
+埃尔维拉·苏拉巴尔迪耶娃指出，必须完善海外公民权利保护立法、提高国家机关互动效率、扩大电子政务和领事服务获取渠道。
+
+就提出的问题，委员会委员和吉尔吉斯斯坦驻广州总领事埃尔尼斯特·扎曼库洛夫向同胞提供了必要信息。
+
+会见结束后，双方表示有意进一步发展投资项目法律支持、专业经验交流和两国公民及企业家权利保护领域的合作。
+
+
+---
+### 最高议会二读通过奥什州农村供水项目
+
+*2026-11-17 13:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tmDfchK.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，11月17日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻中心消息，吉尔吉斯斯坦最高议会国际事务、国防、安全和移民委员会二读通过了关于为奥什州农村居民点改善供水和卫生项目融资的法案。融资总额为6670万美元。
+
+该法案规定批准吉尔吉斯共和国与欧亚稳定与发展基金（EFSR）于7月16日在比什凯克签署的协定。
+
+据吉尔吉斯斯坦水资源、农业和加工业部副部长米尔别克·杜伊舍耶夫介绍，该项目旨在为奥什州卡拉苏区和乌兹根区超过17.8万名农村居民提供集中安全饮用水，并改善卫生条件。
+
+融资总额中6000万美元为欧亚稳定与发展基金贷款，另有670万美元为吉尔吉斯斯坦以税费形式提供的配套资金。
+
+贷款期限为20年，含8年宽限期，年利率为1%。
+
+讨论中，议员乌兰·贾安巴耶夫提出了纳奥卡特区库拉托夫乡建设农村医疗点的问 题。阿迪列特·别列科夫关注了托古兹-托罗区卡扎尔曼村的饮用水保障问题，乌兰·巴卡索夫询问了纳伦州居民点饮用水保障水平。
+
+此外，委员会二读还通过了关于批准修改2014年5月29日《欧亚经济联盟条约》议定书的法案。该文件规定在欧亚经济联盟成员国实施农工综合体领域联合合作项目时提供财政支持。该议定书于5月29日在阿斯塔纳最高欧亚经济委员会会议上签署。
+
+
+---
 ### 奥什州表彰世界踢拳冠军
 
 *2026-12-22 08:24*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__b1SkyD5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__b1SkyD5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦总统驻奥什州全权代表处消息，青少年和少年组世界踢拳冠军阿布巴克尔·阿利莫夫因在意大利锦标赛上夺得金牌，获颁5万索姆证书。
 
@@ -628,7 +644,7 @@
 
 *2026-12-21 08:38*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ADE4obm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ADE4obm.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫在第五届人民库鲁尔台大会上回应代表诉求时，呼吁伊塞克湖州居民停止在湖中设置渔网。他表示，清理工作已持续五年，但仍不断发现新渔网。
 
@@ -648,7 +664,7 @@
 
 *2026-12-18 08:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦文化领域拨款从2020年的22.33亿索姆增至2026年的100亿索姆，这一时期拨款额增长超过四倍。近些年文化领域工作数据证明了这一点。
 
@@ -682,7 +698,7 @@
 
 *2026-12-17 15:23*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据比什凯克市政府消息，12月18日和19日18:00至19:00，阿拉套广场将为市民和首都宾客举办节日音乐会。
 
@@ -706,7 +722,7 @@
 
 *2026-12-17 08:40*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，比什凯克举行了上合组织文化人文对话和人民外交框架内“上海合作组织文化一体化中心”国家机构工作展示活动。
 
@@ -726,7 +742,7 @@
 
 *2026-12-17 08:31*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦选手在塔什干亚洲击剑杯赛上夺得历史性金牌
 
@@ -746,7 +762,7 @@
 
 *2026-12-16 16:04*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__4g3Npr5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4g3Npr5.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据比什凯克市政府消息，12月15日，比什凯克Nomad冰上竞技场举行了“ORXIS—伟大丝绸之路”国际青少年冰球锦标赛隆重的闭幕式。
 
@@ -762,7 +778,7 @@
 
 *2026-12-15 15:32*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__tZQz69I.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tZQz69I.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 2026多彩贵州·第十九届中国原生态国际摄影大展于12月14日在吉尔吉斯斯坦比什凯克国立大学启动海外巡展，向当地观众展示中国贵州省的自然风光、文化底蕴与日常生活。
 
@@ -782,7 +798,7 @@
 
 *2026-12-15 14:04*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Y43miSE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Y43miSE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，12月14日，国家青年剧院“乌丘尔”舞台上首演了根据法国作家安托万·德·圣埃克苏佩里同名作品改编的《小王子》。
 
@@ -802,7 +818,7 @@
 
 *2026-12-15 08:50*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__GCtPnOD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__GCtPnOD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，12月13日，比什凯克举行了钦吉斯·艾特玛托夫奖章颁发仪式。
 
@@ -830,7 +846,7 @@
 
 *2026-12-15 13:47*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__s7AiQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月15日，卡巴尔通讯社） 吉尔吉斯斯坦的通胀水平仍是经济和社会政策的现实问题。这是因为日用品和服务价格上涨对居民收入来源、购买力、家庭预算和企业支出产生负面影响。尽管收入增长，但其中相当一部分被通胀“吞噬”，这在当前引发积极讨论。因此，当局正采取相应措施抑制价格并保护居民免受通胀后果影响。具体采取了哪些措施？
 
@@ -878,7 +894,7 @@
 
 卡巴尔通讯社新闻中心将于2026年10月1日举行新闻发布会。 10:00——“教育系统腐败预防” 参会人员： 杜伊申·阿卜德马纳波维奇·阿基姆扎诺夫，吉尔吉斯斯坦基础教育部法律保障处处长； 阿尔滕别克·埃尔基姆别科维奇·埃尔基姆别科夫，吉尔吉斯斯坦基础教育部教育及补充教育处处长； 古丽扎·努尔别科夫娜·科乔尔巴耶娃，数字化转型处首席专家。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__R1rDY9g.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 卡巴尔新闻发布会：10月1日10时“教育系统腐败预防”
 
@@ -898,7 +914,7 @@
 
 2026年1月15日，卡巴尔通讯社将举行新闻发布会。 时间：11:00，主题：“第六届世界游牧民族运动会的筹备工作及体育赛事安排” 出席嘉宾： 卡兹别克·伊利亚斯卡罗维奇·莫尔达日耶夫，吉尔吉斯共和国国家体育与体育文化署署长； 努尔苏尔坦·努尔兰诺维奇·阿德诺夫，世界游牧民族运动会国际秘书处负责人。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__URRfsuy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 发布会(1月15日11:00)预告：第六届世界游牧民族运动会筹备与赛事安排
 
@@ -930,7 +946,7 @@
 
 预告：卡巴尔通讯社新闻发布会 2025年11月21日 14:00 – "中吉'护心2025'项目（ «Защита сердца 2025» ）" 参会人员： 中方外科医生： Shao Rong, Liu Wei, Wang Lu, Miao Peng, Zou Yifang, Shu Ruo 艾布拉克·朱马克， "护心"慈善基金会主任。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2F424_wO.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 发布会预告：11月21日 14:00 – "中吉'护心2025'项目"
 
@@ -1353,23 +1369,3 @@
 根据该文件，卡德拉利耶夫·阿扎马特·萨克坦别科维奇依据吉尔吉斯共和国宪法第71条被免去现任职务。
 
 阿·卡德拉利耶夫：收购 Beeline 是吉尔吉斯斯坦数字化转型的历史性一步
-
-
----
-### 扎米尔别克·纳德尔别科夫被任命为紧急情况部副部长
-
-*2026-11-23 11:05*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__gripNlc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-扎米尔别克·纳德尔别科夫被任命为紧急情况部副部长
-
-据吉尔吉斯斯坦紧急情况部消息，扎米尔别克·卡瑟姆别科维奇·纳德尔别科夫被任命为吉尔吉斯共和国紧急情况部新任副部长。
-
-（比什凯克，11月23日，卡巴尔通讯社）
-
-乌·沙梅尔卡诺夫被任命为紧急情况代理部长
-
-库·伊马纳利耶夫被任命为比什凯克第一副市长
-
-纳迪尔别科夫被任命为吉文化信息和青年政策部第一副部长

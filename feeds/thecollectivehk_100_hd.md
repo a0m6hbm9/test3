@@ -1,3 +1,19 @@
+### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
+
+*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
+
+平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223155558im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：圖輯
+
+
+---
 ### 資料外洩｜外洩「無止境」　勞力士影響逾 15 萬人　民政署「人為錯誤」洩 1800 人電郵
 
 *2026-12-23 21:19｜更新：2026-12-23 21:38｜集誌社記者*
@@ -180,27 +196,39 @@
 ---
 ### 聖誕文告2026｜周守仁樞機指過度強調國安造成不滿　未能平衡　人會失內心平安
 
-*2026-12-23 14:57｜更新：2026-12-23 15:06｜集誌社記者*
+*2026-12-23 14:57*
 
 天主教香港教區主教周守仁樞機發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223105839im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7736.jpeg?w=1200&quality=75"></div>
+全球局勢變幻不定 許多人感焦慮
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7736-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
 
 周守仁樞機表示，香港跟許多國家和地區一樣，正準備慶祝聖誕節。他表示，在天主眼中，每一個人都同樣寶貴。他提及，當今全球局勢變幻不定，充滿張力，未來難以預測，也令人難以樂觀；面對種種沉重的生活壓力，許多人感困擾、焦慮。
 
-指過度強調國全 未能平衡會失內心平安 他特別提及國家安全，指這無疑是一項嚴肅要求。但在香港這類人口稠密城市，「當過度強調國家安全，已對人們心理狀態帶來負面影響，造成焦慮、不滿、挫敗以及「習得性無助」（learned helplessness）。當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」他說，促進社會和諧關鍵，「與其說是外在的安全，不如說是人內心的平和，以及在他們重視的各種關係中得見和平」。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7647-1024x719.jpeg"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223105839im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7634-2-e1745294601915.jpeg?w=1200&quality=75"></div>
+指過度強調國全 未能平衡會失內心平安
+
+他特別提及國家安全，指這無疑是一項嚴肅要求。但在香港這類人口稠密城市，「當過度強調國家安全，已對人們心理狀態帶來負面影響，造成焦慮、不滿、挫敗以及「習得性無助」（learned helplessness）。當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」他說，促進社會和諧關鍵，「與其說是外在的安全，不如說是人內心的平和，以及在他們重視的各種關係中得見和平」。
+
+指人工智能的興起凸顯了「結果論」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7634-2-e1745294601915-1024x538.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 除了國家安全，他在聖誕文告中，也提及人工智能，指人工智能的興起凸顯了「結果論」的價值觀——單憑結果便足以凌駕任何的手段。
 
 他指人工智能缺乏意識，無法擁有經驗，沒有軀體；只能依據「來自別人經驗的數據」，進行演算法推算。他指，體驗式學習是人性化的，遠比演算法式的「學習」重要。「人工智能又怎能取代人類的學習呢？」
 
+關心年輕人犯罪率及自殺率上升
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
 周守仁樞機也關心年輕人，他在聖誕文告表示，注意到某些地區和國家，青少年犯罪率及自殺率上升。「為甚麼多了年輕人訴諸暴力與犯法？抑鬱與無助是背後的成因之一。」他指要正視一個誤導印象，認為「脆弱」在社會中沒有位置。他指這種印象，傷害了年輕人及許多人。
 
 他指隨著人工智能變得愈來愈強大，人的脆弱便會被進一步放大，變得更加不被接納。他表示，天主子選擇擁抱人性的軟弱，在脆弱當中，韌力與智慧有所成長。「一個無法接納人性軟弱的社會，只能夠活在虛假與謊言之中。」
 
-標籤：聖誕文告
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02666-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
 
 ---
@@ -360,17 +388,25 @@ _11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 �
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/05/20260203-YIK_0808-e1778836772822-500x263.jpeg"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 12</em></p>
 
 Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
 
 Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小童群益會否認欺凌 或追究不實指控 Next
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
 

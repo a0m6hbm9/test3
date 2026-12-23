@@ -54,11 +54,35 @@
 
 
 ---
+### 六部法律将于2027年1月1日起生效：简化程序、提升管理效能
+
+*2026-12-23 23:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fpotal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
+
+据越通社报道，自2027年1月1日起，越南六部重要法律正式生效实施，旨在推进分权授权、简化行政审批程序并提升国家管理效能，包括：《公证法若干条款修改补充法》、《法律援助法若干条款修改补充法》、《宗教信仰法》、《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》、《企业所得税法、非农业用地使用税法、个人所得税法若干条款修改补充法》以及《国家预算法》，旨在推进分权授权、简化行政审批程序并提升国家管理效能。
+
+《公证法若干条款修改补充法》推进公证国家管理领域的分权授权，以契合两级地方政府组织模式。关于公证手续与档案的规定朝着简化方向修订，加强在受理材料和处理公证申请过程中的数据开发与利用。
+
+《法律援助法若干条款修改补充法》扩大了受助人群范围，加强分级管理，调动社会资源并推进数字化转型，有助于保障人权和公民权利。根据该法，享受法律援助的对象还包括依据越南缔结或参加的国际条约有资格获得法律援助的外国人。
+
+《宗教信仰法》旨在保障每个人的信仰和宗教自由权，适应两级地方政府模式，满足数字化转型与国际融入的要求。该法规定，组织和个人在网络空间开展信仰和宗教活动时，须向国家主管机关履行通报、登记或申请手续并遵守法律规定。
+
+《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》削减40项行政审批程序、简化12项行政审批程序、取消40项经营条件；同时将原属农业与环境部权限的24项行政审批程序下放给省级人委会主席执行。值得注意的是，该法将植物保护药剂登记证的有效期从5年延长至10年。
+
+《企业所得税法、非农业用地使用税法和个人所得税法若干条款修改补充法》规定，中小企业自首次取得企业登记证之日起，免缴企业所得税3年。自2027纳税年度起，企业自主选择计税方式的年营业收入门槛由30亿越盾提高至100亿越盾。自2027年7月1日起，撂荒土地按0.2%的税率征税，且不设税额上限；获批分期投资项目的用地适用0.03%的税率。
+
+《国家预算法》将取代现行的《国家预算法》和《公共投资法》。该法的根本创新在于整合国家预算与公共投资相关法律规定，确保公共财政资源管理、分配与使用的统一性；同时继续推进分级授权，增强地方在预算管理与调控中的主动性。
+
+標籤：越南法律、2027年1月1日起生效法律、分权授权、简化行政审批程序、国家管理、公证法、法律援助法、宗教信仰法、企业所得税法、非农业用地使用税法
+
+
+---
 ### 吴芳璃夫人访问泰国 促进文化交流、增进越泰友谊
 
 *2026-12-23 22:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/potal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986-545-9028.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>两位夫人与展示两国传统服饰的模特合影留念。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fpotal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986-545-9028.jpg&q=75"></div><p align="center"><em>两位夫人与展示两国传统服饰的模特合影留念。图：越通社</em></p>
 
 据越通社报道，应泰国总理阿努廷·参威拉军邀请，越南党中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。
 
@@ -112,7 +136,7 @@
 
 据越通社报道，12月23日，在天主教顺化总教区，由党中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-7329-2661.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央政治局委员、政府副总理胡国勇向总主教邓德银及各位神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-7329-2661.jpg&q=75"></div><p align="center"><em>党中央政治局委员、政府副总理胡国勇向总主教邓德银及各位神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。图自越通社</em></p>
 
 会见中，胡国勇副总理向总主教约瑟·邓德银及顺化市神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。
 
@@ -134,7 +158,7 @@
 
 12月23日下午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰会见由泰国国防部部长助理沃拉蓬·胶威集（Worapoj Kaewjit）中将率领的泰国代表团，此行赴越赠送12只赤颈鹤。同塔省人委会副主席阮福善也出席会见。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/tiep-nhan-seu-dau-do-9981-3058.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰会见泰国国防部部长助理沃拉蓬·胶威集中将。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-9981-3058.jpg&q=75"></div><p align="center"><em>胡志明市人委会主席黎国峰会见泰国国防部部长助理沃拉蓬·胶威集中将。图：越勇</em></p>
 
 会见时，胡志明市人委会主席黎国峰对泰王国政府向越南赠送这份意义深远的礼物表示衷心感谢。
 
@@ -142,7 +166,7 @@
 
 胡志明市高度重视此次接收12只赤颈鹤，并期待此举为越南与泰国此前共同开展的赤颈鹤保护计划注入新动力，推动该计划迈上新台阶。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/tiep-nhan-seu-dau-do-1-4239-5017.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-1-4239-5017.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-1.jpg</em></p>
 
 胡志明市人委会主席黎国峰向泰国国防部部长助理沃拉蓬·胶威集中将赠送纪念品。图：越勇
 
@@ -152,7 +176,7 @@
 
 “胡志明市将继续密切配合并扶助同塔省照料这12只赤颈鹤，逐步将禽鸟白千层国家公园打造成为九龙江平原地区自然保护参观与学习基地。”胡志明市人委会主席黎国峰强调。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/tiep-nhan-seu-dau-do-2-7736-6404.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-2-7736-6404.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-2.jpg</em></p>
 
 胡志明市领导与泰国代表团合影留念。图：越勇
 
@@ -163,44 +187,6 @@
 他表示，希望越南与泰国继续加强自然保护合作，进一步培育两国人民之间的友谊。
 
 標籤：胡志明市人委会主席、黎国峰、泰国国防部部长助理、沃拉蓬·胶威集、同塔省人委会副主席、阮福善、赤颈鹤、越泰建交50周年、泰国国防部代表团访越、同塔省禽鸟白千层国家公园
-
-
----
-### 胡志明市领导探访富强教区主教座堂并致以圣诞祝福
-
-*2026-12-23 19:00｜维陈—草阮*
-
-12月23日上午，由党中央委员、胡志明市市委副书记、市人委会主席黎国峰率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会代表团已前往富强教区主教座堂探访，并致以2026年圣诞节祝福。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3126-285.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
-
-探访期间，胡志明市人委会主席黎国峰与富强教区主教若瑟阮晋爵主教交流，并介绍本市2026年经济社会发展取得的突出成果。
-
-尽管仍面临诸多困难，但本市已取得重要成就，维护政治安全、社会秩序治安。在这些共同成果中，也有天主教教众的共同努力与贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-1-4451-5140.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>giao-phan-phu-cuong-1.jpg</em></p>
-
-胡志明市人委会主席黎国峰向若瑟阮晋爵主教致以圣诞祝福。图：维陈
-
-胡志明市人委会主席还介绍说，在推动经济增长的同时，本市正集中实施各项措施，缓解交通拥堵、保护环境；加强社会民生保障工作，关怀优抚家庭及家境贫困民众。
-
-黎国峰同志表示相信，天主教各神职人员、司铎、修士及教众将继续与政府同行，为完成2027年各项目标和任务作出贡献。值2026年圣诞节和新年之际，他祝愿若瑟阮晋爵主教及各位司铎、修士和天主教教众度过一个温馨、平安的圣诞节，并在新的一年里幸福安康。
-
-感谢胡志明市领导的关心，若瑟阮晋爵主教表示，富强教区各位司铎、修士始终积极动员天主教教众遵守党的主张、政策和法律，积极响应爱国竞赛运动，为本市发展作出贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-2-908-9450.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>giao-phan-phu-cuong-2.jpg</em></p>
-
-代表团探访富强教区主教座堂并致以圣诞祝福。图：维陈
-
-2026年，富强教区所属各堂区和修会为基础设施建设捐助逾193亿元，并拨出近235亿元用于慈善活动。其中，112.6亿元用于扶助贫困边缘户及爱心餐食活动；97.4亿元用于照料孤寡老年人和孤儿；24.8亿元用于颁发奖学金。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3-8973-7571.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>giao-phan-phu-cuong-3.jpg</em></p>
-
-黎国峰同志探访并向原富强教区主教伯多禄陈廷四主教致以圣诞祝福。图：维陈
-
-同日，工作代表团还前往探访原富强教区主教伯多禄陈廷四主教。黎国峰同志代表市领导，肯定并感谢伯多禄陈廷四主教在巩固全民大团结、动员天主教教众遵守党的主张和政策，以及积极参与社会民生保障工作等方面所作出的贡献。胡志明市人委会主席黎国峰祝愿主教圣诞平安、新年身体健康。
-
-標籤：胡志明市、胡志明市人委会主席、黎国峰、富强教区、天主教、爱国竞赛、慈善活动、贫困边缘户、爱心餐食、全民大团结
 
 
 ---

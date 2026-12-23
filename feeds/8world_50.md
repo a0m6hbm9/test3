@@ -1,3 +1,87 @@
+### CapitaStar应用程序遭未经授权访问 部分会员个人资料可能外泄
+
+*2026-12-23 23:18｜8world*
+
+摘要：CapitaStar发生网络安全事故，部分会员的姓名、电邮地址和手机号码遭未经授权访问，暂未发现支付卡资料或账户登录凭证外泄的迹象。
+
+部分会员账户的电子购物礼券被擅自兑换，公司正联系受影响的会员，并着手恢复他们的账户余额。
+
+CapitaStar应用程序已恢复运作，公司已报警并向个人资料保护委员会通报此事，同时呼吁会员提高警惕，留意账户及交易记录。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2FUntitled%2520Design%2520%285%29.jpg%3Fitok%3DqgXK0mEE&q=75"></div>
+
+凯德集团旗下的会员奖励计划CapitaStar发生网络安全事故。（图：Google Play）
+
+凯德集团旗下的会员奖励计划CapitaStar发生网络安全事故。初步调查显示，部分会员的姓名、电邮地址和手机号码遭未经授权访问，部分会员账户的电子购物礼券也被擅自兑换。
+
+CapitaStar手机应用程序目前已恢复运作。
+
+《8视界新闻网》早前报道 ，CapitaStar手机应用程序及相关服务昨日（22日）暂时无法使用。
+
+凯德集团企业通讯副总监Debra Chan答复《8视界新闻网》询问时表示，公司于本月20日首次发现这起事故，并立即展开调查及采取遏制措施，包括委任独立网络安全公司Ensign InfoSecurity协助调查和补救工作，以及加强系统的安全防护。
+
+作为额外的预防措施，公司于本月21日将应用程序下线，以便进一步调查，并保护系统和会员。
+
+截至目前，调查并未发现支付卡资料或账户登录凭证遭泄露的迹象。
+
+针对部分会员账户的凯德电子购物礼券（eCapitaVoucher）遭未经授权兑换，公司正直接联系受影响的会员，并着手恢复他们的账户余额。
+
+公司已于本月22日向个人资料保护委员会通报此事，也已报警，并将全力配合调查
+
+CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的购物商场和办公空间赚取及兑换STAR$积分。
+
+公司提醒会员提防索取个人资料或账户登录凭证的可疑电邮、短讯和电话等，并避免点击陌生链接或下载来历不明的附件。
+
+会员也应留意账户及电子购物礼券的交易记录，如发现任何可疑活动，应尽快向公司通报。
+
+需要协助的会员可通过电邮联系CapitaStar客户服务中心。
+
+公司对此事引起的担忧和不便致歉，并感谢会员的耐心等候和体谅。
+
+標籤：凯德集团、CapitaLand、capitastar
+
+
+---
+### 失控巴士连撞多车 目击者：现场听到枪声
+
+*2026-12-23 23:51｜8world*
+
+摘要：一辆巴士在中央快速公路接连撞上多辆车，导致交通严重拥堵。
+
+警方已在武吉知马快速公路靠近万礼立交桥前截停巴士，司机已被控制。
+
+目击者称至少8辆车沿约1公里路段受损；有人称现场听到枪声，司机情况不详。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_235136.png%3Fitok%3DW8BZT-xC&q=75"></div>
+
+一辆失控的巴士在中央快速公路与多辆车辆发生碰撞。 (图: Reddit/Impressive Law 4934)
+
+一辆巴士在中央快速公路接连撞上多辆车，导致交通严重拥堵。有目击者称，沿途至少有八辆车受损，受损车辆分布在长约一公里的路段。也有目击者说，曾在现场听到枪声。
+
+《8视界新闻网》早前报道，一辆失控的巴士在中央快速公路与多辆车发生碰撞。警方已在武吉知马快速公路、靠近万礼立交桥前截停巴士，司机也已被控制。
+
+一名目击者告诉《8视界新闻网》，她晚上10点15分左右在回家途中经过中央快速公路，耗时近一个小时才通过受影响的路段。
+
+目击者说，部分车辆损毁严重，车头或车尾明显凹陷。沿途也有三四辆警车，现场还有一辆消防车、多名警员及媒体人员。
+
+消防车旁的地面上铺着类似地毯的物品，至少有两人坐在上面，但暂不清楚他们是否受伤。
+
+据了解，现场有人听到枪声，至于司机目前情况不详。
+
+警方晚上10点20分左右也在Facebook发文表示，受这起事件影响，中央快速公路往实里达快速公路方向、过了摩绵路出口的路段，以及武吉知马快速公路往实里达快速公路方向、万礼路出口前的路段，交通严重拥堵。
+
+標籤：accident、严重车祸、连环车祸
+
+
+---
 ### 五天未获物流公司上门取件 商家暂关Lazada网店
 
 *2026-12-23 23:16｜8world*
@@ -21,8 +105,6 @@ Lazada表示，受物流服务调整影响的商家将从本月29日起改用Laz
 Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这起事件，并对商家所经历的不便表示遗憾。 随着Ninja Van停止个人对个人的配送、取件和投递服务，Lazada正在调整物流安排，并已在本月16日通知受影响的商家，他们的物流服务供应商将从本月29日起更换为Lazada Logistics。 平台正同物流合作伙伴紧密合作，尽可能减少过渡期间的服务中断。 发言人表示，遇到问题的商家可通过客户经理、业务发展代表或商家客服渠道寻求协助，包括要求平台重新评估物流服务供应商的分配安排。 针对这起事件，发言人承认有关商家未能联系上客服人员，并表示平台正积极检讨和改善客服流程，确保商家能够及时获得协助。
 
 发言人也表示，如果订单由买家或系统取消，受影响的商家不会因此受到取消订单的处罚。 如果商家的订单履行表现因物流延误而受到影响，也可通过商家客服渠道寻求协助，并在适用的情况下申请豁免。 发言人表示，平台将继续为商家提供支持，并尽可能减少对商家业务运作的影响。 《8视界新闻网》已联系Ninja Van，以了解更多详情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F980986981_1173768212019805_2241531941750097001_n.jpeg%3Fitok%3D4xGys_Eb&q=1"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
 
 標籤：物流公司、Ninja Van、Lazada、网购平台
 
@@ -56,7 +138,13 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 爱知县警方认为这是一起街头抢劫案，相信有三名嫌犯乘坐白色休旅车逃离现场，目前正追查他们的下落。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F17%2Fistock-2035601113.jpg%3Fitok%3DkXE52X0R&q=75"></div>
+巴士在中央快速公路接连撞上多辆车 警方已截停巴士
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div>
+
+新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Ftaxi11.jpeg%3Fitok%3DlDSBUoxn&q=75"></div>
 
 標籤：日本、Japan、街头抢劫、robbery
 
@@ -107,8 +195,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75"></div><p align="center"><em>示意图。（图：TODAY）</em></p>
 
 文庆路上段一个住宅单位发生破门行窃案，警方在接获报案后三小时内，逮捕一名涉嫌干案的60岁男子。警方今天（23日）发表文告说，昨天中午12点左右接获报案，指文庆路上段一个住宅单位发生破门行窃案。勿洛警署的警员展开后续调查，并借助警方电眼和闭路电视拍下的画面，确认男子的身份，在接获报案后三小时内将他逮捕。男子将在明天（24日）被控上法庭。他涉嫌触犯《刑事法典》第451条文，即破门入屋以干下可判监禁的罪行。一旦罪成，可被判坐牢最长十年及罚款。警方提醒公众，即使只是短暂外出，也应确保门窗和其他出入口锁好，同时避免在屋内存放大量现金和贵重物品。公众也可在出入口安装防盗警报器、感应灯或闭路电视，并定期检查，确保设备运作正常。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Ftaxi11.jpeg%3Fitok%3DlDSBUoxn&q=1"></div>
 
 標籤：housebreaking、破门行窃、文庆路
 
@@ -199,6 +285,14 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 美国联邦检察官表示，苏元淼涉嫌领导一个中国犯罪集团，经营诈骗园区，骗取美国公民的积蓄，并虐待人口贩运的受害者。
 
 近年来，东南亚诈骗集团每年从全球网民手中骗取数百亿美元。随着缅甸和柬埔寨加大打击诈骗活动的力度，部分犯罪集团已转移到规模较小的据点，继续从事诈骗活动。
+
+巴士在中央快速公路接连撞上多辆车 警方已截停巴士
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div>
+
+新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Ftaxi11.jpeg%3Fitok%3DlDSBUoxn&q=75"></div>
 
 標籤：诈骗园区、scam centre、缅甸
 
@@ -302,40 +396,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 
 ---
-### 泰国将迎来冷空气 东北部地区气温可能下降7摄氏度
-
-*2026-12-23 21:33｜8world*
-
-摘要：泰国本周末将受新一轮强冷空气影响，北半部降温并有强风，东北部气温最多降7摄氏度。
-
-冷空气预计26日至27日影响泰国北半部及南中国海；东北部降3到7摄氏度，其他北半部地区降2到5摄氏度。
-
-23日至24日北半部粉尘和烟霾浓度可能上升；泰国湾南部浪高可逾3米，小型船只受促暂勿出海。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fjhasbwf.png%3Fitok%3DBVgYLqWt&q=75"></div><p align="center"><em>示意图。（图：曼谷邮报）</em></p>
-
-泰国即将迎来新一轮冷空气，北半部地区这个周末将出现降温和强风天气，其中东北部地区的气温最多可能下降7摄氏度。
-
-泰国气象局今天（23日）表示，另一股强冷空气目前已覆盖中国西部，预计将在星期六到星期天（26日和27日）影响泰国北半部地区及南中国海。
-
-届时，泰国东北部地区的气温预计下降3到7摄氏度，北半部其他地区的气温则预计下降2到5摄氏度。
-
-随着目前笼罩泰国的高压系统逐渐减弱，泰国北半部地区未来24小时的气温将略微回升，但早晨天气仍然凉爽，并伴有雾气。
-
-此外，由于风势减弱、空气流通不佳，泰国北半部地区今、明（23日和24日）两天的粉尘和烟霾浓度可能进一步上升。
-
-曼谷和周边地区预计早晨将出现薄雾，气温略微回升，最低气温介于21到23摄氏度，最高气温介于33到34摄氏度。
-
-另一方面，受东北季候风影响，泰国湾南部海域的浪高介于两到三米，雷雨地区的浪高可能超过三米。当局提醒沿海居民提防巨浪，并吁请小型船只暂时不要出海。
-
-標籤：曼谷、Bangkok、降温
-
-
----
 ### 我国网安进入高度戒备状态 专家呼吁企业和机构立即行动
 
 *2026-12-23 20:31｜8world*
@@ -405,10 +465,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 我国和马来西亚交通部也早前宣布， 从今年11月16日起 ，新马两地持照跨境德士的配额，分别从原有的300辆增至500辆。
 
 阿都阿兹指出，适逢年底学校假期及佳节，跨境交通需求有所增加。随着跨境德士配额扩大，协会目前也正在为新加入的司机处理相关行政事宜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F980986981_1173768212019805_2241531941750097001_n.jpeg%3Fitok%3D4xGys_Eb&q=1"></div><p align="center"><em>1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F03%2F2026-02-03_16h14_25.png%3Fitok%3Dh7c7cOTJ&q=75"></div><p align="center"><em>12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅</em></p>
 
 標籤：新柔地铁系统、RTS
 
@@ -592,65 +648,37 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 
 ---
-### 12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅
+### 泰国将迎来冷空气 东北部地区气温可能下降7摄氏度
 
-*2026-12-23 16:12｜8world*
+*2026-12-23 21:33｜8world*
 
-摘要：12月第二轮拥车证成价四跌一升，只有摩托车组成价上涨。
+摘要：泰国本周末将受新一轮强冷空气影响，北半部降温并有强风，东北部气温最多降7摄氏度。
 
-大型及豪华车组跌幅最大，成价大跌逾三成，下滑3万8988元，报9万零1元。
+冷空气预计26日至27日影响泰国北半部及南中国海；东北部降3到7摄氏度，其他北半部地区降2到5摄氏度。
 
-中小型车组、货车和巴士组及公开组成价均下滑，摩托车组则上涨300元，报1万零801元。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-12月第二轮 拥车证 投标结果出炉，除了摩托车组的成交价上涨，其他组别都下滑，当中大型及豪华车组的成交价猛挫逾三成，创超过13年来最大单轮跌幅。 根据今天（23日）公布的投标结果，中小型车组（A组）成交价下跌1万3789元，报11万5001元。 大型及豪华车组（B组）成交价下跌3万8988元，报9万零1元，跌幅达30.23%，创2013年3月以来最大单轮跌幅，成价也跌至近三年来的最低水平。 中小型车组成价比大型及豪华车组高出2万5000元，是2010年以来最大反向差距。 货车和巴士组（C组）成交价也减少1412元，报9万1589元。 唯一上涨的摩托车组（D组）微涨300元，报1万零801元。 公开组（E组）下跌1万1847元，报11万7042元。 大型及豪华车组成价也低于货车和巴士组，是2018年7月以来首次出现的情况。 陆路交通管理局表示，多数组别的拥车证成价下滑，相信同佳节期间购车需求减少有关。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fsg_coe_vertical_table_chart_1.png%3Fitok%3DqraqwrWR&q=75"></div><p align="center"><em>12月第二轮拥车证公开投标成价。</em></p>
-
-標籤：COE、拥车证、拥车证投标价
-
-
----
-### 新疆出现中东呼吸综合征病例 传染病管理局：加强边境防疫
-
-*2026-12-23 15:48｜8world*
-
-摘要：新疆乌鲁木齐出现MERS死亡病例后，新加坡传染病管理局将加强防疫，把健康申报范围扩大至来自新疆的旅客。
-
-新加坡至今未接获MERS病例通报；因与新疆无直飞航班、往来旅客不多，输入风险目前评估偏低。
-
-来自受影响地区且申报症状的入境旅客将被转介医疗评估；当局也提醒医生和医院提高警惕。
+23日至24日北半部粉尘和烟霾浓度可能上升；泰国湾南部浪高可逾3米，小型船只受促暂勿出海。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-中国新疆乌鲁木齐出现中东呼吸综合征（MERS）死亡病例，我国传染病管理局强调本地至今未接获相关病例通报，但当局将加强防疫措施，把入境旅客健康申报范围扩大至来自新疆的旅客。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fjhasbwf.png%3Fitok%3DBVgYLqWt&q=75"></div><p align="center"><em>示意图。（图：曼谷邮报）</em></p>
 
-传染病管理局今天（23日）在答复《8视界新闻网》询问时表示，我国至今未接获任何中东呼吸综合征病例通报。
+泰国即将迎来新一轮冷空气，北半部地区这个周末将出现降温和强风天气，其中东北部地区的气温最多可能下降7摄氏度。
 
-当局也说，由于新加坡和新疆之间没有直飞航班，往来旅客人数也不多，当局评估病毒输入我国的风险目前偏低。
+泰国气象局今天（23日）表示，另一股强冷空气目前已覆盖中国西部，预计将在星期六到星期天（26日和27日）影响泰国北半部地区及南中国海。
 
-不过，作为预防措施，当局将加强边境卫生防疫措施，扩大电子健康申报卡及海事健康申报的适用范围。来自受影响地区并申报出现相关症状的入境旅客，将在入境关卡获转介接受医疗评估。
+届时，泰国东北部地区的气温预计下降3到7摄氏度，北半部其他地区的气温则预计下降2到5摄氏度。
 
-当局也将发出通告，提醒医生和医院提高警惕，并在所有海陆空出入境关卡张贴健康公告。
+随着目前笼罩泰国的高压系统逐渐减弱，泰国北半部地区未来24小时的气温将略微回升，但早晨天气仍然凉爽，并伴有雾气。
 
-中东呼吸综合征病毒主要通过接触受感染的骆驼或受病毒污染的动物制品传播，人传人的情况较为罕见。
+此外，由于风势减弱、空气流通不佳，泰国北半部地区今、明（23日和24日）两天的粉尘和烟霾浓度可能进一步上升。
 
-当局提醒前往受影响地区的旅客避免接触骆驼等动物，也不要处理或食用生的或未煮熟的动物制品。
+曼谷和周边地区预计早晨将出现薄雾，气温略微回升，最低气温介于21到23摄氏度，最高气温介于33到34摄氏度。
 
-如果在旅途中或回国后出现发烧、咳嗽或呼吸急促等症状，应戴上外科口罩、尽快求医，并向医生说明近期的旅游史，以及是否曾接触骆驼或相关制品，或身体不适的人。
+另一方面，受东北季候风影响，泰国湾南部海域的浪高介于两到三米，雷雨地区的浪高可能超过三米。当局提醒沿海居民提防巨浪，并吁请小型船只暂时不要出海。
 
-当局将继续密切关注事态发展，并视情况调整公共卫生措施。
-
-《8视界新闻网》早前报道，这是中国时隔11年再次出现中东呼吸综合征病例，已有三人确诊， 一人死亡 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3Dm9LxmByc&q=75"></div><p align="center"><em>中国时隔11年再现中东呼吸综合征病例 三人确诊一人死亡</em></p>
-
-標籤：中东呼吸综合征、MERS、新疆、Xinjiang、传染病管理局、CDA、Communicable Disease Agency
+標籤：曼谷、Bangkok、降温
 
 
 ---
@@ -706,7 +734,7 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 受访民众表示，平时仍会选择乘搭巴士，赶时间或遇上关卡交通拥堵时，才会考虑乘搭新柔地铁。（图：王靖婕）
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/695fb418-db69-4f95-8251-b52900c647e6/image.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F695fb418-db69-4f95-8251-b52900c647e6%2Fimage.jpg%3Ft%3D1798028030%26size%3DMedium&q=75"></div>
 
 新柔地铁（RTS Link）票价出炉，往返新柔两地的马国民众会否改变现有的出行习惯？受访民众表示，平时仍会选择乘搭巴士，赶时间或遇上关卡交通拥堵时，才会考虑乘搭新柔地铁。
 
@@ -724,11 +752,11 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 下图带你了解，搭乘新柔地铁上、下班的预计车资，以及每月跨境通勤的交通开销。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/rts-gfx-1.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Frts-gfx-1.png%3Fitok%3Dnk2iTE7W&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/rts-gfx-2a.png?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Frts-gfx-2a.png%3Fitok%3Du5Dk7IIb&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/rts-gfx-3a.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Frts-gfx-3a.png%3Fitok%3DgITAJ2nk&q=75"></div>
 
 我国将在明年调高外国车辆入境准证收费。一旦新柔地铁开跑，马国车主会放弃开车，改搭地铁吗？马国车主蔡国霖表示，入境费调高后，自己会尽量减少到新加坡的次数，但若有必要入境，仍倾向开车，而不是搭地铁。 他解释，由于不熟悉本地的巴士及地铁路线，即使搭地铁到兀兰北站，仍须转乘其他交通工具才能抵达目的地。 如果选择乘搭私召车，加上新柔地铁的车资，整体交通开销与开车入境相比，可能相差不远。 另一名马国车主黄楚富则有不同的看法。由于妻子和孩子都在新加坡工作和生活，他经常开车往返两地，有时也会从新山购买生活必需品带到新加坡。
 
@@ -852,7 +880,7 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_174218.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_174218.png%3Fitok%3D979T05lt&q=75"></div>
 
 马来西亚砂拉越民都鲁（Bintulu）今天（23日）中午突遭旋风袭击。（图：东方日报）
 
@@ -890,7 +918,7 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_rts_jeffrey_lai.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_rts_jeffrey_lai.jpg%3Fitok%3DU64bRJmn&q=75"></div>
 
 赖君杰表示，新柔地铁通勤费每月近1000令吉，或削弱新山置业吸引力。（图：CNA、星洲网）
 
@@ -940,7 +968,7 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
 
 马来西亚国防部长卡立诺丁宣布，今天（23日）是他最后一天上班，明天（24日）正式卸下职务。
 

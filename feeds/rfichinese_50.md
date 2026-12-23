@@ -1,3 +1,33 @@
+### 塞尔维亚学生运动提名前央行行长绍什基奇任总理
+
+*2026-12-23 16:14｜更新：2026-12-23 16:15｜呢喃*
+
+路透社12月23日报道，塞尔维亚学生运动已提名该国前央行行长德扬·绍什基奇出任总理。
+
+发表时间： 23/12/2026 - 17:14 更改时间： 23/12/2026 - 17:15
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a030bb1c-fec4-11f1-a1d2-93f4f5b28d02/w:1024/p:16x9/2026-12-23T082700Z-2018545900-RC2KAOAM4OFA-RTRMADP-3-SERBIA-POLITICS-PM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚国家银行（NBS）前行长德扬·绍什基奇近照。</em></p>
+
+塞尔维亚国家银行（NBS）前行长德扬·绍什基奇近照。 © REUTERS - Marko Djurica摄影
+
+今年10月，由学生抗议者支持的候选人在选举中取得压倒性胜利后，塞尔维亚终于结束了持续近两年的反腐败抗议浪潮，长期由前总统亚历山大·武契奇主导的政治体系发生重大变化。此次学生运动推举总理人选，被视为选举胜利后的一次重要的政治进展。
+
+绍什基奇于23日凌晨获得了学生运动内部投票的支持。在目前获得提名的候选人中，他属于少数具有实际政治履历的人士。他是一名经济学家，同时担任贝尔格莱德大学经济学院教授，曾于2010年至2012年担任塞尔维亚央行行长。
+
+在央行任职期间，绍什基奇因反对相关立法修正案而辞职。他认为，这些修正案损害了央行的独立性。离开央行后，他仍然经常公开批评塞尔维亚的制度缺陷以及武契奇执政时期存在的腐败。
+
+绍什基奇年轻时热衷于摩托车运动，如今则以言辞温和的改革派人士形象示人。在经济政策方面，他主张审慎管理公共财政，认为只有建立稳定的财政基础，才能实现工资和养老金的持续增长。
+
+不过，也有观点指责他在担任央行行长期间导致塞尔维亚的第纳尔贬值。对此，绍什基奇表示，货币贬值反映的是当时必须实施的货币政策调整，并非其个人工作失误。
+
+除了国内政治和经济改革，绍什基奇未来还将面对重大安全事件带来的挑战。本月，贝尔格莱德郊外一家炸药工厂发生爆炸，造成至少20人死亡，数百所房屋严重受损，数千人被迫撤离。目前，事故原因仍未查明，当局也没有排除蓄意破坏的可能性。这家工厂是欧洲仅存的几家TNT生产点之一。纽约时报曾引述美国情报界的评估，称俄罗斯军事情报总局与此次事件有关。该报23日进一步称，无人机似乎是在俄罗斯指令下对工厂实施了袭击。不过，路透社表示，目前无法立即核实这一说法。
+
+按照塞尔维亚的政治程序，绍什基奇接下来需要获得总统提名，随后制定政府施政纲领和内阁成员名单，并将相关方案提交议会表决。目前，学生名单在塞尔维亚250个议席的议会中拥有140个席位，具备稳固的多数优势。因此外界普遍预计，绍什基奇的总理提名及相关政府方案将获得议会的通过。
+
+標籤：塞尔维亚、欧洲、国际
+
+
+---
 ### 法国2027总统选举提前一周举行
 
 *2026-12-23 15:14｜更新：2026-12-23 15:22｜娜塔莎*
@@ -200,27 +230,27 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 
 ---
-### 欧洲车市低迷 Stellantis将暂停法国工厂生产
+### 缅甸诈骗园区中国苏姓主嫌　日本将他引渡至美国受审
 
-*2026-12-23 12:17｜更新：2026-12-23 15:11｜娜塔莎*
+*2026-12-23 15:34｜RFI - 法国国际广播电台*
 
-法国斯泰兰蒂斯汽车集团（Stellantis）因销量下滑，将暂停旗下雷恩和索肖工厂生产。集团星期三向法新社确认，雷恩拉雅奈工厂将在2月全月停产，索肖工厂则将在2月增加8天技术性停工。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 23/12/2026 - 13:17 更改时间： 23/12/2026 - 16:11
+缅甸诈骗园区中国苏姓主嫌 日本将他引渡至美国受审
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92a07c48-feca-11f1-a126-c96e65c7c051/w:1024/p:16x9/2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
+（法新社曼谷23日电） 华府方面指出，日本已经将一名遭美国通缉的中国籍苏姓男子引渡赴美。他涉嫌在东南亚经营网路诈骗中心，相关犯罪组织从美国民众手中骗取数以十亿美元。
 
-2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
+将 RFI 添加到 Google 收藏夹中
 
-雷恩工厂负责生产雪铁龙C5 Aircross SUV，近年来因裁员和自动化影响，员工人数已从2000年代的约1.2万人减少至目前约1850人。索肖工厂则主要生产标致3008和5008车型。
+以便在搜索结果中优先显示 RFI 的内容。
 
-斯泰兰蒂斯表示，欧洲汽车市场正面临激烈竞争和行业挑战，公司正根据客户需求调整产量，以控制库存和成本，并维持经销网络的财务稳定。
+法新社报导，美国检方表示，37岁的苏元淼（Su Yuanmiao，音译）在缅甸境内多个园区主导加密货币投资诈骗；据报这些园区内有超过1万人从事诈骗相关工作。
 
-此次停产反映出斯泰兰蒂斯正面临销量和利润下滑压力。包括生产标致、雪铁龙、菲亚特、克莱斯勒和Jeep等品牌的集团，近期也因财务状况和战略调整受到投资者和员工关注。
+美国哥伦比亚特区联邦检察官办公室昨天发布声明称，来自中国福建省的苏元淼被控共谋电信诈欺和共谋洗钱等罪名，他已于21日引渡至美国。
 
-与此同时，斯泰兰蒂斯正扩大与中国车企东风的合作，计划于2028年在雷恩工厂引入中国电动车品牌相关生产，以提高产能利用率。
+美国检方办公室提及，另有2名共同被告也遭控共谋电信诈欺罪，目前拘押于泰国。
 
-標籤：法国、汽车
+日本法务省今天透过声明指出，在美国要求下，苏元淼今年10月于东京被逮捕。
 
 
 ---
@@ -328,29 +358,27 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 
 ---
-### 立陶宛防国安威胁 禁俄国与白俄公民军事设施附近置产
+### 欧洲车市低迷 Stellantis将暂停法国工厂生产
 
-*2026-12-23 08:32｜RFI - 法国国际广播电台*
+*2026-12-23 12:17｜更新：2026-12-23 15:11｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+法国斯泰兰蒂斯汽车集团（Stellantis）因销量下滑，将暂停旗下雷恩和索肖工厂生产。集团星期三向法新社确认，雷恩拉雅奈工厂将在2月全月停产，索肖工厂则将在2月增加8天技术性停工。
 
-（法新社维尔纽斯22日电） 立陶宛国会今天通过法案，禁止俄罗斯与白俄罗斯公民在战略或军事设施附近购置房产，理由是担忧莫斯科与盟友明斯克带来的安全威胁。
+发表时间： 23/12/2026 - 13:17 更改时间： 23/12/2026 - 16:11
 
-发表时间： 23/12/2026 - 09:32
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92a07c48-feca-11f1-a126-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg&q=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
 
-立陶宛外交部长布德里斯（Kestutis Budrys）在社群平台X上表示：「立陶宛正在堵住允许敌对政权施加影响力的漏洞。」
+2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
 
-他透过声明表示：「俄罗斯与白俄罗斯持续威胁立陶宛的国家安全，不仅透过军事手段，也透过混合行动与挑衅。」他还指出：「我们不能让战略设施附近的房产被用于情报搜集。」
+雷恩工厂负责生产雪铁龙C5 Aircross SUV，近年来因裁员和自动化影响，员工人数已从2000年代的约1.2万人减少至目前约1850人。索肖工厂则主要生产标致3008和5008车型。
 
-这项修法是针对2023年因应俄国入侵乌克兰而实施的限制法进行修正，最终以88票赞成、4票弃权、无人反对获得通过。
+斯泰兰蒂斯表示，欧洲汽车市场正面临激烈竞争和行业挑战，公司正根据客户需求调整产量，以控制库存和成本，并维持经销网络的财务稳定。
 
-经总统签署后，新法将于2027年1月1日生效。
+此次停产反映出斯泰兰蒂斯正面临销量和利润下滑压力。包括生产标致、雪铁龙、菲亚特、克莱斯勒和Jeep等品牌的集团，近期也因财务状况和战略调整受到投资者和员工关注。
 
-这项禁令涵盖俄国与白俄公民，无论是否持有永久居留证，以及由这些人士拥有或控制的公司。
+与此同时，斯泰兰蒂斯正扩大与中国车企东风的合作，计划于2028年在雷恩工厂引入中国电动车品牌相关生产，以提高产能利用率。
 
-现有屋主以及透过继承取得房产的人士则将得以豁免。
-
-这项法案也限制与镇压行动或俄国侵乌有关的俄国与白俄个人及公司，在立陶宛进行文化与教育活动。
+標籤：法国、汽车
 
 
 ---
@@ -466,7 +494,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 11:12 更改时间： 23/12/2026 - 11:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbdf14300-feb6-11f1-942d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26357170585419.jpg&q=75"></div><p align="center"><em>2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bdf14300-feb6-11f1-942d-c96e65c7c051/w:1024/p:16x9/AP26357170585419.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。</em></p>
 
 2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。 © AP Photo/Ahn Young-joon
 
@@ -494,7 +522,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 10:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3647fe-feb7-11f1-96bd-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E5%25A4%25A9%25E4%25B8%25BB%25E6%2595%2599%25E9%25A6%2599%25E6%25B8%25AF%25E6%2595%2599%25E5%258C%25BA%25E4%25B8%25BB%25E6%2595%2599%25E5%2591%25A8%25E5%25AE%2588%25E4%25BB%2581%25E7%25BD%2595%25E6%259C%2589%25E5%259C%25B0%25E5%2585%25AC%25E5%25BC%2580%25E8%25B0%2588%25E8%25AE%25BA%25E8%25BF%2587%25E5%25BA%25A6%25E5%25BC%25BA%25E8%25B0%2583%25E5%259B%25BD%25E5%25AE%2589%25E4%25B9%258B%25E5%25BC%258A-%25E5%2585%25AC%25E6%2595%2599%25E9%25A2%2591%25E9%2581%2593%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3647fe-feb7-11f1-96bd-c96e65c7c051/w:1024/p:16x9/23-12-%E5%A4%A9%E4%B8%BB%E6%95%99%E9%A6%99%E6%B8%AF%E6%95%99%E5%8C%BA%E4%B8%BB%E6%95%99%E5%91%A8%E5%AE%88%E4%BB%81%E7%BD%95%E6%9C%89%E5%9C%B0%E5%85%AC%E5%BC%80%E8%B0%88%E8%AE%BA%E8%BF%87%E5%BA%A6%E5%BC%BA%E8%B0%83%E5%9B%BD%E5%AE%89%E4%B9%8B%E5%BC%8A-%E5%85%AC%E6%95%99%E9%A2%91%E9%81%93%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。</em></p>
 
 天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。 © 公教频道截图
 
@@ -526,7 +554,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 10:47 更改时间： 23/12/2026 - 10:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe8817e88-feb5-11f1-b4b5-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26200486076545.jpg&q=75"></div><p align="center"><em>2024年12月7日星期六，华盛顿的美国司法部大楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8817e88-feb5-11f1-b4b5-c96e65c7c051/w:1024/p:16x9/AP26200486076545.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年12月7日星期六，华盛顿的美国司法部大楼。</em></p>
 
 2024年12月7日星期六，华盛顿的美国司法部大楼。 © AP Photo/Jose Luis Magana
 
@@ -550,7 +578,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 10:39 更改时间： 23/12/2026 - 10:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/01dfb364-1736-11ea-b3a5-005056bf7c53/w:1024/p:16x9/chine%20japon%20190315.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本和中国的国旗。照片摄于2007年11月。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F01dfb364-1736-11ea-b3a5-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fchine%2520japon%2520190315.jpg&q=75"></div><p align="center"><em>日本和中国的国旗。照片摄于2007年11月。</em></p>
 
 日本和中国的国旗。照片摄于2007年11月。 REUTERS/Toru Hanai/Files
 
@@ -619,32 +647,6 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 他纵横影坛超过六十年，是美国电影界最具代表性的演员和导演之一。
 
 標籤：美国、美洲
-
-
----
-### 黎智英送院惹关注 英国据报再促港府放人
-
-*2026-12-23 07:34｜香港特约记者 麦燕庭*
-
-英国在传出年迈的香港传媒大亨黎智英因身体不适被转送医院救治後，英国政界及人权组织要求释放黎智英出外就医，而英国广播公司(BBC)更报道，英国外交部再次要求释放黎智英，并指黎案是英国局的优先事项，一直有与香港及北京当局沟通，包括最高层级。
-
-发表时间： 23/12/2026 - 08:34
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3918bf2c-fea3-11f1-a145-93f4f5b28d02/w:1024/p:16x9/23-12-%E9%BB%8E%E6%99%BA%E8%8B%B1-%E5%9B%BE%E5%B7%A6-%E7%94%B1%E7%8B%B1%E4%B8%AD%E8%BD%AC%E5%BE%80%E5%8C%BB%E9%99%A2%E7%95%99%E5%8C%BB-%E6%83%B9%E6%9D%A5%E8%8B%B1%E5%9B%BD%E6%94%BF%E7%95%8C%E5%92%8C%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E5%85%B3%E6%B3%A8-%E9%80%9F%E8%AF%B7%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E8%B4%9D%E5%AE%89%E5%BE%B7-%E5%9B%BE%E5%8F%B3-%E4%BB%8B%E5%85%A5-%E7%BD%91%E4%B8%8A%E5%8F%8A%E8%B7%AF%E9%80%8F%E7%A4%BE%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。</em></p>
-
-黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。 © 网上及路透社资料图片
-
-现年79岁的黎智英，因触犯《港区国安法》中的串谋勾结外国势力及串谋发布煽动刊物等罪，今年2月被判囚20年，预料 96岁才能出狱，但其家人和人权组织形容，以黎智英的年龄和健康情况，上述判刑等於判他死刑。
-
-本台周二(22日)已报道，黎智英因身体情况有变化而转入港岛区的玛丽医院，但并非如网传般病危。香港部分传媒则引述不具名的消息人士称，黎智英因怀疑肝脏发炎送院诊治，情况稳定。而政府发言人则以保障在囚人士私隐为由，拒绝透露黎是否住院，只是强调，如有医疗需要，惩教署会转介个别在囚人士到公立医院作进一步检查及适当跟进。
-
-拥有英国公民身份的黎智英送院消息传出後，英国政府表示关注，在野保守党保安事务发言人Alicia Kearns要求首相贝安德(Andy Burnham)尽快介入，确保英方官员可以探望，以评估黎智英的健康情况。她又说，以黎智英在新闻报道所说的情况，贝安德邀请下月访英的中国总理李强前往位於苏格兰的王室度假住所 - 巴尔莫露城堡，实在是匪夷所思(inconceivable)，促请政府在事态无可挽回前接黎智英回英。
-
-人权组织方面，香港自由委员会丶香港监察丶无国界记者等组织均促请英国政府要求港府放人，并提高黎智英健康情况的透明度，忧虑黎得不到适切的医疗照顾而影响生命。
-
-黎智英的健康情况一直备受关注，其子女亦一直在海外呼吁让他们的父亲可以尽早获得保外就医。不过，惩教署表明，香港法律没有「保外就医」的安排，在囚者除非按法律规定获得减刑或提早释放，否则必须服刑至刑期完结；港府则强调，黎智英在药物治疗和密切观察下健康状况稳定，其获得的医疗服务与其他在囚人士一视同仁，并无分别。
-
-標籤：香港、政治、人权、港台
 
 
 ---
@@ -840,6 +842,32 @@ Mistral：欧洲不能依赖中国开源模型
 
 
 ---
+### 黎智英送院惹关注 英国据报再促港府放人
+
+*2026-12-23 07:34｜香港特约记者 麦燕庭*
+
+英国在传出年迈的香港传媒大亨黎智英因身体不适被转送医院救治後，英国政界及人权组织要求释放黎智英出外就医，而英国广播公司(BBC)更报道，英国外交部再次要求释放黎智英，并指黎案是英国局的优先事项，一直有与香港及北京当局沟通，包括最高层级。
+
+发表时间： 23/12/2026 - 08:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3918bf2c-fea3-11f1-a145-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E9%25BB%258E%25E6%2599%25BA%25E8%258B%25B1-%25E5%259B%25BE%25E5%25B7%25A6-%25E7%2594%25B1%25E7%258B%25B1%25E4%25B8%25AD%25E8%25BD%25AC%25E5%25BE%2580%25E5%258C%25BB%25E9%2599%25A2%25E7%2595%2599%25E5%258C%25BB-%25E6%2583%25B9%25E6%259D%25A5%25E8%258B%25B1%25E5%259B%25BD%25E6%2594%25BF%25E7%2595%258C%25E5%2592%258C%25E4%25BA%25BA%25E6%259D%2583%25E7%25BB%2584%25E7%25BB%2587%25E5%2585%25B3%25E6%25B3%25A8-%25E9%2580%259F%25E8%25AF%25B7%25E8%258B%25B1%25E5%259B%25BD%25E9%25A6%2596%25E7%259B%25B8%25E8%25B4%259D%25E5%25AE%2589%25E5%25BE%25B7-%25E5%259B%25BE%25E5%258F%25B3-%25E4%25BB%258B%25E5%2585%25A5-%25E7%25BD%2591%25E4%25B8%258A%25E5%258F%258A%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。</em></p>
+
+黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。 © 网上及路透社资料图片
+
+现年79岁的黎智英，因触犯《港区国安法》中的串谋勾结外国势力及串谋发布煽动刊物等罪，今年2月被判囚20年，预料 96岁才能出狱，但其家人和人权组织形容，以黎智英的年龄和健康情况，上述判刑等於判他死刑。
+
+本台周二(22日)已报道，黎智英因身体情况有变化而转入港岛区的玛丽医院，但并非如网传般病危。香港部分传媒则引述不具名的消息人士称，黎智英因怀疑肝脏发炎送院诊治，情况稳定。而政府发言人则以保障在囚人士私隐为由，拒绝透露黎是否住院，只是强调，如有医疗需要，惩教署会转介个别在囚人士到公立医院作进一步检查及适当跟进。
+
+拥有英国公民身份的黎智英送院消息传出後，英国政府表示关注，在野保守党保安事务发言人Alicia Kearns要求首相贝安德(Andy Burnham)尽快介入，确保英方官员可以探望，以评估黎智英的健康情况。她又说，以黎智英在新闻报道所说的情况，贝安德邀请下月访英的中国总理李强前往位於苏格兰的王室度假住所 - 巴尔莫露城堡，实在是匪夷所思(inconceivable)，促请政府在事态无可挽回前接黎智英回英。
+
+人权组织方面，香港自由委员会丶香港监察丶无国界记者等组织均促请英国政府要求港府放人，并提高黎智英健康情况的透明度，忧虑黎得不到适切的医疗照顾而影响生命。
+
+黎智英的健康情况一直备受关注，其子女亦一直在海外呼吁让他们的父亲可以尽早获得保外就医。不过，惩教署表明，香港法律没有「保外就医」的安排，在囚者除非按法律规定获得减刑或提早释放，否则必须服刑至刑期完结；港府则强调，黎智英在药物治疗和密切观察下健康状况稳定，其获得的医疗服务与其他在囚人士一视同仁，并无分别。
+
+標籤：香港、政治、人权、港台
+
+
+---
 ### 香港劵商被网攻今年突增逾三倍至56宗 损款1亿 业界忧现「火烧连环船」效应
 
 *2026-12-23 07:27｜更新：2026-12-23 13:11｜香港特约记者 麦燕庭*
@@ -848,7 +876,7 @@ Mistral：欧洲不能依赖中国开源模型
 
 发表时间： 23/12/2026 - 08:27 更改时间： 23/12/2026 - 14:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c4b9277a-fea2-11f1-bc92-c96e65c7c051/w:1024/p:16x9/23-12-%E9%A6%99%E6%B8%AF%E6%9C%80%E6%96%B0%E4%B8%80%E5%AE%97%E5%8A%B5%E5%95%86%E8%A2%AB%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E8%B5%B7%E5%9B%A0%E7%96%91%E4%B8%8E%E5%BE%AE%E8%BD%AF%E7%9A%84IIS%E6%BC%8F%E6%B4%9E%E6%9C%AA%E8%A2%AB%E4%BF%AE%E8%A1%A5%E6%9C%89%E5%85%B3-%E9%A6%99%E6%B8%AF%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BA%E6%AD%A4%E6%80%A5%E6%80%A5%E6%95%91%E4%BA%A1-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc4b9277a-fea2-11f1-bc92-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E9%25A6%2599%25E6%25B8%25AF%25E6%259C%2580%25E6%2596%25B0%25E4%25B8%2580%25E5%25AE%2597%25E5%258A%25B5%25E5%2595%2586%25E8%25A2%25AB%25E7%25BD%2591%25E7%25BB%259C%25E6%2594%25BB%25E5%2587%25BB-%25E8%25B5%25B7%25E5%259B%25A0%25E7%2596%2591%25E4%25B8%258E%25E5%25BE%25AE%25E8%25BD%25AF%25E7%259A%2584IIS%25E6%25BC%258F%25E6%25B4%259E%25E6%259C%25AA%25E8%25A2%25AB%25E4%25BF%25AE%25E8%25A1%25A5%25E6%259C%2589%25E5%2585%25B3-%25E9%25A6%2599%25E6%25B8%25AF%25E8%25AF%2581%25E7%259B%2591%25E4%25BC%259A%25E4%25B8%25BA%25E6%25AD%25A4%25E6%2580%25A5%25E6%2580%25A5%25E6%2595%2591%25E4%25BA%25A1-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。</em></p>
 
 香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。 © 麦燕庭提供
 
@@ -882,7 +910,7 @@ Mistral：欧洲不能依赖中国开源模型
 
 发表时间： 22/12/2026 - 20:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fd4651b8-65d6-11ec-84c2-005056bfb2b6/w:1024/p:16x9/063_1233854536.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>American Red Cross</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffd4651b8-65d6-11ec-84c2-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F063_1233854536.jpg&q=75"></div><p align="center"><em>American Red Cross</em></p>
 
 American Red Cross Getty Images via AFP - JON CHERRY
 
@@ -924,7 +952,7 @@ American Red Cross Getty Images via AFP - JON CHERRY
 
 发表时间： 22/12/2026 - 22:01
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e65c6c4a-f667-11f1-83c6-250d84a13695/w:1024/p:16x9/2026-12-07T153400Z-1655216123-RC233PAK6C78-RTRMADP-3-UKRAINE-CRISIS-BRITAIN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Президент України Володимир Зеленський</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe65c6c4a-f667-11f1-83c6-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T153400Z-1655216123-RC233PAK6C78-RTRMADP-3-UKRAINE-CRISIS-BRITAIN.jpg&q=75"></div><p align="center"><em>Президент України Володимир Зеленський</em></p>
 
 Головне за тиждень: Трамп поговорив із Зеленським, а Нетаньягу втратив посаду прем'єра © Gareth Fuller / via Reuters
 
@@ -956,7 +984,7 @@ American Red Cross Getty Images via AFP - JON CHERRY
 
 发表时间： 22/12/2026 - 21:03 更改时间： 22/12/2026 - 21:13
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76f52864-fe42-11f1-bdc3-93f4f5b28d02/w:1024/p:16x9/1444x920-le-francais-romain-cannone-affronte-le-japonais-minobe-kazuyasu-lors-de-la-finale-individuelle-de-l-epee-masculine-aux-championnats-du-monde-d-escrime-2022-au-caire-en-egypte-le-19-juillet-2022.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f52864-fe42-11f1-bdc3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F1444x920-le-francais-romain-cannone-affronte-le-japonais-minobe-kazuyasu-lors-de-la-finale-individuelle-de-l-epee-masculine-aux-championnats-du-monde-d-escrime-2022-au-caire-en-egypte-le-19-juillet-2022.jpg&q=75"></div><p align="center"><em>Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022.</em></p>
 
 Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022. © AHMED GOMAA/CHINE NOUVELLE/SIPA
 
@@ -979,36 +1007,6 @@ Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la fina
 国际击剑联合会（FIE）还决定了其他一些赛事的举办地点：重剑世界杯将从德国海登海姆移至里约热内卢（2月18日至21日），而佩剑世界杯将在同一日期于意大利帕多瓦的第比利斯举行。
 
 標籤：法国、欧洲
-
-
----
-### 俄罗斯揭幕一座纪念俄朝士兵的纪念碑
-
-*2026-12-22 19:06*
-
-俄罗斯 – 2026年12月22日，俄罗斯在库尔斯克市举行仪式，正式揭幕了一座纪念俄朝士兵的纪念碑，以表彰曾参与对抗乌克兰军队行动的朝鲜军人。莫斯科方面盛赞与朝鲜的“坚定友谊”。
-
-发表时间： 22/12/2026 - 20:06
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c6a0be6c-fe3a-11f1-a0d4-dda51d11c6f2/w:1024/p:16x9/hqdefault-8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie</em></p>
-
-Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie © YouTube
-
-韩国方面估计，约有2000名朝鲜士兵为俄罗斯作战而牺牲，而基辅方面则认为这一数字更高。
-
-雕塑由莫斯科格列科夫军事艺术家工作室制作，安放在库尔斯克市铁路区国际大街的一处公园内；普京此前在11月会见朝鲜劳动党中央书记赵甬元时曾表示计划于年底前揭幕。
-
-自2022年2月俄罗斯在乌克兰发动大规模攻势以来，朝鲜已成为俄罗斯最亲密的军事和政治盟友之一。俄罗斯国防部长安德烈·别洛乌索夫（Andreï Belooussov）在库尔斯克市为这座雕像揭幕，朝鲜军方官员也出席了揭幕仪式。
-
-安德烈·别洛乌索夫在俄罗斯国防部发布的一段视频中说道：雕像描绘了一名朝鲜士兵手持步枪和朝鲜国旗，与一名俄罗斯士兵并肩作战。“库尔斯克地区的行动展现了我们的团结和坚定友谊”。
-
-2024年，乌克兰军队在俄罗斯库尔斯克地区发动了反击。别洛乌索夫说道：“今天，我们再次并肩而立，共同面对当前的挑战和威胁，捍卫我们国家的主权”。
-
-普京于2024年访问朝鲜，显著加强了两国关系。西方和乌克兰都声称朝鲜向俄罗斯提供武器。
-
-这两个国家是世界上受制裁最严重的国家之一。俄罗斯对乌克兰的军事行动已持续近五年。
-
-標籤：俄罗斯、国际
 
 
 ---
@@ -1342,6 +1340,36 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 
 ---
+### 俄罗斯揭幕一座纪念俄朝士兵的纪念碑
+
+*2026-12-22 19:06*
+
+俄罗斯 – 2026年12月22日，俄罗斯在库尔斯克市举行仪式，正式揭幕了一座纪念俄朝士兵的纪念碑，以表彰曾参与对抗乌克兰军队行动的朝鲜军人。莫斯科方面盛赞与朝鲜的“坚定友谊”。
+
+发表时间： 22/12/2026 - 20:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc6a0be6c-fe3a-11f1-a0d4-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fhqdefault-8.jpg&q=75"></div><p align="center"><em>Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie</em></p>
+
+Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie © YouTube
+
+韩国方面估计，约有2000名朝鲜士兵为俄罗斯作战而牺牲，而基辅方面则认为这一数字更高。
+
+雕塑由莫斯科格列科夫军事艺术家工作室制作，安放在库尔斯克市铁路区国际大街的一处公园内；普京此前在11月会见朝鲜劳动党中央书记赵甬元时曾表示计划于年底前揭幕。
+
+自2022年2月俄罗斯在乌克兰发动大规模攻势以来，朝鲜已成为俄罗斯最亲密的军事和政治盟友之一。俄罗斯国防部长安德烈·别洛乌索夫（Andreï Belooussov）在库尔斯克市为这座雕像揭幕，朝鲜军方官员也出席了揭幕仪式。
+
+安德烈·别洛乌索夫在俄罗斯国防部发布的一段视频中说道：雕像描绘了一名朝鲜士兵手持步枪和朝鲜国旗，与一名俄罗斯士兵并肩作战。“库尔斯克地区的行动展现了我们的团结和坚定友谊”。
+
+2024年，乌克兰军队在俄罗斯库尔斯克地区发动了反击。别洛乌索夫说道：“今天，我们再次并肩而立，共同面对当前的挑战和威胁，捍卫我们国家的主权”。
+
+普京于2024年访问朝鲜，显著加强了两国关系。西方和乌克兰都声称朝鲜向俄罗斯提供武器。
+
+这两个国家是世界上受制裁最严重的国家之一。俄罗斯对乌克兰的军事行动已持续近五年。
+
+標籤：俄罗斯、国际
+
+
+---
 ### 中国AI企业“月之暗面”推出新模型 称可适配国产芯片
 
 *2026-12-22 17:03｜林兰*
@@ -1502,7 +1530,7 @@ Safeway在古吉拉特邦和安得拉邦运营着九条收费公路特许经营�
 
 发表时间： 22/12/2026 - 22:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb20ad204-f5b5-11f1-9cb2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261209-AA-09122026-3079930-v1-HighRes-SecurityMeasuresTightenedInYemenSTa.jpg&q=75"></div><p align="center"><em>Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b20ad204-f5b5-11f1-9cb2-efe0e62d6892/w:1024/p:16x9/AFP-20261209-AA-09122026-3079930-v1-HighRes-SecurityMeasuresTightenedInYemenSTa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen.</em></p>
 
 Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen. Anadolu via AFP - HAMZA MUSTAFA
 
@@ -1553,30 +1581,6 @@ Des forces de sécurité interceptent des véhicules et effectuent des contrôle
 欣鲍姆在每日新闻发布会上说：“这令人愤慨，我们正在为我们的同胞发声，因为这侵犯了他们的人权。”她补充说：“已有19名墨西哥人在拘留中心死亡”，并呼吁美国展开调查，查明并惩处肇事者。墨西哥外交部周一表示，将请求田纳西州检察长办公室调查罗哈斯-莫拉莱斯的死因，并密切监督尸检过程，直至查明其死因。
 
 標籤：墨西哥、美洲
-
-
----
-### 英国税务机关否认隐瞒数据泄露事件
-
-*2026-12-22 21:04*
-
-英国 – 英国税务海关总署（HMRC）周二否认故意隐瞒一起影响850万人的数据泄露事件，该事件最早可追溯至2023年。此前，英国数据保护监管机构已对HMRC提出警告。HMRC在发给法新社的一份声明中表示，被盗信息“风险较低”，且没有个人或公司税务账户遭到访问。
-
-发表时间： 22/12/2026 - 22:04
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/45e43ebe-fe4b-11f1-a6bb-b345180e84f4/w:1024/p:16x9/images-339.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023</em></p>
-
-Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023 © MarsYu/Getty Images
-
-英国税务海关总署称，没有证据表明相关个人或财政部遭受任何欺诈或经济损失。
-
-2023年9月，一名恶意行为者利用安全漏洞获取了用户与税务机关互动时的姓名、地址和日期。英国信息专员办公室（ICO）证实，其中一名用户的个人信息，包括国民保险号码、出生日期和电话号码，也被泄露。上周，正是该数据保护监管机构将此事公之于众，并向HMRC发出正式警告。
-
-英国税务海关总署 (HMRC) 在接到英国国家网络安全中心 (NCSC) 的通知后，于 2024 年 1 月获悉此次网络攻击，随后向信息专员办公室 (ICO) 发出警报。该安全漏洞的补丁程序在事件发生时已发布近六年。
-
-英国税务海关总署 常务秘书兼首席执行官约翰-保罗·马克斯（John-Paul Marks）表示：“我们已解决 ICO 指出的问题，加强了安全控制和监督，并正在用更现代化的系统替换过时的技术。”信息专员办公室于周五宣布，继第三季度创纪录的网络安全事件数量之后，预计 2026 年向其报告的涉及个人数据的网络安全事件数量将达到前所未有的水平。
-
-標籤：英国、欧洲
 
 
 ---

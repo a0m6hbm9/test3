@@ -68,8 +68,6 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -190,8 +188,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -290,8 +286,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -311,8 +305,6 @@ Single Featured Post
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
@@ -408,8 +400,6 @@ Single Featured Post
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
@@ -476,8 +466,6 @@ Single Featured Post
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
@@ -513,8 +501,6 @@ Single Featured Post
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
@@ -553,8 +539,6 @@ Single Featured Post
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 

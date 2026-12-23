@@ -1,10 +1,40 @@
+### 驾巴士在快速公路上连撞20多辆车 警朝有精神病史司机开枪
+
+*2026-12-23 23:38｜董柏汝*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb71ec4b7a19618da34a87e43aab772971108a246f7ceade5cfcd77acb3d96b4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警方出动大批警车、交警电单车甚至镇暴车尾随，巴士却仍像脱缰野马般继续向前冲撞。眼看可能殃及更多无辜民众，警方情急之下连开数枪，巴士才在司机中枪之后停在万礼立交桥（Mandai Flyover）附近。 （海峡时报）</em></p>
+
+快速公路秒变“碰碰车游乐场”！一名有 精神病 史的司机驾驶巴士疑为躲避大队警车的尾追，在快速公路上横冲直撞，接连追撞超过20辆车子，造成20多人受伤。
+
+警方出动大批警车、交警电单车甚至镇暴车尾随， 巴士 却仍像脱缰野马般继续向前冲撞。眼看可能殃及更多无辜民众，警方情急之下连开数枪，巴士才在司机中枪之后停在万礼立交桥（Mandai Flyover）附近。
+
+这起罕见事故发生在星期三（12月23日）晚上9时前后。据《联合早报》了解，司机中枪后情况危急，被紧急送院抢救。
+
+网上流传的视频显示，一辆巴士在快速公路上横冲直撞，左摇右摆，不断变换车道，把挡在前方的车辆一一撞开，所经之处交通大乱。从尾随及支援警车的数量推断，这场追逐持续了相当长的时间，而且从中央快速公路一路追到万礼立交桥附近。
+
+根据视频，有至少两辆警车和三辆交警电单车，一路追赶巴士，试图截停它。目击者说，巴士来到万礼立交桥前的路段时，现场突然传出数声类似枪声的巨响，巴士不久后便缓缓放慢速度，最终停在路旁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc4f0e34f770cdb3b589c01cf5f8616463f8321a82b8c45a8af094b50ed47a5d&q=75"></div><p align="center"><em>26岁男租车驾驶拒捕致两交警送院 涉提供账户40岁男子面控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8b8cf576e57a797b0e7e9c225249a844f992c6371d65bc5560c0d220a537d198&q=75"></div><p align="center"><em>罗厘横跨三条车道 13巴士路线迫改道</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f0f95adec18e2eb03a6b0e20ef11aff1c6cd2e1e41e07a84ea76940179f0e85&q=75"></div><p align="center"><em>目击者说，巴士来到万礼立交桥前的路段时，现场突然传出数声类似枪声的巨响，巴士不久后便缓缓放慢速度，最终停在路旁。（海峡时报）</em></p>
+
+新加坡警察部队星期三晚上9时20分在 脸书发文 说，上述巴士在 武吉知马快速公路 上接连与多辆汽车发生碰撞，警方已在万礼立交桥前截停巴士，并控制住局势。警方透露，巴士当时没有载客。
+
+警方指出，涉事巴士驾驶人相信有精神疾病病史；目前没有证据显示这是一起恐怖袭击事件。
+
+標籤：民生民声、车祸、武吉知马快速公路、精神病、巴士
+
+
+---
 ### 治疗先天性膀胱严重萎缩症 机器人辅助手术助医生精准缝合
 
 *2026-12-23 22:40｜张俊*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52f40e3019fcfa648e45497ac07652d980cf9f29f5e87174ff3d612fda32069b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>严重萎缩膀胱症患者努尔希达雅（左二）今年3月接受机器人辅助手术后恢复良好，12月23日与医护团队合影。医护团队成员为（右起）陈笃生医院泌尿科部高级顾问医生张耀琳副教授、高级顾问医生杨尧琄助理教授、顾问医生朱振伟，以及高级临床护士庄佩音。 （余翊慧摄）</em></p>
 
-患有先天性膀胱严重萎缩症的本地新娘努尔希达雅（Nurhidayah，28岁）去年10月婚后首次与丈夫卢克曼（Luqman，30岁）去雅加达度蜜月时，须随身带着导尿袋，甚为不便。然而相隔半年与丈夫重返雅加达“二度蜜月”时，却已经能像正常人般出行。
+本地新娘努尔希达雅（Nurhidayah，28岁）去年10月婚后首次与丈夫卢克曼（Luqman，30岁）去雅加达度蜜月时，须随身带着导尿袋，甚为不便。然而相隔半年与丈夫重返雅加达“二度蜜月”时，却已经能像正常人般出行。
 
 努尔希达雅自小因脊椎有缺陷导致膀胱严重萎缩，容量最多只能存储150毫升尿液，一天得上厕所不下10次。去年10月，她在结婚典礼上拍婚纱照时，极为担心导尿袋会否发出异味，而且每次合照时，都需要将导尿袋藏于花束下方，有点手忙脚乱。
 
@@ -366,102 +396,6 @@
 
 
 ---
-### 网红脸AI嘴：假美女相似台词炒作新加坡经济危机
-
-*2026-12-23 18:31｜黎康*
-
-一名妆容精致的华人女性、一名戴着黑框眼镜的西方女子、一名坐在车内的年轻白人女性——看似毫无关联的三人，都在谈论新加坡如何在中美之间选边。
-
-她们说着几乎一模一样的英文讲稿，连停顿和口误都如出一辙。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f7e798c85189e4eb875bda33f6669fde66c78ba302dd73580b9e52e818068cc&q=10"></div><p align="center"><em>三个谈及新加坡在中美之间选边站的视频，分别由不同面孔、看似背景各异的女性出镜，讲的内容也高度相似，还在同一处出现相同口误：“Singapore chose it, chose Singapore”。（视频截屏）</em></p>
-
-这些视频发布在SPH事实核查组“非查不可”近期追踪的30个TikTok账号上。账号发布的内容采用人工智能（AI）生成或深度伪造的女性形象，并反复使用相似的讲稿。
-
-仅在11月13日至12月13日一个月内，这些账号就发布195个英语视频，累计观看超过203万次，分享超过4万次。尽管七成账号的粉丝量不到100人，部分视频的观看量却超过10万次。
-
-观看量最高的20个视频，累计获得139万次观看，占所有视频总观看量的近七成。
-
-这些视频通过夸大数据、拼接不同事件等方式，描绘出一个内忧外患的新加坡：经济陷入危机、社会矛盾加剧，外部受邻国和大国的挤压，发展前景堪忧。
-
-“非查不可”通过反向搜图发现，多个账号盗用真人社媒博主的影像，素材来自YouTube、Instagram和脸书等平台。
-
-例如，一个显示注册地为马来西亚、名为“Amaia”的TikTok账号，盗用了YouTube博主阿迈亚（Lina Amaia）今年10月发布的视频。对比两个版本，人物的装扮、拍摄背景都没变，嘴型经过修改，声音与原博主相似，口音却变成了英式口音。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8040e06aec86ce9997178d25d6870abf17fe995e0c0920e0faea575758b04199&q=15"></div><p align="center"><em>YouTube博主阿迈亚（Lina Amaia）多个视频被盗用。上图为她的原始视频，下图为AI修改口型后的视频。（视频截屏）</em></p>
-
-在脸书拥有超过800万名粉丝的美国博主布莱克（Taylor Black），影像同样遭盗用。她几个月前发布的原视频只有九秒钟，经篡改后成了一段长达五分钟的口播视频，其中一个抬手摸头的动作，重复出现了15次。
-
-这类网红脸、AI嘴型的视频也在加拿大出现。加拿大智库媒体、技术与民主研究中心今年11月发布一份题为《被盗用的面孔》（Stolen Faces）的调查报告。
-
-报告发现，一个由近300个TikTok和Instagram账号组成的网络，盗用真人博主的影像，通过AI重新配音、修改嘴型，循环播放原始片段，向加拿大民众传播有关美加贸易战、加剧社会对立的内容。
-
-新加坡也并非首次出现类似的账号。CNA Verify今年7月曾调查30个TikTok账号发布的超550个视频，发现这些账号同样大量使用经AI处理的女性形象、重复的声音和讲稿。
-
-与当时以华语为主的视频不同，“非查不可”此次追踪的195个视频都讲英语，发布时间也更为集中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25fef02b4542f86acfb6dfa033bf41c3c91f39621b421fa3f6460e7ca0339337&q=75"></div><p align="center"><em>美国博主布莱克（Taylor Black）被盗用人脸的视频中，她抬手摸头的动作重复了15次。（视频截图）</em></p>
-
-南洋理工大学黄金辉传播与信息学院副教授赛义夫丁（Saifuddin Ahmed）受访时指出，这些视频改用英语并非偶然，更像是有意为之，以触及更多受众。
-
-他说，它们讲的还是过去那些话题，用的还是同一套手法，只不过换了一种语言。“目的似乎不是要改变人们对本地或区域某个特定议题的观点，而是逐步动摇人们对新加坡稳定发展的信心。”
-
-新加坡国立大学政治学系副教授庄嘉颖受访时说，在当前的资讯环境下，各方都在利用类似手法打击民众的信心、制造不确定性，并削弱民众对媒体的信任。“在新加坡看到其实并不稀奇，这是一个比较全球的现象”。
-
-尽管这些视频均以英语呈现，但讲稿中出现不少中文惯用表达，也留有疑似从中文直接翻译成英文的痕迹。
-
-例如，三个视频在谈及我国金融中心的地位时称，新加坡的经济命脉归结为“两个字：信任”（two words: trust）。信任在中文里是两个字，翻成trust却只有一个单词。
-
-本地人名的处理，也有从中文翻译的痕迹。有三个讲稿高度相似的视频，将荣誉国务资政吴作栋的儿子吴仁轩于2023年被控涉嫌操纵股价一事，与柬埔寨太子集团跨国诈骗洗钱案拼凑在一起，形容为新加坡金融史上最令人震惊的“金融地震”。
-
-公开资料并未显示这起案件存在关联。除此之外，吴仁轩的英文名Goh Jin Hian，在三个视频中分别显示为Wu Renxuan、Wu Ren Xuan和 Wu Renxiong。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42bde2e78588f6f9e53bea74ba200561c2e17dcba56cfc3618593638287e0f1d&q=1"></div><p align="center"><em>在三个有关吴仁轩的视频中，他的名字分别被拼写为Wu Renxuan、Wu Ren Xuan和Wu Renxiong。（视频截屏）</em></p>
-
-其他疑似中文直译的表达还有，“披上合法财富的外衣”（put on the coat of legitimate wealth）、“被外界称为太子”（the crown prince by outsiders）等。
-
-部分视频也使用了中国网络语境中常见的词汇，如形容工作时长的“996”，以及形容城市发展水平的“超一线城市”。
-
-加拿大智库也发现，他们调查的账号设有中文语言选项，或在中国注册。调查人员根据掌握的线索，判断这些账号可能由东亚或东南亚地区的人士操作。但报告指出，目前仍无法确认账号网络的幕后操作者及资金来源。
-
-“非查不可”根据195个视频的标题和贴文说明进行分类，发现其中52个涉及金融和就业问题，累计获得超89万次观看，占总观看量的44%。
-
-进一步分析其中19个视频的讲稿发现，新加坡经济繁荣难以为继，是这些视频反复强调的观点。不少视频使用了夸张的词汇，如“金融海啸”（financial tsunami） 、“生存危机”（existential crisis）、“国家噩梦”（national nightmares），甚至称新加坡正在沦为“鬼城”。
-
-值得注意的是，一些用来佐证新加坡经济危机数据，和官方统计相去甚远。例如，一个视频称，霍尔木兹海峡危机已经严重冲击新加坡的经济活动，导致国际航班减少60%。 实际上，今年5月樟宜机场商业飞机起降次数同比仅小幅下降2.9%。
-
-另一些视频则着重渲染新加坡的社会矛盾，称虽然国家富裕，但人民并没有从中受惠。例如，一个视频形容本地年轻人买不起房，就连“吃一顿火锅都要再三考虑”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd89593bbbf5cdca2882306e3f510d9ec371219d81a13e8a600d7010a196970&q=20"></div><p align="center"><em>一则题为《新加坡究竟属于谁》的视频声称，新加坡年轻人每月扣除公积金和房租后，连吃一顿火锅都要再三考虑。视频字幕将火锅（hot pot）误写成“pop pot”。（视频截屏）</em></p>
-
-还有视频声称泰国克拉运河将威胁新加坡港口，印度尼西亚与新加坡之间的“经济战争”已经打响，或将新加坡面临的经济问题归咎于在中美之间选边。
-
-此外，也有一些视频将旧闻包装成新闻，如一个视频将31年前的前公用事业局副总裁蔡汉添贪污案当成最近的新闻。蔡汉添早在1995年就已被控上庭，被判监14年。
-
-“非查不可”梳理账号信息发现，30个账号注册时间高度集中，27个注册地为新加坡，三个为马来西亚。其中24个账号在11月13日至19日七天内注册。11月13日不到两个小时内，就有九个账号注册，其中两个更是相隔仅七秒。
-
-视频发布时间也集中。195个视频中，近半数（97个）也在这七天内发布。
-
-不同账号也在短时间内密集发布相同题材的视频。例如，六个账号先后在11月16日至19日发布涉及吴仁轩的视频。另外，也有11对来自不同账号的视频，发布时间相隔不超过两分钟，最短的间隔仅12秒。
-
-全部195个视频中，有77个（39.5%）集中于新加坡时间晚上6时至8时发布。这个时间段一般认为是社媒黄金时段。
-
-除了讲稿相近，还有视频标题及贴文说明，有的甚至连英文拼写错误都一模一样。例如，多个视频将“geopolitical shifts”（地缘政治变化）误写成“ceopolitical sifts”。
-
-赛义夫丁分析指出，这些迹象明显指向有组织的协同行动，而不是网民自发在社媒上发布评论。
-
-他说，这些账号看上去“用完即弃”。操作者先在短时间内大量发布视频，占据用户的信息流，再保留反响较好的账号，替换遭举报的账号。“这种做法成本低、速度快，也能绕过平台的内容审核。”
-
-截至发稿，30个账号均已无法访问，所发布的视频也已无法观看。据了解，这些账号因违反TikTok有关欺骗性行为和虚假互动的社区守则而被移除。
-
-根据TikTok的社区守则，平台禁止多种欺骗性行为，包括操纵平台、冒充他人，以及通过多个账号协同运作，试图影响公众讨论的“隐蔽影响行动”（covert influence operations）。
-
-赛义夫丁说，这种传播行动最让人担忧，并非视频质量多高，而是同样的内容重复出现。“第一条视频未必能说服你……但当你刷到第五条、第六条时，当你对这些内容越来越熟悉，就会开始觉得它们似乎有几分可信。”
-
-標籤：新加坡、网红、经济危机、社交媒体
-
-
----
 ### 下午察：中共打虎再破纪录 “还有很多人等着处理”
 
 *2026-12-23 22:13｜察客*
@@ -747,6 +681,44 @@
 中国央行、国家发改委等八部门今年2月再联合发文，要求各省级政府全面排查并关停现有虚拟货币挖矿项目，严禁新增挖矿项目，同时严禁矿机生产企业在中国境内提供矿机销售等各类服务。
 
 標籤：虚拟货币、发改委、中国国家发改委、中国经济、财经看点
+
+
+---
+### 法国总统选举提前一周 在劳动节前结束两轮投票
+
+*2026-12-23 23:46｜联合早报*
+
+法国总统选举提前到2027年4月11日和25日举行，比原定日期早一周。
+
+法国总统选举提前一周 在劳动节前结束两轮投票
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e5c5d3155d51d12b41b062a51f6fa9b507592e809f3e97b4f705f8b96014264%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+法国总统选举的原定投票日期为2027年4月18日和5月2日，正好遇上劳动节，遭到多数政党反对。图为2021年6月底法国勒图凯—巴黎普拉日的地方选举投票现场。 （法新社档案照片）
+
+总统选举提前到2027年4月11日和25日举行，比原定日期早一周。
+
+法新社报道，法国总统府星期三（12月23日）宣布这项调整。
+
+原定的投票日期为4月18日和5月2日，正好遇上。多数政党都反对原定安排。
+
+经过各方磋商，政府决定提前投票，从而避免选举第二轮投票撞上劳动节示威活动，这类示威通常具有浓厚的政治色彩。
+
+根据新安排，首轮投票将于4月11日举行。预计没有候选人能获得超过50%的选票，因此得票最多的两名候选人将于4月25日进行第二轮决选。
+
+法国绿党退选转挺梅朗雄 极左翼赞“历史性”决定
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3347c74396366500b74f303b679b8938e7794264b76cae2e97d93cf96b4484b9&q=75"></div>
+
+法国多地圣诞前周末再爆发反政府示威 662人遭逮捕
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7799b99420ccdb2a7cc9e0964c282ef4fe6fa83997848c19ad51158d9fc0aa54&q=75"></div>
+
+现任总统马克龙2017年5月14日上任，预计于明年5月13日卸任。极右派领袖勒庞是竞选总统的热门候选人之一，目前在民调中领先。
+
+签或不签？对华AI晶片出口管制法案令特朗普陷两难
+
+標籤：法国、法国总统大选、选举
 
 
 ---
@@ -1074,51 +1046,11 @@ Anthropic目前使用数以千计的AI代理来提高工作效率，工作量相
 
 
 ---
-### 泽连斯基批准乌新财年预算 国防拨款创纪录
-
-*2026-12-23 20:04｜联合早报*
-
-乌克兰总统泽连斯基批准2027年国家预算，国防领域拨款达到创纪录的4.9万亿格里夫纳（约1414亿新元）。
-
-泽连斯基批准乌新财年预算 国防拨款创纪录
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58402df112f01017e99724372c7634b4df682e119b60bbe1c6b14d85d13e2309%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-乌克兰总统泽连斯基星期三（12月23日）批准国家新财年预算，其中国防开支约占政府总支出的三分之二，创历史新高。 （彭博社）
-
-乌克兰总统批准2027年国家预算，国防领域拨款达到创纪录的4.9万亿格里夫纳（约1414亿新元）。
-
-法新社报道，泽连斯基星期三（12月23日）批准新财年预算，其中国防开支约占政府总支出的三分之二，超过全国经济产出的40%。
-
-俄罗斯于2022年2月发动的战争重创乌克兰经济，造成数十亿美元损失，并且严重冲击乌克兰财政状况。
-
-战争也破坏乌克兰的农产品出口，几乎导致乌克兰金属工业陷入停滞，还摧毁大量城镇和乡村。
-
-这份预算计划寻求530亿美元（约690亿新元）的额外外国融资，以便填补支出缺口。
-
-泽连斯基：国产FP-7弹道导弹首次击中俄军事目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22e5a50a4b0fdd28e24ec1f3edace1e00629d82d6d8a7fce1e1a93eca1187f2a&q=75"></div>
-
-泽连斯基与特朗普通话 称乌克兰将获得新弹药
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0235127fcb8fb575dcf11d6b0a95ca8e157f4af98eed2f656f8de2399c022e14&q=75"></div>
-
-德国基尔世界经济研究所（Kiel Institute）发布的数据显示，自2022年以来，乌克兰已从盟友处获得超过3000亿美元的军事和民用援助。
-
-欧盟此前已拨出近900亿欧元（约1251亿新元），用于填补乌克兰2026年和2027年的预算赤字。欧盟方面希望，未来无须再提供更多资金。
-
-挑战商业情报共享禁令 美情报机构据报联手AI巨头抗衡中国
-
-標籤：泽连斯基、乌克兰、预算案、俄乌战争
-
-
----
 ### 放贷业者ATW金融集团提交初步招股书 准备在凯利板上市
 
 *2026-12-23 22:46｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8bbae1a9bd73b2a5315e76cc814ae52beb2b4b74efa7cfca8aa37253ce65f898?w=800&ssl=1&quality=75"></div><p align="center"><em>根据星期三（12月23日）提交新交所的初步招股书，ATW金融集团执行主席林子惟与大股东赵锦华（译音，Chiu Kim Wah）目前各自持有集团50%股权。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8bbae1a9bd73b2a5315e76cc814ae52beb2b4b74efa7cfca8aa37253ce65f898%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>根据星期三（12月23日）提交新交所的初步招股书，ATW金融集团执行主席林子惟与大股东赵锦华（译音，Chiu Kim Wah）目前各自持有集团50%股权。 （档案照片）</em></p>
 
 放贷业者ATW金融集团有限公司（ATW Financial Group Limited）已向新加坡交易所（SGX）提交初步 招股书 ，准备在 凯利板 上市。
 
@@ -1130,9 +1062,9 @@ ATW金融集团是一家控股公司，旗下子公司自2010年已营业至今�
 
 集团主要在新加坡为个人消费者及企业客户提供信贷解决方案。它的B2C（面向个人）放贷业务在《放贷人法令》（Moneylenders Act）授予的放贷牌照下运营，为个人提供消费信贷解决方案。它的B2B（面向企业）放贷业务包括《放贷人法令》下的“豁免放贷”活动，旨在为企业提供融资解决方案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877?w=800&ssl=1&quality=75"></div><p align="center"><em>金味集团获新交所原则上批准转往主板挂牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877&q=75"></div><p align="center"><em>金味集团获新交所原则上批准转往主板挂牌</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0188a3b7decbb3be95c4ac96bb1bdca2751e994253e30dfd17bd14b6de13628?w=800&ssl=1&quality=75"></div><p align="center"><em>放贷业者GoFund提交初步招股书 准备在凯利板上市</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd0188a3b7decbb3be95c4ac96bb1bdca2751e994253e30dfd17bd14b6de13628&q=75"></div><p align="center"><em>放贷业者GoFund提交初步招股书 准备在凯利板上市</em></p>
 
 集团的B2C及B2B贷款额分别约1206万元及1213万元，分别占整体贷款组合的49.9%及50.1%。
 
@@ -1148,7 +1080,7 @@ ATW金融集团是一家控股公司，旗下子公司自2010年已营业至今�
 
 Acrophyte酒店信托仍正进行战略评估 股价大跌13.95%
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/afafdeaed6766191907c784c94cc0064db8010253235bcd6396b7bc32aa1d237?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fafafdeaed6766191907c784c94cc0064db8010253235bcd6396b7bc32aa1d237%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 Acrophyte酒店信托强调，不保证最终会达成任何交易。若有任何重大进展，信托会适时公布。图为信托在美国的资产。 （档案照片）
 
@@ -1162,11 +1094,11 @@ Acrophyte酒店信托强调，不保证最终会达成任何交易。若有任�
 
 IREIT全球子公司败诉 须赔偿前德国租户1170万元
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10fd407ac169cefcc9ec679220a1ada7a528d69a1ba3d336678c67bebef63feb?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10fd407ac169cefcc9ec679220a1ada7a528d69a1ba3d336678c67bebef63feb&q=60"></div>
 
 Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13&q=75"></div>
 
 放贷业者ATW金融集团提交初步招股书 准备在凯利板上市
 
@@ -1180,7 +1112,7 @@ Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
 在凯利板交易的金味集团（Kimly）获得新加坡交易所原则上批准转往主板挂牌。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a89b1b38f4fddf4b7d1c7566c39fd02c097f3e7d2fca195dbc9761d8240c02c7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa89b1b38f4fddf4b7d1c7566c39fd02c097f3e7d2fca195dbc9761d8240c02c7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 金味集团将在明年1月27日召开的常年股东大会上，寻求股东同意转往主板。 （档案照片）
 
@@ -1194,7 +1126,7 @@ Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
 金味2026财年净利跌12%至2920万元 建议派发终期股息1分
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877&q=75"></div>
 
 放贷业者GoFund提交初步招股书 准备在凯利板上市
 
@@ -1208,7 +1140,7 @@ Acrophyte酒店信托仍正进行战略评估 股价大跌13.95%
 
 *2026-12-23 22:00｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9513527f239072d1b948cdee7722d1e839244d0c859e6b17b0143649b3dd7ffc?w=800&ssl=1&quality=75"></div><p align="center"><em>GoFund集团（GoFund Group）已向新加坡交易所（SGX）提交初步招股书。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9513527f239072d1b948cdee7722d1e839244d0c859e6b17b0143649b3dd7ffc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>GoFund集团（GoFund Group）已向新加坡交易所（SGX）提交初步招股书。 （档案照片）</em></p>
 
 放贷业者GoFund集团（GoFund Group）已向新加坡交易所（SGX）提交初步 招股书 ，准备在 凯利板 上市。
 
@@ -1230,7 +1162,7 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 *2026-12-23 21:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3017ca16d824d6d4cb880097cec159c50a2cef4a6a84004214aaefd2405a3e8?w=800&ssl=1&quality=75"></div><p align="center"><em>《日本经济新闻》12月23日报道，两家公司正就丰田可能向日产注资以及建立发动机采购合作关系展开初步谈判。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3017ca16d824d6d4cb880097cec159c50a2cef4a6a84004214aaefd2405a3e8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《日本经济新闻》12月23日报道，两家公司正就丰田可能向日产注资以及建立发动机采购合作关系展开初步谈判。 （路透社）</em></p>
 
 丰田 汽车回应可能向 日产 注资的报道说，公司目前并未考虑任何资本联盟。此前《日本经济新闻》报道称，这家全球销量最大的汽车制造商正与日产汽车磋商深化合作事宜。
 
@@ -1242,9 +1174,9 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 日产则向彭博社透露，公司一直在评估增强竞争力和创造价值的机会，但拒绝进一步置评。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/133e66493542c973f9d8ff323ea815259f23fbb24a4f6e3282c3c44915c1db6c?w=800&ssl=1&quality=75"></div><p align="center"><em>丰田拟在华首次采用自研一体化压铸技术造电动车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F133e66493542c973f9d8ff323ea815259f23fbb24a4f6e3282c3c44915c1db6c&q=75"></div><p align="center"><em>丰田拟在华首次采用自研一体化压铸技术造电动车</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f848aa8065f7fb95c5ab7d39e09eec5afda7051a46188ef6516eed03e5215ef?w=800&ssl=1&quality=75"></div><p align="center"><em>日本三大车商上半年在华新车销量均下滑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f848aa8065f7fb95c5ab7d39e09eec5afda7051a46188ef6516eed03e5215ef&q=75"></div><p align="center"><em>日本三大车商上半年在华新车销量均下滑</em></p>
 
 日产一直在推进大规模成本削减计划，包括 裁员 和关闭工厂，以改善财务状况。但该公司仍面临沉重的偿债压力，且难以与迅速发展的中国竞争对手抗衡。日产股价今年以来已下跌约35%。
 
@@ -1258,7 +1190,7 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 *2026-12-23 21:29｜李可爱*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美国华尔街股市主要股指期货在星期三（12月23日）小幅走高。美国将在稍后公布11月份的个人消费支出（PCE）数据，也就是美联储的首选通胀指标，以及第三季度国内生产总值（GDP）的最终值。在这些数据出炉之前，华尔街持观望态度，暂未进行大规模押注。
 
@@ -1284,15 +1216,15 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 盘前活跃股按序：英伟达、闪迪（SanDisk）、Strategy Inc、英特尔（Intel）和IREN Ltd。截稿时，除了英特尔股价下跌之外，其他四只活跃股的股价全部上升。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3049af66e1c5d487d0348d3162ef6fa50ddc9b44b3ef075042bcd8e346e5aee7?w=800&ssl=1&quality=75"></div><p align="center"><em>迪士尼旗下漫威新片《复仇者联盟5》（Avengers: Doomsday）首周末在北美拿下3亿6500万美元票房，创当地开画纪录。迪士尼集团业务能否在2027年延续相对强势的表现，最终还是要看一部卖座电影带来的热度，能在银幕之外为集团带进多少额外收入和盈利。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3049af66e1c5d487d0348d3162ef6fa50ddc9b44b3ef075042bcd8e346e5aee7&q=75"></div><p align="center"><em>迪士尼旗下漫威新片《复仇者联盟5》（Avengers: Doomsday）首周末在北美拿下3亿6500万美元票房，创当地开画纪录。迪士尼集团业务能否在2027年延续相对强势的表现，最终还是要看一部卖座电影带来的热度，能在银幕之外为集团带进多少额外收入和盈利。（法新社）</em></p>
 
 迪士尼（The Walt Disney Company）
 
 当华尔街还在盘算着AI各大巨头借了多少钱、晶片又能卖到哪里时，娱乐巨头迪士尼却交出了一张漂亮的成绩单。该集团旗下漫威新片《复仇者联盟5》（Avengers: Doomsday）首周末在北美拿下3亿6500万美元票房，创当地开画纪录，全球票房估计达9亿7500万美元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28?w=800&ssl=1&quality=75"></div><p align="center"><em>中东袭击事件 国际原油期货价涨逾3%至每桶93美元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71442aa0e352baea7b22cbba2522d6f18a0ba6cc4b8ce2ba8964713fd2b76a28&q=75"></div><p align="center"><em>中东袭击事件 国际原油期货价涨逾3%至每桶93美元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20befa86e286c4190c4acecd412a5abc26265bb60bd9cf89dd4d1e87c8c63060?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic研究应对量子计算威胁 比特币一度大涨逾7%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20befa86e286c4190c4acecd412a5abc26265bb60bd9cf89dd4d1e87c8c63060&q=75"></div><p align="center"><em>Anthropic研究应对量子计算威胁 比特币一度大涨逾7%</em></p>
 
 出色的票房纪录让迪士尼股价在隔夜闭市时上涨1.09%，报132.15美元，连续第四个交易日走高。在同一天，纳斯达克综合指数是下跌了1.08%，标准与普尔500指数也退低0.42%。截至隔夜为止，迪士尼的股价在今年累计上涨约15%，跑赢标准与普尔500指数同期的约7.4%涨幅。
 
@@ -1316,7 +1248,7 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 *2026-12-23 20:59｜李蕙心*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/044a1e9451d8d648d987145eacf797eb2ffd5d19cef4aa70261efd8cf40effbd?w=800&ssl=1&quality=75"></div><p align="center"><em>截至星期三（12月23日），富时海峡时报全股必需消费品指数过去一年下跌10.7%至342.52。尽管进场门槛较低，分析师认为，消费股因多重因素而承压，未来走势不容乐观。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F044a1e9451d8d648d987145eacf797eb2ffd5d19cef4aa70261efd8cf40effbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>截至星期三（12月23日），富时海峡时报全股必需消费品指数过去一年下跌10.7%至342.52。尽管进场门槛较低，分析师认为，消费股因多重因素而承压，未来走势不容乐观。 （档案照片）</em></p>
 
 新加坡物价高企，加上 新柔地铁 通车后部分购物需求流向马国，可能加剧新加坡零售、医疗和美容业者的竞争。股票分析师预测， 消费股 明年走势将趋缓，但超市股会有较好表现。
 
@@ -1328,9 +1260,9 @@ GoFund在招股书中指出，集团目前仅向新加坡的个人客户提供�
 
 FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合早报》访问时，引述一份调查报告指出，随着跨境交通更加便利，新加坡消费者每年在柔佛新山的额外消费额可能达到10亿5000万元，其中日用品和杂货的占比最高。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440?w=800&ssl=1&quality=75"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440&q=75"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f92b83eaf419568c0a375dce473c764b6b4d19a0279ab170445bacd0185b2850?w=800&ssl=1&quality=75"></div><p align="center"><em>DFI零售：收购星巴克亚洲特许经营业务 预计明年带来高达6.5亿美元收入</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff92b83eaf419568c0a375dce473c764b6b4d19a0279ab170445bacd0185b2850&q=75"></div><p align="center"><em>DFI零售：收购星巴克亚洲特许经营业务 预计明年带来高达6.5亿美元收入</em></p>
 
 此外，第三季的零售销售指数显示消费需求趋缓，家庭对价格可能变得更敏感，优先购买生活必需品以及更实惠的替代品。
 
@@ -1340,7 +1272,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 另外， 气候变暖 可能导致区域农业供应紧缩，推高棕油、糖、咖啡和其他食品的价格，还可能导致食品制造商和餐饮业者成本上涨。能源价格波动则加大消费品公司的成本压力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12dd759702b35b9127ca6bf5b57e2b684fe53875b39e1519b9aaf850707bfe65?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12dd759702b35b9127ca6bf5b57e2b684fe53875b39e1519b9aaf850707bfe65&q=75"></div>
 
 报告说：“我们对消费领域仍持审慎态度，典当业是唯一获得我们正面评级的子行业。个股表现很可能日益受定价能力、维持盈利率的能力、盈利韧性，以及估值水平等因素影响而呈现分化。”
 
@@ -1370,7 +1302,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 *2026-12-23 20:57｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1f1f58ade4bff913ad4cd5531465bbe2572c87817c903f5e7d33517d4d8bd74?w=800&ssl=1&quality=75"></div><p align="center"><em>竞消委针对这个拟议交易已进行两个阶段的审查。它在2月27日展开第一阶段审查，并在审查过后于4月27日向有关各方提出它关注的竞争问题。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1f1f58ade4bff913ad4cd5531465bbe2572c87817c903f5e7d33517d4d8bd74%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>竞消委针对这个拟议交易已进行两个阶段的审查。它在2月27日展开第一阶段审查，并在审查过后于4月27日向有关各方提出它关注的竞争问题。 （档案照片）</em></p>
 
 新加坡竞争与消费者委员会 有条件批准了SUTL企业（SUTL Enterprise）以4000万元 收购 岌巴湾滨海俱乐部（Marina at Keppel Bay，下称MKB）的拟议交易。
 
@@ -1382,9 +1314,9 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 竞消委接受的最终承诺包括对湿式停泊费用（Wet Berth Fees）涨幅设定上限、给予包船运营商额外折扣、两家码头承诺保持最低服务水平，以及两家码头将各为商业休闲船只提供一个临时停靠泊位。这些承诺将为期五年，与包船运营商有关的承诺的有效期另加两年。SUTL集团每六个月须向竞消委提交独立监督机构的合规报告。客户也可以向监督机构反映合规方面的关注。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b50762143ae0beb8889b1388326300bf09f0f3f5eaa3ad3d6a2bb19cd88bef09?w=800&ssl=1&quality=75"></div><p align="center"><em>SUTL为收购岌巴湾滨海俱乐部提多项承诺 竞消委征公众意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb50762143ae0beb8889b1388326300bf09f0f3f5eaa3ad3d6a2bb19cd88bef09&q=75"></div><p align="center"><em>SUTL为收购岌巴湾滨海俱乐部提多项承诺 竞消委征公众意见</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3369930a538f6222e66f51be3526719dfe9db5a17a290ea837fbd669d4ba53c?w=800&ssl=1&quality=75"></div><p align="center"><em>承诺方案未能化解疑虑 竞消委就岌巴湾滨海俱乐部收购案展开第二阶段审查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3369930a538f6222e66f51be3526719dfe9db5a17a290ea837fbd669d4ba53c&q=75"></div><p align="center"><em>承诺方案未能化解疑虑 竞消委就岌巴湾滨海俱乐部收购案展开第二阶段审查</em></p>
 
 竞消委因此批准这个拟议交易，前提是SUTL集团落实并遵守相关承诺。
 
@@ -1396,7 +1328,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 *2026-12-23 20:25｜李蕙心*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a26a5643d698f9a8e4aa3157e9bc03ddfdc744b09000df225d80bd44aa2182c?w=800&ssl=1&quality=75"></div><p align="center"><em>有消息指英伟达租下邵氏大厦的一个高楼层。业界人士指出，公司迁往邵氏大厦，相信包含了扩充业务的考量。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a26a5643d698f9a8e4aa3157e9bc03ddfdc744b09000df225d80bd44aa2182c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>有消息指英伟达租下邵氏大厦的一个高楼层。业界人士指出，公司迁往邵氏大厦，相信包含了扩充业务的考量。 （档案照片）</em></p>
 
 美国人工智能晶片巨头 英伟达 （Nvidia）据传已租下 邵氏大厦 （Shaw Tower）面积约2万平方英尺的办公楼层。
 
@@ -1408,7 +1340,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 《联合早报》向管理大厦的联实集团（Lendlease）求证，至截稿时联实并未做出回应。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/89eb17ef6e9e124380c97224140cf8354ccd299c5958be618477d055aca5fa55?w=800&ssl=1&quality=75"></div><p align="center"><em>全新邵氏大厦竣工 六成办公空间已租出或深入磋商中</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F89eb17ef6e9e124380c97224140cf8354ccd299c5958be618477d055aca5fa55&q=75"></div><p align="center"><em>全新邵氏大厦竣工 六成办公空间已租出或深入磋商中</em></p>
 
 英伟达的核心产品原本是图形处理器（GPU），但随着 人工智能 成为趋势，公司研发的先进 晶片 ，令其成为引领人工智能技术的科技公司之一。不过，英伟达近日卷入美国政府针对人工智能晶片走私和出口管制的打击行动。
 
@@ -1436,7 +1368,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 *2026-12-23 19:26｜萧维旸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/010c757bc7e68a70b12265ff49d0c90a0c99d0e340b0d82b91729a9c2e0a763b?w=800&ssl=1&quality=75"></div><p align="center"><em>从第三季开始，市场对于AI泡沫化的担忧愈演愈烈，让科技股承受卖压。半年以来，快捷达环球下跌超过60%；永科控股面对超过50%的跌幅；福根集团、纳峰科技则双双下跌超过40%。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F010c757bc7e68a70b12265ff49d0c90a0c99d0e340b0d82b91729a9c2e0a763b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从第三季开始，市场对于AI泡沫化的担忧愈演愈烈，让科技股承受卖压。半年以来，快捷达环球下跌超过60%；永科控股面对超过50%的跌幅；福根集团、纳峰科技则双双下跌超过40%。 （档案照片）</em></p>
 
 人工智能 （AI）领域潮起潮落，加上美国加强管制先进 晶片 出口，本地科技公司股价也随之跌宕起伏。大部分公司今年以来获得不俗涨幅，最高上扬超过170%；但将时间缩短至过去半年，这些公司则都出现大跌，部分跌幅甚至超过60%，反映出市场情绪趋于谨慎。
 
@@ -1450,9 +1382,9 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27da259501ccce6827256a6fc4ff053d271c63ca0ac23316d20a7367f6784a2b&q=75"></div><p align="center"><em>海庭供应商BloomFoss提交初步招股书 料成明年凯利板首个IPO</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c59af352f719b3b9e86000015cf1685cd833dbe52673136187df6a7c646adf67?w=800&ssl=1&quality=75"></div><p align="center"><em>永科控股股价跌14% 目标价砍半评级降为持有</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc59af352f719b3b9e86000015cf1685cd833dbe52673136187df6a7c646adf67&q=75"></div><p align="center"><em>永科控股股价跌14% 目标价砍半评级降为持有</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a579ea70d783d2480a8f43e60ac96f6da5b68ece42a2d2d2ba48cbee64bd331?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a579ea70d783d2480a8f43e60ac96f6da5b68ece42a2d2d2ba48cbee64bd331&q=75"></div>
 
 大华继显股票经纪王瀚挥接受《联合早报》访问时指出，目前大部分科技股的估值已变得有吸引力，但不意味着投资者可以立即进场，因科技股依然难逃几项负面因素影响。
 
@@ -1485,6 +1417,44 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 王瀚挥也持相同看法，指出与美国和香港相比，新加坡股市的交易流动性、券商研究覆盖率、机构投资者参与深度都有待加强。他预料新加坡建立更完善的生态系统后，才会吸引更多科技企业前来挂牌。
 
 標籤：科技股、半导体、半导体业、晶片、人工智能、AI、永科控股、纳峰科技、新加坡交易所
+
+
+---
+### 巫统总秘公开12名正副部长辞职信 称安华分化巫统失败
+
+*2026-12-23 23:36｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ece5f7ea4e5b51e9a67ce60bde3b98139a7d3ea78176b8419c5bdb387edc5de%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巫统总秘书阿斯拉夫星期三（12月23日）晚上在脸书发文，公开12名巫统正副部长辞职信，证明所有人遵循巫统最高理事会决议。 （档案照片）</em></p>
+
+马来西亚 巫统总秘书阿斯拉夫公开所有巫统官员的辞职信，称首相 安华 企图分化巫统的做法已告失败。
+
+《东方日报》报道，阿斯拉夫星期三（12月23日）晚上在脸书发文称，巫统七名部长和五名副部长已向安华递交辞职信。
+
+其中，国民阵线兼巫统主席阿末扎希在志期星期一（21日）的信函中，明确表明撤回对团结政府的支持，以及对安华失去信任，并辞去副首相兼乡村及区域发展部长职务，自星期一起生效。
+
+巫统副主席、国防部长莫哈末卡立则在志期星期三的辞职信中，特别提及安华献议他出任副首相一事，并对安华所给予的信任表示感谢。不过，他强调，在未获所属政党支持的情况下，他只能拒绝这项委任。
+
+基于同样的原则考量，他宣布辞去国防部长职务，自星期四（24日）起生效。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2340e108399f468136970ff284b6d0d858ca817ebad8ff7afb697699504ae2f0&q=75"></div><p align="center"><em>安华多次致电献议出任副首相 莫哈末卡立：不能绕过巫统主席</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fc4da1724f5780e9fef532c6f3947d2c5461c89e0abb908a8de27f7f5d9d29d&q=75"></div><p align="center"><em>安华：国家元首御准防长莫哈末卡立诺丁为新副首相</em></p>
+
+其他五名呈上辞职信的部长，分别是外交部长莫哈末哈山、贸工部长佐哈里阿都干尼、高教部长赞比里、种植与原产业部长诺莱妮，以及首相署部长（法律及体制改革）阿莎丽娜。
+
+另五名副部长则分别是内政部副部长三苏安努亚、工程部副部长阿末马斯兰、能源及水务转型部副部长阿都拉曼莫哈末、经济部副部长莫哈末沙哈，以及企业发展与合作社部副部长莫哈末阿拉敏。
+
+阿斯拉夫指出，随着七名部长及五名副部长全数呈辞，巫统希望不再有人试图混淆外界对该党退出团结政府立场的认知，这也足以说明安华企图透过内阁改组分化巫统领导层的做法已告失败。
+
+他也说：“既然首相声称仍获126名国会议员支持，其中40人来自民主行动党，他大可委任新人填补正副部长的空缺，确保政府继续运作。”
+
+不过，阿斯拉夫只公开巫统正副部长的辞职信，并未包括沙巴国阵成员沙巴人民团结党主席、天然资源及环境永续部长亚瑟古律的辞呈。沙巴人民团结党早前否认退出团结政府。
+
+安华星期二（22日）说，部分国阵正副部长已向国家元首苏丹依布拉欣表明愿意继续留在政府服务，因此陛下谕令等待辞职信的呈交。
+
+安华说，在进一步厘清情况前，决定暂缓作出任何决定，尤其是涉及领导团队人事安排的决策。
+
+標籤：马来西亚、辞职、安华、巫统
 
 
 ---
@@ -1825,38 +1795,6 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 另一方面，马国坊间盛传国家元首星期二早上拒绝阿末扎希的觐见要求，因为阿末扎希违背了元首要求各方维护政治稳定的谕令。不过，阿末扎希的前政治秘书、巫统最高理事拉兹兰驳斥传闻，并指这是安华领导的希望联盟试图抹黑巫统的伎俩。
 
 標籤：马来西亚、国防部长、安华、辞职
-
-
----
-### 36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
-
-*2026-12-23 15:18｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F777d35b0cee26cca80e0b7e06c8ccdd66cdc1b86f6cbfb491ef2a0f7eb616764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国外长西哈萨（左）星期三（12月23日）在曼谷会见俄罗斯驻泰大使托米欣（右），敦促俄方核实34名疑被招募为雇佣兵的泰国人是否正在俄军服役，并查明他们的下落。 （法新社）</em></p>
-
-俄罗斯据报在东南亚多国招募人员参与俄乌战争，部分人疑遭诱骗参战。泰国政府敦促俄罗斯查明30多名疑被招募加入俄军的泰国公民的下落。
-
-彭博社报道，泰国外长西哈萨星期三（12月23日）在曼谷会见俄罗斯驻泰大使托米欣，敦促俄方核实34名疑被 招募为雇佣兵 的泰国人是否正在俄军服役，并查明他们的下落。
-
-西哈萨透露，另有一名泰国公民据报死亡、一人失踪，使疑被招募赴俄参战的泰国公民增至36人。
-
-西哈萨说，泰俄双方同意在莫斯科设立联络机制，以有效追踪泰国公民的情况及协调相关工作。泰国移民当局也将加强在机场对赴俄泰国公民的筛查。
-
-西哈萨会后告诉记者：“俄罗斯大使已证实，在泰国招募人员参与俄乌冲突相关行动，并非俄罗斯政府的政策。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2&q=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9a376f87d22c28d28e3e212010ac26294b8e32f96306b49eb9331831633459d&q=75"></div><p align="center"><em>【红蚂蚁】新加坡的逃兵去乌克兰当义勇军 “个人行为”后果严重</em></p>
-
-他说，双方坚决反对通过网站或职业介绍所招揽泰国公民，导致他们身陷战区险境。托米欣则承诺，俄方将密切并以建设性的方式展开合作。
-
-近期有报道称，俄罗斯在泰国及其他东南亚国家招募人员参战，部分人据称受到高薪非军事工作机会的诱惑，抵俄后却被迫加入军队。
-
-泰国警方本周早些时候在东北部武里南府逮捕一名涉嫌为俄军招募人员的中介，指他未经授权招募人员赴海外工作。
-
-根据获乌克兰支持的“阻止俄罗斯招募人员”倡议组织统计，俄罗斯已招募来自超过151个国家的多达4万5000名外国人加入俄军，其中超过5000人证实死亡，另有来自59个国家的人员在乌克兰被俘。
-
-標籤：泰国、俄乌战争、俄罗斯
 
 
 ---
@@ -2218,6 +2156,102 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 
 ---
+### 网红脸AI嘴：假美女相似台词炒作新加坡经济危机
+
+*2026-12-23 18:31｜黎康*
+
+一名妆容精致的华人女性、一名戴着黑框眼镜的西方女子、一名坐在车内的年轻白人女性——看似毫无关联的三人，都在谈论新加坡如何在中美之间选边。
+
+她们说着几乎一模一样的英文讲稿，连停顿和口误都如出一辙。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f7e798c85189e4eb875bda33f6669fde66c78ba302dd73580b9e52e818068cc&q=10"></div><p align="center"><em>三个谈及新加坡在中美之间选边站的视频，分别由不同面孔、看似背景各异的女性出镜，讲的内容也高度相似，还在同一处出现相同口误：“Singapore chose it, chose Singapore”。（视频截屏）</em></p>
+
+这些视频发布在SPH事实核查组“非查不可”近期追踪的30个TikTok账号上。账号发布的内容采用人工智能（AI）生成或深度伪造的女性形象，并反复使用相似的讲稿。
+
+仅在11月13日至12月13日一个月内，这些账号就发布195个英语视频，累计观看超过203万次，分享超过4万次。尽管七成账号的粉丝量不到100人，部分视频的观看量却超过10万次。
+
+观看量最高的20个视频，累计获得139万次观看，占所有视频总观看量的近七成。
+
+这些视频通过夸大数据、拼接不同事件等方式，描绘出一个内忧外患的新加坡：经济陷入危机、社会矛盾加剧，外部受邻国和大国的挤压，发展前景堪忧。
+
+“非查不可”通过反向搜图发现，多个账号盗用真人社媒博主的影像，素材来自YouTube、Instagram和脸书等平台。
+
+例如，一个显示注册地为马来西亚、名为“Amaia”的TikTok账号，盗用了YouTube博主阿迈亚（Lina Amaia）今年10月发布的视频。对比两个版本，人物的装扮、拍摄背景都没变，嘴型经过修改，声音与原博主相似，口音却变成了英式口音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8040e06aec86ce9997178d25d6870abf17fe995e0c0920e0faea575758b04199&q=15"></div><p align="center"><em>YouTube博主阿迈亚（Lina Amaia）多个视频被盗用。上图为她的原始视频，下图为AI修改口型后的视频。（视频截屏）</em></p>
+
+在脸书拥有超过800万名粉丝的美国博主布莱克（Taylor Black），影像同样遭盗用。她几个月前发布的原视频只有九秒钟，经篡改后成了一段长达五分钟的口播视频，其中一个抬手摸头的动作，重复出现了15次。
+
+这类网红脸、AI嘴型的视频也在加拿大出现。加拿大智库媒体、技术与民主研究中心今年11月发布一份题为《被盗用的面孔》（Stolen Faces）的调查报告。
+
+报告发现，一个由近300个TikTok和Instagram账号组成的网络，盗用真人博主的影像，通过AI重新配音、修改嘴型，循环播放原始片段，向加拿大民众传播有关美加贸易战、加剧社会对立的内容。
+
+新加坡也并非首次出现类似的账号。CNA Verify今年7月曾调查30个TikTok账号发布的超550个视频，发现这些账号同样大量使用经AI处理的女性形象、重复的声音和讲稿。
+
+与当时以华语为主的视频不同，“非查不可”此次追踪的195个视频都讲英语，发布时间也更为集中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25fef02b4542f86acfb6dfa033bf41c3c91f39621b421fa3f6460e7ca0339337&q=75"></div><p align="center"><em>美国博主布莱克（Taylor Black）被盗用人脸的视频中，她抬手摸头的动作重复了15次。（视频截图）</em></p>
+
+南洋理工大学黄金辉传播与信息学院副教授赛义夫丁（Saifuddin Ahmed）受访时指出，这些视频改用英语并非偶然，更像是有意为之，以触及更多受众。
+
+他说，它们讲的还是过去那些话题，用的还是同一套手法，只不过换了一种语言。“目的似乎不是要改变人们对本地或区域某个特定议题的观点，而是逐步动摇人们对新加坡稳定发展的信心。”
+
+新加坡国立大学政治学系副教授庄嘉颖受访时说，在当前的资讯环境下，各方都在利用类似手法打击民众的信心、制造不确定性，并削弱民众对媒体的信任。“在新加坡看到其实并不稀奇，这是一个比较全球的现象”。
+
+尽管这些视频均以英语呈现，但讲稿中出现不少中文惯用表达，也留有疑似从中文直接翻译成英文的痕迹。
+
+例如，三个视频在谈及我国金融中心的地位时称，新加坡的经济命脉归结为“两个字：信任”（two words: trust）。信任在中文里是两个字，翻成trust却只有一个单词。
+
+本地人名的处理，也有从中文翻译的痕迹。有三个讲稿高度相似的视频，将荣誉国务资政吴作栋的儿子吴仁轩于2023年被控涉嫌操纵股价一事，与柬埔寨太子集团跨国诈骗洗钱案拼凑在一起，形容为新加坡金融史上最令人震惊的“金融地震”。
+
+公开资料并未显示这起案件存在关联。除此之外，吴仁轩的英文名Goh Jin Hian，在三个视频中分别显示为Wu Renxuan、Wu Ren Xuan和 Wu Renxiong。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42bde2e78588f6f9e53bea74ba200561c2e17dcba56cfc3618593638287e0f1d&q=1"></div><p align="center"><em>在三个有关吴仁轩的视频中，他的名字分别被拼写为Wu Renxuan、Wu Ren Xuan和Wu Renxiong。（视频截屏）</em></p>
+
+其他疑似中文直译的表达还有，“披上合法财富的外衣”（put on the coat of legitimate wealth）、“被外界称为太子”（the crown prince by outsiders）等。
+
+部分视频也使用了中国网络语境中常见的词汇，如形容工作时长的“996”，以及形容城市发展水平的“超一线城市”。
+
+加拿大智库也发现，他们调查的账号设有中文语言选项，或在中国注册。调查人员根据掌握的线索，判断这些账号可能由东亚或东南亚地区的人士操作。但报告指出，目前仍无法确认账号网络的幕后操作者及资金来源。
+
+“非查不可”根据195个视频的标题和贴文说明进行分类，发现其中52个涉及金融和就业问题，累计获得超89万次观看，占总观看量的44%。
+
+进一步分析其中19个视频的讲稿发现，新加坡经济繁荣难以为继，是这些视频反复强调的观点。不少视频使用了夸张的词汇，如“金融海啸”（financial tsunami） 、“生存危机”（existential crisis）、“国家噩梦”（national nightmares），甚至称新加坡正在沦为“鬼城”。
+
+值得注意的是，一些用来佐证新加坡经济危机数据，和官方统计相去甚远。例如，一个视频称，霍尔木兹海峡危机已经严重冲击新加坡的经济活动，导致国际航班减少60%。 实际上，今年5月樟宜机场商业飞机起降次数同比仅小幅下降2.9%。
+
+另一些视频则着重渲染新加坡的社会矛盾，称虽然国家富裕，但人民并没有从中受惠。例如，一个视频形容本地年轻人买不起房，就连“吃一顿火锅都要再三考虑”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd89593bbbf5cdca2882306e3f510d9ec371219d81a13e8a600d7010a196970&q=20"></div><p align="center"><em>一则题为《新加坡究竟属于谁》的视频声称，新加坡年轻人每月扣除公积金和房租后，连吃一顿火锅都要再三考虑。视频字幕将火锅（hot pot）误写成“pop pot”。（视频截屏）</em></p>
+
+还有视频声称泰国克拉运河将威胁新加坡港口，印度尼西亚与新加坡之间的“经济战争”已经打响，或将新加坡面临的经济问题归咎于在中美之间选边。
+
+此外，也有一些视频将旧闻包装成新闻，如一个视频将31年前的前公用事业局副总裁蔡汉添贪污案当成最近的新闻。蔡汉添早在1995年就已被控上庭，被判监14年。
+
+“非查不可”梳理账号信息发现，30个账号注册时间高度集中，27个注册地为新加坡，三个为马来西亚。其中24个账号在11月13日至19日七天内注册。11月13日不到两个小时内，就有九个账号注册，其中两个更是相隔仅七秒。
+
+视频发布时间也集中。195个视频中，近半数（97个）也在这七天内发布。
+
+不同账号也在短时间内密集发布相同题材的视频。例如，六个账号先后在11月16日至19日发布涉及吴仁轩的视频。另外，也有11对来自不同账号的视频，发布时间相隔不超过两分钟，最短的间隔仅12秒。
+
+全部195个视频中，有77个（39.5%）集中于新加坡时间晚上6时至8时发布。这个时间段一般认为是社媒黄金时段。
+
+除了讲稿相近，还有视频标题及贴文说明，有的甚至连英文拼写错误都一模一样。例如，多个视频将“geopolitical shifts”（地缘政治变化）误写成“ceopolitical sifts”。
+
+赛义夫丁分析指出，这些迹象明显指向有组织的协同行动，而不是网民自发在社媒上发布评论。
+
+他说，这些账号看上去“用完即弃”。操作者先在短时间内大量发布视频，占据用户的信息流，再保留反响较好的账号，替换遭举报的账号。“这种做法成本低、速度快，也能绕过平台的内容审核。”
+
+截至发稿，30个账号均已无法访问，所发布的视频也已无法观看。据了解，这些账号因违反TikTok有关欺骗性行为和虚假互动的社区守则而被移除。
+
+根据TikTok的社区守则，平台禁止多种欺骗性行为，包括操纵平台、冒充他人，以及通过多个账号协同运作，试图影响公众讨论的“隐蔽影响行动”（covert influence operations）。
+
+赛义夫丁说，这种传播行动最让人担忧，并非视频质量多高，而是同样的内容重复出现。“第一条视频未必能说服你……但当你刷到第五条、第六条时，当你对这些内容越来越熟悉，就会开始觉得它们似乎有几分可信。”
+
+標籤：新加坡、网红、经济危机、社交媒体
+
+
+---
 ### 为数码服务中断做准备 公众可助我国加强数码韧性
 
 *2026-12-23 17:56｜魏瑜嶙*
@@ -2262,7 +2296,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 17:37｜林美玲*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f24a008fb73d92e005ee9631de5924c281902358e88747d6ff74608b0bedeb57?w=800&ssl=1&quality=75"></div><p align="center"><em>传染病管理局透过网站和社媒提醒，前往新疆及中东高风险地区的旅客，应保持警惕，并采取预防措施，包括保持良好个人卫生、避免用未洗净的手触摸眼睛、鼻子和嘴巴，以及避免与身体不适者密切接触。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff24a008fb73d92e005ee9631de5924c281902358e88747d6ff74608b0bedeb57%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>传染病管理局透过网站和社媒提醒，前往新疆及中东高风险地区的旅客，应保持警惕，并采取预防措施，包括保持良好个人卫生、避免用未洗净的手触摸眼睛、鼻子和嘴巴，以及避免与身体不适者密切接触。 （邬福梁摄）</em></p>
 
 传染病管理局密切关注 中国 新疆 乌鲁木齐 的 中东呼吸综合征 疫情。虽然目前新加坡没有出现相关病例，但当局已加强边境卫生检查及疾病监测措施，以降低病毒输入和传播的风险。
 
@@ -2686,34 +2720,6 @@ R&B巡茶的店长林小姐则说，近期生意额增加约30%，提前为应�
 
 
 ---
-### 男子拎铁锤上美容院 每周欲收百元保护费
-
-*2026-12-23 14:37｜李耀文*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F2466131bd336bf3f716a91afe3eb93f9eca5ae90fe21560e2b62bb6e53c7242c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告大卫再次上门要钱，女老板报警捉人。 （示意图）</em></p>
-
-男子装流氓，要美容院老板娘每星期五缴交100元保护费，否则让她“关店”，并在尝到甜头后重返美容院闹事，最终落网并被判坐牢九个月又四周。
-
-《新明日报》报道，被告大卫（49岁，David Vijaysurya）面对七项包括恐吓、蓄意伤人，以及抵触防止骚扰法令等控状，他承认其中三项，余项待法官下判时一并考虑。
-
-案情显示，今年6月12日上午11时，被告到惹兰勿刹一带一家美容院，向39岁老板娘声称该区由他“照顾”，若要继续营业，须每星期五支付100元保护费。
-
-老板娘回应称要付租金，腾不出钱，被告闻言大怒，撂话逼她想办法筹钱，否则让她关店。
-
-老板娘不知所措，致电友人求助。友人与被告斡旋良久后，老板娘最终交出100元打发他离开。不料，被告于同月18日晚上10时拎着装有铁锤的塑料袋折返美容院，当时老板娘不在，由友人代为看店。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F181775e083d875dfa22e41fb5979a5ba5ea0fc88d7db46bab7a5bb90478ae2e4&q=75"></div><p align="center"><em>恐吓烧屋打断满口牙 火爆男勒索友逾千元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc1e34c9c01dab91766c5351aa1df260e8cbc0facfe529b2ffaf497dc7e47da27&q=75"></div><p align="center"><em>男子闯芽笼公寓躲床底 亮刀剪恐吓租户</em></p>
-
-友人遭恐吓后致电老板娘求救，老板娘误以为袋内装有菜刀，随即报警。
-
-完整报道，请翻阅2026年12月23日的《新明日报》。
-
-標籤：恐吓、伤人、骚扰、民生民声
-
-
----
 ### 广东一食品厂腊肠检出禁用兽药氯霉素
 
 *2026-12-23 15:38｜联合早报*
@@ -3134,6 +3140,46 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 
 ---
+### 泽连斯基批准乌新财年预算 国防拨款创纪录
+
+*2026-12-23 20:04｜联合早报*
+
+乌克兰总统泽连斯基批准2027年国家预算，国防领域拨款达到创纪录的4.9万亿格里夫纳（约1414亿新元）。
+
+泽连斯基批准乌新财年预算 国防拨款创纪录
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F58402df112f01017e99724372c7634b4df682e119b60bbe1c6b14d85d13e2309%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+乌克兰总统泽连斯基星期三（12月23日）批准国家新财年预算，其中国防开支约占政府总支出的三分之二，创历史新高。 （彭博社）
+
+乌克兰总统批准2027年国家预算，国防领域拨款达到创纪录的4.9万亿格里夫纳（约1414亿新元）。
+
+法新社报道，泽连斯基星期三（12月23日）批准新财年预算，其中国防开支约占政府总支出的三分之二，超过全国经济产出的40%。
+
+俄罗斯于2022年2月发动的战争重创乌克兰经济，造成数十亿美元损失，并且严重冲击乌克兰财政状况。
+
+战争也破坏乌克兰的农产品出口，几乎导致乌克兰金属工业陷入停滞，还摧毁大量城镇和乡村。
+
+这份预算计划寻求530亿美元（约690亿新元）的额外外国融资，以便填补支出缺口。
+
+泽连斯基：国产FP-7弹道导弹首次击中俄军事目标
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22e5a50a4b0fdd28e24ec1f3edace1e00629d82d6d8a7fce1e1a93eca1187f2a&q=75"></div>
+
+泽连斯基与特朗普通话 称乌克兰将获得新弹药
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0235127fcb8fb575dcf11d6b0a95ca8e157f4af98eed2f656f8de2399c022e14&q=75"></div>
+
+德国基尔世界经济研究所（Kiel Institute）发布的数据显示，自2022年以来，乌克兰已从盟友处获得超过3000亿美元的军事和民用援助。
+
+欧盟此前已拨出近900亿欧元（约1251亿新元），用于填补乌克兰2026年和2027年的预算赤字。欧盟方面希望，未来无须再提供更多资金。
+
+挑战商业情报共享禁令 美情报机构据报联手AI巨头抗衡中国
+
+標籤：泽连斯基、乌克兰、预算案、俄乌战争
+
+
+---
 ### 日本政府2027财年预算规模或再创新高
 
 *2026-12-23 18:41｜联合早报*
@@ -3469,29 +3515,3 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 韩国政府表示，韩国开发银行、韩国进出口银行等机构由于对建设首都首尔具有重要意义，将继续留在首尔。
 
 標籤：韩国、央行、首尔
-
-
----
-### 美军再袭加勒比海疑似运毒船只 两人死亡
-
-*2026-12-23 13:22｜联合早报*
-
-美国军方再次在加勒比海袭击一艘涉嫌贩毒的船只，造成两人死亡。华盛顿声称这类军事行动旨在打击“毒品恐怖主义分子”，但 人权专家谴责美军实施法外处决 。
-
-路透社报道，美国南方司令部星期二（12月22日）在社媒发文说，美军对一艘在加勒比海已知贩毒航线上航行的快艇发动致命打击。
-
-南方司令部称，根据“经确认的情报”，这艘船涉及毒品走私活动，但未提供更多细节。袭击造成两人死亡，美军称死者为“毒品恐怖主义分子”。
-
-美国总统特朗普领导的政府声称，美军自去年9月以来袭击的船只均涉及毒品运输。这一系列在加勒比海及东太平洋展开的军事行动已造成大量人员死亡，引发美国国内外专家及人权倡导者质疑行动的合法性。
-
-人权观察组织、国际特赦组织及联合国独立专家均指美军的行动属于非法的法外处决。美国公民自由联盟则批评特朗普政府对袭击目标的指控是“毫无根据、制造恐慌的说法”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fec40671761ec2418d298c945f168c2f5f98e4b85745202e123727d7dad1781&q=75"></div><p align="center"><em>美国指九名拉美及加勒比地区人士为中共效力 撤销签证</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46400feda87d9fbaaa34735dd24f53555d7b419ccbdd5fd3d4e1d927a0455b0a&q=75"></div><p align="center"><em>白宫为美军袭击“运毒船”后击杀船上两名生还者辩护</em></p>
-
-联合国负责反恐与人权问题的特别报告员索尔（Ben Saul）此前指出，有合理依据相信，这类袭击构成习惯国际法所界定的谋杀这一危害人类罪。
-
-On December 22, under the direction of #SOUTHCOM , Joint Task Force Western Hemisphere executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the Caribbean. Confirmed intelligence revealed the vessel's active involvement in… pic.twitter.com/NjM3OPHOEn
-
-標籤：美国、加勒比海、贩毒、人权组织

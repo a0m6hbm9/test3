@@ -16,15 +16,11 @@
 
 CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國接受健康檢查，但尚不清楚他們接下來的去向。」泰國警方目前已逮捕1名泰國籍男子，依非法拘禁和綁架勒索等，相關罪名起訴，同時通緝另兩名嫌犯。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115234.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115241.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115234.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115238.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115238.jpg&q=75"></div>
 
 標籤：詐騙、泰國、囚禁
 
@@ -49,10 +45,6 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 最佳男運動員，也是亞運金牌選手，台灣史上第一位跳高金牌傅兆玄脫穎而出。超過190公分的他，穿全白西裝領獎，顛覆過去的大男孩形象。運動精英獎最佳男運動員傅兆玄說：「我覺得這比比賽還要緊張，這(獲得精英獎)可以讓外界，不只外界，還有更多體育界，可以更認識，或是接觸到田徑這項運動，也會有更多資源的進入，我覺得這樣是非常不錯的。」
 
 田徑國家隊總教練孫念祖，攜手子弟兵，獲選最佳教練。最佳團隊，睽違15年出現並列得主，由田徑4*100公尺接力隊，跟軟網混雙余凱文、黃詩媛共享榮耀。年僅14歲的滑板女將林逸凡，則抱回最佳新秀，未來不可限量。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115177.jpg&q=75"></div>
 
@@ -80,11 +72,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 台北市議員游淑慧說：「透過螢幕呈現給市長，才不用說一直說有同仁上去幫忙，去補充背景。」相較之下電腦還沒普及前時任市長馬英九，當時還靠幕僚遞上小紙條到了2002年桌面上出現了電腦，從提示螢幕蔣萬安桌上還出現平板電腦，市長備詢工具一路升級幕僚支援也越來越即時。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/8b/53/96/97/8b5396977a4d90cf526e62bf17aba1ee.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8b%2F53%2F96%2F97%2F8b5396977a4d90cf526e62bf17aba1ee.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108562.jpg"></div>
 
@@ -112,11 +100,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用，降低衛星發射和太空運輸成本，也攸關美國重返月球，以及執行長馬斯克，提倡移居火星的願景。CNN記者哈柏德(聲源)說：「SpaceX執行長伊隆馬斯克，週二(12/22)在社群媒體X上表示，太空船與推進器狀況皆良好，將會再次執行飛行任務。」路透社指出，星艦目前已經是全球威力最強大的火箭，這次試飛是為了驗證，耐用性與靈活操控能力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114555.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114555.jpg&q=75"></div>
 
 標籤：試飛、SPACEX、星艦
 
@@ -138,15 +122,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 屏東市公所工務課課員黃振瑞說：「民國85年的時候，由黃(清漢)前市長，同意扶輪社在那邊裝置，一個人90度鞠躬，等於是歡迎外縣市的人，來屏東市旅遊這樣子。」沒想到這回，因為起跑的外型太有想像空間，意外成為民眾眼中的雞腿和豬腳，讓這座28年老地標再度成為討論焦點。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610073087315.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609273083617.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115194.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115194.jpg&q=75"></div>
 
 標籤：全國運動會、裝置藝術、雞腿、地標、起跑
 
@@ -158,27 +138,23 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/18/e5/54/71/18e5547137c9c553d933d1fcf103441e.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
 
 事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4f/3b/7b/fd/4f3b7bfd38ff81241ea88bb8fa239816.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=75"></div>
 
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
 三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114854.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114855.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114854.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114855.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114856.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114856.jpg&q=75"></div>
 
 標籤：車禍、警車、騎士
 
@@ -200,15 +176,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 三重分局在事故發生後說明，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106191.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115085.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611283106191.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115085.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115079.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115079.jpg&q=75"></div>
 
 標籤：死亡、車禍、闖紅燈、家屬、警車
 
@@ -230,15 +202,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 民眾說：「覺得看時間趕不趕跟餓不餓，因為假如說很餓的話，你就不用，這樣無腦就比較方便，假如說時間比較悠閒，比較多人，就可以大家各自點自己想吃的，也比較方便。」豐富天婦羅搭配熱騰騰白飯或麵，淋上醬汁讓人吃飽吃巧，要輕鬆點還是自由選，就看饕客自己想怎麼吃。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115216.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115211.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115216.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115211.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115213.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115213.jpg&q=75"></div>
 
 標籤：牡蠣、限定、廣島
 
@@ -298,19 +266,15 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 今水氣增北東局部雨 耶誕恐迎寒流全台急凍
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115219.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115219.jpg&q=75"></div>
 
 秦慧珠開箱蔣萬安桌前電腦 揭幕僚提示內容
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115217.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115217.jpg&q=75"></div>
 
 季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115218.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115218.jpg&q=75"></div>
 
 歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
 
@@ -366,15 +330,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115241.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -528,10 +488,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 張勝德.陳美玲4宜蘭老將未登記參選！ 藍黨部急開會討論
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
@@ -562,14 +518,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/11/73/0d/1c11730d47ff24cb985cbca528365ef2.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F11%2F73%2F0d%2F1c11730d47ff24cb985cbca528365ef2.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9d/97/32/1e/9d97321e8d548bdaf81af89df4710fd8.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F97%2F32%2F1e%2F9d97321e8d548bdaf81af89df4710fd8.webp&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

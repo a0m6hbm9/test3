@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T15:16:52+00:00</updated>
+  <updated>2026-12-23T16:02:19+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeww1742pv7o</id>
     <title>Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96</title>
-    <updated>2026-12-23T12:30:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.
+    <updated>2026-12-23T16:02:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmeww1742pv7o"/>
-    <summary>Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.</summary>
-    <published>2026-12-23T12:30:29+00:00</published>
+    <summary>Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.</summary>
+    <published>2026-12-23T16:02:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o</id>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o"/>
     <summary>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.</summary>
     <published>2026-12-23T15:16:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqgkk722013zo</id>
+    <title>Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</title>
+    <updated>2026-12-23T13:37:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqgkk722013zo"/>
+    <summary>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.</summary>
+    <published>2026-12-23T13:37:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
@@ -51,14 +61,14 @@
     <published>2026-12-23T12:48:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
-    <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
-    <updated>2026-12-23T00:36:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
+    <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
+    <title>Medals stolen from ex armed forces minister's home</title>
+    <updated>2026-12-23T15:59:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
-    <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
-    <published>2026-12-23T00:36:26+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
+    <summary>Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
+    <published>2026-12-23T15:59:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
@@ -71,6 +81,16 @@
     <published>2026-12-23T13:33:31+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
+    <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
+    <updated>2026-12-23T00:36:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
+    <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
+    <published>2026-12-23T00:36:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq622mjrxxrdo</id>
     <title>Anthropic's internal AI agents could cheat safety controls, report says</title>
     <updated>2026-12-23T12:36:17+00:00</updated>
@@ -81,16 +101,6 @@
     <published>2026-12-23T12:36:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33zrnk2ero</id>
-    <title>Hezbollah supporters disrupt Beirut airport access as protests intensify</title>
-    <updated>2026-12-23T13:25:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33zrnk2ero"/>
-    <summary>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.</summary>
-    <published>2026-12-23T13:25:05+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/crd66qdx25e7o</id>
     <title>Mother of Henry Nowak's killer refused major deportation appeal</title>
     <updated>2026-12-23T13:38:37+00:00</updated>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crd66qdx25e7o"/>
     <summary>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.</summary>
     <published>2026-12-23T13:38:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8933yvgg9wgo</id>
-    <title>Ex-officer from same Met unit as Sarah Everard's killer jailed for rape</title>
-    <updated>2026-12-23T13:18:40+00:00</updated>
-    <content type="html"><![CDATA[<p>Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8933yvgg9wgo"/>
-    <summary>Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.</summary>
-    <published>2026-12-23T13:18:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
@@ -231,6 +231,26 @@
     <published>2026-12-23T04:11:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c8933yvgg9wgo</id>
+    <title>Ex-officer from same Met unit as Sarah Everard's killer jailed for rape</title>
+    <updated>2026-12-23T13:18:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c8933yvgg9wgo"/>
+    <summary>Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.</summary>
+    <published>2026-12-23T13:18:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cme33zrnk2ero</id>
+    <title>Hezbollah supporters disrupt Beirut airport access as protests intensify</title>
+    <updated>2026-12-23T13:25:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cme33zrnk2ero"/>
+    <summary>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.</summary>
+    <published>2026-12-23T13:25:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c8r4gyq79eygo</id>
     <title>Mistletoe claims world record for its super-sized genome</title>
     <updated>2026-12-23T06:00:05+00:00</updated>
@@ -251,16 +271,6 @@
     <published>2026-12-23T12:40:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o</id>
-    <title>Pet owners given more information on vet costs as reforms kick in</title>
-    <updated>2026-12-23T15:14:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"/>
-    <summary>Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans</summary>
-    <published>2026-12-23T15:14:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo</id>
     <title>Travis Scott teases GTA 6 music video with Lucia actress</title>
     <updated>2026-12-23T10:38:28+00:00</updated>
@@ -269,16 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo"/>
     <summary>Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.</summary>
     <published>2026-12-23T10:38:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c50mm0gknjn0o</id>
-    <title>What we know about the planned sale of Red Cross HQ to Trump foundation</title>
-    <updated>2026-12-23T11:36:45+00:00</updated>
-    <content type="html"><![CDATA[<p>The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c50mm0gknjn0o"/>
-    <summary>The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington.</summary>
-    <published>2026-12-23T11:36:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn88je29wv5o</id>
@@ -341,16 +341,6 @@
     <published>2026-12-23T08:45:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
-    <title>A broken jaw and a thriving business - why is Paul still fighting?</title>
-    <updated>2026-12-23T07:28:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo"/>
-    <summary>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?</summary>
-    <published>2026-12-23T07:28:17+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o</id>
     <title>Why are players complaining of an Ally Pally draught?</title>
     <updated>2026-12-23T14:04:10+00:00</updated>
@@ -361,14 +351,24 @@
     <published>2026-12-23T14:04:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq4gg04z20xyo</id>
-    <title>Palmer's mansion burgled during Chelsea match</title>
-    <updated>2026-12-23T10:14:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo</id>
+    <title>Maresca happy with Donnarumma despite mistakes</title>
+    <updated>2026-12-23T13:06:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq4gg04z20xyo"/>
-    <summary>Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.</summary>
-    <published>2026-12-23T10:14:32+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo"/>
+    <summary>Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.</summary>
+    <published>2026-12-23T13:06:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
+    <title>A broken jaw and a thriving business - why is Paul still fighting?</title>
+    <updated>2026-12-23T07:28:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo"/>
+    <summary>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?</summary>
+    <published>2026-12-23T07:28:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko</id>
@@ -379,5 +379,15 @@
     <link href="https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko"/>
     <summary>A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?</summary>
     <published>2026-12-23T12:07:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o</id>
+    <title>Ekitike, Bradley recovery 'slower than expected' - Iraola</title>
+    <updated>2026-12-23T15:34:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o"/>
+    <summary>Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.</summary>
+    <published>2026-12-23T15:34:40+00:00</published>
   </entry>
 </feed>

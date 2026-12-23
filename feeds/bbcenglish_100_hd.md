@@ -1,8 +1,8 @@
 ### Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96
 
-*2026-12-23 12:30*
+*2026-12-23 16:02*
 
-Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.
+Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
 
 
 ---
@@ -11,6 +11,14 @@ Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaim
 *2026-12-23 15:16*
 
 Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
+
+
+---
+### Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+
+*2026-12-23 13:37*
+
+Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 
 
 ---
@@ -30,11 +38,11 @@ Wiltshire Search and Rescue says it "could not be prouder" of her strength, cour
 
 
 ---
-### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
+### Medals stolen from ex armed forces minister's home
 
-*2026-12-23 00:36*
+*2026-12-23 15:59*
 
-The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 
 
 ---
@@ -46,6 +54,14 @@ Calls for a rethink of the Reform UK leader's security increased after the killi
 
 
 ---
+### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
+
+*2026-12-23 00:36*
+
+The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+
+
+---
 ### Anthropic's internal AI agents could cheat safety controls, report says
 
 *2026-12-23 12:36*
@@ -54,27 +70,11 @@ Independent researchers say the vulnerability is theoretical - but if acted on c
 
 
 ---
-### Hezbollah supporters disrupt Beirut airport access as protests intensify
-
-*2026-12-23 13:25*
-
-Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
-
-
----
 ### Mother of Henry Nowak's killer refused major deportation appeal
 
 *2026-12-23 13:38*
 
 Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
-
-
----
-### Ex-officer from same Met unit as Sarah Everard's killer jailed for rape
-
-*2026-12-23 13:18*
-
-Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
 
 
 ---
@@ -174,6 +174,22 @@ Former staff from a chain of cat cafes have accused the business of mistreating 
 
 
 ---
+### Ex-officer from same Met unit as Sarah Everard's killer jailed for rape
+
+*2026-12-23 13:18*
+
+Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
+
+
+---
+### Hezbollah supporters disrupt Beirut airport access as protests intensify
+
+*2026-12-23 13:25*
+
+Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
+
+
+---
 ### Mistletoe claims world record for its super-sized genome
 
 *2026-12-23 06:00*
@@ -190,27 +206,11 @@ Defender Richard Taylor, 26, has been suspended by the club while an investigati
 
 
 ---
-### Pet owners given more information on vet costs as reforms kick in
-
-*2026-12-23 15:14*
-
-Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans
-
-
----
 ### Travis Scott teases GTA 6 music video with Lucia actress
 
 *2026-12-23 10:38*
 
 Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.
-
-
----
-### What we know about the planned sale of Red Cross HQ to Trump foundation
-
-*2026-12-23 11:36*
-
-The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington.
 
 
 ---
@@ -262,14 +262,6 @@ Seam bowler was dropped by England in 2024, lost his central contract and consid
 
 
 ---
-### A broken jaw and a thriving business - why is Paul still fighting?
-
-*2026-12-23 07:28*
-
-Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
-
-
----
 ### Why are players complaining of an Ally Pally draught?
 
 *2026-12-23 14:04*
@@ -278,11 +270,19 @@ Republic of Ireland's William O'Connor was among the players to complain followi
 
 
 ---
-### Palmer's mansion burgled during Chelsea match
+### Maresca happy with Donnarumma despite mistakes
 
-*2026-12-23 10:14*
+*2026-12-23 13:06*
 
-Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.
+Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is "good enough" to play.
+
+
+---
+### A broken jaw and a thriving business - why is Paul still fighting?
+
+*2026-12-23 07:28*
+
+Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
 
 
 ---
@@ -291,3 +291,11 @@ Police say an item of jewellery and a watch were reported stolen from a property
 *2026-12-23 12:07*
 
 A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?
+
+
+---
+### Ekitike, Bradley recovery 'slower than expected' - Iraola
+
+*2026-12-23 15:34*
+
+Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.

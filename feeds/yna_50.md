@@ -50,7 +50,7 @@
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
 
@@ -64,7 +64,7 @@
 
 韩联社首尔12月23日电 韩国32所高校学生会23日发表联合声明，谴责国会通过大法院（最高法院）院长曹喜大弹劾案，称此举是因不服判决而对司法机关实施的政治报复，呼吁捍卫司法独立和三权分立原则。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323650088100_P4.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122323650088100_P4.jpg&q=75"></div>
 
 12月23日，在首尔新村延世路，韩国32所高效学生发起联合集会，就国会通过大法院（最高法院）院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会方向行进。 韩联社
 
@@ -76,7 +76,7 @@
 
 声明指出，“国会不是大法院的上级机关，议席多寡也不能成为衡量判决是非的标准”，并呼吁终结滥用权力的历史。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122322180088100_P4.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P4.jpg&q=75"></div>
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
 
@@ -92,7 +92,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月23日电 韩国约5000名学生和市民23日在首尔新村举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案，呼吁捍卫司法独立与三权分立原则。集会结束后，参加者向国会方向游行。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_07_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_07_i_P4.jpg&q=75"></div>
 
 12月23日，在首尔新村，韩国学生和市民举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
@@ -102,7 +102,7 @@ lizhengyun@yna.co.kr
 
 自本月10日韩国国会通过曹喜大弹劾案以来，高丽大学、中央大学、釜山大学、延世大学、首尔大学、梨花女子大学等多所高校学生会相继通过决议，谴责曹喜大被弹劾。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_05_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_05_i_P4.jpg&q=75"></div>
 
 12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
@@ -612,6 +612,8 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P2.jpg&q=75"></div><p align="center"><em>大学生集会反对弹劾最高院院长</em></p>
+
 
 ---
 ### 韩总统府对最高院长遭弹劾引发舆情表示严重关切
@@ -1053,5 +1055,3 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 对于如果美国不遵守15%的关税税率承诺，韩国是否可能撤回或重新审议对美投资的问题，金正官回答说，根据去年发布的“联合情况说明”（韩美领导人2025年会谈成果文件），双方已经约定按照相关内容推进，因此我认为承诺会得到履行，不愿作其他设想。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P2.jpg&q=75"></div><p align="center"><em>大学生集会反对弹劾最高院院长</em></p>

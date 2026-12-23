@@ -178,26 +178,6 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 
 
 ---
-### 古晋再传投资诈骗案 退休教师被骗近62万
-
-*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
-
-（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
-
-古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
-
-受害者与对方接洽后信以为真，并同意分批转账投资。
-
-从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
-
-直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
-
-警方目前援引刑事法典第420条文（欺骗）调查此案。
-
-
----
 ### 砂政府24日起暂停电子付款 系统升级加强网络安全
 
 *2026-12-23 08:37｜更新：2026-12-23 10:13｜Siaw Yan*
@@ -219,6 +199,26 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 至于电子付款服务的恢复时间，砂政府将通过官方渠道、砂服务平台及相关政府机构，适时公布最新消息。
 
 砂政府感谢民众在系统升级期间给予的耐心、体谅与配合，并强调将继续致力于提供高效、安全及可靠的公共服务，以保障人民的利益与福祉。
+
+
+---
+### 古晋再传投资诈骗案 退休教师被骗近62万
+
+*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
+
+（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
+
+古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
+
+受害者与对方接洽后信以为真，并同意分批转账投资。
+
+从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
+
+直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
+
+警方目前援引刑事法典第420条文（欺骗）调查此案。
 
 
 ---
@@ -302,7 +302,7 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 
 *2026-12-23 08:19｜更新：2026-12-23 08:22｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg&q=75"></div>
 
 （古晋23日讯）古晋爱心书协会将于本月27日（星期日），上午9时至下午2时，在古晋富丽华购物商场底层举办第22场捐血活动，呼吁各界善心人士踊跃参与。
 
@@ -332,7 +332,7 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 
 *2026-12-23 07:30｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg&q=75"></div>
 
 （古晋23日讯）配合圣诞佳节来临，国内贸易及生活成本部今日起落实2026年圣诞佳节顶价统制计划（SHMMP），砂共有14种商品被列为价格统制品，其中8种商品顶价较去年有所下调，1种商品则维持原价。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T14:15:00+00:00</updated>
+  <updated>2026-12-23T15:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
+    <id>https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf</id>
+    <title>Myanmar military announces Christmas ceasefire</title>
+    <updated>2026-12-23T15:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.
+</p>]]></content>
+    <link href="https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.</summary>
+    <category term="News"/>
+    <published>2026-12-23T15:46:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf</id>
     <title>Pakistan's mineral ambitions hampered by division, violence</title>
     <updated>2026-12-23T14:15:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
+    <content type="html"><![CDATA[<p>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
 </p>]]></content>
     <link href="https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.</summary>
+    <summary>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.</summary>
     <category term="World"/>
     <published>2026-12-23T14:15:00+00:00</published>
   </entry>
@@ -102,10 +113,10 @@
     <id>https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf</id>
     <title>India-Bangladesh ties turn icy as ​Sheikh Hasina plans return</title>
     <updated>2026-12-23T08:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.
+    <content type="html"><![CDATA[<p>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.
 </p>]]></content>
     <link href="https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.</summary>
+    <summary>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.</summary>
     <category term="News"/>
     <published>2026-12-23T08:25:00+00:00</published>
   </entry>
@@ -220,17 +231,6 @@
     <published>2026-12-22T20:34:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine claims first successful use of its own ballistic missile</title>
-    <updated>2026-12-22T19:58:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.</summary>
-    <category term="News"/>
-    <published>2026-12-22T19:58:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>
     <title>Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream</title>
     <updated>2026-12-22T09:55:00+00:00</updated>
@@ -286,13 +286,13 @@
     <published>2026-12-22T08:11:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany: Resistance is mounting against the far-right AfD's measures</title>
+    <id>https://www.dw.com/en/germany-resistance-mounts-against-far-right-afd/a-80270065?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany: Resistance mounts against far-right AfD</title>
     <updated>2026-12-21T20:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>For the first time, the far-right AfD party has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.
+    <content type="html"><![CDATA[<p>For the first time, Germany's far-right AfD party has taken control of a state government. Now, independent media, churches and grassroots groups are joining forces to push back against its authoritarian policies.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf"/>
-    <summary>For the first time, the far-right AfD party has taken control of a state government in Germany. Now, independent media, churches and local initiatives are regrouping to resist authoritarian policies.</summary>
+    <link href="https://www.dw.com/en/germany-resistance-mounts-against-far-right-afd/a-80270065?maca=en-rss-en-all-1573-rdf"/>
+    <summary>For the first time, Germany's far-right AfD party has taken control of a state government. Now, independent media, churches and grassroots groups are joining forces to push back against its authoritarian policies.</summary>
     <category term="Germany"/>
     <published>2026-12-21T20:00:00+00:00</published>
   </entry>

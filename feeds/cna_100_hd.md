@@ -2,7 +2,7 @@
 
 *2026-12-23 22:46｜更新：2026-12-23 23:02｜賴于榛*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x800_wmky_532158405093_202607110098000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為百貨商場美食街。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_532158405093_202607110098000000.jpg&q=75"></div><p align="center"><em>圖為百貨商場美食街。（中央社檔案照片）</em></p>
 
 （中央社記者 賴于榛 台北23日電）行政院日前針對百貨公司或大型賣場美食街等進行聯合查核，共查核13家百貨公司、3間賣場與31家餐廳，結果衛生、建築、消防等3項安全管理缺失者皆逾半；行政院副院長鄭麗君今天主持行政院消保會議時，除指示限期改善、依法查處，也因年節將至，要求明年1月擴大聯合稽查大型百貨及美食街。
 
@@ -284,7 +284,7 @@
 
 *2026-12-23 22:18｜更新：2026-12-23 22:36｜黎婧*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x900_wmky_0_C20261223000207.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨、台灣民眾黨立法院黨團23日晚上在台北市愛國西路與博愛路口舉行「正義守夜，為正義默哀」活動，悼念2名殉職員警。國民黨團總召傅崐萁（前排左3）表示，將推動修法，讓死刑改判無期徒刑者終身不得假釋。中央社記者黎婧攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000207.jpg&q=75"></div><p align="center"><em>國民黨、台灣民眾黨立法院黨團23日晚上在台北市愛國西路與博愛路口舉行「正義守夜，為正義默哀」活動，悼念2名殉職員警。國民黨團總召傅崐萁（前排左3）表示，將推動修法，讓死刑改判無期徒刑者終身不得假釋。中央社記者黎婧攝 115年12月23日</em></p>
 
 （中央社記者 黎婧 、張璦台北23日電）林信吾殺警案二審改判無期徒刑引發議論，國民黨、民眾黨立法院黨團今天晚間舉行守夜活動。國民黨團總召傅崐萁表示，將推動修法，讓死刑改判無期徒刑者終身不得假釋。
 
@@ -312,9 +312,9 @@
 
 對此，蔡其昌在臉書發文說，「黃國昌是看到鬼了嗎」，說民進黨在台中為了綠白合，要禮讓副市長、局處首長隨便挑，「你會不會過度膨脹自己，整天做夢幻想？請黃國昌告訴大家，我何時？找了誰代表去和你談話？又講了什麼」。（編輯：王揚宇、林克倫）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x900_wmky_0_C20261223000206.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台南殺警案二審改判無期徒刑，引發社會高度關注。民眾黨主席黃國昌（前排右4白褲者）率民眾黨立委於23日晚間出席「正義守夜，為正義默哀」活動。中央社記者張璦攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000206.jpg&q=75"></div><p align="center"><em>台南殺警案二審改判無期徒刑，引發社會高度關注。民眾黨主席黃國昌（前排右4白褲者）率民眾黨立委於23日晚間出席「正義守夜，為正義默哀」活動。中央社記者張璦攝 115年12月23日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1314x900_wmky_0_C20261223000197.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台南殺警案改判無期徒刑引發各界議論，國民黨立法院黨團23日晚間在司法院附近舉辦「正義守夜，為正義默哀」行動，參與民眾以燭光為2名殉職員警點燈。中央社記者張皓安攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1314x900_wmky_0_C20261223000197.jpg&q=75"></div><p align="center"><em>台南殺警案改判無期徒刑引發各界議論，國民黨立法院黨團23日晚間在司法院附近舉辦「正義守夜，為正義默哀」行動，參與民眾以燭光為2名殉職員警點燈。中央社記者張皓安攝 115年12月23日</em></p>
 
 ---
 
@@ -382,7 +382,7 @@
 
 *2026-12-23 21:43｜更新：2026-12-23 21:56｜蔡孟妤*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1299x900_wmky_0_C20261223000199.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高雄市議會正副議長選舉將於25日舉行，民進黨團23日晚間召開黨團會議協調人選，最後確定由現任議長康裕成搭配市議員張勝富（圖）代表參選正副議長。中央社記者蔡孟妤攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1299x900_wmky_0_C20261223000199.jpg&q=75"></div><p align="center"><em>高雄市議會正副議長選舉將於25日舉行，民進黨團23日晚間召開黨團會議協調人選，最後確定由現任議長康裕成搭配市議員張勝富（圖）代表參選正副議長。中央社記者蔡孟妤攝 115年12月23日</em></p>
 
 （中央社記者 蔡孟妤 高雄23日電）高雄市議會正副議長選舉將於25日舉行，民進黨團今晚召開黨團會議協調人選，最後確定由現任議長康裕成搭配市議員張勝富代表民進黨參選正副議長。
 
@@ -976,7 +976,7 @@
 
 *2026-12-23 20:23｜更新：2026-12-23 20:36｜張淑伶*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmky_0_C20261223000190.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「2026台灣青年京津冀冰雪季」開幕式23日在北京舉行。中央社記者張淑伶北京攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000190.jpg&q=75"></div><p align="center"><em>「2026台灣青年京津冀冰雪季」開幕式23日在北京舉行。中央社記者張淑伶北京攝 115年12月23日</em></p>
 
 （中央社記者 張淑伶 北京23日電）「2026台灣青年京津冀冰雪季」今天在北京世園公園登場，中國國民黨青年事務發展委員會主委連勝武等人出席開幕式致詞，強調兩岸青年交流的意義。與會台青多為「首來族」。
 
@@ -994,9 +994,9 @@
 
 出席開幕式的，還有北京市、天津市、浙江省、河南省等多個省市台辦的主任或副主任。（編輯：廖文綺）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmky_0_C20261223000188.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國民黨青年事務發展委員會主委連勝武23日在「2026台灣青年京津冀冰雪季」開幕式上致詞，強調兩岸青年交流的意義。中央社記者張淑伶北京攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000188.jpg&q=75"></div><p align="center"><em>中國國民黨青年事務發展委員會主委連勝武23日在「2026台灣青年京津冀冰雪季」開幕式上致詞，強調兩岸青年交流的意義。中央社記者張淑伶北京攝 115年12月23日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmky_0_C20261223000191.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國台辦5月調整內設機構，新設的第10局負責台灣人赴大陸學習實習、就業創業等有關工作。該局副局長呂慧23日在「2026台灣青年京津冀冰雪季」開幕式上致詞。中央社記者張淑伶北京攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000191.jpg&q=75"></div><p align="center"><em>國台辦5月調整內設機構，新設的第10局負責台灣人赴大陸學習實習、就業創業等有關工作。該局副局長呂慧23日在「2026台灣青年京津冀冰雪季」開幕式上致詞。中央社記者張淑伶北京攝 115年12月23日</em></p>
 
 ---
 
@@ -1982,7 +1982,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/600x600_278445740001.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F650x650_309631672192.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
@@ -2336,7 +2336,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 *2026-12-23 18:42｜更新：2026-12-23 19:22｜黃巧雯*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1319_wmky_07105012896028_201306280052000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對國光客運1878路線近日發生擅自減班情況，交通部公路局23日對此表示，並未申請核准，已依公路法裁罰新台幣9萬元。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1319_wmky_07105012896028_201306280052000000.jpg&q=75"></div><p align="center"><em>針對國光客運1878路線近日發生擅自減班情況，交通部公路局23日對此表示，並未申請核准，已依公路法裁罰新台幣9萬元。（中央社檔案照片）</em></p>
 
 （中央社記者 黃巧雯 台北23日電）針對國光客運1878路線近日發生擅自減班情況，交通部公路局今天對此表示，並未申請核准，已依公路法裁罰新台幣9萬元，自9月22日迄今，累計裁罰金額59.9萬元。
 
@@ -2372,7 +2372,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 *2026-12-23 18:38｜更新：2026-12-23 19:06｜陳至中*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1536x2048_wmkn_052049076758_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>文化大學校長王子奇因擔任教師期間，涉違反校外兼課規定，日前向董事會提出辭呈，近日又遭爆料涉性平案。（圖取自facebook.com/PCCUOfficial）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1536x2048_wmkn_052049076758_0.jpg&q=75"></div><p align="center"><em>文化大學校長王子奇因擔任教師期間，涉違反校外兼課規定，日前向董事會提出辭呈，近日又遭爆料涉性平案。（圖取自facebook.com/PCCUOfficial）</em></p>
 
 （中央社記者 陳至中 台北23日電）文化大學校長王子奇因擔任教師期間，涉違反校外兼課規定，日前向董事會提出辭呈，近日又遭爆料涉性平案。教育部今天證實，已受理檢舉，將組全外聘調查小組調查。
 
@@ -2414,7 +2414,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 *2026-12-23 18:28｜更新：2026-12-23 19:51｜黃郁菁*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x900_wmky_0_C20261223000179.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>健保署在高、屏、澎推動「零距離救心網」，藉由到院前心電圖判讀爭取黃金搶救時間，23日舉行成果發表活動，屏東縣黃姓患者（中）應邀現身說法。中央社記者黃郁菁攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000179.jpg&q=75"></div><p align="center"><em>健保署在高、屏、澎推動「零距離救心網」，藉由到院前心電圖判讀爭取黃金搶救時間，23日舉行成果發表活動，屏東縣黃姓患者（中）應邀現身說法。中央社記者黃郁菁攝 115年12月23日</em></p>
 
 （中央社記者 黃郁菁 屏東縣23日電）健保署在高雄、屏東及澎湖推動「零距離救心網」，藉由到院前心電圖判讀，爭取黃金搶救時間。今天成果發表，高屏澎3年搶救急性心肌梗塞501人次，患者也現身分享經歷。
 
@@ -2430,7 +2430,7 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 屏東縣長周春米表示，屏東縣由寶建、枋寮、屏東、屏榮、輔英、安泰及屏基等7家醫院醫師輪值判讀，今年1月至11月底，成功傳輸1001例心電圖，及時搶救63名心肌梗塞患者，建立跨院合作救命網絡。澎湖縣則由部立澎湖醫院負責，同期成功傳輸306例，搶救13名患者。未來期許藉由南台灣卓越成效，推動全台灣到院前心電圖判讀制度系統化。（編輯：張雅淨）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x900_wmky_0_C20261223000180.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛福部中央健康保險署高屏業務組在高雄、屏東、澎湖推動「零距離救心網」，藉由到院前心電圖判讀爭取黃金搶救時間，23日在屏東基督教醫院進行成果發表。中央社記者黃郁菁攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000180.jpg&q=75"></div><p align="center"><em>衛福部中央健康保險署高屏業務組在高雄、屏東、澎湖推動「零距離救心網」，藉由到院前心電圖判讀爭取黃金搶救時間，23日在屏東基督教醫院進行成果發表。中央社記者黃郁菁攝 115年12月23日</em></p>
 
 ---
 

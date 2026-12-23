@@ -996,7 +996,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000188.jpg&q=75"></div><p align="center"><em>中國國民黨青年事務發展委員會主委連勝武23日在「2026台灣青年京津冀冰雪季」開幕式上致詞，強調兩岸青年交流的意義。中央社記者張淑伶北京攝 115年12月23日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmky_0_C20261223000191.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國台辦5月調整內設機構，新設的第10局負責台灣人赴大陸學習實習、就業創業等有關工作。該局副局長呂慧23日在「2026台灣青年京津冀冰雪季」開幕式上致詞。中央社記者張淑伶北京攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000191.jpg&q=75"></div><p align="center"><em>國台辦5月調整內設機構，新設的第10局負責台灣人赴大陸學習實習、就業創業等有關工作。該局副局長呂慧23日在「2026台灣青年京津冀冰雪季」開幕式上致詞。中央社記者張淑伶北京攝 115年12月23日</em></p>
 
 ---
 
@@ -1982,7 +1982,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_278445740001.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F650x650_309631672192.jpg&q=55"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
