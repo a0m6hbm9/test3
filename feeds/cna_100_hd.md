@@ -1,94 +1,18 @@
-### 文大校長王子奇涉性平案　教育部啟動調查
+### 北極星藥業售竹南廠　美國裁員北加州廠停產
 
-*2026-12-23 18:38｜更新：2026-12-23 19:06｜陳至中*
+*2026-12-23 19:42｜更新：2026-12-23 19:51｜何秀玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1536x2048_wmkn_052049076758_0.jpg&q=75"></div><p align="center"><em>文化大學校長王子奇因擔任教師期間，涉違反校外兼課規定，日前向董事會提出辭呈，近日又遭爆料涉性平案。（圖取自facebook.com/PCCUOfficial）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000184.jpg&q=75"></div><p align="center"><em>北極星藥業23日晚間在證交所召開重大訊息說明記者會，發言人沈意潔（圖）說明，子公司將以新台幣12.5億元出售竹南新廠，並停止北加州廠房生產、精簡美國2家子公司人力。中央社記者何秀玲攝 115年12月23日</em></p>
 
-（中央社記者 陳至中 台北23日電）文化大學校長王子奇因擔任教師期間，涉違反校外兼課規定，日前向董事會提出辭呈，近日又遭爆料涉性平案。教育部今天證實，已受理檢舉，將組全外聘調查小組調查。
+（中央社記者 何秀玲 台北23日電）北極星藥業-KY宣布，子公司霖揚生技製藥將以新台幣12.5億元出售竹南新廠予台灣杜邦，並停止北加州廠房生產、精簡美國2家子公司人力；發言人沈意潔表示，若營運調整完成，估每年可節省約1500萬美元（約新台幣4.96億元），現有資金加上預計資產活化所得，可支應營運至2027年底。
 
-中國文化大學本月21日發布聲明，王子奇就任校長前擔任專任教師期間，涉違反校外兼課規定，已向董事會提出辭呈，後續將由董事會依監督權責及利益迴避原則妥適處理。
+北極星藥業今天晚間召開重大訊息說明記者會，說明董事會通過北加州子公司廠房停止生產及移轉相關租賃權利義務、美國2家子公司人力精簡，以及出售竹南新廠等3項決議。
 
-文大董事會預計於民國116年1月初召開董事會，討論王子奇的辭職案。然而王子奇近日又被校內人士爆料，所涉爭議不只是擔任教授時在補習班兼職，還涉有與補習班女學生的性平案件。
+資產處分方面，沈意潔表示，子公司霖揚生技製藥將以12.5億元出售竹南新廠，買方為台灣杜邦股份有限公司，出售主要考量整體營運策略、資產運用效益及未來資金需求，相關交易與後續交割將依適用法令及契約約定辦理。
 
-教育部今天晚間向中央社記者證實，王子奇疑涉的性別事件，已依「性別平等教育法」相關規定辦理。教育部正依照同法第33條規定，籌組成員全外聘的調查小組進行調查。
+生產布局方面，北加州子公司主要負責生產及供應集團臨床試驗所需用藥。考量生產資源配置及長期營運效益，董事會決議停止該廠房生產，並辦理相關租賃契約權利義務移轉，原有生產及供應業務規劃移轉至成都子公司。
 
-教育部強調，將秉持客觀、公正、專業及保密原則，依法保障雙方當事人的權益，並確保調查程序周延，維護學生權益及校園安全。
-
-文大校方今天稍早透過群組向媒體解釋，本月21日王子奇向董事會提出辭呈，但當天文大公文卻是寫王子奇「請假」，是因請辭案尚待董事會審議，當天發文時王子奇公出請假，由副校長蘇平貴代行發文，屬於正常程序。
-
-至於教育部今天晚間說明啟動性平調查，文大校方暫未有進一步回應。
-
-「性別平等教育法」第33條規定，主管機關接獲性平檢舉後，應於3天內交由性平會調查處理。行為人為校長、教師時，調查小組成員應全部外聘。（編輯：李亨山）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：王子奇、教育部、性別平等教育法、性平、中國文化大學
-
-
----
-### 普發1萬時程出爐　財部：5管道領取、1/20起分流登記
-
-*2026-12-23 18:57｜蘇思云*
-
-（中央社記者 蘇思云 台北23日電）普發現金時程出爐，財政部今天表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
-
-立法院於今年12月18日通過決議同意116年度中央政府總預算案中普發現金預算先行動支，行政院已在今天接獲立法院同意函。各相關部會已提前辦理前置作業，民眾應可順利在農曆春節前開始領取普發現金。
-
-財政部今天發布新聞稿，116年度「AI紅利全民共享」普發現金新台幣1萬元領取資格及方式，比照112年度及114年度普發現金方式辦理，領取方式採「登記入帳」、「直接入帳」、「ATM領現」、「郵局領現」及「造冊發放」5種方式。
-
-財政部指出，初步規劃於明年1月8日至1月12日開放特定偏鄉地區造冊登記；1月20日至1月24日開放登記網站預登記（依身分證字號及居留證號尾數分流），並於1月25日起全面開放「登記入帳」。
-
-財政部表示，1月26日為首批入帳日，包含1月20日至1月24日辦理預登記與直接入帳民眾，普發現金款項將在1月26日當日入帳；完成偏鄉造冊登記的民眾，也自1月26日起開放領取，若民眾希望在農曆春節前領取普發現金，可多加利用「登記入帳」方式，免出門、免排隊，安全又便利。
-
-至於ATM領現及郵局領現，分別在2月15日及2月22日陸續開放，民眾可依個人意願選擇領取方式。
-
-財政部補充說明，116年度「AI紅利全民共享」普發現金目前尚未開放領取，相關細節及登記網站啟動事宜，行政院將於116年1月上旬另召開記者會對外詳細說明，請民眾留意假訊息，避免受騙上當。如遇可疑網站或訊息，立即撥打165反詐騙專線，全民共同防堵詐騙事件。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：普發現金、財政部、行政院、立法院
-
-
----
-### 台版「藍調」創佳績　柴智屏喊可發展台灣在地故事
-
-*2026-12-23 18:55｜洪素津*
-
-（中央社記者 洪素津 台北23日電）改編同名韓劇的「我們的藍調時光」創佳績，出品人柴智屏表示，目前沒有第2季的規劃，因為成本太高，但或許可以發展花蓮、高雄、台北的藍調故事。
-
-「我們的藍調時光」劇中涉及長照、家庭與和解等人生課題，柴智屏今天擔任嘉義基督教醫院「百工百業挺八福」響應大使，邀大眾一起以行動支持長照。
-
-談及「我們的藍調時光」一度衝上串流平台第1名，柴智屏坦言，目前沒有打算拍第2季，因為原始授權故事也講得差不多了，「如果要做的話，我們可能可以自己去挖掘很多市井小民的一些小故事，像是花蓮的藍調時光、高雄的藍調時光、台北的藍調時光。」
-
-台版「我們的藍調時光」刪除「美蘭」一角，柴智屏分享，曾問藝人大S（徐熙媛）是否願意客串這個角色，也表示會將時間壓縮至一集多。當時大S回覆覺得時間有點長，且正在處理官司，加上身體狀況不太好，因此作罷。不過大S有說，「如果是一個客串的角色的話，我怎麼樣我都會去挺妳的。」未料之後卻因病過世。（編輯：張雅淨）1151223
+人力部分，配合北加州廠房停止生產及集團整體營運規劃，北極星藥業董事會決議精簡北加州及南加州2家子公司人力，以因應現階段業務需求，提升營運及資源運用效率。沈意潔表示，將依當地法令及規章辦理，提供符合規定的補償與必要協助，保障受影響員工權益。（編輯：楊蘭軒）1151223
 
 ---
 
@@ -106,7 +30,445 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：我們的藍調時光、嘉義基督教醫院、柴智屏、高雄、徐熙媛、花蓮
+標籤：北極星藥業-KY、北加州
+
+
+---
+### 財部：青安3.0一段式利率升至1.9%　補貼維持2碼
+
+*2026-12-23 19:57｜蘇思云*
+
+（中央社記者 蘇思云 台北23日電）財政部今天表示，青安貸款利率是以中華郵政2年期定期儲金額度未達新台幣500萬元機動利率為基準利率，中華郵政今天起調升此基準利率半碼為1.845%，青安貸款利率也將隨之調整，以青安3.0的一段式機動利率為例，補貼後的利率將從1.775%調升至1.9%。
+
+為協助無自有住宅家庭購屋安家，財政部民國99年12月推出「青年安心成家購屋優惠貸款」（青安貸款），由台灣銀行等8家公股銀行配合辦理，並以中華郵政2年期定期儲金額度未達500萬元機動利率為基準利率加碼計息。
+
+財政部今天晚間發布新聞稿，中華郵政今天起調升此基準利率半碼為1.845%，青安貸款利率也將隨之調整，以一段式機動利率為例，經補貼後的利率將從1.775%調升為1.9%。
+
+為兼顧中央銀行升息的貨幣政策目標及減輕民眾房貸資金壓力，財政部自2026年8月1日起實施青安貸款3.0，所有貸戶均得享滿3年2碼（公股銀行減收半碼，內政部住宅基金補貼1.5碼）的利息補貼，並在3年期滿後每年減少補貼半碼，補貼期滿回復原貸款利率，持續協助民眾購屋安家。
+
+財政部表示，青安貸款本次利率調整式因應基準利率調升，利息補貼仍維持2碼，並於貸款滿3年起逐年回升半碼至原貸款利率，降低一次性回升利率的衝擊。
+
+財政部也請公股銀行受理時主動關懷與提醒申貸民眾，購屋貸款資金龐大，不動產轉讓流動性低，並提供民眾寬限期前後及補貼息屆期的相關還款付息設算資料，以實際設算數據協助民眾審視評估購屋決策風險及注意自身財務還款能力，以利民眾兼顧購屋資金需求及控管財務風險。
+
+財政部指出，修正後的青安貸款原則及問答集也公布在財政部國庫署青安貸款專區，並提供公股銀行聯絡窗口服務電話，民眾可參閱與諮詢，如有需要請赴公股銀行洽辦。（編輯：楊凱翔）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：青安3.0、公股銀行、財政部、升息、中華郵政
+
+
+---
+### 以色列新總理會川普談中東局勢　同意就敘利亞議題展開對話
+
+*2026-12-23 19:57｜楊昭彥*
+
+（中央社佛州棕櫚灘23日綜合外電報導）以色列新總理艾森科特在美國佛羅里達州首度與美國總統川普進行面對面會談後告訴記者，以色列已同意就敘利亞議題展開對話，讓陷入數月僵局的外交進程再現曙光。
+
+路透社報導，這場在川普（Donald Trump）位於佛州的海湖俱樂部（Mar-a-Lago）舉行的會談，為美以兩國的盟友關係開啟新頁。華府認為，艾森科特（Gadi Eisenkot）更願意溝通，因此有機會與他合作，推動美方在加薩（Gaza）、敘利亞及伊朗的優先政策目標。
+
+艾森科特昨天與川普會談後表示：「我們同意就敘利亞議題展開對話，但尚未決定對話架構。」兩人也討論了伊朗與加薩議題，還有以色列境內的抗議活動。
+
+美國特使巴瑞克（Thomas Barrack）曾表示，華府希望以色列與敘利亞停滯的談判能在艾森科特任內恢復，但目前尚不清楚何時、或是否會與敘利亞當局直接談判。
+
+川普與艾森科特會談後表示，他相信以色列將把土地歸還敘利亞，並稱讚敘利亞總統夏拉（Ahmed al-Sharaa）是「中東最成功的例子之一」。
+
+他說：「以色列會和敘利亞處得很好，我相當確定，而且…我相信以色列會將土地歸還回去。」
+
+川普並未明確指出，他預期以色列歸還哪些敘利亞領土。
+
+以色列在1967年的戰爭中奪取戈蘭高地（Golan Heights），並在敘利亞前總統阿塞德（Bashar al-Assad）於2024年遭推翻後進一步占領敘國土地，包括占領赫蒙山（Mount Hermon）的戰略制高點，以及依1974年一份協議設立、由聯合國（UN）監督的緩衝區部署部隊。
+
+艾森科特表示，以色列對敘利亞沒有領土主張，但他排除在未取得令人滿意的安全安排前撤軍。他說，以色列仍須維持「前沿陣地」，以阻止入侵。
+
+敘利亞外交部長席巴尼（Asaad al-Shibani）8月告訴路透社，雙方原已就一份擬議中的安全協議幾乎所有內容達成書面共識，但談判因美國與以色列對伊朗的戰爭而陷入停滯。
+
+川普也表示，若掌控加薩的巴勒斯坦伊斯蘭主義組織「哈瑪斯」（Hamas）拒絕依照他為加薩提出的20點和平計畫解除武裝，他將支持以色列對加薩的哈瑪斯採取軍事行動。
+
+該計畫的構想是哈瑪斯解除武裝的同時，以色列也進行撤軍。
+
+以色列前總理尼坦雅胡（Benjamin Netanyahu）初步同意這項計畫，艾森科特承諾遵循計畫，但他告訴記者，軍方已另行擬妥方案，一旦外交努力失敗，將以武力解除哈瑪斯武裝。
+
+● 艾森科特：若伊朗發動非常規攻擊 將付出代價
+
+艾森科特還說，美國與以色列將成立戰略小組，協調對伊朗的目標。他說，伊朗的核子野心仍是必須遏止的核心威脅。
+
+艾森科特說：「會中也提到（伊朗）發展化學武器能力的危險情勢。我們共同決定，不會容許這種情況發生。」
+
+他並提到，伊朗「決定以非常規武器武裝自己，顯示他們已被逼到牆角」。但艾森科特說，他不認為這項發展構成立即或直接威脅。
+
+法新社報導，艾森科特還說，他在昨天的會談中告訴川普，伊朗若以化學武器或任何其他非常規武器發動攻擊，將付出「沉重代價」。
+
+川普表示，目前沒有立即對伊朗採取新行動的計畫。他說，美國在衝突初期摧毀伊朗的飛彈防禦系統，以及大部分海軍與空軍戰力後，在這場戰爭中處於非常有利的地位。
+
+艾森科特曾任國防軍總參謀長，在10月選舉後於本月就任，是除了尼坦雅胡以外，川普首位共事的以色列總理。
+
+一名聽取艾森科特訪問簡報的人士表示，雙方可能在幾週後於華府舉行第2次會談。
+
+艾森科特說，川普在昨天的會談中，問及以色列境內針對阿拉伯少數族群的街頭暴力，以及以色列的反政府抗議活動。
+
+艾森科特重申，他近日已譴責政治煽動做法，並承諾嚴厲打擊暴力行為。（編譯： 楊昭彥 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾森科特、敘利亞、美國、伊朗、聯合國、加薩、以色列、海湖俱樂部、哈瑪斯、尼坦雅胡
+
+
+---
+### 殺警案林信吾二審逃死　台南藍營遊行抗議未釀衝突
+
+*2026-12-23 19:38｜更新：2026-12-23 19:51｜張榮祥*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000183.jpg&q=75"></div><p align="center"><em>明德外役監逃犯林信吾殺警案一審判死，二審改判無期，引發社會輿論譁然。台南市議會國民黨團23日遊行抗議，在台南高分院大門外高喊「殺死警察，唯一死刑」。中央社記者張榮祥攝 115年12月23日</em></p>
+
+（中央社記者 張榮祥 台南23日電）明德外役監逃犯林信吾殺警奪槍，2名警員殉職，一審判死刑，二審改判無期。台南市議會國民黨團及聲援民眾今天遊行抗議，並在台南高分院大門外高喊「殺死警察，唯一死刑」，未釀衝突。
+
+台南市議會國民黨團及聲援民眾下午4時集結，遊行到衛生福利部台南醫院前宣講，接著走到台灣高等法院台南分院前高呼口號，為殉職警員家屬討公道，殉職警員凃明誠父親哽咽地說，恐龍法官以天方夜譚的理由推翻死刑。
+
+大批警力部署在台南高分院周邊，院外鐵門先行關閉，待抗議隊伍抵達時，適逢下班時間，台南高分院大門也隨即關上。面對激憤群眾，台南高分院派出代表接下陳情書。過程氣氛激昂，但未發生衝突。
+
+林信吾2022年8月殺害警員凃明誠、曹瑞傑，台南地方法院2023年11月判處死刑，全案上訴二審。台南高分院12月18日改判無期徒刑，到場聽判的凃明誠大姐應聲昏倒，掀起全國熱議，台灣高等檢察署台南檢察分署也提起上訴。
+
+台南高分院認定林信吾罹患「酒精使用障礙症，重度」，屬精神衛生法第3條規定之精神疾病範疇，也是美國精神疾病診斷與統計手冊第五版（DSM-5）所列之精神疾患。
+
+台南高分院審酌林信吾犯罪情狀、精神障礙及個人情狀，並非全無更生改善及再社會化可能性，因此判處無期徒刑。（編輯：張雅淨）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1321x900_wmky_0_C20261223000185.jpg&q=75"></div><p align="center"><em>明德外役監逃犯林信吾殺警案一審判死，二審改判無期引議，台南市議會國民黨團23日遊行抗議，殉職警員凃明誠父親（前右3）哽咽指恐龍法官以天方夜譚的理由推翻死刑。中央社記者張榮祥攝 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1600x900_wmky_0_C20261223000186.jpg&q=75"></div><p align="center"><em>明德外役監逃犯林信吾殺警案一審判死，二審改判無期，台南市議會國民黨團23日遊行抗議，台南高分院派出代表接下陳情書。中央社記者張榮祥攝 115年12月23日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：凃明誠、曹瑞傑、台灣高等法院台南分院、台南高分院
+
+
+---
+### 東協財經／燁輝擬售印尼投資股權　估處分利益28.52億元
+
+*2026-12-23 19:38｜更新：2026-12-23 19:47｜何秀玲*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_490131138446_202602260172000000.jpg&q=75"></div><p align="center"><em>圖為燁輝企業外觀。 （中央社檔案照片）</em></p>
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社記者 何秀玲 台北23日電）燁輝擬與關聯企業共同出售印尼投資案相關股權，預估稅前處分利益約新台幣28.52億元。燁輝表示，考量市況變化決定處分，可能於明年上半年完成交割並認列收益，確切時程尚未確定。
+
+燁輝今天召開重大訊息記者會表示，為配合投資策略調整，並透過活化資產提升資金運用效益，擬與燁聯、燁茂共同出售相關股權，交易對象為拓石投資有限公司，預計交易總金額1.6億美元，約新台幣52.8億元。
+
+燁輝向中央社記者表示，這項印尼投資主要涉及鎳礦開採，原先除採礦外，另有設置煉鋼廠的計畫，考量目前市況出現變化，決定處分相關投資。
+
+認列時程方面，燁輝表示，可能落在明年上半年，但須完成股權交割及印尼當地股權登記等程序，目前無法確定是在第1季或第2季，待完成合約相關事項後才能認列收益。
+
+根據燁輝提供資料，燁輝與燁聯、燁茂透過宏裕及聯守香港投資印尼案，合計持股比率100%，其中燁輝整體占比80%。宏裕及聯守香港合計直接持有印尼聯欣鋼鐵、聯宏礦業及亞麥的全數股權，本次出售標的包括聯守香港股權及前述印尼公司股權。
+
+燁輝指出，本次預計交易總金額包含須支付款項343.8萬美元，燁輝可分配交易金額約1億2525萬美元，約新台幣41.33億元；預估稅前處分利益約8641.5萬美元，約新台幣28.52億元，擬於完成交割時認列。（編輯：楊凱翔）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：東協財經、燁聯、燁輝、港股
+
+
+---
+### 華爾街日報：川普稱美中目前往來順利　晶片管制恐致大規模貿易戰
+
+*2026-12-23 19:37｜楊昭彥*
+
+（中央社紐約23日綜合外電報導）美國國會本週通過晶片出口管制法案，總統川普今天告訴「華爾街日報」，這項立法很可能引發大規模貿易戰。川普並稱目前與中國往來順利，包括關稅方面及中國未攻台。
+
+美國國會本週通過限制先進晶片與製造設備出口至中國等國家的法案。川普昨天接受華爾街日報（The Wall Street Journal）專訪時表示，這項法案若成為法律，可能傷害美國晶片產業。
+
+他說：「這項晶片法案還有另一個問題，就是可能導致這些股票大幅下跌，這對我們不是好事，因為我們正在製造晶片。」法案過關已導致科技股昨天重挫。
+
+今天凌晨2時過後不久，川普再傳簡訊給華爾街日報，表示法案若成為法律，將傷害經濟。
+
+他寫道，「晶片市場正在崩跌」，並稱這項立法「很可能引發大規模貿易戰，甚至更糟的後果」。
+
+川普表示，法案可能危及美國農業，並提到他最近在20國集團（G20）峰會閉幕時與中國國家主席習近平會面，以及北京可能增加進口美國農產品的跡象。
+
+他寫道：「這一切都將告終！為什麼要傷害我們的農民和牧場主？我所建立的其他一切也都將化為烏有。」
+
+「我們現在與中國的往來進展非常順利，包括關稅，以及沒有攻打台灣。我們應該只針對Blackwell以及未來的頂尖晶片採取保護措施，其他的都賣給他們。態度要強硬，但也要尊重中國。」
+
+Blackwell是輝達（Nvidia）研發的繪圖處理器（GPU）架構。
+
+川普並表示，他正「非常仔細地研究法案」，但未說明是否打算直接否決。民主黨人士已表態，若川普否決法案，他們將在明年1月掌權後推動通過新法案。
+
+國會議員也可能在返回華府後、新一屆國會開議前，表決推翻否決案。推翻總統否決須取得2/3多數。
+
+最新出口管制法案在國會兩院均輕鬆過關，這種罕見情況被視為國會不滿政府對美國最關鍵技術的監管作為。
+
+商務部長盧特尼克（Howard Lutnick）因未採取更多措施阻止人工智慧（AI）晶片銷往中國，遭到兩黨批評。川普則表示，對盧特尼克有信心。
+
+被問及盧特尼克上週赴國會作證一事，川普說：「我認為市場已經表態，股市上漲了2000點。他們稱之為『盧特尼克反彈』。」他接著說：「當時有很多敵意，我認為他應對得很好。」
+
+被問到是否已對盧特尼克失去信心，川普回答：「沒有。」他隨後提及盧特尼克去年協助敲定的一項協議，讓聯邦政府取得晶片製造商英特爾（Intel）10%的股權。川普說：「他在很多方面都做得很好。你看，我們完成了英特爾的交易。我們靠英特爾賺了一大筆錢。」
+
+川普並預期，美國很快就會在晶片製造領域占據主導地位。
+
+他提及台積電擴大美國生產基地的計畫，表示：「有件大事沒有人談到，那就是因為關稅，我們將在很短的時間內，可能生產全球50%的晶片。…他們現在正在亞利桑那州興建全球最大的晶片廠。」（編譯： 楊昭彥 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：晶片出口管制法案、人工智慧、華爾街日報、英特爾、美國國會、輝達、習近平、川普、中國、20國集團
+
+
+---
+### 持退伍軍人證赴陸旅遊可享優待？陸委會：已有9人遭中共留置盤查
+
+*2026-12-23 19:35｜更新：2026-12-23 19:53｜廖文綺*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75"></div><p align="center"><em>近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會23日對此表示，此為中共常用統戰手法，2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。（中央社檔案照片）</em></p>
+
+（中央社記者 廖文綺 台北23日電）近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會今天對此表示，此為中共常用統戰手法，且2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。
+
+近日網路流傳影片稱，只要持退伍軍人證，去中國景區旅遊就可以享有優待票。有媒體詢問陸委會這是否為新型統戰手法，以及退休軍警赴陸被留置的最新統計數據。
+
+陸委會今天以書面回應，中共長期以優惠措施、落地招待及低價旅遊等方式，吸誘台灣不同群體赴陸交流，並藉此進行統戰宣傳及拉攏吸收，並非新的手法。
+
+陸委會續指，近年中共更透過網路社群及短影音等多元管道進行對台宣傳，企圖降低台灣民眾對中共統戰滲透及赴陸風險的警覺，提醒民眾應審慎識讀相關訊息。
+
+陸委會還表示，據統計，2024年至今共有9起退休軍警赴陸遭中共留置盤查的案件。再次提醒民眾，尤其具有軍警、公務人員等特殊身分者，應充分評估赴陸風險，避免非必要旅行。（編輯：陳鎧妤）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：陸委會、中共、中國
+
+
+---
+### 新北三重警趕支援闖紅燈撞死男大生　10萬元交保
+
+*2026-12-23 19:34｜曹亞沿*
+
+（中央社記者 曹亞沿 、王鴻國新北23日電）新北三重警分局警車昨前往支援途中鳴笛闖紅燈穿越路口，與男大生騎士碰撞導致傷重不治。肇事詹姓員警稍早已做完筆錄移送新北地檢署，訊後依過失致死罪10萬元交保。
+
+新北市政府警察局三重分局27歲詹姓員警昨天深夜近12時，開警車執行支援勤務途中，鳴笛穿越光復路一段與興德路口時，與21歲騎機車的江姓大學生發生車禍，江男傷重不治。
+
+新北市警察局三重分局分局長黃國政今天下午前往新北市立殯儀館向家屬致歉，並還原事發經過，當時詹姓員警接獲110報案後趕往轄內疑似打架現場，開啟警示燈及警鳴器，但行經路口時因一時心急，未注意左右來車導致碰撞。
+
+黃國政說，詹姓員警深感懊悔並坦承疏失，全案依法移請新北地檢署公正偵辦，絕不推諉袒護。賠償部分，分局也將全力協助家屬向保險公司爭取最優理賠，若有進一步需求，也將協助申請國家賠償。（編輯：龍柏安）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃國政、新北地檢署、新北市警察局三重分局
+
+
+---
+### 馬太鞍溪施工便道進度逾8成　陳金德盼明年3月前完工
+
+*2026-12-23 19:00｜更新：2026-12-23 19:41｜賴于榛*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1601x900_wmkn_0_C20261223000176.jpg&q=75"></div><p align="center"><em>行政院政務委員陳金德（右）23日赴花蓮縣光復鄉視察馬太鞍溪災後重建進度，了解上游施工便道及防砂設施工程情形，並表達盼民國116年3月前完工。（行政院提供）中央社記者賴于榛傳真 115年12月23日</em></p>
+
+（中央社記者 賴于榛 台北23日電）馬太鞍溪災後重建持續進行，行政院政務委員陳金德今天視察重建進度時表示，馬太鞍溪上游施工便道全長16公里，是推動馬太鞍溪上游整治的重要基礎，目前已推進至13公里，進度逾8成，他期盼明年3月前能完工，藉以提升上游整治及防災功能。
+
+行政院今天透過新聞稿指出，陳金德今天赴花蓮縣光復鄉視察馬太鞍溪災後重建進度，了解上游施工便道及防砂設施工程情形，並聽取相關報告。
+
+農業部林業及自然保育署表示，上游施工便道全長16公里，闢建過程面臨山區經常性濃霧、陡峭山壁，以及大南澳片岩等堅硬岩盤等挑戰，施工難度極高，目前已推進至13公里，剩餘3公里將持續趕辦，目標明年3月前完成？
+
+林保署則說，上游防砂設施也持續推進，第一期工程1號防砂壩已完工，2號及3號防砂壩則積極施工中。此外，位於上游約2.5公里處的窄河道，第二期工程貨櫃壩及圓筒壩已於22日開工，預計明年汛期前完工，進一步強化上游防砂及防洪能力。
+
+陳金德則表示，上游施工便道是推動馬太鞍溪上游整治的重要基礎，主要供大型重型機具及工程資材運送使用，完工後將有助於加速河道整治、防砂工程及堰塞湖監測作業，提升上游防洪及災害應變能力，施工便道全長16公里目前已推進至13公里，期許剩餘路段能在明年3月前完成，儘速提升上游整治及防災功能。
+
+陳金德今天也赴位於光復車站旁的行政院災害重建工作站，聽取內政部國土管理署有關污水下水道系統規劃及用地取得進度的報告。國土署報告指，水資源回收中心預定地選址於台11甲線南側公有土地，面積約7351平方公尺，設計每天污水處理量為1200立方公尺，服務範圍涵蓋光復都市計畫區及周邊聚落。
+
+國土署指出，未來將配合污水管線系統建置，集中收集並妥善處理居民生活污水，避免污染河川及周邊環境。陳金德則指示，馬太鞍溪災後重建除持續推動上游防洪整治，也須同步完善地方污水處理設施，行政院後續將持續協調各部會，加速各項重建工程，讓防災設施及環境改善工作逐步到位，提升光復鄉整體安全與生活品質。（編輯：楊凱翔）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：馬太鞍溪、林業及自然保育署、國土管理署、行政院、光復鄉、陳金德
+
+
+---
+### 歲末迎婚嫁喜事　府提醒新人可申請總統副總統賀電
+
+*2026-12-23 19:15｜葉素萍*
+
+歲末迎婚嫁喜事 府提醒新人可申請總統副總統賀電
+
+（中央社記者台北23日電）歲末年終，不少新人準備攜手邁入人生新階段。總統府今天提醒，無論是年底即將完成終身大事，或已排定明年文定、結婚、歸寧宴客的新人，都可提前申請總統、副總統結婚賀電，為幸福的起點留下紀念。
+
+總統府透過Line社群平台表示，新人可於活動前5天，備妥喜帖或結婚登記文件，透過線上、紙本郵寄或傳真方式申請結婚賀電，為人生新篇章增添祝福。
+
+民眾可至總統府網站（https://www.president.gov.tw/App/118）線上申請，或郵寄至台北市中正區重慶南路一段122號，傳真申請專線為（02）2351-5249。（編輯：王揚宇）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：總統府、台北市、LINE
+
+
+---
+### 綠營立委補選盤點人選　蘇治芬翁章梁陳世凱獲點名
+
+*2026-12-23 19:07｜陳俊華*
+
+（中央社記者 陳俊華 、葉素萍台北23日電）民進黨立委補選協調小組今天召開第一次會議。據了解，黨內對前雲林縣長蘇治芬、嘉義縣長翁章梁參選較無異議，台南市則以民進黨不分區立委王義川呼聲較高。
+
+此外，交通部長陳世凱也被點名參與台中立委補選。最後補選名單將交由兼任民進黨主席的總統賴清德裁決。
+
+九合一選舉結束，包括台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市、彰化縣等8席區域立委須補選。中選會通過立委缺額補選投票日期，定於明年3月13日舉行投票，將於今年12月29日發布選舉公告，明年1月4日至8日受理候選人登記。
+
+對於立委補選布局，民進黨已通過補選提名徵召辦法並成立協調小組，由民進黨秘書長徐國勇、民進黨智庫新境界文教基金會副董事長邱義仁擔任共同召集人，成員包括民進黨立委張宏陸、莊瑞雄、陳培瑜等人，並在今天下午舉行首次會議。
+
+民進黨發言人吳崢會後轉述指出，徐國勇在會中表示，根據黨的補選徵召辦法，最終徵召的權力在主席、由主席決定，但因主席重視各界的聲音，所以特別成立協調小組，要多方聽取意見。
+
+吳崢說，會中協調小組成員都踴躍發言、廣泛地針對每個選區所有潛在的可能人選，進行討論；徐國勇也強調，在會中所有出現的名字，都會一併呈報給主席，讓主席跟黨進行最後定奪，下週三（30日）中執會將會正式提名。
+
+黨內人士指出，會中盤點各地人選，雲林縣第2選區、嘉義縣第1選區相對單純，黨內對蘇治芬、翁章梁參選較無異議；黨內人士強調，盡量排除現任議員，並不代表絕對排除，由於立委補選採徵召方式，與會人士同意，有2名以上人選的選區，都交由賴清德最後裁決，預計30日人選將更為明朗。
+
+台南市第3選區部分，黨內人士透露，目前人選已收斂至王義川及一名前議員，王義川呼聲較高，不過，與會人士同意交由賴清德最後裁決。另外，也有協調小組成員建議，把即將卸任的台南市長黃偉哲補進名單中。
+
+彰化縣第4選區部分，黨內人士指出，會中討論約4至6名人選，其中非現任議員就有3至4人，包括行政院中部聯合服務中心副執行長吳音寧、前彰化縣長魏明谷等人都被提及，黨內也有人力薦魏明谷參選，最後仍將交由賴清德決定。
+
+嘉義市部分，包括律師曾錦源、陳澤嘉等人都在討論之列。黨內人士指出，有意爭取參選的嘉義市議員黃露慧具多次選戰經驗，但由於黨內提名大原則是盡量排除甫當選的議員，如何處理仍待斟酌。
+
+高雄市第8選區部分，黨內人士說，除高雄市觀光局長高閔琳之外，其他討論人選都是現任議員，會中也有人認為現任議員即戰力較強；不過，賴清德已揭示盡量不徵召現任議員的大原則，如何兼顧選戰考量，仍由賴清德衡酌。
+
+另外，目前台中市立委補選浮出的人選，為台中市議員林德宇、李天生、張玉嬿，但因都是現任議員，因此與會人士表示，會中有人提議由陳世凱參與立委補選。
+
+另一位與會人士指出，會中邱義仁表示，補選要以即戰力為優先考量，最好不要是現任議員；莊瑞雄則說，在民進黨優勢選區有太多即戰力，這才傷透腦筋，他並認為補選要有標準，讓人覺得公平、客觀。
+
+與會人士表示，今天只有進行名單的初步討論，但為在30日中執會前確定人選，因此預計29日前，協調小組將會再次召開會議。（編輯：王揚宇）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：蘇治芬、陳培瑜、陳世凱、立委補選、民進黨、賴清德、王義川、黃偉哲、莊瑞雄、張宏陸
 
 
 ---
@@ -196,29 +558,23 @@
 
 
 ---
-### 爆米花棒球聯盟列特博搶第8勝　力拚最後一席晉級資格
+### 18架次共機越中線配合共艦戰備警巡　國軍嚴密監控
 
-*2026-12-23 18:53｜謝靜雯*
+*2026-12-23 17:51｜游凱翔*
 
-（中央社記者 謝靜雯 台北23日電）爆米花棒球聯盟賽事預賽尾聲，列特博生技游宗儒今天7局無失分優質先發，率隊以10比0、8局擊敗全越運動、奪預賽第8勝。前5名晉級隊伍已經確定，最後1張決賽門票競爭激烈。
+18架次共機越中線配合共艦戰備警巡 國軍嚴密監控
 
-2026年爆米花棒球聯盟賽事預賽列特博生技今天與全越運動交手，列特博生技先發投手游宗儒用105球投7局，被敲出6支安打，投出2次三振、1次四壞保送，吳皓文後援登板投1局，兩人聯手沒讓對手拿下分數。
+（中央社記者台北23日電）國防部今天表示，自中午12時15分起，18架次共機逾越中線進入台灣北部、中部、西南及東部空域，配合共艦假所謂「聯合戰備警巡」之名騷擾台灣周邊空、海域，國防部對此嚴密監控。
 
-列特博生技3局下靠著犬飼康太郎二壘打先馳得點，4局下再靠著接連安打、保送、暴投、高飛犧牲打單局攻下3分，6局下陳麒阩安打先送回2分，葉子然也敲出帶有2分打點的安打，7、8局再各添1分，達到提前結束比賽門檻。
+國防部傍晚發布新聞稿表示，自中午12時15分起，陸續偵獲中共殲10、蘇愷30、空警500及運油20等各型主、輔戰機及無人機計22架次出海，其中18架次逾越中線進入台灣北部、中部、西南及東部空域，配合共艦假所謂「聯合戰備警巡」之名，騷擾台灣周邊空、海域。
 
-列特博生技賽後以8勝11敗暫居預賽排名第6名，桃園市、台南市、新竹市戰績都為7勝12敗，桃園市隊預賽賽程已經結束，列特博生技、台南市、新竹市明天還有最後1場賽事，攸關最後一張晉級門票。
-
-爆米花取預賽勝率前6名球隊晉級決賽，採階梯式淘汰賽制，預賽排名第1球隊直晉冠軍戰，第3到6名球隊經淘汰賽取勝者，與預賽排名第2球隊交手，爭取前進冠軍戰資格。
-
-合作金庫確定排名第1，第2名暫由台中台壽霸龍與台灣電力並列，台北興富發與新北凱撒也已經確定取得晉級資格。（編輯：李亨山）1151223
+國防部強調，國軍運用聯合情監偵手段嚴密掌握，並檢派任務機、艦及岸置飛彈系統適切應處。（編輯：林克倫）1151223
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -228,77 +584,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：全越運動、爆米花棒球聯盟、台南市、新竹市、桃園市、合作金庫
-
-
----
-### 巴基斯坦稱打擊阿富汗東部2處塔利班據點　造成19死
-
-*2026-12-23 18:46｜高照芬*
-
-（中央社伊斯蘭馬巴德23日綜合外電報導）巴基斯坦政府今天指出，已經於夜間空襲阿富汗東部2處「巴基斯坦塔利班」（Pakistani Taliban）據點，至少19人喪命。
-
-法新社報導，巴基斯坦新聞部長塔拉（Attaullah Tarar）在社群媒體X平台發文：「目標遭到精準摧毀，初步通報顯示有19人死亡。」
-
-塔拉聲稱，這些據點是由巴基斯坦塔利班在使用。
-
-路透社報導，阿富汗塔利班政府副發言人費特拉（Hamdullah Fitrat）於X平台發文宣稱，這場夜間襲擊的死傷者，大多為婦女及孩童。
-
-費特拉還說，這種侵略和暴行違反一切人道主義原則，行凶者將被追究責任。
-
-巴基斯坦與阿富汗從2025年以來多次爆發衝突，雙方針對巴國境內日益猖獗的武裝暴力事件相互指責。（譯者： 高照芬 /核稿：陳彥鈞）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：巴基斯坦塔利班、阿富汗塔利班
-
-
----
-### 國光客運又擅自減班　公路局再罰9萬元
-
-*2026-12-23 18:42｜黃巧雯*
-
-（中央社記者 黃巧雯 台北23日電）針對國光客運1878路線近日發生擅自減班情況，交通部公路局今天對此表示，並未申請核准，已依公路法裁罰新台幣9萬元，自9月22日迄今，累計裁罰金額59.9萬元。
-
-國光客運今年9月間曾發生因8名駕駛臨時請假，突然取消國5路線部分班次，10月中又因駕駛人力不足，臨時取消部分北部國道路線班次，10月底又傳出有路線減班，日前遭公路局收回「1822 台北-新竹」路線經營權，而6條北部重要通勤路線僅核給1年續營期，要求改善缺失，若未達標，視需求開放第2家經營。
-
-不過，近日「1878 圓山－宜蘭」國道客運路線又發生擅自減班情況，公路局透過文字說明，經查國光客運宜蘭轉運站12月21日公告擅自減班部分並未申請核准，已依公路法裁罰9萬元。
-
-公路局指出，有關國光客運未依核定班次行駛部分，自9月22日迄今，裁罰金額59.9萬元。
-
-公路局表示，迄今僅12月21日國光客運擅自減班1878路線班次，尚無其他業者及路線有脫班情形。（編輯：李亨山）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國光客運、公路局、公路法
+標籤：聯合戰備警巡、殲10、國軍、國防部、共艦、共機、中共
 
 
 ---
@@ -337,36 +623,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台南殺警案、警械使用條例、張惇涵、行政院會、立法院、警政署、林信吾、內政部
-
-
----
-### 18架次共機越中線配合共艦戰備警巡　國軍嚴密監控
-
-*2026-12-23 17:51｜游凱翔*
-
-18架次共機越中線配合共艦戰備警巡 國軍嚴密監控
-
-（中央社記者台北23日電）國防部今天表示，自中午12時15分起，18架次共機逾越中線進入台灣北部、中部、西南及東部空域，配合共艦假所謂「聯合戰備警巡」之名騷擾台灣周邊空、海域，國防部對此嚴密監控。
-
-國防部傍晚發布新聞稿表示，自中午12時15分起，陸續偵獲中共殲10、蘇愷30、空警500及運油20等各型主、輔戰機及無人機計22架次出海，其中18架次逾越中線進入台灣北部、中部、西南及東部空域，配合共艦假所謂「聯合戰備警巡」之名，騷擾台灣周邊空、海域。
-
-國防部強調，國軍運用聯合情監偵手段嚴密掌握，並檢派任務機、艦及岸置飛彈系統適切應處。（編輯：林克倫）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯合戰備警巡、殲10、國軍、國防部、共艦、共機、中共
 
 
 ---
@@ -452,136 +708,6 @@
 
 
 ---
-### 衛福部盤點71項手術　2027年擬推當日住院手術給付
-
-*2026-12-23 17:05｜更新：2026-12-23 18:31｜曾以寧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000049.jpg&q=75"></div><p align="center"><em>癌症與慢性病治療近年逐漸往去住院化發展，可能影響民眾請領商業保險等情形。衛生福利部23日表示，已盤點71項手術，明年將推「當日住院手術」。圖為衛生福利部長石崇良。中央社記者王騰毅攝 115年12月23日</em></p>
-
-（中央社記者 曾以寧 台北23日電）癌症與慢性病治療近年逐漸往去住院化發展，可能影響民眾請領商業保險等情形。衛生福利部今天表示，已盤點71項手術，明年將推「當日住院手術」，若患者當天報到、手術後於當天或隔天中午前出院，也能比照住院。
-
-立法院社會福利及衛生環境委員會今天繼續審查中華民國116年度中央政府總預算案關於衛生福利部主管預算案，衛福部長石崇良等人列席說明。
-
-民進黨立委王正旭指出，近日陸續接獲民眾反映，因過去保單給付條件強制綁定住院，但隨新醫療科技與技術發展，很多治療變成不需要住院也能完成，導致保費繳了很多，卻請領不到保險醫療給付。
-
-對此，王正旭提案凍結衛福部相關預算新台幣50萬元，要求衛福部積極與金管會、各專科醫學會、保險公會等單位共同討論，朝建立「通案融通理賠標準」方向，共同研議建立更合理的理賠舉證及爭議申訴與處理機制，並在3個月內提出書面報告，始得動支。
-
-石崇良說明，「單日手術」部分已提供資料給金管會研究；中央健康保險署也已規劃，明年將推「當日住院手術」，若患者當天報到、手術後於當天或隔天中午前出院，也能比照住院。
-
-為避免醫院因縮短手術住院天數導致收入下降，石崇良說，將採診斷關聯群（DRG）包裹式給付方式，並與術後加速康復（ERAS）學會討論，讓流程順暢同時也確保病人安全及品質。
-
-國民黨立委蘇清泉詢問，當日住院手術的住院費如何計算，是否影響醫院收入，或導致醫院刻意壓縮住院天數，甚至造成他在美國所看到的「早上生完、下午就在冰天雪地中被趕出院」情形。
-
-石崇良表示，過去DRG給付如果低於一定住院天數，可能會不適用該給付方式，未來將改為全部依照DRG給付，不會因為住院天數下降，而使醫院收入下降。
-
-健保署長陳亮妤補充，因應科技進步，同時加快醫院病床周轉效率，健保署積極與相關醫學會研議，將以前多數在住院實施的手術，移至門診實施的可行性，初步盤點71項中有46項符合，其中初步有共識不用再設適應症等條件的有17項。
-
-陳亮妤指出，這17項門診手術及檢驗，健保署除將與相關學會研議以一日門診手術包裹給付的可行性外，也將結合術後加速康復學會正在實施的ERAS計畫，採當日住院手術方式執行，讓醫院病床能更有彈性運用。（編輯：王揚宇、翟思嘉）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：衛生福利部、立法院、石崇良、蘇清泉、陳亮妤、金管會、王正旭、中央健康保險署
-
-
----
-### 鄭麗文指藍勝選關鍵是按制度走　沉著冷靜無欲則剛
-
-*2026-12-23 16:50｜更新：2026-12-23 17:31｜劉冠廷*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1417x900_wmky_0_C20261223000097.jpg&q=75"></div><p align="center"><em>國民黨中常會23日下午在中央黨部舉行，黨主席鄭麗文（後中）出席主持會議。中央社記者謝佳璋攝 115年12月23日</em></p>
-
-（中央社記者 劉冠廷 台北23日電）國民黨在九合一選戰敗選後，黨內擬建議儘早提名2028總統人選。國民黨主席鄭麗文今天在中常會上說，國民黨能團結勝選關鍵，絕對是按照制度走，不要重複過去的錯誤，並強調她會維持沉著冷靜、無欲則剛。
-
-國民黨在九合一選舉敗選，面對2028總統及立委選舉，國民黨立法院黨團日前發表聲明指出，國民黨必須在2027年3月中旬前完成總統參選人提名，由其決定不分區立委提名名單及排序。
-
-國民黨今天下午召開中常會，傳出有中常委打算串聯，將立法院黨團的建議聲明，做成提案在會中討論，但最後因無人領銜提案而作罷。
-
-國民黨文傳會主委陳以信在中常會後受訪表示，近日黨內對於黨的制度、總統與不分區立委提名人選有很多不同意見，但許多中常委提到，目前黨章、相關規定都有詳細辦法與做法，應該以黨章為主，不應將黨中央架空；國民黨有既有的制度，希望全黨人員能有所了解。
-
-陳以信指出，鄭麗文在會中強調，國民黨一定會維持沉著冷靜，在黨有完備的制度下予以強化，國民黨能團結勝選的關鍵，絕對是按照制度走，不要重複過去犯下的錯誤；鄭麗文也強調自己無私、無欲則剛，會在黨章及制度下，繼續前行。
-
-媒體詢問，2028總統提名時間是否要等到明年3月中旬的立委補選結束之後，陳以信回應，總統提名在黨章、黨規都有相關規範和程序，當前政治任務是12月25日的正副議長選舉，以及明年3月13日的8席區域立委補選，但均是獨立事件、各自進行與規劃。
-
-針對民眾黨主席黃國昌稱九合一選舉後，國民黨主席、黨高層至今都未致電。陳以信表示，藍白過去有固定溝通管道，雖然目前聯繫狀態可能較少，但藍白之間的合作，仍秉持誠意與善意，若在2028重返執政以及拉下總統賴清德是共同目標的話，相信可以繼續合作。（編輯：林克倫、林興盟）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：鄭麗文、國民黨、立法院、民眾黨、賴清德、黃國昌、陳以信、九合一選舉
-
-
----
-### 黃國昌指新潮流曾邀合作選議長　何欣純團隊：完全不是事實
-
-*2026-12-23 16:36｜黎婧*
-
-（中央社記者 黎婧 、郝雪卿台北23日電）民眾黨主席黃國昌今天說，民進黨新潮流系曾找民眾黨洽談台中市議會合作，提出副議長、1席副市長，若不夠還可再加局處首長，但民眾黨並未接受。
-
-對此，台中市長當選人何欣純團隊發言人林俊裕表示，對於這種幻想，沒辦法回應，因為完全不是事實。
-
-黃國昌今天接受廣播節目「千秋萬事」專訪時說，此事先前一直沒有對外公開，新潮流系「話講得很露骨」。他表示，如果民眾黨只是要位置，大可接受，但政治從來不是利益交換，不能為眼前小利犧牲政黨價值，破壞選民的信任與支持。
-
-台中市議會25日將票選正副議長，全部65席中，民進黨29席、國民黨28席，均未過半，民眾黨3席與無黨籍5席成為關鍵。台中市長盧秀燕昨天陪同議長張清照、副議長顏莉敏拜會黃國昌，黃國昌會後表示，民眾黨將團進團出，支持2人連任。
-
-至於台北市議會正副議長選舉，黃國昌指出，據他了解，台北市長蔣萬安與國民黨議長人選陳炳甫昨天已和民眾黨規劃的副議長人選張志豪見面，張志豪再度表達搭檔參選的意願，但國民黨方面似乎遇到一些困難。
-
-黃國昌認為，國民黨在台北市議會沒有過半，加上民眾黨6席才能過半，「一正一副」是合理安排，民眾黨無法接受正副議長都由國民黨出任；若合作不成，民眾黨將自推正副議長人選。他也表示，選舉結束就結束了，不會影響雙方後續在市政上的合作氛圍。
-
-談到2028年總統大選，黃國昌表示，選後至今，國民黨中央沒有人與他聯繫。他認為，藍白合作的重點不在於由誰來談，而是國民黨有沒有決心、是否把國家利益放在政黨利益之前，以及能否說話算話。
-
-黃國昌指出，民眾黨總統人選經遴選產生後，希望國民黨屆時講清楚是否合作；若不合作，民眾黨將自行尋找副總統人選。民眾黨也將成立2028年選戰平台，統籌總統、副總統及立委選戰，並邀請創黨主席柯文哲扮演重要角色。
-
-針對黃國昌今天指民進黨新潮流系曾找民眾黨洽談台中市議會合作，林俊裕表示，有關民眾黨中央今天針對台中市議會正副議長選舉的說法，對於這種幻想，「我們沒辦法回應」，因為完全不是事實。
-
-台中市議會民進黨團總召周永鴻也回應，黃國昌所說的情形是幻想，完全是空穴來風。台中市議會正、副議長選舉將於25日舉行，民進黨團已決議提名市議員何文海競選議長、陳淑華競選副議長，並全力爭取正、副議長席次。（編輯：王揚宇、蘇龍麒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：盧秀燕、柯文哲、周永鴻、民進黨新潮流系、民眾黨、台中市議會、議長、蔣萬安、黃國昌、何欣純
-
-
----
 ### 黃仁勳與輝達面臨多少法律風險？彭博解析6大關卡
 
 *2026-12-23 17:34｜更新：2026-12-23 17:46*
@@ -657,6 +783,42 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃樂、Megaspeed、人工智慧、華倫、美國證券管理委員會、美國司法部、輝達、黃仁勳、彭博
+
+
+---
+### 巴基斯坦稱打擊阿富汗東部2處塔利班據點　造成19死
+
+*2026-12-23 18:46｜高照芬*
+
+（中央社伊斯蘭馬巴德23日綜合外電報導）巴基斯坦政府今天指出，已經於夜間空襲阿富汗東部2處「巴基斯坦塔利班」（Pakistani Taliban）據點，至少19人喪命。
+
+法新社報導，巴基斯坦新聞部長塔拉（Attaullah Tarar）在社群媒體X平台發文：「目標遭到精準摧毀，初步通報顯示有19人死亡。」
+
+塔拉聲稱，這些據點是由巴基斯坦塔利班在使用。
+
+路透社報導，阿富汗塔利班政府副發言人費特拉（Hamdullah Fitrat）於X平台發文宣稱，這場夜間襲擊的死傷者，大多為婦女及孩童。
+
+費特拉還說，這種侵略和暴行違反一切人道主義原則，行凶者將被追究責任。
+
+巴基斯坦與阿富汗從2025年以來多次爆發衝突，雙方針對巴國境內日益猖獗的武裝暴力事件相互指責。（譯者： 高照芬 /核稿：陳彥鈞）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：阿富汗塔利班政府、巴基斯坦塔利班、阿富汗塔利班
 
 
 ---
@@ -900,37 +1062,21 @@
 
 
 ---
-### 菲律賓國會確認小馬可仕提名　索托接任副總統
+### 北京擴大平潭免稅政策 陸委會：拉攏台商赴陸需警惕投資風險
 
-*2026-12-23 16:17｜更新：2026-12-23 18:43｜林行健*
+*2026-12-23 19:28｜廖文綺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x671_wmkn_961116910038_0.jpg&q=75"></div><p align="center"><em>菲律賓國會參眾兩院23日分別通過決議，確認總統小馬可仕提名的參議員索托（圖）接任副總統。（路透社）</em></p>
+（中央社記者 廖文綺 台北23日電）北京近期優化調整平潭綜合實驗區貨物進出口稅收政策，陸委會今天對此表示，該措施脫離不了「同等待遇、經濟利益」的手法，拉攏誘吸台灣資金、技術及人才赴陸，並再次提醒台商赴陸投資風險。
 
-（中央社記者 林行健 馬尼拉23日專電）菲律賓國會參眾兩院今天分別通過決議，確認總統小馬可仕提名的參議員索托接任副總統；索托將接替日前因彈劾案遭定罪而解職的前副總統薩拉．杜特蒂。
+近期中國財政部、海關總署、稅務總局等部門推出「關於平潭綜合實驗區貨物進出口稅收政策的通知」，吸引台商投資。中國大陸國台辦發言人張晗今天在記者會上表示，2027年1月1日起，明確在平潭主島實施貨物「一線」放開、「二線」管住的稅收政策。
 
-眾議院與參議院今天分別無異議通過第1742號與第822號決議，確認索托（Vicente Sotto III）的副總統提名；索托留下的參議員席次空缺，將於2028年大選由民眾投票填補。
+張晗表示，該政策的調整，一是從「一線放寬」調整為「一線放開」，擴大平潭主島免稅和保稅主體範圍，縮減並優化不予免稅貨物清單，取消不予保稅貨物清單。二是完善「二線管住」政策，進一步細化明確貨物在平潭主島和大陸之間往來的稅收規定，並對重點商品加強管理，做好風險防控。
 
-索托在參議院簡短致詞中感謝小馬可仕（Ferdinand Marcos Jr.）及國會的支持，並說「榮耀歸於上帝。」
+對於相關政策的看法，陸委會今天以書面表示，該措施是陸方在2013年9月發布的平潭貨物進出口稅收政策之基礎上繼續放寬。福建平潭是繼廣東珠海橫琴、海南之後，中國大陸第3個實施該政策的地方。
 
-菲律賓參議院彈劾庭17日表決，時任副總統薩拉．杜特蒂（Sara Duterte）涉及來源不明財富的指控成立，予以解職且未來不得再擔任公職。
+陸委會續指，平潭位處的福建省，是中共選定為推動建設「兩岸融合發展示範區」省分，該措施脫離不了以「同等待遇、經濟利益」的手法，拉攏誘吸台商及國人之資金、技術及人才赴陸。不過福建並非台商投資之首選省份，陸委會將持續關注相關影響。
 
-小馬可仕21日提名索托接任副總統，形容他長年投入公共服務，在地方政府、參議院及擔任參議長期間累積豐富經驗，對政府運作有深入了解。
-
-索托在接受提名時表示，自己在參議院有「共識建立者」（consensus builder）之譽，若獲國會確認，相信可協調各政黨派系之間的歧見，促進團結。
-
-在薩拉彈劾案表決中，索托投下了「定罪」票。支持薩拉的參議員巴迪亞（Robin Padilla）與克里斯多夫．吳（Christopher Bong Go），昨天向最高法院提出請願，阻止國會確認索托的提名。
-
-索托回應，兩人提出的請願「無法律地位」（no legal standing）。
-
-政治評論家亞馬斯（Ronald Llamas）近日在廣播節目中分析，索托熟悉國會運作，具備豐富的政治協商及組盟經驗，在菲律賓政治日益兩極化、各方為2028年大選布局之際，將有助於政府整合政治力量。
-
-亞馬斯也提到，索托的溝通與協調能力佳，在政府支持度低迷、貪腐醜聞持續衝擊執政團隊之際，也有助於政府應對負面民意。
-
-另一方面，參議員潘吉里南（Francis「Kiko」Pangilinan）表示，索托的家族發跡於菲律賓中部的宿霧市（Cebu City），與來自菲律賓北部的馬可仕家族相輔相成，有助於凝聚南北地域的民心。
-
-索托的祖父也曾任參議員，他本人從政前是歌手、綜藝節目主持人及演員，後來當選奎松市（Quezon City）副市長、出任總統府危險藥品理事會主席，之後又5度當選參議員，是菲律賓史上任期最長的參議員，曾任參議院少數黨領袖、多數黨領袖及議長。
-
-在對中政策方面，索托早年主張在維護主權的前提下，以外交協商方式處理南海爭議，同時支持與北京合作開發南海油氣資源；但他今年稍早也曾強烈譴責中國大使館對菲律賓政府官員進行言語攻擊。（編輯：陳承功）1151223
+陸委會還表示，近年來中國大陸強調「國家安全高於經濟發展」，已影響企業投資經營，輔以外資加速撤離，整體投資環境惡化，讓中國大陸經濟風險遽增，再次提醒台商赴陸投資經營政經風險。（編輯：陳鎧妤）1151223
 
 ---
 
@@ -948,47 +1094,27 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：索托、小馬可仕
+標籤：中國大陸國台辦、張晗、福建省、陸委會、中國財政部
 
 
 ---
-### 河內低排放區減排有成　元旦擴大範圍平台燃油機車禁入
+### 北京稅務部門公開點名潘石屹妻子 提醒申報離岸信託所得稅
 
-*2026-12-23 15:55｜更新：2026-12-23 16:06｜曾婷瑄*
+*2026-12-23 19:26｜陳鎧妤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000112.jpg&q=75"></div><p align="center"><em>河內還劍湖周邊週末禁車行之有年，現範圍擴大，老街附近部分街區在週末或假期禁止機車進入，成為步行區。一旁街道居民做起生意，收費讓民眾停在自家門口，也兼看顧車輛。中央社記者曾婷瑄河內攝 115年12月23日</em></p>
+（中央社台北23日電）北京市稅務部門今天在官網發布「稅務事項通知書」，提醒潘張欣等5人及時申報離岸信託個人所得稅。潘張欣是中國房地產大亨潘石屹的妻子，據中國媒體報導，潘石屹家族的補稅金額最少人民幣20億元（約新台幣98億元）。
 
-（中央社記者 曾婷瑄 河內23日專電）為改善空污與壅塞，河內市「低排放區」首階段減排有成，市府拍板明年元旦起擴大管制，禁止外送與叫車燃油機車進入核心街區。面對新制，有市民逐漸適應綠色出行，但也有外送員坦言，為保生計正考慮趁補助趕緊換購電動車。
+中國財政部與國家稅務總局今年7月24日聯合發布「關於離岸信託個人所得稅有關事項的公告」，明定離岸信託相關所得須依法申報繳納個人所得稅，適用20%的稅率，並設定90天的補申報期限。
 
-22日，河內市農業與環境廳召開會議，總結「低排放區」首階段試點成效，並拍板明年初將擴大執行，尤其將全面禁止外送與叫車平台的燃油機車進入新劃範圍。
+中國媒體當時解讀，這項公告旨在規範個人透過離岸信託進行資產配置的課稅處理，終結了以往「不分配不繳稅」的灰色地帶，實現「全鏈條穿透式徵稅」。
 
-為解決長期的嚴重空氣污染與市中心交通壅塞問題，河內市自今年7月在市中心蛋黃區啟動「低排放區」（LEZ）第一階段試點至今已近半年。越媒報導，最新官方評估顯示，市中心高污染車輛通行量與公車廢氣排放皆有下降。
+潘石屹是中國房地產開發商SOHO的創辦人。央視新聞今天報導，潘張欣原名張欣，是潘石屹的妻子。她把自己持有的股權和潘石屹贈予的股權，一併裝入離岸信託，並且透過信託共同取得收益。按照中國法律法規，潘張欣和潘石屹都應當依法申報繳納個人所得稅。
 
-隨著首批試點收尾，河內市政府宣布自明年元旦起啟動第二階段擴大計畫，將管制範圍延伸。
+報導表示，稅務通知在網站公開，是因為稅務部門聯絡不上相關人士。此次公告只提及潘張欣，沒提及潘石屹，是因為稅務部門已經和潘石屹取得聯絡，通知已正常送達。
 
-從第一階段的還劍湖步行街、河內古街等11條核心街區及其周邊緩衝區，第二階段將延伸至還劍坊南側及南門坊等14條街，總管制面積擴大至約5.7平方公里，涵蓋約24.7萬名居民。
+報導表示，此次公開的通知並非處罰決定，而是提醒文書，提醒納稅人及時辦理納稅申報。納稅人需於限期內主動完成申報，否則屬於偷稅行為，稅務機關會依法立案調查、作出處罰。若情節嚴重構成犯罪，會移送公安機關追究刑事責任。
 
-新規上路後，除未達歐盟四期排放標準（Euro 4）的燃油汽車禁止駛入外，所有使用燃油，並透過網路平台營運的叫車與外送機車，也將全面禁止進入這三個管制分區，相關叫車平台業者必須配合調整系統派單與導航路線，但一般私人汽油機車暫未全面禁止。
-
-青年報（Tuổi Trẻ）報導，22日的「一環路內低排放區」會議發布近六個月評估報告，在還劍坊與老街區實施交通限制後，核心區交通結構已出現明顯轉變。
-
-首先是高排放客車大幅減少，限制區內尖峰時段行駛的16人座以上大型客車數量較試點前大幅下降74%，多數車輛已配合改道外圍環線或調整行駛時段。
-
-第二則是公車全面綠化減碳排。市區6條柴油公車路線全面汰換為純電動公車，使一環路內的公車氮氧化物（NOx）排放量減少24%。
-
-據越通社（VNA）報導，過去半年市府也盡力讓基礎配套設施跟上，包括建置空氣品質監測站、開放停車場與乘客轉乘樞紐，並結合車牌辨識攝影機加強執法。此外，一環路內公車的免費搭乘優惠也將持續實施至明年6月。
-
-按照河內市府藍圖，低排放區將於2028年至2030年再分批擴大。儘管減排成效獲得肯定，然而轉乘與民生配套仍是關注重點，且不乏挑戰。
-
-河內市農業與環境廳副廳長阮明晉（Nguyễn Minh Tấn）強調，擴大管制範圍前必須審慎評估交通重組對市中心民眾出行需求、生計以及商業活動帶來的影響。
-
-勞動報11月對低排放區效果進行街訪。市民玉碧（Ngọc Bích）表示，政策剛上路時，因還不熟悉新規而有些手足無措；但經過一段時間了解後，家人已逐漸能選擇合適的交通工具並規劃出行時間。
-
-從事載客機車的范玉音（Phạm Ngọc Âm）呼籲，更換電動車是大勢所趨，但購買新車並非容易的決定；購車成本、使用條件以及能否維持生計都是必須精算的問題，因此轉型過程需要合適的緩衝規畫，讓勞工能做好準備。
-
-蛋黃街區的商戶楊文松（Dương Văn Tùng）則感到憂心，希望更清楚了解當局選擇試辦地點的依據，以及交通管制是否會影響垃圾清運、廢水處理等措施。
-
-叫車平台的騎手阮明康（Nguyễn Minh Khang）目前仍騎乘燃油機車，他告訴中央社，現在接單到限制區邊界時，須與顧客約在管制線外取餐或改由電動車隊接力，「可能還是要考慮趁政府還提供補助時，趕緊換成電動車」。（編輯：陳承功）1151223
+深藍財經今天報導，根據業內財稅專家基於公開數據和政策規則測算，潘石屹家族的補稅金額最少20億元，最高70億元。由於今年7月離岸信託個稅新規發布後，官方給予90天的申報窗口期已於10月22日屆滿，現在潘石屹夫婦還需要在基礎稅款上繳納高額滯納金。（編輯： 陳鎧妤 /廖文綺）1151223
 
 ---
 
@@ -1006,53 +1132,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：電動車、減碳、越通社、河內市
-
-
----
-### 中國湖南煙火工廠爆炸38死　事故背後牽涉政府監管放水
-
-*2026-12-23 13:57｜更新：2026-12-23 14:23｜李雅雯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1080x745_wmkn_056925592871_0.jpg&q=75"></div><p align="center"><em>中國湖南長沙瀏陽煙花爆竹廠今年5月發生爆炸事故，釀38人死、62人傷。（路透社）</em></p>
-
-（中央社記者 李雅雯 上海23日電）中國湖南長沙瀏陽市煙火爆竹工廠「華盛煙花」今年5月發生爆炸事故，釀38人死、62人傷。事故直接原因為工人違規操作，更深層制度性問題在於地方政府監管長期放水、縱容。
-
-華盛煙花製造燃放有限公司在今年5月4日發生爆炸事故，造成嚴重傷亡，經濟損失人民幣8560.98萬元（約新台幣4.2億元）。當天監視畫面顯示，一名工人將煙火半成品扔向工作台，其與散落的煙火藥粉撞擊摩擦發生爆炸，火勢迅速蔓延廠區57棟工房（作業區）、庫房（存放區）。
-
-央視新聞「焦點訪談」節目指出，事故直接原因為工人違規操作，造成嚴重傷亡、重大損失則與華盛公司「三超一改」違規作為、地方政府監管長期放水有關。
-
-「三超一改」所指為超定員（作業現場實際人數超過安全核定人員上限）、超藥量（煙火藥量超過上限）、超許可範圍生產、擅自改變工庫房用途。
-
-例如爆炸源頭19號工房只能有2個人在內，事故發生時卻有21個人在內。在廠區內超藥量存放為普遍狀況，有36棟工房、庫房違規；存放量超量5倍以上達14棟，22號庫房嚴重超量存放，爆炸時波及1.6公里遠處。
-
-華盛公司還有擅改工房、庫房用途、違規在低危險等級工房進行高危險生產工序、防護工作未達標等問題。在2022年執行擴建工程時，設計公司未按標準設計，華盛公司也未委託正規建設公司，竣工驗收證明均為造假。
-
-2025年為了更換到期的安全生產許可證，華盛公司對先前文件「動手腳」以求符合新規；仲介公司明知華盛公司竄改平面配置圖，卻仍為其出具安全評估報告。華盛公司多名人員均未取得職安相關認證資格，不符合規定要求。
-
-「焦點訪談」節目點出，華盛公司長期違法生產，地方有關監管部門檢查空轉、放水更是該起重大傷亡事故的禍根之一。相關單位對於華盛公司先前發生過的事故徇私舞弊，從未立案查處過，在歷次檢查中「睜一隻眼、閉一隻眼」。
-
-中國湖南長沙瀏陽市有「花炮之鄉」稱呼，煙火爆竹年產值逾500億元、從業人員30萬人。該起事故發生後，湖南省要求所有煙火爆竹工廠停產、進行清查，截至12月20日，全省復工復產的煙火爆竹工廠有139家，其他持續整改中。
-
-中國官方對於該起事故進行調查，有關單位昨天表示，長沙、瀏陽等地方黨委和政府及其有關部門放任華盛公司長期的違法違規行為，湖南省公安機關對涉嫌違法犯罪37名涉案人員立案偵查；湖南省紀檢監察機關、海關紀檢監察機構對涉嫌違紀違法73名公職人員究責。（編輯：邱國強）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：華盛煙花製造燃放有限公司、湖南省
+標籤：國家稅務總局、潘石屹、中國財政部、SOHO
 
 
 ---
@@ -1284,21 +1364,33 @@
 
 
 ---
-### 中國科技公司宣布買2萬顆輝達GPU　被指誤導市場遭罰2千萬
+### 11月工業生產指數創高　經部：美方出口管制影響僅短期
 
-*2026-12-23 13:03｜更新：2026-12-23 13:07｜邱國強*
+*2026-12-23 19:24｜更新：2026-12-23 19:44｜梁家柔*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260928%2F800x600_wmky_914032072751_0.jpg&q=75"></div><p align="center"><em>輝達企業標誌。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_99665071548105_202602260115000000.jpg&q=75"></div><p align="center"><em>經濟部公布11月工業生產指數為156.91，年增29.38%，指數創歷史新高，其中製造業生產指數為161.41，年增31.42%，同樣創下新高。圖為基隆港東岸貨櫃場內貨櫃。（中央社檔案照片）</em></p>
 
-（中央社台北23日電）從事金融科技業務的中國天陽科技，今年10月間宣布採購2萬顆輝達（Nvidia）Blackwell繪圖處理器（GPU）。但中國證監單位日前以「未披露相關風險」恐誤導投資人為由，將該公司及2名最高階主管處以合計人民幣400萬元（約新台幣1976萬元）的罰款。
+（中央社記者 梁家柔 台北23日電）經濟部今天公布，11月工業生產指數為156.91，年增29.38%，指數創歷史新高，其中製造業生產指數為161.41，年增31.42%，同樣創下新高。
 
-根據天陽科技公告，該公司日前收到中國證監會西藏監管局寄達的「行政處罰事先告知書」，指該公司今年10月9日在微信公眾號，發布題為「天陽科技採購2萬張英偉達（輝達）GPU」的文章，宣布與另一家公司簽署協議，將採購2萬顆輝達RTX PRO 5500 Blackwell高階GPU。
+針對美國對東南亞4國及巴西加強出口管制，經濟部統計處副處長陳玉芳表示，有觀察到相關庫存量增加，不過，台廠主要客戶在歐美，且通過美方審查即可出貨，評估影響應屬短期，長期來看，生產動能仍可維持正成長。
 
-中國證監會西藏監管局認為，儘管這一採購合約屬實，但天陽科技「未披露相關風險」，也未說明產品用途及其對公司生產經營的影響等具體情況。而上述文章提及投資人關注度較高的輝達等焦點，「屬於含有引人誤解內容，對投資者決策產生誤導」。
+經濟部統計處今天公布11月工業生產指數156.91，其中製造業生產指數161.41，雙雙創下歷年新高。今年前11月工業生產指數136.86，年增22.23%；前11月製造業生產指數139.53，年增23.67%。
 
-該局指出，天陽科技直到10月13日才補充交代，指這一採購案受晶片供應鏈、產業供需及海外技術管制等因素制約，存在設備交付延誤、產品性能不達標、實際交付數量不及預期等風險，可能導致公司相關業務延宕。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1942x954_wmkn_913127596828_0.jpg&q=75"></div><p align="center"><em>（圖取自經濟部網頁moea.gov.tw）</em></p>
 
-中國證監會西藏監管局認定，天陽科技上述行為構成「誤導性陳述」違法行為，因此對天陽科技給予警告，並處以200萬元罰款；同時並對該公司董事長兼總經理歐陽建平、副總經理兼董事會秘書甘泉分別給予警告，並各罰款100萬元。（編輯： 邱國強 /田瑞華）1151223
+陳玉芳表示，11月製造業生產表現優於預期，主要是電子零組件及汽車及其零件表現較預期好。其中，電子零組件業者先前預估較為保守，但實際因廠商配合出貨時程、調整產品組合，使得生產優於預期。
+
+汽車及其零件業部分，陳玉芳指出，其年增由負轉正，主要原因在於11月新車量產較多，不論在整車或是汽車零件，都呈現正成長狀況，年增幅度也相對較高。不過，化學材料及肥料業因市場需求動能平疲且產能減產，年減3.13%。
+
+觀察資訊電子產業表現，受惠AI應用需求維持強勁，加上半導體供應鏈持續擴增，電子零組件業年增39.55%，創連續35個月正成長；電腦電子產品及光學製品業年增則為35.97%，年增率連續41個月正成長，創下連續最久紀錄。
+
+除了汽車及其零件業年增由負轉正，陳玉芳指出，傳統產業方面，受惠半導體業者持續擴產，以及AI供應鏈外溢需求，11月機械設備業、基本金屬業分別年增26.87%及12.40%；其中機械設備業已連續9個月正成長，指數創歷年單月新高。
+
+另外，美國商務部工業暨安全局（BIS）在11月中旬宣布新規，加強對出口至印尼、馬來西亞、新加坡、泰國及巴西等特定國家的先進半導體管制，出口、再出口或在境內移轉先進半導體均須取得許可。
+
+對此，陳玉芳分析，台灣伺服器市場主要在歐美，而美國出口管制主要是在東南亞國家，台灣仍有機會可出貨至其他有需求的國家，短期可能對出貨及庫存有影響，但以長期來看，隨著美方出口許可核發後，出貨逐步恢復正常，預期生產動能仍可維持成長態勢。
+
+展望12月，陳玉芳表示，預計12月的製造業生產指數年增率約在18.2%至21.8%；全年整體表現年增率則預估為23.1%至23.5%，將創歷史新高。（編輯：楊凱翔）1151223
 
 ---
 
@@ -1306,7 +1398,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1316,27 +1408,37 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：GPU、輝達
+標籤：美國商務部工業暨安全局、製造業生產指數、陳玉芳、統計處、經濟部、巴西、工業生產指數
 
 
 ---
-### 港媒指二戰表述美建議稱中華民國 國台辦重彈舊調
+### 普發1萬時程出爐　財部：5管道領取、1/20起分流登記
 
-*2026-12-23 12:16｜更新：2026-12-23 14:11｜張淑伶*
+*2026-12-23 18:57｜更新：2026-12-23 19:21｜蘇思云*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000079.jpg&q=75"></div><p align="center"><em>中國大陸國台辦發言人張晗23日在例行記者會上回應問題。中央社記者張淑伶北京攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmkn_5149689405105_0.jpg&q=75"></div><p align="center"><em>財政部公布116年度「AI紅利全民共享」普發現金新台幣1萬元領取資格及方式。（圖取自財政部網頁www.mof.gov.tw/）</em></p>
 
-（中央社記者 張淑伶 北京23日電）港媒日前披露，11月舉行的美中俄三方會談，會前協商時美國建議涉及二戰應使用「中華民國」與「蘇聯」名稱，但遭北京拒絕。中國大陸國台辦發言人張晗今天對此則回應不了解此事，並重彈中華人民共和國政府自成立就「取代中華民國政府」的舊調。
+（中央社記者 蘇思云 台北23日電）普發現金時程出爐，財政部今天表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
 
-香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。最後和平宣言中沒有出現關於二戰歷史相關表述。
+立法院於今年12月18日通過決議同意116年度中央政府總預算案中普發現金預算先行動支，行政院已在今天接獲立法院同意函。各相關部會已提前辦理前置作業，民眾應可順利在農曆春節前開始領取普發現金。
 
-今天上午的國台辦例行記者會上，中央社記者提問國台辦對此有何回應？張晗則回答，並不了解上述報導情況。但她接著聲稱，中華人民共和國中央人民政府自1949年10月1日成立起「就取代中華民國政府，成為代表全中國唯一合法的政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。（編輯：邱國強）1151223
+財政部今天發布新聞稿，116年度「AI紅利全民共享」普發現金新台幣1萬元領取資格及方式，比照112年度及114年度普發現金方式辦理，領取方式採「登記入帳」、「直接入帳」、「ATM領現」、「郵局領現」及「造冊發放」5種方式。
+
+財政部指出，初步規劃於明年1月8日至1月12日開放特定偏鄉地區造冊登記；1月20日至1月24日開放登記網站預登記（依身分證字號及居留證號尾數分流），並於1月25日起全面開放「登記入帳」。
+
+財政部表示，1月26日為首批入帳日，包含1月20日至1月24日辦理預登記與直接入帳民眾，普發現金款項將在1月26日當日入帳；完成偏鄉造冊登記的民眾，也自1月26日起開放領取，若民眾希望在農曆春節前領取普發現金，可多加利用「登記入帳」方式，免出門、免排隊，安全又便利。
+
+至於ATM領現及郵局領現，分別在2月15日及2月22日陸續開放，民眾可依個人意願選擇領取方式。
+
+財政部補充說明，116年度「AI紅利全民共享」普發現金目前尚未開放領取，相關細節及登記網站啟動事宜，行政院將於116年1月上旬另召開記者會對外詳細說明，請民眾留意假訊息，避免受騙上當。如遇可疑網站或訊息，立即撥打165反詐騙專線，全民共同防堵詐騙事件。（編輯：楊蘭軒）1151223
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1346,43 +1448,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：張晗、蘇聯、第二次世界大戰、南華早報、國台辦、中華人民共和國
-
-
----
-### 中石化因應關廠　認列資產減損約42億元
-
-*2026-12-23 18:24｜更新：2026-12-23 18:46｜曾仁凱*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1362x900_wmkn_0_C20261223000175.jpg&q=75"></div><p align="center"><em>中石化23日召開重大訊息記者會，總經理陳穎俊宣布，董事會通過資產減損案，因應頭份廠及小港廠CPL產線停止生產，依照國際會計準則第36號認列資產減損約41.95億元。（中石化提供）中央社記者曾仁凱傳真 115年12月23日</em></p>
-
-（中央社記者 曾仁凱 台北23日電）中石化今天召開重大訊息記者會，宣布董事會通過資產減損案，依國際會計準則第36號，認列資產減損約新台幣41.95億元。依中石化目前股本378.48億元換算，每股獲利影響數約1.1元。
-
-中石化總經理陳穎俊今天表示，面對全球石化產業結構性供過於求及獲利壓力，中石化持續依循既定轉型策略，推動營運改善、產能優化及資產活化。此次資產減損主要是因應頭份廠及小港廠己內醯胺（CPL）產線停止生產等營運調整措施，依相關會計準則規定認列資產減損。
-
-面對市場供過於求、美國關稅政策，俄烏、美伊戰爭，以及進口價格競爭加劇、原料成本上升等多重壓力下，中石化2025年底及2026年11月，陸續宣布頭份廠及小港廠的CPL產線停止並除役，全面結束台灣CPL生產。
-
-陳穎俊今天表示，此次資產減損認列主要影響損益及淨值，但不涉及實際現金流出，對公司營運資金及現金流量無直接影響。
-
-展望未來，陳穎俊表示，中石化將持續落實既定轉型策略，改善本業營運體質，優化資產配置，加速推動資產活化，並審慎布局具發展潛力之高值化材料領域，以提升公司長期經營韌性及企業價值。（編輯：潘羿菁）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：陳穎俊、中石化
+標籤：普發現金、財政部、行政院、立法院
 
 
 ---
@@ -1456,7 +1522,43 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：AIDC、法人說明會、人工智慧
+標籤：光隆精密-KY、AIDC、法人說明會、人工智慧
+
+
+---
+### 中石化因應關廠　認列資產減損約42億元
+
+*2026-12-23 18:24｜更新：2026-12-23 18:46｜曾仁凱*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1362x900_wmkn_0_C20261223000175.jpg&q=75"></div><p align="center"><em>中石化23日召開重大訊息記者會，總經理陳穎俊宣布，董事會通過資產減損案，因應頭份廠及小港廠CPL產線停止生產，依照國際會計準則第36號認列資產減損約41.95億元。（中石化提供）中央社記者曾仁凱傳真 115年12月23日</em></p>
+
+（中央社記者 曾仁凱 台北23日電）中石化今天召開重大訊息記者會，宣布董事會通過資產減損案，依國際會計準則第36號，認列資產減損約新台幣41.95億元。依中石化目前股本378.48億元換算，每股獲利影響數約1.1元。
+
+中石化總經理陳穎俊今天表示，面對全球石化產業結構性供過於求及獲利壓力，中石化持續依循既定轉型策略，推動營運改善、產能優化及資產活化。此次資產減損主要是因應頭份廠及小港廠己內醯胺（CPL）產線停止生產等營運調整措施，依相關會計準則規定認列資產減損。
+
+面對市場供過於求、美國關稅政策，俄烏、美伊戰爭，以及進口價格競爭加劇、原料成本上升等多重壓力下，中石化2025年底及2026年11月，陸續宣布頭份廠及小港廠的CPL產線停止並除役，全面結束台灣CPL生產。
+
+陳穎俊今天表示，此次資產減損認列主要影響損益及淨值，但不涉及實際現金流出，對公司營運資金及現金流量無直接影響。
+
+展望未來，陳穎俊表示，中石化將持續落實既定轉型策略，改善本業營運體質，優化資產配置，加速推動資產活化，並審慎布局具發展潛力之高值化材料領域，以提升公司長期經營韌性及企業價值。（編輯：潘羿菁）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：陳穎俊、中石化
 
 
 ---
@@ -1499,166 +1601,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：證券劃撥存款餘額、輝達、台股、黃仁勳
-
-
----
-### AI熱潮帶動　114年電子商務交易金額突破9兆創新高
-
-*2026-12-23 18:06｜趙敏雅*
-
-（中央社記者 趙敏雅 台北23日電）主計總處今天公布114年電子商務統計結果，受人工智慧（AI）、高效能運算及雲端服務等應用需求持續強勁帶動，工業及服務業電子商務交易金額突破新台幣9兆元大關，達9兆2752億元，創歷史新高。
-
-主計總處「電子商務交易」指的是企業透過網路，利用特定交易平台、自行架設網站（網頁）或系統（含EDI）進行有形的產品或無形的服務接單、交易；但不包括僅提供商品資訊查詢及利用電子郵件、社群網站傳遞訂單。
-
-主計總處統計，114年受惠於AI、高效能運算及雲端服務等應用需求續強，工業及服務業電子商務交易金額達9兆2752億元，年增1兆1655億元，年增率14.4%，增幅為歷史第3高。
-
-主計總處官員說明，112年製造業持續去化庫存，基期相對較低，當年電子商務交易金額為6.8兆元；113年AI需求湧現，內需也持續成長，助攻電子商務交易金額突破8兆元大關；114年AI相關需求續強，推升電子商務交易金額衝破9兆元大關，連2年都增加逾1兆元。
-
-就產業別來看，114年工業部門電子商務交易金額達6兆2754億元，其中製造業為6兆2593億元，年增9732億元，貢獻工業及服務業全體交易增額的83.5%。
-
-服務業部門電子商務交易金額2兆9998億元，年增2109億元，其中批發及零售業增加1146億元；運輸及倉儲業受惠於資通訊電子產品接單續增，推升貨運需求，增加587億元；金融及保險業則增加233億元。
-
-觀察各大行業電子商務交易模式，製造業以B2B為主，占該業電子商務交易金額99.0%；服務業部門各大業多以B2C為主，以住宿及餐飲業、金融及保險業、出版影音及資通訊業B2C交易金額來看，分占各該業電子商務交易金額的96.2%、83.7%及77.8%。
-
-主計總處指出，108年以來，因行動裝置益趨普及，電商、外送平台、電子化交易持續發展，而後又有疫情催化宅經濟商機，和108年相比，114年B2C交易成長1.4倍，高於B2B交易約1倍，各行業中以住宿及餐飲業B2C交易成長達3.1倍最多。（編輯：潘羿菁）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、製造業、主計總處
-
-
----
-### 研調：下調2027年全球AI伺服器出貨年增率為28至29%
-
-*2026-12-23 17:57｜更新：2026-12-23 18:42｜潘智義*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_502439201799_202606020062000000.jpg&q=75"></div><p align="center"><em>研調機構集邦科技最新人工智慧伺服器（AI server）產業研究指出，美國自期中選舉落幕後，AI資料中心建置風險升高，隨後聯邦政府擴大晶片轉運及遠端存取算力管制，因此下調2027年全球AI server出貨年增幅預估為28至29%；圖為2026 COMPUTEX（台北國際電腦展）。（中央社檔案照片）</em></p>
-
-（中央社記者 潘智義 台北23日電）研調機構集邦科技最新人工智慧伺服器（AI server）產業研究指出，美國自期中選舉落幕後，AI資料中心建置風險升高，隨後聯邦政府擴大晶片轉運及遠端存取算力管制，近日國會更通過「2026年出口管制現代化法案」，監管力道持續加強；此外，AI供應鏈缺料情況延續，增添需求的不確定性。因此，下調2027年全球AI server出貨年增幅預估為28至29%，2028年約為8%。
-
-集邦科技（TrendForce）表示，受上述因素影響，後續不排除供需風險繼續升溫，AI伺服器年成長幅度將再度收斂。
-
-集邦觀察，隨著美國收緊高階晶片出口管制規定，AI供應鏈2027下半年追加訂單、2028年建置需求的風險明顯提升，首先，美國商務部工業安全局（BIS）2026年11月發布遠端存取暫行最終規則（IFR），衝擊東南亞四國、巴西的資料中心對中系客戶的算力出租業務。美國商務部長盧特尼克（Howard Lutnick）日前更提及，研擬將美國境內資料中心納入管制，防止中系業者租用美國本土算力。
-
-在立法層面，集邦說明，美國國會近日通過由「AI監督法案」、「晶片安全法案」及「MATCH法案」組成的出口管制現代化法案，待總統川普簽署生效。此外，眾議院已於今年1月通過「遠端存取安全法案」（RASA），明確延伸出口管制至遠端與雲端存取，尚未完成立法程序，但美國商務部工業暨安全局（BIS）新規納入相關措施，此次再包裹入2026出口管制現代化法案，皆凸顯美國對中管制遠端算力租賃漏洞的決心。
-
-集邦表示，未來美國境內外資料中心可能皆會受到管制，原本北美雲端服務供應商（CSP）、neocloud業者提供給中系客戶的算力，雖然短期內可由美系AI業者或其他區域客戶承接，但轉換所需的時間恐導致2027下半年部分建置案出現遞延，neocloud訂單能見度降低。
-
-集邦認為，美國AI資料中心的政策走向也是風險，對2028年建置需求影響尤深。重鎮區德州、喬治亞州、威斯康辛州本次選舉出現政黨輪替，不確定性較高，後續須觀察相關政策是否提前衝擊2027下半年的市場氛圍。
-
-另外，在政經影響之外，目前高寬頻記憶體（HBM）、中央處理器（CPU）或載板、高階被動元件（MLCC）等伺服器關鍵料件仍舊缺貨，加上新一代AI伺服器機櫃組裝費時，遞延出貨的情況不排除延續至2027年。
-
-集邦指出，2027、2028年AI伺服器市場雖然仍具成長動能，但在高基期、美國加強管制的情況下，成長幅度將會收斂。若地緣政治的影響進一步擴大，出貨成長幅度可能再度縮減。（編輯：潘羿菁）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：AI伺服器、集邦、美國、集邦科技、人工智慧
-
-
----
-### 葉俊顯：台美關稅談判翻轉危機　傳產借力AI、非紅供應鏈升級
-
-*2026-12-23 17:30｜潘姿羽*
-
-（中央社記者 潘姿羽 台北23日電）台美關稅談判逐步取得進展，國發會主委葉俊顯今天表示，從現階段談判成果來看，台灣翻轉關稅危機，不僅改善產業競爭條件，也為轉型升級創造契機。部分傳產受惠於AI商機外溢，政府也將協助傳產接軌非紅供應鏈，拓展國際市場。
-
-葉俊顯指出，2025年美國宣布對等關稅措施以來，台美歷經兩階段談判，於2026年1月及2月分別簽署「台美投資合作備忘錄（MOU）」及「台美對等貿易協定（ART）」，此次談判不僅讓台灣與美國FTA締約國享有相當的關稅待遇，對穩固經濟成長動能、提升產業競爭力、強化台美經貿關係，均有助益。
-
-葉俊顯指出，今年1至11月台灣出口總值達8510.2億美元，年增47.4%，前3季工業產品在美國進口市占率則提升2.9個百分點至8.6%。除了資訊電子產業出口表現暢旺，傳統產業受惠AI商機擴散，以及對美關稅稅率調降，接單動能逐漸回溫；今年1至11月，電機產品、機械、基本金屬及其製品出口均呈兩位數成長，化學品出口也成長近1成。
-
-葉俊顯表示，台美關稅談判有效改善傳統產業競爭條件，工具機產業原面臨美國MFN稅率4%，高於日、韓等主要競爭對手國，目前結構性產能過剩301調查報告的建議關稅為15%不疊加MFN，與日、韓、歐盟一致，加上部分業者切入AI伺服器與半導體供應鏈，拓展高附加價值市場，均有助維持產業競爭力。
-
-儘管美國301調查仍須待美方明年1月起舉行公聽會、相關法定程序完成後，確認最終稅率。葉俊顯表示，仍須關注後續發展，但現階段談判成果確實翻轉過去台灣缺乏FTA的劣勢。
-
-葉俊顯認為，許多國外廠商會來台尋找合作廠商，希望驗證想法，而台灣廠商也確實能夠做到。他以7-Eleven形容台灣供應鏈的生態系，要買什麼應有盡有，「台灣是很多國家希望合作的對象」。
-
-全球供應鏈重組也為傳產帶來轉型契機。葉俊顯指出，傳統產業除了可朝AI及半導體產業靠攏，若短期內難以切入AI供應鏈，政府也鼓勵業者與非紅供應鏈對接，藉此拓展國際市場。非紅供應鏈商機涵蓋無人載具等領域，近來逐漸受到重視的實體AI（Physical AI），也是傳產轉型可著力的方向。
-
-除了協助傳產尋求轉型契機，葉俊顯說，政府將進一步擴大產業輔導範圍。過往政策資源較著重於中小企業，這次中小微企業轉型升級發展條例特別明確定義微型企業，將員工人數5人以下的企業納入。台灣中小微企業概估170萬家，其中微型企業占比高達8成、約140萬家，將是政府政策輔導重點。
-
-葉俊顯表示，過往中小企業輔導措施較著重於辦理公司登記的企業，未來針對未辦理公司登記的微型企業，也將透過商圈、夜市或賣場等管道提供協助，盼讓AI應用進一步向下扎根，帶動不同規模的企業共同轉型升級。（編輯：林淑媛）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：非紅供應鏈、台美投資合作備忘錄、台美對等貿易協定、台美關稅談判、對等關稅、美國、葉俊顯、AI
-
-
----
-### 債券ETF證交稅停徵延長10年　投信公會：有利市場發展
-
-*2026-12-23 17:19｜曾仁凱*
-
-（中央社記者 曾仁凱 台北23日電）立法院會22日三讀通過證券交易稅條例修正案，將公司債、金融債券及被動式債券ETF受益憑證停徵證交稅措施延長10年，至2036年12月31日止，並將主動式債券ETF受益憑證納入停徵範圍。投信投顧公會認為，停徵措施有助債券ETF市場發展，並且有利整體稅收成長。
-
-投信投顧公會表示，被動式債券ETF受益憑證自2017年1月1日起停徵證交稅以來，市場規模明顯成長。依公會統計，被動式債券ETF規模從2017年底的新台幣378億元，到2026年11月底成長至2兆8105億元。另依金管會統計，2017年至2024年停徵債券ETF證交稅期間，整體淨稅收增加約549.72億元。
-
-投信投顧公會理事長尤昭文今天感謝行政院、財政部、金管會，以及立法院朝野支持，在現行措施今年底屆期前完成三讀，使租稅措施能順利銜接。
-
-投信投顧公司介紹，此次修法有3重點，一是延長公司債、金融債券及被動式債券ETF受益憑證停徵期間10年，提供市場穩定、可預期的稅制環境。
-
-其次，將主動式債券ETF納入證券交易稅停徵範圍，考量主動式與被動式債券ETF均以債券為主要投資標的，商品性質相近，給予一致的租稅待遇。
-
-第3則是刪除有關被動式債券ETF投資標的限制規定，回歸由目的事業主管機關依權責控管，以因應商品創新及市場實務發展。適用停徵的債券ETF仍應以債券為主要投資標的，不得投資股票或其他具股權性質商品；槓桿型及反向型債券ETF則不適用。（編輯：楊蘭軒）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：證券交易稅條例、債券ETF、投信投顧公會、立法院
 
 
 ---
@@ -2172,7 +2114,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F440x440_456029785835.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_459463124132.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
@@ -2430,9 +2372,89 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 
 
 ---
+### 國光客運又擅自減班　公路局再罰9萬元
+
+*2026-12-23 18:42｜更新：2026-12-23 19:22｜黃巧雯*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1319_wmky_07105012896028_201306280052000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對國光客運1878路線近日發生擅自減班情況，交通部公路局23日對此表示，並未申請核准，已依公路法裁罰新台幣9萬元。（中央社檔案照片）</em></p>
+
+（中央社記者 黃巧雯 台北23日電）針對國光客運1878路線近日發生擅自減班情況，交通部公路局今天對此表示，並未申請核准，已依公路法裁罰新台幣9萬元，自9月22日迄今，累計裁罰金額59.9萬元。
+
+國光客運今年9月間曾發生因8名駕駛臨時請假，突然取消國5路線部分班次，10月中又因駕駛人力不足，臨時取消部分北部國道路線班次，10月底又傳出有路線減班，日前遭公路局收回「1822 台北-新竹」路線經營權，而6條北部重要通勤路線僅核給1年續營期，要求改善缺失，若未達標，視需求開放第2家經營。
+
+不過，近日「1878 圓山－宜蘭」國道客運路線又發生擅自減班情況，公路局透過文字說明，經查國光客運宜蘭轉運站12月21日公告擅自減班部分並未申請核准，已依公路法裁罰9萬元。
+
+公路局指出，有關國光客運未依核定班次行駛部分，自9月22日迄今，裁罰金額59.9萬元。
+
+公路局表示，迄今僅12月21日國光客運擅自減班1878路線班次，尚無其他業者及路線有脫班情形。（編輯：李亨山）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國光客運、公路局、公路法
+
+
+---
+### 文大校長王子奇涉性平案　教育部啟動調查
+
+*2026-12-23 18:38｜更新：2026-12-23 19:06｜陳至中*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1536x2048_wmkn_052049076758_0.jpg&q=75"></div><p align="center"><em>文化大學校長王子奇因擔任教師期間，涉違反校外兼課規定，日前向董事會提出辭呈，近日又遭爆料涉性平案。（圖取自facebook.com/PCCUOfficial）</em></p>
+
+（中央社記者 陳至中 台北23日電）文化大學校長王子奇因擔任教師期間，涉違反校外兼課規定，日前向董事會提出辭呈，近日又遭爆料涉性平案。教育部今天證實，已受理檢舉，將組全外聘調查小組調查。
+
+中國文化大學本月21日發布聲明，王子奇就任校長前擔任專任教師期間，涉違反校外兼課規定，已向董事會提出辭呈，後續將由董事會依監督權責及利益迴避原則妥適處理。
+
+文大董事會預計於民國116年1月初召開董事會，討論王子奇的辭職案。然而王子奇近日又被校內人士爆料，所涉爭議不只是擔任教授時在補習班兼職，還涉有與補習班女學生的性平案件。
+
+教育部今天晚間向中央社記者證實，王子奇疑涉的性別事件，已依「性別平等教育法」相關規定辦理。教育部正依照同法第33條規定，籌組成員全外聘的調查小組進行調查。
+
+教育部強調，將秉持客觀、公正、專業及保密原則，依法保障雙方當事人的權益，並確保調查程序周延，維護學生權益及校園安全。
+
+文大校方今天稍早透過群組向媒體解釋，本月21日王子奇向董事會提出辭呈，但當天文大公文卻是寫王子奇「請假」，是因請辭案尚待董事會審議，當天發文時王子奇公出請假，由副校長蘇平貴代行發文，屬於正常程序。
+
+至於教育部今天晚間說明啟動性平調查，文大校方暫未有進一步回應。
+
+「性別平等教育法」第33條規定，主管機關接獲性平檢舉後，應於3天內交由性平會調查處理。行為人為校長、教師時，調查小組成員應全部外聘。（編輯：李亨山）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：王子奇、教育部、性別平等教育法、性平、中國文化大學
+
+
+---
 ### 高屏澎零距離救心網3年搶救501人次　患者分享經歷
 
-*2026-12-23 18:28｜黃郁菁*
+*2026-12-23 18:28｜更新：2026-12-23 19:51｜黃郁菁*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000179.jpg&q=75"></div><p align="center"><em>健保署在高、屏、澎推動「零距離救心網」，藉由到院前心電圖判讀爭取黃金搶救時間，23日舉行成果發表活動，屏東縣黃姓患者（中）應邀現身說法。中央社記者黃郁菁攝 115年12月23日</em></p>
 
 （中央社記者 黃郁菁 屏東縣23日電）健保署在高雄、屏東及澎湖推動「零距離救心網」，藉由到院前心電圖判讀，爭取黃金搶救時間。今天成果發表，高屏澎3年搶救急性心肌梗塞501人次，患者也現身分享經歷。
 
@@ -2447,6 +2469,8 @@ Anthropic正跟競爭對手OpenAI公司展開激烈較量，爭相開發能力�
 屏基院長吳榮州呼籲，若民眾出現喘、呼吸困難、胸悶、眼前發黑等疑似心肌梗塞症狀，比起自行送醫，更應運用救護車。救護人員在車上可隨時偵測患者意識變化、施行CPCR（心肺腦復甦術），抵達急診室由醫院接手，整個過程緊密銜接，存活機率更大。
 
 屏東縣長周春米表示，屏東縣由寶建、枋寮、屏東、屏榮、輔英、安泰及屏基等7家醫院醫師輪值判讀，今年1月至11月底，成功傳輸1001例心電圖，及時搶救63名心肌梗塞患者，建立跨院合作救命網絡。澎湖縣則由部立澎湖醫院負責，同期成功傳輸306例，搶救13名患者。未來期許藉由南台灣卓越成效，推動全台灣到院前心電圖判讀制度系統化。（編輯：張雅淨）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000180.jpg&q=75"></div><p align="center"><em>衛福部中央健康保險署高屏業務組在高雄、屏東、澎湖推動「零距離救心網」，藉由到院前心電圖判讀爭取黃金搶救時間，23日在屏東基督教醫院進行成果發表。中央社記者黃郁菁攝 115年12月23日</em></p>
 
 ---
 
@@ -2708,40 +2732,6 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 
 ---
-### 宜蘭太平山步道拍照踩空 男子墜谷救起命危送醫
-
-*2026-12-23 18:21｜更新：2026-12-23 18:31｜王朝鈺*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1199x900_wmkn_0_C20261223000173.jpg&q=75"></div><p align="center"><em>呂姓男子23日與家人前往宜蘭縣太平山見晴懷古步道健行，在步道約700公尺處拍照時不慎踩空、跌落山谷，消防人員下切接觸時已無生命徵象，拉上步道後緊急送醫搶救。（讀者提供）中央社記者王朝鈺傳真 115年12月23日</em></p>
-
-（中央社記者 王朝鈺 宜蘭23日電）呂姓男子今天前往宜蘭縣太平山見晴懷古步道健行，在步道約700公尺處拍照時不慎踩空跌落約150公尺深谷，救起時已無呼吸心跳，送往醫院搶救。
-
-宜蘭縣消防局今天下午1時55分接獲報案，指呂男與家人共3人前往見晴懷古步道健行，進入步道約700公尺處時，呂男在拍照時不慎踩空跌落山谷，深度約150公尺，現場雖可見到呂男，但已靜止不動，請求救援。
-
-消防局立即派遣第1大隊、大同、員山及宜蘭分隊人員與車輛，攜帶軟式擔架及繩索等裝備前往救援，救難人員下午3時6分抵達步道入口處，下午3時30分到達墜落處準備架設繩索。
-
-救難人員下午4時5分下切接觸到呂男，但已失去生命徵象，隨後展開吊掛作業，下午5時23分將呂男拉上至步道，隨即由救護車送往羅東博愛醫院急救。（編輯：李亨山）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：羅東博愛醫院、員山、宜蘭縣消防局、太平山
-
-
----
 ### 金門檢方持續查賄　樁腳涉現金買票遭押
 
 *2026-12-23 18:39｜吳玟嶸*
@@ -2771,6 +2761,40 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：福建金門地方法院、福建金門地方檢察署、金門地方檢察署、金門縣警察局金湖分局、公職人員選舉罷免法
+
+
+---
+### 宜蘭太平山步道拍照踩空 男子墜谷救起命危送醫
+
+*2026-12-23 18:21｜更新：2026-12-23 18:31｜王朝鈺*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1199x900_wmkn_0_C20261223000173.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>呂姓男子23日與家人前往宜蘭縣太平山見晴懷古步道健行，在步道約700公尺處拍照時不慎踩空、跌落山谷，消防人員下切接觸時已無生命徵象，拉上步道後緊急送醫搶救。（讀者提供）中央社記者王朝鈺傳真 115年12月23日</em></p>
+
+（中央社記者 王朝鈺 宜蘭23日電）呂姓男子今天前往宜蘭縣太平山見晴懷古步道健行，在步道約700公尺處拍照時不慎踩空跌落約150公尺深谷，救起時已無呼吸心跳，送往醫院搶救。
+
+宜蘭縣消防局今天下午1時55分接獲報案，指呂男與家人共3人前往見晴懷古步道健行，進入步道約700公尺處時，呂男在拍照時不慎踩空跌落山谷，深度約150公尺，現場雖可見到呂男，但已靜止不動，請求救援。
+
+消防局立即派遣第1大隊、大同、員山及宜蘭分隊人員與車輛，攜帶軟式擔架及繩索等裝備前往救援，救難人員下午3時6分抵達步道入口處，下午3時30分到達墜落處準備架設繩索。
+
+救難人員下午4時5分下切接觸到呂男，但已失去生命徵象，隨後展開吊掛作業，下午5時23分將呂男拉上至步道，隨即由救護車送往羅東博愛醫院急救。（編輯：李亨山）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：羅東博愛醫院、員山、宜蘭縣消防局、太平山
 
 
 ---
@@ -2812,7 +2836,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 ---
 ### 三重警車趕支援闖紅燈撞死騎士　分局長致歉：助爭取最高賠償
 
-*2026-12-23 17:41｜更新：2026-12-23 18:11｜曹亞沿*
+*2026-12-23 17:41｜更新：2026-12-23 19:54｜曹亞沿*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmky_0_C20261223000168.jpg&q=75"></div><p align="center"><em>新北市警察局三重分局警車22日深夜執行支援勤務途中，鳴笛闖紅燈穿越光復路一段與興德路口時，與江姓騎士發生碰撞，江男傷重不治。（翻攝畫面）中央社記者曹亞沿傳真 115年12月23日</em></p>
 
@@ -2972,121 +2996,11 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 
 ---
-### 借火被拒找友人毆街友致死　台中3男達成和解二審減刑
-
-*2026-12-23 15:31｜蘇木春*
-
-（中央社記者 蘇木春 台中23日電）蕭姓男子去年4月在台中向街友借火點菸遭拒，找2名友人毆死對方，一審被依傷害致死罪判11年到16年半不等徒刑，案經上訴台中高分院，二審審酌雙方和解今天改判減刑，可上訴。
-
-依檢方起訴書，民國114年4月22日晚間，蕭姓男子、李姓男子、蔡姓男子與李姓男子女友聚餐飲酒到凌晨後各自返家，蕭姓男子步行到萬善祠時，向留宿萬善祠的吳姓街友借火點菸遭拒，心生不滿，聯繫李姓與蔡姓友人到萬善祠助陣。
-
-3人會合後，蕭姓男子徒手或持安全帽毆打吳姓男子，李姓與蔡姓男子接續徒手毆打，吳姓男子逃往附近公園，李姓與蔡姓男子見狀騎機車追上，蕭姓男子徒步跟上。3人在公園外持續徒手毆打、腳踢吳姓男子，見吳姓男子屢次不支倒地、求饒都未停手。
-
-3人帶吳姓男子回萬善祠接續毆打後才離去，經吳姓男子友人經過發現送醫，吳姓男子仍傷重不治。案經檢方偵辦，將蕭姓男子等3人依傷害致死罪嫌起訴。
-
-案經台中地院審理後，一審今年8月間宣判，蕭姓、李姓與蔡姓男子犯傷害致死罪，分別判處有期徒刑14年、16年6月、11年。
-
-全案經上訴台灣高等法院台中分院審理，合議庭審酌，審理期間蕭男等3人陸續與被害人家屬和解，並獲同意法院對被告從輕量刑。
-
-台中高分院今天二審宣判撤銷原判決，依傷害致死罪改判蕭姓、李姓與蔡姓男子各處有期徒刑13年2月、10年2月、10年，全案仍可上訴。（編輯：張銘坤）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台中地院、台灣高等法院台中分院
-
-
----
-### 北科附工學生遭剪刀刺傷　桃議員要求不得追究爆料學生
-
-*2026-12-23 15:31｜葉臻*
-
-北科附工學生遭剪刀刺傷 桃議員要求不得追究爆料學生
-
-（中央社記者桃園23日電）有學生在網路爆料國立北科附工發生剪刀刺人案，民進黨桃園市議員黃瓊慧今天證實有學生後肩頸部遭剪刀刺了約3至5刀，已就醫並返家休養，將要求校方不得追究、懲處爆料學生。
-
-有學生在網路發文爆料，北科附工有人在上課時持剪刀刺傷同學，質疑校方企圖壓下事件；黃瓊慧今天出面證實有學生後肩頸遭剪刀刺了3至5刀，將要求校方不要懲處發文學生。
-
-桃園市政府教育局表示，由於北科附工主管機關為教育部，無法對校務做出回應。（編輯：林恕暉）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃瓊慧、桃園市教育局、教育部、桃園市政府教育局
-
-
----
-### 侯友宜辭行新北市府員工　喊話繼續前行團結台灣
-
-*2026-12-23 18:08｜更新：2026-12-23 18:21｜黃旭昇*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1599x900_wmky_0_C20261223000170.jpg&q=75"></div><p align="center"><em>新北市長侯友宜（前右）23日在三重安芯中心主持任內最後一次市政會議，會後與現場來賓茶敘、拍照，也親自體驗AI照相機。中央社記者黃旭昇攝 115年12月23日</em></p>
-
-（中央社記者 黃旭昇 、王鴻國新北23日電）新北市長侯友宜今天表示，將卸任雖不捨，但50年的公職生涯不是放下，而是再出發，用不同的角度看新北、愛台灣。他會繼續向前行，面對挑戰會團結台灣，讓台灣未來更好。
-
-侯友宜今天在第二行政中心（三重安芯中心）主持任內最後一次市政會議，會後與醫藥界、產業公會等來賓茶敘、拍照。侯友宜下午回到市府大樓逐樓層與各局處市府員工辭行，並拱手感謝基層團隊一起為市政努力，許多局處員工高喊口號感謝，並爭相與侯友宜合影，場面離情依依。
-
-侯友宜在市政會議及茶敘致詞表示，回顧以往點滴，要離開待了16年的新北市很不捨，但人生的階段就是不斷往前走，回首曾經為新北、為台灣這塊土地的打拚充滿回憶。這些價值的喜悅讓他更有自信使新北站上國際舞台，讓台灣被看見，這是他一生的願望。
-
-侯友宜說，很多人都問他，卸任以後要做什麼，他表示，50年的公職生涯不是放下，而是再出發。所謂的再出發，是用任何的角度看新北、愛台灣。他對這塊土地的愛永遠不會停，無論是否有職位仍會秉持初心向前行。
-
-侯友宜強調，身為台灣人，一生面對台灣的挑戰，都會團結台灣，盼台灣的未來更好，永遠不忘自己是台灣人，不忘自己對這塊土地的責任，「不忘台灣人的誠懇、憨厚、認真打拚，讓我們能夠團結台灣」。
-
-侯友宜表示，感謝大家給他舞台，創造新北的榮耀，面對未來的一切，他還會繼續向前行。他說，無論身處何處，永遠會朝著這個目標努力，讓台灣的未來更好。
-
-市府今天表示，市長及各機關首長宣誓就職典禮將於25日上午9時舉行，預計由中央選舉委員會主任委員游盈隆監誓，隨後進行各機關首長宣誓就職儀式，由新任市長李四川監誓。典禮結束後，將由李四川歡送侯友宜自市府1樓離開。新市府團隊隨後進行團隊合照。（編輯：蕭博文）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1599x900_wmky_0_C20261223000169.jpg&q=75"></div><p align="center"><em>新北市長侯友宜（中）23日在新北第二行政中心（三重安芯中心）主持任內最後一次市政會議，會後與警察局長方仰寧（左）、警察志工等人合影留念。中央社記者黃旭昇攝 115年12月23日</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1600x900_wmky_0_C20261223000171.jpg&q=75"></div><p align="center"><em>新北市長侯友宜（前右3）即將卸任，23日下午到市府各樓層辭行，感謝眾人努力推動市政。圖為侯友宜與新聞局員工合影留念。中央社記者黃旭昇攝 115年12月23日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：游盈隆、侯友宜、李四川、新北市
-
-
----
 ### 光田醫院點滴瓶耶誕樹　護理師巧手傳遞溫暖
 
-*2026-12-23 18:38｜趙麗妍*
+*2026-12-23 18:38｜更新：2026-12-23 19:51｜趙麗妍*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmkn_0_C20261223000178.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>光田綜合醫院2名護理師發揮巧思，使用注射藥瓶打造耶誕樹，盼在節慶時透過布置裝飾，為患者提供一點溫暖。（民眾提供）中央社記者趙麗妍傳真 115年12月23日</em></p>
 
 （中央社記者 趙麗妍 台中23日電）耶誕節將近，光田綜合醫院2名護理師花費約3週時間，使用150個點滴瓶打造點滴瓶耶誕樹，希望透過節慶布置，讓住院患者也可感受耶誕氣息。
 
@@ -3117,6 +3031,74 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：路思義教堂、光田醫院、光田綜合醫院、東海大學
+
+
+---
+### 台南正副議長選舉　藍營攜無黨聯盟25日公布人選
+
+*2026-12-23 19:32｜張榮祥*
+
+台南正副議長選舉 藍營攜無黨聯盟25日公布人選
+
+（中央社記者台南23日電）台南市議會國民黨團今天召開黨團會議，決定將和無黨聯盟共組在野聯盟競選第五屆正副議長，25日投票當天公布人選。
+
+國民黨團發布新聞稿指出，黨團將和無黨聯盟共組在野聯盟，共推人選，在野聯盟將團進團出，25日宣誓就職、競選正副議長投票當天，再公布人選，絕不缺席。
+
+黨團書記長盧崑福表示，這兩天將和無黨聯盟聯繫、協調人選，採團進團出方式投票。
+
+至於明年3月台南區域立委補選，黨團表示，既然台灣民眾黨公開推出台南立委補選人選，藍軍也一定會推出人選，雙方再協調，協調不成比民調，由市黨部轉函黨中央。（編輯：李亨山）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣民眾黨、盧崑福
+
+
+---
+### 屏東發布失智友善部落指引　納排灣族語篩檢量表
+
+*2026-12-23 19:11｜黃郁菁*
+
+（中央社記者 黃郁菁 屏東縣23日電）屏東縣政府今天發布「屏東縣失智友善部落推動指引」，將丹林部落建立友善指示牌、培訓在地商家等實作經驗整理成冊，並納入排灣族語篩檢量表，盼未來推廣至其他部落。
+
+屏東縣政府長期照護處長陳桂敏於發布會中表示，失智友善部落指引發展緣由，主要是屏東縣原鄉失智新確診人數增加，從民國112年的109人，增至今年的132人。指引累積了來義鄉Calasiv丹林部落2年研究與實作經驗，涵蓋族語評估工具的文化調適、部落共識討論、生活地圖蒐集及友善路標設置。經長輩與居民分享生活經驗，團隊反覆討論調整，發展出以部落為核心照顧模式。
+
+屏東縣政府原住民處長陳美鈴說，屏東縣有78個文健站，照顧近3000名長者，這套工具書後續推廣相當重要，讓照服員能有輔導支持網絡。指引當中的排灣族語篩檢量表更呼應了在地語言及文化，後續若其他族群需要，也會結合語推老師推動翻譯。
+
+長照處表示，社區共生從長輩每天走的路開始。屏東縣原住民族長照服務研發中心與部落夥伴走訪長輩常去的地方，找出需要辨認方向路口，經在地討論與實地會勘，設置8處友善指示牌。牌面原採漫畫圖像設計，在發現長者難以辨識後，改採部落實景照片與放大的方向箭頭。
+
+根據指引，丹林部落也將友善天使與商家納入日常守望，2025至2026年間，培力15名以上友善天使與5家商家，涵蓋早餐店、雜貨店、檳榔攤等日常生活據點，透過訓練、情境演練及據點合作，提升居民辨識需求、陪伴與聯繫資源能力，如處理重複購買、付款困難、尋找物品及店內外迷路等情境。（編輯：李亨山）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：陳桂敏、陳美鈴、屏東縣政府
 
 
 ---
@@ -3155,6 +3137,50 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：鄭汝芬、謝典霖、彰化縣議會、顧勝敏、許原龍
+
+
+---
+### 侯友宜辭行新北市府員工　喊話繼續前行團結台灣
+
+*2026-12-23 18:08｜更新：2026-12-23 19:52｜黃旭昇*
+
+（中央社記者 黃旭昇 、王鴻國新北23日電）新北市長侯友宜今天表示，將卸任雖不捨，但50年的公職生涯不是放下，而是再出發，用不同的角度看新北、愛台灣。他會繼續向前行，面對挑戰會團結台灣，讓台灣未來更好。
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1599x900_wmky_0_C20261223000170.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長侯友宜（前右）23日在三重安芯中心主持任內最後一次市政會議，會後與現場來賓茶敘、拍照，也親自體驗AI照相機。中央社記者黃旭昇攝 115年12月23日</em></p>
+
+侯友宜今天在第二行政中心（三重安芯中心）主持任內最後一次市政會議，會後與醫藥界、產業公會等來賓茶敘、拍照。侯友宜下午回到市府大樓逐樓層與各局處市府員工辭行，並拱手感謝基層團隊一起為市政努力，許多局處員工高喊口號感謝，並爭相與侯友宜合影，場面離情依依。
+
+侯友宜在市政會議及茶敘致詞表示，回顧以往點滴，要離開待了16年的新北市很不捨，但人生的階段就是不斷往前走，回首曾經為新北、為台灣這塊土地的打拚充滿回憶。這些價值的喜悅讓他更有自信使新北站上國際舞台，讓台灣被看見，這是他一生的願望。
+
+侯友宜說，很多人都問他，卸任以後要做什麼，他表示，50年的公職生涯不是放下，而是再出發。所謂的再出發，是用任何的角度看新北、愛台灣。他對這塊土地的愛永遠不會停，無論是否有職位仍會秉持初心向前行。
+
+侯友宜強調，身為台灣人，一生面對台灣的挑戰，都會團結台灣，盼台灣的未來更好，永遠不忘自己是台灣人，不忘自己對這塊土地的責任，「不忘台灣人的誠懇、憨厚、認真打拚，讓我們能夠團結台灣」。
+
+侯友宜表示，感謝大家給他舞台，創造新北的榮耀，面對未來的一切，他還會繼續向前行。他說，無論身處何處，永遠會朝著這個目標努力，讓台灣的未來更好。
+
+市府今天表示，市長及各機關首長宣誓就職典禮將於25日上午9時舉行，預計由中央選舉委員會主任委員游盈隆監誓，隨後進行各機關首長宣誓就職儀式，由新任市長李四川監誓。典禮結束後，將由李四川歡送侯友宜自市府1樓離開。新市府團隊隨後進行團隊合照。（編輯：蕭博文）1151223
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1599x900_wmky_0_C20261223000169.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長侯友宜（中）23日在新北第二行政中心（三重安芯中心）主持任內最後一次市政會議，會後與警察局長方仰寧（左）、警察志工等人合影留念。中央社記者黃旭昇攝 115年12月23日</em></p>
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1600x900_wmky_0_C20261223000171.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長侯友宜（前右3）即將卸任，23日下午到市府各樓層辭行，感謝眾人努力推動市政。圖為侯友宜與新聞局員工合影留念。中央社記者黃旭昇攝 115年12月23日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：游盈隆、侯友宜、李四川、新北市
 
 
 ---
@@ -3316,67 +3342,21 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 
 ---
-### 2027台灣燈會在苗栗　主燈「昂首飛揚」安座
+### 沉浸互動展串連繪本作品　幾米笑讚「目不暇給」
 
-*2026-12-23 17:04｜更新：2026-12-23 17:16｜管瑞平*
+*2026-12-23 19:06｜更新：2026-12-23 19:56｜王寶兒*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1534x900_wmky_0_C20261223000138.jpg&q=75"></div><p align="center"><em>交通部觀光署23日在苗栗縣後龍高鐵特區燈會預定地舉辦2027台灣燈會主燈安座典禮，出動大型吊車吊掛主燈基座以完成儀式，也為燈會揭開序幕。中央社記者管瑞平攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmkn_0_C20261223000182.jpg&q=75"></div><p align="center"><em>插畫藝術家幾米（圖）23日現身揭幕全境式沉浸互動展「與幾米頭碰頭」，笑稱看得「目不暇給」。（墨策國際股份有限公司提供）中央社記者王寶兒傳真 115年12月23日</em></p>
 
-（中央社記者 管瑞平 苗栗縣23日電）2027台灣燈會明年元宵節將在苗栗縣後龍高鐵特區登場，主燈「昂首飛揚」今天安座，將融合2027羊年生肖意象，以台灣野山羊（長鬃山羊）為造型，打造高達23公尺藝術地標。
+（中央社記者 王寶兒 台北23日電）身歷其境插畫藝術家幾米「向左走．向右走」、「月亮忘記了」等作品，「與幾米頭碰頭」全境式沉浸互動展明天開展，幾米今天揭幕，笑稱看得「目不暇給」。
 
-2027台灣燈會將於2月20日至3月7日在高鐵苗栗站附近的後龍高鐵特區舉行，20日晚間7時開燈。主燈「昂首飛揚」安座典禮，下午由交通部觀光署署長陳玉秀與苗栗縣長鍾東錦共同主持，並上香祈福，祈願燈會各項籌備工作順利推展，隨後由大型吊車將主燈基座吊掛完成安座儀式，為明年燈會揭開序幕。
+展覽內容結合5面沉浸式投影、肢體動態偵測與互動設計，並邀請音樂製作人陳建騏及其團隊共同打造配樂與音效。在約27分鐘的影像敘事中，可見繪本圖像拆解、重組後，以畫面、音樂與聲響共同營造故事氛圍。
 
-交通部觀光署表示，主燈「昂首飛揚」由藝術家呂秉承與燈藝師藍永旗共同設計，以台灣野山羊（長鬃山羊）融合2027年生肖「羊」意象，打造23公尺高的藝術地標，造型取材自大霸尖山稜線，以公羊、母羊與小羊佇立山巒的景象，呈現高山壯闊、親情溫暖與堅毅前行的生命力，映照台灣人民面對挑戰，韌性共生精神。
+幾米今天現場體驗展覽完整呈現，他透過新聞稿感動表示，「看到這些作品動起來，覺得很精彩，好多畫面看得目不暇給，會想要多看幾次，最後一幕跨年畫面動起來特別熱鬧。」
 
-觀光署指出，主燈設計蘊含山林意象與生命故事，後續將結合傳統燈藝、燈光科技、環形LED螢幕及多媒體展演，呈現光影變化與動態視覺效果，成為可親近、可感受的公共藝術景觀。
+主辦方墨策國際總經理李雨珊致詞表示，這是幾米特展睽違15年重返華山。有別於過去以單一繪本跨界敘事、以畫作及靜態裝置構成實體場景為主的策展方式，這次大家可以走進故事和畫面互動。「我們希望讓幾米的作品不只是在書頁間感動人，也能跨越紙本與不同世代對話。」
 
-此外，主燈周邊光環境將融入苗栗淺山油桐花意象，以風動裝置與幾何結構呈現桐花飄落的「五月雪」浪漫景致。觀光署預定明年1月8日在空總國家文化基地舉辦2027台灣燈會主視覺、主燈暨小提燈造型發表記者會，揭曉燈會亮點。
-
-陳玉秀受訪表示，2027台灣燈會規劃1座主燈、2座副燈以及13個地方燈區，總計約600件作品，藝術家已如火如荼展開製作。
-
-她說，燈會基地在後龍高鐵特區，這次結合自然景觀，並以北勢溪劃分中央燈區與地方燈區。中央燈區以「山、海、人」為主軸，講述台灣的故事，地方的精彩則交給苗栗縣政府詮釋演繹，特別是苗栗擁有2個慢城鄉鎮，賞燈民眾屆時不妨規劃三天兩夜的行程，白天遊苗栗、晚上看燈會。
-
-觀光署也預計邀請逾百名國際媒體團來台，希望藉燈會向全世界介紹苗栗的山城、海線、客家文化等精彩面貌，也讓國際更加認識台灣。
-
-鍾東錦表示，縣府主責的地方展區以山、海、靈、火為4大核心策展方向，13個燈區及豐味苗栗館（農特產品伴手禮）都已做最好準備，相信規劃會讓大家驚喜。他感謝中央信任，讓苗栗縣繼2011年後再次獲選承辦台灣燈會，縣府、公所及各單位一定全力以赴，與中央攜手辦好這場國家級觀光盛事。（編輯：林恕暉）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1195x900_wmky_0_C20261223000139.jpg&q=75"></div><p align="center"><em>2027台灣燈會主燈「昂首飛揚」23日在苗栗縣後龍高鐵特區舉行安座典禮，由交通部觀光署長陳玉秀（左7）與苗栗縣長鍾東錦（右7）共同主持，為元宵燈會揭序幕。中央社記者管瑞平攝 115年12月23日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：交通部觀光署、鍾東錦、陳玉秀、苗栗縣、台灣燈會
-
-
----
-### 竹北鳳崎、澎湖窟步道首期工程將完工　串聯山湖海景觀
-
-*2026-12-23 16:50｜更新：2026-12-23 17:01｜郭宣彣*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1015x900_wmkn_0_C20261223000133.jpg&q=75"></div><p align="center"><em>新竹縣竹北市公所推動鳳崎步道整建及澎湖窟水岸步道再生計畫，2處首期改善工程都將完工，竹北市長鄭朝方表示，盼透過步道整建串聯地方景點，帶動休憩及觀光發展。（竹北市公所提供）中央社記者郭宣彣傳真 115年12月23日</em></p>
-
-（中央社記者 郭宣彣 新竹縣23日電）竹縣竹北市公所推動鳳崎步道整建及澎湖窟水岸步道再生計畫，市長鄭朝方今天說，2處步道首期改善工程將完工，盼結合既有新月沙灣，串聯西區山、湖、海自然景觀，提供休憩。
-
-竹北市公所今天發布新聞資料表示，鳳崎步道為地方健行及觀賞夕陽景點，首期工程已進入收尾階段，預計本月底前完工，改善項目包括步道結構補強、路面優化、入口階梯平台及公廁翻新等，提升步道通行安全及休憩品質。
-
-公所說，鳳崎步道後續工程將改善涼亭、體健設施、牛牯嶺廣場及導覽解說系統，完善山林休憩環境。
-
-澎湖窟水岸步道部分，公所表示，第一期工程包括前段無障礙步道、安全護欄及夜間照明改善，施工過程保留既有老樹，並美化機房外觀，兼顧自然景觀及民眾休憩需求。
-
-鄭朝方說，竹北西區擁有山林、水岸及海濱等自然資源，盼透過步道整建串聯地方景點，帶動休憩及觀光發展。（編輯：李淑華）1151223
+「與幾米頭碰頭」全境式沉浸互動展明天起至2027年2月14日展出，地點在華山文創園區。（編輯：張雅淨）1151223
 
 ---
 
@@ -3394,7 +3374,43 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：竹北市公所、鄭朝方、竹縣
+標籤：華山文創園區
+
+
+---
+### 文訊及文藝資料中心募款拍賣會　12/27登場
+
+*2026-12-23 18:12｜邱祖胤*
+
+（中央社記者 邱祖胤 台北23日電）「文訊」雜誌與「文藝資料中心」現址租約即將到期，2027年12月31日前必須搬離張榮發基金會。「文訊」27日將在台北「國泰金融會議廳」舉行募款拍賣會，所得作為後續另覓空間及搬遷所需費用。
+
+「文訊」社長暨台灣文學發展基金會董事長封德屏表示，自1999年遷入張榮發基金會大樓以來，一路承蒙長榮集團創辦人張榮發提供免費使用6樓達10年，和碩聯合科技董事長童子賢更自2017年起，連續10年無償捐助每年200萬元租金，才得以讓這座文學基地屹立至今，現則面對2027年底前必須緊急另覓近300坪空間的鉅額搬遷與營運壓力。
+
+根據「文訊」發布新聞稿，自1982年成立以來，「文藝資料中心」運作已達44年，典藏1945年至2025年間台灣1萬多位作家的作品逾11萬冊、雜誌期刊800餘種逾6萬冊、作家手稿與書信3萬餘件、作家照片6萬餘張及專題文獻百餘種。
+
+近十年來隨著作家捐贈激增，這座由民間單位長期獨力維繫的資料庫，早已成為當代台灣文學不可或缺的共同記憶與研究基石。
+
+本次公益募款拍賣會由「羲之堂」負責人陳筱君協助籌備拍賣事宜，並獲帝圖科技創辦人劉熙海支持，現場拍品涵蓋跨世代藝文創作者作品，包括黃光男「雅集南山」、劉墉「國香春融」、席慕蓉「月夜」、林淑女「觀化」及楚戈「人生」等難得一見真跡。
+
+「文訊・文藝資料中心募款拍賣會」，預展期間在26日10時至18時，以及27日10時到11時；正式拍賣於27日下午2時展開。（編輯：李亨山）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：文訊、封德屏、童子賢、張榮發基金會
 
 
 ---
@@ -3435,42 +3451,6 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：汪世旭、盧秀燕、南屯區、台中市
-
-
----
-### 文訊及文藝資料中心募款拍賣會　12/27登場
-
-*2026-12-23 18:12｜邱祖胤*
-
-（中央社記者 邱祖胤 台北23日電）「文訊」雜誌與「文藝資料中心」現址租約即將到期，2027年12月31日前必須搬離張榮發基金會。「文訊」27日將在台北「國泰金融會議廳」舉行募款拍賣會，所得作為後續另覓空間及搬遷所需費用。
-
-「文訊」社長暨台灣文學發展基金會董事長封德屏表示，自1999年遷入張榮發基金會大樓以來，一路承蒙長榮集團創辦人張榮發提供免費使用6樓達10年，和碩聯合科技董事長童子賢更自2017年起，連續10年無償捐助每年200萬元租金，才得以讓這座文學基地屹立至今，現則面對2027年底前必須緊急另覓近300坪空間的鉅額搬遷與營運壓力。
-
-根據「文訊」發布新聞稿，自1982年成立以來，「文藝資料中心」運作已達44年，典藏1945年至2025年間台灣1萬多位作家的作品逾11萬冊、雜誌期刊800餘種逾6萬冊、作家手稿與書信3萬餘件、作家照片6萬餘張及專題文獻百餘種。
-
-近十年來隨著作家捐贈激增，這座由民間單位長期獨力維繫的資料庫，早已成為當代台灣文學不可或缺的共同記憶與研究基石。
-
-本次公益募款拍賣會由「羲之堂」負責人陳筱君協助籌備拍賣事宜，並獲帝圖科技創辦人劉熙海支持，現場拍品涵蓋跨世代藝文創作者作品，包括黃光男「雅集南山」、劉墉「國香春融」、席慕蓉「月夜」、林淑女「觀化」及楚戈「人生」等難得一見真跡。
-
-「文訊・文藝資料中心募款拍賣會」，預展期間在26日10時至18時，以及27日10時到11時；正式拍賣於27日下午2時展開。（編輯：李亨山）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：文訊、封德屏、童子賢、張榮發基金會
 
 
 ---
@@ -3636,7 +3616,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 *2026-12-22 15:43｜更新：2026-12-22 15:46｜趙靜瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmkn_0_C20261222003002.jpg&q=75"></div><p align="center"><em>國家人權博物館攜手捷克非政府組織「戰後」（Post Bellum），在口述歷史平台Memory of Nations推出台灣白色恐怖受難者口述影像精華版，讓國際社會認識台灣威權統治時期歷史。目前專區介紹張常美、陳中統、陳欽生、馮守娥及寧人等5名受難者生命故事。（國家人權博物館提供） 中央社記者趙靜瑜傳真 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1350x900_wmkn_0_C20261222003002.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國家人權博物館攜手捷克非政府組織「戰後」（Post Bellum），在口述歷史平台Memory of Nations推出台灣白色恐怖受難者口述影像精華版，讓國際社會認識台灣威權統治時期歷史。目前專區介紹張常美、陳中統、陳欽生、馮守娥及寧人等5名受難者生命故事。（國家人權博物館提供） 中央社記者趙靜瑜傳真 115年12月22日</em></p>
 
 （中央社記者 趙靜瑜 台北22日電）國家人權博物館攜手捷克非政府組織「戰後」（Post Bellum），在「Memory of Nations」口述歷史平台推出台灣白色恐怖受難者口述影像精華版，讓國際社會認識台灣威權統治時期的歷史。
 
@@ -3718,47 +3698,11 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 
 ---
-### 嘉義舊監獄與日本月形樺戶博物館 簽友好交流協定
-
-*2026-12-21 15:47｜更新：2026-12-21 16:16｜蔡智明*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261221%2F1600x900_wmky_0_C20261221000101.jpg&q=75"></div><p align="center"><em>嘉義舊監獄與日本月形樺戶博物館21日以視訊方式簽署友好交流協定，由法務部矯正署嘉義監獄典獄長蔡景裕（左1）與日本北海道月形町長上坂隆一（電視螢幕左）代表簽署。中央社記者蔡智明攝 115年12月21日</em></p>
-
-（中央社記者 蔡智明 嘉義縣21日電）國定古蹟嘉義舊監獄與日本月形樺戶博物館，今天簽署友好交流協定，深化台日文化資產保存與獄政博物館經營經驗交流，象徵兩國矯正歷史建築攜手邁向國際文化觀光。
-
-在法務部矯正署長林憲銘及台北駐日經濟文化代表處札幌分處處長粘信士共同見證下，由法務部矯正署嘉義監獄典獄長蔡景裕在嘉義舊監獄與日本北海道月形町長上坂隆一，下午以視訊方式簽署協定。嘉義市長黃敏惠亦出席活動。
-
-蔡景裕致詞說，此次締約的日本月形樺戶博物館於1881年成立，為北海道首座集治監（明治時期之重刑犯收容所），完整保存了明治至大正時期的監獄史料與受刑人參與北海道開拓的歷史軌跡，其將嚴肅的矯正歷史轉化為深度地方文化與教育場域的經驗，與嘉義舊監獄的活化目標高度契合。
-
-此外，蔡景裕表示，嘉義舊監獄與月形樺戶博物館皆承載了近代獄政發展與地方歷史的深刻記憶，透過本次簽署友好交流協定，期盼藉由跨國文化資產交流，賦予百年古蹟嶄新生命力，吸引更多國內外旅客走進嘉義，看見台灣獨特的獄政文化底蘊。
-
-嘉義監獄表示，嘉義舊監獄創建於1919年，1922年竣工啟用，不僅是台灣唯一原址完整保存逾百年之監獄建築，其以阿里山檜木打造的放射狀木構建築更具有全球獨特性。自2022年與北海道網走監獄博物館締結友好交流協定後，嘉義舊監獄持續積極推動古蹟活化。（編輯：李亨山）1151221
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：嘉義監獄、嘉義市、黃敏惠、粘信士、林憲銘、日本
-
-
----
 ### 陳念琴擂臺傳遞正能量　獲運動精英獎最佳運動精神
 
 *2026-12-23 17:58｜更新：2026-12-23 18:21｜黎建忠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1203x900_wmky_0_C20261223000157.jpg&q=75"></div><p align="center"><em>運動部23日在台北舉行115年運動精英獎頒獎典禮，最佳運動精神獎由「拳擊女王」陳念琴（右）獲得，她以一身酒紅色禮服盛裝出席，驚豔全場。中央社記者張皓安攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1203x900_wmky_0_C20261223000157.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>運動部23日在台北舉行115年運動精英獎頒獎典禮，最佳運動精神獎由「拳擊女王」陳念琴（右）獲得，她以一身酒紅色禮服盛裝出席，驚豔全場。中央社記者張皓安攝 115年12月23日</em></p>
 
 （中央社記者 黎建忠 台北23日電）個性開朗的台灣女子拳擊好手陳念琴，不論擂臺上輸或贏，永遠都是笑容滿面，甚至還會替對手開心，這樣的正面能量，也讓她獲選115年運動精英獎最佳運動精神獎。
 
@@ -3772,7 +3716,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 陳念琴有感而發提到，自己最想傳達的，就是運動家精神，希望跟大家說，不論遇到什麼情況，都不要放棄自己最愛的事，就算有時候落敗，還是有很多值得學習的地方。（編輯：李亨山）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F800x1200_wmky_0_C20261223000164.jpg&q=75"></div><p align="center"><em>個性超E人的台灣女子拳擊好手陳念琴（圖）23日盛裝打扮出席115年運動精英獎頒獎，並獲頒最佳運動精神獎。中央社記者徐肇昌攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/800x1200_wmky_0_C20261223000164.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>個性超E人的台灣女子拳擊好手陳念琴（圖）23日盛裝打扮出席115年運動精英獎頒獎，並獲頒最佳運動精神獎。中央社記者徐肇昌攝 115年12月23日</em></p>
 
 ---
 
@@ -3794,9 +3738,47 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 
 ---
+### 爆米花棒球聯盟列特博搶第8勝　力拚最後一席晉級資格
+
+*2026-12-23 18:53｜謝靜雯*
+
+（中央社記者 謝靜雯 台北23日電）爆米花棒球聯盟賽事預賽尾聲，列特博生技游宗儒今天7局無失分優質先發，率隊以10比0、8局擊敗全越運動、奪預賽第8勝。前5名晉級隊伍已經確定，最後1張決賽門票競爭激烈。
+
+2026年爆米花棒球聯盟賽事預賽列特博生技今天與全越運動交手，列特博生技先發投手游宗儒用105球投7局，被敲出6支安打，投出2次三振、1次四壞保送，吳皓文後援登板投1局，兩人聯手沒讓對手拿下分數。
+
+列特博生技3局下靠著犬飼康太郎二壘打先馳得點，4局下再靠著接連安打、保送、暴投、高飛犧牲打單局攻下3分，6局下陳麒阩安打先送回2分，葉子然也敲出帶有2分打點的安打，7、8局再各添1分，達到提前結束比賽門檻。
+
+列特博生技賽後以8勝11敗暫居預賽排名第6名，桃園市、台南市、新竹市戰績都為7勝12敗，桃園市隊預賽賽程已經結束，列特博生技、台南市、新竹市明天還有最後1場賽事，攸關最後一張晉級門票。
+
+爆米花取預賽勝率前6名球隊晉級決賽，採階梯式淘汰賽制，預賽排名第1球隊直晉冠軍戰，第3到6名球隊經淘汰賽取勝者，與預賽排名第2球隊交手，爭取前進冠軍戰資格。
+
+合作金庫確定排名第1，第2名暫由台中台壽霸龍與台灣電力並列，台北興富發與新北凱撒也已經確定取得晉級資格。（編輯：李亨山）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：全越運動、爆米花棒球聯盟、台南市、新竹市、桃園市、合作金庫
+
+
+---
 ### 諸羅山盃少棒福林抱回隊史第2冠　李杰霖奪MVP
 
-*2026-12-23 17:55｜謝靜雯*
+*2026-12-23 17:55｜更新：2026-12-23 19:51｜謝靜雯*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1461x900_wmkn_0_C20261223000177.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年諸羅山盃國際軟式少年棒球邀請賽圓滿落幕，台北市福林國小藍隊23日奪得高年級組冠軍，為隊史第2冠。圖為球員們頒獎後合影。（大會提供）中央社記者謝靜雯傳真 115年12月23日</em></p>
 
 （中央社記者 謝靜雯 台北23日電）諸羅山盃國際軟式少年棒球邀請賽台北市福林國小藍隊今天冠軍戰以4比2擊敗日本新潟，奪下高年級組冠軍、為隊史第2冠，李杰霖先發好投獲選賽會MVP。
 
@@ -3836,7 +3818,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 *2026-12-23 17:49｜更新：2026-12-23 18:01｜蘇志畬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmky_0_C20261223000162.jpg&q=75"></div><p align="center"><em>「2026采盟X台灣棒球育才協會基層棒球教練交流營」23日在台北雙園壘球場舉行，由具職棒經驗的教練高志綱（左）與北市大附中球員、教練交流。中央社記者蘇志畬攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmky_0_C20261223000162.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「2026采盟X台灣棒球育才協會基層棒球教練交流營」23日在台北雙園壘球場舉行，由具職棒經驗的教練高志綱（左）與北市大附中球員、教練交流。中央社記者蘇志畬攝 115年12月23日</em></p>
 
 （中央社記者 蘇志畬 台北23日電）由高志綱擔任理事長的台灣棒球育才協會，連續2年與采盟合作推動基層棒球教練交流營，今年維持6校規模，高志綱期待回饋更多學校，也尋求與運動科學單位的合作機會。
 
@@ -3846,7 +3828,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 去年舉辦後有意參與的球隊不少，高志綱表示，未來若有更多資源，期待擴大參與隊伍數，也有考慮引進運動科學內容，「考量到運科器材基層球隊未必能負擔，未來尋求合作機會，以測試身體數據為主，讓教練了解球員目前狀況。」（編輯：李淑華）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1196x900_wmky_0_C20261223000163.jpg&q=75"></div><p align="center"><em>「2026采盟X台灣棒球育才協會基層棒球教練交流營」23日在台北雙園壘球場舉行，具有職棒經驗的教練詹智堯（後中）場上指導北市大附中球員。中央社記者蘇志畬攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1196x900_wmky_0_C20261223000163.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「2026采盟X台灣棒球育才協會基層棒球教練交流營」23日在台北雙園壘球場舉行，具有職棒經驗的教練詹智堯（後中）場上指導北市大附中球員。中央社記者蘇志畬攝 115年12月23日</em></p>
 
 ---
 
@@ -3944,7 +3926,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 *2026-12-23 17:24｜更新：2026-12-23 17:36｜蘇志畬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1437x900_wmky_0_C20261223000154.jpg&q=75"></div><p align="center"><em>台日棒球國際交流賽2027年3月將在台舉行，擔任台灣隊總教練的高志綱（中）23日表示，初步參賽名單預計於未來2週內進行討論。中央社記者蘇志畬攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1437x900_wmky_0_C20261223000154.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台日棒球國際交流賽2027年3月將在台舉行，擔任台灣隊總教練的高志綱（中）23日表示，初步參賽名單預計於未來2週內進行討論。中央社記者蘇志畬攝 115年12月23日</em></p>
 
 （中央社記者 蘇志畬 台北23日電）台日棒球國際交流賽將於2027年3月在台灣舉行，擔任台灣隊總教練的高志綱表示，近期將討論參戰名單，但已有球員表達參賽意願，預計3月初短期集訓。
 
@@ -3980,7 +3962,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 *2026-12-23 17:05｜更新：2026-12-23 17:21｜黎建忠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F800x1200_wmky_0_C20261223000078.jpg&q=75"></div><p align="center"><em>運動部23日在台北圓山大飯店舉行115年運動精英獎頒獎典禮，名古屋亞運跳高金牌傅兆玄盛裝出席走秀。中央社記者徐肇昌攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/800x1200_wmky_0_C20261223000078.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>運動部23日在台北圓山大飯店舉行115年運動精英獎頒獎典禮，名古屋亞運跳高金牌傅兆玄盛裝出席走秀。中央社記者徐肇昌攝 115年12月23日</em></p>
 
 （中央社記者 黎建忠 台北23日電）在今年名古屋亞運拿下男子跳高金牌的傅兆玄，首度入圍運動精英獎就在今天拿下最佳男運動員大獎；他靦腆地說：「真的非常緊張，沒想到得獎的會是我。」
 
@@ -4020,7 +4002,7 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 
 *2026-12-23 16:24｜更新：2026-12-23 16:36｜蘇志畬*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmkn_0_C20261223000127.jpg&q=75"></div><p align="center"><em>台灣三菱電機與中華職棒樂天桃猿隊合作，日前邀請桃園市大溪區仁善國小少棒隊進行友誼賽，台灣三菱電機董事長大河內一彥（中）、仁善國小校長林繼鴻（左3）、樂天桃猿棒球隊領隊野原武人（右3）及球員林承飛（左）、李勛傑（右）等人出席。（樂天桃猿隊提供）中央社記者蘇志畬傳真 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmkn_0_C20261223000127.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣三菱電機與中華職棒樂天桃猿隊合作，日前邀請桃園市大溪區仁善國小少棒隊進行友誼賽，台灣三菱電機董事長大河內一彥（中）、仁善國小校長林繼鴻（左3）、樂天桃猿棒球隊領隊野原武人（右3）及球員林承飛（左）、李勛傑（右）等人出席。（樂天桃猿隊提供）中央社記者蘇志畬傳真 115年12月23日</em></p>
 
 （中央社記者 蘇志畬 台北23日電）台灣三菱電機與中華職棒樂天桃猿隊合作，邀請桃園市大溪區仁善國小少棒隊進行友誼賽，透過棒球交流，最終由仁善少棒完封有2位樂天桃猿職業球員助陣的台灣三菱電機隊。
 
@@ -4047,3 +4029,37 @@ UNIQLO在台灣邁入第3年的捐贈計畫，捐出1萬2000件吸濕發熱衣�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：李勛傑、林承飛、樂天桃猿、桃園市
+
+
+---
+### 台版「藍調」創佳績　柴智屏喊可發展台灣在地故事
+
+*2026-12-23 18:55｜更新：2026-12-23 19:51｜洪素津*
+
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1350x900_wmkn_0_C20261223000181.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>製作人柴智屏（圖）23日擔任嘉基醫院「百工百業挺八福」響應大使，邀大眾一起以行動支持長照。（米神國際提供）中央社記者洪素津傳真 115年12月23日</em></p>
+
+（中央社記者 洪素津 台北23日電）改編同名韓劇的「我們的藍調時光」創佳績，出品人柴智屏表示，目前沒有第2季的規劃，因為成本太高，但或許可以發展花蓮、高雄、台北的藍調故事。
+
+「我們的藍調時光」劇中涉及長照、家庭與和解等人生課題，柴智屏今天擔任嘉義基督教醫院「百工百業挺八福」響應大使，邀大眾一起以行動支持長照。
+
+談及「我們的藍調時光」一度衝上串流平台第1名，柴智屏坦言，目前沒有打算拍第2季，因為原始授權故事也講得差不多了，「如果要做的話，我們可能可以自己去挖掘很多市井小民的一些小故事，像是花蓮的藍調時光、高雄的藍調時光、台北的藍調時光。」
+
+台版「我們的藍調時光」刪除「美蘭」一角，柴智屏分享，曾問藝人大S（徐熙媛）是否願意客串這個角色，也表示會將時間壓縮至一集多。當時大S回覆覺得時間有點長，且正在處理官司，加上身體狀況不太好，因此作罷。不過大S有說，「如果是一個客串的角色的話，我怎麼樣我都會去挺妳的。」未料之後卻因病過世。（編輯：張雅淨）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：我們的藍調時光、嘉義基督教醫院、柴智屏、高雄、徐熙媛、花蓮

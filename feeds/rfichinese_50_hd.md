@@ -1,3 +1,27 @@
+### 欧洲车市低迷 Stellantis暂停法国工厂生产
+
+*2026-12-23 12:17｜娜塔莎*
+
+法国斯泰兰蒂斯汽车集团（Stellantis）因销量下滑，将暂停旗下雷恩和索肖工厂生产。集团星期三向法新社确认，雷恩拉雅奈工厂将在2月全月停产，索肖工厂则将在2月增加8天技术性停工。
+
+发表时间： 23/12/2026 - 13:17
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92a07c48-feca-11f1-a126-c96e65c7c051/w:1024/p:16x9/2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
+
+2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
+
+雷恩工厂负责生产雪铁龙C5 Aircross SUV，近年来因裁员和自动化影响，员工人数已从2000年代的约1.2万人减少至目前约1850人。索肖工厂则主要生产标致3008和5008车型。
+
+斯泰兰蒂斯表示，欧洲汽车市场正面临激烈竞争和行业挑战，公司正根据客户需求调整产量，以控制库存和成本，并维持经销网络的财务稳定。
+
+此次停产反映出斯泰兰蒂斯正面临销量和利润下滑压力。包括生产标致、雪铁龙、菲亚特、克莱斯勒和Jeep等品牌的集团，近期也因财务状况和战略调整受到投资者和员工关注。
+
+与此同时，斯泰兰蒂斯正扩大与中国车企东风的合作，计划于2028年在雷恩工厂引入中国电动车品牌相关生产，以提高产能利用率。
+
+標籤：法国、汽车
+
+
+---
 ### 法国报纸摘要 - “走着瞧”：特朗普暗示否决限制芯片出口的法案，避免激化北京的话术？
 
 *2026-12-23 10:53｜更新：2026-12-23 11:10｜夏榕*
@@ -8,13 +32,13 @@
 
 美国影星兼导演克林特·伊斯特伍德周二在加州卡梅尔的自家牧场安然离世，享年96岁，死因为自然原因。其家庭经纪人苏西·阿龙斯发表声明：“我们怀着无比沉痛的心情宣布克林特·伊斯特伍德逝世”，并称他“在起伏的山丘与百年橡树、草莓树和松树间平静离去”，消息由《纽约时报》率先披露。法国各大日报随后迅速在头版或文化版重点报道了这一消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5fe0d8-feb0-11f1-b416-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c5fe0d8-feb0-11f1-b416-dda51d11c6f2/w:1024/p:16x9/2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普</em></p>
 
 美国总统唐纳德·特朗普 © Nathan Howard / Reuters
 
 《解放报》以《克林特·伊斯特伍德之死：善、恶与巨人》为题，回顾了这位从塞尔吉奥·莱昂内的西部片中被发掘、因《警探哈里》成为传奇、后以《不可饶恕》《廊桥遗梦》等片成为备受推崇的多产导演的一生，称其为好莱坞“长寿非凡的重量级人物”。並强调他是“好莱坞最后的古典大师”：从道德暧昧的西部片到哲学寓言，他毕生都在以美国暴烈的历史为背景，叩问“美国英雄”这一形象。他一生参与百余部影片，1993年凭《不可饶恕》、2005年凭《百万美元宝贝》两夺奥斯卡最佳影片与最佳导演，94岁高龄还完成了第41部、也是最后一部导演作品《 juror No.2》（2024）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac696240-feaa-11f1-a922-b345180e84f4%2Fw%3A1024%2FAP26357117388613.jpg&q=75"></div><p align="center"><em>Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à la première du film aux studios Warner Bros. à Burbank, en Californie, le mardi 9 décembre 2008.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ac696240-feaa-11f1-a922-b345180e84f4/w:1024/AP26357117388613.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à la première du film aux studios Warner Bros. à Burbank, en Californie, le mardi 9 décembre 2008.</em></p>
 
 Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à la première du film aux studios Warner Bros. à Burbank, en Californie, le mardi 9 décembre 2008. © AP Photo/Chris Pizzello
 
@@ -54,7 +78,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 11:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdc6b9d12-fe20-11f1-95d0-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T084212Z-1797400007-RC2Y4PA04NVG-RTRMADP-3-UKRAINE-CRISIS-SOUTHEASTASIA.jpg&q=75"></div><p align="center"><em>2026年12月10日，在泰国曼谷郊外，一名57岁男子的女儿——据她称其父被诱骗至俄罗斯参与乌克兰战争——手持一张父亲身穿俄罗斯军装的照片，与同样声称亲属被诱骗至俄罗斯的其他人合影。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dc6b9d12-fe20-11f1-95d0-c96e65c7c051/w:1024/p:16x9/2026-12-18T084212Z-1797400007-RC2Y4PA04NVG-RTRMADP-3-UKRAINE-CRISIS-SOUTHEASTASIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，在泰国曼谷郊外，一名57岁男子的女儿——据她称其父被诱骗至俄罗斯参与乌克兰战争——手持一张父亲身穿俄罗斯军装的照片，与同样声称亲属被诱骗至俄罗斯的其他人合影。</em></p>
 
 2026年12月10日，在泰国曼谷郊外，一名57岁男子的女儿——据她称其父被诱骗至俄罗斯参与乌克兰战争——手持一张父亲身穿俄罗斯军装的照片，与同样声称亲属被诱骗至俄罗斯的其他人合影。 © Athit Perawongmetha, Reuters
 
@@ -80,7 +104,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 11:25 更改时间： 23/12/2026 - 11:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2074b800-febb-11f1-8968-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T090100Z-490399076-RC27CPA5D2S3-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙南部、位于凯雷姆沙洛姆边境口岸的以色列一侧时向媒体发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2074b800-febb-11f1-8968-dda51d11c6f2/w:1024/p:16x9/2026-12-21T090100Z-490399076-RC27CPA5D2S3-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙南部、位于凯雷姆沙洛姆边境口岸的以色列一侧时向媒体发表讲话。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙南部、位于凯雷姆沙洛姆边境口岸的以色列一侧时向媒体发表讲话。 © Amir Cohen, Reuters
 
@@ -104,7 +128,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 11:12 更改时间： 23/12/2026 - 11:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbdf14300-feb6-11f1-942d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26357170585419.jpg&q=75"></div><p align="center"><em>2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bdf14300-feb6-11f1-942d-c96e65c7c051/w:1024/p:16x9/AP26357170585419.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。</em></p>
 
 2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。 © AP Photo/Ahn Young-joon
 
@@ -132,7 +156,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 10:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3647fe-feb7-11f1-96bd-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E5%25A4%25A9%25E4%25B8%25BB%25E6%2595%2599%25E9%25A6%2599%25E6%25B8%25AF%25E6%2595%2599%25E5%258C%25BA%25E4%25B8%25BB%25E6%2595%2599%25E5%2591%25A8%25E5%25AE%2588%25E4%25BB%2581%25E7%25BD%2595%25E6%259C%2589%25E5%259C%25B0%25E5%2585%25AC%25E5%25BC%2580%25E8%25B0%2588%25E8%25AE%25BA%25E8%25BF%2587%25E5%25BA%25A6%25E5%25BC%25BA%25E8%25B0%2583%25E5%259B%25BD%25E5%25AE%2589%25E4%25B9%258B%25E5%25BC%258A-%25E5%2585%25AC%25E6%2595%2599%25E9%25A2%2591%25E9%2581%2593%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3647fe-feb7-11f1-96bd-c96e65c7c051/w:1024/p:16x9/23-12-%E5%A4%A9%E4%B8%BB%E6%95%99%E9%A6%99%E6%B8%AF%E6%95%99%E5%8C%BA%E4%B8%BB%E6%95%99%E5%91%A8%E5%AE%88%E4%BB%81%E7%BD%95%E6%9C%89%E5%9C%B0%E5%85%AC%E5%BC%80%E8%B0%88%E8%AE%BA%E8%BF%87%E5%BA%A6%E5%BC%BA%E8%B0%83%E5%9B%BD%E5%AE%89%E4%B9%8B%E5%BC%8A-%E5%85%AC%E6%95%99%E9%A2%91%E9%81%93%E6%88%AA%E5%9B%BE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。</em></p>
 
 天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。 © 公教频道截图
 
@@ -164,7 +188,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 10:47 更改时间： 23/12/2026 - 10:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe8817e88-feb5-11f1-b4b5-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26200486076545.jpg&q=75"></div><p align="center"><em>2024年12月7日星期六，华盛顿的美国司法部大楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8817e88-feb5-11f1-b4b5-c96e65c7c051/w:1024/p:16x9/AP26200486076545.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年12月7日星期六，华盛顿的美国司法部大楼。</em></p>
 
 2024年12月7日星期六，华盛顿的美国司法部大楼。 © AP Photo/Jose Luis Magana
 
@@ -177,34 +201,6 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 美国司法部表示，这次行动由专责打击东南亚诈骗园区的“诈骗中心特别工作组”主导，并感谢日本警方和法务省协助锁定、逮捕并引渡苏元淼，凸显国际执法合作打击跨国诈骗的重要性。
 
 標籤：美国、中国、国际司法、国际
-
-
----
-### 日本关西访华团在北京举行记者会 强调访华使日中经济关系登上新台阶
-
-*2026-12-23 09:39｜更新：2026-12-23 09:40｜东京特约记者 楚良一*
-
-由关西经济联合会会长松本正义和大阪商工会议所会长鸟井信吾担任共同团长的关西经济界代表团，21日在北京人民大会堂与主要负责中国经济政策的国务院副总理何立峰举行了会谈。22日结束了全部行程。
-
-发表时间： 23/12/2026 - 10:39 更改时间： 23/12/2026 - 10:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F01dfb364-1736-11ea-b3a5-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fchine%2520japon%2520190315.jpg&q=75"></div><p align="center"><em>日本和中国的国旗。照片摄于2007年11月。</em></p>
-
-日本和中国的国旗。照片摄于2007年11月。 REUTERS/Toru Hanai/Files
-
-松本正义（住友电气工业公司会长）与鸟井信吾22日当天在北京市举行记者会。谈及与中国副总理何立峰等政府高层官员会面一事，松本表示：“这是推动经济关系发展的新台阶。”
-
-鸟井则在记者会上表示：“能够来到中国本身就有意义”，强调有必要继续保持对话。松本将此次访华之行总结为“80分，及格了”， 鸟井信吾也赞成这种说法。
-
-松本表示，21日与其会谈的何立峰对日本首相高市早苗去年11月围绕台湾有事在国会的答辩，以及《国家安全保障战略》等安保三文件表达了担忧，并要求日方“希望经济界积极发挥作用，促使日本政府采取正确的方针”。松本表示：“如果有机会与日本政府对话，我愿意谈及这一问题。”
-
-此外，谈及今后的日中关系，松本共同团长表示：“国家与国家之间缺乏对话。双方都只是在单方面表达自己的意见，希望政治家们能够多交流，该纠正的地方就加以纠正。”
-
-访华团还提出，恢复关西国际机场与中国各地之间的航线，以及加快稀土和重要矿产的出口许可审批、简化海关手续等方面的期待。此外，他还表达了希望中国再次出借大熊猫的愿望。虽然没有得到具体答复，但鸟井信吾在记者会上强调：“该说的话都说了。这次来访本身就能为下一步铺路。”
-
-此外，22日，访华团还与负责民间外交的中国人民对外友好协会会长杨万明举行了会谈。
-
-標籤：日本、中国、经济、亚洲
 
 
 ---
@@ -338,6 +334,34 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 
 ---
+### 日本关西访华团在北京举行记者会 强调访华使日中经济关系登上新台阶
+
+*2026-12-23 09:39｜更新：2026-12-23 09:40｜东京特约记者 楚良一*
+
+由关西经济联合会会长松本正义和大阪商工会议所会长鸟井信吾担任共同团长的关西经济界代表团，21日在北京人民大会堂与主要负责中国经济政策的国务院副总理何立峰举行了会谈。22日结束了全部行程。
+
+发表时间： 23/12/2026 - 10:39 更改时间： 23/12/2026 - 10:40
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/01dfb364-1736-11ea-b3a5-005056bf7c53/w:1024/p:16x9/chine%20japon%20190315.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本和中国的国旗。照片摄于2007年11月。</em></p>
+
+日本和中国的国旗。照片摄于2007年11月。 REUTERS/Toru Hanai/Files
+
+松本正义（住友电气工业公司会长）与鸟井信吾22日当天在北京市举行记者会。谈及与中国副总理何立峰等政府高层官员会面一事，松本表示：“这是推动经济关系发展的新台阶。”
+
+鸟井则在记者会上表示：“能够来到中国本身就有意义”，强调有必要继续保持对话。松本将此次访华之行总结为“80分，及格了”， 鸟井信吾也赞成这种说法。
+
+松本表示，21日与其会谈的何立峰对日本首相高市早苗去年11月围绕台湾有事在国会的答辩，以及《国家安全保障战略》等安保三文件表达了担忧，并要求日方“希望经济界积极发挥作用，促使日本政府采取正确的方针”。松本表示：“如果有机会与日本政府对话，我愿意谈及这一问题。”
+
+此外，谈及今后的日中关系，松本共同团长表示：“国家与国家之间缺乏对话。双方都只是在单方面表达自己的意见，希望政治家们能够多交流，该纠正的地方就加以纠正。”
+
+访华团还提出，恢复关西国际机场与中国各地之间的航线，以及加快稀土和重要矿产的出口许可审批、简化海关手续等方面的期待。此外，他还表达了希望中国再次出借大熊猫的愿望。虽然没有得到具体答复，但鸟井信吾在记者会上强调：“该说的话都说了。这次来访本身就能为下一步铺路。”
+
+此外，22日，访华团还与负责民间外交的中国人民对外友好协会会长杨万明举行了会谈。
+
+標籤：日本、中国、经济、亚洲
+
+
+---
 ### 美英再促释放黎智英 中方批借机炒作
 
 *2026-12-23 09:17｜更新：2026-12-23 09:18｜娜塔莎*
@@ -346,7 +370,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 10:17 更改时间： 23/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8d32d6fc-feb1-11f1-bfaa-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T020431Z-1893467952-RC20DPAD566J-RTRMADP-3-HONGKONG-JIMMY-LAI.jpg&q=75"></div><p align="center"><em>2026年12月22日，香港玛丽医院外停着一辆警用巴士，已停刊的报纸《苹果日报》创始人黎智英正是从监狱被转送至此。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8d32d6fc-feb1-11f1-bfaa-c96e65c7c051/w:1024/p:16x9/2026-12-23T020431Z-1893467952-RC20DPAD566J-RTRMADP-3-HONGKONG-JIMMY-LAI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日，香港玛丽医院外停着一辆警用巴士，已停刊的报纸《苹果日报》创始人黎智英正是从监狱被转送至此。</em></p>
 
 2026年12月22日，香港玛丽医院外停着一辆警用巴士，已停刊的报纸《苹果日报》创始人黎智英正是从监狱被转送至此。 © Lam Yik, Reuters
 
@@ -374,7 +398,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 09:51 更改时间： 23/12/2026 - 11:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca498e68-fead-11f1-99c9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T161039Z-1863381838-RC2038AOR17F-RTRMADP-3-NVIDIA-STOCKS.jpg&q=75"></div><p align="center"><em>资料图片：2024年6月2日，在台湾台北举行的COMPUTEX论坛前夕的一场活动中，英伟达首席执行官黄仁勋展示了英伟达Blackwell平台。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ca498e68-fead-11f1-99c9-93f4f5b28d02/w:1024/p:16x9/2026-12-17T161039Z-1863381838-RC2038AOR17F-RTRMADP-3-NVIDIA-STOCKS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：2024年6月2日，在台湾台北举行的COMPUTEX论坛前夕的一场活动中，英伟达首席执行官黄仁勋展示了英伟达Blackwell平台。</em></p>
 
 资料图片：2024年6月2日，在台湾台北举行的COMPUTEX论坛前夕的一场活动中，英伟达首席执行官黄仁勋展示了英伟达Blackwell平台。 REUTERS - Ann Wang
 
@@ -400,7 +424,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 09:38 更改时间： 23/12/2026 - 11:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F30f74bf2-feac-11f1-a001-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T065422Z-1531347809-RC2GX1A8X8RR-RTRMADP-3-CHINA-JAPAN-GALLIUM.jpg&q=75"></div><p align="center"><em>资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/30f74bf2-feac-11f1-a001-93f4f5b28d02/w:1024/p:16x9/2026-12-23T065422Z-1531347809-RC2GX1A8X8RR-RTRMADP-3-CHINA-JAPAN-GALLIUM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。</em></p>
 
 资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。 © Florence Lo, Reuters
 
@@ -430,7 +454,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F20437130-fea4-11f1-bbb4-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T045545Z-1147562721-RC2GDPAUTGLM-RTRMADP-3-PEOPLE-CLINT-EASTWOOD.jpg&q=75"></div><p align="center"><em>2020年1月3日，导演克林特·伊斯特伍德出席在美国加利福尼亚州洛杉矶举行的2019年美国电影学会（AFI）颁奖典礼午宴。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/20437130-fea4-11f1-bbb4-b345180e84f4/w:1024/p:16x9/2026-12-23T045545Z-1147562721-RC2GDPAUTGLM-RTRMADP-3-PEOPLE-CLINT-EASTWOOD.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2020年1月3日，导演克林特·伊斯特伍德出席在美国加利福尼亚州洛杉矶举行的2019年美国电影学会（AFI）颁奖典礼午宴。</em></p>
 
 2020年1月3日，导演克林特·伊斯特伍德出席在美国加利福尼亚州洛杉矶举行的2019年美国电影学会（AFI）颁奖典礼午宴。 © Mario Anzuoni, Reuters
 
@@ -452,7 +476,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 08:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3918bf2c-fea3-11f1-a145-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E9%25BB%258E%25E6%2599%25BA%25E8%258B%25B1-%25E5%259B%25BE%25E5%25B7%25A6-%25E7%2594%25B1%25E7%258B%25B1%25E4%25B8%25AD%25E8%25BD%25AC%25E5%25BE%2580%25E5%258C%25BB%25E9%2599%25A2%25E7%2595%2599%25E5%258C%25BB-%25E6%2583%25B9%25E6%259D%25A5%25E8%258B%25B1%25E5%259B%25BD%25E6%2594%25BF%25E7%2595%258C%25E5%2592%258C%25E4%25BA%25BA%25E6%259D%2583%25E7%25BB%2584%25E7%25BB%2587%25E5%2585%25B3%25E6%25B3%25A8-%25E9%2580%259F%25E8%25AF%25B7%25E8%258B%25B1%25E5%259B%25BD%25E9%25A6%2596%25E7%259B%25B8%25E8%25B4%259D%25E5%25AE%2589%25E5%25BE%25B7-%25E5%259B%25BE%25E5%258F%25B3-%25E4%25BB%258B%25E5%2585%25A5-%25E7%25BD%2591%25E4%25B8%258A%25E5%258F%258A%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3918bf2c-fea3-11f1-a145-93f4f5b28d02/w:1024/p:16x9/23-12-%E9%BB%8E%E6%99%BA%E8%8B%B1-%E5%9B%BE%E5%B7%A6-%E7%94%B1%E7%8B%B1%E4%B8%AD%E8%BD%AC%E5%BE%80%E5%8C%BB%E9%99%A2%E7%95%99%E5%8C%BB-%E6%83%B9%E6%9D%A5%E8%8B%B1%E5%9B%BD%E6%94%BF%E7%95%8C%E5%92%8C%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E5%85%B3%E6%B3%A8-%E9%80%9F%E8%AF%B7%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E8%B4%9D%E5%AE%89%E5%BE%B7-%E5%9B%BE%E5%8F%B3-%E4%BB%8B%E5%85%A5-%E7%BD%91%E4%B8%8A%E5%8F%8A%E8%B7%AF%E9%80%8F%E7%A4%BE%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。</em></p>
 
 黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。 © 网上及路透社资料图片
 
@@ -478,7 +502,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 08:27 更改时间： 23/12/2026 - 08:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc4b9277a-fea2-11f1-bc92-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E9%25A6%2599%25E6%25B8%25AF%25E6%259C%2580%25E6%2596%25B0%25E4%25B8%2580%25E5%25AE%2597%25E5%258A%25B5%25E5%2595%2586%25E8%25A2%25AB%25E7%25BD%2591%25E7%25BB%259C%25E6%2594%25BB%25E5%2587%25BB-%25E8%25B5%25B7%25E5%259B%25A0%25E7%2596%2591%25E4%25B8%258E%25E5%25BE%25AE%25E8%25BD%25AF%25E7%259A%2584IIS%25E6%25BC%258F%25E6%25B4%259E%25E6%259C%25AA%25E8%25A2%25AB%25E4%25BF%25AE%25E8%25A1%25A5%25E6%259C%2589%25E5%2585%25B3-%25E9%25A6%2599%25E6%25B8%25AF%25E8%25AF%2581%25E7%259B%2591%25E4%25BC%259A%25E4%25B8%25BA%25E6%25AD%25A4%25E6%2580%25A5%25E6%2580%25A5%25E6%2595%2591%25E4%25BA%25A1-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c4b9277a-fea2-11f1-bc92-c96e65c7c051/w:1024/p:16x9/23-12-%E9%A6%99%E6%B8%AF%E6%9C%80%E6%96%B0%E4%B8%80%E5%AE%97%E5%8A%B5%E5%95%86%E8%A2%AB%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E8%B5%B7%E5%9B%A0%E7%96%91%E4%B8%8E%E5%BE%AE%E8%BD%AF%E7%9A%84IIS%E6%BC%8F%E6%B4%9E%E6%9C%AA%E8%A2%AB%E4%BF%AE%E8%A1%A5%E6%9C%89%E5%85%B3-%E9%A6%99%E6%B8%AF%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BA%E6%AD%A4%E6%80%A5%E6%80%A5%E6%95%91%E4%BA%A1-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。</em></p>
 
 香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。 © 麦燕庭提供
 
@@ -512,7 +536,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 22/12/2026 - 20:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffd4651b8-65d6-11ec-84c2-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F063_1233854536.jpg&q=75"></div><p align="center"><em>American Red Cross</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fd4651b8-65d6-11ec-84c2-005056bfb2b6/w:1024/p:16x9/063_1233854536.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>American Red Cross</em></p>
 
 American Red Cross Getty Images via AFP - JON CHERRY
 
@@ -554,7 +578,7 @@ American Red Cross Getty Images via AFP - JON CHERRY
 
 发表时间： 22/12/2026 - 22:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe65c6c4a-f667-11f1-83c6-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T153400Z-1655216123-RC233PAK6C78-RTRMADP-3-UKRAINE-CRISIS-BRITAIN.jpg&q=75"></div><p align="center"><em>Президент України Володимир Зеленський</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e65c6c4a-f667-11f1-83c6-250d84a13695/w:1024/p:16x9/2026-12-07T153400Z-1655216123-RC233PAK6C78-RTRMADP-3-UKRAINE-CRISIS-BRITAIN.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Президент України Володимир Зеленський</em></p>
 
 Головне за тиждень: Трамп поговорив із Зеленським, а Нетаньягу втратив посаду прем'єра © Gareth Fuller / via Reuters
 
@@ -586,7 +610,7 @@ American Red Cross Getty Images via AFP - JON CHERRY
 
 发表时间： 22/12/2026 - 21:03 更改时间： 22/12/2026 - 21:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f52864-fe42-11f1-bdc3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F1444x920-le-francais-romain-cannone-affronte-le-japonais-minobe-kazuyasu-lors-de-la-finale-individuelle-de-l-epee-masculine-aux-championnats-du-monde-d-escrime-2022-au-caire-en-egypte-le-19-juillet-2022.jpg&q=75"></div><p align="center"><em>Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76f52864-fe42-11f1-bdc3-93f4f5b28d02/w:1024/p:16x9/1444x920-le-francais-romain-cannone-affronte-le-japonais-minobe-kazuyasu-lors-de-la-finale-individuelle-de-l-epee-masculine-aux-championnats-du-monde-d-escrime-2022-au-caire-en-egypte-le-19-juillet-2022.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022.</em></p>
 
 Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022. © AHMED GOMAA/CHINE NOUVELLE/SIPA
 
@@ -616,13 +640,13 @@ Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la fina
 
 *2026-12-22 19:38｜肖曼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 20:38
 
 美国参、众两院20、21日先后以压倒性多数通过 “现代化出口管制法案”（Export Controls Modernization Act），它整合3部法案，分别是“人工智能监督法案”（AI Overwatch Act）、“硬体技术管制多边协调法案”（MATCH Act）以及“芯片安全法案”（Chip Security Act）。美国国会通过的以上法案，主要目的是使中国更难获取芯片与高阶算力，接下来将送交美国总统特朗普签署。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5a78762-f86f-11ef-a1f0-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F2025-03-03T202022Z_456311992_RC2P5DA7KLWL_RTRMADP_3_USA-TRUMP.JPG&q=75"></div><p align="center"><em>2025年3月3日，美国华盛顿特区白宫罗斯福厅，美国总统唐纳德-特朗普（Donald Trump）站在台积电董事长兼首席执行官魏哲家旁边，宣布台湾半导体制造股份有限公司（台积电）投资事宜。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5a78762-f86f-11ef-a1f0-005056bfb2b6/w:1024/p:16x9/2025-03-03T202022Z_456311992_RC2P5DA7KLWL_RTRMADP_3_USA-TRUMP.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年3月3日，美国华盛顿特区白宫罗斯福厅，美国总统唐纳德-特朗普（Donald Trump）站在台积电董事长兼首席执行官魏哲家旁边，宣布台湾半导体制造股份有限公司（台积电）投资事宜。</em></p>
 
 2025年3月3日，美国华盛顿特区白宫罗斯福厅，美国总统唐纳德-特朗普（Donald Trump）站在台积电董事长兼首席执行官魏哲家旁边，宣布台湾半导体制造股份有限公司（台积电）投资事宜。 REUTERS - Leah Millis
 
@@ -657,36 +681,6 @@ Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la fina
 王国臣还认为，中国会表态，但主要是在嘴上反制，不一定会採取实际举措。尤其明年即将举行中共21大，再加上中国国家主席习近平本就追求晶片自主，不见得为此与美国撕破脸，他预测美中仍会保持表面和谐。但如果美国国会持续紧逼，中国可能被迫採取动作。
 
 標籤：美国、中国、台湾、人工智能、芯片、半导体、经贸、要闻分析
-
-
----
-### 俄罗斯揭幕一座纪念俄朝士兵的纪念碑
-
-*2026-12-22 19:06*
-
-俄罗斯 – 2026年12月22日，俄罗斯在库尔斯克市举行仪式，正式揭幕了一座纪念俄朝士兵的纪念碑，以表彰曾参与对抗乌克兰军队行动的朝鲜军人。莫斯科方面盛赞与朝鲜的“坚定友谊”。
-
-发表时间： 22/12/2026 - 20:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc6a0be6c-fe3a-11f1-a0d4-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fhqdefault-8.jpg&q=75"></div><p align="center"><em>Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie</em></p>
-
-Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie © YouTube
-
-韩国方面估计，约有2000名朝鲜士兵为俄罗斯作战而牺牲，而基辅方面则认为这一数字更高。
-
-雕塑由莫斯科格列科夫军事艺术家工作室制作，安放在库尔斯克市铁路区国际大街的一处公园内；普京此前在11月会见朝鲜劳动党中央书记赵甬元时曾表示计划于年底前揭幕。
-
-自2022年2月俄罗斯在乌克兰发动大规模攻势以来，朝鲜已成为俄罗斯最亲密的军事和政治盟友之一。俄罗斯国防部长安德烈·别洛乌索夫（Andreï Belooussov）在库尔斯克市为这座雕像揭幕，朝鲜军方官员也出席了揭幕仪式。
-
-安德烈·别洛乌索夫在俄罗斯国防部发布的一段视频中说道：雕像描绘了一名朝鲜士兵手持步枪和朝鲜国旗，与一名俄罗斯士兵并肩作战。“库尔斯克地区的行动展现了我们的团结和坚定友谊”。
-
-2024年，乌克兰军队在俄罗斯库尔斯克地区发动了反击。别洛乌索夫说道：“今天，我们再次并肩而立，共同面对当前的挑战和威胁，捍卫我们国家的主权”。
-
-普京于2024年访问朝鲜，显著加强了两国关系。西方和乌克兰都声称朝鲜向俄罗斯提供武器。
-
-这两个国家是世界上受制裁最严重的国家之一。俄罗斯对乌克兰的军事行动已持续近五年。
-
-標籤：俄罗斯、国际
 
 
 ---
@@ -844,6 +838,36 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 
 ---
+### 俄罗斯揭幕一座纪念俄朝士兵的纪念碑
+
+*2026-12-22 19:06*
+
+俄罗斯 – 2026年12月22日，俄罗斯在库尔斯克市举行仪式，正式揭幕了一座纪念俄朝士兵的纪念碑，以表彰曾参与对抗乌克兰军队行动的朝鲜军人。莫斯科方面盛赞与朝鲜的“坚定友谊”。
+
+发表时间： 22/12/2026 - 20:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c6a0be6c-fe3a-11f1-a0d4-dda51d11c6f2/w:1024/p:16x9/hqdefault-8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie</em></p>
+
+Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie © YouTube
+
+韩国方面估计，约有2000名朝鲜士兵为俄罗斯作战而牺牲，而基辅方面则认为这一数字更高。
+
+雕塑由莫斯科格列科夫军事艺术家工作室制作，安放在库尔斯克市铁路区国际大街的一处公园内；普京此前在11月会见朝鲜劳动党中央书记赵甬元时曾表示计划于年底前揭幕。
+
+自2022年2月俄罗斯在乌克兰发动大规模攻势以来，朝鲜已成为俄罗斯最亲密的军事和政治盟友之一。俄罗斯国防部长安德烈·别洛乌索夫（Andreï Belooussov）在库尔斯克市为这座雕像揭幕，朝鲜军方官员也出席了揭幕仪式。
+
+安德烈·别洛乌索夫在俄罗斯国防部发布的一段视频中说道：雕像描绘了一名朝鲜士兵手持步枪和朝鲜国旗，与一名俄罗斯士兵并肩作战。“库尔斯克地区的行动展现了我们的团结和坚定友谊”。
+
+2024年，乌克兰军队在俄罗斯库尔斯克地区发动了反击。别洛乌索夫说道：“今天，我们再次并肩而立，共同面对当前的挑战和威胁，捍卫我们国家的主权”。
+
+普京于2024年访问朝鲜，显著加强了两国关系。西方和乌克兰都声称朝鲜向俄罗斯提供武器。
+
+这两个国家是世界上受制裁最严重的国家之一。俄罗斯对乌克兰的军事行动已持续近五年。
+
+標籤：俄罗斯、国际
+
+
+---
 ### 中国AI企业“月之暗面”推出新模型 称可适配国产芯片
 
 *2026-12-22 17:03｜林兰*
@@ -852,7 +876,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 22/12/2026 - 18:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa723fcd8-8807-11f1-9b48-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F2026-07-24T055038Z-1330043159-RC25KMA2C4G2-RTRMADP-3-USA-CHINA-MOONSHOT.jpg&q=75"></div><p align="center"><em>The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a723fcd8-8807-11f1-9b48-005056bfb2b6/w:1024/p:16x9/2026-07-24T055038Z-1330043159-RC25KMA2C4G2-RTRMADP-3-USA-CHINA-MOONSHOT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026.</em></p>
 
 The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026. REUTERS - Florence Lo
 
@@ -876,7 +900,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 21:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4c5ec332-fe4a-11f1-829d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F0e66237bee23144a6e0fcf0d0878b252968c238c518cba659ab15d6aae7c6996.jpg&q=75"></div><p align="center"><em>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4c5ec332-fe4a-11f1-829d-c96e65c7c051/w:1024/p:16x9/0e66237bee23144a6e0fcf0d0878b252968c238c518cba659ab15d6aae7c6996.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures.</em></p>
 
 Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures. © REUTERS
 
@@ -908,7 +932,7 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 发表时间： 22/12/2026 - 22:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fad737ea8-b7da-11f1-baa8-55848da96185%2Fw%3A1024%2Fp%3A16x9%2FAP26261109184870.jpg&q=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ad737ea8-b7da-11f1-baa8-55848da96185/w:1024/p:16x9/AP26261109184870.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
 
 Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026. AP Photo/Ng Han Guan - Ng Han Guan
 
@@ -946,7 +970,7 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 
 发表时间： 22/12/2026 - 22:18 更改时间： 23/12/2026 - 09:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3fba6d4e-d383-11f1-a188-efcc5769f1db%2Fw%3A1024%2Fp%3A16x9%2F2026-10-26T022115Z-17969725-RC2PAOAYIUOS-RTRMADP-3-BRAZIL-ELECTION.jpg&q=75"></div><p align="center"><em>Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) speaks after losing the presidential runoff election, in Brasilia, Brazil October 25, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3fba6d4e-d383-11f1-a188-efcc5769f1db/w:1024/p:16x9/2026-10-26T022115Z-17969725-RC2PAOAYIUOS-RTRMADP-3-BRAZIL-ELECTION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) speaks after losing the presidential runoff election, in Brasilia, Brazil October 25, 2026.</em></p>
 
 Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) speaks after losing the presidential runoff election, in Brasilia, Brazil October 25, 2026. REUTERS/Agustin Marcarian REUTERS - Agustin Marcarian
 
@@ -980,7 +1004,7 @@ Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) spea
 
 发表时间： 22/12/2026 - 22:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5ae79684-fe4c-11f1-bc23-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F258412.jpg&q=75"></div><p align="center"><em>En Inde, Vinci s'offre 700 kilomètres de péages pour 1,5 milliard d'euros</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5ae79684-fe4c-11f1-bc23-dda51d11c6f2/w:1024/p:16x9/258412.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>En Inde, Vinci s'offre 700 kilomètres de péages pour 1,5 milliard d'euros</em></p>
 
 En Inde, Vinci s'offre 700 kilomètres de péages pour 1,5 milliard d'euros © AFP
 
@@ -993,46 +1017,6 @@ Safeway在古吉拉特邦和安得拉邦运营着九条收费公路特许经营�
 万喜集团计划“激活价值创造杠杆，尤其是在收费技术领域，并与旗下专业子公司Vialus协同合作。Vialus目前已管理印度超过40%的电子收费交易，并于2026年在拉贾斯坦邦和德里地区部署了该国首批两个自由流项目。” 因此，印度将成为Vinci Concessions在高速公路网络规模方面的第三大国家，仅次于法国（超过4400公里）和巴西（1200公里）。
 
 標籤：法国、欧洲
-
-
----
-### 也门发生血腥袭击：胡塞武装继续展开报复
-
-*2026-12-22 21:06*
-
-中东 – 据胡塞武装周二发布的消息，也门首都萨那（Sanaa）郊区一处贫困家庭营地遭到袭击，造成至少17人死亡，30人受伤。胡塞武装控制的萨那地区遭到袭击。胡塞武装指责沙特阿拉伯发动了此次袭击，而沙特阿拉伯支持国际社会承认的也门政府。
-
-发表时间： 22/12/2026 - 22:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb20ad204-f5b5-11f1-9cb2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261209-AA-09122026-3079930-v1-HighRes-SecurityMeasuresTightenedInYemenSTa.jpg&q=75"></div><p align="center"><em>Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen.</em></p>
-
-Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen. Anadolu via AFP - HAMZA MUSTAFA
-
-胡塞武装声称对沙特阿拉伯境内发生的多起袭击事件负责，以报复与伊朗结盟的胡塞武装。近几个月来，胡塞武装与利雅得之间的敌对行动不断升级。利雅得领导着一个军事联盟，正在也门进行军事干预。
-
-胡塞武装控制的萨巴通讯社援引该组织卫生部的消息称，“沙特敌人”袭击了位于也门首都北部巴尼哈里斯地区的阿赫法德·比拉尔营地，并补充说，遇难者中有妇女和儿童。卫生部还表示，鉴于伤势严重以及目前仍在搜寻和确认遇难者身份，预计死亡人数还会上升。
-
-也门政府发言人马吉德·阿卜杜拉·努扎伊利（Majed Abdullah Al-Nouzaily）通过社交网络X表示，政府军探测到胡塞武装从达马尔省发射的一枚弹道导弹落入巴尼哈里斯。
-
-路透社通过胡塞武装控制的马西拉电视台（Al-Masirah）播放的画面，确认了巴尼哈里斯的马吉利医院（Majli Hospital）的位置。该电视台报道称，视频显示袭击中有人丧生，其中包括儿童。路透社无法独立核实袭击的来源。
-
-袭击地点通过医院内外、建筑物、道路结构和一根电线杆等与卫星图像和历史图像相符的画面进行核实。然而，尽管12月22日之前没有发布过任何早期版本，但视频的拍摄日期仍无法确定。画面中出现的人员的死因也无法确认。
-
-马吉德·阿卜杜拉·努扎伊利指责胡塞武装“自冲突升级以来”，向“平民目标、居民区以及曼德海峡方向发射了数百枚弹道导弹和无人机”。
-
-也门新闻部一位不愿透露姓名的代表表示，利雅得领导的联军部队仅以军事目标为攻击目标。他指责胡塞武装在居民区安装导弹发射器并储存武器和无人机，危及平民安全。胡塞武装否认了这些指控。
-
-胡塞武装发言人谴责沙特阿拉伯的“屠杀”行为，包括对阿赫法德·比拉尔营地的袭击。胡塞武装发言人表示，该组织对沙特阿拉伯发动了三起军事行动，目标是乌斯曼尼亚的一座天然气厂、利雅得的沙特阿美石油公司设施以及吉赞港。
-
-自去年9月胡塞武装占领红海沿岸战略要地并向曼德海峡推进以来，胡塞武装与沙特阿拉伯之间的冲突不断升级。曼德海峡是海湾油气海上运输的重要航道。
-
-这些敌对行动使得联合国斡旋达成的2022年停火协议失效。该协议曾大幅减少了利雅得领导的联军与控制也门北部及其人口最稠密地区的胡塞武装之间的战斗。
-
-2015年，胡塞武装攻占也门首都萨那数月后，沙特阿拉伯对也门发动了军事干预。胡塞武装推翻了逃往亚丁的国际社会承认的也门政府。
-
-也门的人道主义危机已位列世界最严重之列，在经历了十多年的冲突后，数百万人依赖人道主义援助。
-
-標籤：军事、中东
 
 
 ---
@@ -1382,6 +1366,46 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 
 ---
+### 也门发生血腥袭击：胡塞武装继续展开报复
+
+*2026-12-22 21:06*
+
+中东 – 据胡塞武装周二发布的消息，也门首都萨那（Sanaa）郊区一处贫困家庭营地遭到袭击，造成至少17人死亡，30人受伤。胡塞武装控制的萨那地区遭到袭击。胡塞武装指责沙特阿拉伯发动了此次袭击，而沙特阿拉伯支持国际社会承认的也门政府。
+
+发表时间： 22/12/2026 - 22:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b20ad204-f5b5-11f1-9cb2-efe0e62d6892/w:1024/p:16x9/AFP-20261209-AA-09122026-3079930-v1-HighRes-SecurityMeasuresTightenedInYemenSTa.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen.</em></p>
+
+Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen. Anadolu via AFP - HAMZA MUSTAFA
+
+胡塞武装声称对沙特阿拉伯境内发生的多起袭击事件负责，以报复与伊朗结盟的胡塞武装。近几个月来，胡塞武装与利雅得之间的敌对行动不断升级。利雅得领导着一个军事联盟，正在也门进行军事干预。
+
+胡塞武装控制的萨巴通讯社援引该组织卫生部的消息称，“沙特敌人”袭击了位于也门首都北部巴尼哈里斯地区的阿赫法德·比拉尔营地，并补充说，遇难者中有妇女和儿童。卫生部还表示，鉴于伤势严重以及目前仍在搜寻和确认遇难者身份，预计死亡人数还会上升。
+
+也门政府发言人马吉德·阿卜杜拉·努扎伊利（Majed Abdullah Al-Nouzaily）通过社交网络X表示，政府军探测到胡塞武装从达马尔省发射的一枚弹道导弹落入巴尼哈里斯。
+
+路透社通过胡塞武装控制的马西拉电视台（Al-Masirah）播放的画面，确认了巴尼哈里斯的马吉利医院（Majli Hospital）的位置。该电视台报道称，视频显示袭击中有人丧生，其中包括儿童。路透社无法独立核实袭击的来源。
+
+袭击地点通过医院内外、建筑物、道路结构和一根电线杆等与卫星图像和历史图像相符的画面进行核实。然而，尽管12月22日之前没有发布过任何早期版本，但视频的拍摄日期仍无法确定。画面中出现的人员的死因也无法确认。
+
+马吉德·阿卜杜拉·努扎伊利指责胡塞武装“自冲突升级以来”，向“平民目标、居民区以及曼德海峡方向发射了数百枚弹道导弹和无人机”。
+
+也门新闻部一位不愿透露姓名的代表表示，利雅得领导的联军部队仅以军事目标为攻击目标。他指责胡塞武装在居民区安装导弹发射器并储存武器和无人机，危及平民安全。胡塞武装否认了这些指控。
+
+胡塞武装发言人谴责沙特阿拉伯的“屠杀”行为，包括对阿赫法德·比拉尔营地的袭击。胡塞武装发言人表示，该组织对沙特阿拉伯发动了三起军事行动，目标是乌斯曼尼亚的一座天然气厂、利雅得的沙特阿美石油公司设施以及吉赞港。
+
+自去年9月胡塞武装占领红海沿岸战略要地并向曼德海峡推进以来，胡塞武装与沙特阿拉伯之间的冲突不断升级。曼德海峡是海湾油气海上运输的重要航道。
+
+这些敌对行动使得联合国斡旋达成的2022年停火协议失效。该协议曾大幅减少了利雅得领导的联军与控制也门北部及其人口最稠密地区的胡塞武装之间的战斗。
+
+2015年，胡塞武装攻占也门首都萨那数月后，沙特阿拉伯对也门发动了军事干预。胡塞武装推翻了逃往亚丁的国际社会承认的也门政府。
+
+也门的人道主义危机已位列世界最严重之列，在经历了十多年的冲突后，数百万人依赖人道主义援助。
+
+標籤：军事、中东
+
+
+---
 ### 墨总统谴责该国一男子在美羁押期间死亡
 
 *2026-12-22 20:59*
@@ -1390,7 +1414,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 22/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F008e206e-f7ed-11f1-9466-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T171913Z-2009294704-RC2T7PA98GKN-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/008e206e-f7ed-11f1-9466-51ed6efca356/w:1024/p:16x9/2026-12-14T171913Z-2009294704-RC2T7PA98GKN-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。</em></p>
 
 2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。 © Jonathan Ernst, Reuters
 
@@ -1412,7 +1436,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 22/12/2026 - 22:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45e43ebe-fe4b-11f1-a6bb-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fimages-339.jpg&q=75"></div><p align="center"><em>Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/45e43ebe-fe4b-11f1-a6bb-b345180e84f4/w:1024/p:16x9/images-339.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023</em></p>
 
 Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023 © MarsYu/Getty Images
 
@@ -1436,7 +1460,7 @@ Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023 ©
 
 发表时间： 22/12/2026 - 22:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5d4f9e78-e90f-11f1-b450-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26226585555514.jpg&q=75"></div><p align="center"><em>Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du centre de dépouillement électoral, au Centre international de conférences de Mulungushi, à Lusaka, en Zambie, le 14 août 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5d4f9e78-e90f-11f1-b450-1991d4929b54/w:1024/p:16x9/AP26226585555514.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du centre de dépouillement électoral, au Centre international de conférences de Mulungushi, à Lusaka, en Zambie, le 14 août 2026.</em></p>
 
 Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du centre de dépouillement électoral, au Centre international de conférences de Mulungushi, à Lusaka, en Zambie, le 14 août 2026. © Alfonso Nqunjana / AP
 
@@ -1468,7 +1492,7 @@ Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du ce
 
 发表时间： 22/12/2026 - 18:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe4ab9096-fe2e-11f1-8c96-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2QBLKIX3YZAQ7HFQLTE6ON5SQQ.jpg&q=75"></div><p align="center"><em>La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e4ab9096-fe2e-11f1-8c96-216aed18483f/w:1024/p:16x9/2QBLKIX3YZAQ7HFQLTE6ON5SQQ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président</em></p>
 
 La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président © Mandel NGAN / AFP
 
@@ -1500,7 +1524,7 @@ La Croix Rouge proteste contre le projet de l'administration de Donald Trump de 
 
 发表时间： 22/12/2026 - 19:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1f88c146-fe36-11f1-ba94-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FRQDXLJP36FGF3IJEPMCVSVHXU4.jpg&q=75"></div><p align="center"><em>Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1f88c146-fe36-11f1-ba94-b345180e84f4/w:1024/p:16x9/RQDXLJP36FGF3IJEPMCVSVHXU4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026</em></p>
 
 Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP - TOMAS CUESTA
 
@@ -1530,7 +1554,7 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -1554,7 +1578,7 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 
 发表时间： 22/12/2026 - 15:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7356a078-fe17-11f1-8a25-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg&q=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7356a078-fe17-11f1-8a25-216aed18483f/w:1024/p:16x9/2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
 
 2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。 © Tyrone Siu, Reuters
 
@@ -1569,32 +1593,6 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 随着人工智能工具不断降低网络攻击门槛，全球多个政府部门、公共机构和企业近年都成为黑客攻击目标。香港监管机构呼吁金融业加强网络安全防护，以降低类似事件再次发生的风险。
 
 標籤：香港、港台
-
-
----
-### 法国缉毒创纪录 2025年查获可卡因84.3吨
-
-*2026-12-22 14:33｜更新：2026-12-22 15:29｜娜塔莎*
-
-法国反毒品办公室，也就是Ofast最新报告显示，法国2025年毒品查获量全面刷新2024年的纪录，其中可卡因查获量达到84.3吨，较前一年大增58%。法新社星期二引述这份报告指出，目前流入法国的可卡因，几乎全部掌握在不到10个大型贩毒网络手中。这些所谓的“超级进口商”，大多是法国人，长期驻扎海外，并与南美贩毒集团直接联系。
-
-发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
-
-在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
-
-报告指出，整个毒品犯罪体系涉及超过20万人，形成庞大的犯罪金字塔。可卡因查获量激增，主要归因于执法部门加强公海拦截行动，尤其是在加勒比海，以及来自西班牙和葡萄牙方向的毒品运输增加。当地出现俗称“毒品快艇”的高速船只，在海上接应来自拉丁美洲货轮运送的毒品，再运往欧洲。
-
-与此同时，由于法国自2025年夏季以来可卡因批发价格大幅下跌，也进一步刺激了国内消费。
-
-除了可卡因，法国今年还查获127.3吨大麻、960多公斤安非他命和冰毒、2.5吨氯胺酮，以及1.2吨海洛因。其中氯胺酮查获量暴增176%。此外，摇头丸和MDMA的查获数量也创下730万颗的新纪录，不过较去年减少19%。
-
-报告还指出，大麻仍然是法国消费最多的毒品，供应来源已扩展到加拿大、美国和泰国等新国家。另一方面，网络毒品交易持续增长，不仅加快犯罪活动，也使执法更加困难。
-
-法新社引述Ofast警告，毒品犯罪已成为法国国家安全面临的“生存性威胁”。数据显示，法国毒品市场规模已从2010年的23亿欧元，增至2023年的70亿欧元；如果近三年的趋势持续，预计到2030年，这个市场规模还可能再翻一倍。
-
-標籤：法国、毒品
 
 
 ---

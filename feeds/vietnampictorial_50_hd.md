@@ -2704,7 +2704,7 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/115-23-28-28.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 

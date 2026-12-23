@@ -174,29 +174,11 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 
 ---
-### Lima termasuk Undang Luak Johol dan Tunku Besar Tampin didapati bersalah hina mahkamah
-
-*2026-12-22 11:03｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1572815_NS19_15122026_MAHKAMAH_UNDANG-mpr.jpg&q=75"></div>
-
-SEREMBAN, 22 Dis: Mahkamah Tinggi di sini hari ini memutuskan bahawa lima individu termasuk Undang Luak Johol Datuk Muhammed Abdullah dan Tunku Besar Tampin Tunku Syed Razman Tunku Syed Idrus Al-Qadri menghina mahkamah kerana melanggar perintah injunksi ad interim yang dikeluarkan pada 5 Jun lepas.
-
-Hakim Roz Mawar Rozain membuat keputusan itu dalam prosiding komital bagi kes menghina mahkamah yang turut membabitkan bekas Undang Luak Sungei Ujong Mubarak Thahak@Dohak, bekas Undang Luak Jelebu Maarof Mat Rashad dan Abdul Rahim Yasin, yang tidak pernah dilantik secara sah sebagai Undang Luak Rembau.
-
-Bagaimanapun, mahkamah menolak permohonan komital terhadap bekas Shahbandar Sungei Ujong Badarudin Abdul Khalid dan memerintahkan pemohon, iaitu Dewan Keadilan dan Undang (DKU) serta setiausahanya, Raja Norazli Raja Nordin membayar RM25,000 sebagai kos kepada beliau, tertakluk kepada taksiran pendaftar.
-
-Ketika menjatuhkan hukuman, Roz Mawar Rozain memutuskan untuk tidak mengenakan hukuman penjara ke atas kelima-lima individu atas alasan kepentingan keadilan lebih terpelihara dengan mengarahkan mereka untuk mengambil langkah sewajarnya bagi membetulkan keadaan, menarik balik surat yang bertentangan dengan perintah injunksi dan memohon maaf secara terbuka.
-
-“Permohonan maaf yang dikemukakan oleh kelima-lima individu diterima manakala aku janji mereka untuk mematuhi perintah injunksi ad interim mengikut terma seperti yang diperjelas oleh mahkamah ini direkodkan,” katanya. -TVS
-
-
----
 ### Diplomasi MADANI Angkat martabat sukan, perkukuh hubungan serantau - PM
 
 *2026-12-22 14:17｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/PIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg?w=800&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 22 Dis: Malaysia memanfaatkan kekuatan diplomasi MADANI bukan sahaja di pentas persidangan antarabangsa dan meja rundingan malah turut memperluas kerjasama dalam usaha mengangkat martabat sukan.
 
@@ -222,7 +204,7 @@ Tahun depan, Malaysia kembali menggalas tanggungjawab selaku tuan rumah Sukan SE
 
 *2026-12-22 14:47｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F08%2Flogo_polis_1633594109-e1684308094497-2-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/08/logo_polis_1633594109-e1684308094497-2-1.jpg?w=800&ssl=1&quality=75"></div>
 
 BUKIT MERTAJAM, 22 Dis: Sepasang suami isteri yang dalam perjalanan ke tempat kerja maut selepas motosikal yang dinaiki mereka merempuh bahagian belakang sebuah lori di Kilometer 6.9 Lebuhraya Butterworth-Kulim (BKE) menghala ke Seberang Jaya, hari ini.
 
@@ -237,6 +219,28 @@ Beliau berkata kedua-dua mangsa mengalami kecederaan parah dan disahkan meningga
 Kes disiasat mengikut Seksyen 41(1) Akta Pengangkutan Jalan 1987.
 
 Nik Aminuddin turut menasihatkan pengguna jalan raya supaya sentiasa mematuhi peraturan lalu lintas, menggunakan laluan yang ditetapkan serta mengutamakan keselamatan diri dan pengguna jalan raya lain bagi mengelakkan kejadian yang tidak diingini. -TVS
+
+
+---
+### Angka korban di Gaza hampiri 75,000, sembilan lagi rakyat Palestin maut
+
+*2026-12-22 12:52｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/PIXX-20261031-GAZA-AFP-PALESTINE-01.jpg?w=800&ssl=1&quality=75"></div>
+
+ISTANBUL, 22 Dis: Sembilan lagi rakyat Palestin terkorban dan 32 yang lain cedera di Semenanjung Gaza dalam tempoh 24 jam lepas, menjadikan angka korban akibat genosid Israel meningkat kepada 74,956 orang, menurut Kementerian Kesihatan Gaza pada Selasa, lapor Anadolu Ajansi (AA).
+
+Dalam laporan statistik hariannya, kementerian itu memaklumkan bahawa sembilan mayat dan 32 individu yang cedera dibawa ke hospital di seluruh Semenanjung Gaza dalam tempoh 24 jam lepas.
+
+Menurut kementerian itu, jumlah keseluruhan rakyat Palestin yang cedera sejak genosid bermula pada Oktober 2023 meningkat kepada 176,709 orang.
+
+Kementerian itu memaklumkan bahawa jumlah rakyat Palestin yang terkorban sejak gencatan senjata berkuat kuasa pada 11 Okt 2025 meningkat kepada 1,817 orang, manakala 6,561 lagi cedera.
+
+Sebanyak 860 mayat turut ditemukan di bawah runtuhan sejak gencatan senjata berkuat kuasa, menurut kementerian itu.
+
+Peperangan Israel memusnahkan 90 peratus infrastruktur Gaza, dengan Pertubuhan Bangsa-Bangsa Bersatu (PBB) menganggarkan kos pembinaan semula sebanyak US$71.4 bilion.
+
+Meskipun gencatan senjata berkuat kuasa, Israel terus menyekat kemasukan makanan, ubat-ubatan, bekalan perubatan, bahan binaan tempat perlindungan dan rumah pasang siap dalam kuantiti yang mencukupi ke Gaza, dengan kira-kira 2.4 juta rakyat Palestin, termasuk 2.15 juta yang kehilangan tempat tinggal, hidup dalam keadaan amat daif. -TVS
 
 
 ---
@@ -402,33 +406,11 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 
 ---
-### Angka korban di Gaza hampiri 75,000, sembilan lagi rakyat Palestin maut
-
-*2026-12-22 12:52｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FPIXX-20261031-GAZA-AFP-PALESTINE-01.jpg&q=75"></div>
-
-ISTANBUL, 22 Dis: Sembilan lagi rakyat Palestin terkorban dan 32 yang lain cedera di Semenanjung Gaza dalam tempoh 24 jam lepas, menjadikan angka korban akibat genosid Israel meningkat kepada 74,956 orang, menurut Kementerian Kesihatan Gaza pada Selasa, lapor Anadolu Ajansi (AA).
-
-Dalam laporan statistik hariannya, kementerian itu memaklumkan bahawa sembilan mayat dan 32 individu yang cedera dibawa ke hospital di seluruh Semenanjung Gaza dalam tempoh 24 jam lepas.
-
-Menurut kementerian itu, jumlah keseluruhan rakyat Palestin yang cedera sejak genosid bermula pada Oktober 2023 meningkat kepada 176,709 orang.
-
-Kementerian itu memaklumkan bahawa jumlah rakyat Palestin yang terkorban sejak gencatan senjata berkuat kuasa pada 11 Okt 2025 meningkat kepada 1,817 orang, manakala 6,561 lagi cedera.
-
-Sebanyak 860 mayat turut ditemukan di bawah runtuhan sejak gencatan senjata berkuat kuasa, menurut kementerian itu.
-
-Peperangan Israel memusnahkan 90 peratus infrastruktur Gaza, dengan Pertubuhan Bangsa-Bangsa Bersatu (PBB) menganggarkan kos pembinaan semula sebanyak US$71.4 bilion.
-
-Meskipun gencatan senjata berkuat kuasa, Israel terus menyekat kemasukan makanan, ubat-ubatan, bekalan perubatan, bahan binaan tempat perlindungan dan rumah pasang siap dalam kuantiti yang mencukupi ke Gaza, dengan kira-kira 2.4 juta rakyat Palestin, termasuk 2.15 juta yang kehilangan tempat tinggal, hidup dalam keadaan amat daif. -TVS
-
-
----
 ### 古晋再传投资诈骗案 退休教师被骗近62万
 
 *2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/02/PIXX-20240210-ENVATO-SCAM-PHISHING.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
 
@@ -448,7 +430,7 @@ Meskipun gencatan senjata berkuat kuasa, Israel terus menyekat kemasukan makanan
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 
@@ -528,7 +510,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 *2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-REBAO-TVS-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-REBAO-TVS-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋22日讯） 南砂六桂堂宗亲会日前在石角德莎威拉博爱关怀中心召开会员大会，创会会长方文祥太平局绅获会员一致推选为新届理事会会长，拿督龚财兴则出任署理会长。
 

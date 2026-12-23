@@ -1,3 +1,23 @@
+### Can US and China maintain their brittle truce in 2027?
+
+*2026-12-23 12:09*
+
+US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.
+
+標籤：World
+
+
+---
+### Serbia's Student List nominates economics professor as prime minister
+
+*2026-12-23 11:56*
+
+Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.
+
+標籤：News
+
+
+---
 ### Lebanon: Hezbollah supporters block roads, light fires
 
 *2026-12-23 10:02*
@@ -173,26 +193,6 @@ Aoun said "I am the one who accuses" after a judge referred him to parliament an
 *2026-12-22 17:11*
 
 As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.
-
-標籤：World
-
-
----
-### Maradona's personal doctor sentenced to 10 years in prison
-
-*2026-12-22 16:46*
-
-Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
-
-標籤：News
-
-
----
-### Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?
-
-*2026-12-22 16:42*
-
-Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.
 
 標籤：World
 

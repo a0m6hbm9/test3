@@ -38,25 +38,11 @@
 
 
 ---
-### 持续发力与严惩一切威胁国民经济行为的决心
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1ebeefa33c986e66320fcb7c17d490bb.webp&q=75"></div>
-
-持续发力与严惩一切威胁国民经济行为的决心
-
-2026年十二月22日 周二 20:09
-
-阿尔及尔——国家正通过一系列威慑性与惩治性措施和规定，坚定推进打击跨境走私商品（尤其是补贴商品）的行动，旨在遏制这一损害国民经济的犯罪现象。
-
-
----
 ### 阿尔及利亚将获释的6名中国公民移交给中国有关部门
 
 *2026-12-23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6021d53a3371cc3152ac53774de8712e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/6021d53a3371cc3152ac53774de8712e.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及利亚将获释的6名中国公民移交给中国有关部门
 
@@ -70,7 +56,7 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd76a81ac59438cf1b9080a350b2b9e14.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d76a81ac59438cf1b9080a350b2b9e14.webp?w=800&ssl=1&quality=75"></div>
 
 中国广东管理学院代表团在阿尔及尔政府总部受到接待
 
@@ -122,7 +108,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc5d364f9de0bd6164c12f22be68c1d78.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/c5d364f9de0bd6164c12f22be68c1d78.webp?w=800&ssl=1&quality=75"></div>
 
 阿塔夫会见中华人民共和国驻阿尔及利亚大使
 
@@ -136,7 +122,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b293b4707b6e20f573e6f73b3628bfbc.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
 
@@ -260,7 +246,7 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc02181ca3ed5c7caeca93693f86c76c9.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/c02181ca3ed5c7caeca93693f86c76c9.webp?w=800&ssl=1&quality=75"></div>
 
 拉布先生会见联合国驻阿尔及利亚常驻协调员
 
@@ -302,7 +288,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde4ef76a8e33fd3a7c922145eefe47e7.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de4ef76a8e33fd3a7c922145eefe47e7.webp?w=800&ssl=1&quality=75"></div>
 
 国民议会：阿尔及利亚－埃及议会友好小组成立
 
@@ -340,31 +326,17 @@
 
 
 ---
-### 总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+### 持续发力与严惩一切威胁国民经济行为的决心
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F04f61c3b9a907c5daea01be3589e4736.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1ebeefa33c986e66320fcb7c17d490bb.webp&q=75"></div>
 
-总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+持续发力与严惩一切威胁国民经济行为的决心
 
-2026年十二月22日 周二 12:06
+2026年十二月22日 周二 20:09
 
-阿尔及尔——根据共和国总统阿卜杜勒马吉德·特本先生的重要指示，总理西菲·格里卜（Sifi Ghrieb）先生主持召开了一次跨部门部长级会议，专门讨论抗癌药物的供应保障问题。会议重点审议了通过采取必要的行政和监管措施，立即建立“绿色通道”，以加快相关药品进口的事宜。总理府周二发布的一份公报对此作出了说明。
-
-
----
-### 阿尔及利亚-阿曼苏丹国议会友好小组正式成立
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde358009a57349b1a853b342eafe9266.webp&q=75"></div>
-
-阿尔及利亚-阿曼苏丹国议会友好小组正式成立
-
-2026年十二月22日 周二 10:22
-
-成立仪式由国民人民议会副议长贝勒卡塞姆·梅斯纳迪（Belgacem Mesnadi）主持。出席仪式的人员包括阿曼苏丹国驻阿尔及利亚大使馆临时代办伊沙克·本·叶海亚·阿尔·阿姆里（Ishaq Bin Yahya Al Amri），以及外交部代表努雷丁·哈德夫（Noureddine Hadef）。
+阿尔及尔——国家正通过一系列威慑性与惩治性措施和规定，坚定推进打击跨境走私商品（尤其是补贴商品）的行动，旨在遏制这一损害国民经济的犯罪现象。
 
 
 ---
@@ -380,23 +352,11 @@
 
 
 ---
-### 第八届撒哈拉旅游国际节闭幕
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9a2ac2b00d409d1d334e0addfcb7faea.webp&q=75"></div>
-
-2026年十二月22日 周二 19:18
-
-阿德拉尔——在阿德拉尔举行为期三天的第八届撒哈拉旅游国际节各项活动于周一晚间在绚丽多彩的艺术氛围中落下帷幕，期间还向表现优异的参与者颁发了奖项。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -420,7 +380,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -444,7 +404,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=800&ssl=1&quality=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -468,7 +428,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -492,7 +452,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=800&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -512,7 +472,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=800&ssl=1&quality=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

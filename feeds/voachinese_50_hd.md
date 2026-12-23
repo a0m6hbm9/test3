@@ -1,14 +1,16 @@
-### 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+### 守护美国历史战场　为后人保留记忆
 
-*2026-12-23 05:00｜美国之音*
+*2026-12-23 12:00｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+
+美国各地正在继续庆祝美国建国250周年。其中一项纪念活动聚焦于1777年1月3日一场在新泽西州的普林斯顿战役。美国之音记者莱乌达基的报道。
+
+美国各地正在继续庆祝美国建国250周年。其中一项纪念活动聚焦于1777年1月3日一场在新泽西州的普林斯顿战役。。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
-
-联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。请看报道。
-
-联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
@@ -28,7 +30,41 @@
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+標籤：每日视频新闻
+
+
+---
+### 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+*2026-12-23 05:00｜美国之音*
+
+新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
+
+联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。请看报道。
+
+联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 標籤：每日视频新闻
 
@@ -104,6 +140,8 @@
 
 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
@@ -122,8 +160,6 @@
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
 標籤：每日视频新闻
 
 
@@ -137,6 +173,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
@@ -155,8 +193,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 標籤：每日视频新闻
 
@@ -668,6 +704,8 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 美国植物园（United States Botanic Garden）再次以一场精彩纷呈的节日展览，迎接节日的到来。展览灵感源自美国最具代表性的国家公园、历史遗迹和地标建筑。本次展览由美国植物园与美国国家公园管理局（National Park Service）携手呈现，旨在颂扬那些见证并讲述美国历史的自然奇观与历史瑰宝，也为该植物园的“美国250周年”（America250）庆祝活动画上了圆满的句号。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>特朗普总统会晤以色列新总理 伊朗与加沙成重点</em></p>
@@ -677,8 +715,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 標籤：每日视频新闻
 
@@ -700,6 +736,8 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
@@ -719,8 +757,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 標籤：每日视频新闻
 
@@ -953,54 +989,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)星期日在社交媒体上说，一座变电站受损导致当地四万多户家庭停电，他还表示俄军袭击了七个地区。
 
 標籤：美国、欧洲、军事、每日要闻
-
-
----
-### 继参议院无异议通过后，众议院抓紧审议强化限制向中国出售先进芯片法案
-
-*2026-12-21 18:16｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F87d94739-3b80-457c-8570-08df5c4514b2_w250_r1_s.jpeg&q=75"></div><p align="center"><em>资料照片：美国国会大厦(2026年12月21日)</em></p>
-
-美国参议院星期日(12月20日)凌晨通过了一部跨党派法案，以加强对中国和其他受关注国家出口先进超级智能(通常称人工智能或AI)芯片的管控。众议院目前正在加紧审议这部法案。
-
-共和党参议员皮特·里克斯(Pete Ricketts)在X平台发帖说：“我们通过了一项得到两党支持的方案，将保护我们的技术，加强我们的出口管制，并追究不良行为者的责任。”
-
-在通过这部法案之前，发生了一起涉及美国科技公司英伟达(Nvidia)及其首席执行官黄仁勋(Jensen Huang)的丑闻，同时有报道称，美国虽有限制措施但英伟达先进芯片仍流入中国。
-
-参议院无异议通过了《出口管制现代化法案》(Export Controls Modernization Act)，在此之前，一部包含芯片出口管制条款但内容范围更广的国防议案未能在参议院过关。
-
-《出口管制现代化法案》尚未成为法律，众议院定于星期一审议该法案。 参议院少数党领袖查克·舒默(Chuck Schumer)说，该法案旨在针对英伟达。
-
-这位参议院民主党领袖星期日说：“众议院星期一通过这部法案时，将树立起一个巨大的停止标志，告诉黄仁勋和英伟达：停止把你们的利润置于美国安全之上。”
-
-该法案还禁止向中国和其他敌手境内的买家出口受该法案管制的最先进芯片。对于其他某些先进芯片，美国商务部在批准拟议的许可证之前，必须至少提前15天通知指定的国会委员会。
-
-此外，该法案将要求建立安全保障机制，以侦查是否有受管制芯片被非法转运，并指示美国官员寻求与盟友就限制先进芯片制造设备的销售和服务达成协议。
-
-“共产主义中国购买、走私、窃取和抄袭我们的尖端技术的做法对美国国家安全和长期技术优势构成直接威胁，”共和党参议员汤姆·科顿(Tom Cotton)星期日在X平台写道。科顿是《芯片安全法案》(Chip Security Act)的发起人，该法案条款被纳入了《出口管制现代化法案》。
-
-“共和党人与民主党人都同意，我们还有更多的工作要做，”民主党参议员伊丽莎白·沃伦(Elizabeth Warren)在参议院银行委员会的声明中说。沃伦与共和党参议员吉姆·班克斯(Jim Banks)帮助起草了有关出口许可证的条款。
-
-中国外交部星期一表示，反对把经贸问题政治化并称将保护中国企业的利益。
-
-外交部发言人郭嘉昆在北京举行的例行记者会上说：“中方将采取坚决措施，坚定维护自身主权安全发展利益，保护中国企业正当权益。” 在上星期四的一次听证会上，参议员们就行政当局如何执行现有的限制措施质询了商务部长霍华德·卢特尼克(Howard Lutnick)。卢特尼克对参议员们说，商务部正在确立一项要求，以追踪销往海外的芯片。
-
-本月早些时候，联邦检察官 解封了一份取代前项起诉书的最新起诉书 ，指称三名男子串谋将装有英伟达高端芯片的服务器运往中国，违反了美国的出口规定。
-
-参议院通过的这部法案没有点出具体型号，但是路透社报道说，法案的限制措施将禁止向中国买家提供英伟达的B200和B300处理器以及水平类似的超威(AMD)芯片。英伟达的H200芯片若有美国政府批准，仍可销往中国，但需遵守发货限制并提前向国会通报。
-
-这部法案还包含了简称《硬件技术管制多边协调法案》(Multilateral Alignment of Technology Controls on Hardware Act)的条款。这部法案按英文缩写简称“The Match Act”，旨在加强对芯片制造设备的销售和服务的限制。
-
-荷兰首相罗布·耶腾(Rob Jetten)对唐纳德·特朗普(Donald Trump)总统说，这是一部“非常糟糕的法案”。该法案有可能影响荷兰的设备制造商阿斯麦(ASML)。
-
-在日本，设备制造商爱德万测试(Advantest)、东京威力科创(Tokyo Electron)和尼康(Nikon)对路透社说，他们正在关注这项议案。
-
-英伟达是一家美国半导体龙头企业，其先进芯片驱动着世界各地的超级智能(通常称人工智能或AI)系统和数据中心。华盛顿已经对向中国出口某些高性能芯片实施了限制，并表示这是出于国家安全关切，并担心该技术有可能加强北京的军事能力。
-
-2025年12月，特朗普总统宣布，英伟达可向已获批准的中国买家出售其H200处理器，但必须将其销售额的25%缴纳给美国政府。英伟达最先进的Blackwell芯片仍被禁止向中国销售。
-
-標籤：美国、国会报道、科技、美中关系、美中经贸、每日要闻
 
 
 ---
@@ -1324,6 +1312,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
@@ -1341,10 +1331,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 美国植物园节日展览致敬美国国家公园与历史遗迹
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
-
-送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 標籤：每日视频新闻
 

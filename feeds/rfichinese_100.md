@@ -1,3 +1,27 @@
+### 欧洲车市低迷 Stellantis暂停法国工厂生产
+
+*2026-12-23 12:17｜娜塔莎*
+
+法国斯泰兰蒂斯汽车集团（Stellantis）因销量下滑，将暂停旗下雷恩和索肖工厂生产。集团星期三向法新社确认，雷恩拉雅奈工厂将在2月全月停产，索肖工厂则将在2月增加8天技术性停工。
+
+发表时间： 23/12/2026 - 13:17
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92a07c48-feca-11f1-a126-c96e65c7c051/w:1024/p:16x9/2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
+
+2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
+
+雷恩工厂负责生产雪铁龙C5 Aircross SUV，近年来因裁员和自动化影响，员工人数已从2000年代的约1.2万人减少至目前约1850人。索肖工厂则主要生产标致3008和5008车型。
+
+斯泰兰蒂斯表示，欧洲汽车市场正面临激烈竞争和行业挑战，公司正根据客户需求调整产量，以控制库存和成本，并维持经销网络的财务稳定。
+
+此次停产反映出斯泰兰蒂斯正面临销量和利润下滑压力。包括生产标致、雪铁龙、菲亚特、克莱斯勒和Jeep等品牌的集团，近期也因财务状况和战略调整受到投资者和员工关注。
+
+与此同时，斯泰兰蒂斯正扩大与中国车企东风的合作，计划于2028年在雷恩工厂引入中国电动车品牌相关生产，以提高产能利用率。
+
+標籤：法国、汽车
+
+
+---
 ### 法国报纸摘要 - “走着瞧”：特朗普暗示否决限制芯片出口的法案，避免激化北京的话术？
 
 *2026-12-23 10:53｜更新：2026-12-23 11:10｜夏榕*
@@ -8,13 +32,13 @@
 
 美国影星兼导演克林特·伊斯特伍德周二在加州卡梅尔的自家牧场安然离世，享年96岁，死因为自然原因。其家庭经纪人苏西·阿龙斯发表声明：“我们怀着无比沉痛的心情宣布克林特·伊斯特伍德逝世”，并称他“在起伏的山丘与百年橡树、草莓树和松树间平静离去”，消息由《纽约时报》率先披露。法国各大日报随后迅速在头版或文化版重点报道了这一消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5fe0d8-feb0-11f1-b416-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c5fe0d8-feb0-11f1-b416-dda51d11c6f2/w:1024/p:16x9/2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普</em></p>
 
 美国总统唐纳德·特朗普 © Nathan Howard / Reuters
 
 《解放报》以《克林特·伊斯特伍德之死：善、恶与巨人》为题，回顾了这位从塞尔吉奥·莱昂内的西部片中被发掘、因《警探哈里》成为传奇、后以《不可饶恕》《廊桥遗梦》等片成为备受推崇的多产导演的一生，称其为好莱坞“长寿非凡的重量级人物”。並强调他是“好莱坞最后的古典大师”：从道德暧昧的西部片到哲学寓言，他毕生都在以美国暴烈的历史为背景，叩问“美国英雄”这一形象。他一生参与百余部影片，1993年凭《不可饶恕》、2005年凭《百万美元宝贝》两夺奥斯卡最佳影片与最佳导演，94岁高龄还完成了第41部、也是最后一部导演作品《 juror No.2》（2024）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac696240-feaa-11f1-a922-b345180e84f4%2Fw%3A1024%2FAP26357117388613.jpg&q=75"></div><p align="center"><em>Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à la première du film aux studios Warner Bros. à Burbank, en Californie, le mardi 9 décembre 2008.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ac696240-feaa-11f1-a922-b345180e84f4/w:1024/AP26357117388613.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à la première du film aux studios Warner Bros. à Burbank, en Californie, le mardi 9 décembre 2008.</em></p>
 
 Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à la première du film aux studios Warner Bros. à Burbank, en Californie, le mardi 9 décembre 2008. © AP Photo/Chris Pizzello
 
@@ -54,7 +78,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 11:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdc6b9d12-fe20-11f1-95d0-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T084212Z-1797400007-RC2Y4PA04NVG-RTRMADP-3-UKRAINE-CRISIS-SOUTHEASTASIA.jpg&q=75"></div><p align="center"><em>2026年12月10日，在泰国曼谷郊外，一名57岁男子的女儿——据她称其父被诱骗至俄罗斯参与乌克兰战争——手持一张父亲身穿俄罗斯军装的照片，与同样声称亲属被诱骗至俄罗斯的其他人合影。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dc6b9d12-fe20-11f1-95d0-c96e65c7c051/w:1024/p:16x9/2026-12-18T084212Z-1797400007-RC2Y4PA04NVG-RTRMADP-3-UKRAINE-CRISIS-SOUTHEASTASIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，在泰国曼谷郊外，一名57岁男子的女儿——据她称其父被诱骗至俄罗斯参与乌克兰战争——手持一张父亲身穿俄罗斯军装的照片，与同样声称亲属被诱骗至俄罗斯的其他人合影。</em></p>
 
 2026年12月10日，在泰国曼谷郊外，一名57岁男子的女儿——据她称其父被诱骗至俄罗斯参与乌克兰战争——手持一张父亲身穿俄罗斯军装的照片，与同样声称亲属被诱骗至俄罗斯的其他人合影。 © Athit Perawongmetha, Reuters
 
@@ -80,7 +104,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 11:25 更改时间： 23/12/2026 - 11:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2074b800-febb-11f1-8968-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T090100Z-490399076-RC27CPA5D2S3-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙南部、位于凯雷姆沙洛姆边境口岸的以色列一侧时向媒体发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2074b800-febb-11f1-8968-dda51d11c6f2/w:1024/p:16x9/2026-12-21T090100Z-490399076-RC27CPA5D2S3-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙南部、位于凯雷姆沙洛姆边境口岸的以色列一侧时向媒体发表讲话。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙南部、位于凯雷姆沙洛姆边境口岸的以色列一侧时向媒体发表讲话。 © Amir Cohen, Reuters
 
@@ -104,7 +128,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 11:12 更改时间： 23/12/2026 - 11:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbdf14300-feb6-11f1-942d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26357170585419.jpg&q=75"></div><p align="center"><em>2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bdf14300-feb6-11f1-942d-c96e65c7c051/w:1024/p:16x9/AP26357170585419.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。</em></p>
 
 2026年12月23日星期三，韩国银行工会成员在位于韩国首尔的总部举行集会，抗议将该行迁出首尔的提议。 © AP Photo/Ahn Young-joon
 
@@ -132,7 +156,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 10:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3647fe-feb7-11f1-96bd-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E5%25A4%25A9%25E4%25B8%25BB%25E6%2595%2599%25E9%25A6%2599%25E6%25B8%25AF%25E6%2595%2599%25E5%258C%25BA%25E4%25B8%25BB%25E6%2595%2599%25E5%2591%25A8%25E5%25AE%2588%25E4%25BB%2581%25E7%25BD%2595%25E6%259C%2589%25E5%259C%25B0%25E5%2585%25AC%25E5%25BC%2580%25E8%25B0%2588%25E8%25AE%25BA%25E8%25BF%2587%25E5%25BA%25A6%25E5%25BC%25BA%25E8%25B0%2583%25E5%259B%25BD%25E5%25AE%2589%25E4%25B9%258B%25E5%25BC%258A-%25E5%2585%25AC%25E6%2595%2599%25E9%25A2%2591%25E9%2581%2593%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75"></div><p align="center"><em>天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3647fe-feb7-11f1-96bd-c96e65c7c051/w:1024/p:16x9/23-12-%E5%A4%A9%E4%B8%BB%E6%95%99%E9%A6%99%E6%B8%AF%E6%95%99%E5%8C%BA%E4%B8%BB%E6%95%99%E5%91%A8%E5%AE%88%E4%BB%81%E7%BD%95%E6%9C%89%E5%9C%B0%E5%85%AC%E5%BC%80%E8%B0%88%E8%AE%BA%E8%BF%87%E5%BA%A6%E5%BC%BA%E8%B0%83%E5%9B%BD%E5%AE%89%E4%B9%8B%E5%BC%8A-%E5%85%AC%E6%95%99%E9%A2%91%E9%81%93%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。</em></p>
 
 天主教香港教区主教周守仁罕有地公开谈论过度强调国安之弊。 © 公教频道截图
 
@@ -164,7 +188,7 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 发表时间： 23/12/2026 - 10:47 更改时间： 23/12/2026 - 10:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe8817e88-feb5-11f1-b4b5-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26200486076545.jpg&q=75"></div><p align="center"><em>2024年12月7日星期六，华盛顿的美国司法部大楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8817e88-feb5-11f1-b4b5-c96e65c7c051/w:1024/p:16x9/AP26200486076545.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年12月7日星期六，华盛顿的美国司法部大楼。</em></p>
 
 2024年12月7日星期六，华盛顿的美国司法部大楼。 © AP Photo/Jose Luis Magana
 
@@ -177,34 +201,6 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 美国司法部表示，这次行动由专责打击东南亚诈骗园区的“诈骗中心特别工作组”主导，并感谢日本警方和法务省协助锁定、逮捕并引渡苏元淼，凸显国际执法合作打击跨国诈骗的重要性。
 
 標籤：美国、中国、国际司法、国际
-
-
----
-### 日本关西访华团在北京举行记者会 强调访华使日中经济关系登上新台阶
-
-*2026-12-23 09:39｜更新：2026-12-23 09:40｜东京特约记者 楚良一*
-
-由关西经济联合会会长松本正义和大阪商工会议所会长鸟井信吾担任共同团长的关西经济界代表团，21日在北京人民大会堂与主要负责中国经济政策的国务院副总理何立峰举行了会谈。22日结束了全部行程。
-
-发表时间： 23/12/2026 - 10:39 更改时间： 23/12/2026 - 10:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F01dfb364-1736-11ea-b3a5-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fchine%2520japon%2520190315.jpg&q=75"></div><p align="center"><em>日本和中国的国旗。照片摄于2007年11月。</em></p>
-
-日本和中国的国旗。照片摄于2007年11月。 REUTERS/Toru Hanai/Files
-
-松本正义（住友电气工业公司会长）与鸟井信吾22日当天在北京市举行记者会。谈及与中国副总理何立峰等政府高层官员会面一事，松本表示：“这是推动经济关系发展的新台阶。”
-
-鸟井则在记者会上表示：“能够来到中国本身就有意义”，强调有必要继续保持对话。松本将此次访华之行总结为“80分，及格了”， 鸟井信吾也赞成这种说法。
-
-松本表示，21日与其会谈的何立峰对日本首相高市早苗去年11月围绕台湾有事在国会的答辩，以及《国家安全保障战略》等安保三文件表达了担忧，并要求日方“希望经济界积极发挥作用，促使日本政府采取正确的方针”。松本表示：“如果有机会与日本政府对话，我愿意谈及这一问题。”
-
-此外，谈及今后的日中关系，松本共同团长表示：“国家与国家之间缺乏对话。双方都只是在单方面表达自己的意见，希望政治家们能够多交流，该纠正的地方就加以纠正。”
-
-访华团还提出，恢复关西国际机场与中国各地之间的航线，以及加快稀土和重要矿产的出口许可审批、简化海关手续等方面的期待。此外，他还表达了希望中国再次出借大熊猫的愿望。虽然没有得到具体答复，但鸟井信吾在记者会上强调：“该说的话都说了。这次来访本身就能为下一步铺路。”
-
-此外，22日，访华团还与负责民间外交的中国人民对外友好协会会长杨万明举行了会谈。
-
-標籤：日本、中国、经济、亚洲
 
 
 ---
@@ -338,6 +334,34 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 
 ---
+### 日本关西访华团在北京举行记者会 强调访华使日中经济关系登上新台阶
+
+*2026-12-23 09:39｜更新：2026-12-23 09:40｜东京特约记者 楚良一*
+
+由关西经济联合会会长松本正义和大阪商工会议所会长鸟井信吾担任共同团长的关西经济界代表团，21日在北京人民大会堂与主要负责中国经济政策的国务院副总理何立峰举行了会谈。22日结束了全部行程。
+
+发表时间： 23/12/2026 - 10:39 更改时间： 23/12/2026 - 10:40
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/01dfb364-1736-11ea-b3a5-005056bf7c53/w:1024/p:16x9/chine%20japon%20190315.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本和中国的国旗。照片摄于2007年11月。</em></p>
+
+日本和中国的国旗。照片摄于2007年11月。 REUTERS/Toru Hanai/Files
+
+松本正义（住友电气工业公司会长）与鸟井信吾22日当天在北京市举行记者会。谈及与中国副总理何立峰等政府高层官员会面一事，松本表示：“这是推动经济关系发展的新台阶。”
+
+鸟井则在记者会上表示：“能够来到中国本身就有意义”，强调有必要继续保持对话。松本将此次访华之行总结为“80分，及格了”， 鸟井信吾也赞成这种说法。
+
+松本表示，21日与其会谈的何立峰对日本首相高市早苗去年11月围绕台湾有事在国会的答辩，以及《国家安全保障战略》等安保三文件表达了担忧，并要求日方“希望经济界积极发挥作用，促使日本政府采取正确的方针”。松本表示：“如果有机会与日本政府对话，我愿意谈及这一问题。”
+
+此外，谈及今后的日中关系，松本共同团长表示：“国家与国家之间缺乏对话。双方都只是在单方面表达自己的意见，希望政治家们能够多交流，该纠正的地方就加以纠正。”
+
+访华团还提出，恢复关西国际机场与中国各地之间的航线，以及加快稀土和重要矿产的出口许可审批、简化海关手续等方面的期待。此外，他还表达了希望中国再次出借大熊猫的愿望。虽然没有得到具体答复，但鸟井信吾在记者会上强调：“该说的话都说了。这次来访本身就能为下一步铺路。”
+
+此外，22日，访华团还与负责民间外交的中国人民对外友好协会会长杨万明举行了会谈。
+
+標籤：日本、中国、经济、亚洲
+
+
+---
 ### 美英再促释放黎智英 中方批借机炒作
 
 *2026-12-23 09:17｜更新：2026-12-23 09:18｜娜塔莎*
@@ -346,7 +370,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 10:17 更改时间： 23/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8d32d6fc-feb1-11f1-bfaa-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T020431Z-1893467952-RC20DPAD566J-RTRMADP-3-HONGKONG-JIMMY-LAI.jpg&q=75"></div><p align="center"><em>2026年12月22日，香港玛丽医院外停着一辆警用巴士，已停刊的报纸《苹果日报》创始人黎智英正是从监狱被转送至此。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8d32d6fc-feb1-11f1-bfaa-c96e65c7c051/w:1024/p:16x9/2026-12-23T020431Z-1893467952-RC20DPAD566J-RTRMADP-3-HONGKONG-JIMMY-LAI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日，香港玛丽医院外停着一辆警用巴士，已停刊的报纸《苹果日报》创始人黎智英正是从监狱被转送至此。</em></p>
 
 2026年12月22日，香港玛丽医院外停着一辆警用巴士，已停刊的报纸《苹果日报》创始人黎智英正是从监狱被转送至此。 © Lam Yik, Reuters
 
@@ -374,7 +398,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 09:51 更改时间： 23/12/2026 - 11:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca498e68-fead-11f1-99c9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T161039Z-1863381838-RC2038AOR17F-RTRMADP-3-NVIDIA-STOCKS.jpg&q=75"></div><p align="center"><em>资料图片：2024年6月2日，在台湾台北举行的COMPUTEX论坛前夕的一场活动中，英伟达首席执行官黄仁勋展示了英伟达Blackwell平台。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ca498e68-fead-11f1-99c9-93f4f5b28d02/w:1024/p:16x9/2026-12-17T161039Z-1863381838-RC2038AOR17F-RTRMADP-3-NVIDIA-STOCKS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：2024年6月2日，在台湾台北举行的COMPUTEX论坛前夕的一场活动中，英伟达首席执行官黄仁勋展示了英伟达Blackwell平台。</em></p>
 
 资料图片：2024年6月2日，在台湾台北举行的COMPUTEX论坛前夕的一场活动中，英伟达首席执行官黄仁勋展示了英伟达Blackwell平台。 REUTERS - Ann Wang
 
@@ -400,7 +424,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 09:38 更改时间： 23/12/2026 - 11:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F30f74bf2-feac-11f1-a001-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T065422Z-1531347809-RC2GX1A8X8RR-RTRMADP-3-CHINA-JAPAN-GALLIUM.jpg&q=75"></div><p align="center"><em>资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/30f74bf2-feac-11f1-a001-93f4f5b28d02/w:1024/p:16x9/2026-12-23T065422Z-1531347809-RC2GX1A8X8RR-RTRMADP-3-CHINA-JAPAN-GALLIUM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。</em></p>
 
 资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。 © Florence Lo, Reuters
 
@@ -430,7 +454,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F20437130-fea4-11f1-bbb4-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T045545Z-1147562721-RC2GDPAUTGLM-RTRMADP-3-PEOPLE-CLINT-EASTWOOD.jpg&q=75"></div><p align="center"><em>2020年1月3日，导演克林特·伊斯特伍德出席在美国加利福尼亚州洛杉矶举行的2019年美国电影学会（AFI）颁奖典礼午宴。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/20437130-fea4-11f1-bbb4-b345180e84f4/w:1024/p:16x9/2026-12-23T045545Z-1147562721-RC2GDPAUTGLM-RTRMADP-3-PEOPLE-CLINT-EASTWOOD.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2020年1月3日，导演克林特·伊斯特伍德出席在美国加利福尼亚州洛杉矶举行的2019年美国电影学会（AFI）颁奖典礼午宴。</em></p>
 
 2020年1月3日，导演克林特·伊斯特伍德出席在美国加利福尼亚州洛杉矶举行的2019年美国电影学会（AFI）颁奖典礼午宴。 © Mario Anzuoni, Reuters
 
@@ -452,7 +476,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 08:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3918bf2c-fea3-11f1-a145-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E9%25BB%258E%25E6%2599%25BA%25E8%258B%25B1-%25E5%259B%25BE%25E5%25B7%25A6-%25E7%2594%25B1%25E7%258B%25B1%25E4%25B8%25AD%25E8%25BD%25AC%25E5%25BE%2580%25E5%258C%25BB%25E9%2599%25A2%25E7%2595%2599%25E5%258C%25BB-%25E6%2583%25B9%25E6%259D%25A5%25E8%258B%25B1%25E5%259B%25BD%25E6%2594%25BF%25E7%2595%258C%25E5%2592%258C%25E4%25BA%25BA%25E6%259D%2583%25E7%25BB%2584%25E7%25BB%2587%25E5%2585%25B3%25E6%25B3%25A8-%25E9%2580%259F%25E8%25AF%25B7%25E8%258B%25B1%25E5%259B%25BD%25E9%25A6%2596%25E7%259B%25B8%25E8%25B4%259D%25E5%25AE%2589%25E5%25BE%25B7-%25E5%259B%25BE%25E5%258F%25B3-%25E4%25BB%258B%25E5%2585%25A5-%25E7%25BD%2591%25E4%25B8%258A%25E5%258F%258A%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75"></div><p align="center"><em>黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3918bf2c-fea3-11f1-a145-93f4f5b28d02/w:1024/p:16x9/23-12-%E9%BB%8E%E6%99%BA%E8%8B%B1-%E5%9B%BE%E5%B7%A6-%E7%94%B1%E7%8B%B1%E4%B8%AD%E8%BD%AC%E5%BE%80%E5%8C%BB%E9%99%A2%E7%95%99%E5%8C%BB-%E6%83%B9%E6%9D%A5%E8%8B%B1%E5%9B%BD%E6%94%BF%E7%95%8C%E5%92%8C%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E5%85%B3%E6%B3%A8-%E9%80%9F%E8%AF%B7%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E8%B4%9D%E5%AE%89%E5%BE%B7-%E5%9B%BE%E5%8F%B3-%E4%BB%8B%E5%85%A5-%E7%BD%91%E4%B8%8A%E5%8F%8A%E8%B7%AF%E9%80%8F%E7%A4%BE%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。</em></p>
 
 黎智英(图左)由狱中转往医院留医，惹来英国政界和人权组织关注，速请英国首相贝安德(图右)介入。 © 网上及路透社资料图片
 
@@ -478,7 +502,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 23/12/2026 - 08:27 更改时间： 23/12/2026 - 08:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc4b9277a-fea2-11f1-bc92-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F23-12-%25E9%25A6%2599%25E6%25B8%25AF%25E6%259C%2580%25E6%2596%25B0%25E4%25B8%2580%25E5%25AE%2597%25E5%258A%25B5%25E5%2595%2586%25E8%25A2%25AB%25E7%25BD%2591%25E7%25BB%259C%25E6%2594%25BB%25E5%2587%25BB-%25E8%25B5%25B7%25E5%259B%25A0%25E7%2596%2591%25E4%25B8%258E%25E5%25BE%25AE%25E8%25BD%25AF%25E7%259A%2584IIS%25E6%25BC%258F%25E6%25B4%259E%25E6%259C%25AA%25E8%25A2%25AB%25E4%25BF%25AE%25E8%25A1%25A5%25E6%259C%2589%25E5%2585%25B3-%25E9%25A6%2599%25E6%25B8%25AF%25E8%25AF%2581%25E7%259B%2591%25E4%25BC%259A%25E4%25B8%25BA%25E6%25AD%25A4%25E6%2580%25A5%25E6%2580%25A5%25E6%2595%2591%25E4%25BA%25A1-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c4b9277a-fea2-11f1-bc92-c96e65c7c051/w:1024/p:16x9/23-12-%E9%A6%99%E6%B8%AF%E6%9C%80%E6%96%B0%E4%B8%80%E5%AE%97%E5%8A%B5%E5%95%86%E8%A2%AB%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E8%B5%B7%E5%9B%A0%E7%96%91%E4%B8%8E%E5%BE%AE%E8%BD%AF%E7%9A%84IIS%E6%BC%8F%E6%B4%9E%E6%9C%AA%E8%A2%AB%E4%BF%AE%E8%A1%A5%E6%9C%89%E5%85%B3-%E9%A6%99%E6%B8%AF%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%BA%E6%AD%A4%E6%80%A5%E6%80%A5%E6%95%91%E4%BA%A1-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。</em></p>
 
 香港最新一宗劵商被网络攻击，起因疑与微软的IIS漏洞未被修补有关，香港证监会为此急急救亡。 © 麦燕庭提供
 
@@ -512,7 +536,7 @@ SPI资产管理公司（SPI Asset Management）分析师殷尼斯（Stephen Inne
 
 发表时间： 22/12/2026 - 20:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffd4651b8-65d6-11ec-84c2-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F063_1233854536.jpg&q=75"></div><p align="center"><em>American Red Cross</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fd4651b8-65d6-11ec-84c2-005056bfb2b6/w:1024/p:16x9/063_1233854536.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>American Red Cross</em></p>
 
 American Red Cross Getty Images via AFP - JON CHERRY
 
@@ -554,7 +578,7 @@ American Red Cross Getty Images via AFP - JON CHERRY
 
 发表时间： 22/12/2026 - 22:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe65c6c4a-f667-11f1-83c6-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T153400Z-1655216123-RC233PAK6C78-RTRMADP-3-UKRAINE-CRISIS-BRITAIN.jpg&q=75"></div><p align="center"><em>Президент України Володимир Зеленський</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e65c6c4a-f667-11f1-83c6-250d84a13695/w:1024/p:16x9/2026-12-07T153400Z-1655216123-RC233PAK6C78-RTRMADP-3-UKRAINE-CRISIS-BRITAIN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Президент України Володимир Зеленський</em></p>
 
 Головне за тиждень: Трамп поговорив із Зеленським, а Нетаньягу втратив посаду прем'єра © Gareth Fuller / via Reuters
 
@@ -586,7 +610,7 @@ American Red Cross Getty Images via AFP - JON CHERRY
 
 发表时间： 22/12/2026 - 21:03 更改时间： 22/12/2026 - 21:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f52864-fe42-11f1-bdc3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F1444x920-le-francais-romain-cannone-affronte-le-japonais-minobe-kazuyasu-lors-de-la-finale-individuelle-de-l-epee-masculine-aux-championnats-du-monde-d-escrime-2022-au-caire-en-egypte-le-19-juillet-2022.jpg&q=75"></div><p align="center"><em>Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76f52864-fe42-11f1-bdc3-93f4f5b28d02/w:1024/p:16x9/1444x920-le-francais-romain-cannone-affronte-le-japonais-minobe-kazuyasu-lors-de-la-finale-individuelle-de-l-epee-masculine-aux-championnats-du-monde-d-escrime-2022-au-caire-en-egypte-le-19-juillet-2022.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022.</em></p>
 
 Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la finale individuelle de l'épée masculine aux Championnats du monde d'escrime 2022 au Caire, en Égypte, le 19 juillet 2022. © AHMED GOMAA/CHINE NOUVELLE/SIPA
 
@@ -616,13 +640,13 @@ Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la fina
 
 *2026-12-22 19:38｜肖曼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 22/12/2026 - 20:38
 
 美国参、众两院20、21日先后以压倒性多数通过 “现代化出口管制法案”（Export Controls Modernization Act），它整合3部法案，分别是“人工智能监督法案”（AI Overwatch Act）、“硬体技术管制多边协调法案”（MATCH Act）以及“芯片安全法案”（Chip Security Act）。美国国会通过的以上法案，主要目的是使中国更难获取芯片与高阶算力，接下来将送交美国总统特朗普签署。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5a78762-f86f-11ef-a1f0-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F2025-03-03T202022Z_456311992_RC2P5DA7KLWL_RTRMADP_3_USA-TRUMP.JPG&q=75"></div><p align="center"><em>2025年3月3日，美国华盛顿特区白宫罗斯福厅，美国总统唐纳德-特朗普（Donald Trump）站在台积电董事长兼首席执行官魏哲家旁边，宣布台湾半导体制造股份有限公司（台积电）投资事宜。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5a78762-f86f-11ef-a1f0-005056bfb2b6/w:1024/p:16x9/2025-03-03T202022Z_456311992_RC2P5DA7KLWL_RTRMADP_3_USA-TRUMP.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年3月3日，美国华盛顿特区白宫罗斯福厅，美国总统唐纳德-特朗普（Donald Trump）站在台积电董事长兼首席执行官魏哲家旁边，宣布台湾半导体制造股份有限公司（台积电）投资事宜。</em></p>
 
 2025年3月3日，美国华盛顿特区白宫罗斯福厅，美国总统唐纳德-特朗普（Donald Trump）站在台积电董事长兼首席执行官魏哲家旁边，宣布台湾半导体制造股份有限公司（台积电）投资事宜。 REUTERS - Leah Millis
 
@@ -657,36 +681,6 @@ Le Français Romain Cannone affronte le Japonais Minobe Kazuyasu lors de la fina
 王国臣还认为，中国会表态，但主要是在嘴上反制，不一定会採取实际举措。尤其明年即将举行中共21大，再加上中国国家主席习近平本就追求晶片自主，不见得为此与美国撕破脸，他预测美中仍会保持表面和谐。但如果美国国会持续紧逼，中国可能被迫採取动作。
 
 標籤：美国、中国、台湾、人工智能、芯片、半导体、经贸、要闻分析
-
-
----
-### 俄罗斯揭幕一座纪念俄朝士兵的纪念碑
-
-*2026-12-22 19:06*
-
-俄罗斯 – 2026年12月22日，俄罗斯在库尔斯克市举行仪式，正式揭幕了一座纪念俄朝士兵的纪念碑，以表彰曾参与对抗乌克兰军队行动的朝鲜军人。莫斯科方面盛赞与朝鲜的“坚定友谊”。
-
-发表时间： 22/12/2026 - 20:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc6a0be6c-fe3a-11f1-a0d4-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fhqdefault-8.jpg&q=75"></div><p align="center"><em>Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie</em></p>
-
-Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie © YouTube
-
-韩国方面估计，约有2000名朝鲜士兵为俄罗斯作战而牺牲，而基辅方面则认为这一数字更高。
-
-雕塑由莫斯科格列科夫军事艺术家工作室制作，安放在库尔斯克市铁路区国际大街的一处公园内；普京此前在11月会见朝鲜劳动党中央书记赵甬元时曾表示计划于年底前揭幕。
-
-自2022年2月俄罗斯在乌克兰发动大规模攻势以来，朝鲜已成为俄罗斯最亲密的军事和政治盟友之一。俄罗斯国防部长安德烈·别洛乌索夫（Andreï Belooussov）在库尔斯克市为这座雕像揭幕，朝鲜军方官员也出席了揭幕仪式。
-
-安德烈·别洛乌索夫在俄罗斯国防部发布的一段视频中说道：雕像描绘了一名朝鲜士兵手持步枪和朝鲜国旗，与一名俄罗斯士兵并肩作战。“库尔斯克地区的行动展现了我们的团结和坚定友谊”。
-
-2024年，乌克兰军队在俄罗斯库尔斯克地区发动了反击。别洛乌索夫说道：“今天，我们再次并肩而立，共同面对当前的挑战和威胁，捍卫我们国家的主权”。
-
-普京于2024年访问朝鲜，显著加强了两国关系。西方和乌克兰都声称朝鲜向俄罗斯提供武器。
-
-这两个国家是世界上受制裁最严重的国家之一。俄罗斯对乌克兰的军事行动已持续近五年。
-
-標籤：俄罗斯、国际
 
 
 ---
@@ -844,6 +838,36 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 
 ---
+### 俄罗斯揭幕一座纪念俄朝士兵的纪念碑
+
+*2026-12-22 19:06*
+
+俄罗斯 – 2026年12月22日，俄罗斯在库尔斯克市举行仪式，正式揭幕了一座纪念俄朝士兵的纪念碑，以表彰曾参与对抗乌克兰军队行动的朝鲜军人。莫斯科方面盛赞与朝鲜的“坚定友谊”。
+
+发表时间： 22/12/2026 - 20:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c6a0be6c-fe3a-11f1-a0d4-dda51d11c6f2/w:1024/p:16x9/hqdefault-8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie</em></p>
+
+Corée du Nord : Kim Jong-un célèbre le retour de ses soldats de Russie © YouTube
+
+韩国方面估计，约有2000名朝鲜士兵为俄罗斯作战而牺牲，而基辅方面则认为这一数字更高。
+
+雕塑由莫斯科格列科夫军事艺术家工作室制作，安放在库尔斯克市铁路区国际大街的一处公园内；普京此前在11月会见朝鲜劳动党中央书记赵甬元时曾表示计划于年底前揭幕。
+
+自2022年2月俄罗斯在乌克兰发动大规模攻势以来，朝鲜已成为俄罗斯最亲密的军事和政治盟友之一。俄罗斯国防部长安德烈·别洛乌索夫（Andreï Belooussov）在库尔斯克市为这座雕像揭幕，朝鲜军方官员也出席了揭幕仪式。
+
+安德烈·别洛乌索夫在俄罗斯国防部发布的一段视频中说道：雕像描绘了一名朝鲜士兵手持步枪和朝鲜国旗，与一名俄罗斯士兵并肩作战。“库尔斯克地区的行动展现了我们的团结和坚定友谊”。
+
+2024年，乌克兰军队在俄罗斯库尔斯克地区发动了反击。别洛乌索夫说道：“今天，我们再次并肩而立，共同面对当前的挑战和威胁，捍卫我们国家的主权”。
+
+普京于2024年访问朝鲜，显著加强了两国关系。西方和乌克兰都声称朝鲜向俄罗斯提供武器。
+
+这两个国家是世界上受制裁最严重的国家之一。俄罗斯对乌克兰的军事行动已持续近五年。
+
+標籤：俄罗斯、国际
+
+
+---
 ### 中国AI企业“月之暗面”推出新模型 称可适配国产芯片
 
 *2026-12-22 17:03｜林兰*
@@ -852,7 +876,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 22/12/2026 - 18:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa723fcd8-8807-11f1-9b48-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F2026-07-24T055038Z-1330043159-RC25KMA2C4G2-RTRMADP-3-USA-CHINA-MOONSHOT.jpg&q=75"></div><p align="center"><em>The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a723fcd8-8807-11f1-9b48-005056bfb2b6/w:1024/p:16x9/2026-07-24T055038Z-1330043159-RC25KMA2C4G2-RTRMADP-3-USA-CHINA-MOONSHOT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026.</em></p>
 
 The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a mobile phone, in this illustration picture taken July 24, 2026. REUTERS - Florence Lo
 
@@ -876,7 +900,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 22/12/2026 - 21:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4c5ec332-fe4a-11f1-829d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F0e66237bee23144a6e0fcf0d0878b252968c238c518cba659ab15d6aae7c6996.jpg&q=75"></div><p align="center"><em>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4c5ec332-fe4a-11f1-829d-c96e65c7c051/w:1024/p:16x9/0e66237bee23144a6e0fcf0d0878b252968c238c518cba659ab15d6aae7c6996.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures.</em></p>
 
 Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures. © REUTERS
 
@@ -908,7 +932,7 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 发表时间： 22/12/2026 - 22:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fad737ea8-b7da-11f1-baa8-55848da96185%2Fw%3A1024%2Fp%3A16x9%2FAP26261109184870.jpg&q=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ad737ea8-b7da-11f1-baa8-55848da96185/w:1024/p:16x9/AP26261109184870.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026.</em></p>
 
 Des visiteurs observent des puces informatiques à refroidissement liquide sur le stand de Sugon, une entreprise chinoise spécialisée dans le calcul haute performance et les technologies de centres de données, lors de la Conférence mondiale sur l'IA qui s'est tenue à Shanghai le 18 juillet 2026. AP Photo/Ng Han Guan - Ng Han Guan
 
@@ -946,7 +970,7 @@ Des visiteurs observent des puces informatiques à refroidissement liquide sur l
 
 发表时间： 22/12/2026 - 22:18 更改时间： 23/12/2026 - 09:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3fba6d4e-d383-11f1-a188-efcc5769f1db%2Fw%3A1024%2Fp%3A16x9%2F2026-10-26T022115Z-17969725-RC2PAOAYIUOS-RTRMADP-3-BRAZIL-ELECTION.jpg&q=75"></div><p align="center"><em>Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) speaks after losing the presidential runoff election, in Brasilia, Brazil October 25, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3fba6d4e-d383-11f1-a188-efcc5769f1db/w:1024/p:16x9/2026-10-26T022115Z-17969725-RC2PAOAYIUOS-RTRMADP-3-BRAZIL-ELECTION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) speaks after losing the presidential runoff election, in Brasilia, Brazil October 25, 2026.</em></p>
 
 Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) speaks after losing the presidential runoff election, in Brasilia, Brazil October 25, 2026. REUTERS/Agustin Marcarian REUTERS - Agustin Marcarian
 
@@ -980,7 +1004,7 @@ Brazilian presidential candidate Flavio Bolsonaro of the Liberal Party (PL) spea
 
 发表时间： 22/12/2026 - 22:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5ae79684-fe4c-11f1-bc23-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F258412.jpg&q=75"></div><p align="center"><em>En Inde, Vinci s'offre 700 kilomètres de péages pour 1,5 milliard d'euros</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5ae79684-fe4c-11f1-bc23-dda51d11c6f2/w:1024/p:16x9/258412.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>En Inde, Vinci s'offre 700 kilomètres de péages pour 1,5 milliard d'euros</em></p>
 
 En Inde, Vinci s'offre 700 kilomètres de péages pour 1,5 milliard d'euros © AFP
 
@@ -993,46 +1017,6 @@ Safeway在古吉拉特邦和安得拉邦运营着九条收费公路特许经营�
 万喜集团计划“激活价值创造杠杆，尤其是在收费技术领域，并与旗下专业子公司Vialus协同合作。Vialus目前已管理印度超过40%的电子收费交易，并于2026年在拉贾斯坦邦和德里地区部署了该国首批两个自由流项目。” 因此，印度将成为Vinci Concessions在高速公路网络规模方面的第三大国家，仅次于法国（超过4400公里）和巴西（1200公里）。
 
 標籤：法国、欧洲
-
-
----
-### 也门发生血腥袭击：胡塞武装继续展开报复
-
-*2026-12-22 21:06*
-
-中东 – 据胡塞武装周二发布的消息，也门首都萨那（Sanaa）郊区一处贫困家庭营地遭到袭击，造成至少17人死亡，30人受伤。胡塞武装控制的萨那地区遭到袭击。胡塞武装指责沙特阿拉伯发动了此次袭击，而沙特阿拉伯支持国际社会承认的也门政府。
-
-发表时间： 22/12/2026 - 22:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb20ad204-f5b5-11f1-9cb2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261209-AA-09122026-3079930-v1-HighRes-SecurityMeasuresTightenedInYemenSTa.jpg&q=75"></div><p align="center"><em>Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen.</em></p>
-
-Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen. Anadolu via AFP - HAMZA MUSTAFA
-
-胡塞武装声称对沙特阿拉伯境内发生的多起袭击事件负责，以报复与伊朗结盟的胡塞武装。近几个月来，胡塞武装与利雅得之间的敌对行动不断升级。利雅得领导着一个军事联盟，正在也门进行军事干预。
-
-胡塞武装控制的萨巴通讯社援引该组织卫生部的消息称，“沙特敌人”袭击了位于也门首都北部巴尼哈里斯地区的阿赫法德·比拉尔营地，并补充说，遇难者中有妇女和儿童。卫生部还表示，鉴于伤势严重以及目前仍在搜寻和确认遇难者身份，预计死亡人数还会上升。
-
-也门政府发言人马吉德·阿卜杜拉·努扎伊利（Majed Abdullah Al-Nouzaily）通过社交网络X表示，政府军探测到胡塞武装从达马尔省发射的一枚弹道导弹落入巴尼哈里斯。
-
-路透社通过胡塞武装控制的马西拉电视台（Al-Masirah）播放的画面，确认了巴尼哈里斯的马吉利医院（Majli Hospital）的位置。该电视台报道称，视频显示袭击中有人丧生，其中包括儿童。路透社无法独立核实袭击的来源。
-
-袭击地点通过医院内外、建筑物、道路结构和一根电线杆等与卫星图像和历史图像相符的画面进行核实。然而，尽管12月22日之前没有发布过任何早期版本，但视频的拍摄日期仍无法确定。画面中出现的人员的死因也无法确认。
-
-马吉德·阿卜杜拉·努扎伊利指责胡塞武装“自冲突升级以来”，向“平民目标、居民区以及曼德海峡方向发射了数百枚弹道导弹和无人机”。
-
-也门新闻部一位不愿透露姓名的代表表示，利雅得领导的联军部队仅以军事目标为攻击目标。他指责胡塞武装在居民区安装导弹发射器并储存武器和无人机，危及平民安全。胡塞武装否认了这些指控。
-
-胡塞武装发言人谴责沙特阿拉伯的“屠杀”行为，包括对阿赫法德·比拉尔营地的袭击。胡塞武装发言人表示，该组织对沙特阿拉伯发动了三起军事行动，目标是乌斯曼尼亚的一座天然气厂、利雅得的沙特阿美石油公司设施以及吉赞港。
-
-自去年9月胡塞武装占领红海沿岸战略要地并向曼德海峡推进以来，胡塞武装与沙特阿拉伯之间的冲突不断升级。曼德海峡是海湾油气海上运输的重要航道。
-
-这些敌对行动使得联合国斡旋达成的2022年停火协议失效。该协议曾大幅减少了利雅得领导的联军与控制也门北部及其人口最稠密地区的胡塞武装之间的战斗。
-
-2015年，胡塞武装攻占也门首都萨那数月后，沙特阿拉伯对也门发动了军事干预。胡塞武装推翻了逃往亚丁的国际社会承认的也门政府。
-
-也门的人道主义危机已位列世界最严重之列，在经历了十多年的冲突后，数百万人依赖人道主义援助。
-
-標籤：军事、中东
 
 
 ---
@@ -1382,6 +1366,46 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 
 ---
+### 也门发生血腥袭击：胡塞武装继续展开报复
+
+*2026-12-22 21:06*
+
+中东 – 据胡塞武装周二发布的消息，也门首都萨那（Sanaa）郊区一处贫困家庭营地遭到袭击，造成至少17人死亡，30人受伤。胡塞武装控制的萨那地区遭到袭击。胡塞武装指责沙特阿拉伯发动了此次袭击，而沙特阿拉伯支持国际社会承认的也门政府。
+
+发表时间： 22/12/2026 - 22:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b20ad204-f5b5-11f1-9cb2-efe0e62d6892/w:1024/p:16x9/AFP-20261209-AA-09122026-3079930-v1-HighRes-SecurityMeasuresTightenedInYemenSTa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen.</em></p>
+
+Des forces de sécurité interceptent des véhicules et effectuent des contrôles à divers endroits de la ville, dans un contexte d'affrontements persistants avec les Houthis, soutenus par l'Iran, le 9 décembre 2026 à Taëz, au Yémen. Anadolu via AFP - HAMZA MUSTAFA
+
+胡塞武装声称对沙特阿拉伯境内发生的多起袭击事件负责，以报复与伊朗结盟的胡塞武装。近几个月来，胡塞武装与利雅得之间的敌对行动不断升级。利雅得领导着一个军事联盟，正在也门进行军事干预。
+
+胡塞武装控制的萨巴通讯社援引该组织卫生部的消息称，“沙特敌人”袭击了位于也门首都北部巴尼哈里斯地区的阿赫法德·比拉尔营地，并补充说，遇难者中有妇女和儿童。卫生部还表示，鉴于伤势严重以及目前仍在搜寻和确认遇难者身份，预计死亡人数还会上升。
+
+也门政府发言人马吉德·阿卜杜拉·努扎伊利（Majed Abdullah Al-Nouzaily）通过社交网络X表示，政府军探测到胡塞武装从达马尔省发射的一枚弹道导弹落入巴尼哈里斯。
+
+路透社通过胡塞武装控制的马西拉电视台（Al-Masirah）播放的画面，确认了巴尼哈里斯的马吉利医院（Majli Hospital）的位置。该电视台报道称，视频显示袭击中有人丧生，其中包括儿童。路透社无法独立核实袭击的来源。
+
+袭击地点通过医院内外、建筑物、道路结构和一根电线杆等与卫星图像和历史图像相符的画面进行核实。然而，尽管12月22日之前没有发布过任何早期版本，但视频的拍摄日期仍无法确定。画面中出现的人员的死因也无法确认。
+
+马吉德·阿卜杜拉·努扎伊利指责胡塞武装“自冲突升级以来”，向“平民目标、居民区以及曼德海峡方向发射了数百枚弹道导弹和无人机”。
+
+也门新闻部一位不愿透露姓名的代表表示，利雅得领导的联军部队仅以军事目标为攻击目标。他指责胡塞武装在居民区安装导弹发射器并储存武器和无人机，危及平民安全。胡塞武装否认了这些指控。
+
+胡塞武装发言人谴责沙特阿拉伯的“屠杀”行为，包括对阿赫法德·比拉尔营地的袭击。胡塞武装发言人表示，该组织对沙特阿拉伯发动了三起军事行动，目标是乌斯曼尼亚的一座天然气厂、利雅得的沙特阿美石油公司设施以及吉赞港。
+
+自去年9月胡塞武装占领红海沿岸战略要地并向曼德海峡推进以来，胡塞武装与沙特阿拉伯之间的冲突不断升级。曼德海峡是海湾油气海上运输的重要航道。
+
+这些敌对行动使得联合国斡旋达成的2022年停火协议失效。该协议曾大幅减少了利雅得领导的联军与控制也门北部及其人口最稠密地区的胡塞武装之间的战斗。
+
+2015年，胡塞武装攻占也门首都萨那数月后，沙特阿拉伯对也门发动了军事干预。胡塞武装推翻了逃往亚丁的国际社会承认的也门政府。
+
+也门的人道主义危机已位列世界最严重之列，在经历了十多年的冲突后，数百万人依赖人道主义援助。
+
+標籤：军事、中东
+
+
+---
 ### 墨总统谴责该国一男子在美羁押期间死亡
 
 *2026-12-22 20:59*
@@ -1390,7 +1414,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 22/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F008e206e-f7ed-11f1-9466-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T171913Z-2009294704-RC2T7PA98GKN-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/008e206e-f7ed-11f1-9466-51ed6efca356/w:1024/p:16x9/2026-12-14T171913Z-2009294704-RC2T7PA98GKN-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。</em></p>
 
 2026年12月14日，墨西哥总统克劳迪娅·辛鲍姆在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会上出席全体会议。 © Jonathan Ernst, Reuters
 
@@ -1412,7 +1436,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 22/12/2026 - 22:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45e43ebe-fe4b-11f1-a6bb-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2Fimages-339.jpg&q=75"></div><p align="center"><em>Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/45e43ebe-fe4b-11f1-a6bb-b345180e84f4/w:1024/p:16x9/images-339.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023</em></p>
 
 Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023 © MarsYu/Getty Images
 
@@ -1436,7 +1460,7 @@ Le fisc britannique nie avoir dissimulé une fuite de données datant de 2023 ©
 
 发表时间： 22/12/2026 - 22:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5d4f9e78-e90f-11f1-b450-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26226585555514.jpg&q=75"></div><p align="center"><em>Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du centre de dépouillement électoral, au Centre international de conférences de Mulungushi, à Lusaka, en Zambie, le 14 août 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5d4f9e78-e90f-11f1-b450-1991d4929b54/w:1024/p:16x9/AP26226585555514.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du centre de dépouillement électoral, au Centre international de conférences de Mulungushi, à Lusaka, en Zambie, le 14 août 2026.</em></p>
 
 Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du centre de dépouillement électoral, au Centre international de conférences de Mulungushi, à Lusaka, en Zambie, le 14 août 2026. © Alfonso Nqunjana / AP
 
@@ -1468,7 +1492,7 @@ Des officiers de l'armée zambienne marchent à l'extérieur de l'enceinte du ce
 
 发表时间： 22/12/2026 - 18:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe4ab9096-fe2e-11f1-8c96-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2QBLKIX3YZAQ7HFQLTE6ON5SQQ.jpg&q=75"></div><p align="center"><em>La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e4ab9096-fe2e-11f1-8c96-216aed18483f/w:1024/p:16x9/2QBLKIX3YZAQ7HFQLTE6ON5SQQ.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président</em></p>
 
 La Croix Rouge proteste contre le projet de l'administration de Donald Trump de vendre la parcelle où est situé son siège pour y implanter le musée du président © Mandel NGAN / AFP
 
@@ -1500,7 +1524,7 @@ La Croix Rouge proteste contre le projet de l'administration de Donald Trump de 
 
 发表时间： 22/12/2026 - 19:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1f88c146-fe36-11f1-ba94-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FRQDXLJP36FGF3IJEPMCVSVHXU4.jpg&q=75"></div><p align="center"><em>Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1f88c146-fe36-11f1-ba94-b345180e84f4/w:1024/p:16x9/RQDXLJP36FGF3IJEPMCVSVHXU4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026</em></p>
 
 Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP - TOMAS CUESTA
 
@@ -1530,7 +1554,7 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -1554,7 +1578,7 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 
 发表时间： 22/12/2026 - 15:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7356a078-fe17-11f1-8a25-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg&q=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7356a078-fe17-11f1-8a25-216aed18483f/w:1024/p:16x9/2026-12-07T041646Z-1429745942-RC2R2PAIO18C-RTRMADP-3-HKEX-TRADING.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。</em></p>
 
 2026年12月7日，中国香港交易广场上展示着香港交易所（HKEX）——该市证券交易所运营商——的标志。 © Tyrone Siu, Reuters
 
@@ -1569,32 +1593,6 @@ Dans le quartier de Villa Fiorito, ville natale de Mardona, le 9 avril 2026 AFP 
 随着人工智能工具不断降低网络攻击门槛，全球多个政府部门、公共机构和企业近年都成为黑客攻击目标。香港监管机构呼吁金融业加强网络安全防护，以降低类似事件再次发生的风险。
 
 標籤：香港、港台
-
-
----
-### 法国缉毒创纪录 2025年查获可卡因84.3吨
-
-*2026-12-22 14:33｜更新：2026-12-22 15:29｜娜塔莎*
-
-法国反毒品办公室，也就是Ofast最新报告显示，法国2025年毒品查获量全面刷新2024年的纪录，其中可卡因查获量达到84.3吨，较前一年大增58%。法新社星期二引述这份报告指出，目前流入法国的可卡因，几乎全部掌握在不到10个大型贩毒网络手中。这些所谓的“超级进口商”，大多是法国人，长期驻扎海外，并与南美贩毒集团直接联系。
-
-发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
-
-在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
-
-报告指出，整个毒品犯罪体系涉及超过20万人，形成庞大的犯罪金字塔。可卡因查获量激增，主要归因于执法部门加强公海拦截行动，尤其是在加勒比海，以及来自西班牙和葡萄牙方向的毒品运输增加。当地出现俗称“毒品快艇”的高速船只，在海上接应来自拉丁美洲货轮运送的毒品，再运往欧洲。
-
-与此同时，由于法国自2025年夏季以来可卡因批发价格大幅下跌，也进一步刺激了国内消费。
-
-除了可卡因，法国今年还查获127.3吨大麻、960多公斤安非他命和冰毒、2.5吨氯胺酮，以及1.2吨海洛因。其中氯胺酮查获量暴增176%。此外，摇头丸和MDMA的查获数量也创下730万颗的新纪录，不过较去年减少19%。
-
-报告还指出，大麻仍然是法国消费最多的毒品，供应来源已扩展到加拿大、美国和泰国等新国家。另一方面，网络毒品交易持续增长，不仅加快犯罪活动，也使执法更加困难。
-
-法新社引述Ofast警告，毒品犯罪已成为法国国家安全面临的“生存性威胁”。数据显示，法国毒品市场规模已从2010年的23亿欧元，增至2023年的70亿欧元；如果近三年的趋势持续，预计到2030年，这个市场规模还可能再翻一倍。
-
-標籤：法国、毒品
 
 
 ---
@@ -2524,6 +2522,156 @@ Chine © 网络
 
 
 ---
+### 法国报纸摘要 - 比亚迪进军欧洲、美中角力拉美、法国农业迎战气候变迁
+
+*2026-11-29 11:24｜更新：2026-11-29 11:26｜娜塔莎*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 29/11/2026 - 12:24
+
+法国《世界报》周日版有三篇报导格外引人注目，分别聚焦中国车企进军法国市场、美中两大强权在拉丁美洲的角力，以及气候变迁下法国农业面临的转型困境。以下为您整理报导重点。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/75f195ca-ebdb-11f1-acc1-1991d4929b54/w:1024/p:16x9/AP26285558238982.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
+
+2026年10月12日，民众参观巴黎车展上的比亚迪展位。 AP Photo/Thibault Camus - Thibault Camus
+
+首先来看中国汽车製造商比亚迪进军法国市场。
+
+《世界报》指出，在欧洲汽车产业普遍面临衰退与产能过剩之际，中国电动车大厂比亚迪却反其道而行，准备大举投资法国东北部摩泽尔省的汉巴赫 工厂，也就是昔日生产 Smart 汽车的厂区。
+
+比亚迪已于十一月二十四日宣布收购这座目前由英国 Ineos Automotive 持有的工厂。交易预计在二零二七年第一季完成。比亚迪计画投入数亿欧元，初期生产油电混合 SUV，第一年目标约两万辆，并额外聘用五百名员工。目前工厂已有约九百名员工。
+
+到了二零二八年，产能预计进一步提升至十二万至十五万辆，并扩大车款，加入纯电动车型。若按照这个规模发展，整体投资金额可能超过十亿欧元。
+
+《世界报》分析，比亚迪选择在法国设厂，背后有几个重要考量。
+
+首先，中国汽车市场销售疲弱，比亚迪等中国车厂急需寻找海外成长空间。其次，欧盟对中国进口汽车课徵关税，也促使中国企业考虑直接在欧洲生产，以降低贸易壁垒带来的影响。
+
+此外，汉巴赫 工厂本身具有现成的生产设施，以及扩充空间。比亚迪也希望藉由在欧洲建立生产基地，朝2030年在欧洲年产一百万辆汽车的目标迈进。
+
+这项收购不仅是比亚迪扩张欧洲市场的重要一步，也凸显欧洲汽车产业在转型压力下，正逐渐成为中国车厂投资与布局的场域。
+
+第二篇报导，将视线转向拉丁美洲，以及美中两大强权之间日益複杂的竞争。
+
+《世界报》访问阿根廷国际关係学者伯纳贝·马拉卡尔扎( Bernabé Malacalza)。他指出，华盛顿与北京在拉丁美洲的竞争，已经不只是传统的势力范围之争，而是进一步延伸至科技、数据、港口、交通运输及关键矿产等战略节点。
+
+马拉卡尔扎认为，美国总统川普似乎倾向透过与中国国家主席习近平及俄罗 斯总统普丁对话，重新思考国际权力分配。他以"Donroe Doctrine"一词，形容川普版的门罗主义，也就是美国试图重新确立自己在美洲的主导地位。
+
+相较之下，中国在拉丁美洲的影响力，主要透过企业投资、贸易网络及金融机构逐步扩大。包括能源企业中石化、 中石油，以及电信企业华为和中兴，都在当地建立广泛的商业联繫。
+
+学者特别提醒，不能将中国在拉丁美洲的存在视为一个完全统一的政治集团。与过去透过国家贷款支持当地政府不同，现在中国的影响力更多是透过企业及商业活动渗透。
+
+另一方面，美国也积极介入当地事务，透过外交施压及投资条件，要求拉美国家重新考量与中国的合作关係。
+
+访问中，马拉卡尔扎还提出一个值得注意的观点：美中竞争的核心，已经从领土控制转向对全球网络关键节点的掌握，包括数据、半导体、稀土、港口及金融体系。
+
+他也批评，美国部分政治与军事菁英将中国描绘成无所不在的威胁，形成一种带有阴谋论色彩的政治叙事，过度放大中国经济存在可能转化为军事威胁的风险。
+
+对他而言，真正值得关注的是，拉丁美洲国家是否还能保有自己的外交自主权，而不是被迫在华盛顿与北京之间选边站。
+
+最后一篇报导，回到法国本土，聚焦气候变迁对农业造成的冲击。
+
+文章指出，经历二零二六年异常炎热及乾旱的夏季后，法国农业暴露出长期缺乏气候调适的问题。
+
+今年夏天，法国有超过一百万隻家禽死亡，玉米收成减少一半，甜菜产量预计减少三分之一，部分生菜因产量下降，价格甚至翻倍。许多畜牧业者也开始担心，未来是否还有足够的牧草餵养牲畜。
+
+法国政府估计，数以万计的农场受到冲击，甚至可能有百分之十的农场面临 倒闭。
+
+然而，气候变迁的警讯早在一九九零年，联合国政府间气候变迁专门委员会，也就是IPCC，发布第一份警告时，就已经出现。
+
+问题在于，法国农业长期以来对环保政策抱持戒心，产业内部也缺乏真正转型的共识。
+
+其中最具争议的议题就是水资源。部分农业团体主张兴建更多蓄水设施，以确保灌溉需求；环保团体则认为，面对水资源日益短缺，农业必须重新思考用水方式，甚至调整种植作物。
+
+但报导也指出，单靠灌溉并不足以解决问题。以旺代省一处农场为例，即使玉米已经灌溉，今年仍然损失百分之五十至六十的收成。
+
+法国政府十一月十二日宣布一项总额七亿二千五百万欧元的农业振兴计画，但专家认为，这笔资金只能算是短期起步，无法单独确保法国农业的长期韧性。
+
+未来真正的挑战，是如何改变农业生产模式，包括调整作物种类、发展更多元的农业生产，以及让食品加工产业跟上转型脚步。
+
+《世界报》最后指出，法国农业正处于一个关键转折点。随着大量农场即将面临世代交替，未来几年也可能成为重新规划农业生产结构的重要机会。
+
+標籤：法国、美国、拉丁美洲、中国、汽车、国际、法国报纸摘要
+
+
+---
+### 法国报纸摘要 - 各取所需、规避竞争：法国雷诺和中国吉利在巴西加强合作
+
+*2026-09-18 12:02｜艾娃*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+
+发表时间： 18/09/2026 - 14:02
+
+周五出版的全国性大报关注的焦点各不相同。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bd591476-383d-11f1-8ddf-005056bfb2b6/w:1024/p:16x9/AP19024518877630.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国雷诺汽车集团位于巴黎大区布洛涅-比扬库尔的总部。</em></p>
+
+法国雷诺汽车集团位于巴黎大区布洛涅-比扬库尔的总部。 AP - Christophe Ena
+
+法共《人道报》的头版标题是：《对“杀人许可”说不》，指出威权主义的失控现象正在全欧洲蔓延，分别发生在法国、瑞士、意大利这三个国家的三名受害者案例，是席卷欧洲的威权化倾向的三个缩影，这种倾向表现为警务人员享有“无罪推定”的优先权。
+
+左派《解放报》聚焦欧盟与加拿大的关系：认为加拿大总理《卡尼是反特朗普的代表》。报道了在斯特拉斯堡的欧洲议会，卡尼阐述与欧盟建立“未来联盟”的构想，他认为这一联盟将“足够强大，以至于无人能左右我们的选择”。特朗普对此已怒不可遏。
+
+天主教的《十字架报》关注俄罗斯《在战火阴影下的选举》，指出在俄国议会杜马选举前夕，在首府城市科斯特罗马（Kostroma）几乎没有任何竞选活动，选举结果也毫无悬念、已成定局。
+
+经济类《回声报》关心《儿童与屏幕：欧洲主动出击》，指出为保护未成年人免受网络危害，欧盟委员会周四公布了一项具有开创意义的立法，该法案禁止13岁以下儿童使用社交媒体，并规定15岁以下少儿需接受家长监管；在法国，继宪法委员会否决此前的相关举措后，一项新法案目前正在审议中。
+
+右派《费加罗报》则独家专访总理勒科尔尼，他介绍了准备削减540亿欧元的财政预算，目标是2027年将财政赤字控制在5%以内，并表示正向议员们阐述他将提出的预算削减方案。在承诺保持财政稳定的同时，他打算要求部分公务员和最富有的退休人员缴纳税款，且不排除冻结部分福利的可能。他说：《今天的努力，是为了避免明天的牺牲》。
+
+周五有关中国的报道，《回声报》和《费加罗报》不约而同都关注了法国汽车制造商雷诺的战略转向，在巴西与中国汽车集团吉利不断加深合作，不过报道角度略有不同，
+
+《回声报》强调双方合作是各取所需，报道了雷诺集团本周二宣布向巴西的库里蒂巴工厂追加投资3.2亿欧元，同时让三款新车进入工厂的生产线，其中两款来自吉利，包括插电式混合动力车型EX5，以及计划今年12月开始生产的纯电动小型车EX2。
+
+文章认为对吉利来说，这意味着可以利用雷诺已经建立起来的工厂和销售网络，更快进入巴西市场，同时通过本地生产规避最高达35%的进口汽车关税。目前，吉利在巴西拥有大约40个销售网点，而雷诺的销售网络达到约250个。
+
+但雷诺真正看重的，则是吉利的技术。《回声报》指出，雷诺将获得吉利的全球智能新能源架构（GEA）汽车平台的使用权，可以在这一平台的基础上开发自己的纯电动、插电式混合动力和混合动力车型。
+
+换句话说，面对新能源汽车转型以及中国车企的快速扩张，雷诺选择借助吉利已经成熟的技术平台，缩短开发周期并降低成本，而不是所有技术都从头开始进行研发。
+
+《费加罗报》把这一合作放到了更加严峻的市场背景下，指出雷诺在巴西市场明显受到中国汽车品牌冲击的现实。
+
+虽然在巴西已经经营近30年，但近年来雷诺的市场地位不断下降。与此同时，中国汽车品牌迅速进入巴西。其中比亚迪就是一个突出例子。根据报道，今年上半年，比亚迪在巴西的市场份额已经达到7.2%，雷诺则只有4.7%。
+
+因此，雷诺与吉利的合作，既是一项工业投资，也可以看作是雷诺应对中国汽车品牌竞争的一种方式。
+
+文章觉得有意思的是，吉利既是雷诺的竞争者，也是合作伙伴。
+
+吉利利用雷诺的工厂和销售网络扩大自己在巴西的业务；雷诺则利用吉利的技术和平台，加强自己的新能源汽车产品阵容。
+
+两家公司还在考虑把这种合作模式推广到巴西以外的市场。不过在欧洲，两家企业仍然保持明显的界限，雷诺并不准备向吉利开放自己在欧洲的工厂。
+
+標籤：法国、中国、汽车、经贸、法国报纸摘要
+
+
+---
+### 法国缉毒创纪录 2025年查获可卡因84.3吨
+
+*2026-12-22 14:33｜更新：2026-12-22 15:29｜娜塔莎*
+
+法国反毒品办公室，也就是Ofast最新报告显示，法国2025年毒品查获量全面刷新2024年的纪录，其中可卡因查获量达到84.3吨，较前一年大增58%。法新社星期二引述这份报告指出，目前流入法国的可卡因，几乎全部掌握在不到10个大型贩毒网络手中。这些所谓的“超级进口商”，大多是法国人，长期驻扎海外，并与南美贩毒集团直接联系。
+
+发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+
+在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
+
+报告指出，整个毒品犯罪体系涉及超过20万人，形成庞大的犯罪金字塔。可卡因查获量激增，主要归因于执法部门加强公海拦截行动，尤其是在加勒比海，以及来自西班牙和葡萄牙方向的毒品运输增加。当地出现俗称“毒品快艇”的高速船只，在海上接应来自拉丁美洲货轮运送的毒品，再运往欧洲。
+
+与此同时，由于法国自2025年夏季以来可卡因批发价格大幅下跌，也进一步刺激了国内消费。
+
+除了可卡因，法国今年还查获127.3吨大麻、960多公斤安非他命和冰毒、2.5吨氯胺酮，以及1.2吨海洛因。其中氯胺酮查获量暴增176%。此外，摇头丸和MDMA的查获数量也创下730万颗的新纪录，不过较去年减少19%。
+
+报告还指出，大麻仍然是法国消费最多的毒品，供应来源已扩展到加拿大、美国和泰国等新国家。另一方面，网络毒品交易持续增长，不仅加快犯罪活动，也使执法更加困难。
+
+法新社引述Ofast警告，毒品犯罪已成为法国国家安全面临的“生存性威胁”。数据显示，法国毒品市场规模已从2010年的23亿欧元，增至2023年的70亿欧元；如果近三年的趋势持续，预计到2030年，这个市场规模还可能再翻一倍。
+
+標籤：法国、毒品
+
+
+---
 ### 法国两少年涉恐遭起诉 “不屈法国”批未获袭击预警
 
 *2026-12-21 09:30｜更新：2026-12-21 09:33｜娜塔莎*
@@ -2532,7 +2680,7 @@ Chine © 网络
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -2558,7 +2706,7 @@ Chine © 网络
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -2582,7 +2730,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -2624,7 +2772,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2668,7 +2816,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2704,7 +2852,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2736,7 +2884,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -2768,7 +2916,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -2814,7 +2962,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2844,7 +2992,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -2868,7 +3016,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -2886,13 +3034,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -2934,7 +3082,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 20:13 更改时间： 13/12/2026 - 20:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc84d548e-f6e5-11f1-bb46-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg&q=75"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c84d548e-f6e5-11f1-bb46-79671445f994/w:1024/p:16x9/AFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
 
 2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。 © Kenzo Tribouillard / AFP
 
@@ -2962,7 +3110,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
 
 2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 
@@ -2986,7 +3134,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -3010,7 +3158,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0bfc35d6-f3c8-11f1-9a89-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg&q=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0bfc35d6-f3c8-11f1-9a89-39135063a4e7/w:1024/p:16x9/AFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
 
 2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。 © Hans Lucas via AFP - ANTOINE JAUSSAUD
 
@@ -3036,7 +3184,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -3062,7 +3210,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb3ceb56-f55d-11f1-97a2-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg&q=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db3ceb56-f55d-11f1-97a2-79671445f994/w:1024/p:16x9/AFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
 
 周五（12月11日），法国总理勒科尔尼在议会发言。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -3088,7 +3236,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:09 更改时间： 11/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa250feb2-f57c-11f1-8326-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg&q=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a250feb2-f57c-11f1-8326-efe0e62d6892/w:1024/p:16x9/2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
 
 2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS） via REUTERS - ADEK BERRY
 
@@ -3136,7 +3284,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 10/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F19070ae0-f4e4-11f1-88fb-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/19070ae0-f4e4-11f1-88fb-f7e012e49acf/w:1024/p:16x9/2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3164,7 +3312,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3194,7 +3342,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 09/12/2026 - 22:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F02a3833c-f417-11f1-8fcd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2Fimages-332.jpg&q=75"></div><p align="center"><em>France/Ukraine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/02a3833c-f417-11f1-8fcd-79671445f994/w:1024/p:16x9/images-332.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France/Ukraine</em></p>
 
 France/Ukraine © REUTERS - Alice Sacco
 
@@ -3226,7 +3374,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 09/12/2026 - 00:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aaf750a-f259-11f1-a00e-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg&q=75"></div><p align="center"><em>法国总理勒科尔尼</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0aaf750a-f259-11f1-a00e-bb901a9e300d/w:1024/p:16x9/2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国总理勒科尔尼</em></p>
 
 法国总理勒科尔尼 via REUTERS - JULIEN DE ROSA
 
@@ -3274,7 +3422,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 08/12/2026 - 22:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F71c4f0c6-f34e-11f1-a7cd-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg&q=75"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/71c4f0c6-f34e-11f1-a7cd-bb901a9e300d/w:1024/p:16x9/2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
 
 French President Macron holds a meeting about nuclear energy plans, in Paris via REUTERS - Teresa Suarez
 
@@ -3312,7 +3460,7 @@ French President Macron holds a meeting about nuclear energy plans, in Paris via
 
 发表时间： 07/12/2026 - 22:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6172191c-f284-11f1-b838-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg&q=75"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6172191c-f284-11f1-b838-39135063a4e7/w:1024/p:16x9/2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
 
 Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026 © 网络
 
@@ -3343,125 +3491,3 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 此外，这家由多个公共机构组成的研究所迄今没有独立的法律地位。刚获任命的所长由法国国防与国家安全秘书长领导。
 
 標籤：法国、人工智能、科技、网络
-
-
----
-### 要闻分析 - 法国总统大选升温　梅朗雄、格吕克斯曼、勒庞竞逐左中右格局
-
-*2026-12-06 22:30｜更新：2026-12-07 00:47｜娜塔莎*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 06/12/2026 - 23:30
-
-法新社报道，法国2027年总统大选竞逐升温，社会民主派候选人格吕克斯曼星期日举行首场大型竞选集会，试图在民调落后的情况下建立声势。他向支持者表示，希望避免法国走向一场由极右翼国民联盟领袖勒庞，与左翼激进派领袖梅朗雄对决的“自杀式第二轮选举”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe461785a-f1b1-11f1-bc24-dbc46eed09f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg&q=75"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
-
-2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。 © Sarah Meyssonnier, Reuters
-
-格吕克斯曼在巴黎东北部拉维莱特向支持者发表演说，宣称“共和国就是我们”。这名欧洲议会议员批评马克龙式的“个人化总统制”，主张建立更集体化的治理方式。他承诺，若当选，将推动比例代表制改革，让更多选民声音在国会得到反映。
-
-在经济方面，格吕克斯曼提出提高工资，让月收入低于4,000欧元的工人增加80至150欧元收入，资金来自对巨额遗产的征税。他亦提出教育、医疗、住房和退休制度改革。
-
-在外交政策上，格吕克斯曼强调支持欧洲团结及乌克兰，并主张欧洲保持战略自主。他亦因批评中国新疆人权问题，在2021年成为北京制裁对象；中国其后于2025年4月解除相关措施。欧洲方面表示，恢复交流并不代表放弃对人权问题的关注。
-
-目前格吕克斯曼支持率约9至11%，仍落后主要竞争对手。他需要吸引更多年轻选民和中间选民，才能提升竞争力。
-
-另一方面，首轮民调领先的国民联盟领袖勒庞，星期日在意大利罗马出席意大利兄弟党年度大会，寻求加强与欧洲右翼力量的合作。
-
-勒庞表示，欧盟目前过于官僚化，需要新的方向。她呼吁法国、意大利及西班牙等国合作推动欧盟改革，让欧洲国家在政策制定中拥有更大自主权。
-
-她表示，各国应重新强调国家身份、控制移民，以及维护文化和价值观。勒庞并与意大利总理梅洛尼以及右翼联盟领袖萨尔维尼会面，讨论共同关注的议题。
-
-不过，勒庞与梅洛尼在部分外交政策上仍有分歧。梅洛尼政府近年维持与欧盟合作，并支持向乌克兰提供援助；勒庞则曾表示，如果执政，将停止法国对乌克兰提供军事援助，并削减法国对欧盟的财政贡献。
-
-勒庞希望藉此次罗马之行展示国民联盟在欧洲右翼阵营中的影响力。她表示，法国、意大利及西班牙可以在部分议题上拥有共同愿景，但承认三国利益并不完全一致。
-
-至于左翼阵营，不屈服党领袖梅朗雄星期六在勒阿弗尔举行竞选集会，试图巩固自己的支持基础。他表示，左翼必须扩大选民范围，并批评右翼及自由派竞争者。
-
-梅朗雄将攻击焦点转向自由派候选人利斯纳，指责其政策方向与勒庞接近。他警告，如果右翼与极右翼在法国形成合作，将威胁社会保障和环境政策。
-
-在政策方面，梅朗雄主打更强的国家干预和社会改革。他提出提高最低工资、恢复60岁退休制度、增加公共服务投入，并推动以生态规划为核心的经济转型。他的政治纲领亦主张建立「第六共和」，改革现有制度并加强公民参与。
-
-在环境政策上，梅朗雄阵营强调减少化石能源依赖、推动能源转型，以及透过公共投资带动产业改革。
-
-他亦批评前总理菲利普，指责其支持减少公务员数量以及放宽监管等政策。
-
-不过，梅朗雄目前也面临新的竞争压力。近期民调显示，勒庞仍然保持第一轮投票领先，支持率约31%至33%；梅朗雄约17%至18%，自由派候选人利斯纳支持度上升至16%至18%，已接近梅朗雄。格吕克斯曼则约9%至11%。
-
-在第二轮投票假设中，如果由勒庞对阵梅朗雄，勒庞目前占有明显优势；但如果对手换成利斯纳，双方支持度可能接近。
-
-分析人士指出，今次选举反映法国传统左右格局正在改变。过去法国总统选举常被视为左右两派竞争，但近年极右翼崛起，加上左翼内部分裂，令选战呈现多方角力。
-
-对勒庞而言，关键在于如何将支持转化为足够广泛的选民联盟；对梅朗雄而言，则需要扩大支持面；至于格吕克斯曼，他试图填补中间左翼和反极端化选民之间的空间。
-
-民调机构提醒，任何民调只反映当前选民意向，并不能预测最终选举结果。距离2027年总统大选仍有时间，各主要政治阵营正在加快布局。
-
-標籤：法国、政治、要闻分析
-
-
----
-### 谁一旦当选法下届总统 要和中国“较量”一番？
-
-*2026-12-06 21:05｜更新：2026-12-06 21:36*
-
-法国 – 获得法国社会党及盟友的支持参选2027年法国总统大选候选人拉斐尔·格鲁克斯曼（Raphaël Glucksmann）在巴黎举行了首场竞选演讲。他提出了数字人权等新概念；为重振欧洲将向盟友提议各国签署一项“主权协议”。他在演讲中表示：如果当选总统，他将宣布进入“工业紧急状态”，并与北京“摊牌”（原词是-掰手腕）。
-
-发表时间： 06/12/2026 - 22:05 更改时间： 06/12/2026 - 22:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f373b0-f1b9-11f1-b592-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FMeeting-de-R-Glucksmann-au-Paris-Event-Center-le-6-d%25C3%25A9cembre-2026.jpeg&q=75"></div><p align="center"><em>Glucksmann lors de son meeting à Paris le 06 décembre 2026</em></p>
-
-Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa Suarez
-
-格鲁克斯曼表示：“欧洲不能再做世界的笑柄了！不能再惧怕莫斯科了！不能再对北京卑躬屈膝了！不能再依赖华盛顿或硅谷了！”
-
-总统候选人特别强调：“问题的根源在于我们的依赖性。我们的能源依赖、工业依赖和技术依赖”。
-
-格鲁克斯曼还表示：“30年来，我们的工业衰落了，其在GDP中的占比大幅下降”。他曾于10月11日赢得了社会民主党左翼党内初选，竞选演讲希望争取到更多的支持。他表示：“面对不公平的国际竞争，投降的时代已经结束”。“来自中国的钢铁、铝、太阳能电池板和电动汽车的浪潮并非仅仅是市场力量的产物，而是一场地缘政治攻势”。
-
-这位坚定的欧洲人随后详细阐述了“欧洲对美国和中国技术的依附”的看法。
-
-他把GAFA：谷歌、苹果、亚马逊、Facebook、Facebook）、X、Palantir、TikTok、阿里巴巴、Temu、希音Shein”都列为他的敌人，而且说也是法国人面对的敌人。
-
-格鲁克斯曼还表示：“我们将把法国变成抵抗先锋。我们将宣扬数字人权，并直击这种资本主义商业模式的核心”。但他强调，尽管面临所有这些挑战，为实现抵抗力量，法国“更需要欧洲”。
-
-他还表示：“从我担任总统的第一天起，我就会前往华沙、柏林、布鲁塞尔和其他地方，向我们的欧洲伙伴提出一项新的协议，一项主权协议，”旨在“重建”和“重振欧洲一体化进程”。
-
-拉斐尔·格鲁克斯曼宣布，他将提出“基于扩大法国核保护伞、深刻的重新定位以及在欧洲一体化进程中实现联邦飞跃的新安全架构”。“如果不能成功融合27个盟国，我们就聚集20个、15个或者10个，但我们一定会做到”。
-
-2021年3月。 欧盟以所谓“新疆人权问题”为由对中国有关人员和实体实施单边制裁后，中国外交部随即宣布对等反制，对包括格鲁克斯曼在内的10名欧方人员和4个实体实施制裁。
-
-制裁期间，格鲁克斯曼及其家属被禁止入境中国内地及香港、澳门特别行政区，与其关联的企业和机构也被限制同中国进行往来。格鲁克斯曼当时曾公开回应称，将中国制裁视为“荣誉勋章”。
-
-2025年4月，经过中欧双方后续的外交沟通与关系调整，中方于2025年4月正式解除了对格鲁克斯曼的制裁。
-
-標籤：政治、法国
-
-
----
-### 不敌病魔 冰桶挑战共同发起人奎恩病逝 – 法国国际广播电台 - RFI
-
-*2020-11-23 07:50｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-发表时间： 23/11/2020 - 08:50
-
-（法新社纽约22日电） 「冰桶挑战」募款活动共同发起人奎恩的支持者在脸书宣布，奎恩与俗称「渐冻症」的肌萎缩性脊髓侧索硬化症（ALS）搏斗7年后，今天与世长辞，享年37岁。
-
-奎恩（Pat Quinn）的脸书专页说，冰桶挑战（Ice Bucket Challenge）已成功为渐冻症患者募得超过2.2亿美元（约新台币63亿元），供医学研究所用。
-
-奎恩在纽约州扬克斯（Yonkers）出生长大，刚过完30岁生日不久，2013年3月8日便诊断罹患渐冻症，后来成了造就全球冰桶挑战风潮的大功臣之一。
-
-他的支持者在脸书说：「我们必须宣布一个令人沉痛的消息，派屈克（奎恩）今天早上辞世。他不屈不挠地与ALS搏斗，他鼓舞人心的精神和勇气将永留我们心中。」
-
-向奎恩家属致哀的留言涌入社群媒体，许多人对奎恩唤起各界对渐冻人的关注和找寻治疗方法的需求表示感激。
-
-2014年夏天，社群网路掀起冰桶挑战风潮，全球网友纷纷上传自己接受冰水洗礼的影片或照片，并点名他人响应这项挑战，为渐冻症研究募款。
-
-根据美国疾病管制暨预防中心（CDC），全美恐有约1.2至1.5万人罹患渐冻症，估计5%至10%病例据信属遗传性，但原因不明，目前仍无药物可有效治疗。
-
-奎恩和冰桶挑战另一发起人弗瑞兹（Pete Frates）曾一同被提名为「时代杂志」（Time）年度风云人物；曾是美国波士顿学院棒球队明星队长的弗瑞兹2012年诊断罹患渐冻症，与病魔缠斗7年后于去年底辞世，享年34岁。
-
-另一冰桶挑战发起人谢奈尔嘉（Anthony Senerchia）则于2017年过世，享年46岁。（译者：刘文瑜/核稿：卢映孜）

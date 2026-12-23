@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T10:02:00+00:00</updated>
+  <updated>2026-12-23T12:09:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf</id>
+    <title>Can US and China maintain their brittle truce in 2027?</title>
+    <updated>2026-12-23T12:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p>US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.
+</p>]]></content>
+    <link href="https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf"/>
+    <summary>US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.</summary>
+    <category term="World"/>
+    <published>2026-12-23T12:09:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf</id>
+    <title>Serbia's Student List nominates economics professor as prime minister</title>
+    <updated>2026-12-23T11:56:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.
+</p>]]></content>
+    <link href="https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.</summary>
+    <category term="News"/>
+    <published>2026-12-23T11:56:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf</id>
     <title>Lebanon: Hezbollah supporters block roads, light fires</title>
@@ -207,28 +229,6 @@
     <summary>As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.</summary>
     <category term="World"/>
     <published>2026-12-22T17:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf</id>
-    <title>Maradona's personal doctor sentenced to 10 years in prison</title>
-    <updated>2026-12-22T16:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.
-</p>]]></content>
-    <link href="https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.</summary>
-    <category term="News"/>
-    <published>2026-12-22T16:46:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?</title>
-    <updated>2026-12-22T16:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.
-</p>]]></content>
-    <link href="https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.</summary>
-    <category term="World"/>
-    <published>2026-12-22T16:42:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>

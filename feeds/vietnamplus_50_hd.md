@@ -120,11 +120,35 @@
 
 
 ---
+### “2026年幸福越南”奖颁奖典礼在河内举行
+
+*2026-12-23 17:29｜更新：2026-12-23 18:18｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jn_KbTGUbmhGFCyUWhFhrfl-YqbXfKsRoiJTXNxapjUZ-625D5zvzC_933qYcmq9xloXX0wVjz-XbILBOQKxb-XxBnUo5JmpNAu9VZtO_A2gQ/vnanet_potal-le-trao-giai-viet-nam-hanh-phuc-happy-vietnam-2026-9239963.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内——12月22日晚，越南文化体育与旅游部在河内瓯姬剧院举行以“越南——无尽的灵感源泉”为主题的“幸福越南——Happy Vietnam 2026”展览开幕式暨颁奖典礼。 越南文化体育与旅游部新闻局局长黎光自由在致开幕词时表示，设立该奖项不仅旨在反映越南在保障和促进人权方面取得的成就，还致力于激发民族自豪感，弘扬越南人民文化、智慧、魄力与奉献精神的内生力量。 黎光自由指出，本届评选以“越南——无尽的灵感源泉”为主题，聚焦人与劳动、创新之美。通过该奖项，文化体育与旅游部希望传播一个和平、人文、富有特色、充满活力、勇于创新的越南形象——一个不仅努力为本国人民创造幸福，而且积极为人类和平、合作、发展与共同幸福作出贡献的国家。 经过在越南形象推广平台（Vietnam.vn）为期4个月的征集，本届奖项共吸引来自全国34个省市及海外作者的1378名提交的11493件作品。评审委员会最终评选出36件优秀作品予以表彰，并精选150件摄影作品和30件视频作品参加展览。 在摄影类别中，一等奖授予作者阮廷贵的组照《为生者寻回幸福》。 在视频类别中，作者邓氏清泉的作品《岘港——新时代之舞》（Đà Nẵng - Dance of the New Age）荣获一等奖，讲述了年轻人在传统与现代的交融中追逐艺术梦想、探索新创作语言的故事。二等奖分别授予作者邓氏清玄的作品《越南人在肯尼亚种植“绿金”》和作者阮春长的作品《笑容中的越南》。 有关该奖项及参赛作品的详情请访问：https://happy.vietnam.vn。（完）
+
+標籤：幸福越南、Happy Vietnam、展览、开幕式、无尽的灵感源泉、文化产业、第80号决议、VNHP
+
+
+---
+### 越南与日本第十二次国防政策对话在胡志明市举行
+
+*2026-12-23 17:33｜更新：2026-12-23 18:17｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JnYllWODg-PnBjS22deeUqRoXBcGclguDNzam-04wfvJw/tnw-img8149.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社胡志明市——越南与日本第十二次国防政策对话23日下午在胡志明市举行。越南国防部副部长阮长胜上将与日本防卫审议官安藤敦史（Ando Atsushi）共同主持对话。 会上，阮长胜强调，越日第十二次国防政策对话具有重要意义，旨在落实两国高层关于防务合作的共识，增强两国国防部之间互信、紧密与务实的关系，推动双边防务合作不断发展，与越日全面战略伙伴关系相称。 在两国良好关系的基础上，自2025年2月在日本举行第十一次国防政策对话以来，越日防务合作继续得到双方重视，并取得了突出务实成果，如高层互访频繁，各项对话与磋商机制有效维持等。 安藤敦史对越日第十二次国防政策对话重要意义的评价表示赞同。他表示，在2026年举行的多次会谈中，越南国防部部长与日本防卫大臣就推动双边防务合作迈上新台阶的诸多内容深入交换意见。 在本次国防政策对话上，双方就共同关心的国际问题交换意见，评估双方合作情况，并围绕未来加强防务合作进行讨论。此次对话是双方分享目标以及困难和障碍的重要框架，旨在基于各自的理解、经验和优势，进一步推动防务合作。 对于未来合作方向，在已签署文件和协议的基础上，双方将重点推进各层级，特别是高层互访，有效维持现有合作机制；加强军兵种合作、国防工业、人员培训、联合国维和行动以及多边合作，相互支持对方圆满履行2027—2030年周期东盟防长扩大会议（ADMM+）专家工作组的共同主席职责等。 当天下午，第二次越日外交和国防副部长级对话（2+2对话）在胡志明市举行。（完）
+
+標籤：越南与日本第十二次国防政策对话、胡志明市、防务合作、国防政策、越日、日本、融入国际、国防安全、CPTPP、NQ 59
+
+
+---
 ### 非洲南苏丹庆祝越南人民军建军82周年 友谊跨越国界
 
 *2026-12-23 17:33｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXx0aevs568o%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Xx0aevs568o/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南驻南苏丹本提乌的军人迎来了一个别样的12月22日。
 
@@ -152,7 +176,7 @@
 
 *2026-12-23 16:10｜更新：2026-12-23 16:53｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVTL5hH26vckjm1bO-ZPg-RBoEobdrkwna41BthRlpF0MaEnSfZkz2CzRWHxJ1vXPengxp1CrgfV35wRO3sQST3kkHidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVTL5hH26vckjm1bO-ZPg-RBoEobdrkwna41BthRlpF0MaEnSfZkz2CzRWHxJ1vXPengxp1CrgfV35wRO3sQST3kkHidgF7ZVyZhtvQBWqxWvA/vnanet_potal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——自2027年1月1日起，越南六部重要法律正式生效实施，旨在推进分权授权、简化行政审批程序并提升国家管理效能，包括：《公证法若干条款修改补充法》、《法律援助法若干条款修改补充法》、《宗教信仰法》、《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》、《企业所得税法、非农业用地使用税法、个人所得税法若干条款修改补充法》以及《国家预算法》，旨在推进分权授权、简化行政审批程序并提升国家管理效能。 推进分权授权 简化公证手续 《公证法若干条款修改补充法》推进公证国家管理领域的分权授权，以契合两级地方政府组织模式。关于公证手续与档案的规定朝着简化方向修订，加强在受理材料和处理公证申请过程中的数据开发与利用。 扩大法律援助覆盖范围 《法律援助法若干条款修改补充法》扩大了受助人群范围，加强分级管理，调动社会资源并推进数字化转型，有助于保障人权和公民权利。根据该法，享受法律援助的对象还包括依据越南缔结或参加的国际条约有资格获得法律援助的外国人。 保障网络空间内的宗教信仰自由权 《宗教信仰法》旨在保障每个人的信仰和宗教自由权，适应两级地方政府模式，满足数字化转型与国际融入的要求。该法规定，组织和个人在网络空间开展信仰和宗教活动时，须向国家主管机关履行通报、登记或申请手续并遵守法律规定。 削减农业与环境领域40项行政审批程序 《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》削减40项行政审批程序、简化12项行政审批程序、取消40项经营条件；同时将原属农业与环境部权限的24项行政审批程序下放给省级人民委员会主席执行。值得注意的是，该法将植物保护药剂登记证的有效期从5年延长至10年。 扩大税收优惠 支持中小企业发展 《企业所得税法、非农业用地使用税法和个人所得税法若干条款修改补充法》规定，中小企业自首次取得企业登记证之日起，免缴企业所得税3年。自2027纳税年度起，企业自主选择计税方式的年营业收入门槛由30亿越盾提高至100亿越盾。自2027年7月1日起，撂荒土地按0.2%的税率征税，且不设税额上限；获批分期投资项目的用地适用0.03%的税率。 统一国家预算与公共投资管理 《国家预算法》将取代现行的《国家预算法》和《公共投资法》。该法的根本创新在于整合国家预算与公共投资相关法律规定，确保公共财政资源管理、分配与使用的统一性；同时继续推进分级授权，增强地方在预算管理与调控中的主动性。（完）
 
@@ -164,61 +188,11 @@
 
 *2026-12-23 16:31｜更新：2026-12-23 16:38｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt50b0okSoBdS1LA06cZo2Gw6pkDzV-i__Edruh7i75UuQnaehN9CZr5BgkPTyGZZwQ%2F094225-20261223.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt50b0okSoBdS1LA06cZo2Gw6pkDzV-i__Edruh7i75UuQnaehN9CZr5BgkPTyGZZwQ/094225-20261223.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内 ——截至2026年12月21日，对实体经济发放的信贷余额约达21.49千万亿越盾，较2025年底增长15.5%，超过15%的目标水平。这是越南国家银行副行长范清河23日在河内举行的2026年银行活动成果及2027年任务部署新闻发布会上公布的最新信息。 范清河表示，在全球经济和金融市场复杂变化的背景下，国家银行同步、灵活调控货币政策工具，与财政政策和其他宏观政策密切配合，坚定优先控制通胀目标，为维护宏观经济稳定和支持可持续增长作出贡献。 关于利率调控，国家银行在2026年维持各项调控利率措施，为金融机构以低成本从国家银行获取资金创造条件。 值得注意的是，2026年10月，国家银行指导将6个月以上期限挂牌存款利率和新发生存款年利率下调0.5%；对生产经营领域和优先领域贷款年利率下调1.5%至2%。迄今，多家商业银行已开展支持性信贷计划，将年利率下调1.5%至2%的。 范清河强调：“国家银行灵活调节货币，保障系统流动性，为稳定利率水平作出贡献。”据此，公开市场业务每天进行，超过320场交易，中标总量约2.8千万亿越盾。外汇掉期业务也灵活开展，共15场交易，为支持短期流动性、以合理成本向金融机构补充越盾资金作出贡献。 在信贷调控中，国家银行设定信贷增长约15%的目标，同时根据宏观经济变化和实际情况适当调整。资金流向生产经营、优先领域和经济增长动力，严格控制潜在风险领域信贷。 范清河表示：“总体来看，2026年信贷调控工作体现主动、灵活、透明，并有许多突破机制，为满足经济资金需求、加快重点工程和项目实施进度、发挥新增长动力作出贡献。” 据国家银行领导表示，信贷结构继续朝着符合经济社会发展方向转移，将信贷增长与提高资金使用质量、效果和保障银行系统安全相结合。这是货币政策发挥支持经济作用、促进高增长与确保宏观经济稳定运行的重要基础。（完）
 
 標籤：银行、新闻发布会、银行业、信贷、信贷余额、信贷增长、新纪元
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.23）
-
-*2026-12-23 16:12｜更新：2026-12-23 16:29｜Vietnam+ (VietnamPlus)*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp45RGIngnnvAxi9H0y3JNghMOMhCkWEvBnMTrwucXoyUzv5A3m_2fs7BRAgCQ-6Ga1UgJdx48NGcXkd9jv6eobUqMKd_o_2CsInoh-i-Fs4by_E99yRjMUUs_ONFlwS7wA%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240603.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240603.jpg</em></p>
-
-苏林总书记、国家主席在全国数字扫盲模式推广会议上发表讲话 图自越通社
-
-越通社河内——·越共中央总书记、国家主席苏林强调，要将数字扫盲运动提升为新时代越南人的能力建设任务，推动工作重点从普及知识转向提升人的能力、从学习成果转向实际价值，切实提高国家劳动生产率，帮助民众掌握数字技术和人工智能（AI）的应用能力。 更多 ·越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。 更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpy7xlRikCGJAMwuK70P2HQmkIkcFJvTPkgNL0mieIMmspPi8PIJxvvncN4waULNOBPnnVe41RUn8zsBsdvXSwRRoZcg5vNZKTqHvq-8yEhKWPvsVeT4s1FrRL_25TFZbF_9g1r3_k7apVQLMEu9gwqenXS9CqhDxsuWlLbZLHl5t%2Fvnanet_potal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986.jpg</em></p>
-
-两位夫人与展示两国传统服饰的模特合影留念。图：越通社
-
-·应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。 更多 ·12月23日，在天主教顺化总教区，由越共中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。 更多 ·2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。 更多 ·12月21日至22日，由公安部8·19医院副院长阮泰兴率领的工作代表团访问鲁汶大学医院（UZ Leuven）和比利时核能研究中心(SCK-CEN)，旨在推动放射性药物癌症治疗合作。各方一致同意推动签署合作谅解备忘录，现阶段首先聚焦前列腺癌治疗方案。 更多
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D20WoZyVTpTe8zO6FiuKes39jdDUxiWah1ENKQ0A842Cs/u17-nu-chau-a.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>u17-nu-chau-a.jpg</em></p>
-
-越南与日本、澳大利亚和印度尼西亚同组。图自AFC
-
-·据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 更多 ·克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。 更多 ·12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。 更多 ·据越通社驻欧洲记者报道，12月22日，越南驻奥地利大使武黎泰黄会见奥地利前总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972—2027年）作准备。 更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaejTUhrNPTgEeRqoSGpUu47e9YOzblZWr6gTnodLjtsiesQ_EwLFw6zguaINxU9ubt_6mqN7cpf1t_Zks7wKTvMx_TQUSdK9d-0aOjDpD86m%2Fvnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236958.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236958.jpg</em></p>
-
-河内圣诞色彩绚丽，传递欢乐与团聚。图自越通社
-
-·经历数日严寒后，2026年圣诞节前夕河内天气放晴、气温回升，为民众和游客上街、融入首都各处正在不断升温的圣诞气氛创造了有利条件。 更多 ·在即将告别的充满地缘政治和全球经济变数的2026年，越南外交展现出主动作为、保持平衡以及化挑战为机遇的能力，成为一大亮点。新加坡李光耀公共政策学院教授武明姜在接受越通社驻新加坡记者采访时指出，越南不仅保持了稳健的发展节奏，还逐步确立起引领地区发展、创造价值的角色。 更多 ·据越通社驻欧洲记者报道，12月22日，越南驻匈牙利大使裴黎泰在布达佩斯与匈牙利内政部长外交顾问马加什·海吉奥利奥伊（Mátyás Hegyaljai）举行工作会谈，就双方在打击人口贩运、有组织跨国犯罪、非法移民以及保护在匈牙利越南公民等方面的合作进行交流。 更多 ·第二届越南国际水产科技展（Vinafis Expo 2027）预计于2027年3月31日至4月2日在胡志明市举行，展览规模达9000平方米，预计将有250多家单位参展，并吸引约2万人次的贸易观众、专家和水产养殖户到场。 更多 ·吸引更多国际游客固然重要，但越南若要将旅游业真正打造为支柱产业，还需提高游客消费水平、延长停留时间、丰富旅游体验。随着富国岛筹备举办2027年亚太经合组织（APEC）会议，这一要求愈发迫切。届时，来自21个成员经济体的代表将齐聚富国岛，为越南展示现代化、专业化且富有民族特色的国家形象提供重要契机。 更多 （完）
-
-標籤：越通社、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 吴芳璃夫人访问泰国 促进文化交流、增进越泰友谊
-
-*2026-12-23 16:12｜更新：2026-12-23 16:19｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D_ybGr9zx-TX7rOlRZC-TSOu8LfHFs3plvr7gN6TekPvPm3R75gmFo5obCLB8bBQtNgcs8rZHuXl53gnbwTUeFw4P6obQcO2GrWzvCuWyaZ7ZVHmvkYUY3NjdAx7wFv_Qs4G8WDUBr30bg5pKNJ6jSQn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986.jpg.webp&q=75"></div>
-
-越通社河内——应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。 据越通社驻曼谷记者报道，访问期间，吴芳璃夫人与泰国总理夫人塔纳农·参威拉军共同出席“遗产之丝：编织友谊”时装展演和“越南河粉：遗产之旅”美食节，并于12月21日晚出席“越南文化日”活动开幕式，12月23日共同参观泰国国家博物馆。一系列文化交流活动增进了两国人民的相互了解和友好情谊，推动越泰全面战略伙伴关系不断深化。 遗产之丝：编织友谊 在时装展演活动上，越南外交部副部长吴黎文将越泰半个世纪以来的关系比作一幅由信任、合作与友谊之丝编织而成的丝绸，强调文化交流和民间交往始终是增进两国人民情谊的重要基础。 他表示，此次活动由两位夫人提倡，生动展现了文化的纽带作用。越南奥黛和泰国传统服饰Chud Thai都是各自民族独具特色的文化象征，凝聚着民族审美、创造力和历代工匠的精湛技艺。 活动共展示越泰设计师创作的3个系列、79套作品，其中最引人注目的是由21套作品组成的联合系列，采用两国传统面料制作：泰国设计师选用越南丝绸制作Chud Thai，越南设计师则以泰国面料制作奥黛。 两位夫人就两国传统服饰的特色和文化价值进行交流。吴芳璃夫人祝贺泰国传统服饰Chud Thai被联合国教科文组织（UNESCO）列入人类非物质文化遗产代表作名录，并向塔纳农·参威拉军夫人介绍越南奥黛。她表示，奥黛早已融入越南人民的日常文化生活，既适用于平日穿着，也常见于节日和春节等重要场合。 塔纳农·参威拉军夫人高度评价奥黛精湛的刺绣工艺和协调的色彩搭配，尤其对融入越南传统花纹图案的设计表现出浓厚兴趣。 两位夫人认为，采用彼此国家传统面料制作服装，生动体现了越泰文化的交融与联系，在两国庆祝建交50周年之际更具意义。双方希望以此次活动为开端，推动开展更多文化外交活动，进一步增进两国人民友谊。 活动结束时，两位夫人身着对方国家传统服饰并肩同行，给人们留下深刻印象。吴芳璃夫人身穿以越南丝绸制作的泰国正式礼服Chud Thai Boromphiman，塔纳农·参威拉军夫人则身穿以泰国丝绸制作的越南奥黛。随后，两位夫人还参观了越泰文化交流展区，了解泰国越南人社群的生活及相关文化展示。 越南河粉：遗产之旅 12月22日，“越南河粉：遗产之旅”美食节在越南驻泰国大使馆开幕。吴芳璃夫人、塔纳农·参威拉军夫人，泰国参议院主席蒙功·素拉沙以及泰国政府、国会领导人代表、各国驻泰使馆代表和众多泰国友人出席活动。 越南外交部副部长吴黎文表示，河粉美食节是越泰文化交流活动的重要组成部分，感谢泰国政府和人民、两国有关机构以及长期坚守河粉制作技艺的工匠，为将越南传统美食带到曼谷作出的努力。 吴黎文强调，文化在巩固两国互信方面发挥着重要作用，希望越泰在未来50年继续发挥文化在双边关系中的重要支柱作用，深化互信、拓展合作，增进两国年轻一代的交流与友谊。 美食节展示了平原和山区不同地区河粉的历史、食材特色及制作技艺。工匠现场演示制作过程，来宾品尝了河内河粉、南定河粉、西贡河粉、鸡肉河粉、玉米河粉和卷河粉等多种特色美食。 吴芳璃夫人向塔纳农·参威拉军夫人介绍各类越南河粉的特色，并赠送一本介绍越南河粉的书籍，希望泰国友人通过阅读和现场体验，进一步了解越南饮食文化。 塔纳农·参威拉军夫人对越南河粉的丰富种类印象深刻，认为两国饮食文化有不少相似之处。她相信，从传统服饰到美食的文化交流活动，将增进两国人民的了解与联系，进一步巩固越泰友谊。 泰国总理及夫人与吴芳璃夫人一行亲切会面 12月22日傍晚，泰国总理阿努廷·参威拉军及夫人与吴芳璃夫人和越南代表团成员亲切会面。 阿努廷总理强调，文化外交和民间交往有助于增进相互了解与信任，为两国拓展各领域合作奠定基础。他同时表示，越南和泰国可以充分发挥各自潜力，为地区和平、稳定与发展作出贡献。 吴芳璃对越泰建交50周年之际各项文化交流活动取得成功表示高兴，希望两国进一步加强文化艺术合作，创造更多交流机会，增进两国人民的相互理解和友谊，并期待早日在越南迎接阿努廷总理及夫人来访。
-
-此次越泰建交50周年系列文化交流活动涵盖传统服饰、美食、展览等领域，充分展现了文化在增进相互了解、巩固互信和友谊方面的重要作用。越泰设计师、工匠以及泰国越南人社群的积极参与，也为推动文化旅游合作、改善传统手工艺从业者生计创造了机遇，有助于深化两国全面战略伙伴关系。
-
-访问期间，两位夫人还共同出席“2026年越南文化日”活动开幕式，参观“越南文化色彩”展览。泰国总理阿努廷·参威拉军也出席了相关活动，体现了泰方对泰越关系及文化外交活动的重视。 12月23日，两位夫人共同参观泰国国家博物馆，听取有关泰国历史、文化特色和传统艺术的介绍，了解东南亚地区特别是越南与泰国在传统手工艺领域的文化相似之处与交融。（完）
-
-標籤：吴芳璃、泰国、阿努廷·参威拉军、越泰建交50周年、越泰关系、越泰全面战略伙伴关系、文化交流、文化外交、民间友好、奥黛
 
 
 ---
@@ -340,13 +314,63 @@
 
 
 ---
+### ☕️ 越通社新闻下午茶（2026.12.23）
+
+*2026-12-23 16:12｜更新：2026-12-23 16:29｜Vietnam+ (VietnamPlus)*
+
+越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp45RGIngnnvAxi9H0y3JNghMOMhCkWEvBnMTrwucXoyUzv5A3m_2fs7BRAgCQ-6Ga1UgJdx48NGcXkd9jv6eobUqMKd_o_2CsInoh-i-Fs4by_E99yRjMUUs_ONFlwS7wA%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240603.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240603.jpg</em></p>
+
+苏林总书记、国家主席在全国数字扫盲模式推广会议上发表讲话 图自越通社
+
+越通社河内——·越共中央总书记、国家主席苏林强调，要将数字扫盲运动提升为新时代越南人的能力建设任务，推动工作重点从普及知识转向提升人的能力、从学习成果转向实际价值，切实提高国家劳动生产率，帮助民众掌握数字技术和人工智能（AI）的应用能力。 更多 ·越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。 更多
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpy7xlRikCGJAMwuK70P2HQmkIkcFJvTPkgNL0mieIMmspPi8PIJxvvncN4waULNOBPnnVe41RUn8zsBsdvXSwRRoZcg5vNZKTqHvq-8yEhKWPvsVeT4s1FrRL_25TFZbF_9g1r3_k7apVQLMEu9gwqenXS9CqhDxsuWlLbZLHl5t/vnanet_potal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986.jpg</em></p>
+
+两位夫人与展示两国传统服饰的模特合影留念。图：越通社
+
+·应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。 更多 ·12月23日，在天主教顺化总教区，由越共中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。 更多 ·2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。 更多 ·12月21日至22日，由公安部8·19医院副院长阮泰兴率领的工作代表团访问鲁汶大学医院（UZ Leuven）和比利时核能研究中心(SCK-CEN)，旨在推动放射性药物癌症治疗合作。各方一致同意推动签署合作谅解备忘录，现阶段首先聚焦前列腺癌治疗方案。 更多
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D20WoZyVTpTe8zO6FiuKes39jdDUxiWah1ENKQ0A842Cs/u17-nu-chau-a.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>u17-nu-chau-a.jpg</em></p>
+
+越南与日本、澳大利亚和印度尼西亚同组。图自AFC
+
+·据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 更多 ·克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。 更多 ·12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。 更多 ·据越通社驻欧洲记者报道，12月22日，越南驻奥地利大使武黎泰黄会见奥地利前总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972—2027年）作准备。 更多
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaejTUhrNPTgEeRqoSGpUu47e9YOzblZWr6gTnodLjtsiesQ_EwLFw6zguaINxU9ubt_6mqN7cpf1t_Zks7wKTvMx_TQUSdK9d-0aOjDpD86m/vnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236958.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236958.jpg</em></p>
+
+河内圣诞色彩绚丽，传递欢乐与团聚。图自越通社
+
+·经历数日严寒后，2026年圣诞节前夕河内天气放晴、气温回升，为民众和游客上街、融入首都各处正在不断升温的圣诞气氛创造了有利条件。 更多 ·在即将告别的充满地缘政治和全球经济变数的2026年，越南外交展现出主动作为、保持平衡以及化挑战为机遇的能力，成为一大亮点。新加坡李光耀公共政策学院教授武明姜在接受越通社驻新加坡记者采访时指出，越南不仅保持了稳健的发展节奏，还逐步确立起引领地区发展、创造价值的角色。 更多 ·据越通社驻欧洲记者报道，12月22日，越南驻匈牙利大使裴黎泰在布达佩斯与匈牙利内政部长外交顾问马加什·海吉奥利奥伊（Mátyás Hegyaljai）举行工作会谈，就双方在打击人口贩运、有组织跨国犯罪、非法移民以及保护在匈牙利越南公民等方面的合作进行交流。 更多 ·第二届越南国际水产科技展（Vinafis Expo 2027）预计于2027年3月31日至4月2日在胡志明市举行，展览规模达9000平方米，预计将有250多家单位参展，并吸引约2万人次的贸易观众、专家和水产养殖户到场。 更多 ·吸引更多国际游客固然重要，但越南若要将旅游业真正打造为支柱产业，还需提高游客消费水平、延长停留时间、丰富旅游体验。随着富国岛筹备举办2027年亚太经合组织（APEC）会议，这一要求愈发迫切。届时，来自21个成员经济体的代表将齐聚富国岛，为越南展示现代化、专业化且富有民族特色的国家形象提供重要契机。 更多 （完）
+
+標籤：越通社、简讯、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 吴芳璃夫人访问泰国 促进文化交流、增进越泰友谊
+
+*2026-12-23 16:12｜更新：2026-12-23 16:19｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D_ybGr9zx-TX7rOlRZC-TSOu8LfHFs3plvr7gN6TekPvPm3R75gmFo5obCLB8bBQtNgcs8rZHuXl53gnbwTUeFw4P6obQcO2GrWzvCuWyaZ7ZVHmvkYUY3NjdAx7wFv_Qs4G8WDUBr30bg5pKNJ6jSQn1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-lua-viet-nam-va-vai-det-thai-lan-hoi-tu-tai-chuong-trinh-soi-to-di-san-det-tinh-huu-nghi-9239986.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内——应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。 据越通社驻曼谷记者报道，访问期间，吴芳璃夫人与泰国总理夫人塔纳农·参威拉军共同出席“遗产之丝：编织友谊”时装展演和“越南河粉：遗产之旅”美食节，并于12月21日晚出席“越南文化日”活动开幕式，12月23日共同参观泰国国家博物馆。一系列文化交流活动增进了两国人民的相互了解和友好情谊，推动越泰全面战略伙伴关系不断深化。 遗产之丝：编织友谊 在时装展演活动上，越南外交部副部长吴黎文将越泰半个世纪以来的关系比作一幅由信任、合作与友谊之丝编织而成的丝绸，强调文化交流和民间交往始终是增进两国人民情谊的重要基础。 他表示，此次活动由两位夫人提倡，生动展现了文化的纽带作用。越南奥黛和泰国传统服饰Chud Thai都是各自民族独具特色的文化象征，凝聚着民族审美、创造力和历代工匠的精湛技艺。 活动共展示越泰设计师创作的3个系列、79套作品，其中最引人注目的是由21套作品组成的联合系列，采用两国传统面料制作：泰国设计师选用越南丝绸制作Chud Thai，越南设计师则以泰国面料制作奥黛。 两位夫人就两国传统服饰的特色和文化价值进行交流。吴芳璃夫人祝贺泰国传统服饰Chud Thai被联合国教科文组织（UNESCO）列入人类非物质文化遗产代表作名录，并向塔纳农·参威拉军夫人介绍越南奥黛。她表示，奥黛早已融入越南人民的日常文化生活，既适用于平日穿着，也常见于节日和春节等重要场合。 塔纳农·参威拉军夫人高度评价奥黛精湛的刺绣工艺和协调的色彩搭配，尤其对融入越南传统花纹图案的设计表现出浓厚兴趣。 两位夫人认为，采用彼此国家传统面料制作服装，生动体现了越泰文化的交融与联系，在两国庆祝建交50周年之际更具意义。双方希望以此次活动为开端，推动开展更多文化外交活动，进一步增进两国人民友谊。 活动结束时，两位夫人身着对方国家传统服饰并肩同行，给人们留下深刻印象。吴芳璃夫人身穿以越南丝绸制作的泰国正式礼服Chud Thai Boromphiman，塔纳农·参威拉军夫人则身穿以泰国丝绸制作的越南奥黛。随后，两位夫人还参观了越泰文化交流展区，了解泰国越南人社群的生活及相关文化展示。 越南河粉：遗产之旅 12月22日，“越南河粉：遗产之旅”美食节在越南驻泰国大使馆开幕。吴芳璃夫人、塔纳农·参威拉军夫人，泰国参议院主席蒙功·素拉沙以及泰国政府、国会领导人代表、各国驻泰使馆代表和众多泰国友人出席活动。 越南外交部副部长吴黎文表示，河粉美食节是越泰文化交流活动的重要组成部分，感谢泰国政府和人民、两国有关机构以及长期坚守河粉制作技艺的工匠，为将越南传统美食带到曼谷作出的努力。 吴黎文强调，文化在巩固两国互信方面发挥着重要作用，希望越泰在未来50年继续发挥文化在双边关系中的重要支柱作用，深化互信、拓展合作，增进两国年轻一代的交流与友谊。 美食节展示了平原和山区不同地区河粉的历史、食材特色及制作技艺。工匠现场演示制作过程，来宾品尝了河内河粉、南定河粉、西贡河粉、鸡肉河粉、玉米河粉和卷河粉等多种特色美食。 吴芳璃夫人向塔纳农·参威拉军夫人介绍各类越南河粉的特色，并赠送一本介绍越南河粉的书籍，希望泰国友人通过阅读和现场体验，进一步了解越南饮食文化。 塔纳农·参威拉军夫人对越南河粉的丰富种类印象深刻，认为两国饮食文化有不少相似之处。她相信，从传统服饰到美食的文化交流活动，将增进两国人民的了解与联系，进一步巩固越泰友谊。 泰国总理及夫人与吴芳璃夫人一行亲切会面 12月22日傍晚，泰国总理阿努廷·参威拉军及夫人与吴芳璃夫人和越南代表团成员亲切会面。 阿努廷总理强调，文化外交和民间交往有助于增进相互了解与信任，为两国拓展各领域合作奠定基础。他同时表示，越南和泰国可以充分发挥各自潜力，为地区和平、稳定与发展作出贡献。 吴芳璃对越泰建交50周年之际各项文化交流活动取得成功表示高兴，希望两国进一步加强文化艺术合作，创造更多交流机会，增进两国人民的相互理解和友谊，并期待早日在越南迎接阿努廷总理及夫人来访。
+
+此次越泰建交50周年系列文化交流活动涵盖传统服饰、美食、展览等领域，充分展现了文化在增进相互了解、巩固互信和友谊方面的重要作用。越泰设计师、工匠以及泰国越南人社群的积极参与，也为推动文化旅游合作、改善传统手工艺从业者生计创造了机遇，有助于深化两国全面战略伙伴关系。
+
+访问期间，两位夫人还共同出席“2026年越南文化日”活动开幕式，参观“越南文化色彩”展览。泰国总理阿努廷·参威拉军也出席了相关活动，体现了泰方对泰越关系及文化外交活动的重视。 12月23日，两位夫人共同参观泰国国家博物馆，听取有关泰国历史、文化特色和传统艺术的介绍，了解东南亚地区特别是越南与泰国在传统手工艺领域的文化相似之处与交融。（完）
+
+標籤：吴芳璃、泰国、阿努廷·参威拉军、越泰建交50周年、越泰关系、越泰全面战略伙伴关系、文化交流、文化外交、民间友好、奥黛
+
+
+---
 ### 越南政府副总理胡国勇圣诞节期间在顺化市开展节前走访慰问活动
 
-*2026-12-23 15:52｜更新：2026-12-23 15:59｜Vietnam+ (VietnamPlus)*
+*2026-12-23 15:52｜更新：2026-12-23 18:17｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt50b0okSoBdS1LA06cZo2GxagYFBsruFkT_GqIuGTn9d1tGo6e2thCIxOtD5gjyng76hFbLVqGRq2DuyD4fvY_kk4H4XbSFnlUpRRB4Dn0P2m2qGD1Xv65R5ehXZGKwUHpdYRLi9JehvCYK3G-oPRb8%2Fvnanet_potal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-9240445.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt50b0okSoBdS1LA06cZo2GxagYFBsruFkT_GqIuGTn9d1tGo6e2thCIxOtD5gjyng76hFbLVqGRq2DuyD4fvY_kk4H4XbSFnlUpRRB4Dn0P2m2qGD1Xv65R5ehXZGKwUHpdYRLi9JehvCYK3G-oPRb8/vnanet_potal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-9240445.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-越通社顺化 ——12月23日，在天主教顺化总教区，由越共中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。 会见中，胡国勇向邓德银及顺化市神职人员、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。 回顾2026年国家发展形势，胡国勇强调，这是举行许多重大政治事件的一年，如越共十四大、国会代表和各级人民议会选举，众多天主教同胞积极参与。国家在经济、政治和对外三个领域取得了许多突出成果。这些共同成就中有全国天主教同胞，特别是顺化总教区教徒的重要贡献。 值此机会，胡国勇希望顺化总教区继续与顺化市和国家在新发展征程上同行，同时肯定政府和顺化市政府始终为各宗教在法律规定框架内稳定活动和发展创造一切便利条件。 约瑟·邓德银对国家的突出发展成就、国家国际地位以及顺化自成为中央直辖市以来的积极转变感到高兴和骄傲。 面对国家新机遇，约瑟·邓德银强调，顺化教友社群将继续发扬协作精神，与政府和人民携手建设顺化市日益发展，为落实党、国家发展目标作出贡献，建设国家日益美好、繁荣并提高国际地位。（完）
+越通社顺化 ——12月23日，在天主教顺化总教区，由政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。 会见中，胡国勇向邓德银及顺化市神职人员、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。 回顾2026年国家发展形势，胡国勇强调，这是举行许多重大政治事件的一年，如越共十四大、国会代表和各级人民议会选举，众多天主教同胞积极参与。国家在经济、政治和对外三个领域取得了许多突出成果。这些共同成就中有全国天主教同胞，特别是顺化总教区教徒的重要贡献。 值此机会，胡国勇希望顺化总教区继续与顺化市和国家在新发展征程上同行，同时肯定政府和顺化市政府始终为各宗教在法律规定框架内稳定活动和发展创造一切便利条件。 约瑟·邓德银对国家的突出发展成就、国家国际地位以及顺化自成为中央直辖市以来的积极转变感到高兴和骄傲。 面对国家新机遇，约瑟·邓德银强调，顺化教友社群将继续发扬协作精神，与政府和人民携手建设顺化市日益发展，为落实党、国家发展目标作出贡献，建设国家日益美好、繁荣并提高国际地位。（完）
 
 標籤：越南政府副总理胡国勇、圣诞节、走访慰问、VNHP
 
@@ -356,7 +380,7 @@
 
 *2026-12-23 15:05｜更新：2026-12-23 15:56｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ%2Fu17-nu-chau-a.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ/u17-nu-chau-a.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。 在C组中，日本队属于第一档种子队，也是上届赛事的亚军。该队在2026年决赛中以1比5负于朝鲜队。澳大利亚队属于第二档种子队，是上一届赛事并列第三名的两支球队之一。印度尼西亚队则位列第四档种子队，在预选赛中获得B组第一名，从而取得参加2027年亚足联U17女足亚洲杯决赛阶段的资格。
 
@@ -374,7 +398,7 @@
 
 越通社布鲁塞尔——12月21日至22日，由公安部8·19医院副院长阮泰兴率领的工作代表团访问鲁汶大学医院（UZ Leuven）和比利时核能研究中心(SCK-CEN)，旨在推动放射性药物癌症治疗合作。各方一致同意推动签署合作谅解备忘录，现阶段首先聚焦前列腺癌治疗方案。 据越通社驻布鲁塞尔记者报道，在12月21日的工作会议上，鲁汶大学医院（UZ Leuven）的专家分享了采用靶向放射性药物治疗前列腺癌和神经内分泌肿瘤的研究成果。双方还就组织为期1至2个月的医院短期培训课程的可能性进行了交流。 12月22日，代表团在比利时核能研究中心开展工作。代表团团长阮泰兴介绍说，8·19医院目前设有39个科室，拥有1000张床位。肿瘤中心每天平均收治150至160名住院患者。医院正计划将床位规模扩大至1500张，力争于2030年成为特级综合医院，并成立一所拥有250张床位的肿瘤与核医学研究院。越方表示，希望与比利时核能研究中心合作，发展放射性配体靶向治疗（RLT）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbavlJ0Awh4HCqhXb2DeUX4kp6FLIBN3f-hqOnUaiGTHtTKfiYVjb51Mc4X1BPEv4I9x2uEwIukpnYssATdDDaiO47rC0c75L2YgKCvoEhwRZ1ogBOPwEOvZeLra2FwZgSHQ%2Fvnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbavlJ0Awh4HCqhXb2DeUX4kp6FLIBN3f-hqOnUaiGTHtTKfiYVjb51Mc4X1BPEv4I9x2uEwIukpnYssATdDDaiO47rC0c75L2YgKCvoEhwRZ1ogBOPwEOvZeLra2FwZgSHQ/vnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg</em></p>
 
 8·19医院医生们在SCK CEN了解放射性药物的研究流程。图自越通社
 
@@ -388,7 +412,7 @@
 
 *2026-12-23 14:52｜更新：2026-12-23 15:12｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVTywL5GpMCtUvga4-3NMXwgQMEibF9w9ByJhnUOcnvguqUaYIyDBmvxIsK61zTVUVjTXywCwjENFLjYwxpPv9XeqXArREcFk9_e6uvxHr56xQ%2Fvnanet_potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-9240494.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVTywL5GpMCtUvga4-3NMXwgQMEibF9w9ByJhnUOcnvguqUaYIyDBmvxIsK61zTVUVjTXywCwjENFLjYwxpPv9XeqXArREcFk9_e6uvxHr56xQ/vnanet_potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-9240494.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。 历经40多年，搜寻战争失踪军人合作已成为弥合创伤、建立互信和推动越美关系的象征。麦基格表示，上世纪80年代初，尽管面临经济制裁和贸易禁运，越南仍主动提出协助美方搜寻失踪军人，为两国1995年实现外交关系正常化作出了贡献。 麦基格认为，尽管全面战略伙伴关系涵盖多个领域，但这一关系的基石仍是克服战争后果的人道主义使命与共同承诺。麦基格还对越南国防部长潘文江今年10月在菲律宾马尼拉向美国防长移交越方在档案库中找到的战争失踪美军人员身份牌深表感激和珍视。
 
@@ -402,7 +426,7 @@
 
 *2026-12-23 14:38｜更新：2026-12-23 14:43｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHOrKCrcPKePXwAqEuVLDtB%2Fbase64.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHOrKCrcPKePXwAqEuVLDtB/base64.png.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。 会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。 潘文江大将强调，近期越柬国防合作继续务实、有效发展，突出结果体现在代表团互访、高层交往及各级别接触，对话、磋商和交流活动，干部培训，边境管理与保护，国防工业，军医学，越柬友谊纪念碑的保护与维护，搜寻归集并将越南志愿军和专家在历次战争期间牺牲于柬埔寨的烈士遗骸运送回国，以及在多边论坛上相互支持等领域。 森里·迪大将向潘文江大将通报了此前与越南政府机要办会谈的成果，以及近期越柬两国机要机构合作取得的成果；并感谢潘文江大将对双方合作给予的支持。 潘文江大将高度评价越柬两国机要机构合作成果，支持双方会谈成果以及商定的合作方向和内容。政府副总理、国防部长潘文江建议，今后双方加强代表团互访、专业经验分享以及人力资源培训等方面的合作。 潘文江大将强调，越南国防部领导始终支持并为两国机要机构加强合作创造一切有利条件，为进一步深化越柬睦邻友好、传统友谊、全面合作和长期稳定关系作出贡献。（完）
 
@@ -416,7 +440,7 @@
 
 法国南部港口城市马赛日前举行纪念活动，庆祝胡志明主席（阮必成）1911年首次踏上法国土地115周年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRj8fB3t6XQ8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Rj8fB3t6XQ8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 活动在《马赛报》（La Marseillaise）报社总部举行。报社外墙镶嵌着一块大理石纪念碑，记录了胡志明主席革命生涯中的一段重要历史。
 
@@ -435,30 +459,6 @@
 115年前，年轻的阮必成从马赛港开启了寻求救国之路。今天，这段历史依然被人们铭记，对胡志明主席的敬爱也在一代代人中延续；希望马赛继续成为珍藏这段历史和越法友谊的重要见证，让1911年的故事激励后代坚定走向未来，以开放的姿态拥抱世界。(完)
 
 標籤：胡志明主席、法国马赛、阮必成
-
-
----
-### 2027 APEC“越南年：南非专家高度评价越南增长动力与东道主作用
-
-*2026-12-23 11:29｜更新：2026-12-23 13:58｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2FwzMc_s4yYJAhM0JkOIVHIDXkG6MxJotu8h2ZBl94SjdSxKrPf0_yrirxi0UnB0CBI06X0OdNCt_GSp_mxvoqVa9QMC9q3ZM7SBSIs3awXPyvCsvyZQd6aonFp9fnB1Y%2Fvnanet_potal-trung-tam-tai-chinh-quoc-te-du-kien-hoat-dong-cuoi-nam-nay-8186601.jpg.webp&q=75"></div>
-
-越通社河内——在全球经济依然充满波动的背景下，越南正崛起为经济增长与吸引投资的亮点，并积极筹备履行2027年亚太经合组织（APEC）会议东道主职责。 南非全球对话研究所（IGD）高级研究员阿什拉夫·帕特尔（Ashraf Patel）在接受越通社驻南非记者采访时，高度评价越南在2026年取得的令人瞩目的经济社会发展成就，以及越南在筹备主办2027年APEC会议中所展现的作用与地位。 帕特尔认为，越南成功实现了经济增长与经济发展的相互促进。国内生产总值（GDP）的高速增长有力吸引了外商直接投资（FDI），而FDI又通过补充资金和提升生产率反哺经济增长。他列举了2026年越南显著的投资吸引力：截至2026年11月30日，越南FDI注册总额达581.1亿美元，同比增长72.5%，实际到位资金预计达268亿美元。 这位全球对话研究所专家指出，按购买力平价（PPP）计算，越南经济规模已突破1万亿美元大关，并正朝着两位数增长以及到2045年成为发达国家的目标迈进。越南已不再仅仅是一个专门出口纺织服装和鞋类的新兴市场，而是正在崛起为制造、电子与科技领域的重要中心。此前，世界银行（WB）也记录到，得益于出口和公共投资的拉动，2025年越南经济增长率达到8%，增速位居东盟首位。 帕特尔指出，注重投资建设服务于生产和出口的高质量基础设施，这一政策是推动增长的“火车头”。此外，信息技术服务和旅游业等新增长极正创造大量就业岗位，助力越南保持均衡发展道路，成为过去十年亚洲的典型成功案例。凭借较高的劳动生产率、便利的互联互通网络以及作为亚洲支柱经济体重要伙伴的地位，越南正在多元化且极具韧性的供应链中占据稳固位置。 谈及越南主办2027年APEC会议，帕特尔高度评价“共建自立自强、创新创意与共同繁荣的新纪元”这一主题，以及三大政策优先事项：提升经济生产率；促进区域贸易与投资；增强经济韧性与活力并提升民众生活质量。 从南非和非洲的视角出发，帕特尔认为该地区可以向越南借鉴诸多实践经验，包括面向主力出口产业的产能建设战略与贸易政策、加大对机械设备及研发（R&D）的投入以及可持续能源转型。他强调，南非需要向越南学习的关键要素在于提高劳动生产率，同时升级公路、港口、铁路基础设施，并发展以旅游业为重点的服务经济，以培育新的增长动力和创造更多就业机会。（完）
-
-標籤：2027 APEC“越南年、南非专家、越南增长动力、东道主作用、DLVN
-
-
----
-### 越南与奥地利加强科技创新合作
-
-*2026-12-23 11:22｜更新：2026-12-23 11:27｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9NwdWQJjFDny2XscHcd2P1hMy9vU40BCLye3SK6BmYMOLegP365neCsdGjlHxHoZMIcuzuoWAKkq7gF62QIao1inLvoMQ1LjBm6HaNjcYx8g%2Fvnanet_cuu-thu-tuong-ao-mong-muon-mo-rong-hop-tac-cong-nghe-voi-viet-nam.jpg.webp&q=75"></div>
-
-越通社河内——据越通社驻欧洲记者报道，12月22日，越南驻奥地利大使武黎泰黄会见奥地利前总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972—2027年）作准备。 武黎泰黄大使表示，2027年是越奥关系发展的重要节点。双方将借此回顾建交55年来的合作成果，并进一步推动双边关系迈上新台阶，特别是深化科技创新合作。 越南将科学技术、创新和数字化转型确定为推动经济社会发展、提升国家竞争力的重要动力，力争到2045年成为发达高收入国家。武黎泰黄指出，奥地利在越南重点发展的多个战略技术领域具有明显优势，拥有先进的科研创新体系和一批世界领先的核心技术企业。 自2025年以来，越南驻奥地利大使馆积极开展科技外交，与奥方合作伙伴成功举办4届越奥科技论坛，推动两国政府部门、科研机构、高校和科技企业建立联系，合作领域涵盖人工智能、半导体、网络安全、人工智能机器人、量子技术及现代交通基础设施建设。 库尔茨表示，希望依托Dream集团主席兼联合创始人的身份，积极寻找与越南有关机构、组织和企业的合作机会，重点拓展人工智能应用和网络安全领域合作。 库尔茨还透露，计划于2027年9月在奥地利萨尔茨堡举办国际科技高层论坛，希望越南代表积极参与，借此加强越南与全球领先科技企业的联系。他表示支持推动越奥关系发展的各项倡议，愿为加强两国政府和企业界对接发挥积极作用，并希望尽早访问越南，拓展科技合作、推动技术转让，为2027年越奥关系发展注入新动力。(完)
-
-標籤：越南、奥地利、武黎泰黄、塞巴斯蒂安·库尔茨、越奥关系、建交55周年、科技合作、科技创新、人工智能、网络安全
 
 
 ---
@@ -834,12 +834,12 @@
 
 
 ---
-### 越新文化社会合作迎来务实新契机
+### 越老拓展太阳能可再生能源合作
 
-*2026-12-23 03:00｜Vietnam+ (VietnamPlus)*
+*2026-12-20 17:36｜更新：2026-12-20 18:19｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D8UgTi3dfsWtSr9e751c64ET22VIBTE6HJgjiTzqy_nyT0alw1Cpb8KNF6pbLoorMtN_lMiybryQFQXjisa21lU4xOIedIh63jGmTkX3yHWML99g6KzvqftQvTX18y4z1JBmeCR3GoztfmRLMRDSRV4UyyehcTtgCH0d1BWDE-qzk1D66zbXgQb1uilQolT4FE%2Fvnanet_potal-phu-nhan-tong-bi-thu-chu-tich-nuoc-tham-trung-tam-uom-mam-tai-nang-danh-cho-tre-tu-ky-tre-khuyet-tat-tai-singapore-9235002.jpg.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn27bYXh8AMu8dKIESSkmZ1XyL5wn0EC0w1I2f-tjRiPig%2Fvnanet_solar-energy.jpg.webp&q=75"></div>
 
-越通社河内——据越通社驻新加坡记者报道，越新全面战略伙伴关系不断深化，双方合作不仅涵盖经贸和科技领域，也日益延伸至人文交流和社会发展。12月20日，越共中央总书记、国家主席苏林夫人吴芳璃访问新加坡残障儿童艺术中心Creative Lab，以艺术为纽带传递关爱与理解，展现了两国关系中温暖而富有人文内涵的一面。 Creative Lab隶属于新加坡慈善组织Extra•Ordinary People。该组织成立于2017年，致力于帮助自闭症、唐氏综合征、智力障碍及发育迟缓等有特殊需求的青少年。Creative Lab为12岁及以上的学员提供绘画、音乐和表演艺术培训，帮助他们表达情感、提升生活技能，并通过作品展览和销售逐步实现自立。 吴芳璃夫人的到访传递出积极的人文理念：每个人无论身体条件如何，都有自身的价值、潜能和才华，都应得到社会尊重，并拥有展示自我的机会。 获悉吴芳璃夫人即将到访，17岁的学员Nur Faidisha Qistina欣喜不已，特意练习了准备为夫人演唱的歌曲。她说：“今天能够来到这里，我感到非常开心，希望大家都能充分享受这次美好的体验。” 在Creative Lab，艺术创作不受传统标准束缚，每件作品都是残障青少年表达自我、展现才华的方式。要让这些孩子及其作品获得更多理解与认可，既需要全社会的支持，也离不开国际交流合作。 Extra•Ordinary People首席执行官Ivan Chin表示，吴芳璃夫人对该组织工作的认可给予了他们极大鼓舞。他希望与越南分享相关经验，推动双方儿童艺术交流，并共同开展融合性艺术项目。 新加坡的实践为越南提供了有益借鉴。吴芳璃夫人此次访问也为深化越新文化社会合作带来新的思路。双方可通过交流融合教育经验、开展公益艺术交流、拓展人文合作网络等具体举措，推动合作走深走实。 以人文关怀为纽带，双方不仅能够增进人民之间的理解与友谊，也将进一步夯实越新全面战略伙伴关系的社会基础。（完）
+越通社河内——据越通社驻老挝记者报道，代表老挝政府的老挝中央投资促进与管理委员会与越老电力股份公司（VIETLAOPOWER）近日在万象签署了关于研究、勘察在老挝南部阿速坡省开发配套50%储能电池系统（BESS）的太阳能发电项目可行性的谅解备忘录（MOU）。 项目太阳能总装机容量预计为3280兆瓦，总投资额约30亿美元，投产首年交易电量约56.5亿千瓦时，勘察总面积3140公顷。项目拟布局在阿速坡省赛色塔县（3000兆瓦）和三赛县（280兆瓦）。 项目技术亮点在于拟配套建设容量为1640兆瓦/6560兆瓦时的储能电池系统（BESS），相当于太阳能发电容量的50%。该系统具备调频功能，充满电后可按额定功率放电约4小时，能够将白天产生的部分电能储存起来，并在晚间用电高峰时段回送电网，有助于平衡供需并减少弃电。 签署谅解备忘录后，各方预计将开展太阳能辐射资源、地形及基础设施勘察，评估技术与财务效益以及环境和社会影响，同时明确电力消纳、出口方案及相关法律手续。 项目实施后，预计在建设期可创造2000至3000个就业岗位，在运营期可提供250至350个长期就业岗位。 越老电力股份公司董事长阮德举在仪式上表示，塞卡曼3号和塞卡曼1号梯级水电站等项目取得成功，每年推动越老进出口额增长约1.7亿美元。在此基础上，公司希望拓展至配套储能电池的太阳能发电领域，为老挝贡献更多绿色电力。 越老电力股份公司于2003年在两国政府能源发展合作基础上成立，注册资本近4.38万亿越盾，目前在老挝投资拥有4座水电站、1条输电线路及1座酒店与写字楼综合体。 此次签署谅解备忘录是在老挝南部研究开发大型可再生能源项目的重要开端，有助于实现电源多元化，并推动越老双边能源合作朝着绿色、可持续和高效方向发展。（完）
 
-標籤：苏林、吴芳璃、新加坡、Creative Lab、残障儿童、特殊需求青少年、融合艺术、艺术教育、人文交流、越新全面战略伙伴关系
+標籤：越老、太阳能、可再生能源合作、An ninh năng lượng、NQ 70

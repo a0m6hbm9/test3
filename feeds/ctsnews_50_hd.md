@@ -1,3 +1,139 @@
+### 秦慧珠開箱蔣萬安桌前電腦　揭幕僚提示內容 - 政治
+
+*2026-12-23 19:50｜華視新聞網*
+
+秦慧珠開箱蔣萬安桌前電腦 揭幕僚提示內容
+
+台北市長到議會備詢，桌上除了麥克風，眼前還有提示螢幕。台北市議員秦慧珠卸任前開箱市長備詢台，揭露蔣萬安答詢時，會透過電腦查看幕僚整理的內容。回顧歷任市長，從馬英九時代的紙條提醒，到郝龍斌、柯文哲時期的提示螢幕，幕僚支援方式不斷進化。
+
+即將卸任的國民黨台北市議員秦慧珠，離開議會倒數中，特別回到工作25年的台北市議會，拍影片留下最後回憶，沒想到還意外公開市長蔣萬安備詢台的小秘密，台北市議員秦慧珠說：「市長在台上常常會看這個螢光幕，這個螢光幕到底長什麼樣子呢，我們今天就為大家介紹一下。」
+
+秦慧珠親自帶鏡頭開箱，原來市長備詢台上設有兩塊螢幕，其中一塊同步顯示議員質詢內容，以及討論中的法案、議案，另一塊則是幕僚事先整理的答詢資料，輸入螢幕供市長即時查看，台北市議員秦慧珠說：「所以我們可以看到備詢的時候，市長常常會看這邊看這邊，就是看這塊螢幕上的答案。」
+
+台北市長柯文哲(2015.11)說：「坐立難安。」會坐立難安或許因為在這個位置上沒有任何螢幕可以看，在答詢台上就設置提示螢幕，柯文哲這時就要靠黃瀞瑩等幕僚協助除了市政議題。要是有問人時事題選總統有時就打上市長小心，面對議員質詢太過激動螢幕變成冷靜忍耐還加粗以放大，有時不忘打氣市長加油撐下去或是喊著要注意表情。
+
+台北市議員黃瀞瑩說：「有的時候會透過螢幕跟他稍微對話一下，不過在柯P時代這就參考使用而已，因為他有的時候還是會依照，他個人的意志去做回應這樣子。」同樣的螢幕台北市長郝龍斌時期也看的到，剛上任時只有眼前的米白色螢幕，到了後期2009年螢幕換成了黑色桌面上也擺了一台，除了提供市政資訊外台北市議員游淑慧想起當幕僚時，也常打上像是別生氣別動怒別吵架。
+
+台北市議員游淑慧說：「透過螢幕呈現給市長，才不用說一直說有同仁上去幫忙，去補充背景。」相較之下電腦還沒普及前時任市長馬英九，當時還靠幕僚遞上小紙條到了2002年桌面上出現了電腦，從提示螢幕蔣萬安桌上還出現平板電腦，市長備詢工具一路升級幕僚支援也越來越即時。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/8b/53/96/97/8b5396977a4d90cf526e62bf17aba1ee.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108562.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612043108470.jpg"></div>
+
+標籤：電腦、秦慧珠、蔣萬安
+
+
+---
+### 歷史創舉！　SpaceX「星艦」第16次試飛　成功完整回收 - 國際
+
+*2026-12-23 19:45｜華視新聞網*
+
+歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
+
+美國太空探索科技公司(SpaceX)，21日發射重型運載火箭「星艦」(Starship)，進行第16次測試飛行。「星艦」的下節超重型助推器，在發射後約6分半成功回收。上節星艦飛船完成約22小時軌道飛行，環繞地球14圈後，22日重返美國德州基地，由發射塔的巨型機械臂成功接住，首度在同一次任務中，成功回收火箭上下節，創下歷史紀錄。這項創舉讓火箭未來有望像民航客機一樣重複使用，降低衛星發射和太空運輸成本。
+
+美國太空探索科技公司SpaceX，21日在美國德州，發射旗下重型運載火箭星艦，進行第16次測試飛行，CNN記者哈柏德說：「到了週二(12/22)下午，星艦飛船及其高達236英尺(約72公尺)的，V3超重型火箭助推器，皆已安全返回地面，這是史上首次完整回收整套軌道運載火箭系統。」
+
+星艦發射後6分29秒，下節B23超重型助推器，成功回收，上節星艦飛船S43，完成約22小時軌道飛行，環繞地球14圈後，22日重返基地，被發射塔的巨型機械臂成功接住。
+
+太空與科學記者瓦托斯說：「SpaceX，將此視為火箭技術的『聖杯』，這代表火箭的兩大部分都能夠再次投入使用。」這是SpaceX首度在同一次任務中，成功回收火箭上下兩節，創下軌道級火箭完整回收的歷史紀錄。
+
+太空與科學記者瓦托斯說：「你可能很難相信，相較於巨大的星艦飛船本體，上面其實設有兩個小巧的掛鉤，透過這些掛鉤，星艦飛船能與發射塔上巨大的金屬臂，也就是他們所稱的「筷子」緊密扣合。」
+
+SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用，降低衛星發射和太空運輸成本，也攸關美國重返月球，以及執行長馬斯克，提倡移居火星的願景。CNN記者哈柏德(聲源)說：「SpaceX執行長伊隆馬斯克，週二(12/22)在社群媒體X上表示，太空船與推進器狀況皆良好，將會再次執行飛行任務。」路透社指出，星艦目前已經是全球威力最強大的火箭，這次試飛是為了驗證，耐用性與靈活操控能力。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114555.jpg"></div>
+
+標籤：試飛、SPACEX、星艦
+
+
+---
+### 季節限定天丼！　當季海味「廣島牡蠣」成碗中主角 - 綜合
+
+*2026-12-23 19:45｜華視新聞網*
+
+季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
+
+天丼是天婦羅丼飯的簡稱，酥脆炸物搭配熱騰騰白飯，滿滿一碗視覺上超澎湃，有業者主打想吃什麼自己夾，可以按照個人喜好、預算及胃口來選擇，也有天丼品牌打破傳統從配飯改搭咖哩烏龍麵，帶來新的體驗。另外有業者則是以當季食材廣島牡蠣當天丼的主角，推出季節限定品項，讓饕客嚐嚐新鮮海味。
+
+超過30公分的星鰻下入油鍋中，師傅邊炸邊拉花，讓天婦羅既有酥脆口感也有視覺美感，一整碗澎湃天丼還要淋上醬汁，而隨冬季到來也要結合當季食材，有業者推出季節限定品項以廣島牡蠣當主角，現點現炸滿足饕客味蕾。
+
+還有業者主食也求新求變，烏龍麵淋上咖哩醬鋪起司，端上桌前要先炙燒，顛覆天丼傳統形式不配飯，改用烏龍麵搭配海陸天婦羅，吃完不夠滿足，還能用剩下的咖哩醬拌飯收尾，而吃天丼想握有更多選擇權也沒問題。
+
+有品牌就主打「要吃什麼自己夾」一整排酥脆炸物任你選，想吃什麼全看個人喜好，也能考量當天的預算和胃口，還有多變吃法，民眾說：「我的話，可能會喜歡自己選吧，因為我喜歡吃不同口味，所以如果像是這種配好的，就會選它有沒有綜合或是，不然就是要再加點。」
+
+民眾說：「覺得看時間趕不趕跟餓不餓，因為假如說很餓的話，你就不用，這樣無腦就比較方便，假如說時間比較悠閒，比較多人，就可以大家各自點自己想吃的，也比較方便。」豐富天婦羅搭配熱騰騰白飯或麵，淋上醬汁讓人吃飽吃巧，要輕鬆點還是自由選，就看饕客自己想怎麼吃。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115216.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115211.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115213.jpg"></div>
+
+標籤：牡蠣、限定、廣島
+
+
+---
+### 演唱會經濟藏商機！「雙蛋廊道」成飯店業新戰場 - 綜合
+
+*2026-12-23 19:35｜華視新聞網*
+
+演唱會經濟藏商機！「雙蛋廊道」成飯店業新戰場
+
+台北大巨蛋落成之後，帶動龐大的演唱會與賽事經濟，不少飯店業者，看準這樣的地理優勢，選擇就近布局在大小巨蛋周邊設點，搶攻追星族與球迷帶來的商機，有業者透露，每到演唱會前後，訂房需求都會大增，連同耶誕節、跨年這些熱門檔期，一樣也受惠。
+
+歌手蔡依林《Pleasure》，天后降臨大巨蛋，不只歌迷年年期盼，可觀的演唱會經濟，大小巨蛋周圍飯店業者，人人都想搶食這塊大餅，記者甘媄心說：「追星結束之後，從台北小巨蛋走路過來，只需要五分鐘的距離，就是看中這樣的地理位置優勢，新加坡酒店集團選擇在這，開設新的據點。」
+
+12月才開幕的簡約風飯店，超過半數房型都是雙人房，專攻外國旅客商務客為主，從房間能遠眺台北101，大小巨蛋通通走路可到，飯店企劃及品牌管理部副理謝宜君說：「大巨蛋只要步行大概15分鐘，那小巨蛋5分鐘內就會抵達，那不論你是商務，或是來觀光旅遊，週六的演唱會(客群)，其實滿明顯的。」
+
+另外還有坐落在，捷運忠孝復興站的精品飯店，與雙蛋之間相隔兩個捷運站，鄰近演唱會訂房需求暴增，尤其跨年耶誕等熱門檔期，三個月前就已經滿房，洲際酒店，今年開幕的五星級飯店，同樣也在「雙蛋廊道」間，圍繞著捷運板南線，精品飯店附近還有小巨蛋，大巨蛋旁的五星級飯店，與老牌設計旅店，客群定位大不同，但同樣以地理位置優勢，搶攻雙蛋及東區商圈市場。
+
+行銷專家胡恒士說：「像大巨蛋，它在整個棒球比賽的部分，其實占了相對來講比較小部分，很多時候其實是來自於演唱會，除了住房住宿之外，還有就是搭配著飯店的餐飲，也是很多飯店業者，想要爭取的商機之一。」專家認為演唱會及體育賽事等外溢效應，粉絲球迷帶來觀光財，也吸引業者插旗布局，商戰競爭持續升溫。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/d5/eb/ae/04d5ebae3ec242c76db454bd32aea5db.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115211.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115212.jpg"></div>
+
+標籤：經濟、演唱會、廊道、雙蛋
+
+
+---
 ### 警車鳴笛趕支援！闖燈撞倒機車　21歲男大生不治 - 社會
 
 *2026-12-23 18:55｜華視新聞網*
@@ -13,6 +149,14 @@
 這起死亡車禍，發生在新北市三重區，光復路一段與興德路口，警車車身凹了一大塊，機車車頭則是幾乎全毀面目全非，目擊民眾說：「很遠處就已經聽到警笛聲了，已經在鳴笛很久了，我就先切到旁邊去，可是那機車好像，沒有聽到聲音，就加速衝過去，就已經來不及，一定會撞上。」
 
 三重分局分局長黃國政說：「那因為只有一位幹部前往，人力上面這個，照顧家屬可能比較沒有那麼周全，(肇事)同仁夜表示他非常的懊悔，他當場也感覺到這個難過，而且在現場甚至已經痛哭流涕。」儘管三重分局表示，將全力協助家屬，處理喪葬及後續相關事宜，但家屬無法理解，只是處理一般糾紛，為何要飆速趕往現場，但再多究責，也無法挽回一條年輕生命。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F01%2Fc9%2F57%2F6001c957a078371e9c7104604698db97.webp&q=75"></div>
 
@@ -42,6 +186,14 @@
 
 連鎖KTV副店長陳勁逸說：「主要都是點我們的三菜跟五菜，還有八菜一湯的組合，如果五六個人(平均)下來的話，一個人大概是一百出頭。」娛樂場所餐點掀起話題，也成了民眾另類的美食探索地點。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104445.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115186.jpg&q=75"></div>
@@ -69,6 +221,14 @@
 陳冠廷也很爭氣，憑著聽力與過人的記憶力學習，以親身需求為出發點，開發出專為輪椅使用者設計的，視覺避障與智慧導航系統，拿下校內競賽，「智慧系統與雲端應用組」第二名佳績。
 
 屏大資管系學生王冠中說：「有這樣的同學算是一種勉勵吧，就覺得說，他即便身體不方便，還是很願意的認真讀書。」不只爸爸感到驕傲，陳冠廷認真的態度，也讓同學相當佩服，陳冠廷也希望未來能繼續改良這套導航系統，幫助更多輪椅使用者，靠著自己的努力，讓這份得來不易的成果，更顯珍貴。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115186.jpg&q=75"></div>
 
@@ -100,6 +260,14 @@
 
 對此當事平台，截稿前尚未回應，消保官則表示，若訂房平台因標示不清，導致消費者無法入住，消費者可依法請求損害賠償，包括另尋替代住宿，產生的額外費用，不受業者單方以提供抵用金，作為補償方案拘束，由於屬境外消費爭議，消費者可循國際組織，「跨境消費爭議網」尋求救濟，爭取自身權益。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100843.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fc0%2F46%2F3d%2F2bc0463d8a4d283e08472a770e0de378.webp&q=1"></div>
@@ -108,327 +276,139 @@
 
 
 ---
-### 央行生肖紀念套幣！　母羊帶小羊限量7萬套 - 綜合
+### 3000元變太陽餅！　中市府抽獎出包：557筆照發 - 社會
 
-*2026-12-23 13:15｜華視新聞網*
+*2026-12-23 18:35｜華視新聞網*
 
-央行生肖紀念套幣！ 母羊帶小羊限量7萬套
+3000元變太陽餅！ 中市府抽獎出包：557筆照發
 
-迎接丁未羊年，中央銀行推出第三輪生肖紀念套幣，限量發行7萬套，每套售價新台幣2450元，吸引生肖收藏迷目光！這次套幣由一枚面額一百元純銀幣，以及一枚面額十元銅合金幣組成。銀幣採一盎司純銀打造，正面溫馨的母羊與小羊為主題，背面是台東熱氣球嘉年華；網路預購從今(23)日開始，若超過配額將採電腦抽籤，臨櫃則從明年一月十九日起開賣，每人每次限購兩套。
+台中購物節發生中獎烏龍，有不少民眾收到3000元現金的中獎通知，卻接到市府電話告知是誤植中獎，將補送太陽餅禮盒給他，讓不少民眾難以接受，經發局說明，是因為把暖身抽活動，併入正式活動資格才出錯，將補送暖身抽的禮品，不過事隔兩天出現反轉，經發局經過檢討，認為確實是市府出錯，將依原通知發放3000元獎金，總共557筆，合計約167萬元，將由原預算支出。
 
-銀幣正面母羊溫柔帶著小羊，背面是台東熱氣球嘉年華，銅合金幣正面則以吉祥紋飾的羊隻為主角，背面搭配彩色康乃馨，花開富貴，展現精緻工藝，迎接丁未羊年，中央銀行推出生肖紀念套幣，相較今年馬年發行9萬套，羊年則是限量發行7萬套，每套售價新台幣2450元。
+今年10月開跑的台中購物節，發生中獎烏龍，不少民眾反映抽中3000元現金，卻被告知是系統誤植，而市府給出的補償是太陽餅禮盒，讓民眾難以接受，事隔兩天出現反轉，市府經發局決定為錯誤埋單，依照原本的中獎通知發放3000元獎金。
 
-央行發行局長鄧延達說：「銀幣正面是母羊攜子為主題，展現溫馨和諧親子氛圍，傳遞對新生與未來的美好祝福。」
+當時至少有5位民眾，PO文分享同樣遭遇中獎資格被取消，對於系統誤植，台中市經發局解釋，購物節活動期間，是10月24日到12月25日，這期間可以抽現金、汽車、住宅等，不過今年10月14日到23日，首度增加「暖身抽」活動可以抽禮盒.禮券，但當時APP沒有資格區隔和資料彙整的功能，導致暖身抽期間登錄的消費，被納入正式期間的抽獎資格，直到審核時才發現錯誤。
 
-這次套幣由一枚面額100元純銀幣，一盎司純銀打造，以及一枚面額10元銅合金幣組成，分為網路預購及臨櫃銷售，網路預購從今(23)日上午10開始到29日，每人最多申購五套，如果超過配額將採電腦抽籤，臨櫃購買則從明年1月19日起開賣，每人每次限購兩套，為了臨櫃購買馬年套幣馬到成功，今年初不少民眾是寒冬漏夜排隊，羊年為了討個三陽開泰，央行預期也會受到民眾歡迎，因此特別提防詐騙下手。
+如今經發局檢討後，認為確實是市府作業疏失，決定依照原本的中獎通知發放獎金，民眾說：「(中獎)開心了嘛，結果把他收回來其實是難過的，如果不是很多錢，我覺得政府對人民這樣我覺得是OK的，第一時間就是有問題，就大方一點，他畢竟也是市民。」經發局統計，受影響的中獎紀錄共557筆，每筆都會發放3000元，總金額超過167萬元，將由原有預算支應不必追加預算，讓民眾都能如願領到獎金。
 
-央行發行局長鄧延達說：「不管是LINE還是影片要你去連結要你去繳款，都不會，台銀不會主動要你去繳款。」
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-今年包裝盒採底座和展示架一體設計，豎立時雙面展示，所見即所得，金羊引路錢包鼓鼓。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3a%2F5e%2F10%2Fc9%2F3a5e10c971039c5d923c57083c16a587.webp&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114987.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114985.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/58/04/82/90/58048290ee7a99fabb03aa8674e929d6.webp"></div>
 
-標籤：生肖、中央銀行、套幣、紀念、羊年
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115183.jpg"></div>
 
-
----
-### 藍質疑賴清德任內無死刑　綠曝盧秀燕曾減刑提案 - 政治
-
-*2026-12-23 13:15｜華視新聞網*
-
-藍質疑賴清德任內無死刑 綠曝盧秀燕曾減刑提案
-
-台南殺警案二審判決逆轉，嫌犯林信吾從死刑改為無期徒刑，引發社會高度關注。國民黨跟民眾黨今(23)日晚更要辦活動，為司法正義守夜。民進黨立院黨團幹事長莊瑞雄質疑藍白，無端把社會氛圍，引到政治鬥爭，不會討到便宜。還點出，當年擔任立委的台中市長盧秀燕等大咖，也曾連署死刑減刑等提案。但盧秀燕也澄清，該法案有特別提到，減刑的條件是「殺人者不得減刑」。
-
-民進黨立法院黨團幹事長莊瑞雄說：「欸，這麼多耶，都大咖的都在裡面耶，把死刑把它減刑變成無期徒刑，盧秀燕在裡面欸。」
-
-秀出手板原來是2013年，由國民黨立委主導提出的減刑條例草案，其中時任立委的台中市長盧秀燕「榜上有名」，民進黨會拿出這份文件，其實是因為台南殺警案二審判決逆轉改無期徒刑，兇嫌林信吾逃死引發外界高度關注。
-
-近來動作頻頻的盧秀燕，也第一時間發文喊話總統賴清德，正視社會對司法的期待，並提出讓人民信服的改革方向，事實上盧秀燕也被挖出，曾在減刑相關草案連署，依據兩公約精神死刑減為無期徒刑，無期徒刑減為有期徒刑20年等。
-
-台中市長盧秀燕說：「那個法案有特別提到，減刑的條件是殺人者不得減刑。」被檢視過往提案盧秀燕重申立場。
-
-而國民黨立委羅智強也反質疑，民進黨把廢死寫進黨綱，對殺警免死的判決假惺惺地說不滿意，還列出歷任總統死刑做比較，立委(國)羅廷瑋說：「大家都有一個共同的期待，就是司法院，就是法務部，對於這些惡行的重刑犯，這個判決能不能符合社會的期待。」
-
-民進黨立法院黨團幹事長莊瑞雄說：「你對這件事情的一個看法，在現在是不是有改變呢，講清楚就好嘛，所以這一題啊，我會覺得無端把整個社會氛圍，社會上的一個憤怒，把它引到變成一種政治上的一個鬥爭，國民黨、台灣民眾黨一點都討不到便宜啊。」
-
-莊瑞雄喊話國民黨不該利用案件製造社會對立，藍綠為了死刑議題隔空交火，社會關注也成為政壇攻防焦點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114986.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114985.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114984.jpg&q=75"></div>
-
-標籤：盧秀燕、提案、減刑
+標籤：中獎、烏龍、台中購物節
 
 
 ---
-### 台東溫泉秘境封閉！　金崙野溪溫泉進行復建工程 - 綜合
+### 太平山祕境疑拍照踩空　妻目睹夫墜150米深谷 - 社會
 
-*2026-12-23 13:15｜華視新聞網*
+*2026-12-23 18:35｜華視新聞網*
 
-台東溫泉秘境封閉！ 金崙野溪溫泉進行復建工程
+太平山祕境疑拍照踩空 妻目睹夫墜150米深谷
 
-台東泡湯秘境暫時去不了了！位在太麻里鄉的金崙野溪溫泉，因為交通便利，從道路步行只要幾分鐘就能抵達，吸引不少遊客前往泡湯、露營，不過也衍生安全疑慮，今年4月更曾發生17歲少年溺斃意外。台東縣府21日封閉野溪溫泉入口，並預計進行受損堤防復建工程，明年5月颱風季前完工。不過封閉措施也引發正反兩極看法，有民眾認為安全至上，也有遊客大嘆可惜。
+宜蘭太平山的祕境景點「見晴懷古步道」，今(23)日下午發生墜谷意外，一名呂姓男子在拍照時，疑似太靠近邊坡，不慎墜落150公尺深山谷，妻子趕緊向山莊人員求救，消防隊從進入步道花了1小時深入山谷，接觸到傷者時已經沒了生命跡象。見晴懷古步道過去吸引不少遊客，除了森林鐵路遺跡，也會趁冬季到此賞雪，不料發生意外。
 
-潺潺溪水不斷流下，一旁還有石頭堆砌成一圈一圈的溫泉，這裡是台東太麻里鄉金崙溪，不論春夏秋冬總是吸引許多人潮。
+消防人員全副武裝，有人拉著繩索有人扛著擔架，手腳並用深入山谷，不過坡度實在太陡峭，一個不小心還滑了一跤，消防人員說：「小心，小心。」馬上爬起身繼續向前，不浪費每分每秒與時間賽跑，因為有男子墜落山谷生死未卜，消防人員說：「長背板固定了，好。」
 
-民眾來到野溪溫泉景區放鬆泡湯，還可以看到溪旁有許多搭建好的帳篷，大人小孩不分年齡，全都光腳泡在溪水裡，雖然冬季是河川枯水期，還是吸引大批遊客到現場玩耍，卻也意外引發安全疑慮。
+費盡千辛萬苦，終於接觸到男子，不過傷者已經一動也不動，失去生命跡象，消防人員說：「這一條要不要，這條是我們人員的。」消防人員將他放上擔架，用繩索拉回上方步道。
 
-當地民眾蔡先生說：「封比較好，封的話可以管制，人員也都安全。」
+事發在23日下午1點多，宜蘭太平山知名祕境景點，見晴懷古步道，以森林鐵路遺跡聞名，能夠眺望聖稜線和蘭陽平原，也是冬季賞雪景點，呂姓男子和妻子，從新北市來到這遊玩，走到步道700公尺處時，疑似倚靠管制區柵欄拍照，男子不慎跌落山谷，深度約150到200公尺，妻子趕緊向太平山莊人員求救，通報消防隊上山救援。
 
-金崙野溪溫泉的入口在21日，宣佈封閉，不過金崙溪會為什麼會如此熱門，是因為此處距離道路很近，從金崙溫泉虹橋到溫泉處，只有450公尺，相較深山裡動輒一兩小時才能到達的野溪溫泉，這裡開車只要1分鐘，步行則是約2-5分鐘。
+太平山莊經理阮名揚說：「(下午)1點45分左右啦，我們有接獲到通報，說有遊客在見晴步道那邊，滑落到下邊坡去，在我們步道封閉的，那個木柵欄杆那邊拍照，不慎滑落啦。」由於地點位處深山，消防人員從進入步道，到接觸傷者花了將近1小時，熱門祕境卻發生墜谷意外，民眾出遊拍照務必留意周遭，注意自身安全以免發生憾事。
 
-遊客林先生說：「當然不需要(封閉)啦，所以你看我可以從台南特地來你們這麼美的金崙，溪水暴漲，你原則上現在我們氣象局都很準嘛，然後每天會不會下雨，它都會有預報嘛。」
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-台東秘境溫泉封閉，許多民眾相當不捨，不過在今年4月，才有一位年僅17歲的同學，在此發生溺斃意外。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-目前台東縣府，預計會針對堤防受損進行復建，預估在2027年5月颱風季前完工。建設局水利科長董韋廷說：「那因為近來我發現民衆越來越多人進入河川啦，然後搭帳篷的話，有一些妨礙水流的一些設施，共同防範水域安全。」
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-縣府後續也會增設閃光號誌，確保用路人安全，民眾在前往台東旅遊時，也要特別注意，避免誤闖封閉的景區。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063108988.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112317.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114985.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115175.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114983.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115173.jpg"></div>
 
-標籤：溫泉、台東、封閉、秘境
-
-
----
-### 再戰北市長？　預告「2030見」　沈團隊：指直播時間 - 政治
-
-*2026-12-23 13:15｜華視新聞網*
-
-再戰北市長？ 預告「2030見」 沈團隊：指直播時間
-
-民進黨立委沈伯洋在選舉過後，每週定期開直播與支持者互動。這週特別出外景，帶家人與競選團隊到宜蘭露營。這次直播官方帳號的預告也引起熱議，因為特別提到「2030見」，難道是在指2030年的台北市長選舉？對此，沈伯洋團隊回應，是指直播開始時間八點半，但忘記加上冒號了。
-
-沈伯洋妻子曾心慧VS.立委(民)沈伯洋說：「我覺得這幾個都可以了，對，哇這燒焦了，這超焦啊，焦爆了，可能要幫忙。」民進黨立委沈伯洋，與太太曾心慧甜蜜話家常，兩人烤爐前忙著煮東西，女兒小麻糬在一旁看著，試吃爸爸的手藝卻忍不住吐槽。
-
-沈伯洋女兒小麻糬VS.立委(民)沈伯洋說：「我覺得好難吃喔，你覺得不好吃喔，哇都不給爸爸面子欸，那是因為你不喜歡吃蔥，很好吃對不對。」父女有趣互動但這可不是家庭旅遊，沈伯洋帶競選團隊成員到宜蘭露營放鬆，這也成為他昨(22)日晚間直播內容，但這次是以預錄影片進行，所以就沒開抖內功能。
-
-立委(民)沈伯洋說：「今天我們也沒有開抖內，因為不是直播，那個因為抖內是為了要互動嘛。」沈伯洋每週二晚上固定開直播，流量都很驚人，前兩週的抖內金額破500萬元，觀看次數也都有10幾萬，這週則吸引超過12萬人次，直播開始前的預告更引起熱議。
-
-官方帳號預告有特別企劃，不過最後一句，冬至快樂2030見，難道是喊話要再戰2030台北市長？沈伯洋團隊幕僚周立軒說：「純粹是因為他們打太快，所以我很把冒號打上去，所以真的不用解讀太多。」
-
-直播中沈伯洋也與團隊玩團康遊戲，其中一題答案是民進黨立委王義川，大家要各自給出關鍵提示，但沈伯洋的這段話引起現場騷動。
-
-立委(民)沈伯洋VS.沈伯洋團隊幕僚高崇倫說：「最近可能有新的，等一下這是有什麼料可以爆嗎。」關鍵字甚至還消音，但看看沈伯洋的口型，疑似在說王義川最近會有新的任務，是否就是外傳要去挑戰台南立委補選？
-
-王義川電訪框說：「我沒有新的職位啊，沒有他可能開玩笑了吧，(協調徵召小組有來跟您這邊打過電話來詢問了嗎)，沒有欸，我看媒體說他們是今天開會吧。」
-
-沈伯洋即便這週直播改採預錄，但話題熱度依舊不減。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114872.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109622.jpg&q=75"></div>
-
-標籤：露營、洋流、直播、沈伯洋
+標籤：宜蘭、太平山、墜谷
 
 
 ---
-### 五股「家具一條街」大火！　4廠房受波及　險燒進加油站 - 綜合
+### 台南移工宿舍惡火3死6嗆傷　工務局揪違規將罰 - 社會
 
-*2026-12-23 13:10｜華視新聞網*
+*2026-12-23 18:20｜華視新聞網*
 
-五股「家具一條街」大火！ 4廠房受波及 險燒進加油站
+台南移工宿舍惡火3死6嗆傷 工務局揪違規將罰
 
-新北五股交流道旁是有名的「家具一條街」，今天凌晨四點多，其中一間家具行發生大火，兩層樓的鐵皮廠房立刻陷入火海，因為裡頭都是易燃物，火勢迅速延燒，周圍三家家具行和免洗餐具包裝廠，通通受到波及，燃燒面積六千平方公尺，火勢甚至差一點延燒到一旁的加油站辦公室，加油站也因此緊急暫停營業、撤離員工。
+台南新營區一棟三層樓磚造鐵皮建物，今(23)日清晨發生大火，消防人員趕抵時，一樓機車車庫起火燃燒，並且迅速往2、3樓延燒，這棟宿舍隔間出租給附近工作的移工還有台灣人。火警造成3人死亡，包含1名台灣人及2名外籍移工；另外有6人吸入性嗆傷、傷者包括一名3歲女童，工務局調查，起火的建物民國68年取得工廠、辦公室及宿舍使用執照，但並沒有辦理建築物公安申報，針對違規部分，將會開罰。
 
-凌晨四點多，天空被火光點亮，高架橋上可以看見大火，還有濃濃黑煙，鐵皮廠房被燒到扭曲，但不只是熊熊烈火越燒越旺，這狀況更讓人擔憂，從另一個角度看，一整片廠房通通陷入火海，就怕很快延燒到旁邊的加油站。
+熊熊大火吞噬建築，消防人員急拉水線灌救，23日清晨接近5點，台南新營區復興路，這棟多數出租給移工的宿舍，竄出猛烈火舌，消防人員說：「來，幫忙扶抱著。」消防人員架梯，爬上2、3樓，從裡頭抬出住戶時，人已經失去呼吸心跳。
 
-這起火警就發生在，今(23)日凌晨四點多，新北市泰山區，五股交流道旁的家具街，當時2層樓家具行突然起火，火勢來得又急又大，很快就波及周邊三間家具行，還有1間免洗餐具包裝廠，燃燒面積大約六千平方公尺，至於加油站就在旁邊，後方辦公室差一點就被延燒，緊急暫停營業，所有員工通通撤離。
+目擊者說：「我就聽到碰啊，碰之後我跑出來看就沒看到什麼啊，我就轉頭過去哇怎麼著火了。」其他住戶說：「爆炸的時候是聽到人喊火災了，火災了，有警報器在叫，我們才趕快跑去後面販賣機那邊(逃生)，整個都濃煙啊。」3層樓磚造鐵皮建物，發生嚴重火警，一樓車庫停放大量電動機車，被燒得只剩下骨架。
 
-因為燃燒面積大，濃煙甚至飄到國道上方，駕駛受到影響，消防隊出動多輛雲梯車，以及各式消防車，從不同的角度試圖滅火，火勢在早上將近七點被控制，但因為木材等可燃物比較多，擔心復燃消防隊員，在現場持續戒備。
+附近民眾說：「(電動機車)都移工的啊，(疑似)充電充一充爆炸。」台南市第一救災救護大隊副大隊長陳永昌說：「(抵達時)一樓機車車庫已竄出明火，宿舍內25名移工自行逃生。」
 
-新北市消防局長陳崇岳說：「現場啟用四部雲梯車，從高空射水，可以直接打到裡面去的動作，二方面確保同仁的安全。」、「加油站事實上在第一個時間，我們已經讓他們把所有閥門關掉，那因為油品在地下室，所以目前是屬於安全的狀況。」
+根據了解建築物內，隔了2、3間房間，火警造成9人送醫其中有3人死亡，這三名死者都集中在三樓，包含1名台灣人及2名外籍移工，還有1名房客跳樓逃生骨折，其他租客，則有6人吸入性嗆傷，包含1名3歲女童。
 
-幸好火警沒有造成傷亡，但對這幾間家具行來說，恐怕損失不小，另外環保局也提醒周邊，林口五股泰山八里區，以及桃園大園蘆竹和龜山區，住戶緊閉門窗避免受汙染的空氣，飄進家中影響生活品質。
+房東低調現身火場，根據了解，出租套房6.5坪小房月租3900元，較大的房間月租4000元，工務局調查，建築物在68年，取得工廠、辦公室及宿舍使用執照，但並沒有辦理建築物公安申報。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107866.jpg&q=75"></div>
+台南市工務局副局長王建雄說：「工務局將依建築法91條規定，對建築物所有權人，處新台幣6萬元以上，30萬元以下罰鍰，並限期改善。」房東在99年購入房子後，沒有增建陸續出租，如今一場大火造成傷亡，燒出建物長期未辦理，公安申報的漏洞危機。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114983.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114982.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：大火、家具、加油站、五股
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
----
-### 白沙屯「平安斗文昌斗」夯　近800信眾凌晨排長龍 - 綜合
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114943.jpg"></div>
 
-*2026-12-23 13:10｜華視新聞網*
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108214.jpg"></div>
 
-白沙屯「平安斗文昌斗」夯 近800信眾凌晨排長龍
-
-苗栗通霄白沙屯拱天宮香火鼎盛，每年開放的1600多的平安斗、文昌斗名額，更是搶手！為了讓信眾都有公平機會，廟方今年同樣採取投單抽籤制，今(23)日早上8點公開抽籤，不過一早現場湧現將近8百位信眾排隊，甚至有人凌晨1點就從桃園出發。
-
-香客大樓前，聚集滿滿的排隊人潮，一路延伸到外頭的停車場，清晨低溫冷颼颼，排隊人群每個人全副武裝穿著厚外套。
-
-排隊民眾說：「從桃園來，凌晨一點多(怎麼想來這邊)因為我們是香燈腳，大概五點多(從哪邊來)從高雄來，之前朋友有在約所以跟朋友一起來。」
-
-不管從北部的桃園還是從高雄趕來，現場將近8百位信眾，冒著低溫漏夜排隊，都是為了幫親朋好友祈求，明年度的平安斗和文昌斗，現場不少人一領到表單，立刻低頭仔細填寫資料，就怕錯過上午七點的投單時間。
-
-苗栗通霄白沙屯拱天宮香火鼎盛，每年限量開放1600多拜斗名額，更是秒殺等級，斗燈價格落在2到3千元，廟方為了體恤信眾，近年循例採取投單抽籤制，今年大約1500人登記，今(23)日上午八點準時，在眾人見證下公開抽籤，中籤者才能正式登記。
-
-即便外頭低溫也擋不住信眾虔誠的心，大排長龍只為點燈祈福，也為新的一年搶個好彩頭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109093.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114984.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114982.jpg&q=75"></div>
-
-標籤：排隊、信眾、白沙屯、平安斗
+標籤：台南、火災、宿舍、移工
 
 
 ---
-### 醫護嗨翻！彰基霸氣發4個月年終　破130年紀錄 - 綜合
+### 紅包來了！　普發現金1萬1/20登記　1/26開始領取 - 綜合
 
-*2026-12-23 13:10｜華視新聞網*
+*2026-12-23 18:15｜華視新聞網*
 
-醫護嗨翻！彰基霸氣發4個月年終 破130年紀錄
+紅包來了！ 普發現金1萬1/20登記 1/26開始領取
 
-歲末年終，大家最關心的就是年終獎金領多少，彰化基督教醫院今年霸氣宣布，年終獎金高達4個月，再度改寫創院130年來的歷史新高，讓醫護人員開心不已。其實8年前彰基還一度虧損到快發不出薪水，轉變的關鍵就在，現任總院長改變營運策略，靠著回歸醫療本業、採購公開透明成功由虧轉盈。
+普發現金1萬元有機會在農曆年前入袋！行政院祕書長張惇涵今天來到立法院，參與行政院的預算協商會議，會前受訪時明確表示，1月20日開放上網預登記，預登記的民眾可以在1月26日領取1萬元，但ATM現領、郵局現領的相關措施還是要等到過年後。
 
-台上霸氣宣布今年度年終獎金高達4個月，這一刻台下醫護人員瞬間沸騰、驚喜狂叫，這份讓全台上班族都眼紅的夢幻年終，就出現在彰化基督教醫院。
+白花花的鈔票人人愛，隔著螢幕都覺得這錢可真香，受惠於AI紅利，政府規劃普發現金一萬元，如今確定能在過年前入袋，五大領去方式一次看，包含登記入帳ATM領現郵局領現，直接入帳以及造冊發放，其中比較特別的是直接入帳跟造冊發放，前者是讓例行性領取特定政府年金，津貼或補助者免登記直接匯入原帳戶，造冊發放則是針對，矯正機關收容人與特定偏鄉民眾。
 
-彰基醫護人員說：「可以多安排一次出國旅行了，很開心，為了彰基留在彰化深根所以有買了房子，就多了一些餘裕來繳一些款項。」
+行政院祕書長張惇涵說：「謝謝立法院通過了先把普發現金一萬這個動支，而且未來在三讀的過程當中不會刪凍，讓行政院可以，各部會可以，按部就班來推動普發現金的工作。」
 
-細數彰基近年年終獎金，簡直像搭雲霄飛車一路往上衝，從2018年起連四年發放2.8個月，2022年突破3.1個月後，幾乎年年刷新紀錄，今年更直接跳升到4個月，突破創院130年來的新高。
+怎麼領知道了，但大家還是最關心何時能領到，進一步來看政府規劃的時程，明年1月8日偏鄉優先登記，1月20日全民上網預登記，按慣例，前四天，依身分證尾數分流，1月26日完成登記者跟直接入帳的民眾，就可以領到1萬元，但像是ATM與郵局領現就要等到過年後。
 
-不過很難想像，2018年前彰基也曾陷入醫療淨利赤字，甚至快發不出薪水的窘境，轉變就在現任總院長陳穆寬上任後，果斷終止前院長推動的西進中國計畫，將資源拉回醫療本業，更打破醫界常態，採購權交由專責小組公開透明辦理，成功開源節流。
+立委(民)李坤城VS.財政部長莊翠雲說：「ATM(領現)可以再提早嗎，農曆春節期間那如果ATM提早到開始就開放的話，因為您知道就是在過年前，大家第一個資金的需求大的話，那我們的行員可能過年期間就要經常去補鈔。」
 
-彰基醫療長張尚文說：「我想只要朝著正確的道路走，我們會將所有的盈餘分享給所有的醫護同工。」
+財政部詳細說明時程，畢竟關乎是否能在過年前就能領到紅包，要使用哪種管道都要先看清楚，但相關部會也提醒民眾，目前尚未開放登記，正式網站也還沒公佈，也請國人小心，別受騙上當！
 
-醫院營運徹底翻身，彰基霸氣發出4個月的破紀錄大紅包，這份幸福感滿滿的高年終，不只讓員工笑開懷也羨煞醫療界。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114983.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114979.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：獎金、彰化、基督教醫院、破紀錄、年終
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113789.jpg"></div>
 
----
-### 酒駕撞死運將遭判10年　邱軍現身火鍋店開唱挨批 - 綜合
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109813.jpg"></div>
 
-*2026-12-23 13:05｜華視新聞網*
+<div align="center"><img src="https://www.cts.com.tw/data/images/5b/0d/62/72/5b0d62720999b3f6921b0c70a88ec7eb.webp"></div>
 
-酒駕撞死運將遭判10年 邱軍現身火鍋店開唱挨批
-
-唱紅歌曲《運轉人生》的歌手邱軍，兩年前因酒駕撞死運將遭判刑，之後又涉入酒後鬥毆案件，形象重挫、演藝事業也全都停擺，不過近期有家火鍋店PO出邱軍在店裡唱歌的影片，還高調發文說「邱軍現場開唱」，引發網友熱議。對此業者表示當天邱軍只是客人被拱上台唱兩首，沒有邀請他駐唱。
-
-歌手邱軍(12.12)說：「想你的時候，激動淚流。」抱著吉他自彈自唱，渾厚宏亮的嗓音，他是唱紅「運轉人生」的歌手邱軍，12日在新北中和一家火鍋店開唱，不過他上一回露面是在法院。
-
-2年前邱軍酒駕上路，撞死運將還肇事逃逸，起訴後多次出庭應訊，一二審都被法院判處10年，歌手邱軍(115.02.25)說：「也在這裡向社會大眾道歉，就是尊重庭上的決定，希望可以還給被害人一個公道，也為自己犯下的錯誤去承擔一切。」
-
-公開向被害家屬道歉，但尚未和解，官司還在進行中，今年2月又捲入酒後聚眾鬥毆，演藝事業重挫，如今現身火鍋店影片還被高調PO網，貼文寫下，實力派歌手邱軍現場開唱，並附上優惠資訊，底下網友留言，「酒駕害命凶手」，「請酒駕撞死人的，對貴店一點幫助都沒有」。
-
-當事火鍋店業者(聲源)說：「因為那個時候有駐唱，他剛好來用餐，心血來潮之類的，然後上來唱個兩首這樣子，沒有特地邀請他。」店家澄清，邱軍不是被邀請來駐唱的，不過邱軍在酒駕致死案後，形象大打折扣，現在重拾麥克風，還被當作活招牌，再度引發熱烈討論。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114979.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114980.jpg&q=75"></div>
-
-標籤：歌手、火鍋店、開唱、挨批、邱軍
-
-
----
-### 目睹父母遭殺畫「爸媽躺冰櫃」　爺睡沙發3年伴孫 - 社會
-
-*2026-12-23 13:05｜華視新聞網*
-
-目睹父母遭殺畫「爸媽躺冰櫃」 爺睡沙發3年伴孫
-
-2023年9月15號，高雄發生一起命案，吳姓男子不滿樓上住家太吵，持利器闖入住家殺害夫妻兩人，當時6歲跟5歲的兄弟，目睹爸媽慘死，受到相當大的驚嚇。事發後，兩個小孩都不敢獨自入睡，要阿公睡在客廳陪伴，阿公為了兩個孫子，就這樣在客廳沙發睡了整整三年。現年8歲弟弟有一幅畫作，畫紙上小朋友滿臉淚水，望著躺在冰櫃裡的爸爸媽媽，童稚的畫作，充滿失去雙親的傷痛，令人鼻酸。
-
-圖畫紙上，藍色天空底下，爸爸媽媽躺在冰櫃裡，冰櫃旁邊還畫著，一大一小兩顆鮮紅色愛心，形狀還有些不規則，仔細一看，畫紙上的小朋友滿臉淚水，望著冰櫃裡的爸媽，5.6歲的小孩怎麼會畫出，這種令人不捨的畫作。
-
-就是因為2023年9月15號，吳姓兇嫌嫌樓上鄰居太吵，闖入羅姓夫婦住家，當著兩個小孩面前，持利器殺死爸媽，事發至今三年，兩個孩子都不敢獨自在房間睡覺，深怕壞人突然從客廳闖進來，甚至要求阿公睡在客廳。
-
-死者羅姓夫婦家屬蔡國龍說：「阿公你要住在客廳，隨時要關門啊，小朋友耶，五六歲的時候，發生到現在還記得。」為了讓孫子安心，爺爺就這樣睡在客廳沙發，一睡就是三年，爺爺忍不住紅了眼眶。
-
-死者羅姓夫婦家屬蔡國龍說：「說到我兩個孫子我就很難過，身心諮商的時候，一談到父母親不在，回去爺爺奶奶照顧就真的不平靜，我們兩個人老了，五六十歲照顧五六七歲的小朋友，你看多辛苦啊。」
-
-這起案件，凶嫌一、二審判死刑，最高法院發回更審，檢方為了防止他有機會逃死，當庭主張必須排除有「廢死」立場的，專家參與鑑定，凶嫌囂張拒絕鑑定，而且至今都不認罪，讓死者家屬悲憤難平，兩個孩子也無法走出，巨大的傷痛與恐懼的陰影。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114979.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114965.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114966.jpg&q=75"></div>
-
-標籤：畫畫、命案、冰櫃、陰影
-
-
----
-### 韓跑者「切西瓜」騙領全馬獎牌　台北馬主辦嚴厲譴責 - 綜合
-
-*2026-12-23 13:05｜華視新聞網*
-
-韓跑者「切西瓜」騙領全馬獎牌 台北馬主辦嚴厲譴責
-
-台北馬拉松剛剛落幕，沒想到有跑者作弊，切西瓜騙取獎牌，還大肆炫耀！這名韓國籍的跑者，本來報名的是全馬組別，結果他只跑了半馬路線，在賽事尾聲切回全馬賽道，順利拿到獎牌跟榮譽徽章，結果有其他跑者查詢晶片紀錄，才發現他根本沒有完賽！最後本人發文認錯，主辦單位嚴厲譴責，要求他繳回獎牌，並且給出禁賽一年的處分。
-
-頂著低溫寒風毛毛細雨，20日開跑的台北馬拉松，吸引2.8萬人共襄盛舉，沒想到卻有人「切西瓜」，抄捷徑作弊騙取全馬獎牌。
-
-韓國跑男，就是這名韓國籍的網紅，擁有1.2萬名追蹤數小有名氣，在社群上大肆炫耀跑完全馬，還秀出象徵性的SUB-3徽章，結果被眼尖的跑者抓包，他的起跑時間是7點10分，比全馬整整晚了40分鐘，後續10個晶片感應點，一片空白完全沒有紀錄，個人成績甚至低於兩小時，超越男子全馬世界紀錄。
-
-台北馬拉松半馬組跑者Ethan說：「作弊本身就不太對，然後他事後還發社群炫耀的一個貼文，那就會讓很多認真完賽的跑者，覺得更不公平，台北馬辦在年底嘛，就是跑者都會稱它叫做跑者的期末考，SUB-3的專屬榮譽徽章，是台北馬今年特別規劃，然後今年第一次推出的，所以它又是有一定的稀有性。」
-
-眼看爭議持續擴大，這名韓國籍跑者後來刪文，承認自己掛全馬號碼布，結果跑的是半馬路線，原本是當作朋友間的玩笑，沒想過會傷害到其他跑者們，對此感到相當抱歉。
-
-主辦單位路跑協會，也給出最嚴厲譴責。路跑協會副秘書長曾姿燕說：「經大會查證，他並沒有依照大會所依據的路線，來完成賽事，跑者這樣的行為，是非常非常不可取的，完全沒有運動家的精神。」
-
-除了沒有任何成績紀錄外，給予禁賽一年的懲處，並公布於官網名單，同步要求對方繳回相關獎牌，不讓無數跑者的辛苦訓練，最後只剩下忿忿不平。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114325.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114978.jpg&q=75"></div>
-
-標籤：韓國、台北、馬拉松、作弊、切西瓜、跑者
-
-
----
-### 北市副議長藍不與白合？　趙少康轟國民黨「混蛋」 - 政治
-
-*2026-12-23 13:00｜華視新聞網*
-
-北市副議長藍不與白合？ 趙少康轟國民黨「混蛋」
-
-台北市議會正副議長選舉倒數兩天，但藍白合遲遲沒有共識。民眾黨希望推派張志豪擔任副議長，組成「藍正白副」，而國民黨則傾向維持陳炳甫搭配葉林傳的「藍藍配」。戰鬥藍領袖趙少康開砲，痛批國民黨吃定民眾黨不會支持民進黨就不想禮讓，是大錯特錯。民眾黨主席黃國昌也說，國民黨沒有過半席次還想正副議長全拿，讓他無法接受。
-
-戰鬥藍領袖趙少康說：「(國民黨)吃定民眾黨不會去支持民進黨，所以就不理民眾黨，國民黨是很大的錯誤，是很混蛋的。」
-
-戰鬥藍領袖趙少康砲口朝向國民黨內，因為台北市正副議長選舉，民眾黨希望推出張志豪擔任副議長，搭檔國民黨議長候選人陳炳甫組成藍正白副，不過藍營似乎傾向維持，陳炳甫搭配葉林傳的藍藍配。
-
-戰鬥藍領袖趙少康說：「你一個政黨的合作是要長遠合作嘛，你佔這個小便宜幹什麼。」連自家人也看不下去，而國民黨台北市議會黨團之所以遲遲不願讓步，關鍵可能就在議長選舉的兩輪投票制。
-
-根據地方制度法規定，正副議長選舉第一輪投票，必須取得「出席議員」過半數支持，以台北市議會61席全數出席來算，至少得拿下31票才能當選，但如果第一輪無人過半，就進入第二輪投票不需過半票多者直接當選。
-
-再來看新一屆台北市議會席次版圖，國民黨握有28席民進黨23席，民眾黨則有6席，無黨籍2席社民黨跟新黨各1席，假設藍綠白各自推出人選，國民黨儘管無法單獨過半，但有最多席次優勢，進入第二輪仍有機會勝出。
-
-這也讓民眾黨這6席關鍵少數的談判籌碼大打折扣，民眾黨主席黃國昌說：「沒有過半的中國國民黨，希望正副議長都是他們的，我們沒有辦法接受。」
-
-台北市議員(國)詹為元說：「藍白合的部分，正副議長或許有一些不同的想法，但的確回到蔣市府的內閣裡面，藍白共治是基本上已經成形的。」
-
-藍營議員雖以市政合作緩頰，但國民黨力拚目前看似守正副議長都不讓，恐怕也因此傷了藍白間合作的情誼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9f%2Fa3%2F1e%2F79%2F9fa31e79420734f01e628974aedc8001.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611083098822.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F13%2F5f%2F31%2Fe3%2F135f31e3fd686e56559ba310558bc637.webp&q=75"></div>
-
-標籤：趙少康、副議長、藍白合
+標籤：現金、領取、普發
 
 
 ---
@@ -448,11 +428,19 @@
 
 屏東市公所工務課課員黃振瑞說：「民國85年的時候，由黃(清漢)前市長，同意扶輪社在那邊裝置，一個人90度鞠躬，等於是歡迎外縣市的人，來屏東市旅遊這樣子。」沒想到這回，因為起跑的外型太有想像空間，意外成為民眾眼中的雞腿和豬腳，讓這座28年老地標再度成為討論焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115194.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610073087315.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609273083617.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115194.jpg"></div>
 
 標籤：全國運動會、裝置藝術、雞腿、地標、起跑
 
@@ -464,23 +452,31 @@
 
 三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/18/e5/54/71/18e5547137c9c553d933d1fcf103441e.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
 
 事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4f/3b/7b/fd/4f3b7bfd38ff81241ea88bb8fa239816.webp"></div>
 
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
 三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114854.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114855.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114856.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114854.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114855.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114856.jpg"></div>
 
 標籤：車禍、警車、騎士
 
@@ -492,7 +488,7 @@
 
 新北第20座運動中心啟用！ 板橋光復運動中心試營運14天全館免費
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2F25%2F39%2Fbf%2Fab2539bf4e8de523de93dfa1c8f63535.webp&q=75"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/25/39/bf/ab2539bf4e8de523de93dfa1c8f63535.webp"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
 
 繼蘆洲三民運動中心啟用後，新北市迎來第20座國民運動中心，「板橋光復國民運動中心」於21日正式啟用，並從即日起至1月3日展開為期14天試營運全館設施免費體驗，還有一系列免費體驗課程，歡迎市民朋友踴躍一起來運動。
 
@@ -504,67 +500,91 @@
 
 體育局指出，板橋光復運動中心除設置游泳池、健身房、羽球場、綜合球場及多功能教室等基礎運動設施外，更以「自由車」作為場館特色，設置專業自由車訓練室，結合自由車重點運動發展學校「光復高中」，提供競技選手專業訓練及一般民眾運動體驗使用，透過運動場館與學校運動發展相互串聯，讓全民運動與競技運動相輔相成，進一步厚植新北市基層運動人才培育量能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fc0%2Fe6%2Fe8%2Fafc0e6e891710aab1e2f407985130027.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/af/c0/e6/e8/afc0e6e891710aab1e2f407985130027.webp"></div>
 
 除了豐富的運動設施，板橋光復運動中心更將運動元素轉化為藝術創作，以「從○開始」為公共藝術主題，將自由車的圓環意象、球體的運動軌跡與壺鈴造型融入場館空間，規劃《軌跡》、《自由》、《夜太美－板橋》及《登月計畫》等4件特色藝術作品，透過雕塑、動態裝置及數位互動體驗，讓民眾在運動之餘，也能感受藝術融入生活的趣味，為運動空間增添更多想像與活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610233093290.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F6f%2F1d%2F1d%2F496f1d1d538c48430c008c7151f88c68.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114727.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610233093290.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/49/6f/1d/1d/496f1d1d538c48430c008c7151f88c68.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114727.jpg"></div>
 
 標籤：板橋、免費、試營運、運動中心、新北
 
 
 ---
-### 學童耶誕美勞作品傳「電池自爆」！　師：已聯絡廠商了解 - 社會
+### 暗諷？　鄭麗文讚竹市團結：沒只顧自己的議員里長 - 政治
 
-*2026-12-23 18:40｜華視新聞網*
+*2026-12-23 19:30｜華視新聞網*
 
-學童耶誕美勞作品傳「電池自爆」！ 師：已聯絡廠商了解
+暗諷？ 鄭麗文讚竹市團結：沒只顧自己的議員里長
 
-耶誕夜還沒到，家裡的耶誕樹居然先爆炸？！有家長發現孩子在學校做的小耶誕樹帶回家，絕緣片還沒拉開通電點燈，耶誕樹的電池居然自己先爆炸，散落黑色粉末碎屑，讓聽見爆炸聲的家長嚇了一大跳，萬幸的是沒有人受傷，一問之下也有其他同學家長碰上這樣的狀況，緊急通知老師，老師也火速聯繫廠商了解中！
+國民黨主席鄭麗文今(23)日上午，前往新竹市出席感恩茶會，同框連任成功的市長高虹安，除了要替議長、副議長選舉固票外，鄭麗文還在致詞時，大讚基層團結、並沒有因為市長不是國民黨籍的，就只顧著自己的選舉，似乎話中有話，另外，日前率領國民黨立委發出共同聲明，向黨中央喊話的總召傅崐萁，在下午時也缺席中常會，引發外界聯想。
 
-小小耶誕樹的燈都還沒點，白色小盒子裡的碳鋅電池已經爆掉了，散落一點一點的黑色碎屑，沈小姐說孩子兩星期前，從學校帶回小耶誕樹美勞作品，先放桌上等耶誕夜再點燈，沒想到今(23)日上午她在家突然聽到一聲。
+致贈「眾望所歸」牌匾，祝賀新竹市長高虹安、高票連任，但這戰績、背後有藍營的全力奧援，黨主席鄭麗文藉著黨部「感恩茶會」，刻意點出團結的重要性，國民黨主席鄭麗文說：「我們國民黨新竹隊展現了高度的團結跟認真作戰，也沒有因為市長並非國民黨的候選人所以呢，我們就自顧自的，只顧著大家自己的議員跟里長。」
 
-小耶誕樹電池居然自爆了，讓她嚇了一跳，問了其他家長發現也有人也碰上，沈小姐表示並非放在高溫潮濕環境，也不是壓了一年才拿出來，電池應當不會老化，竟然就這樣爆了。
+聽著是感恩基層，字裡行間，卻別有深意，致詞時更著重強調新竹市「藍白合」經驗，也是趁著跟高虹安同台，替正副議長選舉提前固票，國民黨主席鄭麗文說：「馬上就要再次地選舉議長副議長，這次的整合溝通也很順利。」新竹市長高虹安說：「前幾天呢，台灣民眾黨黃國昌主席，跟周榆修祕書長，也親自來到新竹市，拜會我們的目前的議長副議長的人選。」
 
-專家周先生說：「電池品質不良或是內部短路，碳鋅電池或水銀電池，如果內部隔離膜有瑕疵，即使未通電也可能產生短路積熱，產生氣體撐破外殼。」沈小姐趕緊通知老師，老師也火速詢問廠商了解狀況，萬幸的是自爆沒有造成受傷，平安夜能平安。
+只是民眾黨主席黃國昌，才公開抱怨、遭鄭麗文「已讀不回」，而隨後發言的高虹安，當著鄭麗文的面，不忘搬出民眾黨高層，在藍白互動，陷入僵局之際，日前率領國民黨團，向黨中央喊話的總召傅崐萁，也缺席中常會，因為這份「台灣必須贏」共同聲明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115184.jpg&q=1"></div>
+傅崐萁被質疑衝著鄭麗文而來，甚至傳出是為了下屆不分區席次卡位，國民黨中央趕緊滅火，國民黨文傳會主委陳以信說：「許多中常委都特別提到說，其實在目前的黨章，在黨的相關規定，都有詳細的辦法跟作法，那應該要以黨章為主，那不應該在這個當中，等於是把黨中央架空，(鄭麗文)也強調自己相當是無私，無欲則剛。」對外要修補在野關係，對內得穩住2028提名話語權，選後國民黨布局，依舊暗潮洶湧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115183.jpg&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115175.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：耶誕、電池、美勞作品
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610263094051.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610213092293.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610193091484.jpg"></div>
+
+標籤：鄭麗文、新竹市、高虹安
 
 
 ---
-### 林姿妙幾乎全家陷司法風暴　長子林宜弘遭約談 - 政治
+### 高議長綠兩派同挺康裕成　副手喬不攏將投票 - 政治
 
-*2026-12-23 18:00｜華視新聞網*
+*2026-12-23 19:30｜華視新聞網*
 
-林姿妙幾乎全家陷司法風暴 長子林宜弘遭約談
+高議長綠兩派同挺康裕成 副手喬不攏將投票
 
-宜蘭縣準議員、停職中的宜蘭縣長林姿妙長子林宜弘，涉嫌貪污！檢調查出，林宜弘經營礦業公司，涉嫌透過政商關係，向縣府單位疏通，不法獲益數千萬元！不只林宜弘，林姿妙和次子林佑澤，疑似也在信大水泥弊案中，扮演不同角色，包含林姿妙在縣長任內，涉嫌用職權「刁難」，迫使信大水泥低價出售原料；林佑澤再用低價買原料，以高價轉售，不法獲利超過兩千萬元！
+民進黨高雄市下屆正副議長選舉推派人選未定，新潮流與湧言會都支持現任議長康裕成續任，但副議長人選仍談不攏，協商不成將進行假投票，而現任副議長曾俊傑選前加入民進黨，假投票資格引發討論，對於捲入風波，他發文強調，不願陷入綠營派系問題，強調一切順其自然，給予祝福，期盼避開紛爭。
 
-大選期間母子常同框拜票，宜蘭縣長林姿妙，兩年前因案被停職，長子林宜弘今年參選議員，「吊車尾」成功進到縣議會，不過現在他們都被檢調找上門，林宜弘在地方上積極露面，參與大小活動，財產申報總額6百多萬，名下有1筆汽車兩筆建物。
+高雄市議會這支議事槌，隨著新府會即將接手，會由誰來掌？民進黨內現任議長康裕成，是湧言會、新潮流兩派系，能接受的最大公約數，但副議長人選談不攏，高雄市議員(民)簡煥宗說：「我所知道還是有非湧言會的同志也想爭取，那我會覺得看小組今天(23日)就是說，利用今天的時間是不是來做協調，如果真的不行的話晚上就是做假投票。」
 
-不過檢調卻發現，過去林宜弘經營礦業公司，涉嫌透過政商關係關說，疑似向縣府單位疏通，提供行政便利，不法獲利數百萬到數千萬元涉嫌貪污，立法院長韓國瑜(10/25)說：「我每次來宜蘭，看到林姿妙縣長，我真的要流眼淚，30多歲一個人，帶領這麼多小孩，做議員，做鎮長，做縣長。」
+根據了解兩大派系卡關主因，就在副議長人選，湧言會新潮流兩派，決定議長共挺康裕成，而副手人選，湧言會改推派李雨庭，新系則傳出有多人想角逐，如果協商不成，將進入假投票，而現任副議長曾俊傑，選前獲准加入民進黨，是否具有假投票資格引發討論。高雄市議員(民)簡煥宗說：「過去2014年也有假投票過，所以我會覺得這都是民主程序的一個部分。」
 
-林姿妙因偵訊期間，身體不適送醫檢方將擇期再訊問，檢調發現她在縣長任內，涉嫌用職權「卡關」核發，空氣污染操作許可證還有減排標準，迫使信大水泥低價出售石灰石，期間林姿妙次子林佑澤，疑似找朋友掛名，成立人頭企業社洽購原料，向信大水泥低價買原料，再以較高價格轉售，不法獲利疑似超過兩千萬元。
+邱俊憲在臉書發文表示，歡迎新同志加入，但地方黨部主委等選舉，設有入黨滿1年資格門檻，如果黨團假投票採不同標準，也應該交代依據，而曾俊傑則發文表示，他從政以來秉持不分派系的初衷，曾經是藍營議員的他，退黨後儘管加入綠營，敏感時機不願陷入派系問題，強調一切順其自然，盼避開派系紛爭，民進黨高雄市正副議長之爭，進入關鍵時刻，至今仍變數不斷。
 
-宜蘭地檢署主任檢察官陳怡龍說：「被告林某，林某，涉犯貪污治罪條例第5條第1項第3款，不違背職務受賄等罪嫌。」林宜弘在就職前夕涉嫌貪污，可能影響宣誓，現在林姿妙，幾乎全家都捲進司法風暴，未來林宜弘能否展開政治生涯成為焦點。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115171.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115145.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7d%2Fd6%2F03%2Fe1%2F7dd603e1b324507a07c3488c85f89657.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：貪污、林姿妙、林宜弘
+<div align="center"><img src="https://www.cts.com.tw/data/images/27/81/13/0b/2781130bc967a0dfbee4e7a397cce5ad.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115213.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115211.jpg"></div>
+
+標籤：高雄、投票、議長
 
 
 ---
@@ -586,6 +606,14 @@
 
 116年新北市將好孕專車服務升級為更便利的工具，詳細資訊可至新北市政府社會局官網及臉書查看，期待透過暖心的服務，陪伴孕產家庭安心迎接新生命。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F86%2F76%2F1c%2F2b86761c122157cb534ff5bbab5ac75b.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107321.jpg&q=75"></div>
@@ -594,27 +622,23 @@
 
 
 ---
-### 入冬最低溫！耶誕連假冷空氣到　「先濕後乾」下探10度 - 氣象
+### 舒適溫暖早晚稍涼　中南部留意局部霧 - 氣象
 
-*2026-12-23 13:20｜華視新聞網*
+*2026-12-23 19:27｜華視新聞網*
 
-入冬最低溫！耶誕連假冷空氣到 「先濕後乾」下探10度
-
-今(23)日受中層水氣移入影響，除迎風面的東半部地區及恆春半島有局部短暫雨，其他地區雲量偏多，偶爾也有零星短暫雨，外出建議攜帶雨具備用；白天舒適溫暖，各地高溫普遍都有23、24度，大臺北及中南部可以來到25至27度，早晚稍涼，中部以北及東北部低溫約15至17度，其他地區18至20度，早出晚歸請多添加衣物，注意保暖。
-
-離島天氣：澎湖多雲短暫雨，20至21度；金門晴時多雲，18至21度；馬祖晴時多雲，16至18度。
+今(23)日受中層水氣移入影響，除迎風面東半部及恆春半島有短暫雨，其他地區也有局部、零星的降雨；白天舒適溫暖，東半部高溫22至24度，西半部26至28度，早晚稍涼，中部以北及東北部低溫約15至17度，其他地區18至20度。明(24)日水氣減少，臺灣附近吹著偏東到東北風，迎風面基隆北海岸、東半部地區、大臺北山區及恆春半島仍有局部短暫雨，其他地區為多雲到晴；白天依舊舒適溫暖，桃園以北及宜蘭、花蓮高溫約23至25度，新竹以南及臺東可以來到26至29度，早晚稍涼，各地低溫約28至21度，早出晚歸請多添加衣物。離島天氣，澎湖多雲，20至23度；金門晴時多雲，17至21度；馬祖陰短暫雨，15至16度。
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-今北部.宜蘭整日冷 中部以北.宜花低溫12度
+連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
 
-今水氣增北東局部雨 耶誕恐迎寒流全台急凍
+入冬最低溫！耶誕連假冷空氣到 「先濕後乾」下探10度
 
-強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
-
-冷氣團南下急凍! 5縣市低溫特報 桃4區探10度以下
+下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
 
 今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
+
+強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
 
 今「冬至」冷氣團續影響 白天回溫迎風面有雨
 
@@ -622,21 +646,29 @@
 
 水氣稍增加 東半部局部雨 其他地區有零星降雨機率
 
-下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
+今北部.宜蘭整日冷 中部以北.宜花低溫12度
 
-連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
+今水氣增北東局部雨 耶誕恐迎寒流全台急凍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114988.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-央行生肖紀念套幣！ 母羊帶小羊限量7萬套
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114986.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-台東溫泉秘境封閉！ 金崙野溪溫泉進行復建工程
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114987.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115219.jpg"></div>
 
-藍質疑賴清德任內無死刑 綠曝盧秀燕曾減刑提案
+秦慧珠開箱蔣萬安桌前電腦 揭幕僚提示內容
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115217.jpg"></div>
+
+季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115218.jpg"></div>
+
+歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
 
 標籤：天氣、氣象、華視生活氣象
 
@@ -661,6 +693,14 @@
 從剛開始失敗了一千多片花葉，到現在她用一雙巧手做出各式精緻作品，為了不讓工藝失傳她也利用空閒時間，到學校社團擔任指導老師，帶領學生體驗這項傳統工藝。
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=75"></div>
 
@@ -689,6 +729,14 @@
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -776,6 +824,14 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 外來種綠鬣蜥肆虐農田！南台灣最強獵龍部隊出動｜華視新聞雜誌
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
@@ -802,6 +858,14 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=75"></div>
@@ -818,7 +882,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 高鐵「大學生優先訂位」是詐騙！ 官方示警：勿提供個人及金融資料
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2Ff0%2Fd0%2Ffd%2F25f0d0fd619df28c2a1257d515652e78.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/25/f0/d0/fd/25f0d0fd619df28c2a1257d515652e78.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 台灣高鐵今(23)日表示，近日有不明人士假冒台灣高鐵名義，寄發「大學生專屬優先訂位」電子郵件或訊息，要求提供個人及信用卡資料。台灣高鐵強調，並無推出「大學生專屬優先訂位」專案，切勿點擊不明連結，或提供個人及金融資料，以免遭受詐騙。
 
@@ -850,13 +914,21 @@ Muse登台！網友訂熱門Buffet 專家警告安全底線
 
 事後避孕藥試辦轉彎 食藥署：滿16歲可買且免現場服用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111232.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115129.jpg&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111232.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115129.jpg"></div>
 
 竹北鳳崎、澎湖窟步道首期工程將完工 串聯山湖海景觀
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115127.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115127.jpg"></div>
 
 桃園跨年首移A16橫山站 機捷連續41小時不收班
 
@@ -900,15 +972,23 @@ Muse登台！網友訂熱門Buffet 專家警告安全底線
 
 柯文哲遭控收1500萬賄款 北院：自白須有補強證據
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -930,10 +1010,18 @@ Muse登台！網友訂熱門Buffet 專家警告安全底線
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8hIvujPdGKA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F11%2F73%2F0d%2F1c11730d47ff24cb985cbca528365ef2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0E05JkYrJ6g/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F97%2F32%2F1e%2F9d97321e8d548bdaf81af89df4710fd8.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/8nJKRaK2ojM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nGPA6R2OuMI/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/11/73/0d/1c11730d47ff24cb985cbca528365ef2.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9d/97/32/1e/9d97321e8d548bdaf81af89df4710fd8.webp"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

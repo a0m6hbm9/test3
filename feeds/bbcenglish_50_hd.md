@@ -54,11 +54,11 @@ Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicte
 
 
 ---
-### UK renews calls for release of Jimmy Lai following reports he is in hospital
+### Ex-officer in Couzens' Met unit jailed for rape
 
-*2026-12-23 08:04*
+*2026-12-23 12:05*
 
-Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
 
 
 ---
@@ -70,11 +70,11 @@ University of East Anglia experts confirm Jess's discovery belonged to a prehist
 
 
 ---
-### Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting
+### Rick and Rachel say goodbye to 5 Live Breakfast show
 
-*2026-12-23 06:08*
+*2026-12-23 10:57*
 
-With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
+The co-hosts say goodbye to the 5 Live Breakfast show, which will be presented by Naga Munchetty from January.
 
 
 ---
@@ -150,11 +150,11 @@ As of early December, organising surrogacy or recruiting surrogates in Georgia i
 
 
 ---
-### Why Washington is continuing its 'maximum pressure' campaign against Cuba
+### Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting
 
-*2026-12-22 21:44*
+*2026-12-23 06:08*
 
-A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
 
 
 ---
@@ -174,11 +174,11 @@ Former staff from a chain of cat cafes have accused the business of mistreating 
 
 
 ---
-### No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+### UK renews calls for release of Jimmy Lai following reports he is in hospital
 
-*2026-12-23 10:59*
+*2026-12-23 08:04*
 
-In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
 
 
 ---
@@ -190,6 +190,14 @@ As former governor of the National Bank of Serbia, Dejan Šoškić is one of ver
 
 
 ---
+### What we know about the planned sale of Red Cross HQ to Trump foundation
+
+*2026-12-23 11:36*
+
+The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington.
+
+
+---
 ### Deposed PM Sheikh Hasina signals bid to return to Bangladesh
 
 *2026-12-23 01:18*
@@ -198,19 +206,11 @@ The ex-prime minister, who went into exile after a brutal crackdown on anti-gove
 
 
 ---
-### Severe weather threatens busy US holiday travel
+### Joey Barton remains in prison as bail refused
 
-*2026-12-23 03:45*
+*2026-12-23 11:26*
 
-Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
-
-
----
-### Teenager found with fatal stab wounds after crash
-
-*2026-12-22 17:14*
-
-Police were called to reports of a crash and found a 17-year-old with stab wounds.
+The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.
 
 
 ---
@@ -254,7 +254,7 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
-### Root and Robinson top ICC Test rankings
+### English players top Test rankings for first time in 67 years
 
 *2026-12-23 08:45*
 
@@ -283,3 +283,11 @@ Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest dra
 *2026-12-22 22:59*
 
 Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
+
+
+---
+### Kerr to rejoin Chelsea - just six months after leaving
+
+*2026-12-22 19:28*
+
+Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
