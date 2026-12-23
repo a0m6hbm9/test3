@@ -1090,7 +1090,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797327997-e1797331827264.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797820227.webp&q=75"></div><p align="center"><em>龍潭永福宮門神歷經一年規劃及修復後舉辦門神復位儀式。桃園市政府提供</em></p>
 

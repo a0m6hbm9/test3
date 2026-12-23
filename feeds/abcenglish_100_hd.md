@@ -1,3 +1,13 @@
+### Beached whale in Port Augusta dies, prompting shark warning
+
+*2026-12-23 08:58｜Matthew Ward Agius*
+
+A potentially rare fin whale beached near Port Augusta has died, with warnings issued to steer clear of its carcass.
+
+標籤：Animals、Marine Biology
+
+
+---
 ### 13yo accused of carjacking bailed to facility in another town
 
 *2026-12-23 07:54｜James Elton*
@@ -235,13 +245,3 @@ A young woman who killed her father on Boxing Day four years ago in Adelaide has
 Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.
 
 標籤：Cyber Security、AI、National Security、Cyber Crime
-
-
----
-### Twin sisters and children earn karate black belt on same day
-
-*2026-12-23 02:07｜Jessica Stewart*
-
-There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.
-
-標籤：Karate

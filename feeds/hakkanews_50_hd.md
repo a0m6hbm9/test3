@@ -96,7 +96,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797996938.webp&q=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
 

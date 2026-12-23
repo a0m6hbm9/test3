@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T08:04:26+00:00</updated>
+  <updated>2026-12-23T08:45:50+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,16 +31,6 @@
     <published>2026-12-23T07:21:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
-    <title>Trump confirms deal to sell historic property near White House to his library foundation</title>
-    <updated>2026-12-23T01:08:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"/>
-    <summary>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.</summary>
-    <published>2026-12-23T01:08:35+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
     <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
     <updated>2026-12-23T00:36:26+00:00</updated>
@@ -61,16 +51,6 @@
     <published>2026-12-22T21:55:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8r4gyq79eygo</id>
-    <title>Mistletoe claims world record for its super-sized genome</title>
-    <updated>2026-12-23T06:00:05+00:00</updated>
-    <content type="html"><![CDATA[<p>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8r4gyq79eygo"/>
-    <summary>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.</summary>
-    <published>2026-12-23T06:00:05+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o</id>
     <title>No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</title>
     <updated>2026-12-23T06:15:28+00:00</updated>
@@ -81,14 +61,14 @@
     <published>2026-12-23T06:15:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
-    <title>UK renews calls for release of Jimmy Lai following reports of hospitalisation</title>
-    <updated>2026-12-23T08:04:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+    <id>https://www.bbc.co.uk/news/articles/c8r4gyq79eygo</id>
+    <title>Mistletoe claims world record for its super-sized genome</title>
+    <updated>2026-12-23T06:00:05+00:00</updated>
+    <content type="html"><![CDATA[<p>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
-    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.</summary>
-    <published>2026-12-23T08:04:26+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c8r4gyq79eygo"/>
+    <summary>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.</summary>
+    <published>2026-12-23T06:00:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
@@ -101,8 +81,28 @@
     <published>2026-12-23T05:57:57+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
+    <title>UK renews calls for release of Jimmy Lai following reports of hospitalisation</title>
+    <updated>2026-12-23T08:04:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
+    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.</summary>
+    <published>2026-12-23T08:04:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
+    <title>Trump confirms deal to sell historic property near White House to his library foundation</title>
+    <updated>2026-12-23T01:08:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"/>
+    <summary>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.</summary>
+    <published>2026-12-23T01:08:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o</id>
-    <title>Serbia's student movement finally agrees PM choice two months after Vučić ousted</title>
+    <title>Serbia's student movement finally agrees choice for PM two months after ousting Vučić</title>
     <updated>2026-12-23T08:03:46+00:00</updated>
     <content type="html"><![CDATA[<p>As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
 </p>]]></content>
@@ -201,14 +201,14 @@
     <published>2026-12-23T06:49:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
-    <title>What we know about Ukraine's new ballistic missile</title>
-    <updated>2026-12-22T20:04:03+00:00</updated>
-    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+    <id>https://www.bbc.co.uk/news/articles/c6vggln8l99do</id>
+    <title>Why Washington is continuing its 'maximum pressure' campaign against Cuba</title>
+    <updated>2026-12-22T21:44:53+00:00</updated>
+    <content type="html"><![CDATA[<p>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
-    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
-    <published>2026-12-22T20:04:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6vggln8l99do"/>
+    <summary>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.</summary>
+    <published>2026-12-22T21:44:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo</id>
@@ -321,6 +321,16 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o</id>
+    <title>England retain Pope for final South Africa Tests</title>
+    <updated>2026-12-23T08:45:50+00:00</updated>
+    <content type="html"><![CDATA[<p>England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o"/>
+    <summary>England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.</summary>
+    <published>2026-12-23T08:45:50+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o</id>
     <title>'What happened to us can happen today' - Man Utd's relegation warning</title>
     <updated>2026-12-23T06:57:24+00:00</updated>
@@ -351,16 +361,6 @@
     <published>2026-12-22T20:19:51+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
-    <title>Kerr to rejoin Chelsea - just six months after leaving</title>
-    <updated>2026-12-22T19:28:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"/>
-    <summary>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.</summary>
-    <published>2026-12-22T19:28:20+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
     <title>A broken jaw and a thriving business - why is Paul still fighting?</title>
     <updated>2026-12-23T07:28:17+00:00</updated>
@@ -371,13 +371,13 @@
     <published>2026-12-23T07:28:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno</id>
-    <title>Japan 2035 Rugby World Cup 'would spark Top League boom'</title>
-    <updated>2026-12-22T17:44:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
+    <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
+    <title>Kerr to rejoin Chelsea - just six months after leaving</title>
+    <updated>2026-12-22T19:28:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno"/>
-    <summary>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials</summary>
-    <published>2026-12-22T17:44:23+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"/>
+    <summary>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.</summary>
+    <published>2026-12-22T19:28:20+00:00</published>
   </entry>
 </feed>

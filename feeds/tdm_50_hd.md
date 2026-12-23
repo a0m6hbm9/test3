@@ -1,8 +1,28 @@
+### 行政長官批示明年起調升出生津貼至8000元
+
+*2026-12-23 09:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/90102f6b2d95c464b74521d6c3a4b54a.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93bf2d804d65a488bc5a28b2b7c7f0d2.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 行政長官批示調升出生津貼至 8,000元，明年 (2027年) 1月 1日起生效。
+
+特區公報刊登行政長官批示，將社會保障制度出生津貼金額由現時 6,500元，調升至 8,000元，升幅逾 23%，新金額適用於明年 1月1日或之後出生的子女，合資格父母雙方可同時申請。
+
+社會保障基金提醒，申請出生津貼須於子女出生日起計 60日內透過“一戶通”等方式提出，同時必須在子女出生所在的季度前 12個月中最少已向社會保障制度供款 9個月。
+
+另外，特區公報刊登《階梯式育兒增補津貼計劃》行政法規，明年元旦起生效。父母排序第 2的合資格幼兒，將在現有每年 1.8萬元育兒津貼基礎上，每年增補 9,000元，即共 2.7萬元；排序第 3或之後的幼兒每年增補 1.8萬元津貼，合計 3.6萬元。 (曾雪菲 何嘉敏)
+
+註: 此稿於 11:07增加內容
+
+
+---
 ### 網安法修訂研擴受監管行業
 
 *2026-12-23 11:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F74a74f8f5ff55475b6753ae6baa5ca08.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/74a74f8f5ff55475b6753ae6baa5ca08.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 司警網絡安全處顧問法證高級技術員何永堅在本台時事節目《澳門講場》中表示，現時本澳網絡環境已與網安法推出時不同，明年(2027年)將展開修法前期研究工作，重點將面向群眾面廣、使用頻率高、高度依賴網絡運作或保存大量個人資料的行業納入監管範圍，進一步加強數據、網絡、個資及重要網上服務穩定性，新興的人工智能安全、數據安全亦會作全面評估。
 
@@ -16,13 +36,13 @@
 
 *2026-12-23 10:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3d808aedeee987f3d5c784b4c5bc634.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3d808aedeee987f3d5c784b4c5bc634.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffa3353f979d54af10546578b19234f73.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa3353f979d54af10546578b19234f73.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffdd208d702fd89ab7928c5a774702f9f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fdd208d702fd89ab7928c5a774702f9f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31f96038ddb5ba942f863cb258fcb104.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31f96038ddb5ba942f863cb258fcb104.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 新城 A區經屋東榮大廈、東達大廈，以及社屋東安樓、東康樓的公共停車場合共提供 2,666個泊車位，按半小時收費，並採用日間及夜間封頂收費模式。
 
@@ -122,7 +142,7 @@
 
 *2026-12-23 12:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44b9e0f71187b692680667a34ca86222.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44b9e0f71187b692680667a34ca86222.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平聽取行政長官岑浩輝的述職報告，對澳門特區做好各項工作作出重要指示和新的要求。
 
@@ -136,7 +156,7 @@
 
 *2026-12-23 12:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6782ea4abe218b143be11def66be3ddf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6782ea4abe218b143be11def66be3ddf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平聽取行政長官岑浩輝的述職報告，對澳門特區做好各項工作作出重要指示和新的要求。
 
@@ -162,6 +182,80 @@
 
 
 ---
+### 債券通“南向通”正式輻射澳門市場
+
+*2026-12-23 17:16｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8b9bac9cdba992002ae78fda3aac4333.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 債券通“南向通”今日(23日)起正式輻射澳門債券市場，內地合資格機構投資者可透過相關渠道，以及港澳兩地中央證券託管系統聯網機制，直接參與澳門債券市場。相關宣介會今日在上海舉行。
+
+金融管理局表示，澳門是香港以外首個境外巿場，被債券通“南向通＂基礎設施模式輻射覆蓋，相關安排有助進一步拓寬澳門債券市場投資者基礎、提升二級市場活躍度的同時，為內地資金境外資產配置提供新選擇。當局將以此為新起點，進一步發揮中國與葡語國家“精準聯繫人”的橋樑作用，豐富債券產品供給、完善金融基礎設施等，鞏固“中葡金融服務平台”功能。 (何霆軒 雷翠雲)
+
+
+---
+### 中年女子疑墮網上投資騙局失逾45萬
+
+*2026-12-23 16:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/abd939a56f705a9557ed9e0164bf0ef5.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 本澳有中年女子懷疑墮入網上投資詐騙，合共損失 45.3萬港元。
+
+司警表示，受害人於上月(11月)初透過社交平台認識 1名人士，雙方其後發展為情侶關係，但一直僅透過網上聊天，從未見面。期間對方聲稱自己從事黃金買賣，並有意教導受害人學習投資，要求受害人下載一個名為“上海黃金交易所”的手機應用程式，受害人先後 5至 6次按對方指示，到香港不同櫃員機將合共 45.3萬港元存入對方指定的戶口。直至本週一(21日)，受害人發現無法使用有關應用程式，亦無法聯絡對方，懷疑被騙報警求助。 (郭錦冰 雷翠雲)
+
+
+---
+### 菲律賓國會通過索托出任副總統
+
+*2026-12-23 16:40｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d39d8866ea46cad4b49237cd7c0f79c9.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 菲律賓國會批准參議員索托出任副總統，接替被彈劾罷免的前副總統莎拉。
+
+菲律賓參眾兩院今日 (23日)分別召開全體會議，通過由總統小馬可斯提名索托擔任副總統的決議。索托將於明日上午宣誓就職，儀式將由最高法院資深大法官萊奧寧主持，索托將完成莎拉餘下的任期，直至 2028年 6月。
+
+78歲的索托曾是電視節目主持人和演員，1988年當選首都圈奎松市副市長，踏入政壇，隨後當選為參議院議員，並連任 5屆。 (蔡宛凌 林智文)
+
+
+---
+### 托費減免下月推出 即日起接受申請
+
+*2026-12-23 16:38｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca2669f167eda73a9d627194246c16b8.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 托兒所托費減免措施將於下月(2027年 1月)起推出，有意申請的家長即日起可向幼兒所屬的托兒所提交申請表格，並附同相關證明文件。申請一旦獲托兒所審批通過，當月起托費即可獲減免。若幼兒轉托，托費減免會自動終止，家長需向新入托的托兒所重新申請。
+
+措施適用於入托本澳受資助托兒所、持澳門永久性居民身份證的年滿 2歲幼兒，一孩家庭每月減免 500元；二孩家庭每名幼兒每月補助 800元；三孩或以上家庭及特定家庭，包括單親、殘疾人士、長期病患、融合生及特教生、祖孫家庭，以及一般援助金受益人家庭，所有幼兒托費全免。 (梁舒婷 雷翠雲)
+
+
+---
+### 內地女子涉娛樂場直播賭局被捕
+
+*2026-12-23 16:24｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/927b9ae179e4e9b74b71cb041ee5b59c.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 34歲內地女子涉嫌在娛樂場不法直播賭局，被司警拘捕，移送檢察院處理。
+
+司警上週六 (19日)接報懷疑有人在新口岸區娛樂場，涉及俗稱“電投”的不法直播賭局活動，到場截獲涉案女子，她涉嫌利用經改裝的上衣掩飾，暗藏手機和佩戴藍牙耳機，嫌疑人供稱收取 500港元直播賭局，司警並在她身上搜出 2部手機、1件經改裝上衣、1套藍牙耳機、1張娛樂場會員卡、1張面值 1.28萬港元的娛樂場現金券和 4.3萬港元現金。(陳依琳 林智文)
+
+
+---
+### 特朗普:晶片管制法案或損美晶片產業
+
+*2026-12-23 16:04｜澳廣視 TDM（澳門廣播電視）*
+
+美國參眾兩院先後通過收緊管制晶片出口法案，待總統特朗普在今屆國會會期屆滿前簽署，才會正式生效；不過，特朗普未有表明會否簽署法案。
+
+美國總統特朗普：“（總統先生，你會簽署國會通過的晶片法案嗎？）我們會看看，我才剛收到，正在檢視法案。”
+
+特朗普周二向《華爾街日報》表示，如果法案正式成法，可能損害美國晶片產業，令晶片企業的股價大幅下跌，對美國不利。外界關注特朗普會否利用“口袋否決權”，不主動簽署法案，令法案隨著下月3日國會換屆後失效。
+
+
+---
 ### 2間被罰在華日企涉違規出口管制金屬
 
 *2026-12-23 15:30｜澳廣視 TDM（澳門廣播電視）*
@@ -180,11 +274,11 @@
 
 *2026-12-23 15:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F824f6ffe0385110b741a6597c89335d4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/824f6ffe0385110b741a6597c89335d4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8edecb4bfadd1b5227060f726da8ecd7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8edecb4bfadd1b5227060f726da8ecd7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d7f03ff6cefdbc1f16f380778809254.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d7f03ff6cefdbc1f16f380778809254.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 公共建設局表示，鑑於本月(12月)曾罕見發出紅色暴雨警告信號，面對極端天氣常態化挑戰，已常態化實施全年暴雨應急渠務工作，確保在突發強降雨下能迅速派員應對疏導積水。
 
@@ -498,9 +592,9 @@ NBA董事會一致表決通過擴軍方案，將在拉斯維加斯組建 NBA第 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34ee98f0074dd6c42819573f78c9d733.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F94b2d99eda2ef1aba19657ac84074ed9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/94b2d99eda2ef1aba19657ac84074ed9.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F653ae7ad4b4e0921d7ed2c96e4bec9aa.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/653ae7ad4b4e0921d7ed2c96e4bec9aa.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中國—葡語(西語)國家經濟貿易服務中心促成常州新能源科技公司與巴西外賣運營商簽署第 2批電動兩輪車銷售合同，追加採購 100台，連同 9月簽訂並已收取定金、進入排產的首批 100台合同，兩筆訂單累計 200台，第 2批車輛將陸續發往巴西。
 
@@ -594,31 +688,11 @@ NBA董事會一致表決通過擴軍方案，將在拉斯維加斯組建 NBA第 
 
 
 ---
-### 行政長官批示明年起調升出生津貼至8000元
-
-*2026-12-23 09:42｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90102f6b2d95c464b74521d6c3a4b54a.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93bf2d804d65a488bc5a28b2b7c7f0d2.jpg&q=75"></div>
-
-(澳門電台消息) 行政長官批示調升出生津貼至 8,000元，明年 (2027年) 1月 1日起生效。
-
-特區公報刊登行政長官批示，將社會保障制度出生津貼金額由現時 6,500元，調升至 8,000元，升幅逾 23%，新金額適用於明年 1月1日或之後出生的子女，合資格父母雙方可同時申請。
-
-社會保障基金提醒，申請出生津貼須於子女出生日起計 60日內透過“一戶通”等方式提出，同時必須在子女出生所在的季度前 12個月中最少已向社會保障制度供款 9個月。
-
-另外，特區公報刊登《階梯式育兒增補津貼計劃》行政法規，明年元旦起生效。父母排序第 2的合資格幼兒，將在現有每年 1.8萬元育兒津貼基礎上，每年增補 9,000元，即共 2.7萬元；排序第 3或之後的幼兒每年增補 1.8萬元津貼，合計 3.6萬元。 (曾雪菲 何嘉敏)
-
-註: 此稿於 11:07增加內容
-
-
----
 ### 日本東京有列車出軌5人傷
 
 *2026-12-23 09:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb24331eac57a76865e25837f07ff00f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb24331eac57a76865e25837f07ff00f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本東京有列車出軌，造成 5人受傷，押上線全線列車服務暫停。
 
@@ -630,7 +704,7 @@ NBA董事會一致表決通過擴軍方案，將在拉斯維加斯組建 NBA第 
 
 *2026-12-23 09:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F456d9b497b953b850807f6785f2f2e7e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/456d9b497b953b850807f6785f2f2e7e.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討網絡安全。
 
@@ -646,90 +720,10 @@ NBA董事會一致表決通過擴軍方案，將在拉斯維加斯組建 NBA第 
 
 *2026-12-23 08:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd09556995d2dfaefd85d935347cbb1f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd09556995d2dfaefd85d935347cbb1f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 負責俄烏談判的美國代表、總統特朗普女婿庫什納表示，只有歐洲與俄羅斯就新的歐洲安全框架達成共識後，美國才會考慮為烏克蘭提供戰後安全保障。
 
 庫什納發聲明稱，美國的安全保障是重大且影響深遠的承諾，要先明確烏克蘭與歐洲夥伴的許諾意願，以及歐俄安全框架，才能評估提供安保是否符合美國利益。美國傳媒分析認為，有關言論表明烏克蘭及歐洲想獲美國支持須作出妥協。有歐洲高級官員批評庫什納的說法是空談，強調歐洲安全框架不應改變，亦不應與俄羅斯討論北約兵力部署議題。
 
 另一方面，俄羅斯總統新聞秘書佩斯科夫表示，俄方希望在新年假期後舉行新一輪俄美烏會談。外交部則批評日本向烏克蘭追加 35億美元財政援助，進一步阻礙俄日關係正常化。 (曾雪菲 何嘉敏)
-
-
----
-### 塞爾維亞前總理涉貪被捕
-
-*2026-12-23 08:08｜澳廣視 TDM（澳門廣播電視）*
-
-塞爾維亞前總理武切維奇涉嫌貪腐被捕，前總統武契奇批評當局打壓政治異見人士。
-
-塞爾維亞警方周一拘捕前總理武切維奇及另外八名涉案人士。武切維奇涉嫌在擔任諾維薩德市長期間濫用職權，違規高價購地，令一間私人企業獲利三千八百萬第納爾，折合約二百六十萬澳門元。前總統武契奇批評當局全面打壓前進黨，並質疑為何事隔近十二年才追究武切維奇的責任。塞爾維亞前進黨在今年十月國會選舉中不敵由學生領導的政治力量，結束長達十四年的執政。
-
-
----
-### SpaceX首度完整回收星艦飛船與助推器
-
-*2026-12-23 07:56｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0e6718f1f4de16b972fc27631d0f142e.jpg&q=75"></div>
-
-(澳門電台消息) 美國太空探索技術公司 SpaceX的重型運載火箭“星艦”完成第 16次試飛，首次在同一任務中成功回收飛船和助推器。
-
-SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度完整回收軌道級火箭，飛船和助推器狀況良好，將再次用於飛行任務。他並稱，可重用火箭是實現人類多行星生存的關鍵突破。美國太空總署署長艾薩克曼形容太空探索跨越非凡門檻。
-
-“星艦”當地週一 (21日) 在德州發射升空，火箭一二級分離後，長約 70米的超重型助推器率先返回發射場，飛船則將 24枚衛星送入軌道再折返，雙雙被發射塔的巨型機械臂捕獲回收，完成約 22.5小時的試飛任務。 (何嘉敏 曾雪菲)
-
-
----
-### 美烏總統通話 推進新一輪俄烏換俘
-
-*2026-12-23 06:53｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F61304c9b06b659195ba6d624464b0375.jpg&q=75"></div>
-
-(澳門電台消息) 烏克蘭總統澤連斯基表示，已與美國總統特朗普通電話，雙方討論俄烏繼續交換戰俘、假期停火，以及美國對烏克蘭提供防空支援等議題。
-
-澤連斯基在社交平台發文稱，烏方在美國協助下，已與俄羅斯達成新的戰俘交換協議，期待近日迎接 700名烏方人員回家，烏俄首階段假日停火協議亦將於當地週三 (23日) 晚起生效，元旦及俄羅斯東正教聖誕節期間亦計劃實現停火。
-
-澤連斯基並感謝美方推進防空攔截彈的交付，預計相關裝備近期運抵烏克蘭。他提到，雙方有討論重要的外交會談提案，會努力付諸實行，但未有透露具體細節。 (曾雪菲 何嘉敏)
-
-
----
-### 冬至逾58.7萬人次出入境
-
-*2026-12-23 00:26｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffcfec2c6b017102a879cff094fb10677.jpg&q=75"></div>
-
-(澳門電台消息) 治安警公布，冬至 (22日) 全日，本澳各口岸共錄得逾 58.7萬人次出入境，當中 30.1萬人次入境，28.5萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
-
-期內入境旅客 8.8萬人次，出境旅客 8.5萬人次。 (潘幸暉 梁婉琦)
-
-
----
-### 岑浩輝勉北京澳生珍惜學習機會回澳貢獻所長
-
-*2026-12-23 00:18｜澳廣視 TDM（澳門廣播電視）*
-
-行政長官岑浩輝在北京與就讀高等院校的澳門學子親切交流，瞭解他們的學習與生活情況。目前在北京求學的澳門學生大約有1,300人。岑浩輝鼓勵青年學子珍惜學習機會，未來回澳貢獻所長。
-
-
----
-### 岑浩輝在京與澳生交流 鼓勵未來回澳貢獻所長
-
-*2026-12-23 00:11｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5478e19078faaf9f655ede56fac6c41.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdfe42cf7cf99477c1d37c6e1e266fac.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4278265d507271a37db5c4c7a9f7b9a4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b8fe2268f3ca2b32054dbea0f4e1f61.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ca7eb0d723c9255b7b3f6fe1b03b10.jpg&q=75"></div>
-
-(澳門電台消息) 行政長官岑浩輝在北京與 20名在京升學的澳門學生社團代表交流，瞭解他們的學習與生活情況，鼓勵青年學子珍惜學習機會，不斷裝備自己，未來回澳貢獻所長。目前在北京求學的澳門學生約有 1,300人。
-
-岑浩輝完成述職行程後，週二 (22日) 前往北京大學教師之家交流。他指出，澳門發展充滿機遇和挑戰，鼓勵同學主動瞭解國家發展形勢，拓寬視野，增強使命擔當，並歡迎他們畢業後回澳發展，善用所學，把握大灣區與橫琴深合區建設的重大機遇，積極參與澳門產業升級與社會事務，以青年力量助力澳門長遠繁榮穩定，共同建設美好的澳門。
-
-岑浩輝又稱，在冬至回到母校並與澳門學生見面，感到非常高興。他並一同品嚐湯圓，共度佳節。 (梁婉琦 潘幸暉)

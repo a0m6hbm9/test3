@@ -22,7 +22,7 @@
 
 一些英國政界人士及人權組織敦促英國政府和首相貝安德（Andy Burnham）對有關報導作出回應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 保守黨國會下議院議員艾麗西亞·卡恩斯（Alicia Kearns）星期二在社交平台X發文寫道：「首相必須緊急取得有關（黎智英）健康狀況的最新消息，並確保英國官員能夠接觸他，以評估其健康狀況。」
 
@@ -360,69 +360,243 @@ PA Media
 
 
 ---
-### 馬拉多納醫療團隊的六名成員被認定對其死亡負有責任
+### 克林伊斯威特（Clint Eastwood）生平：從「無名客」到美國影壇巨擘
 
-*2026-12-23 04:57｜凡妮莎·布施施呂特（Vanessa Buschschlüter）*
+*2026-12-23 09:01*
 
-馬拉多納在接受腦部血栓清除手術後在家復健期間去世。
+伊斯特伍德帶領西部片復興，並證明自己在幕後執導同樣成就斐然。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F22ed%2Flive%2Feb7958d0-fe16-11f1-946f-6352b676968a.jpg.webp&q=75"></div><p align="center"><em>2020年3月7日，馬拉多納在阿根廷觀看博卡青年隊與拉普拉塔體操隊之間的比賽。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a015/live/321e2400-fe9e-11f1-a986-a1980be45793.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2017年5月21日，法國戛納（康城），第70屆戛納電影節電影大師班，導演克林特·伊斯特伍德抵達現場</em></p>
 
-圖像來源， Gustavo Garello/Jam Media/Getty Images
+圖像加註文字， 「演而優則導」——克林特·伊斯特伍德（Clint Eastwood）如此渡過了人生96個寒暑。
 
-阿根廷法院裁定，六名曾負責照顧足球傳奇球星馬拉多納（Diego Maradona，馬納當拿）的醫療團隊成員須為他在2020年的死亡負上刑事責任。
+過去60年來多部深受觀眾喜愛的電影的主演克林特·伊斯特伍德（Clint Eastwood；克林·伊斯威特／奇連·伊士活）在美國加州家中逝世，享年96歲。
 
-六人被指在這名阿根廷球星接受輕微腦部手術後，於家中休養期間，沒有為他提供適當的醫療護理。
+伊斯特伍德早年憑藉《黃金三鏢客》（The Good, the Bad and the Ugly；黃昏三鏢客／獨行俠決鬥地獄門）等意大利式西部片，以及在《骯髒的哈里》（Dirty Harry；緊急追捕令／辣手神探）系列電影中飾演警探而成名，其後在晚年以導演身份贏得奧斯卡獎。
 
-六人被判處三年至十年不等的監禁刑期，但仍可就定罪提出上訴。
+導演史蒂文·斯皮爾伯格（Steven Spielberg；史蒂芬·史匹柏／史提芬·史匹堡）表示，伊斯特伍德拍出了過去55年來一些最出色的電影，並形容他在執導時所作的選擇「毫不費力」。阿諾·史瓦辛格（Arnold Schwarzenegger；阿諾·史瓦辛格／阿諾·舒華辛力加）向這位後來成為他好友的影壇巨星致敬，並說伊斯特伍德的經典台詞「動手吧，讓我有藉口收拾你」（Go ahead, make my day），啟發了他也想尋找類似的經典一句話台詞。
 
-案件原定於2025年進行首次審訊，但其中一名三人組成的合議庭法官違反司法規則，容許拍攝團隊在法庭內拍攝紀錄片，導致原審審訊告吹。
+在伊斯特伍德職業生涯大部分時間與他合作的華納兄弟影業（Warner Brothers）表示，他對美國電影產生了深遠而持久的影響。
 
-馬拉多納的前伴侶、亦是他最年幼兒子的母親薇羅妮卡·奧赫達（Verónica Ojeda）表示，這次裁決終於還了公道。
+BBC記者山姆·伍德豪斯（Sam Woodhouse）回顧他的一生。
 
-馬拉多納的兩名女兒達爾馬（Dalma）和吉安妮娜（Gianinna）的代表律師表示二人聽到裁決後如釋重負，激動落淚。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9754/live/09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
 
-達爾馬在法院外向記者表示，雖然父親如今終於可以「安息」，但她對裁決仍然百感交集。
+好萊塢（Hollywood；荷里活）向來星光熠熠，但克林特·伊斯特伍德（Clint Eastwood）堪稱影壇傳奇。
 
-「法官的裁決印證了我們多年來一直提出的說法。」她所指的是證據顯示六名醫護人員提供的護理並不恰當。
+在那些低成本的意大利式西部片中，他幾乎不發一言，卻塑造了一個從此成為其標誌的角色：沉默寡言、意志堅定、遊走於道德灰色地帶的正義鬥士。
 
-「這讓我們感到些許安慰，他們得到應有的刑罰，但他（馬拉多納）已經不在了。」
+後來，在《骯髒的哈里》（Dirty Harry）系列電影中，他為了一心追捕那些即將命喪黃泉的壞人，不惜踐踏正當法律程序。
 
-當法庭宣讀一致通過的裁決時，聚集在法院外的馬拉多納球迷歡呼喝采，並揮舞橫額慶祝。
+伊斯特伍德於12月22日星期二逝世，享年96歲。作為演員，他是繼約翰·韋恩（John Wayne；尊·榮）之後，銀幕上最出色的神槍手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvqjnf.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 馬拉多納醫療團隊成員被認定有罪，須為其死亡負有責任（英語影片）</em></p>
+在橫跨70年的演藝生涯中，他亦成為美國戰後最偉大的導演之一，執導過《不可饒恕》（Unforgiven；殺無赦／豪情蓋天）、《神秘河》（Mystic River；神秘河流／懸河殺機）、《百萬寶貝》（Million Dollar Baby；登峰造擊／擊情）和《硫磺島的來信》（Letters from Iwo Jima；來自硫磺島的信／硫磺島戰書）等電影。
 
-六名被告中，有三人被裁定「間接故意殺人罪」（homicidio con dolo eventual）罪名成立。這項罪名指，控方認為被告並非以殺人為目的，但明知自己的行為或疏忽可能導致他人死亡或受傷，仍然作出相關行為。
+他的代表在聲明中表示：「他在加州卡梅爾（Carmel, California）的牧場安詳離世。牧場坐落於連綿起伏的山丘之間，周圍有古老的橡樹、草莓樹和松樹。」
 
-其餘三名被告則被裁定過失殺人罪成，分別是：
+他身後留下八名子女、九名孫輩，以及妹妹珍妮·伯恩哈特（Jeanne Bernhardt）。
 
-第七名被告、臨床醫生佩德羅·迪斯潘尼亞（Pedro Di Spagna）則於10月因證據不足獲判無罪。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/47ce/live/f86baa20-fc64-11f0-b7e1-afb6d0884c18.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1966年，克林特·伊斯特伍德在《黃昏三鏢客》（《獨行俠決鬥地獄門》）片場以戲中角色造型亮相</em></p>
 
-馬拉多納的前護士達希亞娜·吉塞拉·馬德里（Dahiana Gisela Madrid）將另案受審。
+圖像加註文字， 克林特·伊斯特伍德憑藉1966年的《黃金三鏢客》（《黃昏三鏢客》／《獨行俠決鬥地獄門》）等電影躍升為影壇巨星。
 
-馬拉多納私人醫生盧克的其中一名代表律師形容這次裁決「荒謬」。
+克林頓·伊斯特伍德二世（Clinton Eastwood Jr），1930年5月31日生於舊金山（San Francisco；三藩市）。
 
-星期二被裁定罪成的六人，暫時都不會即時入獄。在上訴程序完成前，他們仍可維持自由身。
+他的父親是一名四處謀生的工廠工人，為了尋找工作，一家人不斷搬家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F186c%2Flive%2F99e48f80-fe39-11f1-956f-bf3173795f07.jpg.webp&q=75"></div><p align="center"><em>醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）</em></p>
+年輕的克林特曾就讀奧克蘭技術高中（Oakland Technical High School），後來輟學，先後當過救生員、雜貨店店員和高爾夫球僮。
 
-圖像加註文字， 醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）都被判犯有間接殺人罪
+1951年，朝鮮戰爭（韓戰）正值高峰，他被徵召入伍，加入美國陸軍。由於具備救生員技能，他被派駐加州一個陸軍基地。
 
-圖像來源， AFP via Getty Images
+機緣巧合下，一名正在基地拍攝電影的環球影業高層注意到他，並邀請他參加試鏡。
 
-馬拉多納於2020年11月25日，在布宜諾斯艾利斯以北的蒂格雷（Tigre）一所房屋內離世。該房屋是他為了休養而租住的，當時他剛接受手術切除腦部血塊。
+電影公司對他的俊朗外貌和6呎4吋（193厘米）的高大身材印象深刻，於是向他提供合約，並資助他上戲劇課。
 
-驗屍報告指出，他的死因是充血性心臟衰竭引致急性肺水腫。
+伊斯特伍德曾在多部作品中客串演出，包括在電視西部劇《獨行俠》（Maverick）中擔任客串角色，但他發現好角色始終難求。
 
-控方主張，只要馬拉多納當時獲得適當護理，他的死亡本來可以避免。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a1fb/live/17e5d4c0-fc65-11f0-b7e1-afb6d0884c18.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1986年4月9日，克林特·伊斯特伍德在加州卡梅爾發表當選感言時，舉起一件印有「克林特，我們的市長」標語的T恤</em></p>
 
-控方指控醫療團隊無視病人健康狀況惡化的警號，亦指出馬拉多納租住的房屋並沒有足夠設備，無法為他的康復提供適切照顧。
+圖像加註文字， 伊斯特伍德曾經從政，在他定居的加州卡梅爾市擔任市長。
 
-各名被告則互相指責，將馬拉多納護理工作中出現的問題歸咎於其他人。
+他的突破出現在1958年，當時他獲選在電視西部劇《皮鞭》（Rawhide）中飾演羅迪·耶茨（Rowdy Yates）。
 
-為期八個月的審訊期間，法庭共傳召超過70名證人作供。
+《皮鞭》的拍攝日程十分艱辛，經常每星期拍攝六天，每天長達12小時。
 
-標籤：阿根廷、迪亞哥·馬拉度納、拉丁美洲、足球、體育
+在長達八季的劇集中，耶茨這名性格衝動的年輕趕牛人，在美國西部荒野經歷乾旱平原、狼群和匪徒的考驗，最終成長為經驗豐富的趕牛隊領隊。
+
+1963年，隨着《皮鞭》的人氣開始下滑，伊斯特伍德獲介紹認識當時寂寂無名的意大利導演賽爾喬·萊昂內（Sergio Leone；塞吉歐·李昂尼／沙治奧·里昂）。
+
+萊昂內正為一部計劃在西班牙拍攝的新類型西部片選角。他此前已接觸多位好萊塢大明星，但預算不足以支付他們要求的片酬。
+
+這是電影史上一個關鍵時刻。對伊斯特伍德而言，這也是擺脫一向飾演沉悶正派角色的機會。
+
+他說：「在《皮鞭》中，我實在厭倦了扮演那種傳統的白帽英雄。」
+
+「那種會親吻老太太和狗、對所有人都和善的英雄。我決定是時候當個反英雄了。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eaf0/live/cec94610-8162-11ef-a217-b780a227dde7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1956年，擔任游泳教練的克林特·伊斯特伍德留影</em></p>
+
+圖像加註文字， 伊斯特伍德在成為演員前曾擔任游泳教練。
+
+圖像來源， Michael Ochs Archive via Getty Images
+
+在《荒野大鏢客》（A Fistful of Dollars；獨行俠連環奪命槍）中，那個會向女士脫帽致意、儀容整潔的英雄，換成了一名鬍子拉碴、沉默寡言、眼神冷酷的殺手。
+
+在追求正義的渴望驅使下，這名「無名客」來到一座荒涼小鎮，隨之而來的是死亡人數急劇上升。
+
+伊斯特伍德親自設計了這個角色的鮮明造型，包括披上斗篷、叼着抽了一半的雪茄，儘管他本人並不吸煙。
+
+萊昂內其後在兩部成功的續作《黃昏雙鏢客》（For a Few Dollars More；獨行俠江湖伏霸）和《黃金三鏢客》（The Good, the Bad and the Ugly；黃金三鏢客／獨行俠決鬥地獄門）中，再次採用這個角色。
+
+這些電影並未贏得所有影評人的青睞，卻讓伊斯特伍德躋身美國最具票房號召力的明星之列。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/330c/live/17cb0300-06e6-11ef-9379-773dc9faaa31.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1962年，克林特·伊斯特伍德在《皮鞭》中飾演羅迪·耶茨</em></p>
+
+圖像加註文字， 1962年，克林特·伊斯特伍德在《皮鞭》中飾演羅迪·耶茨。
+
+圖像來源， Moviepix via Getty Images
+
+到了1968年拍攝《吊人索》（Hang 'Em High；獨行俠殲虎屠龍）時，他已賺得足夠資金，成立自己的製作公司 Malpaso。
+
+Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特伍德接演「無名客」時，其經理人認為這對他的事業是「錯誤的一步」的反應。
+
+在1960年代結束前，伊斯特伍德已主演《黑街喋血》（Coogan's Bluff；獨行鐵金剛）、《血染雪山堡》（Where Eagles Dare），以及風格與他過往作品頗不相稱的歌舞片《長征萬寶山》（Paint Your Wagon；金剛嶺雙龍會）。
+
+1971年上映的《迷霧追魂》（Play Misty for Me；飛來艷福閻王帖）是他的導演處女作。他在片中飾演一名遭精神失常女歌迷跟蹤騷擾的電台唱片騎師。
+
+同年，伊斯特伍德最令人難忘的角色之一也隨之誕生：特立獨行的警察哈利·卡拉漢（Harry Callahan）。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/93ec/live/5b7028f0-8162-11ef-a217-b780a227dde7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德在《骯髒的哈里》中舉槍瞄準</em></p>
+
+圖像加註文字， 《骯髒的哈里》在影評和票房方面均取得成功。
+
+圖像來源， Silver Screen Collection via Getty Images
+
+在《骯髒的哈里》中，伊斯特伍德飾演一名對司法官僚程序缺乏耐性的警員，深信手中的史密斯威森點44口徑馬格南（Smith & Wesson .44 Magnum）左輪手槍，比法律程序更能有效對付罪犯。
+
+這部電影在票房和影評方面均取得成功，衍生出四部續集，以及一連串模仿之作。
+
+《荒野浪子》（High Plains Drifter；獨行俠紅屋殲霸）是他首部執導的西部片。故事帶有超自然元素，觀眾始終無法確定那名復仇英雄是否鬼魂。這種手法後來在《蒼白騎士》（Pale Rider；單槍匹馬闖龍潭）中再次出現。
+
+在《永不低頭》（Every Which Way but Loose；辣手硬漢勾心拳）中，伊斯特伍德飾演一名徒手拳擊手，而他人生中最好的朋友竟是一隻紅毛猩猩。
+
+這部輕鬆喜劇亦由他當時的伴侶桑德拉·洛克（Sondra Locke；辛丹·洛克）主演。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/062b/live/56ef8d60-8163-11ef-a217-b780a227dde7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德與他在《永不低頭》中的紅毛猩猩搭檔</em></p>
+
+圖像加註文字， 克林特·伊斯特伍德在《永不低頭》中的搭檔是一隻紅毛猩猩。
+
+圖像來源， Corbis via Getty Images
+
+洛克也參演了《西部執法者》（The Outlaw Josey Wales；逃亡大決鬥／獨行俠大復仇），這部電影廣受影評人讚賞，有人認為伊斯特伍德應獲奧斯卡獎提名。
+
+然而，他又等了17年才獲得美國電影藝術與科學學院肯定，在1993年的奧斯卡頒獎典禮上，憑《不可饒恕》奪得兩座金像獎。
+
+他獲得的獎項是最佳電影和最佳導演。儘管他是那個時代最具魅力的銀幕偶像，卻從未贏得最佳男主角獎。
+
+不過，憑藉這些勝利，伊斯特伍德得以在往後的電影項目中爭取創作主導權，並以導演身份作出更個人化、更多元的選擇。
+
+他執導的音樂家查理·帕克（Charlie Parker）傳記電影《菜鳥帕克》（Bird；八哥傳／天裊）獲得影評界讚賞，也反映了伊斯特伍德本人對爵士樂和藍調音樂的濃厚興趣。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b827/live/539c0ab0-8165-11ef-a217-b780a227dde7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1971年，克林特·伊斯特伍德與兒子凱爾（Kyle）合影</em></p>
+
+圖像加註文字， 1971年，克林特·伊斯特伍德與兒子凱爾（Kyle）合影。
+
+圖像來源， The Chronicle Collection via Getty Images
+
+1990年代是他廣受影評界肯定的黃金時期。
+
+他的作品包括愛情片《廊橋遺夢》（The Bridges of Madison County；麥迪遜之橋），以及懸疑片《午夜善惡花園》（Midnight in the Garden of Good and Evil；熱天午夜之慾望地帶／迷離後花園）。
+
+2004年獲奧斯卡提名的《神秘河》是他執導的第24部長片，再次獲得好評和觀眾支持。
+
+有些人認為，這部電影是伊斯特伍德對早期作品中暴力元素的一種反思，以細膩手法探討悲傷與復仇。
+
+他甚至親自譜寫了電影中令人難忘的配樂。《不可饒恕》、《廊橋遺夢》和《絕對權力》（Absolute Power；一觸即發）的主題音樂同樣出自他的手筆。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c41/live/c7b67170-8164-11ef-ad45-893aa022fcbc.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2005年，克林特·伊斯特伍德手持憑《擊情》贏得的奧斯卡獎座</em></p>
+
+圖像加註文字， 2005年，克林特·伊斯特伍德手持憑《擊情》贏得的奧斯卡獎座
+
+圖像來源， FilmMagic via Getty Images
+
+一年後，《百萬寶貝》的成功讓他重返奧斯卡頒獎典禮。
+
+伊斯特伍德先見證希拉里·斯旺克（Hilary Swank；希拉蕊·史旺／希拉莉·絲韻）和摩根·弗里曼（Morgan Freeman；摩根·費里曼／摩根·費曼）贏得演員獎項，然後自己領取兩座金像獎，分別是最佳電影和最佳導演。
+
+伊斯特伍德曾把自己比作一塊黏土，形容創作過程就是「不斷塑造、雕琢，希望作品變得愈來愈好」。
+
+年歲漸長並未削弱他的精力，也沒有減損他製作優質電影的才華。
+
+《父輩的旗幟》（Flags of Our Fathers；硫磺島的英雄們／戰火旗蹟）和《硫磺島的來信》探討第二次世界大戰其中一個轉捩點，並獲得三項奧斯卡提名。
+
+2008年由安祖蓮娜·祖莉安吉麗娜·朱莉（Angelina Jolie；安潔莉納·裘莉／安祖蓮娜·祖莉）主演的《換子疑雲》（Changeling；陌生的孩子／換命謊言），被一名影評人形容為「完美無瑕」，亦為伊斯特伍德帶來多項獎項提名。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4dcb/live/0f2aea20-8167-11ef-a217-b780a227dde7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德在《薩利機長：迫降奇蹟》的外景拍攝現場指導湯姆·漢克斯演出。漢克斯沿着紐約哈德遜河岸奔跑，伊斯特伍德則坐在一輛小型車輛上，利用攝影機跟拍漢克斯</em></p>
+
+圖像加註文字， 伊斯特伍德（右二）執導由湯姆·漢克斯主演的《薩利機長》，電影改編自切斯利·薩倫伯格的真實故事。
+
+圖像來源， GC Images via Getty Images
+
+一年後，他再次與摩根·弗里曼合作，拍攝《成事在人》（Invictus；打不倒的勇者／不敗雄心），講述南非種族隔離制度結束後舉行的1995年橄欖球世界盃。
+
+2011年上映的《胡佛傳》（J. Edgar；強·艾德格／J·艾德格）是一部關於J·埃德加·胡佛（J. Edgar Hoover）的傳記電影，評價好壞參半，但里昂納多·迪卡普里奧（Leonardo DiCaprio；李奧納多·狄卡皮歐／里安納度·狄卡比奧）飾演這位美國聯邦調查局局長的表現獲得讚賞。
+
+即使年過70，伊斯特伍德的精力和創造力仍絲毫沒有衰退跡象。
+
+他繼續拍攝多部電影。雖然並非每部作品都獲得正面評價，但他選擇題材的廣泛程度和雄心壯志，普遍令人讚賞。
+
+2014年，這位資深導演執導《澤西男孩》（Jersey Boys；紐澤西男孩），將四季合唱團（The Four Seasons）的故事拍成音樂傳記電影。
+
+同年，伊斯特伍德執導《美國狙擊手》（American Sniper），改編自美軍狙擊手克里斯·凱爾（Chris Kyle）的傳記。這部由布萊德利·庫珀（Bradley Cooper；布萊德利·庫柏／畢列·谷巴）主演的電影票房大賣，全球收入超過5.47億美元（38.3億元人民幣；175億元新台幣）。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ca2/live/5758bd30-8168-11ef-a217-b780a227dde7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2018年，克林特·伊斯特伍德出席《騾子》首映禮</em></p>
+
+圖像加註文字， 2018年，克林特·伊斯特伍德在《騾子》中飾演一名90歲的運毒人。
+
+《薩利機長》（Sully；薩利機長：哈德遜奇蹟／薩利機長：迫降奇蹟）同樣大受歡迎。湯姆·漢克斯（Tom Hanks；湯·漢斯）在片中飾演成功將客機緊急降落在哈德遜河上的機師切斯利·薩倫伯格（Chesley Sullenberger）。
+
+但2018年上映的《15時17分，啓程巴黎》（The 15:17 to Paris；15:17 巴黎列車／15:17 巴黎列車槍擊案）則沒有那麼成功。
+
+這部電影講述三人如何阻止一宗真實發生的列車襲擊事件，由事件中的三名當事人親自飾演自己，但影評人對這三位毫無演戲經驗的主演並不滿意。
+
+2018年的《騾子》（The Mule；賭命運轉手／毒行俠）讓伊斯特伍德重返銀幕，同時兼任導演，飾演一名因財務問題而被迫成為運毒人的90歲老人。
+
+伊斯特伍德一生執導超過40部電影，成為少數成功轉型幕後工作的好萊塢演員之一。
+
+他力求在第一次拍攝便完成鏡頭的手法，令外界將他與英格瑪·伯格曼（Ingmar Bergman；英格瑪·柏格曼／英瑪·褒曼）和讓—呂克·戈達爾（Jean-Luc Godard；尚盧·高達）相提並論。
+
+湯姆·漢克斯等明星曾提到，伊斯特伍德習慣輕聲說出「開拍」，而不是透過擴音器大聲發號施令。這是他拍攝《皮鞭》時養成的習慣，因為太大的聲響會嚇到馬匹。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5a3d/live/ad4532f0-8168-11ef-a217-b780a227dde7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德與伴侶克里斯蒂娜·桑德拉合影。桑德拉於2024年7月因心臟病發逝世</em></p>
+
+圖像加註文字， 克林特·伊斯特伍德與伴侶克里斯蒂娜·桑德拉合影。桑德拉於2024年7月因心臟病發逝世，終年61歲。
+
+銀幕之外，伊斯特伍德曾在1980年代擔任他定居的卡梅爾市（Carmel）市長。
+
+他也曾在這座加州海濱小鎮經營 Hog's Breath Inn 酒吧，餐牌上有「骯髒的哈里漢堡」（Dirty Harry Burger）和「荒野大T骨牛扒」（A Fistful of T-Bone）等菜式。
+
+伊斯特伍德年輕時是登記在冊的共和黨人。他形容自己的政治立場是在社會議題上傾向自由派，在財政議題上則傾向保守派。儘管他的電影中出現大量槍械，他本人卻支持槍械管制。
+
+2012年共和黨全國代表大會上出現了荒誕的一幕：伊斯特伍德對着一張空椅子進行了一場漫無邊際的訪談，假裝美國總統巴拉克·奧巴馬（Barack Obama）坐在上面。
+
+傳記作者估計，他與六名不同女性育有八名子女，但確切數目不得而知，而他本人從不談論私生活。
+
+他曾結婚兩次。第一次是在1959年與健身教練瑪格麗特·約翰遜（Margaret Johnson）結婚，多年後則與新聞主播迪娜·魯伊斯（Dina Ruiz）結婚，但他還有數十段其他戀情，而且經常在時間上互相重疊。
+
+2024年7月，與他交往了十年的女友克里斯蒂娜·桑德拉（Christina Sandera）因心臟衰竭突然離世，終年61歲。
+
+伊斯特伍德即使到了高齡仍繼續工作。法律驚悚片《二號陪審員》（Juror No. 2）於2024年上映，當時他已93歲。
+
+在早期電影中，他或許總是以沉默、孤獨的形象示人，但後期作品讓他擁有更廣闊的創作空間。
+
+無論作為演員還是導演，他都在這片更廣闊的畫布上描繪了人類生活與情感的各種面貌，將年輕時那個方下巴的流浪漢形象拋諸身後。
+
+距離羅迪·耶茨騎馬進城已近70年，這位孤獨的牛仔終於證明，自己絕非只有一招半式。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：Clint Eastwood、Classical Hollywood cinema、電影、娛樂、電視、好萊塢、美國、社交名流、共和黨、文化
 
 
 ---
@@ -596,6 +770,72 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 
 ---
+### 馬拉多納醫療團隊的六名成員被認定對其死亡負有責任
+
+*2026-12-23 04:57｜凡妮莎·布施施呂特（Vanessa Buschschlüter）*
+
+馬拉多納在接受腦部血栓清除手術後在家復健期間去世。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2020年3月7日，馬拉多納在阿根廷觀看博卡青年隊與拉普拉塔體操隊之間的比賽。</em></p>
+
+圖像來源， Gustavo Garello/Jam Media/Getty Images
+
+阿根廷法院裁定，六名曾負責照顧足球傳奇球星馬拉多納（Diego Maradona，馬納當拿）的醫療團隊成員須為他在2020年的死亡負上刑事責任。
+
+六人被指在這名阿根廷球星接受輕微腦部手術後，於家中休養期間，沒有為他提供適當的醫療護理。
+
+六人被判處三年至十年不等的監禁刑期，但仍可就定罪提出上訴。
+
+案件原定於2025年進行首次審訊，但其中一名三人組成的合議庭法官違反司法規則，容許拍攝團隊在法庭內拍攝紀錄片，導致原審審訊告吹。
+
+馬拉多納的前伴侶、亦是他最年幼兒子的母親薇羅妮卡·奧赫達（Verónica Ojeda）表示，這次裁決終於還了公道。
+
+馬拉多納的兩名女兒達爾馬（Dalma）和吉安妮娜（Gianinna）的代表律師表示二人聽到裁決後如釋重負，激動落淚。
+
+達爾馬在法院外向記者表示，雖然父親如今終於可以「安息」，但她對裁決仍然百感交集。
+
+「法官的裁決印證了我們多年來一直提出的說法。」她所指的是證據顯示六名醫護人員提供的護理並不恰當。
+
+「這讓我們感到些許安慰，他們得到應有的刑罰，但他（馬拉多納）已經不在了。」
+
+當法庭宣讀一致通過的裁決時，聚集在法院外的馬拉多納球迷歡呼喝采，並揮舞橫額慶祝。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pvqjnf.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 馬拉多納醫療團隊成員被認定有罪，須為其死亡負有責任（英語影片）</em></p>
+
+六名被告中，有三人被裁定「間接故意殺人罪」（homicidio con dolo eventual）罪名成立。這項罪名指，控方認為被告並非以殺人為目的，但明知自己的行為或疏忽可能導致他人死亡或受傷，仍然作出相關行為。
+
+其餘三名被告則被裁定過失殺人罪成，分別是：
+
+第七名被告、臨床醫生佩德羅·迪斯潘尼亞（Pedro Di Spagna）則於10月因證據不足獲判無罪。
+
+馬拉多納的前護士達希亞娜·吉塞拉·馬德里（Dahiana Gisela Madrid）將另案受審。
+
+馬拉多納私人醫生盧克的其中一名代表律師形容這次裁決「荒謬」。
+
+星期二被裁定罪成的六人，暫時都不會即時入獄。在上訴程序完成前，他們仍可維持自由身。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/186c/live/99e48f80-fe39-11f1-956f-bf3173795f07.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）</em></p>
+
+圖像加註文字， 醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）都被判犯有間接殺人罪
+
+圖像來源， AFP via Getty Images
+
+馬拉多納於2020年11月25日，在布宜諾斯艾利斯以北的蒂格雷（Tigre）一所房屋內離世。該房屋是他為了休養而租住的，當時他剛接受手術切除腦部血塊。
+
+驗屍報告指出，他的死因是充血性心臟衰竭引致急性肺水腫。
+
+控方主張，只要馬拉多納當時獲得適當護理，他的死亡本來可以避免。
+
+控方指控醫療團隊無視病人健康狀況惡化的警號，亦指出馬拉多納租住的房屋並沒有足夠設備，無法為他的康復提供適切照顧。
+
+各名被告則互相指責，將馬拉多納護理工作中出現的問題歸咎於其他人。
+
+為期八個月的審訊期間，法庭共傳召超過70名證人作供。
+
+標籤：阿根廷、迪亞哥·馬拉度納、拉丁美洲、足球、體育
+
+
+---
 ### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
 
 *2026-12-22 02:27｜更新：2026-12-23 03:34｜常思穎*
@@ -614,13 +854,13 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -640,7 +880,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -686,7 +926,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 
@@ -710,7 +950,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0172%2Flive%2F6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp&q=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0172/live/6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
 
 圖像加註文字， 聖誕節前後容易大餐連場，節後便有些關於身體要考慮的事情。
 
@@ -734,7 +974,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ea4d/live/9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
 
 圖像加註文字， 心理治療師埃洛伊絲·斯金納（Eloise Skinner）表示，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
 
@@ -754,7 +994,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 她說：「最重要的是，不要再給自己施加壓力，要求自己維持完美的生活規律，因為現實是這段時間大概不可能做到完美。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d4d%2Flive%2Fff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp&q=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d4d/live/ff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
 
 圖像加註文字， 創立「Strong Mommas Club」的私人教練勞倫·貝恩斯（Lauren Baines）說只是休息幾天，身體通常不會出現明顯變化。
 
@@ -780,7 +1020,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 她指出，即使已經有幾星期沒有運動，也不代表大家需要在一月到健身室補回失去的時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06d0%2Flive%2F124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp&q=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06d0/live/124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
 
 圖像加註文字， 營養師海澤爾·肖爾（Hazel Shore）表示，1月份你不需要進行排毒或淨化療程。
 
@@ -806,7 +1046,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe0d9%2Flive%2F94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp&q=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
 
 圖像加註文字， 羅·米切爾（Ro Mitchell）說，參加派對會讓她感到恐慌。
 
@@ -826,7 +1066,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptk56q.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
 
 患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
 
@@ -842,7 +1082,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 「如果我悄悄去洗手間，做一些呼吸練習讓自己冷靜下來，根本不會有人注意到。別人對你的關注，遠遠不如你想像中多。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5dc8%2Flive%2Fa3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp&q=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5dc8/live/a3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
 
 圖像加註文字， 奧利維亞·德魯里（Olivia Drewery）說，她經常不得不在活動當天決定缺席。
 
@@ -874,7 +1114,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 她建議，隨後可以透過閱讀以夏季為背景的書籍、觀看相關電影來「轉移注意力」，並「打破聖誕節必須完美的觀念」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fd1%2Flive%2F3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp&q=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fd1/live/3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
 
 圖像加註文字， 路易絲說，一些小調整就能讓聖誕節過得愉快得多。
 
@@ -896,7 +1136,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb67c%2Flive%2F640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b67c/live/640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
 
 圖像來源， PRImageFactory / iStock / Getty Images Plus
 
@@ -941,82 +1181,6 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：電子商務、Christmas、Shopping、金融財經
-
-
----
-### 霍爾木茲海峽船舶襲擊密度再創新高——BBC數據分析
-
-*2026-12-22 08:47｜更新：2026-12-22 13:57｜托馬斯·科普蘭（Thomas Copeland）*
-
-據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6269%2Flive%2F54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一艘油輪在霍爾木茲海峽起火</em></p>
-
-BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Maritime Trade Operations, UKMTO）的數據發現，據報在霍爾木茲海峽（Strait of Hormuz；荷莫茲海峽）及其周邊海域遇襲的船隻數量創下新高。
-
-12月14日至20日期間，至少有13艘船隻遇襲，其中大部分是運油輪。自美國和以色列與伊朗的戰爭於2月爆發以來，這是 UKMTO 接獲通報的每週襲擊事件數量最高紀錄。該辦公室隸屬英國皇家海軍（Royal Navy），負責監察涉及船舶安全的事件。
-
-專家表示，伊朗已擴大襲擊的地理範圍，試圖干擾由美國主導、護送油輪船隊通過霍爾木茲海峽的軍事行動。
-
-但數據顯示，儘管伊朗近幾個月發動襲擊，通過這條關鍵海灣航道的船隻數量，以及從該地區運出的原油數量，至今尚未受到顯著影響。
-
-智庫國際危機組織（International Crisis Group）的伊朗問題專家阿里·瓦埃茲（Ali Vaez）表示，這是伊朗試圖打破美國自7月中旬起對其港口實施封鎖的計劃「第一階段」。
-
-他補充說：「隨着新一屆美國國會將於兩週後就職，德黑蘭很可能很快採取更大膽的行動。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7503%2Flive%2F843ed1b0-fe0f-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em></p>
-
-根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
-
-風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
-
-這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c28%2Flive%2F97c969c0-fe0f-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
-
-伊朗伊斯蘭革命衛隊海軍上星期五（12月18日）警告，進行「未經授權」船對船轉運的船隻，將受到「不受任何限制」的監視。
-
-根據 Vanguard 的資料，油輪 Mooni 號於12月16日在富查伊拉（Fujairah）對開的船對船轉運區域錨泊期間遭無人機擊中。經核實的影片顯示，船員在船上奮力撲救火災，其後獲另一艘船隻救起。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F43b7%2Flive%2F8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em></p>
-
-圖像加註文字， 經核實的影片顯示，油輪Mooni號在富查伊拉對開海域遇襲後起火。
-
-Vanguard 的資料顯示，除了霍爾木茲海峽及其周邊海域的船隻遇襲外，本週至少有四艘船隻在海灣最北端的伊拉克對開海域遭投射物擊中受損。
-
-儘管近期襲擊事件頻繁，但美國海軍數據顯示，12月至今，美國平均每天「協助」約33艘船隻通過霍爾木茲海峽，數字與11月大致相同，並較10月略有增加。
-
-倫敦大學學院（University College London）的美伊關係專家克里斯蒂安·埃默里博士（Dr Christian Emery）表示：「伊朗正試圖反覆強調一個訊息：能源市場採取的應對措施，例如船對船轉運和美軍護航，雖然已成功恢復霍爾木茲海峽大部分的原油運輸量，但成本和風險都太高，無法成為可持續的長期解決方案。」
-
-貿易情報公司 Kpler 的數據顯示，最近一個月，經霍爾木茲海峽運輸的石油數量維持在每天約1170萬桶。
-
-儘管伊朗發動襲擊，這個數字仍相當於戰前平均運輸量的約68%，僅略低於前一個月的水平。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe626%2Flive%2Fa492ba80-fe0f-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em></p>
-
-這個數字並不包括伊朗的石油出口。由於美國封鎖伊朗港口，該國的石油出口已完全停頓。
-
-埃默里表示，單看原油運輸量可能會「產生誤導」，因為液化天然氣（LNG）、航空燃油和柴油等其他燃料產品的出口量，仍遠低於戰前水平。
-
-分析師表示，全球液化天然氣供應通常約有五分之一來自中東，而卡塔爾等主要生產國的出口量下降，推動天然氣批發價格上漲。
-
-包括沙特阿拉伯和阿聯酋在內的一些國家，已利用陸上輸油管道，將原油輸送至紅海和阿曼灣的港口出口，繞過霍爾木茲海峽。
-
-Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表示：「事實上，12月至今，從中東整體運出的石油數量，較10月和11月略高。伊朗的襲擊實際上並未對該地區的石油出口量造成明顯影響。」
-
-這有助解釋為何油價跌至8月以來的最低水平，布蘭特原油星期一的交易價格約為每桶87美元（583元人民幣；2881元新台幣）。
-
-法拉克沙希表示：「市場越來越有信心，激烈戰事不會再度爆發。我們認為，這種既非戰爭、亦非和平的僵局將持續整個2027年。」
-
-補充報導：貝琪・戴爾（Becky Dale）、艾莉森·本傑明（Alison Benjamin）
-
-圖像製作：湯姆·希爾（Tom Shiel）、約翰·沃爾頓（John Walton）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe14e%2Flive%2F02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em></p>
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：石油和天然氣工業、荷莫茲海峽、伊朗、波斯灣、中東、航海事故、海戰、英國、美國、貿易
 
 
 ---
@@ -1804,7 +1968,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -1854,13 +2018,89 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 
 ---
+### 霍爾木茲海峽船舶襲擊密度再創新高——BBC數據分析
+
+*2026-12-22 08:47｜更新：2026-12-22 13:57｜托馬斯·科普蘭（Thomas Copeland）*
+
+據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6269/live/54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一艘油輪在霍爾木茲海峽起火</em></p>
+
+BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Maritime Trade Operations, UKMTO）的數據發現，據報在霍爾木茲海峽（Strait of Hormuz；荷莫茲海峽）及其周邊海域遇襲的船隻數量創下新高。
+
+12月14日至20日期間，至少有13艘船隻遇襲，其中大部分是運油輪。自美國和以色列與伊朗的戰爭於2月爆發以來，這是 UKMTO 接獲通報的每週襲擊事件數量最高紀錄。該辦公室隸屬英國皇家海軍（Royal Navy），負責監察涉及船舶安全的事件。
+
+專家表示，伊朗已擴大襲擊的地理範圍，試圖干擾由美國主導、護送油輪船隊通過霍爾木茲海峽的軍事行動。
+
+但數據顯示，儘管伊朗近幾個月發動襲擊，通過這條關鍵海灣航道的船隻數量，以及從該地區運出的原油數量，至今尚未受到顯著影響。
+
+智庫國際危機組織（International Crisis Group）的伊朗問題專家阿里·瓦埃茲（Ali Vaez）表示，這是伊朗試圖打破美國自7月中旬起對其港口實施封鎖的計劃「第一階段」。
+
+他補充說：「隨着新一屆美國國會將於兩週後就職，德黑蘭很可能很快採取更大膽的行動。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7503/live/843ed1b0-fe0f-11f1-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em></p>
+
+根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
+
+風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
+
+這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c28/live/97c969c0-fe0f-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
+
+伊朗伊斯蘭革命衛隊海軍上星期五（12月18日）警告，進行「未經授權」船對船轉運的船隻，將受到「不受任何限制」的監視。
+
+根據 Vanguard 的資料，油輪 Mooni 號於12月16日在富查伊拉（Fujairah）對開的船對船轉運區域錨泊期間遭無人機擊中。經核實的影片顯示，船員在船上奮力撲救火災，其後獲另一艘船隻救起。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/43b7/live/8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em></p>
+
+圖像加註文字， 經核實的影片顯示，油輪Mooni號在富查伊拉對開海域遇襲後起火。
+
+Vanguard 的資料顯示，除了霍爾木茲海峽及其周邊海域的船隻遇襲外，本週至少有四艘船隻在海灣最北端的伊拉克對開海域遭投射物擊中受損。
+
+儘管近期襲擊事件頻繁，但美國海軍數據顯示，12月至今，美國平均每天「協助」約33艘船隻通過霍爾木茲海峽，數字與11月大致相同，並較10月略有增加。
+
+倫敦大學學院（University College London）的美伊關係專家克里斯蒂安·埃默里博士（Dr Christian Emery）表示：「伊朗正試圖反覆強調一個訊息：能源市場採取的應對措施，例如船對船轉運和美軍護航，雖然已成功恢復霍爾木茲海峽大部分的原油運輸量，但成本和風險都太高，無法成為可持續的長期解決方案。」
+
+貿易情報公司 Kpler 的數據顯示，最近一個月，經霍爾木茲海峽運輸的石油數量維持在每天約1170萬桶。
+
+儘管伊朗發動襲擊，這個數字仍相當於戰前平均運輸量的約68%，僅略低於前一個月的水平。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e626/live/a492ba80-fe0f-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em></p>
+
+這個數字並不包括伊朗的石油出口。由於美國封鎖伊朗港口，該國的石油出口已完全停頓。
+
+埃默里表示，單看原油運輸量可能會「產生誤導」，因為液化天然氣（LNG）、航空燃油和柴油等其他燃料產品的出口量，仍遠低於戰前水平。
+
+分析師表示，全球液化天然氣供應通常約有五分之一來自中東，而卡塔爾等主要生產國的出口量下降，推動天然氣批發價格上漲。
+
+包括沙特阿拉伯和阿聯酋在內的一些國家，已利用陸上輸油管道，將原油輸送至紅海和阿曼灣的港口出口，繞過霍爾木茲海峽。
+
+Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表示：「事實上，12月至今，從中東整體運出的石油數量，較10月和11月略高。伊朗的襲擊實際上並未對該地區的石油出口量造成明顯影響。」
+
+這有助解釋為何油價跌至8月以來的最低水平，布蘭特原油星期一的交易價格約為每桶87美元（583元人民幣；2881元新台幣）。
+
+法拉克沙希表示：「市場越來越有信心，激烈戰事不會再度爆發。我們認為，這種既非戰爭、亦非和平的僵局將持續整個2027年。」
+
+補充報導：貝琪・戴爾（Becky Dale）、艾莉森·本傑明（Alison Benjamin）
+
+圖像製作：湯姆·希爾（Tom Shiel）、約翰·沃爾頓（John Walton）
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e14e/live/02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em></p>
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：石油和天然氣工業、荷莫茲海峽、伊朗、波斯灣、中東、航海事故、海戰、英國、美國、貿易
+
+
+---
 ### 「代跑刀」《三角洲行動》：中國玩家以低廉成本聘用非洲年輕玩家
 
 *2026-12-18 01:21｜托尼·韓（Tony Han）*
 
 中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d3a%2Flive%2F3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d3a/live/3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
 
 警告：本文包含部分讀者可能感到冒犯的內容。
 
@@ -1878,7 +2118,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46ed/live/852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
 
@@ -1894,11 +2134,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 過去，面向中國玩家的代跑刀業務大多設在中國境內。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde30%2Flive%2F0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp&q=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de30/live/0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
 
 圖像加註文字， 肯尼亞的遊戲玩家受僱為中國的《三角洲行動》玩家搜集武器和護甲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttggw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttggw.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
 
 內羅畢遊戲工作室的老闆郭鵬表示，他去年在中國創辦了第一家跑刀工作室，但面臨極其激烈的競爭。
 
@@ -1912,7 +2152,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 後來，他以一家機械設備供應公司高管的身份移居肯尼亞，才意識到可以在當地設立跑刀工作室，按當地薪資水平聘請員工，從而以更低的價格與中國同行競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc8bb%2Flive%2F66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c8bb/live/66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
 
 圖像加註文字， 遊戲工作室老闆郭鵬說，肯尼亞的人力成本比中國的低10%到20%。
 
@@ -1938,7 +2178,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「隨着年紀增長，我將無法再與這些年輕人競爭，所以我預計自己未來五年還會繼續做這份工作。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F967b%2Flive%2Faf9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/967b/live/af9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
 
 贊比亞音樂人兼內容創作者韋維·盧（Wavey Lu）曾在首都盧薩卡的一家中國跑刀工作室工作。他表示，自己最初是一名跑刀玩家，後來獲晉升，負責培訓新員工如何玩這款遊戲。
 
@@ -1966,7 +2206,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 郭鵬表示，他看到過很多這類內容，並認為在中國經濟停滯、其他工作室競爭激烈的背景下，發布這些影片的人是試圖藉此招攬生意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff4d6%2Flive%2Fac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f4d6/live/ac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
 
 圖像加註文字， 部分工作室在社交媒體上發布影片，展示員工因表現「不達標」而受到懲罰。圖中一名員工被迫吃生雞蛋。
 
@@ -2002,7 +2242,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 *2026-12-21 10:45｜更新：2026-12-21 10:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8523/live/a9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
 
 圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
 
@@ -2034,7 +2274,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p08f5961.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
 
 從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
 
@@ -2048,7 +2288,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5c29/live/e2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
 
@@ -2067,70 +2307,6 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 作為預防，世衛組織建議民眾在接觸動物及其產品之前和之後洗手，並避免接觸生病的動物。駝肉和駝奶在經煮熟後可以食用，但患重症風險較大的人應避免與駱駝接觸、處理或飲用生駝奶或接觸駝尿，或食用未正確熟製的駝肉。
 
 標籤：中國、世界衛生組織（WHO)、新疆、健康衛生、中東
-
-
----
-### 英國威廉王子一家發放拖曳聖誕樹應節照片
-
-*2026-12-21 13:35｜丹妮拉·雷爾夫（Daniela Relph）*
-
-這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd52b%2Flive%2F7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
-
-圖像來源， Kensington Palace
-
-威爾士親王夫婦（Prince and Princess of Wales）在聖誕假期來臨前發布了六張充滿節日氣氛的照片，其中一張拍到威廉王子（Prince William）拖着一棵聖誕樹，家人在他身後開懷大笑。
-
-照片顯示，威廉王子拖着聖誕樹穿過溫莎大公園（Windsor Great Park），凱瑟琳王妃（Catherine）、喬治王子（Prince George）、夏洛特公主（Princess Charlotte）和路易王子（Prince Louis）則跟在他身後。
-
-這是星期日（12月20日）發布的六張照片之一。另一張照片中，一家人穿着雨靴、步行鞋和冬季外套，與兩隻愛犬奧拉（Orla）和奧托（Otto）一起坐在一棵倒下的樹幹上。這張照片將用於他們的聖誕賀卡。
-
-這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2abb%2Flive%2F8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9f75%2Flive%2F982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F83f7%2Flive%2F15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb5a%2Flive%2F34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
-
-圖像來源， Kensington Palace
-
-紐納姆在社交媒體上表示：「一張我永遠不會忘記的聖誕賀卡。這是多麼大的榮幸。」
-
-這名攝影師曾花了數年時間管理一座私人鄉村莊園，如今專門拍攝鄉村生活和英格蘭鄉郊景色，作品涵蓋人像、商業和紀實攝影。
-
-另一張照片顯示，八歲的路易王子試圖獨自搬起家人選中的聖誕樹；還有一張照片拍到11歲的夏洛特公主與母親手牽手散步。
-
-這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
-
-她已成為積極倡導大自然有助改善身心健康的人士。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6095%2Flive%2F9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
-
-圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
-
-圖像來源， Kensington Palace
-
-在上個月於BBC播出的紀錄片《療癒》（Heal）中，凱瑟琳王妃談到大自然在她接受癌症治療後康復期間的重要性。
-
-她在節目中表示：「大自然確實成為了我的庇護所和避風港。」這部紀錄片記錄了她攀登英國三座最高山峰的旅程，目的是協助籌集資金，在倫敦皇家馬斯登醫院（Royal Marsden Hospital）興建一座全人健康與康復中心（Centre for Holistic Wellbeing and Recovery）。
-
-威爾士親王一家將在位於諾福克郡的住所安默莊園（Anmer Hall, Norfolk）渡過聖誕假期的大部分時間。
-
-預計他們將於聖誕節當天前往桑德靈厄姆（Sandringham），與英王查爾斯三世（King Charles III；查理斯國王）、卡米拉王后（Queen Camilla）及其他王室成員團聚。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：威爾士親王（威爾斯親王）威廉王子、威爾士王妃凱薩琳（威爾斯王妃凱特）、英國王室、Christmas、家庭、英國
 
 
 ---

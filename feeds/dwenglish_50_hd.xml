@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T07:57:00+00:00</updated>
+  <updated>2026-12-23T08:45:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany: AfD hires ex-criminal in state Justice Ministry — reports</title>
+    <updated>2026-12-23T08:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Felix Cassel, who hit protesters with his car in 2019, has reportedly been tapped as the Justice Ministry office chief in Saxony-Anhalt. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Felix Cassel, who hit protesters with his car in 2019, has reportedly been tapped as the Justice Ministry office chief in Saxony-Anhalt. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-23T08:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf</id>
+    <title>Spending Christmas alone: How loneliness affects us</title>
+    <updated>2026-12-23T08:37:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.
+</p>]]></content>
+    <link href="https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.</summary>
+    <category term="Germany"/>
+    <published>2026-12-23T08:37:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf</id>
+    <title>India-Bangladesh ties turn icy as ​Sheikh Hasina plans return</title>
+    <updated>2026-12-23T08:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.</summary>
+    <category term="News"/>
+    <published>2026-12-23T08:25:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf</id>
     <title>Hollywood monument Clint Eastwood has died</title>
@@ -36,10 +69,10 @@
     <id>https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire</title>
     <updated>2026-12-23T06:21:00+00:00</updated>
-    <content type="html"><![CDATA[<p>At least one person was killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child. Russia confirmed carrying out a "massive strike."
+    <content type="html"><![CDATA[<p>At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed carrying out a "massive strike."
 </p>]]></content>
     <link href="https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"/>
-    <summary>At least one person was killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child. Russia confirmed carrying out a "massive strike."</summary>
+    <summary>At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed carrying out a "massive strike."</summary>
     <category term="News"/>
     <published>2026-12-23T06:21:00+00:00</published>
   </entry>
@@ -196,39 +229,6 @@
     <summary>The United Nations Security Council has recommended Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She would become the first woman to lead the world body, even if briefly.</summary>
     <category term="News"/>
     <published>2026-12-22T16:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-all-1573-rdf</id>
-    <title>Syrian mother, daughter stuck at Munich Airport amid asylum dispute</title>
-    <updated>2026-12-22T15:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.
-</p>]]></content>
-    <link href="https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.</summary>
-    <category term="News"/>
-    <published>2026-12-22T15:24:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf</id>
-    <title>Can West fend off North Korea's cryptocurrency hackers?</title>
-    <updated>2026-12-22T14:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.
-</p>]]></content>
-    <link href="https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.</summary>
-    <category term="World"/>
-    <published>2026-12-22T14:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf</id>
-    <title>Iran-US conflict: Will tensions escalate again in 2027?</title>
-    <updated>2026-12-22T14:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?
-</p>]]></content>
-    <link href="https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?</summary>
-    <category term="World"/>
-    <published>2026-12-22T14:39:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>

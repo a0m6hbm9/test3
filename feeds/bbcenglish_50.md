@@ -14,14 +14,6 @@ In the hours before the first of three 48-hour ceasefires was due to begin, the 
 
 
 ---
-### Trump confirms deal to sell historic property near White House to his library foundation
-
-*2026-12-23 01:08*
-
-Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
-
-
----
 ### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
 
 *2026-12-23 00:36*
@@ -38,14 +30,6 @@ Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicte
 
 
 ---
-### Mistletoe claims world record for its super-sized genome
-
-*2026-12-23 06:00*
-
-European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
-
-
----
 ### No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
 
 *2026-12-23 06:15*
@@ -54,11 +38,11 @@ In his first meeting with the US president, the new Israeli prime minister descr
 
 
 ---
-### UK renews calls for release of Jimmy Lai following reports of hospitalisation
+### Mistletoe claims world record for its super-sized genome
 
-*2026-12-23 08:04*
+*2026-12-23 06:00*
 
-Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
 
 
 ---
@@ -70,7 +54,23 @@ University of East Anglia experts confirm Jess's discovery belonged to a prehist
 
 
 ---
-### Serbia's student movement finally agrees PM choice two months after Vučić ousted
+### UK renews calls for release of Jimmy Lai following reports of hospitalisation
+
+*2026-12-23 08:04*
+
+Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+
+
+---
+### Trump confirms deal to sell historic property near White House to his library foundation
+
+*2026-12-23 01:08*
+
+Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+
+
+---
+### Serbia's student movement finally agrees choice for PM two months after ousting Vučić
 
 *2026-12-23 08:03*
 
@@ -150,11 +150,11 @@ Many papers still focus on Joanne Young's case, while others reflect on Winter S
 
 
 ---
-### What we know about Ukraine's new ballistic missile
+### Why Washington is continuing its 'maximum pressure' campaign against Cuba
 
-*2026-12-22 20:04*
+*2026-12-22 21:44*
 
-President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 
 
 ---
@@ -246,6 +246,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### England retain Pope for final South Africa Tests
+
+*2026-12-23 08:45*
+
+England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.
+
+
+---
 ### 'What happened to us can happen today' - Man Utd's relegation warning
 
 *2026-12-23 06:57*
@@ -270,14 +278,6 @@ Ipswich Town are moving closer to appointing England assistant manager Anthony B
 
 
 ---
-### Kerr to rejoin Chelsea - just six months after leaving
-
-*2026-12-22 19:28*
-
-Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
-
-
----
 ### A broken jaw and a thriving business - why is Paul still fighting?
 
 *2026-12-23 07:28*
@@ -286,8 +286,8 @@ Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest dra
 
 
 ---
-### Japan 2035 Rugby World Cup 'would spark Top League boom'
+### Kerr to rejoin Chelsea - just six months after leaving
 
-*2026-12-22 17:44*
+*2026-12-22 19:28*
 
-The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
+Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.

@@ -1,3 +1,279 @@
+### 聚会规模缩小 圣诞蛋糕掀“小巧风”
+
+*2026-12-23 16:03｜蔡可涵*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/logcakes1_0.jpeg?w=1200&ssl=1&quality=75"></div>
+
+勿洛邻里蛋糕店Choc a Bloc今年的树桐蛋糕仍以经典巧克力口味最受欢迎，业者预计销量将同比增加一到两成。
+
+欢庆圣诞节，传统树桐蛋糕不再是唯一选择。今年，小巧精致、造型可爱的圣诞蛋糕受到更多消费者的青睐。
+
+本地连锁烘焙业者Edith Patisserie今年推出三种口味的树桐蛋糕，包括黑巧克力麻糬、抹茶黑巧克力，以及无糖葡萄酸奶口味。每个蛋糕重约一公斤，可供至少十人享用。
+
+联合创办人王永发接受《8视界新闻网》访问时表示，尽管今年推出的树桐蛋糕口味新颖，销量却同比下滑约20%。反观直径约10公分、以圣诞树和圣诞老人等为造型的小型蛋糕，销量同比增加约76%。
+
+他说：“可能是因为现在聚会人数比较少，顾客不需要购买太大的蛋糕，如果推出尺寸较小的树桐蛋糕，市场反应或许会更好。“
+
+他也观察到，近年来消费者越来越注重健康，就连一些年轻顾客也希望减少糖分的摄取。店里今年推出的无糖树桐蛋糕反应不错，明年考虑推出更多这类产品。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/logcakes.jpeg?w=1200&ssl=1&quality=75"></div>
+
+连锁烘焙业者Edith Patisserie今年的小型圣诞蛋糕销量同比增加约76%，树桐蛋糕销量则下滑约两成。
+
+位于勿洛的邻里蛋糕店Choc a Bloc预计，今年的蛋糕销量同比增加一到两成，目前仍陆续接到订单。
+
+蛋糕店老板罗如億说，顾客虽然愿意尝试新口味，但往往还是会回头购买熟悉的巧克力经典口味。
+
+业者指出，节庆送礼也是推动销量的因素之一，有顾客为了送礼给客户和同事，一次过购买了4000到5000元的产品。
+
+罗如億说：“平时生活压力不小，到了圣诞还是有很多人愿意花钱，让自己和身边的人开心一下。”
+
+业者指出，原材料成本今年上涨至少两成，其中巧克力的成本就涨了三到四成。
+
+面对激烈的市场竞争，罗如億只把巧克力蛋糕的售价每公斤调高三到五元，涨幅仍不足以抵消增加的成本。至于为圣诞节推出的树桐蛋糕，则维持去年的售价。
+
+“消费者对价格较为敏感，如果商品涨价，就可能减少购买，所以我们宁可薄利多销，也要留住顾客。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
+
+標籤：Christmas、logcakes、树桐蛋糕、圣诞蛋糕
+
+
+---
+### 当局一个月内扣押174辆注销车辆 今年累计扣押639辆
+
+*2026-12-23 16:03｜张慧仙*
+
+摘要：陆路交通管理局和警方在为期一个月的联合执法行动中，扣押174辆未妥善处理的注销车辆。截至本月11日，陆交局今年已累计扣押639辆这类车辆，并调查223起涉嫌非法使用注销车辆的案件。
+
+截至11月底，约7万8224辆注销车辆中，有975辆未在规定期限内妥善处理，占1.2%，高于去年的0.7%和前年的0.9%。
+
+从本月1日起，因未妥善处理注销车辆而被定罪后仍不处理车辆者，每天最高可被罚款500元。陆交局也将在明年底前落实授权出口商计划，收紧车辆出口管制。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_4.24.57_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+
+当局在执法行动中发现已注销车辆，将车子扣押。（图：张慧仙）
+
+陆路交通管理局和警方加强打击非法持有和使用注销车辆的行为，在为期一个月的联合执法行动中，共扣押174辆未妥善处理的注销车辆，以展开进一步调查。
+
+截至本月11日，陆交局今年已累计扣押639辆未妥善处理的注销车辆，并调查223起涉嫌非法使用注销车辆的案件。
+
+陆交局和警方今天（23日）发表联合文告说，这场联合执法行动从11月11日进行到12月11日。当局上个月已公布，在11月11日到19日期间扣押了126辆注销车辆。
+
+当局指出，绝大多数注销车辆都获得妥善处理。截至今年11月30日，在约7万8224辆注销车辆中，有975辆未在规定的一个月期限内妥善处理，占1.2%，高于2025年的0.7%和2024年的0.9%。
+
+比例上升的部分原因是 拥车证 周期导致更多车辆注销，加上航运受阻，车辆出口所需的时间延长。
+
+为协助需要更多时间安排车辆出口的业者，陆交局已放宽出口处理区计划（Export Processing Zones Scheme）的相关规定，增加存放待出口车辆的空间。车主也可选择将车辆报废。
+
+当局尤其关注注销车辆被非法开上公路的情况。这类车辆较难追踪，可能被用来从事其他非法活动，也可能不符合上路标准，而且没有有效的保险保障，危及公路使用者的安全。
+
+媒体今早（23日）也受邀随当局到西部展开执法行动。据观察，至少有两辆车被发现挂着假车牌，另有两辆车在当局确认已注销后，被扣押带走。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_4.24.57_pm_1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+当局检查车子内部，确认车子是否已注销。（图：张慧仙）
+
+陆交局、警方和移民与关卡局密切合作，通过实地监控、调查和公众提供的线索，锁定可疑车辆，展开针对性执法行动。当局也在全岛展开联合执法行动，包括设置路障和巡逻。
+
+当局已在今年2月加重非法持有或使用未注册车辆的刑罚。初犯者可被判罚款最高2万元，或监禁最长两年，或两者兼施。重犯者面对的最高刑罚则加倍。
+
+当局也从本月1日起落实两项新措施，进一步加强阻吓作用，并追究协助他人违例者的责任。
+
+因未妥善处理注销车辆而被定罪后，仍不处理车辆的违例者，每天可被罚款最高500元，直到提交车辆已获妥善处理的证明为止。
+
+另外，明知或罔顾注销车辆会被非法持有或在公路上使用，却仍出售或供应这类车辆的人，可被判罚款最高2万元，或监禁最长两年，或两者兼施。重犯者面对的最高刑罚将加倍。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_4.24.58_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被查扣的已注销车辆。（图：张慧仙）</em></p>
+
+陆交局将在明年底前落实“授权出口商计划”（Authorised Exporter Scheme），进一步收紧注销车辆的出口管制，防止车辆被滥用。
+
+届时，只有获得授权的出口商才可出口车辆。当局将对业者的作业流程和营运场所实施严格规定和检查，确保车辆获得安全存放，并及时处理或出口。违例业者的授权可被撤销或暂停。
+
+陆交局也将在明年推出更多措施，包括将注销车辆的处理宽限期从一个月缩短到14天，以及限制未成年人或曾持有未妥善处理注销车辆的人士注册车辆或接收车辆所有权转让。
+
+当局将继续严厉打击非法持有和使用注销车辆的行为。公众若掌握有关非法活动的资料，可通过OneMotoring网站向陆交局举报。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DFDmyEUaa&q=75"></div><p align="center"><em>当局九天扣押126辆已注销车辆 一男子涉49次使用注销车辆被控</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/24/istock-1182613090.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局今年扣押440辆涉违规车辆 两人涉虚报出口被控</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/deregistered_vehicles.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局展开全岛联合执法行动 扣押91辆注销车辆</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/22/car_scrapyard_unsplash_daniel_miksha.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府拟修法加强陆路交通监管 注销车辆管制将强化</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：已注销车辆、deregistered vehicle、陆路交通管理局、Land Transport Authority、新加坡警察部队、Singapore Police Force
+
+
+---
+### 非官方预估数据：11月公寓转售量创十个月新低 转售价跌0.6%
+
+*2026-12-23 13:34｜8world*
+
+摘要：11月份估计有913个公寓单位转手，交易量环比减少4.6%，转售量连续两个月下跌，创十个月新低。
+
+公寓转售价环比下跌0.6%，同比则上涨2.3%。核心中央区的转售价环比下跌3.7%，其他两个地区则继续上涨。
+
+公寓转售的资本收益中位数达44万元，比10月份多2万8000元，创今年新高，第20邮区的资本收益中位数达81万5000元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/26/istock-1305586058.jpg?w=1200&ssl=1&quality=75"></div>
+
+非官方预估数据显示，本地私人公寓转售量连续两个月下跌，上个月创十个月新低。公寓转售价也在连涨两个月后回跌0.6%。（示意图：iStock）
+
+非官方预估数据显示，本地私人公寓转售量连续两个月下跌，上个月创十个月新低。公寓转售价也在连涨两个月后回跌0.6%。
+
+房地产市场交易网SRX和99.co今天（23日）发布的预估数据显示，11月份估计有913个公寓单位转手，比10月份的957个减少4.6%，同比也减少1.8%，比过去五年同期的平均水平低8.4%。
+
+当中近一半的交易来自中央区以外（OCR）的公寓，达49.6%。其他中央区（RCR）和核心中央区（CCR）则分别占30.8%和19.5%。
+
+未竣工公寓单位的转手交易占二手市场整体交易量的3.8%，高于10月份的2.7%。
+
+转售价方面，上个月的公寓转售价环比下跌0.6%，同比则上涨2.3%。
+
+按地区来看，核心中央区的转售价环比下跌3.7%，其他中央区和中央区以外的转售价则分别上涨0.3%和1.2%。
+
+与去年同期相比，核心中央区的转售价下跌0.3%，其他中央区和中央区以外的转售价则分别上涨2.2%和3.8%。
+
+上个月成交价最高的是Parkview Eclat的一个公寓单位，以1080万元转手。其他中央区和中央区以外成交价最高的单位，则分别来自Aalto和Flamingo Valley，成交价为560万元和500万元。
+
+按同一单位前后两次成交价的差额计算，上个月公寓转售的资本收益中位数达44万元，比10月份多2万8000元，创今年新高。
+
+在至少有十宗交易可供比较的邮区中，第20邮区（宏茂桥、碧山和汤申）的资本收益中位数最高，达81万5000元。第4邮区（圣淘沙和港湾）则最低，亏损中位数达275万元。
+
+上个月公寓转售未计贷款杠杆的资本回报率中位数为32.9%。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：私人公寓转售价、私人公寓交易量、房地产市场交易网SRX、房地产网站99.co、condo
+
+
+---
+### 顾客带狗进餐厅引争议 中国火锅店永久关闭分店
+
+*2026-12-23 16:23｜8world*
+
+摘要：江苏南京一名女子将宠物狗带入自助火锅店并让狗坐椅子，引发食品卫生争议。
+
+品牌称狗未接触餐具，但仍决定永久关闭涉事分店，并处分管理团队。
+
+类似宠物入店争议在中国多地出现；多个协会呼吁商家明确规则、划分区域，宠物主人也须管理宠物。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_163016.png?w=1200&ssl=1&quality=75"></div>
+
+中国一名女子不顾员工劝阻，将宠物狗带入火锅店，还让狗坐在椅子上，引发食品卫生争议。（图：星岛头条）
+
+中国一名女子不顾员工劝阻，将宠物狗带入火锅店，还让狗坐在椅子上，引发食品卫生争议。涉事餐饮品牌最终决定永久关闭有关分店，并处分管理团队。
+
+据《环球时报》报道，事件发生在江苏南京一家自助火锅店。女子带狗进入餐厅时，员工曾尝试劝阻，但未能成功。
+
+餐饮品牌表示，店长随后向女子提供一次性围裙，以避免狗直接接触家具，但女子之后换了座位，并让狗留在餐厅椅子上。
+
+公司指出，监控画面证实，狗并未接触任何餐具。不过，事件仍引发争议，品牌最终决定永久关闭涉事分店，并处分管理团队。除了南京的事件，中国其他地区也发生类似事件。今年10月，四川南充一名顾客将狗带入超市蔬菜区，并直接放在陈列台上。超市表示，已将受影响的蔬菜下架。
+
+浙江宁波一家宠物友好餐厅则因要求顾客不要让狗坐在沙发垫上，引起顾客不满。对方质疑，既然餐厅允许宠物进入，为何又限制宠物使用座位。
+
+随着相关争议增加，中国消费者协会（China Consumers Association）、中国连锁经营协会（China Chain Store and Franchise Association）等行业协会联合发布倡议，呼吁商家与宠物主人共同维护公共场所的卫生和秩序。
+
+倡议建议商家明确公布宠物入内规则，并考虑划分宠物友好区和非宠物区，同时加强清洁消毒，提供宠物饮水设施及垃圾袋等用品。
+
+宠物主人则应事先了解场所规定，妥善管理宠物，避免使用公共餐具喂食，并对宠物造成的损失或不便负责。
+
+有关协会强调，商家在提供宠物友好服务时，也应兼顾其他消费者的权益。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：中国、China、宠物、pet dog
+
+
+---
+### 广东抽检食品及餐饮具 广式腊肠被验出含禁用抗生素
+
+*2026-12-23 16:16｜8world*
+
+摘要：广东中山市抽检689批次食品及餐饮具，发现13批次不合格。
+
+一款广式腊肠检出禁用于食用动物养殖的抗生素氯霉素，每公斤含1微克。
+
+鸡肉、长豆角、辣椒等也不合格，涉及农兽药残留和重金属超标。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-924131924.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+中国广东省中山市对当地食品及餐饮具进行抽检，发现13批次样品不合格，其中一款广式腊肠被检出含有禁用抗生素氯霉素。
+
+《澎湃新闻》报道，中山市市场监督管理局发布的通告显示，当局对肉制品、乳制品、食用农产品和调味品等九大类共689批次样品进行抽检，其中676批次合格，13批次不合格。
+
+其中，中山市黄圃镇丰盛隆肉类制品厂生产的广式腊肠，被检出每公斤含有1微克氯霉素。
+
+氯霉素是一种抗生素，中国禁止将它用于食用动物养殖。人体摄入残留在食品中的氯霉素，可能损害造血功能，并增加细菌产生耐药性的风险。
+
+此外，当局也发现多种食品不符合食品安全标准，包括鸡肉、长豆角、辣椒、香蕉、带子、海虾和海鱼，涉及农兽药残留和重金属超标等问题。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：中国、China、chinese sausage、腊肠
+
+
+---
+### 12月次轮拥车证成价四跌一升 大型及豪华车组猛挫逾三成
+
+*2026-12-23 16:12｜8world*
+
+12月第二轮拥车证投标结果出炉，除了摩托车组的成交价上涨，其他组别都下滑，当中大型及豪华车组跌幅最大。中小型车组（A组）成交价下跌1万3789元，报11万5001元。大型及豪华车组（B组）成交价下跌3万8988元，报9万零1元。货车和巴士组（C组）成交价也减少1412元，报9万1589元。唯一上涨的摩托车组（D组）微涨300元，报1万零801元。公开组（E组）下跌1万1847元，报11万7042元。
+
+摘要：12月第二轮拥车证成价四跌一升，只有摩托车组成价上涨。
+
+大型及豪华车组跌幅最大，成价大跌逾三成，下滑3万8988元，报9万零1元。
+
+中小型车组、货车和巴士组及公开组成价均下滑，摩托车组则上涨300元，报1万零801元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=1200&ssl=1&quality=75"></div>
+
+新加坡交通。（图：CNA/Lan Yu）
+
+12月第二轮投标结果出炉，除了摩托车组的成交价上涨，其他组别都下滑，当中大型及豪华车组跌幅最大。中小型车组（A组）成交价下跌1万3789元，报11万5001元。大型及豪华车组（B组）成交价下跌3万8988元，报9万零1元。货车和巴士组（C组）成交价也减少1412元，报9万1589元。唯一上涨的摩托车组（D组）微涨300元，报1万零801元。公开组（E组）下跌1万1847元，报11万7042元。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/sg_coe_vertical_table_chart_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月第二轮拥车证公开投标成价。</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：COE、拥车证、拥车证投标价
+
+
+---
 ### 马来西亚国防部长卡立诺丁宣布辞职
 
 *2026-12-23 16:03｜8world*
@@ -12,7 +288,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
 
 马来西亚国防部长卡立诺丁宣布，今天（23日）是他最后一天上班，明天（24日）正式卸下职务。
 
@@ -25,8 +301,6 @@
 国民阵线兼巫统主席阿末扎希星期一说，首相安华有意让另一名巫统领袖取代他出任副首相，随后宣布撤回对团结政府的支持，全体正副部长集体辞职。
 
 安华同天下午宣布，。不过，，拒绝接受新委任。
-
-国家元首已御准阿末扎希辞职，并委任卡立诺丁接任
 
 標籤：马来西亚、Malaysia、卡立诺丁、Khaled Nordin、马国国阵退出团结政府
 
@@ -46,7 +320,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国新疆乌鲁木齐出现中东呼吸综合征（MERS）死亡病例，我国传染病管理局强调本地至今未接获相关病例通报，但当局将加强防疫措施，把入境旅客健康申报范围扩大至来自新疆的旅客。
 
@@ -67,6 +341,10 @@
 当局将继续密切关注事态发展，并视情况调整公共卫生措施。
 
 《8视界新闻网》早前报道，这是中国时隔11年再次出现中东呼吸综合征病例，已有三人确诊， 一人死亡 。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：中东呼吸综合征、MERS、新疆、Xinjiang、传染病管理局、CDA、Communicable Disease Agency
 
@@ -101,6 +379,10 @@
 矿工已沿着通风井爬到矿井内的最高处，等待水位下降。救援人员需要专门的机械设备才能展开营救行动。
 
 当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
 
@@ -144,6 +426,10 @@
 
 法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：职场、老板、boss、人工智能、Artificial Intelligence
 
 
@@ -182,6 +468,10 @@
 
 秘鲁气象部门已发布预警，预计中部和南部高原地区将持续出现中到大雨，直到星期三（23日）。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：秘鲁、Peru、泥石流、avalanche
 
 
@@ -212,115 +502,11 @@
 
 目前，霹雳州议会是否会正式解散，仍有待进一步消息。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
-
-
----
-### 菲律宾国会通过提名 索托将接替莎拉出任副总统
-
-*2026-12-23 14:28｜8world*
-
-摘要：菲律宾国会通过总统小马可斯提名，支持资深参议员维森特·索托出任副总统。
-
-索托将接替遭弹劾罢免的莎拉·杜特尔特，完成剩余任期至2028年6月。
-
-莎拉因涉嫌拥有来源不明财富被裁定罪成，遭罢免并被终身禁止担任公职。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t062553z_2_lynxmpembm0du_rtroptp_4_philippines-politics.jpg%3Fitok%3DEKDahuDI&q=75"></div>
-
-2026年12月21日，菲律宾总统小马可斯提名参议员维森特·索托填补前副总统莎拉·杜特尔特遭弹劾后留下的副总统空缺。（图：路透社）
-
-菲律宾国会表决通过总统小马可斯的提名，支持资深参议员维森特·索托（Vicente Sotto）出任副总统，接替遭弹劾罢免的莎拉·杜特尔特。
-
-《路透社》报道，索托将完成莎拉剩余的任期，直到2028年6月。
-
-78岁的索托曾是喜剧演员和电视节目主持人。他在1988年踏入政坛，曾在2022年竞选副总统，但败给莎拉。
-
-后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。
-
-，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
-
-標籤：菲律宾、Philippines、Vicente Sotto
-
-
----
-### 印尼快艇失控撞向香蕉船 年轻妈妈遭撞落海死亡
-
-*2026-12-23 14:50｜8world*
-
-摘要：印尼明古鲁市MDLand海滨度假村星期一（21日）发生香蕉船意外，一名20岁女游客死亡。
-
-拖曳香蕉船的快艇疑似失控回冲，撞倒多名游客；死者丈夫腿部骨折，另一人受伤。
-
-警方初步调查指疑有技术故障，包括牵引绳断裂；两名香蕉船业者被捕助查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_144346.png%3Fitok%3DD9rx8SGn&q=75"></div>
-
-快艇突然回头冲向香蕉船，酿一死二伤。（图：网络）
-
-印度尼西亚明古鲁省（Bengkulu）一个旅游海岛发生夺命意外，一艘拖曳香蕉船的快艇疑似出现技术故障，快艇突然失控转回头冲向身后的香蕉船，撞倒多名游客，导致一名20岁的年轻妈妈死亡，她的丈夫和另一人受伤。
-
-安塔拉通讯社（Antara）报道，这起意外是星期一（21日）在明古鲁省首府明古鲁市一家名为MDLand海滨综合度假村发生。
-
-视频画面显示，载着大约十人的香蕉船突然停在海面上，下一秒，负责拖曳香蕉船的快艇突然转回头，冲向香蕉船，直接撞倒香蕉船后方的四名游客。快艇的驾驶员发现后立刻跳下水救人。
-
-报道指出，来自南苏门答腊省卢布克林高市，现年20岁的茱莉亚（Julia）事后被送院治疗，但最终抢救无效身亡。她的丈夫也在事故中受伤，腿部骨折。
-
-当地警方透露，初步调查结果显示涉事的香蕉船疑似发生技术故障，包括快艇尾部牵引香蕉船的连接绳断裂。警方也逮捕两名香蕉船业者助查。
-
-標籤：banana boat、香蕉船、撞击、死亡、印尼
-
-
----
-### 湖南独居翁离世尸水渗漏 楼下住户要求赔偿一套房
-
-*2026-12-23 14:47｜8world*
-
-摘要：湖南衡阳一名70多岁独居老人6月在家中去世，遗体腐烂液体渗漏至楼下住户，造成家具受损。
-
-楼下住户事后搬离，要求死者家属置换同小区同面积房屋或买下受影响单位；双方协商6次仍无共识。
-
-死者女儿称愿承担维修、消毒、家具更换、合理租金及额外3000元；律师指强制购房获法院支持可能性低。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
-
-中国湖南省一名70多岁独居老人，不幸在家中去世，遗体多日未处理产生的尸水渗漏至楼下住户家中，导致该住户家人受惊吓，家具也受损。
-
-报道说，楼下这户人家事后搬离住所，并要求死者家属赔偿一套同等面积的房屋。但事发至今已过去6个月，双方在赔偿问题上仍未达成共识。
-
-据中国媒体《红星新闻》报道，这起事件发生今年6月22日，地点在在湖南衡阳一处住宅区。 住在四楼的王先生下班回家时闻到异味，想到住在五楼的一位老人，已有数日未露面，便请堂弟通知老人的家属。
-
-报道说，当晚约9点40分，王先生发现家中的天花板突然出现严重渗漏，液体如下雨那样漏了下来，沙发等家具也因此受损。
-
-王先生表示，老人家属随后证实老人已经去世，遗体被发现时已有腐烂迹象。他怀疑渗漏的液体来自老人腐烂的遗体，并称儿子事后受到惊吓，至今仍经常做噩梦。
-
-楼下一家人，事后搬到另一套房屋居住，至今不愿返回原本的住所。
-
-王先生透露，双方曾协商约六次，但始终无法达成共识。他希望死者女儿能在同一住宅区，为他们置换一套面积相同的房屋，或直接买下受影响的单位。
-
-死者女儿刘女士则表示，父亲生前独居，因自己工作繁忙，事发前两三天没有联系父亲，没想到会发生意外。
-
-她认为渗漏下楼的液体可能是血水，并承认父亲遗体被发现时已经腐烂。
-
-据报道，刘女士曾提出承担天花板的维修、房屋消毒、家具更换及合理租金，并额外赔偿3000元人民币（约580新元），但双方未能达成协议。
-
-她表示愿意承担应负的责任，希望通过司法途径解决争议，法院判赔多少就承担多少。
-
-受访律师指出，若楼下住户能证明渗漏造成财产损失，可依法要求赔偿维修、清洁及房屋贬值等损失。不过，要求对方强制置换或购买房屋，获得法院支持的可能性较低。
-
-標籤：独居老人、elderly man、湖南、China、中国
 
 
 ---
@@ -338,83 +524,19 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes.png%3Fitok%3D91QYn4dj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes.png?w=1200&ssl=1&quality=75"></div>
 
 移民与关卡局人员在引擎盖下和车内外多个经改装的暗格中发现大量漏税烟。（图：Facebook/ICA)
 
 移民与关卡局人员在兀兰关卡短短两个小时内，连破四起利用汽车走私漏税香烟的案件，共起获640多条及2900多包漏税香烟，四名马来西亚籍男女被捕。 移民与关卡局今天（23日）在Facebook发文说，四辆马来西亚注册汽车是在这个月14日早上5点到7点多之间，在兀兰关卡遭到截查。 当天清晨5点左右，关卡人员对一辆汽车展开进一步检查时，发现引擎盖下藏着40多条和600多包漏税烟。一名30岁的马来西亚籍男子被捕。 差不多同个时候，关卡人员又在另一辆车的引擎盖下，发现了100多条及400多包漏税香烟。一名21岁的马来西亚籍女子因此被捕。 约20分钟后，关卡人员对另一辆汽车进行深入检查时，发现车内多个经过改装的暗格藏有300多条及1000多包漏税烟，并逮捕一名34岁的马来西亚籍男子。 到了早上7点15分左右，关卡人员在收到综合目标中心（Integrated Targeting Centre）的情报后，再截查一辆汽车，结果又在车内多个经过改装的暗格中发现了200多条及900多包漏税香烟，逮捕一名46岁的马来西亚籍男子。 四名涉案男女及相关证物已移交新加坡关税局，以作进一步调查。 移民与关卡局强调，维护我国边境安全是当局的首要任务，当局将继续进行安全检查，侦查和遏制走私活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes_2.png%3Fitok%3DEjVrie2K&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes_2.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：移民与关卡局、ica、漏税烟、走私 smuggle
-
-
----
-### 黎智英据报入院治疗 美国呼吁香港当局准许假释
-
-*2026-12-23 14:23｜8world*
-
-摘要：黎智英传出入院治疗后，美国呼吁香港当局基于人道理由准许他假释。
-
-法新社称黎智英被送入香港玛丽医院；《星岛日报》报道一名囚犯因肝脏发炎入院、情况稳定，但未确认身份。
-
-香港惩教署拒绝透露黎智英下落和健康状况；79岁的黎智英今年2月被判坐牢20年。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F93ee2d3f173f8cc9e702a4cd22eaccd1.jpg%3Fitok%3DjTo1ZFNS&q=75"></div>
-
-香港壹传媒创始人黎智英。（图：香港商业电台）
-
-香港壹传媒创办人黎智英传出入院治疗的消息后，美国呼吁香港当局基于人道理由，准许他假释。
-
-美国国务院发言人表示，黎智英和他的家人已经承受足够的痛苦，敦促当局基于人道理由让他假释。
-
-《法新社》引述消息人士的话说，黎智英被送入香港玛丽医院。香港《星岛日报》则引述匿名消息人士报道，一名囚犯因肝脏发炎入院，目前情况稳定，但报道没有确认这名囚犯是否就是黎智英。
-
-香港惩教署则以保护个人隐私为由，拒绝透露黎智英的下落和健康状况。当局表示，所有惩教设施都有医护人员全天候驻守，必要时会安排囚犯到公立医院接受治疗。
-
-79岁的黎智英今年2月因涉及勾结外国势力和发布煽动刊物，被判坐牢20年，是香港国安法实施以来最重的刑罚。
-
-標籤：Jimmy Lai、黎智英、Hong Kong、香港
-
-
----
-### 订99朵玫瑰求婚后嫌贵 长春男要求退货退款引议
-
-*2026-12-23 14:00｜8world*
-
-摘要：吉林长春一名男子订购99朵玫瑰求婚后，嫌275元人民币价格太贵，要求退货并全额退款。
-
-花店店主称花束已用于求婚，退回时已冻坏、无法再售，因此拒绝退款。
-
-事件引发网民热议；中国消费者权益保护法一般不支持鲜花等易腐商品七日无理由退货。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-2208277878.jpg%3Fitok%3DMHDLIiBa&q=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
-
-中国吉林长春一名男子，花275元人民币（约53新币）订购99朵玫瑰花求婚，事后却嫌价格太贵，要求退货并全额退款。
-
-花店女店主表示，退回的花束已经被冻坏，无法再次出售，因此拒绝退款，引发网民热议。
-
-据中国媒体《红星新闻》报道，这起事件发生在吉林长春市。花店女店主李女士本月15日透露，一名顾客通过外卖平台订购99朵玫瑰花，供求婚使用，却在求婚后嫌价格太贵申请退款。
-
-报道说，男子在退款理由中指出，其他店铺售卖同款花束，只需90至95元人民币（约17至19新币），自己却多付了1.5倍的价钱，质疑商家是否存在欺骗行为。
-
-店主李女士表示，顾客提供的视频显示，花束已被用于求婚现场。而她也透露，花束是由男方订购，女方却嫌价格太贵，要求退货。
-
-李女士指出，退回的玫瑰花已经冻坏，无法再次出售，因此驳回退款申请，若外卖平台最终批准退款，她将提出申诉。
-
-事件引发网民热议讨论，不少人认为，花束既然已经用于求婚，就不应该再要求退款。
-
-根据《中华人民共和国消费者权益保护法》，鲜花等容易腐坏的商品，一般不适用于七日无理由退货规定。
-
-標籤：中国、China、长春、玫瑰
 
 
 ---
@@ -432,9 +554,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F07%2F21%2Fcomputer_crime.jpg%3Fitok%3D15rWDBu6&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/07/21/computer_crime.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 数码发展及新闻部长杨莉明表示，随着全球的网络安全威胁不断增加，政府将制定更多实用指南，协助企业、个人和家庭应对不同类型的数码服务中断。 杨莉明在社交媒体平台Facebook发文说，我国已调高全国网络威胁的警戒级别。不过，这并不意味着我们的基本服务即将中断，但也不能排除这种情况发生的可能性。 杨莉明指出，随着人们越来越依赖数码服务，无论服务中断是由网络攻击、技术故障还是紧急修补安全漏洞所引起，公众都应该做好应对准备。 杨莉明表示，人们可以从两方面做准备，第一是保护自己免受诈骗。诈骗分子可能利用外泄的个人资料来行骗，他们也可能诱骗人们点击有害链接或下载有害软件，因此保持高度警惕至关重要。 第二是将应对数码服务中断变成一种生活习惯。她举例说，如果手机网络服务中断，公众可以改用无线网络；如果家中的宽带网络服务中断，则可通过手机热点上网。这些都是个人和家庭能采取的措施，以减少数码服务中断对日常生活的影响。 政府接下来也将提供更多这类资讯协助公众。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
 
 標籤：数码发展及新闻部长杨莉明、网络安全
 
@@ -454,7 +580,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F08%2Fistock-1090870004.jpg%3Fitok%3D1AQMn-EK&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/08/istock-1090870004.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 近期本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会（Personal Data Protection Commission，简称PDPC）将加大执法力度，对未能妥善保护个人资料的机构采取行动。如果机构无法充分保护所持有的个人资料，就应该将存有个人资料的数据库下线，或减少所持有的个人资料。 委员会今天（23日）发表文告说，当局正同新加坡网络安全局和其他政府机构密切合作，提升各机构的基本网络安全防护水平。委员会指出，公众的信任是我国推动数码发展的重要基石，各机构有责任妥善保护公众提供给机构的个人资料。 根据《个人资料保护法令》，机构只能基于适当目的收集个人资料，并采取合理的安全防护措施，包括及时修补系统漏洞和通过多重身份验证机制加强账户安全。机构也不得继续保留不再需要的个人资料。如果发生可能对个人造成重大损害的资料外泄事故，机构必须通知受影响人士。 此外，机构在聘用第三方服务供应商时，也必须进行尽职调查，了解供应商是否也委托其他供应商提供服务，并采取措施确保资料传输过程的安全。 委员会指出，当局严肃看待机构违反《个人资料保护法令》的行为。当局一直通过发布指导建议、同机构沟通和提供相关资源，协助机构加强个人资料保护措施。 委员会专员黄慧雯也在职场社交平台LinkedIn发文说，对于没有采取合理安全防护措施的机构，尤其是那些忽视已知风险和现有指导建议的机构，当局准备采取更严厉的执法行动。
 
@@ -465,6 +591,10 @@
 当局表示，保护个人资料是各方的共同责任。公众应该了解自己向机构提供了哪些个人资料，以及这些资料将作何用途，并只在适当情况下提供必要的个人资料。 如果接到个人资料外泄的通知，公众就应该采取防范措施，例如更改受影响账户中可能已泄露的密码。 公众也应对来历不明的电话和简讯保持警惕，避免同疑似诈骗分子接触。如果怀疑遇到诈骗，可拨打1799反诈骗热线查询，并向警方报案。
 
 另一方面，新加坡金融管理局昨天（22日）也向金融机构发出最新指导建议，要求金融机构总裁确保佳节期间有足够的网络安全监测和应对能力，加快修补关键安全漏洞，并做好启动事故应对和业务持续运作计划的准备。 金管局也要求金融机构确保关键的第三方服务供应商同样保持警惕，并做好应对网络安全事故的准备。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：网络安全事故、个人资料外泄、个人资料保护委员会
 
@@ -492,6 +622,10 @@
 
 2. 及早发现漏洞 定期主动检查系统，尤其是连接互联网的系统，并进行更严格的安全测试。 3. 迅速修补漏洞 优先处理风险较高的漏洞。如果无法立即修补，就应采取临时防护措施，并更换无法获得充分安全保障的老旧系统。 4. 做好应对准备 妥善管理敏感资料，不再保留不必要的资料，监测可疑活动、安全备份重要资料，并定期测试事故应对和恢复计划。 网络安全局正同业界及关键信息基础设施业主密切合作，加快部署先进的网络安全技术，主动识别安全漏洞和侦测网络威胁。当局也将为中小企业推出更多援助措施。 遭遇网络攻击的机构可拨打网络安全事故求助热线6890-9555，或通过我国电脑紧急反应组（SingCERT）向网络安全局通报事故。 方素仪敦促所有董事会和总裁立即检讨机构的网络防御措施，指示管理层弥补不足，并确保有足够的资源落实相关措施。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：网络威胁、新加坡网络安全局、网络安全警戒
 
 
@@ -510,7 +644,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fistock-2244001331.jpg%3Fitok%3Dy8FSHwXK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=1200&ssl=1&quality=75"></div>
 
 我国11月整体通胀率升至2.3%。（图：iStock）
 
@@ -519,6 +653,10 @@
 由于汽车价格涨幅扩大，私人交通通胀率从10月份的6.7%，上升至11月份的8.9%。 服务业通胀率也从1.1%升至1.6%，主要因为机票和医疗服务价格涨幅扩大，以及旅游相关开销上涨。 食品通胀率则从2.3%小幅上升至2.4%，主要是因为非熟食食品和餐饮服务价格涨幅扩大。 外出用餐方面，小贩中心、食阁、咖啡店和餐饮售卖亭的餐饮价格同比上涨2.6%。
 
 金管局预计，今年全年的核心和整体通胀率分别为1.7%和约2%，明年则都介于1.5%至2.5%。 我国短期内仍将面对较大的进口成本压力。能源价格持续波动，加上生产成本上涨和不利天气推高食品价格，进口通胀压力预计将在明年有所缓解。 国内价格压力则预计维持温和。生产力持续提高，以及政府增加医疗保健和教育等方面的津贴，将有助于抑制服务业通胀。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：11月份整体通货膨胀率、新加坡核心通胀率、新加坡金融管理局、能源、贸易及工业部、核心消费者物价指数
 
@@ -538,13 +676,17 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F01%2F24%2Fistock-1483323773.jpg%3Fitok%3DmRa--UYz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/01/24/istock-1483323773.jpg?w=1200&ssl=1&quality=75"></div>
 
 一些慈善机构表示筹款活动因生活成本上涨等因素面临更大挑战。（图：iStock）
 
 生活成本上涨、企业缩减捐款预算，加上捐赠者在选择慈善项目时更加审慎，本地慈善机构的筹款工作面临更大挑战。同时，机构本身也承受运营成本上涨的压力，即使捐款额维持不变，善款能发挥的作用也不如以往。 新加坡许愿基金会（Make-A-Wish Singapore）首席执行长Aarthi Sankar告诉新传媒亚洲新闻台CNA，许多重症儿童选择在年底学校假期实现愿望，但受全球通货膨胀及供应商成本上升等因素影响，今年帮助他们圆梦的成本有所增加。 她表示，基金会每年约三分之一的捐款来自节庆期间，今年的目标是在年底前筹集25万元。去年节庆期间的捐款额与往年大致持平。至于今年的线上筹款成效，由于活动仍在进行，目前尚难评估。 为残障人士提供服务的彩虹中心（Rainbow Centre）表示，中心每年约五分之一的捐款来自10月至12月，但去年节庆期间的捐款额同比下降约30%。 彩虹中心执行总监Peng Hai Ying表示，筹款竞争日益激烈，慈善机构和政府支持的筹款平台都在争取捐赠者的关注。因此，慈善机构必须付出更多努力，才能吸引捐赠者的支持。 她指出，慈善机构不能只依赖节庆期间的筹款活动，而是需要持续与捐赠者互动，建立和维持长远关系。 救世军（The Salvation Army）表示，今年传统圣诞摇铃募捐活动获得的义工支持比去年增加超过10%，但筹款额仍不及过去两年。 救世军旗下社会企业Re:Nue总经理Chris McPherson指出，年底是筹款和招募义工的关键时期，捐款额通常比其他月份高出10%至15%。不过，今年机构从惯常合作的企业筹款伙伴获得的资金减少超过80%，公众募捐所得也下降近20%。 Chris McPherson指出，随着慈善机构和捐款渠道不断增加，筹款竞争日益激烈。一些过去与外部慈善机构合作募款的购物中心，如今也自行举办筹款活动，而救世军未必是受益机构之一。
 
 为了吸引更多人捐款，慈善机构也推出更有创意的筹款活动。例如，公众在新加坡红十字会的“Small Acts, Big Hearts”活动中捐赠120元，就可获赠一台限量版史努比迷你数码相机。 红十字会每年也会在购物中心设置圣诞礼物包装摊位，包装服务收费从两元起，公众也可自行决定捐赠更多款项。 彩虹中心则向捐赠者赠送印有残障学生艺术作品的限量版红包袋，并每年与剧团Wild Rice合作举办节庆舞台剧，邀请支持者和中心的家庭成员观赏。 此外，彩虹中心也希望将一次性的义工服务转化为长期参与。例如，通过“Good Life Befrienders”计划，鼓励义工在一年内至少参与10次活动，与一名残障青年建立友谊。 救世军也已在全年各个季度安排不同活动和交流环节，不再只把筹款和义工招募重点放在年底节庆期间。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：慈善组织、筹款活动、救世军、fund raising、charity
 
@@ -564,7 +706,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_house_of_tan_yeok_nee_and_temasek_shophouse.jpg%3Fitok%3DJWywzHjN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_house_of_tan_yeok_nee_and_temasek_shophouse.jpg?w=1200&ssl=1&quality=75"></div>
 
 坐落在槟榔路的资政第（图左）和位于乌节路的淡马锡店屋（图右）。（图：House of Tan Yeok Nee、CNA/Lan Yu）
 
@@ -584,151 +726,83 @@
 
 亚太地区文化遗产保护奖自2000年设立以来，旨在表彰个人、社区和机构在修复、保护及活化文化遗产方面所作出的贡献，并鼓励私人领域与公共部门携手保护文化遗产。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
+
 標籤：新加坡、Singapore、联合国教科文组织、UNESCO、亚太地区文化遗产保护奖、资政第、House of Tan Yeok Nee、淡马锡店屋、Temasek Shophouse
 
 
 ---
-### 圣诞佳节减少浪费 傅海燕吁公众环保庆祝节日
+### 菲律宾国会通过提名 索托将接替莎拉出任副总统
 
-*2026-12-23 12:37｜8world*
+*2026-12-23 14:28｜8world*
 
-摘要：永续发展与环境部长傅海燕呼吁公众在欢庆佳节时，减少礼物包装、食物及一次性餐具所造成的浪费。
+摘要：菲律宾国会通过总统小马可斯提名，支持资深参议员维森特·索托出任副总统。
 
-她在Facebook发布视频，建议公众重复使用礼物包装纸，并与邻居分享多余的食物，或把剩菜做成其他料理。
+索托将接替遭弹劾罢免的莎拉·杜特尔特，完成剩余任期至2028年6月。
 
-傅海燕也鼓励公众减少使用一次性用品，从日常习惯做起，以更环保的方式庆祝圣诞节。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimg_20261223_122705.jpg%3Fitok%3DoRCadIgy&q=75"></div>
-
-傅海燕吁公众环保庆祝节。（图：facebook/Grace Fu）
-
-圣诞节即将到来，永续发展与环境部长傅海燕呼吁公众在欢庆佳节的同时，减少食物和包装浪费，并尽量减少使用一次性餐具，让节日庆祝活动更加环保。
-
-傅海燕今天（23日）在Facebook发布视频，分享圣诞节期间常见的浪费情况，包括礼物包装、节庆聚餐剩余的食物，以及聚会时使用的一次性餐具，并提醒公众在享受佳节气氛的同时，也关注环保。
-
-视频中，傅海燕以圣诞礼物为例指出，礼物的包装可能产生大量垃圾。她建议公众回收或保留包装纸，供下次包装礼物时再次使用，避免不必要的浪费。
-
-在节庆聚餐方面，傅海燕指出，人们往往会准备丰盛的食物，却容易留下大量剩菜。她建议公众与更多邻居分享食物，或将吃不完的食物做成新菜肴，例如用剩下的火鸡做成火鸡粥，减少食物浪费。
-
-此外，她也提醒公众留意聚会时使用的一次性餐具，并鼓励大家考虑更环保的替代方式，少用一次性用品。
-
-傅海燕呼吁公众在庆祝圣诞节时，也为环境着想，从日常生活习惯做起，让节庆活动更具永续性。
-
-標籤：圣诞节、永续发展与环境部长傅海燕、一次性餐具、圣诞礼物
-
-
----
-### 公共领域恐无法如期实现碳排放达峰目标
-
-*2026-12-23 11:29｜8world*
-
-摘要：我国公共领域恐无法如期实现在2025年左右达到碳排放峰值的目标，但仍致力于在2045年左右实现净零碳排放。
-
-公共领域在2025财政年的碳排放量约为360万公吨二氧化碳当量，同比微跌0.6%；今年4月以来，每月估计节省约5%的能源，节省约600万元。
-
-公共领域的水效率指数已超越2030年改善10%的目标，但垃圾丢弃量回升，同比增加5.6%，达到2亿2770万公斤。
+莎拉因涉嫌拥有来源不明财富被裁定罪成，遭罢免并被终身禁止担任公职。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-我国公共领域恐无法实现在2025年左右达到碳排放峰值的目标，但仍致力于在2045年左右实现净零碳排放。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t062553z_2_lynxmpembm0du_rtroptp_4_philippines-politics.jpg?w=1200&ssl=1&quality=75"></div>
 
-永续发展与环境部今天（23日）公布2025财政年的绿色公共服务计划（GreenGov.SG）报告。报告显示，公共领域在2025财政年的碳排放大约为360万公吨二氧化碳当量，同比微跌0.6%。
+2026年12月21日，菲律宾总统小马可斯提名参议员维森特·索托填补前副总统莎拉·杜特尔特遭弹劾后留下的副总统空缺。（图：路透社）
 
-不过，随着各领域的公共服务及基础设施不断扩充，公共领域的碳排放量预计将增加。与此同时，低碳电力进口等关键脱碳措施的落实进度也有所延误。当局正在重新评估碳排放走势，并将在适当时候公布预计达到目标的时间。
+菲律宾国会表决通过总统小马可斯的提名，支持资深参议员维森特·索托（Vicente Sotto）出任副总统，接替遭弹劾罢免的莎拉·杜特尔特。
 
-面对全球冲突扰乱供应链和能源市场，公共领域也加强节能措施。自今年4月以来，公共领域估计每月节省约5%的能源，相当于约5万个四房式组屋单位的用电量，每月节省开支约600万元。
+《路透社》报道，索托将完成莎拉剩余的任期，直到2028年6月。
 
-另外，在总额达3亿元的建筑能源效率基金（Building Energy Efficiency Fund）下，首批获批项目预计整体可提高约19%的能源效率，每年节省1980万千瓦时的电力，并减少约8000公吨二氧化碳当量的排放。
+78岁的索托曾是喜剧演员和电视节目主持人。他在1988年踏入政坛，曾在2022年竞选副总统，但败给莎拉。
 
-报告也显示，公共领域的用水总量达到332亿公升。水效率指数也已超越2030年改善10%的目标。
+后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。
 
-不过，公共领域的垃圾丢弃量回升到2亿2770万公斤，同比增加5.6%。每人每天平均丢弃365克垃圾。
+，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
 
-標籤：公共领域、绿色公共服务计划、GreenGov.sg、碳排放量、节能、用水量、垃圾、永续发展与环境部、MSE
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：菲律宾、Philippines、Vicente Sotto
 
 
 ---
-### 设施管理公司高层涉收贿至少12万8000元 10人被控
+### 印尼快艇失控撞向香蕉船 年轻妈妈遭撞落海死亡
 
-*2026-12-23 11:19｜8world*
+*2026-12-23 14:50｜8world*
 
-摘要：本地一起涉及设施管理服务的贪污案，10名男子涉嫌行贿和受贿被控上庭，涉及的贿款总额至少达12万8000元。
+摘要：印尼明古鲁市MDLand海滨度假村星期一（21日）发生香蕉船意外，一名20岁女游客死亡。
 
-贪污调查局指出，55岁的设施管理与工程公司CBM高层李良发，涉嫌在2018年至今年1月期间收贿，以协助涉案公司推进同CBM的业务往来。他面对12项控状。
+拖曳香蕉船的快艇疑似失控回冲，撞倒多名游客；死者丈夫腿部骨折，另一人受伤。
 
-另外九名被告包括多家公司的董事和股东。其中，76岁的卢业卓涉嫌多次行贿至少6万元，面对六项控状。
+警方初步调查指疑有技术故障，包括牵引绳断裂；两名香蕉船业者被捕助查。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F19%2Fscreenshot_2025-09-19_152536.png%3Fitok%3DnScdUIF7&q=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_144346.png?w=1200&ssl=1&quality=75"></div>
 
-本地一起涉及设施管理服务的贪污案，10名男子涉嫌行贿和受贿，今天（23日）被控上庭，涉及的贿款总额至少达12万8000元。 贪污调查局发文告说，55岁被告李良发（Lee Liang Huat）在案发时担任设施管理与工程公司CBM的综合设施服务部门主管，之后出任首席运营官。根据领英上的资料，他在公司服务接近15年。CBM是城市发展集团（City Developments）旗下的全资子公司，成立至今已55年。 李良发涉嫌在2018年至今年1月期间收取贿赂，以协助涉案公司推进同CBM的业务往来。他共面对12项控状。 其中一家承包商Technicon Engineering 的三名董事郭国雄（Quek Kok Siong Ronald，55岁）、吴玉汶（Ng Yoke Mun，56岁）、谢财直（Cheah Chye Ti，51岁），以及47岁股东吴益铭（Ng Yeok Ming），涉嫌串谋向李良发行贿至少2万5000元。据Technicon公司网站所述，三名董事是公司的创办人，于2004年创办该公司。 另五名涉嫌行贿的被告为iFacilities董事经理杨钦雄（Yeo Chin Hsiung）、DS M&E董事邵亮鸿（Siew Leong Hoong）、John Holland Engineering董事方耀苹（Png Yew Peng）、 Chao Jun Electrical 董事黎己勇（Li Jiyong）和Ngee Chin Engineering董事经理卢业卓（Loh Niap Tuak）。五人个别涉嫌行贿的最低金额介于5000元至6万元。 其中，卢业卓被指在2023年7月至今年1月期间多次行贿，总额至少为6万元，共面对六条控状。黎己勇则面对两项控状，其余七人各面对一项控状。 贪污调查局强调，我国对贪污行为采取零容忍态度。贪污罪名一旦成立，可被判坐牢最长五年、罚款最高10万元，或两者兼施。涉及合并控状的罪名一旦成立，刑罚可加倍。
+快艇突然回头冲向香蕉船，酿一死二伤。（图：网络）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DBwL6ZdFZ&q=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
+印度尼西亚明古鲁省（Bengkulu）一个旅游海岛发生夺命意外，一艘拖曳香蕉船的快艇疑似出现技术故障，快艇突然失控转回头冲向身后的香蕉船，撞倒多名游客，导致一名20岁的年轻妈妈死亡，她的丈夫和另一人受伤。
 
-標籤：贪污案、CPIB、anti-corruption、行贿、收贿
+安塔拉通讯社（Antara）报道，这起意外是星期一（21日）在明古鲁省首府明古鲁市一家名为MDLand海滨综合度假村发生。
 
+视频画面显示，载着大约十人的香蕉船突然停在海面上，下一秒，负责拖曳香蕉船的快艇突然转回头，冲向香蕉船，直接撞倒香蕉船后方的四名游客。快艇的驾驶员发现后立刻跳下水救人。
 
----
-### 涉冒充政府官员诈骗案 23岁马国女被告被押回案发现场
+报道指出，来自南苏门答腊省卢布克林高市，现年20岁的茱莉亚（Julia）事后被送院治疗，但最终抢救无效身亡。她的丈夫也在事故中受伤，腿部骨折。
 
-*2026-12-23 11:17｜曾琬瑜*
+当地警方透露，初步调查结果显示涉事的香蕉船疑似发生技术故障，包括快艇尾部牵引香蕉船的连接绳断裂。警方也逮捕两名香蕉船业者助查。
 
-涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女被告，今早（23日）被警方押回三巴旺通道第479座组屋附近的游乐场进行案情重组，过程持续约五分钟。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
 
-被告涉嫌向一名年长女受害者收取总值1万5000元的现金和首饰，面对协助他人保留犯罪所得的控罪，案件定明天（24日）过堂。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
-今年截至11月底，警方已逮捕至少100名涉嫌入境我国协助诈骗集团收取现金、黄金和其他贵重物品的马来西亚人，其中22人已被定罪。
-
-23-Year-Old Malaysian Woman Accused in Government Official Impersonation Scam Taken Back to Crime Scene
-
-A 23-year-old Malaysian woman accused of involvement in a government official impersonation scam was escorted by police to a playground near Block 479 Sembawang Drive this morning (Dec 23) for a five-minute crime scene reconstruction.
-
-The accused allegedly collected cash and jewellery worth S$15,000 from an elderly woman. She faces a charge of assisting another to retain benefits from criminal conduct and is due back in court tomorrow (Dec 24).
-
-In the first 11 months of this year, police arrested at least 100 Malaysians suspected of entering Singapore to help scam syndicates collect cash, gold and other valuables. Of these, 22 have been convicted.
-
-涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女子Nurain Binti Otoh Baharim，今早（23日）被警方押回案发现场进行案情重组。
-
-被告涉嫌在三巴旺通道第479座组屋附近的游乐场，向一名年长女受害者收取9000元现金和价值6000元的首饰，总值1万5000元。她已在本月19日被控上法庭。
-
-记者在场观察，被告上午9点55分在警方押解下，乘坐警车抵达上述游乐场。
-
-她身穿白色上衣、黑色七分裤，脚穿塑胶拖鞋，双手上铐。
-
-现场至少有三名刑事侦查局警员随行，其中一名负责押解被告，另一名负责问话。
-
-被告大多时候低头不语，但没有刻意回避媒体镜头。
-
-警员在游乐场向被告询问有关案情。整个案情重组过程持续约五分钟，警方随后将她带离现场。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fpic2.jpeg%3Fitok%3DaCyhPEks&q=75"></div>
-
-涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女子Nurain Binti Otoh Baharim，今早（23日）被警方押回案发现场进行案情重组。（图：曾琬瑜）
-
-根据控状，受害者早前接获自称是电器零售商Harvey Norman员工的人来电，对方声称她购买了电器。受害者否认后，电话随即被转接给另一名假冒新加坡金融管理局官员的人。
-
-对方以协助调查为由，要求受害者交出现金和首饰。
-
-被告涉嫌在本月15日同受害者见面，并收取上述财物。受害者事后察觉自己可能受骗，在隔天（16日）报警。
-
-被告面对协助他人保留犯罪所得的控罪，一旦罪成，可被判监最长十年，或罚款最高50万元，或两者兼施。
-
-首11个月至少100名马国人涉同类活动被捕
-
-警方早前指出，马来西亚人入境我国协助诈骗集团收取财物的情况有增加趋势。
-
-警方提醒公众，政府官员绝不会通过电话要求公众转账或交出首饰。公众如有疑问，可拨打24小时防诈骗热线1799查询。
-
-標籤：冒充政府官员诈骗案、Government Official Impersonation Scam
+標籤：banana boat、香蕉船、撞击、死亡、印尼
 
 
 ---
@@ -759,6 +833,10 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 胡申表示，沙巴长期以来是马来西亚半岛、菲律宾和印尼加里曼丹之间的毒品转运站，多个大型贩毒集团都活跃于当地。马国警方从2023年起，陆续对这些集团展开执法行动。
 
 胡申警告，如果警方没有持续打击，这些贩毒集团可能发展成类似哥伦比亚大毒枭埃斯科瓦尔领导的庞大犯罪组织。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：马来西亚、Malaysia、贩毒集团、drug cartel
 
@@ -796,6 +874,10 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 报道引述匿名消息人士称，国家元首拒绝有关请求，是因为阿末扎希违背了维护政治稳定和政府连续性的谕令。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：马国国阵退出团结政府、阿末扎希、Ahmad Zahid、马国国家元首、苏丹依布拉欣、Sultan Ibrahim Sultan Iskandar
 
 
@@ -817,6 +899,10 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：毒品、drugs、警方、police、冰毒
 
@@ -845,6 +931,22 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 《东方日报》报道，该消息人士还出示他们呈交给首相安华的辞职信，且已于昨天（21日）生效，这与国阵兼巫统主席阿末扎希作出的宣布一致。
 
 安华之前曾表示，部分国阵正副部长已向国家元首苏丹依布拉欣表明愿意继续留在政府服务。消息人士不排除这些正副部长是在巫统最高理事会会议召开前作出上述表态。
+
+“如果他们是在最高理事会议召开之前作出的表态，那我就不清楚了。”
+
+BN Withdraws Support For Unity Government
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+
+消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
@@ -879,6 +981,10 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 俄罗斯招募越来越多来自非洲、亚洲和拉丁美洲的人员参战。目前已有数百名东南亚人证实在俄罗斯军队服役，不少人在不清楚具体工作内容的情况下被卷入战争。
 
 一些受招募者和家属早前告诉《法新社》，他们实际获得的报酬远低于当初承诺的金额。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
 
 標籤：参战、高薪、俄乌战争、失联
 
@@ -916,6 +1022,16 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 可是，阿末扎希当晚宣布，巫统最高理事会一致同意退出联合政府，并拒绝所有内阁任命的决定。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div><p align="center"><em>消息：所有巫统正副部长均同意辞职 辞职信已呈交安华</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：马国国阵退出团结政府
 
 
@@ -949,6 +1065,10 @@ BN Withdraws Support For Unity Government
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：马国国阵退出团结政府、Fahmi Fadzil、法米、安华、Anwar
 
@@ -996,6 +1116,18 @@ BN Withdraws Support For Unity Government
 
 他说，党员过去曾遵从阿末扎希参与组建团结政府的决定，如今也应按照主席的指示行事。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div><p align="center"><em>消息：所有巫统正副部长均同意辞职 辞职信已呈交安华</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：马国国阵退出团结政府、阿末扎希、卡立诺丁
 
 
@@ -1028,6 +1160,10 @@ BN Withdraws Support For Unity Government
 
 家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：失联、missing person、马国女子
 
 
@@ -1046,7 +1182,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg%3Fitok%3DeaDahk0O&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年1月28日，一辆搭载FSD 14.2.2.3版辅助驾驶软件的特斯拉Model 3，在美国加利福尼亚州达纳角市的高速公路上行驶。（图：路透社）
 
@@ -1057,6 +1193,10 @@ BN Withdraws Support For Unity Government
 电动车的摄像系统在车祸发生的11.2秒前侦测到拖车，并预测拖车会横穿电动车的行驶路线，但它既没有刹车，也没有转向，也没有向司机发出警告。最终，电动车以高速驶向卡车，导致赛义德丧命。
 
 过去十年，美国国家公路交通安全管理局（NHTSA, National Highway Traffic Safety Administration）已经针对涉及特斯拉高级驾驶辅助系统的交通事故展开了近50项特别调查，据报道，这些事故造成约20多人死亡。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：特斯拉、tesla、United States、美国
 
@@ -1086,6 +1226,10 @@ BN Withdraws Support For Unity Government
 
 不过，韩国央行行长申铉松上星期表示，政府迁移央行总部的计划将削弱国际社会对中央银行体系的信心，并对韩国的国际信誉造成负面影响。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：Bank of Korea、South Korea、韩国、韩国央行
 
 
@@ -1113,6 +1257,10 @@ BN Withdraws Support For Unity Government
 据日本广播协会（NHK）报道，这起事故发生在当地时间上午约8点40分，地点位于京成电铁（Keisei Electric Railway）押上线的押上站与京成曳舟站之间（Oshiage Station and Keisei Hikifune Station, Oshiage Line），涉及一列下行普通列车。 据大都会警察局（Metropolitan Police Department）表示，当局于上午约8点40分，接获目击者拨打110报警，指一列京成电铁押上线列车，在墨田区京岛一丁目（Kyōjima 1-chome, Sumida Ward)附近，发出异常声响后停下。 NHK直升机于上午9点10分过后拍摄的画面显示，一列红色列车停在铁轨上，其中一节车厢明显向侧边偏移，车轮已脱离轨道。
 
 \#列车乘客沿铁轨步行疏散 现场也可见消防人员赶抵了解情况，乘客则通过梯子离开车厢，并沿着铁轨步行疏散。 京成电铁证实，列车的第三节及第四节车厢脱轨，目前事故原因不明。 京成电铁也表示，接获四人受伤的消息，正在进一步核实。警方则正调查事故详情，包括是否有人受伤，并协助乘客疏散至安全地点。 报道说，受事故影响，京成电铁押上线全线暂停运行，目前尚未确定恢复通车时间。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：日本、Japan、脱轨
 
@@ -1148,6 +1296,10 @@ BN Withdraws Support For Unity Government
 
 委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：澳大利亚、Australia、澳洲证券和投资委员会、ASIC、网络威胁、cybersecurity
 
 
@@ -1178,6 +1330,10 @@ BN Withdraws Support For Unity Government
 
 艾森科特则盛赞特朗普是以色列“最好的朋友”，并感谢特朗普为以色列国家安全与繁荣作出的贡献。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
 
 
@@ -1196,7 +1352,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fea777d6e-7e43-4bd2-acca-da60004a82c4.png%3Fitok%3DhC4PrBdu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/ea777d6e-7e43-4bd2-acca-da60004a82c4.png?w=1200&ssl=1&quality=75"></div>
 
 美国国会吁对中国实施更严格AI晶片出口限制。（图：法新社）
 
@@ -1207,6 +1363,10 @@ BN Withdraws Support For Unity Government
 当被问及会否签署法案时，特朗普未正面回应，只表示刚收到法案，正进行检视。
 
 如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：特朗普、Donald Trump、晶片、chips、United States、美国
 
@@ -1235,6 +1395,10 @@ BN Withdraws Support For Unity Government
 这项计划旨在区域紧张局势日益加剧之际，提升日本应对长期冲突的作战能力。
 
 日本也承诺考虑采购核动力潜艇，预计将在2028年3月前作出决定。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：North Korea、Japan、朝鲜、日本、军事
 
@@ -1268,37 +1432,135 @@ BN Withdraws Support For Unity Government
 
 目前，已有超过1000趟国内和国际航班延误或取消。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：美国、United States、冬季风暴、Severe weather
 
 
 ---
-### 广东抽检食品及餐饮具 广式腊肠被验出含禁用抗生素
+### 湖南独居翁离世尸水渗漏 楼下住户要求赔偿一套房
 
-*2026-12-23 16:16｜8world*
+*2026-12-23 14:47｜8world*
 
-摘要：广东中山市抽检689批次食品及餐饮具，发现13批次不合格。
+摘要：湖南衡阳一名70多岁独居老人6月在家中去世，遗体腐烂液体渗漏至楼下住户，造成家具受损。
 
-一款广式腊肠检出禁用于食用动物养殖的抗生素氯霉素，每公斤含1微克。
+楼下住户事后搬离，要求死者家属置换同小区同面积房屋或买下受影响单位；双方协商6次仍无共识。
 
-鸡肉、长豆角、辣椒等也不合格，涉及农兽药残留和重金属超标。
+死者女儿称愿承担维修、消毒、家具更换、合理租金及额外3000元；律师指强制购房获法院支持可能性低。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-924131924.jpg%3Fitok%3D95Fk1BTy&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
-中国广东省中山市对当地食品及餐饮具进行抽检，发现13批次样品不合格，其中一款广式腊肠被检出含有禁用抗生素氯霉素。
+中国湖南省一名70多岁独居老人，不幸在家中去世，遗体多日未处理产生的尸水渗漏至楼下住户家中，导致该住户家人受惊吓，家具也受损。
 
-《澎湃新闻》报道，中山市市场监督管理局发布的通告显示，当局对肉制品、乳制品、食用农产品和调味品等九大类共689批次样品进行抽检，其中676批次合格，13批次不合格。
+报道说，楼下这户人家事后搬离住所，并要求死者家属赔偿一套同等面积的房屋。但事发至今已过去6个月，双方在赔偿问题上仍未达成共识。
 
-其中，中山市黄圃镇丰盛隆肉类制品厂生产的广式腊肠，被检出每公斤含有1微克氯霉素。
+据中国媒体《红星新闻》报道，这起事件发生今年6月22日，地点在在湖南衡阳一处住宅区。 住在四楼的王先生下班回家时闻到异味，想到住在五楼的一位老人，已有数日未露面，便请堂弟通知老人的家属。
 
-氯霉素是一种抗生素，中国禁止将它用于食用动物养殖。人体摄入残留在食品中的氯霉素，可能损害造血功能，并增加细菌产生耐药性的风险。
+报道说，当晚约9点40分，王先生发现家中的天花板突然出现严重渗漏，液体如下雨那样漏了下来，沙发等家具也因此受损。
 
-此外，当局也发现多种食品不符合食品安全标准，包括鸡肉、长豆角、辣椒、香蕉、带子、海虾和海鱼，涉及农兽药残留和重金属超标等问题。
+王先生表示，老人家属随后证实老人已经去世，遗体被发现时已有腐烂迹象。他怀疑渗漏的液体来自老人腐烂的遗体，并称儿子事后受到惊吓，至今仍经常做噩梦。
 
-標籤：中国、China、chinese sausage、腊肠
+楼下一家人，事后搬到另一套房屋居住，至今不愿返回原本的住所。
+
+王先生透露，双方曾协商约六次，但始终无法达成共识。他希望死者女儿能在同一住宅区，为他们置换一套面积相同的房屋，或直接买下受影响的单位。
+
+死者女儿刘女士则表示，父亲生前独居，因自己工作繁忙，事发前两三天没有联系父亲，没想到会发生意外。
+
+她认为渗漏下楼的液体可能是血水，并承认父亲遗体被发现时已经腐烂。
+
+据报道，刘女士曾提出承担天花板的维修、房屋消毒、家具更换及合理租金，并额外赔偿3000元人民币（约580新元），但双方未能达成协议。
+
+她表示愿意承担应负的责任，希望通过司法途径解决争议，法院判赔多少就承担多少。
+
+受访律师指出，若楼下住户能证明渗漏造成财产损失，可依法要求赔偿维修、清洁及房屋贬值等损失。不过，要求对方强制置换或购买房屋，获得法院支持的可能性较低。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：独居老人、elderly man、湖南、China、中国
+
+
+---
+### 黎智英据报入院治疗 美国呼吁香港当局准许假释
+
+*2026-12-23 14:23｜8world*
+
+摘要：黎智英传出入院治疗后，美国呼吁香港当局基于人道理由准许他假释。
+
+法新社称黎智英被送入香港玛丽医院；《星岛日报》报道一名囚犯因肝脏发炎入院、情况稳定，但未确认身份。
+
+香港惩教署拒绝透露黎智英下落和健康状况；79岁的黎智英今年2月被判坐牢20年。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/93ee2d3f173f8cc9e702a4cd22eaccd1.jpg?w=1200&ssl=1&quality=75"></div>
+
+香港壹传媒创始人黎智英。（图：香港商业电台）
+
+香港壹传媒创办人黎智英传出入院治疗的消息后，美国呼吁香港当局基于人道理由，准许他假释。
+
+美国国务院发言人表示，黎智英和他的家人已经承受足够的痛苦，敦促当局基于人道理由让他假释。
+
+《法新社》引述消息人士的话说，黎智英被送入香港玛丽医院。香港《星岛日报》则引述匿名消息人士报道，一名囚犯因肝脏发炎入院，目前情况稳定，但报道没有确认这名囚犯是否就是黎智英。
+
+香港惩教署则以保护个人隐私为由，拒绝透露黎智英的下落和健康状况。当局表示，所有惩教设施都有医护人员全天候驻守，必要时会安排囚犯到公立医院接受治疗。
+
+79岁的黎智英今年2月因涉及勾结外国势力和发布煽动刊物，被判坐牢20年，是香港国安法实施以来最重的刑罚。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+標籤：Jimmy Lai、黎智英、Hong Kong、香港
+
+
+---
+### 订99朵玫瑰求婚后嫌贵 长春男要求退货退款引议
+
+*2026-12-23 14:00｜8world*
+
+摘要：吉林长春一名男子订购99朵玫瑰求婚后，嫌275元人民币价格太贵，要求退货并全额退款。
+
+花店店主称花束已用于求婚，退回时已冻坏、无法再售，因此拒绝退款。
+
+事件引发网民热议；中国消费者权益保护法一般不支持鲜花等易腐商品七日无理由退货。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-2208277878.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
+
+中国吉林长春一名男子，花275元人民币（约53新币）订购99朵玫瑰花求婚，事后却嫌价格太贵，要求退货并全额退款。
+
+花店女店主表示，退回的花束已经被冻坏，无法再次出售，因此拒绝退款，引发网民热议。
+
+据中国媒体《红星新闻》报道，这起事件发生在吉林长春市。花店女店主李女士本月15日透露，一名顾客通过外卖平台订购99朵玫瑰花，供求婚使用，却在求婚后嫌价格太贵申请退款。
+
+报道说，男子在退款理由中指出，其他店铺售卖同款花束，只需90至95元人民币（约17至19新币），自己却多付了1.5倍的价钱，质疑商家是否存在欺骗行为。
+
+店主李女士表示，顾客提供的视频显示，花束已被用于求婚现场。而她也透露，花束是由男方订购，女方却嫌价格太贵，要求退货。
+
+李女士指出，退回的玫瑰花已经冻坏，无法再次出售，因此驳回退款申请，若外卖平台最终批准退款，她将提出申诉。
+
+事件引发网民热议讨论，不少人认为，花束既然已经用于求婚，就不应该再要求退款。
+
+根据《中华人民共和国消费者权益保护法》，鲜花等容易腐坏的商品，一般不适用于七日无理由退货规定。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
+
+標籤：中国、China、长春、玫瑰
 
 
 ---
@@ -1316,7 +1578,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/istock-2153478836.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国展开专项行动，严厉打击人工智能（AI)滥用乱象，包括利用人工智能冒充真人、假扮贫困人士博取同情，以及编造悲惨经历短视频吸引流量等行为，至今已删除逾30万条短视频，并处罚超过6万4000个账号。
 
@@ -1329,6 +1591,10 @@ BN Withdraws Support For Unity Government
 中国网信办表示，已依法依规对涉事账号采取处罚措施，并将进一步加强对网络平台的监管，督促平台履行内容审核责任，提升短视频内容质量。
 
 当局也将加强研究及规范AI技术在短视频中的应用，以维护公众利益，并改善网络环境。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
@@ -1360,6 +1626,10 @@ BN Withdraws Support For Unity Government
 
 他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：榴梿、durian
 
 
@@ -1390,6 +1660,10 @@ BN Withdraws Support For Unity Government
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -1417,6 +1691,10 @@ BN Withdraws Support For Unity Government
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1461,6 +1739,10 @@ BN Withdraws Support For Unity Government
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
@@ -1510,6 +1792,10 @@ BN Withdraws Support For Unity Government
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -1534,41 +1820,11 @@ BN Withdraws Support For Unity Government
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：香港、Hong Kong、Xi Jinping、习近平
-
-
----
-### 香港13家证券行发生未经授权股票交易 涉逾3500万港元
-
-*2026-12-22 08:42｜8world*
-
-摘要：香港13家证券行发生未经授权股票交易，17日卖出约3580万港元环球战略集团股票，证监会联同警方调查。
-
-2家证券行已取消约765万港元交易；其余11家冻结约2815万港元交易所得。
-
-港交所称一家证券行暂停交易，多家通报网络安全问题；金管局要求全港银行立即检查网络安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-香港多家证券行发生未经客户授权的股票交易事件，涉及金额超过3500万港元。香港证券及期货事务监察委员会正联同警方展开调查。
-
-《彭博社》报道，香港证监会昨天（21日）表示，13家证券行上星期四（17日）在未经授权的情况下，卖出总值大约3580万港元的环球战略集团股票。
-
-其中两家证券行已取消总值约765万港元的交易，其余11家则冻结了大约2815万港元的交易所得。
-
-香港交易所透露，已有一家证券行主动暂停交易，多家证券行也通报面对网络安全问题。
-
-其中，鸿昇证券透露，公司的交易系统遭入侵，导致部分客户账户出现未经授权交易。第一上海证券也怀疑遭到网络入侵，可能导致客户资料外泄。
-
-港交所正密切关注事态发展，以确保市场稳定运作。
-
-另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
-
-標籤：香港、Hong Kong、股票交易
 
 
 ---
@@ -1604,6 +1860,10 @@ BN Withdraws Support For Unity Government
 
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
 
@@ -1629,5 +1889,9 @@ BN Withdraws Support For Unity Government
 道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
 
 交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798016110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1025-TragedyStrikesDuringBananaBoatRideYoungMotherLosesHerLifeInIndonesia231226Ver1.2</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1798014911-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>当局一个月内扣押174辆注销车辆 今年累计扣押639辆</em></p>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国

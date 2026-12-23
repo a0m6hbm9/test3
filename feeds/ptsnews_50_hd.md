@@ -1,10 +1,42 @@
+### 食藥署公布事後避孕藥試辦規劃 藥局指示藥不需現場服藥
+
+*2026-12-23 15:52｜更新：2026-12-23 15:55｜吳仲安*
+
+食藥署公布事後避孕藥試辦規劃 藥局指示藥不需現場服藥
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305776/conversions/6NSeUpDAdaFdGIRg2Z8vFfyqA9IvwOfoOorv1UgG-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+?xml encoding="utf-8" ?
+
+食藥署今（23）日公布緊急事後避孕藥試辦計畫規劃，擬採醫師處方藥及藥師指示藥雙軌模式，其中藥師指示藥將透過指定試辦藥局提供，適用對象為年滿16歲者，不需醫師處方箋、也不需在藥局現場服用，但仍須藥師評估及給予用藥指導。
+
+食藥署今日公布緊急事後避孕藥試辦計畫規劃，擬採「醫師處方藥」及「藥師指示藥」雙軌並行模式。
+
+其中藥師指示藥部分，食藥署規劃透過指定試辦藥局提供服務，提供對象為年滿16歲者，至藥局取得時不需醫師處方箋，也不需在藥局現場服藥，但仍須經藥師評估及給予用藥指導，必要時得轉介至醫療院所。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305777/conversions/01MAGYAZEDCYB710Z7Q6NKMHJ6-webp.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／食藥署提供）</em></p>
+
+食藥署說明，會以QR Code作為輔助工具，由民眾事先填寫用藥評估所需資訊，減少現場口述敏感資訊及重複詢問、降低心理負擔，也有助於藥師進行專業評估、提供用藥衛教；不過食藥署強調，以QR Code事先填寫資訊，並非取得藥品的必要條件。
+
+此外，食藥署重申，試辦計畫並非單純放寬相關藥品取得管道，而是希望透過完善專業照護及管理機制，在維護用藥安全的前提下，提升藥品可近性。
+
+衛福部長石崇良日前受訪時曾表示，雙軌模式預計於明（2027）年第1季起進行試辦。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305005/GAcYUHbSIDVLujqGxwf489OX5R8t4z3C62c4crR4.jpg?w=1200&ssl=1&quality=75"></div>
+
+事後避孕藥擬採雙軌制 明年Q1試辦藥師指示用藥 ｜ 公視新聞 PNN
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+
+
+---
 ### SpaceX星艦第16次試飛 首度完成回收上下節火箭創舉
 
 *2026-12-23 14:17｜更新：2026-12-23 14:19｜吳仲安*
 
 SpaceX星艦昨（22）日清晨進行第16次試飛，並成功回收下節助推器，上節的星艦太空船本體則在歷經22小時飛行後，於今（23）日凌晨成功回收，創下人類史上首度完整回收上下節火箭紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305746%2Fconversions%2FmIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp&q=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305746/conversions/mIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
 
 SpaceX 星艦（Starship）台灣時間昨日清晨5時 升空進行 第16次試飛，據《 衛報 》報導，在經過22小時飛行、繞地球14圈後，火箭上節的星艦太空船本體（upper-stage orbiter）回到地球大氣層，最終在23日凌晨3時許落入發射架機械手臂，加上發射後即回收的下節火箭，達成人類史上首度完整回收上下節火箭紀錄。
 
@@ -18,7 +50,7 @@ SpaceX過去已三度成功回收火箭下節助推器，今（2026）年11月15
 
 SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空人的月球基地，馬斯克也期盼有一天能將人類送上火星。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F275157%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/275157/conversions/cover-big.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -30,7 +62,7 @@ SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空�
 
 氣象署今（23）日表示，本週五將迎來入冬首波強烈冷氣團，週六至週日清晨為冷空氣影響最明顯時段，各地低溫可能下探10℃，下週一起冷空氣減弱，氣溫才會逐步回升；至於高山地區則因受水氣移入影響，不排除會有降雪產生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305735%2Fconversions%2Fj0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp&q=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305735/conversions/j0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
 
 氣象署今日表示，23、24日各地白天高溫約24至26 ℃ ，夜間及清晨低溫16至20 ℃ 。週五起受強烈冷氣團南下影響，週六至週日清晨為冷空氣影響最明顯時段，中部以北、宜花、南部地區及金門、馬祖等地，低溫均下探10 ℃ ，2千公尺以上高山地區則可能會出現降雪情形。
 
@@ -238,7 +270,7 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 日本京成電鐵押上線列車出軌 疏散130乘客、造成5人受傷
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305743%2Fconversions%2FZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305743/conversions/ZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 在台灣時間7時40分左右，日本東京的京成電鐵押上線發生普通列車脫軌事件，目前造成約5人受傷。
 
@@ -450,7 +482,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 新北泰山家具廠大火無人傷亡 消防籲鄰近民眾關閉門窗
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305729%2Fconversions%2FTJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp&q=75"></div><p align="center"><em>（圖／警消提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305729/conversions/TJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／警消提供）</em></p>
 
 ?xml encoding="utf-8" ?
 
@@ -458,7 +490,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 新北市泰山區一處家具行今日清晨4時36分發生火警，2層樓鐵皮建築物全面燃燒，並延燒周邊免洗餐具包裝工廠等4棟建築，消防人員於上午6時54分控制火勢，初估燃燒面積約6000平方公尺，所幸無人傷亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305730%2Fconversions%2F01MAGCPA089SBF3HJPWEF5SY6B-webp.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305730/conversions/01MAGCPA089SBF3HJPWEF5SY6B-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 新北市消防局長陳崇岳表示，因家具行縱深長，共派遣109車、280人，並出動雲梯車以高空射水灌救。由於該家具行所在地緊鄰加油站，現場第一時間已將閥門關閉，確保安全。
 
@@ -528,7 +560,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 日本商業界最近派出代表團前往中國，希望可以放寬關鍵原料的出口限制，恢復兩國先前的經貿往來。不過，高市早苗去（2025）年「台灣有事」發言的陰影仍在，中方表示，如果要恢復合作，就必須有良好的政治基礎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305721%2Fconversions%2FI5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305721/conversions/I5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 包含80名商界領袖的日本關西經濟訪問團，最近前往北京，並在21日下午會見國務院副總理何立峰。
 
@@ -612,7 +644,7 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 南極企鵝為了生存，開始搬家。海冰不斷消融，有些皇帝企鵝跋涉數十公里，另覓育雛地點，頰帶企鵝的處境更不樂觀，族群數量銳減，而在澳洲塔斯馬尼亞，原生動物也面臨生存危機，威脅牠們的竟是四處遊蕩的貓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305717%2Fconversions%2FnfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305717/conversions/nfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 毛茸茸的皇帝企鵝幼鳥依偎在成鳥身旁，得等到長出防水羽毛才能下海覓食，腳下的冰層就是牠們的育嬰室，但今（2026）年受聖嬰現象影響，南極部分地區海冰面積再創新低，有些皇帝企鵝乾脆舉家搬遷。
 
@@ -654,7 +686,7 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 國民黨呼籲最高法院正視犯罪惡性，並要求政府全面檢討外役監遴選與脫逃通報機制；民進黨團則表示尊重司法獨立，但也認為司法判決應接受社會公評，支持檢方依法提起第三審上訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg&q=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -716,7 +748,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 歲末年終不少人計畫出國旅遊，不過需留意中東呼吸症候群冠狀病毒感染症（MERS），因為世界衛生組織WHO日前公布中國新疆有3例MERS確定病例，其中1例死亡，而這也是中國自2015年以來首度報告MERS病例，我國疾管署除了發布旅遊疫情警示，強化邊境檢疫，22日更發布醫界通函，要求醫療院所提高警覺，防範院內感染。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg&q=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305420/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -764,7 +796,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 在缺乏腹地的台中雪稜山屋周邊，罹難者遺體只能透過吊掛後送，65歲趙姓男子隨登山團攀登中央尖山，途中因失溫請求救援，不幸在21日失去呼吸心跳，22日上午遺體才運出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305647%2Fconversions%2F82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg&q=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -830,7 +862,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 衛福部表示，後續將研議相關子法及配套措施，並加強醫事人員教育訓練，落實病人醫療自主及善終權益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg&q=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -900,7 +932,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 聲援民眾高舉「為喬安討回公道」的標語，49歲的喬安在家人陪同下走進法院。這起被各界廣泛拿來與法國「吉賽兒畢立可案」集體迷姦案，相提並論的案件21日宣判。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F213735%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/213735/conversions/cover-big.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1020,7 +1052,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 黃敏惠等人搶先試乘，林鐵睽違42年、繼阿里山號之後，打造的新一代主力列車森里號，將於明年元旦投入營運，它的加入預計將能再帶動一波林鐵運量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305089%2FGovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg&q=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305089/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1050,7 +1082,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 立法院今（22）日三讀通過《病人自主權利法》部分條文修正案，修法重點包括明定關係人不得妨礙醫療機構執行病人預立之醫療決定，也不得代為撤回或變更；擴大預立醫療照護諮商服務提供者；開放以電子文件形式簽署預立醫療決定，以及增列「最低意識狀態」為適用預立醫療之臨床條件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 《病人自主權利法》部分條文修正案於8月朝野協商取得共識後，今日在立院正式三讀通過，修正內容涵蓋8條預立醫療決定之相關條文。
 
@@ -1092,7 +1124,7 @@ Trong bài bình luận ngày 19/12, Bloomberg lật lại một tiền lệ đ�
 
 Sân bay Tường An, Hạ Môn Trung Quốc dự kiến sẽ đi vào hoạt động từ tháng 1 năm sau, với khoảng cách đến đảo Kim Môn của Đài Loan chỉ khoảng 3 km tại điểm gần nhất. Do vùng trời khai thác chồng lấn, dự án làm dấy lên lo ngại về an toàn hàng không. Đáng chú ý, Trung Quốc còn tuyên bố dành sẵn quỹ đất xây nhà ga riêng cho Kim Môn, trong khi cầu Kim Hạ cũng chừa sẵn điểm kết nối sang đảo này. Quan chức quốc phòng Đài Loan nghi ngờ, cây cầu có thể là một phần trong kế hoạch của Trung Quốc nhằm chiếm đóng Kim Môn.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305669%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305669/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Ngày 21/12, Sở Tuần tra biển tổ chức lễ tiếp nhận tàu tuần tra đa năng thế hệ mới. Bên cạnh công tác chống buôn lậu, bài toán nặng nề nhất của lực lượng vẫn là ngăn chặn tàu hải cảnh Trung Quốc áp sát và quấy nhiễu, trong đó điểm nóng nhất là Kim Môn, nơi chỉ cách Hạ Môn (Trung Quốc) khoảng 2 km. Nỗi lo càng bị khoét sâu khi Sân bay Tường An tại Hạ Môn sắp vận hành từ 21/1 năm sau, cộng thêm chi tiết công trình cầu Kim Hạ của phía Trung Quốc đã chừa sẵn điểm đấu nối vượt biển sang Kim Môn. Những hạ tầng này khiến giới chức an ninh quốc gia đặt dấu hỏi lớn về nguy cơ dọn đường cho mục tiêu quân sự tại Kim Môn.
 
@@ -1112,26 +1144,6 @@ Theo phân tích của chuyên gia, Sân bay Tường An nằm trong phạm vi h
 
 Nhằm khuyến khích người dân rèn luyện sức khỏe, Bộ Thể thao Đài Loan đã triển khai chương trình "Đổ mồ hôi nhận quà" từ ngày 1/9. Hôm nay, chương trình đã bốc thăm chọn ra hơn 51.000 người may mắn nhận phiếu thể thao trị giá 500 Đài tệ, trong số hơn 560.000 người đạt chứng nhận Vàng. Sang năm sau, chương trình sẽ được tích hợp với cơ chế phiếu thể thao, triển khai theo bốn mùa với các nhiệm vụ vận động tương ứng.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305668%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305668/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Vận động viên cầu lông từng giành huy chương vàng Olympic, đã trực tiếp tham gia bốc thăm, chọn ra 51.147 người may mắn, với tỷ lệ trúng thưởng khoảng 9%. Người trúng thưởng có thể nhận phiếu trên trang web Dòngzī từ ngày 18/1 năm sau. Từ năm 2027, chương trình sẽ được tích hợp vào cơ chế phiếu thể thao và triển khai theo bốn mùa trong năm. Người dân hoàn thành nhiệm vụ luyện tập thể chất hằng tuần và vượt qua khâu xét duyệt sẽ được nhận phiếu thể thao trị giá 50 Đài tệ, với 2 triệu suất mỗi mùa. Trong khi đó, tổng số tiền phiếu thể thao được sử dụng trong năm nay đã đạt khoảng 112 triệu Đài tệ. Người dân cần sử dụng hết số phiếu còn lại trước khi kết thúc năm.
-
-
----
-### "Bánh bao Đông Chí" ở Đài Nam, nét riêng giữa tục ăn chè trôi nước
-
-*2026-12-22 19:27｜Tố Nga*
-
-Hôm nay là ngày Đông Chí, một trong 24 tiết khí trong năm. Theo phong tục, mọi người thường ăn chè trôi nước, tượng trưng cho sự viên mãn và thêm một tuổi. Riêng tại Đài Nam, ngoài chè trôi nước còn có món bánh bao Đông Chí độc đáo, được lưu truyền hơn 100 năm và thường chỉ bán vài ngày mỗi năm. Hãy cùng tìm hiểu ý nghĩa của món ăn đặc biệt này.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305667%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Nếu chè trôi nước là biểu tượng quen thuộc mỗi dịp Đông Chí, thì ở Đài Nam, ngày này lại dậy mùi bởi một thức quà hoàn toàn khác biệt, đó là bánh bao Đông Chí lưu truyền suốt trăm năm qua. Lớp vỏ nếp dẻo dai bọc lấy nhân cải mặn xào thơm, tôm khô, rau củ và đậu phộng giã nhuyễn, hòa quyện tròn vị mặn ngọt. Mỗi năm chỉ mở đặt trước hai ngày, nhưng gần 20.000 chiếc bánh bao Đông Chí đã mua sạch.
-
-==Cơ sở làm bánh bao Đông Chí== Giữa tháng 11 tôi mở bán hai ngày cho người ta mua. Chưa đầy hai ngày, một ngày rưỡi là đặt hết rồi Tính ra gần 18.000 cái.
-
-Đằng sau tập tục ăn bánh Đông Chí độc đáo của người Đài Nam là một câu chuyện mộc mạc về sự chắt chiu. Thuở trước, mỗi dịp làm chè trôi nước, người xưa tiếc phần bột nếp dư nên gói cùng nhân rau, vô tình sáng tạo nên một biểu tượng ẩm thực tồn tại cả thế kỷ. Theo thời gian, vì bột nếp cầu kỳ và khó giữ lâu, lớp vỏ dần được thay bằng bột mì. Công thức nhân bánh cũng được đổi mới, từ rau củ thuần túy nay có thêm thịt tươi, trở thành món bánh mặn quen thuộc hiện nay.
-
-Tục ngữ có câu "Đông Chí lớn như Tết", cho thấy vị thế trang trọng ngang với Tết Nguyên đán của dịp lễ này. Và bánh bao Đông Chí không chỉ là lễ vật không thể thiếu trong mâm cổ cúng tổ tiên để lưu giữ ký ức, mà còn phản ánh trọn vẹn lối sống cần kiệm của tiền nhân.
-
-Không khí Đông Chí tại miền Nam Đài Loan càng thêm rộn ràng khi các quán chè trôi nước ở Bình Đông đỏ lửa từ tinh mơ, tiểu thương tất bật giữa dòng người nối đuôi chờ đến lượt. Dù chọn vị ngọt ấm của chè trôi nước mừng đoàn viên hay hương mặn ngọt độc đáo của bánh bao Đông Chí, tất cả đều góp phần tạo nên một ngày Đông Chí đậm đà bản sắc địa phương tại Đài Loan.

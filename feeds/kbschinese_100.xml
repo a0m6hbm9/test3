@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-23T17:03:11+00:00</updated>
+  <updated>2026-12-23T17:21:18+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91651]]></id>
+    <title>12月23日主要外汇牌价和韩国综合股价指数</title>
+    <updated>2026-12-23T17:21:18+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1362.12, 1元人民币兑韩币的汇率是1比209.62；顾客现钞卖出价，1美元兑韩币的汇率是1比1315.28，1元人民币兑韩币的汇率是1比189.66。12月23日韩国综合股价指数（KOSPI）以5223.44点 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91651"/>
+    <summary>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1362.12, 1元人民币兑韩币的汇率是1比209.62；顾客现钞卖出价，1美元兑韩币的汇率是1比1315.28，1元人民币兑韩币的汇率是1比189.66。12月23日韩国综合股价指数（KOSPI）以5223.44点 ...</summary>
+    <published>2026-12-23T17:21:18+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91650]]></id>
     <title>韩美将在移交战时作战指挥权之际更新联合作战计划</title>
@@ -164,23 +181,6 @@
     <published>2026-12-23T11:13:53+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91641]]></id>
-    <title>韩国大学生谴责大法院院长曹喜大弹劾案 23日晚从新村游行至国会</title>
-    <updated>2026-12-23T10:30:58+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：因反对国会对大法院院长曹喜大提出弹劾案，韩国大学生将于23日下午在首尔新村举行大规模联合集会，并游行前往国会。由全国各大学学生会组成的联合团体“捍卫民主宪政秩序全国大学学生会联合行动”（以下简称“联合行动”）将于23日下午5时在首尔西大门区新村步行街举行集会 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91641"/>
-    <summary>韩国国际广播电台报道：因反对国会对大法院院长曹喜大提出弹劾案，韩国大学生将于23日下午在首尔新村举行大规模联合集会，并游行前往国会。由全国各大学学生会组成的联合团体“捍卫民主宪政秩序全国大学学生会联合行动”（以下简称“联合行动”）将于23日下午5时在首尔西大门区新村步行街举行集会 ...</summary>
-    <published>2026-12-23T10:30:58+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91600]]></id>
     <title>民调：李在明支持率降至31% 三周内下滑10个百分点</title>
     <updated>2026-12-21T13:25:13.521218+00:00</updated>
@@ -232,10 +232,10 @@
     <published>2026-12-17T12:27:06+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91638]]></id>
-    <title>韩国忠南舒川发生3.6级地震 政府启动一级应急响应</title>
-    <updated>2026-12-23T09:21:45+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91641]]></id>
+    <title>韩国大学生谴责大法院院长曹喜大弹劾案 23日晚从新村游行至国会</title>
+    <updated>2026-12-23T10:30:58+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：因反对国会对大法院院长曹喜大提出弹劾案，韩国大学生将于23日下午在首尔新村举行大规模联合集会，并游行前往国会。由全国各大学学生会组成的联合团体“捍卫民主宪政秩序全国大学学生会联合行动”（以下简称“联合行动”）将于23日下午5时在首尔西大门区新村步行街举行集会 ...
 </p>
 <p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
 </p>
@@ -244,25 +244,8 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
 </p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91638"/>
-    <summary>韩国国际广播电台报道：韩国忠清南道舒川郡22日晚发生3.6级地震，政府启动中央灾难安全对策本部一级应急响应。韩国行政安全部23日凌晨0时10分启动中央灾难安全对策本部一级应急响应，并将地震危机预警级别上调至“警戒”。行政安全部表示，截至23日凌晨0时50分，共接到52起有 ...</summary>
-    <published>2026-12-23T09:21:45+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91640]]></id>
-    <title>俄罗斯在库尔斯克设立北韩军人参战纪念碑 彰显两国战略同盟关系</title>
-    <updated>2026-12-23T10:25:29+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：俄罗斯库尔斯克地区近日设立雕塑，纪念参加俄乌战争的北韩军人。据俄罗斯塔斯社报道，俄罗斯国防部长安德烈·别洛乌索夫当地时间22日在库尔斯克出席纪念俄罗斯与北韩军人“战斗兄弟情谊”的雕塑揭幕仪式。别洛乌索夫在仪式上表示，今天，我们再次并肩站在同一战线上， ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91640"/>
-    <summary>韩国国际广播电台报道：俄罗斯库尔斯克地区近日设立雕塑，纪念参加俄乌战争的北韩军人。据俄罗斯塔斯社报道，俄罗斯国防部长安德烈·别洛乌索夫当地时间22日在库尔斯克出席纪念俄罗斯与北韩军人“战斗兄弟情谊”的雕塑揭幕仪式。别洛乌索夫在仪式上表示，今天，我们再次并肩站在同一战线上， ...</summary>
-    <published>2026-12-23T10:25:29+00:00</published>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91641"/>
+    <summary>韩国国际广播电台报道：因反对国会对大法院院长曹喜大提出弹劾案，韩国大学生将于23日下午在首尔新村举行大规模联合集会，并游行前往国会。由全国各大学学生会组成的联合团体“捍卫民主宪政秩序全国大学学生会联合行动”（以下简称“联合行动”）将于23日下午5时在首尔西大门区新村步行街举行集会 ...</summary>
+    <published>2026-12-23T10:30:58+00:00</published>
   </entry>
 </feed>

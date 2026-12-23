@@ -1,3 +1,27 @@
+### “柬中治党治国研究中心”在金边正式揭牌
+
+*2026-12-23｜Agence Kampuchea Presse - AKP*
+
+12月23日上午，柬埔寨王家研究院与中国驻柬埔寨大使馆联合举行“柬中治党治国研究中心”揭牌仪式。柬埔寨副首相兼内阁办公厅大臣翁赛维索（Vongsey Vissoth）与中共中央对外联络部部长刘海星共同主持揭牌仪式。中国驻柬埔寨大使汪文斌、柬埔寨王家研究院院长宋杜（Sok Touch），以及来自柬埔寨政府部门、中国驻柬使馆、柬埔寨人民党和相关研究机构的代表出席活动。
+
+翁赛维索表示，研究中心的成立是落实柬埔寨参议院主席、人民党主席洪森与中国国家主席习近平此前就加强治党治国经验交流达成共识的具体举措。他指出，柬中两国拥有2000多年的交往历史，双方在长期相互支持中不断深化传统友谊，并在洪玛奈首相与习近平主席的共同推动下，进一步巩固铁杆友谊。他同时对中国共产党、中国政府和中国人民长期以来支持柬埔寨自主选择的发展道路、维护柬埔寨国家独立、主权和领土完整，以及推动柬埔寨各领域发展表示感谢。
+
+他强调，柬埔寨政府已将改革与加强公共治理作为第一阶段“五角战略”的核心任务，着力完善国家制度体系，提升国家治理能力。
+
+中国在党的建设、国家治理、经济发展、减贫和社会稳定等方面积累的丰富经验，对柬埔寨具有重要借鉴意义。翁赛维索表示，期待研究中心立足两国国情和实际发展需求，形成科学务实的研究成果和针对性政策建议，为柬埔寨改革与发展提供智力支持，同时重点研究如何将人民诉求转化为改善民生的具体政策，尤其是在提升柬埔寨农民生活水平及推进“鱼米走廊”框架下的合作等方面发挥积极作用。
+
+宋杜表示，柬埔寨人民党与中国共产党之间的密切关系，为双方交流治党治国经验创造了良好条件。他介绍，“柬中治党治国研究中心”将重点承担四项职责：一是定期开展政党建设和国家治理经验交流，分享双方取得的成就、面临的挑战及应对经验；二是开展联合研究；三是培养两国新一代干部和研究人员；四是推动研究成果转化为政策建议，为两国政党和国家领导层提供决策参考。他希望该中心成为连接两国研究人员的学术交流平台，为新时代全天候柬中命运共同体建设作出贡献。
+
+刘海星表示，该中心将在党的建设、国家治理以及国内外事务等领域发挥重要作用，持续形成重要研究成果，为巩固柬中铁杆友谊、推动构建柬中命运共同体作出贡献。他指出，双方将以研究中心为平台，加强两国智库之间的思想交流与经验互鉴，为两国政党和国家领导层提供决策参考，进一步推动中柬关系与合作发展。
+
+——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 *2026-12-23｜Agence Kampuchea Presse - AKP*
@@ -21,6 +45,8 @@
 关于柬埔寨与泰国边境局势，洪玛奈亲王重申，柬埔寨致力于通过和平方式解决相关问题，并以国际法为基础，遵循两国现有协议。
 
 中文编译：英淑萍 (IM SOPHEAP)
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -46,6 +72,8 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -69,6 +97,8 @@
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
 
 中文编译：英淑萍 (IM SOPHEAP)
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -95,6 +125,8 @@
 她补充说，柬埔寨政府将继续主张通过对话和双边机制，以和平方式解决边界争端，并遵循国际法及联合边界委员会（JBC）的职权范围。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -138,6 +170,8 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -165,6 +199,8 @@
 该发言人表示，柬埔寨的目标是尽快改善当前局势，恢复正常秩序、和平与持久稳定。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -194,6 +230,8 @@
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -218,6 +256,8 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -240,37 +280,7 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-*2026-12-18｜Agence Kampuchea Presse - AKP*
-
-世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-柬新社 金边，2026 年 12 月 18 日 -- 世界最美海湾俱乐部（World’s Most Beautiful Bays Club）主席布鲁诺·博达尔（Bruno Bodard）高度评价该俱乐部与柬埔寨之间的密切合作，并表示有意在未来进一步拓展双方的联合倡议，包括体育活动及其他各类活动。
-
-他于周五上午在和平大厦礼节性拜会柬埔寨王国政府首相洪玛奈亲王时作出上述表示。此次访问柬埔寨期间，博达尔先生将出席在西哈努克省举行的第12届海洋节。
-
-会谈期间，博达尔先生感谢柬埔寨王国政府给予代表团的热情接待，并表示很高兴能够出席海洋节。他还祝贺柬埔寨成功举办第20届法语国家及地区国际组织峰会，并指出，众多成员国领导人的参与充分体现了柬埔寨是一个和平、安全且组织管理有序的国家。
-
-俱乐部主席高度赞扬柬埔寨与该俱乐部之间的良好合作关系，特别是柬埔寨作为俱乐部成员的积极参与，以及在海洋节组织工作中所作出的贡献。
-
-他还向首相介绍了俱乐部的使命，即通过分享沿海地区管理、环境保护、垃圾及塑料废弃物管理方面的成功经验，以及推动沿海社区与可持续发展相结合的相关倡议，支持社会经济发展和海岸保护工作。
-
-此外，博达尔先生还介绍了俱乐部希望与柬埔寨开展的新合作项目，包括共同举办体育赛事及其他活动。他相信，现有的合作伙伴关系将在未来几年持续拓展，并进一步深化。
-
-对此，洪玛奈亲王欢迎代表团参加海洋节，并对该俱乐部过去给予柬埔寨的合作与支持表示感谢。他同时感谢博达尔先生对柬埔寨成功举办法语国家及地区国际组织峰会所给予的肯定。
-
-首相指出，柬埔寨定期举办海洋节、河流节以及各类体育旅游活动，以促进旅游业发展，并支持地方经济增长。
-
-他还强调，柬埔寨王国政府正致力于发展覆盖全国的互联互通基础设施，将沿海地区、山区和边境地区与内陆地区及主要旅游目的地连接起来。这些基础设施建设预计将有助于吸引更多国内外游客，进一步推动柬埔寨旅游业的发展。
-
-洪玛奈亲王也欢迎俱乐部提出的新合作倡议，并鼓励该俱乐部继续与柬埔寨相关部委及机构保持密切联系与合作，共同探索更多合作机会。
-
-中文编译: 英淑萍 （ Im Sopheap ）
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -296,6 +306,8 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -310,6 +322,8 @@ Single Featured Post
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -317,8 +331,6 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -346,6 +358,8 @@ Single Featured Post
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -353,8 +367,6 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -388,6 +400,8 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -395,8 +409,6 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -410,6 +422,8 @@ Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -417,8 +431,6 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -446,6 +458,8 @@ Single Featured Post
 
 图片：Hun Yuthkun & Kok Ky
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -453,8 +467,6 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -480,6 +492,8 @@ Single Featured Post
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -487,8 +501,6 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -518,6 +530,8 @@ Single Featured Post
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -525,8 +539,6 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -558,6 +570,8 @@ Single Featured Post
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -565,7 +579,5 @@ Single Featured Post
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

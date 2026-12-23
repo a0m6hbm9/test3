@@ -1,58 +1,24 @@
-### 警車「鳴笛闖紅燈」撞死男大生　母崩潰怒控警「完全沒煞車」：下地獄 - 社會
+### 詹皇欽點NBA未來門面　20歲Flagg轟29分8籃板 - 運動
 
-*2026-12-23 16:05｜華視新聞網*
+*2026-12-23 17:15｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/60/01/c9/57/6001c957a078371e9c7104604698db97.webp"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
+詹皇欽點NBA未來門面 20歲Flagg轟29分8籃板
 
-新北市三重警分局1輛巡邏車昨(22)晚前往支援途中，鳴笛闖紅燈穿越光復路一段與興德路口時，與綠燈直行的21歲江姓騎士發生碰撞，江男傷重送醫不治。江男母親今(23)日下午到殯儀館相驗，江母悲痛控訴警察為了處理情侶吵架而鳴笛、闖紅燈，「開得飛快完全不煞車，就把我兒子撞死了！我要負責的人負責，下地獄的人下地獄。」
+NBA例行賽。達拉斯獨行俠新星弗拉格(Cooper Flagg)，上一場在滿20歲前轟下48分。今(23)日，他迎來20歲後的第一場比賽，對上少了柯瑞(Stephen Curry)的金州勇士，拿下29分、8籃板、7助攻，還投進一記「倒地」三分球。獨行俠全隊飆進本季最多的18記外線，終場以128比118贏球。
 
-事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，穿越當時為紅燈的號誌路口，而21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
+被詹皇點名，有機會成為NBA新看板人物的，獨行俠新星Cooper Flagg，上一場在滿20歲前的最後一天轟下48分。這天迎來20歲之後的第一場比賽，對上少了Stephen Curry的勇士。賽事主播說：「Leons把球點掉，干擾一下，Cooper Flagg跨步出手投三分，他摔倒，但球也進了。」
 
-江姓男大生的母親今日受訪時則表示，兒子才21歲，昨晚像平常一樣下班，乖乖騎在大馬路上，結果被闖紅燈的警察撞死了。她指控，昨晚在醫院時，完全沒有警察來道歉及說明，也沒人理會家屬，「是我兒子做錯事嗎？完全不是！」
+這是獨行俠上半場第12記三分，達拉斯帶著8分領先進休息室。下半場一開賽，又是旗子哥在外線放冷箭。賽事主播說：「被兩名防守者包夾，但還是成功拆彈，這是Cooper Flagg今晚投進的第3記三分球。」焦點先轉到勇士這邊，第3節剩2分多鐘，24歲新秀Yaxel Lendeborg在底角等到機會。
 
-江母痛訴，警方稱當時是為了處理一對情侶吵架，因此鳴笛闖紅燈，開得飛快完全不煞車，「就把我兒子撞死了！」江母也在鏡頭前怒吼：「我要負責的人負責，下地獄的人下地獄！」
+賽事主播說：「Brandon Williams切入分球，Lendeborg底角三分命中。」Lendeborg上一場打完，生涯前28戰就跨過500分、200籃板、100助攻。上一次有人在前28場跨過這3道門檻，是「魔術強森」Magic Johnson和「大鳥」Larry Bird的菜鳥球季。這場他拿下13分、6助攻，幫勇士一路追分。但可惜紀錄之夜碰上了聯盟門面接班人。
 
-三重分局在事故發生後說明，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
+賽事主播說：「他已經拿到22分，Cooper Flagg加速切入殺向籃框，喔，Cooper Flagg這球放得真漂亮。」最後3分鐘，Cooper Flagg再送助攻，獨行俠把領先拉回兩位數，終場128比118帶走勝利，拿下近6場第5勝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106191.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115129.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115085.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115127.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115079.jpg&q=1"></div>
-
-標籤：死亡、車禍、闖紅燈、家屬、警車
-
-
----
-### 一代鏢客走向最後黃昏　克林伊斯威特96歲辭世 - 國際
-
-*2026-12-23 16:00｜華視新聞網*
-
-一代鏢客走向最後黃昏 克林伊斯威特96歲辭世
-
-好萊塢傳奇影星克林伊斯威特，昨(22)日在美國加州安詳辭世，享壽96歲。他縱橫影壇超過70年，不只塑造了無數經典角色，直到94歲高齡還在執導電影。就連阿諾史瓦辛格也發文悼念，透露自己當年踏入影壇的夢想，就是成為下一個克林伊斯威特。
-
-電影《緊急追捕令》說：「我手上這把.44麥格農手槍，可是全世界威力最大的手槍，足以把你的腦袋整個轟掉，你得問自己一個問題，我今天的運氣好嗎，小子你覺得自己走運嗎？」
-
-低沉而略帶沙啞的嗓音，加上一雙煞氣十足的眼神，幾句台詞就能鎮住全場，好萊塢一代銀幕硬漢，克林伊斯威特22號在美國，加州自家牧場安詳離世享壽96歲。
-
-電影《荒野大鏢客》說：「給我備好三口棺材。」搭配傳奇配樂大師，莫利柯內豪華配樂，披著斗篷嘴裡叼著雪茄，這名獨來獨往的神秘槍手，成了無數影迷心中，最具代表性的西部牛仔，原本在美國演出，電視劇的克林伊斯威特，1964年遠赴歐洲拍攝荒野大鏢客，沒想到不只一舉躍升國際巨星，接連推出的鏢客三部曲，更徹底改寫了西部片歷史。
-
-電影《黃昏三鏢客》說：「你知道嗎朋友，這世上只有兩種人，一種人手上握著上了膛的槍，另一種人負責挖土，你負責挖。」除了在銀幕前大放異彩，伊斯威特早在1971年就開始身兼導演，以驚悚片《迷霧追魂》一試身手，日後更憑藉《殺無赦》和《登峰造擊》，兩度包辦奧斯卡最佳影片和最佳導演。
-
-電影《殺無赦》說：「先生你這個懦弱的混蛋，你剛剛開槍打死了一個手無寸鐵的人，那他就該帶把槍，既然他打算拿我朋友的屍體，來裝飾自己的酒館。」
-
-戲裡和已故影帝金哈克曼正面交鋒，戲外還順手讓哈克曼再奪一座小金人，伊斯威特本人更在2005年以74歲高齡，創下奧斯卡最佳導演最高齡得獎者紀錄，好萊塢影星克林伊斯威特(2009.02.27)說：「學習這件事，人生中永遠不嫌太晚，而我也體會到了這一點，我想這就是為什麼我還在工作，因為我總能學到新的東西。」
-
-同樣以硬漢形象走紅的阿諾史瓦辛格，也在得知死訊後發文悼念，透露自己當年踏入影壇的夢想，就是成為下一個克林伊斯威特，加州遊客Sally Duran說：「我們原本是來看明星們的手印和腳印，結果就在這裡得知了這個消息，他是個好演員，真的是一位非常出色的演員。」
-
-縱橫影壇超過70年，這位不曾向年齡低頭的傳奇硬漢，終於走向人生最後的黃昏，而他留在大銀幕上的身影，也將陪伴一代又一代的影迷。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115004.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115079.jpg&q=1"></div>
-
-標籤：好萊塢、辭世、克林伊斯威特
+標籤：NBA、籃球、詹皇
 
 
 ---
@@ -74,9 +40,9 @@
 
 今年包裝盒採底座和展示架一體設計，豎立時雙面展示，所見即所得，金羊引路錢包鼓鼓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3a%2F5e%2F10%2Fc9%2F3a5e10c971039c5d923c57083c16a587.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/3a/5e/10/c9/3a5e10c971039c5d923c57083c16a587.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114987.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114987.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114985.jpg&q=75"></div>
 
@@ -106,11 +72,11 @@
 
 莊瑞雄喊話國民黨不該利用案件製造社會對立，藍綠為了死刑議題隔空交火，社會關注也成為政壇攻防焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114986.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114986.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114985.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114984.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114984.jpg"></div>
 
 標籤：盧秀燕、提案、減刑
 
@@ -140,11 +106,11 @@
 
 縣府後續也會增設閃光號誌，確保用路人安全，民眾在前往台東旅遊時，也要特別注意，避免誤闖封閉的景區。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063108988.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063108988.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114985.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114983.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114983.jpg"></div>
 
 標籤：溫泉、台東、封閉、秘境
 
@@ -200,9 +166,9 @@
 
 幸好火警沒有造成傷亡，但對這幾間家具行來說，恐怕損失不小，另外環保局也提醒周邊，林口五股泰山八里區，以及桃園大園蘆竹和龜山區，住戶緊閉門窗避免受汙染的空氣，飄進家中影響生活品質。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107866.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033107866.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114983.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114983.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114982.jpg"></div>
 
@@ -228,9 +194,9 @@
 
 即便外頭低溫也擋不住信眾虔誠的心，大排長龍只為點燈祈福，也為新的一年搶個好彩頭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109093.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109093.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114984.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114984.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114982.jpg"></div>
 
@@ -258,9 +224,9 @@
 
 醫院營運徹底翻身，彰基霸氣發出4個月的破紀錄大紅包，這份幸福感滿滿的高年終，不只讓員工笑開懷也羨煞醫療界。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114983.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114983.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114979.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114979.jpg"></div>
 
 標籤：獎金、彰化、基督教醫院、破紀錄、年終
 
@@ -284,7 +250,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114979.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114980.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114980.jpg"></div>
 
 標籤：歌手、火鍋店、開唱、挨批、邱軍
 
@@ -310,9 +276,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114979.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114965.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114965.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114966.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114966.jpg"></div>
 
 標籤：畫畫、命案、冰櫃、陰影
 
@@ -338,9 +304,9 @@
 
 除了沒有任何成績紀錄外，給予禁賽一年的懲處，並公布於官網名單，同步要求對方繳回相關獎牌，不讓無數跑者的辛苦訓練，最後只剩下忿忿不平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114325.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114325.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114978.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114978.jpg"></div>
 
 標籤：韓國、台北、馬拉松、作弊、切西瓜、跑者
 
@@ -396,9 +362,9 @@
 
 屏東市公所工務課課員黃振瑞說：「民國85年的時候，由黃(清漢)前市長，同意扶輪社在那邊裝置，一個人90度鞠躬，等於是歡迎外縣市的人，來屏東市旅遊這樣子。」沒想到這回，因為起跑的外型太有想像空間，意外成為民眾眼中的雞腿和豬腳，讓這座28年老地標再度成為討論焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610073087315.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609273083617.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=1"></div>
 
@@ -412,23 +378,23 @@
 
 三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=1"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/18/e5/54/71/18e5547137c9c553d933d1fcf103441e.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
 
 事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4f/3b/7b/fd/4f3b7bfd38ff81241ea88bb8fa239816.webp"></div>
 
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
 三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114854.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114854.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114855.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114855.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114856.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114856.jpg"></div>
 
 標籤：車禍、警車、騎士
 
@@ -440,7 +406,7 @@
 
 新北第20座運動中心啟用！ 板橋光復運動中心試營運14天全館免費
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2F25%2F39%2Fbf%2Fab2539bf4e8de523de93dfa1c8f63535.webp&q=1"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/25/39/bf/ab2539bf4e8de523de93dfa1c8f63535.webp"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
 
 繼蘆洲三民運動中心啟用後，新北市迎來第20座國民運動中心，「板橋光復國民運動中心」於21日正式啟用，並從即日起至1月3日展開為期14天試營運全館設施免費體驗，還有一系列免費體驗課程，歡迎市民朋友踴躍一起來運動。
 
@@ -452,15 +418,15 @@
 
 體育局指出，板橋光復運動中心除設置游泳池、健身房、羽球場、綜合球場及多功能教室等基礎運動設施外，更以「自由車」作為場館特色，設置專業自由車訓練室，結合自由車重點運動發展學校「光復高中」，提供競技選手專業訓練及一般民眾運動體驗使用，透過運動場館與學校運動發展相互串聯，讓全民運動與競技運動相輔相成，進一步厚植新北市基層運動人才培育量能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fc0%2Fe6%2Fe8%2Fafc0e6e891710aab1e2f407985130027.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/af/c0/e6/e8/afc0e6e891710aab1e2f407985130027.webp"></div>
 
 除了豐富的運動設施，板橋光復運動中心更將運動元素轉化為藝術創作，以「從○開始」為公共藝術主題，將自由車的圓環意象、球體的運動軌跡與壺鈴造型融入場館空間，規劃《軌跡》、《自由》、《夜太美－板橋》及《登月計畫》等4件特色藝術作品，透過雕塑、動態裝置及數位互動體驗，讓民眾在運動之餘，也能感受藝術融入生活的趣味，為運動空間增添更多想像與活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610233093290.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610233093290.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F6f%2F1d%2F1d%2F496f1d1d538c48430c008c7151f88c68.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/49/6f/1d/1d/496f1d1d538c48430c008c7151f88c68.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114727.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114727.jpg"></div>
 
 標籤：板橋、免費、試營運、運動中心、新北
 
@@ -472,7 +438,7 @@
 
 Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨年」來了
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F28%2F62%2Ffa%2Fcf%2F2862facf433926da0747697fe7848536.webp&q=75"></div><p align="center"><em>圖片翻攝自 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute 臉書</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/28/62/fa/cf/2862facf433926da0747697fe7848536.webp"></div><p align="center"><em>圖片翻攝自 國家電影及視聽文化中心 Taiwan Film and Audiovisual Institute 臉書</em></p>
 
 網友於 2023 年發起要在跨年夜當日「在大安森林公園一邊哭一邊跨年」活動，致敬電影《愛情萬歲》30 週年，意外引起網路關注，活動當日也吸引了百人到場響應。活動也吸引國家電影及視聽文化中心響應，進而舉辦「大安森林一邊哭（ 一邊看電影 ）一邊跨年」，首場活動更邀請到導演蔡明亮、主演楊貴媚及李康生到場，引發話題。而國家電影及視聽文化中心近日正式宣布今年也將舉辦「在大安森林公園一邊哭（一邊看電影）一邊跨年㊂ 」。
 
@@ -486,39 +452,147 @@ Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨�
 
 21:30 最後淚淚・Happy New Tear《愛情萬歲》4K數位修復版。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611013096150.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611013096150.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115004.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115004.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115002.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115002.jpg"></div>
 
 標籤：跨年、大安森林公園、國家電影及視聽文化中心
 
 
 ---
-### 桃園驚傳校園暴力！高中生起口角竟持剪刀猛刺　受害學生氣胸緊急插管 - 社會
+### 高鐵「大學生優先訂位」是詐騙！　官方示警：勿提供個人及金融資料 - 生活
 
-*2026-12-23 15:43｜華視新聞網*
+*2026-12-23 17:20｜華視新聞網*
 
-桃園驚傳校園暴力！高中生起口角竟持剪刀猛刺 受害學生氣胸緊急插管
+高鐵「大學生優先訂位」是詐騙！ 官方示警：勿提供個人及金融資料
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7c/ee/63/a6/7cee63a62eee8f2456f09953ca0b8fd5.webp"></div><p align="center"><em>示意圖／資料照</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/25/f0/d0/fd/25f0d0fd619df28c2a1257d515652e78.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-桃園市某高職昨天（22日）驚傳嚴重校安事件，一名高一男學生疑似與坐前方的男同學發生口角，因此遭對方持剪刀刺頸、刺背3至5刀，當下滿地是血，甚至傳出學校想壓下此事，引發全網關注。對此，桃園市議員黃瓊慧今（23）日證實消息，並透露受害學生已送醫縫合傷口，但返家休養後又因胸悶不適，再於今日緊急就醫，發現已傷及肺部，立即轉長庚醫院插管處理。
+台灣高鐵今(23)日表示，近日有不明人士假冒台灣高鐵名義，寄發「大學生專屬優先訂位」電子郵件或訊息，要求提供個人及信用卡資料。台灣高鐵強調，並無推出「大學生專屬優先訂位」專案，切勿點擊不明連結，或提供個人及金融資料，以免遭受詐騙。
 
-事發源自有學生在threads發文透露，學校有人持剪刀攻擊同學，而學校正在壓下案件。貼文一出，隨即引熱議。相隔一天，黃瓊慧就來到貼文下留言證實此事，並強調，事情不會被壓下來，也不會有同學被威脅，喊話學校別因同學發文而懲處，必須嚴肅看待；另一名議員余信憲同樣表示，這件事不會被壓下來，會請相關單位來依法調查案件，請發文同學不用擔心。
+高鐵公司表示，疑似有詐騙集團假冒台灣高鐵名義，寄發「大學生專屬優先訂位」電子郵件或訊息，宣稱提供大學生優先訂位及乘車優惠，要求提供個人及信用卡資料。
 
-稍早黃瓊慧再度發文更新案件，還原事發經過，當時高一男學生被坐前方的男同學持剪刀攻擊，往頸部、背部刺3～5刀，當下有很多同學目擊，地上血跡斑斑，還有同學看到滿地是血當場嘔吐，至於受傷的學生，則由校方帶去看醫生、縫傷口，同時家長也已經報警，但傳出學校不准同學發文，疑似想全面封鎖消息。
+高鐵公司澄清，目前並無推出「大學生專屬優先訂位」專案，亦未要求旅客提供學號、學校信箱密碼、身分證字號或信用卡資料等。大學生如有購票需求，請依循台灣高鐵官方公告之訂票通路及相關購票規定辦理，切勿點擊不明連結，或提供個人及金融資料，以免遭受詐騙。
 
-黃瓊慧透露，校方跟媽媽約好今早10點開會說明，但沒說什麼，只說會通報教育部，然後犯案使用的兇器剪刀，隔了一晚還在學校。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-而受傷的學生狀況也急轉直下，黃瓊慧表示，下午1點接到家長聯繫求救，稱孩子看完醫生、縫了傷口後返家休養，卻仍整晚胸悶不適，等到今早再帶去醫院檢查時，才發現被刺的傷口太深，已傷及肺部，導致氣胸，狀況相當危急，必須立即轉長庚醫院插管處理。黃瓊慧目前已經抵達長庚醫院協助。
+台灣Uber優快送年成長位居全球第四 耶誕送件量最高達平時7倍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F32%2F15%2F60%2Fb2%2F321560b26efccf950549e0efcc81f38b.webp&q=75"></div>
+中華郵政調升存款利率 定存100萬元年可領1.85萬元利息
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/60/01/c9/57/6001c957a078371e9c7104604698db97.webp"></div>
+友善家庭職場標章116年上路 金質獎免勞條專案勞檢
 
-標籤：學校、口角、剪刀、攻擊、黃瓊慧
+陽明交大研究讓催化劑更耐用 有助二氧化碳回收
+
+藥局買事後避孕藥「不必當場吃」 食藥署曝試辦規劃：須藥師評估指導
+
+爆台北馬拉松拿到「即期麵包」！ 張景森再發聲澄清：公司已主動聯繫
+
+調查：台灣近6成過重及肥胖兒童 未採控制體重措施
+
+高中英聽二試成績12/24揭曉 可擇優用於入學管道
+
+高中完全免試入學135校參與 116年1/15公告簡章
+
+Muse登台！網友訂熱門Buffet 專家警告安全底線
+
+事後避孕藥試辦轉彎 食藥署：滿16歲可買且免現場服用
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111232.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115129.jpg"></div>
+
+竹北鳳崎、澎湖窟步道首期工程將完工 串聯山湖海景觀
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115127.jpg"></div>
+
+桃園跨年首移A16橫山站 機捷連續41小時不收班
+
+標籤：大學生、詐騙、信用卡、高鐵、訂位
+
+
+---
+### 藥局買事後避孕藥「不必當場吃」　食藥署曝試辦規劃：須藥師評估指導 - 生活
+
+*2026-12-23 16:35｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/0f/0d/81/ea0f0d81ab1c92e8f1b6414c907c357f.webp"></div><p align="center"><em>藥局買事後避孕藥「不必當場吃」 食藥署曝試辦規劃：須藥師評估指導</em></p>
+
+有關外界關注緊急事後避孕藥試辦計畫，食藥署今(23)日表示，本次以維護民眾用藥安全、提升藥品可近性為核心，目前規劃採行「醫師處方藥」及「藥師指示藥」雙軌模式。其中「藥師指示藥」部分，將透過指定試辦藥局提供服務，朝年滿16歲者為服務對象，民眾至試辦藥局取得藥品，不需醫師處方，也不需在藥局現場服藥，但仍須經藥師專業評估及用藥指導，必要時轉介醫療院所。
+
+針對緊急事後避孕藥試辦計畫，食藥署表示，考量緊急事後避孕藥的用藥時效性，規劃提供多元藥事服務管道。民眾可選擇線上問卷輔助評估或試辦藥局現場諮詢，均須經藥師專業評估及用藥指導，必要時轉介就醫，以兼顧用藥安全、有效性及藥品可近性。
+
+食藥署說明，目前規劃QR Code為提升服務便利性的輔助工具，並非取得藥品的必要條件。透過事先填寫用藥評估所需資訊，可減少現場口述敏感資訊及重複詢問，降低民眾心理負擔，並有助於藥師進行專業評估、提供用藥衛教及提升藥事服務品質。相關資訊系統將採資料最小化蒐集及代碼化管理原則，以保障民眾隱私。
+
+食藥署強調，試辦計畫並非單純放寬藥品取得管道，而是透過完善專業照護及管理機制，在維護用藥安全的前提下，提升藥品可近性。食藥署也將持續與醫藥專業團體、婦女及兒少權益團體等各界溝通，完善試辦計畫及相關配套措施，相關執行細節將於計畫公布時說明。試辦期間將持續評估用藥安全、藥事服務品質及執行成效，並依各界意見滾動檢討，逐步建立符合我國國情之緊急事後避孕藥管理模式。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112109.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/a1/82/2c/c2/a1822cc223e4e0ee5208072f6d93179a.webp"></div>
+
+標籤：藥局、藥師、避孕藥、試辦、新規、食藥署
+
+
+---
+### 陳其邁明最後一天上班　拍片獻唱〈紅豆〉：和高雄的緣分細水長流 - 政治
+
+*2026-12-23 16:31｜華視新聞網*
+
+陳其邁明最後一天上班 拍片獻唱〈紅豆〉：和高雄的緣分細水長流
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/62/ca/18/f4/62ca18f408ccde9fc55d16b656717988.webp"></div><p align="center"><em>圖片翻攝自 陳其邁 臉書</em></p>
+
+高雄市長陳其邁今（23）日迎接 62 歲生日，而及將卸任的他也在社群平台發出一段影片，並獻唱招牌歌曲〈紅豆〉，最後以歌詞向市民朋友們表示「雖然市長的任期有盡頭，但在高雄的每一個日子，都讓我留戀不放手，市長的工作即將畫下句點，和高雄的緣分，細水長流。謝謝大家！」
+
+陳其邁在影片中分飾「陳三歲」及市長，影片中以幽默的口吻自嘲自己的歌聲，而陳其邁也在貼文中表示，明天，是他當市長最後一天上班。 最後一天下班以後，他想像中的明天，是在台下聽演唱會、到北極亭唱歌、爬山，和大家一起過高雄的精彩日常。 圖片翻攝自 陳其邁 臉書
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/65/b5/d5/2c/65b5d52cc71079d282bdc558e4104096.webp"></div>
+
+陳其邁也以〈紅豆〉歌詞表示，「雖然市長的任期有盡頭，但在高雄的每一個日子，都讓我留戀不放手，市長的工作即將畫下句點，和高雄的緣分，細水長流。 謝謝大家！」
+
+日前為〈紅豆〉填詞的知名作詞人林夕，致贈親筆題字的畢業禮物予陳其邁，作品融入陳其邁最喜愛的經典金曲《紅豆》歌詞，期許任內各項市政建設與市民的祝福，都能如詩如歌般「細水長流」。
+
+陳其邁也在留言區表示，「謝謝〈紅豆〉的作詞人林夕老師，送我『細水長流』四個字當畢業禮物。 老師說，這是『粉絲送給粉絲的禮物』，看來我要更認真練歌了。」 圖片翻攝自 陳其邁 臉書
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/b1/9b/fb/0a/b19bfb0a26a581d1ea7d561d3aea0cc4.webp"></div>
+
+影片曝光後讓不少網友紛紛留言「邁邁 生日快樂～」、「 邁邁我要哭了啦」、「有空再回來多唱」、「謝謝您，讓北漂的我，感到驕傲」、「邁邁 生日快樂！謝謝你帶給高雄那麼多改變～」等。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113550.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/8e/85/5b/0b/8e855b0bb7d2f57556c953e5d5c43f57.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115129.jpg"></div>
+
+標籤：高雄、陳其邁、市長、卸任
+
+
+---
+### 警車「鳴笛闖紅燈」撞死男大生　母崩潰怒控警「完全沒煞車」：下地獄 - 社會
+
+*2026-12-23 16:05｜華視新聞網*
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/60/01/c9/57/6001c957a078371e9c7104604698db97.webp"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
+
+新北市三重警分局1輛巡邏車昨(22)晚前往支援途中，鳴笛闖紅燈穿越光復路一段與興德路口時，與綠燈直行的21歲江姓騎士發生碰撞，江男傷重送醫不治。江男母親今(23)日下午到殯儀館相驗，江母悲痛控訴警察為了處理情侶吵架而鳴笛、闖紅燈，「開得飛快完全不煞車，就把我兒子撞死了！我要負責的人負責，下地獄的人下地獄。」
+
+事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，穿越當時為紅燈的號誌路口，而21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
+
+江姓男大生的母親今日受訪時則表示，兒子才21歲，昨晚像平常一樣下班，乖乖騎在大馬路上，結果被闖紅燈的警察撞死了。她指控，昨晚在醫院時，完全沒有警察來道歉及說明，也沒人理會家屬，「是我兒子做錯事嗎？完全不是！」
+
+江母痛訴，警方稱當時是為了處理一對情侶吵架，因此鳴笛闖紅燈，開得飛快完全不煞車，「就把我兒子撞死了！」江母也在鏡頭前怒吼：「我要負責的人負責，下地獄的人下地獄！」
+
+三重分局在事故發生後說明，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611283106191.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115085.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115079.jpg"></div>
+
+標籤：死亡、車禍、闖紅燈、家屬、警車
 
 
 ---
@@ -528,35 +602,35 @@ Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨�
 
 《神隱少女》重映票房破2600萬 25周年耶誕壓軸推「找回名字A3特典海報」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd0%2F16%2F08%2F2e%2Fd016082e133c06cdf8fa32495566c6d9.webp&q=75"></div><p align="center"><em>圖 / 甲上娛樂 提供</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d0/16/08/2e/d016082e133c06cdf8fa32495566c6d9.webp"></div><p align="center"><em>圖 / 甲上娛樂 提供</em></p>
 
 由日本動畫大師宮﨑駿編導的吉卜力工作室動畫經典作品《神隱少女》，自11月27日重返全台大銀幕以來，持續掀起觀影熱潮，目前全台累積票房已突破2,600萬元！為感謝影迷一路以來的支持，片商甲上娛樂特別選在耶誕節推出25周年壓軸收藏特典，將於12月25日（五）起限時送上絕美透片材質「找回名字A3特典海報」，海報視覺取材自2002年《神隱少女》日本DVD發行時的宣傳海報，別具紀念意義，而印刷成本更創甲上娛樂歷來推出吉卜力作品相關特典海報中最高的一款，不僅是送給影迷一份別具意義的耶誕禮物，更希望大家將這份來自《神隱少女》的感動，一路延續到2027年。 圖 / 甲上娛樂 提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F09%2F92%2F23%2Ffc%2F099223fcda5b76c7dabf53372eadf6d0.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/09/92/23/fc/099223fcda5b76c7dabf53372eadf6d0.webp"></div>
 
 榮獲奧斯卡金像獎最佳動畫長片的《神隱少女》適逢上映25周年再登大銀幕，不僅吸引不同世代影迷進戲院重溫千尋與白龍的奇幻旅程，每周推出的限量特典也掀起收藏熱潮。25日耶誕節起推出的「找回名字A3特典海報」，特別選用PET透片材質，搭配UV墨六色印刷與排斥墨+UV亮光加工，呈現細緻的微透光效果，宛如將電影中熟悉的水中意象凝結在透片材質之中，透過光線映照，讓影迷從不同角度欣賞時，更能展現如同置身水中的夢幻視覺層次。
 
 此款透片海報以「找回名字」為主題，也呼應電影中千尋努力守護自己名字、不忘記真實身分的重要情節。在耶誕節與新年交替之際，這份期間限定收藏不只是電影紀念，更像是一份溫柔提醒：無論這一年經歷了什麼，都別忘了最初的自己，以及那些曾經帶給我們勇氣與力量的相遇。讓影迷跟著千尋再次找回名字，在新的一年重溫最純粹的感動。 圖 / 甲上娛樂 提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe5%2F37%2F01%2F66%2Fe5370166cba3d068be399d4bd01c2829.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e5/37/01/66/e5370166cba3d068be399d4bd01c2829.webp"></div>
 
 凡購買《神隱少女》12月25日（五）至2027年1月3日（日）期間電影票一張，即可自12月25日起憑票至原購票影城兌換「找回名字A3特典海報」一張，僅此一檔、錯過即絕版！每人最多可兌換四張，數量有限、送完為止，更多兌換細節請洽各上映影城。 圖 / 甲上娛樂 提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3f%2Fae%2F6a%2F42%2F3fae6a42f39f362b2a5dc91bfd4bd5c8.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/3f/ae/6a/42/3fae6a42f39f362b2a5dc91bfd4bd5c8.webp"></div>
 
 此外，吉卜力工作室周邊商品專賣店「橡子共和國」也特別推出《神隱少女》影友限定特別活動，凡持《神隱少女》25周年上映之電影票根或舞台劇實體票根，或出示電子票券畫面，至全台橡子共和國常設門市及快閃店消費滿300元，或於線上商店單筆購買《神隱少女》相關商品滿500元，即可獲得限量「紀念電影膠捲透卡」一張。
 
 活動分兩彈登場，第一彈活動自12月24日（四）起開跑，第二彈活動則在跨年日12月31日（四）接力推出，兩款精選電影場景以膠捲透卡呈現，讓粉絲重溫電影中的經典回憶的同時，也為25周年收藏再添珍貴紀念，贈品數量有限、送完為止，活動詳情請洽橡子共和國官方公告。更多電影及活動資訊請鎖定甲上娛樂官方社群平台。 圖 / 甲上娛樂 提供 圖 / 甲上娛樂 提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F67%2F45%2F2a%2F4c%2F67452a4cec1d3fb67feb2741c3128f33.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/67/45/2a/4c/67452a4cec1d3fb67feb2741c3128f33.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2Fa5%2F12%2Fb4%2F75a512b4196e9dc2e6527661163e7b38.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/75/a5/12/b4/75a512b4196e9dc2e6527661163e7b38.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffb%2F23%2F7e%2F31%2Ffb237e31de7f27fda59ae972b0c850b8.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fb/23/7e/31/fb237e31de7f27fda59ae972b0c850b8.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F18%2Fdd%2Fb4%2F1c18ddb4c0532f5b5285268b761c534f.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/18/dd/b4/1c18ddb4c0532f5b5285268b761c534f.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112732.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112732.jpg"></div>
 
 標籤：神隱少女、電影、吉卜力、宮﨑駿
 
@@ -580,43 +654,11 @@ Happy New Tear！ 第三次「大安森林公園邊哭（邊看電影）邊跨�
 
 116年新北市將好孕專車服務升級為更便利的工具，詳細資訊可至新北市政府社會局官網及臉書查看，期待透過暖心的服務，陪伴孕產家庭安心迎接新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2b/86/76/1c/2b86761c122157cb534ff5bbab5ac75b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F86%2F76%2F1c%2F2b86761c122157cb534ff5bbab5ac75b.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107321.jpg&q=75"></div>
 
 標籤：好孕專車
-
-
----
-### 台灣Uber優快送年成長位居全球第四　耶誕送件量最高達平時7倍 - 生活
-
-*2026-12-23 15:18｜華視新聞網*
-
-台灣Uber優快送年成長位居全球第四 耶誕送件量最高達平時7倍
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/67/74/4d/3c/67744d3c1d6e6e42516889ae54644c2c.webp"></div><p align="center"><em>圖 / Uber 提供</em></p>
-
-即時包裹運送需求升溫，Uber 表示，觀察「優快送」數據觀察，台灣是 Uber 優快送全球成長最快速的市場之一，長距離配送逾五成跨縣市，今年 7 月將最長配送距離由 12 公里延伸至 40 公里，而節慶與連假更成為使用高峰，耶誕節包裹運送行程量最高達平時 7 倍。
-
-Uber 台灣總經理鍾志霆表示：「台灣是 Uber 優快送全球成長最快速的市場之一，年成長表現位居全球第四，展現消費者對即時包裹運送服務的高度需求。從日常急件到節慶送禮，我們看見越來越多元的使用情境。隨著運送距離延伸到 40 公里，我們期待滿足更多需求，讓用戶無論是寄送生活所需，或為親友傳遞節慶心意，都能更即時、更便利。」
-
-Uber 指出，根據優快送觀察，包裹運送需求逐漸從鄰近地區延伸至跨區寄送，節慶與連假更成為使用高峰。今年「優快送」進一步延伸運送距離，滿足消費者將物品送得更遠的需求，讓日常寄件與跨區送禮更便利，同時也呈現兩大趨勢：
-
-一、「跨區傳情」成新常態，長距離配送逾五成跨縣市：Uber 優快送於今年 7 月將最長配送距離由 12 公里延伸至 40 公里，帶動平台配送行程量呈雙位數成長。其中，在超過 12 公里的長距離配送行程中，53%為跨縣市配送，展現跨區寄送需求，讓日常急件與跨區送禮都能「人未到、心意先到」。
-
-二、節慶儀式感不缺席！耶誕節行程量最高達平時 7 倍：根據Uber 平台數據觀察，節慶與連假為「優快送」即時包裹配送的高峰，禮物與傳遞心意的需求大增！母親節與端午節行程量達平時 2 倍，耶誕節更躍升至 7 倍。無論表達感謝、節日問候或交換禮物，隨叫隨送的服務讓每份過節心意都不缺席。
-
-Uber 表示，今年耶誕節，「優快送」將耶誕老人送件企劃從大台北擴大至台北、台中、高雄，預計由 20 位裝扮為耶誕老人的外送合作夥伴，搭配有「紅色禮物造型配送箱」的機車，於指定區域提供包裹運送服務。活動期間使用「優快送」，就有機會遇見耶誕老人送件，讓收禮多一份驚喜。
-
-Uber 指出，街頭有耶誕老人，App 內也藏有節慶驚喜！Uber 與 Uber Eats App 同步推出三大耶誕限定彩蛋：即日起至 12 月 25 日開啟 Uber App，首頁上方的功能選單將出現耶誕雪橇圖示；滑動至畫面中間的服務選單，還能發現耶誕老人驚喜現身。即日起至 2027 年 1 月 3 日使用「優快送」寄件後，地圖上的機車圖示也換上載著禮物盒的限定造型，並由耶誕麋鹿陪伴包裹前行，讓使用 Uber App寄件體驗增添節慶氣氛。
-
-Uber 表示，迎接節慶送禮需求，「優快送」即日起至 12 月 31 日推出限定優惠。尚未使用過「優快送」的用戶，於Uber App 內輸入優惠序號【優快送耶誕禮】，即可享首趟優快送最高折抵新台幣 300 元優惠，限使用 1 趟；不限新舊用戶輸入優惠序號【優快送耶誕】，則可享 3 趟優快送 8 折優惠，每趟最高折抵新台幣 50 元。Uber One 會員除可享上述優惠外，每趟行程還可額外享有 8% Uber One 點數回饋，讓節慶送禮更便利、更實惠。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115039.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115040.jpg&q=75"></div>
-
-標籤：耶誕、包裹、Uber
 
 
 ---
@@ -656,11 +698,11 @@ Uber 表示，迎接節慶送禮需求，「優快送」即日起至 12 月 31 �
 
 央行生肖紀念套幣！ 母羊帶小羊限量7萬套
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114986.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114986.jpg"></div>
 
 台東溫泉秘境封閉！ 金崙野溪溫泉進行復建工程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114987.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114987.jpg"></div>
 
 藍質疑賴清德任內無死刑 綠曝盧秀燕曾減刑提案
 
@@ -688,9 +730,9 @@ Uber 表示，迎接節慶送禮需求，「優快送」即日起至 12 月 31 �
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114816.jpg&q=75"></div>
 
@@ -826,29 +868,29 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-【台灣大事件】南方澳大橋斷裂意外 台灣橋梁的極端天氣考驗｜華視新聞雜誌
+【還我清白】含冤14年 王隆昌獲無罪判決｜華視新聞雜誌
 
 影子歌后 林淑容的演藝人生 點亮昨夜星辰｜華視新聞雜誌
 
-農廢變綠金！鳳梨葉纖織衣製襪、葡萄藤種洋香瓜｜華視新聞雜誌
+【台灣大事件】南方澳大橋斷裂意外 台灣橋梁的極端天氣考驗｜華視新聞雜誌
 
-台灣流行音樂前進越南！女團魅力圈粉、恐龍躍登國際｜華視新聞雜誌
-
-【移工在台灣】照護新制試辦 迎來僱傭平權？｜華視新聞雜誌
-
-【還我清白】含冤14年 王隆昌獲無罪判決｜華視新聞雜誌
-
-外來種綠鬣蜥肆虐農田！南台灣最強獵龍部隊出動｜華視新聞雜誌
+台灣肉牛榮登米其林！青農新畜牧方程式 為永續鋪路｜華視新聞雜誌
 
 【台灣大事件】劉邦友血案 真相未明 真凶未緝｜華視新聞雜誌
 
 【別讓母語消失】客語小學堂上課囉！沉浸式教學 喚醒文化記憶｜華視新聞雜誌
 
-台灣之光！大墩國中舞蹈啦啦隊 熱血奪冠｜華視新聞雜誌
+台灣流行音樂前進越南！女團魅力圈粉、恐龍躍登國際｜華視新聞雜誌
 
-台灣肉牛榮登米其林！青農新畜牧方程式 為永續鋪路｜華視新聞雜誌
+【移工在台灣】照護新制試辦 迎來僱傭平權？｜華視新聞雜誌
+
+農廢變綠金！鳳梨葉纖織衣製襪、葡萄藤種洋香瓜｜華視新聞雜誌
 
 台海危機30週年！對峙的兩岸關係 韌性台灣全民防衛｜華視新聞雜誌
+
+台灣之光！大墩國中舞蹈啦啦隊 熱血奪冠｜華視新聞雜誌
+
+外來種綠鬣蜥肆虐農田！南台灣最強獵龍部隊出動｜華視新聞雜誌
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
@@ -878,9 +920,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -926,11 +968,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -952,10 +994,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F11%2F73%2F0d%2F1c11730d47ff24cb985cbca528365ef2.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/11/73/0d/1c11730d47ff24cb985cbca528365ef2.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F97%2F32%2F1e%2F9d97321e8d548bdaf81af89df4710fd8.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9d/97/32/1e/9d97321e8d548bdaf81af89df4710fd8.webp"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

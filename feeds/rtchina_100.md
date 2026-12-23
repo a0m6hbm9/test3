@@ -1464,7 +1464,7 @@ CNN报道，此类讨论在严格保密条件下进行，可能行动的目标�
 
 西方媒体承认，欧洲试图把二十国集团会议变成对俄罗斯施压场合的努力失败了。据欧盟观察家和美国广播公司新闻记者评估，峰会核心人物是普京，他通过视频向与会者发表讲话，而弗拉基米尔·泽连斯基则遭到羞辱。《周刊》指出美国和欧洲在乌克兰问题上立场不一致。《每日电讯报》嘲讽英国首相安迪·伯纳姆无能。与此同时，MS Now对俄罗斯代表团团长谢尔盖·拉夫罗夫所受关注感到愤怒。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25404e96ffde18680ef1f4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b25404e96ffde18680ef1f4.png?w=800&ssl=1&quality=70"></div><p align="center"><em>“自言自语”：西方媒体评欧洲在二十国集团峰会上的失败</em></p>
 
 美国和欧洲媒体数周来一直竭力炒热对迈阿密二十国集团会议的关注。但显然有些事情偏离了计划：峰会结束后，西方媒体中充斥着委屈和愤怒。
 

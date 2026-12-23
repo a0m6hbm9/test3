@@ -586,7 +586,7 @@ Halong Sailing Festival 2026
 
 要品尝这份独特的风味，最有趣的莫过于亲自挑选、采摘。穿行在一行行橙树之间，游客可以挑选饱满的果实，亲手摘下后直接在果园里品尝。对于带孩子出游的家庭来说，这也是一次亲近自然的好机会。孩子们既能观察橙树的生长特点，了解果农日常如何照料果树，也能亲身体验采摘的乐趣，感受丰收的喜悦。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif"></div><p align="center"><em>588-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>588-11zon.jpg</em></p>
 
 游客一家人在橙园里露营，享受悠闲时光。
 
@@ -644,7 +644,7 @@ Halong Sailing Festival 2026
 
 在实地巡逻中，双方执行了从1374号界碑至1377号界碑的巡逻任务，依法查处在北仑河口水域活动的“三无”船舶（无船名船号、无船舶证书、无船籍港）；严厉打击非法出入境、走私以及非法跨境运输货物等违法犯罪活动。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews/a3.jpg.avif"></div><p align="center"><em>a3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews/a3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>a3.jpg</em></p>
 
 巡逻人员在1377号界碑处进行检查。
 
@@ -962,7 +962,7 @@ Halong Sailing Festival 2026
 
 下午4时起，水面上的阳光渐渐柔和，陆门两岸也随之迎来一天中由白昼转入傍晚的时光。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja7Tyh_0O7tOM3IItGAgEB-0/anh-8195.jpg.avif"></div><p align="center"><em>anh-8195.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja7Tyh_0O7tOM3IItGAgEB-0/anh-8195.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>anh-8195.jpg</em></p>
 
 晴空之下，拜寨桥、缆车系统和太阳摩天轮将海湾两岸连接起来，共同构成一道亮丽的风景。
 
@@ -1294,7 +1294,7 @@ Halong Sailing Festival 2026
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
 
 钙麟国际集装箱码头一角。
 
@@ -1412,7 +1412,7 @@ Con Ong－Hòn Nét港区的物流作业。
 
 （本报讯）在2027年亚太经合组织（APEC）越南年期间，广宁市将承办两场重要的部长级会议，分别为预计于2027年9月举行的APEC中小企业部长级会议，以及预计于2027年10月举行的APEC财长会。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif"></div><p align="center"><em>1795157401520-apec-6766-jpg.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1795157401520-apec-6766-jpg.jpg</em></p>
 
 代表们在广宁实地考察各场会议相关活动的举办场地。
 
@@ -1632,7 +1632,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 高压氧治疗区面积为212平方米，配备2套单人高压氧舱系统和1套双舱室、8人位高压氧舱系统，日接诊能力约为50人次。近年来，患者对高压氧治疗的需求持续增长，2025年治疗量约为6500人次，2026年初至今已超过6000人次。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQkELH0O5Yiz73v_hAXCDaYpkzN-z8yo3rn7PLsGPKrYj3KUxKwxFZz-J0raujhh_uvIk-y6ACiz1EQtgQwWtURj3kXSNSYHGJho9Ti57rHDBLLBQlxpMSLWqn9R2ZwvQxKzvDSHOVlV_JqF0fyxjZE/1793704197951-5707271941080787528-5707271941080787528-ecbce3baee32d40a8d4ec90b23cc7ec7-11zon.jpg.avif"></div><p align="center"><em>1793704197951-5707271941080787528-5707271941080787528-ecbce3baee32d40a8d4ec90b23cc7ec7-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQkELH0O5Yiz73v_hAXCDaYpkzN-z8yo3rn7PLsGPKrYj3KUxKwxFZz-J0raujhh_uvIk-y6ACiz1EQtgQwWtURj3kXSNSYHGJho9Ti57rHDBLLBQlxpMSLWqn9R2ZwvQxKzvDSHOVlV_JqF0fyxjZE/1793704197951-5707271941080787528-5707271941080787528-ecbce3baee32d40a8d4ec90b23cc7ec7-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1793704197951-5707271941080787528-5707271941080787528-ecbce3baee32d40a8d4ec90b23cc7ec7-11zon.jpg</em></p>
 
 患者在单人高压氧舱内接受治疗。
 
@@ -1650,7 +1650,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 自2026年4月起，广宁市对进口货运车辆实施口岸基础设施使用费“零收费”政策。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFyLeCajhuW4f3sDdrnwi9vKggi79TsocPGOgVhIBp_ybaOoy7UVLUw2CUnOwLbtmO-pPMODQJL4xwFEGYojnZzijTxJphDQC6dduH5gSwLnzD_gw0GtPvU_I8KM6ycCzD1SdtoCfx0Q585YhgkzqgNOuA4nPOra_xE1Rsb1ivN5A/1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg.avif"></div><p align="center"><em>1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFyLeCajhuW4f3sDdrnwi9vKggi79TsocPGOgVhIBp_ybaOoy7UVLUw2CUnOwLbtmO-pPMODQJL4xwFEGYojnZzijTxJphDQC6dduH5gSwLnzD_gw0GtPvU_I8KM6ycCzD1SdtoCfx0Q585YhgkzqgNOuA4nPOra_xE1Rsb1ivN5A/1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg</em></p>
 
 经芒街国际口岸北仑河二桥区域的进出口货物
 
@@ -2130,7 +2130,7 @@ Athena Premium游轮全长110米，总面积达1万平方米，设有标准客�
 
 广宁市文化体育和旅游厅领导向广宁博物馆2026年第100万名游客Khampasong Dithyavong赠送纪念品。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP/1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVMhvQhmaWS5LlhvxVTL6Dmbn6BMG-m31qJXX6_sOT71tcWP83am_5Cy_J9PehFEKUXdJWqlGckLCIEKj3OmQD7QESRtV_KY57Vi0cp5TzYlaevbNk4h0JoK5DdcvWTIJxvbH2L8J0qdjD9QgLuyfJx5xOK7iYVXj9yAhPDdD8gP/1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1796898355016-7870456901296023148-7870456901296023148-641e099167bc560713f11c9c4097ef27-1-11zon.jpg</em></p>
 
 广宁博物馆—图书馆馆长杜决进向游客赠送纪念品。
 
@@ -2458,7 +2458,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 上午10时，游客仍排着长队等候乘坐索道。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X/yt3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>yt3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X/yt3.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>yt3.jpg</em></p>
 
 游客在安子山花安寺礼佛。
 

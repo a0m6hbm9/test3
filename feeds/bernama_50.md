@@ -1,8 +1,6 @@
 ### 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
-*2026-12-23 16:15｜BERNAMA*
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+*2026-12-23 17:11｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa370cdef296b7ce00e3eeb1fbab8a9f6b2b830deb816&q=75"></div>
 
@@ -16,15 +14,31 @@
 
 他说，首相上周曾数次联系他，商讨有关委任事宜，但他要求此事必须先与巫统主席拿督斯里阿末扎希讨论。
 
-RelatedNews Recommended
+针对安华指部分国阵部长已向国家元首苏丹依布拉欣陛下表明愿意继续为政府服务，卡立诺丁表明尊重其声明，但仍会提交辞职信。
 
-苏海利民事诉讼案：地庭2月12日审裁两项申请
+他说，自己不清楚其他国阵部长的立场，并促请媒体直接向他们了解。
 
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
+“重点是，我们响应党的指示，向首相提呈辞职信。接下来会发生什么就有待观察。目前局势还不明朗。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791-medium&q=75"></div>
+另一方面，卡立诺丁指出，我国有望全额收回此前为采购海军打击导弹（NSM）系统而支付给一家挪威公司的款项，目前双方谈判已进入最后阶段。
 
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
+他说，已与相关公司达成基本共识，只剩一两项事项有待解决，之后便可敲定协议文件。
+
+“通过谈判，我们已确保至少能取回此前已支付的所有款项。我相信协议签署后，我们不会蒙受损失，能够取回所有已支付的款项。”
+
+他说，待协议文件敲定后，可能由接任国防部长者公布有关协议。
+
+据此前报道，挪威政府以保护国家安全为由，撤销向马来西亚出口NSM反舰导弹及其发射系统的许可证。
+
+根据康斯伯格防务与航天公司（KDA）网站资料，大马皇家海军与KDA于2018年4月签署NSM采购合约，合约价值1亿2400万欧元（约5亿7190万令吉），旨在为马来西亚6艘新型濒海战斗舰（LCS）配备该型导弹。
+
+他说，政府此前已宣布采购土耳其Roketsan公司生产的导弹，以取代NSM，目前谈判重点是加快向大马皇家海军交付导弹。
+
+他提到，我国已要求优先供应目前为土耳其海军生产的导弹，让我国可在约一年内接收导弹，而非原定的36个月。
+
+他指出，这项采购将完善LCS的舰对舰作战能力，同时满足此前提出的相关能力需求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e-medium&q=75"></div>
 
 標籤：卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议、news malaysia
 
@@ -165,8 +179,6 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 声明指出，起诉人对苏海利提出的4 项法律诉因，分别为非法拘留、袭击、殴打及诽谤。
 
 此前，这两名警员的代表律师卡马希山说，随着苏海利于10月21日在刑事法典第323条文（蓄意伤人）之下被控，他们入禀民事诉讼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791-medium&q=75"></div>
 
 標籤：苏海利民事诉讼案：地庭2月12日审裁两项申请、news malaysia
 
@@ -338,11 +350,45 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 
 ---
+### 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+*2026-12-23 16:29｜BERNAMA*
+
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6?w=800&ssl=1&quality=75"></div>
+
+（马六甲23日马新社讯）尽管巫统和国阵表明立场不再支持团结政府，但马六甲州政府和联邦政府将继续维持良好关系。
+
+甲州首席部长拿督斯里阿都拉勿夫说，政治分歧不应影响政府履行职责，确保人民的福祉与发展持续获重视。
+
+他说：“虽然政治理念各异，但人民并没有因此而改变……那是我们必须服务的人民。”
+
+他今天出席甲州第16届第一季第一次（特别）会议后，在记者会上这么说
+
+另一方面，阿都拉勿夫说，州政府也不会仅因某个地区的居民不支持组织政府的政党，而边缘化相关地区。
+
+在11月14日举行的第16届甲州选举中，国阵和国盟竞逐28个议席，成功拿下24席，随后共同组织州政府，希盟则赢得4席。
+
+RelatedNews Recommended
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e-medium&q=75"></div>
+
+苏海利民事诉讼案：地庭2月12日审裁两项申请
+
+標籤：甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责、news malaysia
+
+
+---
 ### 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
 *2026-12-23 14:44｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734?w=800&ssl=1&quality=75"></div>
 
 （布城23日马新社讯）大马反贪污委员会将把资源与专业集中在高贪污风险领域，尤其是涉及公共利益的领域，作为该机构明年的战略重点。
 
@@ -358,8 +404,6 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 他补充，必须关注关键领域的后备官员培养，以确保反贪会专业能力得以传承与延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791-medium&q=75"></div>
-
 標籤：反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力、news malaysia
 
 
@@ -368,7 +412,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 *2026-12-23 13:10｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6113c9c8044cc6857769787507b587776249621d365b2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6113c9c8044cc6857769787507b587776249621d365b2?w=800&ssl=1&quality=75"></div>
 
 （乔治市23日马新社讯）尽管接获多宗汽油质量投诉，槟城国内贸易及生活成本部采集的135份RON95汽油样本中，只有一份样本的含水量略微超出允许水平。
 
@@ -393,38 +437,6 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 有关课题于今年10月初开始受到关注，当时社交媒体流传有关RON95汽油中混有水分的指控，并将此问题与一些车主在槟城数家油站添油后出现车辆故障联系起来。
 
 標籤：槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标、news malaysia
-
-
----
-### 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
-
-*2026-12-23 10:15｜BERNAMA*
-
-丹州明年起强制零售商用eCOSS·加强管
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e&q=75"></div>
-
-（哥打峇鲁23日马新社讯）吉兰丹国内贸易及生活成本部将从2027年1月1日起，强制所有袋装食油零售商使用补贴食用油稳定价格计划（eCOSS）系统，以加强管制补贴食油的分销，并防止补贴流失。
-
-吉兰丹内贸部主任哈尼夫尤沙布拉指出，实施该系统旨在确保补贴食油供应充足，同时避免滥用或分发给不符合资格者。
-
-他最近向马新社说，之前有部分零售商尚未使用eCOSS系统，导致袋装食油供应管理可能出现纰漏。
-
-“从明年1月1日起，我们将确保每家零售商使用eCOSS系统，而消费者也必须通过手机使用该系统购买食油。
-
-“这是政府管制补贴流失的其中一项措施，确保食油供应分配到正确的地方。”
-
-哈尼夫说，目前每笔交易的袋装食油购买限额为3包。
-
-他说，内贸部将优先加强宣导工作，确保零售商了解使用该系统的必要性，之后才对不遵守规定者采取执法行动。
-
-“不过，如果我们发现持续违规，包括未使用eCOSS系统，可能会对有关零售商采取行动。”
-
-他说，该部也可向总部索取报告，以掌握已注册及尚未使用该系统的零售商人数。
-
-他说，eCOSS系统被视为加强补贴食油供应监督的重要措施，同时有助于政府识别分销链中的违规行为。
-
-標籤：丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失、news malaysia
 
 
 ---
@@ -566,11 +578,11 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 RelatedNews Recommended
 
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -630,6 +642,44 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
+### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
+*2026-12-23 16:26｜BERNAMA*
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动
+
+毛里求斯埃本, Dec 23 (Bernama) -- 在分秒必争的市场中，交易者需要的不仅仅是进入金融市场的渠道， 更需要清晰的信息、充分的掌控力，以及一个能够跟上自身交易节奏的平台。 正是秉持这一理念，全球差价合约 (CFD) 经纪商 PU Prime 在 2026 年 Myfxbook 大奖中获评“最佳移动交易应用奖”，标志着其在持续打造更清晰、更直观交易体验的道路上迈出了重要一步。 数月前，PU Prime 于 2026 年 9 月推出了经过全面改版的旗舰移动交易应用，以践行其品牌倡议 “A Clearer Way to Trade”（更清晰的交易方式） 。
+
+Myfxbook 是成熟的在线交易分析与社区平台，截至 2026 年 8 月，其全球活跃用户已超过 500 万。 此次获奖让 PU Prime 的移动交易体验在国际交易社区中备受瞩目。 随着移动设备日益成为日常交易不可或缺的一部分，交易者对交易平台的期望也在不断变化。 具有竞争力的定价和高效的交易执行依然至关重要，但交易者能否便捷地获取信息、了解市场情况并管理自己的持仓，也变得同样重要。
+
+认识到这一趋势后，PU Prime 在着手改版应用时提出了一个核心问题：如何在不增加不必要复杂性的前提下，改善交易体验？
+
+PU Prime 并非只是为应用换个外观，而是着重重新思考交易者与平台的交互方式。 改版后的应用在更直观的界面中，整合了跟单交易 (Copy Trading)、持仓管理 (Position Management) 和整合式市场资讯等核心功能，旨在减少交易全程中的操作摩擦。 PU Prime 提供涵盖 1,000 多种交易工具的多资产产品，应用下载量超过 4,000 万次。重新设计的移动应用为交易者提供了更简便的账户与持仓管理方式。
+
+Myfxbook 大奖依据经核实的交易者评价、真实交易账户数据、整体客户体验，以及 Myfxbook 专家小组的评估，对经纪商进行评选。 对 PU Prime 而言，此次获奖不仅是一项行业荣誉， 更体现了围绕交易者需求开展技术研发的重要性——真正有意义的改进超出视觉设计的范畴，延伸至日常交易体验。
+
+“我们认为，对交易者而言，一款交易应用的真正价值体现在日常使用的点滴之中，无论是查看持仓、跟踪市场动态，还是判断是否需要采取行动，” PU Prime 董事总经理 Daniel Bruce 表示， “在着手设计用户界面和用户体验之前，我们首先明确了需要改进的环节，并重点考虑如何让交易者的交易体验更加直观、流畅。”
+
+更清晰的前行之路 迈入 2027 年之际，这一奖项并非 PU Prime 努力的终点，而是朝着简化交易体验这一更宏大目标迈出的又一步。 PU Prime 将持续的技术创新与以用户为中心的优化作为发展战略的核心，始终致力于构建一个能够与现代交易者需求同步演进的交易生态系统。
+
+因为在日益复杂的金融世界中，更好的交易体验并不一定意味着更多功能， 而是让交易者更容易获取真正重要的信息和功能。 这正是 PU Prime 对 “A Clearer Way to Trade”（更清晰的交易方式） 的愿景。
+
+PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值得信赖的 差价合约经纪商 。 目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。 PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
+
+媒体垂询，请联系： media@puprime.com
+
+本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/68ce6a09-a442-49d5-91ae-57638393907d
+
+SOURCE: Pacific Union Seychelles Limited
+
+DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e-medium&q=75"></div>
+
+標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
+
+
+---
 ### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
 
 *2026-12-23 14:14｜BERNAMA*
@@ -668,275 +718,13 @@ SOURCE: YYForce Inc.
 
 
 ---
-### 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-*2026-12-22 18:15｜BERNAMA*
-
-内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64&q=75"></div>
-
-（吉隆坡22日马新社讯）通讯部长拿督斯里法米指出，随着内阁阵容有变动，首相拿督斯里安华已指示所有现任部长继续履行各自职务。
-
-他说，这是首相今午在布城举行的公正党领导层会议上所传达的讯息之一。
-
-“首相也已指示现任部长继续履行职责，包括接任乡村及区域发展部的拿督斯里赛夫丁纳苏申。
-
-“（接掌内政部的）首相本人，也已开始指示处理内政部的数项事务，包括涉及罪案的课题。”
-
-他今日出席以“媒体还在呼吸吗？影响力、信任与未来”雪州媒体鸡尾酒论坛后，在记者会上这么说。
-
-法米提到，会议也讨论首相在218名国会议员中，获得126人支持。
-
-针对有人指内阁改组旨在分裂巫统，法米质疑，既然有关人事变动已获得国家元首苏丹依布拉欣御准，巫统究竟想要传达什么讯息？
-
-他说，这也包括委任拿督斯里卡立诺丁，取代拿督斯里阿末扎希出任副首相。
-
-“这项安排已获陛下御准，巫统究竟想传达什么讯息？阿末扎希又想传达什么？”
-
-RelatedNews Recommended
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
-
-
----
-### 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
-
-*2026-12-23 09:09｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18&q=75"></div>
-
-（吉隆坡22日马新社讯）民主行动党秘书长陆兆福指出，该党将继续支持及信任拿督斯里安华出任首相，并支持昌明政府继续执政，直至第15届国会任期届满。
-
-他在文告中说，这是基于昌明政府目前仍获得至少126名国会议员的支持而作出的决定。
-
-他说，行动党也支持政府加快落实体制改革的努力，包括打击贪腐，以及推行能够提高人民收入与福祉的经济政策。
-
-“鉴于昌明政府仍获得至少126名国会议员支持，行动党认为，安华领导的政府应继续执政，直至第15届国会任期结束。
-
-“在剩余约12个月的任期内，行动党支持昌明政府加快落实体制改革、打击贪腐，以及推行能够提高人民收入与福祉的经济政策。”
-
-针对国阵兼巫统主席拿督斯里阿末扎希撤回对昌明政府支持的声明，陆兆福指出，阿末扎希再次归咎行动党，为撤回支持的决定寻找理由。
-
-“正如我所预料，巫统主席再次老调重弹，在为撤回对昌明政府的支持寻找理由时，把责任归咎于行动党，延续他们‘一切都是行动党的错’的口号。
-
-“令人费解的是，就在一周前，巫统最高理事会决定继续留在昌明政府，当时行动党留在政府内并未引起任何异议，如今却出现不同说法，前后才相隔一周！”
-
-陆兆福提到，尽管面对各种指责及政治博弈，行动党领袖仍将专注于其使命与职责，致力于建设一个先进及进步的马来西亚。
-
-巫统最高理事会昨日召开特别会议，一致决定拒绝接受任何内阁职位委任，包括副首相职，并维持撤回对安华领导的团结政府支持的立场。
-
-標籤：陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】、news malaysia
-
-
----
-### 218名议员中获126人支持 · 安华：行政事务照常运作
-
-*2026-12-22 17:46｜BERNAMA*
-
-218名议员中获126人支持 · 安华：行政
-
-218名议员中获126人支持 · 安华：行政事务照常运作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283&q=75"></div>
-
-（布城22日马新社讯）首相拿督斯里安华说，尽管当前政治局势出现变化，但政府的行政事务仍照常进行。
-
-他说，包括首相署、政府首席秘书在内的所有相关单位，将确保政府的运作在年终假期期间顺利进行。
-
-“所有事务照常进行，我已要求所有人继续如常履行职责。”
-
-不过，安华指出，官员必须随时待命，以确保在这段期间，任何紧急的政府事务都能适时获得处理。
-
-较早前，安华今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播说，他已与各政党领袖讨论昌明政府的行政地位及未来方向。
-
-他说，参与讨论者包括来自希望联盟、砂拉越政党联盟、沙巴人民联盟（GRS）、民兴党、统民党（MUDA），还有无党籍和土著团结党的国会议员。
-
-他还说，在218名国会议员中，他已掌握126人的支持。
-
-RelatedNews Recommended
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
-
-
----
-### 沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
-
-*2026-12-22 17:23｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb&q=75"></div>
-
-（亚庇22日马新社讯）沙巴民主和谐党（KDM）及2名独立议员表态，支持首相拿督斯里安华领导的团结政府，直至任期届满为止。
-
-社会民主和谐党（KDM）署理主席兼哥打马鲁都区国会议员拿督威特伦巴汉达说，国家政治稳定至关重要，有助于确保发展持续进行，并保障人民福祉。
-
-他今日发文告说，他支持首相领导，是基于确保政治稳定及国家发展的必要性。
-
-其胞弟，即无党籍古达区国会议员拿督威顿则在其面子书发文告，表达支持现任政府继续执政，直至国会解散。
-
-他指出，其立场是以人民利益为依归，将人民利益置于任何政党利益之上，同时考量其选区社区的发展需求及社会经济状况。
-
-“政府持续执政对于确保发展议程、经济复苏及改善人民福祉的努力得以落实，至关重要。我将继续发挥建设性作用，支持有利于人民的政策。”
-
-另一名无党籍议员，即拿督赛阿布胡申在一篇文告说，其立场建立在3项核心原则之上，即人民福祉、政治稳定及加强国家经济。
-
-他说，国家必须从第14届全国大选后的动荡政治时期汲取教训，当时，国家在同一个国会任期内经历3名不同首相领导，这凸显政府行政延续性及政治稳定的重要性。
-
-“自2022年11月以来的4年间，在首相拿督斯里安华领导下，马来西亚取得非常正面的经济进展。”
-
-昨天早上，扎希以国阵主席身份宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
-
-巫统最高理事会也于昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
-
-標籤：沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满、news malaysia
-
-
----
-### 指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
-
-*2026-12-22 16:26｜BERNAMA*
-
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F461a75277375f57801efd9e82014ef6f6b2a342855034&q=75"></div>
-
-（吉隆坡22日马新社讯）首相拿督斯里安华说，昌明政府将采取更迅速和严厉的行动打击贪污、毒品走私及金融犯罪活动。
-
-他说，政府目前依然致力于加强国家经济，以提升整体幸福，及为人民谋福祉。
-
-他今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播中这么说。
-
-另外，安华在直播宣布后也提到，国阵与希盟签署的协议，已清除阐明政府必须做满5年任期。
-
-“在2022年11月22日，国阵与希盟初期同意政治合作，以组织团结政府，我不想长篇大论，但是，如果有挑起这个问题的话（可供作参考）。”
-
-他说，当中的条文阐明，双方同意国会的执政期，在届满前不会解散，而政府将会维持满5年的任期。
-
-RelatedNews Recommended
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
-
-
----
-### 空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
-
-*2026-12-22 15:52｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"></div>
-
-（吉隆坡22日马新社讯）警方于12月17日突击搜查沙巴斗湖一间民宅，相信是警方正在通缉一名利用空军资产走私毒品集团的关键人物的名下资产。
-
-武吉阿曼全国警察毒品罪案调查局总监拿督胡申说，警方也在突击搜查行动中扣押两辆四轮驱动车，分别是丰田普拉多（Toyota Prado）和福特游骑侠（Ford Ranger）。
-
-他接受马新社询问时说：“调查仍在进行中，我们怀疑嫌犯利用这些车辆走私和分销毒品。”
-
-他也不排除将展开数轮后续突击搜查行动，以鉴定该集团通过分销毒品活动收益所获的资产。
-
-目前，警方积极追踪数人，包括一名绰号为“迈克”的男子，即47岁的洪裕轩（Ang Yue Suien）相信是整个集团的首脑，以及4名嫌犯分别是38岁的哈里依拉旺，又称“阿耶”（Aye）或“阿吉”（Aji）、34岁的邓顺泉（Thomas Then Soon Chuan），以及34岁的夫妻档纳兹里法费沙和努鲁莱达。
-
-另一名主嫌大卫乌丁日前在北加里曼丹省打拉根落网后，已于本月17日被引渡回国。
-
-目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
-
-此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
-
-標籤：空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动、news malaysia
-
-
----
-### 部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】
-
-*2026-12-23 09:09｜BERNAMA*
-
-部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584&q=75"></div>
-
-（吉隆坡22日马新社讯）首相拿督斯里安华指出，国阵的部分正副部长，已向国家元首苏丹依布拉欣陛下表明，同意继续为政府服务。
-
-他说，他今早面圣时，已向陛下禀报数名国阵的正副部长的辞职意愿，因此，陛下谕令等候他们的辞呈。
-
-鉴于一些正副部长表明愿意继续服务，因此，他宣布展延一切决定，特别是关于内阁领导层的职务，以便先获取这方面的说明。
-
-另外，安华强调，与国阵签署的协议以组织团结政府，是支持当今政府满5年的执政期。
-
-“因此，我看到有很大的空间，以便更快速的启动改革议程，这包括透过2035年土著经济转型计划（PuTERA35），强化土著及马来社会，不被如之前养成的政治精英群体所独占。
-
-“我们也致力于继续强化巩固伊斯兰的议程。”
-
-此外，安华指出，政府将继续致力于加强国家经济，确保经济发展能转化为提升人民福祉。
-
-“我们的重点始终是加强国家经济、提升人民福祉，以及维护人民利益。”
-
-RelatedNews Recommended
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】、news malaysia
-
-
----
-### 连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
-
-*2026-12-22 17:59｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f270664344d37d63004c25d899fb9d86b2a23bd54980&q=75"></div>
-
-（吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
-
-据了解，嫌犯今日凌晨在吉隆坡国际机场（KLIA）被捕，随后被带往位于增江的吉隆坡中央扣留所，等待延扣程序。
-
-这名男子身穿橙色扣留服，手持拐杖，于中午约12时05分抵达AMLA办公室。
-
-据悉，警方今日将针对这项逮捕行动发表文告。
-
-媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
-
-12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
-
-警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
-
-此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
-
-较后，反洗黑钱罪案调查组主任拿督法兹利指出，该名金店创办人已遭延扣6天，以协助调查连锁金店的洗黑钱案件。
-
-他今日发文告说，目前调查工作还在进行，警方将根据所掌握的事实、证据及调查结果，并依据现行法律规定，采取进一步行动。
-
-“民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
-
-標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
-
-
----
 ### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
 *2026-12-21 20:38｜BERNAMA*
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -980,7 +768,7 @@ RelatedNews Recommended
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -1022,7 +810,7 @@ RelatedNews Recommended
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -1076,7 +864,7 @@ RelatedNews Recommended
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -1110,7 +898,7 @@ RelatedNews Recommended
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -1140,7 +928,7 @@ RelatedNews Recommended
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -1184,7 +972,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -1216,7 +1004,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1230,11 +1018,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 RelatedNews Recommended
 
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -1246,7 +1034,7 @@ RelatedNews Recommended
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1256,11 +1044,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1270,7 +1058,7 @@ RelatedNews Recommended
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1300,7 +1088,7 @@ RelatedNews Recommended
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1340,7 +1128,7 @@ RelatedNews Recommended
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1366,7 +1154,7 @@ RelatedNews Recommended
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1492,11 +1280,11 @@ Multiverse Computing
 
 RelatedNews Recommended
 
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
-
-反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
@@ -1789,35 +1577,3 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
-
-
----
-### YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
-
-*2026-12-16 15:53｜BERNAMA*
-
-YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748
-
-董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股
-
-新加坡, Dec 16 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，简称为“YYForce”或“公司”) 是一家 AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布，其董事会已批准，且公司已签订一份日期为 2026 年 12 月 15 日的私下协商股份回购协议，从股东 Ren Yinan 处回购 75,748 股 A 类普通股，现金总对价为 75,748 美元，即每股 1.00 美元。
-
-该 75,748 股 A 类普通股约占公司目前已发行 1,508,929 股 A 类普通股的 5.02%。回购交割后，所回购股份将由公司作为库存股持有，使已发行 A 类普通股数量减少至 1,433,181 股。
-
-在授权该交易前，董事会审阅了公司截至 2026 年 10 月 31 日的管理账目，并确认 YYForce 符合《BVI 商业公司法》及其公司章程项下的所有法定偿付能力要求。
-
-YYForce Inc. 董事会主席兼首席执行官 Mike Fu 表示：“此次私下协商的股份回购体现了我们严谨的资本配置方式，以及优化股本结构的承诺。该交易符合我们为股东创造长期价值的重心。”
-
-YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关股份回购完成情况及时间、对公司股本预期影响以及公司资本配置目标的陈述。
-
-这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括交割条件的满足；适用法律及偿付能力要求；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
-
-YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
-
-SOURCE: YYForce Inc.
-
-標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia

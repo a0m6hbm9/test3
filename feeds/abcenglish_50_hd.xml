@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T07:54:03+00:00</updated>
+  <updated>2026-12-23T08:58:55+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/beached-whale-in-port-augusta-dies-prompting-shark-warning/107533346</id>
+    <title>Beached whale in Port Augusta dies, prompting shark warning</title>
+    <updated>2026-12-23T08:58:55+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius</name>
+    </author>
+    <content type="html"><![CDATA[<p>A potentially rare fin whale beached near Port Augusta has died, with warnings issued to steer clear of its carcass.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/beached-whale-in-port-augusta-dies-prompting-shark-warning/107533346"/>
+    <summary>A potentially rare fin whale beached near Port Augusta has died, with warnings issued to steer clear of its carcass.</summary>
+    <category term="Animals"/>
+    <category term="Marine Biology"/>
+    <published>2026-12-23T08:58:55+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/nt-youth-court-13yo-bailed-attack-on-grandma/107532558</id>
     <title>13yo accused of carjacking bailed to facility in another town</title>
@@ -371,19 +386,5 @@
     <category term="National Security"/>
     <category term="Cyber Crime"/>
     <published>2026-12-23T02:14:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100</id>
-    <title>Twin sisters and children earn karate black belt on same day</title>
-    <updated>2026-12-23T02:07:13+00:00</updated>
-    <author>
-      <name>Jessica Stewart</name>
-    </author>
-    <content type="html"><![CDATA[<p>There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100"/>
-    <summary>There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.</summary>
-    <category term="Karate"/>
-    <published>2026-12-23T02:07:13+00:00</published>
   </entry>
 </feed>

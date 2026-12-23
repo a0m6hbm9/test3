@@ -52,17 +52,17 @@
 
 
 ---
-### 阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
+### 阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
 
-*2026-12-21*
+*2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F4409c1f3e32ec23f239fd3dfe4793e0c.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fddfb56f45b20d2dee43c2a810e1d4d57.webp&q=75"></div>
 
-阿尔及利亚接收6名在马里遭武装恐怖组织绑架逾一年的中国公民
+阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
 
-2026年十二月21日 周一 15:42
+2026年十二月22日 周二 15:45
 
-阿尔及尔——据阿尔及利亚国防部（MDN）周一发布的一份新闻稿称，在开展高质量情报行动之后，阿尔及利亚于周日通过人民国民军（ANP）总参谋部军队安全部门，接收了6名中国公民；他们此前在马里北部被隶属于“伊斯兰国”组织的一个恐怖团伙绑架逾一年。
+阿尔及尔——人民国民军（ANP）总参谋部安全部门接收六名中国公民一事在国际媒体间引发强烈反响。这六名中国公民此前在马里北部遭隶属于“伊斯兰国”（EI）的恐怖组织绑架逾一年。国际舆论普遍肯定了阿尔及利亚的行动效能及其在萨赫勒地区的稳定作用。
 
 
 ---
@@ -80,17 +80,15 @@
 
 
 ---
-### 阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
+### 阿塔夫抵达莫斯科出席第七届阿俄合作论坛
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fddfb56f45b20d2dee43c2a810e1d4d57.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff743166fbfccd6a24d3aa0594354eaf8.webp&q=75"></div>
 
-阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
+2026年十二月22日 周二 17:48
 
-2026年十二月22日 周二 15:45
-
-阿尔及尔——人民国民军（ANP）总参谋部安全部门接收六名中国公民一事在国际媒体间引发强烈反响。这六名中国公民此前在马里北部遭隶属于“伊斯兰国”（EI）的恐怖组织绑架逾一年。国际舆论普遍肯定了阿尔及利亚的行动效能及其在萨赫勒地区的稳定作用。
+阿尔及尔——外交部发布公报称，受共和国总统阿卜杜勒-马吉德·特本指派，国务部长、外交、海外侨民及非洲事务部长艾哈迈德·阿塔夫于周二抵达莫斯科，出席部长级第七届阿俄合作论坛会议。
 
 
 ---
@@ -284,23 +282,11 @@
 
 
 ---
-### 阿塔夫抵达莫斯科出席第七届阿俄合作论坛
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff743166fbfccd6a24d3aa0594354eaf8.webp&q=75"></div>
-
-2026年十二月22日 周二 17:48
-
-阿尔及尔——外交部发布公报称，受共和国总统阿卜杜勒-马吉德·特本指派，国务部长、外交、海外侨民及非洲事务部长艾哈迈德·阿塔夫于周二抵达莫斯科，出席部长级第七届阿俄合作论坛会议。
-
-
----
 ### 国民议会：阿尔及利亚－埃及议会友好小组成立
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde4ef76a8e33fd3a7c922145eefe47e7.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de4ef76a8e33fd3a7c922145eefe47e7.webp?w=1200&ssl=1&quality=75"></div>
 
 国民议会：阿尔及利亚－埃及议会友好小组成立
 
@@ -314,7 +300,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa968132ec0d2afd958afc32a35b3b175.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/a968132ec0d2afd958afc32a35b3b175.webp?w=1200&ssl=1&quality=75"></div>
 
 首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
 
@@ -356,7 +342,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fbca678d67c9ba8b656dc2fdcac22e5ba.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/bca678d67c9ba8b656dc2fdcac22e5ba.webp?w=1200&ssl=1&quality=75"></div>
 
 便利进出国家领土的措施延长至2027年底
 
@@ -370,7 +356,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/3f5fedc0c48c3ee57e778a01e14570c8.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月22日 周二 20:02
 
@@ -382,7 +368,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9a2ac2b00d409d1d334e0addfcb7faea.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/9a2ac2b00d409d1d334e0addfcb7faea.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月22日 周二 19:18
 
@@ -394,7 +380,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6a76d97c11e6d7e6afbaf2abd2ffd72c.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/6a76d97c11e6d7e6afbaf2abd2ffd72c.webp?w=1200&ssl=1&quality=75"></div>
 
 布泽格扎强调采取综合视角以强化水安全并应对气候挑战的重要性
 
@@ -408,7 +394,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F77228a50c1e35e9d6c337f031de84794.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/77228a50c1e35e9d6c337f031de84794.webp?w=1200&ssl=1&quality=75"></div>
 
 库伊德里主持药用胶囊生产工业单位落成典礼
 
@@ -422,7 +408,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F02135365b891578a114b5c1b88302a9c.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/02135365b891578a114b5c1b88302a9c.webp?w=1200&ssl=1&quality=75"></div>
 
 发布2026年度工作总结并签署多项行业协议
 
@@ -436,7 +422,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fed16466030f50e5bdbeadaa7f980e41c.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ed16466030f50e5bdbeadaa7f980e41c.webp?w=1200&ssl=1&quality=75"></div>
 
 专家与协会高度评价共和国总统保护国民经济的决心
 
@@ -450,7 +436,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -474,7 +460,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -498,7 +484,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -522,7 +508,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -546,7 +532,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=1200&ssl=1&quality=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -566,7 +552,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=1200&ssl=1&quality=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

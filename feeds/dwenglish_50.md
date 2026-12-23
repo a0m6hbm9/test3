@@ -1,3 +1,33 @@
+### Germany: AfD hires ex-criminal in state Justice Ministry — reports
+
+*2026-12-23 08:45*
+
+Felix Cassel, who hit protesters with his car in 2019, has reportedly been tapped as the Justice Ministry office chief in Saxony-Anhalt. DW has more.
+
+標籤：News
+
+
+---
+### Spending Christmas alone: How loneliness affects us
+
+*2026-12-23 08:37*
+
+Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.
+
+標籤：Germany
+
+
+---
+### India-Bangladesh ties turn icy as ​Sheikh Hasina plans return
+
+*2026-12-23 08:25*
+
+Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.
+
+標籤：News
+
+
+---
 ### Hollywood monument Clint Eastwood has died
 
 *2026-12-23 07:57*
@@ -22,7 +52,7 @@ The countdown to Ebola-free status began when the last patient was discharged fr
 
 *2026-12-23 06:21*
 
-At least one person was killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child. Russia confirmed carrying out a "massive strike."
+At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed carrying out a "massive strike."
 
 標籤：News
 
@@ -165,36 +195,6 @@ Power moves on the Horn of Africa threaten to rattle the entire region. The lay 
 The United Nations Security Council has recommended Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She would become the first woman to lead the world body, even if briefly.
 
 標籤：News
-
-
----
-### Syrian mother, daughter stuck at Munich Airport amid asylum dispute
-
-*2026-12-22 15:24*
-
-The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.
-
-標籤：News
-
-
----
-### Can West fend off North Korea's cryptocurrency hackers?
-
-*2026-12-22 14:39*
-
-Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.
-
-標籤：World
-
-
----
-### Iran-US conflict: Will tensions escalate again in 2027?
-
-*2026-12-22 14:39*
-
-Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?
-
-標籤：World
 
 
 ---
