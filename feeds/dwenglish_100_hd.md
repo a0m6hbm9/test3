@@ -1,3 +1,33 @@
+### Balochistan attack hits Pakistan's mineral ambitions
+
+*2026-12-23 14:15*
+
+A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
+
+標籤：World
+
+
+---
+### DR Congo: Fighting threatens efforts to contain Ebola
+
+*2026-12-23 13:41*
+
+As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.
+
+標籤：World
+
+
+---
+### German cities turn to controversial tax to bolster budgets
+
+*2026-12-23 13:33*
+
+Many German state governments have large budget deficits, and they are raising taxes to offset the financial blow. One levy is particularly controversial.
+
+標籤：Business
+
+
+---
 ### Can the US and China preserve their brittle truce in 2027?
 
 *2026-12-23 12:09*
@@ -165,36 +195,6 @@ Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in 
 Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.
 
 標籤：News
-
-
----
-### EU pushes back against new US export controls on AI chips
-
-*2026-12-22 19:35*
-
-The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.
-
-標籤：News
-
-
----
-### Lebanon: Ex-president Michel Aoun slams port blast indictment
-
-*2026-12-22 18:38*
-
-Aoun said "I am the one who accuses" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.
-
-標籤：News
-
-
----
-### Hezbollah's protests grow as Lebanon, Israel push disarmament
-
-*2026-12-22 17:11*
-
-As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.
-
-標籤：World
 
 
 ---

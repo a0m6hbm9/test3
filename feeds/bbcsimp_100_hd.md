@@ -22,7 +22,7 @@
 
 一些英國政界人士及人權組織敦促英國政府和首相貝安德（Andy Burnham）對有關報導作出回應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 保守黨國會下議院議員艾麗西亞·卡恩斯（Alicia Kearns）星期二在社交平台X發文寫道：「首相必須緊急取得有關（黎智英）健康狀況的最新消息，並確保英國官員能夠接觸他，以評估其健康狀況。」
 
@@ -310,7 +310,7 @@ PA Media
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
@@ -686,7 +686,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 ---
 ### 「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體
 
-*2026-12-22 13:45*
+*2026-12-23 14:43*
 
 「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體
 
@@ -842,6 +842,8 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
 中國商務部新聞發言人22日 在答記者問時表示 ，美方此舉泛化國家安全，嚴重破壞國際經貿秩序。他並稱，該法案違背市場規律，嚴重衝擊全球產供鏈穩定；嚴重阻礙科技普惠發展與良性競爭。
@@ -859,8 +861,6 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -926,7 +926,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 
@@ -2263,6 +2263,8 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 世衛組織20日的疫情通報稱 ，50多歲男患者早於11月21日入院，入院前九天開始出現寒顫和肌肉疼痛症狀，並在症狀出現六天後發燒和咳嗽。他目前已經康復。
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 

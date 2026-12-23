@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T13:18:40+00:00</updated>
+  <updated>2026-12-23T14:08:12+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-23T05:21:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqgkk722013zo</id>
-    <title>Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire</title>
-    <updated>2026-12-23T13:01:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+    <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
+    <title>Deadly Russian strike on Kyiv damages residential buildings and a school</title>
+    <updated>2026-12-23T14:08:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqgkk722013zo"/>
-    <summary>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.</summary>
-    <published>2026-12-23T13:01:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cwlyylmzlme2o"/>
+    <summary>The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.</summary>
+    <published>2026-12-23T14:08:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqy00g67lxndo</id>
@@ -53,42 +53,42 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
     <title>Farage to receive state-funded armed security after increase in threats</title>
-    <updated>2026-12-23T12:35:17+00:00</updated>
+    <updated>2026-12-23T13:33:31+00:00</updated>
     <content type="html"><![CDATA[<p>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"/>
     <summary>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.</summary>
-    <published>2026-12-23T12:35:17+00:00</published>
+    <published>2026-12-23T13:33:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq622mjrxxrdo</id>
-    <title>Anthropic AI agents could lie, cheat and bypass safety controls, says independent report</title>
+    <title>Anthropic's internal AI agents could cheat safety controls, report says</title>
     <updated>2026-12-23T12:36:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.
+    <content type="html"><![CDATA[<p>Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"/>
-    <summary>Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.</summary>
+    <summary>Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.</summary>
     <published>2026-12-23T12:36:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c8r4gyq79eygo</id>
-    <title>Mistletoe claims world record for its super-sized genome</title>
-    <updated>2026-12-23T06:00:05+00:00</updated>
-    <content type="html"><![CDATA[<p>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
+    <id>https://www.bbc.co.uk/news/articles/cme33zrnk2ero</id>
+    <title>Hezbollah supporters disrupt Beirut airport access as protests intensify</title>
+    <updated>2026-12-23T13:25:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c8r4gyq79eygo"/>
-    <summary>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.</summary>
-    <published>2026-12-23T06:00:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cme33zrnk2ero"/>
+    <summary>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.</summary>
+    <published>2026-12-23T13:25:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crd66qdx25e7o</id>
     <title>Mother of Henry Nowak's killer refused major deportation appeal</title>
-    <updated>2026-12-23T13:00:23+00:00</updated>
+    <updated>2026-12-23T13:38:37+00:00</updated>
     <content type="html"><![CDATA[<p>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crd66qdx25e7o"/>
     <summary>Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.</summary>
-    <published>2026-12-23T13:00:23+00:00</published>
+    <published>2026-12-23T13:38:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8933yvgg9wgo</id>
@@ -109,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9m228z88rgdo"/>
     <summary>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.</summary>
     <published>2026-12-23T05:57:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqlyyl719d34o</id>
-    <title>Rick and Rachel say goodbye to 5 Live Breakfast show</title>
-    <updated>2026-12-23T10:57:50+00:00</updated>
-    <content type="html"><![CDATA[<p>The co-hosts say goodbye to the 5 Live Breakfast show, which will be presented by Naga Munchetty from January.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqlyyl719d34o"/>
-    <summary>The co-hosts say goodbye to the 5 Live Breakfast show, which will be presented by Naga Munchetty from January.</summary>
-    <published>2026-12-23T10:57:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
@@ -231,14 +221,14 @@
     <published>2026-12-23T04:11:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
-    <title>UK renews calls for release of Jimmy Lai following reports he is in hospital</title>
-    <updated>2026-12-23T08:04:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+    <id>https://www.bbc.co.uk/news/articles/c8r4gyq79eygo</id>
+    <title>Mistletoe claims world record for its super-sized genome</title>
+    <updated>2026-12-23T06:00:05+00:00</updated>
+    <content type="html"><![CDATA[<p>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
-    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.</summary>
-    <published>2026-12-23T08:04:26+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c8r4gyq79eygo"/>
+    <summary>European mistletoe has the largest genome of any organism to be sequenced and assembled into order.</summary>
+    <published>2026-12-23T06:00:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmdxx93wrx37o</id>
@@ -331,34 +321,14 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo</id>
-    <title>The lost art of nicknames, and why Brazilians are dropping them</title>
-    <updated>2026-12-23T07:20:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo"/>
-    <summary>Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.</summary>
-    <published>2026-12-23T07:20:22+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o</id>
-    <title>English players top Test rankings for first time in 67 years</title>
+    <title>Robinson ranked world's best bowler - two years after nearly retiring</title>
     <updated>2026-12-23T08:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>England’s Ollie Robinson is ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.
+    <content type="html"><![CDATA[<p>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o"/>
-    <summary>England’s Ollie Robinson is ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.</summary>
+    <summary>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.</summary>
     <published>2026-12-23T08:45:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o</id>
-    <title>'What happened to us can happen today' - Man Utd's relegation warning</title>
-    <updated>2026-12-23T06:57:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o"/>
-    <summary>Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.</summary>
-    <published>2026-12-23T06:57:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
@@ -369,6 +339,16 @@
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo"/>
     <summary>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?</summary>
     <published>2026-12-23T07:28:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o</id>
+    <title>'What happened to us can happen today' - Man Utd's relegation warning</title>
+    <updated>2026-12-23T06:57:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o"/>
+    <summary>Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.</summary>
+    <published>2026-12-23T06:57:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq4gg04z20xyo</id>

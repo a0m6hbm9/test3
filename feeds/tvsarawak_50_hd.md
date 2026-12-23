@@ -112,80 +112,6 @@
 
 
 ---
-### Diplomasi MADANI Angkat martabat sukan, perkukuh hubungan serantau - PM
-
-*2026-12-22 14:17｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg&q=75"></div>
-
-KUALA LUMPUR, 22 Dis: Malaysia memanfaatkan kekuatan diplomasi MADANI bukan sahaja di pentas persidangan antarabangsa dan meja rundingan malah turut memperluas kerjasama dalam usaha mengangkat martabat sukan.
-
-Perdana Menteri Datuk Seri Anwar Ibrahim berkata usaha itu termasuk menjalin kerjasama dengan Persekutuan Bolasepak Antarabangsa (FIFA) yang membawa kepada penganjuran julung kali Piala ASEAN FIFA tahun ini tatkala Malaysia mempengerusikan ASEAN tahun lepas.
-
-Beliau berkata kerajaan juga telah mengusahakan supaya rakyat Malaysia dapat menikmati siaran Piala Dunia FIFA 2026 secara percuma.
-
-“Bola sepak ini sukan rakyat. Dalam gegak gempita sorakan di stadium mahupun di kedai mamak, kita dapat melihat betapa hebatnya kuasa sukan dalam merapatkan hubungan merentas batas kaum, agama dan sempadan negara.
-
-“Insya-Allah, kita akan terus menyemarakkan semangat perpaduan dari gelanggang sukan ke kehidupan seharian agar semangat ini menjadi kekuatan kita untuk menenggelamkan hasutan kebencian dan perkauman yang cuba memecah-belahkan rakyat,” katanya menerusi hantaran di Facebook.
-
-Turut dikongsikan video berdurasi dua minit 13 saat yang memaparkan pertemuan Perdana Menteri dengan Presiden FIFA Gianni Infantino bagi membincangkan usaha memperkukuh ekosistem bola sepak Malaysia dan ASEAN di sela-sela Sidang Kemuncak ASEAN ke-47 di Kuala Lumpur tahun lepas.
-
-Video itu turut memaparkan majlis pemeteraian Memorandum Persefahaman (MoU) pembangunan bola sepak ASEAN-FIFA oleh Gianni dan Setiausaha Agung ASEAN Dr Kao Kim Hourn, dengan disaksikan Anwar selaku Pengerusi ASEAN 2025.
-
-Majlis itu turut menyaksikan pengumuman kejohanan baharu Piala ASEAN FIFA yang disertai kesemua 11 negara anggota ASEAN.
-
-Tahun depan, Malaysia kembali menggalas tanggungjawab selaku tuan rumah Sukan SEA ke-34 dan Sukan Para ASEAN ke-14 sekali gus menandakan edisi ketujuh negara menganjurkan temasya sukan serantau berkenaan. -TVS
-
-
----
-### Suami isteri maut motosikal rempuh belakang lori di BKE
-
-*2026-12-22 14:47｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F08%2Flogo_polis_1633594109-e1684308094497-2-1.jpg&q=75"></div>
-
-BUKIT MERTAJAM, 22 Dis: Sepasang suami isteri yang dalam perjalanan ke tempat kerja maut selepas motosikal yang dinaiki mereka merempuh bahagian belakang sebuah lori di Kilometer 6.9 Lebuhraya Butterworth-Kulim (BKE) menghala ke Seberang Jaya, hari ini.
-
-Ketua Polis Daerah Seberang Perai Tengah ACP Nik Aminuddin Raja Abdullah berkata kemalangan yang berlaku kira-kira 7.51 pagi itu membabitkan seorang lelaki dan isterinya yang masing-masing berusia 35 tahun.
-
-“Siasatan awal mendapati motosikal itu dalam perjalanan dari Kubang Semang menuju ke Seberang Jaya sebelum melanggar bahagian belakang sebuah lori yang sedang bergerak di hadapannya.
-
-“Hasil siasatan juga mendapati motosikal tersebut tidak menggunakan laluan motosikal yang disediakan di lebuh raya tersebut,” katanya dalam kenyataan malam ini.
-
-Beliau berkata kedua-dua mangsa mengalami kecederaan parah dan disahkan meninggal dunia di tempat kejadian, manakala pemandu lori berusia 56 tahun tidak mengalami sebarang kecederaan.
-
-Kes disiasat mengikut Seksyen 41(1) Akta Pengangkutan Jalan 1987.
-
-Nik Aminuddin turut menasihatkan pengguna jalan raya supaya sentiasa mematuhi peraturan lalu lintas, menggunakan laluan yang ditetapkan serta mengutamakan keselamatan diri dan pengguna jalan raya lain bagi mengelakkan kejadian yang tidak diingini. -TVS
-
-
----
-### 17 maut, 30 cedera dalam serangan Arab Saudi di Sanaa - Kumpulan Houthi
-
-*2026-12-22 14:44｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FNOOOOO-WATERMARK-2026-11-21T162926.959.jpg&q=75"></div>
-
-SANAA, 22 Dis: Kumpulan Houthi di Yaman pada Selasa memaklumkan bahawa 17 orang termasuk kanak-kanak terkorban dalam serangan Arab Saudi terhadap sebuah kem yang menempatkan keluarga daripada komuniti terpinggir di ibu negara Sanaa, lapor Agensi Berita Jerman (dpa).
-
-Kementerian Kesihatan yang bersekutu dengan kumpulan Houthi melaporkan bahawa 30 lagi cedera.
-
-Komuniti terpinggir di Yaman kebanyakannya hidup dalam keadaan daif serta berdepan diskriminasi sosial dan peminggiran ekonomi.
-
-Media yang bersekutu dengan kumpulan Houthi menyiarkan rakaman yang menunjukkan jasad mangsa dan tahap kerosakan di kem berkenaan, sambil menyalahkan pakatan tentera diketuai Arab Saudi.
-
-Pakatan itu tidak mengulas mengenai serangan berkenaan.
-
-Insiden itu berlaku ketika serangan antara kumpulan Houthi dengan pakatan tentera diketuai Arab Saudi semakin meningkat.
-
-Sejak beberapa bulan lepas, kumpulan Houthi mempergiat serangan terhadap Arab Saudi dengan menyasarkan kemudahan tenaga di negara itu, selain menuduh pakatan berkenaan menyerang kemudahan awam di kawasan yang dikuasai Houthi di Yaman.
-
-Kumpulan Houthi menguasai sebahagian besar kawasan di Yaman sejak 2014. Arab Saudi berjuang bersama kerajaan Yaman yang diiktiraf masyarakat antarabangsa dan kumpulan militia bersekutu untuk mematahkan kemaraan kumpulan Houthi.
-
-Pakatan tentera diketuai Arab Saudi pada Selasa memaklumkan bahawa pihaknya memintas sebuah dron Houthi yang menyasarkan kawasan di barat Arab Saudi. -TVS
-
-
----
 ### 中国促大马增加榴梿产量 鲜果进口首九月增330%
 
 *2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
@@ -225,6 +151,74 @@ Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa menerima mese
 Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan wang pelaburan berserta keuntungan yang dijanjikan, malah masih diminta membuat bayaran tambahan bagi tujuan berkenaan.
 
 “Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
+
+
+---
+### Hanifah sumbang 200 bakul makanan bernilai RM60,000 kepada asnaf
+
+*2026-12-23 00:52｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-8.33.17-AM.jpeg&q=75"></div>
+
+MUKAH, 23 Dis: Seramai 200 keluarga golongan asnaf di kawasan Parlimen Mukah menerima sumbangan bakul makanan bernilai keseluruhan RM60,000 menerusi inisiatif kebajikan Ahli Parlimen Mukah, Dato Hanifah Hajar Taib.
+
+Sumbangan itu meliputi kawasan Mukah, Balingian, Oya dan Dalat dengan setiap bakul makanan bernilai RM300 bagi membantu meringankan beban penerima dalam memenuhi keperluan asas harian keluarga.
+
+Inisiatif berkenaan dilaksanakan dengan kerjasama Pertubuhan Islam Gabungan Amal Bahagian Mukah, PERKIM Mukah, PPKS serta beberapa agensi dan pertubuhan bukan kerajaan (NGO) di Bahagian Mukah.
+
+Kerjasama pelbagai pihak itu mencerminkan komitmen bersama dalam memastikan kebajikan golongan yang memerlukan terus mendapat perhatian dan pembelaan.
+
+Turut terlibat dalam program berkenaan ialah wakil Jawatankuasa Kemajuan dan Keselamatan Kampung (JKKK) Sungai Alo, Kampung Bunut, Tutus Ulu dan Kampung Tanjung.
+
+Penglibatan pemimpin masyarakat setempat turut membantu memastikan penyampaian sumbangan dapat dilaksanakan dengan lebih tersusun kepada golongan sasaran.
+
+Sumbangan tersebut mencerminkan keprihatinan berterusan Hanifah terhadap kebajikan masyarakat, khususnya golongan asnaf yang memerlukan bantuan dalam menghadapi kos sara hidup.
+
+Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga penerima, selain mengeratkan kerjasama antara agensi, NGO dan kepimpinan masyarakat dalam melaksanakan program kebajikan di kawasan Parlimen Mukah.-TVS
+
+
+---
+### 古晋再传投资诈骗案 退休教师被骗近62万
+
+*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
+
+（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
+
+古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
+
+受害者与对方接洽后信以为真，并同意分批转账投资。
+
+从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
+
+直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
+
+警方目前援引刑事法典第420条文（欺骗）调查此案。
+
+
+---
+### 砂森林企业机构澄清 无涉及红毛猩猩保育筹款
+
+*2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
+
+（古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
+
+该机构发文告指出，SFC并未主办或经办相关筹款活动，也没有任何善款是代表该机构筹集。
+
+此外，该机构也未参与有关善款的筹集、管理、分配及发放工作。
+
+SFC强调，有关善款的管理及使用，完全由筹款活动的主办单位负责，并承担相应责任。
+
+该机构表示，虽然欢迎各界以实际行动支持野生动物保育工作，但所有筹款活动都必须秉持透明、诚信及问责原则。
+
+SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相关保育区，也不代表获得该机构支持或授权，更不意味着双方存在官方联系或合作关系。
+
+该机构严正看待任何不实声称SFC参与筹款活动的行为，并保留在必要时采取适当行动的权利。
+
+同时，民众受促在捐款前，先核实筹款主办单位的真实性，并了解筹款目的及善款用途，以免受误导。
 
 
 ---
@@ -415,50 +409,6 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-800 手机应用程式：Ez ADU KPDN
 
 当局希望通过商家、消费者及执法单位共同配合，确保圣诞佳节期间商品供应充足、价格合理，并切实保障消费者权益。
-
-
----
-### 古晋再传投资诈骗案 退休教师被骗近62万
-
-*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
-
-（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
-
-古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
-
-受害者与对方接洽后信以为真，并同意分批转账投资。
-
-从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
-
-直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
-
-警方目前援引刑事法典第420条文（欺骗）调查此案。
-
-
----
-### 砂森林企业机构澄清 无涉及红毛猩猩保育筹款
-
-*2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
-
-（古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
-
-该机构发文告指出，SFC并未主办或经办相关筹款活动，也没有任何善款是代表该机构筹集。
-
-此外，该机构也未参与有关善款的筹集、管理、分配及发放工作。
-
-SFC强调，有关善款的管理及使用，完全由筹款活动的主办单位负责，并承担相应责任。
-
-该机构表示，虽然欢迎各界以实际行动支持野生动物保育工作，但所有筹款活动都必须秉持透明、诚信及问责原则。
-
-SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相关保育区，也不代表获得该机构支持或授权，更不意味着双方存在官方联系或合作关系。
-
-该机构严正看待任何不实声称SFC参与筹款活动的行为，并保留在必要时采取适当行动的权利。
-
-同时，民众受促在捐款前，先核实筹款主办单位的真实性，并了解筹款目的及善款用途，以免受误导。
 
 
 ---

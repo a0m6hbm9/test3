@@ -6,11 +6,11 @@ After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety 
 
 
 ---
-### Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
+### Deadly Russian strike on Kyiv damages residential buildings and a school
 
-*2026-12-23 13:01*
+*2026-12-23 14:08*
 
-Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
 
 
 ---
@@ -32,31 +32,31 @@ The emergence of one of Brazil's uncontacted tribes has raised questions over na
 ---
 ### Farage to receive state-funded armed security after increase in threats
 
-*2026-12-23 12:35*
+*2026-12-23 13:33*
 
 Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
 
 
 ---
-### Anthropic AI agents could lie, cheat and bypass safety controls, says independent report
+### Anthropic's internal AI agents could cheat safety controls, report says
 
 *2026-12-23 12:36*
 
-Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.
+Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
 
 
 ---
-### Mistletoe claims world record for its super-sized genome
+### Hezbollah supporters disrupt Beirut airport access as protests intensify
 
-*2026-12-23 06:00*
+*2026-12-23 13:25*
 
-European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
+Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
 
 
 ---
 ### Mother of Henry Nowak's killer refused major deportation appeal
 
-*2026-12-23 13:00*
+*2026-12-23 13:38*
 
 Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
 
@@ -75,14 +75,6 @@ Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of
 *2026-12-23 05:57*
 
 University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
-
-
----
-### Rick and Rachel say goodbye to 5 Live Breakfast show
-
-*2026-12-23 10:57*
-
-The co-hosts say goodbye to the 5 Live Breakfast show, which will be presented by Naga Munchetty from January.
 
 
 ---
@@ -174,11 +166,11 @@ Former staff from a chain of cat cafes have accused the business of mistreating 
 
 
 ---
-### UK renews calls for release of Jimmy Lai following reports he is in hospital
+### Mistletoe claims world record for its super-sized genome
 
-*2026-12-23 08:04*
+*2026-12-23 06:00*
 
-Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
 
 
 ---
@@ -254,27 +246,11 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
-### The lost art of nicknames, and why Brazilians are dropping them
-
-*2026-12-23 07:20*
-
-Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.
-
-
----
-### English players top Test rankings for first time in 67 years
+### Robinson ranked world's best bowler - two years after nearly retiring
 
 *2026-12-23 08:45*
 
-England’s Ollie Robinson is ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.
-
-
----
-### 'What happened to us can happen today' - Man Utd's relegation warning
-
-*2026-12-23 06:57*
-
-Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
+Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
 
 
 ---
@@ -283,6 +259,14 @@ Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, rec
 *2026-12-23 07:28*
 
 Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
+
+
+---
+### 'What happened to us can happen today' - Man Utd's relegation warning
+
+*2026-12-23 06:57*
+
+Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
 
 
 ---

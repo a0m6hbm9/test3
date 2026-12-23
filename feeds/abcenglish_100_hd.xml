@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T13:22:33+00:00</updated>
+  <updated>2026-12-23T14:25:11+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444</id>
+    <title>Retail faces double-edged sword as landscape changes ahead of Boxing Day sales</title>
+    <updated>2026-12-23T14:25:11+00:00</updated>
+    <author>
+      <name>Adelaide Miller</name>
+    </author>
+    <content type="html"><![CDATA[<p>Retailers are bringing Boxing Day sales forward as the changing economic landscape sees businesses fighting to be noticed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"/>
+    <summary>Retailers are bringing Boxing Day sales forward as the changing economic landscape sees businesses fighting to be noticed.</summary>
+    <category term="Retail Industry"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Cost of Living"/>
+    <category term="Inflation"/>
+    <published>2026-12-23T14:25:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644</id>
+    <title>Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire</title>
+    <updated>2026-12-23T14:09:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"/>
+    <summary>Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <category term="Territorial Disputes"/>
+    <published>2026-12-23T14:09:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638</id>
     <title>NZ mayor vows to stop drinking after threatening reporter, but refuses to resign</title>
@@ -347,39 +377,5 @@
     <category term="Courts"/>
     <category term="Crime"/>
     <published>2026-12-23T02:32:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526</id>
-    <title>Remembering some of Clint Eastwood's most famous movie quotes</title>
-    <updated>2026-12-23T02:22:18+00:00</updated>
-    <author>
-      <name>Mawunyo Gbogbo and Rod Quinn</name>
-    </author>
-    <content type="html"><![CDATA[<p>From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines that will go down in pop culture history.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526"/>
-    <summary>From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines that will go down in pop culture history.</summary>
-    <category term="Actors"/>
-    <category term="Popular Culture"/>
-    <category term="Celebrities"/>
-    <category term="Movies"/>
-    <category term="Death and Dying"/>
-    <published>2026-12-23T02:22:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/sa-young-woman-not-guilty-of-murdering-father-boxing-day/107531462</id>
-    <title>SA woman found guilty of manslaughter for fatally stabbing father</title>
-    <updated>2026-12-23T02:22:08+00:00</updated>
-    <author>
-      <name>Eva Blandis</name>
-    </author>
-    <content type="html"><![CDATA[<p>A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/sa-young-woman-not-guilty-of-murdering-father-boxing-day/107531462"/>
-    <summary>A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.</summary>
-    <category term="Homicide"/>
-    <category term="Courts"/>
-    <category term="Domestic Violence"/>
-    <published>2026-12-23T02:22:08+00:00</published>
   </entry>
 </feed>

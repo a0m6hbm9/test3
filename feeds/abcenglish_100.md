@@ -1,3 +1,23 @@
+### Retail faces double-edged sword as landscape changes ahead of Boxing Day sales
+
+*2026-12-23 14:25｜Adelaide Miller*
+
+Retailers are bringing Boxing Day sales forward as the changing economic landscape sees businesses fighting to be noticed.
+
+標籤：Retail Industry、Economic Trends and Indicators、Cost of Living、Inflation
+
+
+---
+### Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire
+
+*2026-12-23 14:09*
+
+Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.
+
+標籤：Unrest, Conflict and War、World Politics、Territorial Disputes
+
+
+---
 ### NZ mayor vows to stop drinking after threatening reporter, but refuses to resign
 
 *2026-12-23 13:22*
@@ -225,23 +245,3 @@ Police say the child was found dead at a private residence in northern Tasmania 
 Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court for a brief first hearing, charged with dangerous driving causing death.
 
 標籤：Courts、Crime
-
-
----
-### Remembering some of Clint Eastwood's most famous movie quotes
-
-*2026-12-23 02:22｜Mawunyo Gbogbo and Rod Quinn*
-
-From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines that will go down in pop culture history.
-
-標籤：Actors、Popular Culture、Celebrities、Movies、Death and Dying
-
-
----
-### SA woman found guilty of manslaughter for fatally stabbing father
-
-*2026-12-23 02:22｜Eva Blandis*
-
-A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.
-
-標籤：Homicide、Courts、Domestic Violence

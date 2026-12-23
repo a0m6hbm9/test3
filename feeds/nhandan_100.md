@@ -618,9 +618,9 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月21日上午，越南政府总理黎明兴在河内会见了正在对越南进行工作访问的中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FOgLxTpbmDf3udri1H4m_KusuzfmdVZRfdo72FCpJI0VApAZYnIjqhU5x7kUxKAuS%2F1-6844.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug%2Fdsc-7946.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
 
-越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议【组图】
+越南政府总理黎明兴出席监察部门2026年工作总结暨2027年任务部署会议【组图】
 
 標籤：越南、中国、越中友谊、越南政府总理、黎明兴、中国全国政协主席、王沪宁、'越南、王沪宁'
 

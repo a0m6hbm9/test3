@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T12:09:00+00:00</updated>
+  <updated>2026-12-23T14:15:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf</id>
+    <title>Balochistan attack hits Pakistan's mineral ambitions</title>
+    <updated>2026-12-23T14:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
+</p>]]></content>
+    <link href="https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, has renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.</summary>
+    <category term="World"/>
+    <published>2026-12-23T14:15:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf</id>
+    <title>DR Congo: Fighting threatens efforts to contain Ebola</title>
+    <updated>2026-12-23T13:41:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.
+</p>]]></content>
+    <link href="https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf"/>
+    <summary>As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.</summary>
+    <category term="World"/>
+    <published>2026-12-23T13:41:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf</id>
+    <title>German cities turn to controversial tax to bolster budgets</title>
+    <updated>2026-12-23T13:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Many German state governments have large budget deficits, and they are raising taxes to offset the financial blow. One levy is particularly controversial.
+</p>]]></content>
+    <link href="https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Many German state governments have large budget deficits, and they are raising taxes to offset the financial blow. One levy is particularly controversial.</summary>
+    <category term="Business"/>
+    <published>2026-12-23T13:33:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf</id>
     <title>Can the US and China preserve their brittle truce in 2027?</title>
@@ -196,39 +229,6 @@
     <summary>Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.</summary>
     <category term="News"/>
     <published>2026-12-22T19:58:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf</id>
-    <title>EU pushes back against new US export controls on AI chips</title>
-    <updated>2026-12-22T19:35:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.</summary>
-    <category term="News"/>
-    <published>2026-12-22T19:35:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf</id>
-    <title>Lebanon: Ex-president Michel Aoun slams port blast indictment</title>
-    <updated>2026-12-22T18:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Aoun said "I am the one who accuses" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.
-</p>]]></content>
-    <link href="https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Aoun said "I am the one who accuses" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.</summary>
-    <category term="News"/>
-    <published>2026-12-22T18:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf</id>
-    <title>Hezbollah's protests grow as Lebanon, Israel push disarmament</title>
-    <updated>2026-12-22T17:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.
-</p>]]></content>
-    <link href="https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.</summary>
-    <category term="World"/>
-    <published>2026-12-22T17:11:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>

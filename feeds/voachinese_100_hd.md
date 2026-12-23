@@ -1,3 +1,35 @@
+### 65件展品讲述美国和平队65年历史
+
+*2026-12-23 14:00｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
+华盛顿一场新展览通过65件展品，庆祝美国和平队成立65周年。这些展品讲述了志愿服务、文化交流以及历久弥新的人际交流。美国之音记者塔博带我们走进这场展览。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+標籤：每日视频新闻
+
+
+---
 ### 中国商务部重罚两家日资企业；日本经济产业省：密切关注事态发展
 
 *2026-12-23 12:12｜美国之音*
@@ -38,6 +70,8 @@
 
 美国各地正在继续庆祝美国建国250周年。其中一项纪念活动聚焦于1777年1月3日一场在新泽西州的普林斯顿战役。。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
 
 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
@@ -56,10 +90,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
-
-送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
-
 標籤：每日视频新闻
 
 
@@ -76,6 +106,8 @@
 
 联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
@@ -91,10 +123,6 @@
 美国植物园节日展览致敬美国国家公园与历史遗迹
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
-
-送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 標籤：每日视频新闻
 
@@ -170,6 +198,8 @@
 
 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
@@ -186,10 +216,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
-
-送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
-
 標籤：每日视频新闻
 
 
@@ -203,6 +229,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
@@ -219,10 +247,6 @@
 美国植物园节日展览致敬美国国家公园与历史遗迹
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
-
-送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 標籤：每日视频新闻
 
@@ -532,7 +556,7 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 斯科特表示，自己绝不会停止为黎智英发声，黎智英是无辜的，中国当局必须立即释放他。
 
-众议院中国特设委员会主席、共和党籍众议员约翰·穆勒纳尔(John Moolenaar)星期二发表声明，称黎智英是“香港自由与民主事业的英雄”，呼吁中共立即释放黎智英。
+众议院中国问题特设委员会主席、共和党籍众议员约翰·穆勒纳尔(John Moolenaar)星期二发表声明，称黎智英是“香港自由与民主事业的英雄”，呼吁中共立即释放黎智英。
 
 “我正为他和他的家人祈祷。中国共产党应立即将其释放，并允许他的亲友在医院自由探视。中共在黎智英遭错误监禁期间的对待，导致了他的健康状况恶化；世界各地的领导人应坚定地与黎智英的家人站在一起，共同反对中国共产党的残酷行径。”穆勒纳尔说。
 
@@ -545,6 +569,10 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 黎智英儿子黎崇恩曾多次向传媒透露，父亲的健康状况正在恶化，恐怕他会死在狱中。香港惩教署及港府过去曾多次否认黎智英在狱中受虐待，声称已提供“充分且全面”的医疗照护。
 
 美国总统特朗普过往与中国国家主席习近平会晤时，曾提出释放具有英国国籍的黎智英，但上个月特朗普表示，中国国家主席习近平对黎智英怀有“极深恨意”(great level of hatred)，他对北京同意释放黎智英并不乐观。
+
+前香港大律师公会主席夏博义(Paul Harris)表示，如果英国政府对黎智英袖手旁观，是极其残忍，也是一大污点。
+
+“如果任由黎智英在狱中死去，这将是一种极其残忍的行为；对于袖手旁观并任由其发生的英国政府而言，这也将是一个深刻的污点。”他说。
 
 英国、美国政府尚未就黎智英据报入院治疗表态。台湾华人民主书院协会常务理事曾建元对美国之音表示，相信美、英会基于普世价值，向中国发出呼吁。
 
@@ -734,6 +762,8 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 美国植物园（United States Botanic Garden）再次以一场精彩纷呈的节日展览，迎接节日的到来。展览灵感源自美国最具代表性的国家公园、历史遗迹和地标建筑。本次展览由美国植物园与美国国家公园管理局（National Park Service）携手呈现，旨在颂扬那些见证并讲述美国历史的自然奇观与历史瑰宝，也为该植物园的“美国250周年”（America250）庆祝活动画上了圆满的句号。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人</em></p>
@@ -743,8 +773,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>美国国会通过芯片出口管制法案 加强限制中国获取先进技术</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
 
 標籤：每日视频新闻
 
@@ -766,6 +794,8 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
@@ -783,10 +813,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
-
-送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 標籤：每日视频新闻
 
@@ -965,20 +991,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 2025年11月，日本首相高市早苗就“台湾有事”发表的相关言论，引发中方强烈反对，双边关系随之陷入低谷。与此同时，两国在安全保障和经贸领域的分歧也进一步加深，日中关系面临多重压力。两国领导人在本月稍早时候在美国迈阿密二十国集团(G20)领导人峰会期间进行了约90秒的罕见面对面交谈，但分析人士普遍认为，双边关系尚未出现明显缓和。
 
 標籤：印太、军事、每日要闻
-
-
----
-### 特朗普将与以色列新领导人艾森科特举行会谈
-
-*2026-12-21 19:35｜美国之音*
-
-美国总统唐纳德·特朗普(Donald Trump)定于星期二(12月22日)会见以色列新任总理加迪·艾森科特(Gadi Eisenkot)并进行会谈；预计议题将包括伊朗问题以及美国主导的加沙停火计划。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9737e24-38a7-47ac-8562-08df5c4514b2_w250_r1_s.jpeg&q=75"></div><p align="center"><em>以色列总理加迪·艾森科特在耶路撒冷的总理办公室会见了和平委员会(Board of Peace)的高层成员。（2026年12月21日）</em></p>
-
-美国总统唐纳德·特朗普(Donald Trump)定于星期二(12月22日)会晤以色列新任总理加迪·艾森科特(Gadi Eisenkot)并进行会谈，预计议题将包括伊朗问题以及美国主导的加沙停火计划。 这场在美国东南部佛罗里达州举行的会晤，距离艾森科特取代长期担任总理的本雅明·内塔尼亚胡(Benjamin Netanyahu)并就任还不到两个星期。 特朗普说，他与艾森科特在近几个星期数次交谈，两人“想法合拍”。两位领导人都重申，伊朗不得拥有核武器。 在星期二的会晤之前，艾森科特星期一会见了和平委员会成员，这个委员会负责监督加沙地带的停火情况。艾森科特说，他的政府致力于落实20点内容的计划，包括解除被美国列为恐怖组织的哈马斯的武装，以色列军队随后撤出加沙。 艾森科特的办公室说，他强调必须摧毁哈马斯，并指出不能允许这个组织治理加沙。 和平委员会的一份声明说，这位以色列领导人明确表示，如果哈马斯不予配合，“以色列不会接受哈马斯继续保留武装，并将采取相应行动，确保其彻底解除武装。” 和平委员会说，“通过外交手段实现非军事化，将产生一个切实而有时限的成功契机，”哈马斯“将根据其行动而非声明来接受评判”。 艾森科特星期一还与埃及总统阿卜杜勒-法塔赫·塞西(Abdel-Fattah el-Sissi)进行了交谈，讨论了加沙和平计划的落实问题。 埃及上星期同意在加沙地带培训一支新的非军事警察部队。埃及一直是该地区的一个关键调解方。
-
-標籤：美国、中东、军事、每日要闻
 
 
 ---
@@ -1302,6 +1314,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
@@ -1319,8 +1333,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 標籤：每日视频新闻
 
@@ -2278,6 +2290,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
@@ -2295,8 +2309,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 標籤：每日视频新闻
 
@@ -2666,6 +2678,8 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
@@ -2683,8 +2697,6 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 標籤：每日视频新闻
 
