@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T03:10:30+00:00</updated>
+  <updated>2026-12-23T03:39:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896</id>
+    <title>Adelaide MotoGP works paused after security guard's death in parklands</title>
+    <updated>2026-12-23T03:39:36+00:00</updated>
+    <author>
+      <name>Olivia Mason</name>
+    </author>
+    <content type="html"><![CDATA[<p>The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896"/>
+    <summary>The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.</summary>
+    <category term="Workplace Accidents and Incidents"/>
+    <category term="Police"/>
+    <category term="Disaster and Emergency Response"/>
+    <published>2026-12-23T03:39:36+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918</id>
     <title>Picklum says spot at surfing's pinnacle 'indisputable' after latest title</title>
@@ -262,15 +278,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826</id>
-    <title>Weather hampers search for plane that disappeared from flight tracker</title>
+    <title>Emergency services hoping for a miracle after plane wreckage spotted</title>
     <updated>2026-12-23T00:41:02+00:00</updated>
     <author>
       <name>Elly Bradfield</name>
     </author>
-    <content type="html"><![CDATA[<p>Searchers are negotiating wet, muddy and dense bushland after a pilot did not reach his destination on Queensland's Southern Downs.
+    <content type="html"><![CDATA[<p>Rescuers are being winched to the site of a plane crash with grave fears for the pilot, aged in his 50s.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826"/>
-    <summary>Searchers are negotiating wet, muddy and dense bushland after a pilot did not reach his destination on Queensland's Southern Downs.</summary>
+    <summary>Rescuers are being winched to the site of a plane crash with grave fears for the pilot, aged in his 50s.</summary>
     <category term="Air Incidents"/>
     <published>2026-12-23T00:41:02+00:00</published>
   </entry>
@@ -358,20 +374,5 @@
     <category term="Human Interest"/>
     <category term="Charities"/>
     <published>2026-12-22T23:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018</id>
-    <title>Liberals accuse One Nation of siding with Greens, Labor in Vic parliament</title>
-    <updated>2026-12-22T23:29:45+00:00</updated>
-    <author>
-      <name>Rachel Eddie</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Victorian Coalition has promised to make people feel safer in their homes and help families and businesses with the cost of living as it introduced six bills into state parliament on Monday night.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018"/>
-    <summary>The Victorian Coalition has promised to make people feel safer in their homes and help families and businesses with the cost of living as it introduced six bills into state parliament on Monday night.</summary>
-    <category term="State and Territory Parliament"/>
-    <category term="Liberals"/>
-    <published>2026-12-22T23:29:45+00:00</published>
   </entry>
 </feed>

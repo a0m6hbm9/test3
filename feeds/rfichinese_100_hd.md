@@ -320,7 +320,7 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 *2026-12-22 22:01｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社纽约22日电） 美国国会通过晶片出口管制法案，限制中国取得晶片与高阶算力后，北京扬言采取报复行动，引发外界担心美中重启晶片战，科技股应声下跌，美股今天多收低，其中费半重摔超过4%。
 
@@ -3376,7 +3376,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 
@@ -3404,7 +3404,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 *2020-11-23 07:20｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 将 RFI 添加到 Google 收藏夹中
 

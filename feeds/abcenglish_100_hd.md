@@ -1,3 +1,13 @@
+### Adelaide MotoGP works paused after security guard's death in parklands
+
+*2026-12-23 03:39｜Olivia Mason*
+
+The South Australian premier says works for the MotoGP street circuit have halted temporarily after a security officer was fatally struck by an excavator in the Adelaide parklands yesterday.
+
+標籤：Workplace Accidents and Incidents、Police、Disaster and Emergency Response
+
+
+---
 ### Picklum says spot at surfing's pinnacle 'indisputable' after latest title
 
 *2026-12-23 03:10*
@@ -168,11 +178,11 @@ A suspect dies in the aftermath of a violent arrest in WA's north after allegedl
 
 
 ---
-### Weather hampers search for plane that disappeared from flight tracker
+### Emergency services hoping for a miracle after plane wreckage spotted
 
 *2026-12-23 00:41｜Elly Bradfield*
 
-Searchers are negotiating wet, muddy and dense bushland after a pilot did not reach his destination on Queensland's Southern Downs.
+Rescuers are being winched to the site of a plane crash with grave fears for the pilot, aged in his 50s.
 
 標籤：Air Incidents
 
@@ -235,13 +245,3 @@ Archaeologists uncover a 2,400-year-old mosaic described as the largest and one 
 Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.
 
 標籤：Volunteering、Human Interest、Charities
-
-
----
-### Liberals accuse One Nation of siding with Greens, Labor in Vic parliament
-
-*2026-12-22 23:29｜Rachel Eddie*
-
-The Victorian Coalition has promised to make people feel safer in their homes and help families and businesses with the cost of living as it introduced six bills into state parliament on Monday night.
-
-標籤：State and Territory Parliament、Liberals

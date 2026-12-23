@@ -1,6 +1,6 @@
 ### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
 
-*2026-12-22 02:27｜更新：2026-12-22 05:56｜常思穎*
+*2026-12-22 02:27｜更新：2026-12-23 03:34｜常思穎*
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
@@ -24,7 +24,7 @@
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -35,6 +35,8 @@
 整體而言，這套法案反映，美國的半導體出口管制正從單一產品延伸至生產及供應鏈各個環節，包括晶片本身、製造設備、維修服務，以及產品出口後的流向監控。
 
 共和黨參議員吉姆·班克斯（Jim Banks）在社交媒體X形容，這些法案是「史上最強出口管制措施」，將阻止美國最先進的晶片流向中國。
+
+美國政治風險咨詢公司歐亞集團（Eurasia Group）地緣科技主管魯曉萌對BBC中文說，這項措施「直擊中國半導體產業的核心，將對中國整個科技產業體系造成重大打擊。」
 
 這套法案在輝達行政總裁黃仁勳近期出席美國參議院聽證會後取得進展。聽證會聚焦先進晶片可能透過非法渠道流入中國的問題，令美國如何執行現有出口管制再次受到國會關注。
 
@@ -47,6 +49,10 @@
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
 中國過去曾透過限制關鍵礦產出口、對美國企業展開反壟斷調查，以及限制美國企業進入中國龐大的國內市場，來回應美國的科技限制措施。
+
+魯曉萌認為，「如果相關管制措施得到全面落實，中國將會作出實質性反制」；而相關反制措施也會波及美國半導體設備製造商。
+
+她還說，「對中國半導體企業而言，即使短期內無法填補相關技術及產能缺口，這次事件仍會被視為一個長遠發展機遇。至於台灣及亞洲其他地區的半導體供應鏈，則可能受到連帶影響。」
 
 曾在拜登（Joe Biden）政府出任美國商務部負責出口管理的助理部長西婭・肯德勒（Thea Kendler）向BBC新聞網表示，中國「完全有可能」對新法案作出報復。
 
@@ -84,7 +90,7 @@ EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
 
@@ -150,7 +156,7 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 
@@ -654,7 +660,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 

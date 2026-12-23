@@ -10,6 +10,8 @@
 
 Published 23 December 2026 11:45 am
 
+Updated 8 min ago, 2:35 pm
+
 維州獨立聯邦議員海恩斯 (Helen Haines) 今年 10 月遭人襲擊，重傷後須接受雙腿截肢手術。事件引起政界對議員、家屬及辦事處職員人身安全的關注。
 
 艾巴尼斯政府已原則上接納一項獨立檢討提出的全部 12 項建議，以改善國會議員及其職員的保安安排。
@@ -152,7 +154,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 10:34 am
 
-Updated 13 min ago, 2:04 pm
+Updated 30 min ago, 2:04 pm
 
 維州連日經歷極端高溫後，緊急服務部門希望，巴拉瑞特 (Ballarat) 以南的林火已度過最嚴峻階段。
 
@@ -646,19 +648,135 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
+### 一文睇清聖誕新年假期商舖營業時間
+
+*2026-12-22 13:18*
+
+澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+
+2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
+
+Published 22 December 2026 1:18 pm
+
+Updated 22 hrs ago, 5:03 pm
+
+部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
+
+Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
+
+Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
+
+昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
+
+Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
+
+部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
+
+昆州、新州、維州、首都領地、塔州、西澳及北領地
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
+
+聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
+
+Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
+
+北領地、塔州及首都領地沒有 Aldi 分店。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
+
+IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
+
+IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
+
+部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
+
+不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
+
+Kmart 聖誕節及新年假期營業時間。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
+
+Target 分店營業時間各有不同。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
+
+消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
+
+Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
+
+Myer 假期調整分店營業時間。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
+
+Westfield 分店於聖誕節全部休息。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
+
+Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
+
+Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 我們的團隊 - Meet the Cantonese team
+
+*2014-09-26 14:09*
+
+我們的團隊 - Meet the Cantonese team
+
+SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
+
+31 December 2024 11:23 am
+
+Skip to article content
+
+為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
+
+廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+
+---
 ### 2026年澳洲政坛回顾：移民争议、一国党崛起与邦迪恐袭余波
 
 *2026-12-23 09:06｜Miles Proust*
 
 2026年，澳大利亚政坛经历多重挑战与变化。从邦迪恐怖袭击的政治余波、联邦自由党党魁更迭，到一国党支持率持续攀升，生活成本、住房危机和移民政策成为全年政治辩论的焦点。与此同时，联邦政府推动天然气供应、网络安全及残障保障等多项改革。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F6c%2F8b77220d449b9d9bdbf0d99c585e%2Fmajor-moments-2026-lead-img.png&q=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6b/6c/8b77220d449b9d9bdbf0d99c585e/major-moments-2026-lead-img.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
 
 SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 Source: Getty, AAP
 
 Published 23 December 2026 9:06 am
 
-Updated 5 hrs ago, 9:13 am
+Updated 6 hrs ago, 9:13 am
 
 2026年，澳大利亚联邦政坛经历了悲剧冲击、一国党（One Nation）崛起，以及围绕移民、生活成本和住房问题展开的熟悉争论。
 
@@ -815,122 +933,6 @@ Updated 5 hrs ago, 9:13 am
 而在泰勒宣布竞逐自由党党魁时，网民也迅速翻出他2019年在社交媒体上发表的一句自我赞扬式评论：“Fantastic. Great move. Well done Angus.”（太棒了。这步棋走得好。干得漂亮，安格斯。）
 
 欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
-### 一文睇清聖誕新年假期商舖營業時間
-
-*2026-12-22 13:18*
-
-澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
-
-2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
-
-Published 22 December 2026 1:18 pm
-
-Updated 21 hrs ago, 5:03 pm
-
-部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
-
-Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
-
-Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
-
-昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
-
-Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
-
-部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
-
-昆州、新州、維州、首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
-
-聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
-
-Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
-
-北領地、塔州及首都領地沒有 Aldi 分店。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
-
-IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
-
-IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
-
-部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
-
-不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
-
-Kmart 聖誕節及新年假期營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
-
-Target 分店營業時間各有不同。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
-
-消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
-
-Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
-
-Myer 假期調整分店營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
-
-Westfield 分店於聖誕節全部休息。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
-
-Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
-
-Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 我們的團隊 - Meet the Cantonese team
-
-*2014-09-26 14:09*
-
-我們的團隊 - Meet the Cantonese team
-
-SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
-
-<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=800&ssl=1&quality=75"></div>
-
-31 December 2024 11:23 am
-
-Skip to article content
-
-為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
-
-廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
 
 ---
 

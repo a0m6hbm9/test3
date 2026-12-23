@@ -1,3 +1,23 @@
+### Five injured in Tokyo train derailment
+
+*2026-12-23 11:21*
+
+added by RTHK
+
+Five injured in Tokyo train derailment
+
+2026-12-23 HKT 11:21
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=1200&ssl=1&quality=75"></div>
+
+Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
+
+A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed, Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)
+
+Edited by Nazvi Careem
+
+
+---
 ### Yemen's Houthis say at least 19 killed in Saudi strike
 
 *2026-12-23 11:11*
@@ -90,7 +110,7 @@ No new Iran plan, Trump says after meeting Eisenkot
 
 2026-12-23 HKT 08:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882540_1_20261223081545.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
 
 Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
 
@@ -110,7 +130,7 @@ US airports brace for major holiday storm
 
 2026-12-23 HKT 07:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882517_3_20261223075616.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
 
 US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
 
@@ -130,7 +150,7 @@ Spanish Supreme Court confirms conviction of Rubiales
 
 2026-12-23 HKT 07:48
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882530_1_20261223071558.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
 
 Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
 
@@ -150,7 +170,7 @@ NBA approves Las Vegas expansion franchise
 
 2026-12-23 HKT 07:45
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882529_1_20261223070942.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882529_1_20261223070942.jpg&q=75"></div>
 
 NBA commissioner Adam Silver praised the Lauries' ties to Las Vegas and their commitment to building a basketball-specific arena. File photo: Reuters
 
@@ -170,7 +190,7 @@ Trump says Red Cross HQ to be sold to his foundation
 
 2026-12-23 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882535_1_20261223074344.jpg&q=75"></div>
 
 Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
 
@@ -190,7 +210,7 @@ At least 23 dead in Peru mudslide linked to El Nino
 
 2026-12-23 HKT 07:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882533_1_20261223073431.jpg&q=75"></div>
 
 A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
 
@@ -212,7 +232,7 @@ Japan could become target over military buildup: DPRK
 
 2026-12-23 HKT 07:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882532_1_20261223072222.jpg&q=75"></div>
 
 The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
 
@@ -232,7 +252,7 @@ SpaceX's Starship lands in first 'double-catch'
 
 2026-12-23 HKT 07:09
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882520_1_20261223045806.jpg&q=75"></div>
 
 The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
 
@@ -971,21 +991,3 @@ Investors on Wall Street seem to have regained their enthusiasm for artificial i
 Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility. A series of spending announcements from tech giants including Apple, Samsung, Anthropic and Nvidia provided some much-needed support to traders who had grown worried about the outlook for the AI boom, sparking a bout of selling in December. "AI-focused stocks have crept back onto Christmas lists, as investors pounce on perceived bargains after weeks of selling," noted Susannah Streeter, chief investment strategist at Wealth Club. "With some of the biggest names still raking in eye-watering revenues, the sharp falls in valuations have brought buyers back in," she added. Alphabet and Meta were up 2.7 percent and 1.4 percent respectively, driving the S&P 500 communication services index 1.95 percent higher. Claude maker Anthropic closed 4.2 percent lower in its first session as a Nasdaq 100 index component. The Dow Jones Industrial Average closed up 225.20 points, or 0.5 percent, at 49,799.83, the S&P 500 gained 47.83 points, or 0.7 percent, to 7,349.16 and the Nasdaq Composite gained 129.10 points, or 0.5 percent, to 25,017.28. Markets are betting on a year-end rally after two months of volatility in AI stocks, driven by concerns over debt-funded investment and fears of a potential slowdown in AI infrastructure spending. "For stock pickers, there's good news," said Andrew Slimmon, senior portfolio manager at Morgan Stanley Investment Management. "This year the market has not rewarded fundamental strength, which is highly unusual," he said. "Many companies across a range of industries have consistently beaten earnings expectations, yet their stocks have gone nowhere. That disconnect creates a wealth of opportunity for investors willing to do the work." Despite the recent recovery, the S&P 500 is eyeing a fourth consecutive monthly decline, which would mark its first such streak at year-end since 1941. The Personal Consumption Expenditures report for November, scheduled for release later this week, will be the rally's next test. Other economic data this month reinforced assumptions of interest rate hikes in 2027, with markets widely pricing in a quarter-point increase in January. (Agencies)
 
 Edited by Cecil Wong
-
-
----
-### 'Xi asks SAR to devote efforts to Tai Po fire reforms'
-
-*2026-12-21 22:35*
-
-added by RTHK
-
-'Xi asks SAR to devote efforts to Tai Po fire reforms'
-
-2026-12-21 HKT 22:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882375_1_20261221223505.jpg&q=75"></div>
-
-John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
-
-Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement the raft of reforms that were rolled out following the Wang Fuk Court fire. Speaking to the press following his annual duty visit in Zhongnanhai, Lee said the reforms were part of the conversation he had with Xi. “I reported to President Xi that the government continues to provide full support to affected residents for their financial and livelihood needs, and has introduced long-term housing arrangements to help them resume normal life as soon as possible," he said. “We have taken action to pursue accountability.” While the administration has amended a number of laws aimed at combatting bid-rigging and corruption, and to step up the fire safety control regime after the release of the Tai Po fire report, the CE stressed that it would continue to eliminate risks and hidden dangers, and improve governance. He also expressed gratitude to Xi for his full affirmation to the SAR government's work over the past year. Lee noted that he also reported the city’s inaugural five-year plan to Xi. “Because it is an important initiative of the Hong Kong SAR to proactively align with strategies in the national 15th Five-Year plan, and it will lay a solid foundation for Hong Kong to better integrate into and serve the overall national development, and it will help enhance Hong Kong's economic development, competitiveness, and also promote people's livelihood in the long run.” Meanwhile, as next year marks the 30th anniversary of the city’s return to the motherland, Lee revealed that celebrations to mark the occasion will be unprecedented. More than a thousand celebratory events have already been planned, running throughout the year. “It is a historic moment. The government is devoted to making full preparations for the celebration. My team and I will spare no effort to make it a success.”

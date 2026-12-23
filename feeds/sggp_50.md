@@ -1082,6 +1082,68 @@ TCBS评价称：“信贷增速与揽储增速之间的差距表明，银行补�
 
 
 ---
+### 2026年12月22日越南经济要闻
+
+*2026-12-23 10:41｜叶英／越通社*
+
+一起回顾2026年12月22日越南经济要闻。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/potal-ha-noi-metro-xuyen-dem-khac-phuc-su-co-chu-dong-kiem-dinh-an-toan-tuyen-metro-cat-linh-ha-dong-8852883-5160-7482.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>自2021年11月6日正式运营四年多以来，吉灵—河东都市铁路已累计服务乘客超过4290万人次，安全运行列车超过31.7万班次。图：潘芳／越通社</em></p>
+
+1. 财政部主持APEC 2027 多个专业合作渠道
+
+12月22日下午，在“越南财政迈向APEC 2027：资源就绪、革新创新与可持续发展”座谈会上，财政部副部长陈国方表示，财政部不仅参与APEC财政部长进程（FMP），而且受命主持海关、贸易、中小企业、投资及结构改革等多个领域的委员会、小组和专业工作组。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/potal-tai-chinh-viet-nam-huong-toi-apec-2027-san-sang-nguon-luc-doi-moi-sang-tao-va-phat-trien-ben-vung-9239230-9459-9252.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-tai-chinh-viet-nam-huong-toi-apec-2027-san-sang-nguon-luc-doi-moi-sang-tao-va-phat-trien-ben-vung-9239230.jpeg</em></p>
+
+出席座谈会的嘉宾。图：范厚／越通社
+
+2. 预计2027 年将有 逾 820 万吨商品大米用于出口
+
+农业与环境部预计，2027年在平衡国内需求后，可用于出口的商品大米数量将达到822万9000吨（其中优质米和香米占75%）。大米供应主要集中在2027年2月、3月、8月和9月。
+
+12月22日至24日，工商部在河内举行2026年商务参赞会议，设置6场专题会议（涵盖工业、化工、电子商务、农产品和能源领域），旨在提供发展方向和合作需求，帮助商务参赞主动寻找合作伙伴，为国内企业对接资源。
+
+4. 股票从河内证券交易所转至胡志明市证券交易所：12 月23 日完成在河内证券交易所的交易
+
+根据证券交易市场重组和重新划分方案，属于转板范围的河内证券交易所（HNX）上市股票将于2026年12月23日在HNX进行最后一个交易日，并于2026年12月28日起正式在胡志明市证券交易所（HOSE）交易。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/potal-niem-yet-gan-540-trieu-co-phieu-vab-tren-san-hose-8163872-9669-2031.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-niem-yet-gan-540-trieu-co-phieu-vab-tren-san-hose-8163872.jpeg</em></p>
+
+投资者在胡志明市证券交易所（HOSE）查看股价行情。图：许忠／越通社
+
+5. 发挥电力系统“ 骨干” 作用，助力实现两位数增长目标
+
+在越南电力系统装机容量已超过9万兆瓦，位居全球第22位的背景下，越南电力集团（EVN）董事会主席邓黄安要求国家输电总公司（EVNNPT）推进技术现代化，加强运行纪律，并消除投资建设中的瓶颈。
+
+6. 同奈批准连接胡志明市的3000 公顷 河畔 都市区规划
+
+同奈市人委会颁布第4410号《决定》，批准大福乡大福2分区1/2000比例分区规划——为河畔旅游、生态和综合服务都市区，面积3082公顷，预计人口规模20万人，将连接同奈与胡志明市。
+
+7. 河内将限制燃油网约摩托车进入低排放区
+
+在河内市农业与环境厅12月22日召开的会议上，公布了自2027年1月1日起在环市一路内还剑、南门两坊所辖区域扩大低排放区的路线图。据此，使用化石燃料并通过叫车应用程式从事经营的摩托车、轻便摩托车将受到通行限制。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/potal-xe-om-cong-nghe-duoc-hoat-dong-tro-lai-o-ha-noi-5907291-4954-7901.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-xe-om-cong-nghe-duoc-hoat-dong-tro-lai-o-ha-noi-5907291.jpeg</em></p>
+
+网约摩托车服务。图：俊德／越通社
+
+8. 胡志明市北-南交通干线BOT项目投资近7万亿元
+
+胡志明市人委会批准以公私合作（PPP）模式、BOT合同形式的北-南交通干线升级第二成份项目（阮文灵街至滨沥—隆城高速公路段），投资总额6万9270亿元，预计2028年底竣工。
+
+9. 胡志明市需要近18.3 万亿元 用于 绿色交通转型
+
+2027-2030年阶段，胡志明市预计需要约18万2790亿元用于绿色交通转型，其中有一项辅助民众转换摩托车的政策，金额从177万到2000万元；若现有车辆仍符合排放和安全标准，则不强制更换为纯电动车。
+
+10. 河内地铁公布2027 年列车运行计划和时刻表
+
+12月22日，河内地铁公司公布2027年及春节期间的列车运行计划和时刻表，适用于两条都市铁路，包括2A号线吉灵-河东以及3.1号线嵘-河内站（高架段），自2027年1月1日起实施，每天运营时间为凌晨5时30分至晚上10时（春节期间除外）。
+
+標籤：越南经济、APEC 2027、商品大米、出口、农业与环境部、工商部、工业发展、河内证券交易所、胡志明市证券交易所、越南电力集团
+
+
+---
 ### 西贡银庭——打造难忘的年终聚餐空间
 
 *2026-12-17 09:55*
@@ -1176,7 +1238,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -1214,13 +1276,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
@@ -1268,13 +1330,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月22日上午，胡志明市平和坊人委会举行平和2小学升级扩建工程动工仪式，预计项目总额逾550亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-8708-2785.jpeg&q=75"></div><p align="center"><em>各位代表举行项目动工仪式。图：维陈</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/tieu-hoc-binh-hoa2-8708-2785.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表举行项目动工仪式。图：维陈</em></p>
 
 根据设计，工程将新建一栋设有半地下层及地面4层的教学楼，总建筑面积逾3000平方米。工程竣工后，将提升学校招生接纳能力，改善教学条件，并逐步朝着达到国家标准的目标迈进。项目计划于2026年至2028年期间实施，预计施工期为300天。
 
 在动工仪式上，平和坊人委会副主席阮进林表示，面对人口增长和都市化带来的压力，扩建学校及增加教室已成为迫切需求，对地方经济社会发展具有长远意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-1-3048-2637.jpg&q=75"></div><p align="center"><em>tieu-hoc-binh-hoa2-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/tieu-hoc-binh-hoa2-1-3048-2637.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>tieu-hoc-binh-hoa2-1.jpg</em></p>
 
 各位代表参加项目动工仪式。图：维陈
 
@@ -1292,7 +1354,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月21日上午，胡志明市五、九、十二年级学生参加2026—2027学年第一学期期末考试。这是胡志明市首次以全市统一规模组织上述年级的期末考，试题由胡志明市教育与培训厅统一命制。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/hoc-sinh-lop-5-5852-5985.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月21日上午，胡志明市永会坊邓陈琨小学五年级学生参加由胡志明市教育与培训厅统一命题的第一学期期末考试。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fhoc-sinh-lop-5-5852-5985.jpg&q=75"></div><p align="center"><em>12月21日上午，胡志明市永会坊邓陈琨小学五年级学生参加由胡志明市教育与培训厅统一命题的第一学期期末考试。</em></p>
 
 五年级全市统一考试包括阅读理解和写作两部分，每部分考试时间均为35分钟。阅读理解考试于7时30分开始，8时5分结束；写作考试于8时40分开始，9时15分结束。
 
@@ -1314,7 +1376,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据市教育与培训厅介绍，2026年9月3日，教育与培训部颁布了关于2026—2027学年教育部门重点任务和措施的《决定》。其中，第三项任务是同步修订教育课程和教科书，以满足新要求。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_18/img-9043-7377-404.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9043-7377-404.jpeg&q=75"></div><p align="center"><em>胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。</em></p>
 
 该厅认为，教育与培训部将在2026—2027学年同步修订教育课程和教科书，因此从2028—2029学年起，往年使用的教科书可能无法重复使用。因此，若本市在2027—2028学年继续落实市人委会第446号《计划》，在全市普通教育领域推行免费教科书政策，新购置的教科书将只能使用一个学年，造成国家财政预算浪费。
 
@@ -1336,7 +1398,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
 
 老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
 
@@ -1356,7 +1418,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 *2026-12-14 22:02*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_14/phan-hien-thu-huong-2540-4526.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南体育舞蹈选手潘显和邓秋香。（组委会供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_14%2Fphan-hien-thu-huong-2540-4526.jpg&q=75"></div><p align="center"><em>越南体育舞蹈选手潘显和邓秋香。（组委会供图）</em></p>
 
 越通社报道，12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
@@ -1380,41 +1442,41 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div><p align="center"><em>1.jpg</em></p>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div><p align="center"><em>2.jpg</em></p>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div><p align="center"><em>3.jpg</em></p>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div><p align="center"><em>4.jpg</em></p>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=70"></div><p align="center"><em>5.jpg</em></p>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div><p align="center"><em>6.jpg</em></p>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div><p align="center"><em>7.jpg</em></p>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>8.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div><p align="center"><em>8.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>9.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div><p align="center"><em>9.jpg</em></p>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div><p align="center"><em>10.jpg</em></p>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1430,60 +1492,28 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song2-7798-6928.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>song2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div><p align="center"><em>song2.jpg</em></p>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song3-930-6748.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>song3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div><p align="center"><em>song3.jpg</em></p>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song4-511-2188.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>song4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div><p align="center"><em>song4.jpg</em></p>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song5-3597-3033.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>song5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=50"></div><p align="center"><em>song5.jpg</em></p>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song6-8674-9893.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>song6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=70"></div><p align="center"><em>song6.jpg</em></p>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
 標籤：都市整饬、河涌、迁移住房、穿心涌、双涌、环术河、饶禄-氏艺涌、绿色空间、胡志明市
-
-
----
-### 公安部救援队已抵达15名被困人员所在区域
-
-*2026-07-01 11:27*
-
-7月1日上午，正在委内瑞拉执行国际救援任务的越南公安部工作组通报称，救援力量已抵达位于拉瓜伊拉州一栋倒塌的9层居民楼现场。目前，仍有15名居民被困在废墟之中。
-
-据工作组透露，这栋居民楼在6月24日发生的双重地震后几乎完全倒塌。救援人员抵达现场后，立即在废墟区域展开搜寻行动，全力搜救被困人员。
-
-由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>z7994849360553_264eff5b0697d7f9d7bf18fedb58cd12.jpg</em></p>
-
-搜救人员进入倒塌楼房展开搜救。
-
-目前，救援现场仍缺少重型破拆设备以协助搜寻并救出被困人员。
-
-越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>z7994848771513_803f5bb380906742a9cbb7983423a986.jpg</em></p>
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>z7994847565464_1ad20b8e5f9d1b801cd9e29dd531b669.jpg</em></p>
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>z7994846980062_b2e0b51b6487dbea7a28c957eb06a141.jpg</em></p>
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>z7994846361584_9e25cbc05969aa874a090fbfb9f74e50.jpg</em></p>
-
-参与搜救行动的干部战士在工作间隙短暂休息、用餐。
-
-標籤：公安部救援队、15名被困人员、所在区域、灾区、救援工作、执行任务人员、越南公安部、一栋倒塌居民楼、委内瑞拉拉瓜伊拉州

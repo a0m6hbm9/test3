@@ -42,7 +42,7 @@
 
 在讲话的最后，她表示，通过对话、机构合作和民间交流加强巴中友谊是两国的共同责任。她重申，巴基斯坦和中国之间历久弥新的友谊仍然是地区稳定和经济合作的坚实支柱，并在讲话结束时强调了这一点。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -198,7 +198,7 @@
 
 他鼓励学习汉语的学生坚持学习，并指出汉语在国际科学合作和太空探索中具有了新的意义。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -650,7 +650,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他还指示制定一项针对小型出口商的专项财政援助计划，帮助他们根据全球标准，从国际认可的机构获得产品检测、认证和认可。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
@@ -678,7 +678,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他指出，大学需要适应技术进步，并使学生和研究人员具备在日益数字化和知识驱动的全球环境中竞争所需的技能。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 
 ---
@@ -1330,26 +1330,6 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 
 ---
-### 巴基斯坦财政部长与埃塞俄比亚大使就贸易及双边合作进行探讨
-
-*2026-10-26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FScreenshot-2026-10-26-160137-768x422-1.png&q=75"></div>
-
-巴通社伊斯兰堡10月26日电 埃塞俄比亚联邦民主共和国驻巴基斯坦特命全权大使奥马尔·侯赛因·奥巴（Oumer Hussein Oba）拜会了巴基斯坦财政部长穆罕默德·奥朗泽布（Muhammad Aurangzeb）参议员。双方就加强两国间的双边贸易、投资以及金融和银行业互联互通等议题进行了探讨。
-
-据巴基斯坦财政部发布的新闻稿，陪同大使出席会见的还有公使衔参赞梅劳·格塔丘（Melaw Getachew）以及负责政治外交事务的卡尔基丹·塔德塞（Kalkidan Tadesse）女士。
-
-双方讨论了共同关心的问题，包括互联互通、经济与金融合作，以及贸易和投资等领域。
-
-巴基斯坦财政部长与埃塞俄比亚大使就两国各自的经济发展经验交换了意见，强调了双方在经济结构上的相似性，以及采取符合本国国情的发展路径的重要性。
-
-双方强调，通过分享经验并加强合作，将有助于促进经济增长。巴基斯坦财政部长还向大使介绍了巴基斯坦目前正在推进的各项经济改革，旨在实现持久的经济稳定，并为以投资驱动的可持续增长奠定基础。
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 跨越时代的巴基斯坦”展览在德黑兰呈现丰富的文化遗产
 
 *2026-10-21*
@@ -1429,47 +1409,3 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 值此中国国庆之际，纳克维向展现出辛勤努力、创新精神与奉献精神的中国人民致以敬意。他向中国领导人和人民祝贺中华人民共和国成立77周年，并对中国继续取得进步与繁荣致以美好祝愿。
 
 <div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
-### 两个月内出口额增长5.58%，达1.5万亿卢比
-
-*2026-09-29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FPBS-1-1280x720-2-1.jpg&q=75"></div>
-
-巴通社伊斯兰堡9月28日电 巴基斯坦统计局（PBS）报告称，本财年前两个月，以卢比计算的出口额同比增长了5.58%。 根据PBS的临时数据，7月至8月（2026-27财年）期间的出口额为15,264.58亿卢比，而去年同期为14,457.87亿卢比，增幅为5.58%。 从同比来看，与2025年8月的6,832.09亿卢比出口额相比，出口额增长了3.32%，达到7,058.92亿卢比。同样，与7月份8,205.66亿卢比的出口额相比，2026年8月的出口额增长了13.97%。 2026年8月的主要出口商品包括：针织品（1,306.91亿卢比）、成衣（1,019.03亿卢比）、床上用品（708.16亿卢比）、棉布（373.90亿卢比）、其他大米（289.53亿卢比）、棉纱（261.40亿卢比）、巴斯马蒂大米（243.41亿卢比）、毛巾（235.37亿卢比）、其他纺织制成品（不含毛巾和床上用品，191.10亿卢比）以及肉类及肉制品（130.87亿卢比）。 另一方面，2026年7月至8月期间的进口总额为35,462.80亿卢比，而…… ……与去年同期的3,154,176百万卢比相比，增长了12.43%。 2026年8月，巴基斯坦进口额为1,625,993百万卢比；相比之下，2026年7月为1,920,287百万卢比，2025年8月为1,495,210百万卢比。这意味着该月进口额较2026年7月下降了15.33%，但较2025年8月增长了8.75%。 2026年8月的主要进口商品包括：原油（201,173百万卢比）、石油产品（132,941百万卢比）、电机及电气设备（85,874百万卢比）、棕榈油（75,666百万卢比）、塑料原料（68,191百万卢比）、钢铁废料（55,807百万卢比）、液化天然气（52,122百万卢比）、钢铁（50,373百万卢比）、原棉（47,033百万卢比）以及汽车（CKD/SKD散件）（46,798百万卢比）。
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
-### 巴基斯坦与沙特阿拉伯计划在未来两年内将巴基斯坦对沙特阿拉伯的农产品和食品出口额提升至30亿美元
-
-*2026-08-31*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F08%2FWhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg&q=75"></div>
-
-巴通社伊斯兰堡8月30日电 巴基斯坦和沙特阿拉伯已达成共识，双方将在未来两年内努力将巴基斯坦对沙特阿拉伯的农产品和食品出口额提升至30亿美元，以深化两国在粮食安全和农业领域的合作。
-
-巴基斯坦和沙特阿拉伯在农业合作方面取得显著进展，这得益于巴基斯坦总理穆罕默德·谢赫巴兹·谢里夫的大力支持和个人关注。
-
-访问结束后发表的联合声明指出，大米、红肉、水果及浓缩果汁、绿色饲料和节水农业技术已被确定为扩大贸易和投资的优先领域，尤其将通过与沙特阿拉伯私营部门的合作来实现。
-
-巴基斯坦在2025年向沙特阿拉伯出口了约16.9万吨大米，价值1.63亿美元。沙特方面表示有意进一步增加大米进口。
-
-双方还回顾了巴基斯坦每年约3万吨、价值约1.67亿美元的红肉出口情况。沙特方面表示有意逐步将其巴基斯坦红肉进口量翻一番。
-
-巴基斯坦与吉尔吉斯斯坦签署双边协议加强多领域合作
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革

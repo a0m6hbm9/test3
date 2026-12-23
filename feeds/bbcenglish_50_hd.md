@@ -42,7 +42,7 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 *2026-12-23 02:16*
 
-In his first meeting with the US president, the new Israeli prime minister described the Trump as the "best friend of Israel".
+In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
 
 
 ---

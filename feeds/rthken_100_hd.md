@@ -1,3 +1,23 @@
+### Five injured in Tokyo train derailment
+
+*2026-12-23 11:21*
+
+added by RTHK
+
+Five injured in Tokyo train derailment
+
+2026-12-23 HKT 11:21
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=1200&ssl=1&quality=75"></div>
+
+Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
+
+A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed, Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)
+
+Edited by Nazvi Careem
+
+
+---
 ### Yemen's Houthis say at least 19 killed in Saudi strike
 
 *2026-12-23 11:11*
@@ -90,7 +110,7 @@ No new Iran plan, Trump says after meeting Eisenkot
 
 2026-12-23 HKT 08:15
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882540_1_20261223081545.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
 
 Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
 
@@ -110,7 +130,7 @@ US airports brace for major holiday storm
 
 2026-12-23 HKT 07:52
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882517_3_20261223075616.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
 
 US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
 
@@ -130,7 +150,7 @@ Spanish Supreme Court confirms conviction of Rubiales
 
 2026-12-23 HKT 07:48
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882530_1_20261223071558.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
 
 Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
 
@@ -150,7 +170,7 @@ NBA approves Las Vegas expansion franchise
 
 2026-12-23 HKT 07:45
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882529_1_20261223070942.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882529_1_20261223070942.jpg&q=75"></div>
 
 NBA commissioner Adam Silver praised the Lauries' ties to Las Vegas and their commitment to building a basketball-specific arena. File photo: Reuters
 
@@ -170,7 +190,7 @@ Trump says Red Cross HQ to be sold to his foundation
 
 2026-12-23 HKT 07:43
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882535_1_20261223074344.jpg&q=75"></div>
 
 Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
 
@@ -190,7 +210,7 @@ At least 23 dead in Peru mudslide linked to El Nino
 
 2026-12-23 HKT 07:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882533_1_20261223073431.jpg&q=75"></div>
 
 A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
 
@@ -212,7 +232,7 @@ Japan could become target over military buildup: DPRK
 
 2026-12-23 HKT 07:22
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882532_1_20261223072222.jpg&q=75"></div>
 
 The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
 
@@ -232,7 +252,7 @@ SpaceX's Starship lands in first 'double-catch'
 
 2026-12-23 HKT 07:09
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882520_1_20261223045806.jpg&q=75"></div>
 
 The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
 
@@ -1959,25 +1979,5 @@ US says Somali non-residents can be deported
 People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters
 
 The US State Department said Somali refugees living in the United States who lack permanent resident status could be deported because they "present serious adverse foreign policy consequences". "This determination will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society," Dylan Johnson, the assistant secretary of state for global public affairs, said in a statement. The White House said in a statement the determination affects "more than 4,440 Somali nationals who entered the country as refugees but failed to obtain lawful permanent resident status". The move is the latest by the Trump administration in cracking down on the Somali immigrant community in the United States. The Department of Homeland Security had previously revoked Temporary Protected Status (TPS) for Somali nationals, a designation which protects its holders from deportation and is granted to people deemed to be in danger if they return home because of war, natural disaster or other extraordinary circumstances. Friday's statement said Somalia posed a "persistent terrorist threat" to the United States. "Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations," it said, and that Somalia is a "destination for individuals attempting to join terrorist groups that threaten the national security of the United States". Johnson also said the move was meant to combat benefits fraud. Somali refugees "disproportionately" take federal welfare, and "significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia", he said in the statement. The administration has targeted the Somali community in a public assistance fraud case in Minnesota, home to about 80,000 Somalis, the largest in the country. The case involved the diversion of US$300 million in public grants intended to distribute free meals to children despite the meals never coming to pass. Nearly 100 people were charged in the scheme, including 85 "of Somali descent", according to federal prosecutors. As part of the crackdown, federal health officials announced a broad freeze of child care funding to Minnesota and across the country. In January, Immigration and Customs Enforcement (ICE) agents stepped up raids in the state. Ilhan Omar, a Democratic representative from Minnesota, is frequently targeted by the Trump administration and was the subject of a search by federal agents in October. President Donald Trump has frequently insulted Omar and broadly branded immigrants from the Horn of Africa nation as "low IQ people". (AFP)
-
-Edited by Edmond Fong
-
-
----
-### Anthropic moves to rein in AI advances
-
-*2026-12-19 17:27*
-
-added by RTHK
-
-Anthropic moves to rein in AI advances
-
-2026-12-19 HKT 17:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882141_1_20261219120859.jpg&q=75"></div>
-
-Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters
-
-Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next Opus model for large language models, a move aimed at preventing rapid, hard-to-control advances in AI. Under the new policy announced on Friday, Claude will refuse requests related to pretraining, the first stage of building large language models. The blocked areas include training data, tokenisers, model architectures, optimisers and scaling at all model sizes. Anthropic said it will also change how it trains its publicly released models so that they improve more slowly at this kind of work. The company aims to keep new models from moving far beyond the capabilities of Claude Opus 5.5 in this area. Anthropic is limiting Claude's AI research capabilities to tackle the issue of "compute multipliers", which are algorithmic improvements that let developers train a model with less computing power. It believes that chips are produced in a small number of specialised factories and it is relatively easy to control their dissemination, but compute multipliers are ideas that can spread through published papers, leaked material, shared code, or by researchers changing jobs. They cannot be recalled once they are public. The company also warned that AI is getting better at finding these shortcuts, so work that once took experts more than a year could soon take a model only a few hours. Anthropic said it would not block all AI research and claimed that coding and machine-learning work on models other than LLMs, including financial models, recommendation systems, or fraud prevention tools are not targeted. Anthropic has also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new advanced model to help build its successors, a step aimed at recursive self-improvement. (Reuters)
 
 Edited by Edmond Fong

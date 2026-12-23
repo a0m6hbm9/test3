@@ -1,6 +1,6 @@
 ### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
 
-*2026-12-22 02:27｜更新：2026-12-22 05:56｜常思穎*
+*2026-12-22 02:27｜更新：2026-12-23 03:34｜常思穎*
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
@@ -24,7 +24,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -35,6 +35,8 @@
 整體而言，這套法案反映，美國的半導體出口管制正從單一產品延伸至生產及供應鏈各個環節，包括晶片本身、製造設備、維修服務，以及產品出口後的流向監控。
 
 共和黨參議員吉姆·班克斯（Jim Banks）在社交媒體X形容，這些法案是「史上最強出口管制措施」，將阻止美國最先進的晶片流向中國。
+
+美國政治風險咨詢公司歐亞集團（Eurasia Group）地緣科技主管魯曉萌對BBC中文說，這項措施「直擊中國半導體產業的核心，將對中國整個科技產業體系造成重大打擊。」
 
 這套法案在輝達行政總裁黃仁勳近期出席美國參議院聽證會後取得進展。聽證會聚焦先進晶片可能透過非法渠道流入中國的問題，令美國如何執行現有出口管制再次受到國會關注。
 
@@ -47,6 +49,10 @@
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
 中國過去曾透過限制關鍵礦產出口、對美國企業展開反壟斷調查，以及限制美國企業進入中國龐大的國內市場，來回應美國的科技限制措施。
+
+魯曉萌認為，「如果相關管制措施得到全面落實，中國將會作出實質性反制」；而相關反制措施也會波及美國半導體設備製造商。
+
+她還說，「對中國半導體企業而言，即使短期內無法填補相關技術及產能缺口，這次事件仍會被視為一個長遠發展機遇。至於台灣及亞洲其他地區的半導體供應鏈，則可能受到連帶影響。」
 
 曾在拜登（Joe Biden）政府出任美國商務部負責出口管理的助理部長西婭・肯德勒（Thea Kendler）向BBC新聞網表示，中國「完全有可能」對新法案作出報復。
 
@@ -84,7 +90,7 @@ EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
 
@@ -150,7 +156,7 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 
@@ -282,7 +288,7 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 
 不過，關鍵始終在於取得平衡。即使聖誕節期間的活動安排得密密麻麻，肖爾仍建議大家選擇適當的日子享受美食。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
@@ -654,7 +660,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -728,7 +734,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -948,7 +954,7 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 
@@ -1096,7 +1102,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1186,7 +1192,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -1230,7 +1236,7 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1350,7 +1356,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
@@ -1448,7 +1454,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
 
@@ -1598,7 +1604,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -1746,7 +1752,7 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 
@@ -1822,7 +1828,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 今年3月 ，亞馬遜宣布在美國數百個城市和城鎮提供一小時送貨服務，並在超過2000個城市和城鎮提供三小時送貨服務，涵蓋種類廣泛的日常用品。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 5月， 亞馬遜 和 沃爾瑪 均宣布推出30分鐘或更短時間內送貨的服務。
 
@@ -1984,7 +1990,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -2184,7 +2190,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
 
@@ -2260,7 +2266,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2428,7 +2434,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -2524,7 +2530,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2622,7 +2628,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2758,7 +2764,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -2894,7 +2900,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
@@ -3032,7 +3038,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 
@@ -3160,7 +3166,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -3288,7 +3294,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
@@ -3350,7 +3356,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

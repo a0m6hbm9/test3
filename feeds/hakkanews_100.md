@@ -228,6 +228,8 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 新北青年局2027首波名人講堂 邀陳明珠、黑龍開講 【鍾惠欣／桃園龍潭四縣腔】2027年首場名人講座「TALKS at UKO」將在1月16日新北市立圖書館總館3樓演講廳登場，邀請廣播金鐘獎得主陳明珠開講，主題為「沒有不緊張的舞台，只有準備好的自己」。陳明珠將分享面對大型直播的突發狀況，協助青年在面對求職面試、公開簡報...
 
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-166bd5c758aad30d9f70b87f1cf79fac.webp?w=800&ssl=1&quality=70"></div>
+
 【鍾惠欣／桃園龍潭四縣腔】2027年首場名人講座「TALKS at UKO」將在1月16日新北市立圖書館總館3樓演講廳登場，邀請廣播金鐘獎得主陳明珠開講，主題為「沒有不緊張的舞台，只有準備好的自己」。陳明珠將分享面對大型直播的突發狀況，協助青年在面對求職面試、公開簡報等高壓挑戰時，將充分準備轉化為無可取代的自信底氣。第二場講座2月13日將邀請來自西非甘比亞的YouTuber黑龍開講，以「不用跟任何人一樣」為題。他因嚮往台北101大樓，選擇跨海來台灣就讀大學，2020年起跨足影音創作，幽默記錄台灣日常與文化交流獲「走鐘獎」肯定。
 
 新北市青年局表示，2場講座均免費參與，優先開放18至40歲民眾報名，滿額後將依活動場地可容納人數開放現場報名，詳細資訊請至青年局官網及「新北有課UKO」IG平台查詢。（中央社）
@@ -3078,7 +3080,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 桃機暑假旅運量860萬人次創新高 中秋連假估再迎高峰
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-17-20264-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-20264-1.webp&q=75"></div>
 
 倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額
 
@@ -3094,7 +3096,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 花木蘭、家庭輕喜劇搬上舞台 北市客家藝文巡演8月開跑
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-1-1.webp&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-24-2026-1-1.webp?w=800&ssl=1&quality=55"></div>
 
 首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費
 

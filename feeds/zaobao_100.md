@@ -400,6 +400,60 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 
 
 ---
+### 郑栅洁与民企座谈：只要信心不滑坡 办法总比困难多
+
+*2026-12-23 11:25｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6363981ede8b1b1cf9aa0bf76fdf48c8ff73be5b1444ac0d55467eb499cd7cd5?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家发展改革委主任郑栅洁星期一（12月21日）与五家民营企业负责人座谈时说，当前中国经济处于转型发展的关键时期，稳增长、调结构、防风险、惠民生仍需要克服不少困难，但“只要信心不滑坡，办法总比困难多”。 （互联网）</em></p>
+
+中国国家发展改革委主任郑栅洁星期一（12月21日）与五家民营企业负责人座谈时说，当前中国经济处于转型发展的关键时期，稳增长、调结构、防风险、惠民生仍需要克服不少困难，但“只要信心不滑坡，办法总比困难多”。
+
+综合《北京青年报》旗下“政知见”、中国国家发改委官网等消息，郑栅洁星期一主持召开民营企业座谈会，与来自粮油加工、工程机械制造、电子器件制造、批发零售、人工智能应用领域的鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技等五家企业负责人深入交流。
+
+企业负责人介绍了行业发展情况及面临的困难，并就参与国家重大项目、应对外部风险、整治“内卷式”竞争、加强核心技术攻关、优化财税金融政策、稳定企业用工等提出意见建议。
+
+郑栅洁说，中国当前经济发展环境出现许多新变化，国际形势演变深刻影响国内发展，国内经济处在转型发展的关键时期。他希望民营企业全面客观认识经济发展的实际情况，进一步“坚定信心、克难奋进”。
+
+郑栅洁指出，国家发改委将把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，加力稳就业、稳企业、稳市场、稳预期；同时，扎实开展民营经济发展环境优化行动，继续支持民营企业参与国家重大项目，不断提高与民营企业常态化沟通交流实效，因势利导纾解民营企业困难问题。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e06ed0d362d84dc5f85951b1598220a59ac33f46fc57542d85aa62adcfc297c3?w=800&ssl=1&quality=75"></div><p align="center"><em>中国支持民企发起人工智能和集成电路等国家重大项目</em></p>
+
+中国国家发改委等八部门星期二（22日）出台方案，支持民营企业主动发起人工智能、集成电路、商业航天等领域的重大项目，符合条件的可列为国家重大项目，享有同等政策支持。官方也严禁违法违规设置障碍，限制民企参与国家重大项目建设。
+
+今年以来，郑栅洁已至少召开11次民营企业座谈会，时间分别是在：3月2日、3月20日、4月20日、5月20日、6月16日、7月20日、8月20日、9月15日、10月10日、11月6日和12月21日。
+
+標籤：民营企业、中国
+
+
+---
+### 中国11月对美稀土磁体出口量创2025年初以来新高
+
+*2026-12-23 11:23｜联合早报*
+
+中国11月对美国的稀土磁体出口量大幅攀升，创近两年来新高。
+
+据彭博社报道，中国海关数据显示，中国11月对美稀土磁体出口量环比增长20%，至678吨，创下美国总统特朗普2025年1月重返白宫以来的新高。稀土磁体广泛应用于电动汽车、消费电子产品和武器装备，已成为北京在对美贸易谈判中的关键筹码。
+
+特朗普和中国国家主席习近平上星期在迈阿密附近举行的二十国集团（G20）峰会期间会晤，但双方并未宣布进一步延长将于明年1月10日到期的贸易休战协议。
+
+随后，中国商务部表明，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境，但未透露具体延期期限。
+
+中国去年对部分稀土及相关产品实施出口管制，导致全球制造商的原材料供应受到冲击。尽管此后出口量已有所回升，涵盖范围更广的出口管制措施也尚未实施，但最初出台的出口许可要求仍然有效。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83845eabd918e0e3072ff7769f1782ab781f8e20d328bd83257d26fe3642fcba?w=800&ssl=1&quality=75"></div><p align="center"><em>中国向美国输出2023年来首批镓金属</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
+
+中国11月稀土磁体出口总量增长6.8%，至6081吨。不过，在中日外交关系持续紧张之际，中国对日本的稀土磁体出口量大幅下滑35%。
+
+另一方面，路透社引述中国海关总署星期天（12月20日）发布的数据报道，中国11月向美出口505公斤战略金属镓，为2023年6月实施出口管制以来的首次。中国11月镓出口总量较10月激增783%，达7.509公吨，创2025年12月以来单月新高。
+
+中国是全球最主要的镓供应国。镓广泛应用于半导体、电信及国防等领域。路透社本月初报道，在特朗普与习近平11月在深圳举行会谈前后，北京批准了首批对美镓出口。
+
+標籤：稀土、中美关系、中美贸易
+
+
+---
 ### 京东宣布向追觅注资：追觅困境牵涉上万员工生计
 
 *2026-12-23 10:29｜联合早报*
@@ -688,54 +742,6 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 
 ---
-### 杨丹旭：从走近舞台中央到站在舞台中央
-
-*2026-12-23 05:00｜杨丹旭*
-
-对中国而言，从走近世界舞台到站在舞台中央，面对的挑战会随之增多，不仅可能招来反制，也意味着被置身于聚光灯下，一举一动都被放大。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F986a19b0a2a3f25ed3bccb6fb571cbf548943eba052c8c88aaed6da63fc29295%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-今年11月中国借深圳APEC峰会，促成中美俄元首历史性会晤。这是俄罗斯总统普京（左起）、中国国家主席习近平、美国总统特朗普11月19日抵达三方会谈现场麒麟山庄。 （路透社）
-
-二十国集团（G20）迈阿密峰会落幕后，中共中央机关报《人民日报》上周日（12月20日）在头版头条，发表题为《一个负责任大国自信站在世界舞台中央》的报道。
-
-这篇基调昂扬的长文，由三名作者共同完成，其中第一作者杜尚泽长期负责有关中共总书记习近平的新闻采写与随访报道，今年8月刚出任人民日报社副总编辑，成为中国首位“80后”副部级官员。
-
-1万1000多字的文章以纪实结合评论的方式，高度评价过去一年的中国外交，提出“一个负责任大国，自信站在世界舞台中央”。虽未直接提到“东升西降”，但文章流露出北京对国际力量消长的乐观。
-
-彭博：美收紧英伟达晶片管制 中企加速转用国产晶片
-
-標籤：中国、中国外交、习近平、特朗普、习特会、二十国集团（G20）峰会、亚太经济合作组织、人民日报、中国早点、京腔新韵
-
-
----
-### 王毅：中国是欧洲的伙伴而不是对手
-
-*2026-12-22 22:16｜联合早报*
-
-中国外长王毅与欧盟外交与安全政策高级代表卡拉斯通电话时说，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知，坚持对华伙伴定位和互利合作主基调。
-
-据新华社报道，王毅星期二（12月22日）应约同卡拉斯通电话。王毅说，不久前，中国国家主席习近平同欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩在美国迈阿密二十国集团峰会期间举行建设性会晤，为中欧关系下步发展作出战略指引、明确重点方向。
-
-王毅称，中国作为负责任大国，对外及对欧政策保持稳定性、连续性，始终认为欧洲是世界多极化中的重要一极，支持欧盟实现战略自主，共同推进国际关系民主化。
-
-王毅说，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知，坚持对华伙伴定位和互利合作主基调。
-
-王毅还表示，中欧作为世界两大重要力量，应加强战略沟通，共同应对全球性挑战，为促进世界和平稳定发挥积极作用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F835111b3df7a1c595d02f7a43a1434963a307bab0077947c9f54d4a6322047d7&q=75"></div><p align="center"><em>习近平会马克龙：中欧应就双边关系作出“正确选择”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
-
-据报道，双方也就黑海局势、乌克兰危机等交换了意见。
-
-习近平在迈阿密时间12月13日晚与科斯塔和冯德莱恩会面。习近平说，中国不是欧洲问题的制造者，欧盟“去风险”不应减少合作，多元化不应演变为“去中国化”；科斯塔与冯德莱恩则呼吁将经贸磋商进展转化为实际成果。
-
-標籤：王毅、中欧关系
-
-
----
 ### 美国限数千名索马里难民明年2月中离境
 
 *2026-12-23 11:05｜联合早报*
@@ -874,9 +880,9 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 列车上当时约有200名乘客，其中五人受伤。伤者中，三人受轻伤，另有一人头部出血。
 
-日本放送协会（NHK）播出的航拍画面显示，一列红色列车脱轨，救援人员协助乘客从车厢撤离。据悉，目前约有90人已下车，走铁轨离开事故现场。
+日本放送协会（NHK）播出的航拍画面显示，一列红色列车脱轨，救援人员协助乘客从车厢撤离。法新社记者在现场看到，消防人员利用消防车的伸缩云梯，营救受困于高架轨道上列车内的乘客。
 
-京成电铁说，受事故影响，京成上野站与成田机场站之间的列车服务出现延误。
+日本内阁秘书长木原稔说，政府接获通报，确认事故造成五人受伤，所有乘客已疏散至安全地点。当局已着手调查事故原因。
 
 清理铁轨杂草时遭火车撞击 日本四名工人遇难
 
@@ -885,6 +891,8 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 日本列车相撞脱轨两人伤 东京和大阪部分列车中断
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/557a3fdcfe2b6460e407ecee0421180af37452f7203ad42a96071795e86db6f7?w=800&ssl=1&quality=75"></div>
+
+受事故影响，京成电铁部分列车服务暂停或延误，包括连接京成上野站与成田国际机场的线路。
 
 美国晶片出口管制冲击扩大 设备供应商及盟友恐首当其冲
 
@@ -1069,6 +1077,42 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 特朗普政府上周绕过国会，批准向以色列提供价值60亿美元（约78亿新元）的武器，引起民主党人谴责。
 
 標籤：美国、特朗普、以色列、艾森科特
+
+
+---
+### H&M明年1月关闭Nex门店 在本地门店数量六年减半
+
+*2026-12-23 11:23｜联合早报*
+
+瑞典快时尚零售品牌H&M将关闭位于实龙岗Nex商场的门店，届时在新加坡的门店将减至五家，较高峰期的11家减少超过一半。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/edc5c6dd9553818c95bdf9af405a959c3e11c83d980ff999e57a7ed45ef51268?w=800&ssl=1&quality=75"></div><p align="center"><em>H&M于2011年9月进军新加坡，并在索美塞一带的Orchard Building开设旗舰店。 （路透社）</em></p>
+
+据 《海峡时报》报道 ，H&M在Nex一楼的门店已有近半空间清空，部分货架也已拆除，店内正推出买二送一等促销活动。
+
+据悉，这家门店最后一天营业是2027年1月7日。
+
+H&M于2011年9月进军新加坡，并在索美塞一带的Orchard Building开设旗舰店。
+
+近六年来，品牌持续缩减本地实体零售网络，先后关闭淡滨尼广场、榜鹅水滨坊（Waterway Point）及爱雍·乌节（ION Orchard）等门店。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/28f8b550ce78d4a8afc425f9e762d976ace0bcb5c02906fe47d51c4e39860d68?w=800&ssl=1&quality=75"></div><p align="center"><em>运营40年 英国零售品牌马莎月底关闭来福士城店面</em></p>
+
+H&M在2023年关闭爱雍·乌节门店时曾指出，随着消费者需求改变，公司正加快整合实体与线上零售业务。
+
+Nex门店关闭后，H&M在新加坡仅剩Orchard Building、Jem、怡丰城（VivoCity）、新达城（Suntec）及大华广场（United Square）五家门店。
+
+这次关店正值H&M调整区域业务布局。今年5月， H&M证实 将把东南亚区域总部从新加坡迁往马来西亚吉隆坡，并在本地裁员。公司当时强调，新加坡仍是重要市场，并将保留办事处和零售业务。
+
+与此同时，Nex也在调整租户组合。商场正进行资产提升工程，将原由日本百货伊势丹租用的空间重新规划，引入更多时尚、生活用品、家居及儿童教育业者。
+
+星狮地产信托（Frasers Centrepoint Trust）持有Nex的50%权益。
+
+另一方面，英国零售品牌马莎（Marks & Spencer）日前也宣告将关闭一家门店。 位于来福士城的马莎门店 ，将在12月31日关闭，结束在这里40年的营业。
+
+体育品牌斐乐（FILA）则刚在星期天（20日）关闭新达城的分店。
+
+標籤：H&M、零售业
 
 
 ---
@@ -1334,7 +1378,7 @@ APT在新加坡经营综合能源基础设施平台，拥有超过430万立方�
 
 *2026-12-22 22:39｜李蕙心*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ecc1584b08e918ea1693f8466483bf1fa6bf993eab4fe39b374612b73872997?w=800&ssl=1&quality=75"></div><p align="center"><em>大华继显已确认更多与开户服务相关的受影响客户，可能受网络攻击影响的客户人数，从约8万5000人增加至约9万5000人。 （王彦燕摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ecc1584b08e918ea1693f8466483bf1fa6bf993eab4fe39b374612b73872997%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>大华继显已确认更多与开户服务相关的受影响客户，可能受网络攻击影响的客户人数，从约8万5000人增加至约9万5000人。 （王彦燕摄）</em></p>
 
 遭遇 网络攻击 的证券行 大华继显 初步调查发现，可能受影响的客户约9万5000人，比早前确认的人数多出约1万。
 
@@ -1346,9 +1390,9 @@ APT在新加坡经营综合能源基础设施平台，拥有超过430万立方�
 
 此外，用于管理客户账户、持仓和交易活动的系统，与受影响的环境保持隔离，并继续正常运行。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06823302a2443388bbe76d5b5b9ee32b1a27b038f4fbaacce475ac08f265c94b?w=800&ssl=1&quality=75"></div><p align="center"><em>大华继显与Azalea相继遭网络攻击 金管局：客户资产仍安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06823302a2443388bbe76d5b5b9ee32b1a27b038f4fbaacce475ac08f265c94b&q=75"></div><p align="center"><em>大华继显与Azalea相继遭网络攻击 金管局：客户资产仍安全</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bb28e5e981e245a5c36ea62a7e962b992dbda79e78ddedca7c1caf69c9f3cedc?w=800&ssl=1&quality=75"></div><p align="center"><em>Azalea投资管理遭网安事故 约8.7万用户资料受影响</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb28e5e981e245a5c36ea62a7e962b992dbda79e78ddedca7c1caf69c9f3cedc&q=75"></div><p align="center"><em>Azalea投资管理遭网安事故 约8.7万用户资料受影响</em></p>
 
 公司提醒客户对钓鱼邮件、短信和电话保持警惕，切勿向任何人透露密码、一次性密码或账户凭证。
 
@@ -1382,37 +1426,13 @@ APT在新加坡经营综合能源基础设施平台，拥有超过430万立方�
 
 雀巢去年曾起诉陈保焜及儿子陈钢（Chalermchai Mahagitsiri），索赔5亿7700万泰铢，指这个家族的相关行为导致雀巢咖啡在泰国停售了八天。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6d9d698e8bc61f4b5a469b6c54a3d8f9e84d9a1c34246f80b55bf2eca98c981?w=800&ssl=1&quality=75"></div><p align="center"><em>雀巢投资230亿泰铢 在泰国建新厂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6d9d698e8bc61f4b5a469b6c54a3d8f9e84d9a1c34246f80b55bf2eca98c981&q=75"></div><p align="center"><em>雀巢投资230亿泰铢 在泰国建新厂</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ce4262b719a3e324e11e9311aeaca66a3438765f388b959cc68c50f2d29ef4d?w=800&ssl=1&quality=75"></div><p align="center"><em>遭雀巢拒买后股价暴跌8% 益资源否认指控并称对销量影响不大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ce4262b719a3e324e11e9311aeaca66a3438765f388b959cc68c50f2d29ef4d&q=75"></div><p align="center"><em>遭雀巢拒买后股价暴跌8% 益资源否认指控并称对销量影响不大</em></p>
 
 彭博社未能立即联系到陈氏家族置评。雀巢公司也没有立即回应彭博社的置评请求。
 
 標籤：泰国、富豪、雀巢、索赔、咖啡
-
-
----
-### 美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高
-
-*2026-12-22 22:02｜王阳发*
-
-美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/967c41fdf073a0cd901f6c8b28c3692d8efb6709aaa81a2fa999e131336aa16a?w=800&ssl=1&quality=75"></div>
-
-本地香米售价平稳，因为进口商有存粮维持价格稳定。糯米价格因为市场供应减少，近期则上涨5%至10%。 （唐家鸿摄）
-
-全球恶劣天气影响粮食生产，各类粮食价格近期纷纷走高。分析指出，东南亚地区缓冲能力较弱，大米、棕油和咖啡供应面临更高风险，这可导致本区域食品通货膨胀提高1.8至2.5个百分点。
-
-近期，热浪席卷巴西的消息，已刺激大豆期货价格五天连涨，达两个月来高位，为每蒲式耳（Bushel）12.95美元（约16.86新元）。极端天气同样影响美国稻米产出，芝加哥稻米期货价格本周一度涨至18年来的最高水平，至每100磅19.885美元，较今年初上涨超过一倍。
-
-在全球主要稻米产区的亚洲，泰国基准大米出口价格，过去一年上涨超过30%。
-
-战争与贸易政策交织 2026年农产品市场市场现五大变局
-
-泰国“咖啡王”陈保焜家族向雀巢公司索赔千亿泰铢案败诉
-
-標籤：厄尔尼诺现象、东南亚、通货膨胀、米、棕油、粮食、咖啡、糖
 
 
 ---
@@ -2692,11 +2712,59 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 
 ---
+### 杨丹旭：从走近舞台中央到站在舞台中央
+
+*2026-12-23 05:00｜杨丹旭*
+
+对中国而言，从走近世界舞台到站在舞台中央，面对的挑战会随之增多，不仅可能招来反制，也意味着被置身于聚光灯下，一举一动都被放大。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F986a19b0a2a3f25ed3bccb6fb571cbf548943eba052c8c88aaed6da63fc29295%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+今年11月中国借深圳APEC峰会，促成中美俄元首历史性会晤。这是俄罗斯总统普京（左起）、中国国家主席习近平、美国总统特朗普11月19日抵达三方会谈现场麒麟山庄。 （路透社）
+
+二十国集团（G20）迈阿密峰会落幕后，中共中央机关报《人民日报》上周日（12月20日）在头版头条，发表题为《一个负责任大国自信站在世界舞台中央》的报道。
+
+这篇基调昂扬的长文，由三名作者共同完成，其中第一作者杜尚泽长期负责有关中共总书记习近平的新闻采写与随访报道，今年8月刚出任人民日报社副总编辑，成为中国首位“80后”副部级官员。
+
+1万1000多字的文章以纪实结合评论的方式，高度评价过去一年的中国外交，提出“一个负责任大国，自信站在世界舞台中央”。虽未直接提到“东升西降”，但文章流露出北京对国际力量消长的乐观。
+
+彭博：美收紧英伟达晶片管制 中企加速转用国产晶片
+
+標籤：中国、中国外交、习近平、特朗普、习特会、二十国集团（G20）峰会、亚太经济合作组织、人民日报、中国早点、京腔新韵
+
+
+---
+### 王毅：中国是欧洲的伙伴而不是对手
+
+*2026-12-22 22:16｜联合早报*
+
+中国外长王毅与欧盟外交与安全政策高级代表卡拉斯通电话时说，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知，坚持对华伙伴定位和互利合作主基调。
+
+据新华社报道，王毅星期二（12月22日）应约同卡拉斯通电话。王毅说，不久前，中国国家主席习近平同欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩在美国迈阿密二十国集团峰会期间举行建设性会晤，为中欧关系下步发展作出战略指引、明确重点方向。
+
+王毅称，中国作为负责任大国，对外及对欧政策保持稳定性、连续性，始终认为欧洲是世界多极化中的重要一极，支持欧盟实现战略自主，共同推进国际关系民主化。
+
+王毅说，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知，坚持对华伙伴定位和互利合作主基调。
+
+王毅还表示，中欧作为世界两大重要力量，应加强战略沟通，共同应对全球性挑战，为促进世界和平稳定发挥积极作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F835111b3df7a1c595d02f7a43a1434963a307bab0077947c9f54d4a6322047d7&q=75"></div><p align="center"><em>习近平会马克龙：中欧应就双边关系作出“正确选择”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f93ec8c3552178d45877c1e21bbc55c5fa67950f06bb8915abac6cc20cac303&q=75"></div><p align="center"><em>中欧领导人G20会晤 保持沟通管控分歧但核心矛盾未消</em></p>
+
+据报道，双方也就黑海局势、乌克兰危机等交换了意见。
+
+习近平在迈阿密时间12月13日晚与科斯塔和冯德莱恩会面。习近平说，中国不是欧洲问题的制造者，欧盟“去风险”不应减少合作，多元化不应演变为“去中国化”；科斯塔与冯德莱恩则呼吁将经贸磋商进展转化为实际成果。
+
+標籤：王毅、中欧关系
+
+
+---
 ### 美通过新法收紧对华晶片出口 中国商务部警告必将反制
 
 *2026-12-22 22:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会通过进一步收紧对华先进晶片及半导体制造设备出口管制的法案，中国商务部警告，若美国一意孤行，中国必将坚决采取措施反制。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国会通过进一步收紧对华先进晶片及半导体制造设备出口管制的法案，中国商务部警告，若美国一意孤行，中国必将坚决采取措施反制。 （路透社档案照片）</em></p>
 
 （北京／伦敦／华盛顿综合讯） 美国国会通过旨在限制中国获取先进晶片 的大规模管制措施后，中国商务部严词批评美国此举“性质恶劣”，并警告必将采取反制措施。
 
@@ -2734,7 +2802,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 *2026-12-22 21:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/45db0fd6689354d1039ba722ebc4ba0d49d6e959b6bff73cff05186764faa501?w=800&ssl=1&quality=75"></div><p align="center"><em>当地时间12月15日晚，中国国家主席习近平和美国总统特朗普抵达佛罗里达州迈阿密的多拉尔庄园，出席双边晚宴。图为特朗普将左手搭在习近平背上，两人并肩前行。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45db0fd6689354d1039ba722ebc4ba0d49d6e959b6bff73cff05186764faa501%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>当地时间12月15日晚，中国国家主席习近平和美国总统特朗普抵达佛罗里达州迈阿密的多拉尔庄园，出席双边晚宴。图为特朗普将左手搭在习近平背上，两人并肩前行。 （法新社）</em></p>
 
 （香港综合讯）美国总统特朗普与中国国家主席习近平在迈阿密会晤过去六天后，白宫仍未发布官方通报。美国前官员和分析人士批评，这是外交上的失职，让北京主导了有关这次会晤的叙事。
 
@@ -2746,9 +2814,9 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 他说，将这一主导权拱手让给北京，中国领导人就能按照自己的意愿呈现会谈内容，并被视为主导中美关系叙事和走向的一方。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8cb9fcb5c749b363d750419fa17f695461540018ba2ed539cc73c81bb17ab91a?w=800&ssl=1&quality=75"></div><p align="center"><em>美国务院：北京引述特朗普涉台言论不准确</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cb9fcb5c749b363d750419fa17f695461540018ba2ed539cc73c81bb17ab91a&q=75"></div><p align="center"><em>美国务院：北京引述特朗普涉台言论不准确</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b82fa70df97dbe39762653766c7b19b6b791e9322631574f72acc323685abcbf?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称台湾晶片为“中国制造” 台外交部指说法有误</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb82fa70df97dbe39762653766c7b19b6b791e9322631574f72acc323685abcbf&q=75"></div><p align="center"><em>特朗普称台湾晶片为“中国制造” 台外交部指说法有误</em></p>
 
 美国前驻印度临时代办、塔夫茨大学高级研究员赫夫林（Donald Heflin）也批评，这是最糟糕的外行外交，“像中国那样迅速发表声明，或者双方商定发表联合声明，都更具公信力”。
 
@@ -2770,7 +2838,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 *2026-12-22 20:33｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f337e3483ac1fdf32653a434e6df2b30c875d0ee8b8d1bc09be8bf9d73c6bdb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f337e3483ac1fdf32653a434e6df2b30c875d0ee8b8d1bc09be8bf9d73c6bdb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 透过玻璃拍摄的上海陆家嘴金融区行人天桥，与桥边展现股市指数的电子显示屏。图摄于3月2日。 （路透社档案照）
 
@@ -2792,7 +2860,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 *2026-12-22 20:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/305c9652381d1f49331fb1e0baa1a640568dc04838fd58ff4ff7331bf9fc8423?w=800&ssl=1&quality=75"></div><p align="center"><em>江苏镇江警方近日捣破一个新型网络暴力涉恶团伙，团队成员提供“帮人报复”服务，在网络接单后进行线上“代客”攻击，甚至上门当众羞辱。 （互联网示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F305c9652381d1f49331fb1e0baa1a640568dc04838fd58ff4ff7331bf9fc8423%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>江苏镇江警方近日捣破一个新型网络暴力涉恶团伙，团队成员提供“帮人报复”服务，在网络接单后进行线上“代客”攻击，甚至上门当众羞辱。 （互联网示意图）</em></p>
 
 （南京/西安综合讯）江苏镇江警方近日捣破一个新型网络暴力涉恶团伙，团队成员提供“帮人报复”服务，在网络接单后进行线上“代客”攻击，甚至上门当众羞辱，以逼迫受害者社会性死亡。
 
@@ -2804,7 +2872,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 上述案件中，一名“客户”因与受害者存在生活琐事矛盾，花费了1万多元人民币（逾1900新元），购买了“线下拉横幅+线上短视频网暴”的全套报复服务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0bbba3a99796ff0626977e3a5933031aaba7abbbb8a5566b7d599098e66d77f?w=800&ssl=1&quality=75"></div><p align="center"><em>预防惩治网络暴力 中国公开新法草稿征求意见</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0bbba3a99796ff0626977e3a5933031aaba7abbbb8a5566b7d599098e66d77f&q=75"></div><p align="center"><em>预防惩治网络暴力 中国公开新法草稿征求意见</em></p>
 
 丹阳市公安局刑侦大队副大队长蔡强称，相关团伙已形成完整黑恶链条：网络接单—线下施压—线上网暴—隐私泄露。
 
@@ -2820,7 +2888,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 卸任台中市长前会晤AIT处长 卢秀燕：持续推动台美友好关系
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93ceb5637ae5df74c0a9b32e912c0ebb894225366b5705e05a01f7faedd1d562?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93ceb5637ae5df74c0a9b32e912c0ebb894225366b5705e05a01f7faedd1d562%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 即将卸任的国民党籍台中市长卢秀燕（右四）与美国在台协会处长谷立言（左三）星期一（12月21日）在台中会面。 （台中市政府官网）
 
@@ -2834,7 +2902,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 卢秀燕卸任后是否会代表国民党角逐2028年台湾总统大选，一直是台湾舆论关注的焦点。谷立言此时到访台中，也使这场会面备受瞩目。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c310b5e0b1bde47c2fb48302b9c1e4850084b95c8d6e79e0cb87ee631d7eb25?w=800&ssl=1&quality=75"></div><p align="center"><em>韩咏红：中国国民党的“倒郑”浪潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c310b5e0b1bde47c2fb48302b9c1e4850084b95c8d6e79e0cb87ee631d7eb25&q=75"></div><p align="center"><em>韩咏红：中国国民党的“倒郑”浪潮</em></p>
 
 郑丽文：国民党有完整制度 不是一人说了算
 
@@ -2862,9 +2930,9 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 张亚中说，不要再迷信“造王者”那套说法，谁赢得初选谁当王，让王有完整兵权才能胜选。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c?w=800&ssl=1&quality=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c&q=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782?w=800&ssl=1&quality=75"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
 
 在不分区立委提名方面，张亚中提出“5+3”机制，由总统候选人、现任党主席、最近一任党主席、立法院代表及行政部门代表组成五人提名委员会，广泛征询党内外意见后，提出30名不分区立委候选人名单及排名，再由党代表、立委和各县市议员三类人员最终决定名单及排名。
 
@@ -2880,7 +2948,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 *2026-12-22 18:20｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56c204bba37308ed7279cbaa55906d3706cc22da4dbb00ef45db64bc7291775f?w=800&ssl=1&quality=75"></div><p align="center"><em>湖南长沙浏阳市华盛烟花制造燃放有限公司车间今年5月4日下午4时43分左右发生爆炸，造成38人死亡、62人受伤。图为无人机5月5日凌晨拍摄救援队伍在湖南长沙浏阳市官渡镇事故现场救援的航拍图。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56c204bba37308ed7279cbaa55906d3706cc22da4dbb00ef45db64bc7291775f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>湖南长沙浏阳市华盛烟花制造燃放有限公司车间今年5月4日下午4时43分左右发生爆炸，造成38人死亡、62人受伤。图为无人机5月5日凌晨拍摄救援队伍在湖南长沙浏阳市官渡镇事故现场救援的航拍图。 （新华社）</em></p>
 
 湖南长沙浏阳市华盛烟花制造燃放有限公司车间今年5月4日发生爆炸，造成38人死亡、62人受伤，直接经济损失8560.98万元人民币（1660.06万新元）。官方调查报告星期二（12月22日）出炉，有三名中管干部被问责。
 
@@ -2892,9 +2960,9 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 张迎春作为事故发生前长期负责安全生产工作和分管应急管理部门的湖南省委、省政府领导，推动烟花爆竹行业安全专项整治行动不力，未有效治理烟花爆竹行业长期存在的重大事故隐患，对湖南省应急管理厅履职不到位、地方党委政府及应急管理部门有关整治行动流于形式等问题失管失察。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9877da4d61415a9f8045ee10d4e7c81cf22456fa31ee8a41b0bc7a5bff1dc18a?w=800&ssl=1&quality=75"></div><p align="center"><em>湖南浏阳烟花爆炸涉事企业为外贸厂商 爆炸时可能正赶工海外订单</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9877da4d61415a9f8045ee10d4e7c81cf22456fa31ee8a41b0bc7a5bff1dc18a&q=65"></div><p align="center"><em>湖南浏阳烟花爆炸涉事企业为外贸厂商 爆炸时可能正赶工海外订单</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4313769987deee71ae06783324b8edafc6c8ed4ca7505ea4d78a9a1ff9223b8c?w=800&ssl=1&quality=75"></div><p align="center"><em>湖南严打烟花爆竹非法生产 “保护伞”一律免职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4313769987deee71ae06783324b8edafc6c8ed4ca7505ea4d78a9a1ff9223b8c&q=75"></div><p align="center"><em>湖南严打烟花爆竹非法生产 “保护伞”一律免职</em></p>
 
 王道席作为负责安全生产工作和分管应急管理部门的湖南省委、省政府领导，对2025年度中央安全生产考核巡查反馈的“三超一改”等问题推动整改不力，排查整治烟花爆竹行业存在的重大事故隐患不力，对湖南省应急管理厅监管烟花爆竹行业履职不到位等问题失管失察。
 
@@ -2914,7 +2982,7 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 *2026-12-22 18:18｜江华*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc1ee5f6c3a22d89487aef88ea7a864c64e8bf375f550543a2ad5091d9a78c8f?w=800&ssl=1&quality=75"></div><p align="center"><em>本次珠海航展适逢30周年，中国排出了庞大的参展阵容。图为12月12日中国空军歼-20A在珠海航展完成飞行表演后降落至停机坪，飞行员向观众挥手致意。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc1ee5f6c3a22d89487aef88ea7a864c64e8bf375f550543a2ad5091d9a78c8f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>本次珠海航展适逢30周年，中国排出了庞大的参展阵容。图为12月12日中国空军歼-20A在珠海航展完成飞行表演后降落至停机坪，飞行员向观众挥手致意。 （中新社）</em></p>
 
 第十六届中国国际航空航天博览会，本月中在广东省珠海市闭幕。本次珠海航展适逢举办30周年，中国排出了庞大的参展阵容。空军展出了歼-20A、歼-35A两型隐身战机，以及运-20B大型远程运输机；海军的“航母舰载机五件套”，以及075型两栖攻击舰、055型万吨驱逐舰也集中亮相。曾经在武器装备领域与美俄存在巨大“代差”的中国，军力递进之迅猛，确属罕见。
 
@@ -3079,50 +3147,6 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 随着美中俄三国太空军备竞赛加速，美国正寻求与盟友加强合作。美国太空司令部和太空军领导人本月早前在挪威与多个盟国代表会面，讨论加强联合太空行动，以阻吓俄罗斯在太空部署核武器。
 
 標籤：中国、美国、太空、导弹、中美关系
-
-
----
-### 中国外交部：中俄双边贸易额预计再创历史新高
-
-*2026-12-22 16:30｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-俄罗斯驻华大使莫尔古洛夫在接受中国官媒专访时表示，预计中俄双边贸易额今年底将有望突破3000亿美元（3900亿新元），中国外交部对此回应时说，中国今年经贸往来保持稳定向好态势，双边贸易额预计再创历史新高。
-
-中国外交部发言人郭嘉昆星期二（12月22日）在例行记者会上回答有关中俄经贸提问时说，今年以来，在两国元首战略引领下，中俄各领域务实合作取得丰硕成果，经贸往来保持稳定向好态势，双边贸易额预计再创历史新高。
-
-他表示，中方愿同俄方一道持续深化互利合作，更好助力两国各自的发展振兴。
-
-在《环球时报》上星期六（12月19日）刊发的专访中，莫尔古洛夫说，今年前11个月，俄中双边贸易额同比增长约三分之一，达到近2720亿美元。预计到今年底，双边贸易额将十分接近、甚至有望突破3000亿美元大关。这一目标在两三年前似乎还难以实现。
-
-另据俄罗斯卫星通讯社报道，中国海关总署发布的数据，今年1至11月，中俄贸易额为2717.95亿美元，同比增长33.4%。其中中国对俄罗斯出口1215.37亿美元，增长32.5%；俄罗斯输华1502.58亿美元，增长34.2%。中俄11月贸易额为289.44亿美元，其中中国对俄罗斯出口123亿美元，俄罗斯输华166.44亿美元。
-
-標籤：中俄关系、贸易
-
-
----
-### 中国外交部促美停止搞“泛安全化”、干扰中拉正常合作
-
-*2026-12-22 15:54｜联合早报*
-
-对于有加勒比海与拉丁美洲人士被指与中共有关联而遭撤销美国签证，中国外交部回应时，敦促美方停止搞“泛安全化”，停止干扰中拉正常合作。
-
-中国外交部发言人郭嘉昆星期二（12月22日）在例行记者会上应询时说，中方坚决反对美方借国家安全问题，无端指责中国和中国共产党，干扰破坏中国同拉美和加勒比国家正常合作的行径。
-
-他指出，“签证武器化”和恐吓手段阻挡不了中拉友好合作的大势，只会进一步坚定中拉人民双向奔赴的意愿。拉美和加勒比国家都是主权独立国家，不是任何人的“后院”，有权自主选择发展道路和合作伙伴。中拉合作没有地缘算计。
-
-郭嘉昆说：“我们奉劝美方抛弃意识形态偏见，停止恐吓胁迫，停止干涉他国内政，切实落实两国元首达成的重要共识，共同构建基于尊重、公平、对等的中美建设性战略稳定关系。”
-
-美国星期一（12月21日）宣布，对加勒比海及拉丁美洲地区九名人士实施签证限制，指控他们替中国共产党行事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0fec40671761ec2418d298c945f168c2f5f98e4b85745202e123727d7dad1781&q=75"></div><p align="center"><em>美国指九名拉美及加勒比地区人士为中共效力 撤销签证</em></p>
-
-美国国务卿鲁比奥在声明中说：“我们针对伯利兹、牙买加、巴拿马以及特立尼达和多巴哥这些美国坚定伙伴的公民采取行动，再次表明我们反对北京方面胁迫和收买我们区域伙伴的行径。”
-
-被撤销美国签证的九人包括多名政商界人士，其中有巴拿马前能源秘书乌里奥拉、特立尼达和多巴哥前国家安全部长欣兹、巴拿马海事管理局前负责人，以及三名被美方指控协助扩大中共在巴拿马影响力的人士。
-
-標籤：中国外交部、拉丁美洲国家、美国、签证
 
 
 ---
