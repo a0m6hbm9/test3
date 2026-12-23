@@ -1942,13 +1942,13 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/19/119-9-59-29.png?w=800&ssl=1&quality=1"></div><p align="center"><em>大力推广大叻千花之城亲善好客、富有特色的形象</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/516-7-54-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F911-7-50-57.png&q=75"></div><p align="center"><em>让越南语在多元文化背景下薪火相传</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/10/210-7-37-12.png?w=800&ssl=1&quality=1"></div><p align="center"><em>巨型灯笼上的500张竹根雕刻人脸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2F210-7-37-12.png&q=75"></div><p align="center"><em>巨型灯笼上的500张竹根雕刻人脸</em></p>
 
 標籤：从文化资源到越南IP：文学宝库蕴藏巨大潜力
 
@@ -1982,7 +1982,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-7-53-51.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-53-51.png&q=75"></div>
 
 越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
 
@@ -1990,11 +1990,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F616-7-54-17.png&q=75"></div><p align="center"><em>线上购物：助力越南商品跨越地理空间阻隔</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/114-22-19-54.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F114-22-19-54.png&q=75"></div>
 
 弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/113-13-8-18.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-13-8-18.png&q=75"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F28-8-10-40.png&q=75"></div>
 
@@ -2102,21 +2102,21 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-7-53-51.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-53-51.png&q=75"></div>
 
 越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/114-22-19-54.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F114-22-19-54.png&q=75"></div>
 
 弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/113-13-8-18.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F28-8-10-40.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/08/28-8-10-40.png?w=800&ssl=1&quality=1"></div>
 
 2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F07%2F117-8-0-16.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/07/117-8-0-16.png?w=800&ssl=1&quality=1"></div>
 
 越南老街推动与中国云南之间的跨境经济和物流合作
 
@@ -2212,13 +2212,13 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 越南老街—中国红河国际自行车赛：深化双方友谊与合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/316-7-54-13.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-7-54-13.jpg&q=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
 
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/1011-7-51-6.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F1011-7-51-6.png&q=75"></div>
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
@@ -2670,7 +2670,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=800&ssl=1&quality=1"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/111-21-56-6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
 
 標籤：越南数字经济发展“令人惊叹”
 
@@ -2698,14 +2698,14 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/26-9-2-45.png?w=800&ssl=1&quality=1"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/133-23-55-14.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F133-23-55-14.png&q=75"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/32-0-9-39.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/19/119-14-33-19.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=800&ssl=1&quality=1"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
 標籤：越南跻身数字竞争力和人工智能领域全球前50大经济体行列

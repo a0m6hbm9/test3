@@ -1,3 +1,71 @@
+### 特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+*2026-12-23 02:24｜美国之音*
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
+
+美国总统特朗普星期二在佛罗里达州会晤以色列新任总理艾森科特。双方预计将讨论伊朗核问题，以及美国主导的加沙停火计划。这也是艾森科特上任以来首次与特朗普总统会面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
+
+標籤：每日视频新闻
+
+
+---
+### 美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+*2026-12-23 02:10｜美国之音*
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
+
+美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
+
+標籤：每日视频新闻
+
+
+---
 ### 特朗普在佛州海湖庄园迎接以色列新总理艾森科特，伊朗政权的命运列入会谈议程
 
 *2026-12-22 23:57｜利平*
@@ -504,6 +572,10 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 美国植物园（United States Botanic Garden）再次以一场精彩纷呈的节日展览，迎接节日的到来。展览灵感源自美国最具代表性的国家公园、历史遗迹和地标建筑。本次展览由美国植物园与美国国家公园管理局（National Park Service）携手呈现，旨在颂扬那些见证并讲述美国历史的自然奇观与历史瑰宝，也为该植物园的“美国250周年”（America250）庆祝活动画上了圆满的句号。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>特朗普总统会晤以色列新总理 伊朗与加沙成重点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>美国国会通过芯片出口管制法案 加强限制中国获取先进技术</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
@@ -511,10 +583,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
 標籤：每日视频新闻
 
@@ -536,6 +604,14 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
@@ -549,14 +625,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
 標籤：每日视频新闻
 
@@ -928,102 +996,6 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 
 ---
-### 美军在加勒比海打击一艘涉嫌运毒的船只，致4人死亡；另有3人在东太平洋遇袭后获救
-
-*2026-12-20 19:39｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdc088912-d3a9-4586-b152-fc2a76f19a68_w250_r1_s.jpg&q=75"></div><p align="center"><em>这是2026年11月30日发布的一段视频中的静态截图，画面显示了水面上的一艘船只。据美国南方司令部称，他们对该船实施了打击，并指其“积极参与毒品贩运”；事发地点据称为加勒比海。</em></p>
-
-美国军方表示，美军星期六(12月19日)在拉丁美洲海域针对一艘疑似贩毒的船只实施军事打击，造成4人死亡。
-
-这是美军在过去三天内进行的第三次此类打击。星期五在东太平洋上也发生了一起美军针对疑似贩毒船只的袭击，这次打击留下的3名幸存者已在美方协调下被救起。
-
-这两次在公海上的袭击行动是唐纳德·特朗普(Donald Trump)政府打击“毒品恐怖分子”行动的一部分。
-
-美联社在报道中指出，自2025年9月特朗普政府开始针对其所称的“毒品恐怖分子”采取行动以来，星期六的行动使得此类针对疑似贩毒船只的打击造成的死亡人数至少已达257人。
-
-负责美军在中南美洲行动的美国南方司令部(U.S. Southern Command)在社交媒体上发布消息称，此次袭击针对的是一艘在“既定贩毒路线”上航行的“高速船只”。
-
-美国哥伦比亚广播公司(CBS)在报道中指出，美国南方司令部声明的措辞与此前类似行动中的表述如出一辙。CBS新闻部的统计说，自2025年9月以来，美军已在加勒比海和东太平洋地区发动了至少78次此类打击行动。
-
-美国南方司令部还公布了此次打击行动的非机密视频。但CBS指出，与以往此类行动一样，美军并未提供任何证据表明该船只当时正在运送毒品。
-
-“经证实的情报显示，该船只积极参与了毒品走私活动。此次行动击毙了四名‘毒品恐怖分子’，”路透社援引南方司令部的声明说。
-
-南方司令部称，他们于星期五通知美国海岸警卫队，启动针对幸存者的搜救机制。
-
-美国海岸警卫队在一份声明中表示，一艘名为“智利极地号”(Polar Chile)的商船于星期五改变航向前往东太平洋海域，并发现了水中的3位幸存者。
-
-据报道，这3人目前状况稳定，已被转移至美国海岸警卫队“斯宾塞号”(Spencer)巡逻舰上。该舰将与哥伦比亚政府协调，以确定这些人员的后续安置地点。
-
-目前并不清楚此次打击行动中除了出现3位幸存者外，是否还有其他人员伤亡。
-
-一名因未获授权讨论此事而要求匿名的哥伦比亚官员向美联社表示，袭击发生在公海海域。该官员称，这些人正被送往哥伦比亚，但目前尚无法确认他们的国籍。
-
-此外，美国中央司令部(CENTCOM)报告称，星期四在加勒比海发生的另一起此类打击行动导致3人死亡。
-
-社交平台X上发布的一段视频显示，一艘船只在水面上行驶时，先后遭遇两次爆炸，随后被浓重的黑烟笼罩。
-
-特朗普总统曾指出，美国正与贩毒集团处于“武装冲突”状态，而且这些打击行动对于削弱贩毒集团、减缓非法毒品流入美国至关重要。然而，这些行动也在美国国内引发争议，招致多位议员和法律专家的强烈批评。批评者质疑这些行动是否具有法律依据，以及是否真正有效。
-
-美联社指出，导致许多美国人因毒品相关死亡的案子大多与芬太尼有关，而芬太尼通常是从墨西哥经由陆路走私进入美国的。这些芬太尼是在墨西哥利用从中国和印度进口的化学原料制造出来的。
-
-美军这些打击行动也被少数民主党议员和军事法律学者描述为相当于在公海上进行所谓的“法外处决”。
-
-这些打击行动还引发了两起针对美国政府的诉讼。一起由在一次船只打击行动中幸存的厄瓜多尔渔民提起。另一起则由两名遇袭身亡的特立尼达和多巴哥籍公民的家属提起。诉状称，死者是渔民而非毒贩，而且这两名男子在遇袭时正准备返回位于特立尼达和多巴哥的家中。
-
-標籤：军事、阿片危机、每日要闻
-
-
----
-### 教宗良十四世欢迎俄乌圣诞停火，呼吁达成“公正而持久的和平”
-
-*2026-12-20 17:37｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F94db7ab7-18b2-4141-9cd1-00b83f26964c_w250_r1_s.jpg&q=75"></div><p align="center"><em>教宗良十四世在罗马圣罗伯托·贝拉尔米诺(San Roberto Bellarmino)堂区教堂访问期间主持了弥撒。(2026年12月20日)</em></p>
-
-罗马天主教教宗良十四世(Pope Leo XIV)星期天(12月20日)表示，他希望俄罗斯和乌克兰就圣诞节和新年假期达成的停火协议能够最终结束两国之间持续近五年的战争。
-
-这位出生于美国的教宗是在圣伯多禄广场向朝圣者发表的《三钟经》祈祷文中作上述表示的。
-
-与此同时，在协议达成的停火日期到来之前，俄乌双方仍然在互相向对方目标发动攻击。
-
-“我希望双方的承诺能够得到履行，枪声能够真正停止。愿饱受战争蹂躏的人们能够重获内心的平静，愿信徒们能够无所畏惧地参与宗教仪式，”路透社援引教宗的话说。
-
-俄乌之间的节假日停火协议由美国总统唐纳德·特朗普(Donald Trump)斡旋促成。达成的三项为期48小时的停火协议将于12月24日至1月8日期间生效，分别对应西方圣诞节、新年和东正教圣诞节。
-
-教宗在发表祈祷文时还对古巴在圣诞节前释放700多名囚犯表示欢迎，并对至少19名包括儿童在内的移民在意大利兰佩杜萨岛附近海域遇难表示哀悼。
-
-但就在教宗呼吁俄乌达成“公正而持久的和平”之时，双方的互相袭击并没有停止。
-
-乌克兰国家紧急服务局星期天表示，在过去24小时内，俄罗斯对乌克兰扎波罗热州的炮击造成4人死亡，65人受伤，其中包括两名儿童。
-
-乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)表示，扎波罗热州的一座变电站受损，导致超过4万户家庭断电。
-
-“(扎波罗热)每天都遭受俄罗斯如此残酷的袭击，”美联社援引他在社媒上的贴文说。
-
-泽连斯基称，乌克兰有七个州遭到俄军的袭击，袭击目标包括居民楼、尼科波尔(Nikopol)的铁路基础设施、罗夫诺(Rivne)州的移动通信设施，以及乌克兰的能源部门。
-
-俄罗斯在俄占克里米亚地区扶植的领导人谢尔盖·阿克肖诺夫(Sergei Aksenov)星期天表示，乌克兰军队夜间向连接俄罗斯与被吞并的克里米亚半岛的刻赤大桥发射了200多架无人机和火箭弹。
-
-阿克肖诺夫社交媒体上贴文称，这是乌军三天内的第二次袭击，导致该桥上的铁路交通再次中断。
-
-美联社援引乌克兰武装部队总参谋部星期天发表的声明称，在这次袭击中，刻赤大桥遭到了20多次打击，铁路桥拱、支撑柱、结构节点及轨道受损，导致俄罗斯与被占领的克里米亚之间的铁路交通中断。
-
-乌军总参谋部还表示，俄罗斯包括“铠甲”和S-400导弹系统在内的防空体系在行动中遭到打击。据称，乌克兰多个安全与防务部门参与了此次行动，其中包括国家边防局、军事情报部门、特种作战部队、海军和空军。
-
-刻赤大桥是公路和铁路两用桥。上个月，乌克兰发动的导弹和无人机袭击导致该桥的公路部分坍塌。铁路部分也在此次袭击中受损，但当时铁路交通仍得以维持。
-
-不过这座大桥12月18日再次遭到乌克兰袭击，导致铁路桥的一个桥拱被击中五六次，但桥拱并未坍塌。铁路交通在中断几个小时后又恢复了运行。
-
-这座全长19公里的大桥连接着俄罗斯与克里米亚，是俄罗斯于2014年吞并克里米亚之后修建的，这座大桥也因此成为俄罗斯占领乌克兰领土的一个显著象征。自俄罗斯对乌克兰发动全面入侵以来，该桥一直是乌克兰的主要打击目标。
-
-俄罗斯国防部星期天表示，俄军在过去一夜间击落了488架乌克兰无人机。这些无人机分别在俄罗斯的六个州、被吞并的克里米亚，以及黑海和亚速海上空被摧毁。
-
-標籤：欧洲、军事、每日要闻
-
-
----
 ### 下任联合国秘书长遴选深陷僵局，安理会推荐过渡时期负责人
 
 *2026-12-22 13:13｜美国之音*
@@ -1087,44 +1059,6 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1214</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1210</em></p>
-
-標籤：矢板明夫印太时事三分钟
-
-
----
-### 「视中国最大战略挑战」日本军费8年增2.4倍
-
-*2026-12-21 13:21｜美国之音*
-
-「视中国最大战略挑战」日本军费8年增2.4倍
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9c36fec2-8273-4c7e-21f0-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
-
-12月18号日本防卫省提出今后五年的防卫力量整备计画，2027年开始的5年中，日本的防卫预算将高达66.3兆日币，作为对比，2019年度由安倍晋三内阁提出的军费为5年27.47兆、2023年度由岸田内阁提出的军费是5年43兆，来到2027年则会变成66兆，等于说在8年间增长2.4倍，其中最主要的改变就是，日本如今把中国定位为「前所未有的最大战略挑战」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6452c69c-a260-4ef5-857b-08df5c4514b2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1222</em></p>
-
-美众议院331比0通过芯片管制法案 中国买、租、造芯片全被卡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1217</em></p>
-
-中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c05d3cb-a252-4852-0e88-08df3efe32e2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1216</em></p>
-
-新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F49251be8-a2e4-4a67-9a24-08df3efe2be5_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1215</em></p>
-
-高市早苗与习近平互动 当面表示反对武力改变现状
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1214</em></p>
-
-亲中派日商被关3年9个月获释 外资还敢派员工去中国？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1210</em></p>
-
-杨有林30年贪22亿 习近平反腐没效果？
 
 標籤：矢板明夫印太时事三分钟
 
@@ -1370,6 +1304,14 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
@@ -1383,14 +1325,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
 標籤：每日视频新闻
 
@@ -2061,3 +1995,61 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 中国政府随着其经济与军事实力的崛起，正在南中国海、东中国海以及台海地区以越来越咄咄逼人的方式声张主权和权益，不断与周边国家产生摩擦、对峙和冲突，这也迫使美国在亚太的一些盟国，特别是中国的邻国协调立场和政策，加强合作，以更有效地应对共同的挑战。
 
 標籤：印太、每日要闻
+
+
+---
+### 金正恩首次对华国事访问，中朝各打什么算盘？
+
+*2026-12-01 20:57｜吴心欣*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2ac7aef6-dd20-4527-c26d-08df3efe370f_cx0_cy6_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>中国北京一家餐馆的电视上播放的新闻画面：中国国家主席习近平及其夫人彭丽媛与朝鲜领导人金正恩及其夫人李雪主合影留念。(2026年12月1日)</em></p>
+
+中国国家主席习近平星期二(12月1日)欢迎朝鲜领导人金正恩访问北京。这是金正恩首次对中国进行国事访问。分析人士认为，此次会晤凸显了中朝之间日益紧密的关系和朝鲜试图在中俄两大国间取得平衡的努力。
+
+根据中国外交部在会晤结束后发布的新闻稿，在会晤中，习近平承诺加强两国之间的外交与经济联系；金正恩则重申了对双方长期关系的承诺，并称他把“发展朝中关系作为最坚定的战略选择和对外关系的第一战略事业”。
+
+这是金正恩上台以来第七次访华，也是他首次对中国进行国事访问。自1982年金正恩的祖父金日成访华以来，这是朝鲜领导人首次以国宾身份访华。
+
+美国乔治城大学亚洲研究教授、前中情局官员伟德宁(Dennis Wilder)在社媒平台X上指出，这是习近平给与金正恩的“一项特殊礼遇”。
+
+伟德宁写道：“此前，中国之所以一直未以国宾规格邀请金正恩委员长，据信是顾虑到美、韩两国可能作出的反应。但是，鉴于特朗普总统迫切希望与金正恩会晤，中国似乎已不再需要有此顾虑。”
+
+2026年中朝互动密切，这是习近平和金正恩今年以来进行的第二次会晤。6月初，习近平曾对朝鲜进行过两天的国事访问，与金正恩在平壤举行会谈并达成一系列共识。
+
+金正恩也在短时间内两次访华，其中包括10月底经新鸭绿江大桥前往丹东的一日之行。
+
+另外，双方互派高级别团组隆重纪念《中朝友好合作互助条约》签订65周年。
+
+观察人士普遍认为，此次会晤凸显了平壤与北京之间日益紧密的关系。美国西密歇根大学政治系教授王元纲告诉美国之音(VOA)，这次国事访问的层级安排彰显出朝鲜国际地位的提升。
+
+王元纲指出：“朝鲜试图在中俄两大国之间取得平衡，在战略上需要俄罗斯，但在经济上需要中国。此外，朝鲜可以藉由中国在国际上日增的影响力，创造对其有利的局势。”
+
+美国艾德菲大学前文理学院院长王维正告诉美国之音，由于乌克兰战争和伊朗战争，中朝认为他们应该加强彼此间的所谓“唇齿相依的传统友谊”；而且在当下风云变幻的国际局势中，金正恩希望能够依靠中国在国际事务上逐渐崛起的力量，来增加朝鲜的谈判筹码。
+
+此次会晤中，国际社会非常关注中朝是否会谈及朝鲜半岛无核化的问题，但是中国外交部在发布的新闻稿中，只字未提任何与“核”有关的字眼。
+
+与此同时，在12月1日的外交部例行记者会上，针对金正恩访华期间中朝领导人是否会讨论无核化问题的提问，外交部发言人毛宁仅表示两国领导人将就中朝“共同关心的问题交换意见”，并请外界持续关注“具体情况”。
+
+王元纲认为，这次会谈对于朝鲜半岛无核化的问题再次只字不提，显示这个议题已成为过去式了。
+
+除了朝核问题外，金正恩此行最为人瞩目的就是习近平是否能促成美朝领导人的会面。
+
+两星期前，习近平曾在深圳举行的亚太经济合作组织(APEC)领导人峰会期间，与美国总统唐纳德·特朗普(Donald Trump)及俄罗斯总统弗拉基米尔·普京(Vladimir Putin)举行了三方会谈。
+
+尽管金正恩并未出席APEC峰会，但是，特朗普总统在峰会前后曾多次表达希望与金正恩恢复面对面的外交接触。
+
+西密歇根大学的国际政治学者王元纲指出，金正恩此次访华的时机特别耐人寻味，介于深圳的APEC会议和两星期后的迈阿密G-20会议之间；而特朗普总统又公开表示愿意与金正恩再度会谈，习近平是否会从中促谈，值得观察。
+
+王元纲认为，中国若能促成美朝会谈，将对三方都有利。他说：“金正恩希望美国承认朝鲜的核武地位，并签署和平协议。而中期选举大败后的特朗普很有可能会全面转向外交政策，希望有所突破，以便历史留名，所以未来美朝关系的改善是有可能的。”
+
+王元纲强调，维系美中关系的战略稳定，是中国目前最关注的议题；习近平若能促成特金会，除了可凸显中国的关键地位外，也可以在特朗普面前卖个面子。
+
+王元纲说：“中国可以藉由对朝鲜问题的影响力，作为与美国谈判的筹码。”
+
+艾德菲大学政治学教授王维正告诉美国之音，他认为根据美中朝以往作法，让中国作为主角来做美朝的斡旋者，这并不是非常实际。
+
+不过王维正指出，金正恩隔几年就希望在国际事务上多争取到一些注意力，特别是美国的注意力，这倒是不争的事实，值得外界仔细观察。
+
+截至发稿，美国国务院尚未回复美国之音关于金正恩访华的置评请求。
+
+標籤：印太、美国、中国、每日要闻

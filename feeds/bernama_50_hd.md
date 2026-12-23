@@ -24,8 +24,6 @@
 
 巫统最高理事会昨日召开特别会议，一致决定拒绝接受任何内阁职位委任，包括副首相职，并维持撤回对安华领导的团结政府支持的立场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium&q=75"></div>
-
 標籤：陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】、news malaysia
 
 
@@ -56,11 +54,11 @@
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】、news malaysia
 
@@ -158,7 +156,7 @@ RelatedNews Recommended
 
 他也说，他希望与TikTok进行深入讨论能为媒体从业员带来正面进展，尤其是在确保主流媒体与网红在该平台享有更公平的机会方面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
 
 標籤：法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇、news malaysia
 
@@ -190,11 +188,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
 
@@ -222,11 +220,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
 
@@ -320,13 +318,47 @@ RelatedNews Recommended
 
 
 ---
+### 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
+*2026-12-23 10:15｜BERNAMA*
+
+丹州明年起强制零售商用eCOSS·加强管
+
+<div align="center"><img src="https://web14.bernama.com/storage/photos/dffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e"></div>
+
+（哥打峇鲁23日马新社讯）吉兰丹国内贸易及生活成本部将从2027年1月1日起，强制所有袋装食油零售商使用补贴食用油稳定价格计划（eCOSS）系统，以加强管制补贴食油的分销，并防止补贴流失。
+
+吉兰丹内贸部主任哈尼夫尤沙布拉指出，实施该系统旨在确保补贴食油供应充足，同时避免滥用或分发给不符合资格者。
+
+他最近向马新社说，之前有部分零售商尚未使用eCOSS系统，导致袋装食油供应管理可能出现纰漏。
+
+“从明年1月1日起，我们将确保每家零售商使用eCOSS系统，而消费者也必须通过手机使用该系统购买食油。
+
+“这是政府管制补贴流失的其中一项措施，确保食油供应分配到正确的地方。”
+
+哈尼夫说，目前每笔交易的袋装食油购买限额为3包。
+
+他说，内贸部将优先加强宣导工作，确保零售商了解使用该系统的必要性，之后才对不遵守规定者采取执法行动。
+
+“不过，如果我们发现持续违规，包括未使用eCOSS系统，可能会对有关零售商采取行动。”
+
+他说，该部也可向总部索取报告，以掌握已注册及尚未使用该系统的零售商人数。
+
+他说，eCOSS系统被视为加强补贴食油供应监督的重要措施，同时有助于政府识别分销链中的违规行为。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+
+標籤：丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失、news malaysia
+
+
+---
 ### 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 *2026-12-22 18:15｜BERNAMA*
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）通讯部长拿督斯里法米指出，随着内阁阵容有变动，首相拿督斯里安华已指示所有现任部长继续履行各自职务。
 
@@ -348,13 +380,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+
 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283-medium&q=75"></div>
-
-218名议员中获126人支持 · 安华：行政事务照常运作
 
 標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
 
@@ -364,7 +396,7 @@ RelatedNews Recommended
 
 *2026-12-22 17:23｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb?w=1200&ssl=1&quality=75"></div>
 
 （亚庇22日马新社讯）沙巴民主和谐党（KDM）及2名独立议员表态，支持首相拿督斯里安华领导的团结政府，直至任期届满为止。
 
@@ -389,32 +421,6 @@ RelatedNews Recommended
 巫统最高理事会也于昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
 
 標籤：沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满、news malaysia
-
-
----
-### 空军基地运毒案：主嫌大卫乌丁再延扣6天助查
-
-*2026-12-22 12:20｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F968dfc416b8005f639b5e6a877c53d656b29fa8b28b08&q=75"></div>
-
-（莎阿南22日马新社讯）涉嫌利用空军资产走私毒品的犯罪集团主嫌大卫乌丁的延扣期限已延长6天，从明日起生效。
-
-推事辛西娅诺海占今日在莎阿南推事庭批准警方申请，延长这名47岁男子的扣留期助查。
-
-莎阿南警区总部毒品罪案调查组主任诺再迪助理警监援引刑事程序法典第117条文，提出延扣申请。
-
-大卫乌丁将被延扣至下周一，以协助警方援引1952年危险毒品法令第39B及15（1）（a）条文展开调查。
-
-嫌犯今早身穿白色T恤及黑色长裤，双手戴上手铐，在一队警员严密看守下接受延扣程序。
-
-嫌犯相信活跃于沙巴毒品走私活动，他逃往国外后在北加里曼丹打拉根落网，并于12月17日由警方从印尼带返我国。同一推事庭当日批准延扣他6天。
-
-目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
-
-此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭充公。
-
-標籤：空军基地运毒案：主嫌大卫乌丁再延扣6天助查、news malaysia
 
 
 ---
@@ -556,11 +562,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -920,11 +926,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -946,11 +952,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1182,11 +1188,11 @@ Multiverse Computing
 
 RelatedNews Recommended
 
+丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
+
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

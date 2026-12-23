@@ -1,3 +1,37 @@
+### 行政長官批示明年起調升出生津貼至8000元
+
+*2026-12-23 09:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/90102f6b2d95c464b74521d6c3a4b54a.jpeg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 行政長官批示調升出生津貼至 8,000元，明年 (2027年) 1月 1日起生效。
+
+特區公報刊登行政長官批示，將社會保障制度出生津貼金額由現時 6,500元，調升至 8,000元。合資格父母雙方可同時領取。
+
+另外，特區公報刊登《階梯式育兒增補津貼計劃》行政法規，明年元旦起生效。父母排序第 2的合資格幼兒，將在現有每年 1.8萬元育兒津貼基礎上，每年增補 9,000元，即共 2.7萬元；排序第 3或之後的幼兒每年增補 1.8萬元津貼，合計 3.6萬元。 (曾雪菲 何嘉敏)
+
+
+---
+### A區4公屋停車場設逾2600泊位
+
+*2026-12-23 10:19｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3d808aedeee987f3d5c784b4c5bc634.jpg?w=800&ssl=1&quality=60"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa3353f979d54af10546578b19234f73.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fdd208d702fd89ab7928c5a774702f9f.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31f96038ddb5ba942f863cb258fcb104.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 新城 A區經屋東榮大廈、東達大廈，以及社屋東安樓、東康樓的公共停車場合共提供 2,666個泊車位，按半小時收費，並採用日間及夜間封頂收費模式。
+
+行政長官批示核准 4幢大廈的停車場規章，自公布翌日起生效。其中東榮大廈提供 645個車位，分別 316個私家車及 329個電單車位，停車場出入口位於濠江大馬路。東達大廈車位 1,317個，分別私家車位 627個，電單車位 690個，停車場出入口在東城第一街。東安樓泊位共 434個，東康樓泊位 270個，私家車和電單車位各佔一半，停車場出入口均設於鏡海大馬路。
+
+收費方面，私家車日間每半小時 3元、夜間 1.5元；電單車日間 1元、夜間 0.5元，最多可連續停泊8天。私家車日間封頂收費 48元、夜間 24元；電單車日間封頂 12元、夜間 6元。 (何嘉敏 梁舒婷)
+
+
+---
 ### 網攻因AI應用趨自動化 本澳日均受網攻逾萬次
 
 *2026-12-23 09:37｜澳廣視 TDM（澳門廣播電視）*
@@ -30,15 +64,63 @@
 
 
 ---
-### 行政長官批示明年起調升出生津貼至8000元
+### 大灣區青少獅賽吸引200人角逐
 
-*2026-12-23 09:42｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-23 10:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/90102f6b2d95c464b74521d6c3a4b54a.jpeg?w=800&ssl=1&quality=75"></div>
+粵港澳大灣區青少年傳統獅賽共20支隊伍分別角逐15及18歲組別賽事。
 
-(澳門電台消息) 行政長官批示調升出生津貼至 8,000元，明年 (2027年) 1月 1日起生效。
+賽事在工人體育場上演，吸引到來自大灣區20支隊伍，共200人分別角逐15及18歲兩個組別。主辦方希望一眾青少年運動員藉著比賽進行交流切磋，提升競技水平。經過一輪角逐，18歲組別，澳港柿山結義堂國術健身會斬獲全場最高的9.15分，聯同來自香港的隊伍雙雙奪得金獎。至於15歲組金獎由忠信體育會及鶴山隊伍共同取得。
 
-特區公報刊登行政長官批示，將社會保障制度出生津貼金額由現時 6,500元，調升至 8,000元。合資格父母雙方可同時領取。(曾雪菲 何嘉敏)
+
+---
+### 平安夜8條巴士路線延長服務時間
+
+*2026-12-23 10:09｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/05f4b4eed3170d8b636ab0d046f47d80.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b3f9a0305de05189c2277ffeedc67e77.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 交通事務局表示，因應聖誕假期市民出行需求增加，提前協調兩巴加強服務，週四(24日)平安夜 8條日間路線的尾班車開出時間將延長至凌晨 1時。
+
+另外，週五至週日(25至 27日)將增開 2條時節性路線 21AT及 101XS，以疏導聖誕假期期間往返港珠澳大橋口岸、新馬路往返金光大道的客流。 (曾雪菲 雷翠雲)
+
+
+---
+### 中山濕冷天氣禦寒商品熱銷
+
+*2026-12-23 09:58｜澳廣視 TDM（澳門廣播電視）*
+
+受強冷空氣影響，中山市持續濕冷，防寒服飾、取暖電器迎來銷售熱潮。
+
+在中山城區商超看到，禦寒商品專區人氣高漲，不少市民前來挑選保暖衣服等防寒衣物。有街坊表示，廣東天氣變化快，冷空氣停留時間較短，選購冬裝更在意保暖、防風、輕便的功能。
+
+中山市民連女士：“羽絨服首先穿起來比較暖、比較防風，因為一冷的話肯定有些風，穿一件打底（衣服）外面再穿羽絨服就可以了。”
+
+中山市民覃女士：“我喜歡輕便一點，（防寒衣服）兩用，不會買很厚的，會買薄一點。廣東天氣都不會冷到哪裡去，毛衣都不會穿多少天。”
+
+中山綜合超市店長陳風蓮：“（熱銷款）大部分就是防寒內衣，是優先的。然後就是外套，包括一些暖風機、電熱毯。電熱毯基本上是中老年人（需求）比較多，因為現在的電熱毯是恆溫，隨時可以調整溫度。”
+
+除了購買各種取暖電器，亦要定期檢查家中線路插座，取暖設備與可燃物要保持一米以上距離，做到人走電斷，不要在設備上覆蓋衣物，避免多個大功率電器共用插座。
+
+
+---
+### 當局多管齊下助澳青赴灣區發展
+
+*2026-12-23 09:58｜澳廣視 TDM（澳門廣播電視）*
+
+隨著粵港澳大灣區建設不斷推進，越來越多澳門青年將目光投向大灣區內地城市，政府推出澳門青年大灣區職業之路資助計劃，持續支持澳門青年到大灣區拓展職業發展，主動融入和服務國家發展大局。
+
+由教育及青年發展局與勞工事務局合作推出澳門青年大灣區職業之路資助計劃，首期資助約500名澳門青年。現年28歲的家樑是首期資助對象之一，家樑目前在橫琴從事經貿服務約一年半，他憑藉自身對葡語及西班牙語市場的法律、金融、貿易等方面的認知，幫助內地優質企業拓展葡西語市場，同時吸引當地科創企業落戶中國。
+
+橫琴中葡經貿中心經貿服務部高級經理吳家樑：“教育及青年發展局大灣區職業之路資助計劃，其實無論在生活上又或是工資上，可以看到政府都很努力地希望支持青年人在大灣區或是橫琴的發展。”
+
+除了就業外，亦有青年看準了大灣區的發展機遇，在廣州開展出口貿易創業，而為支援澳門青年在內地發展，特區政府今年亦設立澳門青年之家（廣州），打造一站式發展服務平台，針對青年的實際需要，提供學業生活支援、就業創業對接洽談、個案諮詢輔導、搭建協作網絡等四方面服務。
+
+科技公司總經理歐陽素媛：“譬如說今年廣州的澳門青年之家也開幕了，其實會幫助到澳門的青年在內地無論是就業、工作或者創業上會有很多的諮詢幫助、社保等這些有非常多的問題，我覺得都可以請教他們，可以有一個比較快捷和直接的指導。”
+
+她又表示灣區城市屬一小時生活圈，認為現時在灣區工作和生活十分便捷。
 
 
 ---
@@ -206,7 +288,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 23:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b000c76d27b5c09728738b207ef26f23.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb000c76d27b5c09728738b207ef26f23.jpg&q=75"></div>
 
 (澳門電台消息) 國家發改委等 8部門聯合印發關於完善民營企業參與國家重大項目建設長效機制的實施方案，鼓勵民企參與國家重大項目建設。
 
@@ -220,7 +302,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 22:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/09ca371470139e44cd6f2e75d69de4fd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09ca371470139e44cd6f2e75d69de4fd.jpg&q=75"></div>
 
 (澳門電台消息) 中共中央政治局委員、外長王毅應約同歐盟外交與安全政策高級代表卡拉斯通電話。
 
@@ -234,7 +316,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 22:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d49482b7e3cae234b56a110430c13e57.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd49482b7e3cae234b56a110430c13e57.jpg&q=75"></div>
 
 (澳門電台消息) 馬來西亞總理安華發聲明稱，在來自國民陣線的部長和副部長辭職事宜進一步明確前，將暫緩調整內閣人事安排。
 
@@ -248,7 +330,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 21:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/03dbe29af5913a86361c91ed90541e7f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F03dbe29af5913a86361c91ed90541e7f.jpg&q=75"></div>
 
 (澳門電台消息) 今日 (22日) 冬至，治安警公布，截至晚上 9時，本澳各口岸錄得 52.2萬人次出入境，當中入境 26.6萬人次，出境 25.5萬人次。
 
@@ -260,7 +342,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 21:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/22015288927ebdf2701f1aade52fff53.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22015288927ebdf2701f1aade52fff53.jpg&q=75"></div>
 
 (澳門電台消息) 湖南瀏陽華盛煙花公司爆炸事故調查報告公布，3名中管幹部被問責，事故相關責任人被嚴肅查處，公安機關並立案偵查 37名涉案人員，紀檢監察機關嚴肅問責 73名公職人員。
 
@@ -274,7 +356,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 20:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/651d7f0fcc173a72735951f73544504f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F651d7f0fcc173a72735951f73544504f.jpg&q=75"></div>
 
 (澳門電台消息) 韓國國防部稱，韓美兩國國防部門已就戰時作戰指揮權移交目標年份形成共識，計劃在明年 (2027年) 初舉行的第 58次韓美安保會議上正式公布具體時間。
 
@@ -286,7 +368,7 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1efa12d7d09df4a0bcb715d3d0f479b1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1efa12d7d09df4a0bcb715d3d0f479b1.jpg&q=75"></div>
 
 (澳門電台專稿) 內地快遞業年業務量首次突破 2,000億件。國家郵政局稱，將奮力構建與中國式現代化相適應的物流體系。請點擊收聽鄭婉英報導。
 
@@ -296,13 +378,13 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 20:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/40b08bc3cfbc25efcbfed51e4c336ca7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40b08bc3cfbc25efcbfed51e4c336ca7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4955f394b6241e350f36711975df219a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4955f394b6241e350f36711975df219a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ce6227bdd693fd8467b1a6b1ac786bb3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce6227bdd693fd8467b1a6b1ac786bb3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4cb2a0bcbf65ff3bf856d4294ac2bbce.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4cb2a0bcbf65ff3bf856d4294ac2bbce.jpg&q=75"></div>
 
 (澳門電台消息) 有團體舉辦結合寵物經濟、環保創新及動物公益的慈善活動暨電商節嘉年華，並為救助流浪動物籌款，同場亦舉行創業決賽頒獎典禮。
 
@@ -318,9 +400,9 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 
 *2026-12-22 19:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/230c46cdf6a2640102d63558caa39a5e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F230c46cdf6a2640102d63558caa39a5e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/09acbae1b8040fbcb12764fd0337e54b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F09acbae1b8040fbcb12764fd0337e54b.jpg&q=75"></div>
 
 (澳門電台消息) 廈金大橋廈門段項目海上主橋完成交工驗收，具備通車運營條件。項目通車後，廈門本島至翔安大嶝島通行時間將進一步縮短，通行至翔安國際機場效率亦大幅提升。
 
@@ -643,83 +725,3 @@ SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度�
 會議還進行了人事調整，勞動黨中央委員會書記朱昌日，被任命為最高人民會議常任委員會委員長，有關職務被視為朝鮮國家機構的“二號人物”；另外，鄭京擇被任命為朝鮮人民軍總政治局局長。
 
 全會還審核了本年度國家預算執行情況及明年國家預算案等。
-
-
----
-### 中共中央政治局會議部署會寧抗震救災工作
-
-*2026-12-22 14:34｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F49be79124884588988ecfcbd5943e0d2.jpg&q=75"></div>
-
-(澳門電台消息) 中共中央政治局常務委員會召開會議，研究部署甘肅會寧抗震救災工作。中共中央總書記習近平主持會議並發表重要講話。
-
-會議指出，這次甘肅會寧 5.8級地震，造成重大人員傷亡。在黨中央堅強領導下，有關地方和部門高效應對，抗震救災工作取得階段性成效。
-
-會議強調，要全力救治每一位傷員，保障好急需藥品、醫療器械等醫療資源供應，千方百計減少因傷死亡、致殘。要用心用情做好受災群眾安置工作，調運充足的救災物資，保障好基本生活，科學制定恢復重建方案，幫助災區群眾建好家園。
-
-會議要求，時值歲末年初，各級黨委和政府要聚焦重點領域、突出風險、薄弱環節，深入細緻做好風險隱患排查整治等工作，切實維護人民群眾生命財產安全和社會大局穩定。(鄭婉英 歐婉姍)
-
-
----
-### 黎總理稱貝魯特爆炸案追責不設例外
-
-*2026-12-22 14:10｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F16c23fc2e84774d9cf893d4739fac318.jpg&q=75"></div>
-
-(澳門電台消息) 黎巴嫩總理薩拉姆表示，貝魯特港口爆炸案的追責不應有例外，政府不會為任何官員提供保護。
-
-薩拉姆週一 (21日) 歡迎案件的最新司法進展，稱是查明真相、為受害者伸張正義的重要一步，強調不會以犧牲正義為代價達成和解，政府會尊重司法程序、維護司法獨立，推動追責，不因涉案人員的職務和身份而區別對待。
-
-黎巴嫩國營電視台報道，案件調查法官比塔爾認定前總統奧恩在案中涉嫌刑事犯罪，並同意把其案件材料交予議會，由議會決定是否提出指控。比塔爾同日又向前總理迪亞卜，以及包括前軍方總司令卡瓦吉在內的 10名前軍方和安全部門官員，發出逮捕令。
-
-貝魯特港口於 2020年 8月初發生大爆炸，造成 220多人死亡，時任總理迪亞卜事發後宣布政府集體辭職。 (歐婉姍 鄭婉英)
-
-
----
-### 英超十人維拉作客2球淨勝車路士
-
-*2026-12-22 14:03｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F98e47dd46ad35139ba305f3d1fa7f3ed.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc733a8fbe1ba27e32e85f960798be190.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc7ee73f0983b74408e46c382fabedd26.jpg&q=75"></div>
-
-(澳門電台消息) 英超，十人應戰的阿士東維拉靠愛德華梅開二度，作客 2:0戰勝車路士，連續 12場不敗，賽後 16戰有 25分升上積分榜第七；車路士少 2分跌至第十。
-
-西甲，畢爾包在半場落後兼踢少 1人下，主場 2:1反勝貝迪斯，賽後以 27分排第六；貝迪斯多 4分位列第四。
-
-葡超，榜首波圖與次席賓菲加雙雙作客取勝，全取 3分。其中，波圖 4:3險勝法馬利卡奧；賓菲加 5:2擊敗里奧阿維。
-
-NBA常規賽，聖安東尼奧馬刺主場贏密爾沃基公鹿 118:103，迪倫夏巴交出全場最高 30分；公鹿遭遇八連敗。鳳凰城太陽在迪雲布加帶領下，以 119:113擊敗明尼蘇達木狼。孟菲斯灰熊作客贏新奧爾良鵜鶘 102:90。 (何嘉敏 鄭婉英)
-
-
----
-### 乾冬濕年？氣象局：數據顯示不一定
-
-*2026-12-22 13:32｜澳廣視 TDM（澳門廣播電視）*
-
-本澳經歷幾日降溫，氣象局預料，未來兩日氣溫會進一步回升，但到周五，氣溫將再度下降，並且有幾陣微雨。
-
-經歷了幾天嚴寒天氣，氣象局表示，冬季季風正逐漸緩和，已取消黃色低溫提示，但天氣依然較涼，提醒市民注意保暖，又預料到周五，氣溫將再度下降。
-
-氣象局氣象技術員林安彥：“預料未來兩日，氣溫會進一步回升，但早晚天氣仍然清涼，而一股冬季季風補充，將於周五抵達華南沿岸，氣溫再度下降，並且有幾陣微雨，展望周末至下周初，本澳天氣寒冷及日間晴朗乾燥。”
-
-冬至日除了稍為回暖，相對濕度亦微跌至60%至85%之間。俗語認為“乾冬濕年”，氣象局解釋“冬至”一般是12月21或22日，規律相對穩定，但每年天氣就不一樣。古人透過長期觀測，認為冬至和年農曆初一降雨情況相反，不過氣象局分析過去20年資料，若將有降雨定義為“濕”，沒有降雨定義為“乾”，符合“乾冬濕年”情況約只佔一半。氣象局解釋，因為每年“冬至”至農曆年初一時間間距不定，期間影響本澳天氣系統亦可能出現明顯變化，因此兩者之間難以建立直接的關聯，不適宜作為天氣預測依據。
-
-
----
-### 中國—中亞外長會晤福建泉州舉行
-
-*2026-12-22 13:31｜澳廣視 TDM（澳門廣播電視）*
-
-中國—中亞外長第七次會晤在福建泉州舉行，外長王毅表示，要以“中國—中亞精神”為引領，攜手開創中國—中亞命運共同體更加美好的明天。
-
-中國—中亞外長第七次會晤周一在福建泉州召開，中共中央政治局委員、外長王毅主持會晤，哈薩克、烏茲別克、吉爾吉斯、塔吉克及土庫曼外長與會，會晤亦為明年舉行的第三屆中國—中亞峰會作全面政治準備，並就全方位推進中國—中亞合作進行深入溝通，形成廣泛共識。
-
-王毅表示，明年將迎來中國與中亞國家建交35周年，適逢中國—中亞命運共同體提出5周年，要以“中國—中亞精神”為引領，攜手開創中國—中亞命運共同體更加美好的明天。他提出要堅守團結初心，深化務實合作、拉緊人文紐帶、共護和平安寧，並加強國際協作。
-
-與會中亞國家外長充分肯定中國—中亞機制，為促進地區和平與發展發揮的重要作用，表示中亞國家堅定恪守一個中國原則，願同中方鞏固戰略互信，堅定相互支持，加強共建“一帶一路”倡議對接，深化貿易、投資等領域合作，合作打擊“三股勢力”和跨國犯罪。會議發表了聯合聲明，會後王毅聯同與會中亞國家外長共同見記者，總結成果與共識。

@@ -200,7 +200,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIN8E5tRSv0sa78L1tsySlG8J-EiPuD2kk4_qeYTS7rkw/20261222-bnd.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见了白俄罗斯驻越南大使弗拉基米尔·巴拉维科夫。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIOdcF_EvFZY1-7G6x32ilp0jTKMoDlWnai0X4K9wQymw/20261222-bnd-7598.jpg.avif"></div><p align="center"><em>出席会见的越南代表。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTIOdcF_EvFZY1-7G6x32ilp0jTKMoDlWnai0X4K9wQymw/20261222-bnd-7598.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>出席会见的越南代表。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbCsaGxcxHRsyjIdngYtyZTJpcljv_HA0TMrosltmkZwlZ71XW9Z46lgC4HE9dsOh8Q/20261222-bnd-1158.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在会见中发表讲话。</em></p>
 

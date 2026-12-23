@@ -152,7 +152,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 10:34 am
 
-Updated 2 hrs ago, 10:48 am
+Updated 3 hrs ago, 10:48 am
 
 維州連日經歷了極端高溫後，緊急服務部門希望，巴拉瑞特 (Ballarat) 以南的林火已度過最嚴峻階段。
 
@@ -243,96 +243,6 @@ Published 22 December 2026 6:32 pm
 泰勒批評聯邦政府對網絡攻擊的處理方式，形容政府「反應遲鈍」。他指這次改組後，有三人負責網絡事務，因為他們擁有國防、工業和諮詢方面的經驗，而「團隊力量」能夠靈活行動。
 
 泰勒要求總理與美國達成協議，保證澳洲盡早獲得先進人工智能工具，並向北京施壓，確保中國開源模型的安全保障。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 一文睇清聖誕新年假期商舖營業時間
-
-*2026-12-22 13:18*
-
-澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
-
-2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
-
-Published 22 December 2026 1:18 pm
-
-Updated 20 hrs ago, 5:03 pm
-
-部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
-
-Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
-
-Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
-
-昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
-
-Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
-
-部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
-
-昆州、新州、維州、首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
-
-聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
-
-Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
-
-北領地、塔州及首都領地沒有 Aldi 分店。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
-
-IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
-
-IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
-
-部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
-
-不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
-
-Kmart 聖誕節及新年假期營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
-
-Target 分店營業時間各有不同。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
-
-消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
-
-Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
-
-Myer 假期調整分店營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
-
-Westfield 分店於聖誕節全部休息。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
-
-Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
-
-Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
 
 ---
 
@@ -518,7 +428,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/48/96/1aaef1244ab889aa5424fecfec27/gettyimages-827446462.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
 
 聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
 
@@ -588,7 +498,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -610,7 +520,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -652,7 +562,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -698,7 +608,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Untitled.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div><p align="center"><em>Untitled.jpg</em></p>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -742,13 +652,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 2026年，澳大利亚政坛经历多重挑战与变化。从邦迪恐怖袭击的政治余波、联邦自由党党魁更迭，到一国党支持率持续攀升，生活成本、住房危机和移民政策成为全年政治辩论的焦点。与此同时，联邦政府推动天然气供应、网络安全及残障保障等多项改革。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6b/6c/8b77220d449b9d9bdbf0d99c585e/major-moments-2026-lead-img.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F6c%2F8b77220d449b9d9bdbf0d99c585e%2Fmajor-moments-2026-lead-img.png&q=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
 
 SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 Source: Getty, AAP
 
 Published 23 December 2026 9:06 am
 
-Updated 4 hrs ago, 9:13 am
+Updated 5 hrs ago, 9:13 am
 
 2026年，澳大利亚联邦政坛经历了悲剧冲击、一国党（One Nation）崛起，以及围绕移民、生活成本和住房问题展开的熟悉争论。
 
@@ -911,6 +821,96 @@ Updated 4 hrs ago, 9:13 am
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
+
+
+---
+### 一文睇清聖誕新年假期商舖營業時間
+
+*2026-12-22 13:18*
+
+澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+
+2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
+
+Published 22 December 2026 1:18 pm
+
+Updated 21 hrs ago, 5:03 pm
+
+部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
+
+Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
+
+Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
+
+昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
+
+Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
+
+部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
+
+昆州、新州、維州、首都領地、塔州、西澳及北領地
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
+
+聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
+
+Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
+
+北領地、塔州及首都領地沒有 Aldi 分店。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
+
+IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
+
+IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
+
+部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
+
+不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
+
+Kmart 聖誕節及新年假期營業時間。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
+
+Target 分店營業時間各有不同。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
+
+消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
+
+Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
+
+Myer 假期調整分店營業時間。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
+
+Westfield 分店於聖誕節全部休息。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
+
+Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
+
+Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---
@@ -1541,58 +1541,6 @@ By Niv Sadrolodabaee
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
-
-
----
-### 「蜘蛛俠」男童失蹤12年 死因調查相信已死亡
-
-*2026-12-21 15:57｜Josie Harvey*
-
-失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/news/public/william_tyrrell.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
-
-此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
-
-Published 21 December 2026 3:57 pm
-
-事發 2014 年 9 月 12 日，當時 3 歲男童身穿蜘蛛俠服裝，在新州中北岸 Kendall 祖母住所失蹤。新州警方多年來就事件展開大規模調查，涉及數百名曾被列為調查對象，但至今無人被刑事起訴。
-
-死因研訊自 2019 年 3 月起進行，因新冠疫情延誤。調查結果原定於 2021 年公布，由於警方調查一種新的說法，即男童是在家中意外從陽台墮下身亡，而寄養母親將遺體匿藏。這位法律規定不得公開身份的寄養母親，一直否認，未有被起訴。
-
-失蹤案發生 12 年多後，主持調查的新州副死因官格雷厄姆 (Harriet Grahame) 今日 (12 月 21 日) 發表報告，相信男童已死亡。
-
-她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/images/1/7/17Apr_WilliamTyrrell_800x600.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
-
-沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
-
-格雷厄姆表示，調查主要集中在三個問題：「他失蹤情況是怎樣？失蹤能否由最親近人士或其他任何已知人士解釋？目前發現哪些證據可以解釋他的遭遇？」
-
-她說她作出「開放式調查結果」，意味著沒有足夠證據確定威廉的死因。但根據「可能性權衡」認定他的失蹤與人為因素有關。「換言之，我不接受他只是走失的說法。」
-
-她感謝男童親生家庭和寄養家庭，參與這場「艱難」的調查程序。「12 年過去，我知道兩個家庭都會感到失望，因漫長調查無法提供他們想要的答案。」
-
-她承認此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。「他的失蹤至今仍是一個謎。許多從未見過他的人對此感到不安和震驚。」
-
-儘管進行廣泛的調查，當局仍無法確定男童的死亡地點、死因或死亡情況，也無法把失蹤與數名相關人士聯繫起來。
-
-男童姐姐 Lindsay (化名) 是最後一個見過他的人，她事發時只有 4 歲。事發當天下午和之後正式落口供時，她告訴警方，弟弟失蹤前，他們一直在屋外門廊畫畫，期間弟弟突然大叫要找爸爸回家，於是兩人一起開始找爸爸。
-
-她在 2022 年 11 歲時，再向死因官作供，內容基本一致。
-
-男童失蹤後及在 2018 年，當局進行兩次大規模搜索，但都無功而還。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---

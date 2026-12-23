@@ -1,3 +1,11 @@
+### 連鎖超市受網絡攻擊影響供應 獨立零售商生意急增
+
+*2026-12-23 13:18*
+
+澳洲大型超市持續受到網絡攻擊影響，供應鏈運作受阻，令部分貨品供應不穩，帶動獨立零售商在聖誕前生意急增。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【園藝趣談】如何種植日本紅楓樹?
 
 *2026-12-23 11:55*
@@ -14,11 +22,11 @@
 
 
 ---
-### 澳洲情報官員揭露近期網絡攻擊幕後黑手究竟是誰？
+### 澳洲情報官員揭露近期連串網絡攻擊幕後黑手是誰？
 
 *2026-12-23 10:13*
 
-澳洲訊號局局長布拉德肖向記者表示，澳洲近期受到一連串的網絡攻擊，並非是受到由其他敵對國家所操控的網絡戰所威脅。究竟情報當局是否知道誰是幕後黑手？ #sbsaudiopodcast
+澳洲訊號局局長布拉德肖向記者表示，澳洲近期受到一連串網絡攻擊，並非受到由其他敵對國家操控的網絡戰所威脅。情報當局是否知道誰是幕後黑手？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 11:11*
 
 2026 年 12 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Woolworths網購服務恐停運至明年 中東資金入股Santos引發能源安全爭議
-
-*2026-12-17 10:31*
-
-Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年才能恢復。另外，由沙特持有的美國公司躍升為澳洲能源巨頭 Santos 最大單一股東，引發市場對國家能源安全的擔憂。 #sbsaudiopodcast #sbscantonese #cantonese

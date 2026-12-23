@@ -1,8 +1,440 @@
+### SpaceX首度完整回收星艦　馬斯克盼降低成本實現火星夢
+
+*2026-12-23 10:35｜更新：2026-12-23 10:41｜蔡佳敏*
+
+（中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）成功在同一次任務中回收「星艦」上節太空船與下節助推器，朝火箭完全可重複使用的目標邁進。火箭回收再利用有望大幅降低太空發射成本，也是億萬富豪馬斯克實現火星殖民夢想的關鍵。
+
+綜合路透社和法新社報導，馬斯克（Elon Musk）在社群平台X發文表示，飛船與助推器「狀況良好，將再次升空」。他並指出，要讓生命拓展至多個星球，可重複使用技術是不可或缺的根本突破，「就實際情況而言，靠一次性火箭幾乎不可能辦到」。
+
+高達17層樓的星艦（Starship）太空船結束22小時的軌道航程後，穿越地球大氣層，飛越德州南部墨西哥灣沿岸，在半空中翻轉成直立姿態，靠引擎推力緩緩下降，最後由發射塔的巨型機械臂接住。
+
+SpaceX直播畫面顯示，龐大的星艦火箭從天空呼嘯而下，穩穩停靠在發射塔的機械臂中。不到一天前，將星艦推上太空的「超重型」（Super Heavy）助推器也在同一位置降落，隨後由機械臂移至附近平台。
+
+在這次任務的軌道航程期間，星艦上節共部署了24枚星鏈（Starlink）衛星。這是星艦自2023年開始試飛以來的第16次試飛，也是第3次將供實際營運使用的星鏈衛星送入軌道。
+
+對SpaceX而言，讓火箭兩個部分都能重複使用，是進一步降低發射成本的重要一步。
+
+多年來，太空發射產業一直以一次性及部分可重複使用的火箭為主。SpaceX主力火箭「獵鷹9號」（Falcon 9）雖然能回收第一節，但第二節每次任務結束後仍會墜入海中，不予回收。
+
+不過，要讓星艦真正具備可靠的重複使用能力，SpaceX仍有技術難關待克服，包括研發能夠反覆使用的隔熱盾，以及測試在軌道上轉移燃料的技術。公司表示，正根據過往飛行經驗改良隔熱瓦設計，降低間隙的受熱程度。
+
+SpaceX構想先將星艦送入軌道，再由其他經過改裝的星艦前往補充燃料。軌道加油是星艦執行登月等遠距離任務所需突破的技術之一，而可重複使用的火箭也是馬斯克實現火星殖民構想的關鍵。
+
+星艦也是SpaceX擴大星鏈衛星網路、發展軌道資料中心的重要一環。美國國家航空暨太空總署（NASA）也計劃採用星艦執行阿提米絲（Artemis）登月任務，希望這款火箭未來能將太空人送上月球。
+
+SpaceX下一次星艦發射，也就是第17次試飛，預計最快明年2月首度從佛羅里達州的新發射台升空，以擴大營運規模。馬斯克曾表示，希望在2027年上半年達到每週發射一次的目標。（編譯： 蔡佳敏 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：星鏈、美國國家航空暨太空總署、星艦、馬斯克、美國太空探索科技公司、SpaceX
+
+
+---
+### 殺警案二審改判　張惇涵：司法獨立但須實現社會正義
+
+*2026-12-23 10:36｜林敬殷*
+
+（中央社記者 林敬殷 台北23日電）明德外役監逃犯林信吾殺警案，二審改判，台南高分檢已提第三審上訴。行政院秘書長張惇涵今天表示，司法獨立但必須實現社會正義，法官依法審判，也應重視國民正當法律感情；支持警察依法執行勤務，也全力支持檢方依法上訴，希望未來程序可以得到救濟，未來判決可以彰顯正義。
+
+立法院內政委員會審查116年度中央政府總預算案關於行政院部分等案，張惇涵會前受訪作上述表示。
+
+林信吾2022年8月殺警奪槍，2名警員殉職，一審判死，二審改判無期徒刑，台灣高等檢察署台南檢察分署認為判決事實認定與法律適用有違背法令之處，21日提起第三審上訴。立法院藍白黨團今晚將舉辦「正義守夜，為司法默哀」活動，號召民眾上街。
+
+張惇涵表示，對於這樣二審的判決，大家都非常痛心，他必須強調，司法獨立，但必須實現社會正義，法官依法審判，也應該重視國民正當法律感情。
+
+張惇涵指出，他身為行政院秘書長，堅定支持警察依法執行勤務，也全力支持檢方依法上訴，希望未來相關程序可以得到救濟，未來判決可以彰顯正義。
+
+張惇涵說，因為這個案件，2022年8月政府啟動警械使用條例的相關修正，並於立法院三讀通過，但在警察執法過程當中，仍有執法規則跟後續司法判決產生不一致或扞格之處，內政部、警政署都會加強這方面的努力。
+
+張惇涵表示，支持最辛苦的第一線警察在第一線依法執行勤務，這是行政院不變的原則。（編輯：萬淑彰）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：林信吾殺警案、警械使用條例、張惇涵、立法院、林信吾
+
+
+---
+### 國安基金曾5天內大虧92%？阮清華：9次護盤全獲利
+
+*2026-12-23 10:32｜更新：2026-12-23 10:37｜蘇思云*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_53398261464_202512030050000000.jpg&q=75"></div><p align="center"><em>台股是意圖。（中央社檔案照片）</em></p>
+
+（中央社記者 蘇思云 台北23日電）立委關切國安基金2000年進場護盤時，是否曾5天虧損92%。財政部次長暨國安基金執行秘書阮清華表示，國安基金2000年剛成立時，前幾次為財政部自行操作，初期是有些虧損，但實際金額並沒有外界所說的虧那麼多，國安基金9次已經完成的護盤紀錄中，全數獲利出場。
+
+立法院財政委員會今天審查中華民國116年度中央政府總預算案附屬單位預算營業部分，關於財政部主管台灣金控、台灣菸酒與財政部印刷廠。
+
+民進黨立委郭國文表示，先前曾有立委提到2000年因台海局勢震盪，國安基金當時護盤5天虧損達92%，呼籲財政部應說明相關獲利情形是否正確。
+
+財政部長莊翠雲表示，國安基金並非以獲利為目的。
+
+阮清華說明，國安基金2000年剛成立時，前幾次為財政部操作，初期是有些虧損，但實際金額並沒有外界所稱虧那麼多；他進一步解釋，目前國安基金完成9次護盤中，全數獲利出場。
+
+目前國安基金可用資金，包含以國庫所持有的公民營事業股票為擔保，向金融機構借款最高額度2000億元，以及向政府4大基金借款最高額度3000億元，兩者加總為5000億元。
+
+國民黨立委林德福、國民黨立委賴士葆關心國安基金適當規模看法。林德福認為，4大基金管理民眾的退休基金，不該成為護盤提款機，先前召開的修法公聽會，學者與專家也普遍認為條文應剔除國安基金向4大基金借款字樣，改為直接向銀行融資。
+
+莊翠雲表示，考量台股每天成交量都比過去明顯擴大，財政部與國安基金都支持適度擴大國安基金規模。國安基金可向4大基金借款最高額度3000億元，相關條文要不要拿掉，尊重立法院審議結果。
+
+莊翠雲指出，立委認為4大基金原本就有其特殊用途、可動用金額有限，事實上，過去國安基金9次進場其實也沒向4大基金動用過資金。方向上，若扣除3000億元，國安基金實質擴大到1兆元較好。（編輯：潘羿菁）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國安基金、財政部、阮清華、台股、莊翠雲
+
+
+---
+### 美中AI競賽　傳美CIA向OpenAI等頂尖業者分享情資
+
+*2026-12-23 10:30｜更新：2026-12-23 10:35*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1920x1280_wmkn_33465684654_0.jpg&q=75"></div><p align="center"><em>OpenAI、Anthropic企業商標。（路透社）</em></p>
+
+（中央社華盛頓22日綜合外電報導）知情人士透露，美國中情局正與OpenAI、Anthropic等頂尖人工智慧（AI）業者分享情資，協助它們取得超越中國競爭對手的優勢，挑戰政府不得向民間提供商業機密的限制。
+
+彭博（Bloomberg）引述要求匿名的知情人士報導，美國中央情報局（CIA）提供的資訊，包括有關中國政府AI計畫的機密經濟情報。
+
+CIA分享情報的作法，模糊了政府與民間部門之間原本明確的紅線。2022年，時任總統拜登（Joe Biden）簽署行政命令，禁止蒐集外國私人商業資訊來幫美國企業取得競爭優勢；這項命令也強化了前總統歐巴馬2014年祭出的類似限制，當時華府希望藉此鼓勵中國跟進。
+
+被問到白宮是否已撤銷這項行政命令或給予CIA豁免，一名美國官員表示，川普（Donald Trump）政府的行動完全符合法律規定。
+
+這項合作凸顯美國政府與AI產業的關係更加緊密，也更清楚顯示AI與國家安全已密不可分。CIA局長雷克里夫（John Ratcliffe）去年上任時，就將AI列為優先要務；與這項技術相關的企業及安全風險，也已急遽升高。
+
+CIA前數位創新副局長于班克（Jennifer Ewbank）表示：「情報界了解我們國家安全面臨的風險與威脅，民間部門則引領這些模型開發的最前線，所以雙方各握有一塊拼圖。」她說，是否應蒐集經濟情報，以及該與美國民間企業分享多少，長期以來一直存在爭論。
+
+于班克並說：「整體而言，對於中國等有能力的外國對手來說，美國AI公司很可能成為蒐集情報或竊取智慧財產權的首要目標。」
+
+CIA高層先前已暗示正在加強資訊分享策略。CIA副局長艾里斯（Michael Ellis）今年在公開演說中表示，CIA希望將美國企業「幾乎視為情報合作夥伴」，並希望協助美國產業「戰勝」中國。他說，CIA去年的科技相關情報報告增加1倍，有關新興科技的公開來源情報報告更增為3倍。
+
+一名了解相關爭論的前CIA官員指出，CIA可能也會設法平均分享資訊，避免讓任何一家公司取得優勢；輝達（Nvidia）執行長黃仁勳（Jensen Huang）近來遭爆料的風波，則可能讓CIA更加謹慎。
+
+CIA、國家安全局（National Security Agency）、OpenAI和Anthropic均拒絕置評。「華盛頓郵報」（The Washington Post）先前曾報導，CIA正與美國企業分享經濟情報。
+
+針對CIA與美國AI業者分享資訊，中國外交部發言人毛寧本月稍早表示，中方對此「嚴重關切」，並批評美方情報機構「混淆安全與競爭的邊界，竊取別國商業機密」。（編譯：張茗喧）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：張茗喧、黃仁勳、Anthropic、人工智慧、輝達、華盛頓郵報、彭博、美國中央情報局、拜登、毛寧
+
+
+---
+### 看護移工政策　張惇涵：1個月內提配套
+
+*2026-12-23 10:30｜林敬殷*
+
+（中央社記者 林敬殷 台北23日電）看護移工政策近期引發討論，行政院秘書長張惇涵今天表示，行政院長卓榮泰及勞動部長洪申翰都已強調，行政院預計在1個月左右提出相關修法及配套，政策將聚焦縮短30天空窗期、銜接長照資源、鬆綁法規，以及提升外籍看護移工服務品質與培訓。
+
+立法院內政委員會今天審查116年度中央政府總預算案關於行政院部分等案，張惇涵於會前受訪時，主動說明看護移工議題。
+
+張惇涵表示，之所以要主動講，因為希望社會討論回到兩項優先政策目標，第一是讓失能長者獲得更妥善的照顧，第二是讓有照顧需求的家庭獲得實質協助。
+
+張惇涵指出，相關政策將從4大面向著手。首先，縮短目前30天的照顧空窗期，讓家庭照顧不中斷；其次，銜接長照資源，提升整體照顧服務量能；第三，鬆綁相關法規，讓有需求的家庭更容易取得所需協助；第四，提升外籍看護移工的服務品質，並擴大培育及訓練。
+
+張惇涵表示，行政院預計1個月左右提出相關修法及配套。他強調，照顧政策應由朝野共同努力，設法彌補照顧空窗期，而不是造成更大的社會裂隙。（編輯：蘇龍麒）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：張惇涵、洪申翰、卓榮泰、行政院、立法院
+
+
+---
+### 從廚房助手到國父 馬賽重溫胡志明115年前追尋自由起點
+
+*2026-12-23 10:27｜曾婷瑄*
+
+（中央社記者 曾婷瑄 河內23日專電）115年前，21歲的越南人阮必成擔任商船廚房助手，領取月薪45法郎，隨船抵達法國馬賽，為尋找擺脫殖民統治的道路，這位後來的胡志明在此踏出改變越南命運的第一步。法、越各界21日齊聚法國「馬賽曲報」紀念牌前，重溫這段跨越世紀的革命起點。
+
+法國南部港口城市馬賽（Marseille）21日舉行了一場特別的儀式，紀念越南愛國青年阮必成（Nguyễn Tất Thành）首次踏上法國土地的115週年。
+
+活動在馬賽老港區歷史報社「馬賽曲報」（La Marseillaise）總部外鑲嵌的大理石紀念牌前舉辦，這塊牌匾記錄了阮必成革命生涯中在此寫下的重要篇章。
+
+1911年6月，當時21歲的阮必成攜帶著「文巴」（Văn Ba）的身分證件從西貢（今胡志明市）龍屋港出發。同年7月6日，船隻抵達馬賽港，這是他生平第一次踏上法國本土。
+
+這位青年，就是日後帶領越南擺脫殖民、走向獨立的越南國父胡志明。這不僅是他首次踏上法國，也是他從事反殖民運動的重要起點。
+
+胡志明生長在法屬印度支那（Indochine）時期的越南，在法式學校讀書時，接觸到法國大革命的啟蒙思想，但這些理念與法國殖民者在越南的統治背道而馳。他萌生了親自到法國了解西方運作邏輯的想法，以「深入敵營」尋找拯救越南脫離法國殖民統治的道路。
+
+胡志明以法文名字「阮愛國」（Nguyen Ai Quoc）活躍於法國社運圈。作為法國最大的海港，馬賽聚集了大量來自越南等殖民地的水手與勞工。胡志明在法國活動期間，也常透過海員網絡將反殖民刊物與革命思想從馬賽傳回越南。
+
+1920年底，他以法屬印度支那代表的身分參與法國共產黨的創立會議。據胡志明晚年的回憶紀錄，當時成立會議中的辯論非常激烈，許多抽象理論術語他起初也不完全明白。
+
+但當他知道列寧與第三國際明確主張支持殖民地民族解放後，便選擇加入共產黨。
+
+在離開越南30年後，胡志明於1941年1月28日秘密返回越南，領導全國對抗法國與日本的武裝鬥爭，直到1945年9月2日，越南宣布獨立。
+
+1946年，胡志明以越南民主共和國主席的身分正式訪法。結束訪問準備返國前，他專程來到馬賽，在無名烈士墓獻花、會見當地官員與馬賽的越南僑胞，並接受當地左翼報紙「馬賽曲報」的採訪。這也是他生前最後一次踏上馬賽土地。
+
+為紀念這段歷史，2021年，即胡志明抵達法國110週年之際，越南駐法大使館、馬賽市政府及法國共產黨，共同在「馬賽曲報」總部外牆鑲嵌了紀念牌匾，銘記這位青年1911年在此開啟民族解放旅程的故事。
+
+根據越通社報導，越南駐法國大使鄭德海（Trịnh Đức Hải）115週年紀念儀式上致詞表示，阮必成搭乘「拉圖希-特雷維爾海軍上將號」（Amiral Latouche-Treville），在船上擔任廚房助手，月薪45法郎。
+
+他遠洋赴法的目的，是探究「自由、平等、博愛」這些詞彙背後的真義，並親眼見證其他民族如何為爭取自由而奮鬥。
+
+「馬賽曲報」社長普爾蓋特（Leo Purguette）表示，恐怕很少人能想像，115年前抵達馬賽的那位年輕人，日後竟會重塑世界歷史，不僅締造了現代越南，更為全球民族解放運動有所貢獻。
+
+「馬賽曲報」於1943年為了對抗納粹德國與維琪政權（Vichy regime）而創立。普爾蓋特形容這塊紀念牌匾象徵著法越歷史情誼，讓報社總部成為「馬賽越南社群的家」。
+
+越南裔法國公民高提耶（Kim Gauthier）也參與這場紀念儀式。她表示，事件重新喚醒了她以為被遺忘的歷史篇章。她對越南歷史和傳統的日益了解，讓她更想重新拾回越南公民身份。
+
+旅居法國41年的阮雄（Nguyễn Hùng）向越媒說，他和妻子在越南佛寺開設免費越南語課程，同時幫助維護報社總部的紀念牌匾。
+
+阮必成踏上法國一個多世紀後，他的旅程記憶繼續激勵後世，也深化法越歷史情誼。（編輯：韋樞）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：胡志明、越南、馬賽
+
+
+---
+### 亞大發布AI高教行動倡議　教部：AI是工具非取代
+
+*2026-12-23 10:24｜蘇木春*
+
+（中央社記者 蘇木春 台中23日電）亞洲大學今天舉辦「AI時代創新教與學研討會」並發布行動倡議；教育部次長劉國偉出席時表示，AI不會取代教學現場，期盼將AI定位為工具，成為教師的助教與學生的家教。
+
+研討會今天在校內國際會議廳舉辦，劉國偉、中央研究院院士郭宗杰、政治大學校長李蔡彥、亞洲大學校長蔡進發等人出席，會中並發布「AI時代高等教育行動倡議」，盼凝聚跨校合作共識，推動培力轉型。
+
+劉國偉致詞時表示，教育部無意也不會以人工智慧（AI）取代師與生、教與學的現場，而是期盼將AI定位為工具，成為教師的「助教」、學生的24小時「家教」與校方的「行政助手」，並強調家長在中小學階段引導孩子負責任使用AI的重要性。
+
+劉國偉提到，教育部在中小學推動「教育型AI」，並已在台灣學術網路建置數位柵欄，阻隔對兒少不適宜的內容；教育部期盼各大學在高教深耕計畫基礎下提出發展與應用方案，同時著重跨領域應用及非資訊專業教師的AI增能，唯有培育好的老師，才能教出好的學生。
+
+蔡進發提到，當AI幾乎無所不能，教育更應回歸以人為本，培養學生定義問題與提出有意義問題的能力，也盼藉由研討會與「AI時代高等教育行動倡議」，將教育部四大AI能力轉化為可教、可學、可評量的成果，同時守住珍貴的師生互動與人文精神。（編輯：張國政）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、劉國偉、教育部、亞洲大學、李蔡彥
+
+
+---
+### 花創中心與農試所研發　蝴蝶蘭培羅娜花徑僅3公分
+
+*2026-12-23 10:23｜更新：2026-12-23 10:36｜汪淑芬*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F897x1200_wmkn_0_C20261223000013.jpg&q=75"></div><p align="center"><em>農業部花卉創新園區研究發展中心與農業試驗所共同研發，成功選育出兼具迷你株型、獨特花型及生產潛力的蝴蝶蘭新品種「花創1號－培羅娜」。（花創中心提供）中央社記者汪淑芬傳真 115年12月23日</em></p>
+
+（中央社記者 汪淑芬 台北23日電）農業部花卉創新園區研究發展中心與農業試驗所共同研發，培育出迷你型蝴蝶蘭新品種「花創1號－培羅娜」，花徑約3公分，適合融入居家及辦公空間，已申請國內植物品種權。
+
+農業部今天發布新聞稿表示，為強化台灣蝴蝶蘭產業自主品種研發能量及市場競爭力，花創中心與農試所共同研發，成功選育出兼具迷你株型、獨特花型及生產潛力的蝴蝶蘭新品種「花創1號－培羅娜」。
+
+花創中心說，「花創1號－培羅娜」源自公部門首個自主研發的蝴蝶蘭品種「台農1號－小精靈」，透過組織培養變異植株的選拔，成功育成具有三唇瓣特徵的新品種，並已申請國內植物品種權。
+
+花創中心表示，「培羅娜」植株小巧，葉幅約15公分，開花株高約20公分，花徑僅約3公分，較一般小花型蝴蝶蘭更迷你。其花瓣因唇瓣化，向內收縮呈現圓球狀，形成宛如葡萄串般的獨特花序，搭配紅紫色條紋、網紋及鮮黃色唇瓣，造型別緻，極具觀賞特色。
+
+除獨特的觀賞性外，「培羅娜」也具有幼年期短及多花性等生產優勢。
+
+花創中心指出，「培羅娜」組織培養苗出瓶後，栽培約6個月即具備抽梗能力，有助於縮短商品化生產週期，提升設施空間利用效率及生產調度的彈性；迷你株型與多花則有利於開發小型盆花、桌上花卉、精緻花禮及組合盆栽等多元商品，可靈活應用於居家、辦公桌、窗台及各式生活空間。（編輯：吳素柔）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：蝴蝶蘭、農業試驗所、農試所
+
+
+---
+### 國軍高階將領異動　陸軍司令呂坤修接國防部軍備副部長
+
+*2026-12-23 10:03｜更新：2026-12-23 10:46｜游凱翔*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1072x1200_wmkn_0_C20261223000014.jpg&q=75"></div><p align="center"><em>國防部23日表示，軍備副部長由陸軍司令呂坤修上將（圖）調任。（國防部提供）中央社記者游凱翔傳真 115年12月23日</em></p>
+
+（中央社記者 游凱翔 台北23日電）國防部今天表示，奉總統賴清德核定，國防部軍備副部長由陸軍司令呂坤修上將調任；陸軍司令由副總長李天龍中將調任，同時晉任陸軍二級上將；空軍司令由參謀本部副總長執行官黃志偉上將調任；副總長執行官由空軍參謀長李慶然中將調任、晉任空軍二級上將。
+
+國防部上午發布新聞稿指出，奉賴總統核定，國軍上將職務將調整。包括總統府戰略顧問由國防部軍備副部長鍾樹明上將調任；國防部軍備副部長由陸軍司令呂坤修上將調任；陸軍司令由參謀本部副總長李天龍中將調任，同時晉任陸軍二級上將。
+
+總統府戰略顧問由空軍司令鄭榮豐上將調任；空軍司令由參謀本部副總長執行官黃志偉上將調任；參謀本部副總長執行官由空軍司令部參謀長李慶然中將調任，同時晉任空軍二級上將。
+
+國防部說明，參謀本部副總長李天龍中將是陸軍官校78年班、陸院87年班、戰院96年班，曾任參謀本部訓次室次長、作計室次長、陸軍六軍團指揮官、陸軍副司令等重要職務，學、經歷完整。任現職期間，指導陸軍各項戰演訓任務與後備戰力提升等重要工作，著有貢獻，特拔擢調任陸軍司令部上將司令，盼藉其豐富經驗，銜續推動陸軍各項建軍備戰工作。
+
+國防部提到，空軍司令部參謀長李慶然中將是空軍官校79年班、空院93年班、美戰院101年班，曾任空軍戰管聯隊聯隊長、空軍官校副校長、總統府副侍衛長、總統府侍衛長、國安局特勤中心副指揮官等重要職務，學經歷完整。任現職期間，指導空軍各項戰備整備、新興兵力成軍與強化空防聯戰機制等重要工作，著有貢獻，特拔擢調任副總長執行官，盼藉其豐富經驗，銜續推動國軍各項建軍備戰工作。
+
+國防部表示，上述調任案均在今天生效。（編輯：謝佳珍）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F933x1200_wmkn_0_C20261223000010.jpg&q=75"></div><p align="center"><em>國防部23日表示，陸軍司令由參謀本部副總長李天龍（圖）中將調任，同時晉任陸軍二級上將。（國防部提供）中央社記者游凱翔傳真 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F862x1200_wmkn_0_C20261223000009.jpg&q=75"></div><p align="center"><em>國防部23日表示，空軍司令鄭榮豐（圖）上將調任總統府戰略顧問。（國防部提供）中央社記者游凱翔傳真 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1155x1200_wmkn_0_C20261223000011.jpg&q=75"></div><p align="center"><em>國防部23日表示，空軍司令由參謀本部副總長執行官黃志偉（圖）上將調任。（國防部提供）中央社記者游凱翔傳真 115年12月23日</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1007x1200_wmkn_0_C20261223000015.jpg&q=75"></div><p align="center"><em>國防部23日表示，參謀本部副總長執行官由空軍司令部參謀長李慶然中將調任，同時晉任空軍二級上將。（國防部提供）中央社記者游凱翔傳真 115年12月23日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：李慶然、李天龍、鄭榮豐、黃志偉、國防部、鍾樹明、賴清德、呂坤修
+
+
+---
+### 普發現金1萬　張惇涵：明年1/20上網登記、1/26開始領取
+
+*2026-12-23 10:00｜更新：2026-12-23 10:19｜林敬殷*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_114842286856_202510300177000000.jpg&q=75"></div><p align="center"><em>普發現金新台幣1萬元，行政院規劃明年1月20日起開放登記，可在1月26日開始領取。（中央社檔案照片）</em></p>
+
+（中央社記者 林敬殷 台北23日電）行政院秘書長張惇涵今天表示，感謝立法院通過普發現金新台幣1萬元先予動支案，依照行政院規劃，偏鄉登記的部分1月8日就可以開始登記，全民可以在明年的1月20日上網預登記，預登記的國人可以在1月26日開始領取1萬元，農曆過年前就可以開始領取。
+
+立法院內政委員會今天審查116年度中央政府總預算案關於行政院部分等案，張惇涵於會前受訪時作上述表示。
+
+立法院會18日二讀通過國民黨團所提出的「116年度中央政府總預算普發現金先予動支案」，針對全民普發現金新台幣1萬元，金額為2357億1727萬元，立法院同意先行予以動支。
+
+對於普發現金可望在農曆年前入帳，張惇涵表示，首先要感謝立法院通過把普發現金1萬元先行予以動支案，而且未來在三讀的過程當中不會刪凍，讓行政院及相關部會可以按部就班來推動普發現金的工作。
+
+張惇涵指出，依照行政院規劃，偏鄉登記的部分1月8日就可以開始登記，全民可以在明年的1月20日上網預登記，預登記的國人可以在1月26日開始領取1萬元，農曆過年前就可以開始領取，過年後也會有ATM及郵局現領相關的措施。
+
+張惇涵也提及116年度中央政府總預算案尚未審議完竣，他以行政院院本部的預算為例表示，行政院院本部預算17.3億元，扣掉人事費、獎補助、設備費等等，業務費大概4.4億元，經過第一輪提案，及行政院與立法院溝通，今天要審查的預算中，刪除加凍結大概是1.99億元，占業務費將近45%，顯然都還有再強化溝通的必要。
+
+張惇涵說，除了行政院院本部之外，整體116年度中央政府總預算都在審議中，雖然立法院抽出普發現金1萬元先行動支，但還有94%中央政府總預算尚未審議，當然希望朝野之間、行政立法之間都能夠加強溝通。
+
+張惇涵表示，明天就是平安夜，國家要平安，政府要平穩，人民要安心，這是朝野共同的責任。（編輯：蘇龍麒）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：中央政府總預算、普發現金、張惇涵、行政院、立法院
+
+
+---
 ### 國防部研擬精進教召優待作法　降低個人與企業影響
 
 *2026-12-23 09:47｜更新：2026-12-23 09:53｜吳書緯*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20240606/2000x1333_wmky_500323144464_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20240606%2F2000x1333_wmky_500323144464_0.jpg&q=75"></div><p align="center"><em>示意圖。（中央社檔案照片）</em></p>
 
 （中央社記者 吳書緯 台北23日電）國軍教召明年起調整為「1年1次、每次14天」，國防部表示，將檢討現行優待措施及研擬精進作法，降低對個人與企業的影響，包括後備軍人教召期間支領戰鬥部隊加給、洗滌費逐年檢討、交通費實報實銷等。
 
@@ -37,276 +469,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：軍人待遇條例、國防部、立法院、顧立雄、教召
-
-
----
-### 墨西哥擬轉嫁台廠AI晶片順差　經部：恐不符美原產地認定
-
-*2026-12-23 09:45｜更新：2026-12-23 09:53｜曾筠庭*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261201%2F2000x1333_wmkn_27245558114133_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 曾筠庭 台北23日電）針對外媒報導，墨西哥政府希望爭取將台灣廠商在墨西哥生產的產品納入台灣對美貿易數據，經濟部今天表示，依國際貿易實務，貨物原產地應依生產、製造或加工情形認定，並非以貨物存放地或出口地為準，墨方提出的作法未必符合美國原產地認定標準，仍應以美方官方資訊為準。
-
-彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
-
-經濟部強調，貨物原產地認定須依其實際生產、製造或加工情形判斷，並非單純依據貨物存放地或出口地決定。
-
-經濟部進一步說明，美國原產地主要由美國海關暨邊境保護局（CBP）依個案或特定規則認定，依照美國自由貿易區（FTZ）及相關原產地認定規定，墨方所提出的作法未必符合美方標準，相關認定仍應以美國政府官方資訊為準。
-
-經濟部也提醒國內業者，應確實遵循相關原產地及進出口規定，避免因申報不實而衍生違規風險。（編輯：潘羿菁）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國海關暨邊境保護局、AI晶片、墨西哥、經濟部
-
-
----
-### 育兒減工時不減薪　公教團體籲修性別平等工作法
-
-*2026-12-23 09:44｜陳至中*
-
-（中央社記者 陳至中 台北23日電）行政院長卓榮泰22日表態，勞工育兒減工時不減薪的政策，公教人員應一體適用。13個公教團體今天發布聯合聲明，呼籲修改「性別平等工作法」，讓權利回歸法律而非獎勵補助。
-
-台灣教育產業工會（台教產）、台灣公務革新力量聯盟（公革力）等13個公教團體今天發布聲明，呼籲行政院不要只口頭宣示而不修法、不給期程。
-
-聲明指出，「性別平等工作法」第19條第1項規定，撫育未滿3歲子女者得請求每天減少工作時間1小時，但明文「減少之工作時間，不得請求報酬」。勞動部規劃的補助措施，對象僅限事業單位，公立學校、政府機關與國營事業並不適用。民間勞工減工時有政府埋單、薪資照領；公教人員減工時，卻只能被扣薪。
-
-台教產理事長郭彥成表示，勞動部一邊用預算補助企業照常給薪，一邊卻不修正「性工法」。卓榮泰雖點出「一體適用」的方向，但公教人員仍被這條規定牢牢綁住，銓敘部與人事總處若沒有明確法源與期程，行政機關即使有心比照，也於法無據。
-
-公革力理事長洪瑞壕也提到，初任公務員受轉調限制多年，許多育兒家庭被迫異地分隔，照顧與工作難以兼顧；在檢討整體公教與公務人員育兒支持時，也應一併正視這類結構性困境，檢討初任轉調年限並放寬限制。
-
-公教團體呼籲立即修正「性工法」第19條，刪除「減少之工作時間，不得請求報酬」的規定，讓權利回歸法律，而非靠獎勵補助施捨。育兒減工時不減薪措施，應一體適用公教人員，由政府編列預算支應。
-
-另外，公教團體也呼籲將適用年齡應比照勞工，放寬到12歲以下子女，讓公教與勞工被同等對待。（編輯：林恕暉）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台灣教育產業工會、育兒、性別平等工作法、勞動部、卓榮泰、銓敘部
-
-
----
-### 紐時：伊朗無人機驚見輝達晶片　美國出口管制受考驗
-
-*2026-12-23 09:36｜更新：2026-12-23 10:02｜劉文瑜*
-
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/960x640_wmkn_486240458924_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片。圖為示意圖。（路透社）</em></p>
-
-（中央社華盛頓22日綜合外電報導）美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片，國防官員指出，這些晶片是透過東南亞和中國中間商走私至伊朗，並用於攻擊美軍據點，凸顯晶片走私問題日益嚴峻。
-
-「紐約時報」報導，美國早在1995年就已禁止向伊朗出口晶片。美國國防官員和其盟友追查後發現，中間商網絡透過東南亞與中國，將晶片轉運至伊朗。
-
-他們表示，伊朗取得的是輝達（Nvidia）的Jetson Orin與Jetson Thor晶片，這兩款晶片分別於2022年和2025年問世，可用於驅動機器人和自主運作機器。由於未獲授權公開討論敏感技術，這些官員匿名接受訪問。
-
-國防官員另指出，俄羅斯和中國也透過東南亞和其他地區，取得美國晶片製造商超微（AMD）的晶片。
-
-這項發現也讓全球晶片走私問題更加受到關注。近幾週來，輝達及其執行長黃仁勳面臨外界檢視，焦點在於輝達極具價值的人工智慧（AI）晶片是如何違反美國貿易法規流入中國。
-
-紐時報導，這些晶片進入中國後，還可能繼續流向伊朗等受到更嚴格貿易限制的國家。根據紐時取得的情報評估，這些零組件有時會被用來驅動針對美軍的軍事系統。
-
-國防官員表示，伊朗今年在中東地區針對美軍據點發動無人機攻擊，將其取得的美國晶片用於對付美軍和其盟友。
-
-近幾週來，美國國會議員接連向黃仁勳提出嚴厲質詢，要求他說明輝達如何監管旗下晶片流向，全球晶片走私規模也愈發受到關注。黃仁勳承認晶片走私與轉運情況確實存在，對於輝達晶片銷往海外一事，他本應「更加謹慎」。
-
-美國商務部長盧特尼克（Howard Lutnick）上週出席國會聽證會時，也被問到輝達晶片究竟是如何流入中國。盧特尼克當時坦言，走私難以完全根除。
-
-美國科技業諮詢公司Futurum Group執行長紐曼（Daniel Newman）表示：「只要有這些晶片，走私活動就一直存在。」他補充說，隨著這類技術如今能夠應用於更多領域，走私帶來的後果也變得更加嚴重。
-
-紐曼說，晶片在全球分銷過程中，往往會經過許多國家，使企業或政府更難掌控其最終流向。他說：「各國對晶片出口或交易設有不同法規與執法標準，為跨國轉運提供了灰色地帶。」
-
-輝達近期提出多項措施，包括推動「只租不賣」、「由售轉租」新商業模式，以遏止晶片非法轉運。
-
-針對伊朗無人機內發現輝達晶片一事，輝達發言人黎卓（John Rizzo）表示：「我們反對任何敵對軍事勢力使用我們的產品，並支持打擊技術轉運及不當使用的相關措施。」
-
-超微也在聲明中表示，公司「致力維護美國國家安全，並強烈譴責任何未經授權使用其技術的行為」。超微強調，公司對出口管制規定一向嚴肅以待。
-
-美國國家情報總監辦公室（ODNI）和中央情報局（CIA）均拒絕置評，伊朗外交部則未回應置評要求。
-
-曾任以色列軍事情報部門高階官員、現任無人機技術供應商Elsight策略主管的霍威茲（Or Horvitz）說，各國之所以重視AI晶片，是因為這類技術具有「改變遊戲規則」的能力，包括讓無人機能夠在執行複雜任務時自主運作。
-
-一名國防官員透露，過去6個月來，伊朗製無人機已被用於中東地區針對美軍的攻擊行動。這名官員說，美國情報機構8月檢視這些遭攔截後未爆炸的無人機，在其內部發現輝達Jetson系列晶片。
-
-國防官員表示，這些晶片經由多個不同管道進入伊朗。相關人士透露，其中大多數是經由馬來西亞等國取得，另有一些透過東南亞鄰國轉運。
-
-國防官員指出，伊朗有能力取得這些晶片，顯示相關零組件必須被視為敏感的軍規管制項目。
-
-美國總統川普本月在20國集團（G20）峰會期間，將晶片形容為「現代武器」，還說「今天的晶片就像現代的機關槍」。（編譯： 劉文瑜 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、晶片、伊朗、輝達、黃仁勳、中國、20國集團
-
-
----
-### 分析：高失業率導致中國青年日益崇拜毛澤東
-
-*2026-12-23 09:27｜更新：2026-12-23 09:30｜張謙*
-
-（中央社記者 張謙 香港23日電）據分析，中國青年的高失業率，使他們覺得「被改革開放拋在了後面」，轉而日益崇拜已故中共領導人毛澤東，尤其是毛澤東提出的階級和矛盾論，以及關於資本主義弊病的言辭。
-
-明報今天報導，12月26日是毛澤東133週年冥誕，預期將會有大批人前往其故鄉湖南韶山，其中很多是青年。
-
-報導指出，毛左網站「紅歌會」近日刊登題為「年輕人為何要去韶山？」的文章，內容提到，韶山紅色旅遊和線上紀念持續吸引中國年輕人，比如去年接待遊客1753萬人次，35歲以下占33%。
-
-這一報導提到，在Bilibili和抖音上自動紀念毛澤東的大多是90後（1990至1999年出生）、00後（2000至2009年出生），但他們從未經歷過毛澤東那個時代。
-
-報導分析，當前中國16至24歲勞動力失業率在17%至18%（不含在校生）之間，25至29歲失業率也上升至7.2%，在這種情況之下，毛澤東的階級和矛盾論為中國年輕人提供了一套現成的、兼具批判性和建設性的思想。
-
-另據報導，英國廣播公司（BBC）中文網9月刊登的1篇文章，探討了中國年輕人為何推崇毛澤東的原因；文章引述荷蘭萊頓大學教授石若劍（Florian Schneider）說，很多年輕人覺得自己「被改革開放拋在了後面」，在這種背景下，毛澤東關於資本主義弊病的言辭，對部分年輕人而言，很容易引發共鳴。
-
-明報在另一篇報導中表示，在毛澤東誕辰週年紀念日前夕，韶山已推出法令，嚴禁「未經批准舉行集會」，並要求12月25至27日進入韶山毛澤東廣場的人須「以實名預約」。
-
-據報導，過去幾年的毛誕，中國各地有上萬民眾湧向韶山毛澤東廣場，其中年輕人明顯增加，而且愈趨激進，在廣場上揮舞「無產階級萬歲」、「繼續革命！」旗幟，並高喊口號「要走社會主義道路，不要資本主義復辟」、「打倒資本主義，消滅修正主義」。
-
-據報導，中國網路近日流傳1名福建泉州大學生在「資本論」微信群組打聽「韶山是怎麼了」之後，立即遭到泉州市公安局某派出所傳喚筆錄；警方查問他為何想要了解韶山的情況，又問他是否打算前往韶山參與相關活動，在這名學生回答不會前往韶山後，警方告誡他，「要遵紀守法，熱愛國家，擁護黨的領導」。（編輯：邱國強）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：韶山、抖音、毛澤東、公安局
-
-
----
-### 台積電跌30元　台股早盤挫逾400點力守38200點
-
-*2026-12-23 09:19｜更新：2026-12-23 09:24｜鍾榮峰*
-
-台積電跌30元 台股早盤挫逾400點力守38200點
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_715562882790_202503190054000000.jpg&q=75"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
-
-（中央社記者台北23日電）美國國會通過晶片出口管制法案，人工智慧AI晶片大廠輝達（NVIDIA）遭降評，美股費半指數挫跌，日本股市下挫、韓股勁揚，台股今天開低走跌，早盤最低38205.43點，下跌462.06點，權王台積電最低達2115元，下跌30元，跌幅1.4%。
-
-其他電子權值股聯發科、台達電跌幅在1%內，鴻海守平盤225.5元，日月光投控跌近2%。
-
-證券法人指出，美國AI晶片出口管制升級、輝達遭降評，台股AI族群承壓，外資台指期空單仍超過10萬口，預期台股短線行情震盪，觀察成交量能以及美國將公布的個人消費支出（PCE）報告。（編輯：林家嫻）1151223
-
-標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失
-
-彭博：墨西哥擬調整台灣晶片貨值申報方式 縮減對美貿易順差
-
-路透：英特爾AI晶片獲中國大額採購承諾 趁輝達受挫搶攻市場
-
-台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：晶片出口管制法案、AI晶片、美國國會、台積電、台股、輝達、早盤
-
-
----
-### 台積電鳳凰城廠效應南擴　10家供應商布局1.5小時車程外
-
-*2026-12-23 09:16｜更新：2026-12-23 09:31｜林宏翰*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmky_784863077012_0.jpg&q=75"></div><p align="center"><em>台積電美國亞利桑那州廠。（中央社檔案照片）</em></p>
-
-（中央社記者 林宏翰 洛杉磯22日專電）台積電在美國亞利桑那州設廠，帶動半導體供應鏈向南延伸。地方媒體報導，廠區往南約1個半小時車程的卡薩格蘭德市，已有10家半導體供應商設廠或宣布投資計畫。
-
-卡薩格蘭德（Casa Grande）位於亞利桑那州兩大城市鳳凰城與土桑（Tucson）之間，8號與10號州際公路在此交會，向西可通往加州聖地牙哥及洛杉磯，方便企業運送原料及產品。
-
-土桑地方媒體Tucson Spotlight報導，隨著台積電在鳳凰城擴大投資，半導體供應商陸續往南設廠，周邊城市也積極爭取台灣企業投資，結合當地大學培育半導體人才，希望帶動地方經濟及就業。
-
-報導指出，根據土地仲介公司Land Advisors Organization今年1月資料，10家半導體供應商選擇在卡薩格蘭德投資，其中7家曾委託這家公司提供仲介服務。
-
-這些供應商包括台灣的長春集團、李長榮化工、崇越科技等企業，多家廠商生產晶片製程所需的化學品。
-
-報導引述土地仲介經紀人麥卡維爾（Kirk McCarville）指出，這些企業原本計劃在鳳凰城北部形成產業聚落，但卡薩格蘭德的土地價格及生活成本較低，又有鐵路直達，企業因此轉往南方設廠。
-
-土桑是亞利桑那州第2大城市，距離鳳凰城約2小時車程。當地政府也積極爭取半導體產業投資。土桑市長與皮馬郡（Pima County）官員今年5月訪問台灣，拜會半導體及科技業者。土桑市也趁此行與高雄市締結姊妹市。
-
-台積電也將徵才範圍擴及土桑。台積電向Tucson Spotlight證實，曾赴當地的亞利桑那大學（University of Arizona）徵才，招募工程師，也曾招收這所大學的學生參加暑期實習計畫。
-
-亞利桑那大學長期投入光學及半導體研究。該校與台灣國立陽明交通大學、亞利桑那州商務局及皮馬郡政府合作，設立人才與創新中心。台積電亞利桑那廠總經理卡斯塔那里斯（Rose Castanares）11月13日出席揭幕典禮。
-
-皮馬郡政府希望吸引半導體企業進駐，增加當地就業機會，留住原本可能前往鳳凰城發展的年輕人才。（編輯：田瑞華）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1600x900_wmky_0_C20261223000007.jpg&q=75"></div><p align="center"><em>台積電在美國亞利桑那州鳳凰城設廠，帶動半導體供應商陸續進駐周邊城市，產業投資向南延伸至卡薩格蘭德及土桑一帶。圖為鳳凰城市中心高樓群，攝於12月3日。中央社記者林宏翰鳳凰城攝 115年12月23日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：亞利桑那、崇越科技、李長榮化工、鳳凰城、長春集團、台積電
 
 
 ---
@@ -472,25 +634,99 @@
 
 
 ---
-### 陸海空軍刑法修正條文協商　對敵效忠致軍事不利益最重關7年
+### 川普首晤以色列新總理　稱暫無攻打伊朗計畫
 
-*2026-12-22 20:54｜更新：2026-12-22 21:19｜許維庭*
+*2026-12-23 10:04｜張茗喧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250313%2F1609x1144_wmky_71817016092_0.jpg&q=75"></div><p align="center"><em>國軍示意圖。（中央社檔案照片）</em></p>
+（中央社佛州棕櫚灘22日綜合外電報導）美國總統川普今天首度會晤以色列新任總理艾森科特，會後表示對伊朗「沒有立即計畫」，淡化美以對伊朗發動新一波攻勢的可能性，似乎暫時否決以色列前總理尼坦雅胡力推的新攻勢。
 
-（中央社記者 許維庭 台北22日電）立法院司法及法制委員會今天協商陸海空軍刑法修正條文，在場立委與官員討論後達成共識，增訂以言語、文字等方式對敵人表示效忠，致生軍事不利益者，處1年以上7年以下有期徒刑等規定。
+綜合法新社與路透社報導，川普（Donald Trump）與艾森科特（Gadi Eisenkot）在佛羅里達州海湖俱樂部（Mar-a-Lago）會談後，川普在宴會廳告訴記者：「我們看看情況如何發展，目前沒有立即計畫，我們並未打算立即採取任何行動。伊朗現在的處境非常糟。」
 
-立法院司法及法制委員會8月12日初審通過陸海空軍刑法部分條文修正草案等案，朝野立委認同軍人毒駕、不忠言論應受處罰，但對於量刑無法達成共識，條文均保留送交朝野黨團協商。
+外界認為尼坦雅胡（Benjamin Netanyahu）原本可能在未經華府同意下再度攻打伊朗，川普對此不以為然。他說：「我不認為他會在沒有我們的情況下發動攻擊。」
 
-立法院司法及法制委員會今天舉行黨團協商，討論陸海空軍刑法第24條、第54條修正草案，以及毒品危害防制條例第33條及第36條修正草案。
+曾任以色列參謀總長的艾森科特坐在川普身旁，在簡短的記者問答中發言不多，但稱川普是「以色列最好的朋友」。
 
-針對陸海空軍刑法第24條部分，在場立委及官員討論後達成共識，將不盡其應盡之責而降敵者，從現行處1年以上7年以下有期徒刑，提高至處3年以上10年以下有期徒刑。此外，增訂以言語、舉動、文字、圖畫、電磁紀錄、科技方法或其他方式對敵人為效忠的表示，足以生軍事上的不利益者，處1年以上7年以下有期徒刑。
+艾森科特告訴記者：「我想感謝你對我們國家安全與繁榮的貢獻。我們進行了一場非常好的會談。」
 
-至於陸海空軍刑法第54條部分，現行條文將毒駕與酒駕併列為處3年以下有期徒刑，得併科40萬元以下罰金，修法將毒駕與酒駕罰則脫鉤。條文協商通過，毒駕處6個月以上5年以下有期徒刑，得併科60萬元以下罰金；毒駕致死者，處7年以上有期徒刑，得併科720萬元以下罰金；毒駕致重傷者，處3年以上10年以下有期徒刑，得併科520萬元以下罰金。
+川普似乎也敦促尼坦雅胡停止煽動右翼民眾示威反對艾森科特的聯合政府。相關示威上週已演變成暴力事件。
 
-此外，針對10年內再犯毒駕致死者，從現行處無期徒刑或5年以上有期徒刑，得併科320萬元以下罰金，加重為處死刑、無期徒刑或10年以上有期徒刑，得併科1020萬元以下罰金；致重傷者，由現行處3年以上10年以下有期徒刑，得併科220萬元以下罰金，改為處7年以上有期徒刑，得併科720萬元以下罰金。
+艾森科特政府12月10日在國會表決中過關，在阿拉伯裔以色列議員支持下，將右翼政壇老將尼坦雅胡拉下台。這波動盪爆發前，尼坦雅胡曾指控艾森科特不具正當性。
 
-至於毒品危害防制條例部分修正條文，協商通過，主管機關對所屬或監督的特定人員，從現行必要時除得要求採驗尿液，新增也可要求採驗唾液，若無法採驗尿液或唾液，則得改採毛髮檢驗。（編輯：王揚宇）1151222
+川普告訴記者，尼坦雅胡「是受人敬重的人，我想這一切都會平息下來」。
+
+不過，川普今天稍早接受美國新聞網站Axios訪問時，說法更為直接。被問到尼坦雅胡是否試圖破壞這場會晤，川普表示：「我不知道他是不是想破壞這場會談，但他肯定是想破壞新政府。」
+
+川普表示，雙方也談到解除加薩走廊（Gaza Strip）巴勒斯坦武裝組織哈瑪斯（Hamas）武裝等議題。被問到哈瑪斯若持續拒絕解除武裝，以色列應如何處理，川普說這取決於以色列總理，並表示：「我不必非得支持不可，但如果真的發生那種情況，我會支持他們進攻並解決哈瑪斯。」
+
+談到以色列與敘利亞的緊張關係，川普說：「他們希望看到以色列撤出他們的土地…以色列會和敘利亞處得很好，我相當確定，而且…我相信以色列會將土地歸還回去。」
+
+川普未具體說明他預期以色列歸還哪些敘利亞領土。敘利亞前總統阿塞德（Bashar al-Assad）2024年遭推翻後，以色列占領更多敘利亞土地，這些土地與以色列1967年在戰爭中奪取的戈蘭高地（Golan Heights）不同；川普2019年已承認以色列對戈蘭高地擁有主權。（編譯： 張茗喧 ）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：張茗喧、艾森科特、敘利亞、伊朗、以色列、海湖俱樂部、哈瑪斯、尼坦雅胡、川普
+
+
+---
+### 紐時：伊朗無人機驚見輝達晶片　美國出口管制受考驗
+
+*2026-12-23 09:36｜更新：2026-12-23 10:02｜劉文瑜*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x640_wmkn_486240458924_0.jpg&q=75"></div><p align="center"><em>美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片。圖為示意圖。（路透社）</em></p>
+
+（中央社華盛頓22日綜合外電報導）美國情報機構在中東攔截的伊朗製無人機內發現輝達晶片，國防官員指出，這些晶片是透過東南亞和中國中間商走私至伊朗，並用於攻擊美軍據點，凸顯晶片走私問題日益嚴峻。
+
+「紐約時報」報導，美國早在1995年就已禁止向伊朗出口晶片。美國國防官員和其盟友追查後發現，中間商網絡透過東南亞與中國，將晶片轉運至伊朗。
+
+他們表示，伊朗取得的是輝達（Nvidia）的Jetson Orin與Jetson Thor晶片，這兩款晶片分別於2022年和2025年問世，可用於驅動機器人和自主運作機器。由於未獲授權公開討論敏感技術，這些官員匿名接受訪問。
+
+國防官員另指出，俄羅斯和中國也透過東南亞和其他地區，取得美國晶片製造商超微（AMD）的晶片。
+
+這項發現也讓全球晶片走私問題更加受到關注。近幾週來，輝達及其執行長黃仁勳面臨外界檢視，焦點在於輝達極具價值的人工智慧（AI）晶片是如何違反美國貿易法規流入中國。
+
+紐時報導，這些晶片進入中國後，還可能繼續流向伊朗等受到更嚴格貿易限制的國家。根據紐時取得的情報評估，這些零組件有時會被用來驅動針對美軍的軍事系統。
+
+國防官員表示，伊朗今年在中東地區針對美軍據點發動無人機攻擊，將其取得的美國晶片用於對付美軍和其盟友。
+
+近幾週來，美國國會議員接連向黃仁勳提出嚴厲質詢，要求他說明輝達如何監管旗下晶片流向，全球晶片走私規模也愈發受到關注。黃仁勳承認晶片走私與轉運情況確實存在，對於輝達晶片銷往海外一事，他本應「更加謹慎」。
+
+美國商務部長盧特尼克（Howard Lutnick）上週出席國會聽證會時，也被問到輝達晶片究竟是如何流入中國。盧特尼克當時坦言，走私難以完全根除。
+
+美國科技業諮詢公司Futurum Group執行長紐曼（Daniel Newman）表示：「只要有這些晶片，走私活動就一直存在。」他補充說，隨著這類技術如今能夠應用於更多領域，走私帶來的後果也變得更加嚴重。
+
+紐曼說，晶片在全球分銷過程中，往往會經過許多國家，使企業或政府更難掌控其最終流向。他說：「各國對晶片出口或交易設有不同法規與執法標準，為跨國轉運提供了灰色地帶。」
+
+輝達近期提出多項措施，包括推動「只租不賣」、「由售轉租」新商業模式，以遏止晶片非法轉運。
+
+針對伊朗無人機內發現輝達晶片一事，輝達發言人黎卓（John Rizzo）表示：「我們反對任何敵對軍事勢力使用我們的產品，並支持打擊技術轉運及不當使用的相關措施。」
+
+超微也在聲明中表示，公司「致力維護美國國家安全，並強烈譴責任何未經授權使用其技術的行為」。超微強調，公司對出口管制規定一向嚴肅以待。
+
+美國國家情報總監辦公室（ODNI）和中央情報局（CIA）均拒絕置評，伊朗外交部則未回應置評要求。
+
+曾任以色列軍事情報部門高階官員、現任無人機技術供應商Elsight策略主管的霍威茲（Or Horvitz）說，各國之所以重視AI晶片，是因為這類技術具有「改變遊戲規則」的能力，包括讓無人機能夠在執行複雜任務時自主運作。
+
+一名國防官員透露，過去6個月來，伊朗製無人機已被用於中東地區針對美軍的攻擊行動。這名官員說，美國情報機構8月檢視這些遭攔截後未爆炸的無人機，在其內部發現輝達Jetson系列晶片。
+
+國防官員表示，這些晶片經由多個不同管道進入伊朗。相關人士透露，其中大多數是經由馬來西亞等國取得，另有一些透過東南亞鄰國轉運。
+
+國防官員指出，伊朗有能力取得這些晶片，顯示相關零組件必須被視為敏感的軍規管制項目。
+
+美國總統川普本月在20國集團（G20）峰會期間，將晶片形容為「現代武器」，還說「今天的晶片就像現代的機關槍」。（編譯： 劉文瑜 ）1151223
 
 ---
 
@@ -508,129 +744,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：陸海空軍刑法、毒品危害防制條例、立法院司法及法制委員會、酒駕
-
-
----
-### 賴總統：台灣成長津貼與川普政策不同　馬英九任內出生也受惠
-
-*2026-12-22 20:47｜更新：2026-12-22 23:16｜陳婕翎*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1338x900_wmky_0_C20261222000150.jpg&q=75"></div><p align="center"><em>總統賴清德（圖）22日晚間到大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，致詞時感謝社福團體的貢獻。中央社記者吳家昇攝 115年12月22日</em></p>
-
-（中央社記者 陳婕翎 台北22日電）總統賴清德今天表示，台灣0到18歲成長津貼被很多人認為是學美國總統川普的政策，其實兩者並不相同，川普只顧其任內出生的孩子，但成長津貼可照顧至前總統馬英九任內出生的孩子。
-
-賴總統今天晚間出席台灣社會福利總盟「2026聯合感恩餐會」 ，他致詞表示，他一直有一個夢想，就是希望台灣能夠逐步走向「禮運大同篇」所描繪的大同世界。也就是「不獨親其親，不獨子其子」，讓老有所終、幼有所養，讓鰥寡孤獨及身心障礙者都能獲得妥善照顧。
-
-賴總統說，政府最重要的責任之一，就是朝著這樣的目標努力，讓大家團結在一起，共同打造一個老有所終、幼有所養、壯有所用的社會。每個人在不同人生階段，都能獲得應有的照顧與關懷，尤其是弱勢族群，更應該受到社會的重視與支持。
-
-賴總統表示，明年開始，台灣將推動成長津貼，每個孩子每個月可以領取新台幣5000元。有人可能會問這是不是學習美國總統川普的政策，其實兩者並不相同。川普總統所提出的育兒支持措施，主要針對其任內出生的孩子，由政府與企業夥伴提供一次性的1000美元（約新台幣3.3萬元）資金支持。
-
-賴總統說，但台灣的成長津貼政策不一樣。不論孩子是在他任內、前總統蔡英文任內，甚至是前總統馬英九任內出生，都可以獲得相關支持。有人會問前總統陳水扁任內出生的孩子是否可以拿到津貼，「我會說不可以，為什麼？因為已經超過18歲了。」
-
-賴總統表示，未來即使他卸任，後續的總統也可以延續這項政策。如果一個孩子從0歲到18歲都能領取相關補助，每年6萬元、18年就是108萬元。如果未來透過投資操作獲得更好的收益，相關獲利也全部歸孩子所有。
-
-賴總統說，他之所以特別重視教育與育兒政策，是因為自己的家庭經驗，讓他深刻體會到，經濟條件可能限制一個孩子的發展機會。他的父親18歲開始當學徒，沒有機會繼續升學，等到父親想要多賺一些錢，甚至想創業做小生意時，因為缺乏資金而受到限制。
-
-賴總統表示，他非常希望在經濟持續進步的台灣，不論孩子出生在什麼樣的家庭，只要有心想讀書，政府就有責任提供機會，讓孩子有書可以讀。讓孩子透過教育取得專業知識，改善自己的生活，個人的生活變得更好，國家與社會自然也會跟著進步。（編輯：李亨山）1151222
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmky_0_C20261222000149.jpg&q=75"></div><p align="center"><em>總統賴清德（左3）22日晚間在大直典華會館出席「2026台灣社會福利總盟聯合感恩餐會」，會中頒獎給獲獎單位並合影留念。右3為台灣社會福利總盟理事長陳節如。中央社記者吳家昇攝 115年12月22日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：成長津貼、蔡英文、陳水扁、馬英九、台灣社會福利總盟、賴清德、川普
-
-
----
-### 參訪高苑工商　副總統盼深化技職教育、提供均等學習機會
-
-*2026-12-22 20:30｜更新：2026-12-22 21:36｜陳俊華*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1459x900_wmkn_0_C20261222000157.jpg&q=75"></div><p align="center"><em>副總統蕭美琴22日下午在教育部長鄭英耀陪同下，參訪高雄市私立高苑高級工商職業學校，瞭解實作教學情形。（總統府提供）中央社記者陳俊華傳真 115年12月22日</em></p>
-
-（中央社記者 陳俊華 台北22日電）副總統蕭美琴今天表示，教育應讓每個家庭都能負擔，每個孩子都有機會接受教育，期盼透過技職教育提供孩子均等的學習機會，並結合南向政策推動僑生教育，吸引更多國際學生來台學習、築夢。
-
-總統府晚間透過新聞稿表示，蕭副總統下午在教育部長鄭英耀陪同下，參訪高雄市私立高苑高級工商職業學校，參觀餐飲管理科、電機科及資訊科實習工廠，瞭解實作教學情形，並就辦學現況、教學設備及發展資源與校方座談。
-
-蕭副總統致詞時表示，每個孩子都有不同的人生夢想及學習方式，有些希望往學術領域發展，有些想學習專業技術。教育應讓每個家庭都能負擔，每個孩子都有機會接受教育，總統賴清德推動高中職免學費政策，就是要讓公私立學校的立足點更加平等，讓孩子也有同樣的選擇空間。
-
-副總統指出，少子化議題是各行各業及各級學校共同面臨的挑戰，對私立學校影響尤其大。有些學校用心辦學、成效良好，能長期提供教育服務；若經通盤評估各地人口分布及就學需求，當地仍需要這些學校，就應透過政策給予支持。
-
-副總統說，在參訪高苑工商實地瞭解後，看到技職教育的兩個面向，一是為台灣孩子提供均等的學習資源及環境，協助實現夢想；二是推動僑生教育，除有助因應生源減少的問題，更具深遠的國家戰略意義。
-
-副總統表示，面對國內產業缺工問題，期盼東南亞青年能在台習得產業所需的專業技能，適應在地產業環境。更重要的是，讓台灣社會更加國際化，也讓各國青年對台灣留下好印象；如同許多台灣孩子希望出國學習、圓夢，台灣也能成為這些青年及其家庭的夢想之地。
-
-副總統說，賴總統非常關心人工智慧（AI）與數位學習，除推動「智慧國家2.0」、鼓勵百工百業導入AI，也可透過台灣開發的數位學習工具將軟實力延伸至海外，加深各國學生與台灣的連結，並協助國內數位產業拓展國際市場。
-
-副總統表示，單靠學校難以達成這些目標，應結合技職教育發展及新南向政策，通盤規劃以吸引更多國際學生來台學習、築夢。面對未來教育環境的變化，無論是調整制度或彈性運用現有措施，都應從學生權益出發，審慎考量。（編輯：林克倫）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：技職教育、新南向政策、人工智慧、蕭美琴、賴清德、鄭英耀、高苑工商、少子化
-
-
----
-### 外交部：中國中亞聯合聲明混淆國際視聽　損害台灣主權
-
-*2026-12-22 20:17｜更新：2026-12-22 20:32｜楊堯茹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260616%2F1200x800_wmky_181955451712_202512170198000000.jpg&q=75"></div><p align="center"><em>圖為外交部正門口部徽。（中央社檔案照片）</em></p>
-
-（中央社記者 楊堯茹 台北22日電）中國發布「中國－中亞外長第7次會晤聯合聲明」重申一個中國原則，外交部今天指出，該聲明嚴重損害台灣主權，惡意曲解聯合國大會第2758號決議，企圖顛倒是非，混淆國際視聽。
-
-根據中國外交部官網，中國外交部21日發布「中國－中亞外長第7次會晤聯合聲明」，指中方與哈薩克、吉爾吉斯、塔吉克、土庫曼達成14項共識，其中包括中亞國家重申恪守一中原則、不與台灣展開任何形式官方往來，還提到「支持聯合國大會第2758號決議」。
-
-對此，外交部今天發布新聞稿指出，該聲明嚴重損害台灣主權，中國持續透過與他國互動場合，一再散布「一中原則」的不實謬論，惡意曲解聯合國大會第2758號決議，企圖顛倒是非，混淆國際視聽，外交部予以最嚴正的駁斥與譴責。
-
-外交部重申，中華民國台灣是主權獨立的國家，與中華人民共和國互不隸屬，台灣主權屬於全體台灣人民，聯大第2758號決議從未提及台灣，更未授權中華人民共和國代表台灣，任何話術操弄，均無法改變此一客觀歷史事實。
-
-外交部再次呼籲國際社會，秉持客觀、理性及獨立判斷，正視相關事實與現狀，勿受中國政府不實敘事及政治操弄誤導。台灣將持續與所有理念相近的國家深化合作，堅守民主陣線，無論面對何種形式的經濟脅迫與外交霸凌，都會堅守既有立場，積極與世界接軌，展現國家韌性。（編輯：林克倫）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：2758號決議、聯合國大會、塔吉克、外交部、哈薩克、吉爾吉斯、土庫曼、中亞
+標籤：人工智慧、晶片、伊朗、輝達、黃仁勳、中國、20國集團
 
 
 ---
@@ -692,7 +806,7 @@
 ---
 ### 回任後首受訪　黃仁勳︰輝達組臨時營運團隊防範突發危機
 
-*2026-12-23 08:38｜更新：2026-12-23 09:23｜李佩珊*
+*2026-12-23 08:38｜更新：2026-12-23 10:47｜李佩珊*
 
 輝達（Nvidia）執行長黃仁勳今天表示，經歷上月高層動盪後，他與董事會已成立「臨時營運主管團隊」，以便在他突然無法領導公司時接手運作，藉此強化接班規劃。
 
@@ -826,185 +940,11 @@
 
 
 ---
-### 黃仁勳再喊美國晶片稱霸全球　盼AI技術市占高達9成
-
-*2026-12-23 08:18｜更新：2026-12-23 09:25｜徐睿承*
-
-（中央社紐約22日綜合外電報導）美國國會收緊晶片出口管制之際，輝達執行長黃仁勳再度呼籲美國掌握全球人工智慧（AI）主導權，盼美國晶片與AI技術堆疊占全球市場80%，至90%。他還透露新年度布局將從地球AI工廠延伸至太空運算。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x933_wmky_878938841129_202505210043000000.jpg&q=75"></div><p align="center"><em>輝達執行長黃仁勳。（中央社檔案照片）</em></p>
-
-黃仁勳今天在科技播客（Podcast）節目「No Priors」中表示：「我們必須在晶片領域中領先，而且必須在每一個層面都保持領先…我們希望美國AI技術堆疊、晶片技術堆疊，能占全球市場的80%，甚至90%。」
-
-自今年10月有關黃仁勳與黃樂（Alice Huang）婚外情的指控浮上檯面後，黃仁勳便捲入一連串爭議。黃樂被懷疑是中國間諜，據稱在美國禁運措施下協助中國企業取得輝達晶片。
-
-黃仁勳否認相關可能性，但在12月初的美國國會聽證會上，他承認輝達生產的處理器確實曾遭轉運，供給中國相關實體使用。
-
-直到目前為止，黃仁勳本人尚未被直接指控涉及任何違反出口管制的行為。
-
-儘管如此，美國國會昨天仍通過一套新的出口管制措施，大幅收緊美國晶片出口規定，並試圖堵住讓中國得以規避出口管制的政策漏洞。
-
-這項措施目的在防止中國透過其他國家取得這些產品，並防止中國實體使用美國晶片運作的資料中心。
-
-新措施還要求美國製造商查證其晶片的實際所在地。
-
-黃仁勳在12月10日第3度赴華盛頓出席國會聽證會前，宣布輝達的商業模式將出現重大調整。
-
-輝達未來將不再出售處理器給海外的地區性資料中心業者，而是改採租賃方式，以便掌握並確認晶片的實際地理位置。
-
-這項決定令部分投資人感到憂心，因為短期內，輝達來自這些地區性業者的營收可能減少。輝達將改為收取租賃費用，而非透過直接銷售晶片獲取收入。
-
-黃仁勳今天接受專訪時，試圖緩解外界對營收衝擊的疑慮。他表示，透過新的商業模式，「我們可以在更長的時間內，持續將運算能力轉化為收入」，並稱另一項優勢是能吸引過去無力購買輝達晶片的新客戶。
-
-根據黃仁勳寄給員工的一封佳節電子郵件，內容並未提出預測，也未宣布任何產品，信中大部分篇幅都在回顧過去一年，即輝達銷售額持續倍增，華府質疑輝達保護自家晶片的措施是否周全等。
-
-這封電郵內容昨天曝光，其中一句話最廣為引用。他在信中寫道，新的一年，DSX POD與Kyber Galaxy將帶領公司「從地球上的AI工廠，邁向太空運算」。（編譯： 徐睿承 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、輝達、美國國會、黃仁勳、中國
-
-
----
-### 北韓警告日本列島恐成打擊目標　批日擴軍魯莽
-
-*2026-12-23 08:06｜蔡佳敏*
-
-（中央社首爾23日綜合外電報導）北韓中央通信社（KCNA）今天報導，平壤當局抨擊日本新版安全保障戰略是「魯莽」的軍事擴張，並警告日本可能因此成為攻擊目標。
-
-法新社引述北韓中央通信社報導，北韓外交部發言人表示：「針對日本魯莽的軍事動向，朝鮮民主主義人民共和國（北韓正式國名）早已警告，部署長程攻擊武器的地區，勢將成為我國戰略武器系統的重要目標。」
-
-聲明接著警告，若日本執意實現「不合時宜的妄想」，並加劇區域軍事緊張，整個日本列島恐無可避免地成為北韓打擊目標。
-
-北韓發表這份聲明前幾天，日本宣布全面調整國家安全保障戰略，並表示基於「強烈危機感」，已批准大幅增加國防預算。
-
-在區域摩擦日益加劇之際，日方這項計畫意在加強自身因應持久戰的能力。
-
-日方也承諾考慮取得核動力潛艦，預計將於2028年3月前作出決定。
-
-針對日本新版安全保障戰略，北韓外交部發言人批評，日方企圖將自身打造成軍事大國，再次暴露對外侵略的危險野心。（編譯： 蔡佳敏 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：北韓中央通信社、北韓、日本
-
-
----
-### 美國推動晶片出口管制　歐盟重申溝通並捍衛正當利益
-
-*2026-12-23 07:46｜更新：2026-12-23 07:53｜吳柏緯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250212%2F2000x1667_wmkn_43332851672952_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 吳柏緯 布魯塞爾22日專電）美國國會通過「硬體技術管制多邊協調法案」引發歐洲盟友不滿。歐盟今天重申，將持續與美國溝通，同時做好採取必要措施的準備，以捍衛自身的正當利益。
-
-美國國會通過多個攸關晶片出口管制的法案，其中包含敦促美國盟友對中國實施更多晶片製造設備出口限制的「硬體技術管制多邊協調法案」（MATCH Act）。
-
-歐盟執委會發言人吉爾（Olof Gill）在22日的例行記者會中再次說明歐盟對美國通過這項出口管制法案的立場。
-
-吉爾表示，歐盟持續密切關注「MATCH法案」的立法進度，同時與各成員國保持密切諮商，並持續在各個層級與美方進行溝通。歐盟與美國擁有共同的目標，也就是防止先進技術遭到濫用。
-
-他強調，歐盟擁有全球最健全的出口管制體系之一，而且仍在持續強化這套體系，特別是在半導體技術領域。
-
-吉爾重申，盟友之間在出口管制上的協調，必須透過協商達成共識，而不是透過域外管轄措施強加於人。
-
-他說，目前的首要任務是溝通與對話。歐盟將持續與美國行政部門接觸，也會與美國國會對話。歐盟政治高層將會積極參與，並在必要時前往美國。目標是避免相關法規損害歐盟與美國之間的貿易關係。
-
-在推動溝通與對話的同時，吉爾也強調歐盟已做好採取必要措施的準備，並保留所有選項，以捍衛歐盟的正當利益。（編輯：韋樞）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：硬體技術管制多邊協調法案、歐盟、美國國會、美國、中國
-
-
----
-### 星艦上節太空船順利著陸　SpaceX首次完整回收火箭
-
-*2026-12-23 05:35｜更新：2026-12-23 06:16｜洪啓原*
-
-（中央社德州星際基地22日綜合外電報導）美國太空探索科技公司（SpaceX）繼昨天在德州發射塔回收「星艦」（Starship）火箭下節助推器後，今天成功回收上節太空船，朝完全可重複使用的軌道火箭邁進一大步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmkn_60083326941353_0.jpg&q=75"></div><p align="center"><em>星艦火箭穩穩停靠在發射塔的機械臂中。（圖取自x.com/SpaceX）</em></p>
-
-法新社報導，SpaceX直播畫面顯示，這艘龐大的星艦火箭緩緩下降，穩穩停靠在發射塔的機械臂中。就在不到一天前，火箭下節助推器已順利返回發射塔。
-
-億萬富豪馬斯克（Elon Musk）今天在社群媒體X平台發文，祝賀旗下SpaceX的員工在單次任務中讓星艦上節太空船與下節助推器雙雙順利著陸，稱這是邁向殖民火星的關鍵一步。
-
-他指出，要讓人們在多個星球生活，「可重複使用性」是一大突破，「就實際層面而言，靠一次性火箭無法辦到。」
-
-路透社報導，星艦火箭結束長達22小時的軌道航程後衝入地球大氣層，飛越德州南部墨西哥灣沿岸，在半空中翻轉成直立姿態，藉由引擎推力緩緩下降，垂直懸停於發射台上方，並落入發射塔機械臂中。
-
-這項創舉進一步推進馬斯克的目標，即利用專為完全可重複使用設計的火箭，大幅降低衛星發射成本，從而鞏固SpaceX在發射產業的主導地位。
-
-多年以來，使用一次性及部分重複使用的火箭是這個產業的常態。（編譯： 洪啓原 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：星艦、墨西哥灣、德州、馬斯克、太空探索科技公司、SpaceX
-
-
----
 ### 美國會通過最嚴晶片管制法案　學者：中國AI發展恐放緩
 
 *2026-12-22 22:57｜更新：2026-12-23 07:23｜廖文綺*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/800x600_wmkn_902628202929_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意圖。（shutterstock圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F800x600_wmkn_902628202929_0.jpg&q=75"></div><p align="center"><em>示意圖。（shutterstock圖庫）</em></p>
 
 （中央社記者 廖文綺 台北22日電）美國國會通過晶片出口管制法案，將使中國更難獲取晶片與高階算力，學者認為，這將使中國人工智慧（AI）發展放緩，可能拖慢2至3年，但在中國國產晶片仍無法滿足需求的情況下，仍會想辦法走私，並將精力放在研發國產設備上，以避免日後遭到圍堵。
 
@@ -1045,6 +985,48 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：現代化出口管制法案、人工智慧、美國國會、劉孟俊、習近平、王國臣、中國
+
+
+---
+### 分析：高失業率導致中國青年日益崇拜毛澤東
+
+*2026-12-23 09:27｜更新：2026-12-23 09:30｜張謙*
+
+（中央社記者 張謙 香港23日電）據分析，中國青年的高失業率，使他們覺得「被改革開放拋在了後面」，轉而日益崇拜已故中共領導人毛澤東，尤其是毛澤東提出的階級和矛盾論，以及關於資本主義弊病的言辭。
+
+明報今天報導，12月26日是毛澤東133週年冥誕，預期將會有大批人前往其故鄉湖南韶山，其中很多是青年。
+
+報導指出，毛左網站「紅歌會」近日刊登題為「年輕人為何要去韶山？」的文章，內容提到，韶山紅色旅遊和線上紀念持續吸引中國年輕人，比如去年接待遊客1753萬人次，35歲以下占33%。
+
+這一報導提到，在Bilibili和抖音上自動紀念毛澤東的大多是90後（1990至1999年出生）、00後（2000至2009年出生），但他們從未經歷過毛澤東那個時代。
+
+報導分析，當前中國16至24歲勞動力失業率在17%至18%（不含在校生）之間，25至29歲失業率也上升至7.2%，在這種情況之下，毛澤東的階級和矛盾論為中國年輕人提供了一套現成的、兼具批判性和建設性的思想。
+
+另據報導，英國廣播公司（BBC）中文網9月刊登的1篇文章，探討了中國年輕人為何推崇毛澤東的原因；文章引述荷蘭萊頓大學教授石若劍（Florian Schneider）說，很多年輕人覺得自己「被改革開放拋在了後面」，在這種背景下，毛澤東關於資本主義弊病的言辭，對部分年輕人而言，很容易引發共鳴。
+
+明報在另一篇報導中表示，在毛澤東誕辰週年紀念日前夕，韶山已推出法令，嚴禁「未經批准舉行集會」，並要求12月25至27日進入韶山毛澤東廣場的人須「以實名預約」。
+
+據報導，過去幾年的毛誕，中國各地有上萬民眾湧向韶山毛澤東廣場，其中年輕人明顯增加，而且愈趨激進，在廣場上揮舞「無產階級萬歲」、「繼續革命！」旗幟，並高喊口號「要走社會主義道路，不要資本主義復辟」、「打倒資本主義，消滅修正主義」。
+
+據報導，中國網路近日流傳1名福建泉州大學生在「資本論」微信群組打聽「韶山是怎麼了」之後，立即遭到泉州市公安局某派出所傳喚筆錄；警方查問他為何想要了解韶山的情況，又問他是否打算前往韶山參與相關活動，在這名學生回答不會前往韶山後，警方告誡他，「要遵紀守法，熱愛國家，擁護黨的領導」。（編輯：邱國強）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：韶山、抖音、毛澤東、公安局
 
 
 ---
@@ -1316,6 +1298,90 @@
 
 
 ---
+### 墨西哥擬轉嫁台廠AI晶片順差　經部：恐不符美原產地認定
+
+*2026-12-23 09:45｜更新：2026-12-23 09:53｜曾筠庭*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261201%2F2000x1333_wmkn_27245558114133_0.jpg&q=75"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+
+（中央社記者 曾筠庭 台北23日電）針對外媒報導，墨西哥政府希望爭取將台灣廠商在墨西哥生產的產品納入台灣對美貿易數據，經濟部今天表示，依國際貿易實務，貨物原產地應依生產、製造或加工情形認定，並非以貨物存放地或出口地為準，墨方提出的作法未必符合美國原產地認定標準，仍應以美方官方資訊為準。
+
+彭博（Bloomberg News）報導，墨西哥已與台灣官員及製造商接洽，提議調整AI晶片及其他伺服器零組件的貨運申報方式，使產品貨值不再計入墨西哥對美國持續擴大的貿易順差。
+
+經濟部強調，貨物原產地認定須依其實際生產、製造或加工情形判斷，並非單純依據貨物存放地或出口地決定。
+
+經濟部進一步說明，美國原產地主要由美國海關暨邊境保護局（CBP）依個案或特定規則認定，依照美國自由貿易區（FTZ）及相關原產地認定規定，墨方所提出的作法未必符合美方標準，相關認定仍應以美國政府官方資訊為準。
+
+經濟部也提醒國內業者，應確實遵循相關原產地及進出口規定，避免因申報不實而衍生違規風險。（編輯：潘羿菁）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國海關暨邊境保護局、AI晶片、墨西哥、經濟部
+
+
+---
+### 台積電鳳凰城廠效應南擴　10家供應商布局1.5小時車程外
+
+*2026-12-23 09:16｜更新：2026-12-23 09:31｜林宏翰*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1125_wmky_784863077012_0.jpg&q=75"></div><p align="center"><em>台積電美國亞利桑那州廠。（中央社檔案照片）</em></p>
+
+（中央社記者 林宏翰 洛杉磯22日專電）台積電在美國亞利桑那州設廠，帶動半導體供應鏈向南延伸。地方媒體報導，廠區往南約1個半小時車程的卡薩格蘭德市，已有10家半導體供應商設廠或宣布投資計畫。
+
+卡薩格蘭德（Casa Grande）位於亞利桑那州兩大城市鳳凰城與土桑（Tucson）之間，8號與10號州際公路在此交會，向西可通往加州聖地牙哥及洛杉磯，方便企業運送原料及產品。
+
+土桑地方媒體Tucson Spotlight報導，隨著台積電在鳳凰城擴大投資，半導體供應商陸續往南設廠，周邊城市也積極爭取台灣企業投資，結合當地大學培育半導體人才，希望帶動地方經濟及就業。
+
+報導指出，根據土地仲介公司Land Advisors Organization今年1月資料，10家半導體供應商選擇在卡薩格蘭德投資，其中7家曾委託這家公司提供仲介服務。
+
+這些供應商包括台灣的長春集團、李長榮化工、崇越科技等企業，多家廠商生產晶片製程所需的化學品。
+
+報導引述土地仲介經紀人麥卡維爾（Kirk McCarville）指出，這些企業原本計劃在鳳凰城北部形成產業聚落，但卡薩格蘭德的土地價格及生活成本較低，又有鐵路直達，企業因此轉往南方設廠。
+
+土桑是亞利桑那州第2大城市，距離鳳凰城約2小時車程。當地政府也積極爭取半導體產業投資。土桑市長與皮馬郡（Pima County）官員今年5月訪問台灣，拜會半導體及科技業者。土桑市也趁此行與高雄市締結姊妹市。
+
+台積電也將徵才範圍擴及土桑。台積電向Tucson Spotlight證實，曾赴當地的亞利桑那大學（University of Arizona）徵才，招募工程師，也曾招收這所大學的學生參加暑期實習計畫。
+
+亞利桑那大學長期投入光學及半導體研究。該校與台灣國立陽明交通大學、亞利桑那州商務局及皮馬郡政府合作，設立人才與創新中心。台積電亞利桑那廠總經理卡斯塔那里斯（Rose Castanares）11月13日出席揭幕典禮。
+
+皮馬郡政府希望吸引半導體企業進駐，增加當地就業機會，留住原本可能前往鳳凰城發展的年輕人才。（編輯：田瑞華）1151223
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1600x900_wmky_0_C20261223000007.jpg&q=75"></div><p align="center"><em>台積電在美國亞利桑那州鳳凰城設廠，帶動半導體供應商陸續進駐周邊城市，產業投資向南延伸至卡薩格蘭德及土桑一帶。圖為鳳凰城市中心高樓群，攝於12月3日。中央社記者林宏翰鳳凰城攝 115年12月23日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：亞利桑那、崇越科技、李長榮化工、鳳凰城、長春集團、台積電
+
+
+---
 ### 新台幣開盤升2分　為33.1元
 
 *2026-12-23 09:04*
@@ -1534,25 +1600,35 @@ AI應用與資料中心業者漲跌互見，Anthropic跌7.17%、SpaceX跌0.94%�
 
 
 ---
-### 鴻海子公司處分FSK全數股權　處分利益約6.4億元
+### 台積電跌30元　台股早盤挫逾400點力守38200點
 
-*2026-12-22 20:21｜鍾榮峰*
+*2026-12-23 09:19｜更新：2026-12-23 09:24｜鍾榮峰*
 
-（中央社記者 鍾榮峰 台北22日電）鴻海晚間代子公司準時達國際有限公司（JUSDA INTERNATIONAL LIMITED）公告，JUSDA處分全數FSK L&S Co., Ltd.股份，處分利益約1932.9萬美元（約新台幣6.4億元）。鴻海指出，處分目的為業務調整。
+台積電跌30元 台股早盤挫逾400點力守38200點
 
-鴻海公告，JUSDA共處分FSK L&S約161萬500股，交易總金額512.139億韓元（約新台幣12.65億元）。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmky_715562882790_202503190054000000.jpg&q=75"></div><p align="center"><em>台股示意圖。（中央社檔案照片）</em></p>
 
-準時達在2016年10月中旬宣布，與韓國SK集團旗下SK C&C簽署戰略合作協定，合資成立智慧物流資訊技術公司FSK，合資企業發展成創新的供應鏈綜合服務及智慧物流服務公司。
+（中央社記者台北23日電）美國國會通過晶片出口管制法案，人工智慧AI晶片大廠輝達（NVIDIA）遭降評，美股費半指數挫跌，日本股市下挫、韓股勁揚，台股今天開低走跌，早盤最低38205.43點，下跌462.06點，權王台積電最低達2115元，下跌30元，跌幅1.4%。
 
-鴻海2017年4月中旬公告，中國大陸子公司成都市準時達供應鏈管理取得準時達國際有限公司股權，準時達國際再取得FSK L&S Co.,Ltd.股權，持股比率40%。（編輯：楊蘭軒）1151222
+其他電子權值股聯發科、台達電跌幅在1%內，鴻海守平盤225.5元，日月光投控跌近2%。
+
+證券法人指出，美國AI晶片出口管制升級、輝達遭降評，台股AI族群承壓，外資台指期空單仍超過10萬口，預期台股短線行情震盪，觀察成交量能以及美國將公布的個人消費支出（PCE）報告。（編輯：林家嫻）1151223
+
+標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失
+
+彭博：墨西哥擬調整台灣晶片貨值申報方式 縮減對美貿易順差
+
+路透：英特爾AI晶片獲中國大額採購承諾 趁輝達受挫搶攻市場
+
+台股盤中重挫逾千點 失守38000點關卡
+
+台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1562,7 +1638,37 @@ AI應用與資料中心業者漲跌互見，Anthropic跌7.17%、SpaceX跌0.94%�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：SK集團、鴻海、Ltd.
+標籤：晶片出口管制法案、AI晶片、美國國會、台積電、台股、輝達、早盤
+
+
+---
+### 台股盤中重挫逾千點　失守38000點關卡
+
+*2026-12-23 10:00｜鍾榮峰*
+
+台股盤中重挫逾千點 失守38000點關卡
+
+（中央社記者台北23日電）美股費半指數挫跌，人工智慧AI晶片大廠輝達（NVIDIA）遭降評，美晶片出口管制升級，美股期指電子盤翻黑，日韓股市震盪，台股開低震盪走弱，盤中跌破38000點關卡，跌點超過千點，失守5日線約38537點和10日線約37837點。
+
+台股盤中最低37651.15點，下跌1016.34點，權王台積電盤中失守2100元，最低2085元，下跌60元，跌幅2.79%。（編輯：張均懋）1151223
+
+台積電跌30元 台股早盤挫逾400點力守38200點
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：費半指數、台積電、台股、輝達
 
 
 ---
@@ -1571,6 +1677,8 @@ AI應用與資料中心業者漲跌互見，Anthropic跌7.17%、SpaceX跌0.94%�
 *2026-12-23 09:04*
 
 （中央社台北23日電）台北股市今天開盤跌9點，加權股價指數為38658.49點，成交金額新台幣51.33億元。1151223
+
+台股盤中重挫逾千點 失守38000點關卡
 
 台積電跌30元 台股早盤挫逾400點力守38200點
 
@@ -1826,23 +1934,67 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 
 ---
-### 東協財經／日月光投控馬國子公司　取得33.44億元廠務工程
+### 分析：中國測試軌道飛彈　美中俄太空軍備競賽升溫
 
-*2026-12-22 19:19*
+*2026-12-23 10:09｜更新：2026-12-23 10:17｜張曉雯*
 
-掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260708%2F2000x1154_wmky_78702495246506_202607060095000000.jpg&q=75"></div><p align="center"><em>圖為2025年九三閱兵展出的巨浪-3（JL-3）型潛射洲際彈道飛彈。（中央社檔案照片）</em></p>
 
-（中央社台北22日電）日月光投控代子公司Siliconware Precision Malaysia Sdn. Bhd.宣布取得廠務工程，總金額為新台幣33億4400萬1960元，契約期間自2026年9月8日至2027年8月31日。公司表示，該工程供生產及營運使用。
+（中央社華盛頓22日綜合外電報導）今年10月，當一枚神秘的中國衛星從軌道發射飛彈時，這不僅象徵在太空武器化競賽中取得驚人突破，也向五角大廈揭露一個令人不安的現實：北京已在這個領域搶先美國一步。
 
-日月光投控昨天宣布，馬來西亞子公司Siliconware Precision Malaysia Sdn. Bhd.取得廠務工程合約，總金額為新台幣5億3018萬6848元，合約期至2027年8月31日。
+路透社報導，雖然這枚由試驗33號衛星發射的飛彈在地球大氣層中燃燒殆盡，並未擊中任何從地面發射的測試飛彈，但中國已展示出美國總統川普承諾透過規模1850億美元的金穹（Golden Dome）飛彈防禦計畫研發的技術。
 
-日月光半導體（ASE）成立於1984年，總部位於台灣高雄，是全球第一大半導體封裝與測試服務供應商。日月光的主要商品與服務涵蓋半導體封裝、測試、EMS 三大領域，並以先進封裝技術（SiP、Fan-Out、2.5D/3D IC、異質整合）與智慧製造平台 作為核心競爭力，服務範圍橫跨 半導體、通訊、車用電子、人工智慧、消費性電子等產。1151222
+這項進展凸顯中國在軌道上日益增強的軍事實力，以及與美國在爭奪太空霸權方面的角力不斷升溫，範圍涵蓋武器、衛星監控與通訊，以及未來幾年內讓太空人重返月球的計畫。
+
+美國國防企業True Anomaly執行長羅傑斯（Even Rogers）表示：「這是一個史普尼克時刻（Sputnik moment）。」他指的是1957年震驚各界的事件，當時蘇聯發射全球首枚衛星「史普尼克一號」（Sputnik-1），令美國措手不及，並暴露出雙方在科技領域的差距，進而點燃冷戰時期的太空競賽。
+
+羅傑斯說，這次測試展現了「美國沒有或尚未展示的能力。這只是冰山一角」。他的公司取得五角大廈的合約，負責為金穹計畫開發太空攔截器。
+
+路透社率先披露中國這次測試後，川普政府與軍方官員接連公開安撫外界，強調美國具備應對能力，也凸顯各方在軌道武器研發競爭的利害關係日益升高，這類武器不僅能摧毀敵方衛星、攔截飛彈，甚至可能攻擊地球上的目標。
+
+中國尚未承認進行這項測試。中國外交部發言人本月表示，北京反對太空武器化。
+
+俄羅斯是華府冷戰時期的太空競爭對手，如今也在升高軌道軍事活動，加強與烏克蘭戰爭相關的監控與干擾行動。北大西洋公約組織（NATO）情報機構認為，莫斯科計劃於今年發射一枚攜帶核武的衛星，但俄羅斯已否認這項指控。
+
+五角大廈在提供給路透社的聲明中證實中國進行這項測試，表示：「10月下旬，中國從軌道平台發射一枚飛彈，測試太空飛彈防禦系統。」聲明指出，北京當局花了10年時間研發能從軌道攻擊衛星與攔截飛彈的武器。美國則正公開加緊腳步競賽，力拚於明年進行類似測試。
+
+負責金穹計畫的蓋特雷恩（Michael Guetlein）將軍今年4月向國會議員表示：「這是我們這一代人以來，國家安全優勢首度蕩然無存。」他援引中國、俄羅斯與其他國家的進展指出，當美國把注意力放在海外威脅之際，「我們的對手卻日以繼夜設法在美國本土對我們構成挑戰」。
+
+對美中任何一方而言，建造類似金穹的系統，都將面臨艱鉅的技術與財務挑戰。美國企業研究所（American Enterprise Institute）資深研究員哈里森（Todd Harrison）表示，由於衛星不斷繞行地球，必須部署數千艘搭載武器的太空載具，才能確保隨時都有攔截器可擊落飛彈。
+
+他說：「如果你的對手發射兩枚飛彈，你就得在軌道上部署兩倍數量的這類衛星。」
+
+熟知金穹計畫的企業主管與業界人士匿名表示，相較於對太空產業實施更嚴格管控的中國，美國的採購規範與政治障礙正在拖慢計畫進度。
+
+蓋特雷恩本月在奧蘭多（Orlando）一場會議上坦言，計畫還面臨另一項阻礙，表示儘管各方努力加速推動，承包商仍不願承擔風險。他說：「我們過去幾個世代形成的文化，仍有些規避風險。」
+
+另一項重大障礙是資金。即將於2027年掌控國會的民主黨人尚未承諾支持金穹計畫。美國軍方官員已表示，這項計畫可能會在缺乏資金的情況下告吹。
+
+金穹計畫重新喚起前總統雷根（Ronald Reagan）於1980年代「星戰」（Star Wars）計畫中所倡導的構想，即在軌道上部署武器，摧毀即將來襲的核子飛彈。美國當年因技術與財務障礙放棄這項行動，但隨著可重複使用火箭與低成本衛星技術的進步，這個構想如今更具可行性。
+
+史丹佛大學（Stanford University）國際安全學者路易斯（Jeffrey Lewis）表示：「率先發展太空攔截器的是美國。這是大家已經思考很久的事，每個人都擔心其他國家會搶先做出來。」
+
+與此同時，中國已投入近20年時間，打造足以挑戰美國在軌道上主導地位的武器。
+
+2007年，北京以一枚從地球發射的飛彈，摧毀自家一枚氣象衛星，產生大片危險的太空碎片。近年來，中國更測試具備機動能力的太空載具，能接近其他衛星、將衛星移至不同軌道，或釋出較小型的太空載具。
+
+西方情報機構尤其擔憂俄羅斯可能在軌道部署核武器。路透社檢視的2024年美國情報評估警告，一旦引爆，可能導致數千枚衛星失效，並引發範圍廣泛的經濟混亂。
+
+隨著美國、俄羅斯與中國的三方競賽加速，華府正尋求與盟國展開更緊密的合作。
+
+本月稍早，美國太空司令部（US Space Command）與太空軍（Space Force）領導人在挪威與一群盟國會面，討論強化聯合太空行動的計畫，以嚇阻俄羅斯可能發射太空核武。太空司令部司令懷汀（Stephen Whiting）說，這「不是我們能容忍的結果」，並表示「若真發生這種情況，我們已做好準備」。
+
+根據美國國務院次卿狄南諾（Thomas DiNanno）在社群平台X上的發文，美國官員也與英國討論彼此共同關切的事項，即中國的測試以及俄羅斯在軌道的活動。美國駐澳洲大使館指出，考量中國軍事擴張構成的風險，中國這項試射凸顯澳洲作為盟國的重要性。
+
+澳洲外交暨貿易部發言人告訴路透社：「澳洲不希望看到外太空出現軍備競賽，我們也樂見夥伴國家在太空能力方面保持透明。」（編譯： 張曉雯 ）1151223
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1852,7 +2004,7 @@ Anthropic納入那指100首日 早盤股價大跌11%
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：日月光投控
+標籤：金穹、冷戰、美國、俄羅斯、中國
 
 
 ---
@@ -1882,7 +2034,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/600x600_06007850266.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_278445740001.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
@@ -2224,25 +2376,23 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 
 ---
-### 路透：摩根大通拚明年7月導入後量子加密技術　因應AI威脅
+### 台中8旬翁不菸不酒嘴破半年未癒 就醫確診口腔癌
 
-*2026-12-18 15:50｜施施*
+*2026-12-23 10:22｜更新：2026-12-23 10:46｜趙麗妍*
 
-（中央社紐約18日綜合外電報導）兩名消息人士透露，摩根大通（JPMorgan Chase）執行長戴蒙（Jamie Dimon）近日告訴多家銀行執行長，隨著AI發展，現有加密技術面臨的安全威脅也日益增加，摩根大通正加緊準備，目標是在明年年中前開始導入後量子加密技術。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1199x900_wmkn_0_C20261223003001.jpg&q=75"></div><p align="center"><em>衛生福利部豐原醫院牙科醫師宋冠儀透過牙科X光影像說明口腔病況，提醒民眾即使沒有抽菸、嚼檳榔習慣，仍應重視口腔黏膜異常變化。（豐原醫院提供）中央社記者趙麗妍傳真 115年12月23日</em></p>
 
-路透社報導，美國國家安全局（NSA）及美國科技業者聯盟本月發出緊急警告後，銀行業面臨更大壓力，必須汰換已使用數十年的舊式加密技術。這些技術目前廣泛用於保護網路銀行交易、通訊軟體訊息，以及軟體更新時的資料傳輸。
+（中央社記者 趙麗妍 台中23日電）80多歲男子平時不菸不酒、不嚼檳榔，因臉頰內側反覆潰瘍、出血，傷口長達半年未癒合而就醫。檢查發現約3公分的潰瘍病灶，切片檢查確診為第四期口腔癌，須接受手術切除治療。
 
-量子運算技術目前仍處於起步階段，但AI模型的進展正加速其發展，也讓外界憂心，量子運算可能更快破解傳統電腦至今仍無法破解的傳統加密技術。
+衛福部豐原醫院牙科醫師宋冠儀指出，吸菸、嚼檳榔及飲酒雖是口腔癌的主要危險因子，但並不代表沒有這些習慣就不會罹癌。該患者長年未定期洗牙及接受口腔檢查，口內有蛀牙及牙周病問題，尖銳或不平整的牙齒容易反覆摩擦口腔黏膜，造成慢性刺激及傷口。
 
-消息人士表示，戴蒙本月稍早在一場銀行執行長會議中表示，摩根大通正全力推動後量子加密技術（post-quantum encryption），目標是在明年7月1日前展開部署。銀行並未預期屆時所有相關工作都能完成，但部分領域將開始採用新的加密技術。
+宋冠儀提到，雖然目前尚無法認定慢性刺激是口腔癌的直接成因，但若口腔黏膜長期出現不明原因的潰瘍、出血或異常增生，就應提高警覺，必要時透過切片檢查釐清病因。
 
-分析師指出，銀行改採後量子加密技術，是一項龐大工程，除了自身系統，提供或管理相關服務的供應商系統也必須做好準備。
+因患者年事已高且合併心臟病、慢性腎臟疾病及骨質疏鬆症，長期服用抗凝血藥物及抗骨吸收藥物，除須考量手術出血及麻醉風險，若涉及牙齒拔除或顎骨處置，也須評估藥物相關顎骨壞死的風險。
 
-銀行必須先盤點現有加密技術的使用範圍，與技術供應商協調，並在導入新技術前進行測試。消息人士表示，戴蒙在會議中提到，摩根大通正與供應商合作，確保對方及時做好準備。他並指出，戴蒙的表態已促使業界朝相同期限努力。
+宋冠儀提醒，口腔癌常見五大警訊可用「破、斑、硬、突、腫」來辨識，包括口腔潰瘍超過2週未癒合、出現不明紅白斑、黏膜異常變硬、突起或口腔及頸部出現腫塊。民眾平時應養成每日刷牙至少2次、使用牙線或牙間刷及每半年定期接受牙科檢查的習慣，及早處理蛀牙、牙周病及不合適的假牙。（編輯：李淑華）1151223
 
-美銀證券（Bank of America Securities）分析師本週發布報告指出，國安局的警告已加速銀行業轉向後量子密碼技術的腳步，各銀行正重新評估原本大多訂在2030年或更晚的轉換時程。
-
-美銀分析師寫道，「對銀行而言，這項挑戰涉及更換或升級加密技術，以保護儲存在內部系統的資訊，以及在銀行、客戶與第三方服務供應商之間傳輸的資訊」，這項工程將同時涉及軟硬體，因為加密技術遍布銀行基礎設施，包括伺服器、客戶使用的裝置及員工筆記型電腦。（編譯： 施施 ）1151218
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1199x900_wmkn_0_C20261223000016.jpg&q=75"></div><p align="center"><em>牙科醫師宋冠儀透過牙齒模型示範正確刷牙方式，建議民眾每日刷牙至少兩次，搭配牙線或牙間刷清潔，並養成每半年定期洗牙及口腔檢查的習慣。（豐原醫院提供）中央社記者趙麗妍傳真 115年12月23日</em></p>
 
 ---
 
@@ -2260,7 +2410,45 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：美國國家安全局、量子運算、人工智慧、戴蒙、摩根大通
+標籤：口腔癌、衛福部豐原醫院
+
+
+---
+### 育兒減工時不減薪　公教團體籲修性別平等工作法
+
+*2026-12-23 09:44｜陳至中*
+
+（中央社記者 陳至中 台北23日電）行政院長卓榮泰22日表態，勞工育兒減工時不減薪的政策，公教人員應一體適用。13個公教團體今天發布聯合聲明，呼籲修改「性別平等工作法」，讓權利回歸法律而非獎勵補助。
+
+台灣教育產業工會（台教產）、台灣公務革新力量聯盟（公革力）等13個公教團體今天發布聲明，呼籲行政院不要只口頭宣示而不修法、不給期程。
+
+聲明指出，「性別平等工作法」第19條第1項規定，撫育未滿3歲子女者得請求每天減少工作時間1小時，但明文「減少之工作時間，不得請求報酬」。勞動部規劃的補助措施，對象僅限事業單位，公立學校、政府機關與國營事業並不適用。民間勞工減工時有政府埋單、薪資照領；公教人員減工時，卻只能被扣薪。
+
+台教產理事長郭彥成表示，勞動部一邊用預算補助企業照常給薪，一邊卻不修正「性工法」。卓榮泰雖點出「一體適用」的方向，但公教人員仍被這條規定牢牢綁住，銓敘部與人事總處若沒有明確法源與期程，行政機關即使有心比照，也於法無據。
+
+公革力理事長洪瑞壕也提到，初任公務員受轉調限制多年，許多育兒家庭被迫異地分隔，照顧與工作難以兼顧；在檢討整體公教與公務人員育兒支持時，也應一併正視這類結構性困境，檢討初任轉調年限並放寬限制。
+
+公教團體呼籲立即修正「性工法」第19條，刪除「減少之工作時間，不得請求報酬」的規定，讓權利回歸法律，而非靠獎勵補助施捨。育兒減工時不減薪措施，應一體適用公教人員，由政府編列預算支應。
+
+另外，公教團體也呼籲將適用年齡應比照勞工，放寬到12歲以下子女，讓公教與勞工被同等對待。（編輯：林恕暉）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣教育產業工會、育兒、性別平等工作法、勞動部、卓榮泰、銓敘部
 
 
 ---
@@ -2268,7 +2456,7 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 *2026-12-23 08:41｜更新：2026-12-23 08:49｜張雄風*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1473_wmky_44661913875990_202101020050000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為台北市街頭民眾。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1473_wmky_44661913875990_202101020050000000.jpg&q=75"></div><p align="center"><em>圖為台北市街頭民眾。（中央社檔案照片）</em></p>
 
 （中央社記者 張雄風 台北23日電）氣象專家吳德榮表示，今明2天各地白天舒適、早晚偏涼，25日上午鋒面挾冷空氣南下，氣溫驟降，持續偏冷至28日，預估台南以北平地最低氣溫降至10度以下、竹苗平地降至6度以下。
 
@@ -2310,7 +2498,7 @@ OpenAI還發現證據，顯示這些代理程式希望在任務結束後延續�
 
 經濟部公布11月外銷訂單達1309.8億美元，創歷史新高，年增79.4%。立法院通過證交稅條例修正案，延長公司債等證交稅停徵至2036年底。美國參眾兩院通過「現代化出口管制法案」，禁止向中俄等國出口先進AI晶片。氣象署預測耶誕節強烈冷氣團南下，氣溫驟降。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/2000x1271_wmky_77646259891045_202610080202000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>經濟部22日公布11月外銷訂單為1309.8億美元，創歷年單月新高。圖為高雄港區碼頭內貨櫃堆疊。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x1271_wmky_77646259891045_202610080202000000.jpg&q=75"></div><p align="center"><em>經濟部22日公布11月外銷訂單為1309.8億美元，創歷年單月新高。圖為高雄港區碼頭內貨櫃堆疊。（中央社檔案照片）</em></p>
 
 AI需求強勁，經濟部公布11月外銷訂單金額達1309.8億美元，創單月歷史新高，年增79.4%亦寫單月最大增幅、連22紅；累計1至11月訂單總額達1兆740億美元。主因客戶自研晶片訂單快速成長及整櫃伺服器出貨增加，帶動電子產品與資通信接單分別年增104.9%與85.1%，對美接單亦創新高。經濟部預估全年外銷訂單有望衝破1.2兆美元大關。（ 看完整報導 ）
 
@@ -2320,7 +2508,7 @@ AI需求強勁，經濟部公布11月外銷訂單金額達1309.8億美元，創�
 
 主計總處發布11月失業率為3.31%，月減0.04個百分點，連續3個月下滑，並創下26年來同月最低水準。主計總處國勢普查處副處長譚文玲表示，失業人數、失業率都下降，整體勞動市場維持穩定。展望12月，譚文玲表示，今年失業率走勢仍符合季節性變化，依往年經驗，隨著耶誕節、元旦連假來臨，緊接著又是農曆春節，將進入消費旺季，若沒有其他意外，預期12月失業率還會下降。（ 看完整報導 ）
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加入好友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75"></div><p align="center"><em>加入好友</em></p>
 
 美國參眾兩院通過整合3部法案的「現代化出口管制法案」，禁止向中、俄、伊朗、北韓等對手國出口最先進AI晶片至少18個月，並要求加裝位置追蹤裝置防範走私。法案將送交總統 川普 簽署，川普過去曾反對這類限制措施，可能動用否決權。對於這項立法， 歐盟 抨擊美方侵犯主權， 荷蘭 擔憂重創 艾司摩爾 等企業， 日本 也擔憂可能損害其他國家自主決定出口管制的權利， 中國 外交部與商務部則揚言反制。 經濟部 表示，台廠主要負責代工與零組件，將配合客戶法遵並提供輔導。（ 看完整報導 ）
 
@@ -2362,7 +2550,7 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 *2026-12-23 07:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F800x600_wmkn_999755842032_0.jpg&q=75"></div><p align="center"><em>由伊甸殘障福利基金會推出的「行無礙」計程車公益服務，12家車行的120輛計程車，在台北國父紀念館前廣場舉行誓師大會。中央社記者郭日曉攝 82年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_999755842032_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>由伊甸殘障福利基金會推出的「行無礙」計程車公益服務，12家車行的120輛計程車，在台北國父紀念館前廣場舉行誓師大會。中央社記者郭日曉攝 82年12月23日</em></p>
 
 （中央社網站）33年前的今天，台北國父紀念館前廣場聚集了來自12家車行的120輛計程車，舉辦「行無礙」計程車公益服務誓師大會。這項由伊甸殘障福利基金會（現為伊甸社會福利基金會）推動的服務，自隔年（民國83年）元旦起擴大實施，讓更多身障者享有乘車優惠。
 
@@ -2376,9 +2564,9 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 想看更多行無礙活動的照片，立即到 中央社影像空間 。1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F800x600_wmkn_207759185359_0.jpg&q=75"></div><p align="center"><em>多個身障福利團體到立法院陳情，以「一一九拉警報、快伸手救殘胞」為身障同胞爭取權益。中央社記者熊力學攝 78年1月19日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_207759185359_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多個身障福利團體到立法院陳情，以「一一九拉警報、快伸手救殘胞」為身障同胞爭取權益。中央社記者熊力學攝 78年1月19日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F800x600_wmkn_559323521697_0.jpg&q=75"></div><p align="center"><em>身障者們到立法院陳情，在大門集結表達心聲。中央社記者熊力學攝 78年1月19日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_559323521697_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>身障者們到立法院陳情，在大門集結表達心聲。中央社記者熊力學攝 78年1月19日</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/800x600_wmkn_48116824931_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>身障者們因彩券發行辦法未定、輔導轉業未見成效，為爭取生存空間而走上街頭。中央社記者熊力學攝 78年1月19日</em></p>
 
@@ -2472,116 +2660,6 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 
 ---
-### 談移工來源國政策　陳時中：東南亞首選不變
-
-*2026-12-22 21:19｜更新：2026-12-22 21:31｜陳婕翎*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x900_wmky_0_C20261222000156.jpg&q=75"></div><p align="center"><em>行政院政務委員陳時中（中）22日晚間出席台灣社會福利總盟聯合感恩餐會前受訪，被問及移工權益與雇主照護需求如何取得平衡，他說，移工與雇主其實是一體的，雙方應該是互相協助、彼此支持的關係。中央社記者陳婕翎攝 115年12月22日</em></p>
-
-（中央社記者 陳婕翎 台北22日電）近期外籍家庭看護工與台灣雇主爭議頻傳，外界質疑有外力製造對立，為引進中國移工鋪路。行政院政委陳時中表示，不認為目前有這樣的操作，仍以東南亞幾個國家作為主要優先引進來源。
-
-陳時中今天晚間出席台灣社會福利總盟「2026聯合感恩餐會」，會前接受媒體聯訪，被問到移工權益與雇主照護需求如何取得平衡，他說，移工與雇主其實是一體的，雙方應該是互相協助、彼此支持的關係。
-
-陳時中表示，目前移工聘僱制度與長照服務之間所面臨的問題，大致可分為3個層面，第1是照顧強度，第2是照護空窗期，第3則是照護品質。
-
-照顧強度方面，陳時中指出，除了失能程度較高第7、8級個案，還有一些照顧難度特別高的個案，如失智症狀較為嚴重患者，應透過擴大長照資源的支持，減輕雇主與移工照護負擔，讓移工能有更多適當的休息時間。
-
-陳時中表示，照護空窗期問題已逐步與衛福部、勞動部合作，共同研議解決方案。空窗期主要發生在移工轉換聘僱或雇主的過程中，由於移工入境時並未接受失能評估，一旦轉換期間遇到特殊狀況，如懷孕或身體出現特殊情形，導致照護需求產生，就可能面臨服務銜接上的問題。
-
-陳時中指出，未來將研議放寬相關資格認定，讓符合特殊情況的個案能直接銜接長照服務，避免照護中斷。只要從照顧強度、照護空窗期及照護品質這3個面向共同努力，應該就能在短時間內逐步改善目前面臨的問題。
-
-對於照護品質問題，陳時中表示，由於新進移工不一定具備足夠的照護訓練與經驗，未來希望衛福部能派遣具有實務經驗的講師或導師進入案家，針對個別家庭的照護需求，協助移工提升照顧技巧與專業能力，進一步改善照護品質。
-
-近期外籍家庭看護工與台灣雇主爭議頻傳，外界質疑有外力製造對立，為引進中國移工鋪路。陳時中表示，「我倒不認為目前有這樣的操作」，勞動部長期以來負責規劃移工來源國籍相關政策，累積相關經驗，目前仍以東南亞幾個國家作為主要優先引進來源。
-
-至於未來如何進一步擴大引進，以及如何確保移工的照護品質，陳時中表示，這些都是勞動部目前積極努力的方向；未來會視國內實際需求，在不影響本國籍勞工就業機會的前提下，適度擴大移工引進來源與規模，也是未來政策發展的方向之一。（編輯：張雅淨）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：外籍家庭看護工、勞動部、陳時中、長照
-
-
----
-### 居家醫療家庭醫師開意見書即可銜接長照　有望明年首季試辦
-
-*2026-12-22 21:16｜更新：2026-12-22 21:21｜陳婕翎*
-
-（中央社記者 陳婕翎 台北22日電）衛福部長石崇良今天表示，未來居家醫療家庭醫師開立醫師意見書後，即可免長照管理專員評估，縮短銜接時間，有望明年第1季啟動試辦，以參與居家醫療家庭醫師計畫個案為優先。
-
-石崇良今天晚間出席台灣社會福利總盟「2026聯合感恩餐會」，在致詞時宣布，未來居家醫療家庭醫師開立意見書後，即可免除長照管理專員評估，讓有需要的民眾能更早獲得長照服務，縮短服務銜接時間，提升照護的連續性與便利性。
-
-石崇良會後接受媒體聯訪表示，過去居家醫療與長照服務是各一套機制。雖居家醫療家庭醫師可開立醫師意見書，但醫師意見書僅供長照管理專員進行長照需求及失能等級（CMS）評估時參考，醫師意見書與長照評估並未完全整合，有時會出現先後順序不一致的情況。
-
-石崇良說，醫師意見書可能提出輔具等服務建議，協助個案連結長照資源。現行制度容易出現個案已經有醫師意見書，但可能必須等待長照管理專員評估，導致長照服務延後介入；也可能在長照服務介入後，醫師才提出不同的專業建議，增加制度銜接上的困難。
-
-石崇良表示，為了讓長照服務更順利進入家庭，未來將透過試辦方式，讓參與居家醫療家庭醫師計畫的責任醫師，直接開具醫師意見書，強化醫師意見書與長照需求評估的連結，讓醫師針對個案的身體狀況及照護需求，提出適合的服務建議，包括輔具等，作為長照資源連結的依據。
-
-石崇良指出，居家醫療家庭醫師計畫原本就要求醫師定期訪視個案、開立醫師意見書，並協助導入預立醫療照護諮商（ACP）等服務。這次試辦則希望發揮醫師意見書的功能，讓醫療端的專業建議與長照服務需求評估整合，減少重複作業及行政程序。
-
-石崇良進一步說明，居家醫療與居家長照的服務對象雖有部分重疊，但仍有各自獨立的收案範圍與運作機制。這次試辦將優先從已參與居家醫療家庭醫師計畫的對象著手，逐步整合兩套制度，預計明年第1季啟動試辦。（編輯：李亨山）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：石崇良、衛福部長、長照
-
-
----
-### 大樂透第115116期開獎
-
-*2026-12-22 20:50*
-
-（中央社台北22日電）大樂透第115116期今晚開獎。中獎號碼為28、33、30、17、10、06，特別號35。
-
-實際中獎獎號以台彩公布為準。1151222
-
-大樂透頭獎1億元1注獨得 獎落台北信義區
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：大樂透
-
-
----
 ### 泰山新五路傢俱行大火　警消灌救籲民眾緊閉門窗
 
 *2026-12-23 07:02｜更新：2026-12-23 09:36｜王鴻國*
@@ -2615,6 +2693,76 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：泰山區、新北市
+
+
+---
+### 台南新營區某移工宿舍凌晨火警　3死6傷
+
+*2026-12-23 10:05｜更新：2026-12-23 10:33｜張榮祥*
+
+（中央社記者 張榮祥 台南23日電）台南市新營區某棟移工宿舍今天凌晨4時許發生火警，消防局緊急趕往灌救，陸續救出9人送醫，其中3人不治、6人受傷治療中，初判電動機車起火，確切原因有待調查。
+
+台南市政府消防局今天凌晨4時46分獲報，新營區復興路某棟移工宿舍火警，隨即出動35車64人趕往灌救，5時52分控制火勢，6時撲滅並進行殘火處理。
+
+消防局指出，現場陸續救出受困6女3男，分別是泰國籍4人、越南籍1人及台灣籍4人，其中1名50歲泰國籍女子、1名28歲越南籍男子及1名40歲台灣籍女子OHCA（到院前心肺功能停止），送醫不治。
+
+此外，38歲、30歲泰國籍女子及29歲泰國籍男子、22歲台灣籍女子及3歲台灣籍女童（母女）等5人吸入性嗆傷，39歲台灣籍男子跳樓逃生腰痛，也全數送醫院治療。
+
+消防局初步調查，這棟移工宿舍是3層磚造鐵皮建物，1樓火煙竄出延燒至2、3樓房間。（編輯：張國政）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：移工宿舍、電動機車、新營區、台南市政府消防局、台南市、火災
+
+
+---
+### 正義守夜集會將登場 北市愛國西路管制車輛通行
+
+*2026-12-23 09:54｜黃麗芸*
+
+（中央社記者 黃麗芸 台北23日電）明德外役監逃犯林信吾殺警案，二審改判無期徒刑。因應國民黨立法院黨團今晚將到法務部周邊舉辦「正義守夜」活動，北市警方提醒，愛國西路東往西方向慢車道全線管制車輛通行。
+
+國民黨團今晚7時將在鄰近司法院、法務部的愛國西路與博愛路口舉行「正義守夜，為正義默哀」活動，號召民眾上街並點起燭光，向無法平安回家的兩名員警致敬，讓法務部和司法院聽見人民心聲。
+
+台北市警察局中正第一分局今天也發布新聞稿表示，由於中正區愛國西路下午5時至深夜11時59分止，申准舉辦「正義守夜」集會活動，為維護活動交通秩序與安全，已規劃交通疏導管制勤務。
+
+相關集會地點管制情形為，愛國西路（重慶南路【不含】至博愛路【不含】）東往西方向慢車道全線，自下午5時起管制車輛通行，並引導車輛改道快車道行駛，視交通狀況提前或延後管制。
+
+中正一分局提到，本次集會遊行活動期間行經相關管制區域內各路線公車，由台北市公運處協調公車業者配合改道行駛，民眾可上公運處官網查詢。
+
+為維護活動交通秩序與安全，中正一分局說，將彈性管制集會現場周邊路段，並視現場狀況及人數擴大交通管制範圍；籲請駕駛人避開交通管制路段，提前改道行駛，以免增加管制區域周邊道路車流延滯，耽誤行車時間。（編輯：張銘坤）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：國民黨立法院黨團、法務部、愛國西路、林信吾、台北市警察局中正第一分局、中正一分局、司法院
 
 
 ---
@@ -2832,33 +2980,23 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 
 ---
-### 詐團假交友真剝皮再奪房產 刑事局逮9嫌送辦
+### 蔡易餘就職將簽3份福利公文　加碼重陽敬老金及生育津貼
 
-*2026-12-22 15:17｜更新：2026-12-22 15:26｜黃麗芸*
+*2026-12-23 10:13｜更新：2026-12-23 10:21｜黃國芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1600x900_wmkn_0_C20261222003001.jpg&q=75"></div><p align="center"><em>刑事局偵破以莊男為首的詐騙集團，其利用假交友投資詐財手法榨乾被害人積蓄，再結合地面師佯稱可協助其房產抵押貸款，實則奪產續騙，9嫌落網，持續溯源追查。（刑事局提供）中央社記者黃麗芸傳真 115年12月22日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1108x900_wmky_0_C20261223000012.jpg&q=75"></div><p align="center"><em>嘉義縣長當選人蔡易餘接受中央社專訪，預告就職將簽3份關於鄉親的福利公文，包括加碼重陽敬老金、擴大敬老卡點數及用途、提高生育津貼。中央社記者黃國芳攝 115年12月23日</em></p>
 
-（中央社記者 黃麗芸 台北22日電）以莊男為首的詐騙集團，利用假交友投資詐財手法，榨乾被害人積蓄新台幣400多萬元，隨即再結合地面師佯稱可協助其房產抵押貸款，實則奪產續騙，刑事局獲報及時攔阻並逮9嫌送辦。
+（中央社記者 黃國芳 嘉義縣23日電）嘉義縣長當選人蔡易餘預告就職將簽3份關於鄉親的福利公文，包括加碼重陽敬老金、擴大敬老卡點數及用途、提高生育津貼，嘉義縣的福利並不會比其他縣市差。
 
-警政署刑事局今天發布破案新聞，偵查第七大隊副大隊長林漢隆表示，台北市警察局萬華分局日前接獲被害人報案，稱遭通訊軟體LINE假交友對象誘騙詐財，經報請台北地檢署指揮，由刑事局與萬華分局共組專案小組追查。
+蔡易餘接受中央社專訪表示，25日就職首先要簽3份公文，包括調整重陽敬老金發放，嘉義縣目前重陽敬老金是三六九，65歲以上長者可領新台幣3000元、90歲是6000元、百歲為9000元。未來將調整為65歲以上領3000元、80歲領6000元、90歲領9000元，100歲領1萬2000元，希望長者要「呷百二」（活到120歲）。
 
-專案小組調查了解，平日擔任白牌車駕駛的莊男找親友共組詐騙集團牟利，成員先以網路假交友方式誘騙被害人，再假藉投資黃金為由，誘導被害人加入假投資帳號和假虛擬貨幣投資網站，並協助其開設假虛擬貨幣錢包。
+蔡易餘說，第2份公文是擴大敬老卡福利，目前敬老卡1個月是1000點，主要是乘坐公眾運輸的火車、客運。嘉義縣偏鄉居多，部分是客運無法普及地方，因此，用途要納入幸福小黃，需與民間計程車業者簽約，讓敬老卡可以使用計程車，方便長者外出。
 
-信以為真的被害人初期投入新台幣50萬元後，歹徒刻意營造2日內即獲利新台幣6000元的假象，不諳虛擬貨幣操作的被害人深信不疑，陸續聽從歹徒指示並與其派遣的假投資專員面交6次，總財損共計為新台幣400萬餘元和3000美元（約新台幣9萬9364元），畢生積蓄全被榨光。
+蔡易餘表示，目前敬老卡用途增加YouBike微笑單車，未來將布建更多YouBike的據點。另外三節會再額外加300點，可以購買嘉義農特產品，因牽涉開卡程式設計，農曆年可能還來不及使用，端午節應該就可以採購農產品。
 
-食髓知味的詐欺集團見被害人已無現款，竟佯稱可協助辦理抵押其名下房屋、土地貸款以繼續投資，並提供假貸款專員帳號聯繫被害人，再誘騙其交付印鑑證明、清償證明、土地及建物所有權狀等重要文件，得手後由地面師將市值達新台幣1200萬餘元房產和土地直接過戶給第三人。
+他說，第3份公文是提高生育津貼，競選縣長時提出的「好孕三六九」，第1胎從目前1萬2000元會提高到3萬元、第2胎6萬元、第3胎9萬元。
 
-另一方面，歹徒則向被害人謊稱貸款僅核撥新台幣207萬元，且在款項核撥當天，立即派遣假專員以加碼投資黃金為由，面交取走全額現金。
-
-專案小組獲報後，即時聯繫地政事務所調閱過戶資料及現場影像，火速向法院聲請緊急扣押裁定獲准，及時禁止第三人處分被害人房產，成功攔阻詐團後續抵押套現或轉賣脫產。
-
-經戮力偵搜，專案小組見時機成熟於今年8至12月，分別於新北市、桃園市、彰化縣、高雄市等地發動拘提搜索行動，將主嫌莊男等9人全數查緝到案。同時，查扣現金新台幣11萬元、手機5支、不動產過戶及貸款文件4批，以及建物1筆、土地6筆等證物。
-
-全案詢後依違反詐欺犯罪危害防制條例、刑法詐欺、使公務員登載不實、洗錢防制法及組織犯罪防制條例等罪，移請北檢偵辦，同時溯源追查其他被害人。
-
-刑事局呼籲，民眾面對網路交友及標榜「穩賺不賠、專人到府收款」的投資訊息，務必提高警覺。
-
-此外，辦理不動產借貸或移轉登記時，切勿輕易將身分證件、印鑑章、印鑑證明及權狀正本交給陌生人或不明代辦人員，簽署任何契約前應詳閱文件名稱與內容，並多方查證或撥打165反詐騙專線諮詢，以免受害。（編輯：李淑華）1151222
+他表示，這3項政策，首先是讓長者有更好的福利；再來是因為少子化，提高生育津貼，希望對年輕人生兒育女，嘉義縣的福利並不會比其他縣市差。（編輯：李錫璋）1151223
 
 ---
 
@@ -2876,27 +3014,35 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：警政署刑事局、詐騙集團、虛擬貨幣、台北地檢署、台北市警察局萬華分局
+標籤：重陽敬老金、敬老卡、蔡易餘、嘉義縣
 
 
 ---
-### 澎湖自小客車翻覆 受困駕駛獲救送醫
+### 侯友宜：卸任後續關心新北　藍白合尊重黨團自主
 
-*2026-12-22 14:41｜更新：2026-12-22 14:51*
+*2026-12-23 10:08｜黃旭昇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1464x900_wmkn_0_C20261222000076.jpg&q=75"></div><p align="center"><em>澎湖縣道203線港子段22日中午發生自小客車翻覆事故，林姓駕駛受困，警消破壞車體平安救出後送醫。（澎湖縣消防局提供）中央社 115年12月22日</em></p>
+（中央社記者 黃旭昇 新北23日電）新北市長侯友宜今天表示，卸任後不管身在那個位置，都會持續關心新北、關心台灣，對於這片土地的愛永遠不變。至於新北市議會的「藍白合」會尊重黨團的決議。
 
-（中央社澎湖縣22日電）澎湖縣道203線港子段今天發生一起自小客車翻覆，林姓駕駛受困，警消破壞車體平安救出送醫，肇事原因由白沙警分局調查釐清。
+新北市長侯友宜今天在第二行政中心的市政會議室主持市政會議後接受聯訪，媒體問他卸任後有何規劃，會不會成立辦公室或基金會繼續為新北市民服務。
 
-澎湖縣政府消防局中午12時21分接獲民眾報案指出，澎湖縣道203線港子段往赤崁方向發生自小客車翻覆事故，駕駛受困車內，亟待救援。消防局獲報後，立即派遣白沙分隊救助器材車及救護車，共計3車6人前往現場搶救。
+侯友宜並未明確說明是否成立基金會，他表示，還有兩天就要卸任，他仍將繼續拚到最後一刻，卸任職務後，不管在哪個位置都會關心新北、關心台灣，對這一塊土地的愛永遠不會變，大家一起努力讓這塊土地更好。
 
-澎湖警消抵達現場發現一輛由馬公往白沙方向的自小客車，行經縣道203線港子段時不慎翻覆，車輛橫跨快、慢車道，55歲林姓駕駛受困於車內，所幸意識清楚。消防人員運用油壓剪剪開部分車體，擴大車門開口，順利將受困駕駛救出，隨後送往衛福部澎湖醫院接受治療，肇事原因由警局白沙分局調查釐清。（編輯：李淑華）1151222
+媒體詢問，台中市長盧秀燕昨天拜會民眾黨主席黃國昌尋求議長選舉的藍白合作，侯友宜對新北市議會的藍白合怎麼看。他表示，尊重黨團自主，新北市府會和諧很重要，議員們的溝通能力都很棒，相信一定有好的結果，為市民服務。
+
+侯友宜今天在三重區第二行政中心主持最後一次市政會議，並回顧任內的政績。他表示，抱持感恩的心感謝市民8年來的支持，與市府團隊第一線努力認真，展現市民有感的成績。
+
+他說，蘆洲南北側重劃區、新北大巨蛋、市立圖書館第二分館等，許多重大建設仍待新任市長繼續完成。市府團隊大部分都是事務官，許多都在原有的崗位繼續與下一棒的市長並肩作戰。
+
+侯友宜表示，第二行政中心（安芯中心）是他這一輩子的志願，能將安全做到位守護市民的決心。目前已經規劃捷運「四環八線」，也有醫療園區及行動治理中里長反映的問題尚未完成，希望下一棒的夥伴們，在新市長李四川帶領下，創造更好的未來。（編輯：林恕暉）1151223
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2906,47 +3052,7 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：自小客車、衛福部澎湖醫院、澎湖縣政府消防局
-
-
----
-### 高雄與台大醫院簽約　強化民生醫院醫療量能
-
-*2026-12-22 19:19｜更新：2026-12-22 19:31｜林巧璉*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmkn_0_C20261222000146.jpg&q=75"></div><p align="center"><em>高雄市衛生局與台大醫院22日分別由局長黃志中（右）、院長余忠仁（左）代表雙方簽署合作，高雄市長陳其邁（中）出席見證。（高雄市衛生局提供）中央社記者林巧璉傳真 115年12月22日</em></p>
-
-（中央社記者 林巧璉 高雄22日電）高雄市衛生局今天與台大醫院簽署合作契約，預計明年起每年挹注新台幣5000萬元，由台大醫院安排專科醫師及專業人員進駐市立民生醫院，提升在地醫療服務品質與量能。
-
-高雄市長陳其邁今天出席簽約儀式表示，民生醫院走過近百年，疫情期間堅守防疫第一線，也承接急難及長照轉介工作，並以平價親民收費照顧弱勢及多重障礙家庭，落實醫療平權。
-
-陳其邁感謝國立台灣大學醫學院附設醫院團隊投入，未來將透過臨床醫療、人才培育及教學研究，強化核心專科與急重症醫療能力，讓在地及偏鄉民眾有機會共享醫學中心資源，加速民生醫院改革，為高雄270萬市民健康把關。
-
-台大醫院院長余忠仁表示，台大醫院樂於分享醫學中心專業及教學資源，協助民生醫院強化核心專科與急重症醫療能力，期盼透過雙方合作，讓民生醫院成為南台灣的小台大。
-
-衛生局表示，民生醫院除為傳染病防治醫療網應變醫院，所在的苓雅區高齡化程度也較高，截至今年11月，65歲以上人口占比達26.56%，高於全市平均21.61%，顯示高齡醫療需求迫切。市府將透過制度化合作，改善專科醫師招募及留任挑戰，穩定門診與住院服務量能。
-
-院方表示，兩院今年已陸續深化合作，民生醫院3月延攬胸腔內科教授王振源接任院長，8月增聘創傷醫學部、胸腔外科醫師及資深護理主管，12月起也定期開設風濕免疫科及腎臟內科門診，逐步充實專科人力。
-
-衛生局表示，合作短期1至2年將著重核心專科強化、醫療人力支援及臨床照護流程改善；中期3至5年則推動師資培育、教學制度及專科發展，朝完備地區教學醫院及中度級急救責任醫院所需能力邁進。（編輯：張雅淨）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：民生醫院、陳其邁、國立台灣大學醫學院附設醫院、高雄市、高雄市衛生局、台大醫院
+標籤：藍白合、盧秀燕、新北市議會、侯友宜、李四川、新北市、黃國昌
 
 
 ---
@@ -3054,6 +3160,46 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 
 ---
+### 高雄與台大醫院簽約　強化民生醫院醫療量能
+
+*2026-12-22 19:19｜更新：2026-12-22 19:31｜林巧璉*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmkn_0_C20261222000146.jpg&q=75"></div><p align="center"><em>高雄市衛生局與台大醫院22日分別由局長黃志中（右）、院長余忠仁（左）代表雙方簽署合作，高雄市長陳其邁（中）出席見證。（高雄市衛生局提供）中央社記者林巧璉傳真 115年12月22日</em></p>
+
+（中央社記者 林巧璉 高雄22日電）高雄市衛生局今天與台大醫院簽署合作契約，預計明年起每年挹注新台幣5000萬元，由台大醫院安排專科醫師及專業人員進駐市立民生醫院，提升在地醫療服務品質與量能。
+
+高雄市長陳其邁今天出席簽約儀式表示，民生醫院走過近百年，疫情期間堅守防疫第一線，也承接急難及長照轉介工作，並以平價親民收費照顧弱勢及多重障礙家庭，落實醫療平權。
+
+陳其邁感謝國立台灣大學醫學院附設醫院團隊投入，未來將透過臨床醫療、人才培育及教學研究，強化核心專科與急重症醫療能力，讓在地及偏鄉民眾有機會共享醫學中心資源，加速民生醫院改革，為高雄270萬市民健康把關。
+
+台大醫院院長余忠仁表示，台大醫院樂於分享醫學中心專業及教學資源，協助民生醫院強化核心專科與急重症醫療能力，期盼透過雙方合作，讓民生醫院成為南台灣的小台大。
+
+衛生局表示，民生醫院除為傳染病防治醫療網應變醫院，所在的苓雅區高齡化程度也較高，截至今年11月，65歲以上人口占比達26.56%，高於全市平均21.61%，顯示高齡醫療需求迫切。市府將透過制度化合作，改善專科醫師招募及留任挑戰，穩定門診與住院服務量能。
+
+院方表示，兩院今年已陸續深化合作，民生醫院3月延攬胸腔內科教授王振源接任院長，8月增聘創傷醫學部、胸腔外科醫師及資深護理主管，12月起也定期開設風濕免疫科及腎臟內科門診，逐步充實專科人力。
+
+衛生局表示，合作短期1至2年將著重核心專科強化、醫療人力支援及臨床照護流程改善；中期3至5年則推動師資培育、教學制度及專科發展，朝完備地區教學醫院及中度級急救責任醫院所需能力邁進。（編輯：張雅淨）1151222
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：民生醫院、陳其邁、國立台灣大學醫學院附設醫院、高雄市、高雄市衛生局、台大醫院
+
+
+---
 ### 國土署：高雄新市鎮產業專用區標租　引進百億AI基地
 
 *2026-12-22 19:09｜吳書緯*
@@ -3128,7 +3274,7 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 *2026-12-22 18:00｜更新：2026-12-22 18:11｜潘欣彤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x900_wmkn_0_C20261222000134.jpg&q=75"></div><p align="center"><em>國發會主委葉俊顯（前右2）22日視察馬祖酒廠南竿二廠新建工程時表示，可在現有機械化與製程改善基礎上，考慮導入感測監控、製程數據分析及AI智能決策等，結合傳統釀造工藝與科技，兼顧產酒品質與效率。（連江縣政府提供）中央社記者潘欣彤傳真 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x900_wmkn_0_C20261222000134.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國發會主委葉俊顯（前右2）22日視察馬祖酒廠南竿二廠新建工程時表示，可在現有機械化與製程改善基礎上，考慮導入感測監控、製程數據分析及AI智能決策等，結合傳統釀造工藝與科技，兼顧產酒品質與效率。（連江縣政府提供）中央社記者潘欣彤傳真 115年12月22日</em></p>
 
 （中央社記者 潘欣彤 連江縣22日電）國發會主委葉俊顯今天視察馬祖酒廠南竿2廠，並針對智慧化生產、製程自動化及觀光工廠發展提出建議。連江縣政府盼與中央政府合作，為馬祖酒廠開創更多發展契機。
 
@@ -3161,84 +3307,6 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國家發展委員會、福澳港、國發會、馬祖酒廠、葉俊顯、連江縣政府
-
-
----
-### 翁章梁卸任感言 細數8年政績迎來台積電、無人機
-
-*2026-12-22 17:57｜更新：2026-12-22 18:06｜蔡智明*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1435x900_wmky_0_C20261222000133.jpg&q=75"></div><p align="center"><em>嘉義縣政府22日舉辦感恩茶會，縣長翁章梁（前中）感謝縣府團隊過去8年的全力付出，並與縣府主管一同合影留念。中央社記者蔡智明攝 115年12月22日</em></p>
-
-（中央社記者 蔡智明 嘉義縣22日電）嘉縣府今天舉辦感恩茶會，縣長翁章梁細數過去8年包括台積電先進封裝廠、無人機產業在內的政績，感謝同仁付出，並強調新任縣長蔡易餘將帶領嘉義邁向「大發展、大建設」的新時代。
-
-前嘉義縣長陳明文、嘉義縣長當選人蔡易餘、議長張明達、副議長陳怡岳、縣府各局處首長等人今天皆出席感恩茶會。
-
-翁章梁致詞表示，過去8年嘉義陸續迎來台積電先進封裝廠、無人機產業、大型 Outlet、農業精品轉型及觀光等五大產業火車頭，如今最新世代 iPhone 的晶片已有來自嘉義封裝廠的成果。
-
-他特別感謝議長張明達、副議長陳怡岳所領導的議會團隊鼎力支持，並引用「聖經」名言「凡是流淚撒種的，必將歡呼收割」，向全體公務員致敬，感謝大家用汗水為嘉義帶來希望與活力。
-
-對於即將接棒的蔡易餘，翁章梁給予高度肯定。他指出，蔡易餘擁有台大法律系學歷與11年立法委員的深厚歷練，無論學識、經驗或本職學能都比自己更優秀，且新任小內閣團隊已籌組完成，將延續「農工科技大縣」的施政主軸，帶領嘉義邁入大發展與大建設的新紀元。
-
-翁章梁預估6年後嘉義將呈現截然不同的風貌，包括300多公頃重劃區開發完成並啟動住宅建設、Outlet正式營運、台積電新廠持續推進、民雄航太園區與研究創新中心改造完工投產，以及「嘉義優鮮」品牌深入人心，進而帶動大量外地青年回流家鄉打拚。（編輯：李淑華）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：無人機產業、嘉義優鮮、蔡易餘、陳明文、台積電、嘉義縣政府、翁章梁
-
-
----
-### 蔡克斯將任中市運動局長 先慰勞黎明國中足球隊
-
-*2026-12-22 17:56｜更新：2026-12-22 18:06｜郝雪卿*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1201x900_wmkn_0_C20261222000132.jpg&q=75"></div><p align="center"><em>即將出任台中市運動局長的蔡克斯（前右3）22日代表台中市長當選人何欣純前往慰勞黎明國中足球隊，親自向孩子們表達肯定與鼓勵。（蔡克斯提供）中央社記者郝雪卿傳真 115年12月22日</em></p>
-
-（中央社記者 郝雪卿 台中22日電）即將出任台中市運動局長的蔡克斯，在未就任前，今天先代表台中市長當選人何欣純慰勞黎明國中足球隊，肯定球員在路上主動協助老人家過馬路，親自向孩子表達肯定與鼓勵。
-
-蔡克斯獲何欣純延攬出任運動局長，他今天代表何欣純前往西屯足球場，由台中市足球委員會理事長、民進黨台中市議員林祈烽陪同探訪足球隊，兩人更自掏腰包準備加菜金，慰勞這群暖心的小球員，親自向孩子們表達肯定與鼓勵。
-
-蔡克斯表示，何欣純前幾天看到社群平台的影片時，內心相當感動，特別請他一定要給小朋友嘉勉鼓勵。孩子們在路上遇到需要幫助的長輩，沒有猶豫地伸出援手，這個舉動看似平凡，卻展現了最珍貴的善良與同理心。
-
-蔡克斯說，「球場上，我們希望孩子學會團隊合作、努力爭取勝利；但比起比賽成績，更重要的是品格教育，讓他們能成為懂得關心別人、願意幫助別人的人。」
-
-蔡克斯指出，這份加菜金不只是慰勞，更是一份鼓勵，希望孩子們知道，自己的善意不僅被看見，也獲得整個社會的掌聲。
-
-林祈烽表示，孩子們主動協助長輩過馬路，充分展現良好的品格教育，也讓台中足球的形象更加正面。足球運動不只是培養競技實力，更能透過團隊生活與訓練，讓孩子學習紀律、尊重與關懷。
-
-蔡克斯強調，台中是一座運動城市，期待培養更多優秀選手，但也希望每一位運動員都能具備良好的品格與社會責任感。未來運動局將持續支持基層運動發展，讓孩子不只在球場上追逐夢想，也能在生活中成為帶給社會正向力量的人。（編輯：李亨山）1151222
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：林祈烽、何欣純、台中市
 
 
 ---
@@ -3370,7 +3438,7 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 *2026-12-22 15:43｜更新：2026-12-22 15:46｜趙靜瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmkn_0_C20261222003002.jpg&q=75"></div><p align="center"><em>國家人權博物館攜手捷克非政府組織「戰後」（Post Bellum），在口述歷史平台Memory of Nations推出台灣白色恐怖受難者口述影像精華版，讓國際社會認識台灣威權統治時期歷史。目前專區介紹張常美、陳中統、陳欽生、馮守娥及寧人等5名受難者生命故事。（國家人權博物館提供） 中央社記者趙靜瑜傳真 115年12月22日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1350x900_wmkn_0_C20261222003002.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國家人權博物館攜手捷克非政府組織「戰後」（Post Bellum），在口述歷史平台Memory of Nations推出台灣白色恐怖受難者口述影像精華版，讓國際社會認識台灣威權統治時期歷史。目前專區介紹張常美、陳中統、陳欽生、馮守娥及寧人等5名受難者生命故事。（國家人權博物館提供） 中央社記者趙靜瑜傳真 115年12月22日</em></p>
 
 （中央社記者 趙靜瑜 台北22日電）國家人權博物館攜手捷克非政府組織「戰後」（Post Bellum），在「Memory of Nations」口述歷史平台推出台灣白色恐怖受難者口述影像精華版，讓國際社會認識台灣威權統治時期的歷史。
 
@@ -4008,33 +4076,37 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 
 ---
-### 李國毅、雷嘉汭披法醫袍追查真相　用豬皮練解剖力道
+### 克林伊斯威特辭世享壽96歲　執導「殺無赦」、「登峰造擊」獲奧斯卡
 
-*2026-12-22 20:24｜更新：2026-12-22 22:41｜黑立安*
+*2026-12-23 09:58｜更新：2026-12-23 10:06｜盧映孜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmkn_0_C20261222003015.jpg&q=75"></div><p align="center"><em>最新原創刑偵職人影集「黑袍之下」日前開鏡，全劇由演員李國毅（右）、雷嘉汭（左）擔綱男女主角，兩人首披法醫袍，為貼近角色，更以豬皮練習解剖下刀。（八大電視提供）中央社記者黑立安傳真 115年12月22日</em></p>
+克林伊斯威特辭世享壽96歲 執導「殺無赦」、「登峰造擊」獲奧斯卡
 
-（中央社記者 黑立安 台北22日電）影集「黑袍之下」近期開拍，李國毅與雷嘉汭披上法醫袍，聯手追查死亡真相。兩人開拍前除參與大體影片解剖課程，更以豬皮實際練習下刀力道。
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x827_wmkn_929545801861_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國演員兼導演克林伊斯威特辭世，享壽96歲。（路透社）</em></p>
 
-根據新聞稿，八大電視最新原創影集「黑袍之下」近期開拍，劇情融合刑偵、職人及社會寫實等元素，改編自真實社會案例，是全台首部以當代法醫為背景的作品。
+（中央社洛杉磯22日綜合外電報導）美國硬漢演員兼導演克林伊斯威特（Clint Eastwood）今天在加州卡梅爾（Carmel）辭世，享壽96歲。
 
-「黑袍之下」由曾執導「華麗計程車行」的黃常祚擔任導演，李國毅、雷嘉汭擔綱男女主角，兩人首度披上法醫袍，聯手追查死亡背後的真相。李國毅在戲裡飾演實事求是、一絲不苟，卻不擅人情世故的法醫科主任；雷嘉汭在劇中原本想成為兒童心臟外科醫師，但為擺脫父親的掌控，選擇進入法醫科。
+美國娛樂週刊「綜藝」（Variety）網站報導，家屬發言人向「紐約時報」證實他的死訊。
 
-為貼近法醫角色，李國毅和雷嘉汭開拍前除了參與大體影片解剖課程，劇組還準備豬皮讓演員練習解剖時下刀的力道及姿勢。李國毅表示，這次作品最大的挑戰，是如何將專業知識自然融入表演，「讓觀眾相信我們真的就是這個職業的人，而不只是在演一個角色。」
+克林伊斯威特在1960和1970年代以「緊急追捕令」（Dirty Harry）等電影中的經典演出聞名；他在幕後的導演作品同樣出色，包括榮獲奧斯卡獎的「殺無赦」（Unforgiven）及「登峰造擊」（Million Dollar Baby）。（編譯：）1151223
 
-談及兩人首度合作，李國毅稱讚雷嘉汭不僅認真也很投入，雷嘉汭則說對方給人沉穩又親切的感覺。此外，雷嘉汭更為戲剪去一頭長髮、以清新短髮造型亮相。她笑說：「這是我第一次剪瀏海，沒想到原來剪瀏海的我是這樣，請大家也期待一下。」
+異形2飾仿生人「主教」 男星蘭斯漢里克森過世享壽86歲
 
-李國毅希望觀眾在追劇過程中，也思考生命和人性的深度，「因為法醫的工作不只是找出死因，更像是替無法說話的人還原真相。」雷嘉汭也表示，想透過劇中飾演角色，給受害者家屬多一點溫暖。（編輯：龍柏安）1151222
+米高肯恩93歲辭世 諾蘭版「阿福」縱橫影壇近70年兩度抱回奧斯卡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1350x900_wmkn_0_C20261222003014.jpg&q=75"></div><p align="center"><em>原創刑偵職人影集「黑袍之下」日前舉辦開鏡儀式，主要演員李國毅（右起）、雷嘉汭、製作人汪秀賢、導演黃常祚以及演員曹佑寧、李銘忠、侯彥西及曾向鎮出席。（八大電視提供）中央社記者黑立安傳真 115年12月22日</em></p>
+美國動作明星羅禮士逝世 「猛龍過江」與李小龍對打戲蔚為經典
+
+克林伊斯威特經典再現 麥迪遜之橋殺無赦重返影院
+
+泰國前總理昭華利94歲逝世 任內爆發亞洲金融風暴
+
+四季合唱團主唱法蘭基．維里辭世 享壽92歲
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -4044,4 +4116,4 @@ AI技術日益成熟，回答問題愈來愈流暢，但資訊真偽與內容來
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：雷嘉汭、李國毅
+標籤：奧斯卡、克林伊斯威特

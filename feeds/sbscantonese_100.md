@@ -1,3 +1,11 @@
+### 連鎖超市受網絡攻擊影響供應 獨立零售商生意急增
+
+*2026-12-23 13:18*
+
+澳洲大型超市持續受到網絡攻擊影響，供應鏈運作受阻，令部分貨品供應不穩，帶動獨立零售商在聖誕前生意急增。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【園藝趣談】如何種植日本紅楓樹?
 
 *2026-12-23 11:55*
@@ -14,11 +22,11 @@
 
 
 ---
-### 澳洲情報官員揭露近期網絡攻擊幕後黑手究竟是誰？
+### 澳洲情報官員揭露近期連串網絡攻擊幕後黑手是誰？
 
 *2026-12-23 10:13*
 
-澳洲訊號局局長布拉德肖向記者表示，澳洲近期受到一連串的網絡攻擊，並非是受到由其他敵對國家所操控的網絡戰所威脅。究竟情報當局是否知道誰是幕後黑手？ #sbsaudiopodcast
+澳洲訊號局局長布拉德肖向記者表示，澳洲近期受到一連串網絡攻擊，並非受到由其他敵對國家操控的網絡戰所威脅。情報當局是否知道誰是幕後黑手？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -787,11 +795,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 12:26*
 
 被譽為「全球快樂指數最高國家之一」的南太平洋島國瓦努阿圖 (Vanuatu)，對獨遊女生李越芙 (Mavis) 暗藏不少旅遊考驗。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Koorie Krismas以原住民文化特色迎接聖誕
-
-*2026-12-11 12:16*
-
-除了聖誕市集、音樂、舞蹈表演外，墨爾本一年一度 Koorie Krismas 為大家帶來一個富有原住民特色的聖誕。慶祝活動已有超過十年歷史，透過熟悉節日，加強原住民與多元文化社群的連繫？ #sbsaudiopodcast #sbscantonese #cantonese

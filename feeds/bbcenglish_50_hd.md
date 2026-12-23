@@ -1,16 +1,8 @@
-### Police hunt seventh suspect in Joanne Young case
+### Clint Eastwood: Giant of American cinema who spent decades at the top
 
-*2026-12-22 19:01*
+*2026-12-23 02:27*
 
-Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
-
-
----
-### What we know about Ukraine's new ballistic missile
-
-*2026-12-22 20:04*
-
-President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
 
 
 ---
@@ -30,19 +22,27 @@ The emergence of one of Brazil's uncontacted tribes has raised questions over na
 
 
 ---
-### Teenager found with fatal stab wounds after crash
+### Police hunt seventh suspect in Joanne Young case
 
-*2026-12-22 17:14*
+*2026-12-22 19:01*
 
-Police were called to reports of a crash and found a 17-year-old with stab wounds.
+Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
 
 
 ---
-### New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda
+### What we know about Ukraine's new ballistic missile
 
-*2026-12-22 22:17*
+*2026-12-22 20:04*
 
-Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+
+
+---
+### No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+
+*2026-12-23 02:16*
+
+In his first meeting with the US president, the new Israeli prime minister described the Trump as the "best friend of Israel".
 
 
 ---
@@ -51,6 +51,14 @@ Israel's new prime minister flies to Florida on a trip which will set the tone o
 *2026-12-23 01:32*
 
 Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+
+
+---
+### Teenager found with fatal stab wounds after crash
+
+*2026-12-22 17:14*
+
+Police were called to reports of a crash and found a 17-year-old with stab wounds.
 
 
 ---
@@ -70,19 +78,19 @@ Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicte
 
 
 ---
-### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
-
-*2026-12-22 20:27*
-
-She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
-
-
----
 ### SpaceX makes historic double catch of Starship rocket
 
 *2026-12-22 20:13*
 
 The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+
+
+---
+### In pictures: Clint Eastwood's life on screen and off
+
+*2026-12-23 02:35*
+
+See images from his most famous films and a life that took him from the Oscars to the White House.
 
 
 ---
@@ -123,14 +131,6 @@ The Trump administration has agreed to sell the historic American Red Cross head
 *2026-12-22 17:18*
 
 The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.
-
-
----
-### Why are tensions high between the US and Cuba right now?
-
-*2026-12-22 21:44*
-
-A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 
 
 ---
@@ -182,6 +182,14 @@ The Grammy Award winner, 51, says the non-violent offences still posed "very rea
 
 
 ---
+### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
+
+*2026-12-22 20:27*
+
+She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
+
+
+---
 ### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
 
 *2026-12-22 21:32*
@@ -219,14 +227,6 @@ Andy Burnham says new guidance will help parents who are facing pressure to buy 
 *2026-12-22 17:58*
 
 Maradona died while recovering at home from brain surgery to remove a blood clot.
-
-
----
-### Deported foosball champ back in UK for Christmas
-
-*2026-12-22 17:59*
-
-Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.
 
 
 ---

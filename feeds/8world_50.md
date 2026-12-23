@@ -1,3 +1,137 @@
+### 日本东京发生列车脱轨 传四人受伤全线停运
+
+*2026-12-23 10:31｜8world*
+
+摘要：日本东京京成电铁押上线23日上午发生列车脱轨事故，第三和第四节车厢脱轨。
+
+京成电铁称接获4人受伤消息，正进一步核实；警方调查事故详情并协助乘客疏散。
+
+乘客通过梯子离开车厢并沿铁轨步行疏散；押上线全线暂停运行，复驶时间未定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcover_image.png%3Fitok%3D55nvGKzZ&q=75"></div>
+
+日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道。（图：X/@Edityla3）
+
+日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道，传出有四人受伤，全线已暂停运行。
+
+据日本广播协会（NHK）报道，这起事故发生在当地时间上午约8点40分，地点位于京成电铁（Keisei Electric Railway）押上线的押上站与京成曳舟站之间（Oshiage Station and Keisei Hikifune Station, Oshiage Line），涉及一列下行普通列车。 据大都会警察局（Metropolitan Police Department）表示，当局于上午约8点40分，接获目击者拨打110报警，指一列京成电铁押上线列车，在墨田区京岛一丁目（Kyōjima 1-chome, Sumida Ward)附近，发出异常声响后停下。 NHK直升机于上午9点10分过后拍摄的画面显示，一列红色列车停在铁轨上，其中一节车厢明显向侧边偏移，车轮已脱离轨道。
+
+\#列车乘客沿铁轨步行疏散 现场也可见消防人员赶抵了解情况，乘客则通过梯子离开车厢，并沿着铁轨步行疏散。 京成电铁证实，列车的第三节及第四节车厢脱轨，目前事故原因不明。 京成电铁也表示，接获四人受伤的消息，正在进一步核实。警方则正调查事故详情，包括是否有人受伤，并协助乘客疏散至安全地点。 报道说，受事故影响，京成电铁押上线全线暂停运行，目前尚未确定恢复通车时间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
+
+標籤：日本、Japan、脱轨
+
+
+---
+### 澳洲证券监管机构为防网络攻击 暂停线上服务至明年1月4日
+
+*2026-12-23 10:08｜8world*
+
+澳大利亚证券监管机构将关闭线上服务直到明年1月4日。澳洲证券和投资委员会（ASIC）今天（23日）宣布，将根据政府及网络安全机构的建议，暂时关闭旗下的线上登记系统、服务平台及交易服务。服务暂停期间，公众将无法查阅线上登记资料、注册公司或商业名称、更新公司资料，也无法提交文件及监管报告。委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
+
+摘要：澳大利亚证券和投资委员会23日宣布，暂时关闭线上登记系统、服务平台及交易服务，直到明年1月4日。
+
+服务暂停期间，公众无法查阅登记资料、注册公司或商业名称、更新公司资料，或提交文件和监管报告。
+
+委员会称，这是预防性网络安全措施；受影响者若无法按时提交文件，当局不会采取监管行动或追讨逾期费。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
+
+2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
+
+澳大利亚证券监管机构将关闭线上服务直到明年1月4日。
+
+澳洲证券和投资委员会（ASIC）今天（23日）宣布，将根据政府及网络安全机构的建议，暂时关闭旗下的线上登记系统、服务平台及交易服务。
+
+服务暂停期间，公众将无法查阅线上登记资料、注册公司或商业名称、更新公司资料，也无法提交文件及监管报告。
+
+委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。
+
+委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
+
+標籤：澳大利亚、Australia、澳洲证券和投资委员会、ASIC、网络威胁、cybersecurity
+
+
+---
+### 特朗普会晤以色列新总理 称暂无计划对伊朗采取进一步行动
+
+*2026-12-23 09:12｜8world*
+
+摘要：特朗普首次同以色列新任总理艾森科特会谈后说，美以暂不计划对伊朗采取进一步行动。
+
+特朗普称会继续观察局势，并指伊朗石油储备只够维持一周，海空军也在战争中被摧毁。
+
+卡萨问题上，双方希望哈马斯解除武装；特朗普说若哈马斯拒绝，美国会支持以色列行动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg%3Fitok%3DylpQIPd0&q=75"></div>
+
+2026年12月22日，美国总统特朗普与以色列总理艾森科特在佛罗里达州海湖庄园会面时握手。（图：路透社）
+
+美国总统特朗普首次同以色列新任总理艾森科特面对面会谈，两国暂时没有计划对伊朗采取进一步行动。
+
+特朗普在佛罗里达州海湖庄园同艾森科特会晤后，向记者表示这点。他指出，双方会留意事态发展，并不急于采取任何行动，因为伊朗目前的处境非常糟糕。
+
+特朗普说，伊朗的石油储备只足够再维持一个星期，之后就会耗尽。伊朗的海军和空军也在战争中被摧毁。
+
+在卡萨问题方面，特朗普表示，双方都希望巴勒斯坦武装组织哈马斯解除武装，具体如何处理会交由艾森科特决定。特朗普说，如果哈马斯拒绝解除武装，美国会支持以色列采取行动。
+
+另外，特朗普认为，由以色列前总理内坦亚胡号召的反新政府示威将逐渐平息。
+
+艾森科特则盛赞特朗普是以色列“最好的朋友”，并感谢特朗普为以色列国家安全与繁荣作出的贡献。
+
+多数公众认为新柔地铁票价偏高 专家：定价在预料之中
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
+
+特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
+
+涉49次使用注销车辆 63岁男子昨天认罪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
+
+前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+
+標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
+
+
+---
 ### 新捷运11辆新电动巴士投入服务 车尾设电子显示屏
 
 *2026-12-23 08:51｜8world*
@@ -23,6 +157,30 @@
 贴文附上的照片也显示，新巴士车尾配有电子显示屏。除了显示巴士路线号码，电子显示屏也可显示巴士倒退、轮椅斜坡板使用中等提示。
 
 新捷运表示，这将让其他道路使用者更清楚地了解巴士的动向，有助于提高道路安全。
+
+多数公众认为新柔地铁票价偏高 专家：定价在预料之中
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
+
+特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
+
+涉49次使用注销车辆 63岁男子昨天认罪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
+
+前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
 
 標籤：公共巴士、电动巴士、新捷运、SBS
 
@@ -222,6 +380,28 @@
 
 预计，艾森科特将敦促特朗普维持美国每年向以色列提供的38亿美元军事援助，直到2028年。特朗普今年11月曾宣布，他和以色列前总理内坦亚胡已同意在今年结束这项援助。
 
+多数公众认为新柔地铁票价偏高 专家：定价在预料之中
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
+
+特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
+
+涉49次使用注销车辆 63岁男子昨天认罪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
+
+前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
 
 
@@ -256,97 +436,21 @@
 
 不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
-
-
----
-### 泽连斯基同特朗普通话 美国承诺提供更多防空系统
-
-*2026-12-23 07:18｜8world*
-
-乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。他说，基辅非常期待能够再让另外700名士兵回家。俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
-
-摘要：乌克兰总统泽连斯基同美国总统特朗普通电话，美国承诺向乌克兰供应更多防空系统。
-
-泽连斯基说，美乌已就防空问题作出决定，拦截导弹供应取得新进展，预计很快抵达乌克兰。
-
-泽连斯基也希望不久后同俄罗斯再交换战俘，让另外700名乌军士兵回家。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F06%2F000_36lr2jv.jpg%3Fitok%3DbpPMsIY4&q=75"></div>
-
-乌克兰总统泽连斯基、美国候任总统特朗普。（图：法新社）
-
-乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。
-
-媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。
-
-另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。
-
-他说，基辅非常期待能够再让另外700名士兵回家。
-
-俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
-
-標籤：乌克兰、Ukraine、United States、美国
-
-
----
-### 法国记者证发放机构遭网络攻击 3万5000名记者资料被盗
-
-*2026-12-23 07:14｜8world*
-
-摘要：法国官方记者证发放机构遭网络攻击，全国3万5000名注册记者个人资料被盗。
-
-外泄资料包括姓名、照片、出生资料、国籍、住址、电邮和电话；银行卡资料未被盗。
-
-巴黎检察署网络犯罪部门已调查；无国界记者谴责事件危及记者安全，并将采取法律行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-法国负责发放官方记者证的机构遭到网络攻击，全国3万5000名注册记者的个人资料被盗。
-
-有关机构发电邮通知受影响的记者说，被盗的个人资料包括姓名、照片、出生日期和地点、国籍、住家地址、电邮地址和电话号码等，但银行卡资料没有被盗。
-
-巴黎检察署向法新社证实，网络犯罪部门已着手调查事件。目前没有任何组织或个人声称干案。
-
-媒体监督组织“无国界记者”谴责这起网络攻击事件严重侵犯记者的隐私和危及他们的安全，并宣布将采取法律行动。组织也警告，资料外泄可能给受影响的新闻工作者带来严重后果，呼吁他们提高警惕。
-
-標籤：法国、France、记者、cyberattack、网络攻击
-
-
----
-### 苹果发现严重安全漏洞 部分用户恐遭复杂网络攻击
-
-*2026-12-23 07:03｜8world*
-
-摘要：苹果发现一个安全漏洞，可能已被用于针对特定用户发动高度复杂网络攻击。
-
-苹果已通过最新iOS 27.3.1更新修复漏洞；使用27.3之前版本的特定用户可能受影响。
-
-苹果未回应攻击者和目标身份询问；近期黑客攻击和AI识别漏洞能力加剧隐私与网络安全担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F27%2Fistock-1200606858_0.jpg%3Fitok%3Dsx0cR45a&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-美国科技巨头苹果公司发现一个安全漏洞，可能已被用来针对特定用户，发动高度复杂的网络攻击。
-
-苹果公司表示，已通过最新的iOS 27.3.1操作系统更新修复漏洞。使用27.3之前版本操作系统的特定用户可能是攻击目标。
-
-苹果公司没有立即回应路透社有关攻击者和攻击目标身份的询问。
-
-近几个月来接连发生的黑客攻击事件，加上先进的人工智能模型能够识别软件漏洞，引发外界对隐私和网络安全的担忧。
-
-標籤：苹果iPhone、美国苹果公司、Apple、cyberattack、cybersecurity、安全漏洞
 
 
 ---
@@ -481,6 +585,30 @@
 警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）中午约12点20分接到通报，指杨厝港路发生一起涉及水泥车的交通事故。
 
 警方说，水泥车相信是自行打滑侧翻。一名42岁的水泥车司机受轻伤但拒绝送院。他目前正在协助调查。
+
+多数公众认为新柔地铁票价偏高 专家：定价在预料之中
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
+
+特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
+
+涉49次使用注销车辆 63岁男子昨天认罪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
+
+前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
 
 標籤：杨厝港、yio chu kang、交通事故、road accident
 
@@ -782,6 +910,8 @@ BN Withdraws Support For Unity Government
 
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
@@ -888,6 +1018,8 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
@@ -939,10 +1071,6 @@ BN Withdraws Support For Unity Government
 另一方面，一名不愿具名的巫统高级领袖强调，党员必须以政党利益为先，并遵从党主席的决定。
 
 他说，党员过去曾遵从阿末扎希参与组建团结政府的决定，如今也应按照主席的指示行事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div><p align="center"><em>消息：所有巫统正副部长均同意辞职 辞职信已呈交安华</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div><p align="center"><em>元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王</em></p>
 
 標籤：马国国阵退出团结政府、阿末扎希、卡立诺丁
 
@@ -1013,6 +1141,8 @@ BN Withdraws Support For Unity Government
 消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
 
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
@@ -1106,6 +1236,8 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3DiCWMSSLc&q=75"></div>
@@ -1178,6 +1310,20 @@ BN Withdraws Support For Unity Government
 
 在潘永强看来，国阵退出为安华打开了一扇 “ 机会之窗 ” ，让他有机会加速兑现尚未落实的改革承诺。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
+
 標籤：马国国阵退出团结政府、巫统、UMNO、国阵、Barisan Nasional、安华、Anwar Ibrahim、卡立诺丁、Khaled Nordin
 
 
@@ -1214,135 +1360,149 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 马拉多纳死亡案六名医护人员过失杀人罪成 最高判监十年
+### 好莱坞传奇影星克林伊士伍逝世 享年96岁
 
-*2026-12-23 07:09｜8world*
+*2026-12-23 10:38｜8world*
 
-摘要：马拉多纳死亡案6名医护人员被裁定过失杀人罪成，神经外科医生卢克被判监10年。
+美国老牌巨星兼导演克林伊士伍 （Clint Eastwood）逝世，享年96岁。《纽约时报》引述家族发言人的话说，克林伊士伍在美国时间星期二逝世。克林伊士伍在1961年凭借电影《肮脏的哈里》（Dirty Harry）爆红，在演艺圈以饰演言辞强硬、作风硬朗的牛仔和警察角色闻名。他为人寡言，一生参与制作超过100部电影作品，其中多包括让他在1993年夺得奥斯卡最佳导演和最佳影片奖的《不可饶恕》（Unforgiven）。他在2005年凭《百万美元宝贝》（Million Dollar Baby）二度摘下奥斯卡最佳导演和最佳影片奖。
 
-其余5名被告判监3年至9年；他们暂不收监，待上诉程序结束、刑期最终确定。
+摘要：美国演员兼导演克林伊士伍逝世，享年96岁。
 
-检方指医疗团队在马拉多纳健康恶化时未提供适当护理；被告否认不当行为，卢克律师将上诉。
+他以硬汉牛仔和警察角色闻名，凭《肮脏的哈里》爆红。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t114450z_157408363_up1emcm0wmpk9_rtrmadp_3_argentina-maradona-court.jpg%3Fitok%3DlAin-i5Z&q=75"></div>
-
-阿根廷已故球王马拉多纳（Diego Maradona）。（图：路透社）
-
-涉及阿根廷已故球王马拉多纳（Diego Maradona）死亡案的六名医护人员被裁定过失杀人罪成，其中，神经外科医生卢克（Leopoldo Luque）被判坐牢十年，刑期最长。
-
-其余五名被告，包括精神科医生、心理医生、居家看护协调人和护士，被判坐牢三年到九年不等。
-
-当地媒体报道，六人暂时不会被收监，直到所有上诉程序结束、刑期最终确定为止。到时，只有剩余刑期超过三年的人才须入狱服刑。
-
-马拉多纳2020年11月25日去世，终年60岁。他是在接受脑部手术后，在家中休养期间因心脏衰竭离世。
-
-检方指马拉多纳的医疗团队在他的健康状况恶化时，没有提供适当的护理。所有被告都否认有任何不当行为。卢克的律师表示将提出上诉。
-
-案件原本在去年3月开审，但由于一名法官违反司法规定，参与拍摄有关案件审讯的纪录片，导致审讯结果作废。
-
-案件在今年4月重新开审，超过70名证人出庭供证，包括马拉多纳的亲属、医生和医疗专家。
-
-標籤：阿根廷、Argentina、马拉多纳、Diego Maradona
-
-
----
-### SpaceX创历史 首次成功完整回收星舰飞船及助推器
-
-*2026-12-23 06:56｜8world*
-
-摘要：SpaceX首次成功完整回收星舰飞船和助推器，朝可完全重复使用火箭系统迈出重要一步。
-
-星舰21日从得州升空展开第16次试飞，入轨后部署24颗星链卫星，22日返回发射基地并由发射塔机械臂接住。
-
-马斯克称这是人类首次完整回收轨道火箭系统；飞船和助推器状态良好，将再次执行任务。
+他一生参与逾100部电影，曾两度获奥斯卡最佳导演和最佳影片奖。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t205402z_1_lop716922122026rp1_rtrmadp_baseimage-960x540_spacex-starship-update.jpg%3Fitok%3DiiBsRQxQ&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t014733z_1_lynxmpembm03o_rtroptp_4_golf.jpg%3Fitok%3DjFgfKnbI&q=75"></div>
 
-美国太空探索科技公司SpaceX首次成功完整回收星舰飞船和助推器。（图：路透社）
+2022年2月6日，美国老牌巨星兼导演克林伊士伍在加利福尼亚州圆石滩举行的AT&T职业业余配对高尔夫球赛最后一轮比赛后，出席颁奖仪式前的活动。（图：今日美国体育）
 
-美国太空探索科技公司SpaceX首次成功完整回收星舰（Starship）飞船和助推器，为打造可完全重复使用的火箭系统，迈出重要的一步。
+美国老牌巨星兼导演克林伊士伍 （Clint Eastwood）逝世，享年96岁。
 
-星舰在当地时间前天（21日）下午从得克萨斯州发射升空，。飞船进入轨道后，部署了24颗星链（Starlink）卫星，并在昨天（22日）返回发射基地，成功落在发射塔的机械臂。在此之前，助推器也在同一个地点成功着陆。、
+《纽约时报》引述家族发言人的话说，克林伊士伍在美国时间星期二逝世。
 
-SpaceX老板、美国富商马斯克在X社交平台发文宣告，这是人类史上首次完整回收轨道火箭系统。飞船和助推器的状态都很好，将再次执行飞行任务。
+克林伊士伍在1961年凭借电影《肮脏的哈里》（Dirty Harry）爆红，在演艺圈以饰演言辞强硬、作风硬朗的牛仔和警察角色闻名。
 
-实现火箭完全重复使用将大幅降低每次发射的成本，是马斯克长期追求的目标。他认为，要实现人类在火星上建造殖民地的愿景，这项技术不可或缺。
+他为人寡言，一生参与制作超过100部电影作品，其中多包括让他在1993年夺得奥斯卡最佳导演和最佳影片奖的《不可饶恕》（Unforgiven）。他在2005年凭《百万美元宝贝》（Million Dollar Baby）二度摘下奥斯卡最佳导演和最佳影片奖。
 
-標籤：SpaceX、starship、Starlink、美国、United States
+標籤：Clint Eastwood、克林伊士伍
 
 
 ---
-### 特朗普拟将红十字会总部大楼售予旗下基金会 引发争议
+### 泽连斯基同特朗普通话 美国承诺提供更多防空系统
 
-*2026-12-23 06:50｜8world*
+*2026-12-23 07:18｜8world*
 
-摘要：特朗普宣布美国政府将把美国红十字会总部大楼售予其总统图书馆基金会，用于白宫扩建。
+乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。他说，基辅非常期待能够再让另外700名士兵回家。俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
 
-《华盛顿邮报》报道售价为2500万美元，仅为估值四分之一，引发以权谋私争议。
+摘要：乌克兰总统泽连斯基同美国总统特朗普通电话，美国承诺向乌克兰供应更多防空系统。
 
-红十字会称未获征询且交易无法律依据；民主党人杰弗里斯誓言阻止交易。
+泽连斯基说，美乌已就防空问题作出决定，拦截导弹供应取得新进展，预计很快抵达乌克兰。
+
+泽连斯基也希望不久后同俄罗斯再交换战俘，让另外700名乌军士兵回家。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t183510z_4_lynxmpembl1g5_rtroptp_4_usa-trump-red-cross.jpg%3Fitok%3DdjKMrp1y&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F06%2F000_36lr2jv.jpg%3Fitok%3DbpPMsIY4&q=75"></div>
 
-2026年12月22日，美国华盛顿，艾米·佩克·亚伯拉罕抗议美国红十字会总部出售给特朗普总统图书馆基金会。有关建筑群据报以2500万美元（约3200万新元）成交。（图：路透社）
+乌克兰总统泽连斯基、美国候任总统特朗普。（图：法新社）
 
-美国总统特朗普宣布，美国政府将把美国红十字会总部大楼出售给他的总统图书馆基金会，作为白宫扩建的一部分。有关交易引发争议，民主党人指责特朗普以权谋私，并誓言阻止交易。
+乌克兰总统泽连斯基同美国总统特朗普通电话，美方承诺供应更多防空系统。
 
-特朗普在自家社交平台发文说，基金会已经签署购买协议。他指出，白宫西翼的办公空间非常有限，迫切需要扩建。他还声称，这么做对美国纳税人有利。
+媒体报道，泽连斯基在通讯平台Telegram发文说，美乌就“防空问题”做出了决定，在供应拦截导弹方面迈出新的一步，而预计这些导弹很快就会抵达乌克兰。
 
-不过，根据《华盛顿邮报》的报道，大楼的售价为2500万美元，只有估值的四分之一。
+另外，泽连斯基也说，俄乌双方本月较早时已两度交换了数百名战俘，基辅希望在不久的将来，能同俄罗斯再次进行战俘交换。
 
-美国红十字会会长霍尔茨（Cliff Holtz）表示，政府没有就出售大楼一事征询红十字会的意见，而红十字会也认为交易没有法律依据。目前，红十字会正安排同白宫和负责管理联邦政府房地产的部门会面。
+他说，基辅非常期待能够再让另外700名士兵回家。
 
-预计下个月出任众议院议长的民主党人杰弗里斯（Hakeem Jeffries）指责有关交易是典型的假公济私，表示不会让交易得逞。
+俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
 
-特朗普则为交易辩护说，大楼需要大量维修，管理成本高昂，却没有带来任何租金收入，给政府和纳税人造成沉重负担。
-
-標籤：特朗普、Donald Trump、红十字会、Red Cross
+標籤：乌克兰、Ukraine、United States、美国
 
 
 ---
-### 世界气象组织：厄尔尼诺预计下月达峰 未来三个月维持强劲
+### 法国记者证发放机构遭网络攻击 3万5000名记者资料被盗
 
-*2026-12-22 23:06｜8world*
+*2026-12-23 07:14｜8world*
 
-摘要：世界气象组织表示，厄尔尼诺现象预计下个月达到顶峰，未来三个月仍将维持非常强劲水平。
+摘要：法国官方记者证发放机构遭网络攻击，全国3万5000名注册记者个人资料被盗。
 
-这一轮厄尔尼诺被指为1950年有记录以来最强，正改变全球降雨模式、推高气温，并引发多地极端天气。
+外泄资料包括姓名、照片、出生资料、国籍、住址、电邮和电话；银行卡资料未被盗。
 
-即使之后减弱，其对气候、民生、公共卫生、粮食和水资源安全及供应链的影响预计将持续到明年。
+巴黎检察署网络犯罪部门已调查；无国界记者谴责事件危及记者安全，并将采取法律行动。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_230634.png%3Fitok%3DeANrUAQv&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
-受厄尔尼诺现象引发的长期干旱影响，亚马孙河支流河床干涸。（图：路透社）
+法国负责发放官方记者证的机构遭到网络攻击，全国3万5000名注册记者的个人资料被盗。
 
-世界气象组织表示，厄尔尼诺现象预计在下个月达到顶峰，并警告未来三个月的厄尔尼诺现象仍将维持在非常强劲的水平。
+有关机构发电邮通知受影响的记者说，被盗的个人资料包括姓名、照片、出生日期和地点、国籍、住家地址、电邮地址和电话号码等，但银行卡资料没有被盗。
 
-《法新社》报道，世界气象组织指出，这一轮厄尔尼诺现象是自1950年有记录以来最强的一次，并正在改变全球降雨模式、推高气温，导致全世界多地出现极端天气。
+巴黎检察署向法新社证实，网络犯罪部门已着手调查事件。目前没有任何组织或个人声称干案。
 
-组织表示，尽管厄尔尼诺现象预计在下个月达到顶峰后减弱，但对全球气候的影响仍将持续一段时间。已经面对严重干旱、高温、暴雨和洪灾的地区，将继续面对这些风险。
+媒体监督组织“无国界记者”谴责这起网络攻击事件严重侵犯记者的隐私和危及他们的安全，并宣布将采取法律行动。组织也警告，资料外泄可能给受影响的新闻工作者带来严重后果，呼吁他们提高警惕。
 
-厄尔尼诺现象对民众生计、公共卫生、粮食和水资源安全、经济活动及全球供应链造成的影响，预计也将持续到明年。
+標籤：法国、France、记者、cyberattack、网络攻击
 
-厄尔尼诺现象通常每两到七年出现一次，持续约九到12个月。这种现象会导致赤道太平洋中部和东部的海水表面温度上升，进而影响全球气温和降雨模式，加剧气候变化带来的影响。
 
-標籤：世界气象组织、厄尔尼诺、El Niño、极端天气
+---
+### 苹果发现严重安全漏洞 部分用户恐遭复杂网络攻击
+
+*2026-12-23 07:03｜8world*
+
+摘要：苹果发现一个安全漏洞，可能已被用于针对特定用户发动高度复杂网络攻击。
+
+苹果已通过最新iOS 27.3.1更新修复漏洞；使用27.3之前版本的特定用户可能受影响。
+
+苹果未回应攻击者和目标身份询问；近期黑客攻击和AI识别漏洞能力加剧隐私与网络安全担忧。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F27%2Fistock-1200606858_0.jpg%3Fitok%3Dsx0cR45a&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+美国科技巨头苹果公司发现一个安全漏洞，可能已被用来针对特定用户，发动高度复杂的网络攻击。
+
+苹果公司表示，已通过最新的iOS 27.3.1操作系统更新修复漏洞。使用27.3之前版本操作系统的特定用户可能是攻击目标。
+
+苹果公司没有立即回应路透社有关攻击者和攻击目标身份的询问。
+
+近几个月来接连发生的黑客攻击事件，加上先进的人工智能模型能够识别软件漏洞，引发外界对隐私和网络安全的担忧。
+
+多数公众认为新柔地铁票价偏高 专家：定价在预料之中
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
+
+特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
+
+涉49次使用注销车辆 63岁男子昨天认罪
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
+
+前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
+
+狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+
+標籤：苹果iPhone、美国苹果公司、Apple、cyberattack、cybersecurity、安全漏洞
 
 
 ---

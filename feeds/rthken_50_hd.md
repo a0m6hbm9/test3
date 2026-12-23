@@ -1,20 +1,40 @@
-### Society should come together in combating scams
+### Hollywood icon Clint Eastwood dies at 96
 
-*2026-12-23 08:24*
+*2026-12-23 10:33*
 
 added by RTHK
 
-Society should come together in combating scams
+Hollywood icon Clint Eastwood dies at 96
 
-2026-12-23 HKT 08:24
+2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882474_1_20261222165621.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
 
-Hong Kong Anti-Fraud Alliance would launch a cybersecurity support scheme for NGOs in the upcoming holiday season to prepare for increased cybersecurity risks. Photo: RTHK.
+Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
-Lawmaker Johnny Ng speaks to Bobo Ho
+Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age of 96. The lean, laconic film giant evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the director of "Unforgiven,” "Million Dollar Baby” and other anguished portraits of a violent and unfathomable world. Eastwood's death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. A television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera. As a performer, Eastwood was heir to John Wayne as the embodiment of charismatic ruggedness, muttered straight talk and frontier justice. As a filmmaker, he mastered an understated, thoughtful style that appealed to actors, critics and audiences and served him well whether the setting was the Old West (“Unforgiven”), the streets of Boston (“Mystic River”) or the island of Iwo Jima (“Flags of Our Fathers”). (AP)
 
-The government, business sector and people should work together to combat data breaches and scams, lawmaker Johnny Ng said on Tuesday,. He made the call after a spate of recent data leakages in Hong Kong led to to "precision-fraud" cases. One such case involves Lai, a Hong Kong Youtuber also known as Chan 22 who shared his trauma of falling victim. The scammers who targeted him, he said, were able to cite accurate details of his recent purchase of a piece of furniture when they called to say the company had mistakenly sent him an on-display item. Promising to process a refund to his bank account, the scammers caused him to lose a total of HK$1.5 million. Hong Kong Anti-Fraud Alliance member and barrister Andy Chan said such fraud victims can, under the Personal Data (Privacy) Ordinance, file a civil claim in regards to losses that occurred as a consequence of data breaches. The Personal Commissioner for Personal Data, he said, can also provide legal support. Chan said the alliance is currently helping Lai to seek compensation for his losses through legal proceedings under the ordinance. Another alliance member, cybersecurity consultant Steve Pang, said recent AI developments have increased online risks that are likely to be further exacerbated during the upcoming holiday season. He said the alliance would launch a cybersecurity scan and surveillance support scheme to provide support for non-governmental organisations, offering free scans and assessments, as well as 24-hour surveillance for the coming three months. In regards to a 48-hour mandatory breach notification period proposed as part of amendments to the Personal Data (Privacy) Ordinance, Johnny Ng said he supported the updates. "I think it's natural and reasonable in order to let the organisation or company to have a reasonable time frame to investigate the case and report the potential leakage, as well as letting the citizens know the possible risks, in order to minimise the potential loss," he said. Ng, who is also a convenor of the alliance, emphasized that the responsibility for combating scams and data breaches should be borne by all stakeholders and that society should be prepared for more "precision fraud" attempts during the holidays.
+Edited by Altis Wong
+
+
+---
+### Trump ponders veto on bill to curb chip exports
+
+*2026-12-23 10:02*
+
+added by RTHK
+
+Trump ponders veto on bill to curb chip exports
+
+2026-12-23 HKT 10:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
+
+China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
+
+US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips, a day after Congress passed legislation for tighter restrictions that prompted a rebuke from Beijing. "We'll see," Trump told reporters at his Mar-a-Lago estate in Florida when asked if he would sign the legislation approved by lawmakers on Monday. "We're looking at it now. I just got it." China and the European Union both hit out at the proposed curbs, which come weeks after it was revealed that the CEO of artificial intelligence giant Nvidia, Jensen Huang, had affair with a woman who some in the US said was linked to Chinese intelligence. Beijing has strongly denied she was an intelligence asset. China on Tuesday accused the US of undermining international rules and threatened "countermeasures" after Congress passed the tighter export controls. The measures, which Congress passed unanimously this week, could endanger a fragile trade truce between the world's top two economies. EU Commission President Ursula von der Leyen also expressed concern and called for talks with Washington. Netherlands-based chips maker ASML also criticised the legislation and said it was "concerned" the restrictions could exacerbate global semiconductor shortages, "affecting companies and industries across the United States, Europe and other economies". On Tuesday, a report from The New York Times also claimed that Iran illegally accessed American chips through intermediaries in Southeast Asia. Iranian drones inspected by US intelligence contained chips made by Nvidia, the Times reported. Among the equipment identified were Jetson Thor chips, which contain Blackwell processors, some of Nvidia's most advanced AI processors. (AFP)
+
+Edited by Altis Wong
 
 
 ---
@@ -963,21 +983,3 @@ Thailand finds 240 migrants on uninhabited islands
 Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
 
 Thailand has found 240 migrants, mostly Bangladeshis, on uninhabited islands, police there said on Monday, after two fled a jungle camp where scores were allegedly held for ransom by traffickers. The Southeast Asian nation is a common transit country for thousands of migrants from neighbouring Myanmar and Bangladesh, including members of the persecuted Rohingya minority, who are often seeking work or safety and smuggled to Malaysia. Bangladeshis and Myanmar nationals, including 18 ethnic Rohingya, were among more than 120 people found over the weekend on Koh Kam, a small island off southern Thailand's popular tourist destination Krabi, according to Thai police. They were discovered after two Bangladeshi men escaped the jungle camp with a barbed-wire perimeter on another island, where scores of migrants were allegedly held by human smugglers until they paid ransoms, police said. Authorities found the abandoned camp on Friday inside a rubber plantation on Koh Tao Than, with makeshift shelters, firearms and food scattered around and no people in sight. Police said suspects "may have been alerted and moved the victims elsewhere" before officials arrived. Narong Onthong, a border police commander in coastal Krabi, had said that 105 Bangladeshis and 11 Myanmar nationals were found by Thai authorities on Sunday on Koh Mha, a small island southeast of the tourist destination Phi Phi Islands in the Andaman Sea. "The total is now 240 people," including 124 who were picked up at Koh Kam on Saturday and Sunday, Narong said. The migrants were undergoing screening to identify any victims of human trafficking, he added. Krabi is home to more than 150 islands, some major tourist draws known for beautiful beaches and diving, but most uninhabited. A Thai national has been arrested and charged with unlawful detention, kidnapping for ransom and related offences, Krabi provincial police chief Pitsanu Atchanaponkul said. The investigation was ongoing and two others suspects were wanted by police, he added. The two Bangladeshis who escaped told authorities that they had been lured by promises of jobs in Malaysia and held at the camp for two months with more than 170 people, including women and children, according to police. Migrants unable to pay a ransom were deprived of food and tortured, with some allegedly beaten to death, the men told police. After initially paying smugglers an approximately 14,000 baht (US$400) transit fee per person, the men told authorities that their captors demanded an additional payment of about 83,000 baht per person to continue their journey. "Every 20-30 days, victims would arrive regularly. Hundreds of victims who had the money to pay the ransom were allowed to continue to Malaysia," a police statement said. Thai authorities clamped down on trafficking networks in 2015, after the discovery of mass graves of Rohingya and Bangladeshi migrants along the border with Malaysia. More than 100 bodies were discovered buried deep in the jungle, triggering an investigation. Migrants were reportedly held in inhumane jungle camps where they faced physical violence and were often denied adequate access to food and water. (AFP)
-
-
----
-### Evening News on TV32 - Dec 21
-
-*2026-12-21 20:36*
-
-Top stories for Monday, Dec 21, 2026 &l...
-
-added by RTHK
-
-Evening News on TV32 - Dec 21
-
-2026-12-21 HKT 20:36
-
-- President Xi Jinping says the central government fully affirms the work of Chief Executive John Lee and his administration. - A cold snap triggers concerns about a potential surge in seasonal flu infections. - Hong Kong Exchanges and Clearing says it's aware of a suspected cybersecurity incident.
-
-Top stories for Monday, Dec 21, 2026

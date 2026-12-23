@@ -1,3 +1,71 @@
+### 特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+*2026-12-23 02:24｜美国之音*
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
+
+美国总统特朗普星期二在佛罗里达州会晤以色列新任总理艾森科特。双方预计将讨论伊朗核问题，以及美国主导的加沙停火计划。这也是艾森科特上任以来首次与特朗普总统会面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
+
+標籤：每日视频新闻
+
+
+---
+### 美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+*2026-12-23 02:10｜美国之音*
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
+
+美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
+
+G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
+
+標籤：每日视频新闻
+
+
+---
 ### 特朗普在佛州海湖庄园迎接以色列新总理艾森科特，伊朗政权的命运列入会谈议程
 
 *2026-12-22 23:57｜利平*
@@ -504,6 +572,10 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 美国植物园（United States Botanic Garden）再次以一场精彩纷呈的节日展览，迎接节日的到来。展览灵感源自美国最具代表性的国家公园、历史遗迹和地标建筑。本次展览由美国植物园与美国国家公园管理局（National Park Service）携手呈现，旨在颂扬那些见证并讲述美国历史的自然奇观与历史瑰宝，也为该植物园的“美国250周年”（America250）庆祝活动画上了圆满的句号。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>特朗普总统会晤以色列新总理 伊朗与加沙成重点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>美国国会通过芯片出口管制法案 加强限制中国获取先进技术</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
@@ -511,10 +583,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
 標籤：每日视频新闻
 
@@ -536,6 +604,14 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
@@ -549,14 +625,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
 標籤：每日视频新闻
 
@@ -928,102 +996,6 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 
 ---
-### 美军在加勒比海打击一艘涉嫌运毒的船只，致4人死亡；另有3人在东太平洋遇袭后获救
-
-*2026-12-20 19:39｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdc088912-d3a9-4586-b152-fc2a76f19a68_w250_r1_s.jpg&q=75"></div><p align="center"><em>这是2026年11月30日发布的一段视频中的静态截图，画面显示了水面上的一艘船只。据美国南方司令部称，他们对该船实施了打击，并指其“积极参与毒品贩运”；事发地点据称为加勒比海。</em></p>
-
-美国军方表示，美军星期六(12月19日)在拉丁美洲海域针对一艘疑似贩毒的船只实施军事打击，造成4人死亡。
-
-这是美军在过去三天内进行的第三次此类打击。星期五在东太平洋上也发生了一起美军针对疑似贩毒船只的袭击，这次打击留下的3名幸存者已在美方协调下被救起。
-
-这两次在公海上的袭击行动是唐纳德·特朗普(Donald Trump)政府打击“毒品恐怖分子”行动的一部分。
-
-美联社在报道中指出，自2025年9月特朗普政府开始针对其所称的“毒品恐怖分子”采取行动以来，星期六的行动使得此类针对疑似贩毒船只的打击造成的死亡人数至少已达257人。
-
-负责美军在中南美洲行动的美国南方司令部(U.S. Southern Command)在社交媒体上发布消息称，此次袭击针对的是一艘在“既定贩毒路线”上航行的“高速船只”。
-
-美国哥伦比亚广播公司(CBS)在报道中指出，美国南方司令部声明的措辞与此前类似行动中的表述如出一辙。CBS新闻部的统计说，自2025年9月以来，美军已在加勒比海和东太平洋地区发动了至少78次此类打击行动。
-
-美国南方司令部还公布了此次打击行动的非机密视频。但CBS指出，与以往此类行动一样，美军并未提供任何证据表明该船只当时正在运送毒品。
-
-“经证实的情报显示，该船只积极参与了毒品走私活动。此次行动击毙了四名‘毒品恐怖分子’，”路透社援引南方司令部的声明说。
-
-南方司令部称，他们于星期五通知美国海岸警卫队，启动针对幸存者的搜救机制。
-
-美国海岸警卫队在一份声明中表示，一艘名为“智利极地号”(Polar Chile)的商船于星期五改变航向前往东太平洋海域，并发现了水中的3位幸存者。
-
-据报道，这3人目前状况稳定，已被转移至美国海岸警卫队“斯宾塞号”(Spencer)巡逻舰上。该舰将与哥伦比亚政府协调，以确定这些人员的后续安置地点。
-
-目前并不清楚此次打击行动中除了出现3位幸存者外，是否还有其他人员伤亡。
-
-一名因未获授权讨论此事而要求匿名的哥伦比亚官员向美联社表示，袭击发生在公海海域。该官员称，这些人正被送往哥伦比亚，但目前尚无法确认他们的国籍。
-
-此外，美国中央司令部(CENTCOM)报告称，星期四在加勒比海发生的另一起此类打击行动导致3人死亡。
-
-社交平台X上发布的一段视频显示，一艘船只在水面上行驶时，先后遭遇两次爆炸，随后被浓重的黑烟笼罩。
-
-特朗普总统曾指出，美国正与贩毒集团处于“武装冲突”状态，而且这些打击行动对于削弱贩毒集团、减缓非法毒品流入美国至关重要。然而，这些行动也在美国国内引发争议，招致多位议员和法律专家的强烈批评。批评者质疑这些行动是否具有法律依据，以及是否真正有效。
-
-美联社指出，导致许多美国人因毒品相关死亡的案子大多与芬太尼有关，而芬太尼通常是从墨西哥经由陆路走私进入美国的。这些芬太尼是在墨西哥利用从中国和印度进口的化学原料制造出来的。
-
-美军这些打击行动也被少数民主党议员和军事法律学者描述为相当于在公海上进行所谓的“法外处决”。
-
-这些打击行动还引发了两起针对美国政府的诉讼。一起由在一次船只打击行动中幸存的厄瓜多尔渔民提起。另一起则由两名遇袭身亡的特立尼达和多巴哥籍公民的家属提起。诉状称，死者是渔民而非毒贩，而且这两名男子在遇袭时正准备返回位于特立尼达和多巴哥的家中。
-
-標籤：军事、阿片危机、每日要闻
-
-
----
-### 教宗良十四世欢迎俄乌圣诞停火，呼吁达成“公正而持久的和平”
-
-*2026-12-20 17:37｜美国之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F94db7ab7-18b2-4141-9cd1-00b83f26964c_w250_r1_s.jpg&q=75"></div><p align="center"><em>教宗良十四世在罗马圣罗伯托·贝拉尔米诺(San Roberto Bellarmino)堂区教堂访问期间主持了弥撒。(2026年12月20日)</em></p>
-
-罗马天主教教宗良十四世(Pope Leo XIV)星期天(12月20日)表示，他希望俄罗斯和乌克兰就圣诞节和新年假期达成的停火协议能够最终结束两国之间持续近五年的战争。
-
-这位出生于美国的教宗是在圣伯多禄广场向朝圣者发表的《三钟经》祈祷文中作上述表示的。
-
-与此同时，在协议达成的停火日期到来之前，俄乌双方仍然在互相向对方目标发动攻击。
-
-“我希望双方的承诺能够得到履行，枪声能够真正停止。愿饱受战争蹂躏的人们能够重获内心的平静，愿信徒们能够无所畏惧地参与宗教仪式，”路透社援引教宗的话说。
-
-俄乌之间的节假日停火协议由美国总统唐纳德·特朗普(Donald Trump)斡旋促成。达成的三项为期48小时的停火协议将于12月24日至1月8日期间生效，分别对应西方圣诞节、新年和东正教圣诞节。
-
-教宗在发表祈祷文时还对古巴在圣诞节前释放700多名囚犯表示欢迎，并对至少19名包括儿童在内的移民在意大利兰佩杜萨岛附近海域遇难表示哀悼。
-
-但就在教宗呼吁俄乌达成“公正而持久的和平”之时，双方的互相袭击并没有停止。
-
-乌克兰国家紧急服务局星期天表示，在过去24小时内，俄罗斯对乌克兰扎波罗热州的炮击造成4人死亡，65人受伤，其中包括两名儿童。
-
-乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)表示，扎波罗热州的一座变电站受损，导致超过4万户家庭断电。
-
-“(扎波罗热)每天都遭受俄罗斯如此残酷的袭击，”美联社援引他在社媒上的贴文说。
-
-泽连斯基称，乌克兰有七个州遭到俄军的袭击，袭击目标包括居民楼、尼科波尔(Nikopol)的铁路基础设施、罗夫诺(Rivne)州的移动通信设施，以及乌克兰的能源部门。
-
-俄罗斯在俄占克里米亚地区扶植的领导人谢尔盖·阿克肖诺夫(Sergei Aksenov)星期天表示，乌克兰军队夜间向连接俄罗斯与被吞并的克里米亚半岛的刻赤大桥发射了200多架无人机和火箭弹。
-
-阿克肖诺夫社交媒体上贴文称，这是乌军三天内的第二次袭击，导致该桥上的铁路交通再次中断。
-
-美联社援引乌克兰武装部队总参谋部星期天发表的声明称，在这次袭击中，刻赤大桥遭到了20多次打击，铁路桥拱、支撑柱、结构节点及轨道受损，导致俄罗斯与被占领的克里米亚之间的铁路交通中断。
-
-乌军总参谋部还表示，俄罗斯包括“铠甲”和S-400导弹系统在内的防空体系在行动中遭到打击。据称，乌克兰多个安全与防务部门参与了此次行动，其中包括国家边防局、军事情报部门、特种作战部队、海军和空军。
-
-刻赤大桥是公路和铁路两用桥。上个月，乌克兰发动的导弹和无人机袭击导致该桥的公路部分坍塌。铁路部分也在此次袭击中受损，但当时铁路交通仍得以维持。
-
-不过这座大桥12月18日再次遭到乌克兰袭击，导致铁路桥的一个桥拱被击中五六次，但桥拱并未坍塌。铁路交通在中断几个小时后又恢复了运行。
-
-这座全长19公里的大桥连接着俄罗斯与克里米亚，是俄罗斯于2014年吞并克里米亚之后修建的，这座大桥也因此成为俄罗斯占领乌克兰领土的一个显著象征。自俄罗斯对乌克兰发动全面入侵以来，该桥一直是乌克兰的主要打击目标。
-
-俄罗斯国防部星期天表示，俄军在过去一夜间击落了488架乌克兰无人机。这些无人机分别在俄罗斯的六个州、被吞并的克里米亚，以及黑海和亚速海上空被摧毁。
-
-標籤：欧洲、军事、每日要闻
-
-
----
 ### 下任联合国秘书长遴选深陷僵局，安理会推荐过渡时期负责人
 
 *2026-12-22 13:13｜美国之音*
@@ -1087,44 +1059,6 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1214</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1210</em></p>
-
-標籤：矢板明夫印太时事三分钟
-
-
----
-### 「视中国最大战略挑战」日本军费8年增2.4倍
-
-*2026-12-21 13:21｜美国之音*
-
-「视中国最大战略挑战」日本军费8年增2.4倍
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9c36fec2-8273-4c7e-21f0-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
-
-12月18号日本防卫省提出今后五年的防卫力量整备计画，2027年开始的5年中，日本的防卫预算将高达66.3兆日币，作为对比，2019年度由安倍晋三内阁提出的军费为5年27.47兆、2023年度由岸田内阁提出的军费是5年43兆，来到2027年则会变成66兆，等于说在8年间增长2.4倍，其中最主要的改变就是，日本如今把中国定位为「前所未有的最大战略挑战」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6452c69c-a260-4ef5-857b-08df5c4514b2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1222</em></p>
-
-美众议院331比0通过芯片管制法案 中国买、租、造芯片全被卡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1217</em></p>
-
-中国官媒删掉蒋万安“敏感句” 北京只想要和平假象？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c05d3cb-a252-4852-0e88-08df3efe32e2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1216</em></p>
-
-新华社称特朗普“不支持赖清德的想法和举动”！美国对台政策有变？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F49251be8-a2e4-4a67-9a24-08df3efe2be5_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1215</em></p>
-
-高市早苗与习近平互动 当面表示反对武力改变现状
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1214</em></p>
-
-亲中派日商被关3年9个月获释 外资还敢派员工去中国？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffd5287a4-f17a-413b-c373-08df3efe370f_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1210</em></p>
-
-杨有林30年贪22亿 习近平反腐没效果？
 
 標籤：矢板明夫印太时事三分钟
 
@@ -1370,6 +1304,14 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
@@ -1383,14 +1325,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
 
 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目
 
 標籤：每日视频新闻
 
@@ -2360,6 +2294,14 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
@@ -2371,14 +2313,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
 
 標籤：每日视频新闻
 
@@ -2748,6 +2682,14 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
 
 美国植物园节日展览致敬美国国家公园与历史遗迹
@@ -2759,14 +2701,6 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦
 
 標籤：每日视频新闻
 
@@ -4297,3 +4231,61 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 伊朗当局下令政府机构星期三(12月9日)关闭一天；美国财政部同时表示，沉重的经济制裁和压力正将德黑兰推向经济萧条。 伊朗政府发言人法蒂玛·穆哈杰拉尼(Fatemeh Mohajerani)星期二晚间宣布，全国政府机关及设施将关闭，理由是流感疫情以及“能源管理需求”。 伊朗伊斯兰共和国通讯社(IRNA)援引莫哈杰拉尼的话说，部分指定的银行网点将继续营业，军事和警方的行动照常。 根据伊斯兰共和国通讯社，她还表示，学校当天将进行远程教学，并强调做出这一决定是为了遏制流感病毒的传播。 美国财政部长斯科特·贝森特(Scott Bessent)星期二晚间在接受福克斯新闻采访时特别提到了伊朗为节省能源而采取的举措，并将此归因于美国今年早些时候对伊朗所开展军事行动的“有力衔接“，随后又实施了海军封锁，并于8月份发起了大规模经济攻势。 贝森特：“今天早上我醒来时发现，伊朗人为了节省能源，明天将让全国处于停摆状态。我们对他们施加了前所未有的压力。” “这里的先后顺序起了作用，这也是[伊朗]政府陷入停摆的原因。GDP同比降幅可能达到25%，这属于经济大萧条。” 贝森特在星期二纪念美国发起经济攻势满100天的记者会上宣布，在下一阶段，华盛顿施加的压力将会更大。 伊朗常驻联合国使团星期二谴责美国的经济施压，称其为对伊朗发动“经济战”。 伊朗这个星期重申，重新开放霍尔木兹海峡的提议依然有效，即重新开放霍尔木兹海峡，以换取结束冲突、解除美国军事封锁并解冻相关资产。
 
 標籤：美国、经济·金融·贸易、中东、每日要闻
+
+
+---
+### 美国指控三人串谋将英伟达超级智能技术非法转运中国
+
+*2026-12-08 21:59｜美国之音*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdaefcfa0-1b06-4223-62ba-08decd2fb674_w250_r1_s.jpeg&q=75"></div><p align="center"><em>资料照片：位于华盛顿的美国司法部总部大楼。(2026年7月27日)</em></p>
+
+美国司法部星期二(12月8日)解封了一份扩展的起诉书，指控三名商人串谋将包含英伟达(Nvidia)先进超级智能(通常称人工智能)技术芯片的计算机服务器非法转运至中国。
+
+根据司法部的声明，检察官指控中国公民邵树伟(音译，Shuwei “Sam” Shao)与美国公民廖益贤(音译，Yih-Shyan“Wally”Liaw)和台湾公民张瑞沧(音译，Ruei-Tsang“Steven”Chang)合谋，参与涉及大约25亿美元的犯罪计划。
+
+邵树伟拥有并经营着多家公司，其中包括一家为中国导弹和雷达系统开发组件的企业。根据指称，邵书伟据称曾代表总部位于新加坡的云计算公司Megaspeed及其中国客户采购服务器，其中包括与中国军方有关联的客户。
+
+在当前引发美国政界与舆论高度关注的英伟达联合创始人和首席执行官黄仁勋(Jensen Huang)相关风波中，Megaspeed正处于风暴中心。
+
+司法部的声明说，71岁的廖益贤目前正在候审，53岁的张瑞沧和52岁的邵树伟仍然在逃，“本案目前由美国联邦地区法官埃德加多·拉莫斯(Edgardo Ramos)审理。”
+
+纽约南区联邦检察官杰米·麦克唐纳(Jamie McDonald)在 声明 中说：“这些非法转运计划对我们的国家安全构了重大威胁。”
+
+司法部长托德·布兰奇(Todd Blanche)说：“为保护我们的国家安全及美国关键技术，司法部将对违反出口管制者展开调查和起诉。”
+
+商务部长霍华德·卢特尼克(Howard Lutnick)说：“工业与安全局针对Megaspeed及他人的调查促成了这些指控。”
+
+联邦调查局助理局长罗曼·罗扎夫斯基(Roman Rozhavsky)表示：“此案表明，中国政府如何不择手段地获取美国尖端技术，以开发武器系统、增强军力，并损害我们的经济与国家安全。”
+
+司法部的新闻稿指出，廖益贤是一家美国上市的制造企业的联合创始人，曾担任该公司的董事会成员及负责业务发展的高级副总裁。该公司设计并制造用于超级智能和云计算应用的高性能计算机服务器，其中包括集成了英伟达图形处理器(GPU)的服务器。张瑞沧曾担任该美国制造企业台湾办事处总经理。
+
+根据已知信息，这家公司是总部位于加利福尼亚州圣何塞的超微电脑(Super Micro)。
+
+最新起诉书指控邵树伟与同案被告廖益贤和张瑞沧及他人串谋将含有英伟达先进芯片的高性能计算机转运至中国，从而违反美国出口管制法律。廖益贤和张瑞沧已在今年3月解封的一份起诉书中 被控 参与这一犯罪计划。
+
+根据取代前项起诉书的最新起诉书，2025年1月左右，邵树伟在访问超微电脑期间，经人介绍与廖益贤相识。此后不久，廖益贤向第三方经纪人兼顾问孙廷玮(音译，Ting-Wei“Willy”Sun)询问Megaspeed是否已成为超微电脑的直接客户。孙廷玮告知廖益贤，Megaspeed并非该制造商的客户，因为它无法通过该制造商的合规审查流程。
+
+对此，廖益贤要求孙廷伟利用一家日本公司，代邵树伟向该超微电脑订购1000多台配备英伟达GPU的服务器，廖益贤还在一条短信中明确指出，这些服务器的实际下游买家是Megaspeed。
+
+此外，检方表示，廖益贤还将邵树伟介绍给了一家总部位于东南亚的公司的一名高管，并要求该公司协助邵树伟从超微电脑为Megaspeed采购服务器，并将这些服务器转运至中国。检方没有点出该公司的名称以及该高管的姓名。
+
+孙廷玮已因参与这起犯罪计划而认罪，承认串谋违反美国出口管制法律。
+
+检方表示，尽管超微电脑在2025年2月下旬左右针对与Megaspeed的业务往来实施了合规冻结，但廖益贤继续与邵树伟合作，代表Megaspeed及其中国客户从超微电脑采购服务器。他们两人2025年全年保持着往来，并数次在亚洲会面。他们在短信中明确承认邵树伟利用不同的公司下订单。美国司法部还提到，廖益贤与邵树伟都意识到Megaspeed以及那位高管引起的公共关注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4b6c04a9-2dca-4944-e63a-08df3f2283ee_w250_r0_s.png&q=75"></div><p align="center"><em>美国司法部公布的照片显示廖益贤(右)与邵树伟会面。</em></p>
+
+这份起诉书发布之际，针对英伟达首席执行官黄仁勋的两党审查正日益加强。上星期，他在参议院银行委员会接受了严厉质询，内容涉及他与涉嫌为中国从事间谍活动的女子黄乐(Alice Huang)之间的关系。
+
+黄仁勋表示，他不认为曾与他有过婚外情的黄乐是中国间谍，并称自己“从未向她提供过敏感或机密信息”。
+
+他承认，包含英伟达芯片的计算机很可能是通过复杂的供应链被走私进入中国，但他坚称，英伟达并未蓄意将自身技术转运至中国。
+
+12月4日，英伟达宣布将推迟提交季度财务报告，并指出其内部控制存在薄弱环节。
+
+黄仁勋上个月因婚外情曝光而辞职，但不到两周后复职。
+
+出于国家安全方面的考量，美国限制向中国出口先进的超级智能技术。
+
+標籤：美国、经济·金融·贸易、法律、科技、美中关系、美中经贸、每日要闻

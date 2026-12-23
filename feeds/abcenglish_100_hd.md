@@ -1,10 +1,70 @@
+### Breaking: Tasmanian man, woman charged over death of child
+
+*2026-12-23 02:42*
+
+Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.
+
+標籤：Crime
+
+
+---
+### Teen charged over crash that killed pregnant woman denies street racing
+
+*2026-12-23 02:32｜Alexandra Alvaro*
+
+Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court for a brief first hearing, charged with dangerous driving causing death.
+
+標籤：Courts、Crime
+
+
+---
+### Clint Eastwood had few lines in movies but was widely quoted
+
+*2026-12-23 02:22｜Mawunyo Gbogbo and Rod Quinn*
+
+From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines that will go down in pop culture history.
+
+標籤：Actors、Popular Culture、Celebrities、Movies、Death and Dying
+
+
+---
+### SA woman found guilty of manslaughter for fatally stabbing father
+
+*2026-12-23 02:22｜Eva Blandis*
+
+A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.
+
+標籤：Homicide、Courts、Domestic Violence
+
+
+---
+### Why criminals use a Chinese-developed online tool to 'supercharge' cyber attacks
+
+*2026-12-23 02:14｜Jason Fang*
+
+Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.
+
+標籤：Cyber Security、AI、National Security、Cyber Crime
+
+
+---
+### Twin sisters and children earn karate black belt on same day
+
+*2026-12-23 02:07｜Jessica Stewart*
+
+There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.
+
+標籤：Karate
+
+
+---
 ### Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96
 
 *2026-12-23 02:01*
 
 Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.
 
-標籤：Actors、Arts, Culture and Entertainment、Movies
+標籤：Actors、Movies、Arts, Culture and Entertainment
 
 
 ---
@@ -28,7 +88,7 @@ Police allege a 16-year-old girl freed herself and called Triple Zero from a pub
 
 
 ---
-### What is MERS virus detected in China and is there cause for concern?
+### What you need to know about MERS virus detected in China
 
 *2026-12-23 01:25｜Claire Campbell*
 
@@ -62,7 +122,7 @@ Police have arrested two teenagers over a fatal daylight shooting at a Sydney pu
 
 *2026-12-23 01:09｜Rosanne Maloney*
 
-Police say the man, who was wanted on a warrant, was armed with a machete when they arrived on scene.
+Police say the man, who was wanted on a warrant, was armed with a machete when they arrived at the scene.
 
 標籤：Police
 
@@ -185,63 +245,3 @@ It marks a significant milestone in Ukraine's wartime efforts to build up its mi
 The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.
 
 標籤：Orchestral Music、Community Organisations
-
-
----
-### Tensions rise over nursing change in isolated community
-
-*2026-12-22 22:31｜Jack Colantuono and Mim Hook*
-
-Residents of a rural town in Victoria are calling for the return of a dedicated community nurse after a long-standing local service was replaced with a district nursing model.
-
-標籤：Nurses、Doctors and Medical Professionals
-
-
----
-### South Gippsland boy excited to finally feel earthquake after months of tremors
-
-*2026-12-22 22:29｜Bec Symons*
-
-While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.
-
-標籤：Earthquakes
-
-
----
-### Durant 'heartbroken' after Nike split, reports LeBron James could be next
-
-*2026-12-22 22:24*
-
-Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.
-
-標籤：Basketball、Sport
-
-
----
-### Trump library foundation to buy Red Cross HQ for White House expansion
-
-*2026-12-22 22:05*
-
-US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
-
-標籤：World Politics
-
-
----
-### Seabed sand mining plan still worrying locals despite minister's sign-off
-
-*2026-12-22 22:00｜Natasha Clark*
-
-Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.
-
-標籤：Mining Environmental Issues、Mineral Sands
-
-
----
-### Launceston historic mill damaged in bushfire emergency
-
-*2026-12-22 21:38｜Emily Smith*
-
-Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.
-
-標籤：Fires

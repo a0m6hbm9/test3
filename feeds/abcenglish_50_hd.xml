@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T02:01:18+00:00</updated>
+  <updated>2026-12-23T02:42:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,97 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/murder-manslaughter-charges-laid-child-death-northern-tasmania/107531894</id>
+    <title>Breaking: Tasmanian man, woman charged over death of child</title>
+    <updated>2026-12-23T02:42:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/murder-manslaughter-charges-laid-child-death-northern-tasmania/107531894"/>
+    <summary>Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.</summary>
+    <category term="Crime"/>
+    <published>2026-12-23T02:42:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/teen-charged-fatal-narre-warren-crash-denies-street-racing/107531694</id>
+    <title>Teen charged over crash that killed pregnant woman denies street racing</title>
+    <updated>2026-12-23T02:32:34+00:00</updated>
+    <author>
+      <name>Alexandra Alvaro</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court for a brief first hearing, charged with dangerous driving causing death.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/teen-charged-fatal-narre-warren-crash-denies-street-racing/107531694"/>
+    <summary>Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court for a brief first hearing, charged with dangerous driving causing death.</summary>
+    <category term="Courts"/>
+    <category term="Crime"/>
+    <published>2026-12-23T02:32:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526</id>
+    <title>Clint Eastwood had few lines in movies but was widely quoted</title>
+    <updated>2026-12-23T02:22:18+00:00</updated>
+    <author>
+      <name>Mawunyo Gbogbo and Rod Quinn</name>
+    </author>
+    <content type="html"><![CDATA[<p>From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines that will go down in pop culture history.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526"/>
+    <summary>From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines that will go down in pop culture history.</summary>
+    <category term="Actors"/>
+    <category term="Popular Culture"/>
+    <category term="Celebrities"/>
+    <category term="Movies"/>
+    <category term="Death and Dying"/>
+    <published>2026-12-23T02:22:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/sa-young-woman-not-guilty-of-murdering-father-boxing-day/107531462</id>
+    <title>SA woman found guilty of manslaughter for fatally stabbing father</title>
+    <updated>2026-12-23T02:22:08+00:00</updated>
+    <author>
+      <name>Eva Blandis</name>
+    </author>
+    <content type="html"><![CDATA[<p>A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/sa-young-woman-not-guilty-of-murdering-father-boxing-day/107531462"/>
+    <summary>A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.</summary>
+    <category term="Homicide"/>
+    <category term="Courts"/>
+    <category term="Domestic Violence"/>
+    <published>2026-12-23T02:22:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438</id>
+    <title>Why criminals use a Chinese-developed online tool to 'supercharge' cyber attacks</title>
+    <updated>2026-12-23T02:14:12+00:00</updated>
+    <author>
+      <name>Jason Fang</name>
+    </author>
+    <content type="html"><![CDATA[<p>Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438"/>
+    <summary>Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.</summary>
+    <category term="Cyber Security"/>
+    <category term="AI"/>
+    <category term="National Security"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-23T02:14:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100</id>
+    <title>Twin sisters and children earn karate black belt on same day</title>
+    <updated>2026-12-23T02:07:13+00:00</updated>
+    <author>
+      <name>Jessica Stewart</name>
+    </author>
+    <content type="html"><![CDATA[<p>There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/qld-logan-family-earn-karate-black-belts-together/107505100"/>
+    <summary>There were tears of joy and relief when Logan twin sisters Kylie Shanahan and Renee Hurley and Renee's children were presented with their belts.</summary>
+    <category term="Karate"/>
+    <published>2026-12-23T02:07:13+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980</id>
     <title>Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96</title>
@@ -19,8 +110,8 @@
     <link href="https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980"/>
     <summary>Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.</summary>
     <category term="Actors"/>
-    <category term="Arts, Culture and Entertainment"/>
     <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-23T02:01:18+00:00</published>
   </entry>
   <entry>
@@ -55,7 +146,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252</id>
-    <title>What is MERS virus detected in China and is there cause for concern?</title>
+    <title>What you need to know about MERS virus detected in China</title>
     <updated>2026-12-23T01:25:24+00:00</updated>
     <author>
       <name>Claire Campbell</name>
@@ -108,10 +199,10 @@
     <author>
       <name>Rosanne Maloney</name>
     </author>
-    <content type="html"><![CDATA[<p>Police say the man, who was wanted on a warrant, was armed with a machete when they arrived on scene.
+    <content type="html"><![CDATA[<p>Police say the man, who was wanted on a warrant, was armed with a machete when they arrived at the scene.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/queensland-police-shoot-man-armed-with-machete/107531330"/>
-    <summary>Police say the man, who was wanted on a warrant, was armed with a machete when they arrived on scene.</summary>
+    <summary>Police say the man, who was wanted on a warrant, was armed with a machete when they arrived at the scene.</summary>
     <category term="Police"/>
     <published>2026-12-23T01:09:15+00:00</published>
   </entry>
@@ -282,86 +373,5 @@
     <category term="Orchestral Music"/>
     <category term="Community Organisations"/>
     <published>2026-12-22T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992</id>
-    <title>Tensions rise over nursing change in isolated community</title>
-    <updated>2026-12-22T22:31:07+00:00</updated>
-    <author>
-      <name>Jack Colantuono and Mim Hook</name>
-    </author>
-    <content type="html"><![CDATA[<p>Residents of a rural town in Victoria are calling for the return of a dedicated community nurse after a long-standing local service was replaced with a district nursing model.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992"/>
-    <summary>Residents of a rural town in Victoria are calling for the return of a dedicated community nurse after a long-standing local service was replaced with a district nursing model.</summary>
-    <category term="Nurses"/>
-    <category term="Doctors and Medical Professionals"/>
-    <published>2026-12-22T22:31:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626</id>
-    <title>South Gippsland boy excited to finally feel earthquake after months of tremors</title>
-    <updated>2026-12-22T22:29:56+00:00</updated>
-    <author>
-      <name>Bec Symons</name>
-    </author>
-    <content type="html"><![CDATA[<p>While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626"/>
-    <summary>While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.</summary>
-    <category term="Earthquakes"/>
-    <published>2026-12-22T22:29:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716</id>
-    <title>Durant 'heartbroken' after Nike split, reports LeBron James could be next</title>
-    <updated>2026-12-22T22:24:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716"/>
-    <summary>Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-22T22:24:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636</id>
-    <title>Trump library foundation to buy Red Cross HQ for White House expansion</title>
-    <updated>2026-12-22T22:05:16+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636"/>
-    <summary>US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-22T22:05:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216</id>
-    <title>Seabed sand mining plan still worrying locals despite minister's sign-off</title>
-    <updated>2026-12-22T22:00:48+00:00</updated>
-    <author>
-      <name>Natasha Clark</name>
-    </author>
-    <content type="html"><![CDATA[<p>Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216"/>
-    <summary>Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.</summary>
-    <category term="Mining Environmental Issues"/>
-    <category term="Mineral Sands"/>
-    <published>2026-12-22T22:00:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484</id>
-    <title>Launceston historic mill damaged in bushfire emergency</title>
-    <updated>2026-12-22T21:38:58+00:00</updated>
-    <author>
-      <name>Emily Smith</name>
-    </author>
-    <content type="html"><![CDATA[<p>Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484"/>
-    <summary>Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.</summary>
-    <category term="Fires"/>
-    <published>2026-12-22T21:38:58+00:00</published>
   </entry>
 </feed>

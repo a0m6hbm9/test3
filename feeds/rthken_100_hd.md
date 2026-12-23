@@ -1,20 +1,40 @@
-### Society should come together in combating scams
+### Hollywood icon Clint Eastwood dies at 96
 
-*2026-12-23 08:24*
+*2026-12-23 10:33*
 
 added by RTHK
 
-Society should come together in combating scams
+Hollywood icon Clint Eastwood dies at 96
 
-2026-12-23 HKT 08:24
+2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882474_1_20261222165621.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
 
-Hong Kong Anti-Fraud Alliance would launch a cybersecurity support scheme for NGOs in the upcoming holiday season to prepare for increased cybersecurity risks. Photo: RTHK.
+Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
-Lawmaker Johnny Ng speaks to Bobo Ho
+Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age of 96. The lean, laconic film giant evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the director of "Unforgiven,” "Million Dollar Baby” and other anguished portraits of a violent and unfathomable world. Eastwood's death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. A television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera. As a performer, Eastwood was heir to John Wayne as the embodiment of charismatic ruggedness, muttered straight talk and frontier justice. As a filmmaker, he mastered an understated, thoughtful style that appealed to actors, critics and audiences and served him well whether the setting was the Old West (“Unforgiven”), the streets of Boston (“Mystic River”) or the island of Iwo Jima (“Flags of Our Fathers”). (AP)
 
-The government, business sector and people should work together to combat data breaches and scams, lawmaker Johnny Ng said on Tuesday,. He made the call after a spate of recent data leakages in Hong Kong led to to "precision-fraud" cases. One such case involves Lai, a Hong Kong Youtuber also known as Chan 22 who shared his trauma of falling victim. The scammers who targeted him, he said, were able to cite accurate details of his recent purchase of a piece of furniture when they called to say the company had mistakenly sent him an on-display item. Promising to process a refund to his bank account, the scammers caused him to lose a total of HK$1.5 million. Hong Kong Anti-Fraud Alliance member and barrister Andy Chan said such fraud victims can, under the Personal Data (Privacy) Ordinance, file a civil claim in regards to losses that occurred as a consequence of data breaches. The Personal Commissioner for Personal Data, he said, can also provide legal support. Chan said the alliance is currently helping Lai to seek compensation for his losses through legal proceedings under the ordinance. Another alliance member, cybersecurity consultant Steve Pang, said recent AI developments have increased online risks that are likely to be further exacerbated during the upcoming holiday season. He said the alliance would launch a cybersecurity scan and surveillance support scheme to provide support for non-governmental organisations, offering free scans and assessments, as well as 24-hour surveillance for the coming three months. In regards to a 48-hour mandatory breach notification period proposed as part of amendments to the Personal Data (Privacy) Ordinance, Johnny Ng said he supported the updates. "I think it's natural and reasonable in order to let the organisation or company to have a reasonable time frame to investigate the case and report the potential leakage, as well as letting the citizens know the possible risks, in order to minimise the potential loss," he said. Ng, who is also a convenor of the alliance, emphasized that the responsibility for combating scams and data breaches should be borne by all stakeholders and that society should be prepared for more "precision fraud" attempts during the holidays.
+Edited by Altis Wong
+
+
+---
+### Trump ponders veto on bill to curb chip exports
+
+*2026-12-23 10:02*
+
+added by RTHK
+
+Trump ponders veto on bill to curb chip exports
+
+2026-12-23 HKT 10:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
+
+China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
+
+US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips, a day after Congress passed legislation for tighter restrictions that prompted a rebuke from Beijing. "We'll see," Trump told reporters at his Mar-a-Lago estate in Florida when asked if he would sign the legislation approved by lawmakers on Monday. "We're looking at it now. I just got it." China and the European Union both hit out at the proposed curbs, which come weeks after it was revealed that the CEO of artificial intelligence giant Nvidia, Jensen Huang, had affair with a woman who some in the US said was linked to Chinese intelligence. Beijing has strongly denied she was an intelligence asset. China on Tuesday accused the US of undermining international rules and threatened "countermeasures" after Congress passed the tighter export controls. The measures, which Congress passed unanimously this week, could endanger a fragile trade truce between the world's top two economies. EU Commission President Ursula von der Leyen also expressed concern and called for talks with Washington. Netherlands-based chips maker ASML also criticised the legislation and said it was "concerned" the restrictions could exacerbate global semiconductor shortages, "affecting companies and industries across the United States, Europe and other economies". On Tuesday, a report from The New York Times also claimed that Iran illegally accessed American chips through intermediaries in Southeast Asia. Iranian drones inspected by US intelligence contained chips made by Nvidia, the Times reported. Among the equipment identified were Jetson Thor chips, which contain Blackwell processors, some of Nvidia's most advanced AI processors. (AFP)
+
+Edited by Altis Wong
 
 
 ---
@@ -1957,21 +1977,5 @@ Cost, war, AI curbs top plans for Dems in new Congress
 Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
 
 Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular Iran war and put limits on AI, as he laid out the party's priorities for the new Congress. "In 16 days, folks, this Congress stops working for Donald Trump and starts working for the American people," he told a news conference alongside other Senate Democrats on Friday. "We'll open the Congress with simple, impactful bills that can pass both chambers quickly, to show Americans we can deliver and deliver fast," he said. "If it takes more than a sentence to explain what the bill does for a working family, it's not ready." Key goals include lowering costs, reining in corruption, restraining the war against Iran, working to demilitarise US Immigration and Customs Enforcement and putting guardrails on AI, which "must be our highest priority". Trump has staunchly defended the Iran war as necessary to keep Tehran from acquiring a nuclear bomb and has opposed restrictions on AI, setting up a showdown with Democrats over those and other issues. Democrats won sweeping majorities in both chambers of Congress in midterm elections last month in a stinging rebuke to Trump's Republican Party. Both Trump and Vice President JD Vance have blamed the election losses on the unpopularity of the war against Iran, which the United States and Israel launched in late February and which sharply increased prices in the US, especially of fuel. (AFP)
-
-Edited by Edmond Fong
-
-
----
-### Cold weather warning in force
-
-*2026-12-19 16:22*
-
-added by RTHK
-
-Cold weather warning in force
-
-2026-12-19 HKT 16:22
-
-The Hong Kong Observatory issued the cold weather warning at 11.45am on Saturday. Rain is expected as a cold front moves across the coast of Guangdong with temperatures forecast to drop further later in the day. Urban temperatures are expected to fall to around 10 to 11 degrees Celsius on Sunday and Monday. "Temperatures over high ground may even be close to the freezing point," the observatory said. The Social Welfare Department is reminding the elderly to take precautions during the cold spell and urging residents to check on neighbours who live alone. The Department of Health has also urged people with chronic illnesses, especially those with untreated hypothyroidism, to take extra care to stay warm in the cold weather. The observatory forecasts temperature to go up above 20 degrees by next week.
 
 Edited by Edmond Fong

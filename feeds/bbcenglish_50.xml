@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T01:39:26+00:00</updated>
+  <updated>2026-12-23T02:35:21+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,24 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6vgglnmgjymo</id>
-    <title>Police hunt seventh suspect in Joanne Young case</title>
-    <updated>2026-12-22T19:01:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
+    <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
+    <title>Clint Eastwood: Giant of American cinema who spent decades at the top</title>
+    <updated>2026-12-23T02:27:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6vgglnmgjymo"/>
-    <summary>Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.</summary>
-    <published>2026-12-22T19:01:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
-    <title>What we know about Ukraine's new ballistic missile</title>
-    <updated>2026-12-22T20:04:03+00:00</updated>
-    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
-    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
-    <published>2026-12-22T20:04:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o"/>
+    <summary>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.</summary>
+    <published>2026-12-23T02:27:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
@@ -51,24 +41,34 @@
     <published>2026-12-23T00:36:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn00er4ddzzo</id>
-    <title>Teenager found with fatal stab wounds after crash</title>
-    <updated>2026-12-22T17:14:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Police were called to reports of a crash and found a 17-year-old with stab wounds.
+    <id>https://www.bbc.co.uk/news/articles/c6vgglnmgjymo</id>
+    <title>Police hunt seventh suspect in Joanne Young case</title>
+    <updated>2026-12-22T19:01:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn00er4ddzzo"/>
-    <summary>Police were called to reports of a crash and found a 17-year-old with stab wounds.</summary>
-    <published>2026-12-22T17:14:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6vgglnmgjymo"/>
+    <summary>Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.</summary>
+    <published>2026-12-22T19:01:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn003y2p407o</id>
-    <title>New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda</title>
-    <updated>2026-12-22T22:17:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
+    <title>What we know about Ukraine's new ballistic missile</title>
+    <updated>2026-12-22T20:04:03+00:00</updated>
+    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn003y2p407o"/>
-    <summary>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</summary>
-    <published>2026-12-22T22:17:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
+    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
+    <published>2026-12-22T20:04:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o</id>
+    <title>No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</title>
+    <updated>2026-12-23T02:16:02+00:00</updated>
+    <content type="html"><![CDATA[<p>In his first meeting with the US president, the new Israeli prime minister described the Trump as the "best friend of Israel".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"/>
+    <summary>In his first meeting with the US president, the new Israeli prime minister described the Trump as the "best friend of Israel".</summary>
+    <published>2026-12-23T02:16:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/ck300l8rm0reo</id>
@@ -79,6 +79,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/ck300l8rm0reo"/>
     <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
     <published>2026-12-23T01:32:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmn00er4ddzzo</id>
+    <title>Teenager found with fatal stab wounds after crash</title>
+    <updated>2026-12-22T17:14:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Police were called to reports of a crash and found a 17-year-old with stab wounds.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmn00er4ddzzo"/>
+    <summary>Police were called to reports of a crash and found a 17-year-old with stab wounds.</summary>
+    <published>2026-12-22T17:14:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo</id>
@@ -101,16 +111,6 @@
     <published>2026-12-22T21:55:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
-    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
-    <updated>2026-12-22T20:27:10+00:00</updated>
-    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
-    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
-    <published>2026-12-22T20:27:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cq988yn96773o</id>
     <title>SpaceX makes historic double catch of Starship rocket</title>
     <updated>2026-12-22T20:13:34+00:00</updated>
@@ -119,6 +119,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cq988yn96773o"/>
     <summary>The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.</summary>
     <published>2026-12-22T20:13:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cly2nxk1dxgo</id>
+    <title>In pictures: Clint Eastwood's life on screen and off</title>
+    <updated>2026-12-23T02:35:21+00:00</updated>
+    <content type="html"><![CDATA[<p>See images from his most famous films and a life that took him from the Oscars to the White House.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cly2nxk1dxgo"/>
+    <summary>See images from his most famous films and a life that took him from the Oscars to the White House.</summary>
+    <published>2026-12-23T02:35:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c61wr217njx2o</id>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo"/>
     <summary>The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.</summary>
     <published>2026-12-22T17:18:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6vggln8l99do</id>
-    <title>Why are tensions high between the US and Cuba right now?</title>
-    <updated>2026-12-22T21:44:53+00:00</updated>
-    <content type="html"><![CDATA[<p>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6vggln8l99do"/>
-    <summary>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.</summary>
-    <published>2026-12-22T21:44:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
@@ -241,6 +241,16 @@
     <published>2026-12-22T22:37:13+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cjr44xq451gwo</id>
+    <title>PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch</title>
+    <updated>2026-12-22T20:27:10+00:00</updated>
+    <content type="html"><![CDATA[<p>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cjr44xq451gwo"/>
+    <summary>She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.</summary>
+    <published>2026-12-22T20:27:10+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cre33wvjq8qno</id>
     <title>Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</title>
     <updated>2026-12-22T21:32:03+00:00</updated>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o"/>
     <summary>Maradona died while recovering at home from brain surgery to remove a blood clot.</summary>
     <published>2026-12-22T17:58:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2006njw6vjo</id>
-    <title>Deported foosball champ back in UK for Christmas</title>
-    <updated>2026-12-22T17:59:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2006njw6vjo"/>
-    <summary>Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.</summary>
-    <published>2026-12-22T17:59:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

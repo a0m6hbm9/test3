@@ -38,7 +38,7 @@
 
 不过，他同时表达了对美国很快将主导芯片市场的信心。他说：“在很短的时间内，全球生产的芯片中，可能将有50%产自美国。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_d61c25960530987730b258f8599136fd.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称芯片在中国台湾制造：美国算盘与“弃台”信号 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称芯片在中国台湾制造：美国算盘与“弃台”信号 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 特朗普称芯片在中国台湾制造：美国算盘与“弃台”信号
 
@@ -764,7 +764,7 @@
 
 战报指出，俄军“第聂伯”军队集团部队继续消灭在扎波罗热州基洛沃居民点被包围的敌军，挫败了乌军在扎波罗热州奥达罗夫卡居民点的突围企图。过去一昼夜，乌军在该方向损失达20名军人、4辆汽车和2座电子战站。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/0d/1068371507_0:0:2966:1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0d%2F1068371507_0%3A0%3A2966%3A1186_1920x0_80_0_0_2aa39995a081d13ebab7b72b4c372d9d.jpg&q=75"></div><p align="center"><em>俄军在扎波罗热击中一座用于运送乌军物资的桥梁 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄军在扎波罗热击中一座用于运送乌军物资的桥梁
 
@@ -864,23 +864,21 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 美五角大楼通报培训外国军人合同
+### 英国首相：英国缺乏中国式政治规划
 
-*2026-12-22 10:34｜俄罗斯卫星通讯社*
+*2026-12-23 08:09｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社华盛顿12月22日电 五角大楼发布消息称，已与安克雷奇一家公司签订合同，在美国空军基地培训外国军人，其中包括乌克兰军人。
+俄罗斯卫星通讯社莫斯科12月23日电 英国首相安迪·伯纳姆表示，英国缺乏中国那样的政治规划水平。
 
-五角大楼表示："阿拉斯加州安克雷奇市的Old Harbor Solutions公司获得一份价值3010万美元的合同，该合同规定为空军安全援助体系框架内的培训项目提供人员支持。"
+伯纳姆在英国喜剧播客节目《育儿地狱》（Parenting Hell）中说：“我认为他们（中国）确实有某种清晰方针，不是吗？整个国家都知道：‘好，就这样，这就是我们在做的事。’我认为我们缺少这一点。”
 
-消息称，合同涉及国际培训服务及综合项目管理。指出，工作将在得克萨斯州空军基地执行，合同预计于2032年1月31日完成。
+伯纳姆在播客中讲述，他在G20峰会期间与中国国家主席习近平会面。交谈中，习近平告诉伯纳姆，中国正在完成第十五个五年发展规划。首相则向中国国家主席表示，英国正开始实施一项十年发展计划，并“试图赶上”中国。
 
-五角大楼列出了该合同所支持的大约15个国家，其中包括乌克兰。
+周四（12月17日），伯纳姆提出了英国十年发展计划。首相指出，计划措施包括保障英国人体面住房，加强国家对供水公司的监管，降低公共交通票价以及发展能源基础设施。此外，伯纳姆承诺努力恢复工业潜力、改革社会保障体系并实行权力下放。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441760_0%3A410%3A3067%3A1637_1920x0_80_0_0_6098e498728c0617ef262e136a6952de.jpg&q=75"></div><p align="center"><em>黑客揭露乌克兰军事研发平台与五角大楼的关联 - 俄罗斯卫星通讯社, 1920, 07.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101676/14/1016761431_0:477:2738:1572_1920x0_80_0_0_38e5ed295c39ff35adf937effb0d2952.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国前首相：孤立中国注定不会成功 - 俄罗斯卫星通讯社, 1920, 24.06.2025</em></p>
 
-黑客揭露乌克兰军事研发平台与五角大楼的关联
-
-標籤：国际、美国、培训、外国军队、乌克兰
+標籤：国际、英国、规划、中国、双边关系
 
 
 ---
@@ -974,17 +972,17 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 专家：俄中民办高校联盟为两国整体教育合作注入新动能
+### 中国专家：俄中民办高校联盟为两国教育合作注入新动能
 
-*2026-12-22 18:04｜俄罗斯卫星通讯社*
+*2026-12-22 18:04｜更新：2026-12-23 10:50｜俄罗斯卫星通讯社*
 
-早前俄中两国成立民办高校联盟。该联盟将联合俄中两国民办高校，助力两国高校建立稳固联系、拓展合作及学术交流与人文往来，并推动联合项目实施。
+早前，俄中两国民办高校成立了联盟。该联盟将联合两国民办高校，助力两国高校建立稳固联系、拓展合作、深化学术交流与人文往来，并推动合作项目落地实施。
 
-在“今日俄罗斯”国际媒体集团举行的新闻发布会上表示：“中俄民办高校联盟的成立，将分散的校企交流互动升级为制度化、平台化、规模化和多边协同。联盟搭建起办学经验互鉴互学的新平台，开辟数字教育协同创新的新赛道，架起两国青年深度交往的新桥梁，为中俄整体注入新动能。”
+在“今日俄罗斯”国际媒体集团举行的新闻发布会上表示：“中俄民办高校联盟的成立，将分散的校企交流互动升级为制度化、平台化、规模化和多边协同机制。为办学经验互鉴互学搭建新平台，开拓数字教育协同创新新路径，架起两国青年深入交流的新桥梁，为中俄注入新动能。”
 
-他指出，民办高校是中俄高等教育体系中极具活力的重要组成部分，双方共同拥有机制灵活、贴近产业、快速响应市场需求的鲜明优势。
+他指出：民办高校是中俄高等教育体系中极具活力的重要组成部分，双方都具有机制灵活、贴近产业、快速响应市场需求的鲜明优势。
 
-俄中民办高校联盟的成立标志着中俄民办高校多边合作平台的正式成立。这是落实中俄人文交流共识的务实之举，填补了中俄高等教育合作在民办高校领域的空白，承载着特殊而重要的时代价值。
+俄中民办高校联盟的成立，标志着中俄民办高校多边合作平台正式建立。这是落实中俄人文交流共识的务实之举，该联盟的成立‌填补了中俄高等教育合作在民办高校领域的空白，具有特殊而重要的时代价值。
 
 根据俄中两国领导人的决定，2026至2027年被宣布为俄中教育年。
 
@@ -1130,24 +1128,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 英国首相：英国缺乏中国式政治规划
-
-*2026-12-23 08:09｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月23日电 英国首相安迪·伯纳姆表示，英国缺乏中国那样的政治规划水平。
-
-伯纳姆在英国喜剧播客节目《育儿地狱》（Parenting Hell）中说：“我认为他们（中国）确实有某种清晰方针，不是吗？整个国家都知道：‘好，就这样，这就是我们在做的事。’我认为我们缺少这一点。”
-
-伯纳姆在播客中讲述，他在G20峰会期间与中国国家主席习近平会面。交谈中，习近平告诉伯纳姆，中国正在完成第十五个五年发展规划。首相则向中国国家主席表示，英国正开始实施一项十年发展计划，并“试图赶上”中国。
-
-周四（12月17日），伯纳姆提出了英国十年发展计划。首相指出，计划措施包括保障英国人体面住房，加强国家对供水公司的监管，降低公共交通票价以及发展能源基础设施。此外，伯纳姆承诺努力恢复工业潜力、改革社会保障体系并实行权力下放。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101676/14/1016761431_0:477:2738:1572_1920x0_80_0_0_b32a4673c172b819eca70b7860796057.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国前首相：孤立中国注定不会成功 - 俄罗斯卫星通讯社, 1920, 24.06.2025</em></p>
-
-標籤：国际、英国、规划、中国、双边关系
-
-
----
 ### 俄气：预计2050年中国天然气消费量增长最显著
 
 *2026-12-23 00:39｜更新：2026-12-23 03:40｜俄罗斯卫星通讯社*
@@ -1206,7 +1186,7 @@ MIA „Rossiya Segodnya“
 
 与此同时，国际分析师预计经济动能将有所放缓：2027年增速降至4.3%，2028年降至4.2%。主要原因包括出口增速回落、房地产市场持续结构性调整。世界银行评估认为，居民消费支出增长总体将保持稳定，中国政府推出的各项额外社会保障政策仍将持续发挥作用。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/06/09/1065895827_0:388:3186:1662_1920x0_80_0_0_09dcc5cc415fe7f845ef982cbccf82dd.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>金砖国家 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/06/09/1065895827_0:388:3186:1662_1920x0_80_0_0_f2fcf37631b8d7768a58fc9d1fa91045.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金砖国家 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 专家：2027年担任金砖国家轮值主席国的中国将重点关注具体项目和安全问题
 
@@ -1292,7 +1272,7 @@ MIA „Rossiya Segodnya“
 
 11月当月，中俄贸易额为289.44亿美元。其中，中国对俄罗斯出口123亿美元，中国自俄罗斯进口166.44亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/02/1064316669_0:410:3072:1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中俄贸易冲刺2800亿美元，迈向更高质量合作 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A410%3A3072%3A1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg&q=75"></div><p align="center"><em>中俄贸易冲刺2800亿美元，迈向更高质量合作 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
 
 中俄贸易冲刺2800亿美元，迈向更高质量合作
 
@@ -1314,7 +1294,7 @@ MIA „Rossiya Segodnya“
 
 据悉，日中经济协会已开始面向包括日本经济团体联合会、日本商工会议所在内的会员团体和企业，征集参加2027年3月下旬访华团的人员。虽然目前尚不确定能否实现与中国领导层的会面，但已经启动正式决定派团前的相关准备工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074233150_0%3A55%3A1270%3A563_1920x0_80_0_0_2c3c3a2c09157a8287c3756460cb0b36.jpg&q=75"></div><p align="center"><em>习近平与高市早苗握手 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074233150_0:55:1270:563_1920x0_80_0_0_2c3c3a2c09157a8287c3756460cb0b36.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平与高市早苗握手 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 媒体：日本请求美国安排高市早苗G20峰会座位靠近习近平
 
@@ -1332,7 +1312,7 @@ MIA „Rossiya Segodnya“
 
 郭嘉昆对此指出：“‘签证武器化’和恐吓手段阻挡不了中拉友好合作的大势，只会进一步坚定中拉人民双向奔赴的意愿。和加勒比国家都是主权独立国家，不是任何人的‘后院’，有权自主选择发展道路和合作伙伴。中拉合作没有地缘算计。我们奉劝美方抛弃意识形态偏见，停止搞‘泛安全化’，停止恐吓胁迫，停止干涉他国内政，停止干扰中拉正常合作，切实落实两国元首达成的重要共识，共同构建基于尊重、公平、对等的中美建设性战略稳定关系。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102702%2F87%2F1027028735_0%3A272%3A1002%3A673_1920x0_80_0_0_b3fb29ec0fe060e0ca6893cec0d54314.jpg&q=75"></div><p align="center"><em>拉丁美洲 - 俄罗斯卫星通讯社, 1920, 10.07.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102702/87/1027028735_0:272:1002:673_1920x0_80_0_0_e2c065d0f7290801ec026b794f4871d3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>拉丁美洲 - 俄罗斯卫星通讯社, 1920, 10.07.2026</em></p>
 
 俄会展基金会：美国对中国在拉美投资感到担忧
 
@@ -1356,7 +1336,7 @@ MIA „Rossiya Segodnya“
 
 发言人最后强调：“中方强烈敦促美方认真倾听包括美企在内的各方合理诉求，正视全球产供链高度依存的现实，遵守国际经贸规则，尊重市场经济规律，立即停止错误做法，与中方相向而行，共同落实好两国元首重要共识。如美方一意孤行，中方必将坚决采取措施予以反制，坚定维护国家主权、安全、发展利益，维护全球产供链安全韧性，保护中国企业正当权益。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102080%2F80%2F1020808054_0%3A379%3A3227%3A1670_1920x0_80_0_0_a1454ea104581a9a6e7b69d3d5f596eb.jpg&q=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:379:3227:1670_1920x0_80_0_0_a1454ea104581a9a6e7b69d3d5f596eb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 美国众议院支持加强对人工智能芯片出口的管制
 
@@ -1382,7 +1362,7 @@ MIA „Rossiya Segodnya“
 
 这些关税对法国、意大利、荷兰、丹麦和爱尔兰的影响最大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103037%2F69%2F1030376989_0%3A412%3A3059%3A1636_1920x0_80_0_0_2fff3561b2c10026beb613c212d09b44.jpg.webp&q=75"></div><p align="center"><em>专家：中国对欧盟乳制品征税出于产业保护与贸易博弈双重考量 - 俄罗斯卫星通讯社, 1920, 14.02.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103037/69/1030376989_0:412:3059:1636_1920x0_80_0_0_46bafd4cf7632c85afa714dac474d7f1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：中国对欧盟乳制品征税出于产业保护与贸易博弈双重考量 - 俄罗斯卫星通讯社, 1920, 14.02.2026</em></p>
 
 专家：中国对欧盟乳制品征税出于产业保护与贸易博弈双重考量
 
@@ -1448,7 +1428,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:0:3640:2048_1920x0_80_0_0_41352562961046b3d098eb2c98bfe3c8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:0:3640:2048_1920x0_80_0_0_744aea0a18d43cf98288ca24f69b4286.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯外交部发布消息称，俄罗斯外交部第一副部长格奥尔吉•鲍里先科与沙特阿拉伯副外交大臣瓦利德•胡莱吉就也门和波斯湾地区局势进行了讨论。
 
@@ -1456,7 +1436,7 @@ MIA „Rossiya Segodnya“
 
 此外，双方在会晤中强调了红海、曼德海峡和霍尔木兹海峡航行安全的重要性。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/01/0d/1047088395_0:21:3071:1249_1920x0_80_0_0_2b5c0ede172ce3f9e0b30a837d6e0e8b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/01/0d/1047088395_0:21:3071:1249_1920x0_80_0_0_5d9351880e14c1fa64879949b3d48484.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 03.11.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -1688,7 +1668,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexander Kryazhev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/1c/1039616981_0:1:3310:1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：基辅政权在谈判过程中没有表现出多大的灵活性 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F1c%2F1039616981_0%3A1%3A3310%3A1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg&q=75"></div><p align="center"><em>克宫：基辅政权在谈判过程中没有表现出多大的灵活性 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统新闻秘书佩斯科夫表示，基辅政权在乌克兰调解谈判进程中没有表现出多大的灵活性。
 
@@ -1696,7 +1676,7 @@ MIA „Rossiya Segodnya“
 
 佩斯科夫就进程进展对媒体说：“至于后续，我们拭目以待。目前大家可以看到，基辅政权没有表现出多大的灵活性。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069615968_0:126:1025:536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069615968_0%3A126%3A1025%3A536_1920x0_80_0_0_6e660a73ba3f2f67e8432118ef32329d.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯希望新年后继续进行乌问题三方谈判 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄罗斯希望新年后继续进行乌问题三方谈判
 
@@ -1726,7 +1706,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:0:3074:1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A0%3A3074%3A1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg&q=75"></div><p align="center"><em>普京总统：世界上越来越多国家表示愿意与欧亚经济联盟合作 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 卫星通讯社莫斯科12月22日电 俄罗斯总统普京12月22日表示，世界上越来越多国家表示愿意与欧亚经济联盟合作。
 
@@ -1734,7 +1714,7 @@ MIA „Rossiya Segodnya“
 
 普京总统在大范围会议上说：“尊敬的各位同事，正如已经多次强调的那样，和我们的一体化行动正在受到海外的关注，越来越多的国家表示愿意与我们欧亚经济联盟建立互利关系，希望建立业务和商业联系。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/07/1072682877_0:310:3001:1510_1920x0_80_0_0_66191b0e9e9aa5fa1368455a6f628a35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F07%2F1072682877_0%3A310%3A3001%3A1510_1920x0_80_0_0_66191b0e9e9aa5fa1368455a6f628a35.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长
 
@@ -1766,7 +1746,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vladyslav Vodnev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/07/1072682877_0:66:3001:1754_1920x0_80_0_0_d56e3f690564211e05e25d4cf2f0be17.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F07%2F1072682877_0%3A66%3A3001%3A1754_1920x0_80_0_0_d56e3f690564211e05e25d4cf2f0be17.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟有效运转并在不断促进成员国的经济增长 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月22日电 卫星通讯社圣彼得堡12月22日电 俄罗斯总统普京表示，欧亚经济联盟有效运转，并在不断促进成员国的经济增长。
 
@@ -1798,7 +1778,7 @@ MIA „Rossiya Segodnya“
 
 兰特拉托娃补充说，有记录显示，基辅政权代表对俄罗斯战俘施以电击酷刑，并在他们身上烙上三叉戟印记。她说：“你知道，就像纳粹分子在苏联时期战争期间给俄罗斯士兵打烙印一样，现在同样的法西斯行径正在重演。他们用特制的烙铁在这些士兵身上印上三叉戟标记。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/04/0a/1058298793_0:410:3072:1639_1920x0_80_0_0_3c6c66c075cf518491adda02c31314f7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F0a%2F1058298793_0%3A410%3A3072%3A1639_1920x0_80_0_0_224af3135cca665eac0877e51331b730.jpg&q=75"></div><p align="center"><em>基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验
 
@@ -1832,7 +1812,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“所有这些都为我们每个国家带来实际回报，积极影响关键的宏观经济指标，并有助于确保我们经济的稳定与韧性。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758954_0:326:3075:1556_1920x0_80_0_0_391def2b92ad09d92428019fd30fa5cc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>独联体国家领导人的非正式峰会于周一在圣彼得堡拉开帷幕 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074758954_0%3A326%3A3075%3A1556_1920x0_80_0_0_391def2b92ad09d92428019fd30fa5cc.jpg&q=75"></div><p align="center"><em>独联体国家领导人的非正式峰会于周一在圣彼得堡拉开帷幕 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：必须支持非洲国家对与欧亚建立联络的意向
 
@@ -1864,13 +1844,13 @@ MIA „Rossiya Segodnya“
 
 欧亚经济联盟, 欧亚经济联盟国家, 俄罗斯, 普京, 国际, 国际关系
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074758653_0%3A336%3A3044%3A2048_1920x0_80_0_0_0a54092d45852b9843564f931c571751.jpg&q=75"></div><p align="center"><em>普京：俄罗斯重视与欧亚经济联盟所有成员国的伙伴关系 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074758653_0:336:3044:2048_1920x0_80_0_0_0a54092d45852b9843564f931c571751.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄罗斯重视与欧亚经济联盟所有成员国的伙伴关系 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯卫星通讯社圣彼得堡12月22日电 俄罗斯总统普京表示，俄罗斯重视与欧亚经济联盟所有成员国的伙伴关系。
 
 普京说：“俄罗斯高度重视与所有成员国的多方面建设性伙伴关系。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F16%2F1074759241_0%3A191%3A3178%3A1462_1920x0_80_0_0_1349dd90ebacf90285bf87f34636388e.jpg&q=75"></div><p align="center"><em>普京：欧亚经济联盟已确立作为多极世界中自给自足中心之一的地位 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074759241_0:191:3178:1462_1920x0_80_0_0_1349dd90ebacf90285bf87f34636388e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：欧亚经济联盟已确立作为多极世界中自给自足中心之一的地位 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 普京：欧亚经济联盟已确立作为多极世界中自给自足中心之一的地位
 
@@ -1904,7 +1884,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Dmitry Astakhov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074231744_755%3A333%3A3108%3A1657_1920x0_80_0_0_0ec8f64568fb659b12eb9c1b7342991d.jpg&q=75"></div><p align="center"><em>俄总理米舒斯京 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074231744_755:333:3108:1657_1920x0_80_0_0_0ec8f64568fb659b12eb9c1b7342991d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄总理米舒斯京 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄罗斯总理米哈伊尔·米舒斯京表示，俄罗斯计划将人工智能（AI）技术应用于人民经济和生活的各个领域，为此需要强大的算力支撑。
 
@@ -1914,7 +1894,7 @@ MIA „Rossiya Segodnya“
 
 米舒斯京强调：“重要的是，基础设施建设速度要跟上需求快速增长的步伐。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F01%2F1057397672_0%3A307%3A3790%3A1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/01/1057397672_0:307:3790:1823_1920x0_80_0_0_a2608e59d2094b275f84c6de8d5cf71c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
 
 俄外交部：联大通过俄罗斯提出的人工智能决议草案
 
@@ -1940,7 +1920,7 @@ MIA „Rossiya Segodnya“
 
 普京说：“所有这些都为我们每个国家带来实际回报，积极影响关键的宏观经济指标，并有助于确保我们经济的稳定与韧性。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069763206_0%3A410%3A3072%3A1639_1920x0_80_0_0_b30115df9a792a44d5381da7eb8887d0.jpg.webp&q=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069763206_0:410:3072:1639_1920x0_80_0_0_a091ac524e42adf230c110168d3e6e9a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 克宫：俄方出发点是亚美尼亚不会退出欧亚经济联盟
 
@@ -2026,7 +2006,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Ng Han Guan
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074476581_0%3A0%3A2501%3A1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg&q=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074476581_0:0:2501:1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月份俄罗斯继续减少中国啤酒进口，进口额较10月份下降25%，至403万美元。
 
@@ -2062,7 +2042,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Vitaly Timkiv
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101995%2F52%2F1019955232_0%3A330%3A2872%3A1945_1920x0_80_0_0_cb0965c5152dcd3760ad279411d89849.jpg&q=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101995/52/1019955232_0:330:2872:1945_1920x0_80_0_0_cb0965c5152dcd3760ad279411d89849.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯对华大麦出口创记录 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道，11月份俄罗斯对华大麦出口额达到创纪录的4590万美元。
 
@@ -2072,7 +2052,7 @@ MIA „Rossiya Segodnya“
 
 与此同时，玉米出口额下降超过一半，至170万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/02/1064316669_0:410:3072:1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A410%3A3072%3A1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg&q=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2422,6 +2402,56 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 美议员遭乌克兰公民死亡威胁，美国务院与FBI介入调查
+
+*2026-12-23 10:56｜俄罗斯卫星通讯社*
+
+美国国会众议院共和党籍议员安娜·宝琳娜·卢娜向俄罗斯卫星通讯社表示，美国国务院和联邦调查局（FBI）正在调查一名乌克兰公民针对她发出的暗杀威胁，并已就此与基辅方面取得联系。
+
+这名女议员12月10日曾称，一名乌克兰公民因她主张莫斯科与基辅达成和平协议而威胁将其杀害。当时她强调，乌克兰当局应当明白，美国领导层不会容忍此类行为。
+
+当被问及调查进展时，卢娜说：“当我们（美国立法者）收到死亡威胁时，直接介入此事的是国务院和联邦调查局。他们对此非常重视，并与乌克兰政府保持着沟通。”
+
+这位消息人士表示，她无法理解威胁者的逻辑，因为自己是在呼吁和平。
+
+这位女议员说：“我只是说，我们应当结束冲突，而他们（激进分子）却说：是啊，当然，我们要威胁杀人。这简直太疯狂了。”
+
+安娜·宝琳娜·卢娜一贯主张缓和。她此前曾对俄罗斯卫星通讯社表示，美国可以成为俄罗斯可靠的贸易伙伴和盟友。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0a/06/1067750493_0:103:1246:601_1920x0_80_0_0_4ac365d1a003587643a0f341742f0892.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄防空系统夜间击落251架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+
+美议员称不排除乌克兰问题达成协议前取消对俄制裁
+
+標籤：国际、美国、fbi、FBI
+
+
+---
+### 因出口管制违规风险标普将英伟达评级下调至“AA-”
+
+*2026-12-23 10:55｜俄罗斯卫星通讯社*
+
+国际评级机构标普全球评级（S&P Global Ratings）在新闻稿中指出，由于英伟达公司可能违反美国出口管制规定，标普全球将英伟达的信用评级从“AA”下调至“AA-”，评级展望为负面。
+
+标普表示：“潜在的出口管制违规行为以及正在进行的调查会降低信用信心。因此，我们将的长期发行人信用评级从‘AA’下调一档至‘AA-’，评级展望为负面。英伟达的短期发行人信用评级和商业票据评级均维持在‘A-1+’。”
+
+报告指出，评级下调的原因是管理和公司治理的风险上升：英伟达此前披露了内部控制重大缺陷，并宣布在出口合规调查期间，对其部分运往台湾的受监管产品进行了检查。
+
+标普报告强调，英伟达的竞争地位、技术领先优势和财务状况依然强劲，目前预计这些治理问题不会对其经营业绩或信用指标造成重大损害。
+
+标普同时指出，负面展望反映了近期事态的不确定性，如果进一步评估或正在进行的调查及相关披露的结果表明英伟达的声誉或业务前景受到重大损害，评级可能进一步下调。
+
+美国司法部此前曾报告多起美国人工智能（AI）芯片被出售给其他公司，然后这些芯片被运往中国的案例。今年3月，美国司法部起诉了三名嫌疑人，指控他们非法向中国转移价值25亿美元的美国服务器和先进的AI技术。
+
+图形处理器（GPU）制造商英伟达成立于1993年，该公司也从事人工智能的开发。总部位于加利福尼亚州圣克拉拉。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/0c/0b/1063106780_0:160:1204:642_1920x0_80_0_0_ad38e00d652b9cbde0abbf70126c0433.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>NVIDIA - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+
+英伟达股价因对华芯片供应调查相关消息上涨近9%
+
+標籤：国际、美国、公司、评级
+
+
+---
 ### 特朗普：以色列已不再需要美国财政援助
 
 *2026-12-23 08:29｜俄罗斯卫星通讯社*
@@ -2476,7 +2506,7 @@ Trump delivers remarks at the Peterbilt Motors Company in Denton, Texas
 
 该电视台报道，努内兹还下令，要求确保情报部门全面投入运作，并建立执法人员的“可见存在感”，特别是在商业街上，以防范抢劫风险。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102900/66/1029006691_0:0:1025:411_1920x0_80_0_0_e8392d172b9701e32d4bf6e09ed48af9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国内政部长：在12月19日的抗议活动共有800多人被逮捕 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102900/66/1029006691_0:0:1025:411_1920x0_80_0_0_e10763d09232673546df96db6b1bdec5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国内政部长：在12月19日的抗议活动共有800多人被逮捕 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 法国内政部长：在12月19日的抗议活动共有800多人被逮捕
 
@@ -2496,7 +2526,7 @@ Trump delivers remarks at the Peterbilt Motors Company in Denton, Texas
 
 他还强调，此次测试是人类历史上首次飞船在轨道飞行后完整返回。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/1c/1065714495_0:0:1350:541_1920x0_80_0_0_09b371a39cd29a464edf42eba8eb4974.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>“星舰”飞船 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/1c/1065714495_0:0:1350:541_1920x0_80_0_0_32b1601e591fba5ede915b7aeaffff96.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“星舰”飞船 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 標籤：国际、科技、航天、伊隆•马斯克
 
@@ -2534,7 +2564,7 @@ Trump delivers remarks at the Peterbilt Motors Company in Denton, Texas
 
 正如欧盟委员会主席乌尔苏拉·冯德莱恩此前宣布的那样，欧盟将于周二向乌克兰转移近 100 亿欧元，这是此前商定的 900 亿欧元贷款的一部分，这将使自 2022 年以来欧洲对基辅的支持总额达到 2660 亿欧元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102198/62/1021986281_0:150:1001:550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102198%2F62%2F1021986281_0%3A150%3A1001%3A550_1920x0_80_0_0_2eefe4b1b1c65c01c4ddb16221247c8a.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄外交部：德国试图通过支持基辅来掩盖乌克兰新纳粹主义的问题
 
@@ -2599,27 +2629,3 @@ Trump delivers remarks at the Peterbilt Motors Company in Denton, Texas
 <div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/08/1068764790_0:0:3072:1228_1920x0_80_0_0_8dd68d89de22fe52807df528910cc2eb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡拉斯：若无欧盟援助 乌克兰早已投降 - 俄罗斯卫星通讯社, 1920, 08.12.2026</em></p>
 
 標籤：国际、欧盟、乌克兰冲突、会谈
-
-
----
-### 美国航天局将在月球测试用于月夜条件下月球站运行的技术
-
-*2026-12-23 00:03｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社华盛顿12月22日电 美国国家航空航天局（NASA）表示，与Voyager Technologies公司签下合同，将在2029年前将诺斯罗普·格鲁曼公司（Northrop Grumman）研发的用于测试供电技术以及维持月球站在持续多日黑暗条件下运行能力技术的LID-1装置运送至月球。
-
-NASA发布消息说：“在计划进行的三次基础设施技术测试中的首次任务中将测试面向月夜、能够承受月球极端条件以及长达数日阴影期的系统。”
-
-合同金额约为1.6亿美元。合同涵盖试验装置的飞行前准备、进行测试并将其运送至月球南极地区。
-
-在后续测试中，计划检测电子设备及供电技术，这些技术将为月球站的各类设施提供电力保障。
-
-此外，NASA还向Astrolab、Max Space和Vast公司拨款约1350万美元，用于研究在21世纪30年代投入使用的月球站居住舱和物流舱间连接系统方案。
-
-今年10月，NASA领导层重申计划在2028年“阿耳忒弥斯4”号任务框架下实现宇航员登月。NASA局长艾萨克曼当时明确表示，登陆和随后部署永久月球站的目标区域仍是月球南极地区。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102444/06/1024440617_0:332:2500:1332_1920x0_80_0_0_d7f691efbb5c8097be9a9bf9b27370a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑客利用人工智能攻击NASA及数十个美国部门 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-媒体：黑客利用人工智能攻击NASA及数十个美国部门
-
-標籤：美国、太空、国际、月球

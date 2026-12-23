@@ -203,35 +203,3 @@
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>
-
-
----
-### 大法院院长曹喜大方面：宪法裁判官也可能遭弹劾 22日提交举证计划
-
-*2026-12-22 14:18*
-
-韩国国际广播电台报道：随着韩国宪法裁判所（宪法法院）正式启动对大法院院长曹喜大弹劾案的审理，国会弹劾追诉团和曹喜大方面于22日分别提交证据清单及举证计划。曹喜大的代理人、前宪法裁判所所长（宪法法院院长）李悰锡当天上班途中表示，将于当天提交举证计划，并与代理律师团讨论如何应对29日 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>
-
-
----
-### 韩国高校谴责声浪扩大 执政党吁对话、在野党批“一味教导”
-
-*2026-12-22 13:35*
-
-韩国国际广播电台报道：随着韩国高校谴责弹劾大法院院长曹喜大的声浪不断扩大，执政党共同民主党（简称“民主党”）提议与大学生对话。最大在野党国民力量党则要求撤回弹劾案，并批评执政党的态度。民主党党首金民锡表示，接受有关弹劾提请过程中沟通不足的批评，愿随时随地与学生见面交流。对于党内部 ...
-
-《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"></div>
