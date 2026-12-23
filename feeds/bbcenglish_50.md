@@ -1,8 +1,16 @@
-### Clint Eastwood: The Man With No Name who became a giant of American cinema
+### Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
 
-*2026-12-23 02:27*
+*2026-12-23 05:21*
 
-Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
+After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
+
+
+---
+### Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
+
+*2026-12-23 03:54*
+
+In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
 
 
 ---
@@ -22,25 +30,25 @@ The emergence of one of Brazil's uncontacted tribes has raised questions over na
 
 
 ---
-### Police hunt seventh suspect in Joanne Young case
+### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
 
-*2026-12-22 19:01*
+*2026-12-22 21:55*
 
-Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
+Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 
 
 ---
-### Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
+### Mistletoe claims world record for its super-sized genome
 
-*2026-12-23 03:54*
+*2026-12-23 06:00*
 
-In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
+European mistletoe has the largest genome of any organism to be sequenced and assembled into order.
 
 
 ---
 ### No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
 
-*2026-12-23 02:16*
+*2026-12-23 06:15*
 
 In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
 
@@ -54,14 +62,6 @@ Police were called to reports of a crash and found a 17-year-old with stab wound
 
 
 ---
-### Meteor showers and a double rainbow - your most stunning weather photos of 2026
-
-*2026-12-23 00:10*
-
-Look back at some of the most striking photographs sent in by BBC Weather Watchers.
-
-
----
 ### What we know about Ukraine's new ballistic missile
 
 *2026-12-22 20:04*
@@ -70,19 +70,35 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 
 ---
-### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
+### UK renews calls for release of Jimmy Lai following reports of hospitalisation
 
-*2026-12-22 21:55*
+*2026-12-23 02:01*
 
-Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
+Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
 
 
 ---
-### SpaceX makes historic double catch of Starship rocket
+### Meteor showers and a double rainbow - your most stunning weather photos of 2026
 
-*2026-12-22 20:13*
+*2026-12-23 00:10*
 
-The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+Look back at some of the most striking photographs sent in by BBC Weather Watchers.
+
+
+---
+### Clint Eastwood: The Man With No Name who became a giant of American cinema
+
+*2026-12-23 02:27*
+
+Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
+
+
+---
+### 'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96
+
+*2026-12-23 04:51*
+
+Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.
 
 
 ---
@@ -102,27 +118,19 @@ Psychologists and board game experts share their tips for keeping the peace at C
 
 
 ---
+### Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting
+
+*2026-12-23 06:08*
+
+With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
+
+
+---
 ### Lily Collins hints Emily in Paris could return after final series
 
 *2026-12-23 04:06*
 
 After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.
-
-
----
-### The night of football violence outside Villa Park that took three years to unpick
-
-*2026-12-23 01:39*
-
-Officers relive the violence outside Villa Park and explain the three-year investigation.
-
-
----
-### The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'
-
-*2026-12-23 02:59*
-
-Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.
 
 
 ---
@@ -134,51 +142,27 @@ As of early December, organising surrogacy or recruiting surrogates in Georgia i
 
 
 ---
-### Inside Trump's $25m deal to buy American Red Cross building
+### The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'
 
-*2026-12-22 23:17*
+*2026-12-23 06:49*
 
-The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.
-
-
----
-### Exceptionally mild weather could break Christmas temperature records
-
-*2026-12-23 01:32*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.
 
 
 ---
-### Festive 1p supermarket veg sale causes farmer fury
+### Watch: SpaceX makes historic double catch of Starship rocket
 
-*2026-12-22 15:02*
+*2026-12-22 20:13*
 
-Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.
-
-
----
-### Rain and wind forecast ahead of mild Christmas Day
-
-*2026-12-22 00:56*
-
-The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.
+The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
 
 
 ---
-### How a London insult sparked a Christmas tradition
+### The night of football violence outside Villa Park that took three years to unpick
 
-*2026-12-22 07:14*
+*2026-12-23 01:39*
 
-From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.
-
-
----
-### When are roads busiest and have I missed the last post - your essential guide to Christmas
-
-*2026-12-19 15:32*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+Officers relive the violence outside Villa Park and explain the three-year investigation.
 
 
 ---
@@ -187,14 +171,6 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 *2026-12-23 04:11*
 
 Former staff from a chain of cat cafes have accused the business of mistreating the animals.
-
-
----
-### UK renews calls for release of Jimmy Lai following reports of hospitalisation
-
-*2026-12-23 02:01*
-
-Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
 
 
 ---
@@ -214,11 +190,11 @@ She says the PM's plan proposes abolishing the Lords but does not explain how de
 
 
 ---
-### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+### India-Bangladesh tensions simmer as Hasina signals bid to return
 
-*2026-12-22 21:32*
+*2026-12-23 01:18*
 
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 
 
 ---
@@ -230,11 +206,35 @@ Powerful winter storms are hitting much of the US this week, bringing heavy rain
 
 
 ---
-### Avengers: Doomsday post-credits scene added to all screenings after outcry
+### Exceptionally mild weather could break Christmas temperature records
 
-*2026-12-22 12:51*
+*2026-12-23 01:32*
 
-Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+
+
+---
+### Festive 1p supermarket veg sale causes farmer fury
+
+*2026-12-22 15:02*
+
+Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.
+
+
+---
+### How a London insult sparked a Christmas tradition
+
+*2026-12-22 07:14*
+
+From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.
+
+
+---
+### When are roads busiest and have I missed the last post? Your essential guide to Christmas
+
+*2026-12-19 15:32*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 
 ---
@@ -246,14 +246,6 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?
-
-*2026-12-22 15:33*
-
-The 2022 World Cup was different to those that went before - but what can we expect in 2034?
-
-
----
 ### Anderson celebrates birthday with win over Smith
 
 *2026-12-22 22:59*
@@ -262,11 +254,11 @@ Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith
 
 
 ---
-### Japan 2035 Rugby World Cup 'would spark Top League boom'
+### Man Utd consider move for England striker Toney
 
-*2026-12-22 17:44*
+*2026-12-22 19:46*
 
-The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
+England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.
 
 
 ---
@@ -278,11 +270,19 @@ Former world champion Kell Brook comes out of retirement to face fellow Briton C
 
 
 ---
-### Man Utd consider move for England striker Toney
+### It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?
 
-*2026-12-22 19:46*
+*2026-12-22 15:33*
 
-England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.
+The 2022 World Cup was different to those that went before - but what can we expect in 2034?
+
+
+---
+### Japan 2035 Rugby World Cup 'would spark Top League boom'
+
+*2026-12-22 17:44*
+
+The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
 
 
 ---

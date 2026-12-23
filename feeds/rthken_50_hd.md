@@ -1,3 +1,43 @@
+### 'Authorities ready for massive holiday travel rush'
+
+*2026-12-23 12:58*
+
+added by RTHK
+
+'Authorities ready for massive holiday travel rush'
+
+2026-12-23 HKT 12:58
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882574_1_20261223125848.jpg?w=1200&ssl=1&quality=75"></div>
+
+SAR authorities have been working with their mainland counterparts to ensure smooth passenger flows at immigration facilities during the busy holiday period. File photo: RTHK
+
+About 8.83 million passengers are expected to pass through land boundary control points during the Christmas and New Year festive periods, with Shenzhen Bay Port to operate round the clock on New Year's Eve, the interdepartmental working group on festival arrangements announced on Wednesday. Citing Immigration Department estimates, the working group said around 10.38 million passengers, including Hong Kong residents and visitors, will pass through the city's sea, land and air control points between December 24 and 27 and from December 31 to January 3. Outbound and inbound passenger traffic using land control points will be relatively higher on Christmas Day, at about 769,000 passengers, and on December 27, at about 744,000. Lo Wu, the Lok Ma Chau Spur Line and Shenzhen Bay control points are expected to be busy, with daily averages of about 230,000, 200,000 and 170,000 passengers respectively. In view of a series of New Year's Eve countdown events, the working group said the Hong Kong-Zhuhai-Macao Bridge Hong Kong Port and Huanggang Port would maintain 24-hour operations as usual. With a consensus reached with Guangdong and Shenzhen authorities, the working group said two special arrangements would apply on New Year's Eve. Passenger clearance at Lo Wu, which usually closes at midnight, would be extended to 3am, with the last East Rail Line train from Admiralty to Lo Wu departing at 1.56am; and passenger and passenger vehicle clearance at Shenzhen Bay Port would operate overnight, providing round-the-clock services. During the extended hours at Shenzhen Bay Port — from midnight to 6.30am on New Year's Day — only cross-boundary private cars issued with Closed Road Permits for Huanggang Port may use the Huanggang crossing, while cars holding permits for Shenzhen Bay, Huanggang, Heung Yuen Wai, Man Kam To or Sha Tau Kok may use Shenzhen Bay during those early hours to help divert traffic. The Immigration Department, the Police Force, Customs and the MTR Corporation will set up a joint command centre at Lo Wu, and the department will maintain close communication with mainland authorities, the working group said.
+
+Edited by Tony Sabine
+
+
+---
+### CHP chief calls on parents to get their kids flu jabs
+
+*2026-12-23 12:46*
+
+added by RTHK
+
+CHP chief calls on parents to get their kids flu jabs
+
+2026-12-23 HKT 12:46
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882572_1_20261223124642.jpg?w=1200&ssl=1&quality=75"></div>
+
+The CHP is urging parents who have not yet vaccinated their children to ensure they get their flu jabs. File photo: RTHK
+
+The Controller of the Centre for Health Protection Edwin Tsui on Wednesday called on parents to get their children, especially young ones, vaccinated against flu. His call came after a three-year-old girl with an underlying illness was reportedly in critical condition after contracting influenza. "The child's condition is still serious, and she is still in critical condition," Tsui said on an RTHK programme. He said the girl's school had held an outreach vaccination session in October, but she did not take part, and she was not vaccinated at a clinic afterwards. Tsui said parents sometimes underestimate influenza. Of the 32 severe paediatric flu cases recorded this season, five have died and two are critical, he said, with more than 90 percent of cases involving risk factors such as an underlying illness or no vaccination. He also pushed back on the idea that sickly children should avoid the jab. "There is hardly any serious disease that makes a person unsuitable for a flu jab," he said. "Those allergic to a particular vaccine could use a nasal spray version instead." Tsui also said child uptake remains a concern. Outreach sessions at schools finished before mid-October, with only about a dozen schools not taking part, with the jab rate in primary and secondary schools was around 60 to 70 percent. That leaves three to four in 10 children unvaccinated despite the school programme, he said, urging parents to bring their children to a private doctor, where vaccines are plentiful. One group worries him most: babies aged six months to two years, whose vaccination rate is "less than 20 percent". On the wider trend, Tsui said Hong Kong entered flu season in late June and has stayed at a very high level since, peaking around September before a slow decline in November. But since late November, cases have risen for three straight weeks, with the positivity rate climbing to over nine percent, from around five to six percent two to three weeks ago, against a peak of about 10 to 11 percent earlier this year. He said the flu season had already run 27 weeks, or about seven months, and would be longer than the seven-month season seen in 2024. "Usually around Christmas, and after the Lunar New Year holidays, once schools reopen, we often see that flu transmission gets much worse. So, seeing such a rapid surge right at this point, I believe this year's flu season will actually exceed these seven months, making it a rather prolonged one," he said. Tsui advised anyone with respiratory symptoms to avoid crowded places and gatherings, and to wear a mask if they do go out, warning that people who are not vaccinated can carry the virus home to children, babies and the elderly.
+
+Edited by Tony Sabine
+
+
+---
 ### Govt proposes licensing regime for claw machines
 
 *2026-12-23 12:25*
@@ -8,11 +48,11 @@ Govt proposes licensing regime for claw machines
 
 2026-12-23 HKT 12:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882566_1_20261223122509.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882566_1_20261223122509.jpg?w=1200&ssl=1&quality=75"></div>
 
 Claw machine shops will need a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Photo: RTHK
 
-The government on Wednesday said it was considering a move to amend the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. It comes after the High Court in 2022 ruled that ordinary claw-machine venues did not require a public entertainment licence, creating a legal loophole which meant authorities needed to close that gap to regulate machine venues more precisely. The draft bill will be gazetted on Thursday before it heads to the Legislative Council for its first reading on January 6, with the amended legislation expected sometime in 2028 following an 18-month administrative adaptation period. Once the amended bill is passed, operators of claw machine shops open to the public will need both a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the framework, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "Our main reason for regulating it is to reduce the element of risking a little to win big and also to reduce the risk of people playing and subsequently becoming addicted [to gambling]," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. In the proposed measure, shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.
+The government has proposed amending the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. The bill will be tabled for first reading in the Legislative Council on January 6, and an 18-month administrative adaptation period will be set after the new law takes effect. Once the amendment is passed, shops operating claw machines will need to apply for a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the proposal, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "The main reason we're regulating this is to reduce the 'betting small to win big' element and lower the risk of people becoming addicted," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. Shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers, Li said. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.
 
 Edited by Tony Sabine
 
@@ -28,7 +68,7 @@ Unregistered weight-loss injections seized in Tuen Mun
 
 2026-12-23 HKT 12:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882565_1_20261223115713.jpg?w=1200&ssl=1&quality=75"></div>
 
 The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
 
@@ -48,7 +88,7 @@ Five injured in Tokyo train derailment
 
 2026-12-23 HKT 11:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=1200&ssl=1&quality=75"></div>
 
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
@@ -70,7 +110,7 @@ Yemen's Houthis say at least 19 killed in Saudi strike
 
 2026-12-23 HKT 11:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=1200&ssl=1&quality=75"></div>
 
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
@@ -90,7 +130,7 @@ Hang Seng shrugs off Wall Street tech slump
 
 2026-12-23 HKT 11:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=1200&ssl=1&quality=75"></div>
 
 The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
 
@@ -110,7 +150,7 @@ Hollywood icon Clint Eastwood dies at 96
 
 2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882555_2_20261223103152.jpg?w=1200&ssl=1&quality=75"></div>
 
 Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
@@ -130,7 +170,7 @@ Trump ponders veto on bill to curb chip exports
 
 2026-12-23 HKT 10:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=1200&ssl=1&quality=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -947,47 +987,5 @@ Sheinbaum warns against US military action in Cuba
 Mexico's Claudia Sheinbaum says, "Interventions never lead to anything good, ever." File photo: Reuters
 
 Mexican President Claudia Sheinbaum warned on Monday against military action in Cuba, amid growing speculation that US forces could intervene soon to topple the island's communist leadership. "It is the Cuban people who define Cuba's future," the leftist Sheinbaum told reporters at her regular morning press conference, adding that she was "calling, first and foremost, for no military intervention in Cuba." "Interventions never lead to anything good, ever," she added. Mexico was one of Cuba's biggest oil suppliers, along with Venezuela, before the United States imposed a de facto fuel blockade of the island in January, aggravating a severe economic and humanitarian crisis. On Saturday, Cuban President Miguel Diaz-Canel vowed that anyone who attacked Cuba would encounter "hell on Earth." His warning came after Trump, who has repeatedly threatened to "take" Cuba, predicted that "something very dramatic and positive" will happen in the island in the next two years. "It may go faster than that," Trump added, when asked about the possibility of ending six decades of communist rule in Cuba. Mexico has sent several aid shipments to the Caribbean island in the past year and offered to mediate between Havana and Washington. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### DPRK adopts new measures to bolster nuclear forces
-
-*2026-12-22 07:40*
-
-Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said the ruling Workers' Party had adopted new...
-
-added by RTHK
-
-DPRK adopts new measures to bolster nuclear forces
-
-2026-12-22 HKT 07:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882407_1_20261222074011.jpg&q=75"></div>
-
-DPRK leader Kim Jong Un said Pyongyang will bolster its nuclear arsenal as he reaffirmed that its nuclear status is irreversible. Photo: KCNA via Reuters
-
-Democratic People's Republic of Korea (DPRK) leader Kim Jong Un said the ruling Workers' Party had adopted new measures to strengthen the country's nuclear posture and vowed to expand its nuclear forces, state media KCNA reported on Tuesday. Kim said the country's nuclear response readiness was "very satisfactory" but geopolitical developments had made strengthening its nuclear forces increasingly important, KCNA said. "We will never tolerate the unilateral moves of the hostile forces to change the constitution and strategic position of the DPRK but thoroughly deter them," Kim said. Building the world's strongest defence capabilities remained a top priority, he said, with new military units equipped with advanced weapons systems ready to counter emerging threats. Kim added military and foreign policy would not change from the direction set at the party's ninth congress in February, though the report made no specific mention of the US or South Korea. The Third Enlarged Plenary Meeting of the Ninth Central Committee of the DPRK's ruling party, held from Friday to Monday, was part of Pyongyang's regular year-end party gatherings to review performance and set policy priorities for the following year. Pyongyang has repeatedly justified its nuclear buildup as a response to what it calls growing military threats from the US, South Korea and Japan. Earlier this month, Kim's sister dismissed renewed US-South Korean calls for denuclearisation as "unrealistic and one-sided", insisting the DPRK's status as a nuclear-armed state was permanent. Kim has accelerated efforts to expand his country's nuclear arsenal since negotiations with US President Donald Trump collapsed in Hanoi in 2019. Pyongyang enshrined its nuclear status in its constitution in 2023. IAEA chief Rafael Grossi said this month that the DPRK's nuclear arsenal was estimated to be approaching 100 warheads, an assessment Pyongyang previously disputed as inaccurate without disclosing its own stockpile. (Reuters)
-
-Edited by Cecil Wong
-
-
----
-### Israeli shells hit UN warehouse in Gaza
-
-*2026-12-22 07:23*
-
-added by RTHK
-
-Israeli shells hit UN warehouse in Gaza
-
-2026-12-22 HKT 07:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882387_2_20261222072327.jpg&q=75"></div>
-
-At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
-
-At least three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader meets US President Donald Trump. An Israeli military official said that the attack targeted two militants in the area and that its earlier airstrike in Gaza City that killed three men had also targeted a militant. UNRWA said that two shells hit one of its distribution centres in eastern Gaza City. "The facility is currently non-operational, and no UNRWA staff were stationed there. We have received no reports of casualties among UNRWA staff in connection with the incident," an UNRWA spokesperson said. The strikes took place a day before Israeli Prime Minister Gadi Eisenkot is scheduled to meet Trump in Florida. More than 40 Palestinians have been killed in Gaza since Eisenkot took office, among them at least six children and three women. The Israeli military says the attacks targeted militants and has named at least 20 of the dead as Hamas men. Eisenkot previewed his meeting with Trump by saying it will be "very short and focused." "We will act responsibly to advance the national and security interests of the State of Israel during a period full of risks, but alongside which there are also opportunities," Eisenkot told his cabinet. He said "the main issue on the agenda is Iran," reiterating his commitment to preventing Tehran from obtaining nuclear weapons and pointing to the US-Israeli campaign's successes, while noting that there were "many steps that still need to be taken." Eisenkot has also indicated he will move forward on a Gaza peace plan launched by Trump in October 2025. Eisenkot on Monday met Trump's "Board of Peace", including former British prime minister Tony Blair. During the meeting, Eisenkot confirmed that his government would fully implement all agreements reached under his predecessor Benjamin Netanyahu, the board said. It added that Eisenkot had made clear that if Hamas failed to comply, Israel would not accept the group remaining armed and would act to ensure its full disarmament. The board did not specify how much time would be given to diplomatic efforts but said its teams would work closely with Israeli counterparts to finalise implementation plans in the coming weeks. Earlier on Monday, Eisenkot discussed Gaza in a phone call with Egyptian President Abdel Fattah al-Sisi, stressing the importance of demilitarising the territory and dismantling Hamas' capabilities, his office said. Sisi called for the implementation of Trump's plan, including unhindered aid deliveries and reconstruction, the Egyptian presidency said. (Agencies)
 
 Edited by Cecil Wong

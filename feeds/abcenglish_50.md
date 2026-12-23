@@ -1,3 +1,83 @@
+### Theft of rare birds devastates daughter of sanctuary founder
+
+*2026-12-23 06:25｜Sandy Powell*
+
+The theft of seven critically endangered swift parrots stolen from captivity in northwest Tasmania has left the sanctuary operator devastated.
+
+標籤：Endangered and Protected Species
+
+
+---
+### Helicopter, boats called in to evacuate Three Capes bushwalkers
+
+*2026-12-23 06:17｜Adam Holmes*
+
+A helicopter ride is not for everyone, especially a nervous flyer. But when a bushfire is nearby, the nerves will just have to wait.
+
+標籤：Bushfires、Travel and Tourism、Government and Politics、Environment
+
+
+---
+### Renshaw in doubt for Boxing Day after battling through running session
+
+*2026-12-23 06:06*
+
+Matt Renshaw struggles as he tests out his sore hamstring just days out from the Boxing Day Test at the MCG.
+
+標籤：Cricket、Sport
+
+
+---
+### Police investigating after suspected human remains found on Qld riverbank
+
+*2026-12-23 06:00*
+
+A fisherman reported the suspicious package at Booyan Boat Ramp, north of Bundaberg, with police determining it could contain human remains.
+
+標籤：Police
+
+
+---
+### Court dismisses defamation appeal from former partner of murdered Shandee Blackburn
+
+*2026-12-23 05:35｜Liam O'Connell*
+
+The Queensland Court of Appeal dismissed an appeal from the former partner of murdered Queensland woman Shandee Blackburn, over a failed 2024 defamation case against Ms Blackburn's sister and journalist Hedley Thomas.
+
+標籤：Courts
+
+
+---
+### Almost 80 years separate Dom and Ruth but both find acceptance on the green
+
+*2026-12-23 05:28｜Oliver Brown*
+
+Thirteen-year-old Dominic Conti-Harding lives with multiple disabilities and has found his place in the world alongside 93-year-old lawn bowls competitor Ruth Christie.
+
+標籤：People With Disability、Disability Access、Older People、Sport
+
+
+---
+### WA to buy back multi-billion-dollar freight rail network from private hands
+
+*2026-12-23 05:00｜Nicolas Perpitch and Courtney Withers*
+
+Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.
+
+標籤：Rail Transport Industry、State and Territory Government、Agriculture
+
+
+---
+### Coles trumpets sales boost as losses mount for Woolworths
+
+*2026-12-23 04:43｜Nassim Khadem*
+
+Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.
+
+標籤：Supermarkets、Christmas、Local Food Systems、Cyber Security
+
+
+---
 ### Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents
 
 *2026-12-23 04:29｜Declan Bowring*
@@ -74,7 +154,7 @@ Queensland State of Origin forward Tom Gilbert has ended his time with the Dolph
 
 What to know about passkeys, the more secure alternative to passwords, amid a series of cyber attacks.
 
-標籤：Cyber Crime
+標籤：Cyber Crime、Cyber Security、Identification Technology、Online Safety
 
 
 ---
@@ -148,11 +228,11 @@ Emerging as a star of the western film genre in Man With No Name, then building 
 
 
 ---
-### SA Power Networks defends decision to cut power to thousands on fire risk day
+### No warning before forced power outages on high fire risk day, publican says
 
 *2026-12-23 01:54｜Eva Blandis*
 
-Thousands on the Yorke and Eyre peninsulas experienced outages during catastrophic fire conditions that had been described as the worst since the 2019 Black Summer bushfires.
+Regional residents say they were not warned before power was cut to thousands of homes and businesses, but SA Power Networks has defended its decision.
 
 標籤：Electricity Production and Distribution、Weather、Extreme Weather Events、Utilities、Heatwaves
 
@@ -165,83 +245,3 @@ Thousands on the Yorke and Eyre peninsulas experienced outages during catastroph
 Police allege a 16-year-old girl freed herself and called Triple Zero from a public telephone after being held hostage at different addresses.
 
 標籤：Crime、Courts
-
-
----
-### What you need to know about MERS virus detected in China
-
-*2026-12-23 01:25｜Claire Campbell*
-
-Cases of the virus have popped up in China for the first time in 11 years, prompting health authorities to investigate.
-
-標籤：Viruses、Public Health、Diseases and Disorders、Infectious Diseases、Respiratory Diseases
-
-
----
-### Trump says 'no immediate plan' for Iran after meeting Israel's new PM
-
-*2026-12-23 01:16｜Brad Ryan*
-
-The US president also doubts a claim, made by ousted leader Benjamin Netanyahu, that Israel had planned unilateral strikes on Iran before Mr Eisenkot took office and cancelled them.
-
-標籤：World Politics、War
-
-
----
-### Two men arrested over deadly Sydney pub shooting
-
-*2026-12-23 01:15｜Ethan Rix*
-
-Police have arrested two teenagers over a fatal daylight shooting at a Sydney pub.
-
-標籤：Shootings、Homicide
-
-
----
-### Queensland police shoot man armed with machete
-
-*2026-12-23 01:09｜Rosanne Maloney and Holly Richardson*
-
-Police say the man, who was wanted on a warrant, was armed with a machete when they arrived at the scene.
-
-標籤：Police
-
-
----
-### Man dies after allegedly turning police taser on officer during arrest
-
-*2026-12-23 00:43*
-
-A suspect dies in the aftermath of a violent arrest in WA's north after allegedly striking an officer with a stolen car and firing a police taser at another officer several times.
-
-標籤：Crime、Accidents and Emergency Incidents
-
-
----
-### Emergency services 'hoping for a miracle' after plane wreckage spotted
-
-*2026-12-23 00:41｜Elly Bradfield*
-
-Rescuers are being winched to the site of a plane crash with grave fears for the pilot, aged in his 50s.
-
-標籤：Air Incidents
-
-
----
-### Police find 120kg of cannabis hidden in mattresses in Qld drug bust
-
-*2026-12-23 00:23｜Joshua McIntosh*
-
-During the eight-month operation, officers seized 26 kilograms of cocaine and 293 kilograms of cannabis.
-
-標籤：Drug Offences、Police
-
-
----
-### Woodside ships first gas from Scarborough project
-
-*2026-12-23 00:02｜Kimberley Putland*
-
-Woodside's controversial Scarborough project sends its first shipment of liquefied natural gas to Japan.
-
-標籤：Oil and Gas、Energy Industry

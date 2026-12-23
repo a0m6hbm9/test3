@@ -1,3 +1,33 @@
+### Kenya: Ebola outbreak over, says Health Ministry
+
+*2026-12-23 06:32*
+
+The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.
+
+標籤：News
+
+
+---
+### Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire
+
+*2026-12-23 06:21*
+
+At least one person was killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child. Russia confirmed carrying out a "massive strike."
+
+標籤：News
+
+
+---
+### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
+
+*2026-12-23 06:02*
+
+A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
+
+標籤：World
+
+
+---
 ### Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'
 
 *2026-12-23 04:04*
@@ -12,7 +42,7 @@ The IMF approved another $1.6 billion for Kyiv but warned that public debt could
 
 *2026-12-23 04:01*
 
-A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.
+From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. The actor and filmmaker has died at 96.
 
 標籤：News
 
@@ -23,16 +53,6 @@ A spokesperson for Eastwood's family said he died peacefully of natural causes a
 *2026-12-22 22:22*
 
 The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that "there's no immediate plan" for a new attack on Iran.
-
-標籤：News
-
-
----
-### Russia strikes Kyiv ahead of Christmas ceasefire — mayor
-
-*2026-12-22 21:59*
-
-Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.
 
 標籤：News
 
@@ -53,16 +73,6 @@ SpaceX has successfully recovered both stages of its Starship rocket from a sing
 *2026-12-22 20:41*
 
 Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.
-
-標籤：World
-
-
----
-### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
-
-*2026-12-22 20:38*
-
-A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
 
 標籤：World
 
@@ -183,16 +193,6 @@ Tehran is preparing for a prolonged confrontation with the Trump administration 
 *2026-12-22 10:55*
 
 Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.
-
-標籤：News
-
-
----
-### Iran vows revenge over 'assassinations' in Iraq
-
-*2026-12-22 10:48*
-
-Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.
 
 標籤：News
 

@@ -1404,6 +1404,18 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 
 ---
+### 2027 APEC“越南年：南非专家高度评价越南增长动力与东道主作用
+
+*2026-12-23 11:29｜更新：2026-12-23 13:58｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2FwzMc_s4yYJAhM0JkOIVHIDXkG6MxJotu8h2ZBl94SjdSxKrPf0_yrirxi0UnB0CBI06X0OdNCt_GSp_mxvoqVa9QMC9q3ZM7SBSIs3awXPyvCsvyZQd6aonFp9fnB1Y/vnanet_potal-trung-tam-tai-chinh-quoc-te-du-kien-hoat-dong-cuoi-nam-nay-8186601.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社河内——在全球经济依然充满波动的背景下，越南正崛起为经济增长与吸引投资的亮点，并积极筹备履行2027年亚太经合组织（APEC）会议东道主职责。 南非全球对话研究所（IGD）高级研究员阿什拉夫·帕特尔（Ashraf Patel）在接受越通社驻南非记者采访时，高度评价越南在2026年取得的令人瞩目的经济社会发展成就，以及越南在筹备主办2027年APEC会议中所展现的作用与地位。 帕特尔认为，越南成功实现了经济增长与经济发展的相互促进。国内生产总值（GDP）的高速增长有力吸引了外商直接投资（FDI），而FDI又通过补充资金和提升生产率反哺经济增长。他列举了2026年越南显著的投资吸引力：截至2026年11月30日，越南FDI注册总额达581.1亿美元，同比增长72.5%，实际到位资金预计达268亿美元。 这位全球对话研究所专家指出，按购买力平价（PPP）计算，越南经济规模已突破1万亿美元大关，并正朝着两位数增长以及到2045年成为发达国家的目标迈进。越南已不再仅仅是一个专门出口纺织服装和鞋类的新兴市场，而是正在崛起为制造、电子与科技领域的重要中心。此前，世界银行（WB）也记录到，得益于出口和公共投资的拉动，2025年越南经济增长率达到8%，增速位居东盟首位。 帕特尔指出，注重投资建设服务于生产和出口的高质量基础设施，这一政策是推动增长的“火车头”。此外，信息技术服务和旅游业等新增长极正创造大量就业岗位，助力越南保持均衡发展道路，成为过去十年亚洲的典型成功案例。凭借较高的劳动生产率、便利的互联互通网络以及作为亚洲支柱经济体重要伙伴的地位，越南正在多元化且极具韧性的供应链中占据稳固位置。 谈及越南主办2027年APEC会议，帕特尔高度评价“共建自立自强、创新创意与共同繁荣的新纪元”这一主题，以及三大政策优先事项：提升经济生产率；促进区域贸易与投资；增强经济韧性与活力并提升民众生活质量。 从南非和非洲的视角出发，帕特尔认为该地区可以向越南借鉴诸多实践经验，包括面向主力出口产业的产能建设战略与贸易政策、加大对机械设备及研发（R&D）的投入以及可持续能源转型。他强调，南非需要向越南学习的关键要素在于提高劳动生产率，同时升级公路、港口、铁路基础设施，并发展以旅游业为重点的服务经济，以培育新的增长动力和创造更多就业机会。（完）
+
+標籤：2027 APEC“越南年、南非专家、越南增长动力、东道主作用、DLVN
+
+
+---
 ### ☕️ 越通社新闻下午茶（2026.12.22）
 
 *2026-12-22 16:10｜更新：2026-12-22 16:31｜Vietnam+ (VietnamPlus)*
@@ -1444,7 +1456,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 *2026-12-22 15:18｜更新：2026-12-22 15:30｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkWqQa7vKtUz3MOiNGwd8489rty2xqnHjhijRT-HS3IOEWEHq7EOkFDFlvAf5V-gqV4Vv6gwBvkkX44wPxcmZtzAZ8ixlrNfM93K_6mDLbh3AukYvFYzXN8K8_YQVMDBsJEk2GSyt0Y-UsIanJqZoAQRpOrGbN1X_zTevqkLI5fCga_yoB6WwkJdHsQhb983GA%2Fvnanet_potal-chu-tich-quoc-hoi-truyen-dat-chuyen-de-doi-moi-tu-duy-xay-dung-phap-luat-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9237768.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkWqQa7vKtUz3MOiNGwd8489rty2xqnHjhijRT-HS3IOEWEHq7EOkFDFlvAf5V-gqV4Vv6gwBvkkX44wPxcmZtzAZ8ixlrNfM93K_6mDLbh3AukYvFYzXN8K8_YQVMDBsJEk2GSyt0Y-UsIanJqZoAQRpOrGbN1X_zTevqkLI5fCga_yoB6WwkJdHsQhb983GA/vnanet_potal-chu-tich-quoc-hoi-truyen-dat-chuyen-de-doi-moi-tu-duy-xay-dung-phap-luat-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9237768.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——12月22日上午，越南国会主席陈青敏在胡志明国家政治学院就“以创新发展为导向创新体制与立法思维，将体制转化为国家竞争优势和执行能力”专题与越共十四届中央候补委员进行交流。 国会主席陈青敏就国会、国会常务委员会、民族委员会及国会各机构运作过程中的核心内容和创新举措；党和国家关于创新立法思维的新主张及近期取得的突出成果；当前立法与执法工作中存在的局限、不足和下一阶段的任务与解决方案进行交流。 国会主席陈青敏表示，近年来，国会和国会常务委员会的运作不断创新，发扬民主、保持透明，日益务实高效，切实满足实践需求。由国会和国会常务委员会审议、讨论和决定的各项法律和决议及时将党的主张制度化，赢得选民、人民和企业界的支持与高度认可。 国会主席陈青敏强调，立法工作已从“管理思维”大力转向“创新发展思维”；监督工作秉持建设性精神，服务于创新发展和提升国家治理效能；质询方式朝着“快问快答”方向持续得到改进，保障更多代表的质询权，增强互动性与问责制。特别是，国会大力推进了“数字国会及人工智能技术在国会运作中的应用”以及“全民数字扫盲”运动。 谈及立法工作成果，国会主席陈青敏表示，国会已颁布大量规范性法律文件。仅在第十六届国会的前三次会议上，国会审议通过了62项法律和16项规范性法律决议，旨在破解法律困难和瓶颈；为精简组织机构与干部队伍的新问题创建法律走廊；推动科技、创新和数字化转型实现突破。 此外，国会主席陈青敏也指出了存在的若干局限与不足，如部分领域的立法思维仍偏重于管理；立法质量尚未跟上实践要求；仍存在规定重叠、矛盾现象；合规成本依然偏高等。 因此，为将体制转化为国家竞争优势，国会主席陈青敏要求实施多项重点任务和解决方案。其中，加强党的领导，各部委和部级机关负责人须直接领导与指导立法工作，对政策质量负主要责任；继续大力创新体制建设与立法思维，必须将质量目标放在首位；继续创新立法流程，以执行效能和民众、企业的满意度作为衡量立法质量的最高标准。 下一项重点任务是加强对权力运行的制约，防范和打击立法工作中的腐败与消极现象，绝不允许在规范性法律文件中出现“政策腐败”、夹带“群体利益”或国家管理机构的部门局部利益。此外，还要大力推进数字化转型、人工智能应用及资源保障；重视法律组织实施工作，确保按照既定任务严肃、全面落实到位。 国会主席陈青敏要求各位越共中央候补委员深刻、全面认识体制和法律建设与完善工作的重要性；指导对各自负责领域和地区的全部瓶颈进行全面梳理并明确分类，保障明确工作、明确责任人、明确时限、明确效果、明确责任。（完）
 
@@ -1458,7 +1470,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 越通社河内——12月22日下午，越共中央总书记、国家主席苏林在河内会见越南天主教会代表。苏林强调，党和国家始终尊重并保障人民的宗教信仰自由，高度评价天主教同胞为民族解放、国家统一以及建设和保卫祖国作出的贡献，希望越南天主教会继续弘扬“敬主爱国”精神，为国家发展和全民大团结作出积极贡献。 苏林总书记、国家主席表示，为落实越共第十四次全国代表大会决议，越南将制定《至2035年全民大团结战略，展望2045年》，并建议越南主教团、神职人员、修士及国内外天主教同胞积极参与建言献策。他要求越南祖国阵线中央委员会组织征求意见，认真研究、吸收采纳，并及时反馈；国家主席办公厅负责跟踪相关建议的办理情况。 苏林强调，巩固民族团结和宗教团结，必须充分发挥人民当家作主的作用。党和国家要真正信任人民，倾听并尊重民意，各级领导要与天主教同胞保持经常性交流，听取他们对家乡发展、党的建设和政府工作的意见，充分信任和使用有能力、有热忱的人才。 关于宗教信仰自由，苏林重申，每个人都有信教或不信教的权利，各宗教在法律面前一律平等。《信仰宗教法》将于2027年1月1日起施行，各级政府要为民众依法开展宗教活动提供便利，不得增设法律规定之外的条件和手续，并保障新迁入居民平等开展宗教活动的权利。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzfxvelfvuUnnFSiGuFxn-SeoBQ2jZEKyFsBcN7PRcK4EsFkavee6lXUbqZGgNgTo7e39uGah8ath8wHhpCPPcDM/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-9239322.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-9239322.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzfxvelfvuUnnFSiGuFxn-SeoBQ2jZEKyFsBcN7PRcK4EsFkavee6lXUbqZGgNgTo7e39uGah8ath8wHhpCPPcDM%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-9239322.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-9239322.jpg</em></p>
 
 苏林总书记、国家主席指出，尊重彼此信仰、邻里和睦相处、在困难时相互帮助，既是越南民族的传统美德，也是增进不同宗教信仰群体以及信教与不信教群众团结的重要基础。图自越通社
 
@@ -1518,7 +1530,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 值此越南佛教教会成功举办第十届全国佛教代表大会（2026—2031年任期）暨教会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教教会代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeW8dXItqixk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/eW8dXItqixk/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林在会见中发表讲话，祝贺越南佛教教会在成立45周年之际成功举办代表大会；高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献；同时肯定僧尼和佛教信众在保护民族文化、参与人道主义工作、关心社会民生以及巩固全民大团结方面作出的贡献。
 
@@ -1536,7 +1548,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 *2026-12-21 16:52｜更新：2026-12-21 16:54｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZdacunmab3s7W3VlPF1EL1wuhWZ8w39F2dy3zarNq7vA%2Fkhong-khi-giang-sinh.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIZdacunmab3s7W3VlPF1EL1wuhWZ8w39F2dy3zarNq7vA/khong-khi-giang-sinh.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——值此2026年圣诞节之际，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会，向各位神职人员、教职人员、修道者以及全体天主教和福音教信教群众致以节日贺信，祝家家户户、人人皆迎一个平安、温暖、蒙受天主厚恩的圣诞节，并在民族大团结中紧密相连。 裴氏明怀在贺信中表示，2026年是国家发生众多重大政治事件的一年，党的十四大、第十六届国会及2026—2031年任期各级人民议会代表选举，以及越南祖国阵线第十一次全国代表大会均取得圆满成功。 在党的领导、国家的管理和各阶层人民的齐心协力之下，越南保持了政治社会稳定，推动了经济发展，加快了数字化转型，切实保障了民生，巩固了国防安全，提升了国家在国际舞台上的地位与声望。这些努力与成就是全民族大团结的共同结晶，其中凝聚着包括天主教、福音教同胞在内的各宗教同胞的积极贡献。 裴氏明怀代表越南祖国阵线中央委员会对天主教和福音教信教群众秉持“敬主爱国”、“在民族怀抱中践行福音”的精神予以肯定、奖励和高度评价。越南祖国阵线始终珍视各宗教组织、神职人员、修道者及信教同胞在国家建设与发展事业中所作出的贡献。 在国家迈入新发展纪元的背景下，越南祖国阵线中央委员会坚信并期望，凭借与民族同行的优良传统以及近年来取得的成果，各位神职人员以及天主教、福音教同胞将进一步弘扬人文价值，积极有效地投身于爱国竞赛运动，开展社会民生工作，关爱人民生活；齐心协力巩固民族大团结，同全党、全军、全国人民一道，建设富强、繁荣、文明、幸福的越南。（完）
 
@@ -1548,7 +1560,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 *2026-12-21 16:50｜更新：2026-12-21 16:55｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlGb2jkCssiliEWACDnKFW9%2Funtitled.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlGb2jkCssiliEWACDnKFW9/untitled.png.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——12月21日，越共中央政治局委员、政府副总理、国防部长潘文江大将代表越南党和国家领导人率领各工作代表团造访河内总教区总主教和越南北部福音教会，并致以圣诞节和2027年新年祝福。 造访河内总教区总主教时，潘文江代表党和国家领导人向越南主教理事会副主席、河内总教区总主教武文天和各位主教、神父、修士和天主教教友致以平安、欢乐、充满信心与幸福的圣诞祝福。他希望各位神职人员继续为教会和教友作出切实贡献，共同致力于建设日益繁荣富强的国家，让人民生活更加幸福美满。 潘文江强调，越南军队和公安力量将继续与各部门紧密协同和高效配合，履行维护祖国和平安全的任务，使全体人民不论信仰何种宗教都能在和平、温饱、自由与幸福中生活。 武文天对近年来越南在政治、经济、社会、文化、外交及国防安全等领域取得的全面成就感到高兴。他强调，越南天主教同胞始终遵循总主教和越南主教理事会的指引，在民族大家庭中践行福音精神，努力成为好公民、好教友，积极投身于服务社会和环境保护事业。 随后，在走访越南北部福音教会时，潘文江向越南北部福音教会会长阮友莫牧师及各位牧师致以健康、幸福和平安的圣诞祝福。 潘文江重申，党和国家领导人始终尊重人民的信仰和宗教生活；希望越南北部福音教会、会长牧师及各位牧师继续关怀信徒的信仰生活，引导信徒向善行善、与民族同行，进一步弘扬“敬主爱国”、“益于道法、利于人世”的优良传统。 谈及维护边境和海洋岛屿主权，保障人民生活稳定的任务时，潘文江表示，武装力量正在配合实施多项民生和基层医疗保障计划，其中包括在边境地区建设卫生院系统，服务于多个山区的联合医院。包括福音教信徒在内的各民族同胞对党和国家路线方针政策的高度共识与信任是国家不断发展的重要基础。 阮友莫表示，得益于党和国家的宗教政策以及各级政府的大力支持，越南北部福音教会的神职人员和信徒非常安心地开展宗教活动，并积极参与各项爱国竞赛运动，与社区携手同行。（完）
 
@@ -1562,7 +1574,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 越通社宣光省——2026年岁末之际，在加快推进重点交通工程建设的同时，宣光省多个工业投资项目正加快实施，逐步拓展生产经营空间，增添经济增长新动能。这也是宣光省推动劳动力结构转型、高效开发本地人力资源、为少数民族地区和山区地区实现可持续减贫奠定坚实基础的良好机会。 吸引投资 12月18日，丽美（Limei）越南玩具有限责任公司在渭川乡平黄工业区动工建设儿童玩具生产厂，投资总额逾2610亿越盾（约合人民币6700万元），主要向美国、日本、中国香港和欧盟（EU）等市场出口。 该工厂投产初期预计招聘约1000名员工；运营三年后，将用工规模扩大至约3000人，为当地民众寻找就业机会、逐步接触工业化生产环境、提升技能水平和增加收入创造了良好机遇。 据宣光省各工业区和经济区管理委员会汇总数据，截至目前，全省各工业区和经济区共有96个有效投资项目，注册资金总额约12.29万亿越盾（约合人民币31.5亿元），其中包括5个外商直接投资（FDI）项目和91个国内投资项目。目前，各企业共为3114名劳动者创造就业机会。2026年，各工业区和经济区工业产值预计达6.47万亿越盾（约合人民币16.6亿元）。 2026年内，宣光省已批准汝溪—队艮工业区（一区、二区）及三多工业区的3个基础设施建设与经营投资项目，规划总面积约264.15公顷，注册资金总额逾3.21万亿越盾（约合人民币8.25亿元），为吸引二级投资者、逐步形成新的生产中心和扩大省内劳动力市场创造了有利条件。 当工业发展与各地区优势紧密结合时，投资资源将有力推动农村经济结构转型，提升劳动力价值并增强省内市场购买力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRnKyleiUvvbUdADULnrW3bnzzpDVv4scXVp1SCwkcLQuMIP4MsE_hQlHHtmqUT_0hZHqhU3bUfojB58P3LcUS5SNCNP9HvUnkkykHy1KeB5rw%2Fvnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRnKyleiUvvbUdADULnrW3bnzzpDVv4scXVp1SCwkcLQuMIP4MsE_hQlHHtmqUT_0hZHqhU3bUfojB58P3LcUS5SNCNP9HvUnkkykHy1KeB5rw/vnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-tuyen-quang-yen-son-khai-mo-du-dia-phat-trien-kinh-te-9028552.jpg</em></p>
 
 位于宣光省安山乡的J-Star Vina有限责任公司的生产活动。图自越通社
 
@@ -1582,7 +1594,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 越通社河内——值此越南佛教教会成功举办第十届全国佛教代表大会（2026—2031年任期）暨教会成立45周年（1981年11月7日—2026年11月7日）大典之际，越共中央总书记、国家主席苏林于12月21日在河内会见了越南佛教教会代表团。 会见中，越南佛教教会副法主、治事委员会主席释善仁长老和尚介绍了越南第十届佛教代表大会和庆祝教会成立45周年大典的成果。代表高棉南传佛教、托钵僧派以及越南佛教尼众界的代表分别发言，介绍了教会的工作情况以及僧尼、佛教信众的心声。 越共中央总书记、国家主席苏林在会见中发表讲话，祝贺越南佛教教会在成立45周年之际成功举办代表大会；他强调，回顾教会45年的发展历程，更加令人珍视佛教数百年来与民族紧密相连的传统。 越共中央总书记、国家主席苏林高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献；同时肯定僧尼和佛教信众在保护民族文化、参与人道主义工作、关心社会民生以及巩固全民大团结方面作出的贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVSg9Ih_O-9wzE8xCCycApdQ%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaqGL6htotdVRhVPMl6ZrQRkn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzUH4muhGZPhqhhQahglZSO0PCfs6hwxyy7nlcJZv7h5HexjTxN_MrMX7ST1jEoZoVSg9Ih_O-9wzE8xCCycApdQ/vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-9236187.jpg</em></p>
 
 越共中央总书记、国家主席苏林高度评价历代僧尼和佛教信众为民族解放斗争、国家统一以及建设和保卫祖国事业所作出的贡献。图自越通社
 
@@ -1602,7 +1614,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 在他的带动下，村民积极投工投劳，修建了8公里混凝土道路，建成42座卫生厕所，并拆除、改造了25间临时住房和危旧房。目前，村里已有15户家庭建起两层楼房。 村民肖米玛（Thò Mí Má）说，肖米萨经常和大家一起劳动。天气寒冷时，他还挨家挨户指导村民做好牛群防寒保暖工作，耐心解答大家遇到的问题。他为人随和、做事热心负责，因此深受村民信任。 转变思想观念，树立文明新风
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp8UhuO6FPqXGKurqrgIK5O8Q1ZDotuRikp3fhIQ0B1xctB26OYpaLp3iGCF1DrS-617v50AMpF1LEapJFzmuUfr7JhMWcwVjiyM-97gCBGJRQY9t_X7lX5E9mXVVv1gB2Fdfb9jHa_lkkXDMCV_zhuM%2Fvnanet_potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-9230099.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-9230099.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp8UhuO6FPqXGKurqrgIK5O8Q1ZDotuRikp3fhIQ0B1xctB26OYpaLp3iGCF1DrS-617v50AMpF1LEapJFzmuUfr7JhMWcwVjiyM-97gCBGJRQY9t_X7lX5E9mXVVv1gB2Fdfb9jHa_lkkXDMCV_zhuM/vnanet_potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-9230099.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-nguoi-bi-thu-chi-bo-thon-luon-di-truoc-lam-truoc-de-dan-tin-dan-theo-9230099.jpg</em></p>
 
 肖米萨村党支部书记（左）与民众一起参与住房建设，帮助各家庭稳定生活。图：越通社
 
@@ -1616,7 +1628,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 *2026-12-20 21:30｜更新：2026-12-20 21:47｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn3ofLp_gKd6MyWuOWzojWTsgHs2tYm9u98TAuY732G7UkO9BHe4Dlz1pnc-vIZl4lTesRqB0ytLT_7mClBdOgVA9-wXJF8ZD2W2jKQJEOxHaYi4J7xMoVvwZGPbzBse3tVUzvkBZR7D6koOCkSmj67g5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-trung-tam-dieu-duong-thuong-binh-thuan-thanh-9234732.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn3ofLp_gKd6MyWuOWzojWTsgHs2tYm9u98TAuY732G7UkO9BHe4Dlz1pnc-vIZl4lTesRqB0ytLT_7mClBdOgVA9-wXJF8ZD2W2jKQJEOxHaYi4J7xMoVvwZGPbzBse3tVUzvkBZR7D6koOCkSmj67g5d2iW_A2m-_NpcpEuzn8Sw/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-trung-tam-dieu-duong-thuong-binh-thuan-thanh-9234732.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社北宁——值此越南全国抗战日80周年（1946年12月19日—2026年12月19日）和越南人民军建军82周年（1944年12月22日—2026年12月22日）之际，12月20日下午，越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心的伤病残军人并送上慰问品。 顺成伤残军人疗养中心成立于1965年，现为内务部优抚局下属的公立事业单位。该中心的任务是接收、管理、供养、治疗、康复，并对一级伤残军人、劳动能力丧失率达81%以上的重伤病残军人执行相关制度和政策。目前，中心共照料81名伤病残军人。 会见中，越共中央总书记、国家主席苏林强调，对革命有功人员的关怀和帮扶工作必须常态化开展，不能仅限于每年7·27荣军烈士节期间。这些天，党、国家及各部委领导也前往各地开展走访慰问活动，倾听烈士家属及革命有功人员的心声。在通报经济社会发展情况时，越共中央总书记、国家主席苏林表示，各项重点目标已基本完成，多项目标取得突破性成果，为2027年及后续发展积蓄了强劲势头。 越共中央总书记、国家主席苏林对中央各部门、北宁市、疗养中心干部职工以及各家庭对伤病残军人的周到照料给予表彰。各部门和北宁市还协调开展相关工作，改善中心伤残军人的生活条件，提高他们的物质和精神生活水平。春节后，该中心将启动基础设施修缮和升级工程，预计两个月内完工，为伤病残军人提供更加完善的生活保障。 越共中央总书记、国家主席苏林希望各位伤病残军人继续发扬革命传统，保持乐观精神，快乐健康生活，成为子孙后代学习的榜样。 值此机会，越共中央总书记、国家主席苏林及工作代表团向该中心伤病残军人送上了慰问品，同时向部分伤病残军人赠送了由河内理工大学及下属单位负责设计与样机制造的BkeGO三轮电动轮椅。（完）
 
@@ -1628,7 +1640,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 *2026-12-20 16:08｜更新：2026-12-20 22:28｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0ZDzrEap9uSnju1qNrDK6An1wT1HORt0-UfhmcuNu6qQ/vnanet_tl1.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0ZDzrEap9uSnju1qNrDK6An1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_tl1.jpg.webp&q=75"></div>
 
 越通社河内——12月20日上午，越南公安部在河内隆重举行调查警察机关办公厅传统日75周年（1951年12月31日—2026年12月31日）纪念仪式，并向办公厅颁授胡志明勋章和“人民武装力量英雄”称号。越共中央总书记、国家主席苏林出席并发表讲话。 越共中央公安党委、公安部的领导和指导，以及各部委、有关部门和地方政府的协调配合与支持，为调查警察机关办公厅队伍的成长和发展创造了有利条件，使其能够满足各项任务要求。 越共中央总书记、国家主席苏林强调，要贯彻落实越南共产党第十四次全国代表大会决议以及越共十四届三中全会关于《国家安全战略》和建设纪律严明、安全、文明社会的第22号、第18号决议所确定的目标和方向。他明确指出，要努力大幅降低犯罪率，逐步建设无犯罪社会，保障人的安全，推动形成尊法守法的社会文化。“主动安全”和“建设性安全”思维要求调查警察机关办公厅队伍不仅要履行传统职责，更要发挥先导作用，秉持“不发生犯罪才是最好”的精神，主动识别、预防和打击犯罪有关的问题，及早提出参谋意见。 越共中央总书记、国家主席苏林要求该部门继续更新工作理念和方法，充分发挥其作为人民警察力量侦查、处理犯罪工作的综合参谋协调中心的作用，将其建设成为尊法守纪、率先垂范、廉洁奉公、维护正义的模范单位。同时，要提高犯罪侦查和处理工作的质量，秉持“执法无禁区、无例外”的精神；未雨绸缪、从基层做好形势研判预测，重点关注新型犯罪以及利用党各项战略主张实施过程进行犯罪的行为。 调查警察办公厅需及时就完善刑法和刑事诉讼法提出参谋建议，不留法律空白；确保侦查工作客观、全面、审慎，做到认人准确、定罪准确、依法办案，杜绝冤假错案和漏罪现象。单位需抓紧制定并实施总体战略，从2027年起即明确具体目标，为实现建设无犯罪社会的目标作出贡献。 越共中央总书记、国家主席苏林指出，犯罪侦查与处置工作必须着力向“建构发展”转型。每办结一起案件，除依法严惩犯罪分子、捍卫正义和追缴资产外，还需查明犯罪滋生的原因和条件，提出弥补漏洞、完善管理机制的建议，防止违法行为重演。严格、公正、平等地执法有助于巩固人民群众、企业、投资者以及国际友人的信心，为国家发展营造安全稳定的环境。该单位还需加强预防和打击犯罪领域的国际合作，为地区及世界的和平与稳定作出贡献。 越共中央总书记、国家主席苏林建议在2030年前将调查警察机关办公厅建设成为革命化、正规化、精锐化、现代化的队伍；大力推进刑事诉讼活动数字化转型，抓紧掌握相关技术和大数据，以服务于侦查办案、追踪资金流向和数字资产。 仪式上，越共中央总书记、国家主席苏林向公安部调查警察机关办公厅颁授了胡志明勋章和“人民武装力量英雄”称号，表彰该单位在革命事业、维护政治安全和社会治安秩序、建设和保卫祖国方面作出的重大贡献和取得的突出成就。（完）
 
@@ -1636,24 +1648,14 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 
 ---
-### 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
+### 越南外交展现出主动、平衡及化挑战为机遇的能力
 
-*2026-12-22 22:12｜更新：2026-12-22 22:21｜Vietnam+ (VietnamPlus)*
+*2026-12-23 10:51｜更新：2026-12-23 13:58｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1RyHtSplnW7ZOeDCcEMwnEIKOToYeUe6elgnqQ-weBFGW-8OSiuS_BnXkm8xiza0OVF33otP8RIh4rqbIMeSWIHRJlZODk1lndGsPaKy77YaZkNCvz3B88xSEWqOZL7f_l3aJb8Dab782lykS7OfxL/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-dan-mach-tai-viet-nam-9239053.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVTHZXFIM3b1ZpRvUjrPNXooI69is1BYOwKiy0uj1K81XKnEbJKyZAfb5U3BamIcTouXOCN23UZjoyF6HaZsNS0qIUJuWb-dfiEFDM88Bnxotno6dD2OKWK6QvKE4EmkLTOP3AYWiT6bzat-_EvDdwIdEJ2noTfQma-QYJD08hmWcE/vnanet_potal-doi-thoai-shangri-la-2026-ky-vong-vao-vai-tro-cua-viet-nam-trong-boi-canh-dia-chinh-tri-nhieu-bien-dong-8786717.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-越通社河内——12月22日下午，越南国会主席陈青敏在国会大厦会见前来履新拜会的丹麦王国驻越南特命全权大使莉娜·甘德勒瑟·汉森（Lina Gandløse Hansen）。 会见中，国会主席陈青敏重申，越南始终重视同丹麦的关系。丹麦是最早同越南建立外交关系的西欧国家之一。国会主席陈青敏对越丹两国在友谊和政治互信日益巩固的基础上，双方合作不断丰富、深入和务实感到高兴。双方经贸和投资合作继续成为一大亮点。2026年前10个月双边贸易额达约6.72亿美元。目前丹麦在越南共有注册资本总额约24.8亿美元的180个投资项目，。 国会主席陈青敏高度评价越共中央总书记、国家主席苏林于2026年10月对丹麦进行国事访问所取得的成果，并强调两国将双边关系提升为全面战略伙伴关系是一座历史性里程碑，为双边合作开辟了新空间、注入了新动力。当前的核心任务是切实具体化并高效落实两国高层领导人达成的共识、承诺和协议。 莉娜·甘德勒瑟·汉森大使表示，新的关系框架为双方在绿色转型、能源、应对气候变化、经贸、投资、医疗卫生、教育、农业、食品、创新创意、数字化转型以及国防安全等领域开辟了广阔的合作空间。 莉娜·甘德勒瑟·汉森大使强调议会合作是两国关系的重要支柱，希望双方加强议会领导人、议员以及两国议会专门机构之间的团组互访与交流；分享立法经验，发挥议会在落实双边协议中的监督作用；在多边议会论坛上保持磋商、协调与相互支持。她同时建议，积极推动越丹两国在能源、农业、医疗卫生、教育和统计等领域的战略性行业合作项目与越南国会各专门机构实现有效对接。 国会主席陈青敏赞同莉娜·甘德勒瑟·汉森大使的各项建议，重申越南国会将与丹麦议会密切配合，进一步深化议会合作，充分发挥立法和监督职能，为两国政府间各项承诺与协议的高效落地创造有利条件。（完）
+越通社河内——在即将告别的充满地缘政治和全球经济变数的2026年，越南外交展现出主动作为、保持平衡以及化挑战为机遇的能力，成为一大亮点。新加坡李光耀公共政策学院教授武明姜在接受越通社驻新加坡记者采访时指出，越南不仅保持了稳健的发展节奏，还逐步确立起引领地区发展、创造价值的角色。 武明姜认为，尽管2026年面临诸多挑战，越南在处理重大课题上展现了果敢与主动——从应对关税难题，到保持贸易额突破1.1万亿美元的增长势头。在乌克兰局势、中东冲突及能源波动等背景下，越南与欧洲、俄罗斯等主要伙伴的关系依然保持和平、友好的态势。 武明姜评价说，越南高层领导人频频亮相重点多边论坛——如越共中央总书记、国家主席苏林出席在中国深圳举行的第33次亚太经合组织（APEC）领导人会议周、在美国迈阿密举行的二十国集团（G20）领导人峰会，并在香格里拉对话会上发表主旨演讲，以及越南政府总理黎明兴、国会主席陈青敏和越共中央书记处常务书记陈锦秀的一系列外事活动，充分体现了越南外交活动的活跃态势和长远视野。值得注意的是，越南在各论坛上的举措及实际行动表明，其面向“和平、合作与创造价值”的愿景凭借言行一致真正赢得了人心。 展望2027年，越南将担任2027年APEC东道主，在中国深圳成功举办2026年APEC会议之后，武明姜认为，富国应被定位为一座“未来之岛”（Island of the Future），汇聚公共治理、基础设施、科技与人文特色，让国际游客提前感受越南迈向2045年的发展图景。
 
-標籤：越南国会主席、陈青敏、丹麦驻越南大使、莉娜·甘德勒瑟·汉森、CPTPP、NQ 59、HNNG 33_2、NQ10
+为打造实质性差异优势，武明姜强调需优先推进三大支柱：一是可量化的绿色转型，大力发展可再生能源特别是太阳能，并公开透明地披露绿色能源占比；二是推动以人为中心的包容性发展，帮助当地居民做好东道主准备，提升外语和人工智能（AI）应用技能，鼓励社区参与服务链条；三是保持文化特色，构建富有活力、负责任且能吸引国内外人才的生态系统。 武明姜强调：“我期待2027年APEC能以富国为起点，真正为越南开启一个新纪元。”（完）
 
-
----
-### 越南国会主席陈青敏会见白俄罗斯驻越南大使弗拉基米尔·巴拉维科夫
-
-*2026-12-22 20:20｜更新：2026-12-22 20:41｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEWqQa7vKtUz3MOiNGwd8489rty2xqnHjhijRT-HS3IOLlfB_1gAgDXi6zqPYtKjh4MOZbFVuBVqBx9C-cM1O24H_R1dDr6d1pAKVEi2FfwL4KWSInNRN0uRS74b12RTL2uCpFBg6xt4XYSoPO4CmSk%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-cong-hoa-belarus-tai-viet-nam-9238782.jpg.webp&q=75"></div>
-
-越通社河内——12月22日下午，越南国会主席陈青敏在国会大厦会见了前来辞行拜会的白俄罗斯驻越南特命全权大使弗拉基米尔·巴拉维科夫（Uladzimir Baravikou）。 国会主席陈青敏在会见中强调，越南始终珍视与白俄罗斯的传统友好关系和战略伙伴关系，高度评价两国关系取得的良好发展，特别是双方于2025年5月建立战略伙伴关系以来双边关系取得的进展。 国会主席陈青敏建议双方协调落实两国高层领导人达成的共识和协议，为2027年两国建立外交关系35周年纪念活动作出切实贡献。 关于议会合作，国会主席陈青敏希望保持两国议会各级代表团互访和接触，以分享立法、政策制定以及监督双边合作协议落实方面的经验。 白俄罗斯大使弗拉基米尔·巴拉维科夫表示，白俄罗斯高层领导人始终高度重视越南，并将越南视为白俄罗斯在东南亚最重要的合作伙伴之一。他强调，白俄罗斯希望在尤其是贸易、投资、工业和航空运输等领域进一步深化与越南的关系，。 巴拉维科夫大使表示决心发挥桥梁作用，推动越白合作关系全面、务实、高效发展；并透露，白俄罗斯驻越南大使馆计划举办多项活动，庆祝两国建立外交关系35周年（1992—2027年）。 值此机会，巴拉维科夫大使向国会主席陈青敏转达了白俄罗斯高层领导人的问候，并转达了白俄罗斯高层领导人邀请国会主席陈青敏于适当时间尽早访问白俄罗斯的口信。（完）
-
-標籤：越南国会主席陈青敏、白俄罗斯驻越南大使、弗拉基米尔·巴拉维科夫、CPTPP、NQ 59、HNNG 33_2、NQ10
+標籤：越南外交、加坡李光耀公共政策学院教授武明姜、亚太经合组织、CPTPP、NQ 59、HNNG 33_2、NQ10

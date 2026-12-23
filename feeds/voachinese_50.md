@@ -1,8 +1,44 @@
+### 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+*2026-12-23 05:00｜美国之音*
+
+新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+
+联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。请看报道。
+
+联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+
+特朗普总统会晤以色列新总理 伊朗与加沙成重点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国国会通过芯片出口管制法案 加强限制中国获取先进技术
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
+
+美国植物园节日展览致敬美国国家公园与历史遗迹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
+
+送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+
+標籤：每日视频新闻
+
+
+---
 ### 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
 
 *2026-12-23 03:52｜利平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d09812b-6e99-446f-921b-4e5ee9e7e49d_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在棕榈滩的海湖庄园会见以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4d09812b-6e99-446f-921b-4e5ee9e7e49d_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在棕榈滩的海湖庄园会见以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)在佛罗里达州的住所与以色列新任总理加迪·艾森科特(Gadi Eisenkot)举行了首次会晤。特朗普表示，他和艾森科特目前“暂无计划”针对共同对手伊朗政权采取行动。
 
@@ -60,13 +96,17 @@
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国总统特朗普星期二在佛罗里达州会晤以色列新任总理艾森科特。双方预计将讨论伊朗核问题，以及美国主导的加沙停火计划。这也是艾森科特上任以来首次与特朗普总统会面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d09812b-6e99-446f-921b-4e5ee9e7e49d_w33_r1.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4d09812b-6e99-446f-921b-4e5ee9e7e49d_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+
+新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
 
@@ -84,10 +124,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
-
 標籤：每日视频新闻
 
 
@@ -98,11 +134,15 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 
 美国国会通过芯片出口管制法案 加强限制中国获取先进技术
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+
+新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
@@ -117,10 +157,6 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
 標籤：每日视频新闻
 
@@ -632,7 +668,9 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 美国植物园（United States Botanic Garden）再次以一场精彩纷呈的节日展览，迎接节日的到来。展览灵感源自美国最具代表性的国家公园、历史遗迹和地标建筑。本次展览由美国植物园与美国国家公园管理局（National Park Service）携手呈现，旨在颂扬那些见证并讲述美国历史的自然奇观与历史瑰宝，也为该植物园的“美国250周年”（America250）庆祝活动画上了圆满的句号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>特朗普总统会晤以色列新总理 伊朗与加沙成重点</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普总统会晤以色列新总理 伊朗与加沙成重点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>美国国会通过芯片出口管制法案 加强限制中国获取先进技术</em></p>
 
@@ -641,8 +679,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
 
 標籤：每日视频新闻
 
@@ -664,7 +700,11 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 对于来自阿曼的参展者萨利姆·阿尔·布萨菲来说，这次活动为他提供了一个向参观者介绍阿曼多元文化以及和平传统的机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+
+新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
@@ -681,10 +721,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
 標籤：每日视频新闻
 
@@ -965,56 +1001,6 @@ G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土�
 2025年12月，特朗普总统宣布，英伟达可向已获批准的中国买家出售其H200处理器，但必须将其销售额的25%缴纳给美国政府。英伟达最先进的Blackwell芯片仍被禁止向中国销售。
 
 標籤：美国、国会报道、科技、美中关系、美中经贸、每日要闻
-
-
----
-### 特朗普要求延长对中国干预美国大选调查 更多细节披露
-
-*2026-12-21 17:12｜斯洋*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国总统特朗普(2026年12月4日)</em></p>
-
-唐纳德·特朗普(Donald Trump)总统星期六(12月19日)表示，他已经要求白宫负责调查中国是否干预2020年美国总统大选等任务的一个工作组，将其工作期限延长到明年1月28日，理由是该工作组最近收到“极其敏感“的文件。星期天晚间，特朗普继续在社交媒体上贴出相关的报道。报道指出，美国情报机构监管部门提出三项“紧急关切”事项，其中包括中国干预选举问题。
-
-特朗普总统星期六在真相社交上披露说，白宫政府“透明度工作组”(White House Government Transparency Task Force)最近发现了“一些极其敏感的、必须公之于众的”文件，所以他已经要求该工作组的负责人及其团队继续“坚守岗位”，直到2027年1月28日，以“妥善完成已经开始的工作”。他在这个帖子中没有提到细节。
-
-白宫政府透明工作组由特朗普总统于今年5月下令设立，由三名成员组成，其主席是总部位于美国华盛顿特区的数字新闻媒体与调查新闻平台为《只是新闻》(Just the News)创始人兼总编辑约翰·所罗门(John Solomon)。工作组主要负责通过白宫法律顾问就联邦政府机密档案的解密与公开事宜向总统提供建议；其原定任期截至2026年12月31日。
-
-特朗普还表示，由白宫法律顾问威尔·沙夫(Will Scharf)领导的法律团队将在假期中加紧对新找到的文件进行解密，预计在未来几周内公布。他在帖文中还称，工作组不断发现情报和执法机构“被武器化”，用来针对他和他的同伴、选举受到威胁以及新冠疫情被掩盖等方面的“惊人证据”。
-
-华盛顿时间星期天晚间，特朗普总统又在真相社交上转贴了《只是新闻》网站的相关报道，并写道，“情报机构监管部门提出三项‘紧急关切’事项，其中包括有关中国干预选举的事项”。
-
-情报界监察长：“紧急关切”可能涉及严重的与情报相关的渎职行为
-
-美国情报界监察长克里斯·福克斯(Chris Fox)12月下旬在向美国国会提交的半年度报告中披露了三项达到法定“紧急关切”(Urgent Concern)标准的吹哨人举报事项，其中包括有吹哨人指出外国干预美国2020年总统大选，可能遭到报复的行为。不过，报告没有提及吹哨人的名字以及中国。
-
-报告说，中央情报局(CIA)和国家情报总监办公室(ODNI)的官员据称存在以下行为：(1)开展了广泛的体制性施压活动，旨在压制有关外国干预2020年美国总统选举的情报分析及少数派观点；(2)向国会隐瞒了关键情报；(3)因投诉人此前曾向情报界监察长办公室(IC OIG)提出投诉，而对其采取了报复行动。认定结果：情报界监察长(IC IG)认定，上述三项指控均符合法定“紧急关切”的定义。
-
-福克斯12月18日在社交媒体平台X上公布了这份半年报告。他在X上写道：“有效的监督必须独立、严谨，并且愿意不畏强权、不徇私情地遵循事实。这份报告体现了这一标准。”福克斯由特朗普总统任命。
-
-福克斯12月19日在X上发文解释说，“‘紧急关切’可能涉及严重的与情报相关的渎职行为、向国会作出重大虚假陈述、故意向国会隐瞒重要信息，或因报告紧急关注事项而遭到报复。”
-
-《只是新闻》网站说，2020年外国干预大选事件涉及前美国美国国家情报委员会的高级网络情报官员克里斯托弗·波特(Christopher Porter)。波特说，美国情报部门早在2020年春季(特朗普总统第一任期内)就已知道中国获取了美国多个州的选民登记数据，但中央情报局却阻止向总统汇报这些情报，之后又阻止了关键报告按法律规定提交给国会。
-
-波特还告诉《只是新闻》，在乔·拜登(Joe Biden)总统任职期间，当他提出关于向国会情报监督委员会提交这些情报报告的法律义务的担忧时，他遭到了报复，包括工作职责被调离，不再负责与选举相关的情报分析，最终被解雇。他因此成为了一名正式的举报人。
-
-波特领导的团队在2020年和2021年撰写的报告与美国情报界2021年3月解密的一份评估报告不同。这份 评估报告 认为，中国在2020年大选中“考虑过但最终并未实施”旨在改变美国总统选举结果的影响力行动。情报界当时仅做了一个较为宽泛的定性评估，认为“中国很可能也延续了其长期以来的做法，持续搜集有关美国选民及舆论、各政党、候选人及其幕僚，以及政府高级官员的信息”。
-
-不过，报告也提到少数派观点。报告说，负责网络事务的国家情报官员评估认为，中国采取了至少部分行动，旨在削弱前特朗普总统的连任机会：这些行动主要通过社交媒体、官方公开声明以及媒体渠道来进行。
-
-根据《只是新闻》，参议院司法委员会主席查克·格拉斯利(Chuck Grassley)也对波特事件表示担忧，并于本月初致信司法部长托德·布兰奇(Todd Blanche)，要求对此事展开刑事调查。
-
-美国之音没有查到这封信的原件，但是根据《只是新闻》网站：格拉斯利说：“对少数派观点的系统性压制导致了有关2020年大选和中国行动的情报被故意向国会隐瞒，”这位来自艾奥瓦州的共和党籍联邦参议员写道，“……值得注意的是，2020年3月由情报界向国会进行的一次跨党派简报会上，国会受到了误导。”
-
-特朗普总统7月16日在一次全国讲话中首次指出中国干预美国选举，并同步解密约270页情报文件。随后，白宫政府透明度工作组发布的一份事实清单称，中国及其代理人购买、窃取或通过黑客入侵等手段共获取了多达2.2亿美国人的选民的登记数据，其中包括一些未公开的数据。工作组还表示，中国在2020年大选期间开始针对美国人选民登记文件的行为，很可能符合情报界对“选举干预”的定义。
-
-美国民主党议员目前还没有对特朗普总统延长对中国干预选举的调查发表评论。但是，在特朗普7月指控中国干预或操控美国大选后，民主党当时提出了批评。参议院少数党领袖查克·舒默(Chuck Schumer)在特朗普发表讲话后发表声明称，这是他试图否认自己输掉2020年大选的举动。
-
-对于特朗普7月的指控，中国外交部发言人林剑当时表示，美方的有关说法“纯属无中生有，恶意抹黑，早已被证明是无稽之谈”，中方“没有兴趣也从未干涉美国大选”。
-
-福克斯的报告还披露了另外两个“紧急关切”，一个涉及伊朗战争，另一个则是针对涉及情报界承包商的举报人保护问题。目前，报告已经分别送达国家情报总监杰伊·克莱顿(Jay Clayton)和国会。
-
-標籤：美国、美中关系、每日要闻
 
 
 ---
@@ -1326,7 +1312,11 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
+
+新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
+
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
@@ -1343,10 +1333,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F452cdeab-1435-4682-0ce7-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div>
 
 送梁杰财最后一程 大批民众聚集纽约葬礼 纽约州长和市长出席哀悼
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间
 
 標籤：每日视频新闻
 

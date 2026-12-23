@@ -1,3 +1,143 @@
+### 纽时：伊朗无人机内惊见辉达晶片　美管制漏洞浮上台面
+
+*2026-12-23 05:50｜更新：2026-12-23 06:06｜SWI swissinfo.ch*
+
+纽时：伊朗无人机内惊见辉达晶片 美管制漏洞浮上台面
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586956.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约23日电） 「纽约时报」今天报导，美国情报单位检视遭拦截的伊朗无人机时，发现内部装有辉达（Nvidia）制造的晶片。
+
+纽时指出，过去6个月，这些伊朗制无人机有些在攻击行动中遭摧毁，有些则因未爆炸，得以回收部分完好的机体，美国情报机构8月检查后，发现里头装有辉达晶片。
+
+美方与盟国追查发现，这些晶片今年透过东南亚和中国大陆的中间商网络流入伊朗，包括辉达分别在2022年和2025年推出的Jetson Orin和Jetson Thor晶片。
+
+媒体先前报导，即使面临美国禁运，俄罗斯和中国军方仍取得了美国制晶片，凸显晶片走私问题日益严峻。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 韩国宣布迁出首尔计画　央行等174个机构将搬迁
+
+*2026-12-23 05:05｜更新：2026-12-23 05:35｜SWI swissinfo.ch*
+
+韩国宣布迁出首尔计画 央行等174个机构将搬迁
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586914.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔23日电） 韩国今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，尽管韩国银行（央行）强烈反对，政府仍决定推动这项计画。
+
+韩国长期面临区域发展失衡问题，5100万人口中，约有一半集中在首都圈，以寻求工作及教育机会。
+
+韩国银行在政府公布计画前，已表达反对立场。
+
+韩国银行总裁申铉松（Shin Hyun-song）上周表示：「政府迁移总部的计画，将损害国际社会对韩国中央银行体制的信心，并对韩国的对外信用造成不利影响。」
+
+这项计画涉及174个机构，将分别迁往全国各地城市，包括世宗市及沿海城市釜山。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 乌克兰人习惯空袭警报　战火下仍努力维持日常生活
+
+*2026-12-23 04:05｜更新：2026-12-23 04:30｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586868.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅22日电） 当空袭警报响彻基辅，示警俄罗斯无人机即将来袭时，瓦西柳克（Roman Vasyliuk）仍在农夫市集的摊位上整理猪肉切块，头顶仅有一顶单薄的黄蓝双色帐篷遮蔽。
+
+他抬头看着帐篷，笑着说：「这不过就是块布而已。如果有东西击中这里，我就死定了，一切就结束了。」他连一步也没有移动。
+
+其他的摊商和购物民众也一样，依然在冰冷的细雨中，仔细挑选着一周所需的食材。
+
+就像这个饱受战火摧残的国家里大多数人一样，他们早已习惯这熟悉的防空警报。自从近5年前俄罗斯入侵以来，空袭警报已成为日常生活的一部分。
+
+基辅从8月下旬到12月中旬，连续113天都有空袭警报声响起。
+
+俄乌双方同意在耶诞节、新年及1月东正教耶诞节期间实施3次短暂停火，或许能带来些许喘息空间。
+
+但在和平遥遥无期之际，乌克兰民众大多选择继续过自己的生活，而不是整天在防空洞之间来回奔走。
+
+瓦西柳克身穿厚重大衣，系着围裙，每周都会从自家农场前往首都贩售猪肉。
+
+他说：「我们只能继续把工作做好，这就是人生。」
+
+但一名顾客不认同人们并未生活在恐惧之中的说法。她抱怨道：「这里有哪个人不害怕吗？指给我看！」
+
+30岁的文化部落客贝兹韦尔卡（Sofia Bezverkha）告诉法新社：「你会觉得自己已经不在乎了，但身体仍然会受到影响。我能感觉到自己的身体不自觉地绷紧。」
+
+她知道，每一次空袭警报都可能意味着死亡，尤其是她居住的大楼。她担心，一旦大楼遭到直接击中，就会变成一座大型坟场。
+
+根据基辅市政府提供给法新社的数据，俄罗斯今年对基辅发动的攻击已造成248人丧生，自入侵以来累计死亡人数达593人。
+
+贝兹韦尔卡说：「恐惧会留在你的身体里，但你的心里已经不再担心了。」尽管如此，她并未考虑离开。
+
+她笑着说：「这是一个思考不太正常的人才会有的想法，但现在我们这些留在基辅的人，全都是这样。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 日本东京电车脱轨5伤　乘客沿铁轨徒步撤离
+
+*2026-12-23 03:50｜更新：2026-12-23 04:05｜SWI swissinfo.ch*
+
+日本东京电车脱轨5伤 乘客沿铁轨徒步撤离
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586810.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京23日电） 日本一班列车今天上午在位于东京的京成曳舟站附近脱轨。事故车的营运商京成电铁表示，目前传出5人受伤。京成电铁将进一步调查列车出轨原因等详细情况。
+
+京成电铁表示，一班普通列车今天上午8时40分左右，在押上线的押上站与京成曳舟站之间脱轨。已知第3节车厢脱轨，目前仍在确认其他车厢的状况。
+
+警方表示，约90名乘客离开车厢后，徒步沿着铁轨撤离。
+
+京成电铁表示，事发当时列车上有130多名乘客，目前传出有5人受伤，其中1人伤势严重。而乘客上午10时前已经沿着铁轨走到最近的车站避难。
+
+受到这起事故影响，截至上午10时45分，首都圈部分铁路仍暂停行驶，包含京成电铁押上线押上站至八广站区间、东京都营地下铁浅草线全线、京急线泉岳寺站至品川站区间。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 与以色列新总理会谈后　川普称无对伊朗动武计画
+
+*2026-12-23 01:50｜更新：2026-12-23 02:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586645.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社佛州棕榈滩22日电） 美国总统川普今天首度会晤以色列新任总理艾森科特，会后表示对伊朗「没有迫切计画」，淡化美以对伊朗发动新一波攻势的可能性，似乎暂时否决以色列前总理尼坦雅胡力推的新攻势。
+
+川普（Donald Trump）与艾森科特（Gadi Eisenkot）在佛罗里达州海湖俱乐部（Mar-a-Lago）会谈后，川普在宴会厅告诉记者：「我们看看情况如何发展，目前没有迫切计画，我们并未打算立即采取任何行动。伊朗现在的处境非常糟。」
+
+外界认为尼坦雅胡（Benjamin Netanyahu）原本可能在未经华府同意下再度攻打伊朗，川普对此不以为然。他说：「我不认为他会在没有我们的情况下发动攻击。」
+
+曾任以色列参谋总长的艾森科特坐在川普身旁，在简短的记者问答中发言不多，但称川普是「以色列最好的朋友」。
+
+艾森科特告诉记者：「我想感谢你对我们国家安全与繁荣的贡献。我们进行了一场非常好的会谈。」
+
+川普似乎也敦促尼坦雅胡停止煽动右翼民众示威反对艾森科特的联合政府。相关示威上周已演变成暴力事件。
+
+艾森科特政府12月10日在国会表决中过关，在阿拉伯裔以色列议员支持下，将右翼政坛老将尼坦雅胡拉下台。这波动荡爆发前，尼坦雅胡曾指控艾森科特不具正当性。
+
+川普告诉记者，尼坦雅胡「是受人敬重的人，我想这一切都会平息下来」。
+
+川普表示，双方也谈到解除加萨走廊（Gaza Strip）巴勒斯坦武装组织哈玛斯（Hamas）武装等议题。
+
+谈到以色列与叙利亚的紧张关系，川普说：「他们希望看到以色列撤出他们的土地…以色列会和叙利亚处得很好，我相当确定，而且…我相信以色列会将土地归还回去。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 日本调整安保战略　北韩警告恐成攻击目标
 
 *2026-12-23 00:35｜更新：2026-12-23 01:05｜SWI swissinfo.ch*
@@ -68,7 +208,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:50｜更新：2026-12-22 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585214.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585214.jpg%3Fver%3Dee904d32&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 以色列新任总理艾森科特今天展开短暂访美行程，希望挽回日益下滑的支持度，并与美国总统川普建立友谊。川普与备受争议的以色列前总理尼坦雅胡关系密切。
 
@@ -92,7 +232,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:05｜更新：2026-12-22 15:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585070.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585070.jpg%3Fver%3D69f332cb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒22日电） 塞尔维亚首都贝尔格勒附近一座炸药工厂日前发生爆炸，内政部长今天表示，死亡人数增加到至少20人。纽时报导，美方情报指俄罗斯军事情报局是幕后主使者，遭俄方驳斥。
 
@@ -120,7 +260,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 14:05｜更新：2026-12-22 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92584627.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92584627.jpg%3Fver%3Dfd2168b8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社瓜达拉哈拉21日电） 墨西哥去年9月发生一起谋杀案，犯嫌不久后即遭逮捕，但案件于本月出现意想不到的转折，检方今天指控作家罗德里格斯的吸血鬼题材小说启发犯罪，他已遭到逮捕。
 
@@ -148,7 +288,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 13:50｜更新：2026-12-22 14:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92584494.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92584494.jpg%3Fver%3De28a5114&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社吉隆坡22日电） 马来西亚首相安华（Anwar Ibrahim）今天拒绝前盟友要求解散国会的呼吁，他并坚称，尽管他与一个重要政治阵营的联盟关系破裂，自己仍掌握稳固的国会多数支持。
 
@@ -170,7 +310,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 11:50｜更新：2026-12-22 12:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92583730.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583730.jpg%3Fver%3Db99cab57&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰22日电） 伊朗今天指控美国昨天在伊拉克发动无人机攻击，造成3名伊朗人及一名亲伊朗的指挥官丧生。近日伊朗首都德黑兰附近亦曾发生爆炸案，据称死者包括主导伊朗化武计画的科学家。
 
@@ -206,7 +346,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 叶门青年运动：沙乌地空袭营地 酿13死18伤
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92583591.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583591.jpg%3Fver%3D50d73032&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社沙那22日电） 叶门叛军「青年运动」（Houthi）今天表示，首都沙那（Sanaa）郊外一处营地遇袭，造成至少13人丧生，并指控沙乌地阿拉伯发动这起攻击。
 
@@ -224,7 +364,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 海事机构：天然气运输船在阿联外海遭不明物击中
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92583343.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583343.jpg%3Fver%3D77d778dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社杜拜22日电） 一家航运监测机构今天表示，一艘天然气运输船在荷莫兹海峡（Strait of Hormuz）附近遇袭，船上起火。中东战争延烧10个月之际，这是接连发生的攻击事件之一。
 
@@ -244,7 +384,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 09:35｜更新：2026-12-22 10:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582848.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582848.jpg%3Fver%3D7fc9ecab&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京22日电） 美国国会参、众两院通过立法、收紧对人工智慧（AI）关键晶片的出口管制后，中国22日指控美方破坏国际规则，并扬言将采取「反制措施」。
 
@@ -292,7 +432,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 消息人士：在伊拉克遇害伊朗人是革命卫队成员
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582862.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582862.jpg%3Fver%3D1c2dc47d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴格达22日电） 3名伊拉克消息人士今天告诉法新社，昨天在伊拉克遭无人机空袭身亡的3名伊朗公民，均为伊朗革命卫队（Revolutionary Guards）成员。
 
@@ -314,7 +454,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 港媒：苹果日报创办人黎智英因病住院 情况不明
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582632.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582632.jpg%3Fver%3Dc6f47d5b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社香港22日电） 香港媒体今天报导，今年稍早，因触犯港区国安法遭判处20年徒刑的香港民主派媒体大亨黎智英（Jimmy Lai）已住院，目前病况不明。
 
@@ -334,7 +474,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 08:50｜更新：2026-12-22 09:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582466.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582466.jpg%3Fver%3Dfb163b7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿21日电） 美国总统川普今天宣布，基于国家安全考量，将对进口无烟煤课徵新的100%关税，新关税将于美东时间2027年1月11日凌晨零时1分生效；台湾及日本、韩国等贸易伙伴的合计关税税率上限则为15%。
 
@@ -356,7 +496,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 日益普及的 智能眼镜 引发人们对侵犯隐私等违法活动的担忧。如何在享有科技便利的同时保障公众隐私成为监管难题。苏黎世州政府认为，与其全面禁止，不如针对偷拍等滥用行为加强监管。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/55484cfdd3e0e102eefb786253c8c01537fcdd4f-92560356.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏黎世州政府无意全面禁止智能眼镜的使用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F55484cfdd3e0e102eefb786253c8c01537fcdd4f-92560356.jpg%3Fver%3Dc60e806f&q=75"></div><p align="center"><em>苏黎世州政府无意全面禁止智能眼镜的使用</em></p>
 
 苏黎世州政府无意全面禁止智能眼镜的使用 Keystone-SDA
 
@@ -388,7 +528,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581940.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581940.jpg%3Fver%3Dacf6c6e0&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔22日电） 韩国总统府今天驳斥有报导称美国要求韩国撤换公平交易委员会（Korea Fair Trade Commission，FTC）主席，作为在上周二十国集团（G20）峰会后举行双边会谈的条件。
 
@@ -414,7 +554,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581982.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581982.jpg%3Fver%3D864accca&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨22日电） 澳洲情报官员今天向政府高层简报后表示，近来袭击澳洲企业与机构的一连串网路攻击，幕后黑手是境外犯罪分子，而非国家级行为者。
 
@@ -450,7 +590,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 07:05｜更新：2026-12-22 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581926.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581926.jpg%3Fver%3D51ed6c0e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩21日电） 美国总统川普表示，亿万富豪马斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已于今天拨入为美国儿童设立且已启用的「川普帐户」（Trump Accounts）。
 
@@ -482,7 +622,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581954.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581954.jpg%3Fver%3D0ae01871&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社英国温彻斯特21日电） 英国男子杨恩（Philip Young）趁妻子失去意识时性侵她，并邀请在网路上结识的陌生人性侵妻子，这名50岁男子今天遭判处至少服刑24年。
 
@@ -506,7 +646,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581968.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581968.jpg%3Fver%3D582939c4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哥本哈根21日电） 美国先前扬言要接管北极岛屿格陵兰，格陵兰总理尼尔森（Jens-Frederik Nielsen）今天在丹麦媒体刊出的专访中表示，领导阶层当时曾拟定应变计画，以防他遭到美方逮捕。
 
@@ -538,7 +678,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581996.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581996.jpg%3Fver%3Ddf6fb84a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔22日电） 北韩「中央通信社」（KCNA）今天报导，为期4天的执政劳动党第九届中央委员会第三次扩大会议昨天在平壤落幕，领导人金正恩在会中表示，北韩将强化其核武库。
 
@@ -576,7 +716,7 @@ SpaceX股价今天收在每股151.77美元。
 
 *2026-12-22 06:50｜更新：2026-12-22 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581795.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581795.jpg%3Fver%3D1bd6a30c&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社斯德哥尔摩21日电） 据称是伊朗反对派团体「伊朗人民圣战者组织」（MEK）的一名支持者，周末在斯德哥尔摩成为枪击目标，所幸没有受伤。
 
@@ -600,7 +740,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 美指控中共代理人扩大影响力 对拉美及加勒比海9人祭签证限制
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581720.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581720.jpg%3Fver%3Dec1bf1f3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿22日电） 美国今天宣布，对9名在加勒比海及拉丁美洲活动的人士祭出签证限制，指控他们代表中国共产党行事。
 
@@ -620,7 +760,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 05:35｜更新：2026-12-22 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581536.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581536.jpg%3Fver%3D4050ffe6&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社威灵顿22日电） 纽西兰最大城市奥克兰（Auckland）的地方代表提议「大规模天鹅屠杀」，以控制日益增加的天鹅数量，消息曝光后引发众怒，动保政党要求政府调查。
 
@@ -646,7 +786,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 01:50｜更新：2026-12-22 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581392.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581392.jpg%3Fver%3D204d93e3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿21日电） 美国联邦众议院今天一致通过重大法案，目的在加强对AI技术至关重要的半导体晶片出口管制。中国表示，若这项法案正式成为法律，中方将采取「坚决措施」。
 
@@ -676,7 +816,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-22 00:50｜更新：2026-12-22 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581331.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581331.jpg%3Fver%3D4abde78a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨22日电） 澳洲内政部长柏克（Tony Burke）警告，境内继近几周遭遇一波波网路攻击后，可能将面临「第二波」攻势，呼吁民众提高警觉。
 
@@ -708,7 +848,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 秘书长人选出炉 波拉德有望暂时带领联合国
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581208.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581208.jpg%3Fver%3D71a63a2e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社联合国总部21日电） 在联合国秘书长即将卸任之际，联合国安全理事会今天票选出盖亚那籍联合国高阶官员波拉德（Catherine Pollard）出任代理秘书长。
 
@@ -726,7 +866,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 22:20｜更新：2026-12-21 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581194.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581194.jpg%3Fver%3Dccfe9d9a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷21日电） 以色列新任总理艾森科特即将造访美国并首度以总理之姿会见美国总统川普（Donald Trump）。他今天就此预告，伊朗将是主要议题。
 
@@ -744,7 +884,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:20｜更新：2026-12-21 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579075.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579075.jpg%3Fver%3Dffb2b9a8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦21日电） 英国一名男子邀请在网路上找到的陌生人，性侵失去意识的妻子，将面临长期徒刑。检察官今天表示，这名男子表面是「完美」的顾家好男人，私底下却过着不堪的双面生活。
 
@@ -778,7 +918,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 14:05｜更新：2026-12-21 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92579089.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92579089.jpg%3Fver%3D2be4d04b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雷克雅维克21日电） 冰岛媒体报导，当局出动直升机、无人机及热成像摄影机搜捕2头北极熊后，下令将它们射杀。这2头北极熊可能是一对母子。
 
@@ -806,7 +946,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 13:20｜更新：2026-12-21 13:45｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92578827.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92578827.jpg%3Fver%3D3cf72122&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社以色列克瑞沙洛21日电） 法国外交部长巴霍今天表示，他稍早短暂进入加萨走廊（Gaza Strip）来递送援助物资，并称这是以色列和哈玛斯爆发战争以来，首度有外国外交首长到访当地。
 
@@ -830,7 +970,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 12:50｜更新：2026-12-21 13:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92578533.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92578533.jpg%3Fver%3Dbcdf8dc0&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷21日电） 以色列新总理艾森科特今天首度与埃及总统塞西通话，讨论合作瓦解哈玛斯的能力；塞西与已下台的以色列前总理尼坦雅胡关系紧张。
 
@@ -854,7 +994,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 12:20｜更新：2026-12-21 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92578378.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92578378.jpg%3Fver%3Dc702cdb9&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华沙21日电） 波兰官员今天表示，当局已逮捕4名波兰籍人士，他们涉嫌替俄罗斯执行及策划破坏行动。
 
@@ -880,7 +1020,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 11:20｜更新：2026-12-21 11:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92578015.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92578015.jpg%3Fver%3D637480e6&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科21日电） 俄罗斯扶植的官员表示，克里米亚主要联外桥梁遭乌克兰攻击、列车停驶逾24小时后，今天恢复部分铁路运输。
 
@@ -904,7 +1044,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 10:20｜更新：2026-12-21 10:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92577472.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92577472.jpg%3Fver%3D03e63c49&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨21日电） 2名澳洲YouTuber昨天发布影片，拍摄他们声称在1艘英国航舰上放置追踪器，并在前往中国时打算将收集到的资讯卖给中共。其中1人今天告诉法新社，他不认为自己触犯任何法律。
 
@@ -932,7 +1072,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 10:05｜更新：2026-12-21 10:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92577486.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92577486.jpg%3Fver%3Deded37fc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社利雅德21日电） 沙乌地阿拉伯能源部今天表示，沙国西南部邻近叶门边境的吉赞港（Jazan）昨天遇袭，造成一名菲律宾籍工人死亡，另有两人受伤。
 
@@ -950,7 +1090,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 09:35｜更新：2026-12-21 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92577150.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92577150.jpg%3Fver%3D28ef53f9&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社杜拜21日电） 阿拉伯联合大公国沙迦邦（Sharjah）警方表示，一辆巴士与一辆卡车今天相撞，造成12人死亡。
 
@@ -970,7 +1110,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 08:50｜更新：2026-12-21 09:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92576558.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576558.jpg%3Fver%3D76b8e380&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨21日电） 在伊朗与乌克兰战争造成全球飞弹供应短缺之际，澳洲今天表示，将加速推动一项数十亿美元计的长程飞弹生产计画，以供应澳洲军方及国际伙伴。
 
@@ -992,13 +1132,13 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 房租和医保费不断上涨，瑞士低收入家庭的经济压力日益加大。不少家庭不得不削减食品开支、减少子女的课外活动，甚至放弃就医。单亲家庭的处境尤为艰难，瑞士城市地区有四分之一的单亲家庭领取社会救助。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3851bad7851544104c4f93053469b366b9e02155-92550078.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年，瑞士低收入家庭的经济负担有所加重</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F3851bad7851544104c4f93053469b366b9e02155-92550078.jpg%3Fver%3D02ec0cdd&q=75"></div><p align="center"><em>2026年，瑞士低收入家庭的经济负担有所加重</em></p>
 
 2026年，瑞士低收入家庭的经济负担进一步加重。 Keystone-SDA
 
 据慈善组织明爱(Caritas)称，物价上涨给家庭带来越来越大的经济压力，单亲家庭尤其如此。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/a-happy-family.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fa-happy-family.jpg%3Fver%3D306b7f63&q=75"></div><p align="center"><em>一名女子坐在一间被烧毁的厨房里抽烟</em></p>
 
 此内容发布于 2026年08月08日 瑞士常常让人联想到财富、自然风光和井然有序的社会生活，而瑞士电影也大多善于维护这种形象。然而，在影片《幸福家庭》中，导演扬-埃里克·马克颠覆了这一刻板印象，将瑞士的贫穷人群的真实生活展现得淋漓尽致。
 
@@ -1006,7 +1146,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 根据瑞士联邦政府的家庭预算调查，房租和能源费用平均占低收入家庭税前总收入的34%以上。明爱组织还指出，住房短缺问题依然存在，医疗保险费也在不断上涨。该机构预计，2027年这一状况也难有改善。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/11/148dcd1e9a143cf7630b6bf216bf772b33f65453-90502359.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>贫困：瑞士尚未实现其既定目标。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F11%2F148dcd1e9a143cf7630b6bf216bf772b33f65453-90502359.jpg%3Fver%3Daad18d59&q=75"></div><p align="center"><em>贫困：瑞士尚未实现其既定目标。</em></p>
 
 此内容发布于 2025年12月02日 瑞士仍未达到其减贫目标。根据瑞士首个全国贫困监测调查，2023年有8.1%的人口生活在最低生计线以下。
 
@@ -1034,7 +1174,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 多年来，拉美富裕客户的资金不断流向 美国 ，如今这一趋势正在发生变化。隆奥银行指出，地缘政治的不确定性促使资金回流 瑞士 。凭借稳定的政治制度、可靠的法律环境和长远的经营理念，瑞士银行正重获拉美客户青睐。#瑞士银行 #财富管理 #全球金融
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/239633a0f3bd3ae8f5dc1fca8a57274ccbdcb899-92548352.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“瑞士银行正在拉丁美洲市场重振旗鼓”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F239633a0f3bd3ae8f5dc1fca8a57274ccbdcb899-92548352.jpg%3Fver%3D3834e4e8&q=75"></div><p align="center"><em>“瑞士银行正在拉丁美洲市场重振旗鼓”</em></p>
 
 “瑞士银行正在拉丁美洲市场重新夺回失地。” Keystone-SDA
 
@@ -1050,7 +1190,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 目前，南欧市场的增长势头更为强劲，隆奥银行在该地区的业务增速已超过欧洲国内生产总值(GDP)的增速。意大利、西班牙和希腊是其重点市场。坎普特别指出：“意大利很可能是目前我们在该地区增长最快的市场。”该行不仅受益于新财富的不断涌现，也得益于老客户日益加深的信任。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/03/649900774_highres.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏黎世的魅力不止一面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F03%2F649900774_highres.jpg%3Fver%3Db17f79b9&q=75"></div><p align="center"><em>苏黎世的魅力不止一面。</em></p>
 
 此内容发布于 2025年03月31日 特朗普政府的新政不仅给周边邻国及贸易对手带来了压力，更让美国民众人心惶惶。美国富豪开始寻求美元以外的投资方式。瑞士作为持久而稳定的金融中心，成为富人分散投资的首选国家。
 
@@ -1072,7 +1212,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 08:20｜更新：2026-12-21 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92576325.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576325.jpg%3Fver%3Dbb0a0abd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社曼谷21日电） 泰国前总理及陆军前总司令昭华利（Chavalit Yongchaiyudh）的孙女及前幕僚证实，他今天凌晨在曼谷逝世，享寿94岁。
 
@@ -1102,7 +1242,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 07:05｜更新：2026-12-21 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92576143.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576143.jpg%3Fver%3D24e93c3c&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅21日电） 连接遭俄罗斯并吞的克里米亚（Crimea）与俄国、具有象徵意义的克里米亚大桥，今天暂停通行。乌克兰前一天才发动攻击，当时正值交战双方耶诞节停火前夕。
 
@@ -1130,7 +1270,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 07:05｜更新：2026-12-21 07:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92576171.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576171.jpg%3Fver%3Df382ab13&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎21日电） 消息人士告诉法新社，法国总统马克宏（Emmanuel Macron）今天将访视驻黎巴嫩的法国维和官兵。值此之际，伊朗扶植的政军组织「真主党」与决心解除其武装的黎巴嫩当局，双方敌对情势正持续升高。
 
@@ -1152,7 +1292,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 *2026-12-21 07:05｜更新：2026-12-21 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92576157.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576157.jpg%3Fver%3D354cedf5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿21日电） 美国资安专家示警，一些鲜为人知的人工智慧（AI）驱动工具，原先用于协助网路安全人员测试与防护自身系统，如今遭骇客用来大幅提升针对全球各类机构的网路攻击。
 
@@ -1171,179 +1311,5 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 他认为这与新的网攻方式无关，强调「自动化提升了现有攻击行动的速度与触及范围」。
 
 Arctic Wolf表示，这些工具目前主要用于加快资深骇客的工作流程，但「它们持续发展的态势显示，AI可能进一步降低执行恶意网路活动所需的技术门槛」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 荷莫兹海峡2船遭不明物击中起火　尚无人员伤亡
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92575984.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社杜拜20日电） 英国海事贸易行动办公室（UKMTO）今天表示，有两艘船只在荷莫兹海峡（Strait of Hormuz）遭「不明」物体击中而起火。
-
-自2月28日美国与以色列联手对伊朗发动大规模空袭后，伊朗一直试图透过攻击未依德黑兰核准航线航行的船只，掌控对波斯湾能源运输至关重要的荷莫兹海峡。
-
-英国海事贸易行动办公室在社群平台X发文表示，该机构今天「接获发生于荷莫兹海峡的事件通报」。
-
-英国海事贸易行动办公室指出：「一艘油轮船长通报船头遭不明物体击中，引发火灾，目前火势已经扑灭。」此外，目前暂未接获「人员伤亡或环境影响」通报。
-
-英国海事贸易行动办公室稍早在另一篇贴文中指出，「一艘散装货船船长通报，船只右舷后方遭不明物体击中，并因此起火」。
-
-英国海事贸易行动办公室敦促其他行经当地的船只提高警觉，谨慎通行。这个机构负责向商船发布警报，并在必要时协助与军事单位协调。
-
-中东战争爆发前，全球约1/5石油与天然气经荷莫兹海峡运输。
-
-美国已对伊朗港口实施海上封锁，试图从经济上扼制伊朗。
-
-战争持续超过9个月后，交战各方的谈判目前陷入僵局。（编译：刘文瑜）
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 法谴责西岸屯垦区大肆扩张 吁以新政府自黎巴嫩撤军
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92576012.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷20日电） 法国外交部长巴霍（Jean-Noel Barrot）今天呼吁以色列新政府自黎巴嫩南部撤军，同时严厉谴责约旦河西岸屯垦区持续扩张。
-
-巴霍今天访问耶路撒冷，敦促以色列新政府自黎巴嫩南部撤军，同时谴责约旦河西岸（West Bank）以色列屯垦区「无止境的扩张」。
-
-巴霍与以色列外长拉皮德（Yair Lapid）同台发表谈话，不过拉皮德表示，他认为法国去年承认巴勒斯坦国是一项「错误」。
-
-消息人士透露，巴霍走访以色列，时值法国总统马克宏（Emmanuel Macron）计画前往黎巴嫩，慰问参与联合国维和任务官兵的前一天。
-
-由总理艾森科特（Gadi Eisenkot）领导的以色列新政府，自本月上任以来，一直试图重建对外关系。
-
-以法关系在以色列前总理尼坦雅胡（Benjamin Netanyahu）任内急剧恶化，双方除其他争端外，尼坦雅胡还指控巴黎承认巴勒斯坦国，助长反犹太主义。
-
-巴霍抵以色列前曾表示，法国已准备好与新政府合作，期盼彼此方向能有「彻底转变」。
-
-巴霍在今天记者会表示，尼坦雅胡政府作出「与以色列安全严重背道而驰的抉择」。
-
-巴霍也将以色列屯民在西岸发动的攻击，形容为「恐怖行径」。
-
-巴霍同时表示，「我们谴责无止境的扩大屯垦区，以及极端屯民对西岸巴勒斯坦平民所犯下的恐怖行径。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 菲律宾总统提名参议员索托出任副总统　国会预计23日批准
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92575970.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社马尼拉21日电） 菲律宾总统小马可仕（Ferdinand Marcos Jr.）今天提名参议员索托（Vicente Sotto）出任副总统。前副总统萨拉．杜特蒂（Sara Duterte）日前经参议院弹劾审判定罪后遭免职。
-
-国会领袖对这项提名表示欢迎。索托曾5度当选参议员，也曾是喜剧演员及电视节目主持人。议员普遍预料将于23日批准这项任命。
-
-小马可仕在总统府发布的影片中表示，他已选择索托作为副总统提名人选，仍须经国会参众两院批准。他指出，索托长期在地方政府及参议院任职，也曾担任参议院议长，对政府运作有深入了解。
-
-现年78岁的索托若获参众两院分别表决过半数支持，即可接任副总统，完成萨拉．杜特蒂剩余的6年任期。
-
-众院领导层及参院媒体联络官均表示，预计23日举行批准提名的表决。
-
-众院副议长奥蒂嘉（Paolo Ortega）在小马可仕宣布提名后的记者会上表示，他相信索托将获得压倒性支持。
-
-索托是菲律宾史上任职最久的参议员，1988年以马尼拉奎松市（Quezon City）副市长身分踏入政坛，1992年首次当选参议员，并于1992年至2004年及2025年至2026年两度出任参院议长。
-
-2022年大选中，索托败给萨拉．杜特蒂。当时菲律宾总统与副总统分开选举，萨拉与小马可仕以团结联盟搭档姿态胜选。
-
-然而，两人的政治联盟未能长久维持，萨拉于2024年辞去教育部长职务。她两度遭到弹劾，第二次弹劾案进入参议院审判，最终被判有罪。
-
-索托是投票支持将萨拉定罪的15名参议员之一。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 马来西亚国民阵线撤回支持　安华政府国会优势缩水
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92575998.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社吉隆坡21日电） 马来西亚重要政治联盟「国民阵线」（Barisan Nasional）今天宣布撤回对首相安华（Anwar Ibrahim）领导团结政府的支持，使执政联盟在国会仅剩微弱多数优势。
-
-由巫统（UMNO）领导的国民阵线在声明中表示，他们已对安华的领导失去信心，不再支持团结政府。
-
-国民阵线指控安华违反2022年组建团结政府时达成的协议，当时马来西亚大选后国会陷入悬峙，没有任何政党或联盟取得过半席次。
-
-国民阵线还说：「在联盟主席与UMNO党主席同意下，所有来自国民阵线的部长与副部长均已决定辞去职务。」
-
-国民阵线撤回支持后，政府在国会的多数优势将缩小。分析人士指出，这项决定可能对安华形成压力。
-
-马来西亚政治专家魏尔希（Bridget Welsh）说，「我们还需观察事态如何发展」，但她认为，目前尚未演变成全面「危机」。
-
-安华所属联盟在2022年大选中取得最多席次，但未达单独过半门槛，因此与昔日政治对手国民阵线结盟，才能顺利组阁掌权。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 中国向世卫通报2015年以来首批MERS病例　含1死
-
-*2026-12-21 06:05｜更新：2026-12-21 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92575956.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社日内瓦20日电） 世界卫生组织（WHO）今天表示，中国已向WHO通报3例中东呼吸症候群冠状病毒（MERS-CoV）确诊感染病例，其中包括1例死亡。
-
-世卫指出，这些病例是在中国西北部的新疆维吾尔自治区首府乌鲁木齐确诊，也是中国自2015年以来再度通报 MERS病例。
-
-根据世卫声明，中国国家疾病预防控制局于12月18日向世卫组织通报这3例经实验室确诊的病例。声明还说「3名个案年龄皆超过50岁，且均有潜在慢性疾病」。
-
-世卫指出，MERS-CoV 一种可能引发严重呼吸道疾病的冠状病毒，主要是由单峰骆驼传染给人类；而乌鲁木齐当地则有双峰骆驼栖息。
-
-中方表示，3名感染者均未报告曾接触过MERS病例、骆驼或相关制品。世卫组织也指出，个案在出现症状前的14天内均未离开过乌鲁木齐，且病例之间尚未发现直接的流行病学关联，「目前的感染源仍不明」。
-
-根据乌鲁木齐市疾病预防控制中心12月18日发布的通报，死亡个案为一名79岁女性；另外两例分别为一名54岁男性及一名83岁女性，目前均已住院。
-
-通报还说，乌鲁木齐自11月30日起即已展开「全面风险评估、加强监测与评估，并进行流行病学调查」，此后并未再发现新病例。
-
-2012至2015年间，MERS疫情曾造成全球数百人死亡，主要集中在沙乌地阿拉伯。从2012年至2026年底，全球向世卫组织通报的累计病例数为2649例，其中967例死亡。
-
-在1月份的最新风险评估，世卫组织将MERS-CoV的全球风险列为「中度」。世卫表示，已要求中方提供更多关于骆驼进行MERS-CoV检测的资讯。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 法国2青少年涉谋攻击极左派政党　遭控恐怖主义罪
-
-*2026-12-21 05:35｜更新：2026-12-21 06:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92575864.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴黎20日电） 法国司法消息人士今天表示，法国检察官指控两名青少年犯下恐怖主义罪名，他们涉嫌策划攻击包括极左翼政党不屈法国（France Unbowed）总部在内的目标。
-
-消息人士指出，这两人分别为17岁与18岁，目前均已遭羁押，并因涉嫌隶属于一个密谋攻击多个目标的「犯罪恐怖分子」团体而接受调查。
-
-这名不愿具名的消息人士告诉法新社，两名遭羁押的男性均否认这些指控。
-
-消息人士指出，这项攻击计画的可能目标之一，是位于巴黎的不屈法国总部。不屈法国是极左派总统候选人梅兰雄（Jean-Luc Melenchon）所属政党。消息人士补充表示，此外还有其他目标。
-
-目前多数民调显示，资深激进派人物梅兰雄在角逐法国下任总统的选战中排名第2，但民调也显示，在第2轮决选中他很可能败给极右派的雷朋（Marine Le Pen）。
-
-梅兰雄在社群平台X上发文指出，这只是针对不屈法国的最新一起谋杀阴谋。
-
-他指责CNews与BFM电视台「接连数小时散播仇恨」，也将矛头指向极右派政党国民联盟（National Rally）及马克宏派国会议员。
-
-他警告，针对不屈法国的这般谩骂不会有好下场，并补充说：「你最后不禁会怀疑，这是否正是他们的目的。」
-
-法国内政部长努涅斯（Laurent Nunez）接受法国国际广播电台（France Inter）访问时表示，犯嫌的动机看似前后矛盾，但都信奉一种暴力虚无主义。
-
-他说：「他们可能会锁定亲极右派的媒体组织、不屈法国的人物，或横跨各光谱的政治人物。」
-
-他说，他们「比较属于所谓的『暴力虚无主义』运动－这群年轻人在社群媒体上自我封闭，往往没有任何实体接触，随后便决定采取暴力行动，而且通常拥护各种不同的诉求」。
-
-他说：「他们认同贴近极右派的论述，但也可能同样轻易接受极端组织伊斯兰国的思想。」他补充说：「这或许看似矛盾，但情况基本上就是如此。」
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

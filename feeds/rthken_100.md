@@ -1,3 +1,43 @@
+### 'Authorities ready for massive holiday travel rush'
+
+*2026-12-23 12:58*
+
+added by RTHK
+
+'Authorities ready for massive holiday travel rush'
+
+2026-12-23 HKT 12:58
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882574_1_20261223125848.jpg?w=800&ssl=1&quality=75"></div>
+
+SAR authorities have been working with their mainland counterparts to ensure smooth passenger flows at immigration facilities during the busy holiday period. File photo: RTHK
+
+About 8.83 million passengers are expected to pass through land boundary control points during the Christmas and New Year festive periods, with Shenzhen Bay Port to operate round the clock on New Year's Eve, the interdepartmental working group on festival arrangements announced on Wednesday. Citing Immigration Department estimates, the working group said around 10.38 million passengers, including Hong Kong residents and visitors, will pass through the city's sea, land and air control points between December 24 and 27 and from December 31 to January 3. Outbound and inbound passenger traffic using land control points will be relatively higher on Christmas Day, at about 769,000 passengers, and on December 27, at about 744,000. Lo Wu, the Lok Ma Chau Spur Line and Shenzhen Bay control points are expected to be busy, with daily averages of about 230,000, 200,000 and 170,000 passengers respectively. In view of a series of New Year's Eve countdown events, the working group said the Hong Kong-Zhuhai-Macao Bridge Hong Kong Port and Huanggang Port would maintain 24-hour operations as usual. With a consensus reached with Guangdong and Shenzhen authorities, the working group said two special arrangements would apply on New Year's Eve. Passenger clearance at Lo Wu, which usually closes at midnight, would be extended to 3am, with the last East Rail Line train from Admiralty to Lo Wu departing at 1.56am; and passenger and passenger vehicle clearance at Shenzhen Bay Port would operate overnight, providing round-the-clock services. During the extended hours at Shenzhen Bay Port — from midnight to 6.30am on New Year's Day — only cross-boundary private cars issued with Closed Road Permits for Huanggang Port may use the Huanggang crossing, while cars holding permits for Shenzhen Bay, Huanggang, Heung Yuen Wai, Man Kam To or Sha Tau Kok may use Shenzhen Bay during those early hours to help divert traffic. The Immigration Department, the Police Force, Customs and the MTR Corporation will set up a joint command centre at Lo Wu, and the department will maintain close communication with mainland authorities, the working group said.
+
+Edited by Tony Sabine
+
+
+---
+### CHP chief calls on parents to get their kids flu jabs
+
+*2026-12-23 12:46*
+
+added by RTHK
+
+CHP chief calls on parents to get their kids flu jabs
+
+2026-12-23 HKT 12:46
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882572_1_20261223124642.jpg?w=800&ssl=1&quality=75"></div>
+
+The CHP is urging parents who have not yet vaccinated their children to ensure they get their flu jabs. File photo: RTHK
+
+The Controller of the Centre for Health Protection Edwin Tsui on Wednesday called on parents to get their children, especially young ones, vaccinated against flu. His call came after a three-year-old girl with an underlying illness was reportedly in critical condition after contracting influenza. "The child's condition is still serious, and she is still in critical condition," Tsui said on an RTHK programme. He said the girl's school had held an outreach vaccination session in October, but she did not take part, and she was not vaccinated at a clinic afterwards. Tsui said parents sometimes underestimate influenza. Of the 32 severe paediatric flu cases recorded this season, five have died and two are critical, he said, with more than 90 percent of cases involving risk factors such as an underlying illness or no vaccination. He also pushed back on the idea that sickly children should avoid the jab. "There is hardly any serious disease that makes a person unsuitable for a flu jab," he said. "Those allergic to a particular vaccine could use a nasal spray version instead." Tsui also said child uptake remains a concern. Outreach sessions at schools finished before mid-October, with only about a dozen schools not taking part, with the jab rate in primary and secondary schools was around 60 to 70 percent. That leaves three to four in 10 children unvaccinated despite the school programme, he said, urging parents to bring their children to a private doctor, where vaccines are plentiful. One group worries him most: babies aged six months to two years, whose vaccination rate is "less than 20 percent". On the wider trend, Tsui said Hong Kong entered flu season in late June and has stayed at a very high level since, peaking around September before a slow decline in November. But since late November, cases have risen for three straight weeks, with the positivity rate climbing to over nine percent, from around five to six percent two to three weeks ago, against a peak of about 10 to 11 percent earlier this year. He said the flu season had already run 27 weeks, or about seven months, and would be longer than the seven-month season seen in 2024. "Usually around Christmas, and after the Lunar New Year holidays, once schools reopen, we often see that flu transmission gets much worse. So, seeing such a rapid surge right at this point, I believe this year's flu season will actually exceed these seven months, making it a rather prolonged one," he said. Tsui advised anyone with respiratory symptoms to avoid crowded places and gatherings, and to wear a mask if they do go out, warning that people who are not vaccinated can carry the virus home to children, babies and the elderly.
+
+Edited by Tony Sabine
+
+
+---
 ### Govt proposes licensing regime for claw machines
 
 *2026-12-23 12:25*
@@ -8,11 +48,11 @@ Govt proposes licensing regime for claw machines
 
 2026-12-23 HKT 12:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882566_1_20261223122509.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882566_1_20261223122509.jpg?w=800&ssl=1&quality=75"></div>
 
 Claw machine shops will need a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Photo: RTHK
 
-The government on Wednesday said it was considering a move to amend the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. It comes after the High Court in 2022 ruled that ordinary claw-machine venues did not require a public entertainment licence, creating a legal loophole which meant authorities needed to close that gap to regulate machine venues more precisely. The draft bill will be gazetted on Thursday before it heads to the Legislative Council for its first reading on January 6, with the amended legislation expected sometime in 2028 following an 18-month administrative adaptation period. Once the amended bill is passed, operators of claw machine shops open to the public will need both a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the framework, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "Our main reason for regulating it is to reduce the element of risking a little to win big and also to reduce the risk of people playing and subsequently becoming addicted [to gambling]," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. In the proposed measure, shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.
+The government has proposed amending the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. The bill will be tabled for first reading in the Legislative Council on January 6, and an 18-month administrative adaptation period will be set after the new law takes effect. Once the amendment is passed, shops operating claw machines will need to apply for a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the proposal, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "The main reason we're regulating this is to reduce the 'betting small to win big' element and lower the risk of people becoming addicted," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. Shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers, Li said. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.
 
 Edited by Tony Sabine
 
@@ -28,7 +68,7 @@ Unregistered weight-loss injections seized in Tuen Mun
 
 2026-12-23 HKT 12:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882565_1_20261223115713.jpg?w=800&ssl=1&quality=75"></div>
 
 The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
 
@@ -48,7 +88,7 @@ Five injured in Tokyo train derailment
 
 2026-12-23 HKT 11:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=800&ssl=1&quality=75"></div>
 
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
@@ -70,7 +110,7 @@ Yemen's Houthis say at least 19 killed in Saudi strike
 
 2026-12-23 HKT 11:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=800&ssl=1&quality=75"></div>
 
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
@@ -90,7 +130,7 @@ Hang Seng shrugs off Wall Street tech slump
 
 2026-12-23 HKT 11:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=800&ssl=1&quality=75"></div>
 
 The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
 
@@ -110,7 +150,7 @@ Hollywood icon Clint Eastwood dies at 96
 
 2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882555_2_20261223103152.jpg?w=800&ssl=1&quality=75"></div>
 
 Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
@@ -130,7 +170,7 @@ Trump ponders veto on bill to curb chip exports
 
 2026-12-23 HKT 10:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=800&ssl=1&quality=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -1943,43 +1983,3 @@ A passenger airline jet on a landing approach for LaGuardia Airport in New York.
 US Federal Aviation Administration (FAA) officials are pushing for artificial intelligence to take over some duties performed by human air traffic controllers, according to a New York Times report. FAA administrator Bryan Bedford is spearheading the effort, which is in the early stages, the Times said, citing officials and an account of a recent meeting. There is no clear timeline for implementation, it added. According to the report, Chris Wilbanks, the deputy chief of the FAA's air traffic division, said last month that the agency intends to begin allowing AI to "direct aircraft at high altitudes," with human supervisors taking over "in emergencies or other unforeseen circumstances". The FAA has already begun using AI-powered systems including the Strategic Management of Airspace, Routes and Trajectories (Smart) and Flow Management Data and Services (FMDS) platforms. Smart, which was deployed nationwide on November 10, is an AI programme that provides rerouting recommendations to controllers to avoid weather and scheduling-related delays. The technology has raised safety concerns. "The use of artificial intelligence within Smart has rightfully raised serious questions about its reliability and safety benefits, particularly on its potential to interfere with decision-making by experienced air traffic controllers or to hallucinate safety-critical information," Democratic lawmakers said in a statement released by the House Committee on Transportation and Infrastructure in October. The FAA came under scrutiny in November following a nationwide ground stop that left hundreds of thousands of passengers in limbo and disrupted travel worldwide. The ground stop was blamed on a botched replacement of old copper wire communication lines, raising concerns about the country's ageing infrastructure. (AFP)
 
 Edited by Tony Sabine
-
-
----
-### Despite parts delays, carnival will open as scheduled
-
-*2026-12-19 22:21*
-
-added by RTHK
-
-Despite parts delays, carnival will open as scheduled
-
-2026-12-19 HKT 22:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882168_1_20261219222123.jpg&q=75"></div>
-
-Carnival organisers say the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. File photo: RTHK
-
-Organisers of the AIA Carnival said it will open at the Central harbourfront on Tuesday as scheduled, even though the amusement rides won't be ready. Shipping delays had pushed back the arrival of some ride components, and the Electrical and Mechanical Services Department announced on Friday that it would not be technically feasible to complete the approval work before the carnival's opening. In a statement, the organisers said extra technicians from around the world have been flown in to finish assembling and testing work, adding that they're working closely with the department. Organisers made it clear the rides will only be open for public use after all safety checks are completed and the required operating permits are obtained. They also said holders of tickets for the first three days of the carnival can get them automatically extended.
-
-Edited by Edmond Fong
-
-
----
-### Toll rises in Mediterranean migrant shipwreck
-
-*2026-12-19 21:31*
-
-added by RTHK
-
-Toll rises in Mediterranean migrant shipwreck
-
-2026-12-19 HKT 21:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882166_1_20261219213351.jpg&q=75"></div>
-
-Search and rescue staff look for survivors off Lampedusa. Photo: AFP
-
-The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said. The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing. The dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard. Police found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea. Thirty-two people survived, including four who were hospitalised, the coast guard said. Survivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51. Lampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe. Italian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling. Humanitarian rescue groups criticised Italy’s migration policies following the shipwreck. Giorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean. Meloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)
-
-Edited by Edmond Fong

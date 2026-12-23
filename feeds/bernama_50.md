@@ -1,8 +1,48 @@
+### 黄金投资案：警方鉴定数组织疑受雇助运作
+
+*2026-12-23 14:44｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c9d9ffb3ddf93aa1c96c85a7a827d4ab6b2b6729778af?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡23日马新社讯）警方发现数个组织的人士包括网红和“跑腿” ，相信是受雇协助一家连锁金店黄金投资计划诈骗活动顺利运作。
+
+武吉阿曼全国警察总长秘书处反洗黑钱罪案调查组（AMLA）主任拿督法兹利山说，涉案网红收取丰厚报酬，以向民众宣传有关生意。
+
+他今天对媒体说，至于扮演“跑腿”角色的组织，则负责安排将黄金送到客户手中。
+
+他指出，警方已鉴定所有涉案人士的身份，如今他们皆在警方的调查范围。
+
+“迄今没展开新的逮捕行动。我们将传召所有被鉴定拥有此案相关资料的人士，包括对该计划知情的网红。”
+
+法兹利山说，警方也已鉴定身在海外的数名证人，并将传召他们协助调查。
+
+他指出，鉴于有关公司声称拥有约30万名会员，调查工作也集中在鉴定全国各地的投资者、代理、分行、经理及各组负责人。
+
+他提到，警方正积极追踪相信与此案有关的资金流向及资产。
+
+有鉴于此，他促请该投资计划的受害者向警方报案，即使接获任何一方的威胁或阻挠，也勿害怕。
+
+一名相信是该连锁金店创办人的男子于昨天凌晨在吉隆坡国际机场（KLIA）被捕，随后被延扣6天助查此案。
+
+媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
+
+警方援引刑事法典第420条文（欺诈）及第406条文（失信）展开调查工作。
+
+12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
+
+警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+
+此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
+
+標籤：黄金投资案：警方鉴定数组织疑受雇助运作、news malaysia
+
+
+---
 ### 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 *2026-12-23 09:09｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）民主行动党秘书长陆兆福指出，该党将继续支持及信任拿督斯里安华出任首相，并支持昌明政府继续执政，直至第15届国会任期届满。
 
@@ -34,7 +74,7 @@
 
 部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）首相拿督斯里安华指出，国阵的部分正副部长，已向国家元首苏丹依布拉欣陛下表明，同意继续为政府服务。
 
@@ -54,9 +94,9 @@
 
 RelatedNews Recommended
 
-黄金投资案：警获174投报，损失总额约三百万
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】、news malaysia
 
@@ -66,7 +106,7 @@ RelatedNews Recommended
 
 *2026-12-22 17:59｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcf3b012e7c6512a0d40b86555dab68726b2a12144d12a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/cf3b012e7c6512a0d40b86555dab68726b2a12144d12a?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）新任财长丹斯里佐汉马末上议员说，他将确保经济增长惠及人民，创造更多就业机会。
 
@@ -92,39 +132,79 @@ RelatedNews Recommended
 
 
 ---
-### 偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接
+### 新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
-*2026-12-22 14:02｜BERNAMA*
+*2026-12-23 14:22｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffde44c766b615cbac4dd9799f6d1a0426b2a12866d929&q=75"></div>
+新马农历年巴士需求看涨 · 2月4及5日
 
-（吉隆坡22日马新社讯）雪州大臣兼鹅唛区国会议员拿督斯里阿米鲁丁与丹斯里佐汉马末上议员，今早在国家王宫宣誓入阁。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/381fcc045004ad8620c466b34922fd93624192c0e2791?w=800&ssl=1&quality=75"></div>
 
-首相拿督斯里安华昨午宣布内阁小改组，阿米鲁丁受委为首相署部长，财政部原任秘书长佐汉则受委为财政部长。
+（吉隆坡23日马新社讯）随着2027年农历新年临近，新加坡往返马来西亚的巴士出行需求预计在佳节前攀升，其中2月4日及5日预料成为跨境交通繁忙时段。
 
-两人是在国家元首苏丹依布拉欣陛下面前，宣誓就职。
+线上巴士及渡轮订票平台redBus指出，根据历年订票数据预测，由于明年除夕落在2月5日（周五），不少在狮城工作的大马人，预计将在过年前最后一个工作日及除夕当天返乡。
 
-阿米鲁丁较后在一篇文告说，他视首相的这项新委任为一项重任，确保国家经济持续运行，以及保护民众免受生活成本带来的冲击。
+该平台今天发给马新社的一篇文告说，连接新加坡与吉隆坡、马六甲、柔佛新山及森美兰芙蓉的跨境巴士路线，届时可能面对较高需求。
 
-他说，他理解了首相的用意，同时也密切关注我国政坛的最新动态，并将竭尽所能完成他在雪州的职责。
+此外，返乡人潮也预计带动大马国内巴士交通需求，尤其是新山至吉隆坡、马六甲至吉隆坡等主要路线。
 
-他说，一旦新大臣的任命获得雪兰莪苏丹沙拉夫丁殿下的御准，他将确保顺利完成权力交接工作。
+redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显示，当农历除夕落在周五，游子通常倾向在节前最后一个工作日及除夕当天出发。
 
-在今早的宣誓入阁仪式，改掌内政部的安华、交通部长陆兆福、国内贸易及生活成本部长拿督阿米占，以及武装部队总司令丹斯里马烈拉萨也有出席观礼。
+他说，游子尤其是携家眷出行，且计划在佳节后短期内返回新加坡者，受促提早安排往返行程。
 
-仪式首先由受委部长宣读就职及效忠誓词，随后签署正式委任文件，并由联邦法院首席大法官敦旺阿末法立、政府首席秘书丹斯里山苏阿兹里见证。
+该平台也预测，大马前往狮城的返程需求可能在2月7日（大年初二）走高，建议旅客预先安排回程交通。
 
-尽管安华在昨天的内阁小改组中，宣布国防部长拿督斯里卡立诺丁接替国阵兼巫统主席拿督斯里阿末扎希出任副首相职，但巫统最高理事会昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
+此外，redBus数据显示，大马国内巴士返程高峰通常落在农历新年假期最后一个星期日，2025年及2026年相关单日订票量均约达5万个座位。
 
-昨天早上，扎希以国阵主席身份宣布国阵总辞，撤回对团结政府的支持与对首相安华的信任。
+为应付节庆出行需求，该平台已于今年11月开放2027年农历新年车票预订，涵盖明年1月29日至2月17日的出行时段。
 
-標籤：偕佐汉在国家王宫宣誓入阁 · 阿米保证雪大臣职顺利交接、news malaysia
+“为鼓励早鸟订票，redBus于2027年农历新年期间推出促销码 HUAT88，巴士、渡轮及活动门票最高可享 70% 折扣。
+
+“2027年农历新年巴士车票现已透过 redBus 手机应用程式（iOS 及 Android）与官网 www.redbus.sg 放预订。”
+
+標籤：新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰、news malaysia
 
 
 ---
-### 甲州议会：拉威末获选出任议长
+### 苏海利涉伤警案1月21日过堂 · 法庭同日裁决索取文件申请
 
-*2026-12-23 12:23｜BERNAMA*
+*2026-12-23 14:02｜BERNAMA*
+
+苏海利涉伤警案1月21日过堂 · 法庭同
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/147789369cbe73edb56712ce1c6f9bb56b2b63e3b4ea3?w=800&ssl=1&quality=75"></div>
+
+（雪邦23日马新社讯）推事庭今天择定边境管制与保护机构（AKPS）前总监拿督斯里苏海利涉嫌致伤两名警员的案件于明年1月21日重新过堂，并于当天对他提出的获取相关文件申请作出裁决。
+
+推事凯拉杜阿妮玛谕令通过电子入禀系统，于1月1日或之前提呈答复宣誓书，以及于1月8日和15日分别提呈双方陈词和答复陈词，相关各方无需亲临法庭。
+
+较早前，苏海利的代表律师拿督罗沙阿兹敏在庭上说，其当事人自11月24日起被终止担任AKPS总监一职，随后于12月7日起被勒令暂停职务。
+
+他指出，根据全国警察总长办公室在11月29日发出的调职令，其当事人被调派至该办公室的秘书处。
+
+他说，苏海利在暂停职务期间也须遵守数项附加条件，包括每周必须报到两次。
+
+他提到，这情况导致其当事人无法再获得AKPS相关文件，因此正式向法庭提出申请获取有关文件。
+
+同时，辩方也申请在明年1月31日至2月13日期间不安排任何法庭讯，以便其当事人可前往小朝圣，随后法庭表示知悉此事。
+
+苏海利于今年10月21日在雪邦推事庭面对两项蓄意致伤指控，惟否认有罪。
+
+他被控于2026年9月28日中午1时27分至1时35分，在吉隆坡国际机场第一航站楼5楼J柜台附近，蓄意致伤40岁的莫哈末法依兹沙曼及25岁的莫哈末艾克马。
+
+两项控状皆援引刑事法典第323条文（蓄意伤人）提控，一旦罪成，可被判最高监禁一年或罚款不超过2000令吉，或两者兼施。
+
+此案由副检察司莎丽扎依斯迈、拿督阿末沙扎里、诺阿兹扎及诺阿奇拉负责提控。
+
+苏海利代表律师包括拿督罗沙阿兹敏、拿督雅谷莫哈末、拿督峇吉星博士、拿督阿克伯丁、拿督阿末再迪、莫哈末尤诺斯、莫哈末拉菲克及冯吉祥。
+
+標籤：苏海利涉伤警案1月21日过堂 · 法庭同日裁决索取文件申请、news malaysia
+
+
+---
+### 甲州议会：末拉威获选出任议长
+
+*2026-12-23 14:17｜BERNAMA*
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1c2835f71269c520b42830e1ec8cbe696b2b4cb024259?w=800&ssl=1&quality=75"></div>
 
@@ -148,9 +228,7 @@ RelatedNews Recommended
 
 在第16届甲州选举中选的28名州议员今天宣誓就职，其中21人来自国阵，希盟和国盟各4人及3人。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd-medium?w=800&ssl=1&quality=75"></div>
-
-標籤：甲州议会：拉威末获选出任议长、news malaysia
+標籤：甲州议会：末拉威获选出任议长、news malaysia
 
 
 ---
@@ -179,8 +257,6 @@ RelatedNews Recommended
 警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
 
 此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：黄金投资案：警获174投报、损失总额约三百万、news malaysia
 
@@ -256,67 +332,59 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 
 ---
-### 218名议员中获126人支持 · 安华：行政事务照常运作
+### 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-*2026-12-22 17:46｜BERNAMA*
+*2026-12-23 14:44｜BERNAMA*
 
-218名议员中获126人支持 · 安华：行政
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734?w=800&ssl=1&quality=75"></div>
 
-218名议员中获126人支持 · 安华：行政事务照常运作
+（布城23日马新社讯）大马反贪污委员会将把资源与专业集中在高贪污风险领域，尤其是涉及公共利益的领域，作为该机构明年的战略重点。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283?w=800&ssl=1&quality=75"></div>
+反贪会主席拿督斯里阿都哈林指出，此举旨在加强预防与执法能力，包括利用情报、调查结果及数据分析，及早识别贪污风险。
 
-（布城22日马新社讯）首相拿督斯里安华说，尽管当前政治局势出现变化，但政府的行政事务仍照常进行。
+他在反贪会面子书发文说，如果调查揭露某项程序存在弱点，必须确保针对调查结果采取预防措施，并评估其成效。
 
-他说，包括首相署、政府首席秘书在内的所有相关单位，将确保政府的运作在年终假期期间顺利进行。
+阿都哈林昨日主持2027年反贪会方向制定会议，讨论该机构的战略方向，并考量2026年至2030年反贪会战略计划、反贪会主席2027年关键绩效指标目标，以及2026年取得的成果与挑战，同时也听取该机构3个部门提出的建议。
 
-“所有事务照常进行，我已要求所有人继续如常履行职责。”
+此外，阿都哈林也强调，必须提升调查报告的质量，确保在规定期限内完成调查，并加强相关机构落实反贪会建议的工作。
 
-不过，安华指出，官员必须随时待命，以确保在这段期间，任何紧急的政府事务都能适时获得处理。
+他说，在提升机构运作及管理方面，也必须加强科技应用，兼顾机密性与数据安全；同时应通过专业交流及引进最佳实践，持续加强国际合作。
 
-较早前，安华今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播说，他已与各政党领袖讨论昌明政府的行政地位及未来方向。
+他补充，必须关注关键领域的后备官员培养，以确保反贪会专业能力得以传承与延续。
 
-他说，参与讨论者包括来自希望联盟、砂拉越政党联盟、沙巴人民联盟（GRS）、民兴党、统民党（MUDA），还有无党籍和土著团结党的国会议员。
-
-他还说，在218名国会议员中，他已掌握126人的支持。
-
-RelatedNews Recommended
-
-黄金投资案：警获174投报，损失总额约三百万
-
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
+標籤：反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力、news malaysia
 
 
 ---
-### 指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+### 槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标
 
-*2026-12-22 16:26｜BERNAMA*
+*2026-12-23 13:10｜BERNAMA*
 
-指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6113c9c8044cc6857769787507b587776249621d365b2?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034?w=800&ssl=1&quality=75"></div>
+（乔治市23日马新社讯）尽管接获多宗汽油质量投诉，槟城国内贸易及生活成本部采集的135份RON95汽油样本中，只有一份样本的含水量略微超出允许水平。
 
-（吉隆坡22日马新社讯）首相拿督斯里安华说，昌明政府将采取更迅速和严厉的行动打击贪污、毒品走私及金融犯罪活动。
+国内贸易及生活成本部槟州主任杰根指出，分析结果显示，其余134份样本的含水量均低于0.05%的允许水平。
 
-他说，政府目前依然致力于加强国家经济，以提升整体幸福，及为人民谋福祉。
+“我们总共收到179宗关于汽油质量问题的投诉，涉及4个品牌及37家油站。
 
-他今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播中这么说。
+“针对两个品牌，共开设76份调查档案，至于另外两个品牌，由于投诉内容被证实与此事无关，因此没有开档调查或采集样本。”
 
-另外，安华在直播宣布后也提到，国阵与希盟签署的协议，已清除阐明政府必须做满5年任期。
+他今日在槟州2026年圣诞节价格统制计划（SHMMP）推介礼后，在记者会上这么说。
 
-“在2022年11月22日，国阵与希盟初期同意政治合作，以组织团结政府，我不想长篇大论，但是，如果有挑起这个问题的话（可供作参考）。”
+杰根提到，所采集的汽油样本不仅来自投诉者送往维修厂的车辆，也取自油站、燃油储存库及其他地点。
 
-他说，当中的条文阐明，双方同意国会的执政期，在届满前不会解散，而政府将会维持满5年的任期。
+他说，有关样本的分析结果已提呈至布城内贸部总部，以展开进一步调查及采取后续行动。
 
-RelatedNews Recommended
+对于投诉进展，他说，自11月以来，该部未接获任何有关此事的新投诉。
 
-黄金投资案：警获174投报，损失总额约三百万
+不过，他指出，少数投诉者疑似试图趁机将车辆原有的损坏问题归咎于汽油质量问题，但在被要求提供证据后，便撤回投诉。
 
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+此前，槟州内贸部接获163宗涉及RON95汽油质量问题的投诉，涉及两个油站品牌。
 
-標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
+有关课题于今年10月初开始受到关注，当时社交媒体流传有关RON95汽油中混有水分的指控，并将此问题与一些车主在槟城数家油站添油后出现车辆故障联系起来。
+
+標籤：槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标、news malaysia
 
 
 ---
@@ -342,77 +410,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 当局建议民众提早规划行程及购票，以确保假期期间出行顺畅。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd-medium?w=800&ssl=1&quality=75"></div>
-
 標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
-
-
----
-### 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
-
-*2026-12-23 10:15｜BERNAMA*
-
-丹州明年起强制零售商用eCOSS·加强管
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e?w=800&ssl=1&quality=75"></div>
-
-（哥打峇鲁23日马新社讯）吉兰丹国内贸易及生活成本部将从2027年1月1日起，强制所有袋装食油零售商使用补贴食用油稳定价格计划（eCOSS）系统，以加强管制补贴食油的分销，并防止补贴流失。
-
-吉兰丹内贸部主任哈尼夫尤沙布拉指出，实施该系统旨在确保补贴食油供应充足，同时避免滥用或分发给不符合资格者。
-
-他最近向马新社说，之前有部分零售商尚未使用eCOSS系统，导致袋装食油供应管理可能出现纰漏。
-
-“从明年1月1日起，我们将确保每家零售商使用eCOSS系统，而消费者也必须通过手机使用该系统购买食油。
-
-“这是政府管制补贴流失的其中一项措施，确保食油供应分配到正确的地方。”
-
-哈尼夫说，目前每笔交易的袋装食油购买限额为3包。
-
-他说，内贸部将优先加强宣导工作，确保零售商了解使用该系统的必要性，之后才对不遵守规定者采取执法行动。
-
-“不过，如果我们发现持续违规，包括未使用eCOSS系统，可能会对有关零售商采取行动。”
-
-他说，该部也可向总部索取报告，以掌握已注册及尚未使用该系统的零售商人数。
-
-他说，eCOSS系统被视为加强补贴食油供应监督的重要措施，同时有助于政府识别分销链中的违规行为。
-
-標籤：丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失、news malaysia
-
-
----
-### 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-*2026-12-22 18:15｜BERNAMA*
-
-内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡22日马新社讯）通讯部长拿督斯里法米指出，随着内阁阵容有变动，首相拿督斯里安华已指示所有现任部长继续履行各自职务。
-
-他说，这是首相今午在布城举行的公正党领导层会议上所传达的讯息之一。
-
-“首相也已指示现任部长继续履行职责，包括接任乡村及区域发展部的拿督斯里赛夫丁纳苏申。
-
-“（接掌内政部的）首相本人，也已开始指示处理内政部的数项事务，包括涉及罪案的课题。”
-
-他今日出席以“媒体还在呼吸吗？影响力、信任与未来”雪州媒体鸡尾酒论坛后，在记者会上这么说。
-
-法米提到，会议也讨论首相在218名国会议员中，获得126人支持。
-
-针对有人指内阁改组旨在分裂巫统，法米质疑，既然有关人事变动已获得国家元首苏丹依布拉欣御准，巫统究竟想要传达什么讯息？
-
-他说，这也包括委任拿督斯里卡立诺丁，取代拿督斯里阿末扎希出任副首相。
-
-“这项安排已获陛下御准，巫统究竟想传达什么讯息？阿末扎希又想传达什么？”
-
-RelatedNews Recommended
-
-黄金投资案：警获174投报，损失总额约三百万
-
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
 
 
 ---
@@ -554,9 +552,9 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-黄金投资案：警获174投报，损失总额约三百万
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -616,6 +614,114 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 
 ---
+### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
+
+*2026-12-23 14:14｜BERNAMA*
+
+YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
+
+这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
+
+新加坡, Dec 23 (Bernama) -- YYForce Inc. (NASDAQ: YFOR)（以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布任命 Ren Diao 博士为首席架构官。在这一新设立的高管职位上，Diao 博士将主导集团的技术升级路线图，推动 YYForce 旗下的软件、劳动力及机器人生态系统向全面 AI 集成架构转型。
+
+Diao 博士拥有十余年工程和研发管理经验，深耕物理 AI、云原生架构及自主机器人集群编排领域。加入 YYForce 之前，他曾担任 QuikBot Technologies Pte. Ltd. 的联合创始人兼首席科学家，主导设计了面向异构机器人集群的零信任编排与治理平台，该平台已部署于新加坡、阿联酋及日本的楼宇和城市级应用场景。在他的技术领导下，QuikBot 在 South Beach Singapore 启动商业运营，与 Suntec City、One North、Mapletree Business City 和 Punggol Digital District 签署智慧园区谅解备忘录，获评“2025 年 SLA 年度中小企业物流合作伙伴”，并入选 The Robot Report“2025 值得关注百家机器人初创企业”(100 Robotics Startups to Watch 2025) 榜单。
+
+此前，Diao 博士曾历任多项高级技术管理职务，包括 Shenzhen Moying Robotics Technology Co., Ltd. 研发副总裁、Guangdong Anda Automation Solutions Co., Ltd. 联席首席技术官兼研究院副院长，以及 Candela (Shenzhen) Technology Innovate Co., Ltd. 软件工程副总裁。在 Candela 任职期间，他构建了云端与机器人软件平台，助力该公司随后被 Yuhetian Environment (SZSE: 300815) 收购。在职业生涯早期，他曾于伦敦 Wandera 担任数据科学总监，负责大规模实时流分析与异常检测系统。
+
+他拥有阿伯里斯特维斯大学计算机科学博士学位、伯明翰大学互联网软件系统硕士学位（优异成绩），以及剑桥大学计算机科学学士和硕士学位。作为模糊系统、特征选择和集成学习领域的资深学者，其学术成果已被引用超过 1,200 次；近期研究聚焦于视觉-语言-动作 (VLA) 模型以及面向具身 AI 的垂直领域基础模型蒸馏。
+
+YYForce 董事长兼首席执行官 Mike Fu 表示：“我们非常高兴 Ren Diao 博士加入 YYForce 高管团队。随着我们在全球不断扩大机器人部署规模、拓展数字化楼宇平台及一线劳动力解决方案，拥有一位兼具云原生软件和物理 AI 专业知识的世界级架构师至关重要。他在机器人中间件和智能体 AI 基础设施方面的深厚专业知识，将帮助我们整合技术栈，推动 YYForce 的 AI 赋能业务增长迈入新阶段。”
+
+YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东地区构建起涵盖五星级酒店服务、设施管理及商用机器人的强大运营网络。我期待与 Mike 及工程团队紧密合作，打造一个统一、可扩展的架构。由此将中间件、云服务与智能体 AI 深度融合，使我们的各个平台与机器人集群作为单一的智能、可部署生态系统运转。”
+
+在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
+
+YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
+
+此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
+
+SOURCE: YYForce Inc.
+
+標籤：全面加速集团 AI 转型、news malaysia
+
+
+---
+### 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
+
+*2026-12-22 18:15｜BERNAMA*
+
+内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡22日马新社讯）通讯部长拿督斯里法米指出，随着内阁阵容有变动，首相拿督斯里安华已指示所有现任部长继续履行各自职务。
+
+他说，这是首相今午在布城举行的公正党领导层会议上所传达的讯息之一。
+
+“首相也已指示现任部长继续履行职责，包括接任乡村及区域发展部的拿督斯里赛夫丁纳苏申。
+
+“（接掌内政部的）首相本人，也已开始指示处理内政部的数项事务，包括涉及罪案的课题。”
+
+他今日出席以“媒体还在呼吸吗？影响力、信任与未来”雪州媒体鸡尾酒论坛后，在记者会上这么说。
+
+法米提到，会议也讨论首相在218名国会议员中，获得126人支持。
+
+针对有人指内阁改组旨在分裂巫统，法米质疑，既然有关人事变动已获得国家元首苏丹依布拉欣御准，巫统究竟想要传达什么讯息？
+
+他说，这也包括委任拿督斯里卡立诺丁，取代拿督斯里阿末扎希出任副首相。
+
+“这项安排已获陛下御准，巫统究竟想传达什么讯息？阿末扎希又想传达什么？”
+
+RelatedNews Recommended
+
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
+
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
+
+標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
+
+
+---
+### 218名议员中获126人支持 · 安华：行政事务照常运作
+
+*2026-12-22 17:46｜BERNAMA*
+
+218名议员中获126人支持 · 安华：行政
+
+218名议员中获126人支持 · 安华：行政事务照常运作
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283?w=800&ssl=1&quality=75"></div>
+
+（布城22日马新社讯）首相拿督斯里安华说，尽管当前政治局势出现变化，但政府的行政事务仍照常进行。
+
+他说，包括首相署、政府首席秘书在内的所有相关单位，将确保政府的运作在年终假期期间顺利进行。
+
+“所有事务照常进行，我已要求所有人继续如常履行职责。”
+
+不过，安华指出，官员必须随时待命，以确保在这段期间，任何紧急的政府事务都能适时获得处理。
+
+较早前，安华今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播说，他已与各政党领袖讨论昌明政府的行政地位及未来方向。
+
+他说，参与讨论者包括来自希望联盟、砂拉越政党联盟、沙巴人民联盟（GRS）、民兴党、统民党（MUDA），还有无党籍和土著团结党的国会议员。
+
+他还说，在218名国会议员中，他已掌握126人的支持。
+
+RelatedNews Recommended
+
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
+
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
+
+標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
+
+
+---
 ### 沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满
 
 *2026-12-22 17:23｜BERNAMA*
@@ -645,6 +751,36 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 巫统最高理事会也于昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
 
 標籤：沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满、news malaysia
+
+
+---
+### 指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+
+*2026-12-22 16:26｜BERNAMA*
+
+指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F461a75277375f57801efd9e82014ef6f6b2a342855034&q=75"></div>
+
+（吉隆坡22日马新社讯）首相拿督斯里安华说，昌明政府将采取更迅速和严厉的行动打击贪污、毒品走私及金融犯罪活动。
+
+他说，政府目前依然致力于加强国家经济，以提升整体幸福，及为人民谋福祉。
+
+他今早觐见国家元首苏丹依布拉欣陛下，禀报当前的政治局势后，在一场电视直播中这么说。
+
+另外，安华在直播宣布后也提到，国阵与希盟签署的协议，已清除阐明政府必须做满5年任期。
+
+“在2022年11月22日，国阵与希盟初期同意政治合作，以组织团结政府，我不想长篇大论，但是，如果有挑起这个问题的话（可供作参考）。”
+
+他说，当中的条文阐明，双方同意国会的执政期，在届满前不会解散，而政府将会维持满5年的任期。
+
+RelatedNews Recommended
+
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
+
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
+
+標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
 
 
 ---
@@ -882,13 +1018,31 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
 
-*2026-12-17 14:44*
+*2026-12-17 14:44｜BERNAMA*
 
-|
+安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+（莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
+
+首相拿督斯里安华说，昨日提呈内阁特委会初步报告显示，政府每年拨款近10亿令吉，仍不足以应付联土局的债务。
+
+“我们每年批准近10亿令吉的拨款，但联土局管理层和特工队却告知，10亿令吉还不足够。如果不拨款，联土局就会垮掉。
+
+“这就是我所说的治理、管理和廉正问题。”
+
+安华今日在配合2026年全国公共服务改革大会举行的“安华与公务员交流会”上这么说。
+
+尽管如此，他说，他昨天向内阁提呈特委会初步报告，还不是完整报告，完整报告将在明年初提呈。
+
+“昨天，我在内阁会议上先概述初步框架，完整报告将在之后提呈。”
+
+首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
+
+不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
+
+標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
 
 ---
@@ -988,9 +1142,9 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 RelatedNews Recommended
 
-黄金投资案：警获174投报，损失总额约三百万
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -1012,9 +1166,9 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-黄金投资案：警获174投报，损失总额约三百万
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1118,19 +1272,9 @@ RelatedNews Recommended
 ---
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11 12:47*
+*2026-12-11 12:47｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-11/12/2026 12:47 PM
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1158,7 +1302,7 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-KEYWORDS
+標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
 ---
@@ -1256,9 +1400,9 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-黄金投资案：警获174投报，损失总额约三百万
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
@@ -1266,27 +1410,13 @@ RelatedNews Recommended
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14*
+*2026-12-18 11:14｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-商讯
-
-18/12/2026 11:14 AM
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+​GTCFX 在迪拜举行 Golden Falcon Awards 2026
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
-年度回 顾
-
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
-
-全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1298,37 +1428,23 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
-全球舞台
-
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
-
-庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
-关于 GTCFX
-
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
-风险提 示
-
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
-
-媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
-本公告所附照片可通过以下链接获取：
-
 SOURCE: GTC Global Trade Capital Co. Limited
 
-_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
+DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
---BERNAMA
-
-KEYWORDS
+標籤：表彰年度成就、news malaysia
 
 
 ---
@@ -1584,19 +1700,9 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 ---
 ### YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
-*2026-12-16 15:53*
+*2026-12-16 15:53｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-商讯
-
-16/12/2026 03:53 PM
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748
 
 董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股
 
@@ -1608,74 +1714,16 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 YYForce Inc. 董事会主席兼首席执行官 Mike Fu 表示：“此次私下协商的股份回购体现了我们严谨的资本配置方式，以及优化股本结构的承诺。该交易符合我们为股东创造长期价值的重心。”
 
-关于 YYForce Inc.
-
 YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
 
 如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-安全港声明
 
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关股份回购完成情况及时间、对公司股本预期影响以及公司资本配置目标的陈述。
 
 这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括交割条件的满足；适用法律及偿付能力要求；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
 
-投资者关系联系方式
-
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
 
---BERNAMA
-
-KEYWORDS
-
-
----
-### NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
-
-*2026-12-15 15:48｜BERNAMA*
-
-NetBox Labs 获得 8,500 万美元 C 轮融资，
-
-随着 AI 对网络和数据中心的需求日益增加，新一轮战略投资将进一步推动基础设施智能化与自动化发展
-
-纽约, Dec 15 (Bernama) -- 用于建模和管理网络及数据中心的开源平台 NetBox 的开发公司 NetBox Labs 今日宣布，已完成超过 8,500 万美元的 C 轮融资，本轮融资由 Lead Edge Capital 领投。 新加入的战略投资方包括 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures 及 Cisco Investments。 现有投资方 IBM Ventures、Notable Capital 和 Sorenson Capital 也参与了本轮融资，使公司的累计融资总额达到 1.4 亿美元。
-
-此次融资正值 AI 对支撑全球经济运行的基础设施带来前所未有的压力之际。 随着网络规模不断扩大、互联程度日益加深，任何一处配置错误都可能产生连锁反应，进而影响企业和消费者日常依赖的各类服务。 与此同时，企业和云服务提供商正在高速扩建数据中心、增加网络连接，其团队却难以实时跟进。 然而，目前大多数基础设施仍依赖电子表格和各种彼此割裂的工具进行管理，许多变更仍需人工完成。 NetBox Labs 为运维人员提供统一、准确的技术环境记录，全面呈现每一台设备、每一条连接及其依赖关系；同时提供基于这些数据构建的自动化工具和 AI 智能体，使其能够直接依据这些记录执行操作，并通过必要的变更治理机制，确保自动化和 AI 技术能够帮助企业在安全状态下扩大规模。
-
-此次融资恰逢 Gartner® 预测全球 IT 支出到 2030 年将超过 8.9 万亿美元之际*。
-
-NetBox Labs 联合创始人兼首席执行官 Kris Beevers 表示：“网络和基础设施现代化升级应当成为企业董事会的优先议题。 每一个 AI 模型、每一笔银行转账，以及每一项在线服务，都离不开网络和数据中心的支持，而这些基础设施正变得越发庞大且复杂。 面对 AI 驱动的‘补丁末日’ (patchpocalypse)，运维团队已经难以招架。他们迫切需要一个统一、可信的数据记录系统，以梳理日益复杂、分布广泛的网络与基础设施，因为企业自身及其客户所依赖的业务都建立在这些基础之上。 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro、IBM Ventures 和 Cisco Investments 等机构纷纷投资同一家公司，这充分说明，无论是在数据中心、企业网络，还是关键基础设施环境中，准确掌握基础设施的实际状况已经变得至关重要。 这笔融资将帮助我们为每一支网络和基础设施团队提供清晰、全面的视角，同时赋予他们相应的自动化能力和 AI 智能体，使其能够大规模执行相关操作。”
-
-NetBox Labs 在企业市场与 AI 基础设施领域的快速增长
-
-自 2025 年 7 月宣布完成 B 轮融资以来，NetBox Labs 实现了惊人的业务增长。 随着基础设施智能平台的推出，以及业务向 AI 数据中心市场拓展，自上轮融资以来，公司年度经常性收入 (ARR) 增长近 400%，客户数量增至此前的两倍以上，NetBox Cloud 的部署数量也达到数千个。
-
-NetBox Labs 曾帮助 Arm 将数据中心接入所需时间缩短 92%；其客户还包括 CoreWeave、JPMorgan Chase 及 Kaiser Permanente。 目前全球 90% 的领先新型云服务提供商都在使用 NetBox，预计到 2030 年，NetBox Labs 平台将为新增的 100 吉瓦数据中心容量提供支持。
-
-公司将利用本轮融资进一步拓展其基础设施智能平台、扩大商业业务规模、加大对 NetBox 开源社区的投入，并拓展全球合作伙伴网络
-
-本轮战略投资方包括开源智能体可观测性领域的领先企业 Grafana Labs、由能源技术领导者 Schneider Electric 支持的 SE Ventures、在 AI 领域积极布局的基础设施企业 Cisco 的旗下投资机构 Cisco Investments、企业技术与 AI 巨头 IBM、全球媒体与科技公司 Comcast 旗下的风险投资机构 Comcast Ventures，以及全球系统集成商 Wipro，充分体现了 NetBox Labs 在整个技术基础设施行业中的广泛影响力。
-
-推动公司业务增长的，是两大趋势的叠加：一方面，AI 发展带动数据中心投资激增；另一方面，企业迫切希望实现复杂网络和基础设施环境的现代化升级与自动化管理，以应对不断变化的工作负载和安全风险所带来的巨大压力。 依托 NetBox 广泛的市场应用基础，NetBox Labs 平台不仅简化了网络和数据中心的管理，还让大规模智能体自动化成为可能。
-
-本轮融资由 Lead Edge Capital 领投。Lead Edge Capital 是一家管理规模达 90 亿美元的成长型股权投资公司，投资组合涵盖 Grafana Labs、Databricks、ClickHouse 和 Spotify 等全球知名品牌。
-
-Lead Edge Capital 创始人兼管理合伙人 Mitchell Green 表示：“从企业网络到当今正在建设的​大多数大型 AI 数据中心，NetBox 已经得到了广泛应用。 当我们联系 NetBox 社区中的客户和合作伙伴进行调研时，所得到的反馈之积极，在我们以往评调研过的企业中名列前茅。 人们认可他们的产品；而随着企业不断升级网络并启用新的基础设施，准确了解系统中究竟运行着什么，以及各部分之间如何相互连接，变得比以往任何时候都更加重要。 本轮融资汇聚了如此高水准的投资方，也充分说明了业界对 Kris 及其团队所打造的产品和业务给予了多高的重视。”
-
-本轮融资还获得了早期投资者 Notable Capital 和 Sorenson Capital 的持续支持。 Notable Capital 管理合伙人兼 Vercel、HashiCorp、Anthropic 和 Slack 的投资人 Glenn Solomon 表示：“NetBox Labs 团队正在攻克当今技术基础设施领域最棘手的难题，并以极快的速度打造一家具有划时代意义的公司。 我们自其成立之初就一直坚定支持这支团队，如今在这一关键发展节点，我们非常高兴能够继续为其提供支持。”
-
-如需了解更多有关 NetBox Labs 的信息，请访问 Netboxlabs.com 。
-
-*Gartner：到 2030 年全球 IT 支出将超过 8.9 万亿美元：各国概况 (IT Spending to Top $8.9 Trillion by 2030: Country Profiles)，2026 年 9 月 15 日， Amarendra
-
-Gartner 是 Gartner, Inc. 和/或其附属公司的商标。
-
-NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施生命周期的管理方式。 作为 NetBox 的商业化运营方，NetBox Labs 依托这一十余年来深受全球逾 10,000 家组织信赖的开源基础设施记录系统，为人类团队和 AI 智能体简化基础设施的采购、建模、部署与管理流程。Arm、CoreWeave、JPMorgan Chase、及 Kaiser Permanente 等头部企业均依托 NetBox Labs 管理对其业务至关重要的网络与基础设施。
-
-NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
-
-媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
-
-標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
+標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia

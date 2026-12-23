@@ -1,3 +1,107 @@
+### 中国开发者发布的开源平台“ARTEX”如何沦为犯罪团伙的黑客工具
+
+*2026-12-23 04:28｜Jason Fang*
+
+专家和政府官员表示，在线平台“ARTEX”本是为测试网络防御能力而开发的，但如今却被犯罪分子利用，以极快的速度对各类网站发动攻击。
+
+澳大利亚网络安全部长托尼·伯克（Tony Burke）表示，今年网络攻击的强度显著升级，犯罪团伙利用了一款名为ARTEX的在线工具。这是一款由一名中国人开发、结合了人工智能技术的工具。
+
+在联邦政府调查近期一系列网络攻击事件之际，伯克部长将ARTEX形容为“我们目前所面临的主要攻击媒介”。
+
+过去几周内，至少有60家澳大利亚机构成为攻击目标，其中包括联邦和州政府部门，例如总检察长部，以及新州和昆州的政府机构。
+
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/e1cd77af8aadf73c8d40b4529bb9f78e?w=800&ssl=1&quality=75"></div><p align="center"><em>Tony Burke wears a suit.</em></p>
+
+托尼·伯克表示，犯罪团伙正在利用“ARTEX”发动网络攻击。 ( ABC News: Callum Flinn )
+
+昨天，联邦、州及领地领导人举行了线上会议，讨论了在圣诞新年假期期间可能发生更多攻击的威胁。与此同时，联邦机构正在调查这些攻击是否与犯罪集团有关联。
+
+澳大利亚信号局（Australian Signals Directorate）的一位发言人表示，恶意网络攻击者正在利用人工智能来识别漏洞，从而以更快的速度、更大规模地发动攻击。
+
+OpenAI公司也特别提到了ARTEX及其他类似的、能够实现网络攻击自动化的工具。
+
+ARTEX是一款在线工具，能够自主测试网站网络防御系统的漏洞；其最初的设计初衷是用于识别安全弱点。
+
+该工具于今年7月在软件开发平台GitHub上发布。
+
+一位名为“Autumn-27”的GitHub用户上传了该工具；据报道，其个人资料显示所在地为中国广州。
+
+《华尔街日报》指出，该工具的开发者是一名受雇于中国公司的网络安全研究人员。
+
+ARTEX在运行时必须连接到外部AI模型。专家表示，该工具在开发之初本意是好的。
+
+乐卓博大学（La Trobe University）计算机科学、工程与数学科学学院副教授吴莲妮（Leanne Ngo，音）表示：“这是一个非常出色的工具，甚至不需要具备太多的专业技术知识就能使用。”
+
+吴博士补充道：“但显然，它落入了心怀恶意的人手中。”
+
+在该工具发布一个月后，人们首次发现了它被用于恶意目的。
+
+吴博士指出，尽管ARTEX已于10月下架，无法再进行下载，但在此之前，它已经被下载了数千次。 “正因为它开源，现在已被修改、调整，并进一步提供给他人使用，”吴博士说。
+
+本月初，伯克先生在接受澳大利亚广播公司（ABC）《7.30》节目采访时表示，ARTEX的出现改变了网络安全环境。
+
+他说：“全球各地的有组织犯罪团伙——无论他们手头拥有的是硬盘，还是数据存储设备——突然间掌握了一种极其强大的技术，能够发现并迅速利用各种漏洞，无论这些漏洞存在于何处。”
+
+9月下旬，一名黑客利用ARTEX针对韩国金融机构发动攻击，据报道窃取了约6.7万人的个人信息。
+
+据网络安全公司CrowdStrike称，10月份，一个与中国有关联、被称为“蒸汽熊猫”（VAPOR PANDA）的黑客组织开始利用该工具开展网络间谍活动，攻击目标涵盖近60个国家和地区的约290个机构。
+
+微软公司指出，同月，另一个与中国有关联的组织“Storm-0940”利用ARTEX，通过入侵某项云备份服务，针对超过2250个客户的云环境发起了攻击。
+
+皇家墨尔本理工大学（RMIT University）网络安全中心主任马修·沃伦（Matthew Warren）表示，黑客所使用的攻击周期与以往的网络攻击并无二致，但AI却极大地加快了这一进程。
+
+沃伦教授指出，这种速度的提升使攻击者能够扩大行动规模，并撒下更广泛的网，无差别搜寻目标。
+
+“无论是墨尔本的大型企，还是达尔文的小型公司，还是世界其他任何地方的机构，对他们来说都没有区别，”沃伦教授说。
+
+网络安全研究公司Check Point Research发布的一份报告显示，在研究人员所调查的10个ARTEX系统中，中国的AI模型——尤其是“DeepSeek Flash”——是被使用得最频繁的。沃伦教授表示，像DeepSeek这类中国“开放权重”（open-weight）AI模型，其安全防护机制（即“护栏”）比美国闭源模型更少，无法有效防范犯罪分子借助其模型展开恶意攻击。
+
+他还指出，成本也是黑客在使用DeepSeek部署ARTEX时考虑的因素之一。
+
+“这些攻击会消耗大量的词元（Token），而DeepSeek的词元成本更低，”他说。
+
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/c1b6a04e1ec0b7910f2baa4bf67d113f?w=800&ssl=1&quality=75"></div><p align="center"><em>A smartphone shows the DeepSeek whale logo and company name.</em></p>
+
+专家表示，DeepSeek是黑客在利用“ARTEX”发起攻击时常用的AI模型之一。 ( Reuters: Dado Ruvic )
+
+吴博士提醒，在将网络攻击归咎于特定的AI模型或其所属国家时，应保持谨慎。
+
+她表示，目前尚未对不同AI模型在黑客攻击方面的能力进行充分评估，因此很难确定特定模型是否应对这些攻击负责。
+
+“据我所知，目前还没有人真正开展过严谨的实证对比分析，”她说。
+
+吴博士还提醒，不应仅仅根据技术开发地来指责相关国家。
+
+“我们不能仅仅因为某项技术源自、起源于或开发自某个特定国家，就去指责对方，”她说。
+
+在近期于迈阿密举行的二十国集团（G20）相关会议上，包括澳大利亚、英国和加拿大在内的多个国家呼吁为AI的发展设立更多“护栏”。
+
+作为在AI领域竞相争夺领先地位的两个国家，美国和中国并未达成任何具体协议。
+
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/c36da63b4c1c6873dc0ab05b2e2128b0?w=800&ssl=1&quality=75"></div><p align="center"><em>US President Donald Trump shakes hands with China's President Xi Jinping</em></p>
+
+习近平与特朗普在会晤中未就AI安全保障达成共识。 ( Reuters: Jonathan Ernst )
+
+澳大利亚总理阿尔巴尼斯表示，在与行业领军企业高管会谈时，他强调了保持人类对人工智能进行管控的必要性——此前，澳大利亚多家大型企业曾遭遇网络攻击。
+
+“人类必须始终掌握对这项新技术的控制权。当今世界面临着巨大的不确定性和挑战，这正是其中之一，”他对记者表示。
+
+当被问及政府是否计划在新的AI安全标准中纳入针对中国“开放权重”（open-weight）模型的最新建议时，伯克先生表示，相关决定将在政府准备好后适时公布。
+
+他指出，政府的态度非常明确：美中两国承担着特殊的责任，因为它们将在很大程度上决定人工智能“护栏”的设定。
+
+“ARTEX所带来的挑战在于，它在推出时并未配备这些‘护栏’，”伯克先生说。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc51d8933bc235a0b427e566007264be2&q=75"></div><p align="center"><em>一架白色的巨大无人货机，尾舱门大开。</em></p>
+
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/28da87b0286b0c92e19f8a9e3f9dadab?w=800&ssl=1&quality=75"></div><p align="center"><em>A humanoid robot crawls under barbed wire toward the camera</em></p>
+
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/4fbf262ad5ee76d928e631143d2a6186?w=800&ssl=1&quality=75"></div><p align="center"><em>A man holds up a computer chip.</em></p>
+
+標籤：ABC中文、澳大利亚、网络攻击、ARTEX、DeepSeek、犯罪组织
+
+
+---
 ### 中国推出大型先进无人货机 无人货运前景如何？
 
 *2026-12-22 22:53｜Michael Li*
@@ -40,7 +144,7 @@
 
 新石器预计，2027年时，其制造的无人城配车有望达到15万辆，届时，新石器将建成全球规模最大的L4级无人配送车队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feba5f7368905d0443e3feeff77dd3280&q=75"></div><p align="center"><em>a red autonomous delivery vehicle travels across a pedestrian crossing during the day with motobikes and pedastrians nearby</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/eba5f7368905d0443e3feeff77dd3280?w=800&ssl=1&quality=75"></div><p align="center"><em>a red autonomous delivery vehicle travels across a pedestrian crossing during the day with motobikes and pedastrians nearby</em></p>
 
 中国一些城市已经大量使用无人城配车。 ( Reuters: Tingshu Wang )
 
@@ -56,7 +160,7 @@
 
 美国麻省理工学院（MIT）城市与交通教授专业的赵锦华教授则认为，在运行环境相对简单的封闭环境下，无人货运卡车逐步取代了人类驾驶员，但在供公众使用的公路上，货运卡车目前仍处于使用辅助驾驶，而非取代人类的阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F907f7f78859e535243ee65d82f8bfb63&q=75"></div><p align="center"><em>红色道路上一辆运货大卡车</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/907f7f78859e535243ee65d82f8bfb63?w=800&ssl=1&quality=75"></div><p align="center"><em>红色道路上一辆运货大卡车</em></p>
 
 在环境复杂的道路上，无人货运卡车依然无法替代有人驾驶的货车。 ( ABC News: Caddie Brain )
 
@@ -66,7 +170,7 @@
 
 “那些跑长途的重型卡车已经逐渐将驾驶员从两人减为一人，全无人驾驶的车辆也会逐步得到采用。负责市内、地区与短途运输的卡车司机则是最后受影响的群体，” 他说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F18853b73ac6b41ecdde5e25387175fdf&q=75"></div><p align="center"><em>黄色的矿车</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/18853b73ac6b41ecdde5e25387175fdf?w=800&ssl=1&quality=75"></div><p align="center"><em>黄色的矿车</em></p>
 
 澳大利亚矿企很早就使用小松公司出产的矿卡，目前又引进了六辆经过中国企业无人驾驶技术改造的小松矿卡。 ( Photo provided by Rio Tinto )
 
@@ -94,7 +198,7 @@
 
 报道指称，这两家屠宰场通过伪造记录，将病猪、濒死猪谎报为健康生猪，随后将肉品销往本地及全国各地，用于人类食用或制作宠物食品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5fd1f8aa472b54e899f5fc6bf3e70b15&q=75"></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/5fd1f8aa472b54e899f5fc6bf3e70b15?w=800&ssl=1&quality=75"></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks</em></p>
 
 据称，哈尔滨的两家私营屠宰场宰杀并出售了病猪或濒死生猪。 ( Weibo )
 
@@ -116,7 +220,7 @@
 
 许多网民对记者及媒体机构耗时数月进行调查表示感谢，同时也质疑为何公众现在无法再查阅最初的报道和视频资料。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb3c1a951dbef0b4a686f3565f24c1a4d&q=75"></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks while a worker cuts them up.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/b3c1a951dbef0b4a686f3565f24c1a4d?w=800&ssl=1&quality=75"></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks while a worker cuts them up.</em></p>
 
 一些病猪身上似乎布满了红色斑块与斑点。 ( Weibo )
 
@@ -134,7 +238,7 @@
 
 两年前，《新京报》也曾披露，一些罐车在运输工业化学品后，未经彻底清洗便直接用于运载食用油。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F852bac56a50d5b365beb3f529d7d12b3&q=75"></div><p align="center"><em>A factory where freshly slaughtered pigs hang in rows.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/852bac56a50d5b365beb3f529d7d12b3?w=800&ssl=1&quality=75"></div><p align="center"><em>A factory where freshly slaughtered pigs hang in rows.</em></p>
 
 “澎湃新闻”报道中展示的屠宰场所显得脏乱不堪。 ( Weibo )
 
@@ -170,7 +274,7 @@ Government and Politics
 
 据报特朗普释放信号，愿向中国出口更多芯片。美中两国元首在迈阿密举行私人晚宴，为一年来的高层会晤画上句号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd3d7a404c3c8d58d5b2551ff3e716847&q=75"></div><p align="center"><em>两名穿西装男子面对镜头</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/d3d7a404c3c8d58d5b2551ff3e716847?w=800&ssl=1&quality=75"></div><p align="center"><em>两名穿西装男子面对镜头</em></p>
 
 特朗普与习近平在迈阿密的特朗普国家多拉尔高尔夫俱乐部共进晚餐。 ( Reuters: Jonathan Ernst )
 
@@ -198,7 +302,7 @@ Government and Politics
 
 记者事后也没有机会向任何一位领导人提问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd71ab0322758f9ce413ba855838004c2&q=75"></div><p align="center"><em>A group of world leaders posing for a photo on the red carpet.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/d71ab0322758f9ce413ba855838004c2?w=800&ssl=1&quality=75"></div><p align="center"><em>A group of world leaders posing for a photo on the red carpet.</em></p>
 
 G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
@@ -214,7 +318,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 但亚洲协会美中关系中心主任夏伟（Orville Schell）表示，他曾现场参加过三次特习峰会，但"没有任何重大问题得到解决，甚至没有得到有实质意义的讨论"。夏伟说："每次峰会的目的似乎更多是营造两人关系热络的表象，并确保下一次峰会不受干扰，而不是解决任何真正造成两国分歧的重大问题。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F542468169407059fda724475beea1eed&q=75"></div><p align="center"><em>Two men and a woman dressed in formal attire posing for a photo on the red carpet</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/542468169407059fda724475beea1eed?w=800&ssl=1&quality=75"></div><p align="center"><em>Two men and a woman dressed in formal attire posing for a photo on the red carpet</em></p>
 
 特朗普与夫人梅拉尼娅欢迎习近平出席G20峰会晚宴。 ( Reuters: Jonathan Ernst )
 
@@ -224,7 +328,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 他说：“他们设立了一个人工智能安全小组，用于通报重大事件，但除了最初的宣布之外，这一构想再无进展。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F604d7ca1d03555e155779d11fa6bc88f&q=75"></div><p align="center"><em>Two men in suits shaking hands firmly</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/604d7ca1d03555e155779d11fa6bc88f?w=800&ssl=1&quality=75"></div><p align="center"><em>Two men in suits shaking hands firmly</em></p>
 
 特朗普与习近平在G20聚焦能源领域的第二次全体会议上握手。 ( Reuters: Jonathan Ernst )
 
@@ -264,7 +368,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 沈易欣被控蓄意从事外国干预活动，被指“主动联系”中国国家安全部，收集香港民主活动人士、宗教领袖、澳政府官员的详细资料。他出生于中国，在澳大利亚留学并于2015年入籍，多年来在澳经营企业，曾协助中国超高净值家族和企业家移民澳大利亚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc3d483b557f5d808553356f2ac28f93e&q=75"></div><p align="center"><em>一名穿西装戴眼镜的中年男子。</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/c3d483b557f5d808553356f2ac28f93e?w=800&ssl=1&quality=75"></div><p align="center"><em>一名穿西装戴眼镜的中年男子。</em></p>
 
 沈易欣被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。 ( LinkedIn: Yixin Shen )
 
@@ -290,7 +394,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 一宗涉及不公平解雇的澳大利亚公平工作委员会（Fair Work）案件称，沈易欣是这家悉尼公司的老板，也被称为“Fernando”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F58d6301b68f1c80cac95f9363c00eeab&q=75"></div><p align="center"><em>A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/58d6301b68f1c80cac95f9363c00eeab?w=800&ssl=1&quality=75"></div><p align="center"><em>A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie.</em></p>
 
 “Fernando Shen”的领英页面头像是一张与澳大利亚前总理阿博特合影。 ( LinkedIn: Fernando Shen )
 
@@ -344,7 +448,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 中国引领人形机器人产业发展，但新的出口贸易限制揭示出两个超级大国之间日益加剧的紧张关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa028ccea96d8dfd92be178a2c0abd061&q=75"></div><p align="center"><em>从时装秀到体育赛事，人形机器人已经出现在各种场合。</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/a028ccea96d8dfd92be178a2c0abd061?w=800&ssl=1&quality=75"></div><p align="center"><em>从时装秀到体育赛事，人形机器人已经出现在各种场合。</em></p>
 
 从时装秀到体育赛事，人形机器人已经出现在各种场合。 ( Reuters: Kim Hong-Ji )
 
@@ -370,7 +474,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 根据9月在中国举行的一场行业会议上公布的数据，五家中国企业如今合计占全球人形机器人出货量的74%。王兴兴创办的宇树科技（Unitree Robotics）是其中之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F779ab8e683482489bfa00cacdfab9248&q=75"></div><p align="center"><em>A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/779ab8e683482489bfa00cacdfab9248?w=800&ssl=1&quality=75"></div><p align="center"><em>A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left</em></p>
 
 萨尔瓦多总统分享了一段视频，显示一只机器狗上月在海地的突袭行动中与该国军队一同开火。 ( Supplied: X: Nayib Bukele )
 
@@ -392,7 +496,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 不过她补充说这个行业仍处于早期阶段，中国出口管制带来的直接经济影响“相对有限”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff6cd3573ed43ec3c772174a432d8099b&q=75"></div><p align="center"><em>A humanoid robot stands next to a large metal cargo container on wheels</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/f6cd3573ed43ec3c772174a432d8099b?w=800&ssl=1&quality=70"></div><p align="center"><em>A humanoid robot stands next to a large metal cargo container on wheels</em></p>
 
 日本航空今年早些时候在东京羽田机场启动人形机器人试验，协助搬运货舱内的重型货柜。 ( Supplied: Japan Airlines )
 
@@ -408,7 +512,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 昆士兰科技大学机器人学教授乔纳森·罗伯茨（Jonathan Roberts）说，自动驾驶汽车、手机和智能家居设备已经能够收集敏感数据。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F094297735dbf8748fd282684e00367ca&q=75"></div><p align="center"><em>Black and white humanoid robots stand on display behind a black table</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/094297735dbf8748fd282684e00367ca?w=800&ssl=1&quality=75"></div><p align="center"><em>Black and white humanoid robots stand on display behind a black table</em></p>
 
 特斯拉的Optimus人形机器人似乎将成为该公司未来的关键部分。 ( Reuters: Go Nakamura )
 
@@ -434,7 +538,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 她说，中国能制造价格实惠的机器人，并不意味着它们能在陌生环境中可靠地完成复杂任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2158c6e349de786610c0d4a33788389d&q=75"></div><p align="center"><em>A red robot lays on a blue floor on fire with bright orange sparks coming from its body</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/2158c6e349de786610c0d4a33788389d?w=800&ssl=1&quality=75"></div><p align="center"><em>A red robot lays on a blue floor on fire with bright orange sparks coming from its body</em></p>
 
 在中国举行的2026年世界人形机器人运动会上，荣耀公司的“闪电”人形机器人在100米赛跑后起火。 ( Reuters: Tingshu Wang )
 
@@ -466,7 +570,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 本周，金正恩与习近平在中国举行会晤，这是这位朝鲜领导人首次对中国进行国事访问，两位领导人举行了约两个小时的会谈。这次会晤取得了什么成果？又将带来哪些变化？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce379bb61ef1891f6ba31bfc05b0b0c2&q=75"></div><p align="center"><em>两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/ce379bb61ef1891f6ba31bfc05b0b0c2?w=800&ssl=1&quality=75"></div><p align="center"><em>两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。</em></p>
 
 习近平在北京以高规格仪仗欢迎金正恩到访。 ( Reuters: Korean Central News Agency )
 
@@ -484,7 +588,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 专家表示，对于金正恩而言，本周为期两天的访华行程，部分目的在于平衡朝鲜与中俄之间的关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb5c44b481ed0b090ee2ed619e91ff869&q=75"></div><p align="center"><em>Xi Jinping and Kim Jong Un walk together along a decorated red carpet.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/b5c44b481ed0b090ee2ed619e91ff869?w=800&ssl=1&quality=75"></div><p align="center"><em>Xi Jinping and Kim Jong Un walk together along a decorated red carpet.</em></p>
 
 习近平于2026年6月8日对朝鲜平壤进行国事访问，朝中社发布。 ( Reuters: Korean Central News Agency )
 
@@ -504,7 +608,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 近年来，平壤通过向俄罗斯提供士兵和武器支援俄乌战争，换取经济支持，因此与俄罗斯的关系愈发密切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F531bc2f33a9c9700783e54d23af802e4&q=75"></div><p align="center"><em>Four men walk down a pathway enclosed by a trellis with roses growing through the lattice</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/531bc2f33a9c9700783e54d23af802e4?w=800&ssl=1&quality=75"></div><p align="center"><em>Four men walk down a pathway enclosed by a trellis with roses growing through the lattice</em></p>
 
 普京和金正恩在朝鲜平壤锦绣山迎宾馆。 ( Reuters: KCNA/File )
 
@@ -528,7 +632,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 “金正恩显然是在借此大力赞扬习近平主办习近平、特朗普和普京三方峰会这一举措，”黑斯廷斯教授说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe33510f83015bab2a79683ad36b1f8a1&q=75"></div><p align="center"><em>Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/e33510f83015bab2a79683ad36b1f8a1?w=800&ssl=1&quality=75"></div><p align="center"><em>Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags</em></p>
 
 中国国家主席习近平和夫人彭丽媛在国事访问期间欢迎朝鲜领导人金正恩及夫人李雪主。 ( CCTV via Reuters )
 
@@ -542,7 +646,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 他说，这反映出北京优先事项正在发生变化。当前，中国似乎将维持与平壤的密切政治关系置于推动朝鲜无核化之上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312&q=75"></div><p align="center"><em>Military officials look at nuclear sub with red star on its front</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/42f5e8327b7b711214ddb9e2bc1e8312?w=800&ssl=1&quality=75"></div><p align="center"><em>Military officials look at nuclear sub with red star on its front</em></p>
 
 朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
 
@@ -578,7 +682,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 黄仁勋重返英伟达，在中国大陆和台湾受到欢迎，而西方媒体则在继续调查美国芯片如何可能绕过出口管制，流入中国客户手中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc82f7c99e9ee685b0c004fae96816ff&q=75"></div><p align="center"><em>退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/bc82f7c99e9ee685b0c004fae96816ff?w=800&ssl=1&quality=75"></div><p align="center"><em>退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。</em></p>
 
 退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。 ( Reuters: Chris Helgren )
 
@@ -600,7 +704,7 @@ Megaspeed是一家总部位于新加坡的云计算公司，也是英伟达丑�
 
 Megaspeed曾是英伟达的客户。英伟达是全球领先的美国科技公司，以设计和生产图形处理器（GPU）而闻名，其硬件和软件对人工智能发展至关重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d22ecce11fc1fdb6ce2477f335f7120&q=75"></div><p align="center"><em>Two large silver cards inside a computer server with the brand Nvidia.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/2d22ecce11fc1fdb6ce2477f335f7120?w=800&ssl=1&quality=75"></div><p align="center"><em>Two large silver cards inside a computer server with the brand Nvidia.</em></p>
 
 英伟达的芯片被广泛用于开发人工智能模型。 ( Reuters: Ann Wang )
 
@@ -616,7 +720,7 @@ Megaspeed曾是英伟达的客户。英伟达是全球领先的美国科技公�
 
 英国《金融时报》的 报道 指出，一个与黄乐有关联的复杂公司网络涉嫌协助走私英伟达芯片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa807729c96957427c1e77cd254673d1b&q=75"></div><p align="center"><em>Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/a807729c96957427c1e77cd254673d1b?w=800&ssl=1&quality=75"></div><p align="center"><em>Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman.</em></p>
 
 据报道，黄乐在中国数据中心行业中被称为“黄仁勋的私人助理”。 ( Supplied: NetThunder/LinkedIn )
 
@@ -654,7 +758,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 尽管黄乐的名字在中国社交媒体上并未被屏蔽，但有关她涉嫌从事间谍活动的讨论却受到严格限制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3e67ba83ed31d922b1c0ea4ef9911c54&q=75"></div><p align="center"><em>Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/3e67ba83ed31d922b1c0ea4ef9911c54?w=800&ssl=1&quality=75"></div><p align="center"><em>Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds.</em></p>
 
 在中国受到严格审查的社交媒体上，讨论焦点集中在黄乐与黄仁勋的婚外情上。 ( Reuters: Ann Wang, file photo )
 
@@ -666,7 +770,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 截至周三一早，相关话题标签在微博上的阅读量超过三亿，讨论量超过10万。约300家新闻机构，包括官方媒体新华社和央视，都报道了此事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffcbaf952a49fa0e14eb58b740294fddf&q=75"></div><p align="center"><em>A composite image of screen grabs of social media posts.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/fcbaf952a49fa0e14eb58b740294fddf?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image of screen grabs of social media posts.</em></p>
 
 中国社交媒体上，关于黄仁勋与黄乐之间关系的讨论相当热烈。 ( RedNote and Douyin )
 
@@ -696,7 +800,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 习近平、特朗普与普京在深圳举行历史性峰会，随后发表了一份仅有五段话的《中俄美元首和平宣言》，提出国家官员享有豁免，国际刑事法院不得滥用管辖权。宣言没有提及俄乌战争，也没有提及美国与伊朗的冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3606561ce952197a47a2115ff0b4df33&q=75"></div><p align="center"><em>中美俄峰会</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/3606561ce952197a47a2115ff0b4df33?w=800&ssl=1&quality=75"></div><p align="center"><em>中美俄峰会</em></p>
 
 中国高度评价这次“和平峰会”，称其意义重大，影响深远，“是载入史册的标志性事件”。 ( Win McNamee/Pool via Reuters )
 
@@ -708,7 +812,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 会晤结束后，各方反应也迅速而分化。特朗普称会谈“大获成功”。普京一边炫耀外交收获，一边就克里米亚大桥再度遇袭发出强硬警告。欧洲盟友则忙于切割“雅尔塔”式的联想。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c3e074cc8db7355a022629e71f80cf2&q=75"></div><p align="center"><em>Vladimir Putin, Xi Jinping and Donald Trump sit around a large table.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/3c3e074cc8db7355a022629e71f80cf2?w=800&ssl=1&quality=75"></div><p align="center"><em>Vladimir Putin, Xi Jinping and Donald Trump sit around a large table.</em></p>
 
 习近平主持三方峰会。 ( Sputnik: Vyacheslav Prokofyev via Reuters )
 
@@ -728,7 +832,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他说习近平在“构想”上与他看法一致，“但与此同时，让一个人说‘我们有4000枚核武器，我们削减一半’，是很难做到的”。他表示会继续提这件事，“因为这件事应该做，但在心理上很难做到”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facfe77eab015558f7c26716a40cec6fd&q=75"></div><p align="center"><em>习近平与特朗普</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/acfe77eab015558f7c26716a40cec6fd?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平与特朗普</em></p>
 
 特朗普在参加三方峰会之前与习近平举行了双边会晤。 ( Mark Schiefelbein/Pool via Reuters )
 
@@ -742,7 +846,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “美国根本不可能大规模的来降低点关税，”他说，“可能唯一能够达成一些协议的就是地区安全方面的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2dd732581fb67bac1d5414d884aae7ae&q=75"></div><p align="center"><em>普京记者会</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/2dd732581fb67bac1d5414d884aae7ae?w=800&ssl=1&quality=75"></div><p align="center"><em>普京记者会</em></p>
 
 普京称特朗普总统似乎真心致力于结束乌克兰战争。 ( Reuters: Maxim Shemetov/Pool )
 
@@ -770,7 +874,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 特朗普通过电话参加了会议。他对路透社说，自己传达的信息是：“普京总统想达成协议，他们想达成协议，每个人都想达成协议，那就达成协议吧。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d8b0ec3d8b6f06dd65c813a01590695&q=75"></div><p align="center"><em>Donald Trump and Vladimir Putin shake hands.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/9d8b0ec3d8b6f06dd65c813a01590695?w=800&ssl=1&quality=75"></div><p align="center"><em>Donald Trump and Vladimir Putin shake hands.</em></p>
 
 特朗普称普京为他的“朋友”。 ( Reuters: Sputnik/Vyacheslav Prokofyev )
 
@@ -790,7 +894,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 不过他在会后对记者强调，欧洲必须被纳入和谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f&q=75"></div><p align="center"><em>Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/110b42af1a018b233a7cccbcd15e512f?w=800&ssl=1&quality=75"></div><p align="center"><em>Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.</em></p>
 
 习近平、特朗普和普京在举行三方会晤前合影。 ( Reuters: Win McNamee )
 
@@ -820,7 +924,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 阿尔巴尼斯警告，乌克兰和中东等地的冲突正在推高通胀，加重家庭预算压力，并表示欢迎三方会晤，希望取得“符合世界利益的积极成果”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac69164fceb37a8553c5614da8c4491&q=75"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/9ac69164fceb37a8553c5614da8c4491?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。</em></p>
 
 澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。 ( Lintao Zhang/Pool via Reuters )
 
@@ -854,7 +958,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 一名中国外卖骑手之死，在中文社交媒体上引发了一场争论：墨尔本是否配得上“全球最宜居城市之一”的美誉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F347b245bfdc67ab5b45eeafcd443dfbc&q=75"></div><p align="center"><em>一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/347b245bfdc67ab5b45eeafcd443dfbc?w=800&ssl=1&quality=75"></div><p align="center"><em>一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。</em></p>
 
 一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。 ( ABC News: Jarrod Fankhauser )
 
@@ -872,7 +976,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75"></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/040cf680915f75b3557ce8c676c13844?w=800&ssl=1&quality=70"></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -886,7 +990,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他说，他把监控录像交给了警方，此后再无下文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F997c7553923a285576093f9be23862bb&q=60"></div><p align="center"><em>A composite image showing damage to a fence and a broken copper pipe.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/997c7553923a285576093f9be23862bb?w=800&ssl=1&quality=60"></div><p align="center"><em>A composite image showing damage to a fence and a broken copper pipe.</em></p>
 
 杨先生位于Heidelberg West的投资房被人闯入，围栏遭到破坏，热水器的铜管零件被盗。 ( Supplied: Garrick Yang )
 
@@ -908,7 +1012,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他还说，这可能对人们是否选择在墨尔本居住、留学或投资产生相当大的影响，至少在未来一两年内如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2951c5a2db40db2d5136e4666b278f9e&q=75"></div><p align="center"><em>A middle-aged man wearing glasses and a suit</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/2951c5a2db40db2d5136e4666b278f9e?w=800&ssl=1&quality=70"></div><p align="center"><em>A middle-aged man wearing glasses and a suit</em></p>
 
 黄松山教授表示，墨尔本的城市形象可能受损，影响有意前来求学、工作或移民的人士对这座城市的看法。 ( Supplied: Sam Huang )
 
@@ -936,7 +1040,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 然而，墨尔本市政府2025–26年报显示，在接受调查的人中，夜间感到安全的女性只有34%、男性只有49%，上一年分别为35%和51%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc903cb31b84a58a2d484033477704440&q=75"></div><p align="center"><em>A woman smiles as she stands on a city street.</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/c903cb31b84a58a2d484033477704440?w=800&ssl=1&quality=75"></div><p align="center"><em>A woman smiles as she stands on a city street.</em></p>
 
 郭绮雯博士表示，犯罪统计数据与民众实际感受到的安全感往往存在落差。 ( Supplied: Sharon Kwok )
 
@@ -953,88 +1057,6 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 “同一件事，有那么多不同的人在讲，加上朋友、家人也在讲，不停地重复，形成回音，担忧就会越来越大，”她说。
 
 標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、熊猫外卖、外卖员、外卖骑手、冯建明
-
-
----
-### 中国希望更多人加入社保 但一些人表示负担不起
-
-*2026-11-06 02:50*
-
-与许多中国零工经济从业者一样，自由摄影师阿梅未来可能无法依靠养老金退休。她经常四处奔波，收入并不稳定，负担不起每月一千多元人民币的费用买齐“社会保险”体系中的所有五项保险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faf878b1029cbb368396336a4dd40b9d0&q=75"></div><p align="center"><em>去年中国灵活就业人员数量已超过2亿人。</em></p>
-
-去年中国灵活就业人员数量已超过2亿人。 ( AP:Andy Wong )
-
-与许多中国零工经济从业者一样，自由摄影师阿梅（Ah May）未来退休可能无法依靠养老金。
-
-她经常四处跑，收入并不稳定，负担不起全部费用每月千元人民币（约213澳元）的中国“社会保险”。
-
-“对我来说有一点贵了。我目前收入不高，没有办法交上，”阿梅说。出于隐私考虑，她要求媒体仅使用她的英文名字。
-
-中国面向城镇劳动者的社会保障网络采用保险制模式，要求参保人或其雇主持续缴费。
-
-该体系包括医疗、养老、失业、工伤和生育保险等组成部分。
-
-雇主为员工缴纳社保是法定义务，而个体经营者则可自愿选择是否参保。
-
-今年10月，时任人力资源和社会保障部副部长李忠表示，政府将利用大数据识别未参保人员。
-
-他说，目标是建立一个“更加优化更可持续”的社会保障网，并使其“更密、更牢靠”。
-
-自11月1日起，对于未依法缴纳社保的雇主，处罚标准也已统一，最高可处以应缴保险费用三倍的罚款。
-
-经济学家认为，将社会保障网络覆盖至更多人群，可以使民众减少应急储蓄，从而提振家庭消费支出。
-
-阿梅目前只缴纳医保部分，每月需支付数百元，这已经占了她月收入中的很大一部分。她认为，如果完全自费承担医疗开支，成本会更高。
-
-她表示，自己也希望拥有养老保险保障，但看不到能够负担得起的办法。
-
-“除非有一些福利补贴的政策[缴纳完整保险费用]。”她说。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1&q=75"></div><p align="center"><em>A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.</em></p>
-
-不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
-
-根据全国人大2025年12月发布的一份报告，中国有超过2亿人从事灵活就业。
-
-这一群体包括自由职业者，以及通过各类应用程序和网站提供劳务、服务或商品的个体平台劳动者。
-
-官方媒体《中国青年报》今年早些时候发布的一项针对1400名平台劳动者的调查显示，在35岁以下受访者中，77%表示愿意自行缴费参加社会保险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d8695434a6c4ff59e888031a6eb0b34&q=75"></div><p align="center"><em>2026-10-19T024538Z_1010561471_RC2XMT9Z3E14_RTRMADP_3_CHINA-ECONOMY-HOUSEPRICES</em></p>
-
-一些年轻人表示，退休年龄提高，使他们对缴纳养老保险是否划算产生了疑虑。 ( Reuters: Tingshu Wang )
-
-然而，该调查还发现，真正足额缴纳社保的年轻平台劳动者仅约占17%。
-
-一些灵活就业人员和个体经营者由于无法确定30年后的情况，在20多岁或30多岁时选择不缴纳养老保险。
-
-独立从事金融产品交易的李先生（Lucian Li）便是其中之一。
-
-“自己做交易这么多年，我觉得这个收益率远远超社保。”
-
-悉尼新南威尔士大学（UNSW Sydney）社会政策教授李秉勤表示，政府这些年来一直在逐步加强对未依法缴纳社保费企业的执法力度。
-
-2025年，中国最高法院裁定，企业与员工之间为了节约成本而放弃缴纳社保的私下协议无效。
-
-然而，李教授指出，对企业处以罚款以及让更多人加入社保体系，并不能解决中国社会保障制度面临的根本挑战。
-
-中国人口老龄化意味着缴纳养老金的劳动年龄人口不断减少，而领取养老金的老年人口持续增加。
-
-根据中国国家统计局数据，中国60岁及以上人口已达3.23亿，占总人口约23%。
-
-预计到2030年，这一数字将增至约3.9亿，而劳动年龄人口则将进一步缩减。
-
-李教授表示，中国学者早在2019年就曾提出，对企业职工养老基金而言，到2028年前后可能开始出现收不抵支，并在2035年前后耗尽结余。
-
-“后续更新研究认为，延迟退休政策可能将这一时间点推迟8至9年，”她说。
-
-自2025年起，中国政府开始在15年期限内逐步提高法定退休年龄：蓝领女性由50岁提高至55岁，白领女性由55岁提高至58岁，男性则由60岁提高至63岁。
-
-“[中国社保体系]短期内不存在支付危机，但确实面临现实的结构性[人口]压力。”她说。
-
-標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、中国、社保、人口、老龄化
 
 
 ---
